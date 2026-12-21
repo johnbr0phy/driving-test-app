@@ -222,10 +222,15 @@ withdrawn on 15 October 2026, so A4:2026 is the only current edition and every f
 
 Rechecked the following items against the primary sources listed below.
 
+https://www.nelincs.gov.uk/assets/uploads/2026/03/Guidance-notes-V2.pdf
+
 https://select.org.uk/common/Uploaded%20files/Technical/FreeDownloads/Best_Practice_Guide_2.pdf
 
 - IET Wiring Matters, issue 85, EICR myths, read 2026-12-21. https://electrical.theiet.org/wiring-matters/years/2021/85-may-2021/eicr-myths/
   UK2391-REQ-020
+
+- North East Lincolnshire Council, Selective Licence Conditions Guidance Notes, 2026, read 2026-12-21. https://www.nelincs.gov.uk/assets/uploads/2026/03/Guidance-notes-V2.pdf
+  UK2391-REQ-035
 
 - IET BS 7671:2018+A4:2026 Model Forms, read 2026-12-21. https://electrical.theiet.org/media/kr3l5ztm/bs7671_all_forms_a4.pdf
   UK2391-REQ-039

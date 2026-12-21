@@ -285,8 +285,11 @@ https://owl.purdue.edu/owl/general_writing/mechanics/help_with_capitals.html
 - Purdue OWL writing resources, read 2026-12-21. https://owl.purdue.edu/owl/general_writing/academic_writing/logic_in_argumentative_writing/fallacies.html
   FTCEGK-RII-007
 
-- Purdue OWL writing resources, read 2026-12-21. https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/literary_terms/index.html
-  FTCEGK-RKI-014, FTCEGK-RKI-015
+- Purdue OWL, Literary Terms, read 2026-12-21. https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/literary_terms/index.html
+  FTCEGK-RKI-014, FTCEGK-RKI-015, FTCEGK-RKI-007
 
 - Towson University, Commonly Confused Words, read 2026-12-21. https://webapps.towson.edu/ows/disinterested.htm
   FTCEGK-VOC-019
+
+- Purdue OWL, On Paragraphs, read 2026-12-21. https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/
+  FTCEGK-RKI-001

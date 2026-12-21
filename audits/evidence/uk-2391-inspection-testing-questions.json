@@ -22,9 +22,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9f2618d786ae1f94a55b4501703bbbf71fb5716b75bc564236d75e3a8bb5f51d",
+        "revision": "c310d6896c93475e39b40f71fb4d88a33356649851e2e162e0801eee1bebe528",
         "reviewer": "independent-source-reader",
-        "reason": "The IET assigns scope exclusions agreed in writing before work to agreed limitations. Operational ones arise during inspection, while neither a departure nor a further investigation observation describes this prior agreement.",
+        "reason": "Section D places the pre-agreed appliance exclusion among agreed limitations. An issue arising during inspection would be operational and the exclusion reports neither a departure nor a defect needing investigation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -35,6 +35,34 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://electrical.theiet.org/wiring-matters/years/2021/85-may-2021/eicr-myths/": "be93e294efad655d9da80540bb2f8dffebe25eb3ef34a3171e56895faed0466f"
+      }
+    },
+    "UK2391-REQ-035": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.nelincs.gov.uk/assets/uploads/2026/03/Guidance-notes-V2.pdf",
+          "edition": "North East Lincolnshire Council, Selective Licence Conditions Guidance Notes, 2026",
+          "locator": "PDF p. 4, guidance note 4, Electrical Installations",
+          "quote": "Where the report shows that remedial or further investigative work is necessary, complete this work within 28 days or any shorter period if specified as necessary in the report.",
+          "claim": "The landlord must complete required remedial work within 28 days or any shorter period the report specifies as necessary."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b0faf3452f3653630edbb9d6f969549ad033735bd9d42afd90f0a5392c7dc682",
+        "reviewer": "independent-source-reader",
+        "reason": "The council guidance and current England guidance allow the inspection condition report to shorten the 28-day period for required remedial work. The installation certificate, contractor schedule and maintenance log do not set that statutory period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nelincs.gov.uk/assets/uploads/2026/03/Guidance-notes-V2.pdf": "15dc2daa747a159f829f866a1c621df313a2142ecb3e756841c479ecae48c1c2"
       }
     },
     "UK2391-REQ-039": {
@@ -50,9 +78,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "982f657ef1b1dd96faec5d588cefbbc3f2806940f36f2fdabb1c5267370e9351",
+        "revision": "78f5da780000dd28be44616bfd86440416b6fe2f5a02facc00d622250eca24c0",
         "reviewer": "independent-source-reader",
-        "reason": "The model report guidance specifically lists a licensing authority with insurers and mortgage providers. A supplier, network operator and building control officer are not among the examples named in this item.",
+        "reason": "The IET recipient instructions expressly include a licensing authority in pre-inspection scope discussions. Neither utility role nor the building control officer appears among the named examples.",
         "math": "none",
         "official": true,
         "question": true,
@@ -78,9 +106,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f9f7a29007334d864eb62e2624c8c4ece8a074c099a07302fee3b59542b4cb18",
+        "revision": "befe9a6ab318a3d1be7017f11b499c96c919acf5e2c185c4dde008834f03a16c",
         "reviewer": "independent-source-reader",
-        "reason": "The guide requires a specific factual defect. A cracked kitchen faceplate supplies that detail. Poor condition is vague, while requesting a faceplate or socket replacement proposes remedial work.",
+        "reason": "Guide 4 page 10 calls for factual damage details, here the cracked faceplate and its location. Poor condition is nonspecific and the two replacement proposals describe work to do.",
         "math": "none",
         "official": true,
         "question": true,
@@ -106,9 +134,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7053416a2d321322644e31bf9ed7c0d9f18bc26426e6902393800b558ac62551",
+        "revision": "16d27a6db317d7014591d894b485a2e07360fec4101546482cd092bd8cde8092",
         "reviewer": "independent-source-reader",
-        "reason": "The diverted neutral section calls for immediate contact with the local distribution network operator on 105. The energy supplier, meter operator and registration body are not the designated network contact.",
+        "reason": "Electrical Safety First specifies immediate contact with the local distribution network operator on 105 for diverted neutral current. It does not direct this report to a supplier, meter operator or registration body.",
         "math": "none",
         "official": true,
         "question": true,

@@ -37,7 +37,7 @@ FACTS = [
     ("F035", "HRS", "number", "Under GB domestic rules, a goods vehicle driver must not be on duty more than 11 hours in a working day, except on a day with no driving.", "GOV.UK GB domestic rules"),
     ("F036", "HRS", "rule", "Under GB domestic rules, a goods driver records hours on a weekly record sheet or on a tachograph.", "GOV.UK GB domestic rules"),
     ("F037", "HRS", "number", "Under GB domestic rules, a bus or coach driver must not drive more than 10 hours in a working day or work a spreadover longer than 16 hours.", "GOV.UK GB domestic rules"),
-    ("F038", "HRS", "number", "Under GB domestic rules, a bus or coach driver takes a break of at least 30 minutes after 5.5 hours of driving.", "GOV.UK GB domestic rules"),
+    ("F038", "HRS", "number", "On a working day shorter than 8.5 hours under GB domestic rules, a bus or coach driver must take a break of at least 30 minutes after 5.5 hours of driving.", "GOV.UK GB domestic rules"),
     ("F039", "HRS", "rule", "Under GB domestic rules, a bus driver working 8.5 hours or more may instead take 45 minutes of non-driving time within the first 8.5 hours, then a 30-minute break.", "GOV.UK GB domestic rules"),
     ("F040", "HRS", "number", "Under GB domestic rules, a bus or coach driver needs at least 10 hours' rest between working days, reducible to 8.5 hours up to 3 times a week.", "GOV.UK GB domestic rules"),
     ("F041", "HRS", "number", "Under GB domestic rules, a bus or coach driver must have at least one 24-hour period off duty every 2 weeks.", "GOV.UK GB domestic rules"),

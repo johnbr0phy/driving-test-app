@@ -276,6 +276,12 @@ Rechecked the following items against the primary sources listed below.
 
 https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Vaccinations.pdf?thn=0
 
+- Royal Children's Hospital Melbourne, Bronchiolitis, read 2026-12-21. https://www.rch.org.au/clinicalguide/guideline_index/Bronchiolitis/
+  AMCCAT-CHD-007
+
+- Royal Children's Hospital Melbourne, Engaging with and assessing the adolescent patient, read 2026-12-21. https://www.rch.org.au/clinicalguide/guideline_index/Engaging_with_and_assessing_the_adolescent_patient/
+  AMCCAT-POP-016
+
 - King Edward Memorial Hospital, Western Australia, Vaccinations, read 2026-12-21. https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Vaccinations.pdf?thn=0
   AMCCAT-CHD-005
 

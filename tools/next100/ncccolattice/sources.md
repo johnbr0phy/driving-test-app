@@ -133,3 +133,14 @@ Federal regulations checked against the printed CFR on 2026-12-21.
 
 - https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1416.pdf
   NCLAT-TEC-020
+
+## Further checks, 2026-12-21
+
+- 29 CFR 1926.1402, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1402.pdf
+  NCLAT-SIT-002, NCLAT-SIT-004
+
+- 29 CFR 1926.1426, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1426.pdf
+  NCLAT-OPS-027
+
+- US Navy, Equipment Operator Basic, NAVEDTRA 14081. https://enginemechanics.tpub.com/14081/css/Load-Rating-Chart-330.htm
+  NCLAT-CHT-013, NCLAT-CHT-024

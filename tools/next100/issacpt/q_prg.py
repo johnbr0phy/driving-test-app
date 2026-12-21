@@ -105,9 +105,9 @@ Q = [
      t("F140")),
 
     # progression and exercise order
-    ("ACSM 2009: by how much should the load rise once a client beats the target reps?",
+    ('A client meets the ACSM 2009 progression criterion at a prescribed repetition maximum. What full range of load increases does ACSM recommend?',
      "2 to 10%", ["10 to 20%", "15 to 25%", "0.5 to 1%"],
-     "ACSM 2009 advises raising the load 2 to 10% once the client can do 1 to 2 repetitions over the target on two sessions in a row.",
+     'ACSM recommends a 2 to 10% increase after the client completes one or two repetitions above the target in two consecutive sessions.',
      t("F076")),
     ("ACSM 2009: when should a client's load be raised?",
      "1 to 2 reps over target, two sessions running", ["1 to 2 reps over target, in one session", "5 reps over target, two sessions running", "5 reps over target, in one session"],

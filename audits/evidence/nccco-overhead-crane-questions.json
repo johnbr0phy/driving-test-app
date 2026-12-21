@@ -30,9 +30,9 @@
         }
       ],
       "review": {
-        "revision": "5b68f26ecce768b1e7cfbeacfc9714e6d058c4c19e230c5987f7bd8517147263",
+        "revision": "d7e0925614d327134f7a680e032b8cbbd9ae4345a485a410b42d5e97cb4ac739",
         "reviewer": "independent-source-reader",
-        "reason": "The DOE estimate is 40 lb per square foot per inch. Eighteen square feet times two inches gives 36 such units, or about 1,440 lb in both answer and explanation. The lower weights use too little steel and 2,880 doubles the estimate.",
+        "reason": "The DOE approximation gives 3 ft times 6 ft = 18 square feet. Two inches at about 40 lb per square foot per inch yields 18 times 2 times 40 = 1,440 lb, matching both numerical targets. Other choices quarter, halve or double the estimate.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -58,7 +58,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2cb347aa152d3fec43353583d86aa4518a8cad5ede37920d79e62973b1b9780e",
+        "revision": "a4192a53ccd2c6d8cafc2ca2a9bfda85baf25a4ed51897e719a049ada59965e8",
         "reviewer": "independent-source-reader",
         "reason": "Section 1910.179(n) requires sling clearance from every obstacle. Padding, a guard, a rope limiting pressure and a roller may reduce abrasion but do not establish the required separation.",
         "math": "none",
@@ -86,7 +86,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a0cb991267e3e7dd9df049ca2328613be35ec94cce98339a6458edafef1edd96",
+        "revision": "cd6507c60853ef34d9524482390069cdb7e265a8a7d2d95e7ec119130f117438",
         "reviewer": "independent-source-reader",
         "reason": "DOE calls for the line to seat on the sheaves as slack is removed. Flange contact is outside the groove, and matching sheave speeds or spacing does not show proper seating.",
         "math": "none",
@@ -114,7 +114,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "82e1117ba12ac5178beb794d5f32642397270734814e526b5cd66b7199604d60",
+        "revision": "a14e25e488dcf8b33a271f89ca8eabd25836f14fbae7a83cca400aeb618bece5",
         "reviewer": "independent-source-reader",
         "reason": "OSHA sets the check before the load rises more than a few inches. Bridge motion, trolley travel and reaching an obstruction can all occur later or never occur on a vertical lift.",
         "math": "none",
@@ -149,7 +149,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a50151cb4ef2d09b59f6ae7512567e11da53980fb96366b711d995a57d54d5ad",
+        "revision": "fcb3ea2e9c92d195d08c1fd996148512e0eab427bfa6603d5f52323eaa59941f",
         "reviewer": "independent-source-reader",
         "reason": "The hoist chain inspection rule refers to the manufacturer's stretch recommendation. It sets neither a five percent length increase, a ten percent pitch increase nor a one-link allowance.",
         "math": "none",
@@ -177,7 +177,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2281a2d6e2b0c4d948adac4d68f48dffd766394a8218e553f9e9ca5bd5340e08",
+        "revision": "50c156c22962f75a42a3daa76b025311014e2657df8fd6aa9e256a1d6d934163",
         "reviewer": "independent-source-reader",
         "reason": "The running rope provision pairs broken outside wire count with concentration or distribution. Lay direction, operating speed at breakage and strand age do not measure clustering.",
         "math": "none",
@@ -205,7 +205,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8686e03e5f3127afcaf78ed71852a9f9233ab09709ab13fa110c5d5f59c1d213",
+        "revision": "43423e41d850f6c28287dace4dc8de424e8a2483977e2096421f8c9adf85236a",
         "reviewer": "independent-source-reader",
         "reason": "DOE names the throat opening as the gap that the latch spans to retain the load lines. A swivel gap, shank slot and block cheek are not the line's exit through the hook opening.",
         "math": "none",
@@ -233,7 +233,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e06a95b5b9e58b1b103eb056353142b3c08e700254772440292376c16c4869f9",
+        "revision": "8aa269f7da03021f3ef9673d186544e67013eefde3aca45db5ab5e5fa1fec51b",
         "reviewer": "independent-source-reader",
         "reason": "The DOE initial stop permits no downward drift. A one-inch, one-link or half-lift allowance would each allow the load to descend despite the hold requirement.",
         "math": "none",
@@ -261,7 +261,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4c2f4d240520d0e88916f0e452ca5cea7c4fe6eef628196c612b1b91f22e6b2e",
+        "revision": "273a765eb511e4963e9eecd3dd00c3b8c73f92adcfbf41a9ec66a3c4a715e752",
         "reviewer": "independent-source-reader",
         "reason": "OSHA relates handle direction to the resulting motion of the load as far as practicable. Drum rotation, free rope travel and drive chain travel are intermediate motions outside that instruction.",
         "math": "none",
@@ -289,7 +289,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "94691be49295158c3ac61c310670cb2c872d641afe3546d5f8e6733fbba14a66",
+        "revision": "71c8d914f6b84cfc10f657fd1daeebc10dedcf3545f9470e034d2e34d66042fa",
         "reviewer": "independent-source-reader",
         "reason": "Harrington pairs clearing obstructions with ensuring the load itself is free to move. Equal sling tension, hook rotation and brake engagement are separate matters and do not supply the other clearance condition.",
         "math": "none",
@@ -317,7 +317,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ad5cf21cdb292d1abde734acae17d0d85a45cdb9c097411703234c162eadcf41",
+        "revision": "c3389af459b8dab86a246f42b96065558f95fa59bed25a185c4fd04e2d070d61",
         "reviewer": "independent-source-reader",
         "reason": "The hook placement clause explicitly aims to prevent load swing at hoisting. Swivel rotation, tension in loaded slings and positioning travel of the trolley are not the specified hazard.",
         "math": "none",
@@ -345,7 +345,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "03ed67359a75590ca9901f32db8210d08bfb5ff012285d57283ed3c886aa00e3",
+        "revision": "be82d9876f37dfcf542185b1433c1957c19aaa86ae0a660621548b5461a11c38",
         "reviewer": "independent-source-reader",
         "reason": "OSHA defines cab operation by a cab on the crane bridge or trolley. Runway ends, a fixed bay column and the building wall all describe locations outside those members.",
         "math": "none",
@@ -373,7 +373,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ace4537020d3a29479a2afefd111d86ac2adb3f208d8b9d33ba221c900de3d1b",
+        "revision": "7078e43b56992c377b003af98baa33b21282a2aa04e89ca2af163bc179ddc1a5",
         "reviewer": "independent-source-reader",
         "reason": "The SMR precautions require firm footing or other security. They allow a stable stance without prescribing a harness on every lift, and neither a marked station nor a spotter supplies that requirement.",
         "math": "none",
@@ -386,6 +386,483 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf": "2df6ac29fe2c1c3ca96e499670bd9e44443661ebc0803a790eb6e6fc6dfecd5f"
+      }
+    },
+    "NCOVH-PRE-042": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
+          "locator": "(l)(2)(i)(d)",
+          "quote": "(d) Warning or ‘‘out of order’’ signs shall be placed on the crane, also on the floor beneath or on the hook where visible from the floor.",
+          "claim": "Place signs on the crane and either on the floor beneath it or on the hook where visible from the floor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6be27da06cac7f2b83f332a7fb145ab05485ae81d12b89cc8698529dc3ba504d",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 179(l)(2) allows a second sign on the hook visible from below as an alternative to the floor. It does not identify the nearest column, ladder or bridge panel as that alternative.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
+      }
+    },
+    "NCOVH-WRK-008": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf",
+          "edition": "29 CFR 1910.184, 2025 edition, GPO",
+          "locator": "(c)(2)",
+          "quote": "(2) Slings shall not be shortened with knots or bolts or other makeshift devices.",
+          "claim": "The rule names knots and bolts and also prohibits other makeshift shortening devices."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f8b6cd2711da41e39437963aaf58bb98a58a5324056561a563c8e891e44c5f6",
+        "reviewer": "independent-source-reader",
+        "reason": "The sling clause names knots and bolts before its wider makeshift-device prohibition. Substituting hooks or shackles for either misses the explicit pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf": "691911003d0cdbb51642f0d5b0a51a0abeee6bcaae36d7feeea57cdd904f9f49"
+      }
+    },
+    "NCOVH-WRK-010": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf",
+          "edition": "29 CFR 1910.184, 2025 edition, GPO",
+          "locator": "(c)(3)",
+          "quote": "(3) Sling legs shall not be kinked.",
+          "claim": "The clause prohibits kinks in sling legs. It gives no exception for a particular load or hitch."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f25a24c84197d266bee05be5504af1e0b5cfd2c697227acedfd8420c02f74c5d",
+        "reviewer": "independent-source-reader",
+        "reason": "Paragraph 184(c)(3) categorically bans kinked sling legs. It does not identify unequal lengths, different angles or a protective sleeve as this prohibited condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf": "691911003d0cdbb51642f0d5b0a51a0abeee6bcaae36d7feeea57cdd904f9f49"
+      }
+    },
+    "NCOVH-LDH-019": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
+          "locator": "(n)(3)(v)",
+          "quote": "(v) While any employee is on the load or hook, there shall be no hoisting, lowering, or traveling.",
+          "claim": "With an employee on the load or hook, OSHA expressly prohibits hoisting, lowering and traveling."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "63ec5aa858032e569ff096c3cf05c0db88f1f4b3f8fee4f97cb8239face7ed75",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 179(n)(3)(v) expressly covers hoisting, lowering and travel with an employee on hook or load. Neither reeving nor slewing replaces any listed motion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
+      }
+    },
+    "NCOVH-LDH-021": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
+          "locator": "(n)(3)(vi)",
+          "quote": "(vi) The employer shall require that the operator avoid carrying loads over people.",
+          "claim": "OSHA assigns the employer responsibility for requiring the operator to avoid moving loads over people."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ab580c7aa8ce8126679a361a96b378d53ac29bd91d0562fa1b40592224439350",
+        "reviewer": "independent-source-reader",
+        "reason": "The employer has the paragraph (vi) duty to require operators to avoid travel over people. The signal person, inspector and rigging supervisor are not assigned that employer duty by title.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
+      }
+    },
+    "NCOVH-LDH-026": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf",
+          "edition": "29 CFR 1910.184, 2025 edition, GPO",
+          "locator": "(c)(9)",
+          "quote": "(9) All employees shall be kept clear of loads about to be lifted and of suspended loads.",
+          "claim": "The rule applies both immediately before lifting and while the load is suspended."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a19bbb4a6e68c6f6f6b9119714f4e37e62d4d9123663e8f711c26626eac09273",
+        "reviewer": "independent-source-reader",
+        "reason": "Paragraph 184(c)(9) pairs suspended loads with those about to be lifted. Weighing, measurement and shipment marking alone do not define that second stage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf": "691911003d0cdbb51642f0d5b0a51a0abeee6bcaae36d7feeea57cdd904f9f49"
+      }
+    },
+    "NCOVH-LDH-027": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf",
+          "edition": "Harrington SMR Series Motorized Trolley manual, December 2024",
+          "locator": "PDF p. 25",
+          "quote": "Warn personnel before lifting or moving a load. • Warn personnel of an approaching load.",
+          "claim": "The manual requires warning personnel before lifting or moving a load and when a load approaches."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f21ba5c56c676c06987e7be17c5952656cae88e7f22737752e7068cf98bc7d2d",
+        "reviewer": "independent-source-reader",
+        "reason": "Harrington calls for warning before lifting or moving as well as on approach. Full height, crossing an aisle and final descent are particular later stages that do not capture that general timing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf": "2df6ac29fe2c1c3ca96e499670bd9e44443661ebc0803a790eb6e6fc6dfecd5f"
+      }
+    },
+    "NCOVH-LDH-034": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf",
+          "edition": "Harrington SMR Series Motorized Trolley manual, December 2024",
+          "locator": "PDF p. 26",
+          "quote": "Use the hoist manufacturer’s recommended parts when repairing the unit.",
+          "claim": "The guide calls for the parts recommended by the hoist manufacturer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0d2745c3e273996498b7dbb8139cfaae5e39162cb987739266ccfc35a3b8da95",
+        "reviewer": "independent-source-reader",
+        "reason": "Harrington specifies the hoist manufacturer's recommended repair parts. The owner, distributor and inspection agency cannot substitute their own recommendations under this instruction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf": "2df6ac29fe2c1c3ca96e499670bd9e44443661ebc0803a790eb6e6fc6dfecd5f"
+      }
+    },
+    "NCOVH-SHD-001": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
+          "locator": "(n)(3)(x)",
+          "quote": "(x) The employer shall insure that the operator does not leave his position at the controls while the load is suspended.",
+          "claim": "The employer must ensure that the operator stays at the controls while a load is suspended."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ebce8345ec1be6e6cc3dc333a3ff40e0df3107a67dbc5892f28a9dbba51d8a71",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 179(n)(3)(x) requires the operator to remain at the controls during suspension. Landing, signaling or travel-aisle locations do not by themselves satisfy that condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
+      }
+    },
+    "NCOVH-SHD-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf",
+          "edition": "Harrington SMR Series Motorized Trolley manual, December 2024",
+          "locator": "PDF p. 25",
+          "quote": "Report Malfunctions or unusual performances (including unusual noises) of the hoist and remove the hoist from service until the malfunction or unusual performance is resolved.",
+          "claim": "Report unusual performance, including unfamiliar noises, and keep the hoist out of service until the problem is resolved."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "021e30af39e0f74657b7550b16d470c688cadb911e46c9bcbd0a4ac1f3a1ff4a",
+        "reviewer": "independent-source-reader",
+        "reason": "The SMR manual requires resolution of the reported malfunction or abnormal performance. A single passed retest, inability to reproduce noise or the next shift inspection alone cannot establish that the problem has been resolved.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf": "2df6ac29fe2c1c3ca96e499670bd9e44443661ebc0803a790eb6e6fc6dfecd5f"
+      }
+    },
+    "NCOVH-SHD-008": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
+          "locator": "(l)(2)(ii)",
+          "quote": "(ii) After adjustments and repairs have been made the crane shall not be operated until all guards have been reinstalled, safety devices reactivated and maintenance equipment removed.",
+          "claim": "The clause requires all guards back in place, safety devices reactivated and maintenance equipment removed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b00d36bc07e204292e0dc1ebb680a9f281dee7062c5c21b3a07f0b053a9ed394",
+        "reviewer": "independent-source-reader",
+        "reason": "The post-repair list ends with removal of maintenance equipment. Brake measurements, repeat load testing and recording hook opening are absent from that three-part restart clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
+      }
+    },
+    "NCOVH-SHD-010": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
+          "locator": "(n)(4)(i)",
+          "quote": "(4) Hoist limit switch. (i) At the beginning of each operator’s shift, the upper limit switch of each hoist shall be tried out under no load. Extreme care shall be exercised; the block shall be ‘‘inched’’ into the limit or run in at slow speed. If the switch does not oper- ate properly, the appointed person shall be immediately notified.",
+          "claim": "If the upper limit switch fails the check, OSHA requires immediate notice to the appointed person."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5c306437b09e5b0cfba2cc98639aba6ca5d49c868a552a0e4ad44cb8915a6731",
+        "reviewer": "independent-source-reader",
+        "reason": "The upper-limit switch rule designates the appointed person for immediate notification. The incoming operator, lead rigger and supplier have no equivalent designation simply by role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
+      }
+    },
+    "NCOVH-SHD-011": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
+          "locator": "(l)(3)(i)",
+          "quote": "(i) Any unsafe conditions disclosed by the inspection requirements of paragraph (j) of this section shall be corrected before operation of the crane is resumed. Adjustments and repairs shall be done only by designated personnel.",
+          "claim": "The condition must be corrected before operation resumes. Only designated personnel may make adjustments and repairs."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "17dfaa06440047d34c2f6e205577f747d160b8070fc23bec3ac9ae722d81b9b1",
+        "reviewer": "independent-source-reader",
+        "reason": "The adjustment and repair provision requires correction before operation by designated personnel. Licensure, certification or supervisory title alone does not establish that designation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
+      }
+    },
+    "NCOVH-LDH-024": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf",
+          "edition": "Harrington SMR Series Motorized Trolley manual, December 2024",
+          "locator": "PDF p. 5",
+          "quote": "Equipment described herein is not designed for and MUST NOT be used for lifting, supporting, or transporting people, or for lifting or supporting loads over people.",
+          "claim": "An SMR hoist must not support loads over people. The restriction applies even while the load is stationary."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ba9de89ef4fcb4b53c88add8e1aea1ed1d742455ce81432efd449e0b1d2dd1e",
+        "reviewer": "independent-source-reader",
+        "reason": "The SMR warning explicitly extends the prohibition to supporting a load over a person. A nearby barrier, clear walkway or inspector across from the load lacks the overhead relationship described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf": "2df6ac29fe2c1c3ca96e499670bd9e44443661ebc0803a790eb6e6fc6dfecd5f"
+      }
+    },
+    "NCOVH-LDH-029": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
+          "locator": "(a)(45)",
+          "quote": "(45) Load means the total superimposed weight on the load block or hook.",
+          "claim": "The rated limit applies to all weight on the hook. Deduct 600 lb for the beam and slings from 10,000 lb to leave 9,400 lb for the payload."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
+          "locator": "(n)(1)",
+          "quote": "(n) Handling the load—(1) Size of load. The crane shall not be loaded beyond its rated load except for test purposes as provided in paragraph (k) of this section.",
+          "claim": "The rated limit applies to all weight on the hook. Deduct 600 lb for the beam and slings from 10,000 lb to leave 9,400 lb for the payload."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10000-600",
+          "result": "9,400",
+          "unit": "lb",
+          "format": "grouped-en",
+          "target": "answer"
+        },
+        {
+          "expression": "10000-600",
+          "result": "9,400",
+          "unit": "lb",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "b2d1009cc4877ec586f84985fe4782bc685b8e2d4bf15afdeef985f4c4cc9e3d",
+        "reviewer": "independent-source-reader",
+        "reason": "The OSHA load definition includes total hook weight and the normal-service ceiling is rated load. 10,000 minus 600 gives 9,400 lb for both the answer and explanation. A full or increased rating ignores attachments and 9,000 deducts too much.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
+      }
+    },
+    "NCOVH-LDH-049": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
+          "locator": "(n)(3)(vi)",
+          "quote": "(vi) The employer shall require that the operator avoid carrying loads over people.",
+          "claim": "The warning must sound on starting the bridge, and the operator must avoid carrying loads over people. Warning alone is insufficient."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
+          "locator": "(n)(3)(xi)",
+          "quote": "(xi) When starting the bridge and when the load or hook approaches near or over personnel, the warning signal shall be sounded.",
+          "claim": "The warning must sound on starting the bridge, and the operator must avoid carrying loads over people. Warning alone is insufficient."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a633308a0e6629a51f6840708e25d3dcdca9888937ecf954b2ce8ebb98125a8",
+        "reviewer": "independent-source-reader",
+        "reason": "Paragraphs (vi) and (xi) require avoiding workers below and sounding the bridge warning. Hand signals alone omit the audible warning and sounding it does not authorize travel over people.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
       }
     }
   }

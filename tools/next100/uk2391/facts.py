@@ -32,7 +32,7 @@ FACTS = [
     ("F022", "REQ", "rule", "Under BS 7671:2018+A4:2026, observations coded C3 or FI are advisory and do not affect the overall assessment of a condition report.", "FORMS EICR Section E; WM110"),
     ("F025", "REQ", "condition", "The recommended interval on a condition report is conditional on C1 items being remedied immediately and C2 items as a matter of urgency.", "BPG4 section 7"),
     ("F026", "REQ", "number", "Private landlords in England must have the electrical installation inspected and tested at intervals of no more than five years.", "WM87P; WM85"),
-    ("F027", "REQ", "number", "After a rented-sector report, landlords must have remedial work done within 28 days or the shorter period stated in the report.", "WM87P private rented sector"),
+    ("F027", "REQ", "number", "A private landlord in England must complete required remedial work within 28 days or any shorter period specified in the report.", "WM87P private rented sector"),
     ("F028", "REQ", "number", "Electrical Safety Roundtable guidance for residential condition reports is to open up at least 20% of wiring accessories for internal examination.", "WM87P private rented sector"),
     ("F029", "REQ", "number", "IET guidance gives a maximum interval for rented domestic dwellings of change of occupancy or five years.", "WEB intervals; WM85"),
     ("F030", "REQ", "role", "Licensing authorities, insurers and mortgage providers may be interested parties who should agree the extent and limitations of a condition report.", "FORMS EICR guidance for recipients item 5; QHB AC1.2 range"),

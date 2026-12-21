@@ -1684,14 +1684,14 @@
     "state": "ALL",
     "questionId": "TFA-CFG-041",
     "category": "terraformConfig",
-    "question": "In Terraform 1.12, a resource has the write-only argument password_wo. How do you make Terraform send a new password?",
-    "optionA": "Change password_wo_version",
-    "optionB": "Run apply -refresh-only",
-    "optionC": "Mark password_wo sensitive",
-    "optionD": "Run terraform init -upgrade",
+    "question": "On an aws_db_instance in Terraform 1.12, you change password_wo and leave password_wo_version at 3. What does Terraform plan for that change?",
+    "optionA": "No update to the password",
+    "optionB": "An in-place password update",
+    "optionC": "A replacement of the DB instance",
+    "optionD": "An automatic version increase",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A write-only argument is never stored, so its matching _wo_version argument must change for Terraform to update it."
+    "explanation": "Terraform tracks the version in state but discards the write-only value. Increment password_wo_version to tell the AWS provider to apply the new password."
   },
   {
     "type": "TERRAFORM",

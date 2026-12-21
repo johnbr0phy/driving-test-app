@@ -130,8 +130,8 @@ FACTS = [
     ("F130", "SGN", "definition", "In NSW a public bus that may use a bus lane is one built to carry people, equipped to seat more than 8 adults, driver included, and used to carry passengers for hire or reward, or in the course of trade or business.", "HVDH p56 bus lanes"),
     ("F131", "SGN", "sign", "In NSW a white B signal at traffic lights means buses only may go.", "HVDH p57 B signals"),
     ("F133", "SGN", "sequence", "In NSW a B signal lights up white shortly before the usual traffic lights turn green.", "HVDH p57 B signals"),
-    ("F134", "SGN", "rule", "In NSW a bus at a white B signal may go in any direction unless signs or markings say otherwise.", "HVDH p57 B signals"),
-    ("F135", "SGN", "rule", "In NSW, in a built up area, other drivers should give way to a bus displaying a give way sign as it pulls out from a stop.", "HVDH p56 giving way to buses"),
+    ("F134", "SGN", "rule", "Some NSW intersections have a red, yellow and white bus signal. At a white B a bus may go in any direction unless signs or markings say otherwise.", "HVDH p57 B signals"),
+    ("F135", "SGN", "rule", "In a NSW built-up area, a driver in the left lane gives way when a bus ahead at the left kerb displays a give way sign, signals right for five seconds and is about to enter that lane.", "HVDH p56 giving way to buses"),
     # Added 2026-12-12 after the fact gate (HVDH re-read the same day, see sources.md)
     ("F136", "LIC", "number", "In NSW an LR licence covers rigid vehicles with a GVM of more than 4.5 t but not more than 8 t.", "HVDH p6 and p7 LR class"),
     ("F137", "LIC", "rule", "In NSW an MR licence covers rigid vehicles with 2 axles and a GVM of more than 8 t, such as buses.", "HVDH p8 MR class"),

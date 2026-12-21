@@ -15,7 +15,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fa29601d47ece913bfc55aaf83d05dd4bed3244484cfc57e3c204b99e0e05240",
+        "revision": "55db8becb05ae683eeb8858869420b52f17cb6003176ffa38b3544c2f8261d24",
         "reviewer": "independent-g3-review",
         "reason": "The resource in scope is the account. CanNotDelete permits authorized updates there, while ReadOnly blocks them and child-level locks target a different resource.",
         "math": "none",
@@ -50,7 +50,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "26d84b59ae263eb9790de5abb18ed1ea3fa199fb581811e57e6b8c89a02022d6",
+        "revision": "a857b37ef8d5b914c57bfaf1e23a4f9e8cbf622292e85590e9b8894ffb4074e9",
         "reviewer": "independent-g3-review",
         "reason": "Managed Instance failover groups handle all user databases across regions. Active geo-replication targets SQL Database, a restore has no group switch and zone redundancy stays within one region.",
         "math": "none",
@@ -79,7 +79,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9282cacfd7ae5de710fac63d18c30182bdb276bd736de7121eefe165be7a4ac2",
+        "revision": "e4ea031b07a2655b0596bb7b80459fa4b92c9581f2a3e45e92e1b725a1bd9e05",
         "reviewer": "independent-g3-review",
         "reason": "AKS provides the requested Kubernetes API and control-plane access. Container Apps hides those interfaces and the other container hosting options do not expose a managed Kubernetes control plane.",
         "math": "none",
@@ -114,7 +114,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fbe5682553d5b930d633802f277caf7bcf8a3b8fe902392152d1e4e3ffa09364",
+        "revision": "c2c9186a3b067be502cb72d09e6a33bb4c91680e63f1cc8ea50fb90b41afcb57",
         "reviewer": "independent-g3-review",
         "reason": "Microsoft locates the default-group selector in root management group settings. The destination group, subscription policy and billing screens cannot set that tenant placement default.",
         "math": "none",
@@ -142,7 +142,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d3d3bfd45f40b81bf732002df75a8d2110340284672fa2b6cd1fe84fab2ab9ac",
+        "revision": "25497e278c7023ecee3206c4181f00ea74cf02358731ba5b344b452cf541f2c2",
         "reviewer": "independent-g3-review",
         "reason": "GZRS synchronously spans primary-region zones and then asynchronously copies to the other region. A single datacenter or reversing either replication mode contradicts that sequence.",
         "math": "none",
@@ -177,7 +177,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a0be855d113174ec4e2d268c29170b7c02aa9be418ae24c979f9a41ba472ee4f",
+        "revision": "361e36d00fb6a7612f6cadc0d472f9fa17f4e353776f93e7c31db9fc46a96d9c",
         "reviewer": "independent-g3-review",
         "reason": "AD FS federation hands off authentication. Password hash sync and pass-through both authenticate in the cloud, and seamless SSO is not the separate trusted authentication authority.",
         "math": "none",
@@ -212,7 +212,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "00f2469e77ad2871cb0985dff56cdf35165f98ccef85f384d9c14043617256d0",
+        "revision": "ed494a637451c9438c15bae9261f99e7e9012631c85593a05303c106cdec046c",
         "reviewer": "independent-g3-review",
         "reason": "One user-assigned identity can be preauthorized and shared. A system-assigned identity belongs exclusively to the app, storage or hosting resource that owns it.",
         "math": "none",
@@ -247,7 +247,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8d03044925ccea34f558f02ec51c7eb617a5bf1e34b21c8d883e93a3a3ec7eed",
+        "revision": "5f30052a158ff6446f39d731480fd8b6f02bd66de963ced9bdf30eb0e738d117",
         "reviewer": "independent-g3-review",
         "reason": "PIM role assignments support recurring access reviews by designated reviewers. Sign-in conditions, packages and activation approvals do not periodically revalidate standing membership.",
         "math": "none",
@@ -282,7 +282,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a19fef157e27c175cafd84552b9d2ca8ecf51f62c287b567da96ed6da36b3524",
+        "revision": "845805f589ee4054f3a1d223cffe8f9b15e884f3b634a60d21bdeb73ba0aee90",
         "reviewer": "independent-g3-review",
         "reason": "Partner-managed identities supply credentials while the host controls the app grant. This split excludes host-managed sign-in and either organization handling both functions.",
         "math": "none",
@@ -310,7 +310,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "cefd7fb29a0ed82d10c3fd5055ef0d269b306f2b0b98a5699504e036baef3c1c",
+        "revision": "7d2d8b381ddf50bb49e731161ec3aed79d9377b68ff23dc836d18c710f22ba81",
         "reviewer": "independent-g3-review",
         "reason": "The monitoring guidance expressly recommends Azure Policy for fleet-wide DCR assignment. Alerts report conditions, Advisor recommends changes and diagnostic settings route telemetry.",
         "math": "none",
@@ -345,7 +345,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "76790ca6be44ce719090dddd843ae8f1f1f4dd35dca814fff64e5e39083ce4a3",
+        "revision": "428d31a3b556deed049e2dced4c2b2161133ed060f8b5af6b66b7649287b04a1",
         "reviewer": "independent-g3-review",
         "reason": "Microsoft identifies Event Hubs for external SIEM streaming. The other choices are analytics, archival or metric destinations rather than the documented direct event stream.",
         "math": "none",
@@ -381,7 +381,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3ab360b4ac3d2513c202e06891cbf6ca1ee9fe3d84a213078ee1a594c9b64ddd",
+        "revision": "f6074d342aa55e19282c5d39fcfd85c0427a8048f7884275e277dd9d9b866a9d",
         "reviewer": "independent-g3-review",
         "reason": "A routed on-premises network over public IPsec fits site-to-site. Remote-user and two-VNet tunnels have different endpoints, and private peering conflicts with internet transport.",
         "math": "none",
@@ -416,7 +416,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "cec89fd1d7344df217d5514c86a56b6eab0730000db5a2d529aab9d9640632cb",
+        "revision": "4e1ff97cf6019e9e71bbeb1cde43decdbfdfdad087d9391e7eaaadf69bf509c2",
         "reviewer": "independent-g3-review",
         "reason": "Layer 4 TCP distribution to VMs matches Azure Load Balancer. DNS steering, web routing and address translation cannot provide that transport-layer distribution.",
         "math": "none",
@@ -445,7 +445,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b143352b006056a810c2852ae1098c9817c611d2e6c5b49c61fcd2e2c427b88e",
+        "revision": "dd794e3f048f3d9bbfde8af7cd29144f88f1ab5f488c63af56b1472d6b8079d4",
         "reviewer": "independent-g3-review",
         "reason": "Microsoft gives fifteen hours as the possible archive rehydration time. One or four hours understate the documented span and twenty-four overstates it.",
         "math": "none",
@@ -480,7 +480,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5b609282e013c7d5b4d49d5c800955d44f93acbc1e57496b14ed20093ffa1b8a",
+        "revision": "df6f79bf91ec1ae89e886eda2f9301915ca623ccb411327640038cc119f7abf4",
         "reviewer": "independent-g3-review",
         "reason": "The TDE description includes backups and transaction logs at rest without client changes. Column encryption, transport security and display masking do not provide that combination.",
         "math": "none",
@@ -493,6 +493,41 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://learn.microsoft.com/en-us/training/modules/design-data-storage-solution-for-relational-data/7-design-security-for-data-at-rest-data-transmission-data-use": "fc55027314f206339bb769e72774fc1e854d96013eb9a19bf0c580427f158c2f"
+      }
+    },
+    "AZ305-MON-009": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/app/transaction-diagnostics",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Application Insights, four tools",
+          "quote": "Failures view - Tracks errors, exceptions, and faults, offering clear insights for fast problem-solving and enhanced stability. Performance view - Quickly identifies and helps resolve application bottlenecks by displaying response times and operation counts. Search view - Enables users to locate and examine individual telemetry items such as page views, exceptions, and custom events. Transaction diagnostics - Helps to quickly identify issues in components through comprehensive insight into end-to-end transaction details.",
+          "claim": "Transaction diagnostics shows the end-to-end operation. The other views help find slow operations, individual telemetry items or failures to investigate."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/app/transaction-diagnostics",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Investigate an operation",
+          "quote": "To investigate the root cause of an error or exception, you can drill into the problematic operation for a detailed end-to-end transaction details view that includes dependencies and exception details.",
+          "claim": "Transaction diagnostics shows the end-to-end operation. The other views help find slow operations, individual telemetry items or failures to investigate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "47a690768d9915ed3cca86cc955636624ebd8cbbcda754b54ee9512812a287c7",
+        "reviewer": "independent-g3-review",
+        "reason": "The transaction diagnostics view traces one operation through dependencies and exceptions. Performance, Search and Failures identify candidate events or aggregate trends without supplying this full trace.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/app/transaction-diagnostics": "892b6a18c7e1031ee414c9d3e7342c546797d9de886435411def680087430c9f"
       }
     }
   }

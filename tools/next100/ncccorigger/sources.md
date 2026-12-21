@@ -274,3 +274,14 @@ Federal regulations checked against the printed CFR on 2026-12-21.
 
 - https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1431.pdf
   NCRIG-STD-007
+
+## Further checks, 2026-12-21
+
+- 29 CFR 1926.1408, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1408.pdf
+  NCRIG-SCP-012
+
+- 29 CFR 1926.1420, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1420.pdf
+  NCRIG-VOC-010
+
+- 29 CFR 1926.1419, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1419.pdf
+  NCRIG-VOC-014

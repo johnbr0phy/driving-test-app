@@ -179,11 +179,16 @@ pages, HSE L74, INDG347, the HSE first aid training page and FAQs, Qualifi and 1
 
 Rechecked the following items against the primary sources listed below.
 
+https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 - 1st4sport Level 3 Award in Emergency First Aid at Work, read 2026-12-21. https://www.1st4sport.com/Website/media/specs/PDFs/L3AEFAWR.pdf
-  UKEFAW-ASS-001, UKEFAW-ASS-018
+  UKEFAW-ASS-004, UKEFAW-ASS-001, UKEFAW-ASS-018
+
+- NHS When to use NHS 111 online or call 111, read 2026-12-21. https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+  UKEFAW-ASS-015
 
 - Resuscitation Council UK Adult Basic Life Support Guidelines 2025, read 2026-12-21. https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines
-  UKEFAW-CPR-032, UKEFAW-CPR-039, UKEFAW-ROL-006
+  UKEFAW-CPR-040, UKEFAW-CPR-032, UKEFAW-CPR-039, UKEFAW-ROL-006
 
 - NHS Nosebleed, read 2026-12-21. https://www.nhs.uk/conditions/nosebleed/
   UKEFAW-MIN-008

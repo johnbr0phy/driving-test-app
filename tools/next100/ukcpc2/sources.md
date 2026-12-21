@@ -276,8 +276,14 @@ https://www.gov.uk/driver-cpc-training/how-much-training-you-need-to-do
 - GOV.UK, Driver CPC training, read 2026-12-21. https://www.gov.uk/driver-cpc-training/how-much-training-you-need-to-do
   UKCPC2-FIT-015
 
+- GOV.UK, Drivers’ hours, GB domestic rules, read 2026-12-21. https://www.gov.uk/drivers-hours/gb-domestic-rules
+  UKCPC2-HRS-054
+
 - DVSA, Securing loads on HGVs and goods vehicles, read 2026-12-21. https://Www.Gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/1-responsibility-for-load-security
   UKCPC2-LDS-007
 
 - DVSA, Drivers’ hours and tachographs: goods vehicles, section 4, read 2026-12-21. https://www.gov.uk/guidance/drivers-hours-goods-vehicles/4-tachograph-rules
   UKCPC2-TAC-016, UKCPC2-TAC-028
+
+- Home Office, Clandestine entrant penalty scheme, Check and secure your vehicle, read 2026-12-21. https://www.gov.uk/government/publications/clandestine-entrant-penalty-scheme-check-and-secure-your-vehicle/clandestine-entrant-penalty-scheme-check-and-secure-your-vehicle
+  UKCPC2-LDS-022

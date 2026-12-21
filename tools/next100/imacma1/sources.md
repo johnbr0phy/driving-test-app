@@ -271,6 +271,10 @@ https://openstax.org/books/principles-marketing/pages/2-2-the-role-of-marketing-
 
 https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting3.html
 
+https://digital.gov/guides/research-collaboration/designing/prototyping
+
+https://digital.gov/s3/files/m-files/rpa-playbook.pdf
+
 - IFRS Foundation, IAS 38 Intangible Assets, read 2026-12-21. https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/
   IMACMA1-EXT-015
 
@@ -287,7 +291,7 @@ https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exa
   IMACMA1-EXT-017
 
 - OpenStax Principles of Managerial Accounting, read 2026-12-21. https://openstax.org/books/principles-managerial-accounting/pages/6-3-calculate-activity-based-product-costs
-  IMACMA1-CST-015
+  IMACMA1-CST-015, IMACMA1-CST-016
 
 - OpenStax Principles of Marketing, read 2026-12-21. https://openstax.org/books/principles-marketing/pages/2-2-the-role-of-marketing-in-the-strategic-planning-process
   IMACMA1-PLN-005
@@ -303,3 +307,9 @@ https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exa
 
 - OpenStax Foundations of Information Systems, read 2026-12-21. https://openstax.org/books/foundations-information-systems/pages/1-1-introduction-to-information-systems
   IMACMA1-TEC-001, IMACMA1-TEC-003
+
+- US General Services Administration, Prototyping, read 2026-12-21. https://digital.gov/guides/research-collaboration/designing/prototyping
+  IMACMA1-TEC-014
+
+- Federal RPA Community of Practice, RPA Playbook, read 2026-12-21. https://digital.gov/s3/files/m-files/rpa-playbook.pdf
+  IMACMA1-TEC-016, IMACMA1-TEC-017

@@ -55,8 +55,8 @@ from freezing, so the raw fish questions say wild.
 
 Rechecked the following items against the primary sources listed below.
 
-- NYC Food Protection Training Manual, read 2026-12-21. https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf
-  NYCF-CLN-028
+- NYC Department of Health, Food Protection Course manual, read 2026-12-21. https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf
+  NYCF-CLN-028, NYCF-HAZ-028
 
 - New York City Health Code, Article 81, read 2026-12-21. https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf
-  NYCF-FAC-005, NYCF-FAC-012, NYCF-HYG-014
+  NYCF-FAC-005, NYCF-FAC-012, NYCF-HYG-014, NYCF-TMP-034

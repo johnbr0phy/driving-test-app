@@ -186,14 +186,14 @@
     "state": "ALL",
     "questionId": "BBP-DIS-014",
     "category": "bbpDisease",
-    "question": "What is the most likely way a health care worker gets HIV on the job?",
-    "optionA": "Saliva on intact skin",
-    "optionB": "Contaminated needle injury",
-    "optionC": "Shared break room dishes",
-    "optionD": "Airborne droplets from a cough",
+    "question": "Which contact with human blood qualifies as a parenteral exposure under the OSHA definition?",
+    "optionA": "A splash into an eye",
+    "optionB": "A puncture from a used needle",
+    "optionC": "A splash inside the mouth",
+    "optionD": "A drop on intact skin",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The CDC says the most likely cause of HIV in the workplace is injury from a contaminated needle or other sharp object. HIV is not spread through the air or by casual contact."
+    "explanation": "A needlestick pierces the skin. Eye and mouth splashes also count as exposure incidents, but through contact with mucous membranes. The definition excludes contact with intact skin alone."
   },
   {
     "type": "BBP",
@@ -326,14 +326,14 @@
     "state": "ALL",
     "questionId": "BBP-DIS-024",
     "category": "bbpDisease",
-    "question": "Animal blood falls under the standard only in which case?",
-    "optionA": "Any animal in a veterinary clinic",
-    "optionB": "Livestock at a slaughter plant",
-    "optionC": "Pets that have bitten a person",
-    "optionD": "Lab animals infected with HIV",
+    "question": "Which pair of infections does OSHA name when classifying blood from experimental animals as other potentially infectious material?",
+    "optionA": "HIV and hepatitis C",
+    "optionB": "Hepatitis B and hepatitis C",
+    "optionC": "Hepatitis A and HIV",
+    "optionD": "HIV and hepatitis B",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "OPIM includes blood, organs and tissues from experimental animals infected with HIV or HBV. Other animal blood is outside the standard."
+    "explanation": "OSHA specifically lists blood, organs and other tissues from experimental animals infected with HIV or hepatitis B virus. Either infection qualifies."
   },
   {
     "type": "BBP",
@@ -1446,14 +1446,14 @@
     "state": "ALL",
     "questionId": "BBP-PPE-012",
     "category": "bbpPpe",
-    "question": "What does the standard say about washing disposable gloves for reuse?",
-    "optionA": "Allowed once",
-    "optionB": "Allowed with bleach",
-    "optionC": "Allowed if intact",
-    "optionD": "Not permitted",
+    "question": "A worker has used intact utility gloves and intact disposable examination gloves. Which may be decontaminated for reuse under OSHA rules?",
+    "optionA": "The examination gloves only",
+    "optionB": "Both pairs of gloves",
+    "optionC": "Neither pair of gloves",
+    "optionD": "The utility gloves only",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Disposable, single-use gloves may not be washed or decontaminated for reuse."
+    "explanation": "Utility gloves can be decontaminated if their integrity is intact. The rule bars washing or decontaminating single-use examination gloves for reuse."
   },
   {
     "type": "BBP",
@@ -2216,14 +2216,14 @@
     "state": "ALL",
     "questionId": "BBP-PEX-003",
     "category": "bbpPostExposure",
-    "question": "What should be used to irrigate eyes after a blood splash?",
-    "optionA": "Diluted bleach",
-    "optionB": "Alcohol-based rinse",
-    "optionC": "Water or saline",
-    "optionD": "Antiseptic soap",
+    "question": "Blood splashes onto a worker's forearm and into one eye. What does OSHA require for these two sites?",
+    "optionA": "Flush both sites with water alone",
+    "optionB": "Wash both sites with soap and water",
+    "optionC": "Wash skin with soap and water and flush the eye with water",
+    "optionD": "Flush the skin with water and wipe the closed eyelid",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "NIOSH says to irrigate eyes with clean water, saline or sterile irrigants."
+    "explanation": "Wash skin with soap and water. Flush exposed mucous membranes, including the eye, with water immediately or as soon as feasible."
   },
   {
     "type": "BBP",

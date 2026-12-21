@@ -358,6 +358,8 @@ Rechecked the following items against the primary sources listed below.
 
 https://developer.hashicorp.com/terraform/language/v1.12.x/meta-arguments/lifecycle
 
+https://developer.hashicorp.com/terraform/language/v1.12.x/manage-sensitive-data/write-only
+
 - HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/language/v1.12.x/meta-arguments/lifecycle
   TFA-CFG-005
 
@@ -387,3 +389,6 @@ https://developer.hashicorp.com/terraform/language/v1.12.x/meta-arguments/lifecy
 
 - HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/fmt
   TFA-WFL-037
+
+- HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/language/v1.12.x/manage-sensitive-data/write-only
+  TFA-CFG-041

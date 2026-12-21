@@ -1,7 +1,7 @@
 Q = [
-("Before opening a futures account, what must the FCM receive from the customer regarding the risk disclosure statement?",
- "Signed and dated acknowledgment", ["Notarized letter of net worth", "Written trading plan", "Credit report on the customer"],
- "The FCM must furnish the separate disclosure statement and receive an acknowledgment signed and dated by the customer that it was received and understood.",
+('Under 17 CFR 1.55(a), what must a nonexempt customer acknowledge in a signed, dated statement before an FCM opens the account?',
+ 'Receiving and understanding the risk disclosure', ['Receiving and approving the margin schedule', 'Reading and accepting the trading strategy', 'Understanding and accepting each commission'],
+ 'The acknowledgment must confirm both receipt and understanding of the risk disclosure. Acknowledging fees or margin terms alone would leave out that confirmation.',
  "S7 17 CFR 1.55(a)"),
 ("Besides name, address and occupation, what must be obtained from an individual customer under Rule 2-30?",
  "Income, net worth and age", ["Marital status and dependents", "Employer references and credit score", "Tax returns and bank statements"],

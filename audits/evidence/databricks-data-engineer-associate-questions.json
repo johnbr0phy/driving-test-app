@@ -1,0 +1,280 @@
+{
+  "bank": "data/databricks-data-engineer-associate-questions.json",
+  "sources": "tools/next100/databricksde/sources.md",
+  "items": {
+    "DBDE-CIC-005": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.databricks.com/aws/en/dev-tools/bundles/settings",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Bundle settings, targets example",
+          "quote": "Because the \"dev\" target is set to \"default: true\", # you do not need to specify \"-t dev\": databricks bundle validate databricks bundle deploy databricks bundle run",
+          "claim": "The target flag selects prod for that deployment. Without the flag the CLI uses the configured default, dev."
+        },
+        {
+          "url": "https://docs.databricks.com/aws/en/dev-tools/bundles/settings",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Bundle settings, prod deployment",
+          "quote": "You must specify \"-t prod\", because the \"dev\" target # is already set to \"default: true\": databricks bundle validate databricks bundle deploy -t prod",
+          "claim": "The target flag selects prod for that deployment. Without the flag the CLI uses the configured default, dev."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "96f9f5c843c014f85d6a5679310799f9fbbda55c033977675e0566de3972274f",
+        "reviewer": "independent-g3-review",
+        "reason": "The explicit prod flag selects just that invocation. The next unqualified deployment still uses dev, eliminating reversed and repeated target sequences.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.databricks.com/aws/en/dev-tools/bundles/settings": "be0d5ddecfc191c7d983706b30d314287c110a3b4f35609c94d78edeb1fc5146"
+      }
+    },
+    "DBDE-GOV-015": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/is_account_group_member",
+          "edition": "Databricks on AWS documentation",
+          "locator": "is_account_group_member, description",
+          "quote": "Returns true if the session (connected) user is a direct or indirect member of the specified group at the account level.",
+          "claim": "The function checks the connected user in the named account group. Membership through another group also counts."
+        },
+        {
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/filters-and-masks/manually-apply",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Column masks",
+          "quote": "inspecting the identity of the invoking user running the function by using session_user() or getting the groups they are a member of using is_account_group_member().",
+          "claim": "The function checks the connected user in the named account group. Membership through another group also counts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e54171f731dc06e7f7993aa75e92286d8791e146c047fdfbe91cf255898c9fca",
+        "reviewer": "independent-g3-review",
+        "reason": "The connected user is tested, with both direct and nested membership accepted. Neither owner identity nor a direct-only test matches the function contract.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.databricks.com/aws/en/sql/language-manual/functions/is_account_group_member": "1b20fe58f9384b877fd67d5718f6ea0ac01a4a174d860500820092f4fa2ceae5",
+        "https://docs.databricks.com/aws/en/data-governance/unity-catalog/filters-and-masks/manually-apply": "71bc96772cfbcf8db132462829fda40ef16d5aa9bceecfe9d8c3af3e1140d0e7"
+      }
+    },
+    "DBDE-GOV-022": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.databricks.com/aws/en/tables/external",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Create an external table, Prerequisites",
+          "quote": "The CREATE EXTERNAL TABLE privilege on an external location that grants access to the LOCATION accessed by the external table. The USE CATALOG permission on the table's parent catalog. The USE SCHEMA permission on the table's parent schema. The CREATE TABLE permission on the table's parent schema.",
+          "claim": "CREATE EXTERNAL TABLE belongs on the external location that covers the data path. The parent schema and catalog require separate privileges."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8429f9f751895674eea531902a7ee360394cc29692e0fbb32c89096f15b43c3b",
+        "reviewer": "independent-g3-review",
+        "reason": "The prerequisite names the external location covering the path. Catalog and schema take separate use and table permissions, and a storage credential is not the required grant scope.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.databricks.com/aws/en/tables/external": "231956d242adad54a2db4350f23315d201ca99551f20c75625e7fc0ebd7a1309"
+      }
+    },
+    "DBDE-ING-008": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/schema",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Schema evolution modes, rescue",
+          "quote": "rescue Auto Loader never evolves the schema and the stream does not fail due to schema changes. Auto Loader records all new columns in the rescued data column.",
+          "claim": "Auto Loader puts the new field in the rescued data column. This schema change neither stops the stream nor adds a field to the schema."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5a0f8e2e1427d4829c0ec6fec4e03b94bf5fdb661646c83d478e3710bded0367",
+        "reviewer": "independent-g3-review",
+        "reason": "In rescue mode new columns enter the rescue column while processing continues with the old schema. Every other pairing stops the stream or expands that schema.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/schema": "a1ac7587f87f43b00e454b9c13b55db8b46d4b2aefcdca93e65a3222507f53fe"
+      }
+    },
+    "DBDE-ING-037": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.databricks.com/aws/en/ingestion/variant",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Ingest data from cloud object storage as variant",
+          "quote": "Because the entire record is recorded as a single VARIANT column, no schema evolution occurs during ingestion and rescuedDataColumn is not supported. The following example assumes that the target table already exists with a single VARIANT column. Python (spark.readStream .format(\"cloudFiles\") .option(\"cloudFiles.format\", \"json\") .option(\"singleVariantColumn\", \"variant_column\")",
+          "claim": "Each record becomes one VARIANT value. The schema does not evolve during ingestion and rescuedDataColumn is unsupported."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33b4dcb8af74d36e9cade81fb24f0d36fd9f98ba3d819bc09a6cd98c38375a9e",
+        "reviewer": "independent-g3-review",
+        "reason": "Putting an entire JSON record into one VARIANT removes ingestion-time schema evolution and precludes rescuedDataColumn. Both positive alternatives and either single feature conflict.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.databricks.com/aws/en/ingestion/variant": "5f529560d1e950ebe007fe8dd08e930c30eed77f18493dac8ccef230b8be6493"
+      }
+    },
+    "DBDE-JOB-015": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.databricks.com/aws/en/jobs/scheduled",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Scheduled jobs, time zone",
+          "quote": "If you select a time zone that observes daylight saving time, an hourly job is skipped or might appear to be delayed by an hour or two when daylight saving time begins or ends. To run at every hour (absolute time), choose UTC.",
+          "claim": "An hourly schedule can miss a run or appear late during the transition. Databricks recommends UTC for a fixed hourly cadence."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4b5caf0f6beb3878d8a5bfa5192cac3abc8ab186b4954dfeb8a8faddbc4283f2",
+        "reviewer": "independent-g3-review",
+        "reason": "The documented transition can skip or delay an hourly run. It does not prescribe an automatic UTC conversion, early launch or duplicate launch at the next hour.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.databricks.com/aws/en/jobs/scheduled": "0480c6a33ece7754db47547f617d467b5ff3f996fc95a040bb7c3de6a627a4dc"
+      }
+    },
+    "DBDE-JOB-032": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.databricks.com/aws/en/dev-tools/databricks-utils",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Jobs utility, taskValues.get",
+          "quote": "default is an optional value that is returned if key cannot be found.",
+          "claim": "Outside a job, a supplied debugValue replaces the usual TypeError. The default argument is for a missing key in a job run."
+        },
+        {
+          "url": "https://docs.databricks.com/aws/en/dev-tools/databricks-utils",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Jobs utility, taskValues.get",
+          "quote": "If you try to get a task value from within a notebook that is running outside of a job, this command raises a TypeError by default. However, if the debugValue argument is specified in the command, the value of debugValue is returned instead of raising a TypeError.",
+          "claim": "Outside a job, a supplied debugValue replaces the usual TypeError. The default argument is for a missing key in a job run."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "332dad7778cad10699bed9acca25324927487effe53e192086011103a0b4134e",
+        "reviewer": "independent-g3-review",
+        "reason": "For an out-of-job notebook debugValue overrides the normal TypeError. Eight handles a missing key in a running job, and ValueError is not the out-of-job behavior.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.databricks.com/aws/en/dev-tools/databricks-utils": "5ddf62a24d578dc1b6609d6001c618321bdf48aa905ff60f60023ec41bb772b9"
+      }
+    },
+    "DBDE-TRN-020": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.databricks.com/aws/en/delta/merge",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Modify all unmatched rows using merge",
+          "quote": "you can use the WHEN NOT MATCHED BY SOURCE clause to UPDATE or DELETE records in the target table that do not have corresponding records in the source table",
+          "claim": "Existing inventory is the target. WHEN NOT MATCHED BY SOURCE can update or delete a target row whose product is absent from the incoming snapshot."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bd57436be30acd5edc30bcab1adff133b9c1c013fb94d2aaad589b2d16e6817d",
+        "reviewer": "independent-g3-review",
+        "reason": "Retirement concerns existing target rows absent from the source. Matched updates and either form of target-side nonmatch do not select those rows.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.databricks.com/aws/en/delta/merge": "f9fd42b27d99544a449e848aee3bc22f155abc57f8ad1b1e4c5f4c5f896a6139"
+      }
+    },
+    "DBDE-TRN-022": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.databricks.com/aws/en/delta/merge",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Merge operation semantics",
+          "quote": "A merge operation can fail if multiple rows of the source dataset match and the merge attempts to update the same rows of the target Delta Lake table. According to the SQL semantics of merge, such an update operation is ambiguous as it is unclear which source row should be used to update the matched target row. You can preprocess the source table to eliminate the possibility of multiple matches.",
+          "claim": "Reduce the incoming batch to one change per product before merging. Sorting or dropping exact duplicates can still leave different prices competing to update the same target row."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3fd16745404e03d7639ce2606aab978b09024d56c19371969a26a387638e7d8",
+        "reviewer": "independent-g3-review",
+        "reason": "The merge permits only one source update per matching target. Selecting the latest per ID achieves that. Sorting, partitioning and removing identical duplicates can leave both distinct updates.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.databricks.com/aws/en/delta/merge": "f9fd42b27d99544a449e848aee3bc22f155abc57f8ad1b1e4c5f4c5f896a6139"
+      }
+    }
+  }
+}

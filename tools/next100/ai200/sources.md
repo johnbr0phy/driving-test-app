@@ -319,3 +319,65 @@ Pages read again on 2026-12-04 after the blind review:
 - Azure Container Instances, API Management, Event Hubs, Blob Storage and Queue Storage: linked
   under "Find documentation" on the study guide but not in its skills measured list.
 - Neighbouring syllabi: AZ-104 administration, AI-102 Foundry and AI services.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-built-in-roles-overview
+
+https://learn.microsoft.com/en-us/kusto/query/top-operator?view=microsoft-fabric
+
+https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/apprequests
+
+https://learn.microsoft.com/en-us/cli/azure/aks?view=azure-cli-latest
+
+https://learn.microsoft.com/en-us/azure/event-grid/event-schema-key-vault
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/azure/app-service/configure-custom-container
+  AI200-CON-013, AI200-CON-015
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-built-in-roles-overview
+  AI200-CON-015
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-in/azure/app-service/app-service-key-vault-references
+  AI200-CON-017
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python
+  AI200-FUN-004
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme
+  AI200-MON-002, AI200-MON-013
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/kusto/query/kql-quick-reference
+  AI200-MON-023
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/kusto/query/top-operator?view=microsoft-fabric
+  AI200-MON-023
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/apprequests
+  AI200-MON-023
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/azure/service-bus-messaging/service-bus-dead-letter-queues
+  AI200-MSG-004
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/cli/azure/aks?view=azure-cli-latest
+  AI200-ORC-028
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/azure/aks/cluster-container-registry-integration
+  AI200-ORC-028
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/training/modules/optimize-vector-search-azure-database-postgresql/2-tune-postgresql-pgvector
+  AI200-PGS-026
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/training/modules/implement-data-operations-azure-managed-redis/4-implement-data-operations
+  AI200-RED-004
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/azure/event-grid/event-schema-key-vault
+  AI200-SEC-008
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/azure/key-vault/secrets/tutorial-rotation
+  AI200-SEC-008
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/azure/azure-app-configuration/reference-python-provider
+  AI200-SEC-021, AI200-SEC-024

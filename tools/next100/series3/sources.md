@@ -131,3 +131,29 @@ for 2026-11-20. All nine findings were confirmed and fixed; none rejected.
   "Buy/Sell futures, stop" shape), ORD-015 (key "September 1 to August 31" to match the other options) and
   FCM-018 (parallel options, key "The exchange's rules", the "even if not an exchange member" cue moved to the
   explanation).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.law.cornell.edu/cfr/text/17/1.55
+
+https://www.law.cornell.edu/cfr/text/17/15.00
+
+- Code of Federal Regulations, Title 17, read 2026-12-21. https://www.law.cornell.edu/cfr/text/17/1.55
+  SERIES3-ACC-001
+
+- NFA General Disclosure Document Guidelines, read 2026-12-21. https://www.nfa.futures.org/members/member-resources/files/cpo-disclosure-documents.pdf
+  SERIES3-CPO-015
+
+- CFTC Glossary, read 2026-12-21. https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm
+  SERIES3-FCM-020, SERIES3-HED-006, SERIES3-HED-011, SERIES3-MAR-009, SERIES3-MAR-011, SERIES3-ORD-009, SERIES3-ORD-010, SERIES3-ORD-011, SERIES3-REG-004, SERIES3-REG-005, SERIES3-SPR-007
+
+- Code of Federal Regulations, Title 17, read 2026-12-21. https://www.law.cornell.edu/cfr/text/17/15.00
+  SERIES3-FUT-001
+
+- NFA Guide to Promotional Material, read 2026-12-21. https://www.nfa.futures.org/members/member-resources/files/promo-material-guide.pdf
+  SERIES3-PRO-004
+
+- NFA Proficiency Requirements, read 2026-12-21. https://www.nfa.futures.org/registration-membership/how-to-register/proficiency-requirements.html
+  SERIES3-REG-009

@@ -197,8 +197,8 @@ Q = [
      "Score from 0 to 100", ["Likert scale", "Ordinal ranking of responses", "Choice buttons"],
      "Bedrock human evaluations rate responses with thumbs up or down, a Likert scale, choice buttons or ordinal ranking.",
      "F140 Bedrock human eval"),
-    ("Workers in a Bedrock human evaluation must rate each response on a 5-point agreement scale. Which method fits?",
-     "Likert scale", ["Thumbs up or down", "Ordinal ranking", "Pairwise win rate"],
-     "A Likert scale is one of the Bedrock human rating methods, along with thumbs up or down, choice buttons and ordinal ranking.",
+    ('A Bedrock human evaluation metric already has a name. Which other fields does HumanEvaluationCustomMetric require?',
+     'Rating method only', ['Description only', 'Rating method and description', 'Neither field'],
+     'A custom metric requires a name and a rating method, such as ThumbsUpDown. The description is optional.',
      "F140 Bedrock human eval"),
 ]

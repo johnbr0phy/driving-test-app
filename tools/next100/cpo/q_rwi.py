@@ -88,9 +88,9 @@ Q = [
  "The MAHC leaves disinfectant on a contaminated surface for at least 20 minutes unless the product label says otherwise.",
  "F174 MAHC 2024 6.5.4.5"),
 # Legionella and spa illness
-("Under the MAHC, Legionella is suspected in a spa. Which step is NOT done before samples are taken?",
- "Drain the spa", ["Close the spa", "Shut off the jets", "Shut off the pumps"],
- "For suspected Legionella the MAHC closes the spa and shuts off jets and pumps, but the spa is not drained until samples are taken.",
+('Who does the MAHC specifically charge with closing a spa to bathers when Legionella contamination is suspected?',
+ 'Qualified operator', ['Lead lifeguard', 'Facility owner', 'Health inspector'],
+ 'The MAHC assigns immediate closure to the qualified operator when contamination is suspected.',
  "F176 MAHC 2024 6.5.3.6.1 steps 1 to 4"),
 ("Under the MAHC, how is a spa hyperchlorinated for Legionella?",
  "20 ppm for 10 hours, first hour jets off", ["20 ppm for 12.75 hours, jets on", "10 ppm for 20 hours, jets off throughout", "2 ppm for 25 minutes, jets on"],

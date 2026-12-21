@@ -1096,14 +1096,14 @@
     "state": "ALL",
     "questionId": "ILE-INT-035",
     "category": "ileInterpret",
-    "question": "Which condition is a loss of synapses between the cochlea and the eighth nerve that pure-tone testing often misses?",
+    "question": "Which condition may cause difficulty understanding speech in noise despite a normal standard pure-tone audiogram?",
     "optionA": "Presbycusis",
-    "optionB": "Endolymphatic hydrops",
+    "optionB": "Conductive hearing loss",
     "optionC": "Cochlear synaptopathy",
-    "optionD": "Acoustic neuroma",
+    "optionD": "Mixed hearing loss",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Cochlear synaptopathy, or hidden hearing loss, is a loss of synapses between the cochlea and the eighth nerve that standard pure-tone testing often misses."
+    "explanation": "Cochlear synaptopathy can impair hearing in noise without changing standard pure-tone results. It involves damage to connections between the cochlea and the eighth nerve."
   },
   {
     "type": "IHSILE",
@@ -1754,14 +1754,14 @@
     "state": "ALL",
     "questionId": "ILE-FIT-002",
     "category": "ileFit",
-    "question": "Compression, noise reduction and feedback control react to the input. What is used to verify targets that are based on speech?",
-    "optionA": "Swept pure tones",
-    "optionB": "Real speech or a speech-like signal",
-    "optionC": "Steady white noise",
-    "optionD": "Pulsed warble tones",
+    "question": "What does the ISTS stimulus simulate in probe-microphone verification?",
+    "optionA": "A sequence of warble tones",
+    "optionB": "Natural speech patterns",
+    "optionC": "A sweep of pure tones",
+    "optionD": "Steady broadband noise",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Targets based on speech are verified with real speech or a speech-like signal, because compression, noise reduction and feedback control react to the input."
+    "explanation": "The International Speech Test Signal uses spectral and timing features from six languages to approximate speech."
   },
   {
     "type": "IHSILE",
@@ -1880,14 +1880,14 @@
     "state": "ALL",
     "questionId": "ILE-FIT-011",
     "category": "ileFit",
-    "question": "Which comparison checks a directional microphone on the ear?",
-    "optionA": "Soft input versus loud input",
-    "optionB": "Aid turned on versus turned off",
-    "optionC": "Loudspeaker in front versus behind",
-    "optionD": "Open ear versus occluded ear",
+    "question": "Which pair of loudspeaker positions does the Verifit on-ear directional test compare?",
+    "optionA": "Left and right of the listener",
+    "optionB": "In front and to the right",
+    "optionC": "In front and behind",
+    "optionD": "Behind and to the left",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A directional microphone is checked on the ear by comparing the aided response with the loudspeaker in front and behind, a front-to-back measure."
+    "explanation": "The test compares aided responses to signals from the front and rear speakers."
   },
   {
     "type": "IHSILE",
@@ -1992,14 +1992,14 @@
     "state": "ALL",
     "questionId": "ILE-FIT-019",
     "category": "ileFit",
-    "question": "Behind-the-ear tubing has just been cut to length. What is rechecked on the ear because of the cut?",
-    "optionA": "Battery drain",
-    "optionB": "Telecoil strength",
-    "optionC": "Microphone angle",
-    "optionD": "Compression ratio",
+    "question": "After the tubing of a conventional behind-the-ear aid is shortened, which alignment should be checked with the aid in place?",
+    "optionA": "Earmold vent and sound bore",
+    "optionB": "Receiver outlet and shell opening",
+    "optionC": "Front and rear microphone ports",
+    "optionD": "Earhook thread and case joint",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Cutting behind-the-ear tubing to length changes the plane of the directional microphone ports, so microphone angle is rechecked on the ear."
+    "explanation": "Tubing length affects how the aid sits on the ear. Check that the two microphone ports lie in a horizontal plane."
   },
   {
     "type": "IHSILE",
@@ -2496,14 +2496,14 @@
     "state": "ALL",
     "questionId": "ILE-CON-015",
     "category": "ileCare",
-    "question": "Which record, made after all adjustments, helps show later whether a hearing aid has changed?",
-    "optionA": "Software screen at first fit",
-    "optionB": "Sound-field thresholds without aids",
-    "optionC": "Test box curve at final settings",
-    "optionD": "Real-ear unaided response",
+    "question": "At the end of an infant fitting, which record documents the measured response of the adjusted hearing aid under the Ontario verification protocol?",
+    "optionA": "Aided sound-field detection thresholds",
+    "optionB": "Software prediction at the final settings",
+    "optionC": "Test box curve at the final settings",
+    "optionD": "Aided speech recognition scores",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "After all adjustments, a test box curve is run on the aid at its final settings and kept in the chart. It is the reference if aid function is later in question."
+    "explanation": "The Ontario protocol calls for storing the measured response curves from the test system. Aided sound-field thresholds do not establish verification."
   },
   {
     "type": "IHSILE",
@@ -2692,14 +2692,14 @@
     "state": "ALL",
     "questionId": "ILE-CON-029",
     "category": "ileCare",
-    "question": "A patient's hearing aid uses up batteries too fast. Which measurement shows whether the circuit is at fault?",
+    "question": "A hearing aid uses up fresh batteries unusually quickly. Which measurement of the aid does the IHS practice profile call for?",
     "optionA": "Current drain",
-    "optionB": "Equivalent input noise",
-    "optionC": "Full-on gain",
-    "optionD": "Harmonic distortion",
+    "optionB": "Open-circuit voltage",
+    "optionC": "Battery contact resistance",
+    "optionD": "Remaining charge capacity",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Battery current drain is how much current the aid draws from its battery. It is measured when a patient returns with a malfunctioning aid."
+    "explanation": "Current drain measures the current the aid draws from its battery. Test systems can use it to estimate battery life."
   },
   {
     "type": "IHSILE",

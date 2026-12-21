@@ -1,0 +1,90 @@
+{
+  "bank": "data/faaamg-questions.json",
+  "sources": "tools/next100/faaamg/sources.md",
+  "items": {
+    "FAAAMG-HUM-006": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/media/80661",
+          "edition": "FAA Safety Risk Management Guidance, version 1.0, June 2024",
+          "locator": "Appendix C.1.2",
+          "quote": "OVERVIEW: The SHELL model is named after the initial letters of its components (software, hardware, environment, liveware) 27 and places emphasis on the human being and human interfaces with other components of the aviation system. In the SHELL model, the match or mismatch of the blocks (interface) is just as important as the characteristics described by the blocks themselves.",
+          "claim": "SHELL considers how people interact with the rest of the system. Here the mismatch is between the technician and the hardware."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a0d35890506f996dba0e13908f2855fbe797ec7c8ba32758428fba6eec8dc7fc",
+        "reviewer": "independent-source-reader",
+        "reason": "The FAA SHELL model pairs a technician's physical reach with the installed connector as hardware. A procedural error, an environmental condition and a crew interaction would each involve a different interface.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/media/80661": "71c7632034a67e822ec270a16890c27454ab4f2611bec6fc0e9e0fbe05f62bf6"
+      }
+    },
+    "FAAAMG-INS-004": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_CHG_1_Ed_Upd_FAA.pdf",
+          "edition": "FAA AC 43.13-1B Change 1, editorial update",
+          "locator": "p. 5-37",
+          "quote": "Excess penetrant must be removed from the part’s surface to prevent a loss of contrast between indications of discontinuities and the background during the inspection.",
+          "claim": "Residual dye on the surface makes it harder to distinguish indications from the background."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "58033a7551f4f3a95e7d7143b399448e0b2fd854b430394e2737a1c9a7921558",
+        "reviewer": "independent-source-reader",
+        "reason": "AC 43.13-1B warns that residual penetrant reduces contrast with the background. Greater contrast, sharper edges and narrower indications are outside the stated effect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_CHG_1_Ed_Upd_FAA.pdf": "5f6626b91a273434e89f1df0b4e612c56165113278cb27942432f34732b9adaa"
+      }
+    },
+    "FAAAMG-INS-014": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_CHG_1_Ed_Upd_FAA.pdf",
+          "edition": "FAA AC 43.13-1B Change 1, editorial update",
+          "locator": "p. 5-21",
+          "quote": "Nonrelevant errors are caused by magnetic field distortions due to intentional design features, such as: (1) Sharp radii, less than 0.10-inch radius, in fillets; (2) Thread roots, keyways, and drilled holes; and (3) Abrupt changes in geometry or in magnetic properties within the part.",
+          "claim": "An intentional feature such as a keyway can distort the field without constituting a defect. The other examples describe actual damage or flaws."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33ddc5941398aa4184f1340f5f124b4155ed442f910f5ee86355700c50aa61fa",
+        "reviewer": "independent-source-reader",
+        "reason": "The advisory circular names keyways as design features causing nonrelevant field distortion. A forging lap, fatigue crack or weld fracture is an actual discontinuity.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_CHG_1_Ed_Upd_FAA.pdf": "5f6626b91a273434e89f1df0b4e612c56165113278cb27942432f34732b9adaa"
+      }
+    }
+  }
+}

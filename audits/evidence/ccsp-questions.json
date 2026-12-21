@@ -1,0 +1,328 @@
+{
+  "bank": "data/ccsp-questions.json",
+  "sources": "tools/next100/ccsp/sources.md",
+  "items": {
+    "CCSP-CON-018": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf",
+          "edition": "NIST SP 800-88 Rev. 2",
+          "locator": "PDF page 19",
+          "quote": "For an ISM that takes the form of logical/virtual storage (e.g., cloud storage), cryptographic erase may be the only viable purge sanitization technique option. Typically, the underlying physical ISM is abstracted such that the data owner has no direct access to the physical ISM",
+          "claim": "Cryptographic erase may be the only viable purge for logical storage. The customer typically lacks direct access to the physical media."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9967527c1230013c677ddf84c2fc3e4b33b6842fec2de34eb3f42d10411f4a37",
+        "reviewer": "independent-g3-review",
+        "reason": "NIST names cryptographic erase as a possible purge for abstracted storage without physical media access. Object deletion, virtual reformatting and account removal do not establish such a purge.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf": "39bb805c72723ed74f08e5806cd8463ca2554a62abb4f97b9d19c0398a8a7c55"
+      }
+    },
+    "CCSP-DAT-007": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf",
+          "edition": "NIST SP 800-57 Part 1 Rev. 5",
+          "locator": "PDF page 25",
+          "quote": "Key-encrypting key A cryptographic key that is used for the encryption or decryption of other keys to provide confidentiality protection for those keys.",
+          "claim": "A key-encrypting key protects other keys. A data-encryption key protects data other than keys."
+        },
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf",
+          "edition": "NIST SP 800-57 Part 1 Rev. 5",
+          "locator": "PDF page 22",
+          "quote": "Data-encryption key A key used to encrypt and decrypt data other than keys.",
+          "claim": "A key-encrypting key protects other keys. A data-encryption key protects data other than keys."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "34a55a7df8f24f48740e92e254b21862816c5f215fb373e9d43a0e0377a9dfaa",
+        "reviewer": "independent-g3-review",
+        "reason": "A KEK protects other keys by definition. Application content belongs to the DEK domain, and neither session protection nor signatures define the KEK function.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf": "cc32391022c1382ac7c91490f6bcc8838e0f889925270da23ef4e800e2ecb7ad"
+      }
+    },
+    "CCSP-DAT-011": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf",
+          "edition": "NIST SP 800-57 Part 1 Rev. 5",
+          "locator": "PDF page 21",
+          "quote": "Backup A copy of key information to facilitate recovery during the cryptoperiod of the key, if necessary.",
+          "claim": "A backup is a copy of key information for recovery during its cryptoperiod, the time the key is authorized for use."
+        },
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf",
+          "edition": "NIST SP 800-57 Part 1 Rev. 5",
+          "locator": "PDF page 22",
+          "quote": "time span during which a specific key is authorized for use",
+          "claim": "A backup is a copy of key information for recovery during its cryptoperiod, the time the key is authorized for use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e5c404847b0cff1d7f02a7b921132e25ddb5f817a09d57228ec429bd62a050e9",
+        "reviewer": "independent-g3-review",
+        "reason": "NIST places backup recovery within the authorized key lifetime. Expired, revoked and retention-end cases refer to later stages outside this stated recovery interval.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf": "cc32391022c1382ac7c91490f6bcc8838e0f889925270da23ef4e800e2ecb7ad"
+      }
+    },
+    "CCSP-DAT-013": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-188.pdf",
+          "edition": "NIST SP 800-188",
+          "locator": "PDF page 27",
+          "quote": "Pseudonymization is commonly used so that multiple observations of an individual over time can be matched and so that an individual can be re-identifed if there is a policy reason to do so. Although pseudonymous data are typically re-identifed by consulting a key that may be highly protected",
+          "claim": "Pseudonyms can link observations and allow later re-identification when policy permits. Protecting the mapping is important."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ab49929a2b0e706921c7152c4d3e6e2cbe8e3aa24896a45a7f60fba049856e8",
+        "reviewer": "independent-g3-review",
+        "reason": "Pseudonymous linkage can retain a protected mapping back to an individual. That linkage does not recreate deleted data, establish consent or attest to provenance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-188.pdf": "ae50872a59d8fdd287d46baaf324da204d019849c03f13ad1d9bf76ab9be81c0"
+      }
+    },
+    "CCSP-DAT-034": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+          "edition": "NIST AI 100-2e2025",
+          "locator": "PDF page 41",
+          "quote": "MODEL EXTRACTION attacks, which are designed to extract information about an ML model, such as its architecture or model parameters",
+          "claim": "NIST classifies disclosure of the model architecture or parameters as model extraction. The protected information here concerns the model itself."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33c38ad068d1a26a7ef8faf52caaf6256f229103a51e770d73c5252d07cc3a2b",
+        "reviewer": "independent-g3-review",
+        "reason": "NIST names architecture and parameters as model information in the extraction category. The other categories concern data membership, reconstructed data or inferred properties.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf": "4811fb6ad73f9c9121843ab77e029b5adc6f2c86d33c2fc5b2099ef133847646"
+      }
+    },
+    "CCSP-LEG-022": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-144.pdf",
+          "edition": "NIST SP 800-144",
+          "locator": "PDF page 28",
+          "quote": "a cloud provider’s archival capabilities may not preserve the original metadata as expected, causing spoliation",
+          "claim": "A provider archive may lose the original metadata. That loss can compromise evidence and lead to spoliation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1099636dc5a40d59bf2637fbe9e380148fbd1821b47301981493fdde3456feb3",
+        "reviewer": "independent-g3-review",
+        "reason": "The NIST eDiscovery example links failure to preserve original metadata with spoliation. The passage does not identify delays, duplicate hits or retention differences as that archival risk.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-144.pdf": "47f0fdf31f4f2b37fb2a8fa0bf77235aad0b3daa74a6397603a619a839500a42"
+      }
+    },
+    "CCSP-LEG-024": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-144.pdf",
+          "edition": "NIST SP 800-144",
+          "locator": "PDF page 27-28",
+          "quote": "The main compliance concerns with transborder data flows include whether the laws in the jurisdiction where the data was collected permit the flow, whether those laws continue to apply to the data post transfer, and whether the laws at the destination present",
+          "claim": "Check whether the collection jurisdiction permits the transfer, whether its rules still apply, and what risks arise under the destination laws."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b6ac6e0cd43e1ec3e62a896b5e55ee594f65fb05644e1d59a4c85a1f560c91b8",
+        "reviewer": "independent-g3-review",
+        "reason": "The documented analysis checks continuing collection-place rules and destination laws. Headquarters, signing and incorporation locations do not replace either relevant jurisdiction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-144.pdf": "47f0fdf31f4f2b37fb2a8fa0bf77235aad0b3daa74a6397603a619a839500a42"
+      }
+    },
+    "CCSP-OPS-001": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-128.pdf",
+          "edition": "NIST SP 800-128",
+          "locator": "PDF page 17",
+          "quote": "A Baseline Configuration is a set of specifications for a system, or CI within a system, that has been formally reviewed and agreed on at a given point in time, and which can be changed only through change control procedures.",
+          "claim": "The baseline consists of formally agreed specifications. Replacing it requires change control, even after a successful deployment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4572ac4e0eaea072e1f8977cee17cf19c395edbebbb08f9645e7dfc1c585dd2e",
+        "reviewer": "independent-g3-review",
+        "reason": "A formally agreed baseline changes through change control. Deployment records, a compliance result and patch schedules alone do not revise that agreement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-128.pdf": "bbf7a9f12a9e1a9ed6e63cd70120085f98ef6a771efb379beef5b5391c5dd4bb"
+      }
+    },
+    "CCSP-OPS-015": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf",
+          "edition": "NIST SP 800-115",
+          "locator": "PDF page 18",
+          "quote": "Because review techniques are passive, they pose minimal risk to systems and networks. This section covers several common review techniques—documentation, log, ruleset, and system configuration review",
+          "claim": "Log and ruleset checks are passive review techniques. The assessor examines existing information without actively testing the system."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6562e0673ef343ab5fe236ef30e67bc4765f54ecf68fbca45830f3da1181094c",
+        "reviewer": "independent-g3-review",
+        "reason": "The publication places logs and rulesets in its passive review category. The other categories involve identifying or testing targets, beyond this examination of existing records.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf": "58e5ed41e5c8ca34ce14fd80b70f118f2c6d613d1647bc307edca30bcc45f063"
+      }
+    },
+    "CCSP-PLT-007": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf",
+          "edition": "NIST SP 800-34 Rev. 1",
+          "locator": "PDF page 36",
+          "quote": "Mirrored Sites are fully redundant facilities with automated real-time information mirroring. Mirrored sites are identical to the primary site in all technical respects. There are obvious cost and ready-time differences among the options. In these examples, the mirrored site is the most expensive choice, but it ensures virtually 100 percent availability.",
+          "claim": "A mirrored site maintains a fully redundant copy in real time. In the NIST comparison it offers virtually 100 percent availability."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00c004401ef5fb0cdd4b5b7db1e1d3d4667d5fc188059e41af5c8436d91c322e",
+        "reviewer": "independent-g3-review",
+        "reason": "NIST reserves technical identity, real-time redundancy and virtually full availability for mirrored sites. Mobile, warm and ordinary hot sites lack that combination in this comparison.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf": "476f04d4c60b0770c1ac8b2720551972074ce78e936a3e7a535048416111d0df"
+      }
+    },
+    "CCSP-PLT-018": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-144.pdf",
+          "edition": "NIST SP 800-144",
+          "locator": "PDF page 27",
+          "quote": "data is stored redundantly in multiple physical locations and detailed information about the location of an organization’s data is unavailable or not disclosed to the service consumer. This situation makes it difficult to ascertain whether sufficient safeguards are in place and whether legal and regulatory compliance requirements are being met. For example, NARA regulations (i.e., 36 CFR 1234) include facility requirements for the storage of federal records and stipulate a minimum height above and distance away from a flood plain.",
+          "claim": "The NIST example concerns height above and distance from a floodplain. Undisclosed replica locations make these site requirements hard to check."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd54a76d5b08d78347d54f209ebc3f8983cbfebfff450c690b527d6eeee493b9",
+        "reviewer": "independent-g3-review",
+        "reason": "SP 800-144 uses the federal records example of floodplain distance and elevation. It does not give replica spacing, office distance or a border setback in this example.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-144.pdf": "47f0fdf31f4f2b37fb2a8fa0bf77235aad0b3daa74a6397603a619a839500a42"
+      }
+    }
+  }
+}

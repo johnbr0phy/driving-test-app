@@ -144,3 +144,22 @@ gale timing) rest on the definitions above and are recomputed in each q file's C
 - Annex IV radiotelegraph and radiotelephone alarm signals and later amendments to Annex IV.
 - Local regulations of particular harbours, fees, and anything that varies by harbour
   authority.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- MCA, MGN 379 (M+F), Amendment 1, read 2026-12-21. https://www.gov.uk/government/publications/mgn-379-mf-amendment-1-use-of-electronic-navigational-aids/mgn-379-mf-amendment-1-use-of-electronic-navigational-aids
+  RYDS-ELC-002
+
+- MCA, MSN 1781, COLREGs, read 2026-12-21. https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf
+  RYDS-ELC-007, RYDS-LTS-003, RYDS-SEA-034
+
+- UK Hydrographic Office, EasyTide FAQ, read 2026-12-21. https://easytide.admiralty.co.uk/FAQs
+  RYDS-POS-010, RYDS-TID-009, RYDS-TID-016
+
+- HM Coastguard, In an emergency, read 2026-12-21. https://hmcoastguard.uk/in-an-emergency
+  RYDS-SEA-018
+
+- HM Coastguard, Sea safety, read 2026-12-21. https://hmcoastguard.uk/sea
+  RYDS-SEA-032

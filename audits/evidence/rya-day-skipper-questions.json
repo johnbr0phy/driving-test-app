@@ -1,0 +1,258 @@
+{
+  "bank": "data/rya-day-skipper-questions.json",
+  "sources": "tools/next100/rydayskip/sources.md",
+  "items": {
+    "RYDS-ELC-002": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gov.uk/government/publications/mgn-379-mf-amendment-1-use-of-electronic-navigational-aids/mgn-379-mf-amendment-1-use-of-electronic-navigational-aids",
+          "edition": "MCA, MGN 379 (M+F), Amendment 1",
+          "locator": "1. Introduction/background",
+          "quote": "Accidents have occurred where the primary cause has been found to be over-reliance on a single electronic navigational aid, or over-reliance on electronic aids in general, in lieu of the maintenance of a proper and effective visual lookout.",
+          "claim": "MGN 379 identifies excessive reliance on electronic aids in place of an effective visual lookout."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b2cf7145d93bc05f4e0aa17749a1b3d6b61d42afad45012ccc37222ff4d7715d",
+        "reviewer": "independent-4-evidence",
+        "reason": "The opening of MGN 379 identifies reliance on electronics at the expense of a visual lookout as a primary accident cause. The other technical mistakes are outside that passage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gov.uk/government/publications/mgn-379-mf-amendment-1-use-of-electronic-navigational-aids/mgn-379-mf-amendment-1-use-of-electronic-navigational-aids": "1cc8ee12518bc2ac23642a624be810720df2f32382b7e2b461ef26dd6d85030d"
+      }
+    },
+    "RYDS-ELC-007": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf",
+          "edition": "MCA, MSN 1781, COLREGs",
+          "locator": "Rule 7(b)-(c)",
+          "quote": "Proper use shall be made of radar equipment if fitted and operational, including long-range scanning to obtain early warning of risk of collision and radar plotting or equivalent systematic observation of detected objects. (c) Assumptions shall not be made on the basis of scanty information, especially scanty radar information.",
+          "claim": "Rule 7 requires plotting or equivalent systematic observation. Do not make assumptions from scanty radar information."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a52d23f3e0b5170f57c1c086610a7dccbd9a89fbd839e373897b0021d0d697fb",
+        "reviewer": "independent-4-evidence",
+        "reason": "Rule 7(b) permits equivalent systematic observation of detected contacts, and (c) rejects scanty evidence. Own-position work or changing the range does not substitute.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf": "db6c981c40f0120109474b5411cff643f9eb200be403cc97d44c8bbf0309b67f"
+      }
+    },
+    "RYDS-LTS-003": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf",
+          "edition": "MCA, MSN 1781, COLREGs",
+          "locator": "Rule 13(b)",
+          "quote": "A vessel shall be deemed to be overtaking when coming up with another vessel from a direction more than 22.5 degrees abaft her beam, that is, in such a position with reference to the vessel she is overtaking, that at night she would be able to see only the stern light of that vessel but neither of her sidelights.",
+          "claim": "Rule 13 places you in the overtaking sector, more than 22.5 degrees abaft her beam."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "39ab320b8c95a797b497bb7525dd9dd547a772def0cfc491332e3a0d9f03500f",
+        "reviewer": "independent-4-evidence",
+        "reason": "Rule 13(b) expressly pairs sole visibility of the sternlight with more than 22.5 degrees abaft the beam. The beam and other sectors fall outside that definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf": "db6c981c40f0120109474b5411cff643f9eb200be403cc97d44c8bbf0309b67f"
+      }
+    },
+    "RYDS-POS-010": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://easytide.admiralty.co.uk/FAQs",
+          "edition": "UK Hydrographic Office, EasyTide FAQ",
+          "locator": "Tidal streams",
+          "quote": "All tidal stream data, where available, is contained on the largest scale Admiralty Charts of the particular area concerned. In the main it takes the form of the position marked by a Tidal Stream Diamond, which then refers to a table of Mean Spring and Mean Neap Rates and Directions",
+          "claim": "The largest scale chart carries the available stream data, usually with a diamond referring to a table."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bc19346ffe33d4713651b82ca41cd41ab895ec4ba87336c1a728315a77a74fb3",
+        "reviewer": "independent-4-evidence",
+        "reason": "UKHO says the largest scale local chart carries available stream data and describes a diamond referring to a table. Small-scale planning and routeing charts are not the designated source.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://easytide.admiralty.co.uk/FAQs": "dce203bec9065ac301ada3b324c4e2b0bb46ead52bd21a479da92656b9c5d675"
+      }
+    },
+    "RYDS-SEA-018": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://hmcoastguard.uk/in-an-emergency",
+          "edition": "HM Coastguard, In an emergency",
+          "locator": "DSC alert",
+          "quote": "If you have GPS on board, link the DSC radio to the GPS. This will give your distress position.",
+          "claim": "The link supplies the distress position at the time of the alert."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "60d26748079eb20e56b7a0a9747a8819172ca9c9c380473de5c7480a6bc85573",
+        "reviewer": "independent-4-evidence",
+        "reason": "Coastguard guidance specifies the vessel’s distress position from linked GPS. Neither a forecast drift position nor distance or bearing to nearby facilities is the transmitted fix.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://hmcoastguard.uk/in-an-emergency": "ca1dde2ccbae91b7996d0368b39a6b6cc47a2af8d201de0b1772e9745039ffe7"
+      }
+    },
+    "RYDS-SEA-032": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://hmcoastguard.uk/sea",
+          "edition": "HM Coastguard, Sea safety",
+          "locator": "Float to Live",
+          "quote": "If you find yourself in trouble in the water, relax and float by tilting your head back with your ears submerged",
+          "claim": "Relax and tilt your head back so that your ears are under water."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f937be597b1100a04a366bccf15a3cc63818768517e4510236380cf76f954db1",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Float to Live instruction pairs a backward head tilt with submerged ears. The other combinations change one or both parts of that position.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://hmcoastguard.uk/sea": "2fff7fece84f580235bffe99846f8877dd25f5343f6583a93591774110687c84"
+      }
+    },
+    "RYDS-SEA-034": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf",
+          "edition": "MCA, MSN 1781, COLREGs",
+          "locator": "Rule 6(a)-(b)",
+          "quote": "By all vessels: (i) the state of visibility; (ii) the traffic density including concentrations of fishing vessels or any other vessels; (iii) the manoeuvrability of the vessel with special reference to stopping distance and turning ability in the prevailing conditions; (iv) at night the presence of background light such as from shore lights or from back scatter of her own lights; 6 (b) (v) the state of wind, sea and current, and the proximity of navigational hazards; (vi) the draught in relation to the available depth of water. Additionally, by vessels with operational radar: (i) the characteristics, efficiency and limitations of the radar equipment; (ii) any constraints imposed by the radar range scale in use",
+          "claim": "Limits of the radar range scale are an additional factor. Background light, traffic density and draught against depth are general factors."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "76a5e9c6d21ce3845914d886ca2bf88787ddd90ce17df27b61b9c5024e263bdb",
+        "reviewer": "independent-4-evidence",
+        "reason": "Rule 6(b) adds constraints of the radar range scale. Traffic, background lighting and draught relative to depth all appear in the general Rule 6(a) list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf": "db6c981c40f0120109474b5411cff643f9eb200be403cc97d44c8bbf0309b67f"
+      }
+    },
+    "RYDS-TID-009": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://easytide.admiralty.co.uk/FAQs",
+          "edition": "UK Hydrographic Office, EasyTide FAQ",
+          "locator": "Successive high waters",
+          "quote": "difference in height between successive High (and indeed Low) Waters at any port is simply due to the diurnal inequality resulting from the declination of the Moon on any particular day.",
+          "claim": "This difference is called diurnal inequality. It reflects the declination of the moon on that day."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7ccf2c29d52dd5eb32853062a778533abf92da20e37a3daf6e0a9af53bfbbeb4",
+        "reviewer": "independent-4-evidence",
+        "reason": "UKHO attributes diurnal inequality between successive high waters to lunar declination. It does not ascribe that difference to distance, phase or port longitude.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://easytide.admiralty.co.uk/FAQs": "dce203bec9065ac301ada3b324c4e2b0bb46ead52bd21a479da92656b9c5d675"
+      }
+    },
+    "RYDS-TID-016": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://easytide.admiralty.co.uk/FAQs",
+          "edition": "UK Hydrographic Office, EasyTide FAQ",
+          "locator": "Tidal streams",
+          "quote": "We also have a series of Tidal Stream Atlases, covering the north west European Continental Shelf, displaying structured observed tidal stream rates and directions, embellished by schematic flow diagrams, intended for navigation.",
+          "claim": "The tidal stream atlases show observed rates and directions on schematic flow diagrams."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "31c041eaf144a0cce5233ef7040817f9f44e288d97046c88664e1441f5f769fd",
+        "reviewer": "independent-4-evidence",
+        "reason": "UKHO identifies the north-west shelf rate and direction diagrams specifically with tidal stream atlases. The other titles do not match this publication description.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://easytide.admiralty.co.uk/FAQs": "dce203bec9065ac301ada3b324c4e2b0bb46ead52bd21a479da92656b9c5d675"
+      }
+    }
+  }
+}

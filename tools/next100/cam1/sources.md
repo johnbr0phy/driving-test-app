@@ -179,3 +179,17 @@ question (the handbook's "Could you pass?" self-test was not used). Ontario figu
 - Driver's Handbook full export (https://www.ontario.ca/book/export/html/80362), re-read
   2026-12-12: stop sign order (stop line; else crosswalk, marked or not; else edge of the
   sidewalk; else edge of the intersection).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://sgi.sk.ca/documents/37148/138037/motorcycle_handbook.pdf/f47aed63-e8db-4aeb-8095-db5298f92e23?t=17737627430313
+
+https://www.icbc.com/assets/en/43RFsojidl4sWMKkh5Lorx/ltrs_full-guide.pdf
+
+- SGI, Saskatchewan Motorcycle Driver’s Handbook, read 2026-12-21. https://sgi.sk.ca/documents/37148/138037/motorcycle_handbook.pdf/f47aed63-e8db-4aeb-8095-db5298f92e23?t=17737627430313
+  CAM1-GER-013, CAM1-HAZ-025, CAM1-HAZ-031, CAM1-PAS-003
+
+- ICBC, Learn to Ride Smart, read 2026-12-21. https://www.icbc.com/assets/en/43RFsojidl4sWMKkh5Lorx/ltrs_full-guide.pdf
+  CAM1-PAS-007

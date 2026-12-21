@@ -1,0 +1,958 @@
+{
+  "bank": "data/cams-questions.json",
+  "sources": "tools/next100/cams/sources.md",
+  "items": {
+    "CAMS-FRM-006": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Introduction",
+          "quote": "The FATF also produces Guidance, Best Practice Papers, and other advice to assist countries with the implementation of the FATF standards. These other documents are not mandatory for assessing compliance with the Standards",
+          "claim": "Best Practice Papers assist implementation. FATF does not make them mandatory for assessing compliance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d6789635c1466b1d991d9b05ded0204c4908f54afc29c5a654ded71c01f8d122",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The FATF introduction makes best practices implementation advice outside mandatory compliance assessment. They cannot replace recommendations, bind domestic interpretation or be scored as a requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-FRM-009": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Recommendation 1",
+          "quote": "Where countries identify lower risks, they should allow and encourage simplified measures as appropriate.",
+          "claim": "FATF calls for countries to allow and encourage simplified measures where appropriate for the lower risk identified."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69b19a485f6969f49b8e00676eaee724545c26435989dd6bc0b5a43a702f6a64",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Recommendation 1 expressly encourages appropriate simplification where risks are lower. Uniform controls, universal enhanced measures and transferring checks to supervisors do not implement that risk response.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-FRM-012": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Interpretive Note to Recommendation 4, confiscation",
+          "quote": "to enable the confiscation of criminal property without requiring a criminal conviction (non-conviction based confiscation) in relation to a case involving money laundering, predicate offences 10 or terrorism financing, to the extent that such a requirement is consistent with fundamental principles of domestic law.",
+          "claim": "FATF calls for the power to confiscate criminal property without a conviction where this is consistent with fundamental principles of domestic law."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "926a840f4f5240521a3cc843628946297df5188878585391be9daae78ab8bee6",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The interpretive note permits non-conviction confiscation consistent with domestic fundamentals. Temporary restraint and taxation are different measures, and a sentence condition would reintroduce conviction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-FRM-014": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Glossary, Without delay",
+          "quote": "The phrase without delay means, ideally, within a matter of hours of a designation by the United Nations Security Council or its relevant Sanctions Committee",
+          "claim": "FATF interprets without delay in this context as ideally within a matter of hours of designation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "54d97504c76ff1f04e7269254478f7c6499a1790471b732147c6fa2ae5bcf2a2",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The glossary gives an ideal interval of hours after a UN designation. Each of the other periods delays action to days or longer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-FRM-015": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Glossary, Targeted financial sanctions",
+          "quote": "The term targeted financial sanctions means both asset freezing and prohibitions to prevent funds or other assets from being made available, directly or indirectly, for the benefit of designated persons and entities.",
+          "claim": "The second element prohibits making funds or other assets available, directly or indirectly, for the benefit of designated persons and entities."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b33a228106564e11324c4ac7b55e167972e2c3949989367dd886fed16c3ba7c1",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The FATF definition pairs freezing with preventing provision of funds to designated parties. It does not impose a reporting ban, foreign currency balance ceiling or branch withdrawal limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-FRM-019": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Interpretive Note to Recommendation 19, countermeasures",
+          "quote": "Prohibiting financial institutions from relying on third parties located in the country concerned to conduct elements of the CDD process.",
+          "claim": "A country may prohibit institutions from relying on third parties in the country of concern for elements of customer due diligence."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2212843140daa1058dcf8c7312250369ba2f7704a014623ba32c5f0050540f3e",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "INR 19 specifically cites restrictions on reliance for CDD in the country concerned. Accounting, domestic review of foreign files and unrelated audit exclusions do not match this measure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-FRM-026": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Interpretive Note to Recommendation 29, paragraph 4",
+          "quote": "The FIU should be able to disseminate, spontaneously and upon request, information and the results of its analysis to relevant competent authorities.",
+          "claim": "The FIU should be able to share its findings spontaneously or upon request with the relevant competent authorities."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3400fdd2eee2e394986e766fae60c0d0f4d732f82a360860a3fef6147f51eb97",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "INR 29 permits both spontaneous and requested dissemination to competent authorities. No particular request is a prerequisite, and general public release is not the specified channel.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-FRM-048": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://db.wolfsberg-group.org/assets/3deb66d7-6aca-490c-bcd9-c1a3d34a807b/17.%20Wolfsberg-Risk-Assessment-FAQs-2015.pdf",
+          "edition": "Wolfsberg Frequently Asked Questions on Risk Assessments, 2015",
+          "locator": "Introduction, Basel Committee quotation",
+          "quote": "Sound risk management requires the identification and analysis of ML/FT risks present within the bank and the design and effective implementation of policies and procedures that are commensurate with the identified risks.",
+          "claim": "The bank should identify and analyse the risks it faces and tailor its controls to those risks."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "201edc387e901fc60ebe61fa94b1afc97659f58f2e1c8c345e34dc8b6d9fa43b",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The quoted Basel principle ties controls to identified ML/FT risks. Peer averages, historical filing counts and individual reporting thresholds are not substitutes for assessing the bank’s risks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://db.wolfsberg-group.org/assets/3deb66d7-6aca-490c-bcd9-c1a3d34a807b/17.%20Wolfsberg-Risk-Assessment-FAQs-2015.pdf": "3975684cceafd149d14ec4d53e0adb73f63fae0e76a7c42169d4cc434d918436"
+      }
+    },
+    "CAMS-PRG-003": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Interpretive Note to Recommendation 18, paragraph 1(a)",
+          "quote": "adequate screening procedures to ensure high standards when hiring employees",
+          "claim": "The interpretive note links screening to the standards an institution applies when hiring."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "526153455a72e71a840d2808acdb054d2fa1cd68cd1fae575e6354c088ea484a",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "INR 18 links applicant screening to high recruitment standards. Pay, training hours and branch placement are different personnel decisions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-PRG-006": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Interpretive Note to Recommendation 18, paragraph 5",
+          "quote": "If the host country does not permit the proper implementation of the measures above, financial groups should apply appropriate additional measures to manage the money laundering and terrorist financing risks, and inform their home supervisors.",
+          "claim": "The group should manage the gap with additional measures and tell its home supervisors about the restriction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "283496159ea6e41d243a7bc6eb5fc29563d6721363a1c955e3ef81c8e9f4fb86",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "INR 18 requires extra risk management measures plus notification of home supervisors. Neither customer notice nor waivers replace either element.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-PRG-013": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Recommendation 10, existing customers",
+          "quote": "apply this Recommendation to existing customers on the basis of materiality and risk, and should conduct due diligence on such existing relationships at appropriate times.",
+          "claim": "The standard calls for due diligence on existing relationships at appropriate times based on materiality and risk."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1444cd22f4d46f822a62ac231961afdcc5af89dbc4c67b1bf52983d90729ca1",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Recommendation 10 names materiality and risk for existing relationships. Age, staffing and renewal dates alone do not capture both criteria.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-PRG-016": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Recommendation 11, record keeping",
+          "quote": "Such records must be sufficient to permit reconstruction of individual transactions (including the amounts and types of currency involved, if any)",
+          "claim": "Records must support reconstruction of individual transactions, including amounts and currencies where relevant. Totals alone can hide those details."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa59c4d3b49dc078dfcf30215e3c1bde80bdf5958565c44828dbb45534489a09",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Recommendation 11 specifies reconstructing individual transactions including relevant amount and currency details. Turnover, exposure totals and balance comparisons lose transaction detail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-PRG-039": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://db.wolfsberg-group.org/assets/3deb66d7-6aca-490c-bcd9-c1a3d34a807b/17.%20Wolfsberg-Risk-Assessment-FAQs-2015.pdf",
+          "edition": "Wolfsberg Frequently Asked Questions on Risk Assessments, 2015",
+          "locator": "Risk assessment methodology",
+          "quote": "The risk assessment should consider all relevant inherent money laundering risk factors in order to determine its risk profile and in turn assess the nature of mitigating controls, both from a design and operating effectiveness standpoint, in order to arrive at the residual risk",
+          "claim": "The assessment starts with inherent risk and evaluates how controls work in practice to arrive at residual risk."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f117e7e158b6f3f6584b6b8eb8b5efbefeda6f47fb23c1f7bc062661b64d4239",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Wolfsberg assesses inherent risks first and then mitigating control design and operation to derive residual risk. Country and product are inputs, not the resulting adjusted rating.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://db.wolfsberg-group.org/assets/3deb66d7-6aca-490c-bcd9-c1a3d34a807b/17.%20Wolfsberg-Risk-Assessment-FAQs-2015.pdf": "3975684cceafd149d14ec4d53e0adb73f63fae0e76a7c42169d4cc434d918436"
+      }
+    },
+    "CAMS-PRG-047": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/31/1020.320",
+          "edition": "Code of Federal Regulations, Title 31",
+          "locator": "1020.320(a)(2)(i)",
+          "quote": "A transaction requires reporting under the terms of this section if it is conducted or attempted by, at, or through the bank, it involves or aggregates at least $5,000 in funds or other assets, and the bank knows, suspects, or has reason to suspect that: (i) The transaction involves funds derived from illegal activities",
+          "claim": "For this rule, a transaction conducted or attempted through the bank must involve or aggregate at least USD 5,000 and meet a stated suspicion test."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f9d74770ad82c83a598abfb433330b8d487ba36b9644f0bb8399a76b7ae1cd84",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 1020.320(a)(2)(i) specifies at least USD 5,000 aggregated for suspicious illegal proceeds through the bank. USD 2,000 falls short and both higher thresholds miss qualifying cases.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/31/1020.320": "a7d87895d35f602c0b44c0cad23824d1883208232440fb5f3fe30126438cdfdc"
+      }
+    },
+    "CAMS-RSK-001": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.unodc.org/unodc/en/money-laundering/overview.html",
+          "edition": "UNODC, Overview of money laundering and terrorist financing",
+          "locator": "Vienna Convention, Article 3.1",
+          "quote": "the conversion or transfer of property, knowing that such property is derived from any offense(s), for the purpose of concealing or disguising the illicit origin of the property or of assisting any person who is involved in such offense(s) to evade the legal consequences of his actions",
+          "claim": "The provision requires knowledge that the property comes from an offence. Concealing its origin is one of the specified purposes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4cdf958e2b8c09fcda5ff4154b2d72ddaf96b48800102e48498a645e1f61d7ed",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The Convention’s specified purpose is present and the UNODC text additionally requires knowledge of criminal origin. Precise values, all offender identities and pending investigations are not elements.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.unodc.org/unodc/en/money-laundering/overview.html": "981c30f47c8a07410e79ddb39171fdd292dfe96aed2a858a54fddbf1acd0d51d"
+      }
+    },
+    "CAMS-RSK-008": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.unodc.org/unodc/en/money-laundering/overview.html",
+          "edition": "UNODC, Overview of money laundering and terrorist financing",
+          "locator": "Financing of terrorism",
+          "quote": "Money can come from both legitimate sources (i.e. profits from businesses and charitable organizations) and criminal sources (i.e. Drug trade, weapon smuggling, kidnapping for ransom).",
+          "claim": "Terrorist financing can involve legitimate or criminal funds. Evidence of lawful earnings alone cannot resolve how the funds were used."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8250e7d64c8923e89e1b6233952bbc0302f35280008cf9be090429b70e51da8a",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "UNODC lists legitimate profits as a possible source for terrorist financing. Lawful origin neither rules that out nor proves unlawful source or money laundering.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.unodc.org/unodc/en/money-laundering/overview.html": "981c30f47c8a07410e79ddb39171fdd292dfe96aed2a858a54fddbf1acd0d51d"
+      }
+    },
+    "CAMS-RSK-011": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Glossary, designated categories of offences",
+          "quote": "environmental crime (for example, criminal harvesting, extraction or trafficking of protected species of wild fauna and flora",
+          "claim": "FATF explicitly includes criminal harvesting of protected wildlife as an example of environmental crime."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4edc294d7ac079fd6f49b87d3bbc4daf90d8d91cdceffaa8017778855aa4827c",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The FATF environmental crime examples specifically include criminal harvesting of protected species. Harvesting itself implies neither smuggling, tax violations nor counterfeiting.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-RSK-012": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Glossary, designated categories of offences",
+          "quote": "tax crimes (related to direct taxes and indirect taxes); extortion; forgery; piracy; and insider trading and market manipulation.",
+          "claim": "The glossary groups insider trading with market manipulation. It lists tax crime and forgery separately."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7789ca4003839285192505204c1c29c1eb60b00623d50cb30f12f0e0d7e3fb98",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The FATF list groups insider trading with market manipulation and separately lists forgery and tax offences. The other three pairs combine separate entries.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-RSK-019": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf",
+          "edition": "US Treasury, 2024 National Money Laundering Risk Assessment",
+          "locator": "Money mule networks",
+          "quote": "Money mules may be witting or unwitting participants and are often recruited by criminals via job advertisements for ‘transaction managers’ or through online social media interactions. Money mule recruiters or directors are referred to as mule herders.132 Money mules provide critical services to fraud syndicates by receiving money from fraud victims and forwarding the fraud proceeds",
+          "claim": "A person can act as a money mule without knowing the criminal purpose. Recruiters and directors organise the network."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bb955bb693e94f2e27c16575abdbf09f187ac58c1e10d30f3b310f7290bb7fa7",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Treasury recognizes unwitting participants. Belief in legitimate wages distinguishes the recruit from a knowing mule, and no recruitment or direction of others is described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf": "64b0db9c590d43c1da2c1ca3937ccd65b7f37340773ba4b8ef40d556749f601f"
+      }
+    },
+    "CAMS-RSK-020": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf",
+          "edition": "US Treasury, 2024 National Money Laundering Risk Assessment",
+          "locator": "Money mule networks",
+          "quote": "Money mule recruiters or directors are referred to as mule herders.132 Money mules provide critical services to fraud syndicates by receiving money from fraud victims and forwarding the fraud proceeds",
+          "claim": "A mule herder recruits or directs money mules. The mules themselves receive and forward proceeds."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e85c8373d4208f8569c907fda60414fb5b0783bc64bfc965e50088f453e5bc3a",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Treasury defines mule herders as recruiters or directors. Forwarding funds, originating a victim payment and reporting an alert are separate roles.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf": "64b0db9c590d43c1da2c1ca3937ccd65b7f37340773ba4b8ef40d556749f601f"
+      }
+    },
+    "CAMS-RSK-024": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf",
+          "edition": "US Treasury, 2024 National Money Laundering Risk Assessment",
+          "locator": "Cash-Intensive Businesses and Front Companies",
+          "quote": "To introduce illicit funds, individuals mix legitimate business revenue with illicit proceeds using cash deposits and other conventional placement techniques.",
+          "claim": "A business can make real sales and still mix criminal proceeds into its deposits. Genuine revenue does not explain the entire balance here."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49665b296384af68fc495f09a4a890bc674f075eec0ca0adc79d885356c527b5",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Treasury describes deposits mixing real revenue with illicit funds. Recorded sales neither rule out criminal proceeds nor justify assuming wholly fabricated sales or an ordinary timing difference.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf": "64b0db9c590d43c1da2c1ca3937ccd65b7f37340773ba4b8ef40d556749f601f"
+      }
+    },
+    "CAMS-RSK-025": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/uscode/text/31/5332",
+          "edition": "US Code, Title 31",
+          "locator": "5332(a)(1)",
+          "quote": "Whoever, with the intent to evade a currency reporting requirement under section 5316, knowingly conceals more than $10,000 in currency or other monetary instruments on the person of such individual or in any conveyance, article of luggage, merchandise, or other container, and transports or transfers or attempts to transport or transfer such currency or monetary instruments from a place within the United States to a place outside of the United States, or from a place outside the United States to a place within the United States, shall be guilty of a currency smuggling offense",
+          "claim": "The statute covers transport or attempted transport into or out of the United States. It also requires knowing concealment, the specified amount and intent to evade reporting."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8470bdb615eb2b32b16659036e7154a81ba80954df8ac2c70c8aa62a17393fc1",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 5332(a)(1) requires actual or attempted movement between the US and a place outside it. Each intrastate or interstate example remains wholly domestic.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/uscode/text/31/5332": "3847df95f06d4d62b1469a3133952667915e7c684da5fc7ddc1ed487f783eba6"
+      }
+    },
+    "CAMS-RSK-029": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://isomer-user-content.by.gov.sg/473/fe127fe9-e189-42ac-aabd-e3c4bf665658/Trade-Based-Money-Laundering-Trends-and-Developments.pdf",
+          "edition": "FATF and Egmont Group, Trade-Based Money Laundering, 2020",
+          "locator": "Techniques, falsely described goods and services",
+          "quote": "Falsely described goods and services: This involves the misrepresentation of the quality or type of a good or service",
+          "claim": "A discrepancy in quality or type points to false description. The quantities match, and there is no sign of duplicate invoices."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6cd4ebd51206ea7d630cc1c4faeefab319dfe4d74be3204391abc0b7a0893392",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "FATF and Egmont distinguish a quality or type discrepancy from quantity mismatches or multiple invoices. Grade differs while quantity and invoice count agree.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://isomer-user-content.by.gov.sg/473/fe127fe9-e189-42ac-aabd-e3c4bf665658/Trade-Based-Money-Laundering-Trends-and-Developments.pdf": "b288cc8bf77ef72bcb8317a0ea592801116ac2499d6eb0355ae21fff9fb4988e"
+      }
+    },
+    "CAMS-RSK-036": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf",
+          "edition": "US Treasury, 2024 National Money Laundering Risk Assessment",
+          "locator": "Informal value transfer systems",
+          "quote": "There is no practical or functional distinction between a hawala and any other money transmitter.",
+          "claim": "Treasury sees no practical or functional distinction between a hawala and another money transmitter."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0fccc400ad1b59a0e4bc031144ddb67e2c8092b8b8549c6e0a1fb17b66d33218",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Treasury expressly finds functional equivalence with other money transmitters. Custody, exchange trading and deposit banking describe other functions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf": "64b0db9c590d43c1da2c1ca3937ccd65b7f37340773ba4b8ef40d556749f601f"
+      }
+    },
+    "CAMS-RSK-046": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Interpretive Note to Recommendation 10, paragraph 15(b)",
+          "quote": "Countries subject to sanctions, embargos or similar measures issued by, for example, the United Nations.",
+          "claim": "FATF lists sanctions, embargoes and similar measures issued by bodies such as the United Nations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f08be44f61e3b34f381eab9c4d3c7d922af722bf71d7ee426c9c2ae930819d54",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "INR 10 names embargoes, including UN measures. A credit downgrade, currency shortage and deposit run describe financial distress outside that stated list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-RSK-052": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf",
+          "edition": "FATF Recommendations, 2025",
+          "locator": "Glossary, criminal property",
+          "quote": "The term Criminal property refers to the following categories: a) proceeds of money laundering or predicate offences (including income or other benefits derived from such proceeds); b) instrumentalities used in or intended for use in, money laundering or predicate offences;",
+          "claim": "The definition covers instruments intended for use in laundering. The planned use supplies the link even though police prevented actual use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "add3aa06490f8c11b1c451d5e6304acdc6ae4422abce1179ca9c765d096f39ef",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The glossary includes instrumentalities intended for laundering. The purpose supplies the connection without an actual use or illegal purchase funds, and bare ownership by an offender would not.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf": "06166e297e58ce25937e5077e7e14570aec59df5cbe2a0baee50bd12148df17b"
+      }
+    },
+    "CAMS-TLS-005": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf",
+          "edition": "Wolfsberg Guidance on Sanctions Screening, 2019",
+          "locator": "4.1",
+          "quote": "Recipients of the FI’s corporate donations or sponsorship",
+          "claim": "The institution can screen its list of donation recipients as reference data. The other fields belong to individual transactions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "90f919be4faddd3890935a224f4405339dcf011117c102b974742bea5528cc6b",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 4.1 includes recipients of institutional donations in reference data. Each alternative is part of a particular payment or transfer instruction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf": "415fc9bdfaee77233045c52de6cc1fb7e714bf81e7a056579319306d76f2d249"
+      }
+    },
+    "CAMS-TLS-007": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf",
+          "edition": "Wolfsberg Guidance on Sanctions Screening, 2019",
+          "locator": "4.2",
+          "quote": "Date of birth, for example, is relevant as a distinguishing factor to assess a true match from a false match on an individual",
+          "claim": "A birth date helps distinguish individuals. Dates tied to account activity describe the banking relationship."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e6b7eb6fc0dab8c61bd72819e51e79deadfd26706fbe66e609722b264a57ab35",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 4.2 expressly identifies birth date as evidence distinguishing an individual. Deposits, account openings and address changes describe banking activity instead.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf": "415fc9bdfaee77233045c52de6cc1fb7e714bf81e7a056579319306d76f2d249"
+      }
+    },
+    "CAMS-TLS-008": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf",
+          "edition": "Wolfsberg Guidance on Sanctions Screening, 2019",
+          "locator": "4.3",
+          "quote": "As a general principle, screening should be done when establishing a new relationship, to ensure the relationship is permissible, and then at regular intervals, either upon a trigger event or as customer and/or list information changes, to validate that the relationships remain permissible.",
+          "claim": "Screening begins when the relationship is established. Further checks can respond to events or changes in customer or list data."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a4d06637e64112797391291ff066cb5f6736d2a88addaadc35ca0b3fc2b84c53",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Wolfsberg recommends screening on relationship formation and again at intervals or changes. The other schedules delay the initial check or restrict rechecks to closure or audit cycles.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf": "415fc9bdfaee77233045c52de6cc1fb7e714bf81e7a056579319306d76f2d249"
+      }
+    },
+    "CAMS-TLS-012": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf",
+          "edition": "Wolfsberg Guidance on Sanctions Screening, 2019",
+          "locator": "3.1",
+          "quote": "A governance framework should contain the documented rationale for risk based decisions, such as those made in support of the creation of screening rules and threshold settings",
+          "claim": "Wolfsberg calls for documenting why a threshold was chosen. The other details track when or how the change was implemented."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91dc0e0c9a95e92829226fac9bfc64fe933435f3f732cc6d535c04bc2c655f9d",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 3.1 specifies documented risk reasoning for the threshold. Date, software version and test count cannot explain why that risk decision was made.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf": "415fc9bdfaee77233045c52de6cc1fb7e714bf81e7a056579319306d76f2d249"
+      }
+    },
+    "CAMS-TLS-014": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf",
+          "edition": "Wolfsberg Guidance on Sanctions Screening, 2019",
+          "locator": "3.4",
+          "quote": "testing may be carried out by qualified teams with appropriate technology expertise in internal audit, an independent group within the FI’s compliance division, a third-party vendor engaged for this purpose or a combination of these.",
+          "claim": "The testers need suitable technical expertise and independence from the work tested. Qualified internal auditors can meet both requirements."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "13f93ba561567dccbe57209f8716e96e686786db7e19bf7892d96f9cc7422789",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 3.4 identifies technically qualified internal auditors as suitable independent testers. Rule designers and vendors checking their own work lack separation, while untrained compliance staff lack expertise.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf": "415fc9bdfaee77233045c52de6cc1fb7e714bf81e7a056579319306d76f2d249"
+      }
+    },
+    "CAMS-TLS-022": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf",
+          "edition": "Wolfsberg Guidance on Sanctions Screening, 2019",
+          "locator": "3.6",
+          "quote": "Support for the screening or transformation of data in non-Latin characters",
+          "claim": "The system needs to handle names in the scripts used by customers. Wolfsberg identifies screening or transforming non-Latin data as a vendor consideration."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "433909ac2914a0384ed5c79c07130c9bc5d1fbde9de8ec64aba4e3df0e4d42fe",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Wolfsberg specifically lists transformation or screening of non-Latin characters. Workflow, metrics and ad hoc search controls do not establish support for different scripts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf": "415fc9bdfaee77233045c52de6cc1fb7e714bf81e7a056579319306d76f2d249"
+      }
+    },
+    "CAMS-TLS-029": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://db.wolfsberg-group.org/assets/e3d83d2f-fad9-46d2-b5a9-3cf4e932f53f/Wolfsberg%20Group%20Statement%20on%20Effective%20Monitoring%20for%20Suspicious%20Activity.pdf",
+          "edition": "Wolfsberg Statement on Monitoring for Suspicious Activity, 2024",
+          "locator": "Machine Learning",
+          "quote": "FIs will need to document clearly and analyse ML models against the crystallised outcomes of detection to demonstrate how these solutions can continue to mitigate financial crime risk.",
+          "claim": "Documenting the model and analysing its results against actual detection outcomes helps show whether it mitigates financial crime risk."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "17c07a45300005957104795782ff27b05df417cbe976bc7f38b2f094f372518f",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Wolfsberg calls for comparison to actual detection outcomes. Volumes, score distributions and input inventories alone do not measure confirmed detection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://db.wolfsberg-group.org/assets/e3d83d2f-fad9-46d2-b5a9-3cf4e932f53f/Wolfsberg%20Group%20Statement%20on%20Effective%20Monitoring%20for%20Suspicious%20Activity.pdf": "22dcfbb8ef3f1d0f7b374e2f8a0066b67d26777d1652cca9afdb7094d8788e34"
+      }
+    },
+    "CAMS-TLS-046": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf",
+          "edition": "US Treasury, 2024 National Money Laundering Risk Assessment",
+          "locator": "Virtual assets",
+          "quote": "exchanging virtual assets on different blockchains through cross-chain bridges, referred to as chain hopping",
+          "claim": "Treasury uses chain hopping for exchanges across different blockchains. Tracing the activity then spans multiple networks."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e9ee818e9575964564d4e6d5c10b0c19584a864f5673ea3d7c3a89b0efd4fc6a",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Treasury identifies exchanges across blockchains as chain hopping. Custody, issuance and validation do not describe movement between chains.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf": "64b0db9c590d43c1da2c1ca3937ccd65b7f37340773ba4b8ef40d556749f601f"
+      }
+    }
+  }
+}

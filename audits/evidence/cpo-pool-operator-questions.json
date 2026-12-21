@@ -1,0 +1,90 @@
+{
+  "bank": "data/cpo-pool-operator-questions.json",
+  "sources": "tools/next100/cpo/sources.md",
+  "items": {
+    "CPO-RWI-022": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://cms3.revize.com/revize/summitcoco/5th-Ed-MAHC-Code-508.pdf",
+          "edition": "CDC Model Aquatic Health Code, 5th edition, 2024",
+          "locator": "6.5.3.6.1, item 1",
+          "quote": "For remediation and testing of AQUATIC VENUES suspected of being contaminated with Legionella the QUALIFIED OPERATOR shall: 1) Close the SPA tub to BATHERS immediately",
+          "claim": "The MAHC assigns immediate closure to the qualified operator when contamination is suspected."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "320fde193d22d43fdb847177cae78f27178ec8531e78c17206597d57195ae9dd",
+        "reviewer": "independent-source-reader",
+        "reason": "MAHC 6.5.3.6.1 assigns immediate closure for suspected Legionella to the qualified operator. Lifeguard, owner and health inspector are not the named roles in this first step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cms3.revize.com/revize/summitcoco/5th-Ed-MAHC-Code-508.pdf": "39680d6f1b8ff0470f218047a159245dab6930013fa6e2a05bc0f966b0f49011"
+      }
+    },
+    "CPO-SAF-029": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://cms3.revize.com/revize/summitcoco/5th-Ed-MAHC-Code-508.pdf",
+          "edition": "CDC Model Aquatic Health Code, 5th edition, 2024",
+          "locator": "5.8.6.3.1.1",
+          "quote": "Gates or doors used solely for after-hours maintenance shall remain locked at all times when not in use by staff.",
+          "claim": "The locking rule applies to gates reserved exclusively for after-hours maintenance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "345b0d6243631b3492af34d38142f98e4c988f171e5576d5edac535cf4f575f2",
+        "reviewer": "independent-source-reader",
+        "reason": "The exception explicitly covers gates solely for after-hours maintenance. A locker entry, general admission gate or deck exit serves additional purposes and is outside that exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cms3.revize.com/revize/summitcoco/5th-Ed-MAHC-Code-508.pdf": "39680d6f1b8ff0470f218047a159245dab6930013fa6e2a05bc0f966b0f49011"
+      }
+    },
+    "CPO-SAF-030": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://cms3.revize.com/revize/summitcoco/5th-Ed-MAHC-Code-508.pdf",
+          "edition": "CDC Model Aquatic Health Code, 5th edition, 2024",
+          "locator": "5.8.6.3.1.2",
+          "quote": "Required self-closing and self-latching gates or doors serving as part of a guarded ENCLOSURE may be maintained in the open position when the AQUATIC VENUE is open and staffed as required.",
+          "claim": "Staffing alone is insufficient. The venue must also be open for the guarded enclosure exception to apply."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "269d9534879ced6713519d4155642cc6f7fc6085749cbcddbc7b1f9c9b7774f7",
+        "reviewer": "independent-source-reader",
+        "reason": "The guarded-enclosure provision requires both sufficient staffing and an open venue. Setup, after-hours work and closing inspection are outside public operating hours despite staffing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cms3.revize.com/revize/summitcoco/5th-Ed-MAHC-Code-508.pdf": "39680d6f1b8ff0470f218047a159245dab6930013fa6e2a05bc0f966b0f49011"
+      }
+    }
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "bank": "data/ai-200-questions.json",
+  "sources": "tools/next100/ai200/sources.md",
+  "items": {
+    "AI200-CON-013": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/azure/app-service/configure-custom-container",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Configure port number",
+          "quote": "By default, App Service assumes your custom container listens on port 80. If your container listens to a different port, set the WEBSITES_PORT app setting in your App Service app.",
+          "claim": "App Service assumes port 80 for this container model. Set WEBSITES_PORT to the port the container actually uses."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2640f52078f8aa795972a533da823bb1e2893054c471a8ad804f5d418c7c32e3",
+        "reviewer": "independent-g3-review",
+        "reason": "The classic custom-container default is 80. Its documented override is WEBSITES_PORT with 8080, excluding the unchanged port or either differently named variable.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/azure/app-service/configure-custom-container": "f65972d3c579361dd2c35a8bd2465944a9180f3b348e379ed28cdde8bfa4483d"
+      }
+    },
+    "AI200-CON-015": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/azure/app-service/configure-custom-container",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Use managed identity to pull an image",
+          "quote": "Configure your app to use the managed identity to pull from Azure Container Registry. az webapp config set --resource-group <group-name> --name <app-name> --generic-configurations '{\"acrUseManagedIdentityCreds\": true",
+          "claim": "AcrPull gives read access while AcrPush also permits uploads. Set acrUseManagedIdentityCreds to true so App Service uses the managed identity."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-built-in-roles-overview",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "AcrPull",
+          "quote": "AcrPull Purpose: Grants data plane read-only access to pull images and artifacts",
+          "claim": "AcrPull gives read access while AcrPush also permits uploads. Set acrUseManagedIdentityCreds to true so App Service uses the managed identity."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-built-in-roles-overview",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "AcrPush",
+          "quote": "AcrPush Permissions: Grants data plane access to push and pull images and artifacts",
+          "claim": "AcrPull gives read access while AcrPush also permits uploads. Set acrUseManagedIdentityCreds to true so App Service uses the managed identity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3647207f050f2fa0814412da29ccf850d48312c32406125f738234460464cc1b",
+        "reviewer": "independent-g3-review",
+        "reason": "AcrPull provides the read-only image grant and the managed credentials setting must be true. AcrPush would allow uploads and false would disable this authentication path.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/azure/app-service/configure-custom-container": "f65972d3c579361dd2c35a8bd2465944a9180f3b348e379ed28cdde8bfa4483d",
+        "https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-built-in-roles-overview": "7101c315c5b574e197b02fd4c682ac4ec5ffd3e229e1760a3aaad021f63fd91b"
+      }
+    },
+    "AI200-CON-017": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-in/azure/app-service/app-service-key-vault-references",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Understand rotation",
+          "quote": "If the secret version isn't specified in the reference, the app uses the latest version that exists in the key vault. When newer versions become available, such as with rotation, the app is automatically updated and begins using the latest version within 24 hours. The delay is because App Service caches the values of the Key Vault references and refetches them every 24 hours.",
+          "claim": "App Service caches Key Vault references and fetches them again every 24 hours. A versionless reference picks up the latest secret on refresh."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00e7fa36160a4f26ffbe2f6e16f4399d3a580d51322f31a17beb580d51d9991f",
+        "reviewer": "independent-g3-review",
+        "reason": "App Service normally refreshes its versionless Key Vault reference every 24 hours. No shorter alternative or two-day period matches that cache cycle.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-in/azure/app-service/app-service-key-vault-references": "817d2d330e558313fa8c9631432675147d46e31441039fb576637f73df67f329"
+      }
+    },
+    "AI200-FUN-004": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "HTTP route parameters",
+          "quote": "the route products/{product_id} captures the value from the URL path and makes it available through HttpRequest.route_params. import azure.functions as func app = func.FunctionApp() @app.route(route=\"products/{product_id}\", methods=[\"GET\"]) def get_product(req: func.HttpRequest) -> func.HttpResponse: product_id = req.route_params.get(\"product_id\")",
+          "claim": "The path segment supplies the value for the id key in route_params. The key is the placeholder name, not its value."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "43db9fc1f16f20b09ff6b136f6f46f33085c93554ec67f25a7c98f86f2f931cf",
+        "reviewer": "independent-g3-review",
+        "reason": "The route parameter dictionary uses the placeholder name id. Query parameters would access 7 and looking up the literal 42 as a key cannot retrieve the captured segment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python": "630f8f8b96c467566a054f80603b9ad581f25a9895312bf26802318e3882efbf"
+      }
+    },
+    "AI200-MON-002": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "configure_azure_monitor, connection_string",
+          "quote": "connection_string The connection string for your Application Insights resource. The connection string will be automatically populated from the APPLICATIONINSIGHTS_CONNECTION_STRING environment variable if not explicitly passed in.",
+          "claim": "The Python distribution falls back to APPLICATIONINSIGHTS_CONNECTION_STRING when the call omits connection_string."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "27a4b11c82c5d0b4c6eedf542aacfe100118a2bbc94b0120fbc80cc576934a25",
+        "reviewer": "independent-g3-review",
+        "reason": "The no-argument fallback explicitly reads APPLICATIONINSIGHTS_CONNECTION_STRING. Neither the abbreviation, OTLP endpoint nor instrumentation key is that variable.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme": "49b8952b2491f5231decab088d633eb9daf6ba913e9445a125d3102593b5d2c4"
+      }
+    },
+    "AI200-MON-013": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "instrumentation_options",
+          "quote": "instrumentation_options A nested dictionary that determines which instrumentations to enable or disable. Instrumentations are referred to by their Library Names. For example, {\"azure_sdk\": {\"enabled\": False}, \"flask\": {\"enabled\": False}, \"django\": {\"enabled\": True}} will disable Azure Core Tracing and the Flask instrumentation but leave Django and the other default instrumentations enabled.",
+          "claim": "The option takes a nested dictionary keyed by library name. Set enabled to False inside the flask entry. Django stays enabled by default."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "56a03cb291c54b045296cf168d27d82d9a6b38961481a8baead03cbeae7f9e4e",
+        "reviewer": "independent-g3-review",
+        "reason": "The documented nesting is library name then enabled. Setting only Flask false keeps default Django tracing, whereas a scalar, disabled list or inverted nesting violates the option schema.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme": "49b8952b2491f5231decab088d633eb9daf6ba913e9445a125d3102593b5d2c4"
+      }
+    },
+    "AI200-MON-023": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/kusto/query/kql-quick-reference",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "KQL quick reference, top",
+          "quote": "top Returns the first N rows of the dataset when the dataset is sorted using by",
+          "claim": "DurationMs measures request time. The top operator defaults to descending order. Taking ten rows before sorting can miss the slowest requests."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/kusto/query/kql-quick-reference",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "KQL quick reference, take",
+          "quote": "take Returns the specified number of records.",
+          "claim": "DurationMs measures request time. The top operator defaults to descending order. Taking ten rows before sorting can miss the slowest requests."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/kusto/query/top-operator?view=microsoft-fabric",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "top operator, Parameters",
+          "quote": "Controls whether the selection is from the \"bottom\" or \"top\" of the range. Default desc.",
+          "claim": "DurationMs measures request time. The top operator defaults to descending order. Taking ten rows before sorting can miss the slowest requests."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/apprequests",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "AppRequests, Columns",
+          "quote": "DurationMs real Number of milliseconds it took the application to handle the request.",
+          "claim": "DurationMs measures request time. The top operator defaults to descending order. Taking ten rows before sorting can miss the slowest requests."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb4ccdacea59f25b3c4a5adad2fea0c01350c5e0e4b2bf6461921224c41e0c68",
+        "reviewer": "independent-g3-review",
+        "reason": "Top sorts descending by default, so the largest DurationMs values lead. Ascending yields the fastest, and taking rows before sorting limits the candidate set prematurely.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/kusto/query/kql-quick-reference": "d61945371cfcbf94bd5c07626b699957f4422fab75d9cb99c1747d3524ffed84",
+        "https://learn.microsoft.com/en-us/kusto/query/top-operator?view=microsoft-fabric": "938036d837adb64d27a1d9826f8c444b4fc21ff23f1b8019f048eeafa93451a7",
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/apprequests": "76995a85a0284531935addbdb682ceacb4055b379a7c50a9ac05e9f4487be691"
+      }
+    },
+    "AI200-MSG-004": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/azure/service-bus-messaging/service-bus-dead-letter-queues",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Time to live",
+          "quote": "When you enable dead-lettering on queues or subscriptions, all expiring messages are moved to the DLQ. The dead-letter reason code is set to TTLExpiredException. Deferred messages won't be purged and moved to the dead-letter queue after they expire.",
+          "claim": "An expired active message moves to the DLQ when this setting is enabled. Deferred messages are exempt from that expiry behavior."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0cf57191d1d65fe0f6cd32e1b3cae64034cd73d5c796ee1da8fea7329fe975fa",
+        "reviewer": "independent-g3-review",
+        "reason": "Enabled expiration dead-lettering moves the active message. Deferred messages are explicitly exempt, excluding both, neither and deferred-only.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/azure/service-bus-messaging/service-bus-dead-letter-queues": "afe8dd360ad69640dcc464debd5082df57ca976ddfbab746f731897c64865480"
+      }
+    },
+    "AI200-ORC-028": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/cli/azure/aks?view=azure-cli-latest",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "az aks check-acr, Required Parameters",
+          "quote": "az aks check-acr --name MyManagedCluster --resource-group MyResourceGroup --acr myacr.azurecr.io Required Parameters --acr The FQDN of the ACR.",
+          "claim": "The check runs from the AKS cluster. Supply the fully qualified registry host name, such as demo.azurecr.io."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/aks/cluster-container-registry-integration",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Troubleshooting",
+          "quote": "Validate the registry is accessible from the AKS cluster using the az aks check-acr command.",
+          "claim": "The check runs from the AKS cluster. Supply the fully qualified registry host name, such as demo.azurecr.io."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26c4368dbcaafa2100703f0bc57fddf2b77c92d8398f08b7f34e1afb96e1f85d",
+        "reviewer": "independent-g3-review",
+        "reason": "The check-acr CLI reference requires a registry FQDN. A bare name, resource ID and image reference do not meet this host requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/cli/azure/aks?view=azure-cli-latest": "02d9737337551dba1dcd96320403f7dc83cb5b5a1ce8918d49441056f74e6f2f",
+        "https://learn.microsoft.com/en-us/azure/aks/cluster-container-registry-integration": "ef0ba4d32721b95a711623c218054e690969a1e7ea8de6fc3b2b88e021fa6860"
+      }
+    },
+    "AI200-PGS-026": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/training/modules/optimize-vector-search-azure-database-postgresql/2-tune-postgresql-pgvector",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Memory tuning, work_mem",
+          "quote": "The work_mem parameter controls memory available for individual query operations like sorts and hash joins. Vector similarity queries, especially those combining vector search with filtering and ordering, benefit from adequate work_mem. The default work_mem (typically 4 MB) is often too small for vector operations that must sort results by similarity. You can increase this value for sessions or queries that perform vector searches with large result sets using SET work_mem = '256MB';. Be cautious with global increases to work_mem because the setting applies per-operation per-connection",
+          "claim": "Sorts and hash joins can each use work_mem. A global increase lets concurrent queries consume more memory, so use SET for the session needing it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d75a5159c205993760548b8e19a1f8f35a910b0f21336c8bf1bc529b348f2e3f",
+        "reviewer": "independent-g3-review",
+        "reason": "The documented allocation is per operation per connection. A global increase multiplies concurrent memory exposure, unlike a shared cache, stored-vector allocation or index setting.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/training/modules/optimize-vector-search-azure-database-postgresql/2-tune-postgresql-pgvector": "55dfdca2d43b579b721d6612bddecee29ddb838e1d890678e2ecccced90e65c9"
+      }
+    },
+    "AI200-RED-004": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/training/modules/implement-data-operations-azure-managed-redis/4-implement-data-operations",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Set value with expiration",
+          "quote": "Use SETEX to set a string value and expiration time in a single atomic operation. For other data types like Hashes or Lists, set the data first, then use EXPIRE to add expiration. # Set a key with 60-second expiration r.setex('session:abc123', 60, 'user_data') # Alternative: Set value with expiration in milliseconds",
+          "claim": "SETEX takes the key, the lifetime in seconds and the string value. PSETEX uses milliseconds."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "726cef77486646c1352ed8d10c271097b993785e47c3025875d22c5aa0918107",
+        "reviewer": "independent-g3-review",
+        "reason": "The Python SETEX example places seconds before the value. PSETEX uses milliseconds and either reversed argument order fails the requested lifetime.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/training/modules/implement-data-operations-azure-managed-redis/4-implement-data-operations": "b5ef8227a5c1a84d0ba614d9717f6655412e9a996772dd57f7f93c41f521e00a"
+      }
+    },
+    "AI200-SEC-008": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/event-grid/event-schema-key-vault",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Available event types",
+          "quote": "Microsoft.KeyVault.SecretNearExpiry Secret Near Expiry Triggered when the current version of a secret is about to expire. (The event is triggered 30 days before the expiration date.)",
+          "claim": "Key Vault publishes SecretNearExpiry to Event Grid 30 days before expiration. KeyNearExpiry concerns keys instead of secrets."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/event-grid/event-schema-key-vault",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Available event types",
+          "quote": "Microsoft.KeyVault.KeyNearExpiry Key Near Expiry Triggered when the current version of a key is about to expire.",
+          "claim": "Key Vault publishes SecretNearExpiry to Event Grid 30 days before expiration. KeyNearExpiry concerns keys instead of secrets."
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/key-vault/secrets/tutorial-rotation",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Rotation workflow",
+          "quote": "Thirty days before the expiration date of a secret, Key Vault publishes the \"near expiry\" event to Event Grid. Event Grid checks the event subscriptions and uses HTTP POST to call the function app endpoint subscribed to the event.",
+          "claim": "Key Vault publishes SecretNearExpiry to Event Grid 30 days before expiration. KeyNearExpiry concerns keys instead of secrets."
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/key-vault/secrets/tutorial-rotation",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Event subscription",
+          "quote": "An Event Grid event subscription for the SecretNearExpiry event.",
+          "claim": "Key Vault publishes SecretNearExpiry to Event Grid 30 days before expiration. KeyNearExpiry concerns keys instead of secrets."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "db8759e540aac6e309b76d1ef4dcef0ff20e0d9106c040bc5805177a8a915585",
+        "reviewer": "independent-g3-review",
+        "reason": "The documented 30-day trigger for a secret is SecretNearExpiry. A key event has the wrong object and neither creation nor actual expiration supplies that advance warning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/event-grid/event-schema-key-vault": "5e78a652be2d7ba55099d26675e7374824738a0cd9e7a24729f9985c50325c6c",
+        "https://learn.microsoft.com/azure/key-vault/secrets/tutorial-rotation": "a94c88baa95b6936f758c0737dda13b1e546b78994269653e2b58a8513805a37"
+      }
+    },
+    "AI200-SEC-021": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-app-configuration/reference-python-provider",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Feature flags",
+          "quote": "By default, all feature flags with no label are loaded when you set feature_flag_enabled to True. If you want to load feature flags with a specific label, use the feature_flag_selectors parameter to filter the feature flags.",
+          "claim": "Enabling feature flags loads unlabelled flags by default. Use feature_flag_selectors for a particular label."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eb68e154fb5c42cb5ea4e408c0c3c9a1cee16ea7363d8d4966e355eaf5736c3e",
+        "reviewer": "independent-g3-review",
+        "reason": "With selectors omitted the provider loads unlabelled feature flags. A production filter needs explicit selection, and enabling the feature does not select all labels or just active flags.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/azure-app-configuration/reference-python-provider": "16641e5b252d8bb8fd926dd35361ed1d77b2f5f203992de77dcb3c57289a88b6"
+      }
+    },
+    "AI200-SEC-024": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-app-configuration/reference-python-provider",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Trimming keys",
+          "quote": "You can trim the prefix off of keys by providing a list of trimmed key prefixes to the load function, via the trim_prefixes parameter.",
+          "claim": "The provider strips the specified prefix, including its trailing colon, and keeps the rest of the key."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f7562df8e249e7733e56c9ef5dabaa1a9f1b7446b401df18c1e53cfa1840e0b4",
+        "reviewer": "independent-g3-review",
+        "reason": "Literal prefix trimming must remove MyApp and its separator. The wildcard, omission of the colon and extra Db component all leave a different key.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/azure-app-configuration/reference-python-provider": "16641e5b252d8bb8fd926dd35361ed1d77b2f5f203992de77dcb3c57289a88b6"
+      }
+    }
+  }
+}

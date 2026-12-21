@@ -159,3 +159,107 @@ Other reviewer flags:
 - SOA-DEP-022 (AMI copy): [AMI-COPY] refetched 2026-12-04. Launch permissions and S3 bucket permissions are never copied; user-defined tags are copied only if you choose Copy tags, and ec2:SharedTag/ tags are always copied. The "User-defined tags" distractor (two defensible answers) was replaced with "ec2:SharedTag/ tags".
 - gp3 and /28: [EBS-TYPES] refetched 2026-12-04, https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html (gp3 80,000 IOPS, io2 256,000 on Nitro); [VPC-SUBNET] refetched 2026-12-04 (five reserved addresses, so a /28 has 11 usable). SOA-MON and SOA-DEP items on these already agree.
 - Plain-language rereads rewritten, same concept and key: SOA-REL-002, SOA-REL-017, SOA-REL-041, SOA-DEP-022, SOA-IAM-014.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html
+
+https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/APIReference/API_DeleteStack.html
+
+https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/stacksets-concepts.html
+
+https://docs.amazonaws.cn/en_us/systems-manager/latest/APIReference/API_PatchRule.html
+
+https://docs.amazonaws.cn/en_us/systems-manager/latest/userguide/patch-manager-aws-runpatchbaseline.html
+
+https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/what-is-access-analyzer.html
+
+https://docs.amazonaws.cn/en_us/config/latest/developerguide/remediation.html
+
+https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/UsingAlarmActions.html
+
+https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html
+
+https://docs.amazonaws.cn/en_us/systems-manager/latest/userguide/systems-manager-automation.html
+
+https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/mpu-abort-incomplete-mpu-lifecycle-config.html
+
+https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/transfer-acceleration.html
+
+https://docs.amazonaws.cn/en_us/vpc/latest/userguide/egress-only-internet-gateway.html
+
+https://docs.amazonaws.cn/en_us/vpc/latest/privatelink/vpce-interface.html
+
+https://docs.amazonaws.cn/en_us/vpc/latest/tgw/how-transit-gateways-work.html
+
+https://docs.amazonaws.cn/en_us/Route53/latest/DeveloperGuide/routing-policy.html
+
+https://docs.amazonaws.cn/en_us/autoscaling/ec2/userguide/ec2-auto-scaling-scheduled-scaling.html
+
+https://docs.amazonaws.cn/en_us/elasticloadbalancing/latest/application/target-group-health-checks.html
+
+https://docs.amazonaws.cn/en_us/AmazonRDS/latest/UserGuide/USER_RebootInstance.html
+
+https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/Aurora.Endpoints.Reader.html
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html
+  SOA-DEP-006
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/APIReference/API_DeleteStack.html
+  SOA-DEP-013
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/stacksets-concepts.html
+  SOA-DEP-019
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/systems-manager/latest/APIReference/API_PatchRule.html
+  SOA-DEP-030
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/systems-manager/latest/userguide/patch-manager-aws-runpatchbaseline.html
+  SOA-DEP-031
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/what-is-access-analyzer.html
+  SOA-IAM-010
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/config/latest/developerguide/remediation.html
+  SOA-IAM-016
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/UsingAlarmActions.html
+  SOA-MON-009
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html
+  SOA-MON-016, SOA-MON-017
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/systems-manager/latest/userguide/systems-manager-automation.html
+  SOA-MON-028, SOA-MON-031
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/mpu-abort-incomplete-mpu-lifecycle-config.html
+  SOA-MON-038
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/transfer-acceleration.html
+  SOA-MON-039
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/vpc/latest/userguide/egress-only-internet-gateway.html
+  SOA-NET-007
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/vpc/latest/privatelink/vpce-interface.html
+  SOA-NET-012, SOA-NET-013
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/vpc/latest/tgw/how-transit-gateways-work.html
+  SOA-NET-018
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/Route53/latest/DeveloperGuide/routing-policy.html
+  SOA-NET-025
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/autoscaling/ec2/userguide/ec2-auto-scaling-scheduled-scaling.html
+  SOA-REL-015
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/elasticloadbalancing/latest/application/target-group-health-checks.html
+  SOA-REL-017
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AmazonRDS/latest/UserGuide/USER_RebootInstance.html
+  SOA-REL-025
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/Aurora.Endpoints.Reader.html
+  SOA-REL-029

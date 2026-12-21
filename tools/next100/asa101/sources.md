@@ -153,3 +153,30 @@ labels in square brackets.
 - State rules (registration, age, education, state BAC of .10, state reporting): asked only as
   federal rules, with "state rules may be stricter" in explanations.
 - Fines, fees and penalties.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.northsails.com/en-us/blogs/north-sails-blog/j105-tuning-guide
+
+- MIT, Sailing booklet, Spring 2007, read 2026-12-21. https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/f7fdc138336e2a0437c598c7f789d6d8_booklet.pdf
+  ASA101-PRT-002, ASA101-PTS-003, ASA101-PTS-004
+
+- New York Naval Militia, MEBS Seamanship Manual, read 2026-12-21. https://dmna.ny.gov/forms/naval/NYNMINST_3120_2_MEBS_Seamanship_Manual.pdf
+  ASA101-PRT-002, ASA101-SEA-003, ASA101-SEA-005, ASA101-SEA-008
+
+- USCG, A Boater’s Guide to the Federal Requirements for Recreational Boats, 2023, read 2026-12-21. https://www.uscgboating.org/assets/1/AssetManager/Boaters-Guide-to-Federal-Requirements-for-Receational-Boats-20231108.pdf
+  ASA101-SAF-005
+
+- North Sails, J/105 Tuning Guide, read 2026-12-21. https://www.northsails.com/en-us/blogs/north-sails-blog/j105-tuning-guide
+  ASA101-SAI-020
+
+- US Coast Guard Auxiliary, Sailing course, read 2026-12-21. https://edept.cgaux.org/pdf/Chapter_4%20_Rigging_and_Boat_Handling.pdf
+  ASA101-SAI-024
+
+- US Coast Guard Auxiliary, Sailing course, read 2026-12-21. https://edept.cgaux.org/pdf/Chapter_11_More_on_Sail_Trim_and_Boat_Handling.pdf
+  ASA101-SAI-027
+
+- US Coast Guard Auxiliary, Sailing course, read 2026-12-21. https://edept.cgaux.org/pdf/Chapter_14_Lines_and_Knots_for_Your_Boat.pdf
+  ASA101-SEA-005

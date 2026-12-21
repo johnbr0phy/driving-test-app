@@ -1,0 +1,678 @@
+{
+  "bank": "data/aws-cloudops-engineer-questions.json",
+  "sources": "tools/next100/awssoa/sources.md",
+  "items": {
+    "SOA-DEP-006": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Drift codes, resource",
+          "quote": "Resource drift status Description DELETED The resource differs from its expected template configuration because the resource has been deleted.",
+          "claim": "CloudFormation reports DELETED for the missing resource. One resource with drift is enough for the whole stack to report DRIFTED."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Drift codes, stack",
+          "quote": "DRIFTED For stacks: The stack differs, or has drifted, from its expected template configuration. A stack is considered to have drifted if one or more of its resources have drifted.",
+          "claim": "CloudFormation reports DELETED for the missing resource. One resource with drift is enough for the whole stack to report DRIFTED."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "64f6327c9916f211bae96c3c6fc42930a65b1dcfe2fca1beb0ace43e8a4ff959",
+        "reviewer": "independent-g3-review",
+        "reason": "A missing checked resource specifically receives DELETED, and one such drift sets the stack to DRIFTED. MODIFIED, unchecked and synchronized states do not describe that pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html": "b253ebc516185f10c8f13d8661df98f1c7c2b628e08be7ab03031758d2b6f68d"
+      }
+    },
+    "SOA-DEP-013": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/APIReference/API_DeleteStack.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "DeleteStack, RetainResources",
+          "quote": "RetainResources.member.N For stacks in the DELETE_FAILED state, a list of resource logical IDs that are associated with the resources you want to retain. During deletion, CloudFormation deletes the stack but doesn't delete the retained resources. Retaining resources is useful when you can't delete a resource, such as a non-empty S3 bucket, but you want to delete the stack.",
+          "claim": "For a stack in DELETE_FAILED, RetainResources takes resource logical IDs. CloudFormation can then remove the stack and leave the bucket intact."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bffa98eeae5d47de69aae32a41f9aedbbba115ea4b411d1d4462b75c3ce30728",
+        "reviewer": "independent-g3-review",
+        "reason": "DeleteStack accepts logical identifiers of the retained resources in DELETE_FAILED. A bucket name or ARN is physical identification, while the stack identifier targets the wrong object.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/APIReference/API_DeleteStack.html": "9eeb29c2169d7150cf251870273e9174615a7af3359f475cc7f31a91cdb7faee"
+      }
+    },
+    "SOA-DEP-019": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/stacksets-concepts.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "StackSet options, Failure tolerance",
+          "quote": "Failure tolerance This setting, available in create, update, and delete workflows, lets you specify the maximum number or percentage of stack operation failures that can occur, per Region, beyond which CloudFormation stops an operation automatically.",
+          "claim": "CloudFormation applies the failure limit separately in each Region. A single failure in each reaches the limit without exceeding it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9296a0dcbc7ca56ade2311607d4b3b58ef954cf06d78f8d59f95ad49ea5d1215",
+        "reviewer": "independent-g3-review",
+        "reason": "The limit is a maximum per Region. One failure in each reaches but does not exceed either limit, with neither a global sum nor a per-account test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/stacksets-concepts.html": "75047a99d324d5f130ec5ed4d48a58ab12488ea10975754ea4088cb0a1328055"
+      }
+    },
+    "SOA-DEP-030": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/systems-manager/latest/APIReference/API_PatchRule.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "PatchRule, ApproveAfterDays",
+          "quote": "ApproveAfterDays The number of days after the release date of each patch matched by the rule that the patch is marked as approved in the patch baseline. For example, a value of 7 means that patches are approved seven days after they are released.",
+          "claim": "Patch Manager counts seven days from the release date of each matching patch."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "190ba05e62b8f14ffefc23ea353e7292088e150b4e68cad0f379eb0b9edb4925",
+        "reviewer": "independent-g3-review",
+        "reason": "PatchRule measures approval days from the matching release date. Scanning, baseline setup and installation attempts do not start that clock.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/systems-manager/latest/APIReference/API_PatchRule.html": "0502380a7c44d65a78aff0e2346d1836e834c24b21c3b4bf39931a0c032697b7"
+      }
+    },
+    "SOA-DEP-031": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/systems-manager/latest/userguide/patch-manager-aws-runpatchbaseline.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "AWS-RunPatchBaseline, Operation",
+          "quote": "Scan When you choose the Scan option, AWS-RunPatchBaseline determines the patch compliance state of the managed node and reports this information back to Patch Manager. Scan doesn't prompt updates to be installed or managed nodes to be rebooted.",
+          "claim": "Scan reports patch compliance and does not install updates or initiate a reboot."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7c8a04c6a173f799729a74c62542c45195885fad3fd055d7505066aadcd037a5",
+        "reviewer": "independent-g3-review",
+        "reason": "Scan reports the compliance state. The documented operation neither installs nor schedules patches and does not prompt a reboot.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/systems-manager/latest/userguide/patch-manager-aws-runpatchbaseline.html": "b3d2d459851e8d737edf6d33b91cb0450677c3a6d020c58865716e145f8316e2"
+      }
+    },
+    "SOA-IAM-010": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/what-is-access-analyzer.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "IAM Access Analyzer, policy generation",
+          "quote": "analyzes your Amazon CloudTrail logs to identify actions and services that have been used by an IAM entity (user or role) within your specified date range. It then generates an IAM policy that is based on that access activity.",
+          "claim": "Access Analyzer identifies actions and services in CloudTrail logs for that interval and builds the policy from the observed activity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1b7860991515a9fad74ca97b06ac06faa0a79d60811b684e69414c5ffa510389",
+        "reviewer": "independent-g3-review",
+        "reason": "Access Analyzer derives actions and services from dated CloudTrail activity. Resource snapshots, usage counters and network flow records do not supply this policy-generation history.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/what-is-access-analyzer.html": "2242d7f5f28215e1f90ed257b9a8370e5889d8f9ce3b7da909016106717fe479"
+      }
+    },
+    "SOA-IAM-016": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/config/latest/developerguide/remediation.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Remediating noncompliant resources",
+          "quote": "Amazon Config applies remediation using Amazon Systems Manager Automation documents. These documents define the actions to be performed on noncompliant Amazon resources evaluated by Amazon Config Rules. You can associate SSM documents by using Amazon Web Services Management Console or by using APIs. Amazon Config provides a set of managed automation documents with remediation actions. You can also create and associate custom automation documents with Amazon Config rules.",
+          "claim": "AWS Config runs remediation actions defined in Systems Manager Automation documents, whether managed or custom."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cddc28fbf51eda875a9dfc9a8af058c460e406446fb7e4e96cdfffac1d06dd27",
+        "reviewer": "independent-g3-review",
+        "reason": "Config remediation is expressly defined in managed or custom Automation documents. A command, policy or session document does not fulfill that remediation contract.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/config/latest/developerguide/remediation.html": "546623d5e5dec4f72ff7c9d44f597829c29d925403e41e40071f05e8228533f1"
+      }
+    },
+    "SOA-MON-009": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/UsingAlarmActions.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Stop alarms, root device types",
+          "quote": "Amazon EC2 instances that use an Amazon Elastic Block Store volume as the root device can be stopped or terminated, whereas instances that use the instance store as the root device can only be terminated.",
+          "claim": "An instance-store root device permits termination but rules out stopping the instance. An EBS root device supports both actions."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/UsingAlarmActions.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Terminate alarms",
+          "quote": "You can create an alarm that terminates an EC2 instance automatically when a certain threshold has been met (as long as termination protection is not enabled for the instance).",
+          "claim": "An instance-store root device permits termination but rules out stopping the instance. An EBS root device supports both actions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ce18d6633809c8e16e233144b7ffb645176e2e58ff0f21847286db3e81f360a",
+        "reviewer": "independent-g3-review",
+        "reason": "Only EBS-root instances support stopping. An instance-store root permits termination with protection off, excluding stopping, both and neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/UsingAlarmActions.html": "96baf8a3694d13109b4ea817eb2d63bf9e377ef39b7620f5db3dad5d686199b1"
+      }
+    },
+    "SOA-MON-016": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Dimensions and dimension combinations",
+          "quote": "CloudWatch does not aggregate across dimensions for your custom metrics. Dimension combinations CloudWatch treats each unique combination of dimensions as a separate metric, even if the metrics have the same metric name. You can only retrieve statistics using combinations of dimensions that you specifically published.",
+          "claim": "CloudWatch stores each dimension combination separately. It supplies statistics for the published pair and does not aggregate custom metrics across dimensions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "188252ed67d398b1c3b0d9c73b3a2fe96bef6350a6a5078b9353954cee20a806",
+        "reviewer": "independent-g3-review",
+        "reason": "Each published custom dimension combination is distinct. Only the exact two-dimensional pair was published, so individual dimensions and the empty set cannot retrieve those statistics.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html": "3ee88dbb403b6df69fc74172fdac8ebf52c3ebcbc311a89f0c06f88927381a8d"
+      }
+    },
+    "SOA-MON-017": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Percentiles",
+          "quote": "For example, the 95th percentile means that 95 percent of the data is lower than this value and 5 percent of the data is higher than this value.",
+          "claim": "The 95th percentile leaves roughly 95% of observations below the reported value and 5% above it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b6a6c13fbad68de776c440082399bafea17a4fd967cb33b0f56ebd0c9e7ac9f1",
+        "reviewer": "independent-g3-review",
+        "reason": "The CloudWatch percentile example directly gives the upper tail at p95 as approximately five percent. Ninety-five is the opposite tail, and neither the median nor decile describes this cutoff.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html": "3ee88dbb403b6df69fc74172fdac8ebf52c3ebcbc311a89f0c06f88927381a8d"
+      }
+    },
+    "SOA-MON-028": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/systems-manager/latest/userguide/systems-manager-automation.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Automation runbook, type and schema",
+          "quote": "Runbooks are Systems Manager documents of type Automation, as opposed to Command, Policy, Session documents. Runbooks support schema version 0.3. Command documents use schema version 1.2, 2.0, or 2.2.",
+          "claim": "Systems Manager runbooks use the Automation type and schema version 0.3. Command documents use different schema versions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "be28d123d6703f176108cea40d0389f10776e6c1eae6bce6f9dac2df736fc439",
+        "reviewer": "independent-g3-review",
+        "reason": "The runbook definition assigns schema 0.3 to Automation and explicitly distinguishes the Command, Policy and Session types.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/systems-manager/latest/userguide/systems-manager-automation.html": "93bd22f08ab2664b2886a77a3d59a59ceb2f9e1a3c220bf5d2a2a15c0f6edb7d"
+      }
+    },
+    "SOA-MON-031": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/systems-manager/latest/userguide/systems-manager-automation.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Streamline complex tasks",
+          "quote": "For example, you can use the AWS-UpdateLinuxAmi and AWS-UpdateWindowsAmi runbooks to create golden AMIs from a source AMI. Using these runbooks, you can run custom scripts before and after updates are applied.",
+          "claim": "The runbook can execute a script before patching and another after applying updates to the source image."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "35e60b1e519dcec5b23da53c1717c3a98d4fbe9a90a46782e9cba03f9faa7446",
+        "reviewer": "independent-g3-review",
+        "reason": "The source allows custom scripts on both sides of image updates. A single phase or a first-boot-only hook understates the documented behavior.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/systems-manager/latest/userguide/systems-manager-automation.html": "93bd22f08ab2664b2886a77a3d59a59ceb2f9e1a3c220bf5d2a2a15c0f6edb7d"
+      }
+    },
+    "SOA-MON-038": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/mpu-abort-incomplete-mpu-lifecycle-config.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Lifecycle rule, seven-day example",
+          "quote": "Any multipart uploads that were initiated and weren't completed within seven days become eligible for an abort operation. The abort action has no effect on completed multipart uploads.",
+          "claim": "The interval runs from initiation. An upload still incomplete at seven days can be aborted, regardless of the last part sent."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d6c97758278a3194aa77c20d0f75292dd7eb371ad1c676f8a099130e31fdf032",
+        "reviewer": "independent-g3-review",
+        "reason": "The lifecycle example counts from upload initiation. No part transfer or later rule activation restarts that seven-day eligibility period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/mpu-abort-incomplete-mpu-lifecycle-config.html": "c5498768c202b7f37b4f0236bad9ffc665bfe763cbf332947dec5f182d0f047e"
+      }
+    },
+    "SOA-MON-039": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/transfer-acceleration.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Requirements for Transfer Acceleration",
+          "quote": "Transfer Acceleration is only supported on virtual-hosted style requests. For more information about virtual-hosted style requests, see Making requests using the REST API in the Amazon S3 API Reference. The name of the bucket used for Transfer Acceleration must be DNS-compliant and must not contain periods (\".\").",
+          "claim": "Transfer Acceleration requires virtual-hosted requests and a DNS-compliant bucket name without periods."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f4dcd7f3cb64c7c83c4e22d477dc77d1d5481a563ce7c143f744a2f3fa73315a",
+        "reviewer": "independent-g3-review",
+        "reason": "Virtual-hosted requests and a period-free DNS name are both mandatory. Each alternative violates the name requirement, the addressing style or both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/transfer-acceleration.html": "6fea2f49356d7042b729fcda902908eeb9151d3fd251a5b9a4f7378648a8ea81"
+      }
+    },
+    "SOA-NET-007": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/vpc/latest/userguide/egress-only-internet-gateway.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Egress-only gateway, IPv6",
+          "quote": "allows outbound communication over IPv6 from instances in your VPC to the internet, and prevents the internet from initiating an IPv6 connection with your instances.",
+          "claim": "The gateway tracks outbound IPv6 flows and forwards their replies. Internet hosts cannot start new connections through it."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/vpc/latest/userguide/egress-only-internet-gateway.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Egress-only gateway basics",
+          "quote": "An egress-only internet gateway is stateful: it forwards traffic from the instances in the subnet to the internet or other Amazon services, and then sends the response back to the instances.",
+          "claim": "The gateway tracks outbound IPv6 flows and forwards their replies. Internet hosts cannot start new connections through it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f71baec03b62b7e37cc6fcc50ea8bd3f82eadd1799b5feb015ea9a66dd957a4",
+        "reviewer": "independent-g3-review",
+        "reason": "The stateful gateway forwards responses to outbound IPv6 traffic and blocks new inbound flows. This excludes both categories together, neither, and unsolicited requests alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/vpc/latest/userguide/egress-only-internet-gateway.html": "59c4d8a2a29f6d463945fe1dd91bb9d92ef38fc6f06e251d3db0d73b475205a5"
+      }
+    },
+    "SOA-NET-012": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/vpc/latest/privatelink/vpce-interface.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Interface endpoint, prerequisites",
+          "quote": "To use private DNS, you must enable DNS hostnames and DNS resolution for your VPC.",
+          "claim": "Private DNS for an interface endpoint depends on both VPC settings. Enabling one alone is insufficient."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5dad1fc134430531d886b1048df03f2a00b5d470f0d653754564ef3a2d6f0268",
+        "reviewer": "independent-g3-review",
+        "reason": "The interface endpoint prerequisites require both VPC hostname and resolution attributes. Every competing combination omits at least one prerequisite.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/vpc/latest/privatelink/vpce-interface.html": "09e26e9fd008f65bbf898a3a5ee0bcb7fdb560935749b52227b274b41cd97452"
+      }
+    },
+    "SOA-NET-013": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/vpc/latest/privatelink/vpce-interface.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Interface endpoints, introduction",
+          "quote": "For each subnet that you specify from your VPC, we create an endpoint network interface in the subnet and assign it a private IP address from the subnet address range.",
+          "claim": "Each selected subnet gets an endpoint network interface with a private address from that subnet."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "29e7037e76b20402b98282f2e1a5bdb9314b775765f008e01922fc1f04827c2f",
+        "reviewer": "independent-g3-review",
+        "reason": "PrivateLink creates one interface and address in each chosen subnet. Neither shared addressing, concentration in the first subnet nor two addresses per IPv4 subnet matches that model.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/vpc/latest/privatelink/vpce-interface.html": "09e26e9fd008f65bbf898a3a5ee0bcb7fdb560935749b52227b274b41cd97452"
+      }
+    },
+    "SOA-NET-018": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/vpc/latest/tgw/how-transit-gateways-work.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Using appliance mode support",
+          "quote": "If you plan to configure a stateful network appliance in your VPC, you can enable appliance mode support for the VPC attachment in which the appliance is located. This ensures that the transit gateway uses the same Availability Zone for that VPC attachment for the lifetime of a flow of traffic between source and destination.",
+          "claim": "The transit gateway keeps the flow in one Availability Zone for that VPC attachment. This supports stateful inspection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7db9d397c954e0b9f4c3f621190669fba6b53309d9e11a7d3d2e978e40e6650",
+        "reviewer": "independent-g3-review",
+        "reason": "The documented flow guarantee is a stable attachment Availability Zone, with no corresponding guarantee for NAT ports, route contents or the host count.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/vpc/latest/tgw/how-transit-gateways-work.html": "e18619b0e9c85ab48afdc7951e7974f4f8efc1e2437d6732b2fd9d785ba2c859"
+      }
+    },
+    "SOA-NET-025": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/Route53/latest/DeveloperGuide/routing-policy.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Choosing a routing policy, latency",
+          "quote": "Latency routing policy – Use when you have resources in multiple Amazon Web Services Regions and you want to route traffic to the Region that provides the best latency.",
+          "claim": "Latency routing favors the Region offering the best response time. The closest geographic location can differ from the fastest network path."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "465753d1771b62b01c5e1979c56e0b89f21494f5c683bf24ecb9528a1c5390ba",
+        "reviewer": "independent-g3-review",
+        "reason": "The best network response time is the latency policy criterion. Geographic policies use location, and failover chooses on health rather than relative delay.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/Route53/latest/DeveloperGuide/routing-policy.html": "7cff758dd041ee91e5bf5a8b0b4843ecc1021446e1fbd4207154f683628963e1"
+      }
+    },
+    "SOA-REL-015": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/autoscaling/ec2/userguide/ec2-auto-scaling-scheduled-scaling.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Scheduled scaling with scaling policies",
+          "quote": "After a scheduled scaling action runs, the scaling policy can continue to make decisions about whether to further scale capacity. This helps you ensure that you have sufficient capacity to handle the load for your application. While your application scales to match demand, current capacity must fall within the minimum and maximum capacity that was set by your scheduled action.",
+          "claim": "Scaling policies remain active after a scheduled action. Eight instances fall within the new minimum and maximum."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c29069da9da5c89e4fe346021bfbb34568dd7da88af106722cd94a8519b77975",
+        "reviewer": "independent-g3-review",
+        "reason": "Scaling policies continue under the scheduled bounds. Eight lies between four and ten, excluding a fixed target, prior bounds and a scale-in-only restriction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/autoscaling/ec2/userguide/ec2-auto-scaling-scheduled-scaling.html": "81ecd2c02c6f3ae99988d2d0cdc373d99f9b04e1146621a4fbb4fc4f23d73c44"
+      }
+    },
+    "SOA-REL-017": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/elasticloadbalancing/latest/application/target-group-health-checks.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Target group health checks, Matcher",
+          "quote": "Matcher The codes to use when checking for a successful response from a target. These are called Success codes in the console. If the protocol version is HTTP/1.1 or HTTP/2, the possible values are from 200 to 499. You can specify multiple values (for example, \"200,202\") or a range of values (for example, \"200-299\"). The default value is 200.",
+          "claim": "The default HTTP matcher expects 200. A timely 302 fails that test and produces Target.ResponseCodeMismatch."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/elasticloadbalancing/latest/application/target-group-health-checks.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Target health reason codes",
+          "quote": "Target.ResponseCodeMismatch Health checks failed with these codes: [code] Target.Timeout Request timed out",
+          "claim": "The default HTTP matcher expects 200. A timely 302 fails that test and produces Target.ResponseCodeMismatch."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1631b4139605bebd6ebf08b8a34416b80e1175b2bdfc8aa2f1bc7ab82ee2ca0e",
+        "reviewer": "independent-g3-review",
+        "reason": "The default HTTP/1.1 success code is 200. A prompt 302 is a received code outside the matcher, excluding timeout and unused or initial states.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/elasticloadbalancing/latest/application/target-group-health-checks.html": "d6bbaa2d9cce27ed8d0179e1a686148bedaf69d852b68130d63b45c7721edd7b"
+      }
+    },
+    "SOA-REL-025": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonRDS/latest/UserGuide/USER_RebootInstance.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Rebooting a Multi-AZ DB instance",
+          "quote": "During the reboot with failover, Amazon RDS does the following Interrupts the database abruptly. The DB instance and its client sessions might not have time to shut down gracefully. Warning To avoid the possibility of data loss, we recommend stopping transactions on your DB instance before rebooting with a failover. Performs crash recovery of the database if necessary. Switches to a standby replica in another AZ automatically.",
+          "claim": "A reboot with failover interrupts database service and switches to the standby replica in another Availability Zone."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cfe7c3ac049cc55e255449f6ea9b37cef76c72ade345d1cc63709e017fcb02db",
+        "reviewer": "independent-g3-review",
+        "reason": "Failover explicitly switches to a standby in another zone. It is neither a restart of the existing primary, promotion of a separate read replica nor an isolated standby reboot.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonRDS/latest/UserGuide/USER_RebootInstance.html": "ae93d801d3c70fea9e61423df99cab3c9889a0e6876aa9386ec92a7a7d8a01c8"
+      }
+    },
+    "SOA-REL-029": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/Aurora.Endpoints.Reader.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Reader endpoints, connection balancing",
+          "quote": "The reader endpoint balances connections to available Aurora Replicas in an Aurora DB cluster. It doesn't balance individual queries.",
+          "claim": "The reader endpoint balances connections across available replicas. Successive queries on one connection stay with the same replica."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "20902cd3a7e74ce11979d251cf6736aa0d9c55d0cf14e3af4bc91dfe6aae4927",
+        "reviewer": "independent-g3-review",
+        "reason": "The reader endpoint distributes connections, leaving queries and transactions on their existing connection. It does not divide individual queries or their pages among replicas.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/Aurora.Endpoints.Reader.html": "7df5f52923ec58e10531fa1487db56ce524fca6e81909b7925973be28b8dd41b"
+      }
+    }
+  }
+}

@@ -155,10 +155,10 @@ https://www.lia.org.sg/media/4717/lia-gia-disclosure.pdf
 https://www.income.com.sg/group-insurance-for-employees/group-personal-accident
 
 - LIA Guidelines on Needs-based Sales Process for Individual Health Insurance Products, read 2026-12-21. https://www.lia.org.sg/media/1466/lia-guidelines-for-indvidual-insurance-products-mu5012blia_ff.pdf
-  SGHI-ADV-002, SGHI-ADV-022
+  SGHI-ADV-002, SGHI-ADV-022, SGHI-ADV-024
 
 - LIA and GIA Disclosure Requirements for Accident and Health Insurance Products, November 2025, read 2026-12-21. https://www.lia.org.sg/media/4717/lia-gia-disclosure.pdf
-  SGHI-DIS-014, SGHI-DIS-030
+  SGHI-DIS-014, SGHI-DIS-030, SGHI-DIS-021
 
 - Income Insurance, Group Personal Accident, read 2026-12-21. https://www.income.com.sg/group-insurance-for-employees/group-personal-accident
   SGHI-DIS-022, SGHI-DIS-026

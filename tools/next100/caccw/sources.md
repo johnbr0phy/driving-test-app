@@ -134,7 +134,7 @@ https://courts.ca.gov/sites/default/files/courts/default/2024-11/gv130.pdf
 https://oag.ca.gov/system/files/media/2025-dle-06.pdf
 
 - California DOJ Firearm Safety Certificate Study Guide, 2025, read 2026-12-21. https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
-  CACCW-FRC-035, CACCW-SAF-004
+  CACCW-FRC-035, CACCW-SAF-004, CACCW-FRC-029, CACCW-MEN-007, CACCW-SAF-007
 
 - California DOJ, BOF 4012, revision 09/2026, read 2026-12-21. https://oag.ca.gov/system/files/media/bof-4012.pdf
   CACCW-LIC-007, CACCW-LIC-023

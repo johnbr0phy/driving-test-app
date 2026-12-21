@@ -872,14 +872,14 @@
     "state": "ALL",
     "questionId": "RNCOB-ANT-007",
     "category": "rncobAntenatal",
-    "question": "When is the best time to auscultate to detect decelerations?",
-    "optionA": "Only between contractions",
-    "optionB": "Only during fetal movement",
-    "optionC": "Late in and just after a contraction",
-    "optionD": "Only at the start of a contraction",
+    "question": "When does ACNM recommend listening to the fetal heart rate to detect decelerations during labor?",
+    "optionA": "Just before a contraction and as it begins",
+    "optionB": "From the start of a contraction to its peak",
+    "optionC": "Late in a contraction and briefly afterward",
+    "optionD": "Midway between contractions and just before the next",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Listening through the last part of a contraction and briefly after improves detection of decelerations."
+    "explanation": "ACNM recommends listening near the end of a contraction and briefly afterward because listening between contractions alone may miss decelerations."
   },
   {
     "type": "RNCOB",
@@ -928,14 +928,14 @@
     "state": "ALL",
     "questionId": "RNCOB-ANT-011",
     "category": "rncobAntenatal",
-    "question": "After 24 weeks, a woman reports reduced fetal movements. What is advised?",
-    "optionA": "Wait until the next visit",
-    "optionB": "Drink cold water and wait",
-    "optionC": "Contact maternity services at once",
-    "optionD": "Repeat counts tomorrow",
+    "question": "At 28 weeks, a patient notices reduced fetal movement. Which contact instructions does NICE recommend?",
+    "optionA": "Primary care, day or night",
+    "optionB": "Maternity services, during office hours",
+    "optionC": "Maternity services, day or night",
+    "optionD": "Primary care, during office hours",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "She should call maternity services at any time of day or night if she has concerns about movements."
+    "explanation": "After 24 weeks, NICE advises contacting maternity services whenever fetal movements decrease, including at night."
   },
   {
     "type": "RNCOB",
@@ -2174,14 +2174,14 @@
     "state": "ALL",
     "questionId": "RNCOB-COM-020",
     "category": "rncobComplications",
-    "question": "In NICE guidance, which intrapartum temperature signals possible infection?",
-    "optionA": "36.5 C on a single reading",
-    "optionB": "37.0 C on two readings 1 hour apart",
-    "optionC": "37.2 C on a single reading",
-    "optionD": "38 C once or 37.5 C twice",
+    "question": "Which minimum temperatures define maternal pyrexia in NICE guidance, for a single reading in labor and for two consecutive readings one hour apart, respectively?",
+    "optionA": "37.5 C and 37 C",
+    "optionB": "38 C and 37 C",
+    "optionC": "38.5 C and 37.5 C",
+    "optionD": "38 C and 37.5 C",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Fever of 38 C on one reading, or 37.5 C on two readings an hour apart, prompts review for infection."
+    "explanation": "NICE defines maternal pyrexia in labor as 38 C or higher once, or 37.5 C or higher on two consecutive readings one hour apart."
   },
   {
     "type": "RNCOB",
@@ -2720,14 +2720,14 @@
     "state": "ALL",
     "questionId": "RNCOB-PRO-003",
     "category": "rncobProf",
-    "question": "Before a membrane sweep, which form of permission is needed?",
-    "optionA": "No consent for a sweep",
-    "optionB": "Court approval",
+    "question": "At a visit after 39 weeks, a patient wants a membrane sweep. What form of consent does NICE specifically recommend obtaining before the sweep?",
+    "optionA": "Written consent for the sweep",
+    "optionB": "Implied consent from positioning",
     "optionC": "Verbal consent",
-    "optionD": "Written consent from a relative",
+    "optionD": "General consent to antenatal care",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Discuss membrane sweeping at visits after 39 weeks and obtain verbal consent before the vaginal examination."
+    "explanation": "The recommendation calls for verbal consent from the patient before performing the membrane sweep."
   },
   {
     "type": "RNCOB",

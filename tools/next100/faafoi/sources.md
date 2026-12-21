@@ -141,3 +141,8 @@ https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/a
 
 - FAA Aviation Instructor’s Handbook, FAA-H-8083-9B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/11_aih_chapter_9.pdf
   FAAFOI-RSK-015
+
+## Further checks, 2026-12-21
+
+- FAA Aviation Instructor’s Handbook, FAA-H-8083-9B. https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/11_aih_chapter_9.pdf
+  FAAFOI-MTH-023

@@ -54,6 +54,14 @@ Re-read on 2026-12-01: MedlinePlus Amniocentesis (003921), NICE NG192 rec 1.2.2,
 
 Rechecked the following items against the primary sources listed below.
 
+https://www.nice.org.uk/guidance/ng201/resources/antenatal-care-pdf-66143709695941
+
+https://www.nice.org.uk/guidance/ng207/resources/inducing-labour-pdf-66143719773637
+
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13655190.1/PMC13655190.1.pdf
+
+https://www.nice.org.uk/guidance/ng229/resources/fetal-monitoring-in-labour-pdf-66143844065221
+
 https://medlineplus.gov/ency/article/003921.htm
 
 https://www.nice.org.uk/guidance/ng229/chapter/recommendations
@@ -77,6 +85,18 @@ https://medlineplus.gov/ency/article/001588.htm
 https://www.nice.org.uk/guidance/ng192/chapter/recommendations
 
 https://www.hdft.nhs.uk/wp-content/uploads/2016/02/headache-after-epidural-or-spinal-injection.pdf
+
+- NICE NG201, Antenatal care, read 2026-12-21. https://www.nice.org.uk/guidance/ng201/resources/antenatal-care-pdf-66143709695941
+  RNCOB-ANT-011
+
+- NICE NG207, Inducing labour, read 2026-12-21. https://www.nice.org.uk/guidance/ng207/resources/inducing-labour-pdf-66143719773637
+  RNCOB-PRO-003
+
+- ACNM Clinical Bulletin 71, Intermittent Auscultation for Intrapartum Fetal Heart Rate Surveillance, 2026, read 2026-12-21. https://pmc-oa-opendata.s3.amazonaws.com/PMC13655190.1/PMC13655190.1.pdf
+  RNCOB-ANT-007
+
+- NICE NG229, Fetal monitoring in labour, read 2026-12-21. https://www.nice.org.uk/guidance/ng229/resources/fetal-monitoring-in-labour-pdf-66143844065221
+  RNCOB-COM-020
 
 - MedlinePlus Amniocentesis, read 2026-12-21. https://medlineplus.gov/ency/article/003921.htm
   RNCOB-ANT-003

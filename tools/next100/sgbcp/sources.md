@@ -267,8 +267,11 @@ https://littdb.sfo2.cdn.digitaloceanspaces.com/litt/SG/SSOStatutes/acts/IA1966.h
 - Singapore Law Watch, The Law of Contract, read 2026-12-21. https://www.singaporelawwatch.sg/Headlines/ch-08-the-law-of-contract
   SGBCP-LAW-008
 
-- GIA Agents Registration Regulations 2025, read 2026-12-21. https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025.pdf
-  SGBCP-MKT-013
+- General Insurance Agents’ Registration Regulations 2025, read 2026-12-21. https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025.pdf
+  SGBCP-MKT-013, SGBCP-REG-020
 
 - Insurance Act 1966, Singapore Statutes Online, 2020 revised edition archived by Legal Wires, s 92 text cross-checked against current Singapore Statutes Online, read 2026-12-21. https://littdb.sfo2.cdn.digitaloceanspaces.com/litt/SG/SSOStatutes/acts/IA1966.html
   SGBCP-MKT-016
+
+- General Insurance Agents’ Registration Regulations 2025, Appendix D, read 2026-12-21. https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025---Appendix-D---Code-of-Practice.pdf
+  SGBCP-ETH-007

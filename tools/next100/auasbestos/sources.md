@@ -147,17 +147,3 @@ in questions.
   and test the number, not the label.
 - Licensed removal detail beyond what an awareness worker must know (enclosure construction,
   negative pressure units).
-
-## Question review, 2026-12-21
-
-Rechecked the following items against the primary sources listed below.
-
-https://worksafe.nt.gov.au/__data/assets/pdf_file/0011/705944/How-to-safely-remove-asbestos.pdf
-
-https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf
-
-- NT WorkSafe, How to safely remove asbestos Code of Practice, approved 2020 as amended, read 2026-12-21. https://worksafe.nt.gov.au/__data/assets/pdf_file/0011/705944/How-to-safely-remove-asbestos.pdf
-  AUASB-DUT-002, AUASB-PPE-024
-
-- NT WorkSafe, How to manage and control asbestos in the workplace Code of Practice, approved 2020 as amended, read 2026-12-21. https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf
-  AUASB-DUT-023, AUASB-FND-003, AUASB-FND-019, AUASB-FND-020, AUASB-FND-021, AUASB-FND-028, AUASB-REG-011, AUASB-REG-021, AUASB-REG-023

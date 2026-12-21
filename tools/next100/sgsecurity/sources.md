@@ -180,7 +180,7 @@ https://alep-p-001.sitecorecontenthub.cloud/api/public/content/e9813a94285f46ce9
 https://www.mom.gov.sg/-/media/mom/documents/employment-practices/pwm/faq-on-stc-recommendations-nov-2023.pdf
 
 - SAS and USE, WSH Guidelines for the Private Security Industry, read 2026-12-21. https://alep-p-001.sitecorecontenthub.cloud/api/public/content/e9813a94285f46ce9e96f232a776961b?v=ecaf3c37
-  SGSEC-LAW-003
+  SGSEC-LAW-003, SGSEC-EQP-023, SGSEC-EQP-024
 
 - Ministry of Manpower, FAQs on STC recommendations, read 2026-12-21. https://www.mom.gov.sg/-/media/mom/documents/employment-practices/pwm/faq-on-stc-recommendations-nov-2023.pdf
   SGSEC-LAW-026, SGSEC-LAW-027

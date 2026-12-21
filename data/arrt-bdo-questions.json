@@ -832,12 +832,12 @@
     "category": "arrtbdoQuality",
     "question": "An adult's birth year is wrong in the scanner record. Which result can change after correction without another scan?",
     "optionA": "Projected bone area",
-    "optionB": "Z-score",
+    "optionB": "Age-matched Z-score",
     "optionC": "Bone mineral content",
     "optionD": "Areal bone density",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The Z-score compares bone density with a reference population of the same age. Correcting the birth year can change that comparison without changing the measured bone mass or area."
+    "explanation": "Correcting age can change the reference comparison for the Z-score. It does not alter mineral content or the area already measured."
   },
   {
     "type": "ARRTBDO",
@@ -984,28 +984,28 @@
     "state": "ALL",
     "questionId": "ARRTBDO-FLW-001",
     "category": "arrtbdoFollow",
-    "question": "Under the DXA practice guideline, which hip is preferred for a first routine unilateral study and which for follow-up if both hips remain usable?",
-    "optionA": "Nondominant first, original side at follow-up",
-    "optionB": "Dominant first, original side at follow-up",
-    "optionC": "Nondominant first, opposite side at follow-up",
-    "optionD": "Dominant first, opposite side at follow-up",
+    "question": "A man's baseline used his dominant hip and standard mode. Both hips are usable. How should the operator repeat the study?",
+    "optionA": "Dominant side, standard mode",
+    "optionB": "Nondominant side, standard mode",
+    "optionC": "Dominant side, fast mode",
+    "optionD": "Nondominant side, fast mode",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The guideline favors the nondominant hip initially. For longitudinal comparisons, use the previously measured hip and keep the same scan mode when possible."
+    "explanation": "Match the prior side and scan mode when feasible. Switching to the nondominant hip, often preferred for a first study, can introduce side-to-side differences."
   },
   {
     "type": "ARRTBDO",
     "state": "ALL",
     "questionId": "ARRTBDO-FLW-002",
     "category": "arrtbdoFollow",
-    "question": "When analyzing a repeat forearm DXA, what should the operator reproduce with the copy function?",
-    "optionA": "Prior bone mineral content",
-    "optionB": "Prior region of interest placement",
-    "optionC": "Prior bone density values",
-    "optionD": "Prior reference population",
+    "question": "A woman returns for forearm DXA. Which feature helps reproduce the placement of her original analysis regions?",
+    "optionA": "Restore prior edge settings",
+    "optionB": "Copy the baseline outlines",
+    "optionC": "Load the reference database",
+    "optionD": "Copy prior BMD results",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The copy function helps place the regions of interest consistently. The new scan supplies the current measurements."
+    "explanation": "Where available, the copy feature helps reproduce the original regions. Verify their placement against the new image and check bone edges before comparing results. Copying prior BMD values cannot establish these boundaries."
   },
   {
     "type": "ARRTBDO",

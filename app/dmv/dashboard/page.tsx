@@ -1,5 +1,6 @@
 "use client";
 
+import { useDmvBank } from "@/hooks/useDmvBank";
 import { observeGuestStats } from "@/lib/guestStatsEntry";
 
 import { useCheckoutActions } from "@/hooks/useCheckoutActions";
@@ -48,6 +49,8 @@ function DashboardContent() {
   // Common Mistakes card, once the DMV has enough answers (lib/communityStats.ts).
   const communityOn = useCommunityAvailable("dmv");
   const selectedState = useStore((state) => state.selectedState);
+  // Best effort only. An activity will retry if this preload fails.
+  useDmvBank(hydrated ? selectedState : null, dmvLanguages.lang, false);
   const firestoreLoaded = useStore((state) => state.firestoreLoaded);
   const getTestSession = useStore((state) => state.getTestSession);
   const getTestAttemptStats = useStore((state) => state.getTestAttemptStats);

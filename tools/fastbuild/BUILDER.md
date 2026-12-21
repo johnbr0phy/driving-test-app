@@ -65,7 +65,9 @@ EVIDENCE = {
 ```
 Every fact has a passage (a list of them when one is not enough): the final public URL as listed in
 `sources.md`, the edition, the page or section, and 20 or more characters copied word for word that
-state the whole fact, its condition and exception included. It becomes the evidence of every
+state the whole fact, its condition and exception included. A quote about one of two things the
+fact names (local, not global; two log types, not the third) supports that one only: narrow the
+fact to the quote (Dec 21 2026, fortianalyzer: 4 facts cut). It becomes the evidence of every
 question on that fact. Check with `check_facts.py <dir> --evidence` and
 `python3 -I tools/fastbuild/review.py quotes tools/next100/<id>`, which opens each page. A page it
 cannot open cannot support a fact: find the rule on another official page.
@@ -88,7 +90,10 @@ what words mean. Mix the types.
    workplace policy", "call for help"), it tests nothing. Look for the number, the distance, the
    time, the order of steps, who does what, which rule fits which case. Cut most: arithmetic where
    the fact gives every number (test the rate, not 5% of 800); a meaning the name gives away
-   ("annual" inspection, double block and bleed, test-retest, batch cost); the only sensible
+   ("annual" inspection, double block and bleed, test-retest, batch cost), in a product exam also a
+   status, function, widget, column or menu name that says what it does, and "a built-in item
+   cannot be edited or deleted, clone it", which goes on the sheet once, not once per feature
+   (Dec 21 2026, fortianalyzer: 20 of 31 cuts); the only sensible
    order (order, goods, invoice); a fact that states its own reason; the compliant or fair
    answer (report to HMRC, disclose the charge, deduct salvage from a claim).
    Keep a named term only when its everyday meaning would mislead. Lay first aid, public safety
@@ -108,7 +113,8 @@ what words mean. Mix the types.
    the employer or the insurer (proof tests, design dimensions, spacing and siting distances,
    labelling, records, notices, form filing, staffing thresholds), nor deadlines, limits and
    choices that bind an authority, warden, school, registrar, prescriber, doctor or court, nor another
-   role's duty (hunt organiser, reserve analyst, adjuster), nor rules for a class the licence does
+   role's duty (hunt organiser, reserve analyst, adjuster; in an analyst or user exam the
+   administrator's CLI, system settings, profiles and licences: fortianalyzer), nor rules for a class the licence does
    not cover (Dec 7 to 10 2026, 17 exams; last flcam, huhorgasz, huvadasz, coa, cpo, cosmoinstructor).
    A professional or expert exam tests choices between workable designs under two or more
    constraints, not recall from the tier below (awssap); set its `caseShareMin` to 0.6 or more in
@@ -140,7 +146,10 @@ Write `topics.json` before researching (model: `tools/next100/fnp/topics.json`):
 outline and the job cover, with questions per topic, and `TOPICS` in `facts.py`. When the outline lists tasks
 or domains, not subject matter, take the topics from the handbook or standard text it names.
 Every topic gets three or more facts, two of them rules the candidate applies at work, so cuts
-cannot empty it (nabnha, cpo). A common topic whose first source will not open
+cannot empty it (nabnha, cpo). A fact carries two questions, so a topic also needs half its `min`
+in facts plus one spare; a topic the sources give fewer facts gets a lower `min` in the plan,
+before the gate, never after (Dec 21 2026, cfer: deferred, a topic with 2 facts and a `min` of 6).
+A common topic whose first source will not open
 gets another official source, never a silent drop; if none opens, return failed.
 
 **Soft subjects** (Dec 6 to 7 2026: cosmoinstructor, coa, nycfood, sgsecurity). Teaching,
@@ -236,7 +245,10 @@ then three wrong options of the same shape and length.
   other reversed or states the other's answer (Dec 7 2026, hazwoper).
 - **Scope**: only what sources.md puts in scope, never a neighbouring syllabus.
 - **Key never echoes the stem**: if a stem word appears in the key, reword, or use it in wrong
-  options too.
+  options too. In a product exam the echo is the feature word (handler, playbook, cache, a field
+  name): put it in all four options or in none, and never make the key the one option that says
+  "all" or "any" against three narrow ones (Dec 21 2026, fortianalyzer: deferred with 12 cues
+  after 3 rounds).
 - **Exactly one defensible answer** (Dec 6 2026, 3 exams): a numeric distractor never
   overlaps the key's range or sits within rounding of it; no two options a source could both
   support; no distractor that is a real practice,

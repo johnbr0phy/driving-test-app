@@ -379,6 +379,12 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   has under 75% of its pool, so a short sheet is caught before the gate (nabnha lost its only
   fact for one topic; coa had four segments short after 39 cuts; in the second Dec 7 2026 run
   coa was one fact short in a pool of 8 and cpo lost all four facts of one topic).
+  It should also fail a topic whose facts cannot carry its `min` questions (two per fact), on the
+  first sheet and again after each gate round, so the builder lowers the `min` or finds facts
+  while sources are open. On Dec 21 2026 cfer passed the fact gate with two facts in 'training and
+  competency records' (`min` 6) and was deferred at `check_bank.py --require-facts` with every
+  other gate passed. John decides: may the workflow lower a topic's `min` to what its approved
+  facts carry (recorded in the exam's doc), as part (1) of the next item does for an empty topic?
 - A last fact-gate round that leaves one topic empty, or one category one or two facts short,
   should not defer the whole exam (second Dec 7 2026 run: cpo had 33 facts where its category
   needed 22, but the topic 'pumps, piping and meters' had none; coa needed one more ethics
@@ -461,6 +467,7 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   rounds (`GATE.optsRounds`), but calrbs shipped after a fourth, and ftcegk and texescore needed a
   last re-read after their third. John decides: the limit becomes four rounds, or it stays at three
   and such an exam defers. Both texts then say the same.
+  Seen again on Dec 21 2026: fortianalyzer was deferred after three rounds with 12 confirmed cues.
 - Readers in a run by hand must write their answers file with a shell command and list it before
   they return (Dec 13 2026: two blind readers returned "done" with no file on disk, and the run
   lost a round to reruns). The scorer's completeness check caught it; the prompt should prevent it.
@@ -529,3 +536,4 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
 | 2026-12-13 | retry of held: ukecs, cfal2 | 2 (ukecs, cfal2) | none | Every role ran on one model, so options-only scores are not on the earlier scale. Options shapes again: the key as the odd one out by kind, the only hedged or procedural option (ukecs ENV-010 took 4 rounds), a guideline stated as a hard limit, and a fact tag pointing at a page that did not hold the fact (cfal2 F200, F202, F203 re-sourced). Integrate: cfal2 stems were too long for the site (median 21 words), so 76 were trimmed and reread blind (76 of 76 agreed); the UK count tests needed a hand bump. Options-only 68% (ukecs) and 64% (cfal2); source check 12 and 5 findings; blind 180/182 then clean after 4 reread rounds (ukecs), 200/200 with 4 fixes (cfal2). |
 | 2026-12-13 | publicadjuster (national part, from the top 10) | 1 (publicadjuster) | none | Built from NAIC models, ISO forms, the New York standard fire policy and the NFIP form, blueprint from five state outlines (no national exam exists). Fact gate cut 24 facts, then 5 of the 20 replacements (common sense, restating another fact, an old form edition). Source check 6 findings (an edition, a missing policy condition, a model's exceptions), options-only 64% with 7 confirmed cues, re-read clean; blind 198 of 200 on first read, both disagreements were NFIP figures the source confirms. State versions (FL, TX, CA) are a separate build. |
 | 2026-12-15 | accalw (ACCA Corporate and Business Law, from a search request; TOEFL Listening skipped because it needs audio) | 1 (accalw) | none | Own ID block 4284800 from next-id. Fact gate cut 8 facts. Options-only 76% with 0 cues; the options-only reader ran on a different model from the usual one because it was not available here. Source check found 11 items: one key on a section never brought into force, 8 stems missing a condition, 2 explanations claiming more than the source. Blind 200 of 200 on first read; 2 stems reworded from reader notes and reread clean. Scaffolder mascot anchor fixed for the typed BORROWED_SETS map. |
+| 2026-12-21 | fortianalyzer, cfer | 0 | fortianalyzer (options-only: 12 confirmed surface cues after 3 rounds, over 3% of items), cfer (bank checks: the topic 'training and competency records' has 2 approved facts, so 4 questions at most where topics.json wants 6 to 10; every other gate passed) | fortianalyzer: the fact gate cut 31 facts, about 20 of them names that give the answer away (a status, function, widget or column name) and the built-in-item pattern written once per feature, then administrator duties in an analyst exam and quotes narrower than the fact; in questions the key echoed the stem's feature word or was the one broad option. cfer: nothing compares a topic's facts with its minimum questions before the bank is written. Research for both is kept. |

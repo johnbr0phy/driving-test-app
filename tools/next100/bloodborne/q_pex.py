@@ -68,7 +68,7 @@ Q = [
 ("An unvaccinated coworker with first aid as a side duty helps a bleeding colleague. Under OSHA's policy, by when must the vaccine be offered?",
  "Within 24 hours", ["Within 10 working days", "Within 15 days", "Within 72 hours"],
  "OSHA's policy for collateral first aid providers accepts offering the vaccine after an incident involving blood, but within 24 hours of it."),
-("Under OSHA's policy for workers with first aid as a collateral duty, when must a blood-related first aid incident be reported?",
+("Under Oregon OSHA's collateral duty clause, when must a blood-related first aid incident be reported?",
  'Before that shift ends', ['Within 24 hours', 'Within two working days', 'Before the next shift begins'],
- 'The employer must receive the report before the end of the shift in which the first aid incident occurred.'),
+ 'Reporting procedures must ensure that the incident is reported before the end of the shift in which it occurred.'),
 ]

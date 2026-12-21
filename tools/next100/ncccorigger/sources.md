@@ -257,3 +257,20 @@ https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1431
 
 - OSHA, 29 CFR 1926.1431, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1431
   NCRIG-STD-007
+
+Federal regulations checked against the printed CFR on 2026-12-21.
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1425.pdf
+  NCRIG-CRN-022
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf
+  NCRIG-CRN-022
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1424.pdf
+  NCRIG-SIT-011
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1428.pdf
+  NCRIG-STD-001
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1431.pdf
+  NCRIG-STD-007

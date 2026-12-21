@@ -87,14 +87,27 @@ question was used, reworded or otherwise.
 
 Rechecked the following items against the primary sources listed below.
 
-- OSHA 29 CFR 1910.1030, Bloodborne pathogens, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030
-  BBP-CTL-016, BBP-CTL-022, BBP-HSK-024, BBP-LBL-008, BBP-LBL-009, BBP-PPE-005, BBP-PPE-022, BBP-SCP-006, BBP-SCP-010, BBP-SCP-020, BBP-SCP-031, BBP-VAC-005, BBP-VAC-016
+https://www.ecfr.gov/current/title-29/section-1910.1030
 
-- CDC Clinical Overview of Hepatitis B, read 2026-12-21. https://www.cdc.gov/hepatitis-b/hcp/clinical-overview/index.html
+https://www.ncbi.nlm.nih.gov/sites/books/NBK304352/
+
+https://osha.oregon.gov/oshapubs/2261.pdf
+
+https://www.govinfo.gov/content/pkg/FR-2001-01-18/pdf/01-1207.pdf
+
+- 29 CFR 1910.1030, eCFR, read 2026-12-21. https://www.ecfr.gov/current/title-29/section-1910.1030
+  BBP-CTL-016, BBP-CTL-022, BBP-HSK-024, BBP-LBL-002, BBP-LBL-008, BBP-LBL-009, BBP-PPE-005, BBP-PPE-022, BBP-SCP-006, BBP-SCP-010, BBP-SCP-020, BBP-SCP-031, BBP-VAC-005, BBP-VAC-016
+
+- IARC, Biological Agents, Hepatitis B Virus, read 2026-12-21. https://www.ncbi.nlm.nih.gov/sites/books/NBK304352/
   BBP-DIS-009
 
-- OSHA Bloodborne Pathogens interpretation, 1993, updated 2011, read 2026-12-21. https://www.osha.gov/laws-regs/standardinterpretations/1993-02-01-0
-  BBP-LBL-002, BBP-PEX-024, BBP-SCP-005
+- Oregon OSHA, Bloodborne Pathogens, Questions and Answers, read 2026-12-21. https://osha.oregon.gov/oshapubs/2261.pdf
+  BBP-LBL-002, BBP-PEX-024
 
-- OSHA Bloodborne Pathogens and Needlestick Prevention, read 2026-12-21. https://www.osha.gov/bloodborne-pathogens/general
-  BBP-SCP-026
+- OSHA, Federal Register 66, January 18, 2001, read 2026-12-21. https://www.govinfo.gov/content/pkg/FR-2001-01-18/pdf/01-1207.pdf
+  BBP-SCP-005, BBP-SCP-026
+
+Federal regulations checked against the printed CFR on 2026-12-21.
+
+- https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf
+  BBP-CTL-016, BBP-CTL-022, BBP-HSK-024, BBP-LBL-002, BBP-LBL-008, BBP-LBL-009, BBP-PPE-005, BBP-PPE-022, BBP-SCP-006, BBP-SCP-010, BBP-SCP-020, BBP-SCP-031, BBP-VAC-005, BBP-VAC-016

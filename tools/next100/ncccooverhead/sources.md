@@ -80,3 +80,8 @@ https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manua
 
 - Harrington SMR Series Motorized Trolley manual, December 2024, read 2026-12-21. https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf
   NCOVH-LDH-013, NCOVH-LDH-052
+
+Federal regulations checked against the printed CFR on 2026-12-21.
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf
+  NCOVH-WRK-026, NCOVH-WRK-036, NCOVH-PRE-034, NCOVH-PRE-038, NCOVH-LDH-008, NCOVH-LDH-014, NCOVH-LDH-041

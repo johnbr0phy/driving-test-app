@@ -116,3 +116,20 @@ https://www.hanford.gov/files.cfm/hr_chapter_22.pdf
 
 - US Army TM 5-3810-306-10, Appendix F, read 2026-12-21. https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_133.htm
   NCLAT-CHT-034
+
+Federal regulations checked against the printed CFR on 2026-12-21.
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1402.pdf
+  NCLAT-SIT-003, NCLAT-SIT-007
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1404.pdf
+  NCLAT-SIT-010, NCLAT-SIT-015
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf
+  NCLAT-OPS-003, NCLAT-OPS-010
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1417.pdf
+  NCLAT-OPS-014, NCLAT-OPS-016
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1416.pdf
+  NCLAT-TEC-020

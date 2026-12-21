@@ -22,9 +22,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a26d1f9d3ff64a49d893d2a47f2c6b44ed9edc560d7f1af3d46719342754e6e3",
+        "revision": "cf95a3bdbdccf286bcbf6d84d32ef287ff13928df58f21943a44f5efcd6361a5",
         "reviewer": "independent-source-reader",
-        "reason": "The fourth-grade suffix standard covers final e deletion, and Yuba's rule specifically shows hope becoming hoping before ing. Retaining e, doubling p or doing both would each change the required form.",
+        "reason": "The Grade 4 standard covers suffix changes, and Yuba rule 2 explicitly gives hoping. Hopeing keeps the silent e, hopping doubles p and hoppeing makes both errors.",
         "math": "none",
         "official": true,
         "question": true,
@@ -58,9 +58,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "192fa3d3e86c7c5ce5271bd63c5f2b4810e4554459005e60f6e650e24903d48c",
+        "revision": "9824a35e5d51cc39ff787a8b8aceff3dd4567bea1d89ed5dfecebeac3aee5f0b",
         "reviewer": "independent-source-reader",
-        "reason": "A consonant precedes the final y of happy and the suffix is ness, so the rule substitutes i to make happiness. Keeping y, deleting it without replacement or inserting ie all fail this substitution.",
+        "reason": "Yuba rule 4 applies because p is a consonant before final y in happy. It requires changing y to i, excluding retention, bare deletion and substitution of ie.",
         "math": "none",
         "official": true,
         "question": true,
@@ -87,9 +87,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f47dc19c674d30304fb1363f810cb54ebcff9cec99a5ad70f4245d862bf5fdea",
+        "revision": "59ccdee051c97f30f23d8f336935e3e36f4665d43b797134406e2c1a0e215da2",
         "reviewer": "independent-source-reader",
-        "reason": "The root table pairs spect with see and identifies both examples. The same table assigns carry to port, build to struct and throw to ject, none of which is the shared root.",
+        "reason": "Palomar pairs spect with see and gives inspect and spectator as examples. Carry, build and throw correspond to the distinct roots port, struct and ject.",
         "math": "none",
         "official": true,
         "question": true,
@@ -106,18 +106,25 @@
       "author": "earlier100-texas",
       "citations": [
         {
-          "url": "https://musicweb.ucsd.edu/~trsmyth/timbre175/Timbre.html",
-          "edition": "University of California San Diego, Music 175",
+          "url": "https://www.sfu.ca/sonic-studio-webdav/handbook/Timbre.html",
+          "edition": "Simon Fraser University, Handbook for Acoustic Ecology",
           "locator": "Timbre",
-          "quote": "Timbre: That quality of a sound that distinguishes it from other sounds having the same pitch and loudness.",
+          "quote": "timbre is the basic quality which allows one to distinguish between different voices, just as between different instruments or other sounds.",
+          "claim": "Timbre is what distinguishes sounds even when pitch and loudness match."
+        },
+        {
+          "url": "https://ufdcimages.uflib.ufl.edu/AA/00/01/16/43/00001/Music.pdf",
+          "edition": "Music, University of Florida Digital Collections",
+          "locator": "2.1.1, Timbre: The Color of Music",
+          "quote": "In other words, if a ute plays a note, and then an oboe plays the same note, for the same length of time, at the same loudness, you can still easily distinguish between the two sounds",
           "claim": "Timbre is what distinguishes sounds even when pitch and loudness match."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "91ed17515622515099459de98113f13fa54081e1ecafd1b5459924b05619213e",
+        "revision": "8fe14e1e5cc961b6eba3c28d5c46e211b6dd76c8c4b4fd2c3d2c1df022ba3cbf",
         "reviewer": "independent-source-reader",
-        "reason": "The UCSD definition gives timbre for the remaining sound distinction at matched pitch and loudness. Dynamics concern loudness, while tempo and meter concern timing and beat organization rather than a sustained note's quality.",
+        "reason": "SFU identifies instrumental quality as timbre, and the printed textbook example confirms the distinction even at matching loudness and pitch. Tempo and meter describe time organization, while dynamics concerns loudness.",
         "math": "none",
         "official": true,
         "question": true,
@@ -127,7 +134,8 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://musicweb.ucsd.edu/~trsmyth/timbre175/Timbre.html": "d1dd71c3bbc85a7efe49db8e8a007a674323d8b6a3a90da9026fe138d8525028"
+        "https://www.sfu.ca/sonic-studio-webdav/handbook/Timbre.html": "fa73292b50348a4719709adb85630c5e5eef3a62ea2a08d5229e4944aadfa8b7",
+        "https://ufdcimages.uflib.ufl.edu/AA/00/01/16/43/00001/Music.pdf": "74be81d0242fa117bac8eea9157db185c19ec196c827f284a8d4ac6ce0e320f5"
       }
     },
     "TXCORE-SCI-016": {
@@ -143,9 +151,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2e56559f406851da4ad715e56a1a57aa7dfaf1dac16f6985efe6ecd90c62420a",
+        "revision": "1897c7dd62721d28439528e2ee3458a10557ab48d75fc43141c3d20c42d81723",
         "reviewer": "independent-source-reader",
-        "reason": "The text specifically describes legume symbionts fixing nitrogen into usable ammonia. Both gas-producing options run away from that product, and oxidizing nitrite to nitrate describes a different nitrogen transformation.",
+        "reason": "CK-12 identifies ammonia production by the nitrogen-fixing symbionts of legumes. Neither return of nitrogen to gas nor oxidation of nitrite to nitrate describes this symbiotic supply.",
         "math": "none",
         "official": true,
         "question": true,

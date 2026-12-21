@@ -247,3 +247,8 @@ https://www.delmar.edu/offices/swc/grammar-and-punctuation/irregular-verbs.html
 
 - Del Mar College, Stone Writing Center, read 2026-12-21. https://www.delmar.edu/offices/swc/grammar-and-punctuation/irregular-verbs.html
   PARAPRO-WRS-026
+
+Rechecked the following sources on 2026-12-21.
+
+- https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs
+  PARAPRO-RCS-044

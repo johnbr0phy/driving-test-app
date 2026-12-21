@@ -6,15 +6,15 @@
       "author": "writer-4",
       "citations": [
         {
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425",
-          "edition": "OSHA, 29 CFR 1926.1425",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1425.pdf",
+          "edition": "29 CFR 1926.1425, 2025 edition, GPO",
           "locator": "(c) through (c)(3)",
-          "quote": "When employees are engaged in hooking, unhooking, or guiding the load, or in the initial connection of a load to a component or structure and are within the fall zone, all of the following criteria must be met: 1926.1425(c)(1) The materials being hoisted must be rigged to prevent unintentional displacement. 1926.1425(c)(2) Hooks with self-closing latches or their equivalent must be used. Exception: \"J\" hooks are permitted to be used for setting wooden trusses. 1926.1425(c)(3) The materials must be rigged by a qualified rigger.",
+          "quote": "When employees are engaged in hooking, unhooking, or guiding the load, or in the initial connection of a load to a component or structure and are within the fall zone, all of the following criteria must be met: (1) The materials being hoisted must be rigged to prevent unintentional displacement. (2) Hooks with self-closing latches or their equivalent must be used. Exception: ‘‘J’’ hooks are permitted to be used for setting wooden trusses. (3) The materials must be rigged by a qualified rigger.",
           "claim": "The materials must be rigged by a qualified rigger. Holding a different crane role alone does not meet this requirement."
         },
         {
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401",
-          "edition": "OSHA, 29 CFR 1926.1401",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf",
+          "edition": "29 CFR 1926.1401, 2025 edition, GPO",
           "locator": "Qualified rigger",
           "quote": "Qualified rigger is a rigger who meets the criteria for a qualified person.",
           "claim": "The materials must be rigged by a qualified rigger. Holding a different crane role alone does not meet this requirement."
@@ -22,7 +22,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "69fb5985d70eed44b974543e66936542c8253c2040e54d44040020254b3a58bd",
+        "revision": "ddec60a4aaa177e391da94d57d4a63ca9709872155dc0dc0f69c7c7ed0706dfa",
         "reviewer": "independent-source-reader",
         "reason": "Guiding within the fall zone invokes the qualified rigger rule, and OSHA defines that by the qualified person criteria. Crane certification, site competence or designation for signalling cannot establish task-specific rigging qualifications by itself.",
         "math": "none",
@@ -34,8 +34,8 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425": "1fb7757a8fcb71b208b07cebf8c0d59a5dea0439b82832bcb9700e68c16d1d66",
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401": "948d2f2cd43bc1c3997a8908b195e9f7f66ad7899513ad044e2dc0e6e331c0e9"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1425.pdf": "c69c84703649041b4b3ee7909cced622fed69acb2a9a5a973ac046a26922b4d8",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf": "5de0f878c528c74f2384dad3ddb95370ad585a39f8ae2cbe7088815761aab6b0"
       }
     },
     "NCRIG-EXE-034": {
@@ -51,7 +51,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3a59454e5eeacf3be212eb2e3916da1fdaefab43a430b9c00ba5725a0eb1ed08",
+        "revision": "dabff7a3a94c817d5b342d31bbddc0ffb2a27f14c3e575612c0af7289a59a927",
         "reviewer": "independent-source-reader",
         "reason": "The manual makes specific design for single-point loading the exception to equal loading of a duplex hook. Halving the rating, using articulation or fitting a collector ring is not that design exception.",
         "math": "none",
@@ -79,7 +79,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "454571b91107b34ff7ae724d03c6dc2a4883d8b930f8ee597ac578991935d7f0",
+        "revision": "05b7e61d505fbe73ca8eab5c1272a56897a5bd9216fb821ce39959a6de973b2d",
         "reviewer": "independent-source-reader",
         "reason": "The Navy describes a spreader changing sling angles to avoid crushing a long load. It addresses the shallow sling geometry, not rotation around the hoist, loading the hook tip or crossing parts of rope.",
         "math": "none",
@@ -114,7 +114,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a490725ea2a98910e92a51e423e6403cbe26492a6e210baa07a6f83480d00d89",
+        "revision": "5b3e5dd9c3ecc7ad05740d821f90500ba39b2b46d8cc05a1e51e8fb490b9c8c0",
         "reviewer": "independent-source-reader",
         "reason": "The reference manual centers the force in the hook's bowl or saddle and forbids tip, side and back loading. The inside tip and latch junction concentrate load at the tip and the shank back loads the wrong surface.",
         "math": "none",
@@ -133,16 +133,23 @@
       "author": "writer-4",
       "citations": [
         {
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1424",
-          "edition": "OSHA, 29 CFR 1926.1424",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1424.pdf",
+          "edition": "29 CFR 1926.1424, 2025 edition, GPO",
           "locator": "(a)(2)(ii)",
-          "quote": "Erect and maintain control lines, warning lines, railings or similar barriers to mark the boundaries of the hazard areas. Exception: When the employer can demonstrate that it is neither feasible to erect such barriers on the ground nor on the equipment, the hazard areas must be clearly marked by a combination of warning signs (such as \"Danger--Swing/Crush Zone\") and high visibility markings on the equipment that identify the hazard areas. In addition, the employer must train each employee to understand what these markings signify.",
+          "quote": "Erect and maintain control lines, warning lines, railings or similar barriers to mark the boundaries of the",
+          "claim": "When the employer demonstrates that barriers are infeasible in both places, OSHA requires signs plus high-visibility markings on the equipment. Employees must also be trained to understand them."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1424.pdf",
+          "edition": "29 CFR 1926.1424, 2025 edition, GPO",
+          "locator": "(a)(2)(ii) (continued)",
+          "quote": "hazard areas. Exception: When the employer can demonstrate that it is neither feasible to erect such barriers on the ground nor on the equipment, the hazard areas must be clearly marked by a combination of warning signs (such as ‘‘Danger—Swing/Crush Zone’’) and high visibility markings on the equipment that identify the hazard areas. In addition, the employer must train each employee to understand what these markings signify",
           "claim": "When the employer demonstrates that barriers are infeasible in both places, OSHA requires signs plus high-visibility markings on the equipment. Employees must also be trained to understand them."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "9c556db7043eae516d3511ad51eae72bf2c8181141591b4bb3c13e3cc7d2549c",
+        "revision": "aa5ece4bcfbfe081467cad1dcf9414e336537b5f416ddeedbf58b27ea0dd2b9a",
         "reviewer": "independent-source-reader",
         "reason": "The double infeasibility exception requires both warning signs and conspicuous equipment markings with employee training. Ground arcs omit the equipment markings, and neither beacons nor reflective stakes replace the signs.",
         "math": "none",
@@ -154,23 +161,23 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1424": "d4b16294dcf7de12e2028ed9e2f066c0a090d388089ba2921d252ac51fe9e965"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1424.pdf": "c59b98f4c7e3b8c713969b6cb91ebf1837ab0086dc0b177627c610708438cbc7"
       }
     },
     "NCRIG-STD-001": {
       "author": "writer-4",
       "citations": [
         {
-          "url": "https://www.osha.gov/sites/default/files/publications/CRANES-SIGNAL-PERSON-FACTSHEET.pdf",
-          "edition": "OSHA Fact Sheet, Signal Person Qualification",
-          "locator": "What does a signal person need to know?",
-          "quote": "Passes an oral or written test and a practical test.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1428.pdf",
+          "edition": "29 CFR 1926.1428, 2025 edition, GPO",
+          "locator": "§ 1926.1428(c)(5)",
+          "quote": "Demonstrate that he/she meets the requirements in paragraphs (c)(1) through (4) of this section through an oral or written test, and through a practical test.",
           "claim": "A practical test is required in addition to either an oral or a written test."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "6422590f1cc731847ae1cbabeedf0444060599e92a19fafa1461524fb62666b0",
+        "revision": "6c60844e358ee07f023688b64594c320230b53c0d76b12f0ff7ba9931319ac8e",
         "reviewer": "independent-source-reader",
         "reason": "OSHA pairs a practical test with either oral or written examination. Oral with practical meets both requirements. Written plus oral lacks the demonstration, and neither hearing nor vision testing substitutes for either required part.",
         "math": "none",
@@ -182,23 +189,23 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/sites/default/files/publications/CRANES-SIGNAL-PERSON-FACTSHEET.pdf": "1c63420409f0282c1ae4b49428b33a24e31cc0dd814866b563cdf9c1959f0f88"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1428.pdf": "e703882f2eff684f4335bc5f53a0aa4219bc0f358ea5f4020e872936426f02bb"
       }
     },
     "NCRIG-STD-007": {
       "author": "writer-4",
       "citations": [
         {
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1431",
-          "edition": "OSHA, 29 CFR 1926.1431",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1431.pdf",
+          "edition": "29 CFR 1926.1431, 2025 edition, GPO",
           "locator": "(n)",
-          "quote": "Hoisting personnel within 20 feet of a power line that is up to 350 kV, and hoisting personnel within 50 feet of a power line that is over 350 kV, is prohibited, except for work covered by subpart V of this part (Power Transmission and Distribution).",
+          "quote": "Hoisting personnel within 20 feet of a power line that is up to 350 kV, and hoisting personnel within 50 feet of a power line that is over 350 kV, is prohibited, except for work covered by subpart V of this part (Power Transmission and Distribution",
           "claim": "OSHA 1926.1431(n) bars hoisting personnel within 20 feet of lines up to 350 kV, except for work covered by Subpart V, Power Transmission and Distribution."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "7f9d53413ea6806a9fb59f3e9cdcac190511355fb0d1b08fb5e7458cd8b2d341",
+        "revision": "7d1973d4f64efd531507e802551729714d4ca48754802cb7e8b3fb08267dc611",
         "reviewer": "independent-source-reader",
         "reason": "Section 1431(n) names Subpart V power transmission and distribution as the exception to the stated 20-foot limit up to 350 kV. Power generation, building wiring and telecommunications are distinct from that named work.",
         "math": "none",
@@ -210,7 +217,7 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1431": "17078e8ae2dfd906eff3d1d0befed0abb4b95a54e4a3172d3120b6a45945350a"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1431.pdf": "8cbf3b900366cad74e414c19d6861ec423c55c45a5a76abd9482792f360d031a"
       }
     }
   }

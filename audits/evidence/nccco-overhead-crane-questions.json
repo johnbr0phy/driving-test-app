@@ -30,7 +30,7 @@
         }
       ],
       "review": {
-        "revision": "569471ffc6522c7fa7bd170521be7dfc13fdbce7a60cb835e54006a6c4f694e8",
+        "revision": "5b68f26ecce768b1e7cfbeacfc9714e6d058c4c19e230c5987f7bd8517147263",
         "reviewer": "independent-source-reader",
         "reason": "The DOE estimate is 40 lb per square foot per inch. Eighteen square feet times two inches gives 36 such units, or about 1,440 lb in both answer and explanation. The lower weights use too little steel and 2,880 doubles the estimate.",
         "math": "checked",
@@ -49,8 +49,8 @@
       "author": "writer-4",
       "citations": [
         {
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
-          "edition": "OSHA, 29 CFR 1910.179",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
           "locator": "(n)(2)(iii)",
           "quote": "Care shall be taken to make certain that the sling clears all obstacles.",
           "claim": "The sling must clear every obstacle. Padding does not create an exception."
@@ -58,7 +58,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "145ed0a4946914e47d51ab3b4ab05a367eed5595f9ab610c46e04ab065688a17",
+        "revision": "2cb347aa152d3fec43353583d86aa4518a8cad5ede37920d79e62973b1b9780e",
         "reviewer": "independent-source-reader",
         "reason": "Section 1910.179(n) requires sling clearance from every obstacle. Padding, a guard, a rope limiting pressure and a roller may reduce abrasion but do not establish the required separation.",
         "math": "none",
@@ -70,7 +70,7 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
       }
     },
     "NCOVH-WRK-035": {
@@ -86,7 +86,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "62019b8fa08417e1ade19e247a6ed7eb225442bace9123359f00a290cd3d2fb3",
+        "revision": "a0cb991267e3e7dd9df049ca2328613be35ec94cce98339a6458edafef1edd96",
         "reviewer": "independent-source-reader",
         "reason": "DOE calls for the line to seat on the sheaves as slack is removed. Flange contact is outside the groove, and matching sheave speeds or spacing does not show proper seating.",
         "math": "none",
@@ -105,8 +105,8 @@
       "author": "writer-4",
       "citations": [
         {
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
-          "edition": "OSHA, 29 CFR 1910.179",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
           "locator": "(n)(3)(i)",
           "quote": "The load shall be well secured and properly balanced in the sling or lifting device before it is lifted more than a few inches.",
           "claim": "Balance and security must be established before lifting more than a few inches, even for a vertical lift."
@@ -114,7 +114,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "03a75c7aea9356e9ce6c637117e2781eb3a71f71040462488ce5fb3501afc106",
+        "revision": "82e1117ba12ac5178beb794d5f32642397270734814e526b5cd66b7199604d60",
         "reviewer": "independent-source-reader",
         "reason": "OSHA sets the check before the load rises more than a few inches. Bridge motion, trolley travel and reaching an obstruction can all occur later or never occur on a vertical lift.",
         "math": "none",
@@ -126,23 +126,30 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
       }
     },
     "NCOVH-PRE-034": {
       "author": "writer-4",
       "citations": [
         {
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
-          "edition": "OSHA, 29 CFR 1910.179",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
           "locator": "(j)(2)(iv)",
-          "quote": "Hoist chains, including end connections, for excessive wear, twist, distorted links interfering with proper function, or stretch beyond manufacturer's recommendations.",
+          "quote": "Hoist chains, including end connections, for excessive wear, twist, distorted links interfering with proper",
+          "claim": "Inspect for stretch beyond the manufacturer's recommendation. OSHA 1910.179 does not give one percentage for all hoist chains."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
+          "locator": "(j)(2)(iv) (continued)",
+          "quote": "function, or stretch beyond manufacturer’s recommendations",
           "claim": "Inspect for stretch beyond the manufacturer's recommendation. OSHA 1910.179 does not give one percentage for all hoist chains."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "cae1ad98759c804a865a9e12f97d4dd7d429bf3035bffc42e06994a8b27f189d",
+        "revision": "a50151cb4ef2d09b59f6ae7512567e11da53980fb96366b711d995a57d54d5ad",
         "reviewer": "independent-source-reader",
         "reason": "The hoist chain inspection rule refers to the manufacturer's stretch recommendation. It sets neither a five percent length increase, a ten percent pitch increase nor a one-link allowance.",
         "math": "none",
@@ -154,15 +161,15 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
       }
     },
     "NCOVH-PRE-038": {
       "author": "writer-4",
       "citations": [
         {
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
-          "edition": "OSHA, 29 CFR 1910.179",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
           "locator": "(m)(1)(ii)",
           "quote": "A number of broken outside wires and the degree of distribution or concentration of such broken wires.",
           "claim": "The inspector considers both the number and distribution of broken outside wires. Concentrated breaks matter."
@@ -170,7 +177,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f80a820fe195cdf21497abd1728c58c087e2181eb22b4549275030d7cdcfd9c4",
+        "revision": "2281a2d6e2b0c4d948adac4d68f48dffd766394a8218e553f9e9ca5bd5340e08",
         "reviewer": "independent-source-reader",
         "reason": "The running rope provision pairs broken outside wire count with concentration or distribution. Lay direction, operating speed at breakage and strand age do not measure clustering.",
         "math": "none",
@@ -182,7 +189,7 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
       }
     },
     "NCOVH-PRE-040": {
@@ -198,7 +205,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f8bead34aa40e35739e1fdfeb7f0bec9534ff447f4d4f887d0002b45f7766707",
+        "revision": "8686e03e5f3127afcaf78ed71852a9f9233ab09709ab13fa110c5d5f59c1d213",
         "reviewer": "independent-source-reader",
         "reason": "DOE names the throat opening as the gap that the latch spans to retain the load lines. A swivel gap, shank slot and block cheek are not the line's exit through the hook opening.",
         "math": "none",
@@ -226,7 +233,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8df828d74f6e149702a34da1fc1d1016e6f0233a7a53d54c93e7c0940c806927",
+        "revision": "e06a95b5b9e58b1b103eb056353142b3c08e700254772440292376c16c4869f9",
         "reviewer": "independent-source-reader",
         "reason": "The DOE initial stop permits no downward drift. A one-inch, one-link or half-lift allowance would each allow the load to descend despite the hold requirement.",
         "math": "none",
@@ -245,8 +252,8 @@
       "author": "writer-4",
       "citations": [
         {
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
-          "edition": "OSHA, 29 CFR 1910.179",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
           "locator": "(g)(3)(iv)",
           "quote": "As far as practicable, the movement of each controller handle shall be in the same general directions as the resultant movements of the load.",
           "claim": "OSHA matches handle direction to the resulting load movement as far as practicable."
@@ -254,7 +261,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "80aff78a63e8b2eb7e7edc45a5cb531f91f1b56ee3bdfd6df4a856c346f93b6b",
+        "revision": "4c2f4d240520d0e88916f0e452ca5cea7c4fe6eef628196c612b1b91f22e6b2e",
         "reviewer": "independent-source-reader",
         "reason": "OSHA relates handle direction to the resulting motion of the load as far as practicable. Drum rotation, free rope travel and drive chain travel are intermediate motions outside that instruction.",
         "math": "none",
@@ -266,7 +273,7 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
       }
     },
     "NCOVH-LDH-013": {
@@ -282,7 +289,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2941405db0f345383ed323a03d6739d59e45b54d393ce7a3d711cbcee0bc3660",
+        "revision": "94691be49295158c3ac61c310670cb2c872d641afe3546d5f8e6733fbba14a66",
         "reviewer": "independent-source-reader",
         "reason": "Harrington pairs clearing obstructions with ensuring the load itself is free to move. Equal sling tension, hook rotation and brake engagement are separate matters and do not supply the other clearance condition.",
         "math": "none",
@@ -301,8 +308,8 @@
       "author": "writer-4",
       "citations": [
         {
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
-          "edition": "OSHA, 29 CFR 1910.179",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
           "locator": "(n)(3)(ii)(c)",
           "quote": "The hook shall be brought over the load in such a manner as to prevent swinging.",
           "claim": "OSHA requires positioning the hook over the load in a way that prevents swinging."
@@ -310,7 +317,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "18af51a8a4f4921076a02b7d3ad77b3df5ec16dbab5423b9705708b6552e7d9a",
+        "revision": "ad5cf21cdb292d1abde734acae17d0d85a45cdb9c097411703234c162eadcf41",
         "reviewer": "independent-source-reader",
         "reason": "The hook placement clause explicitly aims to prevent load swing at hoisting. Swivel rotation, tension in loaded slings and positioning travel of the trolley are not the specified hazard.",
         "math": "none",
@@ -322,15 +329,15 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
       }
     },
     "NCOVH-LDH-041": {
       "author": "writer-4",
       "citations": [
         {
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
-          "edition": "OSHA, 29 CFR 1910.179",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR 1910.179, 2025 edition, GPO",
           "locator": "(a)(3)",
           "quote": "A cab-operated crane is a crane controlled by an operator in a cab located on the bridge or trolley.",
           "claim": "For a cab-operated crane the operator controls the crane from a cab on its bridge or trolley."
@@ -338,7 +345,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3d254a56003d750c8480fa29feec0a39cf9856f7fefcfb320a4c7e88c0f100fd",
+        "revision": "03ed67359a75590ca9901f32db8210d08bfb5ff012285d57283ed3c886aa00e3",
         "reviewer": "independent-source-reader",
         "reason": "OSHA defines cab operation by a cab on the crane bridge or trolley. Runway ends, a fixed bay column and the building wall all describe locations outside those members.",
         "math": "none",
@@ -350,7 +357,7 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
       }
     },
     "NCOVH-LDH-052": {
@@ -366,7 +373,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c9e9f60e34edcc6bd84bf23fbe43998d3f38cb49dc78cead5f3c047a0ee94c01",
+        "revision": "ace4537020d3a29479a2afefd111d86ac2adb3f208d8b9d33ba221c900de3d1b",
         "reviewer": "independent-source-reader",
         "reason": "The SMR precautions require firm footing or other security. They allow a stable stance without prescribing a harness on every lift, and neither a marked station nor a spotter supplies that requirement.",
         "math": "none",

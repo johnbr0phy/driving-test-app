@@ -165,3 +165,8 @@ https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf
 
 - Physical Activity Guidelines for Americans, second edition, read 2026-12-21. https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf
   ACSM-SPC-015
+
+Federal regulations checked against the printed CFR on 2026-12-21.
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec160-103.pdf
+  ACSM-LEG-004

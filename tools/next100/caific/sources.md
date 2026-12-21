@@ -410,3 +410,20 @@ were added.
   raised; low investment knowledge and a risk profile below medium are the outright bars; a
   horizon under 5 years and leverage over 30% of net worth must be flagged for review. F051 was
   reworded to match.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://fcnb.ca/sites/default/files/2026-05/31-103-CONS-NI-2026-01-01-E_0.pdf
+
+https://www.osc.ca/sites/default/files/2025-03/ni_20250303_81-101F3_unofficial-consolidation.pdf
+
+- National Instrument 31-103, January 2026 consolidation, read 2026-12-21. https://fcnb.ca/sites/default/files/2026-05/31-103-CONS-NI-2026-01-01-E_0.pdf
+  CAIFIC-KYC-009
+
+- OSC Form 81-101F3, March 2025 consolidation, read 2026-12-21. https://www.osc.ca/sites/default/files/2025-03/ni_20250303_81-101F3_unofficial-consolidation.pdf
+  CAIFIC-KYC-029, CAIFIC-KYC-032
+
+- CIRO Mutual Fund Dealer Rules, Schedule 2iii, read 2026-12-21. https://fcaa.gov.sk.ca/public/CKeditorUpload/CSA_Staff_Notice/25304/Schedule_2iii_-_Mutual_Fund_Dealer_Rules.pdf
+  CAIFIC-REG-002

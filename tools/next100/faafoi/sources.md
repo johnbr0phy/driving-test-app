@@ -97,3 +97,52 @@ from the sample PDF.
 - FAA-H-8083-25 (Pilot's Handbook) and FAA-H-8083-2 technical content outside the FOI tasks.
 - Maslow's hierarchy order as a strict rule: the 2020 handbook itself questions it, so items only ask
   which need a level describes.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/08_aih_chapter_6.pdf
+
+https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/14_aih_appendix_b.pdf
+
+https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf
+
+https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf
+
+https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf
+
+https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf
+
+https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/03_aih_chapter_1.pdf
+
+https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/11_aih_chapter_9.pdf
+
+- FAA Aviation Instructor’s Handbook, FAA-H-8083-9B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/08_aih_chapter_6.pdf
+  FAAFOI-ASM-018, FAAFOI-ASM-022
+
+- FAA Aviation Instructor’s Handbook, FAA-H-8083-9B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/14_aih_appendix_b.pdf
+  FAAFOI-ASM-023, FAAFOI-ASM-024
+
+- FAA Aviation Instructor’s Handbook, FAA-H-8083-9B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf
+  FAAFOI-BEH-008, FAAFOI-BEH-010, FAAFOI-BEH-018, FAAFOI-BEH-021
+
+- FAA Aviation Instructor’s Handbook, FAA-H-8083-9B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf
+  FAAFOI-LTH-010, FAAFOI-LTH-013, FAAFOI-LTH-020, FAAFOI-LTH-024, FAAFOI-SKL-025, FAAFOI-SKL-026
+
+- FAA Aviation Instructor’s Handbook, FAA-H-8083-9B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf
+  FAAFOI-MTH-001, FAAFOI-MTH-002, FAAFOI-MTH-004, FAAFOI-MTH-007, FAAFOI-MTH-008, FAAFOI-PLN-002, FAAFOI-PLN-008
+
+- FAA Aviation Instructor’s Handbook, FAA-H-8083-9B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf
+  FAAFOI-PRO-006, FAAFOI-PRO-007, FAAFOI-PRO-017, FAAFOI-PRO-020
+
+- FAA Aviation Instructor’s Handbook, FAA-H-8083-9B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/03_aih_chapter_1.pdf
+  FAAFOI-RSK-009
+
+- FAA Aviation Instructor’s Handbook, FAA-H-8083-9B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/11_aih_chapter_9.pdf
+  FAAFOI-RSK-015
+
+## Further checks, 2026-12-21
+
+- FAA Aviation Instructor’s Handbook, FAA-H-8083-9B. https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/11_aih_chapter_9.pdf
+  FAAFOI-MTH-023

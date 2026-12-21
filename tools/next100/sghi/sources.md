@@ -143,3 +143,34 @@ tag (S1 to S9) names the section here; the rest is the paragraph or page used.
 - Re-fetched MOH MediShield Life Benefits (2026-12-01): "Optional items which are outside the scope of
   treatment" and "Private nursing charges" are separate exclusions. SGHI-MSL-014's stem filed private nursing
   under optional items; reworded to "Which of these costs is excluded from MediShield Life?". Key unchanged.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.lia.org.sg/media/1466/lia-guidelines-for-indvidual-insurance-products-mu5012blia_ff.pdf
+
+https://www.lia.org.sg/media/4717/lia-gia-disclosure.pdf
+
+https://www.income.com.sg/group-insurance-for-employees/group-personal-accident
+
+- LIA Guidelines on Needs-based Sales Process for Individual Health Insurance Products, read 2026-12-21. https://www.lia.org.sg/media/1466/lia-guidelines-for-indvidual-insurance-products-mu5012blia_ff.pdf
+  SGHI-ADV-002, SGHI-ADV-022, SGHI-ADV-024
+
+- LIA and GIA Disclosure Requirements for Accident and Health Insurance Products, November 2025, read 2026-12-21. https://www.lia.org.sg/media/4717/lia-gia-disclosure.pdf
+  SGHI-DIS-014, SGHI-DIS-030, SGHI-DIS-021
+
+- Income Insurance, Group Personal Accident, read 2026-12-21. https://www.income.com.sg/group-insurance-for-employees/group-personal-accident
+  SGHI-DIS-022, SGHI-DIS-026
+
+- Ministry of Health, MediSave, read 2026-12-21. https://www.moh.gov.sg/healthcare-schemes-subsidies/medisave
+  SGHI-FIN-018
+
+- CPF Board, Integrated Shield Plan, read 2026-12-21. https://www.cpf.gov.sg/member/healthcare-financing/getting-supplementary-coverage/integrated-shield-plan
+  SGHI-ISP-013
+
+- CPF Board, CareShield Life, read 2026-12-21. https://www.cpf.gov.sg/member/healthcare-financing/careshield-life
+  SGHI-LTC-003, SGHI-LTC-017
+
+- CPF Board, MediShield Life premiums and subsidies, read 2026-12-21. https://www.cpf.gov.sg/member/healthcare-financing/medishield-life/medishield-life-premiums-and-subsidies
+  SGHI-MSL-027

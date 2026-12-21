@@ -49,3 +49,90 @@ Re-read on 2026-12-01: MedlinePlus Amniocentesis (003921), NICE NG192 rec 1.2.2,
 - RNCOB-ANT-002: MedlinePlus lists later uses as diagnosing infection, checking lung readiness and removing excess fluid. Fetal lung maturity testing is now rarely used in US practice, so the stem now asks what late amniocentesis can diagnose, keyed to intra-amniotic infection; the lung maturity claim was dropped.
 - RNCOB-PRC-010: NG192 1.2.2 says "after 36+0 weeks"; this is a NICE threshold and US practice differs, so the stem now opens "Per NICE,".
 - RNCOB-LAB-024: NG235 1.8.18 (light diet in established labour unless opioids were given or caesarean risk factors develop) confirmed. Key no longer echoes the stem ("No food for now") and distractors are parallel food options.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.nice.org.uk/guidance/ng201/resources/antenatal-care-pdf-66143709695941
+
+https://www.nice.org.uk/guidance/ng207/resources/inducing-labour-pdf-66143719773637
+
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13655190.1/PMC13655190.1.pdf
+
+https://www.nice.org.uk/guidance/ng229/resources/fetal-monitoring-in-labour-pdf-66143844065221
+
+https://medlineplus.gov/ency/article/003921.htm
+
+https://www.nice.org.uk/guidance/ng229/chapter/recommendations
+
+https://medlineplus.gov/ency/article/001395.htm
+
+https://www.sahealth.sa.gov.au/wps/wcm/connect/32d2e4804ee4fc8297449fd150ce4f37/Collapse%20%28maternal%29_PPG_v2_1.pdf?MOD=AJPERES
+
+https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/management-of-normal-labor
+
+https://www.nccwebsite.org/content/documents/cms/2016_ncc_monograph_free_version.pdf
+
+https://www.nice.org.uk/guidance/ng3/chapter/recommendations
+
+https://www.nice.org.uk/guidance/cg192/chapter/recommendations
+
+https://medlineplus.gov/ency/article/001596.htm
+
+https://medlineplus.gov/ency/article/001588.htm
+
+https://www.nice.org.uk/guidance/ng192/chapter/recommendations
+
+https://www.hdft.nhs.uk/wp-content/uploads/2016/02/headache-after-epidural-or-spinal-injection.pdf
+
+- NICE NG201, Antenatal care, read 2026-12-21. https://www.nice.org.uk/guidance/ng201/resources/antenatal-care-pdf-66143709695941
+  RNCOB-ANT-011
+
+- NICE NG207, Inducing labour, read 2026-12-21. https://www.nice.org.uk/guidance/ng207/resources/inducing-labour-pdf-66143719773637
+  RNCOB-PRO-003
+
+- ACNM Clinical Bulletin 71, Intermittent Auscultation for Intrapartum Fetal Heart Rate Surveillance, 2026, read 2026-12-21. https://pmc-oa-opendata.s3.amazonaws.com/PMC13655190.1/PMC13655190.1.pdf
+  RNCOB-ANT-007
+
+- NICE NG229, Fetal monitoring in labour, read 2026-12-21. https://www.nice.org.uk/guidance/ng229/resources/fetal-monitoring-in-labour-pdf-66143844065221
+  RNCOB-COM-020
+
+- MedlinePlus Amniocentesis, read 2026-12-21. https://medlineplus.gov/ency/article/003921.htm
+  RNCOB-ANT-003
+
+- NICE NG229 recommendations, read 2026-12-21. https://www.nice.org.uk/guidance/ng229/chapter/recommendations
+  RNCOB-ANT-006
+
+- MedlinePlus Brachial plexus injury in newborns, read 2026-12-21. https://medlineplus.gov/ency/article/001395.htm
+  RNCOB-COM-005
+
+- RCOG Shoulder Dystocia, Green-top Guideline 42, read 2026-12-21. https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/shoulder-dystocia-green-top-guideline-no-42/
+  RNCOB-COM-006
+
+- South Australian Perinatal Practice Guideline, Maternal Collapse, read 2026-12-21. https://www.sahealth.sa.gov.au/wps/wcm/connect/32d2e4804ee4fc8297449fd150ce4f37/Collapse%20%28maternal%29_PPG_v2_1.pdf?MOD=AJPERES
+  RNCOB-COM-016
+
+- MSD Manual Professional, Management of Normal Labor, November 2026, read 2026-12-21. https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/management-of-normal-labor
+  RNCOB-COM-023
+
+- NCC Fetal Assessment and Safe Labor Management, 2016, read 2026-12-21. https://www.nccwebsite.org/content/documents/cms/2016_ncc_monograph_free_version.pdf
+  RNCOB-EFM-006, RNCOB-EFM-007
+
+- NICE NG3 recommendations, read 2026-12-21. https://www.nice.org.uk/guidance/ng3/chapter/recommendations
+  RNCOB-HYP-025
+
+- NICE CG192 recommendations, read 2026-12-21. https://www.nice.org.uk/guidance/cg192/chapter/recommendations
+  RNCOB-INF-012
+
+- MedlinePlus Meconium aspiration syndrome, read 2026-12-21. https://medlineplus.gov/ency/article/001596.htm
+  RNCOB-NEO-006
+
+- MedlinePlus Fractured clavicle in the newborn, read 2026-12-21. https://medlineplus.gov/ency/article/001588.htm
+  RNCOB-NEO-010
+
+- NICE NG192 recommendations, read 2026-12-21. https://www.nice.org.uk/guidance/ng192/chapter/recommendations
+  RNCOB-PRC-007
+
+- Headache After a Spinal or Epidural Injection, NHS patient information, read 2026-12-21. https://www.hdft.nhs.uk/wp-content/uploads/2016/02/headache-after-epidural-or-spinal-injection.pdf
+  RNCOB-PRC-018

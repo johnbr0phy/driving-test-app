@@ -100,3 +100,31 @@ test('a recent bank revision never substitutes for current access', async () => 
   assert.equal((await read({ ...exam, revision })).fullAccess, false);
   assert.ok((await read({ kind: 'v1', id: 'moto', revision }, paid)).bank);
 });
+
+test('a stale class proof after removal no longer grants a bank, even with a valid revision', async () => {
+  const request = { kind: 'v1', id: 'huhorgasz' };
+  const proof = { 'x-tigertest-classes': 'ABCDE:' + member };
+  const paid = await read(request, proof);
+  assert.equal(paid.fullAccess, true);
+  const path = 'classes/ABCDE/members/' + member;
+  const previous = docs[path];
+  delete docs[path];
+  try {
+    const removed = await read({ ...request, revision: paid.revision }, proof);
+    assert.deepEqual(removed, await read(request));
+    assert.equal(removed.fullAccess, false);
+  } finally {
+    docs[path] = previous;
+  }
+});
+
+test('an expired credential never reuses Premium and a fresh token recovers', async () => {
+  const request = { kind: 'dmv', id: 'dmv', state: 'CA', language: 'en' };
+  const valid = { authorization: 'Bearer valid' };
+  const { revision } = await read(request, valid);
+  const repeat = { ...request, revision };
+  const failed = await read(repeat, { authorization: 'Bearer expired' }, 503);
+  assert.equal(failed.bank, undefined);
+  assert.equal(failed.unchanged, undefined);
+  assert.deepEqual(await read(repeat, valid), { unchanged: true });
+});

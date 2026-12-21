@@ -13,6 +13,7 @@ const { STATE_FAMILIES } = require('../lib/stateLandings.ts');
 const EXAM_VARIANTS = ALL_VARIANTS.filter((v) => STATE_FAMILIES.includes(v.variantOf));
 const { getExamRoutes } = require('../lib/examRoutes.ts');
 const { pickLandingTryQuestion } = require('../lib/landingTryQuestion.ts');
+const { landingPracticePlan } = require('../lib/landingPracticePlan.ts');
 
 test('every state version gets a try question naming its state, from its own bank', () => {
   assert.ok(EXAM_VARIANTS.length >= 46);
@@ -21,6 +22,10 @@ test('every state version gets a try question naming its state, from its own ban
     const q = pickLandingTryQuestion(getExamRoutes(v.id).dashboard, undefined, { examId: v.id, mention: state });
     assert.ok(q, `${v.id}: no try question`);
     assert.equal(q.examId, v.id, `${v.id}: recorded on another exam`);
+    const plan = landingPracticePlan(q);
+    assert.equal(plan.dashboard, getExamRoutes(v.id).dashboard);
+    assert.equal(plan.current.href, q.practiceHref);
+    assert.ok(plan.more.every(s => s.href.startsWith(v.slug + '/')));
     assert.ok(q.stem.includes(state), `${v.id}: "${q.stem}" does not name ${state}`);
     assert.ok(q.practiceHref.startsWith(getExamRoutes(v.id).dashboard.replace(/\/dashboard$/, '')), `${v.id}: ${q.practiceHref}`);
   }

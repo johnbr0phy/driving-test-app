@@ -75,7 +75,7 @@ test("the DMV hero reuses the pre-paint resume mark and never switches the visit
   assert.match(hero, /className="landing-try-start/);
   assert.match(hero, /switchLanguage=\{false\}/);
   const card = fs.readFileSync(require("node:path").join(__dirname, "../components/exam/LandingTryQuestion.tsx"), "utf8");
-  assert.match(card, /lang && switchLanguage && setLanguage\(lang\)/);
+  assert.match(card, /if \(lang && switchLanguage\) setLanguage\(lang\)/);
   const context = fs.readFileSync(require("node:path").join(__dirname, "../contexts/LanguageContext.tsx"), "utf8");
   assert.match(context, /!mounted && pathname && isDmvLandingPath\(pathname\) \? "en"/, "DMV landings render English until mount, like the server");
 });

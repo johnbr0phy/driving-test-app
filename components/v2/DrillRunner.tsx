@@ -3,6 +3,7 @@
 import { FocusMode } from "./FocusMode";
 import { FocusScroll } from "./FocusScroll";
 import { noteStatsSource } from "@/lib/statsViews";
+import { trackLayoutCompletion } from "@/lib/funnel";
 
 import { AccessibleOverlay } from "@/components/AccessibleOverlay";
 
@@ -173,6 +174,7 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
       if (questions.length > 0 && questions.some((q) => !before?.masteredIds.includes(q.id)) && questions.every((q) => after.masteredIds.includes(q.id))) {
         setFireworks(true);
         setEarnedMastery(true);
+        void trackLayoutCompletion();
       }
     }
     if (drill?.basics?.length) {

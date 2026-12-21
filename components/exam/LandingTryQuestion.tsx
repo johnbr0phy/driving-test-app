@@ -10,6 +10,10 @@ import { useV2Store } from "@/store/useV2Store";
 import { inheritedDrillState } from "@/lib/v2/training";
 import { useSound } from "@/hooks/useSound";
 import { useStartedTests } from "@/hooks/useStartedTests";
+import { trackLayoutCompletion } from "@/lib/funnel";
+import { FirstQuestionPass, practiceCopy, rememberFirstPass } from "./FirstQuestionPass";
+import { LandingPractice } from "./LandingPractice";
+import type { LandingPracticePlan } from "@/lib/landingPracticePlan";
 import { recordClassAnswer, recordClassAnswerById } from "@/lib/classProgress";
 import type { LandingTryQuestion as TryQuestion } from "@/lib/landingTryQuestion";
 import { answerFirstCopy, landingCopyLanguage, type LandingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
@@ -64,7 +68,7 @@ export function TopicTryCard({ q, rich }: { q: TryQuestion; rich?: TryRichNodes 
   );
 }
 
-export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAnswer, savedLabel, first }: {
+export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAnswer, savedLabel, first, plan }: {
   q: TryQuestion;
   rich?: TryRichNodes;
   lang?: Language;
@@ -74,7 +78,8 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   onAnswer?: () => boolean | void;
   savedLabel?: string;
   /** Only the exam landing participates in the layout test. */
-  first?: { topic?: string };
+  first?: { topic?: string; plan?: LandingPracticePlan };
+  plan?: LandingPracticePlan;
 }) {
   const { user, loading } = useAuth();
   const { setLanguage } = useTranslation();
@@ -91,6 +96,11 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   const prompt = first && answerFirstCopy(copyLang);
   const answered = picked !== null;
   const correct = picked === q.correctIndex;
+  const gradedPlan = answered && recorded ? plan : undefined;
+  const onOpen = () => { if (lang && switchLanguage) setLanguage(lang); };
+  useEffect(() => {
+    if (correct && gradedPlan) rememberFirstPass(q);
+  }, [correct, gradedPlan, q]);
   const feedbackRef = useRef<HTMLDivElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
   // Pulse the answer letters when the card comes into view, without moving
@@ -142,8 +152,8 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   useEffect(() => {
     if (!answered) return;
     const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-    feedbackRef.current?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest" });
-  }, [answered]);
+    feedbackRef.current?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: gradedPlan ? "start" : "nearest" });
+  }, [answered, gradedPlan]);
 
   const choose = (i: number) => {
     if (answered) return;
@@ -156,6 +166,8 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
       setRecorded(false);
       return;
     }
+    // A one-question step can be completed before the practice runner opens.
+    if (ok && first?.plan?.current.size === 1) void trackLayoutCompletion();
     if (q.v2) {
       const carry = q.v2.carryOver;
       const base = carry && inheritedDrillState(useV2Store.getState().drills[carry.legacyKey], new Set(carry.questionIds));
@@ -212,6 +224,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
       <div className="try-options mt-4 grid gap-2">
         {q.options.map((text, i) => {
           const isKey = i === q.correctIndex;
+          if (gradedPlan && !isKey && i !== picked) return null;
           const state = !answered ? "idle" : isKey ? "right" : i === picked ? "wrong" : "dim";
           return (
             <button
@@ -251,26 +264,27 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
         <p className="answer-first landing-promise"><Zap size={16} aria-hidden />{prompt.explanation}</p>
       )}
       {answered && (
-        <div ref={feedbackRef} className="mt-4 scroll-mb-6" aria-live="polite">
-          <p className={`font-semibold ${correct ? "text-green-700 dark:text-green-300" : "text-red-700 dark:text-red-300"}`}>
+        <div ref={feedbackRef} className="mt-4 scroll-mb-6 scroll-mt-24" aria-live="polite">
+          {gradedPlan && correct ? <FirstQuestionPass lang={gradedPlan.language} /> : <p className={`font-semibold ${correct ? "text-green-700 dark:text-green-300" : "text-red-700 dark:text-red-300"}`}>
             {correct ? copy.right : copy.wrong}
-          </p>
+          </p>}
           {rich ? (
             <div className="mt-1 text-sm text-gray-600 dark:text-gray-300">{rich.explanation}</div>
           ) : (
             <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">{q.explanation}</p>
           )}
-          <div className="mt-4 flex flex-wrap items-center gap-3">
+          {gradedPlan && !correct && <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">{practiceCopy[gradedPlan.language].rule}</p>}
+          {gradedPlan ? <LandingPractice q={q} plan={gradedPlan} onOpen={onOpen} /> : <div className="mt-4 flex flex-wrap items-center gap-3">
             <Link
               href={q.practiceHref}
               // Switching language refreshes the page, so it waits for this tap.
-              onClick={() => lang && switchLanguage && setLanguage(lang)}
+              onClick={onOpen}
               className="inline-flex items-center rounded-full bg-gray-900 dark:bg-white px-6 py-3 text-base font-medium text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200"
             >
               {copy.next}
             </Link>
             {recorded && <span className="text-xs text-gray-500 dark:text-gray-400">{savedLabel ?? copy.saved}</span>}
-          </div>
+          </div>}
         </div>
       )}
     </div>

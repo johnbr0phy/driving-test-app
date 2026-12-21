@@ -42,19 +42,42 @@ test("first paint and client navigation agree, overrides never enroll or replace
   const run = new Function("Math", LANDING_LAYOUT_SCRIPT);
   const marker = document.currentScript = { dataset: { landingLayout: "a" } };
   run({ random: () => 0.51 });
-  assert.equal(marker.dataset.landingLayout, "b");
+  assert.equal(marker.dataset.landingLayout, "c");
   run({ random: () => 0.02 });
-  assert.equal(applyLandingLayout(marker), "b");
+  assert.equal(applyLandingLayout(marker), "c");
   location.search = "?layoutTest=a";
   assert.equal(applyLandingLayout(marker), null);
   assert.equal(marker.dataset.landingLayout, "a");
   location.search = "";
-  assert.equal(applyLandingLayout(marker), "b");
+  assert.equal(applyLandingLayout(marker), "c");
   CSS.supports = () => false;
   marker.dataset.landingLayout = "a";
   run();
   assert.equal(applyLandingLayout(marker), null);
   assert.equal(marker.dataset.landingLayout, "a");
+});
+
+test("new controls are separate from A/B and old visitors keep their layout and return windows", () => {
+  const run = new Function("Math", LANDING_LAYOUT_SCRIPT);
+  const marker = document.currentScript = { dataset: {} };
+  run({ random: () => 0.1 });
+  assert.equal(marker.dataset.landingLayout, "a");
+  assert.equal(applyLandingLayout(marker), "start");
+  location.search = "?layoutTest=c";
+  run();
+  assert.equal(marker.dataset.landingLayout, "c");
+  assert.equal(applyLandingLayout(marker), null);
+  assert.equal(beginLandingComparison("c", false), undefined);
+  location.search = "";
+  for (const [group, layout] of [["a_mobile", "a"], ["b_desktop", "b"], ["start_mobile", "a"], ["c_desktop", "c"]]) {
+    localStorage.setItem("tigertest-answer-first-1:seen", JSON.stringify({group, at: Date.now()}));
+    run();
+    assert.equal(marker.dataset.landingLayout, layout);
+    assert.equal(applyLandingLayout(marker), null);
+    assert.equal(marker.dataset.landingLayout, layout);
+    assert.equal(beginLandingComparison("start", false), undefined);
+  }
+  assert.deepEqual(posts, []);
 });
 
 test("one eligible browser, first card only and original screen throughout the funnel", () => {

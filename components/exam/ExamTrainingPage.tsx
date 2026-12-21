@@ -1,5 +1,7 @@
 "use client";
 
+import { trackLayoutCompletion } from "@/lib/funnel";
+
 import { useState, useEffect, Suspense, useRef, useCallback } from "react";
 import { noteStatsSource } from "@/lib/statsViews";
 import { usePathname, useRouter, useSearchParams, useParams } from "next/navigation";
@@ -257,6 +259,7 @@ function ExamTrainingContent({ exam: source }: { exam: ExamConfig }) {
       answerTrainingSetQuestion(setId, currentQuestion.questionId, isCorrect);
       const after = useStore.getState().trainingSets[setId]?.masteredIds ?? [];
       pendingCompletion.current = isCorrect && !wasComplete && questionIds.length > 0 && questionIds.every((id) => after.includes(id));
+      if (pendingCompletion.current) void trackLayoutCompletion();
     } else {
       answerTrainingQuestion(currentQuestion.questionId, isCorrect);
     }

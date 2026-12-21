@@ -11,7 +11,9 @@ const path = require("node:path");
 const root = path.join(__dirname, "..");
 for (const f of fs.readdirSync(path.join(root, "lib/v2/banks"))) require(path.join(root, "lib/v2/banks", f));
 const { pickLandingTryQuestion } = require("../lib/landingTryQuestion.ts");
-const { getExamV2ByPath } = require("../lib/v2/registry.ts");
+const { getExamV2ByPath, v2Routes } = require("../lib/v2/registry.ts");
+const { isDrillLocked, isTestLocked } = require("../lib/v2/premium.ts");
+const { landingPracticePlan } = require("../lib/landingPracticePlan.ts");
 
 function v2Landings() {
   const out = [];
@@ -31,6 +33,22 @@ test("every v2 landing has a try question", () => {
   assert.ok(landings.length > 100);
   const missing = landings.filter((l) => !pickLandingTryQuestion(l.href)).map((l) => l.dir);
   assert.deepEqual(missing, []);
+});
+
+test("C follows the original v2 drill and links only to free drills and tests", () => {
+  for (const { href } of v2Landings()) {
+    const q = pickLandingTryQuestion(href);
+    const exam = getExamV2ByPath(href);
+    const plan = landingPracticePlan(q);
+    const routes = v2Routes(exam);
+    const drills = exam.drills.filter(d => !isDrillLocked(exam, d.key, false)).map(d => routes.drillQuestions(d.key));
+    const tests = exam.tests.filter(t => !isTestLocked(exam, t.number, false)).map(t => routes.test(t.number));
+    assert.equal(plan.current.href, q.practiceHref);
+    assert.equal(plan.dashboard, routes.dashboard);
+    assert.ok(plan.current.size > 0 && drills.includes(q.practiceHref), href);
+    assert.ok(plan.more.every(s => s.href !== q.practiceHref && (drills.includes(s.href) || tests.includes(s.href))), href);
+    assert.ok(plan.more.some(s => tests.includes(s.href)), href);
+  }
 });
 
 test("the opener prefers fewer buttons and wrapped lines without cutting any options", () => {

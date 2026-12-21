@@ -1,6 +1,7 @@
 "use client";
 
 import { observeGuestStats } from "@/lib/guestStatsEntry";
+import { DashboardFirstPass } from "@/components/exam/FirstQuestionPass";
 
 // v2 dashboard in the Tigertest style: goal first, then a numbered step list
 // (one mastery drill per skill area, then the full timed test) with stamps
@@ -59,6 +60,7 @@ function shortDate(iso: string, examId: string, lang: Language) {
 export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   useTrackDashboardView();
   const routes = v2Routes(exam);
+  const language = useV2Language();
   const { dashboard: ui, runner, results: resultLabels } = useV2Ui();
   const heroVariant = useHeroVariant();
   const hydrated = useHydration();
@@ -197,6 +199,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
       <div className="relative">
         <div className="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-brand-light to-transparent pointer-events-none" />
         <div className="relative container mx-auto px-4 sm:px-6 py-6 pb-10 max-w-lg md:max-w-2xl lg:max-w-4xl">
+          <DashboardFirstPass key={exam.id} examId={exam.id} lang={language} />
           <PurchaseBanner exam={exam} />
           <ClassBanner examId={exam.id} className="mb-4" />
           <Suspense fallback={null}>

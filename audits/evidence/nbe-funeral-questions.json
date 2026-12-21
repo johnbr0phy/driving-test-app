@@ -1,0 +1,335 @@
+{
+  "bank": "data/nbe-funeral-questions.json",
+  "sources": "tools/next100/nbefuneral/sources.md",
+  "items": {
+    "NBEFS-FAD-001": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-part453.pdf",
+          "edition": "16 CFR Part 453, Funeral Industry Practices, 2026 edition",
+          "locator": "453.2(b)(4)(i)(A), PDF p. 2",
+          "quote": "(4) General price list. (i)(A) Give a printed or typewritten price list for retention to persons who inquire in person about the funeral goods, funeral services or prices of funeral goods or services offered by the funeral provider. The funeral provider must give the list upon beginning discussion of any of the following: (1) The prices of funeral goods or funeral services; (2) The overall type of funeral service or disposition; or (3) Specific funeral goods or funeral services offered by the funeral provider.",
+          "claim": "The duty begins with an in-person discussion of funeral or disposition options, specific goods and services, or prices."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6fc6043bb8a19dbe20674eb899e70abee9bd9094d625fae9e78982afcfa84a92",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 453.2(b)(4) includes the type of disposition at the start of an in-person discussion. FTC guidance allows preliminary discussion of veterans' benefits and death certificates and offering condolences beforehand.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-part453.pdf": "bcd490fd540b555ee85cde2adafa546611e0b0311d697413bf4e53d7bb6f976c"
+      }
+    },
+    "NBEFS-FAD-014": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://legislature.maine.gov/statutes/22/title22sec2843.pdf",
+          "edition": "Maine Revised Statutes Title 22, section 2843, 2026",
+          "locator": "Subsection 3, Permit for burial, PDF p. 1",
+          "quote": "3. Permit for burial. The person in charge of each burying ground, crematory or natural organic reduction facility in this State shall endorse, and provide the date the body was disposed of on, each such permit with which that person is presented and return it to the State Registrar of Vital Statistics or to the clerk of the municipality in which such burying ground, crematory or facility is located within 7 days after the date of disposition.",
+          "claim": "Maine gives the person in charge of the cemetery seven days after burial to return the endorsed permit to the state registrar or the local municipal clerk."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9403432d0818cc9784d6f36fc814f4f75751a6272b4d218edc0fa1760d2ecfc1",
+        "reviewer": "independent-source-reader",
+        "reason": "Maine section 2843(3) gives the person in charge of the cemetery seven days after burial to return the endorsed permit. The funeral director submits copies after endorsement and neither ten-day choice meets the statutory deadline.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://legislature.maine.gov/statutes/22/title22sec2843.pdf": "625bcc9e53c0f67b90c79680a630164ab1a5e1edb0e76c044976cec307c18af0"
+      }
+    },
+    "NBEFS-CEM-014": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://labor.maryland.gov/license/cem/cemtips.shtml",
+          "edition": "Maryland Office of Cemetery Oversight, Tips for Consumers",
+          "locator": "Question 3, Perpetual care",
+          "quote": "Perpetual care is the maintenance of the cemetery and its grounds and buildings, including mausoleums but not memorials.",
+          "claim": "The fund maintains cemetery grounds and buildings, including mausoleums. Individual memorials fall outside that coverage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7d710095bf02cc271c8d334e6dcf778427db909d2614d86ff69bb2099b7fc59",
+        "reviewer": "independent-source-reader",
+        "reason": "Maryland includes grounds and cemetery buildings such as mausoleums in perpetual care. Each alternative includes individual memorials, expressly outside that definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://labor.maryland.gov/license/cem/cemtips.shtml": "c953011bdf28bf631cc7092844546b03f68fe469a47bee44b6bdae1069f7c10d"
+      }
+    },
+    "NBEFS-COU-006": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-hp-pdq",
+          "edition": "NCI Grief, Bereavement, and Coping With Loss, health professional PDQ",
+          "locator": "Anticipatory grief",
+          "quote": "Anticipatory grief refers to a grief reaction that occurs in anticipation of an impending loss.[8] Anticipatory grief is becoming increasingly recognized as an issue that can heighten distress for both patients and their social networks. The term anticipatory grief is most often used when discussing the families of dying persons, although dying individuals themselves can experience anticipatory grief.",
+          "claim": "A dying person and family members can both grieve a loss that has yet to occur."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "316fc5fa9b5a83ba086da19f0cde51a3d467521058e08d6f4ce14b971b26143c",
+        "reviewer": "independent-source-reader",
+        "reason": "NCI recognizes anticipatory grief in dying individuals and their families. The parent and adult child may both experience it before death, excluding either alone and neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-hp-pdq": "c8e077ec977f64ed560131594db48e96ec42b51b382b2fcccd41c62e435fd8fe"
+      }
+    },
+    "NBEFS-COU-012": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-hp-pdq",
+          "edition": "NCI Grief, Bereavement, and Coping With Loss, health professional PDQ",
+          "locator": "Children aged 6 to 9",
+          "quote": "Ages 6 to 9 years It is not unusual for children in this age range to become very curious about death, asking very concrete questions about what happens to one’s body when it stops working. Death is personified as a separate person or spirit: a skeleton, ghost, angel of death, or bogeyman.",
+          "claim": "Children aged 6 to 9 may picture death as a separate being, such as a ghost or skeleton."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "320ca1aae449831815b10423c09c44372db0499ae8fbc75840e6e2da9060518a",
+        "reviewer": "independent-source-reader",
+        "reason": "NCI places death personified as a skeleton or spirit in its six through nine age group. The preschool ranges and the older ten through twelve range are outside that passage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-hp-pdq": "c8e077ec977f64ed560131594db48e96ec42b51b382b2fcccd41c62e435fd8fe"
+      }
+    },
+    "NBEFS-FAD-032": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-07-15/pdf/2020-12931.pdf",
+          "edition": "CDC final rule on importation of human remains, 85 FR 42732, July 15, 2020",
+          "locator": "PDF p. 9",
+          "quote": "DOS also provides a consular mortuary certificate that also commonly states the cause of death for an individual who dies abroad",
+          "claim": "The Department of State provides the consular mortuary certificate to facilitate U.S. customs clearance."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-07-15/pdf/2020-12931.pdf",
+          "edition": "CDC final rule on importation of human remains, 85 FR 42732, July 15, 2020",
+          "locator": "PDF p. 3, discussion of 7 FAM 258",
+          "quote": "DOS states that the consular mortuary certificate is designed to facilitate U.S. Customs Clearance.",
+          "claim": "The Department of State provides the consular mortuary certificate to facilitate U.S. customs clearance."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-07-15/pdf/2020-12931.pdf",
+          "edition": "CDC final rule on importation of human remains, 85 FR 42732, July 15, 2020",
+          "locator": "PDF p. 2, federal partners",
+          "quote": "the Department of State (DOS)",
+          "claim": "The Department of State provides the consular mortuary certificate to facilitate U.S. customs clearance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "543cc3230220616bbf87b6485aed0aaa52381bd085bb33adb8be07c3fe69003d",
+        "reviewer": "independent-source-reader",
+        "reason": "The federal rule identifies DOS as the Department of State and names its consular certificate for customs clearance. Transportation, Homeland Security and HHS are separate agencies outside that issuing role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2020-07-15/pdf/2020-12931.pdf": "4b3a0b8552ec3e603ab73991b707bb8c767f10f7ce7e011a803208740c59f81e"
+      }
+    },
+    "NBEFS-MKT-003": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-part453.pdf",
+          "edition": "16 CFR Part 453, Funeral Industry Practices, 2026 edition",
+          "locator": "453.1(a), PDF p. 1",
+          "quote": "(a) Alternative container. An ‘‘alternative container’’ is an unfinished wood box or other non-metal receptacle or enclosure, without ornamentation or a fixed interior lining, which is designed for the encasement of human remains and which is made of fiberboard, pressed-wood, composition materials (with or without an outside covering) or like materials.",
+          "claim": "The Funeral Rule requires a nonmetal container without ornamentation or a fixed lining. Plain fiberboard qualifies."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3243f9b8c46a5be1d2ea1fcf6173cc201395c241ca8f634eee1567c30cea331c",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 453.1(a) allows plain unlined fiberboard. Sheet metal violates the nonmetal condition, the satin liner is fixed and the pressed wood example includes prohibited trim.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-part453.pdf": "bcd490fd540b555ee85cde2adafa546611e0b0311d697413bf4e53d7bb6f976c"
+      }
+    },
+    "NBEFS-MKT-004": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-part453.pdf",
+          "edition": "16 CFR Part 453, Funeral Industry Practices, 2026 edition",
+          "locator": "453.2(b)(4)(iv), PDF p. 4",
+          "quote": "The services fee permitted by § 453.2(b)(4)(iii)(C)(1) or (C)(2) is the only funeral provider fee for services, facilities or unallocated overhead permitted by this part to be non-declinable, unless otherwise required by law.",
+          "claim": "The provider can require a basic services fee. Buying a casket elsewhere does not permit a mandatory handling fee."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-part453.pdf",
+          "edition": "16 CFR Part 453, Funeral Industry Practices, 2026 edition",
+          "locator": "453.4(b)(1)(ii), PDF p. 6",
+          "quote": "Charge any fee as a condition to furnishing any funeral goods or funeral services to a person arranging a funeral, other than the fees for: (1) Services of funeral director and staff, permitted by § 453.2(b)(4)(iii)(C); (2) other funeral services and funeral goods selected by the purchaser; and (3) other funeral goods or services required to be purchased, as explained on the itemized statement in accordance with § 453.3(d)(2).",
+          "claim": "The provider can require a basic services fee. Buying a casket elsewhere does not permit a mandatory handling fee."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d5e024a9241c9012f36327f49136ea3be58d67378a188b9cf5060d179e1dd41b",
+        "reviewer": "independent-source-reader",
+        "reason": "Sections 453.2 and 453.4 permit a mandatory basic services fee absent another legal requirement. They exclude a compulsory handling charge on an outside casket, eliminating both handling choices and the denial of any permitted fee.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-part453.pdf": "bcd490fd540b555ee85cde2adafa546611e0b0311d697413bf4e53d7bb6f976c"
+      }
+    },
+    "NBEFS-RES-005": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+          "edition": "OpenStax Anatomy and Physiology 2e",
+          "locator": "7.2, Anterior view of the skull",
+          "quote": "The upper portion of the nasal septum is formed by the perpendicular plate of the ethmoid bone and the lower portion is the vomer bone.",
+          "claim": "The perpendicular plate of the ethmoid forms the upper portion. The vomer forms the lower portion."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a2742997813b6fb610300684239b8e24b64df4b0a92a0cdd6cfd5d7bbb20007",
+        "reviewer": "independent-source-reader",
+        "reason": "OpenStax places the ethmoid perpendicular plate above and vomer below. Reversing these bones or replacing either with the maxilla conflicts with that septal anatomy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull": "db55d64c8c7db0929d65ed6cb3c60edfdd63dfca495808869d2e5a937db23fd8"
+      }
+    },
+    "NBEFS-RES-015": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+          "edition": "OpenStax Anatomy and Physiology 2e",
+          "locator": "11.3, Facial expression",
+          "quote": "The occipitofrontalis muscle moves up the scalp and eyebrows.",
+          "claim": "The occipitofrontalis lifts the eyebrows and moves the scalp."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "934edd1ac6dfda0349648e6668dd185aaf741dd9bebcc20b41d73cc12182f27e",
+        "reviewer": "independent-source-reader",
+        "reason": "OpenStax assigns elevation of the eyebrows to occipitofrontalis. Corrugator furrows the brow, mentalis acts on the chin and risorius draws the mouth laterally.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back": "a91c625c9db14d2b2109469101c114930631255b1e774fb28246c840f96016b1"
+      }
+    },
+    "NBEFS-SCI-015": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax Anatomy and Physiology 2e",
+          "locator": "5.1, Stratum basale",
+          "quote": "Two other cell types are found dispersed among the basal cells in the stratum basale. The first is a Merkel cell, which functions as a receptor and is responsible for stimulating sensory nerves that the brain perceives as touch. These cells are especially abundant on the surfaces of the hands and feet. The second is a melanocyte, a cell that produces the pigment melanin. Melanin gives hair and skin its color, and also helps protect the living cells of the epidermis from ultraviolet (UV) radiation damage.",
+          "claim": "Melanocytes produce melanin, a pigment that helps protect living epidermal cells from ultraviolet damage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aea5f49d62b01896fa6f865b69a9d6ca13f554494186920a52d0e456a2dc459f",
+        "reviewer": "independent-source-reader",
+        "reason": "OpenStax names basal melanocytes as the source of protective melanin. Keratinocytes receive pigment, Merkel cells serve touch and fibroblasts are connective tissue cells.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    }
+  }
+}

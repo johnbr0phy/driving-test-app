@@ -126,3 +126,11 @@ https://info.railsentinel.co.uk/wp-content/uploads/2025/07/Sentinel-Scheme-Rules
   UKPTS-FIT-011
 
 The searchable layer of RT3170 misreads some letters. The printed pages were checked directly for each revised item using that guide. ACC-036 and INF-012 use RT3170 sections 1.6 and 1.2 respectively. RSSB lists a later Issue 10 at https://www.rssb.co.uk/standards-catalogue/CatalogueItem/gert8000-hb1-iss-10 (checked 2026-12-21).
+
+## Further checks, 2026-12-21
+
+- RSSB, GERT8000-AC Issue 10, June 2026. https://vgcgroup.co.uk/wp-content/uploads/2026/06/Module-AC-issue-10-June-2026.pdf
+  UKPTS-ELE-009, UKPTS-ELE-023
+
+- Network Rail RT3170 Guide to Personal Track Safety, Issue 11. https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf
+  UKPTS-ELE-023

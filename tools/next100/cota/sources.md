@@ -119,3 +119,158 @@ Format facts are in the spec's facts, landing and FAQ only. No question asks abo
   statements and long-settled teaching (grading, chaining, cueing, joint protection, energy
   conservation, precautions), with figures only where a source above gives them.
 - Tigertest's 70% line is a practice target, not NBCOT's standard (a scaled 450).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/pdf/CFR-2025-title49-vol1-sec37-123.pdf
+
+https://www.nimh.nih.gov/sites/default/files/documents/health/publications/suicide-faq/frequently-asked-questions-about-suicide.pdf
+
+https://www.nhlbi.nih.gov/health/heart-attack/symptoms
+
+https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnmattersarticles/downloads/MM5613.pdf
+
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10389716.1/PMC10389716.1.pdf
+
+https://www.ouh.nhs.uk/media/oy0jcnfx/105522spasticity.pdf
+
+https://meded.ucsf.edu/sites/meded.ucsf.edu/files/2025-10/Small%20Group%20Facilitation%202025.pdf
+
+https://royalpapworth.nhs.uk/application/files/3117/2780/6540/PI-179-Energy-Conservation-vs3.pdf
+
+https://www.esht.nhs.uk/wp-content/uploads/2021/01/Post-Covid-Fatigue-Management-Information-Pack.pdf
+
+https://www.ucdenver.edu/docs/librariesprovider38/clinic-documents/seating-guide/glossary-of-wheelchair-terms-and-definitions-version1-0.pdf
+
+https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
+
+https://www.ucdenver.edu/center-for-innovative-design-and-engineering/community-engagement/colorado-assistive-technology-act-program/technology-and-transition-to-employment/alternative-keyboards
+
+https://support.apple.com/guide/iphone/zoom-in-iph3e2e367e/ios
+
+https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/managing-tasks-home-using-one-hand
+
+https://www.wsh.nhs.uk/CMS-Documents/Services/Integrated-Community-Paediatric-Services-OT/i.-Dressing.pdf
+
+https://montech.ruralinstitute.umt.edu/mtdb/item_view.asp?ID=6710
+
+https://sci.washington.edu/wheelchair_transport/Getting%20Around%20Town%202.27.19.pdf
+
+https://www.salisbury.nhs.uk/media/dyvjstlj/living-with-a-spinal-cord-injury-salisbury-final-document-2.pdf
+
+https://www.ihi.org/library/tools/sbar-tool-situation-background-assessment-recommendation
+
+https://msktc.org/burn/factsheets/Scar-Management
+
+https://www.nice.org.uk/guidance/ng236/chapter/Recommendations
+
+https://childrenandfamilyhealthdevon.nhs.uk/resources/breaking-down-a-task-to-help-learning/
+
+https://msktc.org/sites/default/files/2025-05/MemoryandModtoSevTBI-508.pdf
+
+https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/patients-guide-completing-activities-daily-living-one-hand
+
+https://www.royalberkshire.nhs.uk/media/h2enatiw/getting-ready-for-planned-revision-total-hip-replacement-surgery_may25.pdf
+
+https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know
+
+https://medlineplus.gov/ency/patientinstructions/000324.htm
+
+https://cdn.who.int/media/docs/default-source/classification/icf/icfchecklist.pdf
+
+https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15
+
+- 49 CFR 37.123, October 2025, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/pdf/CFR-2025-title49-vol1-sec37-123.pdf
+  COTA-AST-017
+
+- NIMH Frequently Asked Questions About Suicide, read 2026-12-21. https://www.nimh.nih.gov/sites/default/files/documents/health/publications/suicide-faq/frequently-asked-questions-about-suicide.pdf
+  COTA-COL-009
+
+- NHLBI Heart Attack Symptoms, read 2026-12-21. https://www.nhlbi.nih.gov/health/heart-attack/symptoms
+  COTA-COL-010
+
+- CMS MLN Matters MM5613, Charges for Missed Appointments, read 2026-12-21. https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnmattersarticles/downloads/MM5613.pdf
+  COTA-LAW-011
+
+- Hu et al., Frontiers in Neurology 14, 1167261, 2023, read 2026-12-21. https://pmc-oa-opendata.s3.amazonaws.com/PMC10389716.1/PMC10389716.1.pdf
+  COTA-MOT-014
+
+- Oxford University Hospitals, Spasticity, read 2026-12-21. https://www.ouh.nhs.uk/media/oy0jcnfx/105522spasticity.pdf
+  COTA-MOT-020
+
+- UCSF Small Group Facilitation, 2025, read 2026-12-21. https://meded.ucsf.edu/sites/meded.ucsf.edu/files/2025-10/Small%20Group%20Facilitation%202025.pdf
+  COTA-OCC-016
+
+- Royal Papworth Hospital, Energy Conservation, read 2026-12-21. https://royalpapworth.nhs.uk/application/files/3117/2780/6540/PI-179-Energy-Conservation-vs3.pdf
+  COTA-OCC-020, COTA-OCC-019, COTA-OCC-022
+
+- East Sussex Healthcare NHS Trust, Post Covid Fatigue Management Information Pack, read 2026-12-21. https://www.esht.nhs.uk/wp-content/uploads/2021/01/Post-Covid-Fatigue-Management-Information-Pack.pdf
+  COTA-PRF-009
+
+- Glossary of Wheelchair Terms and Definitions, version 1.0, read 2026-12-21. https://www.ucdenver.edu/docs/librariesprovider38/clinic-documents/seating-guide/glossary-of-wheelchair-terms-and-definitions-version1-0.pdf
+  COTA-AST-004
+
+- ASHA Augmentative and Alternative Communication, read 2026-12-21. https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
+  COTA-AST-008
+
+- University of Colorado Denver, Alternative Keyboards, read 2026-12-21. https://www.ucdenver.edu/center-for-innovative-design-and-engineering/community-engagement/colorado-assistive-technology-act-program/technology-and-transition-to-employment/alternative-keyboards
+  COTA-AST-010
+
+- Apple iPhone User Guide, Zoom in on the screen, read 2026-12-21. https://support.apple.com/guide/iphone/zoom-in-iph3e2e367e/ios
+  COTA-AST-011
+
+- MedlinePlus Taking Care of Your New Hip Joint, read 2026-12-21. https://medlineplus.gov/ency/patientinstructions/000171.htm
+  COTA-AST-012
+
+- Kingston and Richmond NHS Foundation Trust, Managing tasks at home using one hand, read 2026-12-21. https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/managing-tasks-home-using-one-hand
+  COTA-AST-013
+
+- West Suffolk NHS, Paediatric Occupational Therapy Service, Dressing, read 2026-12-21. https://www.wsh.nhs.uk/CMS-Documents/Services/Integrated-Community-Paediatric-Services-OT/i.-Dressing.pdf
+  COTA-AST-013
+
+- Montana Assistive Technology Program, Universal Cuff, read 2026-12-21. https://montech.ruralinstitute.umt.edu/mtdb/item_view.asp?ID=6710
+  COTA-AST-014
+
+- University of Washington, Getting Around Town, 2019, read 2026-12-21. https://sci.washington.edu/wheelchair_transport/Getting%20Around%20Town%202.27.19.pdf
+  COTA-AST-015
+
+- Salisbury NHS Foundation Trust, Living with a Spinal Cord Injury, read 2026-12-21. https://www.salisbury.nhs.uk/media/dyvjstlj/living-with-a-spinal-cord-injury-salisbury-final-document-2.pdf
+  COTA-AST-016
+
+- Institute for Healthcare Improvement, SBAR Tool, read 2026-12-21. https://www.ihi.org/library/tools/sbar-tool-situation-background-assessment-recommendation
+  COTA-COL-020
+
+- NBCOT Certification Exam Handbook, read 2026-12-21. https://www.nbcot.org/-/media/PDFs/Cert_Exam_Handbook.pdf
+  COTA-LAW-015
+
+- MSKTC Scar Management After Burn Injury, read 2026-12-21. https://msktc.org/burn/factsheets/Scar-Management
+  COTA-MOT-009
+
+- NICE NG236 Stroke rehabilitation in adults, read 2026-12-21. https://www.nice.org.uk/guidance/ng236/chapter/Recommendations
+  COTA-MOT-011
+
+- Children and Family Health Devon, Breaking down a task to help learning, read 2026-12-21. https://childrenandfamilyhealthdevon.nhs.uk/resources/breaking-down-a-task-to-help-learning/
+  COTA-OCC-018
+
+- MSKTC, Memory and Moderate to Severe Traumatic Brain Injury, February 2025, read 2026-12-21. https://msktc.org/sites/default/files/2025-05/MemoryandModtoSevTBI-508.pdf
+  COTA-OCC-023
+
+- Royal National Orthopaedic Hospital, Completing activities of daily living with one hand, read 2026-12-21. https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/patients-guide-completing-activities-daily-living-one-hand
+  COTA-OCC-026
+
+- Royal Berkshire NHS, Getting Ready for Planned Revision Total Hip Replacement Surgery, May 2025, read 2026-12-21. https://www.royalberkshire.nhs.uk/media/h2enatiw/getting-ready-for-planned-revision-total-hip-replacement-surgery_may25.pdf
+  COTA-OCC-030
+
+- NCCIH Relaxation Techniques: What You Need To Know, read 2026-12-21. https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know
+  COTA-OCC-036
+
+- MedlinePlus Monitoring Your Blood Sugar, read 2026-12-21. https://medlineplus.gov/ency/patientinstructions/000324.htm
+  COTA-OCC-040
+
+- WHO ICF Checklist, read 2026-12-21. https://cdn.who.int/media/docs/default-source/classification/icf/icfchecklist.pdf
+  COTA-PRF-010, COTA-PRF-011
+
+- Cochrane Handbook, Chapter 15, read 2026-12-21. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15
+  COTA-SAF-003

@@ -1,0 +1,1015 @@
+{
+  "bank": "data/cota-questions.json",
+  "sources": "tools/next100/cota/sources.md",
+  "items": {
+    "COTA-AST-017": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/pdf/CFR-2025-title49-vol1-sec37-123.pdf",
+          "edition": "49 CFR 37.123, October 2025",
+          "locator": "Paragraph (e)(1), PDF p. 1",
+          "quote": "The following individuals are ADA paratransit eligible: (1) Any individual with a disability who is unable, as the result of a physical or mental impairment (including a vision impairment), and without the assistance of another individual (except the operator of a wheelchair lift or other boarding assistance device), to board, ride, or disembark from any vehicle on the system which is readily accessible to and usable individuals with disabilities.",
+          "claim": "This rule covers a disability-related need for personal help to board, ride or exit accessible vehicles. Help operating a boarding device is excluded."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2ce307fad3823f53dedbf17cd249f21396ec564309dd30b626de101f00db6ae4",
+        "reviewer": "independent-source-reader",
+        "reason": "Paragraph (e)(1) covers Kim's need for a companion to ride an accessible bus and expressly excludes lift operation alone for Jo. Neither both riders nor neither reflects this exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/pdf/CFR-2025-title49-vol1-sec37-123.pdf": "604c46625800d31cbd2674d32cb3679ade8f732aff27337df691fdeb963717d2"
+      }
+    },
+    "COTA-COL-009": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/suicide-faq/frequently-asked-questions-about-suicide.pdf",
+          "edition": "NIMH Frequently Asked Questions About Suicide",
+          "locator": "What should I do, PDF p. 5",
+          "quote": "If someone tells you that they are going to kill themselves, do not leave them alone. Do not promise that you will keep their suicidal thoughts a secret—tell a trusted friend, family member, or other trusted adult. Call 911 if there is an immediate life-threatening situation.",
+          "claim": "NIMH advises staying with a person who states an intent to die by suicide and calling 911 when the danger is immediate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "364c4f3b98cae04b2df499380e25682523883a65ab079664d786e96af10c87df",
+        "reviewer": "independent-source-reader",
+        "reason": "NIMH pairs staying with the person and arranging emergency response through 911 for immediate danger. Counseling alone omits that response, and both choices involving leaving the person alone breach the supervision guidance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/suicide-faq/frequently-asked-questions-about-suicide.pdf": "057632ce732b9418c0087bc88549490a67169bb8010f787090a3d61ea97dd177"
+      }
+    },
+    "COTA-COL-010": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms",
+          "edition": "NHLBI Heart Attack Symptoms",
+          "locator": "Symptoms",
+          "quote": "Chest pain, heaviness, or discomfort in the center or left side of the chest (this is the most common symptom) Pain or discomfort in one or both arms, your back, shoulders, neck, jaw, or above your belly button Shortness of breath when resting or doing a little bit of physical activity (this is more common in older adults) Sweating a lot for no reason",
+          "claim": "Chest discomfort and unexplained sweating can signal a heart attack. Call 911 immediately, even if the diagnosis is uncertain. An ambulance is the safest transport."
+        },
+        {
+          "url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms",
+          "edition": "NHLBI Heart Attack Symptoms",
+          "locator": "When to call 9-1-1",
+          "quote": "Call 9-1-1 for emergency medical care, even if you are not sure that you’re having a heart attack. Acting fast can limit damage to your heart and save your life. The 9-1-1 operator or emergency medical services (EMS) personnel can give you advice that can help prevent damage to your heart. An ambulance is the best and safest way to get to the hospital.",
+          "claim": "Chest discomfort and unexplained sweating can signal a heart attack. Call 911 immediately, even if the diagnosis is uncertain. An ambulance is the safest transport."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "414f109d20c55bd2c76bc34cbb9836165983337faadf55d2b23707ae257c6848",
+        "reviewer": "independent-source-reader",
+        "reason": "NHLBI includes chest pressure and unexplained sweating among warning signs and recommends 911 ambulance transport even if uncertain. Clinic triage delays that response and neither private driver provides emergency care en route.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nhlbi.nih.gov/health/heart-attack/symptoms": "1f1354137c903650e8b5b9fa2ec25f52594e8dbadb6acfa6a48144566b577a12"
+      }
+    },
+    "COTA-LAW-011": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnmattersarticles/downloads/MM5613.pdf",
+          "edition": "CMS MLN Matters MM5613, Charges for Missed Appointments",
+          "locator": "Background, PDF p. 2",
+          "quote": "CMS policy allows physicians, providers, and suppliers to charge Medicare beneficiaries for missed appointments, provided that they do not discriminate against Medicare beneficiaries but also charge nonMedicare patients for missed appointments and the charges for Medicare and nonMedicare patient are the same. The charge for a missed appointment is not a charge for a service itself (to which the assignment and limiting charge provisions apply), but rather is a charge for a missed business opportunity.",
+          "claim": "The practice may bill the beneficiary under a uniform fee policy. Medicare does not pay a missed appointment fee because no service was delivered."
+        },
+        {
+          "url": "https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnmattersarticles/downloads/MM5613.pdf",
+          "edition": "CMS MLN Matters MM5613, Charges for Missed Appointments",
+          "locator": "Key points, PDF p. 2",
+          "quote": "The provider may bill the Medicare beneficiary directly. • Medicare does not make any payments for missed appointment fees/charges that are imposed by providers, physicians, or other suppliers.",
+          "claim": "The practice may bill the beneficiary under a uniform fee policy. Medicare does not pay a missed appointment fee because no service was delivered."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "65d3c845573f8bec719cd15e9b12d2b554e740590072833584b76f87fa10127b",
+        "reviewer": "independent-source-reader",
+        "reason": "CMS MM5613 permits direct beneficiary billing for missed visits under a uniform fee policy. Medicare pays nothing, excluding both Medicare billing routes, while a ban on direct billing contradicts the stated permission.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnmattersarticles/downloads/MM5613.pdf": "4987ad2bee2cf45d4546151f5393bdf8aed395ed432026c780cd8fdbc4532a54"
+      }
+    },
+    "COTA-MOT-014": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10389716.1/PMC10389716.1.pdf",
+          "edition": "Hu et al., Frontiers in Neurology 14, 1167261, 2023",
+          "locator": "2.4 Traditional gait and balance training, PDF p. 5",
+          "quote": "The training targeted a series of functional tasks, including standing under different conditions (with reduced sensory input, with a reduced base of support, while reaching or catching some target, or responding to unexpected manual perturbation)",
+          "claim": "The researchers varied standing tasks by narrowing the base of support, reducing sensory input or asking participants to reach for targets."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a123ccba9df4b386333834f5b5f1810e6720eab62407ff8de342447f5863381",
+        "reviewer": "independent-source-reader",
+        "reason": "Hu section 2.4 includes narrowing the base of support and reaching at a target. Widening the stance reverses one variation and adding cues conflicts with the reduction in sensory input.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC10389716.1/PMC10389716.1.pdf": "450282f04929e63f67e549a364d55227a32689e988bb05462e67e470a18d0c63"
+      }
+    },
+    "COTA-MOT-020": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.ouh.nhs.uk/media/oy0jcnfx/105522spasticity.pdf",
+          "edition": "Oxford University Hospitals, Spasticity",
+          "locator": "Stretches, PDF p. 3",
+          "quote": "Stretches should always be slow and gentle. They work best if you hold them for 30 to 60 seconds.",
+          "claim": "The guide recommends a slow, gentle stretch held for 30 to 60 seconds."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4fde4d2bc6171fe7ef378a0af00f0b24a5c43cd4b998986489801a25f2cd8fba",
+        "reviewer": "independent-source-reader",
+        "reason": "Oxford's spasticity guide recommends a slow gentle stretch held for 30 to 60 seconds. A brisk stretch conflicts with that pace and five to ten seconds misses the duration.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ouh.nhs.uk/media/oy0jcnfx/105522spasticity.pdf": "e4a714022ed309dc37c6e1c51f5abef73fb11bb322c43a9a54df6fe1ac088780"
+      }
+    },
+    "COTA-OCC-016": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://meded.ucsf.edu/sites/meded.ucsf.edu/files/2025-10/Small%20Group%20Facilitation%202025.pdf",
+          "edition": "UCSF Small Group Facilitation, 2025",
+          "locator": "Responding to learners who dominate the discussion, PDF p. 3",
+          "quote": "Use non-verbal cues to invite others to participate in discussion, avoid eye contact with the person who dominates and look to others to contribute. • Redirect comments and questions to others in the group, avoid ‘one-on-one’ conversations with the person who dominates.",
+          "claim": "UCSF recommends looking toward other participants and redirecting questions to them when one member dominates a discussion."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "250f2288e76a7ebf684b5f8ca880ee0ba7e027a7b8b3ac7b01b7b8a4aff9a122",
+        "reviewer": "independent-source-reader",
+        "reason": "UCSF recommends both looking toward other members and redirecting questions to them. Each competing combination keeps the dominant speaker as the focus of eye contact, questions or both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://meded.ucsf.edu/sites/meded.ucsf.edu/files/2025-10/Small%20Group%20Facilitation%202025.pdf": "590e8b50c6c07a66588181c5d5a1fc3cb3c317e053bfe532380aa11adc3c93e6"
+      }
+    },
+    "COTA-OCC-020": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://royalpapworth.nhs.uk/application/files/3117/2780/6540/PI-179-Energy-Conservation-vs3.pdf",
+          "edition": "Royal Papworth Hospital, Energy Conservation",
+          "locator": "Positioning, PDF p. 6",
+          "quote": "Positioning relates to your posture as well as your environment. Making small adjustments can mean that you use your energy more efficiently",
+          "claim": "The change in posture is an example of positioning. Sitting can reduce the energy required for an activity."
+        },
+        {
+          "url": "https://royalpapworth.nhs.uk/application/files/3117/2780/6540/PI-179-Energy-Conservation-vs3.pdf",
+          "edition": "Royal Papworth Hospital, Energy Conservation",
+          "locator": "Positioning, PDF p. 6",
+          "quote": "Sit rather than stand during activities, if possible. Sitting uses 25% less energy than standing.",
+          "claim": "The change in posture is an example of positioning. Sitting can reduce the energy required for an activity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "84ef5a2f49abab3aa1abe4b2756d3baaa681ac0e4c152b358c3b5056a3072dbe",
+        "reviewer": "independent-source-reader",
+        "reason": "The printed Papworth page 6 places sitting during tasks under Positioning because posture changes energy demand. The activity, its timing and pace stay unchanged, excluding prioritizing, planning and pacing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://royalpapworth.nhs.uk/application/files/3117/2780/6540/PI-179-Energy-Conservation-vs3.pdf": "531c8faf7b70cd79746cfd03e5def52d8450ab07cb0d797d47afd0096eaa7c5b"
+      }
+    },
+    "COTA-PRF-009": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.esht.nhs.uk/wp-content/uploads/2021/01/Post-Covid-Fatigue-Management-Information-Pack.pdf",
+          "edition": "East Sussex Healthcare NHS Trust, Post Covid Fatigue Management Information Pack",
+          "locator": "Activity diary, PDF p. 10",
+          "quote": "an activity diary can help to pinpoint variations in fatigue during the day and over the course of the week.",
+          "claim": "The diary tracks how fatigue varies over the day. A 0 indicates no fatigue and a 5 indicates extreme fatigue."
+        },
+        {
+          "url": "https://www.esht.nhs.uk/wp-content/uploads/2021/01/Post-Covid-Fatigue-Management-Information-Pack.pdf",
+          "edition": "East Sussex Healthcare NHS Trust, Post Covid Fatigue Management Information Pack",
+          "locator": "Activity diary template, PDF p. 11",
+          "quote": "Fatigue (0-5) 0 = No Fatigue Activity 5 = Extreme Fatigue Comments",
+          "claim": "The diary tracks how fatigue varies over the day. A 0 indicates no fatigue and a 5 indicates extreme fatigue."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb621b805f04e5e5e8afc8da122447538b5c7f1e954eb9ad4d2fcb9780a54911",
+        "reviewer": "independent-source-reader",
+        "reason": "The East Sussex diary pairs time and activity with fatigue scored from zero for none to five for extreme. The ten-point alternative changes the upper bound and either alertness scale changes the measured symptom.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.esht.nhs.uk/wp-content/uploads/2021/01/Post-Covid-Fatigue-Management-Information-Pack.pdf": "2e46f30c2a3a7749a26282d7ece6ac98683254b5a6946ad44bcda93ee92fa972"
+      }
+    },
+    "COTA-AST-004": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.ucdenver.edu/docs/librariesprovider38/clinic-documents/seating-guide/glossary-of-wheelchair-terms-and-definitions-version1-0.pdf",
+          "edition": "Glossary of Wheelchair Terms and Definitions, version 1.0",
+          "locator": "Section 2.9.3.4, PDF p. 52",
+          "quote": "A non-proportional digital input device and system that activates power to the motors with two signals: a blowing action (puff) and sucking action (sip). By modulating the sip and puff signals, 4 directions of movement can be achieved.",
+          "claim": "The control converts variations in two breath signals into four discrete directions of travel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "78012e49e76617acb08bfc080ea23cdb8d2e87340ecf11b1fcc1ea757b5cf251",
+        "reviewer": "independent-source-reader",
+        "reason": "The wheelchair glossary defines digital nonproportional control. Modulating two breath signals provides four directions, so two-direction responses confuse the number of signals with the directional outputs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ucdenver.edu/docs/librariesprovider38/clinic-documents/seating-guide/glossary-of-wheelchair-terms-and-definitions-version1-0.pdf": "71c4e55fb8a9afef10392538217df7979c9c9d87765063b7f3592dc47015ca6d"
+      }
+    },
+    "COTA-AST-008": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/",
+          "edition": "ASHA Augmentative and Alternative Communication",
+          "locator": "Selection techniques",
+          "quote": "Direct selection—The AAC user selects the desired symbol directly from a selection set. Direct selection can be done with direct physical touch (e.g., body part or other object) or AT tools using a controlled movement or signal (e.g., joystick, eye gaze, trackball, traditional or head mouse, brain–computer interface technology, light indicator).",
+          "claim": "Gaze can activate a chosen symbol directly. Scanning presents choices in sequence."
+        },
+        {
+          "url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/",
+          "edition": "ASHA Augmentative and Alternative Communication",
+          "locator": "Indirect selection",
+          "quote": "Indirect selection (scanning)—Each item from a selection set is presented sequentially until the desired item appears",
+          "claim": "Gaze can activate a chosen symbol directly. Scanning presents choices in sequence."
+        },
+        {
+          "url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/",
+          "edition": "ASHA Augmentative and Alternative Communication",
+          "locator": "Partner-assisted scanning",
+          "quote": "Partner-assisted scanning is an indirect selection technique",
+          "claim": "Gaze can activate a chosen symbol directly. Scanning presents choices in sequence."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c7cffd5668ff683d7db4dfecad44656e4f8419dd97e08b0daec4d797c6390018",
+        "reviewer": "independent-source-reader",
+        "reason": "ASHA includes eye gaze on a chosen symbol in direct selection and partner scanning in indirect selection. Grouping the two methods together or reversing the order conflicts with those definitions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/": "a06a24957a42afcd6d51bd466903f9dcf772e29dc7592aef5a9766b5a444e99f"
+      }
+    },
+    "COTA-AST-010": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.ucdenver.edu/center-for-innovative-design-and-engineering/community-engagement/colorado-assistive-technology-act-program/technology-and-transition-to-employment/alternative-keyboards",
+          "edition": "University of Colorado Denver, Alternative Keyboards",
+          "locator": "Keyguards",
+          "quote": "Keyguards serve as a template that sits above the keys on a keyboard, They enable individuals such as those who have Cerebral Palsy (spasticity) or Parkinson's (tremor) to stabilize their hands on the keyguard prior to activating a key. This prevents accidental key presses",
+          "claim": "A keyguard supports the hand above the keys and reduces accidental presses."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e1feae5c3c2d2f2c334aa55b57205b1b0afb1e4324c5087e0ec96db1de4abb13",
+        "reviewer": "independent-source-reader",
+        "reason": "Colorado describes a keyguard above the keys to support the hand before activation. Oversized and split layouts leave keys exposed, while a wrist rest supports the user beside the typing surface.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ucdenver.edu/center-for-innovative-design-and-engineering/community-engagement/colorado-assistive-technology-act-program/technology-and-transition-to-employment/alternative-keyboards": "f2e063aedcb4f8aae8ddbd9dfe403bf6e53c8b9afe65674ed9ed2509ee456e19"
+      }
+    },
+    "COTA-AST-011": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://support.apple.com/guide/iphone/zoom-in-iph3e2e367e/ios",
+          "edition": "Apple iPhone User Guide, Zoom in on the screen",
+          "locator": "Zoom options",
+          "quote": "You can magnify the entire screen (Full Screen Zoom) or magnify only part of the screen with a resizable lens (Window Zoom).",
+          "claim": "Window Zoom enlarges a selected part of the display with a resizable lens."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ad253ed7dfd70c4db9563d42c6411a1fd3ff3b3d0a5ef345e8adcbd32fda6d81",
+        "reviewer": "independent-source-reader",
+        "reason": "Apple's Window Zoom provides the resizable lens for a selected region. Full Screen Zoom and Display Zoom change the wider view, while Larger Text changes type size.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://support.apple.com/guide/iphone/zoom-in-iph3e2e367e/ios": "d585a74ef769e41d011485b033a26b94f443226c739cba618ad5f4eee86c3ad3"
+      }
+    },
+    "COTA-AST-012": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://medlineplus.gov/ency/patientinstructions/000171.htm",
+          "edition": "MedlinePlus Taking Care of Your New Hip Joint",
+          "locator": "Dressing",
+          "quote": "When you are getting dressed, first put pants, socks, or pantyhose on the leg that had surgery. When you undress, remove clothes from your surgery side last.",
+          "claim": "Put the sock on the operated side first and remove it from that side last."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f1cf95c1f66176a552e9c08057bfbea4ff26e37a8e3c7ea3b32102ccf2dd8d44",
+        "reviewer": "independent-source-reader",
+        "reason": "MedlinePlus includes socks in dressing the operated leg first and removing clothing on that side last. Each alternative reverses one or both parts of this sequence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://medlineplus.gov/ency/patientinstructions/000171.htm": "c5214dcfb18fb3866419f929206a6221eba744e771f60e3aabf066401fbd4155"
+      }
+    },
+    "COTA-AST-013": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/managing-tasks-home-using-one-hand",
+          "edition": "Kingston and Richmond NHS Foundation Trust, Managing tasks at home using one hand",
+          "locator": "Dressing",
+          "quote": "a button hook to do up your buttons",
+          "claim": "The button hook helps fasten the shirt. A key ring gives the user a larger grip on the zipper tab."
+        },
+        {
+          "url": "https://www.wsh.nhs.uk/CMS-Documents/Services/Integrated-Community-Paediatric-Services-OT/i.-Dressing.pdf",
+          "edition": "West Suffolk NHS, Paediatric Occupational Therapy Service, Dressing",
+          "locator": "Zips, PDF p. 4",
+          "quote": "Attach a key ring or small pieces of ribbon to the ‘pull tab’. This will make it easier for a child to grasp.",
+          "claim": "The button hook helps fasten the shirt. A key ring gives the user a larger grip on the zipper tab."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e2dc47a60530e387b6e5cc32bf16f0b791b04aa58e6634d0eb5965e60f6a1e86",
+        "reviewer": "independent-source-reader",
+        "reason": "Kingston assigns the button hook to fastening buttons. West Suffolk attaches a key ring to improve zipper grasp. Swapping the tools or substituting a reach aid for either misses the assigned purpose.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/managing-tasks-home-using-one-hand": "212e9ae0e0e37f0c46e2538f25162412744d4c0462daecea9327676a2933e41a",
+        "https://www.wsh.nhs.uk/CMS-Documents/Services/Integrated-Community-Paediatric-Services-OT/i.-Dressing.pdf": "b603c391aaacd2389ef0e5f0e5b43d9705aafbf0ee448d9d994c52f7438502b3"
+      }
+    },
+    "COTA-AST-014": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://montech.ruralinstitute.umt.edu/mtdb/item_view.asp?ID=6710",
+          "edition": "Montana Assistive Technology Program, Universal Cuff",
+          "locator": "Item 6710",
+          "quote": "Universal Cuff to secure utensils, toothbrushes and other small handled objects to the hand for individuals with limited grip or dexterity",
+          "claim": "A universal cuff holds a utensil against the hand for someone with limited grip or dexterity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "30ba17ad60cafac93592d61fbec6f051785498447f5c2585dfe89e1638732dc2",
+        "reviewer": "independent-source-reader",
+        "reason": "Montana's universal cuff secures the utensil to a hand with limited grip. A larger, contoured or angled handle changes the grasp surface but still requires the user to hold the utensil.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://montech.ruralinstitute.umt.edu/mtdb/item_view.asp?ID=6710": "0677346d0e877c7a8a92da0d24b4438042651f5dfd972def50c660272ce01f90"
+      }
+    },
+    "COTA-AST-015": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://sci.washington.edu/wheelchair_transport/Getting%20Around%20Town%202.27.19.pdf",
+          "edition": "University of Washington, Getting Around Town, 2019",
+          "locator": "Securement systems, PDF p. 25",
+          "quote": "Securement systems 4-Point Strap System Docking System",
+          "claim": "The wheelchair uses four-point strap securement. A crash-tested vehicle lap and shoulder belt restrains the rider."
+        },
+        {
+          "url": "https://sci.washington.edu/wheelchair_transport/Getting%20Around%20Town%202.27.19.pdf",
+          "edition": "University of Washington, Getting Around Town, 2019",
+          "locator": "Three point occupant restraint, PDF p. 39",
+          "quote": "Three point occupant restraint Crash-tested vehicle lap and shoulder belt",
+          "claim": "The wheelchair uses four-point strap securement. A crash-tested vehicle lap and shoulder belt restrains the rider."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "568fce713093250a16e300a3b6ea315dba065387408a4e198643b71be7c62491",
+        "reviewer": "independent-source-reader",
+        "reason": "Washington describes four strap points for the chair and a crash-tested lap and shoulder restraint for the rider. Two anchor points omit securements and a postural belt lacks this vehicle restraint role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://sci.washington.edu/wheelchair_transport/Getting%20Around%20Town%202.27.19.pdf": "9df487bf1d83c73771d0151db76e831baafaf8b2304c7bc745858d7337885543"
+      }
+    },
+    "COTA-AST-016": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.salisbury.nhs.uk/media/dyvjstlj/living-with-a-spinal-cord-injury-salisbury-final-document-2.pdf",
+          "edition": "Salisbury NHS Foundation Trust, Living with a Spinal Cord Injury",
+          "locator": "Hand controls, PDF p. 149",
+          "quote": "A common hand control product is a push and pull accelerator/brake but there are many configurations. If you are eligible to apply for a car through the Motability Scheme, choice of hand controls and the associated cost implications will also need to be considered. Steering aids (steering balls or grips) are available",
+          "claim": "The push-pull device combines the accelerator and brake controls. Steering aids serve a separate function."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "20808ac6a833245fd34b435cf9b66b50758a20bc707a09efe7b768b3c31776aa",
+        "reviewer": "independent-source-reader",
+        "reason": "Salisbury pairs acceleration and braking on the common push-pull control and lists steering aids separately. Each alternative omits a pedal function in favor of steering or shifting.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.salisbury.nhs.uk/media/dyvjstlj/living-with-a-spinal-cord-injury-salisbury-final-document-2.pdf": "fd3c3308dadacf56bee7ea99bcf175228f4fd0ed0e6626109dcf8d9b55d1948b"
+      }
+    },
+    "COTA-COL-020": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.ihi.org/library/tools/sbar-tool-situation-background-assessment-recommendation",
+          "edition": "Institute for Healthcare Improvement, SBAR Tool",
+          "locator": "SBAR components",
+          "quote": "S = Situation (a concise statement of the problem) B = Background (pertinent and brief information related to the situation) A = Assessment (analysis and considerations of options — what you found/think) R = Recommendation (action requested/recommended — what you want)",
+          "claim": "Assessment conveys the clinician's interpretation. The current problem, relevant history and requested action belong in the other sections."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9e86413bb9b39b8828d7d6a1877d34abbf339d216e10f374ec1dea044e407e18",
+        "reviewer": "independent-source-reader",
+        "reason": "IHI defines Assessment as the clinician's interpretation, here fatigue limiting transfers. The new difficulty is Situation, prior independence is Background and the plan review request is Recommendation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ihi.org/library/tools/sbar-tool-situation-background-assessment-recommendation": "c39e06a03388b3c91c9b783fe55454e98cc9fda595896de1070b1dfb96c98e48"
+      }
+    },
+    "COTA-LAW-015": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nbcot.org/-/media/PDFs/Cert_Exam_Handbook.pdf",
+          "edition": "NBCOT Certification Exam Handbook",
+          "locator": "Code of Conduct, PDF p. 8",
+          "quote": "Principle 3 Certificants shall be accurate, truthful, and complete in any and all communications, direct or indirect, with any client, employer, regulatory agency, or other parties as they relate to their professional work, education, professional credentials, research and contributions to the field of occupational therapy.",
+          "claim": "Principle 3 covers accuracy and completeness when communicating professional qualifications to employers and other parties."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2caf5ef431b2f05d4c4d944b6a04753bcbe8d052ab64b7d7c6c2b761eca845af",
+        "reviewer": "independent-source-reader",
+        "reason": "NBCOT Principle 3 covers truthful reporting of professional credentials to an employer. The other numbered principles concern board submissions, examination integrity and compliance with law.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nbcot.org/-/media/PDFs/Cert_Exam_Handbook.pdf": "65a4bfe546bab2449241885ba2ac4d6db0dfc832ee53e9ce583b36d588d53429"
+      }
+    },
+    "COTA-MOT-009": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://msktc.org/burn/factsheets/Scar-Management",
+          "edition": "MSKTC Scar Management After Burn Injury",
+          "locator": "Pressure garments",
+          "quote": "You and your medical team may decide to use pressure garments. They can decrease itching and protect the skin from injury.",
+          "claim": "Pressure garments may ease itching and help protect the skin from injury."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f7c2cad768cdaacac41e5dde6840a660fe28cce4a38f5669dfe63e62f7d35504",
+        "reviewer": "independent-source-reader",
+        "reason": "MSKTC names relief of itching and protection from injury as pressure garment benefits. Cooling, joint stabilization and strengthening are absent from those scar care benefits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://msktc.org/burn/factsheets/Scar-Management": "78901f0cbaf069dbf7a6551fda326071a0ec619c41fcc3c2bd10c074437d5775"
+      }
+    },
+    "COTA-MOT-011": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations",
+          "edition": "NICE NG236 Stroke rehabilitation in adults",
+          "locator": "Recommendations 1.13.29 and 1.13.30",
+          "quote": "Consider mirror therapy for people with muscle weakness in their upper or lower limbs after a stroke as an adjunct to their rehabilitation programme. [2023] 1.13.30 If provided, start mirror therapy within the first 6 months after a stroke. Sessions should be: around 30 minutes long, held at least 5 times per week over 4 weeks",
+          "claim": "NICE describes sessions of about 30 minutes at least five times weekly for four weeks as an adjunct to stroke rehabilitation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d616b0c4ec8a9e121102c46cb503dc8dacc42fce39678ee66f4b777223a432a9",
+        "reviewer": "independent-source-reader",
+        "reason": "NICE 1.13.30 sets adjunct mirror therapy sessions at about 30 minutes at least five times weekly for four weeks. Fifteen minutes or two weekly sessions miss the specified schedule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations": "4f4496e84e93d569c42567787b400e4bfbf9d25e9d3cad55ddb9dddf0e40c284"
+      }
+    },
+    "COTA-OCC-018": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://childrenandfamilyhealthdevon.nhs.uk/resources/breaking-down-a-task-to-help-learning/",
+          "edition": "Children and Family Health Devon, Breaking down a task to help learning",
+          "locator": "Grading",
+          "quote": "it helps to break the activity down into manageable steps. Occupational Therapist call this ‘grading’. Encourage your child to do the steps that they can do. You can then teach one step at a time",
+          "claim": "Grading can involve teaching one additional step at a time. Here the child takes responsibility for another part of the sequence."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dfb128dbed02f441411488df37308cb71cc5aa29104ea860de44d444c9ce679e",
+        "reviewer": "independent-source-reader",
+        "reason": "The Devon guide describes grading through incremental responsibility for additional steps. The child now closes the sandwich without any stated change to setting, prompt level or equipment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://childrenandfamilyhealthdevon.nhs.uk/resources/breaking-down-a-task-to-help-learning/": "ec42fbda6cbdebdcfb7a366b5b35d3e62ec7331bc3b8672295360e090ff7e435"
+      }
+    },
+    "COTA-OCC-019": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://royalpapworth.nhs.uk/application/files/3117/2780/6540/PI-179-Energy-Conservation-vs3.pdf",
+          "edition": "Royal Papworth Hospital, Energy Conservation",
+          "locator": "Personal care, PDF p. 7",
+          "quote": "Sit whilst washing, showering, shaving, putting on makeup. • Use fitted sheets and duvets. • Use an electric toothbrush/shaver.",
+          "claim": "The guide recommends sitting for grooming and using an electric shaver. Sitting uses less energy than standing."
+        },
+        {
+          "url": "https://royalpapworth.nhs.uk/application/files/3117/2780/6540/PI-179-Energy-Conservation-vs3.pdf",
+          "edition": "Royal Papworth Hospital, Energy Conservation",
+          "locator": "Energy conservation, PDF p. 6",
+          "quote": "Sit rather than stand during activities, if possible. Sitting uses 25% less energy than standing.",
+          "claim": "The guide recommends sitting for grooming and using an electric shaver. Sitting uses less energy than standing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eec4879ddd298c74f5cd83ceaa87a2634a9045ce255330f984044beea70d7e5b",
+        "reviewer": "independent-source-reader",
+        "reason": "Papworth recommends sitting while shaving and using an electric shaver. Standing gives up the posture change, and manual shaving omits the suggested equipment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://royalpapworth.nhs.uk/application/files/3117/2780/6540/PI-179-Energy-Conservation-vs3.pdf": "531c8faf7b70cd79746cfd03e5def52d8450ab07cb0d797d47afd0096eaa7c5b"
+      }
+    },
+    "COTA-OCC-022": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://royalpapworth.nhs.uk/application/files/3117/2780/6540/PI-179-Energy-Conservation-vs3.pdf",
+          "edition": "Royal Papworth Hospital, Energy Conservation",
+          "locator": "Cooking, PDF p. 8",
+          "quote": "Use frozen / pre-prepared veg, or convenience meals if easier. • Make larger portions to freeze for use when you are feeling fatigued or when you are going out later in the day.",
+          "claim": "Prepared vegetables reduce preparation work. Freezing extra servings leaves meals ready for days with less energy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bacc3a862ab99fa7722613c333f44e71e95ca68eb5702e11b842649fb8631e90",
+        "reviewer": "independent-source-reader",
+        "reason": "Papworth suggests prepared vegetables and freezing extra portions for later fatigue. Chopping fresh produce retains the preparation work and cooking servings separately misses the batch strategy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://royalpapworth.nhs.uk/application/files/3117/2780/6540/PI-179-Energy-Conservation-vs3.pdf": "531c8faf7b70cd79746cfd03e5def52d8450ab07cb0d797d47afd0096eaa7c5b"
+      }
+    },
+    "COTA-OCC-023": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://msktc.org/sites/default/files/2025-05/MemoryandModtoSevTBI-508.pdf",
+          "edition": "MSKTC, Memory and Moderate to Severe Traumatic Brain Injury, February 2025",
+          "locator": "Prospective memory, PDF p. 1",
+          "quote": "Prospective memory is “remembering to remember” plans, commitments, and things you need to do in the future",
+          "claim": "Prospective memory helps a person remember to act on future plans. Smartphone schedules and alarms can support this function."
+        },
+        {
+          "url": "https://msktc.org/sites/default/files/2025-05/MemoryandModtoSevTBI-508.pdf",
+          "edition": "MSKTC, Memory and Moderate to Severe Traumatic Brain Injury, February 2025",
+          "locator": "Strategies, PDF p. 3",
+          "quote": "Use “smart devices” like smartphones and smart speakers as (1) alarms to do things on time, (2) reminders to get things done, and (3) schedulers to make and keep track of appointments.",
+          "claim": "Prospective memory helps a person remember to act on future plans. Smartphone schedules and alarms can support this function."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "387340fbb2472cb3504165f22a38a22acf6ac899387b4f94759cc4d1727041a1",
+        "reviewer": "independent-source-reader",
+        "reason": "MSKTC recommends alarms and scheduling to support future intentions in prospective memory. Appointments involve neither practiced motor sequences, general facts nor immediate sensory traces.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://msktc.org/sites/default/files/2025-05/MemoryandModtoSevTBI-508.pdf": "95af5c842e12923740dff5a00566adb51b87e8129d195b97eb8ff138d4c21c03"
+      }
+    },
+    "COTA-OCC-026": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/patients-guide-completing-activities-daily-living-one-hand",
+          "edition": "Royal National Orthopaedic Hospital, Completing activities of daily living with one hand",
+          "locator": "Eating",
+          "quote": "Use a non-slip mat to hold the plate still while you are eating. Use lipped plates or a plate guard to act as a wall to help pick up food.",
+          "claim": "The mat holds the plate in place. A plate guard provides a raised edge to help keep food on the plate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a6147df2a7fb31e07ebd4cc6fc508acac31240e74e4e44141b68c3113526318d",
+        "reviewer": "independent-source-reader",
+        "reason": "RNOH specifies a nonslip mat for a sliding plate and a guard to retain food. Reversing the order swaps their functions, and a cuff assists grip without solving either plate problem.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/patients-guide-completing-activities-daily-living-one-hand": "7db5c7e677145f4745f7777d58a329f281822cf4917881ed58c81e12d3df7314"
+      }
+    },
+    "COTA-OCC-030": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.royalberkshire.nhs.uk/media/h2enatiw/getting-ready-for-planned-revision-total-hip-replacement-surgery_may25.pdf",
+          "edition": "Royal Berkshire NHS, Getting Ready for Planned Revision Total Hip Replacement Surgery, May 2025",
+          "locator": "Bathing, PDF p. 2",
+          "quote": "Long-handled sponge Can be used when washing lower legs or your back. It may be required for any hip revision surgeries due to the hip precautions you need to take.",
+          "claim": "The sponge extends reach for washing. A grabber can help pull up lower garments."
+        },
+        {
+          "url": "https://www.royalberkshire.nhs.uk/media/h2enatiw/getting-ready-for-planned-revision-total-hip-replacement-surgery_may25.pdf",
+          "edition": "Royal Berkshire NHS, Getting Ready for Planned Revision Total Hip Replacement Surgery, May 2025",
+          "locator": "Dressing, PDF p. 3",
+          "quote": "Long-handled grabber (helping hand) Can be used to pick things up from the floor, or to assist with dressing as it can be used as an aid to pull up lower garments.",
+          "claim": "The sponge extends reach for washing. A grabber can help pull up lower garments."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a5ba66b66cadde2f2f9205f3ec8ed0b480997ef8ca68561cd1bdab5b965d7048",
+        "reviewer": "independent-source-reader",
+        "reason": "Royal Berkshire lists the long-handled sponge for lower-leg washing and grabber for pulling up clothes. A wash mitt does not extend reach and the shoehorn assists footwear.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.royalberkshire.nhs.uk/media/h2enatiw/getting-ready-for-planned-revision-total-hip-replacement-surgery_may25.pdf": "4f3a2f436202e438b56527166ca1ccefe014068c0149206ccee52b915be55502"
+      }
+    },
+    "COTA-OCC-036": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know",
+          "edition": "NCCIH Relaxation Techniques: What You Need To Know",
+          "locator": "Guided imagery",
+          "quote": "In guided imagery, you picture objects, scenes, or events that are associated with relaxation or calmness and attempt to produce a similar feeling in your body.",
+          "claim": "Guided imagery evokes a scene associated with calm and encourages the person to experience that sense of relaxation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b43f4ea0b9c8d1cc061cded8bbcf31c4a16d645cee5d6c8b3213c4c119ec8fe2",
+        "reviewer": "independent-source-reader",
+        "reason": "NCCIH associates a relaxing imagined scene with guided imagery. The exercise includes no feedback measurements, systematic muscle contractions or self-suggestions about bodily states.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know": "47339d6e80be2039acbf22062a81e965bb1730688d39ab82398e46208d579554"
+      }
+    },
+    "COTA-OCC-040": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://medlineplus.gov/ency/patientinstructions/000324.htm",
+          "edition": "MedlinePlus Monitoring Your Blood Sugar",
+          "locator": "Glucose meter results",
+          "quote": "If your vision is poor, talking glucose meters are available so that you don't have to read the numbers.",
+          "claim": "A talking meter allows the user to hear the result without having to read the digital display."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "acd0f08a41e1328a7485daecf0c0f769f71e8ba165a06eb6a03024c05932beee",
+        "reviewer": "independent-source-reader",
+        "reason": "MedlinePlus identifies a talking meter for hearing glucose results without reading a display. Contrast, backlighting and larger digits all retain a visual reading requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://medlineplus.gov/ency/patientinstructions/000324.htm": "69c1c40c2050c1116017af7e322e5805ba98c6d235c4b0265dbdf910adbd0a1d"
+      }
+    },
+    "COTA-PRF-010": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://cdn.who.int/media/docs/default-source/classification/icf/icfchecklist.pdf",
+          "edition": "WHO ICF Checklist",
+          "locator": "Body functions, PDF p. 3",
+          "quote": "b710 Mobility of joint b730 Muscle power b735 Muscle tone",
+          "claim": "Muscle power is a body function. Grasping, lifting and dressing are classified as activities."
+        },
+        {
+          "url": "https://cdn.who.int/media/docs/default-source/classification/icf/icfchecklist.pdf",
+          "edition": "WHO ICF Checklist",
+          "locator": "Activities, PDF p. 5",
+          "quote": "d430 Lifting and carrying objects d440 Fine hand use (picking up, grasping) d450 Walking d465 Moving around using equipment (wheelchair, skates, etc.) d470 Using transportation (car, bus, train, plane, etc.) d475 Driving (riding bicycle and motorbike, driving car, etc.) d5. SELF CARE d510 Washing oneself (bathing, drying, washing hands, etc) d520 Caring for body parts (brushing teeth, shaving, grooming, etc.) d530 Toileting d540 Dressing",
+          "claim": "Muscle power is a body function. Grasping, lifting and dressing are classified as activities."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9e4535e6f9612361a151664c1286329d3f309c9f451a1d4081beca2e86213bfd",
+        "reviewer": "independent-source-reader",
+        "reason": "WHO assigns muscle power to body function b730. Fine hand use, lifting and dressing fall under activity codes d440, d430 and d540 respectively.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cdn.who.int/media/docs/default-source/classification/icf/icfchecklist.pdf": "b611bb1a40b2c0af6a2b75e801010f8bed924446ba65d1abe91428012c56b7a9"
+      }
+    },
+    "COTA-PRF-011": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://cdn.who.int/media/docs/default-source/classification/icf/icfchecklist.pdf",
+          "edition": "WHO ICF Checklist",
+          "locator": "Products and technology, PDF p. 7",
+          "quote": "e110 For personal consumption (food, medicines) e115 For personal use in daily living e120 For personal indoor and outdoor mobility and transportation e125 Products for communication e150 Design, construction and building products and technology of buildings for public use e155 Design, construction and building products and technology of buildings for private use",
+          "claim": "The barrier is a fixed feature of the home. The ICF distinguishes the design of private buildings from personal products and the design of public buildings."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1687a186f30e1d68b30c25aa6c73616c47094f594626d75c3308c86dcf557a52",
+        "reviewer": "independent-source-reader",
+        "reason": "Built-in shelving at home is private building design under ICF e155. Public building design, personal consumption and personal mobility categories concern different environments or products.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cdn.who.int/media/docs/default-source/classification/icf/icfchecklist.pdf": "b611bb1a40b2c0af6a2b75e801010f8bed924446ba65d1abe91428012c56b7a9"
+      }
+    },
+    "COTA-SAF-003": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15",
+          "edition": "Cochrane Handbook, Chapter 15",
+          "locator": "Section 15.2.1",
+          "quote": "As to the population, no individual can be entirely matched to the population included in research studies. At the time of decision, there will always be differences between the study population and the person or population to whom the evidence is applied; sometimes these differences are slight, sometimes large. The terms applicability, generalizability, external validity and transferability",
+          "claim": "Applicability concerns how well findings from the study population fit the person or population receiving care."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "079b7e0847d665fb124972a57eb4484e0f01b109e9e9bb8873c4fe0fe84d035c",
+        "reviewer": "independent-source-reader",
+        "reason": "Cochrane links applicability to fit between studied participants and intended recipients of care. This comparison does not test allocation concealment, precision of estimates or repeatability of measurement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15": "664e2348fc14970443cef13e77e2cd4fdff05d30f302a7f9377966877635ab64"
+      }
+    }
+  }
+}

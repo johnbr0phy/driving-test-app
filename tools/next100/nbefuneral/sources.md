@@ -333,3 +333,37 @@ JP 4-06, FM 4-20.64, ATP 4-46, the Marine Corps ministry handbooks, the Tennesse
 Carolina preneed pages, the Dodge article on long-term embalming and the Wikiversity page (opened,
 but an unfinished draft, so not used). Exam-prep sites and flashcards in the search results were
 not opened.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-part453.pdf
+
+https://legislature.maine.gov/statutes/22/title22sec2843.pdf
+
+https://www.govinfo.gov/content/pkg/FR-2020-07-15/pdf/2020-12931.pdf
+
+- 16 CFR Part 453, Funeral Industry Practices, 2026 edition, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-part453.pdf
+  NBEFS-FAD-001, NBEFS-MKT-003, NBEFS-MKT-004
+
+- Maine Revised Statutes Title 22, section 2843, 2026, read 2026-12-21. https://legislature.maine.gov/statutes/22/title22sec2843.pdf
+  NBEFS-FAD-014
+
+- Maryland Office of Cemetery Oversight, Tips for Consumers, read 2026-12-21. https://labor.maryland.gov/license/cem/cemtips.shtml
+  NBEFS-CEM-014
+
+- NCI Grief, Bereavement, and Coping With Loss, health professional PDQ, read 2026-12-21. https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-hp-pdq
+  NBEFS-COU-006, NBEFS-COU-012
+
+- CDC final rule on importation of human remains, 85 FR 42732, July 15, 2020, read 2026-12-21. https://www.govinfo.gov/content/pkg/FR-2020-07-15/pdf/2020-12931.pdf
+  NBEFS-FAD-032
+
+- OpenStax Anatomy and Physiology 2e, read 2026-12-21. https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull
+  NBEFS-RES-005
+
+- OpenStax Anatomy and Physiology 2e, read 2026-12-21. https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back
+  NBEFS-RES-015
+
+- OpenStax Anatomy and Physiology 2e, read 2026-12-21. https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin
+  NBEFS-SCI-015

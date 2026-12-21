@@ -1,0 +1,321 @@
+{
+  "bank": "data/arrt-mammography-questions.json",
+  "sources": "tools/next100/arrtmammo/sources.md",
+  "items": {
+    "ARRTMAMMO-PRC-018": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://acsearch.acr.org/list/GetAppendix?TopicId=396&TopicName=Breast+Imaging+During+Pregnancy",
+          "edition": "ACR Appropriateness Criteria, Breast Imaging During Pregnancy",
+          "locator": "Variant 10, mammography diagnostic",
+          "quote": "Variant 10: Pregnant female. Palpable breast mass. US findings are probably benign. Next imaging study. Procedure Appropriateness Category SOE Adult RRL Peds RRL Rating Median Final Tabulations 1 2 3 4 5 6 7 8 9 US breast Usually appropriate Limited References O 0 mSv O 0 mSv [ped] 9 9 0 0 1 0 0 1 2 1 10 References Study Quality 2 (32755376) 4 7 (23345353) 4 28 (32816258) 4 US axilla Usually not appropriate Expert Consensus O 0 mSv O 0 mSv [ped] 1 1 13 1 0 0 1 0 0 0 0 Digital breast tomosynthesis diagnostic Usually not appropriate Limited References ☢☢ 0.1-1mSv 1 1 8 2 2 1 0 2 0 0 0 References Study Quality 2 (32755376) 4 3 (37708073) 4 8 (30392595) 4 23 (34798561) 4 Mammography diagnostic Usually not appropriate",
+          "claim": "ACR rates diagnostic mammography as usually appropriate after suspicious findings and usually not appropriate after probably benign findings."
+        },
+        {
+          "url": "https://acsearch.acr.org/list/GetAppendix?TopicId=396&TopicName=Breast+Imaging+During+Pregnancy",
+          "edition": "ACR Appropriateness Criteria, Breast Imaging During Pregnancy",
+          "locator": "Variant 11, mammography diagnostic",
+          "quote": "Variant 11: Pregnant female. Palpable breast mass. US findings are suspicious or highly suggestive of malignancy. Next imaging study. Procedure Appropriateness Category SOE Adult RRL Peds RRL Rating Median Final Tabulations 1 2 3 4 5 6 7 8 9 US axilla Usually appropriate Expert Consensus O 0 mSv O 0 mSv [ped] 9 9 0 0 0 0 0 2 2 3 8 US breast Usually appropriate Limited References O 0 mSv O 0 mSv [ped] 8 8 1 0 0 0 3 1 1 2 7 References Study Quality 2 (32755376) 4 7 (23345353) 4 Digital breast tomosynthesis diagnostic Usually appropriate Limited References ☢☢ 0.1-1mSv 9 9 0 0 0 0 0 1 1 3 10 References Study Quality 2 (32755376) 4 3 (37708073) 4 8 (30392595) 4 23 (34798561) 4 Mammography diagnostic Usually appropriate",
+          "claim": "ACR rates diagnostic mammography as usually appropriate after suspicious findings and usually not appropriate after probably benign findings."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5edb7f4418eb203ed2e7ce69e9409f1371d69add512fac138a3e261bc92805bf",
+        "reviewer": "independent-source-reader",
+        "reason": "ACR variant 11 recommends diagnostic mammography after suspicious ultrasound findings. Variant 10 rates the same examination usually inappropriate for probably benign findings, ruling out that assessment, either and neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://acsearch.acr.org/list/GetAppendix?TopicId=396&TopicName=Breast+Imaging+During+Pregnancy": "d4311715a22d0d9a82a0f68b3ffbb3141a6366d837bfd35b2bb5ecd2e4c2381d"
+      }
+    },
+    "ARRTMAMMO-PCR-002": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.radiologyinfo.org/en/info/mammo",
+          "edition": "RadiologyInfo, Mammography",
+          "locator": "How should I prepare?",
+          "quote": "Do not wear deodorant, talcum powder or lotion under your arms or on your breasts on the day of the exam. These can appear on the mammogram as calcium spots.",
+          "claim": "These products can leave marks that resemble calcium deposits, so patients should avoid applying them in this area on exam day."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eabbca300d8d95342d26a2fa4ff08f0c340b08c4356e9149fba55297cb668e03",
+        "reviewer": "independent-source-reader",
+        "reason": "RadiologyInfo explains that axillary powder or deodorant can mimic calcium spots. Enlarged nodes, architectural changes and thickened skin have different appearances.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.radiologyinfo.org/en/info/mammo": "aafaeb6daafef3460a8f32cb6e648c062bae2dab862970b5b91db329bd5a074c"
+      }
+    },
+    "ARRTMAMMO-POS-009": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://learningnetworksupport.acr.org/support/solutions/articles/11000115257",
+          "edition": "ACR Mammography Positioning Review Guidelines Table, 2024",
+          "locator": "Minor criteria, CC exaggeration",
+          "quote": "CC: Exaggeration No exaggeration. Nipple is midline/centered on image Nipple is slightly lateral or medial to midline with no loss of lateral or medial posterior tissue Excessive exaggeration; nipple is lateral or medial to midline with loss of lateral or medial posterior tissue",
+          "claim": "The project rates marked nipple displacement with loss of lateral or medial posterior tissue as excessive exaggeration. A slight offset with full coverage partially meets the criterion."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ddd46f0679aa196a875028d92cd7d5f6678e2eaeb7a1f36bd2aaf7a28cd42007",
+        "reviewer": "independent-source-reader",
+        "reason": "The ACR scale fails off-center positioning with posterior tissue loss. A small offset with full coverage partially meets the standard and centered examples lack the displacement criterion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learningnetworksupport.acr.org/support/solutions/articles/11000115257": "538426e1ae63c759e197001bf2f66779ce5afcaec78782d9f5c4550907219051"
+      }
+    },
+    "ARRTMAMMO-POS-023": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://geiselmed.dartmouth.edu/radiology/divisions/clinical-divisions/breast/views-for-diagnostic-mammography/",
+          "edition": "Dartmouth Geisel School of Medicine, Views for Diagnostic Mammography",
+          "locator": "Diagnostic views",
+          "quote": "Rolled views: the top of the breast is rolled relative to the bottom to spread out the tissues and provide localization for images only seen in one plane.",
+          "claim": "Moving the upper half across the lower half spreads overlapping tissue for localization."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1a69c2b0911e5070735ce1e1678f786b004737e9277cd0e670c0a8a9fb17d8c7",
+        "reviewer": "independent-source-reader",
+        "reason": "Dartmouth describes moving the upper breast relative to the lower part to separate overlapping tissues. Whole-breast translation in either direction and drawing the medial half toward the nipple lack this relative movement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://geiselmed.dartmouth.edu/radiology/divisions/clinical-divisions/breast/views-for-diagnostic-mammography/": "b752344936f23bfc1893236addd3baa7abeaf84a30696a7d3cdaf1525f207b3d"
+      }
+    },
+    "ARRTMAMMO-POS-024": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/screening-mammogram/breast-lesion-localization",
+          "edition": "UCLA Health, Breast Lesion Localization",
+          "locator": "Figure 6, rolled CC",
+          "quote": "If the superior half of the breast is rolled medially (medially rolled CC view), the lesion will be more medial in the breast when compared to its position on the true CC view if it is located in the superior half of the breast. Alternatively, if the lesion is in the inferior half of the breast, the lesion will be more lateral in the breast in the medially rolled CC view when compared to its position on the true CC view (Figure 6)",
+          "claim": "The superior finding follows the medial movement of the upper breast. The inferior finding moves laterally."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a6efa140a1c44d477d151473e9dc6f6619f395755496eebb1bf7e979f746bae",
+        "reviewer": "independent-source-reader",
+        "reason": "UCLA Figure 6 shows superior tissue moving medially and inferior tissue laterally in the medial roll. Reversing the pair or moving both findings in one direction conflicts with the figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/screening-mammogram/breast-lesion-localization": "169c1d23ffd8c844f4906c2536deeac76f3676e8df3f3c9ee0c5348db58a6932"
+      }
+    },
+    "ARRTMAMMO-POS-026": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://geiselmed.dartmouth.edu/radiology/divisions/clinical-divisions/breast/views-for-diagnostic-mammography/",
+          "edition": "Dartmouth Geisel School of Medicine, Views for Diagnostic Mammography",
+          "locator": "Diagnostic views",
+          "quote": "Extended CC view (XCC): to see axillary or far lateral tissue",
+          "claim": "The XCC view extends coverage to tissue near the axilla or far lateral breast."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a02fcd78e55c9c3de2f845bd3ca941df1038dd15dba035e13ab52ddbb3ae254c",
+        "reviewer": "independent-source-reader",
+        "reason": "The Dartmouth XCC description specifies axillary and far lateral tissue. The far medial, nipple skin and inferior subareolar targets are outside this extra coverage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://geiselmed.dartmouth.edu/radiology/divisions/clinical-divisions/breast/views-for-diagnostic-mammography/": "b752344936f23bfc1893236addd3baa7abeaf84a30696a7d3cdaf1525f207b3d"
+      }
+    },
+    "ARRTMAMMO-POS-044": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://geiselmed.dartmouth.edu/radiology/divisions/clinical-divisions/breast/views-for-diagnostic-mammography/",
+          "edition": "Dartmouth Geisel School of Medicine, Views for Diagnostic Mammography",
+          "locator": "Diagnostic views",
+          "quote": "Magnification views (Mag): small area or whole breast. Increases fine detail but is more susceptible to motion. Obtained by increasing distance from breast to receptor plate. Use for visualizing calcifications and margins of small masses.",
+          "claim": "Increasing the breast-to-receptor distance magnifies the image. This helps assess calcifications and the margins of small masses."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "61d00f19f3a9ef63c6e2b2ab9b6e284edf81c2b14899c168db9fb38325938aad",
+        "reviewer": "independent-source-reader",
+        "reason": "Dartmouth uses increased receptor distance for magnification to show small margins or calcifications. Spot compression, tangential positioning and cleavage views serve other purposes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://geiselmed.dartmouth.edu/radiology/divisions/clinical-divisions/breast/views-for-diagnostic-mammography/": "b752344936f23bfc1893236addd3baa7abeaf84a30696a7d3cdaf1525f207b3d"
+      }
+    },
+    "ARRTMAMMO-PRC-009": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://dicom.nema.org/medical/Dicom/2017b/output/chtml/part03/sect_C.8.11.7.html",
+          "edition": "DICOM PS3.3 2017b, Information Object Definitions",
+          "locator": "C.8.11.7, Mammography image module",
+          "quote": "PREFIRE_MINUS The paired image obtained with the X-Ray source angle decreased from the scout position, with the biopsy needle in position prior to needle deployment. …PRF- PREFIRE_PLUS The paired image obtained with the X-Ray source angle increased from the scout position, with the biopsy needle in position prior to needle deployment. …PRF+",
+          "claim": "The two prefire images show the needle in place before deployment, with the x-ray source at angles on either side of the scout position."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7e43b1301cbb5562f1d528be5d076b62626dfb27b95b4a89c65fc00e57b0571a",
+        "reviewer": "independent-source-reader",
+        "reason": "DICOM identifies the two PRF angles with a positioned needle before deployment. The other stages occur before insertion, after deployment or after removal, each inconsistent with PRF.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://dicom.nema.org/medical/Dicom/2017b/output/chtml/part03/sect_C.8.11.7.html": "bab03b2075c1f544c70fe659970ae85daadf7d1fe582ddd90f93e98d74476787"
+      }
+    },
+    "ARRTMAMMO-PTH-023": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.cancer.gov/types/breast/breast-changes/understanding-breast-changes.pdf",
+          "edition": "NCI Understanding Breast Changes and Conditions, NIH 24-3536, August 2024",
+          "locator": "Intraductal breast papilloma, PDF p. 17",
+          "quote": "Intraductal breast papilloma (also called intraductal papilloma): A breast condition that causes wartlike growths in the breast duct. ● Single intraductal papillomas are usually close to the nipple and may cause a lump, pain, and clear or bloody discharge. They do not increase your risk of breast cancer. ● Multiple intraductal papillomas may not be felt or cause nipple discharge. They are smaller and often found farther away from the nipple than single intraductal breast papillomas.",
+          "claim": "A single intraductal papilloma is usually near the nipple and may cause discharge. Multiple papillomas are often farther from the nipple."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "11d1f93eac492174b5dc7a242f6d5432c06436c4167c9ae0c1e1494b448f5e39",
+        "reviewer": "independent-source-reader",
+        "reason": "NCI page 17 links solitary intraductal papilloma close to the nipple with clear or bloody discharge and places multiple lesions farther away. It does not give this combination for radial scar, oil cyst or hamartoma.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cancer.gov/types/breast/breast-changes/understanding-breast-changes.pdf": "5d481a33877cf60d9296807adcd3d1e66aee9401143d81ec1f3e1e16b99fa6a8"
+      }
+    },
+    "ARRTMAMMO-QAC-014": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/21/900.12",
+          "edition": "21 CFR 900.12, Quality standards",
+          "locator": "Paragraph (d)(1)(iv)",
+          "quote": "Responsibility for all individual tasks within the quality assurance program not assigned to the lead interpreting physician or the medical physicist shall be assigned to a quality control technologist(s). The tasks are to be performed by the quality control technologist or by other personnel qualified to perform the tasks. When other personnel are utilized for these tasks, the quality control technologist shall ensure that the tasks are completed in such a way as to meet the requirements of paragraph (e) of this section.",
+          "claim": "The quality control technologist retains responsibility for ensuring compliance when another qualified person performs the work."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "860128066b1acb2cbaff8b0daa801c5c680586903ce8343fc1b671e7768ce25b",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 900.12(d)(1)(iv) requires the quality control technologist to ensure delegated checks comply with (e). Duties of the lead physician and physicist are excluded, and the audit physician is not assigned oversight here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/21/900.12": "4f1d9827699f731b5f0f5d3dfadd754c7af06d74180257311430964a39d96448"
+      }
+    },
+    "ARRTMAMMO-QAC-024": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Accreditation/Resources/DMQC-FAQs.pdf",
+          "edition": "ACR Digital Mammography QC Manual FAQs, May 2024",
+          "locator": "Optional Repeat Analysis, PDF p. 13",
+          "quote": "Count of the total # of exposures made during the evaluation period • % repeats during the same period: (# Repeat Exposures/Total # Exposures)*100",
+          "claim": "The numerator counts repeat exposures. Divide by all exposures during the same period and multiply by 100."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c05734061241d2c21304cb987dbe694ec0ff34be1c8b85b2fd95c175d60cd04a",
+        "reviewer": "independent-source-reader",
+        "reason": "ACR divides repeat exposures by all exposures for the period before expressing a percentage. Accepted images exclude rejects and the patient and examination counts measure different units.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Accreditation/Resources/DMQC-FAQs.pdf": "86c036c15315222b7f6f091dfba738f11276ac2435b5ee924a5bc889e013bcf0"
+      }
+    }
+  }
+}

@@ -35,6 +35,16 @@ class Unreachable(ValueError):
     """The source could not be fetched. Nothing about the quote was checked."""
 
 
+# Bot-check pages that some sites serve to CI runners in place of the document.
+# A short page with one of these phrases is the site's gate, not the source.
+_CHALLENGE = re.compile(r"request is being verified|checking your browser|verify you are human"
+                        r"|just a moment\.\.\.|attention required!? \| cloudflare", re.IGNORECASE)
+
+
+def _challenge(text):
+    return len(text) < 1000 and _CHALLENGE.search(text) is not None
+
+
 def _transient(error):
     if isinstance(error, (OSError, http.client.HTTPException)):
         return True
@@ -297,6 +307,8 @@ class Sources:
                     text = normalize(source.extract(body, parts))
                 else:
                     text = normalize(_extract(body, kind, charset))
+                if _challenge(text):
+                    raise Unreachable("source served a bot check")
                 if not text:
                     raise ValueError("empty source text")
                 # Different Poppler releases can order the same page differently.
@@ -310,7 +322,7 @@ class Sources:
                 return text, fingerprint
             except (OSError, http.client.HTTPException, ValueError, LookupError, AssertionError) as error:
                 message = f"cannot verify source on {host} ({error})"
-                kind = Unreachable if fetching and _transient(error) else ValueError
+                kind = Unreachable if isinstance(error, Unreachable) or (fetching and _transient(error)) else ValueError
                 with self.cache_lock:
                     self.failures[url] = kind, message
                 raise kind(message) from error

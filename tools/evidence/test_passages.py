@@ -204,6 +204,15 @@ class PassagesTest(unittest.TestCase):
                 passages.Sources().verify(URL, QUOTE)
             self.assertNotIsInstance(caught.exception, passages.Unreachable)
 
+    def test_bot_check_page_is_unreachable_not_a_missing_quote(self):
+        page = b"<html><body><div>Loader</div><p>Please wait while your request is being verified...</p></body></html>"
+        self.get.side_effect = [response(page)]
+        with self.assertRaises(passages.Unreachable):
+            passages.Sources().verify(URL, QUOTE)
+        long_page = page.replace(b"</p>", b" " + QUOTE.encode() * 40 + b"</p>")
+        self.get.side_effect = [response(long_page)]
+        passages.Sources().verify(URL, QUOTE)  # a real page that mentions the phrase still counts
+
     def test_invalid_downloads(self):
         with patch.object(passages, "MAX_BYTES", 64):
             truncated = response(QUOTE.encode())

@@ -4,6 +4,7 @@ import { useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 import { useLandingLayoutTest } from "@/hooks/useLandingLayoutTest";
+import { rememberFirstQuestion } from "./FirstQuestionStep";
 import { LANDING_LAYOUT_SCRIPT } from "@/lib/landingLayoutTest";
 import { answerFirstCopy, landingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
 import "./landingAnswerFirst.css";
@@ -242,6 +243,7 @@ export function ExamLandingHeroClient({
   // "Start practicing" into "Go to Dashboard" and shift the page while the
   // visitor reads. Hold the label it had when they answered.
   const [heldLabel, setHeldLabel] = useState<string | null>(null);
+  const [continueToDashboard, setContinueToDashboard] = useState(false);
   const label = heldLabel ?? (hasSession ? copy.dashboard : copy.start);
 
   // Answering the card counts as starting the exam, so next visit gets "Go to
@@ -251,7 +253,10 @@ export function ExamLandingHeroClient({
   const layoutMarker = useRef<HTMLScriptElement>(null);
   const recordAnswer = useLandingLayoutTest(layoutMarker, !!tryQuestion && !returning, loading);
   const hold = () => {
-    recordAnswer();
+    if (recordAnswer() && tryQuestion) {
+      rememberFirstQuestion(tryQuestion);
+      setContinueToDashboard(true);
+    }
     setHeldLabel((h) => h ?? label);
     const id = tryQuestion?.examId ?? getExamByPath(dashboardHref)?.id;
     if (id) markExamStarted(id);
@@ -304,9 +309,10 @@ export function ExamLandingHeroClient({
           aria-hidden
           style={{ "--portrait": `url("${first?.mascot}")` } as CSSProperties}
         />
-        <p className="answer-first landing-invite">{heldLabel ? prompt.explanation : prompt.instruction}</p>
+        {!continueToDashboard && <p className="answer-first landing-invite">{heldLabel ? prompt.explanation : prompt.instruction}</p>}
         <div className="landing-try-start flex flex-col items-center gap-3">{startPill(!tryQuestion.v2)}</div>
-        <LandingTryQuestion q={tryQuestion} rich={tryRich} lang={lang} onAnswer={hold} first={first} />
+        <LandingTryQuestion q={tryQuestion} rich={tryRich} lang={lang} onAnswer={hold} first={first}
+          continueHref={continueToDashboard ? dashboardHref : undefined} />
         <a href={first?.facts} className="answer-first landing-explore">
           {prompt.explore} <ChevronDown size={17} aria-hidden />
         </a>

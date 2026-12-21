@@ -3,7 +3,7 @@ import { isInternalBrowser } from "@/lib/internal";
 import { checkoutMeasurementAllowed } from "@/lib/checkoutEligibility";
 import { isBotUserAgent, isCrawlerBrowser } from "@/lib/botUserAgent";
 import { inClassOnThisBrowser, isChildPath } from "@/lib/privacyRegion";
-import { isLayoutGroup, layoutCohort, layoutPreview, LAYOUT_RETURNS, LAYOUT_WINDOW_MS, type LayoutArm, type LayoutGroup, type LayoutReturnKey } from "@/lib/landingLayoutTest";
+import { isDashboardGroup, isLayoutGroup, layoutCohort, layoutPreview, LAYOUT_RETURNS, LAYOUT_SEEN, LAYOUT_WINDOW_MS, type LayoutArm, type LayoutGroup, type LayoutReturnKey } from "@/lib/landingLayoutTest";
 
 // ─── Visitor funnel ──────────────────────────────────────────────────────────
 // The account funnel on the /admin Growth tab starts at "Created an account", so it can't
@@ -191,7 +191,6 @@ export function trackFunnelSignup() {
 
 // Anonymous layout comparison. No identifier, question, path or grade is
 // attached to its counters. Like the rest of this funnel, opt-outs never count.
-const LAYOUT_SEEN = "tigertest-answer-first-1:seen";
 type Exposure = { group: LayoutGroup; at: number };
 export type LayoutAnswerExposure = Exposure & { ready?: Promise<void> };
 let restoring: LayoutAnswerExposure | undefined;
@@ -201,7 +200,7 @@ function layoutEligible() {
     !layoutPreview() && !isChildPath(location.pathname) && !inClassOnThisBrowser(true);
 }
 
-type SeenRecord = Exposure & { activity?: boolean; returns?: boolean } & Partial<Record<LayoutReturnKey, boolean>>;
+type SeenRecord = Exposure & { activity?: boolean; returns?: boolean; completed?: boolean } & Partial<Record<LayoutReturnKey, boolean>>;
 
 function layoutExposure(): SeenRecord | undefined {
   try {
@@ -273,6 +272,18 @@ export function beginLandingComparison(arm: LayoutArm, loading: boolean) {
   } catch { /* Unavailable storage must never stop practice. */ }
 }
 
+// One newly mastered training part or drill per browser. Never count a
+// dashboard visit, a single correct answer or reopening a finished set.
+export async function trackLayoutCompletion() {
+  try {
+    if (restoring) await restoring.ready;
+    const seen = layoutOutcome();
+    if (!seen?.activity || seen.completed || !isDashboardGroup(seen.group)) return;
+    localStorage.setItem(LAYOUT_SEEN, JSON.stringify({ ...seen, completed: true }));
+    await post({ step: "layout_completed", layout: seen.group });
+  } catch { /* Analytics must never stop practice. */ }
+}
+
 /**
  * Did this enrolled browser come back? Runs on every page view and when a tab
  * becomes visible again, signed in or not, and reports each return window
@@ -295,6 +306,7 @@ export function trackLayoutReturn() {
 
 type PostBody = { step: FunnelStep; card?: boolean; visitDay?: string; triedFirst?: boolean; source?: VisitSource; deep?: boolean; landing?: string }
   | { step: "layout_shown"; layout: LayoutGroup; activity: true; card?: boolean; answered?: boolean; dashboard?: boolean; returns: true; cohort: string }
+  | { step: "layout_completed"; layout: LayoutGroup }
   | { step: "layout_return"; layout: LayoutGroup; cohort: string; back: LayoutReturnKey[] };
 
 async function post(body: PostBody) {

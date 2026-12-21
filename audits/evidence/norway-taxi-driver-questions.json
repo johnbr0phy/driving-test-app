@@ -1,0 +1,216 @@
+{
+  "bank": "data/norway-taxi-driver-questions.json",
+  "sources": "tools/next100/nodrosje/sources.md",
+  "items": {
+    "NODRO-SER-019": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.datatilsynet.no/rettigheter-og-plikter/personopplysninger/",
+          "edition": "Datatilsynet, Hva er en personopplysning?",
+          "locator": "Særlige kategorier",
+          "quote": "Dette er: opplysninger om rase eller etnisk opprinnelse opplysninger om politisk oppfatning opplysninger om religiøs tro opplysninger om filosofisk overbevisning opplysninger om fagforeningsmedlemskap genetiske opplysninger opplysninger om biometri når det brukes for å identifisere deg helseopplysninger opplysninger om seksuelle forhold opplysninger om seksuell legning",
+          "claim": "En diagnose er en helseopplysning. Navnet i seg selv er ikke blant de særlige kategoriene."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "870b72ee5fb81933e7e5aeccbda306e7cb2ba6ffd8f86075f2d84e0bf7b1eb5b",
+        "reviewer": "independent-jb-review",
+        "reason": "Datatilsynet includes health data, which the diagnosis conveys. A name alone is an identifier outside that list, leaving the diagnosis alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.datatilsynet.no/rettigheter-og-plikter/personopplysninger/": "330f802fd44fa427b443660b5c9934349198965398419edd35196bad6c7bcb74"
+      }
+    },
+    "NODRO-SER-021": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.datatilsynet.no/rettigheter-og-plikter/personopplysninger/",
+          "edition": "Datatilsynet, Hva er en personopplysning?",
+          "locator": "Særlige kategorier",
+          "quote": "Dette er: opplysninger om rase eller etnisk opprinnelse opplysninger om politisk oppfatning opplysninger om religiøs tro opplysninger om filosofisk overbevisning opplysninger om fagforeningsmedlemskap genetiske opplysninger opplysninger om biometri når det brukes for å identifisere deg helseopplysninger opplysninger om seksuelle forhold opplysninger om seksuell legning",
+          "claim": "Hjemmeadressen alene er en vanlig personopplysning. Politisk oppfatning, religiøs tro og fagforeningsmedlemskap er særlige kategorier."
+        },
+        {
+          "url": "https://www.datatilsynet.no/rettigheter-og-plikter/personopplysninger/",
+          "edition": "Datatilsynet, Hva er en personopplysning?",
+          "locator": "Indirekte identifisering",
+          "quote": "postadresse uten navnet ditt eller andre åpenbare kjennetegn",
+          "claim": "Hjemmeadressen alene er en vanlig personopplysning. Politisk oppfatning, religiøs tro og fagforeningsmedlemskap er særlige kategorier."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0658097c094f95626da375e582f3ad4dc36510617d09c317a635136584077993",
+        "reviewer": "independent-jb-review",
+        "reason": "The authority lists political views, religion and union membership. The postal address is a normal identifier without those special characteristics.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.datatilsynet.no/rettigheter-og-plikter/personopplysninger/": "330f802fd44fa427b443660b5c9934349198965398419edd35196bad6c7bcb74"
+      }
+    },
+    "NODRO-SER-022": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ndla.no/r/kommunikasjon-og-samhandling-hs-hes-vg2/kjennetegn-pa-god-helseservice/4acd505118",
+          "edition": "NDLA, Kjennetegn på god helseservice",
+          "locator": "Periferiservice",
+          "quote": "Periferiservice omfatter servicen som tilbys før selve behandlinga eller tjenesten starter. Det er spesielt viktig at periferiservicen sikrer god tilgjengelighet – dette innebærer lange nok åpningstider, korte ventetider både på telefon og i venterom",
+          "claim": "Periferiservice gjelder tilgjengeligheten før selve tjenesten starter. Ventetid på telefonen er et eksempel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2919351ae48d2615eddd6f2dc25f654304e8a7e88bafe87ae93c802a589ef0c7",
+        "reviewer": "independent-jb-review",
+        "reason": "NDLA explicitly places telephone waits in accessibility before delivery, termed periferiservice. This rules out the core trip, post-service and the system label.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ndla.no/r/kommunikasjon-og-samhandling-hs-hes-vg2/kjennetegn-pa-god-helseservice/4acd505118": "d78efce1dd4b5a290e44aa2e396daf538cb65e65c4de29dc1e553ea743d33142"
+      }
+    },
+    "NODRO-SER-030": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ndla.no/nb/r/kommunikasjon-og-samhandling-hs-hsf-vg1/ikke-verbal-kommunikasjon/20d1e7d962",
+          "edition": "NDLA, Ikke-verbal kommunikasjon",
+          "locator": "Innledning",
+          "quote": "Ikke-verbal kommunikasjon er det vi formidler uten å bruke ord.",
+          "claim": "Hvordan stemmen brukes, blant annet hvor raskt man snakker, hører til ikke-verbal kommunikasjon. Ordvalget gjelder det verbale innholdet."
+        },
+        {
+          "url": "https://ndla.no/nb/r/kommunikasjon-og-samhandling-hs-hsf-vg1/ikke-verbal-kommunikasjon/20d1e7d962",
+          "edition": "NDLA, Ikke-verbal kommunikasjon",
+          "locator": "Stemmen",
+          "quote": "Vi kan variere bruken av stemmen på mange måter for å understreke budskapet vi ønsker å få fram. Vi kan variere styrke (sterk/svak) tonefall (stigende/synkende) tempo (raskt/sakte) pauser (korte/lange)",
+          "claim": "Hvordan stemmen brukes, blant annet hvor raskt man snakker, hører til ikke-verbal kommunikasjon. Ordvalget gjelder det verbale innholdet."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e24e9295cc2b25dd737caac1840a5f645e583b47a137b83b77f568f6c575e80",
+        "reviewer": "independent-jb-review",
+        "reason": "NDLA places tempo under use of the voice to convey meaning without words. Lexical choice is verbal, excluding the combinations involving both or neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ndla.no/nb/r/kommunikasjon-og-samhandling-hs-hsf-vg1/ikke-verbal-kommunikasjon/20d1e7d962": "e321a769f4f3a63c2f710e129b2e4ebc0e9015002da13c9937ec2b3d183c9b2a"
+      }
+    },
+    "NODRO-SER-034": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-assistance-vehicles-ecall/index_en.htm",
+          "edition": "EU, Your Europe, eCall 112-based emergency assistance",
+          "locator": "How eCall works",
+          "quote": "a minimum set of data is automatically transmitted (your exact location, the time of the accident, your vehicle's identification number and direction of travel).",
+          "claim": "Systemet sender blant annet bilens posisjon og kjøreretning. Fart og bremselengde inngår ikke i den faste listen."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9563e93d1f3e1be7cd5f6f0638bcd9005b5393c796b5164cbb00e30b62a04561",
+        "reviewer": "independent-jb-review",
+        "reason": "The EU minimum eCall list contains position and direction, with time and vehicle ID. Speed, applicable limit and braking distance are absent, excluding each alternative pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-assistance-vehicles-ecall/index_en.htm": "3ed8f0845ee756352d77dfd33532fe8db315430dab14a2d30e06d8ca9da58077"
+      }
+    },
+    "NODRO-SIK-031": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://lovdata.no/dokument/SF/forskrift/1990-01-25-92",
+          "edition": "Forskrift om bruk av kjøretøy",
+          "locator": "§ 3-4, sykkeltransport",
+          "quote": "Dersom sykkelen skjuler bilens lys eller kjennemerke skal det brukes lysbjelke merket med bokstav- og tallkombinasjon som viser motorvognens identitet. Lysbjelken skal ha baklys, stopplys, retningssignallys samt refleks.",
+          "claim": "Også når bare kjennemerket skjules, kreves en lysbjelke med bilens bokstav- og tallkombinasjon."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a8fea4d869432d2cb75330ace38d3f76484b1750f265da7d6056753a1d9c6090",
+        "reviewer": "independent-jb-review",
+        "reason": "The Norwegian regulation uses lights OR plate as triggers. A marked light bar is required for the plate alone too. A plain sign, reflector substitution or window copy omits a requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://lovdata.no/dokument/SF/forskrift/1990-01-25-92": "36add7bc087ffb25c17b02ebc5be21f37aef392cd9a5da3ac6cfc03f3e0b3fe3"
+      }
+    },
+    "NODRO-TRA-008": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://lovdata.no/dokument/SF/forskrift/1986-03-21-747",
+          "edition": "Trafikkreglene",
+          "locator": "§ 15 nr. 4",
+          "quote": "4. Parkeringslys skal være tent under stans eller parkering på veg når lys- eller siktforholdene gjør det påkrevd for å gjøre kjøretøyet synlig for annen trafikant. Fjernlys eller nærlys må ikke være tent under stans eller parkering som nevnt i første ledd.",
+          "claim": "Parkeringslyset skal være tent. Nærlyset må ikke være tent når bilen er parkert eller har stanset slik."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aa2f2d451f8f1cb824f2b2094367a5ab40d5d3a74ccc4990c01cb4872c42d5b8",
+        "reviewer": "independent-jb-review",
+        "reason": "Section 15(4) requires parking lights when stopped and visibility requires illumination. It bars main and dipped beams in this case and does not prescribe fog lights.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://lovdata.no/dokument/SF/forskrift/1986-03-21-747": "990ae168071e8e04e823ad25aeee574f02294dec7278ab68c73b7bee04d93809"
+      }
+    }
+  }
+}

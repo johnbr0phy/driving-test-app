@@ -120,3 +120,33 @@ position stand (sfu.ca PDF), NSCA Strength and Conditioning Professional Standar
   on Standard 4.4 (legal advisors or risk managers before service, repair or destruction) and
   Guideline 7.1 (illegal conduct reported immediately to a supervisor, compliance department and/or
   general counsel), both re-read word for word.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf
+
+https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers
+
+https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception
+
+https://www.usada.org/wp-content/uploads/2026-Clean-Sport-Handbook_v2.pdf
+
+- ACSM Progression Models in Resistance Training for Healthy Adults, 2009, read 2026-12-21. https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf
+  NSCACS-PRD-005, NSCACS-PRD-023
+
+- OpenStax Anatomy and Physiology 2e, read 2026-12-21. https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers
+  NSCACS-EXS-010
+
+- OpenStax Anatomy and Physiology 2e, read 2026-12-21. https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception
+  NSCACS-EXS-018
+
+- NSCA Youth Resistance Training, updated position statement, 2009, read 2026-12-21. https://www.nsca.com/globalassets/about/position-statements/position_stand_youth_resistance_training---2009.pdf
+  NSCACS-IMP-014, NSCACS-TEC-006
+
+- USADA Clean Sport Handbook 2026, read 2026-12-21. https://www.usada.org/wp-content/uploads/2026-Clean-Sport-Handbook_v2.pdf
+  NSCACS-NUT-010
+
+- NSCA Strength and Conditioning Professional Standards and Guidelines, December 2017, read 2026-12-21. https://www.nsca.com/globalassets/education/nsca_strength_and_conditioning_professional_standards_and_guidelines.pdf
+  NSCACS-TEC-001

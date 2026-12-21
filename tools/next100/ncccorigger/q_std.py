@@ -1,10 +1,10 @@
 CAT = "ncrigStandards"; SEG = "STD"
 Q = [
 # signal person qualification
-("Under OSHA's crane rules, a signal person passes an oral or written test. What other test is required to show qualification?",
- "Practical test",
- ["Vision test", "Hearing test", "Physical exam"],
- "OSHA requires a signal person to show qualification through an oral or written test and also through a practical test.",
+('Under OSHA, which two tests can meet the testing requirement for a crane signal person?',
+ 'Oral and practical',
+ ['Written and oral', 'Practical and hearing', 'Written and vision'],
+ 'A practical test is required in addition to either an oral or a written test.',
  "F209 SECG signal person qualifications (OSHA 1926.1428); OSHA signal person fact sheet"),
 ("A signal person was assessed by an employer's own qualified evaluator. Under OSHA's crane rules, who may rely on that assessment?",
  "Only that employer",
@@ -32,10 +32,10 @@ Q = [
  ["10 feet from the line", "20 feet from the line", "25 feet from the line"],
  "OSHA Table A sets a minimum clearance of 15 feet from power lines over 50 kV and up to 200 kV, which covers a 138 kV line.",
  "F215 RRM ch6 OSHA 1926.1408 Table A"),
-("Under OSHA's crane rules, hoisting personnel within 20 feet of a power line of up to 350 kV is prohibited except for which work?",
+("Which work falls under the Subpart V exception to OSHA's personnel-hoisting limits near energized lines?",
  "Power transmission and distribution",
- ["Structural steel erection", "Bridge inspection", "Tower crane assembly"],
- "Hoisting personnel within 20 feet of a power line of up to 350 kV is prohibited, except for power transmission and distribution work.",
+ ['Electric power generation', 'Building service wiring', 'Telecommunications installation'],
+ 'OSHA 1926.1431(n) bars hoisting personnel within 20 feet of lines up to 350 kV, except for work covered by Subpart V, Power Transmission and Distribution.',
  "F217 SECG hoisting personnel near power lines (OSHA 1926.1431)"),
 # personnel platforms
 ("With a suspended personnel platform, OSHA keeps the total load within what share of the crane's rated capacity for the radius and configuration?",

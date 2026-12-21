@@ -85,3 +85,51 @@ written exams with different outlines.
   definition and unit conversion.
 - ASME B30.3 and other paid consensus standards: not free, so no fact rests on them.
 - CCO's pass score: not published in the handbook.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- OSHA, 29 CFR 1926.1402, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1402
+  NCTWR-SIT-007, NCTWR-SIT-008
+
+- OSHA, 29 CFR 1926.1435, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1435
+  NCTWR-ECD-002, NCTWR-ECD-003, NCTWR-ECD-026, NCTWR-OPA-009, NCTWR-OPA-046
+
+- OSHA, 29 CFR 1926.1404, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404
+  NCTWR-ECD-002, NCTWR-ECD-003
+
+- OSHA, 29 CFR 1926.1401, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401
+  NCTWR-ECD-024, NCTWR-ECD-025, NCTWR-TEC-003
+
+- OSHA, 29 CFR 1926.1412, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1412
+  NCTWR-OPA-009
+
+- OSHA, 29 CFR 1926.1417, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417
+  NCTWR-OPA-052
+
+- OSHA, 29 CFR 1910.147, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147
+  NCTWR-TEC-024
+
+Federal regulations checked against the printed CFR on 2026-12-21.
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1402.pdf
+  NCTWR-SIT-007, NCTWR-SIT-008
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf
+  NCTWR-ECD-002, NCTWR-ECD-003, NCTWR-ECD-026, NCTWR-OPA-009, NCTWR-OPA-046
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1404.pdf
+  NCTWR-ECD-002, NCTWR-ECD-003
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf
+  NCTWR-ECD-024, NCTWR-ECD-025, NCTWR-TEC-003
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1412.pdf
+  NCTWR-OPA-009
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1417.pdf
+  NCTWR-OPA-052
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf
+  NCTWR-TEC-024

@@ -872,14 +872,14 @@
     "state": "ALL",
     "questionId": "ACSM-CRD-015",
     "category": "acsmcptCardio",
-    "question": "A 40-year-old has a resting heart rate of 60 bpm. Using 220 minus age, what is 50% HRR?",
-    "optionA": "90 bpm",
-    "optionB": "150 bpm",
-    "optionC": "120 bpm",
-    "optionD": "110 bpm",
+    "question": "A 40-year-old rests at 50 bpm. Using 220 minus age, what target heart rate corresponds to 50% of heart rate reserve?",
+    "optionA": "65 bpm",
+    "optionB": "90 bpm",
+    "optionC": "115 bpm",
+    "optionD": "130 bpm",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Estimated maximum is 220 - 40 = 180 bpm. Reserve is 180 - 60 = 120. Target = 120 x 0.50 + 60 = 120 bpm."
+    "explanation": "Estimated maximum is 180 bpm. Subtracting the resting rate gives a reserve of 130 bpm. Half the reserve is 65 bpm, which you add to the resting rate to get the target of 115 bpm."
   },
   {
     "type": "ACSMCPT",
@@ -956,14 +956,14 @@
     "state": "ALL",
     "questionId": "ACSM-CRD-021",
     "category": "acsmcptCardio",
-    "question": "Which type of aerobic exercise does ACSM's 2011 position stand recommend?",
-    "optionA": "Continuous, rhythmic work using major muscle groups",
-    "optionB": "Short static holds using one muscle group at a time",
-    "optionC": "Single heavy lifts with long rest between efforts",
-    "optionD": "Stretching routines held for one minute each",
+    "question": "Which exercise matches the recommended aerobic activity type in ACSM's 2011 position stand?",
+    "optionA": "Continuous rhythmic work with large muscles",
+    "optionB": "Continuous rhythmic work with isolated small muscles",
+    "optionC": "Intermittent static work with large muscles",
+    "optionD": "Continuous static work with small muscles",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Table 1 recommends purposeful, continuous, rhythmic exercise involving the major muscle groups of the body."
+    "explanation": "The position stand recommends continuous, rhythmic activity involving major muscle groups."
   },
   {
     "type": "ACSMCPT",
@@ -1334,14 +1334,14 @@
     "state": "ALL",
     "questionId": "ACSM-RES-020",
     "category": "acsmcptResistance",
-    "question": "What does the principle of specificity state?",
-    "optionA": "All training raises every part of fitness",
-    "optionB": "Gains appear only in muscles not used",
-    "optionC": "Variety alone drives every adaptation",
-    "optionD": "Adaptations match the stimulus applied",
+    "question": "Which statement describes specificity in resistance training?",
+    "optionA": "Gains require gradually increasing the load",
+    "optionB": "Gains depend on rotating exercises across cycles",
+    "optionC": "Gains require alternating hard and easy sessions",
+    "optionD": "Gains reflect the movement and load practiced",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "All training adaptations are specific to the stimulus applied, including muscle actions, speed, range of motion, muscle groups, energy systems and intensity and volume."
+    "explanation": "Adaptations depend on the stimulus, including the movement, range of motion, muscles trained, intensity and volume."
   },
   {
     "type": "ACSMCPT",
@@ -1712,14 +1712,14 @@
     "state": "ALL",
     "questionId": "ACSM-SPC-015",
     "category": "acsmcptSpecial",
-    "question": "Who should adults with chronic conditions be under the care of, per the HHS guidelines?",
-    "optionA": "A certified personal trainer",
-    "optionB": "A group fitness instructor",
-    "optionC": "A health care provider",
-    "optionD": "A certified strength coach",
+    "question": "Under US physical activity guidelines, which adults should be under the care of a health care provider?",
+    "optionA": "Adults with exercise restrictions only",
+    "optionB": "Adults with symptoms during exertion only",
+    "optionC": "Adults with chronic conditions or symptoms",
+    "optionD": "Adults with chronic conditions and symptoms",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "HHS states that adults with chronic conditions should be under the care of a health care provider."
+    "explanation": "The guidance applies when a chronic condition or symptoms are present. A person does not need both."
   },
   {
     "type": "ACSMCPT",
@@ -2566,14 +2566,14 @@
     "state": "ALL",
     "questionId": "ACSM-LEG-004",
     "category": "acsmcptLegal",
-    "question": "Which is one of the three types of covered entity under HIPAA?",
-    "optionA": "Commercial fitness center",
-    "optionB": "Sporting goods retailer",
-    "optionC": "Personal trainer agency",
+    "question": "Which category does HIPAA list as a covered entity alongside health plans and qualifying providers?",
+    "optionA": "Health data storage vendor",
+    "optionB": "Medical billing consultant",
+    "optionC": "Health records software company",
     "optionD": "Health care clearinghouse",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "HIPAA covered entities are health plans, health care clearinghouses and health care providers that transmit health information electronically in standard transactions."
+    "explanation": "HIPAA lists health care clearinghouses, health plans and providers that transmit information electronically for a covered transaction."
   },
   {
     "type": "ACSMCPT",

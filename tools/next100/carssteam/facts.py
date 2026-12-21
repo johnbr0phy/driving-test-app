@@ -142,7 +142,7 @@ FACTS = [
     ("F148", "SYS", "rule", "Refrigeration copper (ACR) tube is sized by its actual outside diameter, while Type K, L and M tube is 1/8 inch larger than its nominal size.", "CDA handbook ch 1"),
     ("F178", "SYS", "rule", "A butterfly valve in slurry service has a horizontal stem, with the lower edge of the disc opening downstream.", "TRU D-2.2 butterfly valves"),
     ("F179", "SYS", "condition", "An exposed-sleeve pinch valve handles slurries well but can collapse in vacuum service.", "DOE-HDBK-1018/2 pinch valves"),
-    ("F180", "SYS", "condition", "Many multiport plug valves always leave one flow path open, so full shutoff needs a separate valve on the main line.", "DOE-HDBK-1018/2 plug valves"),
+    ("F180", "SYS", "condition", "Many multiport plug valves always leave one flow path open, so retaining such a valve requires a second valve upstream on the main line for full shutoff.", "DOE-HDBK-1018/2 plug valves"),
     ("F181", "SYS", "condition", "Grease injected into a lubricated plug valve both eases turning and seals the gap between the plug and the body.", "DOE-HDBK-1018/2 plug valves"),
     ("F182", "SYS", "number", "The L in stainless grades 304L and 316L means low carbon, at most about 0.03%.", "TRU D-1.1 stainless steel"),
     ("F183", "SYS", "rule", "A pipeline strainer is installed in a horizontal line or a line with downward flow.", "PWGSC 23 21 14 strainers"),

@@ -25,7 +25,7 @@ FACTS = [
     ("F024", "HOL", "condition", "Er en rifle skutt inn på 100 meter, krysser kula siktelinja på vei ned ved 100 meter; like før er den over linja, og på lengre hold er den under.", "SNL jaktvåpen, Innskyting"),
     ("F025", "HOL", "sequence", "Et nymontert kikkertsikte skytes først inn på 25 meter og deretter på 100 meter.", "SNL jaktvåpen, Innskyting"),
     # kart og orientering
-    ("F027", "HOL", "number", "På topografiske kart i målestokk 1:50 000 er høydeforskjellen mellom to høydekurver 20 meter.", "SNL ekvidistanse"),
+    ("F027", "HOL", "number", "I Kartverkets kartserie Norge 1:50 000 er høydeforskjellen mellom to nabohøydekurver 20 meter.", "SNL ekvidistanse"),
     ("F028", "HOL", "sequence", "Ved trinnvis orientering tar jegeren ut kompasskurs til et synlig siktepunkt, går dit og tar ny kurs til neste punkt.", "UPLAN samling 3 moment 5"),
     ("F029", "HOL", "definition", "Misvisning er vinkelen mellom retningen kompassnåla peker og retningen til geografisk nord.", "SNL misvisning"),
     # våpen som er tillatt på jakt

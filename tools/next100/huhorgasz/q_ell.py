@@ -1,9 +1,9 @@
 # hhHalorzes: halőrök, ellenőrzés és szankciók
 Q = [
     # halőrök és ellenőrzés
-    ("A jegyzet szerint kinek NEM köteles a horgász felhívásra bemutatni az okmányait?",
-     "Egyesületi horgásztársnak", ["Szolgálatban lévő mezőőrnek", "Természetvédelmi őrnek", "Társadalmi halőrnek"],
-     "Az okmányokat a hatóság, az állami, hivatásos és társadalmi halőr, a halgazdálkodásra jogosult, a mezőőr, a természetvédelmi őr és a rendvédelmi szerv felhívására kell bemutatni.",
+    ('Az alábbiak közül kit nevez meg a jegyzet olyan személyként, akinek a horgász felhívásra köteles átadni az okmányait?',
+     'A mezőőrt', ['Az erdészt', 'A gátőrt', 'A vadászt'],
+     'A mezőőr szerepel az ellenőrzésre jogosultak felsorolásában. A többi foglalkozás önmagában nem ad ilyen jogosultságot a jegyzet szerint.',
      "F200 JEGYZET 1.7"),
     ("A rendőrség megérkezéséig legfeljebb mennyi ideig tarthatja vissza a halőr a tetten ért, magát nem igazoló személyt?",
      "Két óráig", ["Egy óráig", "Négy óráig", "Nyolc óráig"],
@@ -33,9 +33,9 @@ Q = [
      "NÉBIH", ["MOHOSZ", "Rendőrség", "Megyei horgászszövetség"],
      "Az Állami Halőri Szolgálatot a NÉBIH működteti; az állami halőr országos hatáskörű.",
      "F207 JEGYZET 5.6"),
-    ("A vízparton kívül hol járhat még el alapos indokkal az állami halőr?",
-     "Hal értékesítő helyeken", ["Csak a saját megyéjében", "Csak a MOHOSZ vizein", "Csak rendőri kísérettel"],
-     "Az állami halőr országos hatáskörű, és hal értékesítő helyeken, alapos indokkal magánterületen is eljárhat.",
+    ('Melyik helyszínen köti a jegyzet külön is alapos indokhoz az állami halőr eljárását a hal útjának nyomon követésekor?',
+     'Magánterületen', ['A halárusító helyen', 'A vízterületen', 'A vízparton'],
+     'A jegyzet a vízterület és a part mellett a halárusító helyet is felsorolja. Az alapos indokot külön a magánterületen való eljárásnál említi.',
      "F207 JEGYZET 5.6"),
     ("Mi történik, ha a horgász ellenőrzéskor nem mutatja fel az állami horgászjegyét, és 10 napon belül sem pótolja a hatóságnál?",
      "Jegyét véglegesen visszavonják", ["Új állami vizsgát kell tennie", "Jegye díját kétszeresen fizeti", "Egy hónapra eltiltják"],

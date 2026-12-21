@@ -1,0 +1,553 @@
+{
+  "bank": "data/bloodborne-pathogens-questions.json",
+  "sources": "tools/next100/bloodborne/sources.md",
+  "items": {
+    "BBP-CTL-016": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(d)(2)(x)",
+          "quote": "Food and drink shall not be kept in refrigerators, freezers, shelves, cabinets or on countertops or benchtops where blood or other potentially infectious materials are present.",
+          "claim": "OSHA prohibits food or drink anywhere in the refrigerator, including separate shelves and drawers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b9dfb24197a36a28ed73bbf11c03c3c56bfba1ba068f3ae27468049af190ea11",
+        "reviewer": "independent-source-reader",
+        "reason": "The rule covers a refrigerator containing blood as a whole. Limiting the ban to specimen shelves, the drawers beneath them or adjacent shelves would each leave prohibited storage space inside the same refrigerator.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-CTL-022": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(d)(2)(xiii)(B) to (C)",
+          "quote": "a second container which prevents leakage during handling, processing, storage, transport, or shipping and is labeled or color-coded according to the requirements of this standard. (C) If the specimen could puncture the primary container, the primary container shall be placed within a secondary container which is puncture-resistant in addition to the above characteristics.",
+          "claim": "If a specimen may pierce its container, OSHA requires both puncture resistance and leak prevention in addition to labeling or color coding."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "da45cff166a1ddc9d894b29326f1ab30081fc16eb6b061bc3f6abfde4a76cdff",
+        "reviewer": "independent-source-reader",
+        "reason": "The secondary container rule adds puncture resistance to leak prevention where sharp material could breach the first container. Condensation control would omit leakage, while temperature and compression controls would omit puncture resistance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-DIS-009": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK304352/",
+          "edition": "IARC, Biological Agents, Hepatitis B Virus",
+          "locator": "HBV, natural history of infection",
+          "quote": "Both symptomatically and asymptomatically infected persons may either recover from the infection and develop lifelong immunity, or develop a chronic infection that usually lasts throughout life.",
+          "claim": "IARC describes chronic hepatitis B infection as usually lasting throughout life."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bec1b6d49b0369e798395a64a360108a74397502102833a9c8ade9b9927cea92",
+        "reviewer": "independent-source-reader",
+        "reason": "IARC describes persistence throughout life as the usual chronic course. Clearance at six months or a year and a ten-year cap are not its typical duration.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK304352/": "6c42c4a0c33373b4b6cb856f36400cbd10dd1f293cd4ea3a22be5a67c072d9af"
+      }
+    },
+    "BBP-HSK-024": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(d)(4)(iv)(A)(3)",
+          "quote": "Whenever contaminated laundry is wet and presents a reasonable likelihood of soak-through of or leakage from the bag or container, the laundry shall be placed and transported in bags or containers which prevent soakthrough and/or leakage of fluids to the exterior.",
+          "claim": "The rule specifies that the container must prevent fluid from reaching the outside. It does not prescribe a layer count."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fb58fbecb6b4d43531584f1ea47a3b1e1f28485273d7967854410f238d75d2c3",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA specifies that fluid must not reach the outside during transport. Double waterproof layers, an absorbent liner and a rigid watertight bin are particular designs, none of which the rule specifically mandates.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-LBL-002": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://osha.oregon.gov/oshapubs/2261.pdf",
+          "edition": "Oregon OSHA, Bloodborne Pathogens, Questions and Answers",
+          "locator": "PDF p. 20, labels",
+          "quote": "The warning label must be fluorescent orange or orange‑red, must contain the biohazard symbol and the word BIOHAZARD in a contrasting color,",
+          "claim": "The required legend pairs the universal biohazard symbol with the word \"biohazard\"."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(g)(1)(i)(A)",
+          "quote": "Warning labels shall be affixed to containers of regulated waste, refrigerators and freezers containing blood",
+          "claim": "The required legend pairs the universal biohazard symbol with the word \"biohazard\"."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(g)(1)(i)(A) (continued)",
+          "quote": "or other potentially infectious material",
+          "claim": "The required legend pairs the universal biohazard symbol with the word \"biohazard\"."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e629c9c8428bef7d97a843c4219c16b15f1f2842ab8ee7e990536ebd4d5eb8a5",
+        "reviewer": "independent-source-reader",
+        "reason": "Federal paragraph (g) covers blood refrigerators, and Oregon OSHA confirms the biohazard symbol with BIOHAZARD. Substituting warning or infectious changes the word, and skull and danger change both elements.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://osha.oregon.gov/oshapubs/2261.pdf": "ecb7f1dd200acd3b44e284809c4468390d590ec5ae43c26711bda04f692f41c9",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-LBL-008": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(g)(1)(ii)(A)",
+          "quote": "The employer shall post signs at the entrance to work areas specified in paragraph (e), HIV and HBV Research Laboratory and Produc-",
+          "claim": "The sign gives the name and phone number of the laboratory director or another responsible person."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(g)(1)(ii)(A) (continued)",
+          "quote": "tion Facilities, which shall bear the following legend:",
+          "claim": "The sign gives the name and phone number of the laboratory director or another responsible person."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(g)(1)(ii)(A) (continued)",
+          "quote": "(Name of the Infectious Agent) (Special requirements for entering the area) (Name, telephone number of the laboratory director or other responsible person.)",
+          "claim": "The sign gives the name and phone number of the laboratory director or another responsible person."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a416722cf0c37797d48ba0696d0773eee0a6502f6db88151da9e61c11ea3c59e",
+        "reviewer": "independent-source-reader",
+        "reason": "The entrance sign must identify the laboratory director or another responsible person by name and telephone number. Email omits the required number, and neither a department emergency line nor a clinic number supplies that person's contact pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-LBL-009": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(g)(1)(i)(A) and (D)",
+          "quote": "Warning labels shall be affixed to containers of regulated waste,",
+          "claim": "The rule allows string, wire, adhesive or another method that prevents loss or unintentional removal."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(g)(1)(i)(D)",
+          "quote": "Labels shall be affixed as close as feasible to the container by string, wire, adhesive, or other method that prevents their loss or unintentional removal.",
+          "claim": "The rule allows string, wire, adhesive or another method that prevents loss or unintentional removal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "134f04d5b9b766da888f159e8904d80880a0614945eb78345ac35d396b5799f8",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1030(g) expressly names string along with wire and adhesive. Other secure attachment methods may work, but cable ties, elastic bands and metal clips are not expressly listed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-PEX-024": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://osha.oregon.gov/oshapubs/2261.pdf",
+          "edition": "Oregon OSHA, Bloodborne Pathogens, Questions and Answers",
+          "locator": "PDF p. 7, collateral duty clause",
+          "quote": "In order for an employer to qualify under the collateral duty clause, the following conditions must be met: • Reporting procedures must be in place under your organization’s exposure control plan to ensure that all incidents involving blood or OPIM are reported before the end of the work shift during which the incident occurred.",
+          "claim": "Reporting procedures must ensure that the incident is reported before the end of the shift in which it occurred."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "327e1ef495d31bc9a2ce23ffc110a69f731d588329787304d792d198a933e58d",
+        "reviewer": "independent-source-reader",
+        "reason": "Oregon's collateral duty clause makes the end of the shift of occurrence the reporting deadline. Waiting until the next shift, 24 hours or two working days could all miss it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://osha.oregon.gov/oshapubs/2261.pdf": "ecb7f1dd200acd3b44e284809c4468390d590ec5ae43c26711bda04f692f41c9"
+      }
+    },
+    "BBP-PPE-005": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(d)(3)(iii)",
+          "quote": "Hypoallergenic gloves, glove liners, powderless gloves, or other similar alternatives shall be readily accessible to those employees who are allergic to the gloves normally provided.",
+          "claim": "OSHA names hypoallergenic gloves, glove liners and powderless gloves as options that must be readily accessible as appropriate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69d8e89227456154d5d395a20c07fbc1099f55c5804bef6c2b8a775caa2337fb",
+        "reviewer": "independent-source-reader",
+        "reason": "The glove allergy provision explicitly lists liners, hypoallergenic gloves and powderless gloves. Cotton examination gloves, vinyl overgloves and extended cuffs are not among the expressly named options.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-PPE-022": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(d)(3)(xi)",
+          "quote": "Appropriate protective clothing such as, but not limited to, gowns, aprons, lab coats, clinic jackets, or similar outer garments shall be worn in occupational exposure situations. The type and characteristics will depend upon the task and degree of exposure anticipated.",
+          "claim": "OSHA bases protective clothing on the task and the degree of exposure anticipated."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9a9af3457de47bb1e0788cf6fc1d48b5b81cbcb46cf08dc6883252cbd7222b82",
+        "reviewer": "independent-source-reader",
+        "reason": "The clothing paragraph bases selection on the task and expected degree of exposure. Substituting patient diagnosis, department or infection rate for either factor departs from the specified pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-SCP-005": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-01-18/pdf/01-1207.pdf",
+          "edition": "OSHA, Federal Register 66, January 18, 2001",
+          "locator": "66 FR 5321, scope before section IV",
+          "quote": "OSHA’s BBP standard, including the amendments herein promulgated, is applicable to general industry and shipyard employment (as referenced in 29 CFR 1915.1030).",
+          "claim": "OSHA identifies general industry and shipyard employment when it describes the scope of the amended standard."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dc311ea118d4fbe47dfea52536caef3e86f64ab1e29c6465a259254d4c47d5d2",
+        "reviewer": "independent-source-reader",
+        "reason": "The amended rule at 66 FR 5321 expressly adds shipyard employment beside general industry and references 1915.1030. It does not name longshoring, construction or agriculture there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2001-01-18/pdf/01-1207.pdf": "3b0a005f58b00e14c4ee0f7cf5a37a9e802aa0c132f6e1fd18f17832b4450a94"
+      }
+    },
+    "BBP-SCP-006": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(c)(1)(i)",
+          "quote": "Each employer having an employee(s) with occupational exposure as defined by paragraph (b) of this section shall establish a written Exposure Control Plan designed to eliminate or minimize employee exposure.",
+          "claim": "The exposure control plan must set out how the employer will eliminate or minimize occupational exposure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0b32a0c5535cb1c77b4af0e914cb04d391616e5d6c989490320252bc6c0ebd6a",
+        "reviewer": "independent-source-reader",
+        "reason": "Paragraph (c)(1) requires a written Exposure Control Plan aimed at eliminating or minimizing occupational exposure. A hazard communication program, spill response plan and waste management plan do not satisfy that named requirement by themselves.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-SCP-010": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(c)(2)(i)(A) and (B)",
+          "quote": "A list of all job classifications in which all employees in those job classifications have occupational exposure; (B) A list of job classifications in which some employees have occupational exposure,",
+          "claim": "The employer lists job classes in which all workers have occupational exposure separately from those in which only some do."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4b284385649522016bec8b46ba3d2db79e7d1acc81ecc055b043f52f80f57b41",
+        "reviewer": "independent-source-reader",
+        "reason": "The exposure determination separates classes with all employees exposed from classes in which some are exposed. It does not divide those job lists by directness, frequency or exposure route.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-SCP-020": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(b), Source Individual",
+          "quote": "Source Individual means any individual, living or dead, whose blood or other potentially infectious materials may be a source of occupational exposure to the employee.",
+          "claim": "The definition covers living or deceased people whose blood or other potentially infectious materials could expose the employee."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "970dcc4e8353e00517454e95c2c809b179883d93bc9e3710f36c8f4ca11cf02d",
+        "reviewer": "independent-source-reader",
+        "reason": "Potential occupational exposure is the criterion for both living and deceased people. Confirmed infection and consent to testing are not prerequisites, and restricting the definition to living people excludes an explicit category.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-SCP-026": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-01-18/pdf/01-1207.pdf",
+          "edition": "OSHA, Federal Register 66, January 18, 2001",
+          "locator": "66 FR 5318, section I",
+          "quote": "On November 6, 2000, the Needlestick Safety and Prevention Act was signed into law. The Act directs OSHA to revise the BBP standard in accordance with specific language included in the Act.",
+          "claim": "OSHA amended the standard under the Needlestick Safety and Prevention Act of 2000."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a660bb7b4c453b3fa793b4a7af6dbedd3d4c7058da0e44b23b055208be52b6b5",
+        "reviewer": "independent-source-reader",
+        "reason": "The January 2001 final rule credits the November 2000 Needlestick Safety and Prevention Act with requiring revision. Neither the foundational OSHA statute, the waste tracking statute nor the Ryan White CARE Act gave that named instruction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2001-01-18/pdf/01-1207.pdf": "3b0a005f58b00e14c4ee0f7cf5a37a9e802aa0c132f6e1fd18f17832b4450a94"
+      }
+    },
+    "BBP-SCP-031": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(b), Needleless systems",
+          "quote": "Needleless systems means a device that does not use needles for: (1) The collection of bodily fluids or withdrawal of body fluids after initial venous or arterial access is established;",
+          "claim": "The definition covers withdrawal without a needle after initial venous or arterial access has been established."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3549013801cc2aa466d659eaf63ab38867dd40f9bd33d560b20b970665a9e2a9",
+        "reviewer": "independent-source-reader",
+        "reason": "The definition places withdrawal after initial venous or arterial access is established. Before or during insertion is too early, and the provision does not require waiting for the device to be removed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-VAC-005": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(f)(2)(iv)",
+          "quote": "The employer shall assure that employees who decline to accept hepatitis B vaccination offered by the employer sign the statement in appendix A.",
+          "claim": "The employee must sign the statement in Appendix A of the OSHA standard."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eb9c00d1c545992f83ed0ffbafdb8e90b8e2ab312bb379854072df35a7d43f74",
+        "reviewer": "independent-source-reader",
+        "reason": "Paragraph (f)(2)(iv) calls for the declining employee to sign the Appendix A statement. A training signature records a different event, and neither witnessed speech nor a physician note is that signed statement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BBP-VAC-016": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(b), Licensed Healthcare Professional",
+          "quote": "Licensed Healthcare Professional is a person whose legally permitted scope of practice allows him or her to independently perform the activities required by paragraph (f) Hepatitis B Vaccination and Post-exposure Evaluation and Follow-up.",
+          "claim": "The professional must have legal authority to perform the required activities independently. OSHA allows such a professional to supervise vaccination."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, 2024 edition, GPO",
+          "locator": "(f)(1)(ii)(C)",
+          "quote": "The employer shall ensure that all medical evaluations and procedures including the hepatitis B vaccine and vaccination series and post-exposure evaluation and follow-up, including prophylaxis, are: (A) Made available at no cost to the employee; (B) Made available to the employee at a reasonable time and place; (C) Performed by or under the supervision of a licensed physician or by or under the supervision of another licensed healthcare professional;",
+          "claim": "The professional must have legal authority to perform the required activities independently. OSHA allows such a professional to supervise vaccination."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "634742675fc063022e1dce13b3c0cff76352d19baef28e08ccc93b0a6c55f00a",
+        "reviewer": "independent-source-reader",
+        "reason": "The definition requires independent legal scope for the paragraph (f) activities, and the vaccination rule permits that professional to supervise. Employer permission, related privileges and a license restricted to supervised practice each fall short.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    }
+  }
+}

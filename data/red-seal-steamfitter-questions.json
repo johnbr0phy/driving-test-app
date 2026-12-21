@@ -102,14 +102,14 @@
     "state": "ALL",
     "questionId": "CASFP-COM-008",
     "category": "carssteamCommon",
-    "question": "What will a check valve at the torch NOT stop?",
-    "optionA": "Oxygen feeding back into the fuel hose",
-    "optionB": "Fuel gas feeding back into the oxygen hose",
-    "optionC": "Reverse gas flow through the torch",
-    "optionD": "A flashback that has started",
+    "question": "What does a torch check valve prevent according to HSE guidance?",
+    "optionA": "Flame travelling back into a hose",
+    "optionB": "Leakage at the hose connection",
+    "optionC": "Pressure surges from the regulator",
+    "optionD": "Gas feeding back into a hose",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A check valve stops gas feeding back into a hose. Stopping a flashback that has already started takes a flashback arrestor."
+    "explanation": "A non-return valve prevents reverse gas flow. It cannot stop a flashback that has already started."
   },
   {
     "type": "CASFP",
@@ -1334,14 +1334,14 @@
     "state": "ALL",
     "questionId": "CASFP-STM-004",
     "category": "carssteamSteam",
-    "question": "What does the equalizer line on a steam boiler do?",
-    "optionA": "Vents air from the steam header",
-    "optionB": "Feeds make-up water at low level",
-    "optionC": "Drains sludge from the boiler bottom",
-    "optionD": "Balances steam and return pressure",
+    "question": "Which pressures does a steam boiler equalizer line balance?",
+    "optionA": "Feed pump suction and discharge",
+    "optionB": "Boiler shell and atmosphere",
+    "optionC": "Header inlet and steam main outlet",
+    "optionD": "Steam supply and return",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The equalizer balances the pressure between the steam and return sides. It also returns water carried into the header."
+    "explanation": "The equalizer connects the end of the header to the boiler return. It balances supply and return pressure and returns water carried out with steam."
   },
   {
     "type": "CASFP",
@@ -2342,14 +2342,14 @@
     "state": "ALL",
     "questionId": "CASFP-SYS-040",
     "category": "carssteamProcess",
-    "question": "A multiport plug valve always leaves one path open. How do you get full shutoff?",
-    "optionA": "Turn the plug halfway between ports",
-    "optionB": "Inject more grease around the plug",
-    "optionC": "Tighten the gland until flow stops",
-    "optionD": "Fit a separate valve on the main line",
+    "question": "A multiport plug valve lacks a closed position. Where does the DOE handbook put a second valve for full shutoff?",
+    "optionA": "On the first outlet branch",
+    "optionB": "On the valve bypass line",
+    "optionC": "On the last outlet branch",
+    "optionD": "On the main line upstream",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Many multiport plug valves have no closed position, so full shutoff needs a separate valve on the main line."
+    "explanation": "An upstream valve cuts flow to the multiport valve. Closing one outlet can leave another flow path open."
   },
   {
     "type": "CASFP",

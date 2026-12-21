@@ -68,7 +68,7 @@ Q = [
 ("What must not be done with contaminated laundry at the place it was used?",
  "Sorting or rinsing", ["Bagging", "Labeling", "Handling with gloves"],
  "Contaminated laundry may not be sorted or rinsed in the location of use, because agitation spreads contamination."),
-("Wet contaminated laundry could soak through its bag. What kind of bag is required?",
- "Leakproof bag", ["Cloth laundry bag", "Open mesh bag", "Heavy paper sack"],
- "Where wet laundry is likely to soak through or leak, it must go in bags or containers that prevent soak-through and leakage."),
+('When contaminated laundry is likely to leak, which requirement does OSHA set for the transport container?',
+ 'Prevent fluid reaching the exterior', ['Use a double waterproof lining', 'Add a fluid-absorbing liner', 'Use a rigid, watertight outer bin'],
+ 'The rule specifies that the container must prevent fluid from reaching the outside. It does not prescribe a layer count.'),
 ]

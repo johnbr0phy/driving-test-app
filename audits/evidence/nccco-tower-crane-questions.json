@@ -1,0 +1,380 @@
+{
+  "bank": "data/nccco-tower-crane-questions.json",
+  "sources": "tools/next100/ncccotower/sources.md",
+  "items": {
+    "NCTWR-SIT-007": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1402.pdf",
+          "edition": "29 CFR 1926.1402, 2025 edition, GPO",
+          "locator": "(c)(1) and (2)",
+          "quote": "The controlling entity must: (1) Ensure that ground preparations necessary to meet the requirements in paragraph (b) of this section are provided. (2) Inform the user of the equipment and the operator of the location of hazards beneath the equipment set-up area (such as voids, tanks, utilities) if those hazards are identified in documents (such as site drawings, as-built drawings, and soil analyses) that are in the possession of the controlling entity (whether at the site or off-site) or the hazards are otherwise known to that controlling entity.",
+          "claim": "OSHA 1926.1402(c)(2) assigns notice of known hazards beneath the setup area to the controlling entity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8f5b8a00eafd5cc1c9601da44cb19c5385c430b75a08ff4e2400a7d688c8f98c",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1402(c)(2) explicitly covers buried tanks documented on site plans and assigns notice to the controlling entity. The utility owner and the assembly and lift directors are not the named duty holders.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1402.pdf": "2bf7f6dcf284ce8292095eaf01a4def4906b989eefae3112f0bcc83ff05f67ce"
+      }
+    },
+    "NCTWR-SIT-008": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1402.pdf",
+          "edition": "29 CFR 1926.1402, 2025 edition, GPO",
+          "locator": "(c)(1) and (2)",
+          "quote": "The controlling entity must: (1) Ensure that ground preparations necessary to meet the requirements in paragraph (b) of this section are provided. (2) Inform the user of the equipment and the operator of the location of hazards beneath the equipment set-up area (such as voids, tanks, utilities) if those hazards are identified in documents (such as site drawings, as-built drawings, and soil analyses) that are in the possession of the controlling entity (whether at the site or off-site) or the hazards are otherwise known to that controlling entity.",
+          "claim": "The controlling entity must report hazards shown on drawings in its possession, even if the drawings are off site."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd72d15da78b6bde0cdc23fae30125bee0a70bdce5f53b1509503f173439f939",
+        "reviewer": "independent-source-reader",
+        "reason": "The OSHA rule reaches off-site drawings held by the controlling entity and names the equipment user and operator as recipients. The first two pairs omit the operator, while substituting the assembly director omits the user.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1402.pdf": "2bf7f6dcf284ce8292095eaf01a4def4906b989eefae3112f0bcc83ff05f67ce"
+      }
+    },
+    "NCTWR-ECD-002": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf",
+          "edition": "29 CFR 1926.1435, 2025 edition, GPO",
+          "locator": "(b)(1)",
+          "quote": "Section 1926.1403 (Assembly/Disassembly—selection of manufacturer",
+          "claim": "Assembly and disassembly rules apply to tower crane erection, climbing and dismantling."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf",
+          "edition": "29 CFR 1926.1435, 2025 edition, GPO",
+          "locator": "(b)(1) (continued)",
+          "quote": "or employer procedures), § 1926.1404 (Assembly/Disassembly—general requirements (applies to all assembly and disassembly operations)), § 1926.1405 (Disassembly—additional requirements for dismantling of booms and jibs (applies to both the use of manufacturer procedures and employer procedures)), and § 1926.1406 (Assembly/Disassembly—employer procedures—general requirements), apply to tower cranes (except as otherwise specified), except that the term ‘‘assembly/disassembly’’ is replaced by ‘‘erecting, climbing and dismantling,’’ and the term ‘‘disassembly’’ is replaced by ‘‘dismantling",
+          "claim": "Assembly and disassembly rules apply to tower crane erection, climbing and dismantling."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1404.pdf",
+          "edition": "29 CFR 1926.1404, 2025 edition, GPO",
+          "locator": "(a)(1)",
+          "quote": "Assembly/disassembly must be directed by a person who meets the criteria for both a competent person and a qualified person, or by a competent person who is assisted by one or more qualified persons (‘‘A/D director",
+          "claim": "OSHA applies its assembly rules to tower crane erection. The A/D director may be competent and qualified, or competent with qualified assistance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a7d22d0477aaa29228a2499917d0432898a201a64b09f9296bf06d1bd113732",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1435 applies the assembly rule to erection, bringing in the A/D director requirement and both qualification routes. An operator, lift director or signal person does not meet the requirement by title alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf": "4fc907103fa473db40b7623a9dc549a0a5e2cd9728ab7c6cbd50a1339262d8e5",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1404.pdf": "f002ac09c0769a44cdb33ddd11d58e96e0d811d41b02bb01f93eeb2e37f17060"
+      }
+    },
+    "NCTWR-ECD-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf",
+          "edition": "29 CFR 1926.1435, 2025 edition, GPO",
+          "locator": "(b)(1)",
+          "quote": "Section 1926.1403 (Assembly/Disassembly—selection of manufacturer",
+          "claim": "Assembly and disassembly rules apply to tower crane erection, climbing and dismantling."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf",
+          "edition": "29 CFR 1926.1435, 2025 edition, GPO",
+          "locator": "(b)(1) (continued)",
+          "quote": "or employer procedures), § 1926.1404 (Assembly/Disassembly—general requirements (applies to all assembly and disassembly operations)), § 1926.1405 (Disassembly—additional requirements for dismantling of booms and jibs (applies to both the use of manufacturer procedures and employer procedures)), and § 1926.1406 (Assembly/Disassembly—employer procedures—general requirements), apply to tower cranes (except as otherwise specified), except that the term ‘‘assembly/disassembly’’ is replaced by ‘‘erecting, climbing and dismantling,’’ and the term ‘‘disassembly’’ is replaced by ‘‘dismantling",
+          "claim": "Assembly and disassembly rules apply to tower crane erection, climbing and dismantling."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1404.pdf",
+          "edition": "29 CFR 1926.1404, 2025 edition, GPO",
+          "locator": "(a)(1)",
+          "quote": "Assembly/disassembly must be directed by a person who meets the criteria for both a competent person and a qualified person, or by a competent person who is assisted by one or more qualified persons (‘‘A/D director",
+          "claim": "When the director relies on assistance to meet the rule, the director must be competent and the assistant qualified."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "acc247e1ea2ae12f4589181d502945ece8973032567b5cf73d311ed729275d21",
+        "reviewer": "independent-source-reader",
+        "reason": "Tower climbing inherits section 1404(a)(1). When relying on two people the competent one directs and a qualified one assists. The reverse misassigns leadership, and either same-qualification pair lacks one required role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf": "4fc907103fa473db40b7623a9dc549a0a5e2cd9728ab7c6cbd50a1339262d8e5",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1404.pdf": "f002ac09c0769a44cdb33ddd11d58e96e0d811d41b02bb01f93eeb2e37f17060"
+      }
+    },
+    "NCTWR-ECD-024": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf",
+          "edition": "29 CFR 1926.1401, 2025 edition, GPO",
+          "locator": "Climbing",
+          "quote": "Climbing means the process in which a tower crane is raised to a new working height, either by adding additional tower sections to the top of the crane (top climbing), or by a system in which the entire crane is raised inside the structure (inside climbing",
+          "claim": "Adding tower sections at the upper end raises the working height by top climbing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4ef4045e4ffcaaa79ec08cb9765b24623c90accc65554406724c5df7a16cd519",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA calls adding tower sections at the upper end top climbing. Inside climbing moves the crane within the structure, and neither a bottom climb nor base jacking describes insertion near the rotating assembly.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf": "5de0f878c528c74f2384dad3ddb95370ad585a39f8ae2cbe7088815761aab6b0"
+      }
+    },
+    "NCTWR-ECD-025": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf",
+          "edition": "29 CFR 1926.1401, 2025 edition, GPO",
+          "locator": "Climbing",
+          "quote": "Climbing means the process in which a tower crane is raised to a new working height, either by adding additional tower sections to the top of the crane (top climbing), or by a system in which the entire crane is raised inside the structure (inside climbing",
+          "claim": "A climbing system raises the whole crane within the structure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1315a4f1e7ed751788028ff5406705b11d3cf9d1b683c3e87b0315a973ea1170",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1401 defines inside climbing by raising the entire crane within its structure. Adding sections at the base or below the jib and extending the mast above the ring each describe changing the mast instead.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf": "5de0f878c528c74f2384dad3ddb95370ad585a39f8ae2cbe7088815761aab6b0"
+      }
+    },
+    "NCTWR-ECD-026": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf",
+          "edition": "29 CFR 1926.1435, 2025 edition, GPO",
+          "locator": "(b)(7)(i)",
+          "quote": "Prior to, and during, all climbing procedures (including inside climbing and top climbing), the employer must: (i) Comply with all manufacturer prohibitions.",
+          "claim": "Preparation and the climb itself are covered, whether using top or inside climbing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "93042a155fa12be513cabb957a8e1d40c943755144e442cc8ca0ce7063822d3e",
+        "reviewer": "independent-source-reader",
+        "reason": "The climbing provision explicitly covers the time before and during every top or inside climb. Starting during climbing, at first lift or at jacking omits advance compliance, even if the proposed interval continues beyond the climb.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf": "4fc907103fa473db40b7623a9dc549a0a5e2cd9728ab7c6cbd50a1339262d8e5"
+      }
+    },
+    "NCTWR-OPA-009": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1412.pdf",
+          "edition": "29 CFR 1926.1412, 2025 edition, GPO",
+          "locator": "(f)(2)",
+          "quote": "In addition, at least every 12 months, the equipment must be inspected by a qualified person.",
+          "claim": "OSHA requires a comprehensive inspection by a qualified person at least every 12 months."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf",
+          "edition": "29 CFR 1926.1435, 2025 edition, GPO",
+          "locator": "(f)(5)",
+          "quote": "Annual. In addition to the items that must be inspected under § 1926.1412(f), all turntable and tower bolts must be inspected for proper condition and torque.",
+          "claim": "Tower crane annual inspections include the checks in 1926.1412(f)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "375fa6d2d851c0801bf0c3ddd9e05103a05538731ee968792dd336001c0198e6",
+        "reviewer": "independent-source-reader",
+        "reason": "The qualified person's comprehensive inspection is due at least every 12 months under 1412(f), with annual tower checks added under 1435(f). Three and six months are shorter than the maximum and 24 exceeds it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1412.pdf": "f013886a00492467cc026913a7f2e9a9f1b1e52ef63e4a68c9aa1a8fca8c04e6",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf": "4fc907103fa473db40b7623a9dc549a0a5e2cd9728ab7c6cbd50a1339262d8e5"
+      }
+    },
+    "NCTWR-OPA-046": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf",
+          "edition": "29 CFR 1926.1435, 2025 edition, GPO",
+          "locator": "(e)(5)(v)",
+          "quote": "Load moment limiting device. The tower crane must have a device that prevents moment overloading. Temporary alternative measures: A radius indicating device must be used (if the tower crane is not equipped with a radius indicating device, the radius must be measured to ensure the load is within the rated capacity of the crane). In addition, the weight of the load must be determined from a source recognized by the industry (such as the load’s manufacturer), or by a calculation method recognized by the industry (such as calculating a steel beam from measured dimensions and a known per foot weight), or by other equally reliable means. This information must be provided to the operator prior to the lift.",
+          "claim": "OSHA requires the indicator when fitted. Direct measurement substitutes when there is no indicator. The operator must also receive reliable load weight information before the lift."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f1e92e03b2e0034ac4599a53cd934d7fd7c103ea2f1bceb306568996f263f784",
+        "reviewer": "independent-source-reader",
+        "reason": "The temporary alternative requires a radius reading if available and measurement if no indicator is fitted, plus reliable weight information before lifting. Half jib length, restricted visibility and changes in radius do not trigger that substitution.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf": "4fc907103fa473db40b7623a9dc549a0a5e2cd9728ab7c6cbd50a1339262d8e5"
+      }
+    },
+    "NCTWR-OPA-052": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1417.pdf",
+          "edition": "29 CFR 1926.1417, 2025 edition, GPO",
+          "locator": "(f)(2)(i)",
+          "quote": "If there is a warning (tagout or maintenance/do not operate) sign on the equipment or starting control, the operator must not activate the switch or start the equipment until the sign has been removed by a person authorized to remove it, or until the operator has verified that: (A) No one is servicing, working on, or otherwise in a dangerous position on the machine. (B) The equipment has been repaired and is working properly.",
+          "claim": "For a do-not-operate sign on the equipment or starting control, OSHA requires authorized removal or operator verification that nobody is servicing, working on or in danger on the machine and that repairs are complete and it works properly."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "65f7ade4b93af0a336f8df28a5b7921ebc10bd74773b697a81e5bd389ac13518",
+        "reviewer": "independent-source-reader",
+        "reason": "The starting-control rule names the operator as the person who may verify safe personnel positions and completed repair with proper functioning. It gives no equivalent verification authority to an assembly director, inspector or service supervisor.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1417.pdf": "7c4d9f6690e8c42647fbf118d32af5314d32453b24240d94f4e7f389b65658f1"
+      }
+    },
+    "NCTWR-TEC-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf",
+          "edition": "29 CFR 1926.1401, 2025 edition, GPO",
+          "locator": "Tower crane",
+          "quote": "it can always rotate to swing loads, either by rotating on the top of the tower (top slewing) or by the rotation of the tower (bottom slewing",
+          "claim": "On a top slewing crane, rotation occurs above the stationary tower. A bottom slewing crane turns the tower itself."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d49aa5f20b25b052c05897fb2fed3eaedf94d840c3cfa0af64e1c2443fef5670",
+        "reviewer": "independent-source-reader",
+        "reason": "The OSHA definition calls rotation above a stationary tower top slewing. Bottom slewing rotates the tower itself. Base and full-mast rotation likewise conflict with the stationary mast.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf": "5de0f878c528c74f2384dad3ddb95370ad585a39f8ae2cbe7088815761aab6b0"
+      }
+    },
+    "NCTWR-TEC-024": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf",
+          "edition": "29 CFR 1910.147, 2025 edition, GPO",
+          "locator": "(b), Lockout device",
+          "quote": "Lockout device. A device that utilizes a positive means such as a lock, either key or combination type, to hold an energy isolating device in a safe position and prevent the energizing of a machine or equipment. Included are blank flanges and bolted slip blinds.",
+          "claim": "A bolted slip blind provides positive isolation. OSHA includes these blinds and blank flanges in its definition."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "edf6fc9a300bfd3aebce31cd4b549c93d3dcfdfef8bb4ac472ee4ba5fd005606",
+        "reviewer": "independent-source-reader",
+        "reason": "The OSHA definition expressly includes bolted slip blinds and blank flanges as positive lockout devices. Selector switches, emergency stops and interlocked control gates are absent from that inclusion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf": "c381ef1e60e2207f55a366a6d2912ff182e2f4e72a1a5e4cc80d48d15d37b01d"
+      }
+    }
+  }
+}

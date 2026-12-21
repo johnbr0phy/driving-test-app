@@ -1,0 +1,97 @@
+{
+  "bank": "data/no-jegerproven-questions.json",
+  "sources": "tools/next100/nojeger/sources.md",
+  "items": {
+    "NOJEG-HOL-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://kartverket.no/til-lands/korleis-blir-kartet-til/kva-er-eit-kart/",
+          "edition": "Kartverket, Kva er eit kart?",
+          "locator": "Ekvidistanse",
+          "quote": "Den konstante, loddrette avstanden mellom to nabohøgdekurver kallar vi ekvidistansen. Dei mest detaljerte karta i store målestokkar har ekvidistanse på 1 meter. Den landsdekkjande kartserien Norge 1 : 50 000 har ekvidistanse på 20 meter.",
+          "claim": "I kartserien Norge 1:50 000 er ekvidistansen 20 meter. Det er den loddrette avstanden mellom nabokurvene."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1a8ccd68f0c861fbdaef9f613644c2942563fe402e4464c5d27f4cab763272f4",
+        "reviewer": "independent-jb-review",
+        "reason": "Kartverket identifies 20 m as the vertical interval for the named national series. None of the other three spacings applies to this series.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://kartverket.no/til-lands/korleis-blir-kartet-til/kva-er-eit-kart/": "7d8af235a32901f80e4e56824db53109ef26ae3ffb84ec1c2f065011ae3d58e1"
+      }
+    },
+    "NOJEG-HOL-029": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://kartverket.no/til-lands/korleis-blir-kartet-til/kva-er-eit-kart/",
+          "edition": "Kartverket, Kva er eit kart?",
+          "locator": "Ekvidistanse",
+          "quote": "Den konstante, loddrette avstanden mellom to nabohøgdekurver kallar vi ekvidistansen. Dei mest detaljerte karta i store målestokkar har ekvidistanse på 1 meter. Den landsdekkjande kartserien Norge 1 : 50 000 har ekvidistanse på 20 meter.",
+          "claim": "Ekvidistansen er høydeforskjellen per trinn. Fem trinn på 20 meter gir 100 meter."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5*20",
+          "result": "100",
+          "unit": "meter",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "6fd219f76f1d7d490ce561c89e93494a6fedc819d78d6f7b35cc24c9361a9384",
+        "reviewer": "independent-jb-review",
+        "reason": "Five actual intervals at the published 20 m spacing give 5 times 20 = 100 m. The alternatives use an incorrect interval for the named series.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://kartverket.no/til-lands/korleis-blir-kartet-til/kva-er-eit-kart/": "7d8af235a32901f80e4e56824db53109ef26ae3ffb84ec1c2f065011ae3d58e1"
+      }
+    },
+    "NOJEG-ART-016": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.njff.no/rogaland/sauda/jakt/_/attachment/inline/c6dfbcec-e079-4848-a60d-22ef048afcc0%3A5a8128669d1fd85793f4e28e4afbf0525371192c/Informasjon%20ang%20jaktkort%202023.pdf",
+          "edition": "NJFF Sauda, Informasjon ang. jaktkort 2023",
+          "locator": "Side 3, Forskjeller mellom lirype og fjellrype",
+          "quote": "I sommer- og høstdrakt er fjellrypas gråmelerte kroppsfarge såvidt spesiell at fuglen vanskelig kan forveksles med noen annen fugl.",
+          "claim": "Fjellrypa har en karakteristisk gråmelert kropp både om sommeren og om høsten."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4d4e3553016786f30e12ce825e20183df22acb4d6ae249da27d58f8e55618476",
+        "reviewer": "independent-jb-review",
+        "reason": "NJFF calls the mottled grey summer and autumn plumage distinctive of fjellrype and difficult to mistake for another bird, excluding the other grouse in the alternatives.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.njff.no/rogaland/sauda/jakt/_/attachment/inline/c6dfbcec-e079-4848-a60d-22ef048afcc0%3A5a8128669d1fd85793f4e28e4afbf0525371192c/Informasjon%20ang%20jaktkort%202023.pdf": "0ac3f6ae6d327134dd91ba34db9611ad782edfcc73ad4c18cfc0ef71a30d594b"
+      }
+    }
+  }
+}

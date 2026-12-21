@@ -102,9 +102,9 @@ Q = [
  ["7 days", "90 days", "Before the next lift"],
  "A boom angle or radius indicator is a Category II operational aid, repaired within 30 days of the deficiency.",
  "F076 OSHA 1926.1416(e)"),
-("A crawler crane is rigged with a luffing jib. Which indicator must it have?",
- "Jib angle indicator",
- ["Tire pressure gauge", "Outrigger sensor", "Telescope indicator"],
- "Equipment with a luffing jib must have a jib angle indicator.",
+('A crawler carries a luffing jib. Which additional indication does OSHA require for that attachment?',
+ 'Jib angle',
+ ['Jib tip height', 'Jib line speed', 'Jib tip clearance'],
+ 'The specified aid is a jib angle indicator. Height alone does not meet that requirement.',
  "F077 OSHA 1926.1416(e)(2)"),
 ]

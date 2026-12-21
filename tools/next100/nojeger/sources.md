@@ -77,3 +77,17 @@ All fetched 2026-12-08. The act and the regulations were opened as consolidated 
 - SNL jaktvåpen, https://snl.no/jaktv%C3%A5pen: a rifle zeroed at 100 m has the bullet crossing the sight line on the way down at 100 m.
 - Still resting on VEIL (2024, older than the act) for a detail the regulation does not spell out: VAP-007 (combination gun in the buck season, rifle barrel only), VAP-009 (the magazine stop must not come off in one simple grip) and VAP-021 (slugs are not lead shot, in line with the pellet definition in REACH). The regulation text VEIL comments on in § 15 is unchanged since 2006. No newer guidance was found. ETT-007 also carries a VEIL tag, but UTØV § 23 as in force names only elk, red deer and roe deer, so its key stands. FEL-008 no longer rests on VEIL (next line).
 - MATTILSYNET: "Krav når viltkjøtt skal seljast eller gis bort", reviewed by Mattilsynet 19 August 2026, https://mattilsynet.no/mat-og-drikke/matproduksjon/viltkjott/krav-nar-viltkjott-skal-selges-eller-gis-bort, fetched 2026-12-08. Bear and wild boar meat that is sold or given away must be checked by Mattilsynet at a game-handling establishment because of trichinella. Narrow exception: occasional, unplanned and not regular sale or gift direct to the final consumer. Wild boar then still needs a negative trichinella test, since 8 July 2026 (animaliehygieneforskrifta § 15, as cited on the page). Deer meat may also need a check before sale to a restaurant (unless field-checked), but not for trichinella, so FEL-008 names both the restaurant and trichinella. No other question in the category is about selling, giving away or inspecting meat.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://kartverket.no/til-lands/korleis-blir-kartet-til/kva-er-eit-kart/
+
+https://www.njff.no/rogaland/sauda/jakt/_/attachment/inline/c6dfbcec-e079-4848-a60d-22ef048afcc0%3A5a8128669d1fd85793f4e28e4afbf0525371192c/Informasjon%20ang%20jaktkort%202023.pdf
+
+- Kartverket, Kva er eit kart?, read 2026-12-21. https://kartverket.no/til-lands/korleis-blir-kartet-til/kva-er-eit-kart/
+  NOJEG-HOL-028, NOJEG-HOL-029
+
+- NJFF Sauda, Informasjon ang. jaktkort 2023, read 2026-12-21. https://www.njff.no/rogaland/sauda/jakt/_/attachment/inline/c6dfbcec-e079-4848-a60d-22ef048afcc0%3A5a8128669d1fd85793f4e28e4afbf0525371192c/Informasjon%20ang%20jaktkort%202023.pdf
+  NOJEG-ART-016

@@ -1,0 +1,237 @@
+{
+  "bank": "data/nsca-cscs-questions.json",
+  "sources": "tools/next100/nscacscs/sources.md",
+  "items": {
+    "NSCACS-PRD-005": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf",
+          "edition": "ACSM Progression Models in Resistance Training for Healthy Adults, 2009",
+          "locator": "Frequency, PDF p. 7",
+          "quote": "It is recommended that for progression to intermediate training, a frequency of 3–4 dIwkj1 be used (3 d if using a total-body workout, 4 d if using a split routine thereby training each major muscle group twice)",
+          "claim": "The ACSM example uses four training days for the split routine. It gives three days for a total-body program."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "308f6991b5957f6adc936a993a3c34e7b6246bc4406ab809abad0019c2fbf1c7",
+        "reviewer": "independent-source-reader",
+        "reason": "The ACSM example explicitly uses four weekly days with a split routine. Two counts sessions per muscle group, three is the total-body example, and six is outside the intermediate example.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf": "f348bfebc9c49728a081e818b28712a5254ab98e4f5e1ff6b84a7011c7fd64e6"
+      }
+    },
+    "NSCACS-PRD-023": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf",
+          "edition": "ACSM Progression Models in Resistance Training for Healthy Adults, 2009",
+          "locator": "Volume, PDF p. 5",
+          "quote": "multiple sets be used with systematic variation of volume and intensity over time (142,149,155,160,228,238). To reduce the risk of overtraining, a dramatic increase in volume is not recommended. It is important to point out that not all exercises need to be performed with the same number of sets",
+          "claim": "ACSM cautions against dramatic volume increases. It recommends systematic variation and allows different set counts across exercises."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a11bf4f832e1cc08d72f3dc8b544e93ce3872b880e6b62e6b2044c747c90b212",
+        "reviewer": "independent-source-reader",
+        "reason": "The volume guidance singles out a dramatic increase for overtraining risk. Unequal set counts are allowed, and planned intensity variation and alternating volumes can both form part of systematic programming.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf": "f348bfebc9c49728a081e818b28712a5254ab98e4f5e1ff6b84a7011c7fd64e6"
+      }
+    },
+    "NSCACS-EXS-010": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers",
+          "edition": "OpenStax Anatomy and Physiology 2e",
+          "locator": "10.5, FG fibers",
+          "quote": "FG fibers primarily use anaerobic glycolysis as their ATP source. They have a large diameter and possess high amounts of glycogen, which is used in glycolysis to generate ATP quickly to produce high levels of tension.",
+          "claim": "Fast glycolytic fibers use stored glycogen to produce high tension and fatigue faster than the oxidative types."
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers",
+          "edition": "OpenStax Anatomy and Physiology 2e",
+          "locator": "10.5, types of muscle fibers",
+          "quote": "The FG fibers fatigue more quickly than the others.",
+          "claim": "Fast glycolytic fibers use stored glycogen to produce high tension and fatigue faster than the oxidative types."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "730a3f0a52d3331e916dd6f6e885e566edc3857ba0e3a3350f36f1da50db61e3",
+        "reviewer": "independent-source-reader",
+        "reason": "OpenStax combines large diameter, high glycogen, rapid high tension and early fatigue in fast glycolytic fibers. Both oxidative types resist fatigue better and cardiac tissue falls outside this skeletal muscle classification.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers": "4a683d79c762d97483b6879e3c604b92adeb61c6ac14db00eff624212aae60ea"
+      }
+    },
+    "NSCACS-EXS-018": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+          "edition": "OpenStax Anatomy and Physiology 2e",
+          "locator": "14.1, stretch receptors",
+          "quote": "In skeletal muscle tissue, these stretch receptors are called muscle spindles. Golgi tendon organs similarly transduce the stretch levels of tendons. Bulbous corpuscles are also present in joint capsules, where they measure stretch in the components of the skeletal system within the joint.",
+          "claim": "Golgi tendon organs detect tendon stretch. Bulbous corpuscles detect stretch in joint capsules, while spindles are in muscle tissue."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2da13cdd22b4c296da186239b5f9a9f674b8cfc439f7b3e1717be5f885d14f81",
+        "reviewer": "independent-source-reader",
+        "reason": "OpenStax places Golgi tendon organs in tendons and bulbous corpuscles in joint capsules. Spindles sense skeletal muscle stretch, so every alternative using a spindle in either position misassigns the tissue.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception": "a359d1f99f7802a7c9ca7d5c2cd865d05c2ca1f064aed6c752361216ccd0aa19"
+      }
+    },
+    "NSCACS-IMP-014": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nsca.com/globalassets/about/position-statements/position_stand_youth_resistance_training---2009.pdf",
+          "edition": "NSCA Youth Resistance Training, updated position statement, 2009",
+          "locator": "Prediction equations, PDF p. 12",
+          "quote": "researchers have developed prediction equations based on repetitions performed to fatigue with a submaximal load (124,142,152). In general, it was found that 1RM strength on selected exercises may be predicted with reasonable accuracy in young male and female athletes.",
+          "claim": "The prediction equations discussed use the repetition count to fatigue at a submaximal load."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8c8ae9eeac8cb10ff7978822b00899bf4f4e483a5cc5767c56640bfb16379b93",
+        "reviewer": "independent-source-reader",
+        "reason": "The youth statement describes using repetitions to fatigue at a submaximal load for selected 1RM predictions. Perceived effort, first-repetition speed and recovery duration are not that equation input.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsca.com/globalassets/about/position-statements/position_stand_youth_resistance_training---2009.pdf": "136875723a4f882d1f668efcee682015fa76452032f4fa7056287cb621a5f1c9"
+      }
+    },
+    "NSCACS-NUT-010": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.usada.org/wp-content/uploads/2026-Clean-Sport-Handbook_v2.pdf",
+          "edition": "USADA Clean Sport Handbook 2026",
+          "locator": "Dietary supplements, PDF p. 28",
+          "quote": "manufacturers may misidentify prohibited substances on labels, or they may omit prohibited substances from labels altogether.",
+          "claim": "Manufacturers may misidentify prohibited substances on the label or leave them off altogether."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "514206afc7f6d55044dd156b569879d1ba6668a04b884aa5ac887558ece80053",
+        "reviewer": "independent-source-reader",
+        "reason": "USADA warns specifically of prohibited ingredients being misidentified or omitted altogether. Detection windows, laboratory cutoffs and competition ban dates are testing or timing information outside that ingredient warning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.usada.org/wp-content/uploads/2026-Clean-Sport-Handbook_v2.pdf": "c8fa0adb4b2f5b844b51b3f0c5c3f062590dfb976e17553c7623a2d22b87fc0f"
+      }
+    },
+    "NSCACS-TEC-001": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nsca.com/globalassets/education/nsca_strength_and_conditioning_professional_standards_and_guidelines.pdf",
+          "edition": "NSCA Strength and Conditioning Professional Standards and Guidelines, December 2017",
+          "locator": "Standard 3.2, PDF p. 11",
+          "quote": "attentive spotting must be provided for participants performing activities in which free weights are supported on the trunk or moved over the head/face",
+          "claim": "The press moves free weights overhead. The rule covers free weights supported on the trunk or moved over the head or face."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "443bf347e3d70c43ccb4502d3f794042a5803454eeb0cffa53ccd16ba6728785",
+        "reviewer": "independent-source-reader",
+        "reason": "Standard 3.2 covers weights supported on the trunk or passing over the head or face. The overhead press meets that test. A bent-over row, standing curl and suitcase carry hold the weights below and off the trunk.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsca.com/globalassets/education/nsca_strength_and_conditioning_professional_standards_and_guidelines.pdf": "e3b3c59ea7bca272770a52a05c50b621960fc856d3bc1abc8f15130607ab92fa"
+      }
+    },
+    "NSCACS-TEC-006": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nsca.com/globalassets/about/position-statements/position_stand_youth_resistance_training---2009.pdf",
+          "edition": "NSCA Youth Resistance Training, updated position statement, 2009",
+          "locator": "Lifting technique, PDF p. 13",
+          "quote": "every repetition should be initiated from the proper starting position. Hence, it may be advantageous for young weightlifters to pause briefly between each repetition to reset their starting position",
+          "claim": "The pause lets the lifter reset so that each repetition starts in the proper position."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "40c735b8a968a2e9748f9bc9f103ac00f5cb4fa6b0a012cc808635577886d1d2",
+        "reviewer": "independent-source-reader",
+        "reason": "The NSCA youth text gives resetting the starting position to preserve technique as the purpose of the pause. It does not prescribe the pause for constant speed, estimating repetitions left or checking effort.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsca.com/globalassets/about/position-statements/position_stand_youth_resistance_training---2009.pdf": "136875723a4f882d1f668efcee682015fa76452032f4fa7056287cb621a5f1c9"
+      }
+    }
+  }
+}

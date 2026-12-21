@@ -1,0 +1,90 @@
+{
+  "bank": "data/red-seal-steamfitter-questions.json",
+  "sources": "tools/next100/carssteam/sources.md",
+  "items": {
+    "CASFP-COM-008": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.hse.gov.uk/PUBNS/indg327.pdf",
+          "edition": "HSE INDG327, Working safely with acetylene",
+          "locator": "p. 4, Maintain non-return valves",
+          "quote": "Fit non-return valves (often called check valves) on the torch, to prevent backfeeding of gas into the hoses. ✓✓ Inspect regularly and replace damaged non-return valves. Note: Non-return valves will not stop a flashback once it has occurred.",
+          "claim": "A non-return valve prevents reverse gas flow. It cannot stop a flashback that has already started."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "99b29dd93b567947d7c8c457a24bb8ba0afd6aebbdb3f3be2ad4328ec5868bb2",
+        "reviewer": "independent-source-reader",
+        "reason": "HSE assigns the torch check valve to stopping reverse gas flow and expressly distinguishes an established flashback. Neither a leaking joint nor a regulator pressure surge is the specified backfeeding problem.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.hse.gov.uk/PUBNS/indg327.pdf": "ac57754e59131e8448fcb1641be2d722172160500258eb35a699245e61ed72d9"
+      }
+    },
+    "CASFP-STM-004": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://b-heating-bcplumbingapprl2.pressbooks.tru.ca/?p=39",
+          "edition": "Thompson Rivers University, low-pressure steam systems",
+          "locator": "Equalizer line",
+          "quote": "Equalizer line: The equalizer line is the vertical piping at the end of the header going back to the boiler return connection. Its job is to return any water that slips out of the boiler with the steam and to balance the pressure between the supply and the return sides of the boiler.",
+          "claim": "The equalizer connects the end of the header to the boiler return. It balances supply and return pressure and returns water carried out with steam."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7031a9b7aacf07683ce0fd7131fb9966a05c9fdf123cdef3c0d6c4c2feed50ec",
+        "reviewer": "independent-source-reader",
+        "reason": "The equalizer runs from the header end back to the boiler return to recover carryover and balance supply against return. It does not equalize across a feed pump, with the atmosphere or between two supply-side points.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://b-heating-bcplumbingapprl2.pressbooks.tru.ca/?p=39": "ae16cf4fb3fcbc1f2609342abe24e5468eab90dd3510901572fb06251ff5bc7d"
+      }
+    },
+    "CASFP-SYS-040": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.energy.gov/documents/doe-hdbk-1018-93vol2",
+          "edition": "DOE-HDBK-1018/2-93, Mechanical Science",
+          "locator": "PDF p. 42, Multiport Plug Valves",
+          "quote": "A disadvantage is that many multiport valve configurations do not completely shut off flow. In most cases, one flowpath is always open. These valves are intended to divert the flow of one line while shutting off flow from the other lines. If complete shutoff of flow is a requirement, it is necessary that a style of multiport valve be used that permits this, or a secondary valve should be installed on the main line ahead of the multiport valve to permit complete shutoff of flow.",
+          "claim": "An upstream valve cuts flow to the multiport valve. Closing one outlet can leave another flow path open."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "034b54434e2f27f0b8720a199956929965bddee55f27b630ecd38eecc736a5a1",
+        "reviewer": "independent-source-reader",
+        "reason": "DOE places the shutoff on the common main ahead of the multiport valve because one flow path can stay open. Closing either single branch or just a bypass leaves another path available.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.energy.gov/documents/doe-hdbk-1018-93vol2": "f569f8de24e0c9b23fa8f5c965c3d0740daa5e41db0f029ad8e3893d3fd9e2fd"
+      }
+    }
+  }
+}

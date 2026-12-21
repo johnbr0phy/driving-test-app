@@ -1,0 +1,187 @@
+{
+  "bank": "data/parapro-questions.json",
+  "sources": "tools/next100/parapro/sources.md",
+  "items": {
+    "PARAPRO-DAT-005": {
+      "author": "earlier100-parapro",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+          "edition": "OpenStax Introductory Statistics 2e",
+          "locator": "2.5, Measures of the Center of the Data",
+          "quote": "To calculate the mean weight of 50 people, add the 50 weights together and divide by 50.",
+          "claim": "The original mean and median are both 80. With the new score the mean is 66. The middle value is still 80."
+        },
+        {
+          "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+          "edition": "OpenStax Introductory Statistics 2e",
+          "locator": "2.5, Measures of the Center of the Data",
+          "quote": "If n is an odd number, the median is the middle value of the ordered data (ordered smallest to largest). If n is an even number, the median is equal to the two middle values added together and divided by two after the data has been ordered.",
+          "claim": "The original mean and median are both 80. With the new score the mean is 66. The middle value is still 80."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(78+80+80+82)/4",
+          "result": "80",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(80+80)/2",
+          "result": "80",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(10+78+80+80+82)/5",
+          "result": "66",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "e93cf63605d183dfb994cb511e5d7089e571c3b30c25dc8ca16f338f243ff6ab",
+        "reviewer": "independent-source-reader",
+        "reason": "Applying OpenStax 2.5 gives 320/4 = 80 and (80+80)/2 = 80 initially. Adding 10 gives 330/5 = 66 with ordered middle value 80. Only the mean drops, excluding every pairing with a steady mean or falling median.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data": "980998cf80ad6b191970f8be03c926af07a69fadbe653ed5dea74617cd23f0af"
+      }
+    },
+    "PARAPRO-RCS-011": {
+      "author": "earlier100-parapro",
+      "citations": [
+        {
+          "url": "https://ctlm.uni.edu/sites/default/files/inline-files/roachzilla_signal_words.pdf",
+          "edition": "University of Northern Iowa, Description Nonfiction Text Structure",
+          "locator": "Main idea and details",
+          "quote": "Description Nonfiction Text Structure. It is the structure that authors use when they want to describe characteristics, features, attributes, or examples of a person, place, thing, or idea.",
+          "claim": "The paragraph groups features of one subject. That organizing pattern is description."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "095dedf2996896c6de64ef8707fe853751d91564b79c99dcedceaea6d236f276",
+        "reviewer": "independent-source-reader",
+        "reason": "Northern Iowa classifies a group of attributes of a single subject as description. This list of koala traits has no event chronology, comparison or causal chain.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ctlm.uni.edu/sites/default/files/inline-files/roachzilla_signal_words.pdf": "bdd4e9038557554f4cdedaea762674820db5c7f0db08c4f2aea7ec2cf5740fda"
+      }
+    },
+    "PARAPRO-RCS-044": {
+      "author": "earlier100-parapro",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs",
+          "edition": "OpenStax Introductory Statistics 2e",
+          "locator": "2.2, Constructing a Time Series Graph",
+          "quote": "To construct a time series graph, we must look at both pieces of our paired data set. We start with a standard Cartesian coordinate system. The horizontal axis is used to plot the date or time increments, and the vertical axis is used to plot the values of the variable that we are measuring. By doing this, we make each point on the graph correspond to a date and a measured quantity. The points on the graph are typically connected by straight lines in the order in which they occur.",
+          "claim": "A line chart connects observations in date order to show how temperature changes over time."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ea3f61e11718c2b0c388ec771a1f4a48b0bce9bc38e2afe4a30855edaa255b9",
+        "reviewer": "independent-source-reader",
+        "reason": "OpenStax 2.2 plots paired dates and temperatures with points connected in sequence. Frequency tables, histograms and a monthly box plot summarize the distribution without preserving that daily progression.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs": "7e3f7f785e8a6dabc89a1eed11979f2ac1ad4194c6745bcbdc6ba6093d9868a5"
+      }
+    },
+    "PARAPRO-WRS-015": {
+      "author": "earlier100-parapro",
+      "citations": [
+        {
+          "url": "https://owl.purdue.edu/owl/general_writing/grammar/pronouns/",
+          "edition": "Purdue OWL, Using Pronouns Clearly",
+          "locator": "Agree in number",
+          "quote": "use a plural noun as your antecedent and thus use \"they\" as your pronoun",
+          "claim": "The blank needs a plural subject pronoun referring to both girls. Use \"they\" before \"would bring\"."
+        },
+        {
+          "url": "https://owl.purdue.edu/owl/general_writing/grammar/pronouns/pronoun_case.html",
+          "edition": "Purdue OWL, Pronoun Case",
+          "locator": "Subject, object and possessive forms",
+          "quote": "Pronouns as Subjects Pronouns as Objects Pronouns that show Possession I me my (mine) you you your (yours) he, she, it him, her, it his, her (hers), it (its) we us our (ours) they them their (theirs)",
+          "claim": "The blank needs a plural subject pronoun referring to both girls. Use \"they\" before \"would bring\"."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cfc8d03c9eedbe149cd20c993b5dd85aad23fa33ecac6aced257df5f2df06698",
+        "reviewer": "independent-source-reader",
+        "reason": "Purdue's agreement rule and case table select plural subject they before would. She is singular, them is objective and their is possessive.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://owl.purdue.edu/owl/general_writing/grammar/pronouns/": "0723bc9207493c3343839c0868ec1dc1c0ea6946a57e02e2ced34e7cb6791723",
+        "https://owl.purdue.edu/owl/general_writing/grammar/pronouns/pronoun_case.html": "489b49cb38b04eae7a938ce2c9000ac901280aaf31659840a403e98fbeb20427"
+      }
+    },
+    "PARAPRO-WRS-026": {
+      "author": "earlier100-parapro",
+      "citations": [
+        {
+          "url": "https://owl.purdue.edu/owl/general_writing/grammar/irregular_verbs/index.html",
+          "edition": "Purdue OWL, Irregular Verbs",
+          "locator": "Three forms and the row for see",
+          "quote": "say said said see saw seen seek sought sought",
+          "claim": "The three principal forms are see, saw and seen. Saw is the simple past and seen is the past participle."
+        },
+        {
+          "url": "https://owl.purdue.edu/owl/general_writing/grammar/irregular_verbs/index.html",
+          "edition": "Purdue OWL, Irregular Verbs",
+          "locator": "Table headings",
+          "quote": "List of irregular verbs in present tense, past tense, and past-participle tense Present Past Past Participle",
+          "claim": "The three principal forms are see, saw and seen. Saw is the simple past and seen is the past participle."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "66b601e6db177e140e16e0963fb6f3902b04da97dd910b1f3fb6bc7ccfc7b1a9",
+        "reviewer": "independent-source-reader",
+        "reason": "The Purdue irregular verb headings align see with present, saw with past and seen with past participle. Seeing is the ing form, outside the requested column.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://owl.purdue.edu/owl/general_writing/grammar/irregular_verbs/index.html": "207ef0f29a0a5eac807acbdedecaa636d67ab1e8652d9a8e395b9f196540693e"
+      }
+    }
+  }
+}

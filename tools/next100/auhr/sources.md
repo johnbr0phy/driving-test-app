@@ -283,3 +283,12 @@ NSW follows them, and are named as such.
   - Air brake check: after four more foot brake applications, pressure "should not have fallen by
     more than half normal system operating pressure" (F104 confirmed). Vacuum brakes: "low vacuum
     available after 30 seconds and normal working vacuum after 60 seconds" (F150 confirmed).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf
+
+- Transport for NSW, Heavy Vehicle Driver Handbook, July 2022, read 2026-12-21. https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf
+  AUHR-FAT-002, AUHR-RUL-010, AUHR-RUL-035, AUHR-SGN-007, AUHR-SGN-008, AUHR-SGN-014

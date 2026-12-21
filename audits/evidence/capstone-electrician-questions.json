@@ -1,0 +1,69 @@
+{
+  "bank": "data/capstone-electrician-questions.json",
+  "sources": "tools/next100/aucapstone/sources.md",
+  "items": {
+    "AUCAP-TST-002": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.wa.gov.au/media/56469/download",
+          "edition": "WA Building and Energy, MEN connection and earth fault loop impedance verification, August 2023",
+          "locator": "p. 1, EFLI test",
+          "quote": "An acceptable reading from a fault loop impedance test provides a good indication that the MEN connection is intact",
+          "claim": "An acceptable reading suggests the MEN connection is intact. The visual inspection must still include the connection."
+        },
+        {
+          "url": "https://www.wa.gov.au/media/56469/download",
+          "edition": "WA Building and Energy, MEN connection and earth fault loop impedance verification, August 2023",
+          "locator": "p. 1, clause 8.2.2(f)",
+          "quote": "Clause 8.2.2(f) requires that the MEN connection be checked as part of the visual inspection.",
+          "claim": "An acceptable reading suggests the MEN connection is intact. The visual inspection must still include the connection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ab472c39fe685755d9c674fb84bf79799220ad8dfa9d7472e126a977f15a6bd",
+        "reviewer": "independent-source-reader",
+        "reason": "The WA note treats acceptable loop impedance as an indication and separately requires the MEN visual check. RCD testing, accepting the loop result alone and waiting for an abnormal result each omit that mandatory inspection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.wa.gov.au/media/56469/download": "03af508f68547a0e7dcadde21938e69e655e39f82fcd4b0c0442a84eeb18779c"
+      }
+    },
+    "AUCAP-TST-007": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://training.gov.au/TrainingComponentFiles/UEE/UEEEL0039_AssessmentRequirements_R2.pdf",
+          "edition": "UEEEL0039, Assessment Requirements, Release 2",
+          "locator": "p. 3, Performance evidence",
+          "quote": "correct connections of active, neutral and protective earthing conductors are tested to ensure no short circuits between conductors, no transposition of conductors that could result in the earthing system or exposed conductive parts becoming energised, and no interconnection of conductors between different circuits",
+          "claim": "The check covers interconnection between circuits, short circuits and transposed conductors that could energise exposed conductive parts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b03041dce37d223af47e540515a6048814aaa87a316a819e178d1358ea3259a3",
+        "reviewer": "independent-source-reader",
+        "reason": "The performance criteria include unintended interconnection between circuits alongside shorts and dangerous transpositions. Conductor sizing, electrode resistance and insulation condition do not themselves describe the listed connection faults.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://training.gov.au/TrainingComponentFiles/UEE/UEEEL0039_AssessmentRequirements_R2.pdf": "a83ce27300aa137236ae28812840b3047a6f05fb1a7a65d01ecfc84126135a30"
+      }
+    }
+  }
+}

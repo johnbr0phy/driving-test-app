@@ -67,9 +67,9 @@ Q = [
      "It must be fixed first", ["Their leaves shut it out", "It is toxic to plant roots", "It must dissolve in rain first"],
      "Plants cannot use nitrogen gas until it is fixed into a usable form, for example by bacteria.",
      "F326 CK-12 Carbon and Nitrogen Cycles, nitrogen fixation"),
-    ("Why do farmers sometimes plant peas or beans to enrich their soil with nitrogen?",
-     "Root bacteria fix nitrogen", ["Their roots release oxygen", "Their leaves trap carbon", "Their seeds hold phosphorus"],
-     "Bacteria in the roots of legumes such as peas and beans fix nitrogen for the plant in exchange for carbohydrates.",
+    ('How do bacteria associated with peas and beans help these plants obtain nitrogen?',
+     'They fix nitrogen into ammonia', ['They convert nitrate to nitrogen gas', 'They turn plant proteins into nitrogen gas', 'They supply nitrate by oxidizing nitrite'],
+     'Symbiotic bacteria fix nitrogen and supply ammonia the plant can use.',
      "F327 CK-12 Carbon and Nitrogen Cycles, legumes"),
 
     # ---- matter and energy (5) ----

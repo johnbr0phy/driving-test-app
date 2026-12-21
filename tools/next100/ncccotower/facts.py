@@ -15,7 +15,7 @@ _ROWS = [
     ("F001", "SIT", "rule", "Around a self-erecting tower crane, workers stay out from under the tower, jib and rotating portion until the crane is secured in a locked position and a competent person says it is safe, unless the manufacturer directs otherwise.", "OSHA 1926.1435(b)(2)", "site setup and foundations"),
     ("F002", "SIT", "role", "A tower crane's foundations and structural supports are designed by the manufacturer or a registered professional engineer.", "OSHA 1926.1435(b)(3)", "site setup and foundations"),
     ("F003", "SIT", "rule", "Ground under a crane must be firm, drained and graded so that, with supporting materials, the manufacturer's support and levelness requirements are met.", "OSHA 1926.1402(b)", "site setup and foundations"),
-    ("F004", "SIT", "role", "The controlling entity must tell the crane user and operator about known hazards beneath the setup area, such as voids, tanks and utilities.", "OSHA 1926.1402(e)", "site setup and foundations"),
+    ("F004", "SIT", "role", "The controlling entity must tell the crane user and operator about known hazards beneath the setup area, such as voids, tanks and utilities.", "OSHA 1926.1402(c)(2)", "site setup and foundations"),
     ("F005", "SIT", "rule", "The size and location of signs on a tower crane follow the manufacturer, or a registered professional engineer approves them in writing.", "OSHA 1926.1435(c)", "site setup and foundations"),
     ("F006", "SIT", "number", "OSHA's power line precautions start when any part of the crane, load line or load could come within 20 feet of a line of up to 350 kV.", "OSHA 1926.1408(a)(2)", "power lines and site control"),
     ("F007", "SIT", "rule", "Unless the utility confirms a power line is deenergized and visibly grounded, it is treated as energized.", "OSHA 1926.1408(e)", "power lines and site control"),
@@ -28,7 +28,7 @@ _ROWS = [
 
     # ---- ECD: Erection, Climbing and Dismantling (about 25%) ----
     ("F020", "ECD", "rule", "OSHA's assembly and disassembly rules apply to tower cranes, read as erecting, climbing and dismantling.", "OSHA 1926.1435(b)(1)", "erection crew and procedures"),
-    ("F021", "ECD", "role", "Erecting, climbing and dismantling are directed by an A/D director who is both competent and qualified.", "OSHA 1926.1404(a); 1926.1435(b)(1)", "erection crew and procedures"),
+    ("F021", "ECD", "role", "Erecting, climbing and dismantling require a competent A/D director who is qualified or is assisted by one or more qualified persons.", "OSHA 1926.1404(a); 1926.1435(b)(1)", "erection crew and procedures"),
     ("F022", "ECD", "sequence", "Before work begins, the A/D director makes sure each crew member understands their tasks, the hazards and the hazardous positions to stay out of.", "OSHA 1926.1404(d)", "erection crew and procedures"),
     ("F023", "ECD", "sequence", "Before a crew member goes to a spot out of the operator's view where crane movement could hurt them, the operator is told and does not move until told the worker is safe.", "OSHA 1926.1404(d)", "erection crew and procedures"),
     ("F024", "ECD", "rule", "When pins are being removed, workers must not be under the jib or other components unless site limits force it and the A/D director sets risk-reducing procedures.", "OSHA 1926.1404(f)", "erection crew and procedures"),
@@ -91,12 +91,12 @@ _ROWS = [
     ("F085", "OPA", "rule", "While the wind speed indicator is out, a working indicator on another tower crane on the site may be used, or a qualified person estimates the wind speed.", "OSHA 1926.1435(e)(6)(v)", "weather and out of service"),
     ("F086", "OPA", "rule", "A load's weight is taken from a source the industry recognizes, such as the load's manufacturer, or from a recognized calculation.", "OSHA 1926.1417(o)(3)(i)", "load weight and rigging"),
     ("F087", "OPA", "rule", "The crane must not be operated beyond its rated capacity, and no one may require the operator to do so.", "OSHA 1926.1417(o)(1) and (2)", "load weight and rigging"),
-    ("F088", "OPA", "rule", "While the load moment limiting device is out, the operator uses a radius indicator or measures the radius and is given the load weight from a reliable method before the lift.", "OSHA 1926.1435(e)(5)(v)", "load weight and rigging"),
+    ("F088", "OPA", "rule", "While the load moment limiting device is out, the operator uses the radius indicator if fitted or else measures the radius and is given the load weight from a reliable method before the lift.", "OSHA 1926.1435(e)(5)(v)", "load weight and rigging"),
     ("F089", "OPA", "rule", "While the hoist line pull limiting device is out, the operator makes sure the load does not exceed the hoist's capacity.", "OSHA 1926.1435(e)(5)(vi)", "load weight and rigging"),
     ("F090", "OPA", "rule", "Tower cranes made after November 8, 2011 need a load indicating device showing the load on the hook; while it is out, the load weight is found by a reliable method.", "OSHA 1926.1435(e)(6)(vi)", "load weight and rigging"),
     ("F091", "OPA", "rule", "The load includes load-attaching equipment such as the load block, ropes, slings and shackles.", "OSHA 1926.1401 definitions, Load", "load weight and rigging"),
     ("F092", "OPA", "rule", "When an adjustment or repair is made to the crane, it is noted in writing for the designated person and the next operator, and workers are told at the start of each shift.", "OSHA 1926.1417(j)", "load weight and rigging"),
-    ("F093", "OPA", "rule", "A do-not-operate sign on the crane or its starting control stays until an authorized person removes it, or the operator verifies no one is servicing the crane and it is repaired.", "OSHA 1926.1417(f)(2)", "load weight and rigging"),
+    ("F093", "OPA", "rule", "For a do-not-operate sign on the equipment or starting control, OSHA requires authorized removal or operator verification that nobody is servicing, working on or in danger on the machine and that repairs are complete and it works properly.", "OSHA 1926.1417(f)(2)", "load weight and rigging"),
 
     ("F094", "OPA", "rule", "On a crane with several slew motors, all the slew motor brakes and their release mechanisms should be inspected at the same time, since they can wear at different rates.", "HSE CON2-2018", "weather and out of service"),
 
@@ -146,7 +146,7 @@ _ROWS = [
     ("F150", "TEC", "number", "One meter is about 3.28 feet.", "NIST approximate conversions, length", "units"),
     ("F151", "TEC", "number", "One kilogram is about 2.2 pounds.", "NIST approximate conversions, mass", "units"),
     ("F152", "TEC", "number", "A metric ton is 1,000 kilograms, about 1.1 US short tons.", "NIST approximate conversions; NIST SI units, mass", "units"),
-    ("F153", "TEC", "definition", "A lockout device uses a positive means such as a lock to hold an energy isolating device in the safe position.", "OSHA 1910.147(b) definitions, Lockout device", "lockout and tagout"),
+    ("F153", "TEC", "definition", "Lockout devices hold an energy isolating device in a safe position by positive means and include blank flanges and bolted slip blinds.", "OSHA 1910.147(b) definitions, Lockout device", "lockout and tagout"),
     ("F154", "TEC", "rule", "Each lockout or tagout device is removed by the employee who applied it, except under the standard's specific exception procedure.", "OSHA 1910.147(e)(3)", "lockout and tagout"),
     ("F155", "TEC", "number", "A tagout device's attachment must be non-reusable, self-locking and have an unlocking strength of at least 50 pounds.", "OSHA 1910.147(c)(5)(ii)(C)(2)", "lockout and tagout"),
     ("F156", "TEC", "sequence", "The lockout sequence is prepare, shut down, isolate, apply locks or tags, release stored energy, then verify isolation.", "OSHA 1910.147(d)", "lockout and tagout"),

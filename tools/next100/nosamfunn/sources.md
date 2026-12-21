@@ -68,3 +68,15 @@ A page's address is its topic address without .html, then / and the page name wi
 - Population shares and other statistics, and the share who died in the Black Death, which sources give differently.
 - The official example tests.
 - Picture tasks in samfunnskunnskapsprøven are not modelled.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.miljodirektoratet.no/ansvarsomrader/arter-naturtyper/fiske/nar-kan-jeg-fiske-laks-sjoorret-og-sjoroye/betale-fiskeravgift/
+
+- Norges domstoler, Kva er ein meddommar?, read 2026-12-21. https://www.domstol.no/no/meddommer/kva-er-ein-meddommar
+  NOSAM-DEM-017
+
+- Miljødirektoratet, Betale fiskeravgift for laksefiske, read 2026-12-21. https://www.miljodirektoratet.no/ansvarsomrader/arter-naturtyper/fiske/nar-kan-jeg-fiske-laks-sjoorret-og-sjoroye/betale-fiskeravgift/
+  NOSAM-NOR-033

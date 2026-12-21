@@ -83,3 +83,53 @@ Signalperson papers, both different CCO written exams with different outlines.
 ASME B30.5 and B30.30 are paywalled and were not read; no fact rests on them. Range diagram
 reading, power flow and manufacturer-specific procedures were not confirmed in a free source and
 have no question, except where a stem states the chart note it needs.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.hanford.gov/files.cfm/hr_chapter_22.pdf
+
+- OSHA, 29 CFR 1926.1402, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1402
+  NCLAT-SIT-003, NCLAT-SIT-007
+
+- OSHA, 29 CFR 1926.1404, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404
+  NCLAT-SIT-010, NCLAT-SIT-015
+
+- OSHA, 29 CFR 1926.1401, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401
+  NCLAT-OPS-003, NCLAT-OPS-010
+
+- OSHA, 29 CFR 1926.1417, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417
+  NCLAT-OPS-014, NCLAT-OPS-016
+
+- OSHA, 29 CFR 1926.1416, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1416
+  NCLAT-TEC-020
+
+- US Navy, Equipment Operator Basic, NAVEDTRA 14081, read 2026-12-21. https://enginemechanics.tpub.com/14081/css/Load-Capacity-329.htm
+  NCLAT-CHT-006, NCLAT-CHT-007
+
+- US Navy, Equipment Operator Basic, NAVEDTRA 14081, read 2026-12-21. https://enginemechanics.tpub.com/14081/css/Load-Rating-Chart-330.htm
+  NCLAT-CHT-026
+
+- DOE/RL-92-36, Hanford Site Hoisting and Rigging Manual, Rev 1, read 2026-12-21. https://www.hanford.gov/files.cfm/hr_chapter_22.pdf
+  NCLAT-CHT-029
+
+- US Army TM 5-3810-306-10, Appendix F, read 2026-12-21. https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_133.htm
+  NCLAT-CHT-034
+
+Federal regulations checked against the printed CFR on 2026-12-21.
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1402.pdf
+  NCLAT-SIT-003, NCLAT-SIT-007
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1404.pdf
+  NCLAT-SIT-010, NCLAT-SIT-015
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf
+  NCLAT-OPS-003, NCLAT-OPS-010
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1417.pdf
+  NCLAT-OPS-014, NCLAT-OPS-016
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1416.pdf
+  NCLAT-TEC-020

@@ -122,7 +122,7 @@ FACTS = [
     ("F123", "SGN", "condition", "In NSW a heavy vehicle may use a road with a light traffic sign when that road is its destination for a pick-up or delivery.", "HVDH p53 signs"),
     ("F124", "SGN", "sign", "In NSW a vehicle must not use a road with a load limit sign if its total weight is the same as or more than the figure on the sign.", "HVDH p53 signs"),
     ("F125", "SGN", "sign", "In NSW a bridge load limit sign applies to the total gross mass of the vehicle and any vehicle connected to it.", "HVDH p54 signs"),
-    ("F126", "SGN", "sign", "In NSW a no trucks sign bars trucks with a GVM over 4.5 t and long vehicles, but not buses.", "HVDH p54 signs"),
+    ("F126", "SGN", "sign", "Without a posted mass or length, the NSW no trucks sign bars trucks over 4.5 t GVM in ordinary through traffic. Buses are exempt.", "HVDH p54 signs"),
     ("F127", "SGN", "sign", "In NSW a TRUCKS AND BUSES MUST USE LOW GEAR sign applies to heavy vehicles over 4.5 t GVM.", "HVDH p68 low gear signs"),
     ("F128", "SGN", "rule", "In NSW, at a low gear sign, the gear chosen must control the vehicle's speed without using the brakes.", "HVDH p68 low gear signs"),
     # SGN: truck and bus lanes

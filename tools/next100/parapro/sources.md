@@ -208,3 +208,37 @@ standard dictionary usage.
 ## Review on 2026-12-14
 
 - ETS ParaPro Study Companion, https://www.ets.org/pdfs/parapro/1755.pdf, fetched 2026-12-14. Mathematics objective 23 covers computing the mean and median. PARAPRO-DAT-005 now gives the scores explicitly so both changes can be computed.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data
+
+https://ctlm.uni.edu/sites/default/files/inline-files/roachzilla_signal_words.pdf
+
+https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs
+
+https://owl.purdue.edu/owl/general_writing/grammar/pronouns/
+
+https://owl.purdue.edu/owl/general_writing/grammar/pronouns/pronoun_case.html
+
+https://owl.purdue.edu/owl/general_writing/grammar/irregular_verbs/index.html
+
+- OpenStax Introductory Statistics 2e, read 2026-12-21. https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data
+  PARAPRO-DAT-005
+
+- University of Northern Iowa, Description Nonfiction Text Structure, read 2026-12-21. https://ctlm.uni.edu/sites/default/files/inline-files/roachzilla_signal_words.pdf
+  PARAPRO-RCS-011
+
+- OpenStax Introductory Statistics 2e, read 2026-12-21. https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs
+  PARAPRO-RCS-044
+
+- Purdue OWL, Using Pronouns Clearly, read 2026-12-21. https://owl.purdue.edu/owl/general_writing/grammar/pronouns/
+  PARAPRO-WRS-015
+
+- Purdue OWL, Pronoun Case, read 2026-12-21. https://owl.purdue.edu/owl/general_writing/grammar/pronouns/pronoun_case.html
+  PARAPRO-WRS-015
+
+- Purdue OWL, Irregular Verbs, read 2026-12-21. https://owl.purdue.edu/owl/general_writing/grammar/irregular_verbs/index.html
+  PARAPRO-WRS-026

@@ -1,5 +1,7 @@
 "use client";
 
+import { QuestionSkeleton } from "@/components/QuestionSkeleton";
+
 // Shared practice-test page for registry exams, driven by an ExamConfig.
 // The final test is Premium (lib/examLocks.ts) and shows ExamLockScreen.
 // A full-length mock (ExamConfig.mockExams) opens on a start screen and runs
@@ -186,14 +188,7 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
   }
 
   if (loading) {
-    return (
-      <div className="flex-1 bg-gray-50 dark:bg-gray-950 flex items-center justify-center">
-        <div className="text-center">
-          <div className="text-xl font-semibold mb-2">{t("testPage.loadingTest")}</div>
-          <div className="text-gray-600 dark:text-gray-300">{t("testPage.preparingQuestions")}</div>
-        </div>
-      </div>
-    );
+    return <QuestionSkeleton />;
   }
 
   if (mock && questions.length === 0 && !started) {

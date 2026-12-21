@@ -1,5 +1,6 @@
 "use client";
 
+import { useQuestionBank } from "@/components/exam/useSharedExamRoute";
 import { observeGuestStats } from "@/lib/guestStatsEntry";
 
 import { practiceStepComplete } from "@/lib/examScoring";
@@ -136,6 +137,9 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     chosenVariant && progressLoaded && mayForwardToVariant(source, chosenVariant, lang, { completedTests, currentTests, trainingSets })
       ? chosenVariant
       : undefined;
+  // Warm only the current exam. Never install a speculative response or
+  // block the dashboard on it. The activity retries a failed preload.
+  useQuestionBank(progressLoaded && !forwardTo ? { kind: "v1", exam: source } : undefined, true);
   useEffect(() => {
     if (!hydrated) return;
     if (exam.variantOf && exam.jurisdiction) setExamState(familyId, exam.jurisdiction.code);

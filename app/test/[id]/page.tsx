@@ -1,5 +1,7 @@
 "use client";
 
+import { QuestionSkeleton } from "@/components/QuestionSkeleton";
+
 import { useCheckoutActions } from "@/hooks/useCheckoutActions";
 import { noteStatsSource } from "@/lib/statsViews";
 import { useState, useEffect, useRef } from "react";
@@ -190,14 +192,7 @@ export default function TestPage() {
   if (loadFailed && user) return <AccountLoadRetry uid={user.uid} />;
   if (loading && failed) return <DmvBankStatus failed />;
   if (loading || !accountReady) {
-    return (
-      <div className="flex-1 bg-gray-50 dark:bg-gray-950 flex items-center justify-center">
-        <div className="text-center">
-          <div className="text-xl font-semibold mb-2">{t("testPage.loadingTest")}</div>
-          <div className="text-gray-600 dark:text-gray-300">{t("testPage.preparingQuestions")}</div>
-        </div>
-      </div>
-    );
+    return <QuestionSkeleton />;
   }
 
   if (questions.length === 0) {

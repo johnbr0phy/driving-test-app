@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useClassMemberships } from "@/hooks/useClassMemberships";
 import { useAccountNavigation } from "@/hooks/useAccountNavigation";
 import type { Language } from "@/i18n";
 import { fetchQuestionBank } from "@/lib/fetchQuestionBank";
@@ -14,7 +15,9 @@ type Result = { key: string; bank: Question[] | null };
 export function useDmvBank(state: string | null, language: Language, inClass: boolean) {
   const { user, ready } = useAccountNavigation();
   const paid = useStore(s => s.subscription?.isPremium === true);
-  const key = ready && state ? JSON.stringify([user?.uid, state, language, paid, inClass]) : null;
+  const proofs = useClassMemberships().filter(m => m.kind !== "quiz" && m.examId === "dmv")
+    .map(m => [m.code, m.memberId]);
+  const key = ready && state ? JSON.stringify([user?.uid, state, language, paid, inClass, proofs]) : null;
   const [result, setResult] = useState<Result | null>(null);
 
   useEffect(() => {
@@ -23,7 +26,7 @@ export function useDmvBank(state: string | null, language: Language, inClass: bo
       return;
     }
     let active = true;
-    fetchQuestionBank<Question[]>({ kind: "dmv", id: "dmv", state, language })
+    fetchQuestionBank<Question[]>({ kind: "dmv", id: "dmv", state, language }, paid)
       .then(({ bank }) => {
         if (active) setResult({ key, bank: Array.isArray(bank) && bank.length ? bank : null });
       })
@@ -31,7 +34,7 @@ export function useDmvBank(state: string | null, language: Language, inClass: bo
         if (active) setResult({ key, bank: null });
       });
     return () => { active = false; };
-  }, [key, state, language]);
+  }, [key, state, language, paid]);
 
   const current = result?.key === key ? result : null;
   return { bank: current?.bank ?? null, failed: current?.bank === null };

@@ -1,0 +1,435 @@
+{
+  "bank": "data/google-cloud-associate-cloud-engineer-questions.json",
+  "sources": "tools/next100/gcpace/sources.md",
+  "items": {
+    "GCPACE-CMP-015": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/compute/v1/compute.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "StatefulPolicyPreservedState, disks",
+          "quote": "message StatefulPolicyPreservedState { // Disks created on the instances that will be preserved on instance // delete, update, etc. This map is keyed with the device names of // the disks. map<string, StatefulPolicyPreservedStateDiskDevice> disks",
+          "claim": "A stateful policy identifies disks to preserve. Those disks survive autohealing and instance recreation."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/compute/v1/compute.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "StatefulPolicyPreservedStateDiskDevice, AutoDelete",
+          "quote": "message StatefulPolicyPreservedStateDiskDevice { // These stateful disks will never be deleted during autohealing, // update or VM instance recreate operations.",
+          "claim": "A stateful policy identifies disks to preserve. Those disks survive autohealing and instance recreation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4cc56c8bdb4060059cc3403adedbe79f0e4d20ecc36ea01e7fa37c1f6e0206c8",
+        "reviewer": "independent-g3-review",
+        "reason": "The GA Compute API expressly preserves disks in a stateful policy during autohealing and recreation. Update cadence, zone redistribution and scaling do not supply disk preservation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/compute/v1/compute.proto": "746043c3330ba10be4eabb5cb2ed96dbc65417ef3720d94e8ca1ddde207ea588"
+      }
+    },
+    "GCPACE-CMP-016": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/compute/v1/compute.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "StatefulPolicyPreservedState, disks",
+          "quote": "message StatefulPolicyPreservedState { // Disks created on the instances that will be preserved on instance // delete, update, etc. This map is keyed with the device names of // the disks. map<string, StatefulPolicyPreservedStateDiskDevice> disks",
+          "claim": "The policy maps disks by device name. The group preserves the configured disks during recreation."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/compute/v1/compute.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "StatefulPolicyPreservedStateDiskDevice, AutoDelete",
+          "quote": "message StatefulPolicyPreservedStateDiskDevice { // These stateful disks will never be deleted during autohealing, // update or VM instance recreate operations.",
+          "claim": "The policy maps disks by device name. The group preserves the configured disks during recreation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "701bbec07500aecd4a66b519607a6311174ebc2b290d1da41b32326b1eb0e610",
+        "reviewer": "independent-g3-review",
+        "reason": "The preserved disks map is keyed by device name. A disk resource ID, a guest mount path and an image name are not its keys.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/compute/v1/compute.proto": "746043c3330ba10be4eabb5cb2ed96dbc65417ef3720d94e8ca1ddde207ea588"
+      }
+    },
+    "GCPACE-CMP-008": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developers.google.com/resources/api-libraries/documentation/compute/v1/python/latest/compute_v1.regionInstanceGroupManagers.html",
+          "edition": "Google API Client Library for Python",
+          "locator": "Regional instance group managers, distributionPolicy",
+          "quote": "Policy specifying intended distribution of instances in regional managed instance group. \"zones\": [ # Zones where the regional managed instance group will create and manage instances.",
+          "claim": "The distribution policy lists the zones where a regional managed instance group creates and manages VMs."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b5d625fa14201f602e3c82df717c536eb60f06f942484a9e81dc03e30f0c536d",
+        "reviewer": "independent-g3-review",
+        "reason": "The regional manager schema nests zones under distributionPolicy. Update, repair and scaling policies are separate from its placement list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developers.google.com/resources/api-libraries/documentation/compute/v1/python/latest/compute_v1.regionInstanceGroupManagers.html": "e942e5a059fcbe7dfabd2a0c32716806ccd156b838c9836b085f43186296995c"
+      }
+    },
+    "GCPACE-CMP-032": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developers.google.com/resources/api-libraries/documentation/container/v1/python/latest/container_v1.projects.locations.clusters.nodePools.html",
+          "edition": "Google API Client Library for Python",
+          "locator": "Node pools, setSize",
+          "quote": "setSize(name=None, body=None, x__xgafv=None) Sets the size for a specific node pool.",
+          "claim": "The API takes the desired size of the pool. Adding two nodes to four requires a target of 6."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/container/v1/cluster_service.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "SetNodePoolSizeRequest, node_count",
+          "quote": "Required. The desired node count for the pool. int32 node_count = 5",
+          "claim": "The API takes the desired size of the pool. Adding two nodes to four requires a target of 6."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4+2",
+          "result": "6",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ec9680827b79a5b1af63f528ca7b7238fafe79b4302473f6f089f504d187adb5",
+        "reviewer": "independent-g3-review",
+        "reason": "The field is an absolute desired count. Four plus two gives six nodes in this one zone, excluding the increment, existing count and doubling.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developers.google.com/resources/api-libraries/documentation/container/v1/python/latest/container_v1.projects.locations.clusters.nodePools.html": "ee738f62f884d7ddf588303a70fcc76f5d9ea2866f99d9eba0b4e838c56e9df6",
+        "https://raw.githubusercontent.com/googleapis/googleapis/master/google/container/v1/cluster_service.proto": "54f913bd729904636df5a35de67ecc7f520d431cfec71de06699147c82c39661"
+      }
+    },
+    "GCPACE-DAT-017": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/storage/v2/storage.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "Object, event_based_hold",
+          "quote": "Once the hold is released by explicitly setting // this field to `false`, the object becomes subject to any bucket-level // retention policy, except that the retention duration is calculated // from the time the event based hold was lifted, rather than the time the // object was created.",
+          "claim": "Retention starts when the event-based hold is released. The 30 days run from day 20 through to the same time on day 50."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20+30",
+          "result": "50",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "9f85e9af578d3cd38890076e75229f3b7c1e4982a89e6c931f587cac98502d20",
+        "reviewer": "independent-g3-review",
+        "reason": "The event hold resets the retention start to release day 20. Adding 30 gives day 50, excluding creation-based expiry and the release date itself.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/googleapis/googleapis/master/google/storage/v2/storage.proto": "f99499b1ab1ef38ec21fde2945ddf61dd7248bebca4edf9310dfca7ed0090554"
+      }
+    },
+    "GCPACE-IAM-028": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developers.google.com/resources/api-libraries/documentation/iam/v1/python/latest/iam_v1.projects.serviceAccounts.html",
+          "edition": "Google API Client Library for Python",
+          "locator": "Service accounts, getIamPolicy",
+          "quote": "Returns the Cloud IAM access control policy for a ServiceAccount. Note: Service accounts are both [resources and identities](/iam/docs/service-accounts#service_account_permissions). This method treats the service account as a resource. It returns the Cloud IAM policy that reflects what members have access to the service account. This method does not return what resources the service account has access to. To see if a service account has access to a resource, call the `getIamPolicy` method on the target resource.",
+          "claim": "The returned policy shows grants on the service account itself. To inspect grants to deployer on another resource, request that resource’s policy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd47e2ca19b916d997acb69b20b6a6af8cd92d9a15928f4479272b458d389765",
+        "reviewer": "independent-g3-review",
+        "reason": "ServiceAccount.getIamPolicy treats deployer as the resource, returning principals granted access to it. Grants to deployer on other projects, identities and buckets require their own policies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developers.google.com/resources/api-libraries/documentation/iam/v1/python/latest/iam_v1.projects.serviceAccounts.html": "1361c68c34dcdf54fc46dee9e94764334f5f0fa0397562341c9030e99926aed3"
+      }
+    },
+    "GCPACE-IAM-031": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/iam/credentials/v1/common.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "GenerateAccessTokenRequest, delegates",
+          "quote": "The sequence of service accounts in a delegation chain. Each service // account must be granted the `roles/iam.serviceAccountTokenCreator` role // on its next service account in the chain. The last service account in the // chain must be granted the `roles/iam.serviceAccountTokenCreator` role // on the service account that is specified in the `name` field of the // request.",
+          "claim": "Each delegate needs Service Account Token Creator on the next account in the chain. B is the last delegate and needs that role on C."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e0eebd35f560eae9465a701ad6a071b99d8045af348a47b2cefa0755814f50b6",
+        "reviewer": "independent-g3-review",
+        "reason": "GenerateAccessTokenRequest requires Token Creator from each delegate to its successor, including B to C. The user, administrative and key management titles are not the role this field specifies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/googleapis/googleapis/master/google/iam/credentials/v1/common.proto": "a4cc47bffacf8accbab3e1b803e71fc7d8b149395d576b70adeb5b23fcad5f7c"
+      }
+    },
+    "GCPACE-OPS-008": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/logging/v2/logging_config.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "LogSink, export destinations",
+          "quote": "The export destination: // // \"storage.googleapis.com/[GCS_BUCKET]\" // \"bigquery.googleapis.com/projects/[PROJECT_ID]/datasets/[DATASET]\" // \"pubsub.googleapis.com/projects/[PROJECT_ID]/topics/[TOPIC_ID]\"",
+          "claim": "A BigQuery dataset is a supported sink destination. The other database services are not direct Cloud Logging export destinations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e91e8785d7b8d15a5711a09dde0ab330837a7f27b0daa87567d80022084476ba",
+        "reviewer": "independent-g3-review",
+        "reason": "The documented BigQuery dataset destination allows analysis directly. No listed SQL database service or cluster is a sink endpoint.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/googleapis/googleapis/master/google/logging/v2/logging_config.proto": "d3525ab36fca97661ce43c4e052ad929c641bff0b84d3188f77d526f2ce02ba0"
+      }
+    },
+    "GCPACE-OPS-021": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/iam/v1/policy.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "AuditLogConfig, LogType",
+          "quote": "Admin reads. Example: CloudIAM getIamPolicy ADMIN_READ = 1; // Data writes. Example: CloudSQL Users create DATA_WRITE = 2; // Data reads. Example: CloudSQL Users list DATA_READ = 3;",
+          "claim": "Reading an IAM policy is an administrative read. DATA_READ covers reads of user data and ADMIN_WRITE covers changes to configuration."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/audit/audit_log.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "AuthorizationInfo, PermissionType",
+          "quote": "Permissions that gate modification of resource configuration or metadata. ADMIN_WRITE = 2; // Permissions that gate reading user-provided data. DATA_READ = 3;",
+          "claim": "Reading an IAM policy is an administrative read. DATA_READ covers reads of user data and ADMIN_WRITE covers changes to configuration."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d80a5df1d7003aa798040cdcc8ab4d3e2a02315bc455dd81ed69b8bf368dc019",
+        "reviewer": "independent-g3-review",
+        "reason": "Google gives getIamPolicy as an ADMIN_READ example. It reads administrative metadata, so a data read or either modification class is incorrect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/googleapis/googleapis/master/google/iam/v1/policy.proto": "30c5fb9436af2c3dad73409a2d5c319a5f547427048b2737a90ac5c850befaa2",
+        "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/audit/audit_log.proto": "af1189953dd7d854bbd0e8bf007bc9052a35b6fadc6fac92e4724342277a8a0f"
+      }
+    },
+    "GCPACE-SET-019": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/billing/budgets/v1/budget_model.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "Budget, threshold rules",
+          "quote": "Rules that trigger alerts (notifications of thresholds // being crossed) when spend exceeds the specified percentages of the budget.",
+          "claim": "Threshold rules default to current spend. Actual spend remains below 90%, so the higher forecast alone does not trigger this alert."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/billing/budgets/v1/budget_model.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "ThresholdRule, spend_basis",
+          "quote": "Behavior defaults to CURRENT_SPEND if not set.",
+          "claim": "Threshold rules default to current spend. Actual spend remains below 90%, so the higher forecast alone does not trigger this alert."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2897c8060e0c8f16888f9400fa6d3617ce74d769c33b37c97dec7097944182e0",
+        "reviewer": "independent-g3-review",
+        "reason": "An unset spend basis uses current spending. The 85 percent figure falls below the 90 percent threshold, and the forecast has no rule to trigger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/billing/budgets/v1/budget_model.proto": "665f33e37d3f4c1b81b536d936c370c4c57c69a301757ae49519566971fe5fb6"
+      }
+    },
+    "GCPACE-SET-036": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/google-cloud-recipe-foundation-builder/references/admin-iam.md",
+          "edition": "Google Cloud foundation builder, IAM reference",
+          "locator": "Billing Admin Group, role names",
+          "quote": "`roles/billing.creator` (Billing Account Creator)",
+          "claim": "The organization is the scope for Billing Account Creator. This role supplies billing.accounts.create there."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/google-cloud-recipe-foundation-builder/references/admin-iam.md",
+          "edition": "Google Cloud foundation builder, IAM reference",
+          "locator": "Organization IAM permissions, billing",
+          "quote": "**Organization** | `billing.accounts.create` | `roles/billing.creator` (Billing Creator)",
+          "claim": "The organization is the scope for Billing Account Creator. This role supplies billing.accounts.create there."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "59d041373b6567d3eaf1f1c95dc6657143e194377768cca186fc82e013b2c2a5",
+        "reviewer": "independent-g3-review",
+        "reason": "Google maps billing.accounts.create to Billing Creator on the organization. Existing accounts, folders and new projects are not that scope.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/google/skills/main/skills/cloud/google-cloud-recipe-foundation-builder/references/admin-iam.md": "1479abc288d9a8b8c827e82b0b9ae0d2570e389218936703a18d7b8954e9337d"
+      }
+    },
+    "GCPACE-SET-039": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developers.google.com/earth-engine/guides/access_control",
+          "edition": "Google Earth Engine, controlling access",
+          "locator": "Billing account linking, required permissions and suggested roles",
+          "quote": "billing.resourceAssociations.create Cloud project resourcemanager.projects.createBillingAssignment Suggested roles Billing account Billing Account User (roles/billing.user) Cloud project Project Billing Manager (roles/billing.projectManager)",
+          "claim": "Project Billing Manager provides the project permission to create a billing assignment. Billing Account User supplies the matching permission on the account."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ef87e3779ead6ec06a6750abb70cb0bf720fd102520fff1594c1273bfd40e21",
+        "reviewer": "independent-g3-review",
+        "reason": "The existing account role supplies resourceAssociations.create on B. The missing project assignment permission comes from Project Billing Manager on P, excluding grants to B or the account-level role on P.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developers.google.com/earth-engine/guides/access_control": "44bf2d0cad4a97253b5d75fe4541707729e22f076d124c67da06bfe8bea32c28"
+      }
+    },
+    "GCPACE-IAM-020": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/compute/v1/compute.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "Instances.SetServiceAccount",
+          "quote": "Sets the service account on the instance. For more information, // readChanging // the service account and access scopes for an instance. rpc SetServiceAccount(SetServiceAccountInstanceRequest)",
+          "claim": "The existing VM can use a different service account. The request body specifies the account by email and lists its access scopes."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/compute/v1/compute.proto",
+          "edition": "Google Cloud public API definitions",
+          "locator": "InstancesSetServiceAccountRequest",
+          "quote": "message InstancesSetServiceAccountRequest { // Email address of the service account. optional string email = 96619420; // The list of scopes to be made available for this service account. repeated string scopes = 165973151; }",
+          "claim": "The existing VM can use a different service account. The request body specifies the account by email and lists its access scopes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "747b383d59807b16162b2edabfa0fd539cd8c8a56d7a767df57f5f2c72b6da32",
+        "reviewer": "independent-g3-review",
+        "reason": "The Compute API defines email and repeated scopes as the request body fields. Neither a numeric account ID nor an IAM bindings list substitutes for those fields.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/compute/v1/compute.proto": "746043c3330ba10be4eabb5cb2ed96dbc65417ef3720d94e8ca1ddde207ea588"
+      }
+    }
+  }
+}

@@ -68,7 +68,7 @@ own document number, issue and date printed on it; nothing from the provider was
   clearance signs and telephones. Tags: "HB1 s<section>".
 - Rule Book Handbook issue history, June 2026,
   https://vgcgroup.co.uk/wp-content/uploads/2026/06/Rule-Book-Handbook-issue-history-June-2026.pdf
-  (fetched 2026-12-04): HB1 Issue 9 in force 6 December 2025 is current.
+  (fetched 2026-12-04): HB1 Issue 9 entered into force on 6 December 2025.
 - RSSB, GERT8000-AC Issue 10 "AC electrified lines", in force 6 June 2026,
   https://vgcgroup.co.uk/wp-content/uploads/2026/06/Module-AC-issue-10-June-2026.pdf (fetched
   2026-12-04): treat OLE as live, 2.75 m, broken wires, hosepipes, long items carried horizontally,
@@ -112,3 +112,17 @@ own document number, issue and date printed on it; nothing from the provider was
   750 volts DC; red triangle means the holder must be accompanied on the infrastructure; if you do
   not know which direction trains run, find an alternative route; if you do not move back after a
   site warden's 'get back!', the warden gives a series of short blasts on a whistle or horn.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://info.railsentinel.co.uk/wp-content/uploads/2025/07/Sentinel-Scheme-Rules-V5.1-May-2025.pdf
+
+- Network Rail RT3170 Guide to Personal Track Safety, Issue 11, read 2026-12-21. https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf
+  UKPTS-ACC-036, UKPTS-ELE-022, UKPTS-EMG-009, UKPTS-EMG-013, UKPTS-FIT-002, UKPTS-FIT-007, UKPTS-GRP-033, UKPTS-INF-003, UKPTS-INF-012
+
+- Sentinel Scheme Rules version 5.1, May 2025, read 2026-12-21. https://info.railsentinel.co.uk/wp-content/uploads/2025/07/Sentinel-Scheme-Rules-V5.1-May-2025.pdf
+  UKPTS-FIT-011
+
+The searchable layer of RT3170 misreads some letters. The printed pages were checked directly for each revised item using that guide. ACC-036 and INF-012 use RT3170 sections 1.6 and 1.2 respectively. RSSB lists a later Issue 10 at https://www.rssb.co.uk/standards-catalogue/CatalogueItem/gert8000-hb1-iss-10 (checked 2026-12-21).

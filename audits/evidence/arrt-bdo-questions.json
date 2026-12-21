@@ -1,0 +1,113 @@
+{
+  "bank": "data/arrt-bdo-questions.json",
+  "sources": "tools/next100/arrtbdo/sources.md",
+  "items": {
+    "ARRTBDO-FLW-001": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11732917.1/PMC11732917.1.pdf",
+          "edition": "International Working Group on DXA Best Practices, updated practice guideline, EJNMMI 2025",
+          "locator": "PDF p. 3, Hip",
+          "quote": "In routine practice, the non-dominant hip measurement should be taken, rather than either hip, since there may be a difference between them. This is consistent with the NHANES study [12], which used the left side. It is also important to state that the same side should be used for longitudinal measurements.",
+          "claim": "The guideline favors the nondominant hip initially. For longitudinal comparisons, use the previously measured hip and keep the same scan mode when possible."
+        },
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11732917.1/PMC11732917.1.pdf",
+          "edition": "International Working Group on DXA Best Practices, updated practice guideline, EJNMMI 2025",
+          "locator": "PDF p. 9, Repeat BMD technical considerations",
+          "quote": "When possible, repeat BMD measurements should be conducted in the same facility with the same DXA system, same software, same scan mode, and same patient positioning and same hip and forearm to enable precise and accurate comparisons over time.",
+          "claim": "The guideline favors the nondominant hip initially. For longitudinal comparisons, use the previously measured hip and keep the same scan mode when possible."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3cc70e7797339bbfe9d77781f7af068284015460342682e8b0ec0999a8a85ba9",
+        "reviewer": "independent-source-reader",
+        "reason": "The DXA working group favors the nondominant hip initially and repeats the same side and scan mode where possible. A dominant-first choice misses the stated preference and switching sides disrupts comparison.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11732917.1/PMC11732917.1.pdf": "c905080e81954b0c18e750c5359fd3102a6696a88262915f9e9c32ccd76ad952"
+      }
+    },
+    "ARRTBDO-FLW-002": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11732917.1/PMC11732917.1.pdf",
+          "edition": "International Working Group on DXA Best Practices, updated practice guideline, EJNMMI 2025",
+          "locator": "PDF p. 5, Forearm",
+          "quote": "On a follow-up forearm scan, the copy feature is used to make sure that the measurements are precise when compared to the prior scan.",
+          "claim": "The copy function helps place the regions of interest consistently. The new scan supplies the current measurements."
+        },
+        {
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1479_web.pdf",
+          "edition": "IAEA Human Health Series 15, 2013 edition",
+          "locator": "PDF p. 79, Follow-up scans",
+          "quote": "Identical ROIs should be used for each scan and placed consistently. The ‘compare’ or ‘copy’ function should always be used if available.",
+          "claim": "The copy function helps place the regions of interest consistently. The new scan supplies the current measurements."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "536968416ecf977f172a51639e91904753936e59bba7f1c091145a15e0f40571",
+        "reviewer": "independent-source-reader",
+        "reason": "The forearm guidance calls for the copy feature and IAEA specifies consistent ROI placement. This preserves the location of measurement, leaving bone content and density to the new scan and reference selection separate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11732917.1/PMC11732917.1.pdf": "c905080e81954b0c18e750c5359fd3102a6696a88262915f9e9c32ccd76ad952",
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1479_web.pdf": "88576a260ae58d7dac492dbdbb0a555329f2065b9c35e6265779b8323317253a"
+      }
+    },
+    "ARRTBDO-QUA-014": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://medlineplus.gov/lab-tests/bone-density-scan/",
+          "edition": "MedlinePlus Bone Density Scan",
+          "locator": "What do the results mean?",
+          "quote": "Z-score may be used if you are premenopausal, a male under age 50, or a child. This measurement compares your bone density measurement with other people your age, weight, sex, and ethnic or racial origin.",
+          "claim": "The Z-score compares bone density with a reference population of the same age. Correcting the birth year can change that comparison without changing the measured bone mass or area."
+        },
+        {
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1479_web.pdf",
+          "edition": "IAEA Human Health Series 15, 2013 edition",
+          "locator": "PDF p. 16, Bone measures",
+          "quote": "aBMD is the mineral mass of bone per unit image area in g/cm2.",
+          "claim": "The Z-score compares bone density with a reference population of the same age. Correcting the birth year can change that comparison without changing the measured bone mass or area."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1909ff166876827bf92d235e2ea431c7e1c96f08931555879bc6fcb03ada9bb0",
+        "reviewer": "independent-source-reader",
+        "reason": "MedlinePlus ties the Z-score to same-age peers. A birth-year correction can change that comparison while leaving the recorded projected area and mineral mass, and therefore the IAEA mass-per-area density, unchanged.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://medlineplus.gov/lab-tests/bone-density-scan/": "9f60324bdbb558e6e34b179abed84732affe6f9ab54504f4352c57d08efd23a9",
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1479_web.pdf": "88576a260ae58d7dac492dbdbb0a555329f2065b9c35e6265779b8323317253a"
+      }
+    }
+  }
+}

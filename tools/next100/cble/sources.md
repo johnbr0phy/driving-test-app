@@ -289,3 +289,39 @@ The GRIs and Additional US Rules were read in CBP's own publication, which quote
 - Commercial prep courses and practice sites: never used.
 - Specific HTSUS chapter rates and 10-digit numbers: the USITC site could not be read, and rates
   change; classification questions test the GRIs and HTSUS structure instead.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.govinfo.gov/content/pkg/USCOURTS-cit-1_21-cv-00057/pdf/USCOURTS-cit-1_21-cv-00057-0.pdf
+
+- US Court of International Trade, HyAxiom v United States, August 28, 2024, read 2026-12-21. https://www.govinfo.gov/content/pkg/USCOURTS-cit-1_21-cv-00057/pdf/USCOURTS-cit-1_21-cv-00057-0.pdf
+  CBLE-CLS-003
+
+- 19 CFR 141.69 (LII e-CFR), read 2026-12-21. https://www.law.cornell.edu/cfr/text/19/141.69
+  CBLE-ENT-011
+
+- 19 CFR 141.1(b)(1) (LII e-CFR), read 2026-12-21. https://www.law.cornell.edu/cfr/text/19/141.1
+  CBLE-ENT-024
+
+- 19 CFR 134.32(d) (LII e-CFR), read 2026-12-21. https://www.law.cornell.edu/cfr/text/19/134.32
+  CBLE-MRK-010
+
+- 19 CFR 132.1(b) (LII e-CFR), read 2026-12-21. https://www.law.cornell.edu/cfr/text/19/132.1
+  CBLE-MRK-021
+
+- 19 CFR 351.402(f)(3) (LII e-CFR), read 2026-12-21. https://www.law.cornell.edu/cfr/text/19/351.402
+  CBLE-VAL-032
+
+- Code of Federal Regulations, Title 19, read 2026-12-21. https://www.law.cornell.edu/cfr/text/19/111.2
+  CBLE-BRK-009
+
+- Code of Federal Regulations, Title 19, read 2026-12-21. https://www.law.cornell.edu/cfr/text/19/111.1
+  CBLE-BRK-009
+
+- Code of Federal Regulations, Title 19, read 2026-12-21. https://www.law.cornell.edu/cfr/text/19/111.102
+  CBLE-BRK-019
+
+- Code of Federal Regulations, Title 19, read 2026-12-21. https://www.law.cornell.edu/cfr/text/19/152.103
+  CBLE-VAL-012

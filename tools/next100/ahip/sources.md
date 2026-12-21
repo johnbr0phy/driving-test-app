@@ -60,3 +60,78 @@ CMS publishes a content list but no weights, and AHIP does not publish a per-mod
 - The contract year 2025 changes to agent compensation (administrative payments) and the rule on sharing beneficiary data between third-party marketing organizations, which were challenged in court.
 - State-specific Medigap rules and any single plan's benefits.
 - The AHIP nondiscrimination and general compliance modules, which are separate tests.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-52.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-582.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-590.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-2.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-2274.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec423-38.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-2264.pdf
+
+https://www.govinfo.gov/content/pkg/FR-2026-04-06/pdf/2026-06600.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-2262.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-2263.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-2267.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-74.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-503.pdf
+
+- 42 CFR 422.52, 2025 GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-52.pdf
+  AHIP-MAP-019
+
+- 42 CFR 422.582, 2025 GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-582.pdf
+  AHIP-MAP-031
+
+- 42 CFR 422.590, 2025 GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-590.pdf
+  AHIP-MAP-032
+
+- 42 CFR 422.2, 2025 GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-2.pdf
+  AHIP-MAP-036
+
+- 42 CFR 422.2274, 2025 GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-2274.pdf
+  AHIP-AGT-008
+
+- Medicare & You 2027, read 2026-12-21. https://www.medicare.gov/publications/10050-medicare-and-you.pdf
+  AHIP-BAS-008
+
+- 42 CFR 423.38, 2025 GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec423-38.pdf
+  AHIP-ENR-019
+
+- CMS Medicare Fraud & Abuse MLN4649244, April 2026, read 2026-12-21. https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf
+  AHIP-FWA-003, AHIP-FWA-006
+
+- 42 CFR 422.2264, 2025 GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-2264.pdf
+  AHIP-MKT-008, AHIP-MKT-015, AHIP-MKT-003
+
+- CMS 2027 final rule, Federal Register, April 6, 2026, read 2026-12-21. https://www.govinfo.gov/content/pkg/FR-2026-04-06/pdf/2026-06600.pdf
+  AHIP-MKT-014, AHIP-MKT-033
+
+- 42 CFR 422.2262, 2025 GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-2262.pdf
+  AHIP-MKT-030
+
+- 42 CFR 422.2263, 2025 GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-2263.pdf
+  AHIP-MKT-031
+
+- 42 CFR 422.2267, 2025 GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-2267.pdf
+  AHIP-MKT-036
+
+- 42 CFR 422.74, 2025 GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-74.pdf
+  AHIP-ENR-034
+
+- 42 CFR 422.503, 2025 GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec422-503.pdf
+  AHIP-FWA-011

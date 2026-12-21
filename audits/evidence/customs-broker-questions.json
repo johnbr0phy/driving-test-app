@@ -1,0 +1,266 @@
+{
+  "bank": "data/customs-broker-questions.json",
+  "sources": "tools/next100/cble/sources.md",
+  "items": {
+    "CBLE-CLS-003": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cit-1_21-cv-00057/pdf/USCOURTS-cit-1_21-cv-00057-0.pdf",
+          "edition": "US Court of International Trade, HyAxiom v United States, August 28, 2024",
+          "locator": "Court No. 21-00057, p. 7, GRI 6",
+          "quote": "After determining the correct four-digit heading, the court determines the correct subheading by applying GRI 6",
+          "claim": "Select the four-digit heading first. Then compare only the subheadings within that heading."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d8ddfbdaf2c5a7cd622649f17149b09d37bb47ccf8d93d1c0c4b39dd44800ebe",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The Court of International Trade states that GRI 6 follows selection of the four-digit heading. Six-, eight- and ten-digit provisions would already move beyond that choice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCOURTS-cit-1_21-cv-00057/pdf/USCOURTS-cit-1_21-cv-00057-0.pdf": "f5ffd8ba3dd8f61f2374931c1cf0f3fc54776a32debbc6dd29eed0383a002409"
+      }
+    },
+    "CBLE-ENT-011": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/19/141.69",
+          "edition": "19 CFR 141.69 (LII e-CFR)",
+          "locator": "141.69",
+          "quote": "The rates of duty applicable to merchandise shall be the rates in effect at time of entry, as specified in § 141.68",
+          "claim": "For ordinary consumption entries, the duty rate in effect at the time of entry applies. Here the goods enter on June 3."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "331964ea91cea6e05f2aa5f565b56a55b6babdb2fcded400ab3b093014d9d2f4",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The ordinary rate in section 141.69 applies at entry on June 3, distinct from dispatch, arrival and liquidation. No exception is indicated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/19/141.69": "8f0550ae0fe3c1609e08419725b777acba7e2b964630f00292413c19603ee414"
+      }
+    },
+    "CBLE-ENT-024": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/19/141.1",
+          "edition": "19 CFR 141.1(b)(1) (LII e-CFR)",
+          "locator": "141.1(b)(1)",
+          "quote": "The liability for duties, both regular and additional, attaching on importation, constitutes a personal debt due from the importer to the United States",
+          "claim": "Both regular and additional duties are a personal debt of the importer to the United States."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee37d021a0c8101cf291aade21eeea3050480d9b95450b0b3fa315593412b818",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The personal debt provision in 141.1(b)(1) names the importer for both regular and additional duties. Brokerage, sale and delivery do not independently confer that status.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/19/141.1": "87e7b112867a6c1445eb05de00ef9f8b7e7a070aff6beae731bbb626cda311d7"
+      }
+    },
+    "CBLE-MRK-010": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/19/134.32",
+          "edition": "19 CFR 134.32(d) (LII e-CFR)",
+          "locator": "134.32(d)",
+          "quote": "Articles for which the marking of the containers will reasonably indicate the origin of the articles",
+          "claim": "The marking must reasonably indicate the origin of the articles inside. A packing location alone does not establish their origin."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f2391a04cdff60e6b920f2ed7a8e75ce5a3d85cc5fcb4de713b7b010649ac93f",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The marked container must reasonably indicate article origin under 134.32(d). The place of packing, export or supplier registration does not establish that fact.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/19/134.32": "3bacb23e6da94b84d602341b1ae1bf2e83e6fea30ae2879cdf38208f547e525c"
+      }
+    },
+    "CBLE-MRK-021": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/19/132.1",
+          "edition": "19 CFR 132.1(b) (LII e-CFR)",
+          "locator": "132.1(b)",
+          "quote": "permit a specified quantity of merchandise to be entered or withdrawn for consumption at a reduced duty rate during a specified period.",
+          "claim": "A specified quantity of merchandise qualifies for reduced duty. The quota applies to that quantity, not the number of entries."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca40d11d1888697e27607d237436dbdbb33ba79ce2f75a9bd718297b7e62034c",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 132.1(b) specifies a quantity at reduced duty. It does not cap merchandise at all rates or count entries or dollar value.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/19/132.1": "694d0272a26b11b91001b497c7b652074fd950ba14e251a94eea3f5b576de268"
+      }
+    },
+    "CBLE-VAL-032": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/19/351.402",
+          "edition": "19 CFR 351.402(f)(3) (LII e-CFR)",
+          "locator": "351.402(f)(3)",
+          "quote": "The Secretary may presume from an importer's failure to file the certificate required in paragraph (f)(2) of this section that the exporter or producer paid or reimbursed the antidumping duties or countervailing duties.",
+          "claim": "Commerce may presume that the exporter or producer paid or reimbursed the duties if the importer fails to file the certificate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cd5f895e2f99557a1a9f57acfbe8e9b72d564f8f5100f9397b40d3ac38fe6af4",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The missing certificate activates a discretionary presumption under paragraph (f)(3) of exporter or producer payment or reimbursement, excluding buyer repayment, importer absorption or a split.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/19/351.402": "9f3fefbbe6990d183e7b565d977467a320a8eb76a1a2970ed0671b6f32ba8312"
+      }
+    },
+    "CBLE-BRK-009": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/19/111.2",
+          "edition": "Code of Federal Regulations, Title 19",
+          "locator": "111.2(a)(2)(iii)",
+          "quote": "Marine transactions. A person transacting business in connection with entry or clearance of vessels or other regulation of vessels under the navigation laws is not required to be licensed as a broker.",
+          "claim": "The exception covers entry and clearance of vessels. Cargo entry, classification and duty payments are customs business."
+        },
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/19/111.1",
+          "edition": "Code of Federal Regulations, Title 19",
+          "locator": "111.1, customs business",
+          "quote": "“Customs business” means those activities involving transactions with CBP concerning the entry and admissibility of merchandise, its classification and valuation, the payment of duties, taxes, or other charges",
+          "claim": "The exception covers entry and clearance of vessels. Cargo entry, classification and duty payments are customs business."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b7ac708c89d21145d11ea8d0188fc37a263753f3fec5976edcac16bc761a8622",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The marine exception names vessel clearance under navigation law. Section 111.1 classifies cargo entry, tariff classification and payment of duties as customs business.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/19/111.2": "fb579a3596b0f399903e70f1be8d334e20fc523e44dd9bfcf8e351ec38460f46",
+        "https://www.law.cornell.edu/cfr/text/19/111.1": "417e7548f25eaec5830fe77744e4f4390be432c8caf7ba1fce0e9239ae309bd2"
+      }
+    },
+    "CBLE-BRK-019": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/19/111.102",
+          "edition": "Code of Federal Regulations, Title 19",
+          "locator": "111.102(b)",
+          "quote": "All individual brokers who are subject to the continuing broker education requirement must complete at least 36 continuing education credits of qualifying continuing broker education each triennial period, except upon the reinstatement of a license",
+          "claim": "The general requirement is at least 36 qualifying continuing education credits for a full triennial period."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5051dfb6645d7a9b6be11097a335ef215a5a989c2d8e96e075081c7dc35aabe5",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The standard full-period requirement in section 111.102(b) is at least 36 credits. The lower figures fall short and 48 exceeds the prescribed minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/19/111.102": "cb472847203c664b69f5d92f245931105e4ea04b8a3ac12b2f6af5e770b4a150"
+      }
+    },
+    "CBLE-VAL-012": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/19/152.103",
+          "edition": "Code of Federal Regulations, Title 19",
+          "locator": "152.103(i)(1)(i)",
+          "quote": "Exclusions from transaction value. The transaction value of imported merchandise does not include any of the following, if identified separately from the price actually paid or payable and from any cost or other item referred to in paragraph (b) of this section: (1) Any reasonable cost or charge that is incurred for— (i) The construction, erection, assembly, or maintenance of, or the technical assistance provided with respect to, the merchandise after its importation into the United States;",
+          "claim": "The assembly must take place after importation. The importer must also identify the reasonable cost separately from the price and other valuation items."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e84e5875fe2c2be61e59b15a57a48a41a1765c763136859d677d25716b4123a9",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Paragraph (i)(1)(i) requires post-import assembly and separate identification of reasonable costs. Each alternative lacks at least one of those requirements.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/19/152.103": "ce883a667fa104c7d3e61eb7e9b50004627d0e90c0f5867adcefb083fc0379b3"
+      }
+    }
+  }
+}

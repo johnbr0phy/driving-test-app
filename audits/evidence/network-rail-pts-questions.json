@@ -1,0 +1,293 @@
+{
+  "bank": "data/network-rail-pts-questions.json",
+  "sources": "tools/next100/ukpts/sources.md",
+  "items": {
+    "UKPTS-ACC-036": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf",
+          "edition": "Network Rail RT3170 Guide to Personal Track Safety, Issue 11",
+          "locator": "p. 24 (printed page checked against OCR)",
+          "quote": "You must olso hqve o hqnd lomp or heod lomp with you if you ore entering o tunnel, working during the hours of dorkness, or if the visibility is poor.",
+          "claim": "RT3170 names entry into a tunnel as a separate reason to carry a lamp, alongside darkness and poor visibility."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "398a934b09b50797d0495f1ec275a36cce0d0547f224d7204a5155a9eaebb002",
+        "reviewer": "independent-source-reader",
+        "reason": "Printed RT3170 page 24 makes tunnel entry an independent lamp requirement even in good daylight. It identifies none of the cutting, platform or gantry examples in that requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf": "f658ca49dbd8138e065909e53621729210fd020e375bf097ce1b932daac0c51c"
+      }
+    },
+    "UKPTS-ELE-022": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf",
+          "edition": "Network Rail RT3170 Guide to Personal Track Safety, Issue 11",
+          "locator": "p. 75 (printed page checked against OCR)",
+          "quote": "If someone is in contoct with o live conductor roil, they should not be opprooched until the ECO hos qssured you thot the electricity hos been switched off - on emergency isolotion.",
+          "claim": "Wait for the Electrical Control Operator to confirm that the current is switched off."
+        },
+        {
+          "url": "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf",
+          "edition": "Network Rail RT3170 Guide to Personal Track Safety, Issue 11",
+          "locator": "p. 74 (printed page checked against OCR)",
+          "quote": "An emergency coll must be mode to the Electricql Control Operotor (ECO)",
+          "claim": "Wait for the Electrical Control Operator to confirm that the current is switched off."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "24298bad01396ab211363a450e479469fd05071193baf8f1e7ab1e2c2dbaad35",
+        "reviewer": "independent-source-reader",
+        "reason": "The emergency isolation passage on printed page 75 requires the ECO to assure the rescuer the electricity is off. Logging a request, blocking rail traffic or clearing a route cannot confirm de-energization.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf": "f658ca49dbd8138e065909e53621729210fd020e375bf097ce1b932daac0c51c"
+      }
+    },
+    "UKPTS-EMG-009": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf",
+          "edition": "Network Rail RT3170 Guide to Personal Track Safety, Issue 11",
+          "locator": "p. 67 (printed page checked against OCR)",
+          "quote": "An emergency coll must be mode to the Signoller stroight owoy if you see or qre told qbout something which might be o donger to troins. On o moving troin, possible problems include - r A door not closed properly I A lood which is not secure r A fire or hot oxle box I No lit heodlight or toil lomp ¡ The driver or guord showing o red flog or red light r The driver repeoting o series of long blosts on the horn",
+          "claim": "RT3170 identifies repeated long blasts as a danger warning requiring an immediate call to the Signaller."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "816883d80adb4caf36e65ba311c2753a0f9e4fa70ea01c7a126c6eb561e720ef",
+        "reviewer": "independent-source-reader",
+        "reason": "On printed page 67 the moving-train warning is a repeated series of long blasts. A single blast, two short notes or a single two-tone sound lacks that pattern.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf": "f658ca49dbd8138e065909e53621729210fd020e375bf097ce1b932daac0c51c"
+      }
+    },
+    "UKPTS-EMG-013": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf",
+          "edition": "Network Rail RT3170 Guide to Personal Track Safety, Issue 11",
+          "locator": "p. 69 (printed page checked against OCR)",
+          "quote": "If you hove one, your first step is to connect q trock circuit operoting device clip between the two running roils. on those lines signolled by trock circuits this will turn the neqrest signol on the opprooch to donger.",
+          "claim": "The clip connects the running rails and should return the nearest signal on the approach to danger."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d25ee0af5d9c8dac568ea46f5cde1e972fcfa2dff0701115b654d84180fc38a",
+        "reviewer": "independent-source-reader",
+        "reason": "The printed track-circuit passage on page 69 identifies the nearest signal on approach when the running rails are connected. It excludes the second approach signal and signals beyond or on other lines.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf": "f658ca49dbd8138e065909e53621729210fd020e375bf097ce1b932daac0c51c"
+      }
+    },
+    "UKPTS-FIT-002": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf",
+          "edition": "Network Rail RT3170 Guide to Personal Track Safety, Issue 11",
+          "locator": "p. 27 (printed page checked against OCR)",
+          "quote": "Medicol restrictions or the need for o risk ossessment moy be opplied for certoin medicol conditions [e.g. monitoring your blood glucose for diobetics, or being occomponied trockside if you hove o heoring deficitl to ensure your sofety. The purpose of the medicol ossessment is to determine thot you ore medicolly fit to work on Network Roil monoged infrostructure. This qssessment will toke ploce periodicolly throughout your employment qnd ossess your generol heolth, vision, heoring ond obility to work olone.",
+          "claim": "The assessment includes fitness to work alone. It can identify a need to be accompanied trackside."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "45df6910ded8d83beaeb0f7acdf366fb094cc5068099175bce7a01bd687dc709",
+        "reviewer": "independent-source-reader",
+        "reason": "RT3170 page 27 lists working alone as the fourth assessment alongside general health, hearing and vision, with accompaniment as a possible restriction. Night work, height and confined spaces are absent from that list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf": "f658ca49dbd8138e065909e53621729210fd020e375bf097ce1b932daac0c51c"
+      }
+    },
+    "UKPTS-FIT-007": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf",
+          "edition": "Network Rail RT3170 Guide to Personal Track Safety, Issue 11",
+          "locator": "p. 27 (printed page checked against OCR)",
+          "quote": "If you work in o sofety criticol post, you must declore ony medicotion you qre toking thot moy offect your sofety vio the medicqtion declorotion process.",
+          "claim": "The test is whether the medicine could affect safety. Timing, prescription status and driving warnings do not define the full duty."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0273008e4a6f481e6491b6370dc3b7a04d43187cb6e8ff58566a62fd89f9a657",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 2.2 on printed page 27 makes a possible safety effect the declaration test. Dose timing, recent prescription and driving warnings each define a different and incomplete set.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf": "f658ca49dbd8138e065909e53621729210fd020e375bf097ce1b932daac0c51c"
+      }
+    },
+    "UKPTS-FIT-011": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://info.railsentinel.co.uk/wp-content/uploads/2025/07/Sentinel-Scheme-Rules-V5.1-May-2025.pdf",
+          "edition": "Sentinel Scheme Rules version 5.1, May 2025",
+          "locator": "3.4.8(a)",
+          "quote": "No individual shall undertake or aGempt to report for duty, if they have worked within the preceding 12 hours (some mes referred to as double-shiMing), unless a risk assessment has been approved by the Primary Sponsor and suitable controls implemented.",
+          "claim": "The exception requires approval by the Primary Sponsor and suitable controls in place."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "db26e5bb6baafd21d45981e445edfb90be188737f78369645abcbbf9baf43f79",
+        "reviewer": "independent-source-reader",
+        "reason": "Sentinel 5.1 rule 3.4.8(a) requires approval by the Primary Sponsor and implementation of controls. The rule names neither the Secondary Sponsor, site supervisor nor planner as the approving party.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://info.railsentinel.co.uk/wp-content/uploads/2025/07/Sentinel-Scheme-Rules-V5.1-May-2025.pdf": "a00e4e171f28266150b8e53a913096b00b2b2f99a3f21f2dc10500cb5abd5e68"
+      }
+    },
+    "UKPTS-GRP-033": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf",
+          "edition": "Network Rail RT3170 Guide to Personal Track Safety, Issue 11",
+          "locator": "p. 54 (printed page checked against OCR)",
+          "quote": "First oid orrongements ond who the emergency contoct is ¡ The lines ot the site together with the moximum speed ot , which troins qre ollowed to trovel ond their direction , r The best meons of contocting the Signoller, the emergency services ond, if necessory, the Electricql Control Operotor , . Informotion obout site hozords, such os electrificotion equipment, buried services or ponr ress conditions The lines thot will be blocked to troins, the lines thot will remoin open to troins The locotion of the neorest hospitol",
+          "claim": "The briefing identifies the nearest hospital as well as the first aid arrangements and emergency contact."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f66dbbc914a2881c50ba927d06b6779f8fcee664136be7c4d79e549293de7f19",
+        "reviewer": "independent-source-reader",
+        "reason": "The COSS list on printed page 54 calls for the nearest hospital and first aid and emergency contact arrangements. The emergency services contact instruction does not specify the locations of individual stations.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf": "f658ca49dbd8138e065909e53621729210fd020e375bf097ce1b932daac0c51c"
+      }
+    },
+    "UKPTS-INF-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf",
+          "edition": "Network Rail RT3170 Guide to Personal Track Safety, Issue 11",
+          "locator": "p. 10 (printed page checked against OCR)",
+          "quote": "Sometimes troins con trovel in both directions on the some trqck. This is either o bi-directionol line or, if it's the only trock, o single line.",
+          "claim": "RT3170 uses single line when there is just one track. A bi-directional line may be one of several tracks."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "72cda52d5ba94bcf0f7600643c731a61ed97909172e707ce96d1bbcbb66decae",
+        "reviewer": "independent-source-reader",
+        "reason": "Printed page 10 specifies a single line for the only track in a section. Bi-directional is broader, single line working describes an operating arrangement and no loop is described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf": "f658ca49dbd8138e065909e53621729210fd020e375bf097ce1b932daac0c51c"
+      }
+    },
+    "UKPTS-INF-012": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf",
+          "edition": "Network Rail RT3170 Guide to Personal Track Safety, Issue 11",
+          "locator": "p. 14 (printed page checked against OCR)",
+          "quote": "Sometimes, if there ore three or more lines, o wider spoce is provided between two of the lines. This is known os the ten- foot, or o widewoy. Be owore, these ore just terms not meosurements.",
+          "claim": "The ten-foot is the wider space between a pair of lines where there are at least three lines. The term does not give an exact measurement."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7f03af8032592e3ca995b7babc1f2b5a641837f95bf5fccfef1221546908db60",
+        "reviewer": "independent-source-reader",
+        "reason": "Page 14 describes the ten-foot as a wider space in a layout of three or more lines and cautions that its name is not a measurement. Two is below the threshold and four or five exceed its minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf": "f658ca49dbd8138e065909e53621729210fd020e375bf097ce1b932daac0c51c"
+      }
+    }
+  }
+}

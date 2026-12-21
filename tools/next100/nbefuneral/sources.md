@@ -333,32 +333,3 @@ JP 4-06, FM 4-20.64, ATP 4-46, the Marine Corps ministry handbooks, the Tennesse
 Carolina preneed pages, the Dodge article on long-term embalming and the Wikiversity page (opened,
 but an unfinished draft, so not used). Exam-prep sites and flashcards in the search results were
 not opened.
-
-## Question review, 2026-12-21
-
-Rechecked the following items against the primary sources listed below.
-
-https://travel.state.gov/en/international-travel/living-abroad/death.html
-
-https://www.ftc.gov/system/files/ftc_gov/pdf/565A_Complying%20with%20Funeral%20Rule_2025_508.pdf
-
-- Maryland Office of Cemetery Oversight, Tips for Consumers, read 2026-12-21. https://labor.maryland.gov/license/cem/cemtips.shtml
-  NBEFS-CEM-014
-
-- NCI Grief, Bereavement, and Coping With Loss, health professional PDQ, read 2026-12-21. https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-hp-pdq
-  NBEFS-COU-006, NBEFS-COU-012
-
-- U.S. Department of State, Death Abroad, read 2026-12-21. https://travel.state.gov/en/international-travel/living-abroad/death.html
-  NBEFS-FAD-032
-
-- FTC Complying With the Funeral Rule, April 2019, read 2026-12-21. https://www.ftc.gov/system/files/ftc_gov/pdf/565A_Complying%20with%20Funeral%20Rule_2025_508.pdf
-  NBEFS-MKT-003, NBEFS-MKT-004
-
-- OpenStax Anatomy and Physiology 2e, read 2026-12-21. https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull
-  NBEFS-RES-005
-
-- OpenStax Anatomy and Physiology 2e, read 2026-12-21. https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back
-  NBEFS-RES-015
-
-- OpenStax Anatomy and Physiology 2e, read 2026-12-21. https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin
-  NBEFS-SCI-015

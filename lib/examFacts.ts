@@ -45,6 +45,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  faaatp: {
+    answer:
+      "The FAA Airline Transport Pilot Multiengine Airplane knowledge test (test code ATM) has 125 questions, a time limit of 3.5 hours and a passing score of 70%. Applicants must be at least 18 and present a graduation certificate from an ATP Certification Training Program. A passed ATM test is valid for 60 calendar months.",
+    rows: [
+      { label: "Test code", value: "ATM" },
+      { label: "Questions", value: "125" },
+      { label: "Time", value: "3.5 hours" },
+      { label: "Passing score", value: "70%" },
+      { label: "Minimum age", value: "18" },
+      { label: "Result valid for", value: "60 calendar months" },
+    ],
+    basedOn: "the FAA Airman Knowledge Testing Matrix revised September 25, 2026 and FAA-S-ACS-11A, checked December 2026",
+    source: { name: "FAA Airman Knowledge Testing Matrix", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
   awsscs: {
     answer:
       "The AWS Certified Security - Specialty exam (SCS-C03) gives you 170 minutes for 65 questions. AWS scores 50 of them and does not identify the 15 unscored questions. AWS requires a scaled score of 750 on a scale of 100 to 1,000. Tigertest uses 75% as a practice benchmark only. It does not convert raw results to official scores or predict an exam result.",

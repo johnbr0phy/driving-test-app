@@ -242,6 +242,12 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    faaatpReg: "Air carrier and federal regulations",
+    faaatpFdt: "Flight time, duty and rest",
+    faaatpWxr: "Weather and weather services",
+    faaatpAer: "High-altitude aerodynamics and performance",
+    faaatpOps: "Air carrier operations and human factors",
+    faaatpNav: "IFR procedures and navigation",
     awsscsDetection: "Detection",
     awsscsResponse: "Incident Response",
     awsscsInfrastructure: "Infrastructure Security",

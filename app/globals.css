@@ -11471,6 +11471,20 @@
     --brand-gradient-to: 61 40% 96%;
   }
 
+  /* FAA Airline Transport Pilot (ATM) theme: dark brass, the colour of captain's stripes */
+  [data-theme="faaatp"] {
+    --brand: 58 80% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 58 40% 96%;
+    --brand-hover: 58 80% 6%;
+    --brand-dark: 58 80% 5%;
+    --brand-darker: 58 75% 4%;
+    --brand-muted: 58 30% 68%;
+    --brand-border: 58 30% 80%;
+    --brand-border-light: 58 25% 90%;
+    --brand-gradient-to: 48 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11517,6 +11531,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="faaatp"] {
+    --brand: 58 80% 27%;
+    --brand-hover: 58 80% 19%;
+    --brand-light: 58 40% 13%;
+    --brand-gradient-to: 48 40% 11%;
+    --brand-border-light: 58 25% 24%;
+    --brand-border: 58 30% 34%;
+    --brand-muted: 58 30% 45%;
+    --brand-dark: 58 80% 65%;
+    --brand-darker: 58 75% 78%;
   }
 
   .dark [data-theme="awsscs"] {

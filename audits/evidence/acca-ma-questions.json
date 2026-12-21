@@ -1,0 +1,153 @@
+{
+  "bank": "data/acca-ma-questions.json",
+  "sources": "tools/next100/accama/sources.md",
+  "items": {
+    "ACCAMA-BUD-003": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://resource.cdn.icai.org/81949bos66078-cp15.pdf",
+          "edition": "ICAI Cost and Management Accounting, chapter 15",
+          "locator": "15.16, budget manual",
+          "quote": "A document which sets out the responsibilities of the persons engaged in, the routine of, and the forms and records required for, budgetary control.",
+          "claim": "The manual assigns tasks and explains the budgeting process. The figures come from the budgets or performance reports."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "73ccba68c58a67118a58337eb6c7780b99e1fba39348c64f0844b30090838695",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The ICAI manual definition covers responsibilities and procedure, so it identifies the submitter. Staffing capacity, overtime budgets and pay results require actual figures.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://resource.cdn.icai.org/81949bos66078-cp15.pdf": "e922c4168fdc7b38748ef3695fa06b5f306cd1af2a7f562fcd8bfa8d8b567829"
+      }
+    },
+    "ACCAMA-MIN-001": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-technical/financial-reporting/pol-afb-ui03.pdf",
+          "edition": "ACCA, Understanding investors, the road to real-time reporting",
+          "locator": "p. 15, Faster, but less accurate data?",
+          "quote": "At some point, you have to consider whether the need for fast information is outweighed by the fact that some of the information may be inaccurate.",
+          "claim": "Checking the counts can improve accuracy but would leave the buyer without the figures when the order is due."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7ecdcc42a0f86fe5301fb751a27540b1ed272820ff062d13f380bbda0c50176c",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "ACCA explicitly contrasts speed with verification. Additional count checks reduce inaccuracy at the cost of missing noon, while clarity and comparability do not change.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.accaglobal.com/content/dam/acca/global/PDF-technical/financial-reporting/pol-afb-ui03.pdf": "7df234ad38a553566fb6fa7ef3b409dece44fe812b9decd509cbfc0784bd8cfe"
+      }
+    },
+    "ACCAMA-PER-001": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/performance-indicators.html",
+          "edition": "ACCA, Performance indicators",
+          "locator": "Key performance indicators",
+          "quote": "KPIs measure how well CSFs are achieved",
+          "claim": "The percentage measures reliable arrivals even when the airline adds flights. A count can rise as the timetable grows, and a prompt departure does not guarantee a prompt arrival."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa408782dfd4dab24609939b4a9e1e2fcbc67191998ff9a7fd1a3a0c2d3dd26c",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "ACCA ties the KPI to the objective. The arrival rate adjusts for flight volume, unlike a count. Departure punctuality and flight duration measure other aspects of the trip.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/performance-indicators.html": "912e34d3b5cea4e3d2a58a912ae2b416543cdd6bc8be8703e1dddfc8b740667d"
+      }
+    },
+    "ACCAMA-PER-018": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f2/technical-articles/ratio-analysis.html",
+          "edition": "ACCA, Ratio analysis",
+          "locator": "Gearing ratios",
+          "quote": "Interest cover = operating profit ÷ finance costs",
+          "claim": "Interest cover divides operating profit by finance costs. A larger denominator reduces the ratio."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fbb2eec4bcf59e166a505b38c4cede913da5809a1c3d0920a0b24b1310ef808e",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "ACCA defines cover as operating profit divided by finance costs. Raising only the positive denominator decreases the ratio. It cannot preserve it, raise it or reverse its sign.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f2/technical-articles/ratio-analysis.html": "f44126eaacd52d19dfe70da0c36d85e2fe12a5ed85a7a328b09e05d6853ec6e5"
+      }
+    },
+    "ACCAMA-PER-025": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://resource.cdn.icai.org/82130bos66210-cp1.pdf",
+          "edition": "ICAI Cost and Management Accounting, chapter 1",
+          "locator": "1.4, Cost control",
+          "quote": "It ensures that expenditures are in consonance with predetermined set standard and any variation from these set standards is noted and reported on continuous basis.",
+          "claim": "Cost control compares expenditure with existing standards."
+        },
+        {
+          "url": "https://resource.cdn.icai.org/82130bos66210-cp1.pdf",
+          "edition": "ICAI Cost and Management Accounting, chapter 1",
+          "locator": "1.5, Cost reduction",
+          "quote": "as the achievement of real and permanent reduction in the unit cost of goods manufactured or services rendered without impairing their suitability for the use intended or diminution in the quality of the product.",
+          "claim": "Cost reduction lowers unit cost permanently while preserving quality."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5e492be6519ef458e47378d65f3ca154fbe6fc9e2cbc40a2129325016d4b5bb8",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "ICAI requires durable unit cost savings without loss of quality. Redesign lowers the standard itself. Yield, scrap and training changes merely restore budgeted performance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://resource.cdn.icai.org/82130bos66210-cp1.pdf": "c2ce249a6e370caaf78478fb79c2fe0692eafe04f5648ffa05bf182f610290e7"
+      }
+    }
+  }
+}

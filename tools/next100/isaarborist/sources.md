@@ -221,3 +221,16 @@ reworded in plain words, same fact and key.
 - Figures given by one extension source only as a regional rule of thumb (North Carolina planting
   dates, lime rates, watering volumes, branch angle percentages).
 - Species-level pest and disease calendars, which differ by region.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- NC State Extension Gardener Handbook, chapter 3, Botany, read 2026-12-21. https://content.ces.ncsu.edu/extension-gardener-handbook/3-botany
+  ISAARB-BIO-009
+
+- NC State Extension Gardener Handbook, chapter 11, Woody Ornamentals, read 2026-12-21. https://content.ces.ncsu.edu/extension-gardener-handbook/11-woody-ornamentals
+  ISAARB-CON-005
+
+- NC State Extension Gardener Handbook, chapter 5, Diseases and Disorders, read 2026-12-21. https://content.ces.ncsu.edu/extension-gardener-handbook/5-diseases-and-disorders
+  ISAARB-DIA-011

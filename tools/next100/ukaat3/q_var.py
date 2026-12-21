@@ -31,8 +31,8 @@ Q = [
  "£22,000",
  ["£12,000", "£24,000", "£20,000"],
  "Only the variable part flexes: £10,000 plus £2 x 6,000. Scaling the whole £20,000 by 6/5 would wrongly give £24,000.", T("F103")),
-("A firm switches to cheaper, lower-grade material. Which pair of variances is most likely?",
- "Materials favourable, labour adverse",
- ["Materials adverse, labour favourable", "Materials favourable, labour favourable", "Materials adverse, labour adverse"],
- "Cheaper material saves on price, but lower grade can cause more waste and handling, so labour costs rise.", T("F104")),
+('Materials cost less per unit than standard, but production takes more hours than allowed. What are the material price and labour efficiency variances?',
+ 'Price favourable, efficiency adverse',
+ ['Price adverse, efficiency favourable', 'Both favourable', 'Both adverse'],
+ 'The lower price gives a favourable material price variance. The extra hours for the actual output give an adverse labour efficiency variance.', T("F104")),
 ]

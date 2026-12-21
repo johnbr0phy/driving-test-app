@@ -200,14 +200,14 @@
     "state": "ALL",
     "questionId": "IMACMA1-EXT-015",
     "category": "imacma1ExtReporting",
-    "question": "A company has shown technical and economic feasibility for a new product. How are its later development costs treated?",
-    "optionA": "US GAAP capitalizes them, IFRS generally expenses",
-    "optionB": "Both frameworks capitalize them",
-    "optionC": "IFRS capitalizes, US GAAP generally expenses",
-    "optionD": "Both frameworks expense them",
+    "question": "A new nonsoftware product meets all IAS 38 development criteria. How do IFRS and US GAAP generally treat qualifying costs incurred from then on?",
+    "optionA": "IFRS expenses, US GAAP capitalizes",
+    "optionB": "Both frameworks capitalize",
+    "optionC": "IFRS capitalizes, US GAAP expenses",
+    "optionD": "Both frameworks expense",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "IFRS capitalizes development costs once technical and economic feasibility can be shown. US GAAP generally expenses development costs as incurred."
+    "explanation": "IFRS requires capitalization once the project meets the recognition criteria. US GAAP generally expenses these costs unless specific guidance applies."
   },
   {
     "type": "IMACMA1",
@@ -228,14 +228,14 @@
     "state": "ALL",
     "questionId": "IMACMA1-EXT-017",
     "category": "imacma1ExtReporting",
-    "question": "Under ASC 842, what does a lessee record when it signs a five-year operating lease of office space?",
+    "question": "Under ASC 842, what does a lessee recognize at the start of a five-year operating lease of office space?",
     "optionA": "Right-of-use asset and lease liability",
-    "optionB": "Rent expense, off balance sheet",
-    "optionC": "Lease liability with no asset",
-    "optionD": "Prepaid rent asset each year",
+    "optionB": "Rent expense with no lease balances",
+    "optionC": "Lease liability with no related asset",
+    "optionD": "Right-of-use asset with no liability",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "ASC 842 puts a right-of-use asset and a lease liability on the balance sheet for operating leases as well as finance leases. Only short-term leases can be left off by election."
+    "explanation": "At lease commencement, the lessee recognizes both a right-of-use asset and a lease liability."
   },
   {
     "type": "IMACMA1",
@@ -508,14 +508,14 @@
     "state": "ALL",
     "questionId": "IMACMA1-PLN-005",
     "category": "imacma1Planning",
-    "question": "In BCG's growth-share matrix, what is usually done with a cash cow?",
-    "optionA": "Milk it for cash to reinvest",
-    "optionB": "Invest heavily to grow its share",
-    "optionC": "Liquidate or reposition it",
-    "optionD": "Invest in it or drop it by its odds",
+    "question": "In BCG's growth-share matrix, how should a company generally use profits from a cash cow?",
+    "optionA": "Fund opportunities in other units",
+    "optionB": "Expand its existing market share",
+    "optionC": "Defend its share with price cuts",
+    "optionD": "Build capacity for rapid growth",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "BCG describes cash cows as milked for cash to reinvest elsewhere. Stars are the units that get significant investment."
+    "explanation": "Cash cows have high share in slow-growing markets. Their profits can support other strategic opportunities."
   },
   {
     "type": "IMACMA1",
@@ -648,14 +648,14 @@
     "state": "ALL",
     "questionId": "IMACMA1-PLN-015",
     "category": "imacma1Planning",
-    "question": "How does activity-based budgeting build the budget?",
-    "optionA": "From last year's figures plus a percentage",
-    "optionB": "From each department's cost types",
-    "optionC": "From activities and their cost drivers",
-    "optionD": "From zero, justifying every cost",
+    "question": "A plant budgets setup costs by multiplying planned setups by the expected cost per setup. Which budgeting method does this illustrate?",
+    "optionA": "Incremental budgeting",
+    "optionB": "Zero-based budgeting",
+    "optionC": "Activity-based budgeting",
+    "optionD": "Rolling budgeting",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Activity-based budgeting starts from the activities needed and their cost drivers, rather than from departments or cost types."
+    "explanation": "An activity-based budget uses the quantity of the cost driver and its cost per unit. Here, the driver is the number of setups."
   },
   {
     "type": "IMACMA1",
@@ -858,14 +858,14 @@
     "state": "ALL",
     "questionId": "IMACMA1-PLN-030",
     "category": "imacma1Planning",
-    "question": "How does a cash collections schedule treat credit sales estimated to be uncollectible?",
-    "optionA": "Collects them in the next period",
-    "optionB": "Leaves them out of collections",
-    "optionC": "Spreads them over later periods",
-    "optionD": "Shows them as cash paid out",
+    "question": "A company expects to collect 75% of March credit sales in March and 20% in April. The rest are bad debts. What share enters the collections schedule across both months?",
+    "optionA": "75%",
+    "optionB": "95%",
+    "optionC": "90%",
+    "optionD": "100%",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Budgeted collections include the parts of current and earlier credit sales collected in the period, never the part estimated uncollectible."
+    "explanation": "Add the expected collections for both months to get 95%. Exclude estimated bad debts from the schedule."
   },
   {
     "type": "IMACMA1",
@@ -1320,14 +1320,14 @@
     "state": "ALL",
     "questionId": "IMACMA1-PRF-023",
     "category": "imacma1Performance",
-    "question": "A regional sales office is accountable for its revenue but not for the cost of the goods it sells. What kind of responsibility center is it?",
+    "question": "A regional manager is evaluated solely on the dollar value of sales. What type of responsibility center is this?",
     "optionA": "Profit center",
     "optionB": "Cost center",
     "optionC": "Revenue center",
     "optionD": "Investment center",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A revenue center manager is accountable for revenue. Accountability for revenue and costs would make it a profit center."
+    "explanation": "A revenue center is evaluated on sales revenue alone. A profit center is evaluated on both revenues and costs."
   },
   {
     "type": "IMACMA1",
@@ -1768,14 +1768,14 @@
     "state": "ALL",
     "questionId": "IMACMA1-CST-015",
     "category": "imacma1Cost",
-    "question": "In activity-based costing, engineering changes to one product line's design are which level of cost?",
+    "question": "A factory redesigns one model of pump for all future production runs. What ABC cost level applies?",
     "optionA": "Batch-level cost",
     "optionB": "Unit-level cost",
     "optionC": "Product-level cost",
-    "optionD": "Customer-level cost",
+    "optionD": "Factory-level cost",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Product design and engineering changes for one product line are product-level activity costs."
+    "explanation": "Engineering work specific to one model is a product-level cost. Its scope extends beyond any one batch."
   },
   {
     "type": "IMACMA1",
@@ -2412,14 +2412,14 @@
     "state": "ALL",
     "questionId": "IMACMA1-TEC-001",
     "category": "imacma1Tech",
-    "question": "Which kind of system handles day-to-day transactions such as order processing and payroll?",
+    "question": "Which type of system records each customer order and issues payroll checks?",
     "optionA": "Transaction processing system",
     "optionB": "Management information system",
     "optionC": "Decision support system",
     "optionD": "Executive information system",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A transaction processing system handles day-to-day transactions. A management information system gives middle managers reports and summaries."
+    "explanation": "A transaction processing system handles routine operations such as orders and payroll."
   },
   {
     "type": "IMACMA1",
@@ -2440,14 +2440,14 @@
     "state": "ALL",
     "questionId": "IMACMA1-TEC-003",
     "category": "imacma1Tech",
-    "question": "Which kind of system serves the strategic information needs of top executives?",
+    "question": "Which system is designed for company leaders setting long-term goals and plans?",
     "optionA": "Decision support system",
-    "optionB": "Transaction processing system",
+    "optionB": "Management information system",
     "optionC": "Executive information system",
-    "optionD": "Accounting information system",
+    "optionD": "Transaction processing system",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "An executive information system serves top executives' strategic needs. A decision support system gives managers interactive tools and data analysis for decisions."
+    "explanation": "An executive information system supports senior leaders as they set strategic objectives and plan how to achieve them."
   },
   {
     "type": "IMACMA1",

@@ -1,0 +1,851 @@
+{
+  "bank": "data/v2/awssap/questions.json",
+  "sources": "tools/awssap/sources.md",
+  "items": {
+    "SAP-D-002": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/APIReference/API_StackSetOperationPreferences.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "FailureToleranceCount",
+          "quote": "FailureToleranceCount The number of accounts per Region this operation can fail in before CloudFormation stops the operation in that Region.",
+          "claim": "The tolerance counts unsuccessful accounts allowed per Region. A tolerance of one permits the first failure. Concurrency controls how many accounts run in parallel."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/stacksets-concepts.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Stack set operations",
+          "quote": "failure tolerance threshold before stack operations stop, and the number of accounts performing stack operations concurrently.",
+          "claim": "The tolerance counts unsuccessful accounts allowed per Region. A tolerance of one permits the first failure. Concurrency controls how many accounts run in parallel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e26f420c28073223716fc0127fe2cf50c10e409cfdc79cae5b7623d1847ec9f",
+        "reviewer": "independent-source-reader",
+        "reason": "A failure tolerance of one permits the first failed account and stops on the second in the Region. Two would permit the second and both concurrency limits govern simultaneous work.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/APIReference/API_StackSetOperationPreferences.html": "1770c3c69ce1b166cc2e086fa1780d92d0f20234dc656894d8ceb84b7d82dbc7",
+        "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/stacksets-concepts.html": "75047a99d324d5f130ec5ed4d48a58ab12488ea10975754ea4088cb0a1328055"
+      }
+    },
+    "SAP-D-003": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/eventbridge/latest/userguide/eb-archive.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Archiving events, managed rule",
+          "quote": "whether it contains a replay-name field. (EventBridge adds this field to events when it replays them.) { \"replay-name\": [{ \"exists\": false }] }",
+          "claim": "EventBridge adds replay-name when it replays an event. An existence test set to false on that field keeps the live events."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "236afca35d21b9995392b7ca1f7f77f28b5e16d9f7f577265d4272f4a2fb527d",
+        "reviewer": "independent-source-reader",
+        "reason": "EventBridge adds replay-name on replay, so the documented exists-false test keeps live events. Requiring the field inverts the condition, and archive-name cannot identify replays.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/eventbridge/latest/userguide/eb-archive.html": "2fc60816f21c2adf5f8cc54be60cbc41fc12be3490b5b9e23bd413fb4fee5c41"
+      }
+    },
+    "SAP-D-011": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/eventbridge/latest/userguide/eb-pipes.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "EventBridge Pipes, example",
+          "quote": "An Amazon SQS order received message queue as the event source. An EventBridge API Destination as an enrichment An Amazon Step Functions state machine as the target Then, when an Amazon SQS order received message appears in the queue, it is sent to your pipe. The pipe then sends that data to the EventBridge API Destination enrichment, which returns the customer information for that order. Lastly, the pipe sends the enriched data to the Amazon Step Functions state machine, which processes the order.",
+          "claim": "Use the queue as the source, the API destination as enrichment and the state machine as the target. A filter selects events. The lookup must return data before delivery to the target."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/eventbridge/latest/userguide/eb-pipes.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Filtering and enrichment",
+          "quote": "If you have configured a filter, the pipe evaluates the event and only sends it to the target if it matches that filter. You are only charged for those events that match the filter. If you have configured an enrichment, the pipe performs that enrichment on the event before sending it to the target.",
+          "claim": "Use the queue as the source, the API destination as enrichment and the state machine as the target. A filter selects events. The lookup must return data before delivery to the target."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "52200b03649ef38f95fa0607f21599cd6f7868bffe9870b6d2f4c3e84406f817",
+        "reviewer": "independent-source-reader",
+        "reason": "The documented Pipe uses the SQS source, API enrichment and state machine destination. A template only transforms input, a filter only selects it, and an HTTP destination displaces the state machine.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/eventbridge/latest/userguide/eb-pipes.html": "8c0222bbcc5b35ed1b6b0ba36ed3991f836b65b27af64481b84fa9b46b7640d3"
+      }
+    },
+    "SAP-D-013": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/singlesignon/latest/userguide/manage-your-identity-source.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Identity source options",
+          "quote": "External identity provider – Choose this option if you want to manage users in an external identity provider (IdP) such as Okta or Microsoft Entra ID. Your on premises or Amazon managed Active Directory – Choose this option if you want to connect your Active Directory (AD).",
+          "claim": "Choose the Active Directory identity source to connect the existing directory. The built-in store, a new provider or a replacement directory would change the stated authority."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f0b8601736a7f4428e60eb67e57da03ec8656cc0cdb32e3d47dd1eadd0531011",
+        "reviewer": "independent-source-reader",
+        "reason": "The Active Directory identity source accepts the existing on-premises directory directly. SAML introduces a new provider and either built-in or newly hosted directory changes the configured source.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/singlesignon/latest/userguide/manage-your-identity-source.html": "ed5b078861c8eb9d199a6adc7a353d5d6d51aebf69925023e820e48b17a1a317"
+      }
+    },
+    "SAP-D-018": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/CloudWatch-ServiceLevelObjectives.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Request-based SLOs",
+          "quote": "ratio of good requests to total requests The following table illustrates the calculation for a request-based SLO with an interval of 5 days and 85% attainment goal.",
+          "claim": "Request-based attainment weights individual calls. Period-based attainment counts good intervals, so two equally long groups of bad intervals can count the same despite different volumes."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/CloudWatch-ServiceLevelObjectives.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Period-based SLOs",
+          "quote": "The attainment rate is calculated as the number of good periods/number of total periods.",
+          "claim": "Request-based attainment weights individual calls. Period-based attainment counts good intervals, so two equally long groups of bad intervals can count the same despite different volumes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33cb4454e59731912698994c2e0c847a274ebf1d8b9d144967ab1541b24ebcca",
+        "reviewer": "independent-source-reader",
+        "reason": "Equal call totals make successful calls divided by total calls lower on the day with more failures. Equal bad minutes leave the period ratio unchanged and both mixed-unit options fall outside the SLO definitions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/CloudWatch-ServiceLevelObjectives.html": "f45c2dbb0abd817b87084bf1bb0d07e9f4213d64c36201a444e65f5069b99c8e"
+      }
+    },
+    "SAP-D-029": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/kms/latest/developerguide/keystore-cloudhsm.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "CloudHSM key stores",
+          "quote": "An Amazon CloudHSM key store is a custom key store backed by a Amazon CloudHSM cluster. When you create an Amazon KMS key in a custom key store, Amazon KMS generates and stores non-extractable key material for the KMS key in an Amazon CloudHSM cluster that you own and manage. When you use a KMS key in a custom key store, the cryptographic operations are performed in the HSMs in the cluster.",
+          "claim": "In a CloudHSM custom key store, KMS creates non-extractable material in the customer-managed CloudHSM cluster. The required location is what distinguishes this store."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37739b96871279803914b70668907869b8a5be8a7a05b2b5543b8f7183471dc3",
+        "reviewer": "independent-source-reader",
+        "reason": "The KMS guide describes generation inside the customer's dedicated CloudHSM cluster. Neither standard store enables that hardware custody model, and an external store would put key creation outside KMS.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/kms/latest/developerguide/keystore-cloudhsm.html": "41828f758bdb3bdfdb168f148bb09e09d8089e49d0cadadc29272a5ef0b0493b"
+      }
+    },
+    "SAP-D-037": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/what-is-access-analyzer.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Identifying unused access",
+          "quote": "IAM Access Analyzer continuously monitors all IAM roles and users in your Amazon organization and accounts and generates findings for unused access. The findings highlight unused roles, unused access keys for IAM users, and unused passwords for IAM users. For active IAM roles and users, the findings provide visibility into unused services and actions.",
+          "claim": "An organization unused access analyzer monitors roles and users for inactivity. It also reports unused services and actions for active identities. The target is past use across accounts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6eea541a6b80af6145b4ea1ff32c580d16e7c4ffcc3da048f6845100594e1e36",
+        "reviewer": "independent-source-reader",
+        "reason": "The organization unused access analyzer covers both dormant roles and unused actions by active identities. Internal and external access analyzers inspect who can access resources, and the account choice also has the wrong scope.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/what-is-access-analyzer.html": "2242d7f5f28215e1f90ed257b9a8370e5889d8f9ce3b7da909016106717fe479"
+      }
+    },
+    "SAP-D-040": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/aws-backup/latest/devguide/point-in-time-recovery.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Point-in-time recovery",
+          "quote": "you can restore your Amazon Backup-supported resource by rewinding it back to a specific time that you choose, within 1 second of precision (going back a maximum of 35 days).",
+          "claim": "Continuous backups support one-second precision for up to 35 days. Monthly snapshots provide the longer retention. Hourly snapshots miss intervening seconds and annual copies miss months."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/aws-backup/latest/devguide/point-in-time-recovery.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Snapshots",
+          "quote": "Snapshot backups can be stored for up to a maximum of 100 years. Snapshots can be copied for full or incremental backups.",
+          "claim": "Continuous backups support one-second precision for up to 35 days. Monthly snapshots provide the longer retention. Hourly snapshots miss intervening seconds and annual copies miss months."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/aws-backup/latest/devguide/plan-options-and-configuration.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Backup frequency",
+          "quote": "Using the console, you can choose a frequency of every hour, 12 hours, daily, weekly, or monthly. You can also create a cron expression that creates snapshot backups as frequently as hourly.",
+          "claim": "Continuous backups support one-second precision for up to 35 days. Monthly snapshots provide the longer retention. Hourly snapshots miss intervening seconds and annual copies miss months."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0777dbaf304dd03be4f9bd5a3939dfa9d08d7b6f66a30d2ca2e5a6a0b967f2d2",
+        "reviewer": "independent-source-reader",
+        "reason": "Continuous backups support second-level recovery for up to 35 days and monthly snapshots support the required years. Annual images miss months, seven years exceeds the continuous maximum and hourly images miss intermediate seconds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/aws-backup/latest/devguide/point-in-time-recovery.html": "68a39e6fadd46203ec16c73b8705793eed146538389806486bf0a6f293cf4b98",
+        "https://docs.amazonaws.cn/en_us/aws-backup/latest/devguide/plan-options-and-configuration.html": "2785e211ab2e71a7e3ae7554c73372c6172fb290e558dfb384f11779beaa273a"
+      }
+    },
+    "SAP-D-042": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECS/latest/developerguide/task-scale-in-protection.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Protecting tasks",
+          "quote": "You can use Amazon ECS task scale-in protection to protect your tasks from being terminated by scale-in events from either service auto scaling or deployments.",
+          "claim": "Task scale-in protection can cover a worker during its job and be removed when processing finishes. It operates per task for both service scaling and deployments. Service-wide limits do not distinguish workers."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECS/latest/developerguide/task-scale-in-protection.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Task scale-in protection mechanisms",
+          "quote": "To protect tasks that belong to your service from terminating in a scale-in event, set the ProtectionEnabled attribute to true. When you set ProtectionEnabled to true, tasks are protected for 2 hours by default.",
+          "claim": "Task scale-in protection can cover a worker during its job and be removed when processing finishes. It operates per task for both service scaling and deployments. Service-wide limits do not distinguish workers."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECS/latest/developerguide/task-scale-in-protection.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Clearing protection",
+          "quote": "After a task finishes its requisite work, you can set the ProtectionEnabled attribute to false, allowing the task to be terminated by subsequent scale-in events.",
+          "claim": "Task scale-in protection can cover a worker during its job and be removed when processing finishes. It operates per task for both service scaling and deployments. Service-wide limits do not distinguish workers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "92423e2f2298571aa15ce52337e3f5b1b80715275b6cade22682efdefb4f3306",
+        "reviewer": "independent-source-reader",
+        "reason": "Two hours of default task protection covers a 90-minute job until the worker clears it. The reverse schedule protects idle workers, while service minimums and suspensions cannot distinguish individual busy workers.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonECS/latest/developerguide/task-scale-in-protection.html": "db9d2dea1035b273524a2ce5d22227ecc8e7973dfaedb3308a6a0df6f0880664"
+      }
+    },
+    "SAP-D-043": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues-exactly-once-processing.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Exactly-once processing",
+          "quote": "within the 5-minute deduplication interval, Amazon SQS doesn't introduce any duplicates into the queue. To configure deduplication, you must do one of the following: Enable content-based deduplication. This instructs Amazon SQS to use a SHA-256 hash to generate the message deduplication ID using the body of the message—but not the attributes of the message. For more information, see the documentation on the CreateQueue, GetQueueAttributes, and SetQueueAttributes actions in the Amazon Simple Queue Service API Reference. Explicitly provide the message deduplication ID (or view the sequence number) for the message.",
+          "claim": "SQS can identify the retry from the same explicit deduplication ID or, when content-based deduplication is enabled without an explicit ID, from the unchanged body. These alternatives apply within the five-minute window."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AWSSimpleQueueService/latest/APIReference/API_SendMessage.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "MessageDeduplicationId",
+          "quote": "messages sent with the same MessageDeduplicationId are accepted successfully but aren't delivered during the 5-minute deduplication interval. For more information, see Exactly-once processing in the Amazon SQS Developer Guide. Every message must have a unique MessageDeduplicationId, You may provide a MessageDeduplicationId explicitly.",
+          "claim": "SQS can identify the retry from the same explicit deduplication ID or, when content-based deduplication is enabled without an explicit ID, from the unchanged body. These alternatives apply within the five-minute window."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d55f229215f4f4d3249684830cba15c8cee4a69777c24806ecfe7b8a39f7ecbf",
+        "reviewer": "independent-source-reader",
+        "reason": "Both resending the explicit ID and content-based detection by unchanged body absent an explicit ID work within five minutes. Group ID sets sequence, visibility concerns received messages and a fresh ID breaks equivalence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues-exactly-once-processing.html": "9a295529e3dafccd0692b3d2932f5c325a6372d96c5c41a2639991f9432b3613",
+        "https://docs.amazonaws.cn/en_us/AWSSimpleQueueService/latest/APIReference/API_SendMessage.html": "b04c55c3cffc01cb3498950857be7ac452b5a06c0d8a47003722b75e26fe685d"
+      }
+    },
+    "SAP-D-045": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/reference_policies_condition-keys.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "aws:PrincipalOrgID",
+          "quote": "aws:PrincipalOrgID Use this key to compare the identifier of the organization in Amazon Organizations to which the requesting principal belongs with the identifier specified in the policy.",
+          "claim": "PrincipalOrgID identifies the organization of the requesting principal. ResourceOrgID identifies the organization that owns the requested resource. Swapping them tests the wrong participant."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/reference_policies_condition-keys.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "aws:ResourceOrgID",
+          "quote": "aws:ResourceOrgID Use this key to compare the identifier of the organization in Amazon Organizations to which the requested resource belongs with the identifier specified in the policy.",
+          "claim": "PrincipalOrgID identifies the organization of the requesting principal. ResourceOrgID identifies the organization that owns the requested resource. Swapping them tests the wrong participant."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4beabd0bb877f2abf7377feabd88232e7a05eb520e80fda13b6d9b041eea43ae",
+        "reviewer": "independent-source-reader",
+        "reason": "PrincipalOrgID in the bucket policy checks the caller, and ResourceOrgID in the identity policy checks resource ownership. Reversing their roles tests the wrong party, and a direct user request lacks service-source context.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/reference_policies_condition-keys.html": "0c3fd1982a92d872178d20fe1a8f38a65494e57c97ca5bba734611ab69208e20"
+      }
+    },
+    "SAP-D-050": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECS/latest/developerguide/blue-green-deployment-how-it-works.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Deployment phases",
+          "quote": "Validate the green environment using test traffic routing. The Application Load Balancer directs test requests to the green environment while production traffic remains on blue. Traffic Shifting Phase: Shift production traffic from blue to green based on your configured deployment strategy. This phase includes monitoring and validation checkpoints. Monitoring Phase: Monitor application health, performance metrics, and alarm states during the bake time period. A rollback operation is initiated when issues are detected. Completion Phase: Finalize the deployment by terminating the blue environment or maintaining it for potential rollback scenarios, depending on your configuration.",
+          "claim": "Test traffic reaches green while blue still serves users. During bake time alarms can trigger rollback. The completion phase can terminate or retain blue, depending on configuration."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f8905d556d22cae29521c245cd7330a6029188e39e1dc1259ea800798b98cc39",
+        "reviewer": "independent-source-reader",
+        "reason": "ECS tests green while blue serves users and monitors alarms during bake time before possible termination. Late validation, testing the old revision and immediate termination each bypass one of those safeguards.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonECS/latest/developerguide/blue-green-deployment-how-it-works.html": "e2d50e105294494fde48616030c3b2adfbba99bc639426adfe31176ef5559113"
+      }
+    },
+    "SAP-T1-017": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/dms/latest/userguide/CHAP_Task.CDC.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Starting ongoing replication",
+          "quote": "CDC only – The task migrates ongoing changes after you have data on your target database. Performing replication starting from a CDC start point You can start an Amazon DMS ongoing replication task (change data capture only) from several points. These include the following: From a custom CDC start time – You can use the Amazon Web Services Management Console or Amazon CLI to provide Amazon DMS with a timestamp where you want the replication to start. Amazon DMS then starts an ongoing replication task from this custom CDC start time.",
+          "claim": "Start CDC at the point represented by the export. Starting now would skip intervening writes. Repeating the load is unnecessary for the preloaded target."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21560de64c09494d8de912b33497d937bdd5440cddc3136f382d117fdccd058a",
+        "reviewer": "independent-source-reader",
+        "reason": "DMS supports a custom CDC start timestamp on an already loaded target. Starting now misses intervening writes and both full-load choices unnecessarily repeat the completed export.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/dms/latest/userguide/CHAP_Task.CDC.html": "332934ada677b988d6a99bca9e3ed6e70ca96091205a2ed7b01f29230b92f002"
+      }
+    },
+    "SAP-T1-030": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECS/latest/APIReference/API_CapacityProviderStrategyItem.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Distribution logic",
+          "quote": "Base satisfaction: The minimum number of tasks specified by the base value are placed on that capacity provider Weight distribution: After base requirements are met, additional tasks are distributed according to weight ratios Examples: Equal Distribution: Two capacity providers both with weight 1 will split tasks evenly after base requirements are met.",
+          "claim": "The base is placed first. A zero Fargate weight then leaves Spot as the only provider with weight for additional tasks. A positive Fargate weight would keep it in that distribution."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECS/latest/APIReference/API_CapacityProviderStrategyItem.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Weight value characteristics",
+          "quote": "Weight value characteristics: Weight is considered after the base value is satisfied The default value is 0 if not specified The valid range is 0 to 1,000 At least one capacity provider must have a weight greater than zero Capacity providers with weight of 0 cannot place tasks Task distribution logic: Base satisfaction: The minimum number of tasks specified by the base value are placed on that capacity provider Weight distribution: After base requirements are met, additional tasks are distributed according to weight ratios Examples: Equal Distribution: Two capacity providers both with ",
+          "claim": "The base is placed first. A zero Fargate weight then leaves Spot as the only provider with weight for additional tasks. A positive Fargate weight would keep it in that distribution."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f6b70cd9d9f8d8ec15c03d1b929ba28e42286d832984f62b3ef1028bee44dcc8",
+        "reviewer": "independent-source-reader",
+        "reason": "ECS applies weights only after placing the base. Two regular Fargate tasks must form the base, then only Spot has positive weight. A Spot base, no regular base and a positive regular weight each violate the placement rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonECS/latest/APIReference/API_CapacityProviderStrategyItem.html": "28d8c6c728eb0d20241af9e170cdea2963264dd83502e11b24a482e114a81f14"
+      }
+    },
+    "SAP-T1-040": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/CloudWatch-Unified-Cross-Account.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "CloudWatch cross-account observability",
+          "quote": "With Amazon CloudWatch cross-account observability, you can monitor and troubleshoot applications that span multiple accounts within a Region. Seamlessly search, visualize, and analyze your metrics, logs, traces, Application Signals services and service level objectives (SLOs), Application Insights applications, and internet monitors in any of the linked accounts without account boundaries.",
+          "claim": "CloudWatch cross-account observability makes metrics, logs and traces available together across linked accounts in a Region. A subscription or dashboard for one signal does not supply that combined scope."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2235485bd212989913033efb8a845f944131cdc2bb73948cfc012619c26beaa3",
+        "reviewer": "independent-source-reader",
+        "reason": "The regional linked-account feature explicitly supports all three signals. Log subscriptions and metric dashboards offer narrower scopes, and alarm actions do not provide multichannel queries.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/CloudWatch-Unified-Cross-Account.html": "1922b7d578c431ca7eb8e70bf443037a3058f3a76b765a716300b09b46e1778e"
+      }
+    },
+    "SAP-T1-047": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/replication.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Same-Region Replication",
+          "quote": "You can use SRR to copy objects across Amazon S3 buckets in the same Amazon Web Services Region.",
+          "claim": "Both buckets are in one Region, so SRR applies even across accounts. Live replication covers new objects. Batch Replication is for an on-demand operation."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/replication.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Live replication",
+          "quote": "Live replication – To automatically replicate new and updated objects as they are written to the source bucket, use live replication. Live replication doesn't replicate any objects that existed in the bucket before you set up replication. To replicate objects that existed before you set up replication, use on-demand replication.",
+          "claim": "Both buckets are in one Region, so SRR applies even across accounts. Live replication covers new objects. Batch Replication is for an on-demand operation."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/replication.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Workload requirements",
+          "quote": "Replicate objects between different Amazon Web Services accounts Yes Yes Yes",
+          "claim": "Both buckets are in one Region, so SRR applies even across accounts. Live replication covers new objects. Batch Replication is for an on-demand operation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f5b1f1c3cbde2ae380a1ec034bb58cb17d7cb9993ec722278a7361b96f7d0bbc",
+        "reviewer": "independent-source-reader",
+        "reason": "Same-Region replication works across accounts in eu-west-1, and live replication handles new objects automatically. CRR is for different Regions and the two Batch alternatives require on-demand jobs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/replication.html": "72c966db3fa2f34796a9d422946cc9d2e8bd1fff04a3a7f7b7c3e8ab0157dc19"
+      }
+    },
+    "SAP-T1-049": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECR/latest/userguide/pull-through-cache.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Pull through cache",
+          "quote": "For subsequent pull requests of the cached image with a given tag, Amazon ECR checks the upstream registry for a new version of the image with that specific tag and attempts to update the image in your private registry at least once every 24 hours. Repository creation templates Amazon ECR has added support for repository creation templates, which gives you the control to specify initial configurations for new repositories created by Amazon ECR on your behalf using pull through cache rules.",
+          "claim": "A pull through cache checks the upstream tag on subsequent pulls at least once per 24 hours and attempts to update the local image. A repository template sets initial repository configuration."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECR/latest/userguide/pull-through-cache.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Upstream registries",
+          "quote": "Docker Hub, Microsoft Azure Container Registry, GitHub Container Registry, GitLab Container Registry and Chainguard Registry (requires authentication with Amazon Secrets Manager secret)",
+          "claim": "A pull through cache checks the upstream tag on subsequent pulls at least once per 24 hours and attempts to update the local image. A repository template sets initial repository configuration."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5efa659a1a2656878db70b10599d90a002ee5221b79703a7202f69a979b8b250",
+        "reviewer": "independent-source-reader",
+        "reason": "ECR pull through cache supports Docker Hub and rechecks the tag on continued pulls. Templates supply initial settings and neither a replication rule nor a lifecycle policy polls the upstream tag.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonECR/latest/userguide/pull-through-cache.html": "389a3f94ea651fea403970a9b1d433819dda7f27657919b39cfc6f2b93b1c15a"
+      }
+    },
+    "SAP-T1-050": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/kms/latest/APIReference/API_EnableKeyRotation.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "RotationPeriodInDays",
+          "quote": "RotationPeriodInDays Use this parameter to specify a custom period of time between each rotation date. If no value is specified, the default value is 365 days. The rotation period defines the number of days after you enable automatic key rotation that Amazon KMS will rotate your key material, and the number of days between each automatic rotation thereafter. You can use the kms:RotationPeriodInDays condition key to further constrain the values that principals can specify in the RotationPeriodInDays parameter. Type: Integer Valid Range: Minimum value of 90. Maximum value of 2560.",
+          "claim": "The minimum RotationPeriodInDays is 90. The default is 365 days. Rotating the material does not replace the KMS key."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/kms/latest/developerguide/rotate-keys.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "How key rotation works",
+          "quote": "without code changes. The KMS key is the same logical resource, regardless of whether or how many times its key material changes. The properties of the KMS key do not change, as shown in the following image.",
+          "claim": "The minimum RotationPeriodInDays is 90. The default is 365 days. Rotating the material does not replace the KMS key."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aef4cfcc64fabb25a4a150e0ad9b0e47ed8f70420c3925c30da154dae24fa4b5",
+        "reviewer": "independent-source-reader",
+        "reason": "KMS keeps the same logical key and sets the automatic interval minimum to 90 days. Sixty falls below the range, 180 is longer and 365 is the default.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/kms/latest/APIReference/API_EnableKeyRotation.html": "400423deafbf531b6d7d7c4b2eb0e03078072bde1b52b98f4d36affc914e9c44",
+        "https://docs.amazonaws.cn/en_us/kms/latest/developerguide/rotate-keys.html": "c69fdf16ce17c5285935341089d7cb29b0810c5e38efd3f8635ec745df912946"
+      }
+    },
+    "SAP-T1-063": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECS/latest/developerguide/deployment-circuit-breaker.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Failure detection",
+          "quote": "The circuit breaker checks the health checks for the tasks in the current deployment being evaluated. The validated health checks are Elastic Load Balancing, Amazon Cloud Map service health checks, and container health checks. Success - There is at least one task in the running state with health checks that have passed.",
+          "claim": "The circuit breaker evaluates task health and marks the failed deployment. With rollback enabled, ECS returns to the latest completed deployment."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECS/latest/developerguide/deployment-circuit-breaker.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Deployment recovery",
+          "quote": "When the deployment circuit breaker determines that a deployment failed, it looks for the most recent deployment that is in a COMPLETED state. This is the deployment that it uses as the roll-back deployment.",
+          "claim": "The circuit breaker evaluates task health and marks the failed deployment. With rollback enabled, ECS returns to the latest completed deployment."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECS/latest/APIReference/API_DeploymentCircuitBreaker.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Rollback",
+          "quote": "rollback Determines whether to configure Amazon ECS to roll back the service if a service deployment fails. If rollback is on, when a service deployment fails, the service is rolled back to the last deployment that completed successfully.",
+          "claim": "The circuit breaker evaluates task health and marks the failed deployment. With rollback enabled, ECS returns to the latest completed deployment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "020f7b51546c497e76fc31ea690fd78cd34c4a42172770c9bd1297a92391693f",
+        "reviewer": "independent-source-reader",
+        "reason": "ECS requires breaker logic for health-threshold detection and the rollback flag to restore the last completed deployment. Either disabled-breaker choice prevents detection, and disabling only rollback prevents recovery.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonECS/latest/developerguide/deployment-circuit-breaker.html": "bb4ba7b3fb4d1c0cfc25000de7c9e5fc6e3e527c86346b5de3a56653f3f7f4ac",
+        "https://docs.amazonaws.cn/en_us/AmazonECS/latest/APIReference/API_DeploymentCircuitBreaker.html": "2794b7b2f900eb866cca71e039b8f7992ee979dc40ed253a34119989bf493992"
+      }
+    },
+    "SAP-T1-072": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/introduction_attribute-based-access-control.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Project example",
+          "quote": "For example, you can create three IAM roles with the access-project tag key. Set the tag value of the first IAM role to Heart, the second to Star, and the third to Lightning. You can then use a single policy that allows access when the IAM role and the Amazon resource have the tag value access-project.",
+          "claim": "ABAC can compare the role and resource project tags in a common policy. Requiring a tag to exist does not compare its value, and a fixed value cannot distinguish projects."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0b696b8a8c7a5f93b791e9e7ff50fbbee1697dc435725b4728556710c9f190fe",
+        "reviewer": "independent-source-reader",
+        "reason": "IAM demonstrates tagging roles and resources by project then comparing their values in a reusable policy. Mere presence and a universal constant lose isolation, while individual policy constants defeat reuse.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/introduction_attribute-based-access-control.html": "944aabe911c5b92e54eb673093aa12663ddfb64b8e3f7d281f467592ff00f8be"
+      }
+    },
+    "SAP-T2-007": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/bedrock-agentcore/latest/devguide/gateway.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Gateway features",
+          "quote": "Semantic Tool Selection - Enables agents to search across available tools to find the most appropriate ones for specific contexts, allowing agents to use thousands of tools while minimizing prompt size and reducing latency.",
+          "claim": "Semantic Tool Selection searches the available tools by context. A prefix depends on naming, and authentication and schema conversion do not rank tools by relevance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3a1b49deca39d88aee4c9738d0596d1ef24c1a130737b0336cad5221deef469a",
+        "reviewer": "independent-source-reader",
+        "reason": "Semantic Tool Selection finds relevant tools from context. Prefix matching assumes naming knowledge, while authentication and schema conversion do not rank the catalog by task.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/bedrock-agentcore/latest/devguide/gateway.html": "dab0a8b146c5a3ff86f47b0c93362e648c53b986e9e12e7049531ca2ae5e986a"
+      }
+    },
+    "SAP-T2-023": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECR/latest/userguide/image-signing.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Image signing",
+          "quote": "Amazon ECR integrates with Amazon Signer to provide two ways for you to sign your container images: managed signing (automatic, recommended) and manual signing (client-side). You can store both your container images and the signatures in your private repositories.",
+          "claim": "Managed signing generates a signature when an image is pushed. Client signing requires a separate operation. Scanning and tag settings do not create signatures."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonECR/latest/userguide/image-signing.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Managed signing",
+          "quote": "Managed signing automatically generates cryptographic signatures when images are pushed to Amazon ECR. This method simplifies setup. Managed signing is the recommended approach for most users. For more information, see Managed signing. Manual signing Manual signing uses the Notation CLI and Amazon Signer plugin to sign images before pushing them to Amazon ECR.",
+          "claim": "Managed signing generates a signature when an image is pushed. Client signing requires a separate operation. Scanning and tag settings do not create signatures."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5f7d3c18a44874401d59c4fd96e93da81c4068d7b75066658b03291b5752e853",
+        "reviewer": "independent-source-reader",
+        "reason": "The ECR guide ties managed signature generation to the push. First pull, tag immutability and scan completion are separate events outside the stated trigger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonECR/latest/userguide/image-signing.html": "ebeb64be8583b9cf9727f640c100098d3e5f71cda82941c64d249fdb69687cb5"
+      }
+    },
+    "SAP-T2-053": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/servicequotas/latest/userguide/automatic-management.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Auto-Adjust and notifications",
+          "quote": "Automatic Management can make a service quota increase request on your behalf with Notify and Auto-Adjust mode.",
+          "claim": "Automatic Management can submit an increase request for automated processing without a support case. Eligibility does not guarantee approval."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/servicequotas/latest/userguide/automatic-management.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Management modes",
+          "quote": "Auto-adjust requests Use automated processing without creating a support case Only work for quotas that support automated approval May have more restrictive approval criteria Do not provide detailed rejection reasons when not approved Manual requests Go through Amazon Support with human review Can consider additional context and account-specific factors Provide detailed feedback through the support case process May be approved even when auto-adjust requests for the same quota are not Important Auto-adjustable status does not guarantee approval.",
+          "claim": "Automatic Management can submit an increase request for automated processing without a support case. Eligibility does not guarantee approval."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6bc5134f6105801af087f9b2166704a8dffd914025e8affdb0209a8cae464101",
+        "reviewer": "independent-source-reader",
+        "reason": "Auto-adjust requests are evaluated automatically and can be declined without a support case. No manual confirmation or agent is required and no increase precedes evaluation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/servicequotas/latest/userguide/automatic-management.html": "243836674b611dbfee0bb895a69ff7ea439c15d0170ba644055310c7220e65da"
+      }
+    },
+    "SAP-T2-066": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/object-lock.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Legal hold",
+          "quote": "Legal hold – A legal hold provides the same protection as a retention period, but it has no expiration date. Instead, a legal hold remains in place until you explicitly remove it. Legal holds are independent from retention periods and are placed on individual object versions.",
+          "claim": "A legal hold has no expiration date and stays on the version until removed. Fixed retention specifies a date. Releasing an event hold sets a retain-until date."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/object-lock.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Retention period",
+          "quote": "A retention period specifies a fixed period of time during which an object version remains locked. S3 Object Lock provides two retention types: fixed and variable. With fixed retention, you specify the retain-until-date. With variable retention, you specify an event hold and an event hold duration, and Amazon S3 sets the retain-until-date when you release the hold.",
+          "claim": "A legal hold has no expiration date and stays on the version until removed. Fixed retention specifies a date. Releasing an event hold sets a retain-until date."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e7319722b80410a47e4cde04f5b04ebd69eba75a8e0c8e7d515b1ed68808a41",
+        "reviewer": "independent-source-reader",
+        "reason": "A version-level legal hold remains until removed and never sets an expiry date. Both fixed retention modes specify dates, while releasing an event hold sets a deferred date.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/object-lock.html": "9c9bfa6b64398c4a606da586abb2f8d3da2850f5722110ef947c675b2d5cff1f"
+      }
+    },
+    "SAP-T2-073": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2-auto-pause.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Enabling auto-pause",
+          "quote": "minimum ACU value of zero for your DB cluster. You aren't charged for instance capacity while an instance is in the paused state. Enabling the automatic pause and resume feature (auto-pause) for Aurora clusters that are lightly used or have extended periods of inactivity can help you to manage costs for your database fleet. Note The auto-pause feature is available for Aurora serverless with both Aurora PostgreSQL and Aurora MySQL. You might need to upgrade your Aurora database engine version to take advantage of this feature.",
+          "claim": "A zero minimum permits auto-pause on supported versions. Instance capacity charges stop while paused. Storage can still incur charges."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2-auto-pause.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Monitoring paused instances",
+          "quote": "The ServerlessV2Usage metric is zero during that period. Amazon still charges for Aurora storage and other aspects of the cluster that aren't tied to that specific DB instance.",
+          "claim": "A zero minimum permits auto-pause on supported versions. Instance capacity charges stop while paused. Storage can still incur charges."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "45c9a1c8dedffbeef676f8e60c2f9697998adbadf1191502785fd6be2a73a141",
+        "reviewer": "independent-source-reader",
+        "reason": "Aurora keeps billing storage while the paused instance contributes zero capacity charges. That excludes billing both, neither or capacity alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2-auto-pause.html": "d7b5301ddcee401a3226a3ae6e74cd010b43aea393229f1216ba066ad4ff1347"
+      }
+    }
+  }
+}

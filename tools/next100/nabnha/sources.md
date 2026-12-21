@@ -272,3 +272,16 @@ topic that had only one, so a single cut cannot empty a topic. F213 (bed inspect
   five is on it; the six-year period it says is removed is the one for notice acknowledgments in
   164.520, not 164.530(j). When the Federal Register text can be read, confirm this and, if
   wanted, write a new access fact dated to the 2026 amendment.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- 42 CFR Part 483, 2025 edition, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf
+  NABNHA-CAR-022, NABNHA-HRS-004
+
+- 42 CFR Part 409, 2025 edition, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol2/pdf/CFR-2025-title42-vol2-part409.pdf
+  NABNHA-CAR-028
+
+- CMS State Operations Manual Appendix PP, read 2026-12-21. https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/som107ap_pp_guidelines_ltcf.pdf
+  NABNHA-RTS-005, NABNHA-RTS-006

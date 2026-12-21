@@ -6,9 +6,9 @@ _s.loader.exec_module(_m)
 T = _m.T
 
 Q = [
-("Which of these is NOT an attribute of good management information?",
- "Completely accurate", ["Easy to understand", "Relevant to its user", "Received in time to be used"],
- "Information needs only enough accuracy for its purpose. Chasing complete accuracy costs time and money without improving the decision.", T("F003")),
+('A buyer must order at noon. Checking each stock count would take until 2 pm. Which qualities must the buyer balance?',
+ 'Accuracy and timeliness', ['Accuracy and clarity', 'Relevance and comparability', 'Timeliness and clarity'],
+ 'Checking the counts can improve accuracy but would leave the buyer without the figures when the order is due.', T("F003")),
 ("A retailer uses published government spending statistics to plan a new store. What type of data is this?",
  "Secondary external data", ["Primary external data", "Secondary internal data", "Primary internal data"],
  "The statistics were collected by someone else for another purpose, so they are secondary, and they come from outside the business. Data the retailer collected itself for this decision would be primary.", T("F004")),

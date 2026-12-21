@@ -1,0 +1,196 @@
+{
+  "bank": "data/flpersonal-questions.json",
+  "sources": "tools/next100/flpersonal/sources.md",
+  "items": {
+    "FLPER-CAS-022": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.soa.org/globalassets/assets/files/edu/2025/fall/study-note/2025-11-gi-302-study-note-us-policies.pdf",
+          "edition": "Society of Actuaries GI 302 study note, US policies",
+          "locator": "Section 3.9, Table 6, p. 15",
+          "quote": "Named Non-Owner Optional Limits Transportation Expenses Table 6",
+          "claim": "The named non-owner endorsement provides Parts A, B and C for drivers who use borrowed or rented cars and have no vehicle of their own. Part A covers liability."
+        },
+        {
+          "url": "https://www.soa.org/globalassets/assets/files/edu/2025/fall/study-note/2025-11-gi-302-study-note-us-policies.pdf",
+          "edition": "Society of Actuaries GI 302 study note, US policies",
+          "locator": "Section 3.9, Table 6, p. 15",
+          "quote": "Provides Parts A, B and C coverage to drivers that do not own a vehicle but make use of rental or borrowed vehicles.",
+          "claim": "The named non-owner endorsement provides Parts A, B and C for drivers who use borrowed or rented cars and have no vehicle of their own. Part A covers liability."
+        },
+        {
+          "url": "https://www.soa.org/globalassets/assets/files/edu/2025/fall/study-note/2025-11-gi-302-study-note-us-policies.pdf",
+          "edition": "Society of Actuaries GI 302 study note, US policies",
+          "locator": "Section 3.3, p. 8",
+          "quote": "PAP Part A sets out the details of the policy’s liability coverage.",
+          "claim": "The named non-owner endorsement provides Parts A, B and C for drivers who use borrowed or rented cars and have no vehicle of their own. Part A covers liability."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e03f2494ce9eced2cb0f866c5c3d1bd865eebfada5ea71c152c39391efdd6f66",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The Society of Actuaries table links named non-owner to borrowed or rented cars and includes Part A liability. Joint title, loan gaps and miscellaneous vehicle types address other circumstances.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/files/edu/2025/fall/study-note/2025-11-gi-302-study-note-us-policies.pdf": "e710307fdd99bb5b8d1f534597eae47a161787c3052c94806455c5b81a1db61d"
+      }
+    },
+    "FLPER-COM-002": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/0020.121",
+          "edition": "Florida Statutes 2026",
+          "locator": "20.121(3)(a)1",
+          "quote": "The Office of Insurance Regulation, which shall be responsible for all activities concerning insurers and other risk bearing entities, including licensing, rates, policy forms, market conduct, claims, issuance of certificates of authority, solvency",
+          "claim": "Florida assigns insurer solvency and policy forms to the Office of Insurance Regulation. That office also handles insurer rates."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b16b0ab85a71f18d89a39c410791cfe0e050563363d25a40ac2196e5eea31842",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 20.121 expressly assigns rates, forms and insurer solvency together to OIR. The financial regulation, consumer services and general department choices lack this specific joint assignment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/0020.121": "e2baa97459dd7fdd6d57a8fd4041814746a1f323a4849ab229a9cbd7c8f03b15"
+      }
+    },
+    "FLPER-COM-006": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/0624.09",
+          "edition": "Florida Statutes 2026",
+          "locator": "624.09(1)",
+          "quote": "An “authorized” insurer is one duly authorized by a subsisting certificate of authority issued by the office to transact insurance in this state.",
+          "claim": "A current certificate of authority from the Office of Insurance Regulation permits the insurer to transact insurance in Florida."
+        },
+        {
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/0020.121",
+          "edition": "Florida Statutes 2026",
+          "locator": "20.121(3)(a)1",
+          "quote": "The Office of Insurance Regulation, which shall be responsible for all activities concerning insurers and other risk bearing entities, including licensing, rates, policy forms, market conduct, claims, issuance of certificates of authority, solvency",
+          "claim": "A current certificate of authority from the Office of Insurance Regulation permits the insurer to transact insurance in Florida."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0bd1e35e9686a3a27ae89848cd267829f43c0f63e6288549ee776f5719e51ef5",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Under 624.09 a current certificate of authority establishes an authorized insurer. Agent or agency credentials and surplus lines permission do not give the carrier admitted status.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/0624.09": "915e8b19e9a5752b7d10cc59da59c6908e787cf7f59922b542a744285f03d000",
+        "https://www.flsenate.gov/Laws/Statutes/2026/0020.121": "e2baa97459dd7fdd6d57a8fd4041814746a1f323a4849ab229a9cbd7c8f03b15"
+      }
+    },
+    "FLPER-COM-024": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/0631.57",
+          "edition": "Florida Statutes 2026",
+          "locator": "631.57(1)(a)1",
+          "quote": "Prior to adjudication of insolvency and arising within 30 days after the determination of insolvency; b. Before the policy expiration date if less than 30 days after the determination; or c. Before the insured replaces the policy or causes its cancellation, if she or he does so within 30 days of the determination.",
+          "claim": "The general window for a covered claim is 30 days after the insolvency determination. Earlier expiration, replacement or cancellation can shorten it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e95d7ce7eb4438e259e4f584807c6c3d5b98ab70393d8d37bd503b5696d5dfdc",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 631.57 supplies a 30-day post-insolvency claim window. Continued coverage rules out an earlier cutoff, and neither 45 nor 60 extends this statutory period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/0631.57": "d7c32f476c72e7b54d6153aa3ef31ce90a36ee1ce0ed4ad0de56f38b367ba51d"
+      }
+    },
+    "FLPER-CON-005": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter627/All",
+          "edition": "Florida Statutes 2026, Chapter 627",
+          "locator": "627.405(1)",
+          "quote": "No contract of insurance of property or of any interest in property or arising from property shall be enforceable as to the insurance except for the benefit of persons having an insurable interest in the things insured as at the time of the loss.",
+          "claim": "Enforcement of property coverage requires an insurable interest at the time of loss. An earlier interest alone is insufficient."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f904d7291895013b45c24e54ba9397bf1f318068838b6e1f9b568a274e1f66f",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 627.405 expressly tests the interest at loss. Application, premium payment and filing dates are distinct and cannot substitute.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter627/All": "6e35fb3ca3c679fac8521b27a71c571bd625df44308ee50c8f073f0efccd6127"
+      }
+    },
+    "FLPER-CON-053": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/uscode/text/15/1681a",
+          "edition": "US Code, Title 15, Fair Credit Reporting Act",
+          "locator": "1681a(k)(1)(B)(i)",
+          "quote": "a denial or cancellation of, an increase in any charge for, or a reduction or other adverse or unfavorable change in the terms of coverage or amount of, any insurance, existing or applied for, in connection with the underwriting of insurance",
+          "claim": "An increase in the charge for insurance qualifies even if the insurer offers coverage. Further checks alone do not raise the price or change coverage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c51c6ba1568e1c459cb816891bc4fd0f4df873a25e9e1066c78af9c2040543a9",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The FCRA definition includes increased insurance charges even where coverage is offered. Requests for references, inspection and a quote review alone do not impose a changed price or coverage term.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/uscode/text/15/1681a": "f287d17941e7a7249ffe627cd6032c221642c40197b0640e27ed6fd6b2f6dc8e"
+      }
+    }
+  }
+}

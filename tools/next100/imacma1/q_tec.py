@@ -1,17 +1,17 @@
 # CMA Part 1, section F: Technology and Analytics. Every key is one fact in facts.py.
 Q = [
     # information systems and ERP
-    ("Which kind of system handles day-to-day transactions such as order processing and payroll?",
+    ('Which type of system records each customer order and issues payroll checks?',
      "Transaction processing system", ["Management information system", "Decision support system", "Executive information system"],
-     "A transaction processing system handles day-to-day transactions. A management information system gives middle managers reports and summaries.",
+     'A transaction processing system handles routine operations such as orders and payroll.',
      "F501 OpenStax FIS 1.1"),
     ("Which kind of system gives middle managers routine reports and summaries?",
      "Management information system", ["Transaction processing system", "Expert rules engine", "Data mining tool"],
      "A management information system gives middle managers reports and summaries. A transaction processing system handles the day-to-day transactions behind them.",
      "F501 OpenStax FIS 1.1"),
-    ("Which kind of system serves the strategic information needs of top executives?",
-     "Executive information system", ["Decision support system", "Transaction processing system", "Accounting information system"],
-     "An executive information system serves top executives' strategic needs. A decision support system gives managers interactive tools and data analysis for decisions.",
+    ('Which system is designed for company leaders setting long-term goals and plans?',
+     "Executive information system", ['Decision support system', 'Management information system', 'Transaction processing system'],
+     'An executive information system supports senior leaders as they set strategic objectives and plan how to achieve them.',
      "F502 OpenStax FIS 1.1"),
     ("What does an ERP system do that separate departmental systems do not?",
      "Integrates processes companywide", ["Runs one system for each function", "Stores financial data alone", "Analyzes big data in real time"],

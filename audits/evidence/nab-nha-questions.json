@@ -1,0 +1,146 @@
+{
+  "bank": "data/nab-nha-questions.json",
+  "sources": "tools/next100/nabnha/sources.md",
+  "items": {
+    "NABNHA-CAR-022": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR Part 483, 2025 edition",
+          "locator": "483.30(e)(2)",
+          "quote": "A resident’s attending physician may delegate the task of writing dietary orders, consistent with § 483.60, to a qualified dietitian or other clinically qualified nutrition professional who— (i) Is acting within the scope of practice as defined by State law; and (ii) Is under the supervision of the physician.",
+          "claim": "The attending physician may delegate within the permitted scope of practice if the dietitian is under that physician's supervision."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "88e8f929ac7c57f0ce60e6b13df89c31a3961d2956243eb5c6cf2ca590667f33",
+        "reviewer": "independent-source-reader",
+        "reason": "The federal SNF delegation provision requires both state scope and supervision by the attending physician. Nursing oversight, a medical director's approval and pharmacist review do not substitute for that supervision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "NABNHA-CAR-028": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol2/pdf/CFR-2025-title42-vol2-part409.pdf",
+          "edition": "42 CFR Part 409, 2025 edition",
+          "locator": "409.34(a)(2)",
+          "quote": "As an exception, if skilled rehabilitation services are not available 7 § 409.36 days a week those services must be needed and provided at least 5 days a week.",
+          "claim": "Under the exception, skilled rehabilitation must be needed and provided at least five days a week."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9e34dc2382e64aaed555357fd47913068e8dc72638faa5fda5eb9e290b5cf4c4",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 409.34 makes five days of needed and provided rehabilitation the weekly minimum when seven-day service is unavailable. Three is short, six exceeds the minimum and seven is the general rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol2/pdf/CFR-2025-title42-vol2-part409.pdf": "5c169daa6a350d3742448998f06d347774f6f85086abf63d6a4c5615b298da11"
+      }
+    },
+    "NABNHA-HRS-004": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR Part 483, 2025 edition",
+          "locator": "483.70(p)(1)",
+          "quote": "Direct Care Staff are those individuals who, through interpersonal contact with residents or resident care management, provide care and services to allow residents to attain or maintain the highest practicable physical, mental, and psychosocial well-being. Direct care staff does not include individuals whose primary duty is maintaining the physical environment of the long term care facility (for example, housekeeping).",
+          "claim": "The rule excludes workers who primarily maintain the physical environment, including housekeepers. Care management can qualify without bedside work."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef875f3580ddd836ee28bcf6d818a04600361dd23056120dd1918af536fbb769",
+        "reviewer": "independent-source-reader",
+        "reason": "The staffing definition expressly excludes primary housekeeping duties. Group treatment and bedside nursing provide direct resident contact regardless of contract status, and care coordination falls within resident care management.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "NABNHA-RTS-005": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual Appendix PP",
+          "locator": "Section 483.12 definitions, PDF p. 164",
+          "quote": "The injury is suspicious because of the extent of the injury or the location of the injury (e.g., the injury is located in an area not generally vulnerable to trauma) or the number of injuries observed at one particular point in time or the incidence of injuries over time.",
+          "claim": "The number of injuries observed at a single point in time may raise suspicion. CMS also considers their incidence over time."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "612eb53f869d9f330b2eda395a325b1476e030f78a15eaca619f0470a19ee73a",
+        "reviewer": "independent-source-reader",
+        "reason": "CMS identifies the number of injuries observed together and their incidence over time as possible warning signs. Bathing, transfer of care and the identities of the recording staff describe circumstances of discovery rather than that injury pattern.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01"
+      }
+    },
+    "NABNHA-RTS-006": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual Appendix PP",
+          "locator": "Section 483.12 definitions, PDF p. 164",
+          "quote": "An injury should be classified as an “injury of unknown source” when all of the following criteria are met: • • • The source of the injury was not observed by any person; and The source of the injury could not be explained by the resident; and The injury is suspicious because of the extent of the injury or the location of the injury (e.g., the injury is located in an area not generally vulnerable to trauma)",
+          "claim": "An injury of unknown source must be unwitnessed. Here the nurse observed the cause, even though the resident cannot explain it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e9a2dff77c7a533364a9dee2c2550305fb3b7a2be835d8b5745f328b82b0907b",
+        "reviewer": "independent-source-reader",
+        "reason": "All CMS criteria must hold, including no witness to the cause. The nurse observed the impact, so neither suspicious appearance nor absent recall makes the source unknown. Limb exposure does not establish what caused the bruise.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01"
+      }
+    }
+  }
+}

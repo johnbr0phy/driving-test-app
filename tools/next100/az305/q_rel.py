@@ -95,9 +95,9 @@ Q = [
      ["Transparent data encryption", "Always Encrypted", "Row-level security"],
      "Dynamic data masking hides values in query results while the stored data stays unchanged. Always Encrypted changes what is stored and hides the whole value.",
      "F095 RELMOD security for data in use"),
-    ("Which feature encrypts Azure SQL Database backups at rest with no application change?",
+    ('Which Azure SQL Database feature protects backups and transaction logs at rest without application changes?',
      "Transparent data encryption",
-     ["Dynamic data masking", "Row-level security", "Microsoft Defender for SQL"],
-     "Transparent data encryption encrypts the database, backups and logs at rest with no application change. Masking and row-level security limit what users see.",
+     ['Always Encrypted', 'Transport Layer Security', 'Dynamic data masking'],
+     'Transparent data encryption covers the database, associated backups and transaction logs without requiring application changes.',
      "F094 RELMOD security for data at rest"),
 ]

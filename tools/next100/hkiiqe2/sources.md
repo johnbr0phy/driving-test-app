@@ -79,3 +79,12 @@ Complaints Bureau case studies printed in them are not copied.
   Lloyd's Hong Kong complaints page, HK$1.5 million), so the figure is treated as out of date; icb.org.hk was
   not reached. The figure is left out of the facts and the
   bank (former F216 dropped; HKIIQE2-SVC-011 now tests F220).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.peak.edu.hk/exam/en/doc/SN_P2_eng_2022.pdf
+
+- Hong Kong Insurance Authority, General Insurance Study Notes, 2022 edition with 2023 corrigendum, read 2026-12-21. https://www.peak.edu.hk/exam/en/doc/SN_P2_eng_2022.pdf
+  HKIIQE2-CLM-010, HKIIQE2-CLM-012, HKIIQE2-CLM-019, HKIIQE2-LIA-012, HKIIQE2-SVC-001, HKIIQE2-SVC-005, HKIIQE2-UND-033

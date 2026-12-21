@@ -1,0 +1,118 @@
+{
+  "bank": "data/abo-optician-questions.json",
+  "sources": "tools/next100/abo/sources.md",
+  "items": {
+    "ABO-DSP-020": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.2020mag.com/courses/122297/PDF_Content.pdf",
+          "edition": "20/20 Eyeglasses: Fit and Dispensing Guide, January 2023",
+          "locator": "PDF p. 2, Standard alignment",
+          "quote": "Standard alignment means that the pantoscopic angle of each eyewire must be the same for both eyes (Fig.6). To increase the pantoscopic angle, bend the temple down. To decrease it, bend the temple up.",
+          "claim": "The two eyewires should have equal pantoscopic tilt. Bending a temple down increases the tilt on that side."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "70817bd18c51e0c81b58e6d0dd3f684105c89d1f665a4f59618f6f0591e17b0f",
+        "reviewer": "independent-source-reader",
+        "reason": "The ABOM dispensing guide requires equal angles. The right needs more tilt, achieved by bending its temple down. Up reduces tilt and lateral bends change temple spread.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.2020mag.com/courses/122297/PDF_Content.pdf": "2cf5fe2d8900abb59ad956e50f8fc86b3a2173db44c8b6626623af22bfa58c71"
+      }
+    },
+    "ABO-DSP-032": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.2020mag.com/courses/122297/PDF_Content.pdf",
+          "edition": "20/20 Eyeglasses: Fit and Dispensing Guide, January 2023",
+          "locator": "PDF p. 3, Fitting heights",
+          "quote": "Measure monocular fitting heights at pupil center; some of us have one eye higher.",
+          "claim": "Use each pupil center separately because one eye may sit higher than the other."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5696066b8fba3db5e8a856c16fec7b9b018e2bdbdd3976aa3a45f7db557d6a12",
+        "reviewer": "independent-source-reader",
+        "reason": "The guide measures each monocular height at pupil center to accommodate unequal heights. An eye corner or the lower edge of either pupil or iris would mark a different point.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.2020mag.com/courses/122297/PDF_Content.pdf": "2cf5fe2d8900abb59ad956e50f8fc86b3a2173db44c8b6626623af22bfa58c71"
+      }
+    },
+    "ABO-INS-013": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.2020mag.com/CMSDocuments/2007/2/OptHandbook2005.pdf",
+          "edition": "Opticians' Handbook, 2005",
+          "locator": "PDF p. 14, Progressive verification checklist",
+          "quote": "Clamp the right lens with the manufacturer’s PRP ink dot centered in the opening or stop of the Lensmeter. In Varilux progressives, this is 4mm below the Fitting Cross. Adjust the stage to be equally touching the bottom of both eyewires. Note the amount prism. This is the OC or point of prescribed prism. Prism thinning is considered prescribed prism. d. Center the left lens PRP in the stop and record any vertical imbalance. Remember the FC may be of different heights so the imbalance is the difference between the values at the PRP.",
+          "claim": "Compare prism at the prism reference point on each lens. The fitting crosses may be at different heights."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "38fec2d7403f5e00967646c09c44fe38c424f71a9b175b958f59eee61f754877",
+        "reviewer": "independent-source-reader",
+        "reason": "The Safilo and Essilor checklist compares the two PRP readings for vertical imbalance. Fitting crosses may differ in height and near and distance circles are power check sites.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.2020mag.com/CMSDocuments/2007/2/OptHandbook2005.pdf": "c8d702bcf693c9c2a86b516b66312f5e9424f0c1a559c37e29b67225889a5198"
+      }
+    },
+    "ABO-PRO-028": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.2020mag.com/courses/122297/PDF_Content.pdf",
+          "edition": "20/20 Eyeglasses: Fit and Dispensing Guide, January 2023",
+          "locator": "PDF p. 5, Wrap angle",
+          "quote": "With high wrap frames, the lenses need to be digitally compensated to minimize distortions and power errors that occur when the eye and the visual axis and lens optical axis aren’t aligned.",
+          "claim": "High wrap can misalign the optical and visual axes. Digital compensation accounts for the angle at which the lenses are worn."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e7d714f54a14350fbdb3f92456ef87f7cbc65b3c4994627cd76253783e9afab",
+        "reviewer": "independent-source-reader",
+        "reason": "The wrap-angle section specifies digitally compensating the optical error from face form. Index, vertical pantoscopic tilt and a wider binocular PD do not correct for that horizontal wrap angle.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.2020mag.com/courses/122297/PDF_Content.pdf": "2cf5fe2d8900abb59ad956e50f8fc86b3a2173db44c8b6626623af22bfa58c71"
+      }
+    }
+  }
+}

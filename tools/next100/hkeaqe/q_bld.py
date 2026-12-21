@@ -54,9 +54,9 @@ Q = [
      ['No more than ten', 'None at all', 'As many as the owner wants'],
      'Under section 21 a new building may not be occupied by more than two caretakers until an occupation permit or temporary one is issued.',
      'SG Part 5 para 38'),
-    ('An owner builds a cockloft in a flat without approval. What may the Building Authority issue?',
-     'Notice or order against the unauthorised structure',
-     ['New occupation permit', 'Rates demand', 'Letter of compliance'],
-     'Non-exempt alterations without compliance are unauthorised structures, and the BA may issue a section 24C notice or section 24 order, which is an incumbrance.',
+    ('An unauthorised cockloft leads to a section 24 building order. How does the order affect a sale?',
+     'It creates an incumbrance on the flat',
+     ['It ends the existing government lease', 'It changes the permitted use of the flat', 'It cancels the current assignment'],
+     'The Building Authority can issue an order under section 24 for unauthorised works. The order is an incumbrance on the property.',
      'SG Part 5 para 45-46'),
 ]

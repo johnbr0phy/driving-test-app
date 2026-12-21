@@ -152,3 +152,13 @@ ABO Practical are separate papers with their own outlines. Tigertest has no opti
 - Patient history and lifestyle interviewing: mostly common sense; only lens choices tied to a rule
   in a text read are used.
 - Contact lens content (the CLRE is a separate exam).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- 20/20 Eyeglasses: Fit and Dispensing Guide, January 2023, read 2026-12-21. https://www.2020mag.com/courses/122297/PDF_Content.pdf
+  ABO-DSP-020, ABO-DSP-032, ABO-PRO-028
+
+- Opticians' Handbook, 2005, read 2026-12-21. https://www.2020mag.com/CMSDocuments/2007/2/OptHandbook2005.pdf
+  ABO-INS-013

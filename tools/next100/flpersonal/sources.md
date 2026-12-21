@@ -168,3 +168,31 @@ Read on the Florida Senate and Online Sunshine sites, fetched 2026-12-07.
 - Every detail of the exam itself (count, time, pass mark, attempts) is in the spec, not in facts.
 - The November 2026 draft's questions were used only as leads. Items an untrained adult would get
   right (which coverage pays for a hit fence, what a deductible is) fail the level test and were dropped.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.flsenate.gov/Laws/Statutes/2026/0020.121
+
+https://www.flsenate.gov/Laws/Statutes/2026/0624.09
+
+https://www.flsenate.gov/Laws/Statutes/2026/0631.57
+
+- Society of Actuaries GI 302 study note, US policies, read 2026-12-21. https://www.soa.org/globalassets/assets/files/edu/2025/fall/study-note/2025-11-gi-302-study-note-us-policies.pdf
+  FLPER-CAS-022
+
+- Florida Statutes 2026, read 2026-12-21. https://www.flsenate.gov/Laws/Statutes/2026/0020.121
+  FLPER-COM-002, FLPER-COM-006
+
+- Florida Statutes 2026, read 2026-12-21. https://www.flsenate.gov/Laws/Statutes/2026/0624.09
+  FLPER-COM-006
+
+- Florida Statutes 2026, read 2026-12-21. https://www.flsenate.gov/Laws/Statutes/2026/0631.57
+  FLPER-COM-024
+
+- Florida Statutes 2026, Chapter 627, read 2026-12-21. https://www.flsenate.gov/Laws/Statutes/2026/Chapter627/All
+  FLPER-CON-005
+
+- US Code, Title 15, Fair Credit Reporting Act, read 2026-12-21. https://www.law.cornell.edu/uscode/text/15/1681a
+  FLPER-CON-053

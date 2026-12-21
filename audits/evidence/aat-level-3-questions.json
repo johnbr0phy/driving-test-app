@@ -1,0 +1,149 @@
+{
+  "bank": "data/aat-level-3-questions.json",
+  "sources": "tools/next100/ukaat3/sources.md",
+  "items": {
+    "UKAAT3-BUS-002": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.business.gov.uk/support/business-structures-governance-and-ethics/setting-up-formal-business/",
+          "edition": "Business.gov.uk, setting up a formal business",
+          "locator": "General partnership",
+          "quote": "In a general partnership: two or more people run a business together and share responsibility for decisions and the business’s debts there is one nominated partner who is responsible for managing the partnership’s tax returns and for keeping accurate business records",
+          "claim": "General partners share personal responsibility for business debts. The nominated partner has additional record and tax duties."
+        },
+        {
+          "url": "https://www.gov.uk/set-up-business-partnership",
+          "edition": "GOV.UK, Set up a business partnership",
+          "locator": "Setting up",
+          "quote": "In a partnership, you and your partner (or partners) personally share responsibility for your business. This includes: any losses your business makes bills for things you",
+          "claim": "General partners share personal responsibility for business debts. The nominated partner has additional record and tax duties."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2b13b6754df1d4504365d77ca2f413653000e24efa0df78732b7a59a536d3d66",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Both partners in an ordinary partnership share business debt personally under the UK government guidance. Signing and nomination confer no exemption or liability cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.business.gov.uk/support/business-structures-governance-and-ethics/setting-up-formal-business/": "13deafbc87d55abdf28bcc51b7640213b859919c2e98fc15bb4a1f26d3987b48",
+        "https://www.gov.uk/set-up-business-partnership": "a5f00265bffdc7c559a691f96d9a5125721d5016d16d0d14d4c6be1315eda19f"
+      }
+    },
+    "UKAAT3-ETH-003": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.aatcomment.org.uk/learning/study-tips/study-tips-fundamental-principles-threats-and-safeguards-part-1/",
+          "edition": "AAT Comment, fundamental principles, threats and safeguards, part 1",
+          "locator": "Self-review threats",
+          "quote": "Self-review threats, which may occur when a previous judgement needs to be re-evaluated by the member responsible for that judgement",
+          "claim": "A self-review threat arises when the same person has to evaluate an earlier judgement of their own."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8956b0df68f9aecad3819aa9f14538ae84322fad6a72db0c92c7e421d1097596",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "AAT defines self-review by re-evaluation of one’s own prior judgement. Neither a relationship, financial stake nor advocacy for a client is described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.aatcomment.org.uk/learning/study-tips/study-tips-fundamental-principles-threats-and-safeguards-part-1/": "2f77a97f3554567d46f7fade556eea619adabfb2ecec44b02edf13d8ac2b417f"
+      }
+    },
+    "UKAAT3-PRI-006": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.aatcomment.org.uk/learning/study-tips/foundation-certificate-aq2016/sales-and-purchases-cash-credit-transactions-double-entry-bookkeeping-part-5/",
+          "edition": "AAT Comment, double-entry bookkeeping part 5",
+          "locator": "VAT-exclusive and VAT-inclusive amounts",
+          "quote": "Expense and income amounts will always be posted with VAT-exclusive amounts as those are the business’s figures. The VAT is either owed to HMRC or can be reclaimed, so it’s separated from the business’s figures. However, control accounts and individual accounts in both subsidiary ledgers will, like the bank account, always be posted with VAT-inclusive amounts because that’s how much the business will have to pay its suppliers or expects to receive from its customers.",
+          "claim": "Sales exclude VAT, so deduct £200 from £1,200 to get £1,000. Receivables include VAT because customers owe the full invoice amount."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1200-200",
+          "result": "1,000",
+          "unit": "£",
+          "format": "grouped-en",
+          "target": "answer"
+        },
+        {
+          "expression": "1200-200",
+          "result": "1,000",
+          "unit": "£",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6c759d33d8830997fac0280104b3dbddd903d2719a390725d0d89b206cb14ef8",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "AAT requires net income and gross receivables. £1,200 less £200 VAT equals £1,000, while the customer owes £1,200. Every other pair posts at least one amount on the wrong basis.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.aatcomment.org.uk/learning/study-tips/foundation-certificate-aq2016/sales-and-purchases-cash-credit-transactions-double-entry-bookkeeping-part-5/": "e7b135f7d2d59c75e12994ec160da98e1394fa55fb02461b0d9ed38e453b12ce"
+      }
+    },
+    "UKAAT3-VAR-008": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances",
+          "edition": "OpenStax Principles of Managerial Accounting",
+          "locator": "8.2, Direct Materials Price Variance",
+          "quote": "If the actual price paid per unit of material is lower than the standard price per unit, the variance will be a favorable variance.",
+          "claim": "The lower price gives a favourable material price variance. The extra hours for the actual output give an adverse labour efficiency variance."
+        },
+        {
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/8-3-compute-and-evaluate-labor-variances",
+          "edition": "OpenStax Principles of Managerial Accounting",
+          "locator": "8.3, Direct Labor Time Variance",
+          "quote": "the actual hours worked are greater than the standard hours at the actual production output level, the variance will be unfavorable.",
+          "claim": "The lower price gives a favourable material price variance. The extra hours for the actual output give an adverse labour efficiency variance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d76c90611e74eb32f89f443cac09c97b8fd83f37390d47abffddbd76fdf9f3c",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Per the two OpenStax variance definitions, cheaper materials make price favourable and extra time for that output makes efficiency adverse. All other pairs reverse one or both effects.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances": "655fdc6090cc1da545f62f5586927672d548ea838260e34d473581954651d2fd",
+        "https://openstax.org/books/principles-managerial-accounting/pages/8-3-compute-and-evaluate-labor-variances": "e5f8ce5d614e931fe94f01b4656ecb9d703fcdc4c33e54b420e4fee6b97e9b06"
+      }
+    }
+  }
+}

@@ -126,3 +126,47 @@ Every question in this bank is original, written by Tigertest from the public AW
 ## Score interpretation checked 2026-12-14
 
 [AWS exam scoring](https://aws.amazon.com/blogs/training-and-certification/demystifying-your-aws-certification-exam-score/) explains why a scaled score cannot be read as a percentage correct. The practice target belongs to Tigertest.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://docs.amazonaws.cn/en_us/athena/latest/ug/performance-tuning-query-optimization-techniques.html
+
+https://docs.amazonaws.cn/en_us/glue/latest/dg/dqdl.html
+
+https://docs.amazonaws.cn/en_us/glue/latest/dg/tutorial-data-quality.html
+
+https://docs.amazonaws.cn/en_us/lake-formation/latest/dg/data-filtering.html
+
+https://docs.amazonaws.cn/en_us/redshift/latest/dg/c_choosing_dist_sort.html
+
+https://docs.amazonaws.cn/en_us/redshift/latest/dg/r_SVV_TABLE_INFO.html
+
+https://docs.amazonaws.cn/en_us/redshift/latest/dg/materialized-view-streaming-ingestion-getting-started.html
+
+https://docs.amazonaws.cn/en_us/glue/latest/dg/update-from-job.html
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/athena/latest/ug/performance-tuning-query-optimization-techniques.html
+  DEA-OPS-004
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/glue/latest/dg/dqdl.html
+  DEA-OPS-035, DEA-OPS-036
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/glue/latest/dg/tutorial-data-quality.html
+  DEA-OPS-039, DEA-OPS-040
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/lake-formation/latest/dg/data-filtering.html
+  DEA-SEC-002, DEA-SEC-003
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/redshift/latest/dg/c_choosing_dist_sort.html
+  DEA-STO-001
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/redshift/latest/dg/r_SVV_TABLE_INFO.html
+  DEA-STO-008
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/redshift/latest/dg/materialized-view-streaming-ingestion-getting-started.html
+  DEA-STO-018
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/glue/latest/dg/update-from-job.html
+  DEA-STO-032

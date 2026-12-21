@@ -1,0 +1,90 @@
+{
+  "bank": "data/isa-certified-arborist-questions.json",
+  "sources": "tools/next100/isaarborist/sources.md",
+  "items": {
+    "ISAARB-BIO-009": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/3-botany",
+          "edition": "NC State Extension Gardener Handbook, chapter 3, Botany",
+          "locator": "Woody Stem Parts and Their Functions",
+          "quote": "Protects the plant from desiccation, insects and disease, excessive heat and cold, and other injuries. Composed of cork cells that are produced from a layer of cells called the cork cambium. Inner bark—The interior portion of the bark, the phloem, carries food",
+          "claim": "The cork cambium produces the cork cells that form the outer bark. Phloem is the inner bark."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3dcf71cf613e78a6e35db47b605147a45e0093ebb8b0417a99820ef0590eb206",
+        "reviewer": "independent-source-reader",
+        "reason": "NC State attributes outer bark cork cells to cork cambium. Secondary phloem forms inner bark, while vascular cambium and primary xylem are not identified as sources of the cork layer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://content.ces.ncsu.edu/extension-gardener-handbook/3-botany": "153cda6c947b3cfe3207463bb5dc6a5560b868ac14cdf7c947cef9452501d5f0"
+      }
+    },
+    "ISAARB-CON-005": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/11-woody-ornamentals",
+          "edition": "NC State Extension Gardener Handbook, chapter 11, Woody Ornamentals",
+          "locator": "Protection during construction",
+          "quote": "Simply placing a barrier around the trunk of a plant does not protect the root system. Place tall, conspicuous stakes and fencing at the ends of the branches on the sides where trucks or bulldozers are operating.",
+          "claim": "Place the fence at the ends of the branches on the traffic side. A trunk barrier alone leaves roots exposed to construction damage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8c877d6f4c90aa88e512f6b41de1a148e6534591cb03061d76ea78282475163c",
+        "reviewer": "independent-source-reader",
+        "reason": "The construction passage specifies branch ends on the traffic side for protecting roots. A barrier by the flare, at a trunk diameter or halfway to branch tips lies short of the prescribed reference point.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://content.ces.ncsu.edu/extension-gardener-handbook/11-woody-ornamentals": "62714b359bb30fa46e6d24e893c677249b94bd95b8d4953d8505468359b7a140"
+      }
+    },
+    "ISAARB-DIA-011": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/5-diseases-and-disorders",
+          "edition": "NC State Extension Gardener Handbook, chapter 5, Diseases and Disorders",
+          "locator": "Vascular wilts",
+          "quote": "Perhaps the most destructive group of plant diseases are vascular wilts such as Dutch elm disease or fusarium wilts. In these cases the water-conducting vessels of the plant are impaired, and decline is rapid and irreversible.",
+          "claim": "Dutch elm disease is a vascular wilt. It impairs the water-conducting vessels and can cause rapid decline."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "081d1d6c5a4807f237749e30782978bfd039419a40e6e0bc27060880a855cf52",
+        "reviewer": "independent-source-reader",
+        "reason": "The handbook uses Dutch elm disease as an example of vascular wilts and ties rapid decline to impaired water vessels. It does not classify this disorder as root rot, a stem canker or leaf blight.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://content.ces.ncsu.edu/extension-gardener-handbook/5-diseases-and-disorders": "959ac3f3b820895021ae541c4cca1d7d3e394a20f527c53d6c214774bbddeef6"
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "bank": "data/uk-2391-inspection-testing-questions.json",
+  "sources": "tools/next100/uk2391/sources.md",
+  "items": {
+    "UK2391-REQ-020": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://electrical.theiet.org/wiring-matters/years/2021/85-may-2021/eicr-myths/",
+          "edition": "IET Wiring Matters, issue 85, EICR myths",
+          "locator": "Section D, extent and limitations",
+          "quote": "agree this in writing before the work begins. In some cases, it may be necessary to agree limitations to the report. This should be clearly noted in the agreed limitations section.",
+          "claim": "Record a restriction settled before work starts as an agreed limitation. A restriction that arises on the day is operational."
+        },
+        {
+          "url": "https://electrical.theiet.org/wiring-matters/years/2021/85-may-2021/eicr-myths/",
+          "edition": "IET Wiring Matters, issue 85, EICR myths",
+          "locator": "Section D, limitations on the day",
+          "quote": "on the day of the inspection, circumstances dictate that further limitations are applied to the inspection and testing. If this is the case, this must be recorded in the operational limitations section.",
+          "claim": "Record a restriction settled before work starts as an agreed limitation. A restriction that arises on the day is operational."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f2618d786ae1f94a55b4501703bbbf71fb5716b75bc564236d75e3a8bb5f51d",
+        "reviewer": "independent-source-reader",
+        "reason": "The IET assigns scope exclusions agreed in writing before work to agreed limitations. Operational ones arise during inspection, while neither a departure nor a further investigation observation describes this prior agreement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://electrical.theiet.org/wiring-matters/years/2021/85-may-2021/eicr-myths/": "be93e294efad655d9da80540bb2f8dffebe25eb3ef34a3171e56895faed0466f"
+      }
+    },
+    "UK2391-REQ-039": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://electrical.theiet.org/media/kr3l5ztm/bs7671_all_forms_a4.pdf",
+          "edition": "IET BS 7671:2018+A4:2026 Model Forms",
+          "locator": "p. 19, guidance for recipients, item 5",
+          "quote": "Section D (Extent and Limitations) should identify fully the extent of the installation covered by this Report and any limitations on the inspection and testing. The inspector should have agreed these aspects with the person ordering the Report and with other interested parties (licensing authority, insurance company, mortgage provider and the like) before the inspection was carried out.",
+          "claim": "The IET identifies a licensing authority as one party that may have an interest in the scope and limitations before inspection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "982f657ef1b1dd96faec5d588cefbbc3f2806940f36f2fdabb1c5267370e9351",
+        "reviewer": "independent-source-reader",
+        "reason": "The model report guidance specifically lists a licensing authority with insurers and mortgage providers. A supplier, network operator and building control officer are not among the examples named in this item.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://electrical.theiet.org/media/kr3l5ztm/bs7671_all_forms_a4.pdf": "526fbefa543493e89383943955b78bdba09346781108acf109294f3e2e209d1a"
+      }
+    },
+    "UK2391-REQ-041": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://select.org.uk/common/uploaded%20files/Technical/FreeDownloads/Best_Practice_Guide_4.pdf",
+          "edition": "Electrical Safety First, Best Practice Guide 4, issue 7.4",
+          "locator": "p. 10, recording observations",
+          "quote": "An electrical installation condition report is intended to be a factual report on the condition of an installation, not a proposal for remedial work. Therefore, each recorded observation should describe a specific defect, omission, instance of damage or dangerous condition. The observation should detail what the situation is, and not what is considered necessary to put it right.",
+          "claim": "Describe the specific damage found. A general condition rating lacks detail, and a repair proposal belongs outside the observation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f9f7a29007334d864eb62e2624c8c4ece8a074c099a07302fee3b59542b4cb18",
+        "reviewer": "independent-source-reader",
+        "reason": "The guide requires a specific factual defect. A cracked kitchen faceplate supplies that detail. Poor condition is vague, while requesting a faceplate or socket replacement proposes remedial work.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://select.org.uk/common/uploaded%20files/Technical/FreeDownloads/Best_Practice_Guide_4.pdf": "6f8273f5d673bc19b723d0b72467514110d0f53cdf693dd93c203f96232db9be"
+      }
+    },
+    "UK2391-SAF-011": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://select.org.uk/common/Uploaded%20files/Technical/FreeDownloads/Best_Practice_Guide_2.pdf",
+          "edition": "Electrical Safety First, Best Practice Guide 2, issue 4.2",
+          "locator": "p. 22, Diverted neutral currents",
+          "quote": "If any diverted neutral currents are identified, this will have to be reported to the local distribution network operator (DNO) immediately by calling 105.",
+          "claim": "Best Practice Guide 2 directs immediate reporting to the local distribution network operator by calling 105."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7053416a2d321322644e31bf9ed7c0d9f18bc26426e6902393800b558ac62551",
+        "reviewer": "independent-source-reader",
+        "reason": "The diverted neutral section calls for immediate contact with the local distribution network operator on 105. The energy supplier, meter operator and registration body are not the designated network contact.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://select.org.uk/common/Uploaded%20files/Technical/FreeDownloads/Best_Practice_Guide_2.pdf": "9f0009cbca49d47453b58f0ec0cae1f5b9f886fa91f35b2ba8aaea905900fbcf"
+      }
+    }
+  }
+}

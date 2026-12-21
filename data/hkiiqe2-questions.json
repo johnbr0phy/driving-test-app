@@ -1110,14 +1110,14 @@
     "state": "ALL",
     "questionId": "HKIIQE2-LIA-012",
     "category": "hkiiqe2Liability",
-    "question": "A claim against a company director alleges breach of professional duty. D&O insurance excludes it. Which cover is meant for it?",
-    "optionA": "Public liability",
-    "optionB": "Employees' compensation",
+    "question": "A director is sued for an error in specialist advice given to a client. Which cover addresses that duty?",
+    "optionA": "Directors and officers liability",
+    "optionB": "Public liability",
     "optionC": "Products liability",
     "optionD": "Professional indemnity",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "D&O insurance excludes breach of professional duty and third party bodily injury or property damage, which belong to PI and public liability."
+    "explanation": "A claim for breach of professional duty belongs under professional indemnity. The D&O wording described in the study notes excludes it."
   },
   {
     "type": "HKIIQE2",
@@ -1740,14 +1740,14 @@
     "state": "ALL",
     "questionId": "HKIIQE2-UND-033",
     "category": "hkiiqe2Underwriting",
-    "question": "A Hong Kong employees' compensation insurer becomes insolvent. Which body compensates its policyholders?",
-    "optionA": "EC Insurer Insolvency Bureau",
-    "optionB": "Labour Department",
-    "optionC": "Motor Insurers' Bureau",
-    "optionD": "Insurance Complaints Bureau",
+    "question": "Who benefits from the Hong Kong Employees Compensation Insurer Insolvency Scheme?",
+    "optionA": "Employers whose EC insurers cannot pay",
+    "optionB": "Workers whose employers never bought EC cover",
+    "optionC": "EC insurers with unpaid premium balances",
+    "optionD": "Employers facing uninsured wage claims",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The Employees Compensation Insurer Insolvency Bureau compensates EC policyholders whose insurer is insolvent."
+    "explanation": "The scheme indemnifies EC policyholders when their insurers fail to pay EC claims because of insolvency."
   },
   {
     "type": "HKIIQE2",
@@ -2370,14 +2370,14 @@
     "state": "ALL",
     "questionId": "HKIIQE2-CLM-010",
     "category": "hkiiqe2Claims",
-    "question": "Two policies cover the same loss, and neither has a contractual limit on sharing. What may the insured do?",
-    "optionA": "Claim half from each insurer",
-    "optionB": "Claim the whole loss from either",
-    "optionC": "Claim from the first policy alone",
-    "optionD": "Claim from the larger policy alone",
+    "question": "Two policies each cover the entire loss without contribution restrictions. What is the maximum recoverable from one insurer?",
+    "optionA": "Half the insured loss",
+    "optionB": "The full insured loss",
+    "optionC": "A share based on premiums",
+    "optionD": "A share based on policy limits",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Without a contractual limit, an insured may claim the whole loss from any one insurer covering the risk. A rateable proportion clause limits each insurer to its share."
+    "explanation": "Without contractual restrictions the insured may claim the whole loss from either insurer. A rateable proportion clause would limit each insurer to its share."
   },
   {
     "type": "HKIIQE2",
@@ -2398,14 +2398,14 @@
     "state": "ALL",
     "questionId": "HKIIQE2-CLM-012",
     "category": "hkiiqe2Claims",
-    "question": "The policy does not require notice before repair, and the insured repairs a damaged item first. Can the insurer refuse the claim for that reason alone?",
-    "optionA": "Yes, evidence has been lost",
-    "optionB": "Yes, unless receipts are kept",
-    "optionC": "No, unless repair cost more",
-    "optionD": "No, repairing first is allowed",
+    "question": "An insured reports damage promptly but after repairs. Which policy term could make that sequence alone a ground for refusal?",
+    "optionA": "Written notice as soon as reasonably possible",
+    "optionB": "Proof of repair costs before reimbursement",
+    "optionC": "An estimate when requested by the adjuster",
+    "optionD": "Notice before work as a condition of liability",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A policy condition that does not require notice before repair does not let the insurer refuse a claim just because the insured had the item repaired first."
+    "explanation": "The key issue is whether notification before repair is a condition of liability. A general requirement for prompt notice does not by itself impose that sequence."
   },
   {
     "type": "HKIIQE2",
@@ -2496,14 +2496,14 @@
     "state": "ALL",
     "questionId": "HKIIQE2-CLM-019",
     "category": "hkiiqe2Claims",
-    "question": "For a marine cargo claim, whom does the consignee ask for a damage survey?",
-    "optionA": "Shipping line's local agent",
-    "optionB": "Port authority office",
-    "optionC": "Policy's named survey agent",
-    "optionD": "Insurer's head office",
+    "question": "Under the usual marine cargo policy, which agent should the consignee approach for a damage survey?",
+    "optionA": "Agent chosen by the shipping line",
+    "optionB": "Agent named on the bill of lading",
+    "optionC": "Agent named in the insurance certificate",
+    "optionD": "Agent appointed by the port authority",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "For a cargo claim, the consignee applies to the survey agent named in the policy or certificate for a damage survey."
+    "explanation": "The consignee applies to the insurer's survey agent for the destination named in the policy or certificate."
   },
   {
     "type": "HKIIQE2",
@@ -2524,14 +2524,14 @@
     "state": "ALL",
     "questionId": "HKIIQE2-SVC-001",
     "category": "hkiiqe2Service",
-    "question": "Which settlement method is the only one available for personal accident benefits?",
-    "optionA": "Cash payment",
-    "optionB": "Replacement",
-    "optionC": "Repair",
-    "optionD": "Reinstatement",
+    "question": "How does the settlement of personal accident benefits compare with settlement under a typical property policy?",
+    "optionA": "Only accident benefits require money",
+    "optionB": "Only property claims require money",
+    "optionC": "Both must be paid in money",
+    "optionD": "Both allow non-cash settlement",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Personal accident benefits can be settled only in cash, while property policies give the insurer the choice of non-cash settlement."
+    "explanation": "Personal accident benefits for the insured must be paid in money. The usual property wording allows the insurer other methods."
   },
   {
     "type": "HKIIQE2",
@@ -2580,14 +2580,14 @@
     "state": "ALL",
     "questionId": "HKIIQE2-SVC-005",
     "category": "hkiiqe2Service",
-    "question": "A claim settlement leaves the property better than it was before the loss. What may the insurer require?",
+    "question": "A repair replaces worn parts with new ones that last longer. What is the term for the extra amount the insurer asks the owner to pay for this gain?",
     "optionA": "Betterment contribution",
-    "optionB": "Extra premium at renewal",
-    "optionC": "Application of average",
-    "optionD": "Waiver of the excess",
+    "optionB": "Policy excess",
+    "optionC": "Rateable contribution",
+    "optionD": "Average deduction",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "When settlement improves the property, the insurer may require the insured to pay a betterment contribution."
+    "explanation": "An improvement beyond the pre-loss condition can trigger a betterment contribution towards the cost of the work."
   },
   {
     "type": "HKIIQE2",

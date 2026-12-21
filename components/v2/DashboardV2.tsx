@@ -92,7 +92,6 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
 
   const fixedGoal = exam.fixedGoal !== undefined;
   const goal = goalFor(exam, savedGoal);
-  const hasGoal = hydrated && (fixedGoal || savedGoal !== undefined);
 
   // ---- Step state ----
   const drillSteps = exam.drills.map((d) => {
@@ -127,6 +126,9 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
     exam.id, completedPractice, phoneSteps.length + testSteps.length, drills,
   );
   const justStarted = first === 1 && !completedPractice && guestAnswered === 1;
+  // C lands directly on the numbered steps. Show the existing default in
+  // the editable goal strip without saving a choice on the learner's behalf.
+  const hasGoal = hydrated && (first === 1 || fixedGoal || savedGoal !== undefined);
   const anyProgress = drillSteps.some((s) => s.started) || testSteps.some((s) => s.attempts.length > 0 || s.session);
   const bestOverall = history.length ? Math.max(...history.map((r) => r.composite)) : null;
 
@@ -264,7 +266,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
               const gated = s.locked;
               const stamp = step.complete
                 ? { label: ui.stampComplete, color: "green" as const }
-                : isStartHere && (justStarted || hasGoal)
+                : isStartHere && hasGoal
                   ? { label: ui.stampStartHere, color: "amber" as const }
                   : !justStarted && step.started
                     ? { label: ui.stampKeepGoing, color: "amber" as const }

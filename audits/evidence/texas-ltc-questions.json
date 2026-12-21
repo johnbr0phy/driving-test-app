@@ -1,0 +1,307 @@
+{
+  "bank": "data/texas-ltc-questions.json",
+  "sources": "tools/next100/txltc/sources.md",
+  "items": {
+    "TXLTC-CAR-020": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.dps.texas.gov/internetforms/Forms/LTC-16.pdf",
+          "edition": "Texas Department of Public Safety, LTC-16, 2025-2026 Edition",
+          "locator": "PDF p. 98, Texas Penal Code 46.03(a)(7)",
+          "quote": "if the business derives 51 percent or more of its income from the sale or service of alcoholic beverages for onpremises consumption, as determined by the Texas Alcoholic Beverage Commission under Section 104.06, Alcoholic Beverage Code",
+          "claim": "The Texas Alcoholic Beverage Commission determines whether the business derives at least 51 percent of its income from alcohol sales or service for on-site consumption."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "239fbb8a5b7c525ab9ae2b0b48097d9e204f598b01593bfb8b0780eb0bd33659",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 46.03(a)(7) assigns the calculation to the Alcoholic Beverage Commission under section 104.06, leaving the other three state agencies outside the determination.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.dps.texas.gov/internetforms/Forms/LTC-16.pdf": "c1c0aed5574ec8c8b1b530a9b4e58ac6e08d1153fa93a533789821adba1eca95"
+      }
+    },
+    "TXLTC-CAR-037": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.dps.texas.gov/internetforms/Forms/LTC-16.pdf",
+          "edition": "Texas Department of Public Safety, LTC-16, 2025-2026 Edition",
+          "locator": "PDF p. 88, Texas Penal Code 30.07(a)",
+          "quote": "30.07. TRESPASS BY LICENSE HOLDER WITH AN OPENLY CARRIED HANDGUN.",
+          "claim": "Section 30.07 addresses openly carried handguns. Section 30.06 separately addresses concealed handguns. Other restrictions may also apply."
+        },
+        {
+          "url": "https://www.dps.texas.gov/internetforms/Forms/LTC-16.pdf",
+          "edition": "Texas Department of Public Safety, LTC-16, 2025-2026 Edition",
+          "locator": "PDF p. 85, Texas Penal Code 30.06(a)",
+          "quote": "30.06. TRESPASS BY LICENSE HOLDER WITH A CONCEALED HANDGUN.",
+          "claim": "Section 30.07 addresses openly carried handguns. Section 30.06 separately addresses concealed handguns. Other restrictions may also apply."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26f6eb3b1a9baeec4837951f5000c7e9e7597fdb08806ccc5cd6cdbb3d063313",
+        "reviewer": "independent-4-evidence",
+        "reason": "The section 30.07 heading identifies an openly carried handgun. Section 30.06 concerns concealed handguns, so a 30.07 notice alone does not cover both forms or long guns.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.dps.texas.gov/internetforms/Forms/LTC-16.pdf": "c1c0aed5574ec8c8b1b530a9b4e58ac6e08d1153fa93a533789821adba1eca95"
+      }
+    },
+    "TXLTC-DIS-007": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf",
+          "edition": "CISA, De-Escalation Series",
+          "locator": "PDF p. 4, Purposeful actions",
+          "quote": "Respect Personal Space: Maintain a safe distance and avoid touching the other person.",
+          "claim": "CISA recommends a neutral, attentive expression. Its guidance also advises maintaining a safe distance and avoiding physical contact."
+        },
+        {
+          "url": "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf",
+          "edition": "CISA, De-Escalation Series",
+          "locator": "PDF p. 4, Body language",
+          "quote": "Faking a smile Maintaining a neutral and attentive facial expression",
+          "claim": "CISA recommends a neutral, attentive expression. Its guidance also advises maintaining a safe distance and avoiding physical contact."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac2cdd52aed8617d3c368013feff960321166bcdc44be180c80a0c37ca8b574b",
+        "reviewer": "independent-4-evidence",
+        "reason": "CISA recommends neutral attentiveness with space maintained. A smile, frown or raised eyebrow adds an expression outside its stated recommendation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf": "33277cff9432984b97604ed451e68b17c7e91b7d6d38ce70892024bcff090e9d"
+      }
+    },
+    "TXLTC-DIS-011": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.spa.texas.gov/media/wrpklaaq/ross-pdr.pdf",
+          "edition": "Texas Fourth Court of Appeals, State v. Ross, 04-16-00821-CR, statutory text quoted in opinion annexed to state petition",
+          "locator": "Appendix A, PDF p. 32, Texas Penal Code 42.01(a)(8)",
+          "quote": "Section 42.01(a)(8) of the Texas Penal Code provides that a person commits the offense of disorderly conduct “if he intentionally or knowingly displays a firearm or other deadly weapon in a public place in a manner calculated to alarm.",
+          "claim": "Section 42.01(a)(8) covers the intentional or knowing display of a firearm or other deadly weapon in public in a manner calculated to alarm."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f47f3118ea362531d004f01b9959f4f73515bcfdacbf4d3887fd5beb2df0463d",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Ross opinion quotes 42.01(a)(8), which turns on the manner of display being calculated to alarm, without making complaints, specific threats or prior police warnings elements.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.spa.texas.gov/media/wrpklaaq/ross-pdr.pdf": "7074bc362ff2e17cd1263ee0f0d914945e92e2d3e90b2ac4a5d82116a8f8fd63"
+      }
+    },
+    "TXLTC-FRC-001": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.dps.texas.gov/internetforms/Forms/LTC-16.pdf",
+          "edition": "Texas Department of Public Safety, LTC-16, 2025-2026 Edition",
+          "locator": "PDF p. 67, Texas Penal Code 9.01(3)",
+          "quote": "means force that is intended or known by the actor to cause, or in the manner of its use or intended use is capable of causing, death or serious bodily injury.",
+          "claim": "The threshold is death or serious bodily injury. The definition considers intent, knowledge and what the force can cause in the manner used or intended."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "84d0fad8f71d31780dec796da9cdf9d8f5e0a56bc002d415937fee9a41ecfead",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 9.01(3) uses serious bodily injury alongside death. Lesser pain or first aid alone and a permanent disability requirement misstate the threshold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.dps.texas.gov/internetforms/Forms/LTC-16.pdf": "c1c0aed5574ec8c8b1b530a9b4e58ac6e08d1153fa93a533789821adba1eca95"
+      }
+    },
+    "TXLTC-STO-017": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://safegunstoragetexas.com/wp-content/uploads/2026/08/Safe-Gun-Storage-TX_Devices_EN-073024Acc.pdf",
+          "edition": "Texas DPS, Safe Gun Storage Devices, 2024",
+          "locator": "Cable lock, Trigger lock and Biometric lock",
+          "quote": "CABLE LOCK A cable lock blocks the barrel of the firearm from locking into position to prevent firing of the weapon. They are available with a key or combination lock. « Affordable « Widely available TRIGGER LOCK A trigger lock clamps down around the trigger and trigger guard to prevent the trigger from being pulled. They are available with a key or combination lock. « Affordable « Widely available BIOMETRIC LOCK A type of trigger lock, the biometric lock is customized for you and your firearm. It uses fingerprint technology to allow access.",
+          "claim": "The guide lists key and combination versions of cable locks and trigger locks. Biometric models use fingerprints. The guide describes an external lock as an option for a gun case."
+        },
+        {
+          "url": "https://safegunstoragetexas.com/wp-content/uploads/2026/08/Safe-Gun-Storage-TX_Devices_EN-073024Acc.pdf",
+          "edition": "Texas DPS, Safe Gun Storage Devices, 2024",
+          "locator": "Gun case",
+          "quote": "An external lock can be added for extra security.",
+          "claim": "The guide lists key and combination versions of cable locks and trigger locks. Biometric models use fingerprints. The guide describes an external lock as an option for a gun case."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e4903ac39ffeff8945d9c047d57ac5434b7e8737970174d3d24488df7b908b7a",
+        "reviewer": "independent-4-evidence",
+        "reason": "DPS identifies both key and combination versions for cable and trigger locks. Biometric recognition and the separate external case lock do not meet this description.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://safegunstoragetexas.com/wp-content/uploads/2026/08/Safe-Gun-Storage-TX_Devices_EN-073024Acc.pdf": "34167d11d8615e92814759706a1b5228f5f785b8868a990650355d813f940610"
+      }
+    },
+    "TXLTC-STO-020": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://safegunstoragetexas.com/wp-content/uploads/2026/08/Safe-Gun-Storage-TX_Devices_EN-073024Acc.pdf",
+          "edition": "Texas DPS, Safe Gun Storage Devices, 2024",
+          "locator": "Gun case",
+          "quote": "A gun case is a portable firearm storage case that is made of plastic. An external lock can be added for extra security. « Easily transported « Protects firearm from damage",
+          "claim": "DPS describes a gun case as portable plastic storage that can take an external lock and protect the firearm from damage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "005de4d494720e9103cdb9475ed6ed4470a947d7fe1aaacc2ece20ee83ddc519",
+        "reviewer": "independent-4-evidence",
+        "reason": "The guide specifically assigns plastic construction with optional external lock to the gun case. Its other listed containers receive different descriptions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://safegunstoragetexas.com/wp-content/uploads/2026/08/Safe-Gun-Storage-TX_Devices_EN-073024Acc.pdf": "34167d11d8615e92814759706a1b5228f5f785b8868a990650355d813f940610"
+      }
+    },
+    "TXLTC-CAR-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.dps.texas.gov/internetforms/Forms/LTC-16.pdf",
+          "edition": "Texas Department of Public Safety, LTC-16, 2025-2026 Edition",
+          "locator": "PDF p. 114, Texas Penal Code 49.01(2)(A)-(B)",
+          "quote": "(2) \"Intoxicated\" means: (A) not having the normal use of mental or physical faculties by reason of the introduction of alcohol, a controlled substance, a drug, a dangerous drug, a combination of two or more of those substances, or any other substance into the body; or (B) having an alcohol concentration of 0.08 or more.",
+          "claim": "The concentration threshold is 0.08. Under the separate impairment test, losing normal use of mental or physical faculties due to alcohol can also establish intoxication."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "12f917d1d43b20cf66a8f4e71a22fe6749eb301fcaa180f47085417208e6fc66",
+        "reviewer": "independent-4-evidence",
+        "reason": "The concentration branch sets 0.08 as the lower endpoint. Lesser concentrations fall below it, and 0.10 would overstate it. The explanation preserves the separate impairment branch.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.dps.texas.gov/internetforms/Forms/LTC-16.pdf": "c1c0aed5574ec8c8b1b530a9b4e58ac6e08d1153fa93a533789821adba1eca95"
+      }
+    },
+    "TXLTC-FRC-047": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.dps.texas.gov/internetforms/Forms/LTC-16.pdf",
+          "edition": "Texas Department of Public Safety, LTC-16, 2025-2026 Edition",
+          "locator": "PDF p. 70, Texas Penal Code 9.31(c)",
+          "quote": "(c) The use of force to resist an arrest or search is justified: (1) if, before the actor offers any resistance, the peace officer (or person acting at his direction) uses or attempts to use greater force than necessary to make the arrest or search; and (2) when and to the degree the actor reasonably believes the force is immediately necessary to protect himself against the peace officer's (or other person's) use or attempted use of greater force than necessary.",
+          "claim": "The officer’s conduct alone is insufficient. Section 9.31(c) also requires a reasonable belief that protection was immediately necessary and limits justification to that degree."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f13dba535e7ce605644a8aea5fc9e8caaaff6003a0240d6ff890e328029fc25",
+        "reviewer": "independent-4-evidence",
+        "reason": "Subsection (c)(2) independently requires reasonable belief in immediate necessity and limits the degree. Agency policy, unlawful arrest alone or anticipated complaint failure cannot substitute.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.dps.texas.gov/internetforms/Forms/LTC-16.pdf": "c1c0aed5574ec8c8b1b530a9b4e58ac6e08d1153fa93a533789821adba1eca95"
+      }
+    },
+    "TXLTC-SAF-018": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 27, Malfunctions",
+          "quote": "STOP FIRING! KEEP THE FIREARM POINTED IN A SAFE DIRECTION. WAIT 30 SECONDS BEFORE ATTEMPTING TO CLEAR THE MALFUNCTION. SEEK COMPETENT HELP. If you are at a range, the usual procedure to follow when a malfunction occurs is to keep your firearm pointed down range, keep your finger off the trigger and raise your non-shooting hand until a range official arrives.",
+          "claim": "Stop firing and seek competent help. Maintain the signal until a range official arrives."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0ebf487eb4f7bf8f8d36788f6a0e4daeb6216da28368a7b29e358562bc88f16f",
+        "reviewer": "independent-4-evidence",
+        "reason": "The DOJ range guidance maintains the signal until an official arrives. Acknowledgment, silence or an unrelated response is not its endpoint.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    }
+  }
+}

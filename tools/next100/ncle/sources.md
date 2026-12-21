@@ -133,3 +133,46 @@ CLEAR-SUM, CLEAR-ANAT, CLEAR-COMP, EW (EyeWiki page named), FTC, FDA, CDC, CDC-H
 - Inventory, ordering and record-retention periods under state law (Domain VIII administrative items):
   no federal primary source sets them.
 - Lens modification (in-office polishing, edge work): no primary text read.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9673940.1/PMC9673940.1.pdf
+
+https://www.accessdata.fda.gov/cdrh_docs/pdf19/K191872.pdf
+
+https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240045C.pdf
+
+https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220007D.pdf
+
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10276711.1/PMC10276711.1.pdf
+
+https://americanboardofoptometry.org/wp-content/uploads/2023/09/CLEAR-Medical-Use-of-Contact-Lenses.pdf
+
+- Gustafson et al., Short-Term Fit Assessment of a Novel Daily Disposable, Toric, Silicone Hydrogel Contact Lens, read 2026-12-21. https://pmc-oa-opendata.s3.amazonaws.com/PMC9673940.1/PMC9673940.1.pdf
+  NCLE-PRE-018
+
+- FDA 510(k) K191872, Menicon 3% Hydrogen Peroxide Cleaning and Disinfecting Solution, read 2026-12-21. https://www.accessdata.fda.gov/cdrh_docs/pdf19/K191872.pdf
+  NCLE-DSP-018
+
+- FDA Optimum Infinite Orthokeratology Lenses II labeling, P240045, read 2026-12-21. https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240045C.pdf
+  NCLE-DSP-030
+
+- BCLA CLEAR Complications Report, read 2026-12-21. https://publications.aston.ac.uk/id/eprint/42515/1/CLEAR_Complications_Report_PURE.pdf
+  NCLE-FOL-025, NCLE-FOL-018
+
+- BCLA CLEAR Summary, read 2026-12-21. https://bcla.org.uk/common/Uploaded%20files/CLEAR/BCLA%20CLEAR%20summary.pdf
+  NCLE-DIA-002
+
+- FDA Precision7 serafilcon A soft lens package insert, P220007, read 2026-12-21. https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220007D.pdf
+  NCLE-DSP-006, NCLE-DSP-026
+
+- Chaudhary et al., Contact lenses in dry eye disease and associated ocular surface disorders, read 2026-12-21. https://pmc-oa-opendata.s3.amazonaws.com/PMC10276711.1/PMC10276711.1.pdf
+  NCLE-DSP-040
+
+- AAO EyeWiki Slit Lamp Examination, read 2026-12-21. https://eyewiki.org/Slit_Lamp_Examination
+  NCLE-INS-007
+
+- Jacobs et al., BCLA CLEAR Medical use of contact lenses, 2021, read 2026-12-21. https://americanboardofoptometry.org/wp-content/uploads/2023/09/CLEAR-Medical-Use-of-Contact-Lenses.pdf
+  NCLE-PRE-031

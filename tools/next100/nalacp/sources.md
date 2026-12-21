@@ -144,3 +144,101 @@ or paraphrased, and no prep provider was used to confirm a fact. Checked 2026-12
   state-specific rules (each state's comparative fault rule, recording act, elective share
   fraction, community property list) and Model Rules on advertising (Rules 7.1 to 7.3, rewritten
   in 2018 after the USPTO reprint).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.sos.ca.gov/business-programs/business-entities/starting-business/types
+
+https://www.law.cornell.edu/supct/html/97-454.ZO.html
+
+https://www.law.cornell.edu/ucc/2/2-314
+
+https://www.law.cornell.edu/ucc/2/2-104
+
+https://www.law.cornell.edu/uscode/text/28/1367
+
+https://www.law.cornell.edu/rules/frcp/rule_4
+
+https://www.law.cornell.edu/rules/frcp/rule_13
+
+https://california.public.law/codes/probate_code_section_6400
+
+https://california.public.law/codes/probate_code_section_6111
+
+https://appellate.nccourts.org/opinions/?c=2&pdf=45476
+
+https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_47/GS_47-18.pdf
+
+https://california.public.law/codes/civil_code_section_1214
+
+https://scocal.stanford.edu/opinion/knight-v-jewett-31380/
+
+https://www.law.cornell.edu/constitution/tenth_amendment
+
+https://california.public.law/codes/civil_code_section_3294
+
+https://www.law.cornell.edu/ucc/2/2-315
+
+https://app.leg.wa.gov/RCW/default.aspx?cite=7.72.040
+
+- California Secretary of State, Business Entity Types, read 2026-12-21. https://www.sos.ca.gov/business-programs/business-entities/starting-business/types
+  NALACP-BUS-005
+
+- United States v. Bestfoods, 524 U.S. 51 (1998), read 2026-12-21. https://www.law.cornell.edu/supct/html/97-454.ZO.html
+  NALACP-BUS-008
+
+- Uniform Commercial Code, Article 2, read 2026-12-21. https://www.law.cornell.edu/ucc/2/2-314
+  NALACP-BUS-019
+
+- Uniform Commercial Code, Article 2, read 2026-12-21. https://www.law.cornell.edu/ucc/2/2-104
+  NALACP-BUS-019
+
+- United States Code, Title 28, read 2026-12-21. https://www.law.cornell.edu/uscode/text/28/1367
+  NALACP-CIV-006
+
+- Federal Rules of Civil Procedure, read 2026-12-21. https://www.law.cornell.edu/rules/frcp/rule_4
+  NALACP-CIV-012
+
+- Federal Rules of Civil Procedure, read 2026-12-21. https://www.law.cornell.edu/rules/frcp/rule_13
+  NALACP-CIV-016
+
+- California Probate Code, statutory text reproduced by Public.Law, read 2026-12-21. https://california.public.law/codes/probate_code_section_6400
+  NALACP-EST-001
+
+- California Probate Code, statutory text reproduced by Public.Law, read 2026-12-21. https://california.public.law/codes/probate_code_section_6111
+  NALACP-EST-002
+
+- NALA Code of Ethics and Professional Responsibility, read 2026-12-21. https://nala.org/wp-content/uploads/2022/04/NALA-Code-of-Ethics-and-Professional-Responsibility_Final_022523.pdf
+  NALACP-ETH-006
+
+- ABA Model Guidelines for the Utilization of Paralegal Services, read 2026-12-21. https://www.scbar.org/media/wy4lwdci/ls_prlgs_modelguidelines.pdf
+  NALACP-ETH-008, NALACP-ETH-014, NALACP-ETH-009, NALACP-ETH-010
+
+- ABA Model Rules of Professional Conduct, USPTO reprint, read 2026-12-21. https://www.uspto.gov/sites/default/files/documents/AbavsUSPTO.pdf
+  NALACP-ETH-014, NALACP-ETH-015, NALACP-ETH-017, NALACP-ETH-023, NALACP-ETH-021
+
+- Figueroa v. Monsivais, North Carolina Court of Appeals, 2026, read 2026-12-21. https://appellate.nccourts.org/opinions/?c=2&pdf=45476
+  NALACP-PRP-008
+
+- North Carolina General Statutes, read 2026-12-21. https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_47/GS_47-18.pdf
+  NALACP-PRP-008
+
+- California Civil Code, statutory text reproduced by Public.Law, read 2026-12-21. https://california.public.law/codes/civil_code_section_1214
+  NALACP-PRP-009
+
+- Knight v. Jewett, 3 Cal. 4th 296 (1992), read 2026-12-21. https://scocal.stanford.edu/opinion/knight-v-jewett-31380/
+  NALACP-TRT-012
+
+- United States Constitution, read 2026-12-21. https://www.law.cornell.edu/constitution/tenth_amendment
+  NALACP-USL-007
+
+- California Civil Code, statutory text reproduced by Public.Law, read 2026-12-21. https://california.public.law/codes/civil_code_section_3294
+  NALACP-USL-019
+
+- Uniform Commercial Code, Article 2, read 2026-12-21. https://www.law.cornell.edu/ucc/2/2-315
+  NALACP-BUS-020
+
+- Revised Code of Washington, read 2026-12-21. https://app.leg.wa.gov/RCW/default.aspx?cite=7.72.040
+  NALACP-TRT-015

@@ -1,0 +1,370 @@
+{
+  "bank": "data/cpp-questions.json",
+  "sources": "tools/next100/cpp/sources.md",
+  "items": {
+    "CPP-FLS-004": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.irs.gov/publications/p15a",
+          "edition": "IRS Publication 15-A",
+          "locator": "Section 1, statutory nonemployees",
+          "quote": "Direct sellers and licensed real estate agents are treated as self-employed for all federal tax purposes, including income and employment taxes, if: Substantially all payments for their services as direct sellers or real estate agents are directly related to sales or other output, rather than to the number of hours worked; and Their services are performed under a written contract providing that they won’t be treated as employees for federal tax purposes.",
+          "claim": "Substantially all pay must depend on sales or output. The written contract must also provide for treatment outside employee status for federal tax purposes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e3da88c66c5a3afca7d21df6854365dacc85e0bb149ea72ae1ad6d0c5bd7ec12",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "IRS Publication 15-A requires substantially output-based compensation as well as the written nonemployee agreement. A sales commission meets this, while salary, daily wages and an hourly rate with a small bonus do not.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.irs.gov/publications/p15a": "a0bed607e8b31d764192b2117d467805d608e3b2303bf84413c98aa68ee11c0a"
+      }
+    },
+    "CPP-FLS-018": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/uscode/text/41/6702",
+          "edition": "United States Code, Title 41",
+          "locator": "Section 6702(a) and (b)(1)",
+          "quote": "is made by the Federal Government or the District of Columbia; (2) involves an amount exceeding $2,500; and (3) has as its principal purpose the furnishing of services in the United States through the use of service employees. (b) Exemptions.—This chapter does not apply to— (1) a contract of the Federal Government or the District of Columbia for the construction, alteration, or repair, including painting and decorating, of public buildings or public works",
+          "claim": "The Act covers contracts mainly for services performed by service employees. Construction, painting and repairs of public buildings fall under separate rules."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ea7c8597ea3581b604a247e95f5b26ceb02fe858153d925be41e336c652c7aad",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 6702 covers the stated $25,000 federal services contract for cleaning. The annex, exterior painting and roof repair all fall under the separate public construction exemption in subsection (b)(1).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/uscode/text/41/6702": "3638819865ffd6756e8bbe6fa0cf4568fccd8eae44441bf0441c61b207935ae3"
+      }
+    },
+    "CPP-MGT-002": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.miamidade.gov/resources/management/documents/performance/quarterly-reports/FY2025-26/internal-compliance.pdf",
+          "edition": "Miami-Dade County, Internal Compliance performance report, December 2025",
+          "locator": "Increase operational efficiency",
+          "quote": "Payroll accuracy rate Dec '25 99% 95% 99% 95%",
+          "claim": "The payroll accuracy metric is a rate reported as a percentage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ba1eb3a897feb028155bb573c5a74b0be294465a6a763337f8f7285eeebbf1bb",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Miami-Dade reports payroll accuracy as a percentage. Error-free checks as a proportion of all checks measure that outcome across run sizes, unlike corrections, timeliness or inquiries.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.miamidade.gov/resources/management/documents/performance/quarterly-reports/FY2025-26/internal-compliance.pdf": "5633cb145e8441c5f18e2844b41341d685ffc1a87e6136b48b98706c9d4bf9c7"
+      }
+    },
+    "CPP-MGT-007": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/job-analysis/",
+          "edition": "US Office of Personnel Management, Job Analysis",
+          "locator": "Purpose of job analysis",
+          "quote": "the tasks performed in a job, the competencies required to perform those tasks, and the connection between the tasks and competencies.",
+          "claim": "Job analysis links tasks with the skills needed to perform them. Investigating differences is a skill used in reconciling totals."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "28ba95a5b6d5890455592b806537c8e0267809efde50a4fc98d85c7f5828badb",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "OPM links work tasks with their necessary competencies. Analyzing discrepancies supports reconciliation. A reporting line, quota and shift are organizational conditions rather than job skills.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.opm.gov/policy-data-oversight/assessment-and-selection/job-analysis/": "6566846b8b6adcf4d1c2590011669c71f991a3fcc92cedf22c6d2d5e58933be1"
+      }
+    },
+    "CPP-MGT-016": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.tarrantcountytx.gov/content/dam/main/auditor/PBSC/QA%20Pay%20Stubs%20and%20Benefits%20Accruals-v1.pdf",
+          "edition": "Tarrant County, Frequently Asked Questions Regarding Pay Stubs and Benefit Accruals",
+          "locator": "Page 1",
+          "quote": "FREQUENTLY ASKED QUESTIONS REGARDING PAY STUBS AND BENEFIT ACCRUALS. Page 1 of 2 Q: Is my paystub in ESS a static document or does it change? A: In ESS the paystub is not a completely static PDF or document. It is a template that pulls both static information and dynamic or changing information.",
+          "claim": "A pay stub FAQ can distinguish a payday figure from a balance updated after payday. A single sample shows only one point in time."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b30d6fa035ebbfa8f7471ea112b400b8cf3858ec34eafedd4e623a84b87777d7",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The county FAQ explains the distinction between static and updating information. A single example, code table or calendar does not identify which entries change after payday.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.tarrantcountytx.gov/content/dam/main/auditor/PBSC/QA%20Pay%20Stubs%20and%20Benefits%20Accruals-v1.pdf": "7efcef2bfd05ef32c33b22dea431609925134b0db204b905bfe746d58b96e222"
+      }
+    },
+    "CPP-MGT-018": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://california.public.law/codes/labor_code_section_201",
+          "edition": "California Labor Code, statutory text reproduced by Public.Law",
+          "locator": "Section 201(a)",
+          "quote": "If an employer discharges an employee, the wages earned and unpaid at the time of discharge are due and payable immediately.",
+          "claim": "California requires immediate payment when an employer discharges an employee in these circumstances."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "814e65358898895d7f7fa93b4dac374d266eca2960200d583e2107525cbf834a",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 201(a) makes earned wages immediately due for this individual retail discharge. No stated exception authorizes 24 hours, 72 hours or the next regular payday.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://california.public.law/codes/labor_code_section_201": "aab83ea8eb24144a661d7faef7dbc2c38c62d50ffdf14a9ccad27df56aed8b4f"
+      }
+    },
+    "CPP-SYS-012": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://resources.saylor.org/wwwresources/archived/site/wp-content/uploads/2013/04/BusinessProcesses.pdf",
+          "edition": "Gelinas, Sutton and Federowicz, Business Processes and Information Technology, 2008",
+          "locator": "Chapter 9, page 9-33, batch controls",
+          "quote": "Hash totals are a summation of any numeric data existing for all documents in the batch, such as a total of customer numbers or invoice numbers in the case of remittance advices. Unlike dollar totals, hash totals normally serve no purpose other than control. Hash totals can be a powerful batch control because they can be used to determine if inputs have been altered, added, or deleted.",
+          "claim": "A hash total adds identifiers. Replacing a record with one bearing a different employee number changes the sum even though the count stays the same."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4afae71c8d46068a3f9b943ff3f3f47693ce518c348073cbade6e0d157ea8444",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The textbook describes adding numeric identifiers for batch control. Replacing one employee number alters this sum without changing count. Sorting or editing rate or department leaves the sum intact.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://resources.saylor.org/wwwresources/archived/site/wp-content/uploads/2013/04/BusinessProcesses.pdf": "3276ba7bcff75c7b582318c585e045e10591f284f2de81615ecf106ac4855a66"
+      }
+    },
+    "CPP-SYS-014": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.csudh.edu/Assets/csudh-sites/hr/docs/employment-services/self-service-quick-reference-guide.pdf",
+          "edition": "California State University Dominguez Hills, Self-Service for Employees",
+          "locator": "My Personal Information",
+          "quote": "Through the Self-Service portal, you will be able to maintain your personal information such as, home address, phone numbers, emergency contact, email addresses",
+          "claim": "Self-service systems commonly let employees maintain their own contact details, including an address and an emergency contact."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fe574869d9333302577dfcc7802d4c2ffd79e8b49feb7852738c0e8a6300fbf7",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The university guide expressly lists both optional contact details in personal self-service. The other pairs each contain a budget, grade or job classification outside those personal fields.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.csudh.edu/Assets/csudh-sites/hr/docs/employment-services/self-service-quick-reference-guide.pdf": "2e3c29aa1d58fc7dbaba640f4e6f2cf6270232e01bf6fb4e43f9e2c29ca74ade"
+      }
+    },
+    "CPP-SYS-021": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://content.boston.gov/sites/default/files/file/2025/06/2-Business%20Continuity%20Training%20Program%20Guidance_0.pdf",
+          "edition": "City of Boston, Business Continuity Training Program Guidance",
+          "locator": "Payroll processing, system failure",
+          "quote": "Alternate/backup person(s) conducts payroll ● Planning Considerations: ○ Identify alternate/backup person [title/position] ○ Develop a payroll instructions document ○ Obtain payroll system credentials for alternate person(s) Denial of service due to equipment or systems failure (e.g. unable to access online payroll system) ● Manual process/phone call to payroll company",
+          "claim": "When the system is unavailable, the team can process payroll manually with the provider. A substitute operator addresses a staffing shortage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e55a8f55c2f1fa7c291eb112a2c95033750e915bbd8a085c04f7553b7257c38d",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Boston prescribes manual processing with the payroll company for system failure. Backup staff, substitute credentials and operator instructions are for a reduced workforce, which the scenario excludes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://content.boston.gov/sites/default/files/file/2025/06/2-Business%20Continuity%20Training%20Program%20Guidance_0.pdf": "13c10af79ee2e1d8029f87c5642b98a938831e8b4a74cca2ab10c4692d6d4f55"
+      }
+    },
+    "CPP-SYS-022": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.oregon.gov/das/HR/Documents/Budget_Cost%20Center%20%20Cost%20Allocations.pdf",
+          "edition": "Oregon Department of Administrative Services, Cost Center and Cost Allocations",
+          "locator": "Pages 4-5, costing allocation",
+          "quote": "Additional cost centers can be added to a worker as a Costing Allocation. The Cost Center from the Organization Assignments will still show as the default, but the Costing Allocation will override the default when it is assigned.",
+          "claim": "An assigned worker allocation takes priority over the default from the position. Check that override when one worker posts to a different cost center."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee00bf47da504e172ceb45d361f7c3456133beab6bdea235021b72f387ca5733",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Oregon specifies that a worker’s assigned allocation overrides the position default. A salary budget or pay calendar does not replace the default cost center for one individual.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.oregon.gov/das/HR/Documents/Budget_Cost%20Center%20%20Cost%20Allocations.pdf": "5ddd6eec221fee493e5ffe501d3d3c91a97ca5229a1bb0eb27a1be1a733ec71f"
+      }
+    },
+    "CPP-SYS-023": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cms.gov/files/document/itframeworkoverviewtextualpdf",
+          "edition": "CMS Integrated IT Investment and System Life Cycle Framework",
+          "locator": "Post-Implementation Review",
+          "quote": "After a period of sustained operation (after at least one full processing and reporting cycle has been completed and all users have been trained and are comfortable with the operation), a PIR is conducted of the completed IT solution or automated system/application that was released into the production environment to determine if it is operating as expected.",
+          "claim": "The review looks at sustained operation. At least one processing and reporting cycle should be complete, and users should be trained and comfortable with the system."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0c3db854683ab3f870db47f1a16b9455af76e78f265e8659d9875cee51435e70",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "CMS requires a completed processing and reporting cycle plus trained, comfortable users. Login, data upload and calculation before reporting each fall short of that sustained operation condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cms.gov/files/document/itframeworkoverviewtextualpdf": "f27086b8877591f8eb4e4ee74618cc3fa7101c9e60abe6b9213ca61fc18e51cc"
+      }
+    },
+    "CPP-MGT-020": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.fsa.usda.gov/Internet/FSA_File/conflictresolution.pdf",
+          "edition": "USDA Farm Service Agency, Conflict Resolution",
+          "locator": "Steps from defining the conflict through exploring alternatives",
+          "quote": "Define the conflict—Describe the conflict in clear, concrete terms. Be specific and start sentences with “I,” not “you.” Focus on behaviors or problems, not people. • Communicate understanding—Listen to really understand the other person’s feelings and needs. Step back and try to imagine how the other person sees things. • Explore alternative solutions—Take turns offering alternative solutions. Examine consequences of each solution.",
+          "claim": "After defining the problem, each specialist listens to understand the other's needs. They then explore alternatives and choose a solution."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a028471a3ffefd598a097d717d828c90da57e8c4f2eb93e99045e287dfc62b6b",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "USDA places listening for the other person’s feelings and needs immediately after defining the conflict. Generating alternatives, weighing consequences and agreement follow that step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.fsa.usda.gov/Internet/FSA_File/conflictresolution.pdf": "56135308f67474914dd6f83b37a20df48f5f30deafd4efc192bd233e0bb5dc1c"
+      }
+    },
+    "CPP-MGT-009": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/29/516.2",
+          "edition": "Code of Federal Regulations, Title 29",
+          "locator": "Section 516.2(a)(7) to (9)",
+          "quote": "Hours worked each workday and total hours worked each workweek (for purposes of this section, a “workday” is any fixed period of 24 consecutive hours and a “workweek” is any fixed and regularly recurring period of 7 consecutive workdays), (8) Total daily or weekly straight-time earnings or wages due for hours worked during the workday or workweek, exclusive of premium overtime compensation, (9) Total premium pay for overtime hours.",
+          "claim": "Compare the hours recorded for that day with the earnings used for payroll. A schedule alone cannot establish the time worked."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d9e86a0999b45ece13068dd927e1fc641d38d618f69205d6c3dd1dbd1fae7d0",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 516.2 covers daily hours and payroll earnings, the records tying the disputed shift to pay. A scheduled shift is not proof of work, and pay rate, deposit and tax election records do not isolate that day.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/29/516.2": "2b97dfeef3867b23f7dbf41123cf0f7760ee6ef96ed8170453f25c70a3f0043e"
+      }
+    }
+  }
+}

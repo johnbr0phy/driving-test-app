@@ -1,0 +1,539 @@
+{
+  "bank": "data/ardms-spi-questions.json",
+  "sources": "tools/next100/ardmsspi/sources.md",
+  "items": {
+    "SPI-EXA-032": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/radiation/guidelines-safe-use-diagnostic-ultrasound.html",
+          "edition": "Health Canada Guidelines for the Safe Use of Diagnostic Ultrasound",
+          "locator": "Biological effects, pulsed ultrasound exposures",
+          "quote": "Also, biological effects studies have demonstrated capillary hemorrhaging in vivo in the lungs of several mammalian species (though not humans), as a result of pulsed ultrasound exposures in the range of those available from diagnostic devices, including B-mode imaging. This effect was purely mechanical",
+          "claim": "Researchers have observed bleeding from pulmonary capillaries in several animal species exposed to lung ultrasound."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bc0328ffe99e5a36d70040a0f53e9887fdb8fa2c3623437fd5107c09057616ac",
+        "reviewer": "independent-source-reader",
+        "reason": "Health Canada identifies pulmonary capillary bleeding in exposed mammals as mechanical. Fibrosis, bronchospasm and arterial thrombosis are different processes from the observed capillary effect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/radiation/guidelines-safe-use-diagnostic-ultrasound.html": "308cc4c1f8451374a4afc5a24b5778f592c9e3c7988d8c3741fda19f00e43930"
+      }
+    },
+    "SPI-QAS-004": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501106.1/PMC13501106.1.pdf",
+          "edition": "SMFM Special Statement on infection during ultrasound examination, 2026",
+          "locator": "Section 6, Transducer covers, PDF p. 5",
+          "quote": "reported somewhat more reassuring leakage rates, from 0% to 5% [24].",
+          "claim": "SMFM reports leakage rates from 0% to 5% for commercial covers in that study. Cover failure remains possible."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b2717b7f7e77038325fe4fdc982813e381e055a68cc0bdaf451f7b8b42163912",
+        "reviewer": "independent-source-reader",
+        "reason": "Both SMFM section 6 and the original Basseal study give 0 to 5 percent for commercial covers in 2020. Earlier studies gave 8 to 81 percent and neither range ending in 15 percent matches the 2020 data.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501106.1/PMC13501106.1.pdf": "eaa0bc0e877ddd8b91b81fecaeede243164ef881cbca8698c99cee84700eaa06"
+      }
+    },
+    "SPI-DPB-013": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12645071.1/PMC12645071.1.pdf",
+          "edition": "Paeng et al., Principles of Doppler ultrasound and emerging blood flow imaging",
+          "locator": "Doppler Spectral Broadening, PDF p. 4",
+          "quote": "True flow disturbance or turbulence also broadens the Doppler spectrum, but additional causes include improper sampling, inappropriate gain settings, and inherent velocity differences within the sample volume.",
+          "claim": "An unsuitable gain setting can broaden the Doppler spectrum. The appearance alone does not establish turbulent flow."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "93073a5721a1267cf282ff50097c8d4b5099abd549a6b5b515b26fc562cd7dda",
+        "reviewer": "independent-source-reader",
+        "reason": "Paeng lists unsuitable gain alongside sampling and velocity differences as sources of broadening without turbulent flow. Wall filter, sweep speed and repetition frequency are absent from that list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12645071.1/PMC12645071.1.pdf": "b991010cf46fb9c1a105403bdeb0f8e39d5ffaaa919d7426eae9e54bbed282ee"
+      }
+    },
+    "SPI-DPA-029": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12645071.1/PMC12645071.1.pdf",
+          "edition": "Paeng et al., Principles of Doppler ultrasound and emerging blood flow imaging",
+          "locator": "Angle and transducer alignment, PDF p. 9",
+          "quote": "Among all sources of error, the angle between the ultrasound beam and the direction of blood flow is e-ultrasonography.org one of the most critical in practice. Consequently, proper alignment of the transducer with the vessel is essential for accurate velocity estimation.",
+          "claim": "The relevant angle lies between the beam and the direction of blood flow. An eccentric plaque can divert flow away from the line of the vessel wall."
+        },
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4058969.1/PMC4058969.1.pdf",
+          "edition": "Lee, General principles of carotid Doppler ultrasonography",
+          "locator": "Pulsed wave Doppler, PDF p. 5",
+          "quote": "Angle correction is essential to measure the true flow velocity, and the angle correction should be along the flow direction, not along the vessel wall. The flow direction is usually not different from the vessel direction, but in cases of eccentric atherosclerotic plaque, the flow direction and vessel direction can be different.",
+          "claim": "The relevant angle lies between the beam and the direction of blood flow. An eccentric plaque can divert flow away from the line of the vessel wall."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "16d55c8eec7c78483a3cb03ac0d119629dc2a90f8bdc0cb0080993905dc426b9",
+        "reviewer": "independent-source-reader",
+        "reason": "Doppler correction uses the angle between the beam and flow. Lee explains why the wall may diverge from flow near eccentric plaque. The skin surface provides neither required direction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12645071.1/PMC12645071.1.pdf": "b991010cf46fb9c1a105403bdeb0f8e39d5ffaaa919d7426eae9e54bbed282ee",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC4058969.1/PMC4058969.1.pdf": "5f98de6c65cebc66b2f5535cd5914419f01030e9a8a97cbfd5bd637a6c961042"
+      }
+    },
+    "SPI-DPB-019": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8607315.1/PMC8607315.1.pdf",
+          "edition": "Meola et al., Basics for performing a high-quality color Doppler sonography of the vascular access",
+          "locator": "Flow characteristics, PDF p. 7",
+          "quote": "A monophasic pattern with a significant diastolic flow reveals in an artery a low-resistance flow",
+          "claim": "The kidney has a low-resistance vascular bed, so forward flow continues through diastole."
+        },
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8607315.1/PMC8607315.1.pdf",
+          "edition": "Meola et al., Basics for performing a high-quality color Doppler sonography of the vascular access",
+          "locator": "Figure 9, PDF p. 8",
+          "quote": "The second is a low resistance monophasic trace such as in kidney, liver, brain",
+          "claim": "The kidney has a low-resistance vascular bed, so forward flow continues through diastole."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f5e6c1f875839787f3411b2798844c49bc0a9f4ee49cf5042517d80c0b7ca8a9",
+        "reviewer": "independent-source-reader",
+        "reason": "Meola associates the kidney with low resistance and significant forward diastolic flow in a monophasic trace. Minimal, reversed and absent diastolic flow all contradict that pattern.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC8607315.1/PMC8607315.1.pdf": "9c178f774f7aa7cf547b56222cccaf30c2f25f2490e55e63d81c687db06f9c5a"
+      }
+    },
+    "SPI-DPB-026": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4058969.1/PMC4058969.1.pdf",
+          "edition": "Lee, General principles of carotid Doppler ultrasonography",
+          "locator": "Pulsed wave Doppler, PDF p. 5",
+          "quote": "In pulsed wave Doppler, a small sample volume in the center of the vessel or in the stenotic segment will be used to check the velocity of the segment. The peak velocity is used for detecting significant stenosis.",
+          "claim": "Peak systolic velocity in the affected segment is one of the criteria used to grade internal carotid stenosis."
+        },
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4058969.1/PMC4058969.1.pdf",
+          "edition": "Lee, General principles of carotid Doppler ultrasonography",
+          "locator": "Table 1, PDF p. 5",
+          "quote": "Doppler criteria for diagnosis of ICA stenosis Diameter stenosis (%) Normal Left ________cm ________cm Atheroma or other findings PSV (cm/sec) EDV (cm/sec) <125 <40 ICA/CCA PSV ratio <2.0 <50 <125 <40 <2.0 50-69 125-230 40-100 2.0-4.0 ≥70 Near total occlusion Total occlusion >230 >100 >4.0 Variable Variable Variable Undetectable Undetectable Not applicable Reprinted with permission from Radiological Society of North America [20]. ICA, internal carotid artery; PSV, peak systolic velocity",
+          "claim": "Peak systolic velocity in the affected segment is one of the criteria used to grade internal carotid stenosis."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e90a4e1126b8917bee16d61ee137da1d45ac1a97e7477c525f6c8578b5002f0d",
+        "reviewer": "independent-source-reader",
+        "reason": "Lee's carotid criteria include peak systolic velocity from the narrowed segment alongside end-diastolic velocity and the velocity ratio. Resistive and pulsatility indices and acceleration time are absent from the criteria.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC4058969.1/PMC4058969.1.pdf": "5f98de6c65cebc66b2f5535cd5914419f01030e9a8a97cbfd5bd637a6c961042"
+      }
+    },
+    "SPI-DPB-032": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4058969.1/PMC4058969.1.pdf",
+          "edition": "Lee, General principles of carotid Doppler ultrasonography",
+          "locator": "Color Doppler, PDF p. 5",
+          "quote": "Color Doppler is color-encoded velocity information on a gray-scale image. Color Doppler is a good tool for visualizing the blood flow in the vessel and finding stenotic segments.",
+          "claim": "The color map represents velocity and helps locate segments of narrowing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6624a680ef74ee0494af4b5d2e956eaa62497e2ab72aa699f046c044a4452c1d",
+        "reviewer": "independent-source-reader",
+        "reason": "Lee describes a color map of blood velocity over gray scale for locating stenotic segments. It does not encode flow volume per time, wall thickness or pressure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC4058969.1/PMC4058969.1.pdf": "5f98de6c65cebc66b2f5535cd5914419f01030e9a8a97cbfd5bd637a6c961042"
+      }
+    },
+    "SPI-EXA-027": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2019/04/US_artifacts.pdf",
+          "edition": "Baad et al., Clinical Significance of US Artifacts, RadioGraphics 2017",
+          "locator": "Section-thickness artifact, PDF p. 2",
+          "quote": "Section-thickness artifact is related to elevational resolution, which refers to the ability to discriminate two points as distinct in a direction perpendicular to the imaging plane. Elevational resolution is usually the most limited component of spatial resolution and is less in the near and far fields, similar to lateral resolution. Section-thickness artifact is caused by echo-signal averaging within the section thickness (Fig 3). It is often clinically noticeable as low-level echoes in an anechoic structure. It is important to recognize these echoes as artifacts, as they may mimic debris in the bladder or sludge in the gallbladder.",
+          "claim": "Limited elevational resolution causes echoes across the slice to be averaged. These can mimic debris in a fluid-filled structure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9435f4551a7baaa5d9e179226ed00ca1e4f1d4834cb749dd09130cbb9913622f",
+        "reviewer": "independent-source-reader",
+        "reason": "Baad links false debris to averaging across the section thickness when elevational resolution is limited. Edge shadow, multipath and comet-tail effects arise from other beam interactions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2019/04/US_artifacts.pdf": "3afc0aa4e271f8daaf6a33da20f3027f4fbdf91b219a262f55da46b48d672ca5"
+      }
+    },
+    "SPI-EXA-028": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/radiation/guidelines-safe-use-diagnostic-ultrasound.html",
+          "edition": "Health Canada Guidelines for the Safe Use of Diagnostic Ultrasound",
+          "locator": "Definition of Thermal Index",
+          "quote": "Thermal Index (TI): a quantity related to the potential for ultrasonic heating. It is proportional to a calculated or estimated temperature rise for model exposure conditions.",
+          "claim": "The thermal index relates to a modeled temperature rise. It is not a direct temperature reading."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b87661d802444e233051edb336391cf7440630a6d6295aabb328b5c1f457ed7f",
+        "reviewer": "independent-source-reader",
+        "reason": "Health Canada defines the thermal index through a modeled potential rise in temperature. Neither actual focus nor probe temperature is measured and the index does not express time to damage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/radiation/guidelines-safe-use-diagnostic-ultrasound.html": "308cc4c1f8451374a4afc5a24b5778f592c9e3c7988d8c3741fda19f00e43930"
+      }
+    },
+    "SPI-EXA-048": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501106.1/PMC13501106.1.pdf",
+          "edition": "SMFM Special Statement on infection during ultrasound examination, 2026",
+          "locator": "Section 6, PDF p. 5",
+          "quote": "If a practice uses latex-containing transducer covers, it must have nonlatex alternatives available, and sonographers must ask every patient whether they have a latex allergy.",
+          "claim": "Practices using latex covers must ask every patient about latex allergy and have a nonlatex alternative available."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f14d352e0fac0d947428933126168b13a534d39d4b81fe30427f6cae8c9093fa",
+        "reviewer": "independent-source-reader",
+        "reason": "SMFM section 6 specifically requires asking patients about latex when latex covers are used and having nonlatex options. The cover screening instruction does not concern chlorhexidine, iodine or adhesive.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501106.1/PMC13501106.1.pdf": "eaa0bc0e877ddd8b91b81fecaeede243164ef881cbca8698c99cee84700eaa06"
+      }
+    },
+    "SPI-IMG-011": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2019/04/US_artifacts.pdf",
+          "edition": "Baad et al., Clinical Significance of US Artifacts, RadioGraphics 2017",
+          "locator": "Section-thickness artifact, PDF p. 2",
+          "quote": "use of an acoustic standoff of gel or a standoff pad",
+          "claim": "The extra distance created by a standoff can place the cyst at the elevational focus and reduce section-thickness artifact."
+        },
+        {
+          "url": "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2019/04/US_artifacts.pdf",
+          "edition": "Baad et al., Clinical Significance of US Artifacts, RadioGraphics 2017",
+          "locator": "Section-thickness artifact, PDF p. 3",
+          "quote": "The extra distance provided by the standoff allows the superficial structure to be imaged at the elevational focal zone, reducing section-thickness artifact.",
+          "claim": "The extra distance created by a standoff can place the cyst at the elevational focus and reduce section-thickness artifact."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "36128a9ea58e82d80cf7ac1eca579b4af841fd61aed8990487c71d81d44fdf6a",
+        "reviewer": "independent-source-reader",
+        "reason": "Baad describes a standoff increasing the physical distance to the superficial cyst so the fixed elevational focus can reach it. Depth display, sector width and dynamic range do not add that distance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2019/04/US_artifacts.pdf": "3afc0aa4e271f8daaf6a33da20f3027f4fbdf91b219a262f55da46b48d672ca5"
+      }
+    },
+    "SPI-IMG-047": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2019/04/US_artifacts.pdf",
+          "edition": "Baad et al., Clinical Significance of US Artifacts, RadioGraphics 2017",
+          "locator": "Boundary distortion, PDF p. 13",
+          "quote": "Boundary distortion is also the underlying mechanism of bayonet artifact, whereby a needle has a discontinuous or bent appearance when it is traversing or is deep to a lesion with a different speed of sound than that of the surrounding tissues.",
+          "claim": "A difference in sound speed between the mass and surrounding tissue can displace part of the needle image."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "482bd2dabc82e81f1154a5f7b317bbe77a39852329f8db96c4e6cd29ee3029e1",
+        "reviewer": "independent-source-reader",
+        "reason": "Baad attributes the needle's apparent bend at the lesion to a sound speed difference and resulting positional distortion. Range ambiguity, section averaging and repeated reflections do not explain that boundary effect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2019/04/US_artifacts.pdf": "3afc0aa4e271f8daaf6a33da20f3027f4fbdf91b219a262f55da46b48d672ca5"
+      }
+    },
+    "SPI-QAS-009": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501106.1/PMC13501106.1.pdf",
+          "edition": "SMFM Special Statement on infection during ultrasound examination, 2026",
+          "locator": "Section 8.3, PDF p. 6",
+          "quote": "the transducer should be stored in a clean or sterile single-use, disposable sleeve. It is good practice to record the date of disinfection on the sleeve.",
+          "claim": "SMFM advises recording the disinfection date on the single-use sleeve."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "754fd62296b4b1b2d1b215394a8fd17f71506b60a5914b9d9d7f5713b8f9db25",
+        "reviewer": "independent-source-reader",
+        "reason": "SMFM section 8.3 recommends dating the sleeve with the disinfection date. Patient examination, probe inspection and sleeve opening are distinct events outside that recommendation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501106.1/PMC13501106.1.pdf": "eaa0bc0e877ddd8b91b81fecaeede243164ef881cbca8698c99cee84700eaa06"
+      }
+    },
+    "SPI-QAS-011": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.aapm.org/meetings/amos2/pdf/49-14380-12349-550.pdf",
+          "edition": "S18 AAPM QA/QC in Diagnostic Ultrasound Imaging",
+          "locator": "Abstract 14380, PDF p. 1",
+          "quote": "Electrically dead elements or delaminated regions can be detected using images of a uniform region of a tissue mimicking phantom. However, except for limited (i.e., 32) channel systems, dead regions on the transducer must be fairly extensive to visualize their effect on B-mode images. If an electronic probe tester is not available, averaging uncorrelated images of the phantom increases the detectability of subtle array element dropouts.",
+          "claim": "A uniform background can reveal signal dropouts from transducer element failure. Small defects may be difficult to see."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "92e52b03c1ff69cc8813a938338678ef06af0d37563106379f15d7a819d34923",
+        "reviewer": "independent-source-reader",
+        "reason": "AAPM identifies a uniform phantom region for showing dropout due to failed elements and cautions that small defects may be hard to see. Resolution targets, vessels and grids interrupt that uniform background.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.aapm.org/meetings/amos2/pdf/49-14380-12349-550.pdf": "45818be92ef328d618679f2599c866bd00c98e50e9819bdff49f1db4a3ef4509"
+      }
+    },
+    "SPI-QAS-013": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.aium.org/docs/default-source/accreditation/Final_Accrediation_manual.pdf",
+          "edition": "S19 AIUM Accreditation Application Manual",
+          "locator": "Routine quality assurance, PDF p. 8",
+          "quote": "The equipment used for diagnostic testing must be maintained in good operating condition and undergo routine quality assurance at least once a year or more frequently if problems arise.",
+          "claim": "AIUM requires routine equipment QA at least annually and more often when problems arise."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6cb9f1d05ac02f81b29d8c5edaf3ec160ade83d70612a262122680577bbf16da",
+        "reviewer": "independent-source-reader",
+        "reason": "AIUM specifies equipment QA at least once a year absent problems. Monthly and semiannual checks exceed that minimum and biennial checks would fall short.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.aium.org/docs/default-source/accreditation/Final_Accrediation_manual.pdf": "d80bf7a19a8fe3e5d5b39bb6aa608dfec93d712b171b87fc1552885251dcc1c9"
+      }
+    },
+    "SPI-QAS-019": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.aium.org/docs/default-source/accreditation/Final_Accrediation_manual.pdf",
+          "edition": "S19 AIUM Accreditation Application Manual",
+          "locator": "Routine quality assurance, PDF p. 8",
+          "quote": "Records of routine quality assurance must be kept for 3 years or longer depending on state and federal guidelines.",
+          "claim": "Keep routine QA records for at least three years. State or federal requirements may extend that period."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a24fffa4ab7c17c664f14e926c83fd34e4288ef61b1e9b682f3606683bbf6a0f",
+        "reviewer": "independent-source-reader",
+        "reason": "The AIUM manual requires keeping routine QA records for three years unless another rule extends it. One and two years fall short and five exceeds this baseline minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.aium.org/docs/default-source/accreditation/Final_Accrediation_manual.pdf": "d80bf7a19a8fe3e5d5b39bb6aa608dfec93d712b171b87fc1552885251dcc1c9"
+      }
+    },
+    "SPI-TRN-010": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12645071.1/PMC12645071.1.pdf",
+          "edition": "Paeng et al., Principles of Doppler ultrasound and emerging blood flow imaging",
+          "locator": "Doppler ultrasound, PDF p. 3",
+          "quote": "continuous-wave (CW) and PW Doppler. CW Doppler employs two transducer elements, one transmitting continuously and the other simultaneously receiving backscattered signals from tissues and flowing blood.",
+          "claim": "Continuous wave Doppler uses one element to transmit while another receives returning signals."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69b553355e070130a1686c307292e57e177234e742f171c6e5338bb78986ff69",
+        "reviewer": "independent-source-reader",
+        "reason": "Paeng defines continuous wave by two elements simultaneously transmitting and receiving. Pulsed wave alternates emission and reception and neither color nor power imaging specifies this continuous arrangement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12645071.1/PMC12645071.1.pdf": "b991010cf46fb9c1a105403bdeb0f8e39d5ffaaa919d7426eae9e54bbed282ee"
+      }
+    },
+    "SPI-TRN-012": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12150002.1/PMC12150002.1.pdf",
+          "edition": "Lieu, Ultrasound fundamentals and their clinical implications for interventional cytopathologists",
+          "locator": "Figure 15, PDF p. 13",
+          "quote": "Linear transducers have a large rectangular footprint. They have the thinnest PZT crystals and produce ultrasound with frequencies of 7.5–24 MHz. They are used to scan superficial targets such as thyroid, head and neck, salivary glands, breast, axilla and inguinal. Curvilinear (convex) transducers have a curved footprint. They have thicker PZT crystals and produce ultrasound in the range of 3–7 MHz. They are used to scan deeper structures such as abdomen, pelvis, pregnant uterus and liver.",
+          "claim": "The curvilinear array operates at lower frequencies than a typical linear array and is used for deeper abdominal and pelvic targets."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "229e0464a412fd849fe74ddf79ed6d6aa409498dbbfca95f79588514929cb3ac",
+        "reviewer": "independent-source-reader",
+        "reason": "Lieu Figure 15 assigns 3 to 7 MHz and deep abdominal and pelvic imaging to the curvilinear array. Linear and phased arrays have different frequency ranges and the intraoperative probe lacks this assignment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12150002.1/PMC12150002.1.pdf": "cdcdd3d37e5cc865165ad323aee761599408f49d3644e9ac179502f138783c54"
+      }
+    }
+  }
+}

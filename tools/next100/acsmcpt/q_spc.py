@@ -134,9 +134,9 @@ Q = [
      ['Exertional heat illness', 'Exercise-induced asthma', 'Sudden cardiac arrest'],
      'Musculoskeletal injury is the most common exercise-related complication. Cardiac events are rarer and linked mainly to unaccustomed vigorous exertion.',
      'Garber 2011 risks'),
-    ('Which statement about protective gear matches the 2018 HHS guidelines?',
-     'It must be fitted, maintained and used consistently',
-     ['It must be new, brand-name and replaced yearly', 'It must be worn in competition, not practice', 'It must be fitted once, then used as needed'],
-     'HHS says protective equipment should be right for the activity, appropriately fitted, appropriately maintained and used consistently and correctly.',
+    ('The 2018 HHS guidelines recommend gear suited to the activity and used consistently and correctly. Which two other criteria complete the list?',
+     'Fit and maintenance',
+     ['Fit and product age', 'Certification and maintenance', 'Certification and product age'],
+     'HHS also specifies appropriate fit and maintenance for protective equipment.',
      'HHS PAG 2018 protective equipment'),
 ]

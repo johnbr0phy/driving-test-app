@@ -234,3 +234,70 @@ on Pub. 15 and is not asked; tip credit overtime arithmetic (rounding varies).
 - Tax equalization, hypothetical tax and shadow payroll are in the KSAs but no primary source
   defining them was found; left out.
 - Kept clear of facts and answers in the fpc, phr, aphr, cpafar, cpareg, ea1, ea2 and ea3 banks.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.law.cornell.edu/uscode/text/41/6702
+
+https://www.miamidade.gov/resources/management/documents/performance/quarterly-reports/FY2025-26/internal-compliance.pdf
+
+https://www.opm.gov/policy-data-oversight/assessment-and-selection/job-analysis/
+
+https://www.tarrantcountytx.gov/content/dam/main/auditor/PBSC/QA%20Pay%20Stubs%20and%20Benefits%20Accruals-v1.pdf
+
+https://california.public.law/codes/labor_code_section_201
+
+https://resources.saylor.org/wwwresources/archived/site/wp-content/uploads/2013/04/BusinessProcesses.pdf
+
+https://www.csudh.edu/Assets/csudh-sites/hr/docs/employment-services/self-service-quick-reference-guide.pdf
+
+https://content.boston.gov/sites/default/files/file/2025/06/2-Business%20Continuity%20Training%20Program%20Guidance_0.pdf
+
+https://www.oregon.gov/das/HR/Documents/Budget_Cost%20Center%20%20Cost%20Allocations.pdf
+
+https://www.cms.gov/files/document/itframeworkoverviewtextualpdf
+
+https://www.fsa.usda.gov/Internet/FSA_File/conflictresolution.pdf
+
+https://www.law.cornell.edu/cfr/text/29/516.2
+
+- IRS Publication 15-A, read 2026-12-21. https://www.irs.gov/publications/p15a
+  CPP-FLS-004
+
+- United States Code, Title 41, read 2026-12-21. https://www.law.cornell.edu/uscode/text/41/6702
+  CPP-FLS-018
+
+- Miami-Dade County, Internal Compliance performance report, December 2025, read 2026-12-21. https://www.miamidade.gov/resources/management/documents/performance/quarterly-reports/FY2025-26/internal-compliance.pdf
+  CPP-MGT-002
+
+- US Office of Personnel Management, Job Analysis, read 2026-12-21. https://www.opm.gov/policy-data-oversight/assessment-and-selection/job-analysis/
+  CPP-MGT-007
+
+- Tarrant County, Frequently Asked Questions Regarding Pay Stubs and Benefit Accruals, read 2026-12-21. https://www.tarrantcountytx.gov/content/dam/main/auditor/PBSC/QA%20Pay%20Stubs%20and%20Benefits%20Accruals-v1.pdf
+  CPP-MGT-016
+
+- California Labor Code, statutory text reproduced by Public.Law, read 2026-12-21. https://california.public.law/codes/labor_code_section_201
+  CPP-MGT-018
+
+- Gelinas, Sutton and Federowicz, Business Processes and Information Technology, 2008, read 2026-12-21. https://resources.saylor.org/wwwresources/archived/site/wp-content/uploads/2013/04/BusinessProcesses.pdf
+  CPP-SYS-012
+
+- California State University Dominguez Hills, Self-Service for Employees, read 2026-12-21. https://www.csudh.edu/Assets/csudh-sites/hr/docs/employment-services/self-service-quick-reference-guide.pdf
+  CPP-SYS-014
+
+- City of Boston, Business Continuity Training Program Guidance, read 2026-12-21. https://content.boston.gov/sites/default/files/file/2025/06/2-Business%20Continuity%20Training%20Program%20Guidance_0.pdf
+  CPP-SYS-021
+
+- Oregon Department of Administrative Services, Cost Center and Cost Allocations, read 2026-12-21. https://www.oregon.gov/das/HR/Documents/Budget_Cost%20Center%20%20Cost%20Allocations.pdf
+  CPP-SYS-022
+
+- CMS Integrated IT Investment and System Life Cycle Framework, read 2026-12-21. https://www.cms.gov/files/document/itframeworkoverviewtextualpdf
+  CPP-SYS-023
+
+- USDA Farm Service Agency, Conflict Resolution, read 2026-12-21. https://www.fsa.usda.gov/Internet/FSA_File/conflictresolution.pdf
+  CPP-MGT-020
+
+- Code of Federal Regulations, Title 29, read 2026-12-21. https://www.law.cornell.edu/cfr/text/29/516.2
+  CPP-MGT-009

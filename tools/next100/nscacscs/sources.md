@@ -134,7 +134,13 @@ https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-percepti
 https://www.usada.org/wp-content/uploads/2026-Clean-Sport-Handbook_v2.pdf
 
 - ACSM Progression Models in Resistance Training for Healthy Adults, 2009, read 2026-12-21. https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf
-  NSCACS-PRD-005, NSCACS-PRD-023
+  NSCACS-PRD-046, NSCACS-PRD-001, NSCACS-PRD-005, NSCACS-PRD-023
+
+- NSCA Youth Resistance Training, updated position statement, 2009, read 2026-12-21. https://www.nsca.com/globalassets/about/position-statements/position_stand_youth_resistance_training---2009.pdf
+  NSCACS-TEC-028, NSCACS-IMP-014, NSCACS-TEC-006
+
+- NSCA Strength and Conditioning Professional Standards and Guidelines, December 2017, read 2026-12-21. https://www.nsca.com/globalassets/education/nsca_strength_and_conditioning_professional_standards_and_guidelines.pdf
+  NSCACS-ORG-002, NSCACS-ORG-008, NSCACS-TEC-001
 
 - OpenStax Anatomy and Physiology 2e, read 2026-12-21. https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers
   NSCACS-EXS-010
@@ -142,11 +148,5 @@ https://www.usada.org/wp-content/uploads/2026-Clean-Sport-Handbook_v2.pdf
 - OpenStax Anatomy and Physiology 2e, read 2026-12-21. https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception
   NSCACS-EXS-018
 
-- NSCA Youth Resistance Training, updated position statement, 2009, read 2026-12-21. https://www.nsca.com/globalassets/about/position-statements/position_stand_youth_resistance_training---2009.pdf
-  NSCACS-IMP-014, NSCACS-TEC-006
-
 - USADA Clean Sport Handbook 2026, read 2026-12-21. https://www.usada.org/wp-content/uploads/2026-Clean-Sport-Handbook_v2.pdf
   NSCACS-NUT-010
-
-- NSCA Strength and Conditioning Professional Standards and Guidelines, December 2017, read 2026-12-21. https://www.nsca.com/globalassets/education/nsca_strength_and_conditioning_professional_standards_and_guidelines.pdf
-  NSCACS-TEC-001

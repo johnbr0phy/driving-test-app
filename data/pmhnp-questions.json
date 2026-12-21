@@ -872,14 +872,14 @@
     "state": "ALL",
     "questionId": "PMHNP-ASM-019",
     "category": "pmhnpScreen",
-    "question": "A 58-year-old with untreated narrow anterior chamber angles needs a drug for depression. Which risk do sertraline and venlafaxine carry here?",
-    "optionA": "Retinal detachment",
-    "optionB": "Cataract formation",
-    "optionC": "Angle-closure glaucoma",
-    "optionD": "Optic neuritis",
+    "question": "A patient at risk for angle-closure glaucoma is considering sertraline. Which drug effect can precipitate an attack?",
+    "optionA": "Pupillary constriction",
+    "optionB": "Increased tear production",
+    "optionC": "Pupillary dilation",
+    "optionD": "Reduced retinal blood flow",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Sertraline and venlafaxine are avoided in untreated anatomically narrow angles because they can trigger angle-closure glaucoma."
+    "explanation": "Sertraline may dilate the pupils. This can precipitate an attack in someone with untreated narrow angles."
   },
   {
     "type": "PMHNP",
@@ -914,14 +914,14 @@
     "state": "ALL",
     "questionId": "PMHNP-ASM-022",
     "category": "pmhnpScreen",
-    "question": "A 29-year-old veteran is screened in primary care for PTSD. Which tool does VA/DoD 2023 suggest for screening?",
-    "optionA": "PCL-5",
-    "optionB": "PC-PTSD-5",
-    "optionC": "CAPS interview",
-    "optionD": "GAD-2",
+    "question": "Which instrument does VA/DoD 2023 suggest for initial PTSD case finding in veterans?",
+    "optionA": "PTSD Checklist for DSM-5",
+    "optionB": "Primary Care PTSD Screen for DSM-5",
+    "optionC": "Clinician-Administered PTSD Scale",
+    "optionD": "PTSD Symptom Scale interview",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "VA/DoD 2023 suggests the PC-PTSD-5 to screen, a structured interview such as the CAPS to diagnose, and the PCL-5 to track symptoms."
+    "explanation": "VA/DoD suggests the Primary Care PTSD Screen for DSM-5 for screening. A structured interview can confirm the diagnosis."
   },
   {
     "type": "PMHNP",
@@ -942,14 +942,14 @@
     "state": "ALL",
     "questionId": "PMHNP-ASM-024",
     "category": "pmhnpScreen",
-    "question": "A 31-year-old has sudden attacks of a racing heart and fear of dying. Which tool does AAFP 2022 list to screen for panic disorder?",
+    "question": "A patient reports sudden attacks of a racing heart and fear of dying. Which tool does AAFP 2022 list to screen for the suspected condition?",
     "optionA": "GAD-2",
     "optionB": "PC-PTSD-5",
     "optionC": "Mood Disorder Questionnaire",
     "optionD": "PHQ-PD",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "AAFP 2022 lists the PHQ-PD to screen for panic disorder, alongside the GAD-7 and GAD-2 for generalized anxiety."
+    "explanation": "The symptoms suggest panic attacks. The PHQ-PD screens for panic disorder."
   },
   {
     "type": "PMHNP",
@@ -1194,14 +1194,14 @@
     "state": "ALL",
     "questionId": "PMHNP-EMR-014",
     "category": "pmhnpEmergency",
-    "question": "A 36-year-old wants methadone for opioid use disorder. Where can methadone for this use be dispensed?",
-    "optionA": "Office-based addiction clinic",
+    "question": "Under 21 CFR 1306.07(a), what separate DEA registration is required for routine outpatient methadone maintenance for addiction?",
+    "optionA": "Retail pharmacy",
     "optionB": "Opioid treatment program",
-    "optionC": "Retail community pharmacy",
-    "optionD": "Telehealth prescriber's office",
+    "optionC": "Hospital or clinic",
+    "optionD": "Individual practitioner",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Methadone for opioid use disorder can be dispensed only through an opioid treatment program. Buprenorphine can also be prescribed in office-based care."
+    "explanation": "Routine outpatient dispensing requires registration as an opioid treatment program. Paragraph (b) separately permits dispensing to initiate treatment under specified conditions."
   },
   {
     "type": "PMHNP",
@@ -1236,14 +1236,14 @@
     "state": "ALL",
     "questionId": "PMHNP-EMR-017",
     "category": "pmhnpEmergency",
-    "question": "A 52-year-old screens positive for risky drinking at a primary care visit. Per the USPSTF 2025 draft, how long does brief counseling usually take?",
+    "question": "In the 2025 USPSTF draft on unhealthy alcohol use, what counseling schedule did most interventions use?",
     "optionA": "One session of 15 minutes or less",
-    "optionB": "Four weekly 1-hour sessions",
-    "optionC": "A single 2-hour session",
-    "optionD": "Twelve sessions over 3 months",
+    "optionB": "Two sessions of 15 minutes each",
+    "optionC": "One session of 20 to 30 minutes",
+    "optionD": "Two sessions of 20 to 30 minutes each",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Brief counseling for risky drinking usually takes one session of 15 minutes or less, with feedback, advice to cut down, goals and follow-up."
+    "explanation": "Most interventions consisted of a single session lasting no more than 15 minutes."
   },
   {
     "type": "PMHNP",
@@ -2062,14 +2062,14 @@
     "state": "ALL",
     "questionId": "PMHNP-PSY-004",
     "category": "pmhnpTherapy",
-    "question": "A 30-year-old says, 'I need to stop using before I lose my job.' Which type of change talk is this?",
-    "optionA": "Mobilizing: commitment",
-    "optionB": "Mobilizing: taking steps",
-    "optionC": "Sustain talk",
-    "optionD": "Preparatory: need",
+    "question": "A client says, \"I have to stop drinking. I cannot go on like this.\" Which DARN-CAT category best fits the statement?",
+    "optionA": "Desire",
+    "optionB": "Ability",
+    "optionC": "Commitment",
+    "optionD": "Need",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Preparatory change talk covers desire, ability, reasons and need (DARN). Mobilizing change talk covers commitment, activation and taking steps (CAT)."
+    "explanation": "The client expresses a necessity for change without making a pledge to act."
   },
   {
     "type": "PMHNP",
@@ -2426,14 +2426,14 @@
     "state": "ALL",
     "questionId": "PMHNP-ETH-010",
     "category": "pmhnpEthics",
-    "question": "Under HIPAA, how is a patient's mental health information outside psychotherapy notes protected?",
-    "optionA": "Extra authorization for every use",
-    "optionB": "Same rules as other health data",
-    "optionC": "Stricter rules for every record",
-    "optionD": "No rules unless the patient asks",
+    "question": "Under the HIPAA Privacy Rule, what protection generally applies to mental health records other than psychotherapy notes?",
+    "optionA": "Separate authorization for treatment disclosures",
+    "optionB": "The same protections as other health records",
+    "optionC": "The special protections for psychotherapy notes",
+    "optionD": "Additional restrictions on payment disclosures",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Under HIPAA, mental health information outside psychotherapy notes is protected by the same rules as other health information, with no extra layer."
+    "explanation": "The Privacy Rule generally applies equally across types of protected health information. Psychotherapy notes are an exception."
   },
   {
     "type": "PMHNP",
@@ -2496,14 +2496,14 @@
     "state": "ALL",
     "questionId": "PMHNP-ETH-015",
     "category": "pmhnpEthics",
-    "question": "A 30-year-old patient makes a credible threat to harm a coworker. Under HIPAA, to whom may the PMHNP disclose it?",
-    "optionA": "Law enforcement officers only",
-    "optionB": "Only the patient's close family",
-    "optionC": "Anyone able to prevent it, even the target",
-    "optionD": "No one without the patient's consent",
+    "question": "A patient plans to seriously injure a coworker today. A PMHNP believes in good faith that disclosure is necessary for safety. Under HIPAA, what qualifies a recipient?",
+    "optionA": "A family relationship with the patient",
+    "optionB": "Professional responsibility for the patient",
+    "optionC": "Reasonable ability to prevent or lessen the threat",
+    "optionD": "Authority to investigate a criminal complaint",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "To prevent a serious and imminent threat, a provider may disclose information to law enforcement, family or anyone else reasonably able to prevent or lessen it, including the target."
+    "explanation": "Consistent with applicable law and ethical standards, the PMHNP may inform someone reasonably able to prevent or lessen the threat. That person may be the target."
   },
   {
     "type": "PMHNP",
@@ -2706,14 +2706,14 @@
     "state": "ALL",
     "questionId": "PMHNP-ETH-030",
     "category": "pmhnpEthics",
-    "question": "A 68-year-old who speaks little English seems unable to discuss his treatment. What does the clinician do first?",
-    "optionA": "Check for delirium or hypoxia",
-    "optionB": "Remove the language barrier",
-    "optionC": "Ask his family to decide",
-    "optionD": "Ask a court to appoint a guardian",
+    "question": "A medically stable 68-year-old has difficulty explaining a proposed treatment. In the AAFP approach to decision-making capacity, what should the clinician assess first?",
+    "optionA": "Reversible medical causes of incapacity",
+    "optionB": "Barriers to communication",
+    "optionC": "Understanding in a directed interview",
+    "optionD": "Reasoning on a formal capacity assessment",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Before concluding a patient lacks capacity, the clinician first removes communication barriers such as a language gap, then looks for reversible causes such as delirium or hypoxia."
+    "explanation": "The clinician first checks whether language, hearing or other communication barriers interfere with understanding. Reversible medical causes are considered next."
   },
   {
     "type": "PMHNP",

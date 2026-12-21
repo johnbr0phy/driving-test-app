@@ -146,7 +146,15 @@ Rechecked the following items against the primary sources listed below.
 
 https://lni.wa.gov/safety-health/grants-committees-partnerships/FIIRE/_docs/FIIRE_OnDutyFitness.pdf
 
+https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec160-103.pdf
+
 https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf
+
+- Physical Activity Guidelines for Americans, second edition, read 2026-12-21. https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf
+  ACSM-CRD-022, ACSM-SPC-028, ACSM-SPC-015
+
+- Garber et al., ACSM position stand, 2011, read 2026-12-21. https://acikders.ankara.edu.tr/mod/resource/view.php?id=4289
+  ACSM-CRD-028, ACSM-CRD-021
 
 - OpenStax Anatomy and Physiology, read 2026-12-21. https://openstax.org/books/anatomy-and-physiology/pages/19-4-cardiac-physiology
   ACSM-CRD-015
@@ -154,19 +162,8 @@ https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf
 - Washington State FF / EMS On-Duty Fitness Best Practices, November 2021, read 2026-12-21. https://lni.wa.gov/safety-health/grants-committees-partnerships/FIIRE/_docs/FIIRE_OnDutyFitness.pdf
   ACSM-CRD-015
 
-- Garber et al., ACSM position stand, 2011, read 2026-12-21. https://acikders.ankara.edu.tr/mod/resource/view.php?id=4289
-  ACSM-CRD-021
-
-- HHS Covered Entities and Business Associates, read 2026-12-21. https://www.hhs.gov/hipaa/for-professionals/covered-entities/index.html
+- 45 CFR 160.103, 2025 edition, GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec160-103.pdf
   ACSM-LEG-004
 
 - ACSM Progression Models in Resistance Training for Healthy Adults, 2009, read 2026-12-21. https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf
   ACSM-RES-020
-
-- Physical Activity Guidelines for Americans, second edition, read 2026-12-21. https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf
-  ACSM-SPC-015
-
-Federal regulations checked against the printed CFR on 2026-12-21.
-
-- https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec160-103.pdf
-  ACSM-LEG-004

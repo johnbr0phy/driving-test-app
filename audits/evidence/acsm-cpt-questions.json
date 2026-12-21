@@ -2,6 +2,90 @@
   "bank": "data/acsm-cpt-questions.json",
   "sources": "tools/next100/acsmcpt/sources.md",
   "items": {
+    "ACSM-CRD-022": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+          "edition": "HHS Physical Activity Guidelines for Americans, 2nd edition, 2018",
+          "locator": "Meeting the Key Guidelines, p. 62",
+          "quote": "For example, an inactive person could start with a walking program consisting of 5 minutes of walking several times each day, 5 to 6 days a week. The length of time could then gradually be increased to 10 minutes per session, 3 times a day",
+          "claim": "HHS illustrates gradual progression with several 5-minute walks per day on 5 to 6 days per week before increasing the duration."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4d7245db9c99ba858b88655f4ad7bf917d70a89b2ef1fd1ac0d84010343ba294",
+        "reviewer": "independent-source-reader",
+        "reason": "The HHS example starts with several five-minute walks on five or six days per week. Ten minutes is a later increase and three or four days understates the starting frequency.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf": "0147d4dfc5ae76613a8b8d9d1c95244477527989f1d841845866ae5b5340cda5"
+      }
+    },
+    "ACSM-SPC-028": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+          "edition": "HHS Physical Activity Guidelines for Americans, 2nd edition, 2018",
+          "locator": "Use Protective Gear and Appropriate Equipment, p. 91",
+          "quote": "For the most benefit, protective equipment and gear should be: • The right equipment for the activity; • Appropriately fitted; • Appropriately maintained; and • Used consistently and correctly.",
+          "claim": "HHS also specifies appropriate fit and maintenance for protective equipment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8cbdba16894eba0ff626154343dc59dd3d5ac050461fe263cd356b157e3eee80",
+        "reviewer": "independent-source-reader",
+        "reason": "The HHS protective gear checklist also requires appropriate fit and maintenance. Certification and product age are absent, excluding the other three combinations.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf": "0147d4dfc5ae76613a8b8d9d1c95244477527989f1d841845866ae5b5340cda5"
+      }
+    },
+    "ACSM-CRD-028": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://acikders.ankara.edu.tr/mod/resource/view.php?id=4289",
+          "edition": "Garber et al., ACSM position stand, 2011",
+          "locator": "Conclusions, PDF p. 15",
+          "quote": "However, a program of exercise that does not include all exercise components or achieves less than the recommended volumes (intensity, duration, and frequency) of exercise is likely to have benefit, particularly in habitually inactive persons.",
+          "claim": "ACSM notes that exercise below the recommended volume is likely to help, particularly in people who have been habitually inactive."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "66bf46afe4aeff3664d27c6615d07d2e5def25b41a88260dcfb4f3faa0c53600",
+        "reviewer": "independent-source-reader",
+        "reason": "The ACSM conclusion singles out habitually inactive people for benefit below the recommended volume. It does not single out high initial fitness, demanding work or low strength.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://acikders.ankara.edu.tr/mod/resource/view.php?id=4289": "1d48e3278f15678211cf5bdcc00539ea1a32ab2d607aee55f550c86a81a5ff57"
+      }
+    },
     "ACSM-CRD-015": {
       "author": "writer-2",
       "citations": [
@@ -53,9 +137,9 @@
         }
       ],
       "review": {
-        "revision": "0027587691d8603dd09177e8cc77bc8bcbe3d357703812bf9b2c42d47a0d5eb3",
+        "revision": "8fbed2ca9243f8d5bcfc398481c5191f7bf971944040ec45a1fa88516d4cf6d4",
         "reviewer": "independent-source-reader",
-        "reason": "Subtracting age 40 from 220 gives 180 bpm. The reserve is 180 minus 50 or 130 bpm. Half is 65 bpm and adding back 50 gives 115 bpm. The other options give half the reserve alone, half the maximum or the full reserve.",
+        "reason": "The estimated maximum is 220 minus 40 or 180 bpm. Subtracting 50 gives 130 bpm reserve, half of which is 65 bpm. Adding 50 to that half yields 115 bpm. The 90 bpm alternative halves the maximum instead.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -82,7 +166,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "77985afe309eea4e18a7258d6f4065b2d380ece07ad0b56f91049793854a107b",
+        "revision": "37423fa66a3f65acc3b85a87b2a37cea2f72faec480f29bd7cc90f007041b006",
         "reviewer": "independent-source-reader",
         "reason": "The position stand combines rhythmic, continuous activity and major muscle groups. Isolated small-muscle work misses the muscle criterion, and both static options miss rhythm even if large muscles participate.",
         "math": "none",
@@ -110,7 +194,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9bda6d7c0b8214f5d9e8093cdb3d899d6a78a3bce324d28a8614bc78bcdcb657",
+        "revision": "e6e3989eba4049766ef92a05829879c25183d1011cf07bb91be415d685bba657",
         "reviewer": "independent-source-reader",
         "reason": "45 CFR 160.103 includes health care clearinghouses alongside plans and qualifying providers. Storage services, billing advice and software supply do not by themselves confer covered entity status.",
         "math": "none",
@@ -138,7 +222,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e9f8034d99fcd135f518cf96fa2179b6090c81d7372299fa94377dd76944cc4c",
+        "revision": "b2d09f981ba36e6c80037ce2116c5c3dadbe12988fc8ff381fa65756aa001c4b",
         "reviewer": "independent-source-reader",
         "reason": "ACSM ties adaptations to the actual muscle actions, movement range, muscles and loading stimulus. Progressive increases concern overload, while rotating exercises and alternating workloads concern scheduling rather than the stimulus-specific response.",
         "math": "none",
@@ -166,7 +250,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ec9cc3647dcc8d3edddf7baa7e1804a20070072d75832798f4cb32f4a89e0ce7",
+        "revision": "e62aec5c352209ef219e393b4bcb010bf9d72541275c5f2688df48f3cc625ccb",
         "reviewer": "independent-source-reader",
         "reason": "The guideline uses the inclusive condition of chronic illness or symptoms. Neither exercise restrictions nor symptoms during exertion alone define the group, and requiring both illness and symptoms would omit eligible adults.",
         "math": "none",

@@ -2,6 +2,153 @@
   "bank": "data/nsca-cscs-questions.json",
   "sources": "tools/next100/nscacscs/sources.md",
   "items": {
+    "NSCACS-PRD-046": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf",
+          "edition": "ACSM Progression Models in Resistance Training for Healthy Adults, 2009",
+          "locator": "Free Weights and Machines, PDF p. 5",
+          "quote": "For novice to intermediate training, it is recommended that free-weight and machine exercises are included",
+          "claim": "The recommendation for novice and intermediate trainees includes both free weights and machine exercises."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b810c0532c3c4f0ad69cf6c3eeaaeaa3e350993f551655b9cf227a42ab09155d",
+        "reviewer": "independent-source-reader",
+        "reason": "ACSM explicitly pairs free weights and machine exercises for novice to intermediate trainees. The other combinations substitute resistance bands, bodyweight exercises or both for the stated modes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf": "f348bfebc9c49728a081e818b28712a5254ab98e4f5e1ff6b84a7011c7fd64e6"
+      }
+    },
+    "NSCACS-TEC-028": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nsca.com/globalassets/about/position-statements/position_stand_youth_resistance_training---2009.pdf",
+          "edition": "NSCA Youth Resistance Training, updated position statement, 2009",
+          "locator": "Table 1, PDF p. 11",
+          "quote": "Begin with relatively light loads and always focus on the correct exercise technique",
+          "claim": "The NSCA recommends starting light and increasing resistance gradually by 5 to 10% as strength improves."
+        },
+        {
+          "url": "https://www.nsca.com/globalassets/about/position-statements/position_stand_youth_resistance_training---2009.pdf",
+          "edition": "NSCA Youth Resistance Training, updated position statement, 2009",
+          "locator": "Table 1, PDF p. 11",
+          "quote": "Increase the resistance gradually (5–10%) as strength improves",
+          "claim": "The NSCA recommends starting light and increasing resistance gradually by 5 to 10% as strength improves."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d88e9bf0f8916aad3e601236ef292fa7716390222905b5e1c7bd19fa548c2edb",
+        "reviewer": "independent-source-reader",
+        "reason": "NSCA youth guidance begins with light loads and technique, then suggests gradual increases of 5 to 10 percent as strength improves. The 1 to 3 percent range is lower and both ranges reaching 15 percent extend beyond it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsca.com/globalassets/about/position-statements/position_stand_youth_resistance_training---2009.pdf": "136875723a4f882d1f668efcee682015fa76452032f4fa7056287cb621a5f1c9"
+      }
+    },
+    "NSCACS-ORG-002": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nsca.com/globalassets/education/nsca_strength_and_conditioning_professional_standards_and_guidelines.pdf",
+          "edition": "NSCA Strength and Conditioning Professional Standards and Guidelines, December 2017",
+          "locator": "Standard 5.2, PDF p. 12",
+          "quote": "must develop a written, venuespecific emergency response plan to deal with incidents such as injuries, lightning strikes, and reasonably foreseeable untoward events within each facility. The plan must be posted at strategic areas within each facility",
+          "claim": "Each venue needs its own written emergency response plan posted at strategic locations within that facility."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26922836399096a33cce9a954ccc282b679d1f0eb05a5260970284ff530f6101",
+        "reviewer": "independent-source-reader",
+        "reason": "Standard 5.2 requires a written plan for each venue posted strategically within that facility. A shared plan misses local specificity and posting only at the central office misses local access.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsca.com/globalassets/education/nsca_strength_and_conditioning_professional_standards_and_guidelines.pdf": "e3b3c59ea7bca272770a52a05c50b621960fc856d3bc1abc8f15130607ab92fa"
+      }
+    },
+    "NSCACS-ORG-008": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nsca.com/globalassets/education/nsca_strength_and_conditioning_professional_standards_and_guidelines.pdf",
+          "edition": "NSCA Strength and Conditioning Professional Standards and Guidelines, December 2017",
+          "locator": "Standard 3.1, PDF p. 11",
+          "quote": "have a clear view of the entire facility (or at least the zone being supervised by each practitioner) and the participants in it,",
+          "claim": "The practitioner needs a clear view of the assigned zone and its participants. Other practitioners may supervise the other zones."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f02808ad1b65c96c5fe8e77b4ae7f0791da1a49d1a8b7ede24b49cf55a43eb1",
+        "reviewer": "independent-source-reader",
+        "reason": "Standard 3.1 accepts a full view of the assigned zone and everyone in it. All zones exceed this minimum, while viewing only active lifts or spotting stations omits participants.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsca.com/globalassets/education/nsca_strength_and_conditioning_professional_standards_and_guidelines.pdf": "e3b3c59ea7bca272770a52a05c50b621960fc856d3bc1abc8f15130607ab92fa"
+      }
+    },
+    "NSCACS-PRD-001": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf",
+          "edition": "ACSM Progression Models in Resistance Training for Healthy Adults, 2009",
+          "locator": "p. 687, abstract",
+          "quote": "For novice (untrained individuals with no RT experience or who have not trained for several years) training, it is recommended that loads correspond to a repetition range of an 8–12 repetition maximum (RM).",
+          "claim": "The 2009 position stand recommends a load corresponding to an 8 to 12 repetition maximum for novices."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c70ff54aabf661996b03426407dd4a224fbc830cd0a9a4ace24dc94ba02b056c",
+        "reviewer": "independent-source-reader",
+        "reason": "The 2009 ACSM abstract specifies an 8 to 12 repetition maximum for novices. The two ranges ending at 3 or 5 are heavier and 12 to 20 extends beyond the stated repetition range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf": "f348bfebc9c49728a081e818b28712a5254ab98e4f5e1ff6b84a7011c7fd64e6"
+      }
+    },
     "NSCACS-PRD-005": {
       "author": "writer-2",
       "citations": [
@@ -15,7 +162,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "308f6991b5957f6adc936a993a3c34e7b6246bc4406ab809abad0019c2fbf1c7",
+        "revision": "027ac0e65670aaf8f906cc182c1fc0642d58d4efa7d6ecf7ec9773a1d3b923d9",
         "reviewer": "independent-source-reader",
         "reason": "The ACSM example explicitly uses four weekly days with a split routine. Two counts sessions per muscle group, three is the total-body example, and six is outside the intermediate example.",
         "math": "none",
@@ -43,7 +190,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a11bf4f832e1cc08d72f3dc8b544e93ce3872b880e6b62e6b2044c747c90b212",
+        "revision": "e30f79c447193f740cc57bba3683238ee8e6c34b77835736f53af077d4458689",
         "reviewer": "independent-source-reader",
         "reason": "The volume guidance singles out a dramatic increase for overtraining risk. Unequal set counts are allowed, and planned intensity variation and alternating volumes can both form part of systematic programming.",
         "math": "none",
@@ -78,7 +225,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "730a3f0a52d3331e916dd6f6e885e566edc3857ba0e3a3350f36f1da50db61e3",
+        "revision": "62a21f6066296844769b54da5fcb3a5d590dc72f817e2cca75880ecbd7485448",
         "reviewer": "independent-source-reader",
         "reason": "OpenStax combines large diameter, high glycogen, rapid high tension and early fatigue in fast glycolytic fibers. Both oxidative types resist fatigue better and cardiac tissue falls outside this skeletal muscle classification.",
         "math": "none",
@@ -106,7 +253,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2da13cdd22b4c296da186239b5f9a9f674b8cfc439f7b3e1717be5f885d14f81",
+        "revision": "1a0afcc1f914a3800b3d00558335d0bb22fb2ca19bfc29f24398b0a5d12b2b4a",
         "reviewer": "independent-source-reader",
         "reason": "OpenStax places Golgi tendon organs in tendons and bulbous corpuscles in joint capsules. Spindles sense skeletal muscle stretch, so every alternative using a spindle in either position misassigns the tissue.",
         "math": "none",
@@ -134,7 +281,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8c8ae9eeac8cb10ff7978822b00899bf4f4e483a5cc5767c56640bfb16379b93",
+        "revision": "e99b83c2b0ef96f79d5c6a9b539a06063346feb126c2c8067f04d75bfa207352",
         "reviewer": "independent-source-reader",
         "reason": "The youth statement describes using repetitions to fatigue at a submaximal load for selected 1RM predictions. Perceived effort, first-repetition speed and recovery duration are not that equation input.",
         "math": "none",
@@ -162,7 +309,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "514206afc7f6d55044dd156b569879d1ba6668a04b884aa5ac887558ece80053",
+        "revision": "6afb0d0fefeccf49bb4d552207c9d1c43492cc2096f072cf19aeee7064cc0bb2",
         "reviewer": "independent-source-reader",
         "reason": "USADA warns specifically of prohibited ingredients being misidentified or omitted altogether. Detection windows, laboratory cutoffs and competition ban dates are testing or timing information outside that ingredient warning.",
         "math": "none",
@@ -190,7 +337,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "443bf347e3d70c43ccb4502d3f794042a5803454eeb0cffa53ccd16ba6728785",
+        "revision": "fcb2c4cd7a9805ea085f6cb8c75f3a7c26d75d0ca01e9a3a005465733fbfce52",
         "reviewer": "independent-source-reader",
         "reason": "Standard 3.2 covers weights supported on the trunk or passing over the head or face. The overhead press meets that test. A bent-over row, standing curl and suitcase carry hold the weights below and off the trunk.",
         "math": "none",
@@ -218,7 +365,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "40c735b8a968a2e9748f9bc9f103ac00f5cb4fa6b0a012cc808635577886d1d2",
+        "revision": "c217a69101efcddbfa44ff040dc2d7cb999a83fc6b04bebc23bd366bf21bcd55",
         "reviewer": "independent-source-reader",
         "reason": "The NSCA youth text gives resetting the starting position to preserve technique as the purpose of the pause. It does not prescribe the pause for constant speed, estimating repetitions left or checking effort.",
         "math": "none",

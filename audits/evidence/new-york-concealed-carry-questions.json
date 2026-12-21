@@ -1,0 +1,881 @@
+{
+  "bank": "data/new-york-concealed-carry-questions.json",
+  "sources": "tools/next100/nyccw/sources.md",
+  "items": {
+    "NYCCW-AWR-001": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf",
+          "edition": "CISA, De-Escalation Series for Critical Infrastructure Owners and Operators",
+          "locator": "PDF p. 5, Recognize, Behavioral indicators",
+          "quote": "People have bad days. They can become sad, argumentative, or angry; this does not mean there is intent to cause harm. ● Confirmation of a threat requires a solid understanding of context and a holistic assessment of the person’s circumstances and stressors.",
+          "claim": "Anger by itself does not establish an intent to harm anyone. Consider the situation and the pressures on the person when assessing what you observe."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4ba7ae54edd759ca1ec8c6411d7579774f68e136deab68ef969557bbf338f12f",
+        "reviewer": "independent-4-evidence",
+        "reason": "CISA explicitly requires context and assessment of circumstances and stressors. Anger, volume, observers and duration alone cannot confirm intent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf": "33277cff9432984b97604ed451e68b17c7e91b7d6d38ce70892024bcff090e9d"
+      }
+    },
+    "NYCCW-AWR-003": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf",
+          "edition": "CISA, De-Escalation Series for Critical Infrastructure Owners and Operators",
+          "locator": "PDF p. 1, Assess, signs of imminent danger and early warnings",
+          "quote": "Signs of Imminent Danger ● Changes in a co-worker’s baseline ● Intensity in appearance with heightened senses ● Flushed, tightened jaw, clenched fists, shaking, flaring nostrils ● Rapid breathing, raised voice, nervous laughter ● Poised to strike or lunge ● Standing in a position to attack or defend ● Personal space violation ● An unauthorized person trying to enter a restricted area ● Someone impersonating an authorized person ● Someone trying to avoid security systems or personnel ● Someone abandoning an object or package and then behavior ● Pacing, ruminating, agitated gestures, or uncontrolled and disorganized behaviors ● Staring through you ● Blocking other’s movement ● Finger pointing",
+          "claim": "CISA lists clenched fists among signs of imminent danger. It groups pacing, finger pointing and staring through someone with earlier warning signs."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa9c90bef6b0eec484e4122604a5f3a317b5d0b8095ea80f182802d9eeffe752",
+        "reviewer": "independent-4-evidence",
+        "reason": "The imminent danger column lists clenched fists. Pacing, pointing and staring belong to the early warning column.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf": "33277cff9432984b97604ed451e68b17c7e91b7d6d38ce70892024bcff090e9d"
+      }
+    },
+    "NYCCW-AWR-007": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf",
+          "edition": "CISA, De-Escalation Series for Critical Infrastructure Owners and Operators",
+          "locator": "PDF p. 4, De-escalate, Verbal communication",
+          "quote": "Inflection: Be aware of emphasizing words or syllables as that can negatively affect the situation.",
+          "claim": "CISA warns that inflection can place emphasis on particular words and may make a tense situation worse."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "60e7a9c302255e9389e7a8dcae57ded2b56fefce2ef291564ee8c61f40f68f09",
+        "reviewer": "independent-4-evidence",
+        "reason": "The CISA label for stressing a word or syllable is inflection. Rate, volume and tone are separate vocal features.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf": "33277cff9432984b97604ed451e68b17c7e91b7d6d38ce70892024bcff090e9d"
+      }
+    },
+    "NYCCW-AWR-013": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf",
+          "edition": "CISA, De-Escalation Series for Critical Infrastructure Owners and Operators",
+          "locator": "PDF p. 1, Assess, Barriers to assessment and to de-escalation",
+          "quote": "Ordering or engaging in a power struggle",
+          "claim": "Even in a calm voice, giving orders can draw someone into a power struggle and make it harder to ease the conflict."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ddae28412ddf9a1e273b0e86f884a5a8900932623aa1f37348799795bdfe182b",
+        "reviewer": "independent-4-evidence",
+        "reason": "CISA identifies giving orders as a barrier. Demanding compliance introduces a contest for authority, unlike invitations to discuss needs, events or privacy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf": "33277cff9432984b97604ed451e68b17c7e91b7d6d38ce70892024bcff090e9d"
+      }
+    },
+    "NYCCW-AWR-018": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29",
+          "edition": "Ohio Attorney General, Concealed-Carry Laws, June 2022",
+          "locator": "PDF p. 28, Dispute Resolution",
+          "quote": "This method of ADR is appropriate when the various sides wish to preserve a relationship or terminate it with the least amount of ill will. Mediation involves negotiation in which a neutral mediator guides the process. Mediation does not force compromise",
+          "claim": "Mediation can help neighbors preserve their relationship while they negotiate a solution they both accept."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "921a3319f6d92e63f52172dd500ed94c4928bac0fecb19d631356645185ab561",
+        "reviewer": "independent-4-evidence",
+        "reason": "Ohio’s mediation discussion names preserving relationships and voluntary negotiation. A ruling, precedent or imposed amount would require a different process.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29": "f1bb5415d86c861f9eb175c8afd4cad358043ecbba752f14966912a6f76621ab"
+      }
+    },
+    "NYCCW-FRC-001": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf",
+          "edition": "New York Unified Court System, Criminal Jury Instructions, justification, use of deadly physical force, October 2025",
+          "locator": "p. 2, Penal Law 10.00(11)",
+          "quote": "under the circumstances in which it is used, is readily capable of causing death or other serious physical injury.",
+          "claim": "The test concerns what the force could readily cause in the circumstances in which it was used. Actual injury is unnecessary."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2e83e6a06e094bdfd6ad0775b8272a6e7db18ae8515fc98fad561da7245ba747",
+        "reviewer": "independent-4-evidence",
+        "reason": "The statutory definition turns on ready capability under the circumstances. Actual results, intent alone and fear are different tests.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf": "23662f86cd38ed766c6ba0754b076a9b70334e835d0b34d883e0dae085bb1e32"
+      }
+    },
+    "NYCCW-LAW-008": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.atf.gov/media/15261/download",
+          "edition": "ATF, New York State Laws and Published Ordinances, 2022 compilation",
+          "locator": "PDF p. 30, Penal Law 400.00(2)(a) and (b)",
+          "quote": "(a) have and possess in his dwelling by a householder; (b) have and possess in his place of business by a merchant or storekeeper",
+          "claim": "Paragraph (a) covers possession in the householder’s dwelling. Paragraph (b) separately covers a merchant’s place of business."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f34e11bf2dd2996e79105eda62adb06940e58d41d5da1a91578372573b38890c",
+        "reviewer": "independent-4-evidence",
+        "reason": "Paragraph (a) concerns a householder’s dwelling. The separate merchant provision precludes treating the licensed home and shop as interchangeable.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.atf.gov/media/15261/download": "8266f1a2189efa107a18c8f4519b52e502c4c950a4cd57b36675141ae9bb4532"
+      }
+    },
+    "NYCCW-LAW-010": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/link/uscode/18/922?type=usc&year=mostrecent&link-type=html",
+          "edition": "United States Code, Title 18",
+          "locator": "922(g)(9)",
+          "quote": "(9) who has been convicted in any court of a misdemeanor crime of domestic violence, to ship or transport in interstate or foreign commerce, or possess in or affecting commerce, any firearm or ammunition",
+          "claim": "Section 922(g)(9) applies to a conviction that meets the federal definition of a misdemeanor crime of domestic violence."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a720c2d070872cfe865f1323c29ebd483ad1c99a6165e9f059485e76c26763b",
+        "reviewer": "independent-4-evidence",
+        "reason": "The federal provision identifies a qualifying domestic violence misdemeanor. Shoplifting, simple property trespass and intoxication lack that stated characteristic.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/link/uscode/18/922?type=usc&year=mostrecent&link-type=html": "8b3200f605d78a3adaf0034a23353ba298492c7d37b84ce7e20544c47f84d401"
+      }
+    },
+    "NYCCW-LAW-012": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf",
+          "edition": "Supreme Court of the United States, United States v. Hemani, No. 24-1234, June 18, 2026",
+          "locator": "Opinion of the Court, p. 1",
+          "quote": "Ali Hemani uses marijuana a few times a week. That fact alone, the government says, means he is automatically banned from possessing a firearm under federal law.",
+          "claim": "The Court rejected the prosecution based solely on Hemani’s regular marijuana use. It left open cases involving addiction, current intoxication or individual proof of danger."
+        },
+        {
+          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf",
+          "edition": "Supreme Court of the United States, United States v. Hemani, No. 24-1234, June 18, 2026",
+          "locator": "Opinion of the Court, p. 18",
+          "quote": "We do not address efforts to ban addicts, see n. 2, supra, or those presently intoxicated, from possessing a firearm.",
+          "claim": "The Court rejected the prosecution based solely on Hemani’s regular marijuana use. It left open cases involving addiction, current intoxication or individual proof of danger."
+        },
+        {
+          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf",
+          "edition": "Supreme Court of the United States, United States v. Hemani, No. 24-1234, June 18, 2026",
+          "locator": "Opinion of the Court, p. 18",
+          "quote": "We do not even address whether the government could bring a prosecution under §922(g)(3) accompanied by individualized proof that the defendant’s use of marijuana (or any other drug) renders him a danger to himself or others.",
+          "claim": "The Court rejected the prosecution based solely on Hemani’s regular marijuana use. It left open cases involving addiction, current intoxication or individual proof of danger."
+        },
+        {
+          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf",
+          "edition": "Supreme Court of the United States, United States v. Hemani, No. 24-1234, June 18, 2026",
+          "locator": "Opinion of the Court, p. 19",
+          "quote": "we cannot say it has carried its conceded burden of showing its prosecution of Mr. Hemani complies with the Second Amendment.",
+          "claim": "The Court rejected the prosecution based solely on Hemani’s regular marijuana use. It left open cases involving addiction, current intoxication or individual proof of danger."
+        },
+        {
+          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf",
+          "edition": "Supreme Court of the United States, United States v. Hemani, No. 24-1234, June 18, 2026",
+          "locator": "Opinion of the Court, p. 1",
+          "quote": "This case concerns another of the statute’s provisions— §922(g)(3). Under its terms, anyone who is an “unlawful user of ” or “addicted to” a “controlled substance” is automatically banned from possessing a gun.",
+          "claim": "The Court rejected the prosecution based solely on Hemani’s regular marijuana use. It left open cases involving addiction, current intoxication or individual proof of danger."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac4cc4956704f9f5235cbe083fcbc59dc2792fc7fe633a51306173b3c6b13620",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Court’s express limitations confine Hemani to the prosecution resting on regular marijuana use alone. It reserved addiction, present intoxication and individual dangerousness.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf": "69c3e9d4a93c6612a5c5ac56fc21177abc02727d4496dfeeb2111a676a1df633"
+      }
+    },
+    "NYCCW-PLC-006": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 10, Penal Law 265.01-e(2)(b)",
+          "quote": "(b) any location providing health, behavioral health, or chemical dependance care or services",
+          "claim": "A dental practice provides health care. Subparagraph (b) covers places that provide health, behavioral health or chemical dependence services."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e70dae6d5450925b20dc70792d0dc0c68c9292e57daf82c3f461c936cc6e29e4",
+        "reviewer": "independent-4-evidence",
+        "reason": "The dental office supplies actual health care under paragraph (b). Retail goods, insurance and billing offices do not do so by the stated services.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf": "5d079a53809697d7b61ac896440e094e80e486fa57ee715a9845966d3bf08a38"
+      }
+    },
+    "NYCCW-PLC-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 12, Penal Law 265.01-e(3)(i)",
+          "quote": "(i) persons _____ while lawfully engaged in ______________________________ taking of wildlife or attempts ________________________________ to take wildlife pursuant to a hunting [activity, including hunter education training] ___________________________________________________ permit or license issued by the department of envi________________________________________________________________________ ronmental conservation, or as otherwise authorized",
+          "claim": "The exception applies while lawfully taking or attempting to take wildlife under the Department of Environmental Conservation permit or license. Possessing the license alone is insufficient."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "da5a67f0dbaca100d061336f04bc848367dd14cf56ced96587759c1eb8c6371a",
+        "reviewer": "independent-4-evidence",
+        "reason": "The wildlife exception requires lawful taking or attempted taking under a permit or license. Season, license dates and visiting the area by themselves do not meet it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf": "5d079a53809697d7b61ac896440e094e80e486fa57ee715a9845966d3bf08a38"
+      }
+    },
+    "NYCCW-POL-008": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29",
+          "edition": "Ohio Attorney General, Concealed-Carry Laws, June 2022",
+          "locator": "PDF p. 18, Law enforcement encounter",
+          "quote": "If you are stopped for a law enforcement purpose and carrying a concealed handgun, you are no longer required to inform the officer that you are carrying. However, if the officer asks whether you are carrying, you must answer truthfully. Even if the officer doesn’t ask if you are carrying a firearm, being forthright about it enhances safety for you and the officer.",
+          "claim": "The Ohio guide recommends voluntary disclosure for safety and requires a truthful answer if asked. This distinction describes Ohio guidance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1090094a7e6e2cc86fca3e38b4e92bc4a6378ec33b3bc6782fe58253505ce2b",
+        "reviewer": "independent-4-evidence",
+        "reason": "The named Ohio guide distinguishes voluntary disclosure for safety from mandatory truthfulness if asked. Treating both as required or the answer as discretionary would invert that distinction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29": "f1bb5415d86c861f9eb175c8afd4cad358043ecbba752f14966912a6f76621ab"
+      }
+    },
+    "NYCCW-SAF-013": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "Chapter 3, Malfunctions",
+          "quote": "keep your firearm pointed down range, keep your finger off the trigger and raise your non-shooting hand until a range official arrives.",
+          "claim": "Keep your finger off the trigger and the firearm pointed downrange. Keep your free hand raised until a range official reaches you."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b4617ac440eab1f15fcef7e26e745fdc40f56b320a419badcd205d3754ef18f6",
+        "reviewer": "independent-4-evidence",
+        "reason": "The California guide specifies arrival of a range official. Acknowledgment, quiet or a response from a bystander does not end its signal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "NYCCW-SUI-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://988lifeline.org/",
+          "edition": "988 Suicide & Crisis Lifeline",
+          "locator": "Find Support for a Friend or Loved One",
+          "quote": "Call, text, or chat with a 988 Lifeline counselor for help during difficult moments anytime, day or night.",
+          "claim": "You can call or text 988 or use the Lifeline’s online chat to reach a counselor at any time."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0664f3468de3a7a738f7896590aff533ef8d5c84a72cd507e82d7ff30879839d",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Lifeline identifies text and chat alongside phone calls. It does not list email or a forum as counselor channels.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://988lifeline.org/": "8552e531fa9f920fadd078628a6d3c957dde37567bfe7f7f1cea2191017e8674"
+      }
+    },
+    "NYCCW-FRC-004": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Physical_Force.pdf",
+          "edition": "New York Unified Court System, Criminal Jury Instructions, justification, use of physical force, October 2025",
+          "locator": "p. 1, Penal Law 35.15(1)",
+          "quote": "Under our law, a person may use physical force upon another individual when, and to the extent that, he/she reasonably believes it to be necessary to defend himself/herself [or someone else] from what he/she reasonably believes to be the use or imminent use of [unlawful 3] physical force by such individual.",
+          "claim": "The defendant must reasonably believe that force is needed to defend against actual or imminent unlawful physical force. The perceived threat alone does not satisfy the necessity test."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5da086ba82c9a728a6e6920923edc4b72ca397a9bfc8dc38eddfc725585283ae",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 35.15(1) adds reasonable belief in necessity. Anger, anticipated future attack and a sincere view of intent omit that element.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Physical_Force.pdf": "e720e9125afb4854ac29fb86e3875f62304a3bd3b31c4bbbd2c6c2e5decea583"
+      }
+    },
+    "NYCCW-FRC-008": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Physical_Force.pdf",
+          "edition": "New York Unified Court System, Criminal Jury Instructions, justification, use of physical force, October 2025",
+          "locator": "p. 5-6, Penal Law 35.15(1)(a)",
+          "quote": "The defendant would not be justified if (specify’s) Page 5 of 10 conduct was provoked by the defendant himself/herself with intent to cause physical injury to (specify).",
+          "claim": "The provocation exclusion applies where the defendant provoked the conduct with intent to cause physical injury to another person."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4fdbaede8285561065316f55d664d010a3b98641af0a66379f9ced535114477c",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 35.15(1)(a) explicitly specifies intent to cause physical injury. The admission, removal and embarrassment motives do not establish it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Physical_Force.pdf": "e720e9125afb4854ac29fb86e3875f62304a3bd3b31c4bbbd2c6c2e5decea583"
+      }
+    },
+    "NYCCW-FRC-011": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf",
+          "edition": "New York Unified Court System, Criminal Jury Instructions, justification, use of deadly physical force, October 2025",
+          "locator": "p. 1, Penal Law 35.15(2)(a)",
+          "quote": "Under our law, a person may use deadly physical force upon another individual when, and to the extent that, he/she reasonably believes it to be necessary to defend himself/herself [or someone else] from what he/she reasonably believes to be the use or imminent use of [unlawful 3] deadly physical force by such individual.",
+          "claim": "The person must know that retreat would avoid the need for deadly force with complete safety to the person and others."
+        },
+        {
+          "url": "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf",
+          "edition": "New York Unified Court System, Criminal Jury Instructions, justification, use of deadly physical force, October 2025",
+          "locator": "p. 6, Penal Law 35.15(2)(a)",
+          "quote": "The defendant would not be justified if he/she knew that he/she could with complete safety to himself/herself and others avoid the necessity of using deadly physical force by retreating.",
+          "claim": "The person must know that retreat would avoid the need for deadly force with complete safety to the person and others."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c67ec0692c2ff461094fadfebd6ca09799ab0f16736a204b82bab8332bdd739",
+        "reviewer": "independent-4-evidence",
+        "reason": "The jury instruction on retreat requires known complete safety for both the actor and others. Probability or individual safety alone falls short.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf": "23662f86cd38ed766c6ba0754b076a9b70334e835d0b34d883e0dae085bb1e32"
+      }
+    },
+    "NYCCW-FRC-027": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf",
+          "edition": "New York Unified Court System, Criminal Jury Instructions, justification, use of deadly physical force, October 2025",
+          "locator": "p. 1, Penal Law 35.15(2)(a)",
+          "quote": "Under our law, a person may use deadly physical force upon another individual when, and to the extent that, he/she reasonably believes it to be necessary to defend himself/herself [or someone else] from what he/she reasonably believes to be the use or imminent use of [unlawful 3] deadly physical force by such individual.",
+          "claim": "That provision requires a reasonable belief that the other person is using or is about to use deadly physical force. A past threat alone falls short."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d2f336cca6522be96a7aec1ec52a28ee1a71b3c94f3eafcd3dbd73ef3cdc8568",
+        "reviewer": "independent-4-evidence",
+        "reason": "The jury charge covers use and impending use. Current use alone excludes the second case, while recently ended or later anticipated use exceeds the timing condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf": "23662f86cd38ed766c6ba0754b076a9b70334e835d0b34d883e0dae085bb1e32"
+      }
+    },
+    "NYCCW-FRC-029": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Physical_Force.pdf",
+          "edition": "New York Unified Court System, Criminal Jury Instructions, justification, use of physical force, October 2025",
+          "locator": "p. 1, Penal Law 35.15(1)",
+          "quote": "Under our law, a person may use physical force upon another individual when, and to the extent that, he/she reasonably believes it to be necessary to defend himself/herself [or someone else] from what he/she reasonably believes to be the use or imminent use of [unlawful 3] physical force by such individual.",
+          "claim": "The statute uses reasonable belief about the extent necessary for defense. It sets no rule of exact matching to force used or injury suffered."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "248ae6acf0f9db88f8d9af75d7cdd355c2d57d7804cb1b0ec422636dc597b113",
+        "reviewer": "independent-4-evidence",
+        "reason": "The extent is what the actor reasonably believes necessary. Mechanical matching of injury or force and mere personal preference do not apply.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Physical_Force.pdf": "e720e9125afb4854ac29fb86e3875f62304a3bd3b31c4bbbd2c6c2e5decea583"
+      }
+    },
+    "NYCCW-FRC-030": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf",
+          "edition": "New York Unified Court System, Criminal Jury Instructions, justification, use of deadly physical force, October 2025",
+          "locator": "p. 1, Penal Law 35.15(2)(a)",
+          "quote": "Under our law, a person may use deadly physical force upon another individual when, and to the extent that, he/she reasonably believes it to be necessary to defend himself/herself [or someone else] from what he/she reasonably believes to be the use or imminent use of [unlawful 3] deadly physical force by such individual.",
+          "claim": "The question is whether the defendant reasonably believed that deadly physical force was being used or was imminent. Later identification of a replica does not by itself settle that question."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "016427fb0bbfabaa3fe69ccd8316f9e18ccaf1803b5a9ea256a5122835323508",
+        "reviewer": "independent-4-evidence",
+        "reason": "Reasonable belief in the encounter controls. Private motive, bare sincerity and an investigator’s later discovery do not establish that perspective.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf": "23662f86cd38ed766c6ba0754b076a9b70334e835d0b34d883e0dae085bb1e32"
+      }
+    },
+    "NYCCW-FRC-035": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf",
+          "edition": "New York Unified Court System, Criminal Jury Instructions, justification, use of deadly physical force, October 2025",
+          "locator": "p. 1, Penal Law 35.15(2)(a)",
+          "quote": "Under our law, a person may use deadly physical force upon another individual when, and to the extent that, he/she reasonably believes it to be necessary to defend himself/herself [or someone else] from what he/she reasonably believes to be the use or imminent use of [unlawful 3] deadly physical force by such individual.",
+          "claim": "The exception applies in the person’s dwelling if that person was not the initial aggressor. It addresses retreat only. The other justification requirements still apply."
+        },
+        {
+          "url": "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf",
+          "edition": "New York Unified Court System, Criminal Jury Instructions, justification, use of deadly physical force, October 2025",
+          "locator": "p. 7, Penal Law 35.15(2)(a)(i)",
+          "quote": "The defendant, however, would not be required to retreat if the defendant was in his/her dwelling and was not the initial aggressor.",
+          "claim": "The exception applies in the person’s dwelling if that person was not the initial aggressor. It addresses retreat only. The other justification requirements still apply."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "75ff511404e0ba8191c901a09e471f5aae032f0ee85f0fc7f1f5424b72b34140",
+        "reviewer": "independent-4-evidence",
+        "reason": "The dwelling exception excludes the initial aggressor. Sole occupancy, title ownership and second exits are not specified.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf": "23662f86cd38ed766c6ba0754b076a9b70334e835d0b34d883e0dae085bb1e32"
+      }
+    },
+    "NYCCW-LAW-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.atf.gov/media/15261/download",
+          "edition": "ATF, New York State Laws and Published Ordinances, 2022 compilation",
+          "locator": "PDF p. 34, Penal Law 400.00(6)",
+          "quote": "No license shall be transferable to any other person or premises.",
+          "claim": "The statute bars transfer of a license to another person or to other premises."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2e6133aa0895d517b25dcc82cd801030f6895a7357ae619e59eb37c1e915779b",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 400.00(6) expressly prevents transfer both to another person and to other premises, so a spouse and a replacement location are both excluded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.atf.gov/media/15261/download": "8266f1a2189efa107a18c8f4519b52e502c4c950a4cd57b36675141ae9bb4532"
+      }
+    },
+    "NYCCW-PLC-011": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 11, Penal Law 265.01-e(2)(e)",
+          "quote": "(e) the location of any program licensed, regulated, certified, funded, or approved by the office of children and family services that provides services to children, youth, or young adults",
+          "claim": "The provision covers locations of programs for children, youth or young adults that the Office of Children and Family Services licenses, regulates, certifies, funds or approves."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "57d2cfd181760d774c595f5c461fabb4461ac02cfeeb3b302c0dd11eb027b953",
+        "reviewer": "independent-4-evidence",
+        "reason": "The OCFS clause uses alternatives including funded or approved programs. It does not require both, or require a license in addition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf": "5d079a53809697d7b61ac896440e094e80e486fa57ee715a9845966d3bf08a38"
+      }
+    },
+    "NYCCW-PLC-015": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 11, Penal Law 265.01-e(2)(n)",
+          "quote": "(n) any place, conveyance, or vehicle used for public transportation or public transit, subway cars, train cars, buses, ferries, railroad, omnibus, marine or aviation transportation; or any facility used for or in connection with service in the transportation of passengers, airports, train stations, subway and rail stations, and bus terminals",
+          "claim": "The public transportation provision specifically lists buses and bus terminals."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de6a65cf7a55c7f7c65ba2a8bc96f40868abe560d93ca159091acff5a4ba92ae",
+        "reviewer": "independent-4-evidence",
+        "reason": "Paragraph (n) covers transport vehicles and associated terminals, expressly naming buses and bus terminals. Neither may be omitted from the pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf": "5d079a53809697d7b61ac896440e094e80e486fa57ee715a9845966d3bf08a38"
+      }
+    },
+    "NYCCW-PLC-029": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 12, Penal Law 265.01-e(3)(i)",
+          "quote": "persons while lawfully engaged in hunter ________________________________________________________________________ education training, marksmanship practice, marksmanship competition or ________________________________________________________________________ training, or training in the safe handling and use of firearms, in ________________________________________________________________________ accordance with all applicable local, state, and federal laws, rules, _______________ and regulations; [or]",
+          "claim": "The exemption includes lawful marksmanship training conducted in compliance with applicable law. An event related to hunting or sport is insufficient by itself."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b1294b533f1771a5da7ec8fb2597ba6d4abd722197df60a6ceb16ade62be1add",
+        "reviewer": "independent-4-evidence",
+        "reason": "The specified lawful training falls within paragraph (i). A meeting, dinner or exhibition does not alone constitute an exempt activity.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf": "5d079a53809697d7b61ac896440e094e80e486fa57ee715a9845966d3bf08a38"
+      }
+    },
+    "NYCCW-POL-004": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29",
+          "edition": "Ohio Attorney General, Concealed-Carry Laws, June 2022",
+          "locator": "PDF p. 19, Traffic stops",
+          "quote": "Before the officer approaches, roll down your window and place your hands in plain view on the steering wheel.",
+          "claim": "The Ohio traffic stop guide recommends rolling down the window and keeping hands in plain view on the steering wheel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2c2e194f59d3a6431e2fbb7fd4921b0aa90f64ed547c8df813a31aad7eda23ed",
+        "reviewer": "independent-4-evidence",
+        "reason": "The identified Ohio guide recommends the steering wheel before the officer approaches. It mentions rolling down the window, not putting hands on the ledge, dashboard or knees.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29": "f1bb5415d86c861f9eb175c8afd4cad358043ecbba752f14966912a6f76621ab"
+      }
+    },
+    "NYCCW-STO-002": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.atf.gov/media/15261/download",
+          "edition": "ATF, New York State Laws and Published Ordinances, 2022 compilation",
+          "locator": "PDF p. 28, Penal Law 265.45(2)",
+          "quote": "2. No person shall store or otherwise leave a rifle, shotgun, or firearm out of his or her immediate possession or control inside a vehicle without first removing the ammunition from and securely locking such rifle, shotgun, or firearm in an appropriate safe storage depository out of sight from outside of the vehicle",
+          "claim": "The unloaded pistol must be locked in a compliant safe storage depository out of sight from outside. It must resist fire, impact and tampering. A glove box does not qualify."
+        },
+        {
+          "url": "https://www.atf.gov/media/15261/download",
+          "edition": "ATF, New York State Laws and Published Ordinances, 2022 compilation",
+          "locator": "PDF p. 28, Penal Law 265.45(3)",
+          "quote": "3. For purposes of this section “safe storage depository” shall mean a safe or other secure container which, when locked, is incapable of being opened without the key, keypad, combination or other unlocking mechanism and is capable of preventing an unauthorized person from obtaining access to and possession of the weapon contained therein and shall be fire, impact, and tamper resistant.",
+          "claim": "The unloaded pistol must be locked in a compliant safe storage depository out of sight from outside. It must resist fire, impact and tampering. A glove box does not qualify."
+        },
+        {
+          "url": "https://www.atf.gov/media/15261/download",
+          "edition": "ATF, New York State Laws and Published Ordinances, 2022 compilation",
+          "locator": "PDF p. 28, Penal Law 265.45(3)",
+          "quote": "a glove compartment or glove box shall not be considered an appropriate safe storage depository.",
+          "claim": "The unloaded pistol must be locked in a compliant safe storage depository out of sight from outside. It must resist fire, impact and tampering. A glove box does not qualify."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "46608b04e946865fd4794bfae879b5126538eeb11a0fcd8d613649b111b2772a",
+        "reviewer": "independent-4-evidence",
+        "reason": "In the civilian case the ATF reproduction and current 265.45(2)-(3) require an unloaded firearm in a compliant locked repository hidden from outside. Glove boxes are excluded and neither an ordinary container nor visible safe satisfies both conditions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.atf.gov/media/15261/download": "8266f1a2189efa107a18c8f4519b52e502c4c950a4cd57b36675141ae9bb4532"
+      }
+    },
+    "NYCCW-SUI-003": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide",
+          "edition": "National Institute of Mental Health, Warning Signs of Suicide",
+          "locator": "Changing behavior and help",
+          "quote": "Withdrawing from friends, saying goodbye, giving away important items, or making a will Taking dangerous risks such as driving extremely fast Displaying extreme mood swings Eating or sleeping more or less Using drugs or alcohol more often If these warning signs apply to you or someone you know, get help as soon as possible, particularly if the behavior is new or has increased recently.",
+          "claim": "NIMH advises getting help as soon as possible, especially for new or increasing warning signs such as withdrawal and saying goodbye."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6fc6061952f2fb25270defc942db1e9e352177470989ecb040ca344d1fd33720",
+        "reviewer": "independent-4-evidence",
+        "reason": "NIMH explicitly singles out new or increasing signs for urgent attention. It imposes no waiting period, life change or multiple-setting requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide": "8c528beaab2985f3cb926d748de6cbc04fdaca94fddd40af76ca7bac3f45f036"
+      }
+    },
+    "NYCCW-SUI-012": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 5, Preventing Misuse Tragedies",
+          "quote": "many people experiencing depression, intoxication, substance abuse issues, or anger die by suicide using firearms, most commonly handguns. The developmental issues associated with adolescence make teenagers particularly susceptible to suicide. Safe and responsible firearm storage, particularly when a member of the household is experiencing one of the conditions, can help prevent tragedies.",
+          "claim": "The DOJ guide recommends both a firearm safety device and locked storage. It also advises separate ammunition storage. Safe storage helps protect people experiencing depression."
+        },
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 8, rule 6",
+          "quote": "Store your firearm in a different location than the ammunition. • For maximum safety you should use both a locking device and a storage container.",
+          "claim": "The DOJ guide recommends both a firearm safety device and locked storage. It also advises separate ammunition storage. Safe storage helps protect people experiencing depression."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f04a0f87b06534db533874750d6820212fbe13c3e0129061a9877a111b0afa0a",
+        "reviewer": "independent-4-evidence",
+        "reason": "Rule 6 pairs the locking device with a secure container for maximum safety. Separate ammunition is additional and does not replace either safeguard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    }
+  }
+}

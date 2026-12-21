@@ -147,3 +147,30 @@ pools four times that).
   instructor certification, and knives, clubs and prohibited weapons beyond a handgun.
 - Marksmanship fundamentals and the course of fire (tested on the range, not in the written
   section, and found only in the locked outline).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf
+
+https://www.spa.texas.gov/media/wrpklaaq/ross-pdr.pdf
+
+https://safegunstoragetexas.com/wp-content/uploads/2026/08/Safe-Gun-Storage-TX_Devices_EN-073024Acc.pdf
+
+https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
+
+- Texas Department of Public Safety, LTC-16, 2025-2026 Edition, read 2026-12-21. https://www.dps.texas.gov/internetforms/Forms/LTC-16.pdf
+  TXLTC-CAR-020, TXLTC-CAR-037, TXLTC-FRC-001, TXLTC-CAR-005, TXLTC-FRC-047
+
+- CISA, De-Escalation Series, read 2026-12-21. https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf
+  TXLTC-DIS-007
+
+- Texas Fourth Court of Appeals, State v. Ross, 04-16-00821-CR, statutory text quoted in opinion annexed to state petition, read 2026-12-21. https://www.spa.texas.gov/media/wrpklaaq/ross-pdr.pdf
+  TXLTC-DIS-011
+
+- Texas DPS, Safe Gun Storage Devices, 2024, read 2026-12-21. https://safegunstoragetexas.com/wp-content/uploads/2026/08/Safe-Gun-Storage-TX_Devices_EN-073024Acc.pdf
+  TXLTC-STO-017, TXLTC-STO-020
+
+- California DOJ Firearm Safety Certificate Study Guide, 2025, read 2026-12-21. https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
+  TXLTC-SAF-018

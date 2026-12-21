@@ -170,3 +170,54 @@ York law.
 - Assault weapon features, ammunition background checks, semiautomatic rifle licenses and
   dealer rules, which the course standards do not name.
 - The live-fire assessment figures, which appear only in `facts` and the landing FAQ.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf
+
+https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29
+
+https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf
+
+https://www.atf.gov/media/15261/download
+
+https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf
+
+https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf
+
+https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Physical_Force.pdf
+
+- CISA, De-Escalation Series for Critical Infrastructure Owners and Operators, read 2026-12-21. https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf
+  NYCCW-AWR-001, NYCCW-AWR-003, NYCCW-AWR-007, NYCCW-AWR-013
+
+- Ohio Attorney General, Concealed-Carry Laws, June 2022, read 2026-12-21. https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29
+  NYCCW-AWR-018, NYCCW-POL-008, NYCCW-POL-004
+
+- New York Unified Court System, Criminal Jury Instructions, justification, use of deadly physical force, October 2025, read 2026-12-21. https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Deadly_Force.pdf
+  NYCCW-FRC-001, NYCCW-FRC-011, NYCCW-FRC-027, NYCCW-FRC-030, NYCCW-FRC-035
+
+- ATF, New York State Laws and Published Ordinances, 2022 compilation, read 2026-12-21. https://www.atf.gov/media/15261/download
+  NYCCW-LAW-008, NYCCW-LAW-028, NYCCW-STO-002
+
+- United States Code, Title 18, read 2026-12-21. https://www.govinfo.gov/link/uscode/18/922?type=usc&year=mostrecent&link-type=html
+  NYCCW-LAW-010
+
+- Supreme Court of the United States, United States v. Hemani, No. 24-1234, June 18, 2026, read 2026-12-21. https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf
+  NYCCW-LAW-012
+
+- New York State Legislature, enacted A.3005-C, 2023, read 2026-12-21. https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf
+  NYCCW-PLC-006, NYCCW-PLC-028, NYCCW-PLC-011, NYCCW-PLC-015, NYCCW-PLC-029
+
+- California DOJ Firearm Safety Certificate Study Guide, 2025, read 2026-12-21. https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
+  NYCCW-SAF-013, NYCCW-SUI-012
+
+- 988 Suicide & Crisis Lifeline, read 2026-12-21. https://988lifeline.org/
+  NYCCW-SUI-005
+
+- New York Unified Court System, Criminal Jury Instructions, justification, use of physical force, October 2025, read 2026-12-21. https://www.nycourts.gov/judges/cji/1-General/Defenses/CJI2d.Justification.Person.Physical_Force.pdf
+  NYCCW-FRC-004, NYCCW-FRC-008, NYCCW-FRC-029
+
+- National Institute of Mental Health, Warning Signs of Suicide, read 2026-12-21. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
+  NYCCW-SUI-003

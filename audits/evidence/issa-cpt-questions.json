@@ -6,25 +6,18 @@
       "author": "writer-2",
       "citations": [
         {
-          "url": "https://www.cdc.gov/bmi/faq/",
-          "edition": "CDC BMI Frequently Asked Questions",
-          "locator": "How is BMI calculated?",
-          "quote": "BMI is a calculated measure of body weight relative to height.",
-          "claim": "BMI uses total weight relative to height, so a kilogram of muscle counts as much as a kilogram of fat. It cannot distinguish lean mass from fat mass."
-        },
-        {
-          "url": "https://www.cdc.gov/bmi/faq/",
-          "edition": "CDC BMI Frequently Asked Questions",
-          "locator": "Body fat and BMI",
-          "quote": "BMI cannot distinguish fat mass from lean body mass (muscle and bone).",
+          "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/are_you_at_a_healthy_weight.pdf",
+          "edition": "NHLBI Are You at a Healthy Weight?",
+          "locator": "PDF p. 2, What can BMI tell me about my health?",
+          "quote": "It’s based on height and weight but doesn’t take into account your muscle mass, bone density, or body composition.",
           "claim": "BMI uses total weight relative to height, so a kilogram of muscle counts as much as a kilogram of fat. It cannot distinguish lean mass from fat mass."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "f4da52dfe02243ecbdc92fc82fc8b0b5667471602eff11bd062d3a8f5d56693f",
+        "revision": "3f273d0b53110e9bdaf6e595c9b90b51ca52b60f812bfda3dbe6d4f5e353e765",
         "reviewer": "independent-source-reader",
-        "reason": "CDC describes BMI as body weight relative to height with no separation of muscle from fat. The same mass therefore contributes equally, ruling out discounting either tissue or omitting muscle.",
+        "reason": "NHLBI states that BMI uses height and weight without adjusting for composition. Equal mass therefore contributes equally, excluding either tissue discount and complete exclusion of muscle.",
         "math": "none",
         "official": true,
         "question": true,
@@ -34,7 +27,7 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.cdc.gov/bmi/faq/": "f0dacd5f4cba55b22ede910f8a6c89d6fcfdd72ac06dd4c26b0f4d69512c4aac"
+        "https://www.nhlbi.nih.gov/sites/default/files/publications/are_you_at_a_healthy_weight.pdf": "090cf47a109d8d31a1609fd1c48ba0dd827b460071be081ce44dd1e1dca9e3ba"
       }
     },
     "ISSA-NUT-027": {
@@ -50,9 +43,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6e3990021ed8ca30c33be700fd3f5fc64bcd6bc7654a22367f24a18ba112e7f1",
+        "revision": "b4adb3f8205370940eeabc73383b61145ed060f446384a7b015ef88e29b80e33",
         "reviewer": "independent-source-reader",
-        "reason": "The ISSA categories distinguish restricted title use from licensing or certification to give advice. Here advice is permitted without credentials but the name is reserved, so the unrestricted category also fails.",
+        "reason": "The ISSA categories distinguish restrictions on a professional title from credentials required for practice. Neither certification nor licensure is required in this case, and the title restriction precludes the unrestricted category.",
         "math": "none",
         "official": true,
         "question": true,
@@ -78,9 +71,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ecc1cbbcd478683acc4efbb0d8dea119ad195e0af5b0af01133bd80eab98cb3c",
+        "revision": "9e9b4d3023134004d54f65e1904669ca2b931aac7f958533f1b72e3a93773b5c",
         "reviewer": "independent-source-reader",
-        "reason": "The adult guideline explicitly names benefit beyond 300 moderate minutes weekly. The 150 and 75 minute figures are minimums for moderate and vigorous work respectively, and 200 is inside the moderate range.",
+        "reason": "The adult guidelines explicitly place additional gains beyond 300 moderate minutes per week. Neither 150 nor 200 is that upper benchmark, and 75 minutes corresponds to the lower vigorous guideline.",
         "math": "none",
         "official": true,
         "question": true,
@@ -106,9 +99,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6ff8f69a598bb5df20007eebef0bb63c475e58520cbd337b61f369644ff59e2d",
+        "revision": "80d52eb41cd1de293e4d58d4b72d342112b21aef894a67656bf8fe2382aa47c9",
         "reviewer": "independent-source-reader",
-        "reason": "ISSA ties interviewing to finding intrinsic motivation, meaning the client's own reasons to change. Selecting a reward, delegating goals to the coach and pledging adherence do not establish that motivation.",
+        "reason": "ISSA identifies intrinsic motivation as the aim, making the client's reasons the target. External rewards, coach-directed goals and a compliance promise each omit that internal motivation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -125,18 +118,18 @@
       "author": "writer-2",
       "citations": [
         {
-          "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
-          "edition": "CDC Treatment of Low Blood Sugar",
-          "locator": "The 15-15 rule",
-          "quote": "Have 15 grams of carbs, then wait 15 minutes. Check your blood sugar again.",
-          "claim": "The CDC gives a 15-minute interval between taking carbohydrate and checking blood sugar again."
+          "url": "https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf",
+          "edition": "American Diabetes Association, Hypoglycemia in Diabetes, 2023",
+          "locator": "PDF p. 1, 15-15 rule",
+          "quote": "Have 15 grams of fast-acting carbohydrates, recheck in 15 minutes",
+          "claim": "The recommended interval between taking fast-acting carbohydrate and rechecking blood sugar is 15 minutes."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "db116e3dc30ab37e0affb7e04101d4736799bab38f541511c29f4c904dd03e27",
+        "revision": "91da238baac017b398817894a56b0ea850c89f6b65ece9bb888c828d374ede4d",
         "reviewer": "independent-source-reader",
-        "reason": "The CDC sequence places the first repeat glucose check 15 minutes after taking carbohydrate. Five minutes is too soon and both 30 and 60 minutes defer the specified check.",
+        "reason": "The ADA infographic specifies checking again 15 minutes after carbohydrate intake in a conscious person. Five minutes is earlier, while 30 and 60 delay the first check.",
         "math": "none",
         "official": true,
         "question": true,
@@ -146,25 +139,25 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html": "56db978c093e234107a19611b0af658c34c3df3ae3f504b03290779b914e7eb3"
+        "https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf": "84e2b99d818ccca0490ce1416eeb7cf1fa274805b8530f53a7a357e41e3488cf"
       }
     },
     "ISSA-SPC-015": {
       "author": "writer-2",
       "citations": [
         {
-          "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
-          "edition": "CDC Treatment of Low Blood Sugar",
-          "locator": "The 15-15 rule",
-          "quote": "Have 15 grams of carbs, then wait 15 minutes. Check your blood sugar again. If it's still less than 70 mg/dL, repeat this process. Keep repeating these steps until your blood sugar is back up in your target range. After treating your low blood sugar, eat a balanced snack or meal with protein and carbs. Tips to keep in mind: Young children may need less than 15 grams of carbs, especially infants and toddlers.",
-          "claim": "The standard adult amount is 15 grams. Young children may need less."
+          "url": "https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf",
+          "edition": "American Diabetes Association, Hypoglycemia in Diabetes, 2023",
+          "locator": "PDF p. 1, 15-15 rule",
+          "quote": "Have 15 grams of fast-acting carbohydrates, recheck in 15 minutes",
+          "claim": "The standard initial amount for an alert adult is 15 grams of fast-acting carbohydrate."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "f0257342bb5cba73bd46c6e56e53e2a1429bb1cd04f86f71c4fa8dd9a45bb262",
+        "revision": "f8df1b9f7a9d267b5b38df1a2c1e3c22abc1213f0e99ea0f0c224248e89272c4",
         "reviewer": "independent-source-reader",
-        "reason": "CDC gives 15 grams as the initial amount with a separate note that very young children may need less. Five grams falls below the adult amount and 30 and 50 grams exceed it.",
+        "reason": "The ADA conscious-person rule starts with 15 grams of fast-acting carbohydrate. Five grams falls short and neither 30 nor 50 grams is its initial amount.",
         "math": "none",
         "official": true,
         "question": true,
@@ -174,7 +167,7 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html": "56db978c093e234107a19611b0af658c34c3df3ae3f504b03290779b914e7eb3"
+        "https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf": "84e2b99d818ccca0490ce1416eeb7cf1fa274805b8530f53a7a357e41e3488cf"
       }
     }
   }

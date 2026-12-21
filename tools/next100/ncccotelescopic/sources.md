@@ -138,3 +138,20 @@ https://www.hanford.gov/files.cfm/hr_chapter_22.pdf
 
 - DOE/RL-92-36, Hanford Site Hoisting and Rigging Manual, Rev 1, read 2026-12-21. https://www.hanford.gov/files.cfm/hr_chapter_22.pdf
   NCTEL-CHT-030
+
+Rechecked the following sources on 2026-12-21.
+
+- https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1402
+  NCTEL-SIT-003
+
+- https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1404
+  NCTEL-SIT-008, NCTEL-SIT-010, NCTEL-SIT-018
+
+- https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1417
+  NCTEL-OPS-003, NCTEL-OPS-026, NCTEL-OPS-027
+
+- https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1416
+  NCTEL-OPS-016
+
+- https://www.ecfr.gov/current/title-29/section-1910.180
+  NCTEL-OPS-028

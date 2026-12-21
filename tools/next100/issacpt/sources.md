@@ -107,9 +107,13 @@ The gate left SCI one fact short and PRO one short. Each got its missing fact pl
 
 Rechecked the following items against the primary sources listed below.
 
+https://www.nhlbi.nih.gov/sites/default/files/publications/are_you_at_a_healthy_weight.pdf
+
 https://www.issaonline.com/blogs/behavior-change/what-is-the-scope-of-practice-for-a-health-coach
 
-- CDC BMI Frequently Asked Questions, read 2026-12-21. https://www.cdc.gov/bmi/faq/
+https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf
+
+- NHLBI Are You at a Healthy Weight?, read 2026-12-21. https://www.nhlbi.nih.gov/sites/default/files/publications/are_you_at_a_healthy_weight.pdf
   ISSA-ASM-021
 
 - ISSA What Nutrition Advice Can a Personal Trainer Give?, read 2026-12-21. https://www.issaonline.com/blogs/business/what-nutrition-advice-can-a-personal-trainer-give
@@ -121,5 +125,5 @@ https://www.issaonline.com/blogs/behavior-change/what-is-the-scope-of-practice-f
 - ISSA What Is the Scope of Practice for a Health Coach?, read 2026-12-21. https://www.issaonline.com/blogs/behavior-change/what-is-the-scope-of-practice-for-a-health-coach
   ISSA-PRO-011
 
-- CDC Treatment of Low Blood Sugar, read 2026-12-21. https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html
+- American Diabetes Association, Hypoglycemia in Diabetes, 2023, read 2026-12-21. https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf
   ISSA-SPC-014, ISSA-SPC-015

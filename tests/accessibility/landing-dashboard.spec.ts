@@ -15,12 +15,16 @@ for (const [exam, arm] of [["cdl", "c"], ["ged", "c"], ["cdl", "a"], ["cdl", "b"
     await expect(page.locator(".try-card")).toHaveClass(/try-seen/, { timeout: 45_000 });
     await page.locator(".try-options button").first().click();
     const path = `/${exam}/dashboard`;
+    const next = page.locator(".try-card").getByRole("link", { name: "Keep going", exact: true });
+    await expect(next).toBeVisible();
     const signIn = page.locator("header").getByRole("link", { name: "Sign in", exact: true });
     const main = page.getByRole("main");
     const email = main.getByRole("link", { name: "Email", exact: true });
     const google = main.getByRole("button", { name: "Google", exact: true });
     if (arm === "c") {
-      await page.locator(".try-card").getByRole("link", { name: "Continue", exact: true }).click();
+      await expect(next).toHaveAttribute("href", path);
+      await next.click();
+      await expect(page).toHaveURL(baseURL + path, { timeout: 45_000 });
       for (const reload of [false, true]) {
         if (reload) await page.reload({ waitUntil: "domcontentloaded" });
         await expect(main.getByText("Answer your first question")).toBeVisible({ timeout: 45_000 });
@@ -36,7 +40,7 @@ for (const [exam, arm] of [["cdl", "c"], ["ged", "c"], ["cdl", "a"], ["cdl", "b"
       await page.locator(`header a[href="${path}"]`).click();
       await expect(main.getByText("Your 2 answers are only saved on this browser")).toBeVisible();
     } else {
-      await expect(page.locator(".try-card").getByRole("link", { name: "Keep going" })).toBeVisible();
+      await expect(next).toHaveAttribute("href", new RegExp(`^/${exam}/practice/`));
       await page.goto(path, { waitUntil: "domcontentloaded" });
       await expect(main.getByText("Your answer is only saved on this browser")).toBeVisible({ timeout: 45_000 });
     }

@@ -1,8 +1,8 @@
 Q = [
-    ('Under Texas Penal Code 9.01(3), which consequence sets the threshold for deadly force?',
-     'Death or serious bodily injury',
-     ['Death or any physical pain', 'Death or permanent disability only', 'Death or an injury needing first aid'],
-     'The threshold is death or serious bodily injury. The definition considers intent, knowledge and what the force can cause in the manner used or intended.',
+    ("How does Penal Code 9.01 define deadly force?",
+     "Force able to kill or cause serious injury",
+     ["Any force used with a firearm held in the hand", "Force that causes any bodily injury", "Force used against an unarmed person"],
+     "Penal Code 9.01(3): deadly force is force intended or known to cause, or in the manner of its use capable of causing, death or serious bodily injury.",
      "Law: Penal Code 9.01(3)"),
     ("A man points a loaded handgun at an attacker only to make him back off. Under Penal Code 9.04, is this deadly force?",
      "No, it is a threat of force",

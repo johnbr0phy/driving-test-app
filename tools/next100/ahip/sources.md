@@ -60,3 +60,19 @@ CMS publishes a content list but no weights, and AHIP does not publish a per-mod
 - The contract year 2025 changes to agent compensation (administrative payments) and the rule on sharing beneficiary data between third-party marketing organizations, which were challenged in court.
 - State-specific Medigap rules and any single plan's benefits.
 - The AHIP nondiscrimination and general compliance modules, which are separate tests.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- 42 CFR Part 422, eCFR December 2026, read 2026-12-21. https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422
+  AHIP-MAP-031, AHIP-MAP-032, AHIP-MAP-036, AHIP-AGT-008, AHIP-MKT-008, AHIP-MKT-014, AHIP-MKT-015, AHIP-MKT-030, AHIP-MKT-031, AHIP-MKT-036
+
+- Medicare & You 2027, read 2026-12-21. https://www.medicare.gov/publications/10050-medicare-and-you.pdf
+  AHIP-BAS-008
+
+- 42 CFR Part 423, eCFR December 2026, read 2026-12-21. https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-423
+  AHIP-ENR-019
+
+- CMS Medicare Fraud & Abuse MLN4649244, April 2026, read 2026-12-21. https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf
+  AHIP-FWA-003, AHIP-FWA-006

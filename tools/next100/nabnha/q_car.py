@@ -90,9 +90,9 @@ Q = [
      "10%", ["2.5%", "5%", "7.5%"],
      "CMS guidance treats 10% in 6 months as significant. The 5% figure applies to 1 month and 7.5% to 3 months.",
      "F020 SOM Appendix PP 483.25(g) guidance"),
-    ("Where State law allows it, to whom may an attending physician delegate the writing of dietary orders under federal rules?",
-     "Qualified dietitian", ["Director of nursing", "Consultant pharmacist", "Charge nurse"],
-     "The attending physician may delegate dietary orders to a qualified dietitian when State law allows, under the physician's supervision.",
+    ('State law permits a qualified dietitian to write dietary orders. What does the federal SNF delegation rule also require?',
+     'Supervision by the attending physician', ['Oversight by the director of nursing', 'Approval from the medical director', 'Review by a consultant pharmacist'],
+     "The attending physician may delegate within the permitted scope of practice if the dietitian is under that physician's supervision.",
      "F025 42 CFR 483.30(e)(2)-(3)"),
     # ---- medical director ----
     ("Under federal rules, which person is NOT one of those who get the pharmacist's report of drug regimen irregularities?",
@@ -118,8 +118,8 @@ Q = [
      "CMS guidance expects staff certified in CPR for Healthcare Providers to be available 24 hours a day, subject to the resident's advance directives and physician orders.",
      "F024 SOM Appendix PP 483.24(a)(3) guidance"),
     # ---- rehabilitation and restorative programs ----
-    ("A facility's therapy department is closed on weekends. For Medicare coverage, its skilled rehabilitation meets the daily basis rule when given how often?",
+    ('When skilled rehabilitation is unavailable seven days a week, what minimum frequency can meet the Medicare daily rule?',
      "At least 5 days a week", ["At least 3 days a week", "At least 6 days a week", "All 7 days a week"],
-     "When skilled rehabilitation services are not available 7 days a week, the daily basis requirement is met if they are needed and provided at least 5 days a week.",
+     'Under the exception, skilled rehabilitation must be needed and provided at least five days a week.',
      "F210 42 CFR 409.34(a)"),
 ]

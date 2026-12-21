@@ -46,10 +46,10 @@ Q = [
  ["Xylem", "Cork", "Sapwood"],
  "The inner bark is the phloem. The outer bark is made of cork cells.",
  "F009 " + NC3),
-("Which layer produces the cork cells of the outer bark?",
+('Which layer produces the cells of the outer bark?',
  "Cork cambium",
- ["Vascular cambium", "Phloem rays", "Sapwood"],
- "The outer bark is made of cork cells produced by the cork cambium, a separate layer from the vascular cambium.",
+ ['Vascular cambium', 'Secondary phloem', 'Primary xylem'],
+ 'The cork cambium produces the cork cells that form the outer bark. Phloem is the inner bark.',
  "F009 " + NC3),
 # leaves, photosynthesis and energy
 ("When are a tree's stomata most likely to be closed?",

@@ -1,0 +1,118 @@
+{
+  "bank": "data/sgbcp-questions.json",
+  "sources": "tools/next100/sgbcp/sources.md",
+  "items": {
+    "SGBCP-DOC-015": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://mail.gia.org.sg/images/resources/For-Agents/Agents_PremiumPaymentFramework.pdf",
+          "edition": "GIA Premium Payment Framework, September 2016",
+          "locator": "4.1, p. 3",
+          "quote": "A Personal Lines policy or a Bond shall not be in force unless premium is paid to the insurer or intermediary on or before the date of inception of the policy or Bond.",
+          "claim": "A personal lines premium must reach the insurer or intermediary by the policy start date. A later payment deadline would leave the policy out of force at inception."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33ae098b6d21350194cb75ab452d9b4e8a86463e0bafb6dcd8acf611a6e9fc39",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 4.1 requires receipt no later than inception for personal lines. July 1 is the start date and each other proposed deadline falls after inception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://mail.gia.org.sg/images/resources/For-Agents/Agents_PremiumPaymentFramework.pdf": "8e1ef7d415816aefbe67b476a4fbaaece0787748a0b092dd2c8c18225fb339e0"
+      }
+    },
+    "SGBCP-LAW-008": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.singaporelawwatch.sg/Headlines/ch-08-the-law-of-contract",
+          "edition": "Singapore Law Watch, The Law of Contract",
+          "locator": "8.3.2, Consideration",
+          "quote": "Thus, consideration cannot consist of something that was already done before the promise was made. However, whether this is so is not determined solely by the chronology of events. An act performed the making of a firm promise may still be good consideration if it was done on the understanding that it would form part of a binding exchange.",
+          "claim": "The neighbour had already returned the watch without any understanding that payment was due. That act is past consideration."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ecf9a317368426d23eae45c8dac8276d5940b6d6fe6069ba0a38580adbdfceeb",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The watch was returned voluntarily without any agreed reward. The completed favour is past consideration, distinct from an invitation, counteroffer or inadequacy of value.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.singaporelawwatch.sg/Headlines/ch-08-the-law-of-contract": "1104054cb088724c275bc01af2ed02db8b978c0e5924753085454989391286e2"
+      }
+    },
+    "SGBCP-MKT-013": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025.pdf",
+          "edition": "GIA Agents Registration Regulations 2025",
+          "locator": "3.7(b), p. 4",
+          "quote": "A TSA will be allowed to act as an Agent for any Member in respect of insurance policies which relate only to the business in respect of which the TSA is registered with or licensed by the relevant government authority or licensing authority to carry on in Singapore.",
+          "claim": "The policies must relate to the business the agent is registered or licensed to conduct. An insurer's approval cannot expand that scope."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8e5ab55831c35ed349f0ea63edf5c33c87c40189490b0775b1e24d23963bf946",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "GIA 3.7(b) limits policies to the business covered by the agent’s registration or licence. Insurer approval, customer portfolios and training cannot independently expand that scope.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025.pdf": "f8fc31ee920ebe2c9d909f94fc1248550eaab0a732495d493c29db25e8a527b2"
+      }
+    },
+    "SGBCP-MKT-016": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://sso.agc.gov.sg/Act/IA1966?ProvIds=pr92-",
+          "edition": "Insurance Act 1966, Singapore Statutes Online",
+          "locator": "92(1)(a)",
+          "quote": "The following persons (called in this section the exempt insurance brokers) are exempt from registration as insurance brokers: (a) a bank licensed under the Banking Act 1970",
+          "claim": "Section 92 lists licensed banks as exempt insurance brokers. The bank does not need a separate broker registration."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1bf7410aa54481e2261ec5eafc7f36798d3bcb51297334ef36106065541273d1",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Insurance Act section 92 expressly exempts a licensed bank from broker registration. It is acting as a broker under this provision, excluding both agent categories and the registered category.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://sso.agc.gov.sg/Act/IA1966?ProvIds=pr92-": "07ee9ae89f486ccbd085f64bfa8a577c78ba1994d873061356026d1602be3ea3"
+      }
+    }
+  }
+}

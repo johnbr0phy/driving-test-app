@@ -252,3 +252,23 @@ source recorded above already says; no key changed its fact.
   (a 12-month policy) and both explanations.
 - F191, SGBCP-REI-004 (S8, HMRC GIM8020): the key now reads "the risks the treaty specifies", so "it"
   can no longer be read as the cedant.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.singaporelawwatch.sg/Headlines/ch-08-the-law-of-contract
+
+https://sso.agc.gov.sg/Act/IA1966?ProvIds=pr92-
+
+- GIA Premium Payment Framework, September 2016, read 2026-12-21. https://mail.gia.org.sg/images/resources/For-Agents/Agents_PremiumPaymentFramework.pdf
+  SGBCP-DOC-015
+
+- Singapore Law Watch, The Law of Contract, read 2026-12-21. https://www.singaporelawwatch.sg/Headlines/ch-08-the-law-of-contract
+  SGBCP-LAW-008
+
+- GIA Agents Registration Regulations 2025, read 2026-12-21. https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025.pdf
+  SGBCP-MKT-013
+
+- Insurance Act 1966, Singapore Statutes Online, read 2026-12-21. https://sso.agc.gov.sg/Act/IA1966?ProvIds=pr92-
+  SGBCP-MKT-016

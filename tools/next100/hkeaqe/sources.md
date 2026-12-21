@@ -40,3 +40,42 @@ Re-fetched the Study Guide Parts 1, 2, 3, 7 and 8 PDFs (URLs above) and the Rati
 - HKEAQE-TEN-008: SG Part 7 para 41 states the 2013 law; Part IVA (RVD page) now gives subdivided-unit tenants a second term. Stem narrowed to ordinary domestic or commercial tenancies outside Part IVA; explanation notes Part IVA.
 - HKEAQE-TRD-005: SG Part 1 para 16 says only that licensees attend to stamping of those documents; the explanation no longer says the Stamp Office "only" stamps them.
 - Form and length giveaways made parallel, keys unchanged in substance: HKEAQE-EAO-003 (SG Part 2 para 4, "not more than 18"), EAO-019 and EAO-020 (para 56, bare form numbers), EAO-031 (para 68, "five years beginning on the date of conviction"), TRD-004 (SG Part 1 para 14, plain department names), PRC-012 (para 90), PRC-016 (para 94), PRC-023 (para 98), PRC-033 (para 102, distractors are now payments), PRC-039 (para 110(14)), PRC-040 (para 109), LAW-024 (chapter numbers removed from all options), MGT-009 (SG Part 8 para 16, bare principle numbers).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_5.pdf
+
+https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_3.pdf
+
+https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_8.pdf
+
+https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_2.pdf
+
+https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_4.pdf
+
+https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_1.pdf
+
+https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_6.pdf
+
+- Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 5, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_5.pdf
+  HKEAQE-BLD-012
+
+- Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 3, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_3.pdf
+  HKEAQE-LAW-021, HKEAQE-LAW-024, HKEAQE-LAW-025
+
+- Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 8, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_8.pdf
+  HKEAQE-MGT-007, HKEAQE-MGT-011, HKEAQE-MGT-015
+
+- Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 2, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_2.pdf
+  HKEAQE-PRC-005, HKEAQE-PRC-006, HKEAQE-PRC-008, HKEAQE-PRC-010, HKEAQE-PRC-013, HKEAQE-PRC-015, HKEAQE-PRC-025
+
+- Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 4, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_4.pdf
+  HKEAQE-SRC-002, HKEAQE-SRC-004, HKEAQE-SRC-005, HKEAQE-SRC-012
+
+- Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 1, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_1.pdf
+  HKEAQE-TRD-005, HKEAQE-TRD-008, HKEAQE-TRD-009
+
+- Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 6, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_6.pdf
+  HKEAQE-VAL-001, HKEAQE-VAL-002, HKEAQE-VAL-004

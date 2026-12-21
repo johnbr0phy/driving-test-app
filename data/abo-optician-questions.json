@@ -1390,14 +1390,14 @@
     "state": "ALL",
     "questionId": "ABO-PRO-028",
     "category": "aboProducts",
-    "question": "A patient chooses a sunglass frame with a high wrap angle. What do the prescription lenses need?",
-    "optionA": "Slab-off on the stronger lens",
+    "question": "Which change to a sunglass lens order helps limit power errors caused by high frame wrap?",
+    "optionA": "A higher refractive index",
     "optionB": "A steeper pantoscopic tilt",
     "optionC": "A wider binocular PD",
-    "optionD": "Digital compensation for the wrap",
+    "optionD": "Digital compensation for face form",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Frames with a high wrap angle need lenses digitally compensated for the wrap to limit power error and distortion."
+    "explanation": "High wrap can misalign the optical and visual axes. Digital compensation accounts for the angle at which the lenses are worn."
   },
   {
     "type": "ABO",
@@ -1740,14 +1740,14 @@
     "state": "ALL",
     "questionId": "ABO-INS-013",
     "category": "aboInstruments",
-    "question": "On a progressive lens, where is prism read with a lensometer?",
-    "optionA": "At the prism reference point",
-    "optionB": "At the fitting cross",
-    "optionC": "In the distance checking circle",
-    "optionD": "In the near checking circle",
+    "question": "Which markings should the optician center in the lensometer to check vertical imbalance in a pair of progressive lenses?",
+    "optionA": "The prism reference points",
+    "optionB": "The fitting crosses",
+    "optionC": "The distance checking circles",
+    "optionD": "The near checking circles",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "On a progressive lens, prism is read at the prism reference point, not at the fitting cross. Distance power is read in the distance checking circle."
+    "explanation": "Compare prism at the prism reference point on each lens. The fitting crosses may be at different heights."
   },
   {
     "type": "ABO",
@@ -2230,14 +2230,14 @@
     "state": "ALL",
     "questionId": "ABO-DSP-020",
     "category": "aboDispensing",
-    "question": "Which finding shows that a frame is NOT in standard alignment?",
-    "optionA": "The open temples are parallel",
-    "optionB": "It touches a table at four points",
-    "optionC": "Both eyewires share one pantoscopic angle",
-    "optionD": "One eyewire has more pantoscopic angle",
+    "question": "The right eyewire has less pantoscopic tilt than the left. How can the optician match the right side to the left for standard alignment?",
+    "optionA": "Bend the right temple up",
+    "optionB": "Bend the right temple inward",
+    "optionC": "Bend the right temple outward",
+    "optionD": "Bend the right temple down",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "In standard alignment the open temples are parallel to each other and both eyewires carry the same pantoscopic angle."
+    "explanation": "The two eyewires should have equal pantoscopic tilt. Bending a temple down increases the tilt on that side."
   },
   {
     "type": "ABO",
@@ -2398,14 +2398,14 @@
     "state": "ALL",
     "questionId": "ABO-DSP-032",
     "category": "aboDispensing",
-    "question": "Why are fitting heights measured for each eye separately?",
-    "optionA": "One eye is usually dominant",
-    "optionB": "One lens is usually stronger",
-    "optionC": "The nose pads sit unevenly",
-    "optionD": "One pupil is often higher than the other",
+    "question": "When marking monocular fitting heights on an adjusted frame, which landmark should the optician use for each eye?",
+    "optionA": "Lower edge of the pupil",
+    "optionB": "Inner corner of the eye",
+    "optionC": "Lower edge of the iris",
+    "optionD": "Center of the pupil",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Fitting heights are measured for each eye separately, because one pupil is often higher than the other."
+    "explanation": "Use each pupil center separately because one eye may sit higher than the other."
   },
   {
     "type": "ABO",

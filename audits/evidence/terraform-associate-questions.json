@@ -1,0 +1,414 @@
+{
+  "bank": "data/terraform-associate-questions.json",
+  "sources": "tools/next100/terraform/sources.md",
+  "items": {
+    "TFA-CFG-005": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/language/v1.12.x/meta-arguments/lifecycle",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "lifecycle, ignore_changes",
+          "quote": "Terraform considers the arguments corresponding to the given attribute names when planning a create operation, but are ignored when planning an update operation.",
+          "claim": "Terraform considers the configured tags when it creates the VM. Later edits to those tags outside Terraform do not trigger an update."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d315f9ea0bad54f2b68092ec805432b50c488ba67ca34105ffe4876ed2622147",
+        "reviewer": "independent-g3-review",
+        "reason": "The lifecycle rule considers tags for initial creation and ignores them on later update plans, excluding update-only, both and neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/language/v1.12.x/meta-arguments/lifecycle": "d523234798b8d941e7b78735e168c1de2004191f15ed92a4ad4313041f78bd6e"
+      }
+    },
+    "TFA-CFG-035": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/language/v1.12.x/block/resource",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "resource block, postcondition",
+          "quote": "The postcondition block specifies a condition that must return true after Terraform performs operations on the resource.",
+          "claim": "Terraform checks the result of the resource operation. It needs the assigned ID to evaluate this condition."
+        },
+        {
+          "url": "https://developer.hashicorp.com/terraform/language/v1.12.x/validate",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "Custom conditions, Postconditions",
+          "quote": "Terraform evaluates postcondition blocks after planning and applying changes to a resource, or after reading from a data source.",
+          "claim": "Terraform checks the result of the resource operation. It needs the assigned ID to evaluate this condition."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "54b071d1bbe45099858d0c0f6d090845b2c69dc2e28fc2033b8295d684caccd7",
+        "reviewer": "independent-g3-review",
+        "reason": "The resource ID first exists on creation. The postcondition evaluates that resource operation, so provider initialization and planning are too early and downstream completion is unnecessary.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/language/v1.12.x/block/resource": "384d341096c3fcfea47baa44872bc758ed5d1872f061144228e043439608f940",
+        "https://developer.hashicorp.com/terraform/language/v1.12.x/validate": "a77c3bc3ecd14df468cb04b14e67a389775cd13a452434f242fd1f2559c84f4b"
+      }
+    },
+    "TFA-FUN-009": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/language/v1.12.x/files/dependency-lock",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "Dependency lock file, dependency installation behavior",
+          "quote": "You can override that behavior by adding the -upgrade option when you run terraform init, in which case Terraform will disregard the existing selections and once again select the newest available version matching the version constraint.",
+          "claim": "The upgrade flag reconsiders the locked selection but respects the configured constraint. Version 2.2 is the newest eligible release."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c4cc121675ba9058a41f86bacacb9da0ffa45764ad56677f4df0dfb48d2f93e5",
+        "reviewer": "independent-g3-review",
+        "reason": "Upgrade discards the old lock selection and picks the newest eligible provider. 2.2 qualifies, 3.0 violates the strict upper bound and deleting the lock file is unnecessary.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/language/v1.12.x/files/dependency-lock": "859c779850337055a6873aaaa9ff75837aeb7bafbe3810870a4ea05c1f0399af"
+      }
+    },
+    "TFA-IAC-012": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/intro/v1.12.x",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "What is Terraform, How does Terraform work?",
+          "quote": "HashiCorp and the Terraform community have already written thousands of providers to manage many different types of resources and services. You can find all publicly available providers on the Terraform Registry",
+          "claim": "The public Terraform Registry lists providers from HashiCorp and community authors."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb82b646396d7ab928bf437d1f9e961097ccfaf125f632da3af674a9d887df91",
+        "reviewer": "independent-g3-review",
+        "reason": "HashiCorp places the full public provider collection in the Terraform Registry. A private registry, mirror or release archive is not that cross-author catalog.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/intro/v1.12.x": "506d74c905a82c80e82312f543d003d20b0bbd285fcfc0456e7365357aab4e5f"
+      }
+    },
+    "TFA-IAC-015": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/language/v1.12.x/block/resource",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "resource block, provisioner",
+          "quote": "We recommend using configuration management tools or other means to perform actions on the local or remote machine instead of using provisioners.",
+          "claim": "HashiCorp recommends a configuration management tool for tasks on provisioned machines. Moving a provisioner to a module still uses a provisioner."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b9d460a5201af1049cff6fdfda2dac0b0258bb63a9e8df107e38485e221e15be",
+        "reviewer": "independent-g3-review",
+        "reason": "The provisioner warning recommends configuration management. Remote execution wrapped in a module, local execution and file delivery all retain the discouraged provisioner mechanism.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/language/v1.12.x/block/resource": "384d341096c3fcfea47baa44872bc758ed5d1872f061144228e043439608f940"
+      }
+    },
+    "TFA-MNT-006": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/state/list",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform state list, Filtering by ID",
+          "quote": "This example will only list the resource whose ID is specified on the command line. This is useful to find where in your configuration a specific resource is located. $ terraform state list -id=sg-1234abcd module.elb.aws_security_group.sg",
+          "claim": "Use terraform state list -id with the remote ID. The matching address includes the module path, if any."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49df76d0a9fef02dada98ffcb6b0924e30aa8277f27c30f49d8411cad8ea7115",
+        "reviewer": "independent-g3-review",
+        "reason": "HashiCorp demonstrates state list -id returning a module-qualified address. Displaying a state entry or plan and pulling raw state do not implement that filter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/state/list": "d9bc0549c8cff018a8f18ea8873bec613592b3d0404da6c405e0be5a538b8903"
+      }
+    },
+    "TFA-WFL-008": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/init",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform init, Backend Initialization",
+          "quote": "The -migrate-state option will attempt to copy existing state to the new backend, and depending on what changed, may result in interactive prompts to confirm migration of workspace states. The -force-copy option suppresses these prompts and answers \"yes\" to the migration questions. Enabling -force-copy also automatically enables the -migrate-state option.",
+          "claim": "The -migrate-state option can ask for confirmation. The -force-copy option enables migration but answers yes automatically."
+        },
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/init",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform init, Backend Initialization",
+          "quote": "The -reconfigure option disregards any existing configuration, preventing migration of any existing state. To skip backend configuration, use -backend=false.",
+          "claim": "The -migrate-state option can ask for confirmation. The -force-copy option enables migration but answers yes automatically."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37b72a052361b066ee04763ae63bdee67619c1d39252edbe5a5691ec949b3c49",
+        "reviewer": "independent-g3-review",
+        "reason": "Migration may ask for workspace confirmation. Force-copy suppresses that prompt, reconfiguration discards prior backend information and backend=false skips setup.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/init": "a3412d6a5b6d11e22103d42aa8551ba75323bcd54a42e6153e0cbf94efce2961"
+      }
+    },
+    "TFA-WFL-010": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/init",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform init, Plugin Installation",
+          "quote": "readonly: suppress the lockfile changes, but verify checksums against the information already recorded. It conflicts with the -upgrade flag.",
+          "claim": "Read-only mode checks existing checksums and suppresses lock file changes. This conflicts with -upgrade. The -lock flag controls state locking."
+        },
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/init",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform init, General Options",
+          "quote": "-lock=false Disable locking of state files during state-related operations.",
+          "claim": "Read-only mode checks existing checksums and suppresses lock file changes. This conflicts with -upgrade. The -lock flag controls state locking."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a1c2eeb1003a8a11c1a3cb3caaf086837a34f797729423eff4442796d72e5d2b",
+        "reviewer": "independent-g3-review",
+        "reason": "Only readonly lockfile mode verifies recorded checksums without permitting updates. State locking and module retrieval controls do not impose this conflict.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/init": "a3412d6a5b6d11e22103d42aa8551ba75323bcd54a42e6153e0cbf94efce2961"
+      }
+    },
+    "TFA-WFL-011": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/validate",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform validate, Usage",
+          "quote": "Validation requires an initialized working directory with any referenced plugins and modules installed. To initialize a working directory for validation without accessing any configured backend, use: $ terraform init -backend=false",
+          "claim": "Skipping backend configuration still allows installation of both dependency types. The separate -get=false option skips child module installation."
+        },
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/init",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform init, Child Module Installation",
+          "quote": "To skip child module installation, use -get=false.",
+          "claim": "Skipping backend configuration still allows installation of both dependency types. The separate -get=false option skips child module installation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1b40a900c559540df94e8ebe22c24f06aeb2879df975a2458ef428b5d75f4f44",
+        "reviewer": "independent-g3-review",
+        "reason": "Initialization for validation installs referenced providers and modules even without backend configuration. Skipping modules needs its own flag, ruling out the reduced sets.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/validate": "4769d939a403a63c70c8ab3a4f4b1f8b803732c0427c8d54bb6f7c2bcbedc72a",
+        "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/init": "a3412d6a5b6d11e22103d42aa8551ba75323bcd54a42e6153e0cbf94efce2961"
+      }
+    },
+    "TFA-WFL-012": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/validate",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform validate, Usage",
+          "quote": "Validation requires an initialized working directory with any referenced plugins and modules installed. To initialize a working directory for validation without accessing any configured backend, use: $ terraform init -backend=false",
+          "claim": "Validation checks the local configuration with the installed modules and plugins. It does not check remote services."
+        },
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/validate",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform validate, Usage",
+          "quote": "The terraform validate command validates the configuration files in a directory. It does not validate remote services, such as remote state or provider APIs.",
+          "claim": "Validation checks the local configuration with the installed modules and plugins. It does not check remote services."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "efb3804d0792e4aa3ade5f8aa9b8987a7be9203b66bff2b064a19df80179e70e",
+        "reviewer": "independent-g3-review",
+        "reason": "The command checks configuration files with initialized dependencies. It expressly excludes external services, covering the state, backend and live API alternatives.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/validate": "4769d939a403a63c70c8ab3a4f4b1f8b803732c0427c8d54bb6f7c2bcbedc72a"
+      }
+    },
+    "TFA-WFL-022": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/plan",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform plan, -out",
+          "quote": "If your plan includes any sort of sensitive data, even if obscured in Terraform's terminal output, it will be saved in cleartext in the plan file. You should therefore treat any saved plan files as potentially-sensitive artifacts.",
+          "claim": "A saved plan retains sensitive data in cleartext even when the terminal hides it. Protect the plan as a sensitive file."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1f50523fe63cc1d512308382fb4ecc7f8acecafebdf7e9575eaf9f5022a051ff",
+        "reviewer": "independent-g3-review",
+        "reason": "The plan documentation explicitly states cleartext storage despite terminal masking. The value is retained directly, without hashing, encryption or a file reference.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/plan": "0adcb02e909809d8f5112379564600bb65c0aa76194415ec3709ea10c4039fb3"
+      }
+    },
+    "TFA-WFL-023": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/plan",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform plan, Planning Options",
+          "quote": "-replace=ADDRESS - Instructs Terraform to plan to replace the resource instance with the given address. This is helpful when one or more remote objects have become degraded, and you can use replacement objects with the same configuration to align with immutable infrastructure patterns. Terraform will use a \"replace\" action if the specified resource would normally cause an \"update\" action or no action at all.",
+          "claim": "The replacement request overrides an ordinary update. It can also force replacement when no change would otherwise be planned."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "65e0490ff8021be0282f0746926417c8df8485611f87caccc8ec7afe5a225564",
+        "reviewer": "independent-g3-review",
+        "reason": "A requested replacement overrides an ordinary update. No conflict error, standalone state removal or preservation of the update is specified.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/plan": "0adcb02e909809d8f5112379564600bb65c0aa76194415ec3709ea10c4039fb3"
+      }
+    },
+    "TFA-WFL-037": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/fmt",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform fmt, Usage",
+          "quote": "Optional -diff Displays the diffs of formatting changes. Optional -write=false Prevents the command from overwriting files. This behavior is implied by the -check flag or if the input is from STDIN. Optional -check Checks if the input is formatted. The exit status is 0 if the command's input is properly formatted. Otherwise, the exit status is non-zero, and the command outputs a list of improperly formatted file names.",
+          "claim": "The -recursive flag includes subdirectories. The -check flag prevents writes and returns a nonzero status for formatting errors."
+        },
+        {
+          "url": "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/fmt",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "terraform fmt, Usage",
+          "quote": "-recursive Processes files in subdirectories in addition to the current directory. By default, the command only processes the specified, or current, directory.",
+          "claim": "The -recursive flag includes subdirectories. The -check flag prevents writes and returns a nonzero status for formatting errors."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "907b00d90c938d39bb2e10900157bbbfbac29a0c6df8a8605d69b1382a536e2b",
+        "reviewer": "independent-g3-review",
+        "reason": "Recursive traversal and a nonwriting failure exit need both flags. Diff displays changes and write=false only suppresses writes, while check without recursion skips subdirectories.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/fmt": "0106c28252863b4d37ab55a17871c32ecfbf7aa9bff2c2808183f541296af4f2"
+      }
+    }
+  }
+}

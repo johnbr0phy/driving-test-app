@@ -256,14 +256,14 @@
     "state": "ALL",
     "questionId": "GCPACE-SET-019",
     "category": "gcpaceSetup",
-    "question": "A project has a $500 monthly alerts-only budget, and spend reaches $650. What does the budget do?",
-    "optionA": "Stops all billable services",
-    "optionB": "Unlinks billing from the project",
-    "optionC": "Alerts only; usage goes on",
-    "optionD": "Alerts, then caps spend at $500",
+    "question": "A monthly budget has one 90% threshold rule with the default spend basis. Actual spend is 85% and forecast spend is 95%. What happens?",
+    "optionA": "A forecast alert only",
+    "optionB": "An actual-spend alert only",
+    "optionC": "No alert for this rule",
+    "optionD": "Both types of alerts",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "An alerts-only Cloud Billing budget sends alerts but does not cap usage or stop spending."
+    "explanation": "Threshold rules default to current spend. Actual spend remains below 90%, so the higher forecast alone does not trigger this alert."
   },
   {
     "type": "GCPACE",
@@ -494,14 +494,14 @@
     "state": "ALL",
     "questionId": "GCPACE-SET-036",
     "category": "gcpaceSetup",
-    "question": "Which role can create a new billing account in an organization?",
-    "optionA": "Billing Account Administrator",
-    "optionB": "Project Billing Manager",
-    "optionC": "Billing Account Costs Manager",
-    "optionD": "Billing Account Creator",
+    "question": "Where should a company grant the Billing Account Creator role to let its finance lead open another billing account?",
+    "optionA": "Existing billing account",
+    "optionB": "New project",
+    "optionC": "Parent folder",
+    "optionD": "Organization",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Billing Account Administrator cannot create new billing accounts. Billing Account Creator, granted at the organization, can."
+    "explanation": "The organization is the scope for Billing Account Creator. This role supplies billing.accounts.create there."
   },
   {
     "type": "GCPACE",
@@ -536,14 +536,14 @@
     "state": "ALL",
     "questionId": "GCPACE-SET-039",
     "category": "gcpaceSetup",
-    "question": "A finance lead must change which billing account pays for a project, with no access to its VMs. Which project role fits?",
-    "optionA": "Project Editor",
-    "optionB": "Project Owner",
-    "optionC": "Project Billing Manager",
-    "optionD": "Compute Viewer",
+    "question": "A finance lead has Billing Account User on B. Which additional grant lets the lead link project P to B?",
+    "optionA": "Project Billing Manager on B",
+    "optionB": "Billing Account User on P",
+    "optionC": "Project Billing Manager on P",
+    "optionD": "Billing Account Viewer on B",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Project Billing Manager can link a project to a billing account but gives no rights over the project's resources. Owner and Editor both act on resources."
+    "explanation": "Project Billing Manager provides the project permission to create a billing assignment. Billing Account User supplies the matching permission on the account."
   },
   {
     "type": "GCPACE",
@@ -662,14 +662,14 @@
     "state": "ALL",
     "questionId": "GCPACE-CMP-008",
     "category": "gcpaceCompute",
-    "question": "An unmanaged instance group must autoscale and spread VMs over 3 zones. What should replace it?",
-    "optionA": "Three unmanaged groups, one per zone",
-    "optionB": "Larger unmanaged instance group",
-    "optionC": "Unmanaged group with a template",
-    "optionD": "Regional managed instance group",
+    "question": "A Compute Engine regional managed instance group must use three specific zones. Where are those zones listed?",
+    "optionA": "Group update policy",
+    "optionB": "Autoscaling policy",
+    "optionC": "Autohealing policy",
+    "optionD": "Group distribution policy",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Unmanaged instance groups do not support autoscaling or spreading VMs over several zones. A managed instance group does."
+    "explanation": "The distribution policy lists the zones where a regional managed instance group creates and manages VMs."
   },
   {
     "type": "GCPACE",
@@ -998,14 +998,14 @@
     "state": "ALL",
     "questionId": "GCPACE-CMP-032",
     "category": "gcpaceCompute",
-    "question": "A GKE Standard cluster runs out of node capacity. Cluster autoscaler and node auto-provisioning are off. What adds nodes?",
-    "optionA": "GKE adds them as needed",
-    "optionB": "Pending Pods trigger new nodes",
-    "optionC": "Autopilot takes over the pool",
-    "optionD": "Admin resizing a node pool",
+    "question": "A single-zone GKE Standard node pool has four nodes and autoscaling is off. What nodeCount does setSize need for two more nodes?",
+    "optionA": "2",
+    "optionB": "4",
+    "optionC": "8",
+    "optionD": "6",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "In a GKE Standard cluster, new nodes are added by hand unless cluster autoscaler or node auto-provisioning is turned on."
+    "explanation": "The API takes the desired size of the pool. Adding two nodes to four requires a target of 6."
   },
   {
     "type": "GCPACE",
@@ -1404,14 +1404,14 @@
     "state": "ALL",
     "questionId": "GCPACE-DAT-017",
     "category": "gcpaceStorage",
-    "question": "A bucket has a 30-day retention policy. An object is replaced on day 20. When can the new object be deleted?",
+    "question": "An object uploaded on day 0 has an event-based hold until day 20. When does its 30-day bucket retention period expire?",
     "optionA": "On day 50",
     "optionB": "On day 30",
     "optionC": "On day 40",
-    "optionD": "Right away",
+    "optionD": "On day 20",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Replacing an object in a bucket with a retention policy restarts that object's age for the retention period, so the new object must wait 30 days from day 20, until day 50."
+    "explanation": "Retention starts when the event-based hold is released. The 30 days run from day 20 through to the same time on day 50."
   },
   {
     "type": "GCPACE",
@@ -1950,14 +1950,14 @@
     "state": "ALL",
     "questionId": "GCPACE-OPS-008",
     "category": "gcpaceOps",
-    "question": "Logs from 20 projects must be collected in one place. Which of these can a log sink route to?",
+    "question": "A Cloud Logging sink must export entries directly for SQL analysis. Which destination can the sink use?",
     "optionA": "Cloud SQL database",
-    "optionB": "Filestore file share",
-    "optionC": "Firestore collection",
-    "optionD": "Log bucket",
+    "optionB": "Spanner database",
+    "optionC": "AlloyDB cluster",
+    "optionD": "BigQuery dataset",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A log sink can route to a log bucket, a BigQuery dataset, a Cloud Storage bucket, a Pub/Sub topic or another Google Cloud project."
+    "explanation": "A BigQuery dataset is a supported sink destination. The other database services are not direct Cloud Logging export destinations."
   },
   {
     "type": "GCPACE",
@@ -2132,14 +2132,14 @@
     "state": "ALL",
     "questionId": "GCPACE-OPS-021",
     "category": "gcpaceOps",
-    "question": "Which action is recorded in a Data Access audit log?",
-    "optionA": "Downloading an object",
-    "optionB": "Creating a new VM",
-    "optionC": "Autoscaler adding a VM",
-    "optionD": "Changing an IAM policy",
+    "question": "Which Data Access audit log type covers an IAM getIamPolicy call?",
+    "optionA": "ADMIN_READ",
+    "optionB": "DATA_READ",
+    "optionC": "ADMIN_WRITE",
+    "optionD": "DATA_WRITE",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Data Access audit logs record reads of resource configuration or metadata, and calls that create, change or read user-provided data."
+    "explanation": "Reading an IAM policy is an administrative read. DATA_READ covers reads of user data and ADMIN_WRITE covers changes to configuration."
   },
   {
     "type": "GCPACE",
@@ -2622,14 +2622,14 @@
     "state": "ALL",
     "questionId": "GCPACE-IAM-028",
     "category": "gcpaceAccess",
-    "question": "Only two developers may use one service account. Where should their role on it be granted?",
-    "optionA": "On the whole project",
-    "optionB": "On the VPC subnet",
-    "optionC": "On the billing account",
-    "optionD": "On the service account",
+    "question": "An auditor calls getIamPolicy on the deployer service account. Which information does the result provide?",
+    "optionA": "Projects granting roles to deployer",
+    "optionB": "Service accounts deployer may use",
+    "optionC": "Buckets deployer may read",
+    "optionD": "Principals granted roles on deployer",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A service account is both a principal and a resource with its own allow policy, so roles can be granted on the service account itself."
+    "explanation": "The returned policy shows grants on the service account itself. To inspect grants to deployer on another resource, request that resource’s policy."
   },
   {
     "type": "GCPACE",
@@ -2664,14 +2664,14 @@
     "state": "ALL",
     "questionId": "GCPACE-IAM-031",
     "category": "gcpaceAccess",
-    "question": "A developer must impersonate a service account to get short-lived tokens. Which role on the account is needed?",
+    "question": "Service account A delegates to B, which impersonates C. Which role must B have on C for the IAM Credentials delegation chain?",
     "optionA": "Service Account User",
     "optionB": "Service Account Admin",
     "optionC": "Service Account Token Creator",
-    "optionD": "Workload Identity User",
+    "optionD": "Service Account Key Admin",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The Service Account Token Creator role lets a user impersonate a service account and create short-lived credentials for it."
+    "explanation": "Each delegate needs Service Account Token Creator on the next account in the chain. B is the last delegate and needs that role on C."
   },
   {
     "type": "GCPACE",

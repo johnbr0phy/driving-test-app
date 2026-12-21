@@ -628,3 +628,67 @@ The wording edits retain the choices in their published order. The AWS pages bel
 - SAP-T1-055, Amazon Route 53 pricing, https://aws.amazon.com/route53/pricing/, fetched 2026-12-15. Multiple accounts can share the outbound endpoint. An unnecessary inbound endpoint adds billable network interfaces.
 - SAP-T2-059, Savings Plans FAQs, https://aws.amazon.com/savingsplans/faqs/, fetched 2026-12-15. The commitment is hourly spend for one or three years.
 - SAP-D-031, EFS LifecyclePolicy, https://docs.aws.amazon.com/efs/latest/ug/API_LifecyclePolicy.html, fetched 2026-12-15. Both Archive and IA allow a 60-day transition since the last Standard access.
+
+## Question review, 2026-12-21
+
+Consulted the English AWS guides and API references for the individual behaviours below. Use these for feature semantics only. Regional service availability varies.
+
+- SAP-D-002 https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/APIReference/API_StackSetOperationPreferences.html
+
+- SAP-D-002 https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/stacksets-concepts.html
+
+- SAP-D-003 https://docs.amazonaws.cn/en_us/eventbridge/latest/userguide/eb-archive.html
+
+- SAP-D-011, SAP-D-011 https://docs.amazonaws.cn/en_us/eventbridge/latest/userguide/eb-pipes.html
+
+- SAP-D-013 https://docs.amazonaws.cn/en_us/singlesignon/latest/userguide/manage-your-identity-source.html
+
+- SAP-D-018, SAP-D-018 https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/CloudWatch-ServiceLevelObjectives.html
+
+- SAP-D-029 https://docs.amazonaws.cn/en_us/kms/latest/developerguide/keystore-cloudhsm.html
+
+- SAP-D-037 https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/what-is-access-analyzer.html
+
+- SAP-D-040, SAP-D-040 https://docs.amazonaws.cn/en_us/aws-backup/latest/devguide/point-in-time-recovery.html
+
+- SAP-D-040 https://docs.amazonaws.cn/en_us/aws-backup/latest/devguide/plan-options-and-configuration.html
+
+- SAP-D-042, SAP-D-042, SAP-D-042 https://docs.amazonaws.cn/en_us/AmazonECS/latest/developerguide/task-scale-in-protection.html
+
+- SAP-D-043 https://docs.amazonaws.cn/en_us/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues-exactly-once-processing.html
+
+- SAP-D-043 https://docs.amazonaws.cn/en_us/AWSSimpleQueueService/latest/APIReference/API_SendMessage.html
+
+- SAP-D-045, SAP-D-045 https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/reference_policies_condition-keys.html
+
+- SAP-D-050 https://docs.amazonaws.cn/en_us/AmazonECS/latest/developerguide/blue-green-deployment-how-it-works.html
+
+- SAP-T1-017 https://docs.amazonaws.cn/en_us/dms/latest/userguide/CHAP_Task.CDC.html
+
+- SAP-T1-030, SAP-T1-030 https://docs.amazonaws.cn/en_us/AmazonECS/latest/APIReference/API_CapacityProviderStrategyItem.html
+
+- SAP-T1-040 https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/CloudWatch-Unified-Cross-Account.html
+
+- SAP-T1-047, SAP-T1-047, SAP-T1-047 https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/replication.html
+
+- SAP-T1-049, SAP-T1-049 https://docs.amazonaws.cn/en_us/AmazonECR/latest/userguide/pull-through-cache.html
+
+- SAP-T1-050 https://docs.amazonaws.cn/en_us/kms/latest/APIReference/API_EnableKeyRotation.html
+
+- SAP-T1-050 https://docs.amazonaws.cn/en_us/kms/latest/developerguide/rotate-keys.html
+
+- SAP-T1-063, SAP-T1-063 https://docs.amazonaws.cn/en_us/AmazonECS/latest/developerguide/deployment-circuit-breaker.html
+
+- SAP-T1-063 https://docs.amazonaws.cn/en_us/AmazonECS/latest/APIReference/API_DeploymentCircuitBreaker.html
+
+- SAP-T1-072 https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/introduction_attribute-based-access-control.html
+
+- SAP-T2-007 https://docs.amazonaws.cn/en_us/bedrock-agentcore/latest/devguide/gateway.html
+
+- SAP-T2-023, SAP-T2-023 https://docs.amazonaws.cn/en_us/AmazonECR/latest/userguide/image-signing.html
+
+- SAP-T2-053, SAP-T2-053 https://docs.amazonaws.cn/en_us/servicequotas/latest/userguide/automatic-management.html
+
+- SAP-T2-066, SAP-T2-066 https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/object-lock.html
+
+- SAP-T2-073, SAP-T2-073 https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2-auto-pause.html

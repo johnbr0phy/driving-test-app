@@ -355,17 +355,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Database migration with live writes",
-    "stem": "An Oracle database is moving to Aurora PostgreSQL. Another tool has already loaded all rows as of a known point in the source's change log. Only later changes must be applied until a short cutover. Which DMS task fits?",
+    "stem": "A migration team preloaded the target from a consistent export. The source supports CDC from a custom start time and the export timestamp is known. How should it configure DMS for the remaining writes?",
     "options": [
-      "Full load plus CDC",
-      "Full load with views",
-      "CDC only, from a start point",
-      "Full load, then switch"
+      "CDC only from the current timestamp",
+      "Full load plus CDC from the export timestamp",
+      "CDC only from the export timestamp",
+      "Full load plus CDC from the current timestamp"
     ],
     "correct": [
       2
     ],
-    "explanation": "A CDC-only task migrates ongoing changes after the target already holds the data, and it can start from a chosen point in the source's change log. A full load plus CDC task would copy all existing rows again, and a full-load-only task applies no later changes."
+    "explanation": "Start CDC at the point represented by the export. Starting now would skip intervening writes. Repeating the load is unnecessary for the preloaded target."
   },
   {
     "id": "SAP-T1-018",
@@ -628,17 +628,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Fargate Spot strategy",
-    "stem": "ECS queue workers tolerate interruption, but at least two tasks must always run. Which design cuts cost most?",
+    "stem": "A service wants two initial tasks on regular Fargate capacity and every additional task on Fargate Spot when available. Which capacity provider strategy assigns tasks this way?",
     "options": [
-      "Fargate Spot only, refilled on demand",
-      "Fargate base of two, Spot for the rest",
-      "EC2 Capacity Reservation for the tasks",
-      "Fargate tasks with scheduled scaling rules"
+      "Fargate weight 2. Spot base 2, weight 1",
+      "Fargate base 2, weight 0. Spot weight 1",
+      "Fargate base 0, weight 1. Spot weight 2",
+      "Fargate base 2, weight 1. Spot weight 1"
     ],
     "correct": [
       1
     ],
-    "explanation": "A capacity provider strategy can keep a base of tasks on Fargate and weight the rest to Fargate Spot, which gets a two-minute warning before interruption. Interrupted Fargate Spot tasks are not replaced with regular Fargate capacity automatically."
+    "explanation": "The base is placed first. A zero Fargate weight then leaves Spot as the only provider with weight for additional tasks. A positive Fargate weight would keep it in that distribution."
   },
   {
     "id": "SAP-T1-031",
@@ -838,17 +838,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Central monitoring account",
-    "stem": "A central account must view metrics, logs and traces from 200 workload accounts in one Region. What fits best?",
+    "stem": "One operations account must query metrics, logs and traces in linked workload accounts in a single Region. Which CloudWatch feature supports all three?",
     "options": [
-      "Log subscription filter in every account",
-      "Separate dashboards per account",
-      "CloudWatch cross-account observability",
-      "CloudTrail organization trail"
+      "Cross-account log subscriptions",
+      "Cross-account metric dashboards",
+      "Cross-account observability",
+      "Cross-account alarm actions"
     ],
     "correct": [
       2
     ],
-    "explanation": "Cross-account observability links source accounts to a monitoring account through OAM sinks and links, sharing metrics, log groups and X-Ray traces. A subscription streams logs only, and CloudTrail records API activity, not app telemetry."
+    "explanation": "CloudWatch cross-account observability makes metrics, logs and traces available together across linked accounts in a Region. A subscription or dashboard for one signal does not supply that combined scope."
   },
   {
     "id": "SAP-T1-041",
@@ -985,17 +985,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Data sovereignty copy",
-    "stem": "Records must be copied to a second account, but law forbids the data leaving one Region. Which feature fits?",
+    "stem": "Two accounts hold S3 buckets in eu-west-1. New objects in the first must appear automatically in the second. Which S3 replication configuration fits?",
     "options": [
-      "S3 Same-Region Replication",
-      "S3 Cross-Region Replication",
-      "S3 Multi-Region Access Point",
-      "Backup cross-Region copy job"
+      "Live replication with SRR",
+      "Live replication with CRR",
+      "On-demand Batch Replication with SRR",
+      "On-demand Batch Replication with CRR"
     ],
     "correct": [
       0
     ],
-    "explanation": "Same-Region Replication copies objects to buckets in other accounts within the same Region, which AWS lists as a way to meet sovereignty rules that keep data in one country. Cross-Region Replication and cross-Region backup copies move the data to another Region."
+    "explanation": "Both buckets are in one Region, so SRR applies even across accounts. Live replication covers new objects. Batch Replication is for an on-demand operation."
   },
   {
     "id": "SAP-T1-048",
@@ -1027,17 +1027,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Caching upstream images",
-    "stem": "Builds hit Docker Hub pull limits. Images must be cached in ECR and kept fresh with no copy jobs. What fits?",
+    "stem": "Builds should pull Docker Hub images through a private ECR registry. ECR should refresh previously fetched tags as clients continue to pull them. Which configuration supplies this behaviour?",
     "options": [
-      "ECR repository creation template",
-      "ECR pull through cache rule",
-      "ECR replication rule from Docker Hub",
-      "Nightly CodeBuild job to re-push"
+      "Replication rule for the destination registry",
+      "Pull through cache rule for the upstream registry",
+      "Repository creation template for the upstream prefix",
+      "Lifecycle policy for previously pulled tags"
     ],
     "correct": [
       1
     ],
-    "explanation": "A pull through cache rule caches Docker Hub images in a private ECR repository on first pull and checks upstream for a newer tag at least once every 24 hours, using credentials kept in Secrets Manager. ECR replication copies only between ECR private registries, and a creation template only sets defaults for new repositories."
+    "explanation": "A pull through cache checks the upstream tag on subsequent pulls at least once per 24 hours and attempts to update the local image. A repository template sets initial repository configuration."
   },
   {
     "id": "SAP-T1-050",
@@ -1048,17 +1048,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Key rotation period",
-    "stem": "Auditors want new key material every 90 days for a customer managed KMS key, keeping its key ID. What fits?",
+    "stem": "A customer managed symmetric KMS key supports automatic rotation. Policy requires the shortest supported automatic interval with the key identity preserved. Which period should the team specify?",
     "options": [
-      "Alias moved to a new key every 90 days",
-      "Automatic rotation on its default schedule",
-      "Automatic rotation set to 90 days",
-      "On-demand rotation once a year"
+      "365 days",
+      "180 days",
+      "90 days",
+      "60 days"
     ],
     "correct": [
       2
     ],
-    "explanation": "Automatic rotation accepts a custom rotation period, so a 90-day setting creates new key material on that cycle while the key ID stays the same. Without a period the default is 365 days, and moving an alias to a new key changes the key ID behind the alias."
+    "explanation": "The minimum RotationPeriodInDays is 90. The default is 365 days. Rotating the material does not replace the KMS key."
   },
   {
     "id": "SAP-T1-051",
@@ -1321,17 +1321,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Automatic deployment rollback",
-    "stem": "An ECS rolling update must revert on its own when new tasks keep failing health checks. What should be enabled?",
+    "stem": "An ECS rolling deployment fails its health checks repeatedly. A previous deployment reached COMPLETED. With no alarms configured, which pair of deployment circuit breaker flags lets the service recover at the failure threshold?",
     "options": [
-      "Circuit breaker with rollback on",
-      "Blue/green with a manual approval",
-      "Task placement constraints",
-      "Service auto scaling target tracking"
+      "Enable true, rollback true",
+      "Enable false, rollback false",
+      "Enable false, rollback true",
+      "Enable true, rollback false"
     ],
     "correct": [
       0
     ],
-    "explanation": "The ECS deployment circuit breaker counts tasks that fail to reach RUNNING or fail health checks, and with rollback on it returns to the last COMPLETED deployment. Placement constraints and scaling do not judge deployment health."
+    "explanation": "The circuit breaker evaluates task health and marks the failed deployment. With rollback enabled, ECS returns to the latest completed deployment."
   },
   {
     "id": "SAP-T1-064",
@@ -1525,19 +1525,19 @@
     "format": "multi",
     "skill": "Tag-based access at scale",
     "select": 2,
-    "stem": "Dozens of project teams share accounts. Access should follow project tags so new projects need no policy edits. Which two steps fit? (Choose two.)",
+    "stem": "A company wants the same IAM policy to serve each new project. A role should reach only resources belonging to its own project. Which two steps implement attribute-based access control? (Choose two.)",
     "options": [
-      "Create an IAM group per project",
-      "Write one policy for each project",
-      "Match PrincipalTag to ResourceTag",
-      "Tag each role with its project",
-      "List resource ARNs in each policy"
+      "Require only the presence of the resource attribute",
+      "Give all roles the same fixed project value",
+      "Require matching project values in the policy",
+      "Assign a project attribute to roles and resources",
+      "Set a separate project constant in each team policy"
     ],
     "correct": [
       2,
       3
     ],
-    "explanation": "ABAC tags principals and resources and uses one policy that allows actions when aws:PrincipalTag matches aws:ResourceTag, so new projects and resources need no policy changes. Per-project policies, groups and ARN lists are the role-based pattern that must be edited as projects grow."
+    "explanation": "ABAC can compare the role and resource project tags in a common policy. Requiring a tag to exist does not compare its value, and a fixed value cannot distinguish projects."
   },
   {
     "id": "SAP-T1-073",
@@ -1749,17 +1749,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "AgentCore tool discovery",
-    "stem": "An agent reaches thousands of tools through one gateway, and listing them all bloats prompts. Which feature helps?",
+    "stem": "An AgentCore application has a large catalog of APIs. It needs a short list relevant to the current task even when the user does not know an API name. Which Gateway capability should it use?",
     "options": [
-      "Runtime microVM session isolation",
-      "Memory long-term extraction rules",
-      "Gateway semantic tool selection",
-      "Code Interpreter sandbox for tools"
+      "Outbound authentication",
+      "Tool name prefix matching",
+      "Semantic Tool Selection",
+      "Target schema conversion"
     ],
     "correct": [
       2
     ],
-    "explanation": "AgentCore Gateway lets agents search its tools by context and pick the relevant ones, so prompts stay small even with thousands of tools. Memory, session isolation and Code Interpreter solve state, separation and code execution, not tool choice."
+    "explanation": "Semantic Tool Selection searches the available tools by context. A prefix depends on naming, and authentication and schema conversion do not rank tools by relevance."
   },
   {
     "id": "SAP-T2-008",
@@ -2088,17 +2088,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Signing container images",
-    "stem": "Images pushed to a private registry must be signed automatically, with no extra build step. What fits?",
+    "stem": "A team has configured ECR managed signing with Signer. At what point is a signature generated for an image?",
     "options": [
-      "Notation CLI in each build job",
-      "Tag immutability on the repo",
-      "Enhanced image scanning on every push",
-      "Managed signing with AWS Signer"
+      "When the image is first pulled",
+      "When a tag is made immutable",
+      "When the vulnerability scan completes",
+      "When the image is pushed"
     ],
     "correct": [
       3
     ],
-    "explanation": "ECR managed signing uses AWS Signer to sign images automatically on push, and AWS recommends it. The Notation CLI with the Signer plugin is the manual route, run before push in each build."
+    "explanation": "Managed signing generates a signature when an image is pushed. Client signing requires a separate operation. Scanning and tag settings do not create signatures."
   },
   {
     "id": "SAP-T2-024",
@@ -2718,17 +2718,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Quotas for new accounts",
-    "stem": "As each account nears a supported limit in Service Quotas, how can it request an increase automatically without custom code?",
+    "stem": "A supported quota is in Notify and Auto-Adjust mode. Which outcome can occur when its threshold is crossed?",
     "options": [
-      "EventBridge rule invoking a quota script",
-      "Automatic Management, Notify and Auto-Adjust",
-      "CloudWatch usage alarms deployed via StackSets",
-      "Organization-wide quota request template"
+      "The quota increases after a required manual confirmation",
+      "An increase request can be declined without a support case",
+      "The quota increases before a request is evaluated",
+      "An increase request goes to a support agent for review"
     ],
     "correct": [
       1
     ],
-    "explanation": "Service Quotas Automatic Management watches usage against supported quotas and, in Notify and Auto-Adjust mode, requests the increase on your behalf. A quota request template asks for set values when the organization creates an account, so it does nothing for existing accounts. Alarms only tell someone, and a script is code to maintain."
+    "explanation": "Automatic Management can submit an increase request for automated processing without a support case. Eligibility does not guarantee approval."
   },
   {
     "id": "SAP-T2-054",
@@ -2991,17 +2991,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Hold with unknown end date",
-    "stem": "Audit logs in S3 must stay immutable until an investigation ends, then be deletable at once. Nobody knows the end date. What fits?",
+    "stem": "A team must protect an S3 object version for the duration of an investigation. An authorized person must be able to end the protection directly, with no retain-until date set at any stage. Which Object Lock setting fits?",
     "options": [
-      "Object Lock legal hold",
-      "Governance mode, fixed retention date",
-      "Lifecycle rule to Deep Archive",
-      "Compliance mode, fixed retention date"
+      "A legal hold on the version",
+      "Fixed retention in compliance mode",
+      "An event hold with a release duration",
+      "Fixed retention in governance mode"
     ],
     "correct": [
       0
     ],
-    "explanation": "A legal hold protects an object version with no expiry until an authorized user removes it, which AWS suggests when the duration is unknown. A fixed retention date has to be chosen up front, so it may end too early or, in compliance mode, keep the logs locked after the case closes."
+    "explanation": "A legal hold has no expiration date and stays on the version until removed. Fixed retention specifies a date. Releasing an event hold sets a retain-until date."
   },
   {
     "id": "SAP-T2-067",
@@ -3155,17 +3155,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Idle dev database",
-    "stem": "A dev Aurora database is idle on nights and weekends. Which option stops compute charges while idle?",
+    "stem": "An eligible Aurora Serverless writer has fully auto-paused. Which of its storage and instance capacity charges continue?",
     "options": [
-      "Reserved DB instance for 1 year",
-      "I/O-Optimized setting on the cluster",
-      "Serverless with auto-pause at 0 ACU",
-      "Larger provisioned writer node"
+      "Both instance capacity and storage",
+      "Neither instance capacity nor storage",
+      "Storage only",
+      "Instance capacity only"
     ],
     "correct": [
       2
     ],
-    "explanation": "Aurora Serverless v2 can scale to 0 ACUs and pause when there are no connections, which suits dev and test databases. I/O-Optimized removes I/O charges but still bills the instances."
+    "explanation": "A zero minimum permits auto-pause on supported versions. Instance capacity charges stop while paused. Storage can still incur charges."
   },
   {
     "id": "SAP-T2-074",
@@ -3247,17 +3247,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "StackSets rollout safety",
-    "stem": "A StackSets rollout must stop in a Region once more than one account fails. Which setting controls this?",
+    "stem": "A StackSets operation should continue after one unsuccessful account in a Region but stop at the second. Which operation preference sets this threshold?",
     "options": [
-      "Maximum concurrent accounts",
-      "Region concurrency",
-      "Failure tolerance",
-      "Retain stacks option"
+      "MaxConcurrentCount = 1",
+      "FailureToleranceCount = 2",
+      "FailureToleranceCount = 1",
+      "MaxConcurrentCount = 2"
     ],
     "correct": [
       2
     ],
-    "explanation": "Failure tolerance sets how many account failures per Region StackSets allows before it stops the operation. Maximum concurrent accounts sets how many deploy at once."
+    "explanation": "The tolerance counts unsuccessful accounts allowed per Region. A tolerance of one permits the first failure. Concurrency controls how many accounts run in parallel."
   },
   {
     "id": "SAP-D-003",
@@ -3268,17 +3268,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Event replay",
-    "stem": "During a replay from an EventBridge archive, a billing rule must skip the replayed events. How can its pattern exclude them?",
+    "stem": "A billing rule should process a live EventBridge event but skip the same event when it is sent again from an archive. Which pattern condition achieves this?",
     "options": [
-      "Require that replay-name does not exist",
-      "Match only on the original source field",
-      "Match only on the original detail-type field",
-      "Add the account field with the bus owner"
+      "Require replay-name to be absent",
+      "Require replay-name to be present",
+      "Require archive-name to be absent",
+      "Require archive-name to be present"
     ],
     "correct": [
       0
     ],
-    "explanation": "EventBridge adds a replay-name field to events replayed from an archive, so a rule pattern requiring that field to be absent ignores replays. The source, detail-type and account fields describe the event itself, so they do not tell a replayed event from its original."
+    "explanation": "EventBridge adds replay-name when it replays an event. An existence test set to false on that field keeps the live events."
   },
   {
     "id": "SAP-D-004",
@@ -3442,17 +3442,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "EventBridge Pipes",
-    "stem": "With little code, SQS messages must be filtered, enriched by an API call, and sent to Step Functions. What fits?",
+    "stem": "An SQS order must acquire a delivery address from an HTTP API before a Step Functions workflow receives it. Which managed route performs this lookup without a worker?",
     "options": [
-      "EventBridge Pipes with enrichment",
-      "SNS topic with a filter policy",
-      "Lambda event source mapping",
-      "EventBridge bus with several rules"
+      "EventBridge Pipe with an API destination as enrichment",
+      "EventBridge Pipe with the HTTP URL in its input template",
+      "EventBridge Pipe with the address lookup in its filter",
+      "EventBridge Pipe with an API destination as its target"
     ],
     "correct": [
       0
     ],
-    "explanation": "Pipes connect one source to one target with optional filtering and an enrichment step, such as an API destination, before delivery. Event buses suit many-to-many routing rather than this point-to-point flow, and a Lambda mapping needs custom code for each step."
+    "explanation": "Use the queue as the source, the API destination as enrichment and the state machine as the target. A filter selects events. The lookup must return data before delivery to the target."
   },
   {
     "id": "SAP-D-012",
@@ -3484,17 +3484,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Existing directory as source",
-    "stem": "Staff sign in with an on-premises Active Directory. IAM Identity Center must use the same users and groups. What fits?",
+    "stem": "An enterprise keeps staff and group memberships on premises in Microsoft Active Directory. Which IAM Identity Center configuration connects that directory directly without adding an identity provider or migrating users?",
     "options": [
-      "Simple AD as the identity source",
-      "Existing AD as identity source",
-      "Copy users into Identity Center",
-      "IAM SAML provider in each account"
+      "A new external SAML provider as the identity source",
+      "Active Directory as the identity source",
+      "Identity Center directory as the identity source",
+      "A new AWS Managed Microsoft AD as the workforce directory"
     ],
     "correct": [
       1
     ],
-    "explanation": "IAM Identity Center can use an on-premises or AWS managed Active Directory as its single identity source. Simple AD is not supported as a source, and copying users creates a second directory to keep in sync."
+    "explanation": "Choose the Active Directory identity source to connect the existing directory. The built-in store, a new provider or a replacement directory would change the stated authority."
   },
   {
     "id": "SAP-D-014",
@@ -3589,17 +3589,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "SLO counting",
-    "stem": "An SLO must count good requests against total requests rather than good time periods. Which SLO type fits?",
+    "stem": "Two days have equal call totals and equally many unhealthy minutes. The day with more failed calls should have lower attainment. Which SLO calculation fits?",
     "options": [
-      "Burn rate SLO",
-      "Period-based SLO",
-      "Calendar-interval SLO",
-      "Request-based SLO"
+      "Healthy periods divided by total calls",
+      "Healthy periods divided by total periods",
+      "Successful calls divided by healthy periods",
+      "Successful calls divided by total calls"
     ],
     "correct": [
       3
     ],
-    "explanation": "Request-based SLOs in Application Signals measure good requests over total requests. Period-based SLOs measure good periods over total periods; calendar or rolling is the interval, not the counting method."
+    "explanation": "Request-based attainment weights individual calls. Period-based attainment counts good intervals, so two equally long groups of bad intervals can count the same despite different volumes."
   },
   {
     "id": "SAP-D-019",
@@ -3820,17 +3820,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Own HSMs with service integration",
-    "stem": "Policy requires key material in HSMs the company controls, yet S3 and EBS must keep their native KMS integration. What fits?",
+    "stem": "KMS must create non-exportable key material in a dedicated AWS-hosted hardware cluster the team owns and manages. Which design provides that custody model?",
     "options": [
-      "Multi-Region keys in two Regions",
-      "Standalone CloudHSM with the SDK",
-      "KMS keys in a CloudHSM key store",
-      "KMS key with imported material"
+      "Standard key store with multi-Region keys",
+      "External key store with an off-site proxy",
+      "CloudHSM custom key store",
+      "Standard key store with imported material"
     ],
     "correct": [
       2
     ],
-    "explanation": "An AWS CloudHSM key store generates and keeps KMS key material in a CloudHSM cluster you own, and those KMS keys still work with services that support customer managed keys. Keys kept only in a standalone cluster are used through the CloudHSM SDKs, outside the KMS integration that S3 and EBS rely on."
+    "explanation": "In a CloudHSM custom key store, KMS creates non-extractable material in the customer-managed CloudHSM cluster. The required location is what distinguishes this store."
   },
   {
     "id": "SAP-D-030",
@@ -3988,17 +3988,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Find unused permissions",
-    "stem": "Security wants an ongoing list of roles and permissions that nobody uses across every account in the organization. What fits?",
+    "stem": "An organization wants recurring findings for dormant IAM roles and for permissions that active roles have never exercised during the chosen review window. Which analyzer should it create?",
     "options": [
-      "Unused access analyzer for the org",
-      "IAM credential report per account",
-      "CloudTrail Lake queries in each account",
-      "Access Analyzer external access scan"
+      "Organization unused access analyzer",
+      "Account external access analyzer",
+      "Organization internal access analyzer",
+      "Organization external access analyzer"
     ],
     "correct": [
       0
     ],
-    "explanation": "An IAM Access Analyzer unused access analyzer continuously monitors roles and users across the organization and reports unused roles, keys, passwords, services and actions. An external access analyzer reports resources shared outside the zone of trust instead."
+    "explanation": "An organization unused access analyzer monitors roles and users for inactivity. It also reports unused services and actions for active identities. The target is past use across accounts."
   },
   {
     "id": "SAP-D-038",
@@ -4051,17 +4051,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Mixed backup retention",
-    "stem": "One AWS Organizations policy covers RDS in 80 accounts. Staff must restore to any second in the past 30 days and any month end in the past seven years. Which backup rules work?",
+    "stem": "RDS recovery needs one-second precision across a 30-day restorable window and a monthly restore point for seven years. Which AWS Backup plan meets both objectives?",
     "options": [
-      "Hourly for 35 days, monthly snapshots for seven years",
-      "Hourly for seven years, monthly snapshots for 35 days",
-      "Continuous for 35 days, monthly snapshots for seven years",
-      "Continuous for seven years, monthly snapshots for 35 days"
+      "30 days of continuous backups and seven years of annual snapshots",
+      "30 days of daily snapshots and seven years of continuous backups",
+      "30 days of continuous backups and seven years of monthly snapshots",
+      "30 days of hourly snapshots and seven years of monthly snapshots"
     ],
     "correct": [
       2
     ],
-    "explanation": "AWS Backup continuous backups restore to within one second but go back at most 35 days, while snapshot backups can be kept for many years, so AWS recommends using both kinds of rule. Hourly snapshots can return only to the moment each was taken."
+    "explanation": "Continuous backups support one-second precision for up to 35 days. Monthly snapshots provide the longer retention. Hourly snapshots miss intervening seconds and annual copies miss months."
   },
   {
     "id": "SAP-D-041",
@@ -4093,17 +4093,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Long jobs on ECS",
-    "stem": "Fargate tasks run three-hour jobs. How can an ECS service let busy tasks finish during scale-in and deployments while removing idle tasks automatically?",
+    "stem": "Each ECS worker processes a 90-minute job from a queue. The service should shed idle capacity during scaling or deployments without interrupting active jobs. What should the worker do?",
     "options": [
-      "Enable scale-in protection on busy tasks",
-      "Set minimum healthy percent to 100",
-      "Disable scale-in on the target tracking policy",
-      "Set each container's stop timeout to the maximum"
+      "Set task protection at job start and clear it at completion",
+      "Set a new service minimum for the duration of every job",
+      "Suspend service scaling at job start and resume it at completion",
+      "Set task protection at job completion and clear it on receipt"
     ],
     "correct": [
       0
     ],
-    "explanation": "A task can turn on its own scale-in protection when it takes a job and clear it afterward, which blocks termination by service auto scaling and by deployments while idle tasks stay removable. The Fargate stop timeout allows minutes, not hours. Turning off scale-in keeps idle tasks and does not cover releases, and minimum healthy percent protects the number of running tasks, not a particular busy one."
+    "explanation": "Task scale-in protection can cover a worker during its job and be removed when processing finishes. It operates per task for both service scaling and deployments. Service-wide limits do not distinguish workers."
   },
   {
     "id": "SAP-D-043",
@@ -4115,19 +4115,19 @@
     "format": "multi",
     "skill": "FIFO deduplication",
     "select": 2,
-    "stem": "A producer may retry SendMessage to an SQS FIFO queue after timeouts. Which two prevent duplicate messages? (Choose two.)",
+    "stem": "An SQS FIFO producer retries the same message body within five minutes after a timeout. Which two are alternative ways to keep the retry from adding a second message? (Choose two.)",
     "options": [
-      "Raise the queue visibility timeout",
-      "Turn on content-based deduplication",
-      "Turn on long polling for receives",
-      "Send a deduplication ID per message",
-      "Use the same message group ID"
+      "Reuse the original MessageGroupId alone",
+      "Enable content-based deduplication",
+      "Set the visibility timeout to five minutes",
+      "Reuse the original MessageDeduplicationId",
+      "Generate a new MessageDeduplicationId"
     ],
     "correct": [
       1,
       3
     ],
-    "explanation": "FIFO queues drop retries sent within the deduplication interval if they carry the same deduplication ID, either supplied by the producer or generated from a hash of the body by content-based deduplication. Group IDs control order, not duplicates."
+    "explanation": "SQS can identify the retry from the same explicit deduplication ID or, when content-based deduplication is enabled without an explicit ID, from the unchanged body. These alternatives apply within the five-minute window."
   },
   {
     "id": "SAP-D-044",
@@ -4163,19 +4163,19 @@
     "format": "multi",
     "skill": "Data perimeter controls",
     "select": 2,
-    "stem": "Only identities in the organization may use company buckets, and company identities may write only to org-owned buckets. Which two controls fit? (Choose two.)",
+    "stem": "An S3 policy must check the organization of the caller. An identity policy must separately check the organization of the owner of the requested resource. Which two condition keys belong in those checks? (Choose two.)",
     "options": [
-      "aws:PrincipalOrgID in bucket policies",
-      "aws:ResourceOrgID in identity policies",
-      "aws:SourceIp in bucket policies",
-      "aws:MultiFactorAuthPresent on roles",
-      "aws:RequestedRegion in an SCP"
+      "aws:PrincipalOrgID in the bucket policy",
+      "aws:ResourceOrgID in the identity policy",
+      "aws:ResourceOrgID in the bucket policy",
+      "aws:SourceOrgID for a direct user request",
+      "aws:PrincipalOrgID in the identity policy"
     ],
     "correct": [
       0,
       1
     ],
-    "explanation": "aws:PrincipalOrgID in a resource policy admits only principals from your organization, and aws:ResourceOrgID in an identity policy lets your principals act only on resources owned by your organization. Source IP and Region conditions limit where requests come from or go, not whose identities and resources are involved."
+    "explanation": "PrincipalOrgID identifies the organization of the requesting principal. ResourceOrgID identifies the organization that owns the requested resource. Swapping them tests the wrong participant."
   },
   {
     "id": "SAP-D-046",
@@ -4277,18 +4277,18 @@
     "format": "multi",
     "skill": "ECS release with fast return",
     "select": 2,
-    "stem": "Engineers must test an ECS release in production before switching all users at once. For an hour afterward, alarms must restore the old version without starting tasks. How? (Choose two.)",
+    "stem": "An ECS blue/green rollout must validate the new revision before users see it and keep the old revision available during post-switch monitoring. Which two settings meet those goals? (Choose two.)",
     "options": [
-      "One-hour bake time with rollback alarms",
-      "Alarms that redeploy the old task definition",
-      "Rolling updates with circuit breaker rollback",
-      "Blue/green with test traffic and a pause hook",
-      "Canary rollout to a small share of users"
+      "Monitor alarms during bake time before terminating blue",
+      "Validate green after the production shift completes",
+      "Send test traffic to blue while production moves to green",
+      "Send test traffic to green while production stays on blue",
+      "Terminate blue at the start of bake time"
     ],
     "correct": [
       0,
       3
     ],
-    "explanation": "With ECS blue/green, test traffic reaches the new revision while customers stay on the old one, and a pause hook holds the deployment until the engineers continue it. During the bake time after the shift both revisions keep running, so an alarm can send customers back to tasks that are already up. A canary release moves a small share of customers first rather than all together, a rolling release replaces tasks gradually, and redeploying the old task definition means waiting for tasks."
+    "explanation": "Test traffic reaches green while blue still serves users. During bake time alarms can trigger rollback. The completion phase can terminate or retain blue, depending on configuration."
   }
 ]

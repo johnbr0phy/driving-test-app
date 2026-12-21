@@ -578,14 +578,14 @@
     "state": "ALL",
     "questionId": "FLPER-CAS-022",
     "category": "flpCasualty",
-    "question": "A person has no car but often drives cars belonging to friends. Which endorsement gives this person liability coverage?",
+    "question": "A city resident drives only rented or borrowed cars. Which Personal Auto Policy endorsement fits the driver's liability needs?",
     "optionA": "Joint ownership",
     "optionB": "Named non-owner",
-    "optionC": "Miscellaneous type vehicle",
-    "optionD": "Loan/lease coverage",
+    "optionC": "Auto loan/lease coverage",
+    "optionD": "Miscellaneous type vehicle",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A named non-owner endorsement gives liability, medical payments and uninsured motorists coverage to a driver who owns no car."
+    "explanation": "The named non-owner endorsement provides Parts A, B and C for drivers who use borrowed or rented cars and have no vehicle of their own. Part A covers liability."
   },
   {
     "type": "FLPERSONAL",
@@ -732,14 +732,14 @@
     "state": "ALL",
     "questionId": "FLPER-CON-005",
     "category": "flpConcepts",
-    "question": "Dana sells her Florida house but keeps her policy. The house burns a month later. Under the insurable interest law, why can she not collect?",
-    "optionA": "She had no interest in it when it burned",
-    "optionB": "She had no interest in it when she bought the policy",
-    "optionC": "She sold it for more than its insured value",
-    "optionD": "She had not asked the buyer to keep the policy",
+    "question": "For a Florida property insurance claim, when must the claimant have an insurable interest?",
+    "optionA": "When the loss occurs",
+    "optionB": "When the application is signed",
+    "optionC": "When the premium is paid",
+    "optionD": "When the claim is filed",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Florida property insurance can be enforced only for someone who has an insurable interest at the time of the loss. Dana's interest ended with the sale."
+    "explanation": "Enforcement of property coverage requires an insurable interest at the time of loss. An earlier interest alone is insufficient."
   },
   {
     "type": "FLPERSONAL",
@@ -1404,14 +1404,14 @@
     "state": "ALL",
     "questionId": "FLPER-CON-053",
     "category": "flpConcepts",
-    "question": "An insurer uses a consumer report. Which decision based on it is an adverse action under the Fair Credit Reporting Act?",
-    "optionA": "Accepting the applicant at a raised charge",
-    "optionB": "Renewing the policy at the same charge",
-    "optionC": "Ordering a second report from another agency",
-    "optionD": "Asking the applicant to explain an entry",
+    "question": "Which underwriting decision on an insurance application counts as an adverse action under the Fair Credit Reporting Act?",
+    "optionA": "Offering coverage at a higher premium",
+    "optionB": "Requiring an additional credit reference",
+    "optionC": "Requesting a second property inspection",
+    "optionD": "Delaying the quote to check a late payment",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Raising an insurance charge because of a consumer report is an adverse action under the Act, just as a denial is."
+    "explanation": "An increase in the charge for insurance qualifies even if the insurer offers coverage. Further checks alone do not raise the price or change coverage."
   },
   {
     "type": "FLPERSONAL",
@@ -2146,14 +2146,14 @@
     "state": "ALL",
     "questionId": "FLPER-COM-002",
     "category": "flpCommonLaw",
-    "question": "A Florida insurer wants to change its homeowners rates. Which agency handles this?",
+    "question": "Which Florida office handles both policy forms and the solvency of homeowners insurers?",
     "optionA": "Department of Financial Services",
     "optionB": "Office of Insurance Regulation",
-    "optionC": "Department of Commerce",
+    "optionC": "Office of Financial Regulation",
     "optionD": "Division of Consumer Services",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The Office of Insurance Regulation handles insurers' rates, forms and solvency. The Department of Financial Services licenses agents."
+    "explanation": "Florida assigns insurer solvency and policy forms to the Office of Insurance Regulation. That office also handles insurer rates."
   },
   {
     "type": "FLPERSONAL",
@@ -2202,14 +2202,14 @@
     "state": "ALL",
     "questionId": "FLPER-COM-006",
     "category": "flpCommonLaw",
-    "question": "What does an authorized insurer in Florida hold?",
+    "question": "What document must a Florida insurer hold to transact business as an admitted carrier?",
     "optionA": "A general lines agency license",
     "optionB": "A certificate of authority",
     "optionC": "A surplus lines permit",
-    "optionD": "A guaranty association charter",
+    "optionD": "An insurance agent appointment",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "An authorized insurer holds a certificate of authority issued by the Office of Insurance Regulation."
+    "explanation": "A current certificate of authority from the Office of Insurance Regulation permits the insurer to transact insurance in Florida."
   },
   {
     "type": "FLPERSONAL",
@@ -2454,14 +2454,14 @@
     "state": "ALL",
     "questionId": "FLPER-COM-024",
     "category": "flpCommonLaw",
-    "question": "A Florida insurer is found insolvent on June 1, and a policy stays in force. Which loss date is early enough for guaranty association coverage?",
-    "optionA": "July 20",
-    "optionB": "August 20",
-    "optionC": "September 20",
-    "optionD": "June 20",
+    "question": "A Florida homeowners insurer becomes insolvent. If the policy continues unchanged, how long after that determination can a new loss fall within the guaranty period?",
+    "optionA": "15 days",
+    "optionB": "45 days",
+    "optionC": "60 days",
+    "optionD": "30 days",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The association covers losses that occur within 30 days after the insurer is found insolvent, if the policy has not ended sooner."
+    "explanation": "The general window for a covered claim is 30 days after the insolvency determination. Earlier expiration, replacement or cancellation can shorten it."
   },
   {
     "type": "FLPERSONAL",

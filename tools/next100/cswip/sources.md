@@ -196,3 +196,16 @@ the gap and two spare, each read that day from pages already on this list:
 - Comparison of BS EN 287-1 with ISO 9606-1 (130), address above: solid wire qualifies cored and
   the reverse for 135/138; 138 is metal-cored wire, nothing is said of flux-cored wire (F153 narrowed
   to solid and metal-cored wire).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- TWI Job Knowledge 42, Porosity, read 2026-12-21. https://www.twi-global.com/technical-knowledge/job-knowledge/defects-imperfections-in-welds-porosity-042
+  CSWIP-DEF-028
+
+- TWI Job Knowledge 45, Hydrogen cracks in steels, read 2026-12-21. https://www.twi-global.com/technical-knowledge/job-knowledge/defects-hydrogen-cracks-in-steels-identification-045
+  CSWIP-MAT-001
+
+- TWI Job Knowledge 130, Welder qualification comparison, read 2026-12-21. https://www.twi-global.com/technical-knowledge/job-knowledge/a-comparison-of-bs-en-287-part-12011-with-bs-en-iso-9606-part-1-130
+  CSWIP-WPQ-013

@@ -1,0 +1,413 @@
+{
+  "bank": "data/rnc-ob-inpatient-obstetric-nursing-questions.json",
+  "sources": "tools/next100/rncob/sources.md",
+  "items": {
+    "RNCOB-ANT-003": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://medlineplus.gov/ency/article/003921.htm",
+          "edition": "MedlinePlus Amniocentesis",
+          "locator": "How to prepare",
+          "quote": "Before the test, blood may be taken to find out your blood type and Rh factor. You may get a shot of medicine called Rho(D) Immune Globulin (RhoGAM and other brands) if you are Rh negative.",
+          "claim": "MedlinePlus identifies the pregnant patient's negative Rh type as the reason this may be offered."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2692487d881a573dae098e0376a8528a74be106928d969b671dba90c08f60ded",
+        "reviewer": "independent-source-reader",
+        "reason": "MedlinePlus bases the offer around amniocentesis on a negative Rh result in the pregnant patient. A positive maternal result or either paternal result alone fails that criterion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003921.htm": "0e5c2545de4c92d93ab9d09fc1b7180e6369399b122212f5163a81632997b1f2"
+      }
+    },
+    "RNCOB-ANT-006": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng229/chapter/recommendations",
+          "edition": "NICE NG229 recommendations",
+          "locator": "1.2.10",
+          "quote": "Once the woman has signs of, or is in confirmed second stage of labour: perform intermittent auscultation immediately after a palpated contraction for at least 1 minute, repeated at least once every 5 minutes and record it as a single rate palpate the woman's pulse simultaneously to differentiate between the maternal and fetal heart rates",
+          "claim": "The simultaneous check helps distinguish the maternal pulse from the fetal heart rate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e94d621540001503e929ed0c2585e51f15181f6169dcaf2db4a15a6344057d64",
+        "reviewer": "independent-source-reader",
+        "reason": "NG229 1.2.10 pairs simultaneous palpation with listening to distinguish maternal from fetal beats. It does not prescribe an exertion adjustment, variability calculation or maternal deficit test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nice.org.uk/guidance/ng229/chapter/recommendations": "7f48a24f52b98b83f79b390ff8a7922f275bee1f3dda9d7480c7ba640637df24"
+      }
+    },
+    "RNCOB-COM-005": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://medlineplus.gov/ency/article/001395.htm",
+          "edition": "MedlinePlus Brachial plexus injury in newborns",
+          "locator": "Causes",
+          "quote": "There are different forms of NBPP. The type depends on the amount of arm paralysis: Brachial plexus palsy most often affects only the upper arm. It is also called Duchenne-Erb or Erb-Duchenne paralysis. Klumpke paralysis affects the lower arm and hand. This is less common. The following factors increase the risk of NBPP: Breech delivery Maternal obesity Larger-than-average newborn (such as an infant of a diabetic mother) Difficulty delivering the baby's shoulder after the head has already come out (called shoulder dystocia)",
+          "claim": "Erb palsy affects the upper arm. Klumpke palsy affects the lower arm and hand. Shoulder dystocia is a risk factor for neonatal brachial plexus palsy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f646e0f9ec1fbc8a9eaef8ce22f73caf95313dd63f31c841a03c4ae989fe88d7",
+        "reviewer": "independent-source-reader",
+        "reason": "MedlinePlus ties shoulder dystocia to plexus injury and describes the upper-arm pattern of Erb palsy. Klumpke involves the lower arm and hand, while isolated median or ulnar injuries would primarily affect distal function.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://medlineplus.gov/ency/article/001395.htm": "11625df2611b569202b6f2d0bc48ecb12d3a7a3692816041fe1c93ae41378662"
+      }
+    },
+    "RNCOB-COM-006": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/shoulder-dystocia-green-top-guideline-no-42/",
+          "edition": "RCOG Shoulder Dystocia, Green-top Guideline 42",
+          "locator": "Summary",
+          "quote": "Maternal morbidity is increased, particularly postpartum haemorrhage (11%) and obstetric anal sphincter injury (3.8%)",
+          "claim": "The summary reports postpartum hemorrhage in 11% of cases and obstetric anal sphincter injury in 3.8%."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "25f07effd3f4f9c9c846dbdf5a1bea744da1e5b6bf936b71c1b187840ae2d587",
+        "reviewer": "independent-source-reader",
+        "reason": "RCOG 42 assigns 11% to postpartum hemorrhage and 3.8% to sphincter injury. Neither retained placenta nor endometritis receives the 11% figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/shoulder-dystocia-green-top-guideline-no-42/": "e6f925260a088036fcdcadb3fa0eafcc306955307e81474b785fe3d18fcf26ca"
+      }
+    },
+    "RNCOB-COM-016": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/32d2e4804ee4fc8297449fd150ce4f37/Collapse%20%28maternal%29_PPG_v2_1.pdf?MOD=AJPERES",
+          "edition": "South Australian Perinatal Practice Guideline, Maternal Collapse",
+          "locator": "Table 4, p. 16",
+          "quote": "Table 4: Clinical features of amniotic fluid embolism (AFE) compared to pulmonary embolism (PE) AFE PE Timing of onset Most likely to occur during birth Any time Early symptoms Dyspnoea, restlessness, panic, feeling cold, paraesthesia Dyspnoea, cough, haemoptysis Collapse Highly likely May occur DIC Highly likely Absent ECG Non-specific Non-specific Pulmonary oedema, ARDS, right atrial enlargement, prominent pulmonary arc Segmental collapse, raised hemidiaphragm, unilateral pleural effusion Arterial blood gas (ABG) Non-specific Non-specific Computed tomography pulmonary angiography (CTPA) Negative Positive",
+          "claim": "The South Australian maternal collapse guideline associates DIC with amniotic fluid embolism. Its comparison table lists cough, hemoptysis and positive CT pulmonary angiography under pulmonary embolism."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9207efc8d3375d19b52a63a31646dfc495760ad29fe900369053222897905219",
+        "reviewer": "independent-source-reader",
+        "reason": "Table 4 places DIC in the highly likely column for amniotic fluid embolism. Cough, hemoptysis and positive CT pulmonary angiography all appear on the thrombotic PE side.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sahealth.sa.gov.au/wps/wcm/connect/32d2e4804ee4fc8297449fd150ce4f37/Collapse%20%28maternal%29_PPG_v2_1.pdf?MOD=AJPERES": "242a3f66fc9672ce88ff3bed619635df740064538ba220965ef8f6203d286a85"
+      }
+    },
+    "RNCOB-COM-023": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/management-of-normal-labor",
+          "edition": "MSD Manual Professional, Management of Normal Labor, November 2026",
+          "locator": "Stages of labor, first stage",
+          "quote": "There is no standard definition of a protracted latent phase. A commonly used standard is > 20 hours in nulliparous patients or > 14 hours in multiparous patients",
+          "claim": "There is no universal definition. The MSD Manual describes a commonly used cutoff of over 20 hours for nulliparas and over 14 hours for multiparas."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8e7959c0cb167a9ee3c9ba7ba13ecde5799bb0641dc4354333db840722931720",
+        "reviewer": "independent-source-reader",
+        "reason": "The MSD first-stage section gives a common, nonuniversal pair of over 20 h in nulliparas and over 14 h in multiparas. Reversing the order or substituting 12 or 16 h changes those thresholds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/management-of-normal-labor": "c5e95bc0921989f931eaa82a9d60c66cc385d65d3b053272e008bf686a6dbc38"
+      }
+    },
+    "RNCOB-EFM-006": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nccwebsite.org/content/documents/cms/2016_ncc_monograph_free_version.pdf",
+          "edition": "NCC Fetal Assessment and Safe Labor Management, 2016",
+          "locator": "FHR terminology, PDF p. 2",
+          "quote": "Moderate variability Amplitude range 6–25 bpm. Marked variability Amplitude range >25 bpm.",
+          "claim": "Marked variability exceeds 25 bpm. An amplitude of 25 bpm itself is still moderate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "90e4f3c021827ca7b0d4d6373c8907193b1102e37fde9ed13e314b102b9e6500",
+        "reviewer": "independent-source-reader",
+        "reason": "The NCC terminology table includes 25 bpm in moderate variability. A threshold of 15 or 20 would include moderate readings, and 30 would omit marked readings from 26 to 30.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nccwebsite.org/content/documents/cms/2016_ncc_monograph_free_version.pdf": "8cbdd607a9bb31a04e86256056d37b28d03c509925d6583faedcfaf181a86e5f"
+      }
+    },
+    "RNCOB-EFM-007": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nccwebsite.org/content/documents/cms/2016_ncc_monograph_free_version.pdf",
+          "edition": "NCC Fetal Assessment and Safe Labor Management, 2016",
+          "locator": "FHR terminology, PDF p. 2",
+          "quote": "Absent variability Amplitude range undetectable. Minimal variability Amplitude range visually detectable but ≤5 bpm.",
+          "claim": "Absent variability has no detectable amplitude. A detectable amplitude of 5 bpm or less is minimal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b5519a9ad631d681cdf2cd284dcde0884eff50718ceb7be6169834af9a0fdb70",
+        "reviewer": "independent-source-reader",
+        "reason": "At 2 bpm the amplitude is detectable and within the minimal range through 5. Absent requires no discernible amplitude, moderate starts at 6 and marked exceeds 25.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nccwebsite.org/content/documents/cms/2016_ncc_monograph_free_version.pdf": "8cbdd607a9bb31a04e86256056d37b28d03c509925d6583faedcfaf181a86e5f"
+      }
+    },
+    "RNCOB-HYP-025": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations",
+          "edition": "NICE NG3 recommendations",
+          "locator": "1.1.31",
+          "quote": "Advise women with diabetes who are planning a pregnancy to defer rapid optimisation of blood glucose control until after they have had retinal assessment and treatment.",
+          "claim": "NICE links the timing of rapid glucose optimization specifically to retinal assessment and treatment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1d94c60a2498ce452c0a96ece591a36033a5766c35715385a6f4de3a65dceed5",
+        "reviewer": "independent-source-reader",
+        "reason": "NG3 1.1.31 specifies the preconception retinal assessment and treatment before rapid optimization. Renal assessment is a separate recommendation, and neither thyroid care nor glucose tolerance testing sets this timing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nice.org.uk/guidance/ng3/chapter/recommendations": "4976b0b765c9f69cd15685cd766fdf70d31af8bc5e017d2608efae5cf8b03435"
+      }
+    },
+    "RNCOB-INF-012": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nice.org.uk/guidance/cg192/chapter/recommendations",
+          "edition": "NICE CG192 recommendations",
+          "locator": "1.4.9",
+          "quote": "Discuss and plan how symptoms will be monitored (for example, by using validated self‑report questionnaires, such as the Edinburgh Postnatal Depression Scale [EPDS], Patient Health Questionnaire [PHQ‑9] or the 7‑item Generalized Anxiety Disorder scale [GAD‑7])",
+          "claim": "NICE names the Edinburgh Postnatal Depression Scale (EPDS) alongside the PHQ-9 and GAD-7."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c8e7b1a4feebdc99b99f524434203497142363f36d7bf8483d981b74ce45005",
+        "reviewer": "independent-source-reader",
+        "reason": "CG192 1.4.9 lists EPDS alongside PHQ-9 and GAD-7 for symptom monitoring. Its examples omit BDI-II, CES-D and HADS, and the question asks which one it names.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nice.org.uk/guidance/cg192/chapter/recommendations": "c8663c1c02c138322e2588665d096a45abf00eaf708e324c0387c782a39a3144"
+      }
+    },
+    "RNCOB-NEO-006": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://medlineplus.gov/ency/article/001596.htm",
+          "edition": "MedlinePlus Meconium aspiration syndrome",
+          "locator": "Overview",
+          "quote": "Meconium aspiration syndrome (MAS) refers to breathing problems that a newborn baby may have when: There are no other known causes of symptoms The baby has passed meconium (stool) into the amniotic fluid during labor or delivery MAS may occur if the baby breathes (aspirates) this fluid into the lungs.",
+          "claim": "Meconium is fetal stool. Inhalation of fluid containing meconium can cause respiratory distress without another identifiable cause."
+        },
+        {
+          "url": "https://medlineplus.gov/ency/article/001596.htm",
+          "edition": "MedlinePlus Meconium aspiration syndrome",
+          "locator": "Prevention",
+          "quote": "Your provider will want to be prepared for meconium being present at birth if: Your water broke at home and the fluid was clear or stained with a greenish or brown substance.",
+          "claim": "Meconium is fetal stool. Inhalation of fluid containing meconium can cause respiratory distress without another identifiable cause."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef7b07c475f73b172175db25b9a8f9526eb215b89880106dbd22e87e2e07ea34",
+        "reviewer": "independent-source-reader",
+        "reason": "MedlinePlus links green staining to possible meconium and otherwise unexplained breathing difficulty to aspiration of this stool-containing fluid. Retained lung fluid, surfactant deficiency and pleural air lack the specific link to staining.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://medlineplus.gov/ency/article/001596.htm": "d376fcfb2e1a23af03a7bab519d86db0b1f74f0ee9ce2624aaef9ef48d5862b1"
+      }
+    },
+    "RNCOB-NEO-010": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://medlineplus.gov/ency/article/001588.htm",
+          "edition": "MedlinePlus Fractured clavicle in the newborn",
+          "locator": "Causes and symptoms",
+          "quote": "A fractured clavicle in the newborn is a broken collar bone in a baby that was just delivered. Causes A fracture of a newborn's collar bone can occur during a difficult vaginal delivery. Symptoms The baby will not move the painful, injured arm. Instead, the baby will hold it still against the side of the body. Lifting the baby under the arms causes the child pain. Sometimes, the fracture can be felt with the fingers, but the problem often can't be seen or felt. Within a few weeks, a hard lump may develop where the bone is healing.",
+          "claim": "A clavicle fracture can cause pain when the newborn is lifted. A hard lump may form as the bone heals."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fde43cd8417264297b9fb10b55d191b88dcba6a2fea4fd7086fbf0934ef72e06",
+        "reviewer": "independent-source-reader",
+        "reason": "The clavicle entry describes both guarding and pain on axillary lifting, with possible later callus. Erb, Klumpke and radial palsies can limit movement but do not characteristically cause this pair of mechanical pain signs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://medlineplus.gov/ency/article/001588.htm": "77f1deeab4be517742124d48add3f782c631b666cce715f42cea91fb97484bcd"
+      }
+    },
+    "RNCOB-PRC-007": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng192/chapter/recommendations",
+          "edition": "NICE NG192 recommendations",
+          "locator": "1.4.9",
+          "quote": "Give women having caesarean birth with regional anaesthesia an indwelling urinary catheter to prevent over-distension of the bladder.",
+          "claim": "NICE specifies prevention of bladder overdistension during cesarean birth with regional anesthesia."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b1e87d070b9b17cc6ac7a5cce7d78ecdab75daf518a4b3f3a08bcfb75cec84dd",
+        "reviewer": "independent-source-reader",
+        "reason": "NG192 1.4.9 expressly uses the indwelling catheter to prevent bladder overdistension during regional anesthesia. Infection detection, renal clearance monitoring and urethral protection are absent as indications there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nice.org.uk/guidance/ng192/chapter/recommendations": "14babde94b98aabf92aa1541697ded6d903f01b297d6db441573a37e64baafc3"
+      }
+    },
+    "RNCOB-PRC-018": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng235/chapter/recommendations",
+          "edition": "NICE NG235 recommendations",
+          "locator": "1.6.26",
+          "quote": "complications during insertion of the epidural may cause a severe postnatal headache",
+          "claim": "Accidental dural puncture can cause fluid leakage and reduced pressure. The pressure falls further when the patient stands."
+        },
+        {
+          "url": "https://www.cuh.nhs.uk/patient-information/headache-after-an-epidural-or-spinal-anaesthetic/",
+          "edition": "Cambridge University Hospitals, Headache after epidural analgesia or a spinal anaesthetic",
+          "locator": "Mechanism of post dural puncture headache",
+          "quote": "the needle accidentally passes through the dura. When a spinal is given, a very fine needle is inserted through the dura deliberately to inject local anaesthetic into the CSF. If too much fluid leaks out through this hole in the dura, the pressure in the bag of fluid is reduced. When you sit up or stand, the pressure around your brain is reduced even more. This decreased pressure can cause the symptoms typical of a post dural puncture headache.",
+          "claim": "Accidental dural puncture can cause fluid leakage and reduced pressure. The pressure falls further when the patient stands."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1fe00c1eb8e8553be11d1cb74cef3aaaba1c0c7367f1aba63647c289fd301894",
+        "reviewer": "independent-source-reader",
+        "reason": "NICE flags severe headache after insertion and Cambridge explains the dural hole, fluid leak and further pressure drop upright. Catheter migration, intravascular placement and incomplete block alone do not explain that postural mechanism.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nice.org.uk/guidance/ng235/chapter/recommendations": "94c5b5a0ed7f735d601b92498cf3aad77d171450e01b63d24ec30aa987416824",
+        "https://www.cuh.nhs.uk/patient-information/headache-after-an-epidural-or-spinal-anaesthetic/": "86f508620935930b2f7d019c6098fa8d3d02c4a542a95a101548bc63b2c87ed4"
+      }
+    }
+  }
+}

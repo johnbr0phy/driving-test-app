@@ -464,3 +464,67 @@ Fetch limit: the hourly web fetch limit ran out after the VPC page; work resumed
   the 30-day project deletion window beyond what the project page states.
 - Product names checked 2026-12-12; Google renames products often (the guide itself names Agent
   Runtime, formerly Vertex AI Agent Engine). Recheck names before writing questions.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://developers.google.com/resources/api-libraries/documentation/compute/v1/python/latest/compute_v1.regionInstanceGroupManagers.html
+
+https://developers.google.com/resources/api-libraries/documentation/container/v1/python/latest/container_v1.projects.locations.clusters.nodePools.html
+
+https://raw.githubusercontent.com/googleapis/googleapis/master/google/container/v1/cluster_service.proto
+
+https://raw.githubusercontent.com/googleapis/googleapis/master/google/storage/v2/storage.proto
+
+https://developers.google.com/resources/api-libraries/documentation/iam/v1/python/latest/iam_v1.projects.serviceAccounts.html
+
+https://raw.githubusercontent.com/googleapis/googleapis/master/google/iam/credentials/v1/common.proto
+
+https://raw.githubusercontent.com/googleapis/googleapis/master/google/logging/v2/logging_config.proto
+
+https://raw.githubusercontent.com/googleapis/googleapis/master/google/iam/v1/policy.proto
+
+https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/audit/audit_log.proto
+
+https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/billing/budgets/v1/budget_model.proto
+
+https://raw.githubusercontent.com/google/skills/main/skills/cloud/google-cloud-recipe-foundation-builder/references/admin-iam.md
+
+https://developers.google.com/earth-engine/guides/access_control
+
+- Google API Client Library for Python, read 2026-12-21. https://developers.google.com/resources/api-libraries/documentation/compute/v1/python/latest/compute_v1.regionInstanceGroupManagers.html
+  GCPACE-CMP-008
+
+- Google API Client Library for Python, read 2026-12-21. https://developers.google.com/resources/api-libraries/documentation/container/v1/python/latest/container_v1.projects.locations.clusters.nodePools.html
+  GCPACE-CMP-032
+
+- Google Cloud public API definitions, read 2026-12-21. https://raw.githubusercontent.com/googleapis/googleapis/master/google/container/v1/cluster_service.proto
+  GCPACE-CMP-032
+
+- Google Cloud public API definitions, read 2026-12-21. https://raw.githubusercontent.com/googleapis/googleapis/master/google/storage/v2/storage.proto
+  GCPACE-DAT-017
+
+- Google API Client Library for Python, read 2026-12-21. https://developers.google.com/resources/api-libraries/documentation/iam/v1/python/latest/iam_v1.projects.serviceAccounts.html
+  GCPACE-IAM-028
+
+- Google Cloud public API definitions, read 2026-12-21. https://raw.githubusercontent.com/googleapis/googleapis/master/google/iam/credentials/v1/common.proto
+  GCPACE-IAM-031
+
+- Google Cloud public API definitions, read 2026-12-21. https://raw.githubusercontent.com/googleapis/googleapis/master/google/logging/v2/logging_config.proto
+  GCPACE-OPS-008
+
+- Google Cloud public API definitions, read 2026-12-21. https://raw.githubusercontent.com/googleapis/googleapis/master/google/iam/v1/policy.proto
+  GCPACE-OPS-021
+
+- Google Cloud public API definitions, read 2026-12-21. https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/audit/audit_log.proto
+  GCPACE-OPS-021
+
+- Google Cloud public API definitions, read 2026-12-21. https://raw.githubusercontent.com/googleapis/googleapis/master/google/cloud/billing/budgets/v1/budget_model.proto
+  GCPACE-SET-019
+
+- Google Cloud foundation builder, IAM reference, read 2026-12-21. https://raw.githubusercontent.com/google/skills/main/skills/cloud/google-cloud-recipe-foundation-builder/references/admin-iam.md
+  GCPACE-SET-036
+
+- Google Earth Engine, controlling access, read 2026-12-21. https://developers.google.com/earth-engine/guides/access_control
+  GCPACE-SET-039

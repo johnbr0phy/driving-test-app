@@ -789,13 +789,13 @@
     "questionId": "CSWIP-MAT-001",
     "category": "cswipMaterials",
     "question": "Hydrogen cracking needs hydrogen and tensile stress. What else must be present at the same time?",
-    "optionA": "Hard, crack-susceptible microstructure",
-    "optionB": "High sulphur in the weld metal",
+    "optionA": "Hard, brittle microstructure",
+    "optionB": "High sulphur content",
     "optionC": "High welding heat input",
-    "optionD": "Fine-grained, ductile structure",
+    "optionD": "Coarse, ductile microstructure",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Hydrogen cracking needs hydrogen, a hard crack-susceptible microstructure and tensile stress all at once."
+    "explanation": "Hydrogen cracking requires hydrogen, tensile stress and a hard, brittle structure susceptible to cracking."
   },
   {
     "type": "CSWIP",
@@ -1614,14 +1614,14 @@
     "state": "ALL",
     "questionId": "CSWIP-DEF-028",
     "category": "cswipDefects",
-    "question": "Where are wormholes more likely, because gas is trapped in a crevice?",
-    "optionA": "Wide bevel of a single-V butt",
-    "optionB": "Thick root face of a butt joint",
-    "optionC": "Cap run of a double-V butt",
-    "optionD": "Gap under a fillet-welded T joint",
+    "question": "Where does TWI specifically warn of trapped gas causing wormholes in a T joint welded on both sides?",
+    "optionA": "At the outer toe of each fillet",
+    "optionB": "On the face of the final run",
+    "optionC": "At the stop end of the cap",
+    "optionD": "Beneath the upright member",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Wormholes are more likely where gas is trapped in a crevice, such as the gap under a fillet-welded T joint."
+    "explanation": "Gas can collect in the gap below the upright. TWI identifies this crevice as a particular risk for wormholes."
   },
   {
     "type": "CSWIP",
@@ -2692,14 +2692,14 @@
     "state": "ALL",
     "questionId": "CSWIP-WPQ-013",
     "category": "cswipQualification",
-    "question": "Under ISO 9606-1, which fillet weld test qualifies single-layer fillet welds as well?",
-    "optionA": "Multi-layer fillet test",
-    "optionB": "Single-layer fillet test only",
-    "optionC": "Neither fillet test",
-    "optionD": "Single-layer test in two positions",
+    "question": "Under ISO 9606-1, which fillet weld layer counts does a multi-layer fillet test cover?",
+    "optionA": "Single and multi-layer",
+    "optionB": "Multi-layer only",
+    "optionC": "Single-layer only",
+    "optionD": "Only the number of layers tested",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A multi-layer fillet test qualifies single-layer fillets, but a single-layer test does not qualify multi-layer."
+    "explanation": "TWI summarises Table 12 as allowing a multi-layer fillet test to qualify single-layer work too. Qualification does not extend in the reverse direction."
   },
   {
     "type": "CSWIP",

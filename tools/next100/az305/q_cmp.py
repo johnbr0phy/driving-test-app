@@ -1,9 +1,9 @@
 """AZ-305 Compute Solutions (CMP). Keys from facts.py only."""
 Q = [
-    ("A team needs direct access to the Kubernetes API and control plane to run custom operators. Which service fits?",
-     "Azure Kubernetes Service",
-     ["Azure Container Apps", "Azure Container Instances", "App Service for Containers"],
-     "AKS gives direct access to the Kubernetes API and control plane, while Azure Container Apps runs on Kubernetes without that access.",
+    ('An operator needs direct access to the Kubernetes API and control plane. Which Azure service provides it?',
+     'AKS',
+     ['Container Apps', 'Container Instances', 'App Service for Containers'],
+     'AKS exposes the Kubernetes API and control plane. Container Apps runs on Kubernetes but does not expose its underlying APIs.',
      "F200 COMPDT"),
     ("A team wants Kubernetes-based autoscaling for its containers without managing a cluster or its API. Which service fits?",
      "Azure Container Apps",

@@ -135,3 +135,24 @@ Used for settled technique that the ACCA guide names but ACCA's free articles do
 - Zero-based and rolling budgets: not in the MA guide.
 - Rules of thumb for ratios, and gearing formulas with more than one accepted definition.
 - Claimed shares (the cost committed at design, unstructured data), fees and pass rates.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.accaglobal.com/content/dam/acca/global/PDF-technical/financial-reporting/pol-afb-ui03.pdf
+
+- ICAI Cost and Management Accounting, chapter 15, read 2026-12-21. https://resource.cdn.icai.org/81949bos66078-cp15.pdf
+  ACCAMA-BUD-003
+
+- ACCA, Understanding investors, the road to real-time reporting, read 2026-12-21. https://www.accaglobal.com/content/dam/acca/global/PDF-technical/financial-reporting/pol-afb-ui03.pdf
+  ACCAMA-MIN-001
+
+- ACCA, Performance indicators, read 2026-12-21. https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles/performance-indicators.html
+  ACCAMA-PER-001
+
+- ACCA, Ratio analysis, read 2026-12-21. https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f2/technical-articles/ratio-analysis.html
+  ACCAMA-PER-018
+
+- ICAI Cost and Management Accounting, chapter 1, read 2026-12-21. https://resource.cdn.icai.org/82130bos66210-cp1.pdf
+  ACCAMA-PER-025

@@ -351,3 +351,39 @@ All fetched 2026-12-12 (stored copies dated 2026-12-07 to 2026-12-10), v1.12.x u
   project; Terraform matches workspaces in the project by name or tags. No selection by workspace
   ID is described. TFA-HCP-018 options C and D replaced (project plus name and tags alone were
   both valid selections).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://developer.hashicorp.com/terraform/language/v1.12.x/meta-arguments/lifecycle
+
+- HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/language/v1.12.x/meta-arguments/lifecycle
+  TFA-CFG-005
+
+- HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/language/v1.12.x/block/resource
+  TFA-CFG-035, TFA-IAC-015
+
+- HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/language/v1.12.x/validate
+  TFA-CFG-035
+
+- HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/language/v1.12.x/files/dependency-lock
+  TFA-FUN-009
+
+- HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/intro/v1.12.x
+  TFA-IAC-012
+
+- HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/state/list
+  TFA-MNT-006
+
+- HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/init
+  TFA-WFL-008, TFA-WFL-010, TFA-WFL-011
+
+- HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/validate
+  TFA-WFL-011, TFA-WFL-012
+
+- HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/plan
+  TFA-WFL-022, TFA-WFL-023
+
+- HashiCorp Terraform v1.12.x, read 2026-12-21. https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/fmt
+  TFA-WFL-037

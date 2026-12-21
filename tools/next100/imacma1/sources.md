@@ -254,3 +254,52 @@ FCPA, control and detection risk).
   destroying, altering or falsifying records and for retaliating against informants apply to
   anyone, private companies included. Used only to narrow F424 to Sections 302 and 404 (from
   OpenStax PFA 8.7).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/
+
+https://standards.aasb.gov.au/aasb-138-dec-2022
+
+https://storage.fasb.org/fas2.pdf
+
+https://storage.fasb.org/ASU_2016-02_Section_A.pdf
+
+https://openstax.org/books/principles-marketing/pages/2-2-the-role-of-marketing-in-the-strategic-planning-process
+
+https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting3.html
+
+- IFRS Foundation, IAS 38 Intangible Assets, read 2026-12-21. https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/
+  IMACMA1-EXT-015
+
+- AASB 138 incorporating IAS 38, read 2026-12-21. https://standards.aasb.gov.au/aasb-138-dec-2022
+  IMACMA1-EXT-015
+
+- FASB Statement 2, Accounting for Research and Development Costs, read 2026-12-21. https://storage.fasb.org/fas2.pdf
+  IMACMA1-EXT-015
+
+- EY US GAAP versus IFRS Accounting Standards, January 2026, read 2026-12-21. https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/technical/accountinglink/documents/ey-ifrs29540-261us-01-21-2026.pdf
+  IMACMA1-EXT-015
+
+- FASB Accounting Standards Update 2016-02, Section A, read 2026-12-21. https://storage.fasb.org/ASU_2016-02_Section_A.pdf
+  IMACMA1-EXT-017
+
+- OpenStax Principles of Managerial Accounting, read 2026-12-21. https://openstax.org/books/principles-managerial-accounting/pages/6-3-calculate-activity-based-product-costs
+  IMACMA1-CST-015
+
+- OpenStax Principles of Marketing, read 2026-12-21. https://openstax.org/books/principles-marketing/pages/2-2-the-role-of-marketing-in-the-strategic-planning-process
+  IMACMA1-PLN-005
+
+- ACCA, budgeting methods, read 2026-12-21. https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting3.html
+  IMACMA1-PLN-015
+
+- OpenStax Principles of Managerial Accounting, read 2026-12-21. https://openstax.org/books/principles-managerial-accounting/pages/7-3-prepare-financial-budgets
+  IMACMA1-PLN-030
+
+- OpenStax Principles of Managerial Accounting, read 2026-12-21. https://openstax.org/books/principles-managerial-accounting/pages/9-key-terms
+  IMACMA1-PRF-023
+
+- OpenStax Foundations of Information Systems, read 2026-12-21. https://openstax.org/books/foundations-information-systems/pages/1-1-introduction-to-information-systems
+  IMACMA1-TEC-001, IMACMA1-TEC-003

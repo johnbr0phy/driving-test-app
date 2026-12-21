@@ -75,3 +75,12 @@ All six were accepted.
 - HKIIQE3-UND-002: the key was trimmed to "Moral hazard" so it is the same length as the other labels
   (SN 5.3.1(a)(ii)).
 check_bank.py: ALL PASS.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.peak.edu.hk/exam/en/doc/SN_P3_eng_2022.pdf
+
+- IIQE Paper 3, Long Term Insurance Study Notes, 2022, read 2026-12-21. https://www.peak.edu.hk/exam/en/doc/SN_P3_eng_2022.pdf
+  HKIIQE3-APP-026, HKIIQE3-INT-001, HKIIQE3-INT-010, HKIIQE3-MED-020, HKIIQE3-POL-015, HKIIQE3-POL-018, HKIIQE3-POL-028, HKIIQE3-POL-032, HKIIQE3-POL-035, HKIIQE3-POL-039, HKIIQE3-POL-042, HKIIQE3-RID-008, HKIIQE3-RID-020, HKIIQE3-RID-024, HKIIQE3-TYP-039, HKIIQE3-UND-001, HKIIQE3-UND-012, HKIIQE3-UND-016

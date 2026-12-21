@@ -261,3 +261,33 @@ different qualification: bookkeeping, costing basics, business environment) and 
 Financial Accounting, IFRS for companies) are different papers; Level 3 adds final accounts for
 sole traders and partnerships, management accounting techniques, VAT and payroll and business
 awareness at diploma level.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.gov.uk/set-up-business-partnership
+
+https://www.aatcomment.org.uk/learning/study-tips/foundation-certificate-aq2016/sales-and-purchases-cash-credit-transactions-double-entry-bookkeeping-part-5/
+
+https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances
+
+https://openstax.org/books/principles-managerial-accounting/pages/8-3-compute-and-evaluate-labor-variances
+
+- Business.gov.uk, setting up a formal business, read 2026-12-21. https://www.business.gov.uk/support/business-structures-governance-and-ethics/setting-up-formal-business/
+  UKAAT3-BUS-002
+
+- GOV.UK, Set up a business partnership, read 2026-12-21. https://www.gov.uk/set-up-business-partnership
+  UKAAT3-BUS-002
+
+- AAT Comment, fundamental principles, threats and safeguards, part 1, read 2026-12-21. https://www.aatcomment.org.uk/learning/study-tips/study-tips-fundamental-principles-threats-and-safeguards-part-1/
+  UKAAT3-ETH-003
+
+- AAT Comment, double-entry bookkeeping part 5, read 2026-12-21. https://www.aatcomment.org.uk/learning/study-tips/foundation-certificate-aq2016/sales-and-purchases-cash-credit-transactions-double-entry-bookkeeping-part-5/
+  UKAAT3-PRI-006
+
+- OpenStax Principles of Managerial Accounting, read 2026-12-21. https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances
+  UKAAT3-VAR-008
+
+- OpenStax Principles of Managerial Accounting, read 2026-12-21. https://openstax.org/books/principles-managerial-accounting/pages/8-3-compute-and-evaluate-labor-variances
+  UKAAT3-VAR-008

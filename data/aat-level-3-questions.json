@@ -74,14 +74,14 @@
     "state": "ALL",
     "questionId": "UKAAT3-PRI-006",
     "category": "ukaat3Principles",
-    "question": "A sales daybook total is £1,200 including £200 VAT. Which account is credited with the £200?",
-    "optionA": "Sales",
-    "optionB": "VAT control",
-    "optionC": "Receivables ledger control",
-    "optionD": "Discounts allowed",
+    "question": "The sales daybook shows credit sales of £1,200 including £200 VAT. Which amounts go to sales and receivables control respectively?",
+    "optionA": "£1,200 and £1,000",
+    "optionB": "£1,000 and £1,200",
+    "optionC": "£1,200 and £1,200",
+    "optionD": "£1,000 and £1,000",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The gross £1,200 is debited to the receivables ledger control account, the net £1,000 is credited to sales and the £200 VAT is credited to the VAT control account."
+    "explanation": "Sales exclude VAT, so deduct £200 from £1,200 to get £1,000. Receivables include VAT because customers owe the full invoice amount."
   },
   {
     "type": "UKAAT3",
@@ -1614,14 +1614,14 @@
     "state": "ALL",
     "questionId": "UKAAT3-VAR-008",
     "category": "ukaat3Variances",
-    "question": "A firm switches to cheaper, lower-grade material. Which pair of variances is most likely?",
-    "optionA": "Materials adverse, labour favourable",
-    "optionB": "Materials favourable, labour favourable",
-    "optionC": "Materials adverse, labour adverse",
-    "optionD": "Materials favourable, labour adverse",
+    "question": "Materials cost less per unit than standard, but production takes more hours than allowed. What are the material price and labour efficiency variances?",
+    "optionA": "Price adverse, efficiency favourable",
+    "optionB": "Both favourable",
+    "optionC": "Both adverse",
+    "optionD": "Price favourable, efficiency adverse",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Cheaper material saves on price, but lower grade can cause more waste and handling, so labour costs rise."
+    "explanation": "The lower price gives a favourable material price variance. The extra hours for the actual output give an adverse labour efficiency variance."
   },
   {
     "type": "UKAAT3",
@@ -2426,14 +2426,14 @@
     "state": "ALL",
     "questionId": "UKAAT3-BUS-002",
     "category": "ukaat3Business",
-    "question": "Which business structure leaves its owners personally liable for all of its debts?",
-    "optionA": "Limited liability partnership",
-    "optionB": "General partnership",
-    "optionC": "Private limited company",
-    "optionD": "Public limited company",
+    "question": "Two friends set up a general partnership. Who bears personal responsibility for its debts?",
+    "optionA": "Only the nominated partner",
+    "optionB": "Both partners",
+    "optionC": "Only the partner who signed the order",
+    "optionD": "Neither partner beyond their investment",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Partners in a general partnership are personally liable for the business's debts, just as sole traders are."
+    "explanation": "General partners share personal responsibility for business debts. The nominated partner has additional record and tax duties."
   },
   {
     "type": "UKAAT3",
@@ -2608,14 +2608,14 @@
     "state": "ALL",
     "questionId": "UKAAT3-ETH-003",
     "category": "ukaat3Ethics",
-    "question": "An accountant is asked to check a budget she prepared herself last year. Which threat is this?",
+    "question": "An accountant must judge a depreciation estimate she made last year. Which ethical threat arises?",
     "optionA": "Familiarity",
     "optionB": "Self-interest",
     "optionC": "Self-review",
     "optionD": "Advocacy",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Reviewing or relying on your own earlier work is a self-review threat."
+    "explanation": "A self-review threat arises when the same person has to evaluate an earlier judgement of their own."
   },
   {
     "type": "UKAAT3",

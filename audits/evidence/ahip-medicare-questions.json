@@ -1,0 +1,405 @@
+{
+  "bank": "data/ahip-medicare-questions.json",
+  "sources": "tools/next100/ahip/sources.md",
+  "items": {
+    "AHIP-MAP-031": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422",
+          "edition": "42 CFR Part 422, eCFR December 2026",
+          "locator": "422.582(b)(1)",
+          "quote": "Except as provided in paragraph (c) of this section, a request for reconsideration must be filed within 60 calendar days after receipt of the written organization determination notice. (1) The date of receipt of the organization determination is presumed to be 5 calendar days after the date of the written organization determination, unless there is evidence to the contrary.",
+          "claim": "The filing period runs 60 calendar days from receipt. Receipt is presumed five calendar days after the notice date unless there is evidence otherwise."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ecbc628e52398f81718a0fd89358facd1f792bc25b9c253f1de38dd8f53d6868",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 422.582 gives 60 calendar days after receipt. The separate five-day delivery presumption concerns the notice date, so 65 after receipt, 30 and 90 are all wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422": "a119ee1c333921ff2efe8024bc75f54e5af3baa8361d8b1795dc48204bdb298a"
+      }
+    },
+    "AHIP-MAP-032": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422",
+          "edition": "42 CFR Part 422, eCFR December 2026",
+          "locator": "422.590(a)(2)",
+          "quote": "If the MA organization makes a reconsidered determination that affirms, in whole or in part, its adverse organization determination, it must prepare a written explanation and send the case file to the independent entity contracted by CMS",
+          "claim": "Even if the plan upholds only part of its denial, it must forward the file to the independent entity under contract with CMS."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f114c3b165a7a682dd89f24ed33b3361adef7806dcaca7644849826e0eca8c08",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "An adverse reconsideration under 422.590(a)(2) triggers plan referral to the CMS independent entity even for partial affirmance. Neither a member request nor a hearing comes next.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422": "a119ee1c333921ff2efe8024bc75f54e5af3baa8361d8b1795dc48204bdb298a"
+      }
+    },
+    "AHIP-MAP-036": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422",
+          "edition": "42 CFR Part 422, eCFR December 2026",
+          "locator": "422.2, MA regional plan",
+          "quote": "MA regional plan means a coordinated care plan structured as a preferred provider organization (PPO) that serves one or more entire regions.",
+          "claim": "A regional PPO must cover one or more entire regions. A partial region does not qualify."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9dca6595eb663db2d9155853bc047f320a569a718cd91553847879276e39d50b",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 422.2 requires one or more entire regions. County majorities, metro-only coverage and a population fraction all leave room for excluded territory.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422": "a119ee1c333921ff2efe8024bc75f54e5af3baa8361d8b1795dc48204bdb298a"
+      }
+    },
+    "AHIP-AGT-008": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422",
+          "edition": "42 CFR Part 422, eCFR December 2026",
+          "locator": "422.2274(c)(12)",
+          "quote": "Ensure that, prior to an enrollment, CMS' required questions and topics regarding beneficiary needs in a health plan choice are fully discussed. Topics include information regarding primary care providers and specialists (that is, whether or not the beneficiary's current providers are in the plan's network)",
+          "claim": "CMS requires discussion of whether the client's current primary care providers and specialists belong to the network."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "06dfb8cafb8d80b0c3f3cbbc9eb7648076e30f07879a916cb77685f0cd82cd21",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 422.2274(c)(12) specifies current provider participation. Turnover, appointment waits and directory maintenance do not establish whether this beneficiary’s specialists participate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422": "a119ee1c333921ff2efe8024bc75f54e5af3baa8361d8b1795dc48204bdb298a"
+      }
+    },
+    "AHIP-BAS-008": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.medicare.gov/publications/10050-medicare-and-you.pdf",
+          "edition": "Medicare & You 2027",
+          "locator": "Section 1, page 17",
+          "quote": "because you have group health plan coverage based on current employment (your own, a spouse’s, or a family member’s if you have a disability), you can sign up for Part A and/or Part B: • Any time you’re still covered by the group health plan",
+          "claim": "A group plan based on a spouse's current employment qualifies. COBRA, retiree plans and VA coverage do not qualify for this period."
+        },
+        {
+          "url": "https://www.medicare.gov/publications/10050-medicare-and-you.pdf",
+          "edition": "Medicare & You 2027",
+          "locator": "Section 1, page 18",
+          "quote": "COBRA (Consolidated Omnibus Budget Reconciliation Act) coverage isn’t considered coverage based on current employment and doesn’t count as current employer coverage to make you eligible for this Special Enrollment Period. This means you generally aren’t eligible for a Special Enrollment Period to sign up for Medicare when COBRA coverage ends. The same is true for retiree health plans and VA coverage.",
+          "claim": "A group plan based on a spouse's current employment qualifies. COBRA, retiree plans and VA coverage do not qualify for this period."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b6e7f53dacec21da5c1f6894b3d26da721f936927ed0eb902bed5697b6980ef",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Medicare & You identifies a spouse’s current employment as qualifying coverage and expressly excludes COBRA, retiree and VA coverage from that employment-based period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.medicare.gov/publications/10050-medicare-and-you.pdf": "e9b6768279c3a022c9e8e28efa38b0a8c011e6af79fed48806f28d228f7a6b65"
+      }
+    },
+    "AHIP-ENR-019": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-423",
+          "edition": "42 CFR Part 423, eCFR December 2026",
+          "locator": "423.38(c)(35)",
+          "quote": "(35) (i) The individual is a full-benefit dual eligible individual (as defined in § 423.772) making a one-time-per month election into a fully integrated dual eligible special needs plan as defined in § 422.2 of this chapter, a highly integrated dual eligible special needs plan as defined in § 422.2 of this chapter, or an applicable integrated plan as defined in § 422.561 of this chapter. (ii) The SEP is available only to facilitate aligned enrollment as defined in § 422.2 of this chapter.",
+          "claim": "This election is limited to fully or highly integrated D-SNPs and applicable integrated plans, and must support aligned enrollment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "20580179c6373e659934f5a724ab734d4c5ebce22610f2e4d1b5ff418a837458",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 423.38(c)(35) expressly includes a highly integrated D-SNP for alignment. It excludes stand-alone drug plans and does not extend to every D-SNP or drug-covering SNP.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-423": "414994bc77eb8016181d081ef85501fd9f79f57a70ddf255c7a6d378ded2b98a"
+      }
+    },
+    "AHIP-FWA-003": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf",
+          "edition": "CMS Medicare Fraud & Abuse MLN4649244, April 2026",
+          "locator": "Page 5, Medicare fraud examples",
+          "quote": "Knowingly billing for services at a higher complexity level than the services provided or documented in medical records (upcoding)",
+          "claim": "Upcoding misrepresents the complexity of a service. The provider bills for a more complex service than was provided or documented."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "96e3b02830246da4cf9ad170f6b89aa5d25bab473de4a0d1cb81ec30b992abfe",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "CMS defines upcoding as billing at a higher complexity than delivered. Counting twice, splitting a bundle and billing a missed visit describe different conduct.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf": "b8a0fa76ca75b43558ee8cf0a34b2d17c01d348b685f9af73523be483b26a748"
+      }
+    },
+    "AHIP-FWA-006": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf",
+          "edition": "CMS Medicare Fraud & Abuse MLN4649244, April 2026",
+          "locator": "Page 8, Physician Self-Referral Law",
+          "quote": "The Physician Self-Referral Law, often called the Stark law, both: ● Prohibits a physician from making referrals for certain designated health services (for example, inpatient and outpatient hospital services, clinical lab services, physical therapy, DMEPOS, and home health services), payable by Medicare, to an entity with which the physician or a member of their immediate family has a financial relationship, unless the requirements of an applicable exception are satisfied",
+          "claim": "The Stark Law restricts referrals for designated services, including clinical lab tests, when the doctor has a financial relationship with the provider."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a332741de6ef544a6bb42dfda9dcf599747b88699b20aa05cda639a33a8ae5a",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "CMS identifies the Stark restriction on referrals to a financially related lab absent an exception. False claims, exclusion and monetary penalty provisions are not this referral prohibition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf": "b8a0fa76ca75b43558ee8cf0a34b2d17c01d348b685f9af73523be483b26a748"
+      }
+    },
+    "AHIP-MKT-008": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422",
+          "edition": "42 CFR Part 422, eCFR December 2026",
+          "locator": "422.2264(a)(2)(iv) and (3)",
+          "quote": "(A) Calls based on referrals. (B) Calls to former enrollees who have disenrolled or those in the process of disenrolling, except to conduct disenrollment surveys for quality improvement purposes. (C) Calls to beneficiaries who attended a sales event, unless the beneficiary gave express permission to be contacted. (D) Calls to prospective enrollees to confirm receipt of mailed information. (3) Calls are not considered unsolicited if the beneficiary provides consent or initiates contact with the plan. For example, returning phone calls or calling an individual who has completed a business reply card requesting contact is not considered unsolicited.",
+          "claim": "A reply card requesting contact counts as initiating contact. A referral, attendance alone or a mailing does not give that permission."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f1b3cbf3c25294d6eb0c5ceee50efd32a62350fd8f610608326ff12f0aa254f2",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 422.2264 treats a contact request on a business reply card as beneficiary initiation. It explicitly excludes referrals, unconsented event follow-up and mailing confirmation calls.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422": "a119ee1c333921ff2efe8024bc75f54e5af3baa8361d8b1795dc48204bdb298a"
+      }
+    },
+    "AHIP-MKT-014": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422",
+          "edition": "42 CFR Part 422, eCFR December 2026",
+          "locator": "422.2264(c)(2)(i)",
+          "quote": "If a marketing event directly follows an educational event, the beneficiary must be notified that the educational event is ending and a marketing event will begin shortly and be given a sufficient opportunity to leave the educational event prior to the start of the marketing event.",
+          "claim": "When sales directly follow education, the agent must announce the transition and give attendees enough time to leave before the sales presentation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2c975a74af13f0663da9487a590923bffd54b620d2358d135af3b0847ce4027f",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The applicable transition rule requires notice and sufficient opportunity to leave. Section 422.2264(c)(2)(i) permits direct succession without relocation, a twelve-hour delay or compulsory appointment forms.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422": "a119ee1c333921ff2efe8024bc75f54e5af3baa8361d8b1795dc48204bdb298a"
+      }
+    },
+    "AHIP-MKT-015": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422",
+          "edition": "42 CFR Part 422, eCFR December 2026",
+          "locator": "422.2264(c)(2)(ii) and (iii)(A)",
+          "quote": "(A) Provide marketing materials. (B) Distribute and accept plan applications. (C) Collect Scope of Appointment forms for future personal marketing appointments. (D) Conduct marketing presentations. (iii) MA organizations holding or participating in marketing events may not do any of the following: (A) Require sign-in sheets or require attendees to provide contact information as a prerequisite for attending an event.",
+          "claim": "Signing in or giving contact details cannot be a condition of entry. The event may include applications and Scope of Appointment forms for future meetings."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e9f3add118a8528d858e6edc9c6a66095c729f808a10bc5dc558110da59c1bf",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The rule prohibits making sign-in a prerequisite. Its immediately preceding list permits marketing materials, applications and future appointment forms at this type of event.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422": "a119ee1c333921ff2efe8024bc75f54e5af3baa8361d8b1795dc48204bdb298a"
+      }
+    },
+    "AHIP-MKT-030": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422",
+          "edition": "42 CFR Part 422, eCFR December 2026",
+          "locator": "422.2262(a)(1)(ix)",
+          "quote": "Claim they are recommended or endorsed by CMS, Medicare, the Secretary, or HHS.",
+          "claim": "Plans may describe their Medicare benefits but cannot claim that Medicare recommends or endorses them."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ce32abd99143f0d9b0be22abca6e86c7bb4d9656c5eddad1ab0fdafbc89460e6",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "A Medicare recommendation implies prohibited agency endorsement under 422.2262. Identifying beneficiaries, plan type and included benefits makes no such claim.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422": "a119ee1c333921ff2efe8024bc75f54e5af3baa8361d8b1795dc48204bdb298a"
+      }
+    },
+    "AHIP-MKT-031": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422",
+          "edition": "42 CFR Part 422, eCFR December 2026",
+          "locator": "422.2263(c)(3) and (4)",
+          "quote": "Must be clear that the rating is out of 5 stars. (4) Must clearly identify the Star Ratings contract year.",
+          "claim": "Marketing must identify the contract year of the rating as well as the five-star scale."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d89cd7f251836e10e0ea8599e62bfbe05de637cb0d61f20364ffc68c4ed88049",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 422.2263 requires the Star Ratings contract year alongside the five-star basis. Survey, publication and joining dates cannot substitute for that year.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422": "a119ee1c333921ff2efe8024bc75f54e5af3baa8361d8b1795dc48204bdb298a"
+      }
+    },
+    "AHIP-MKT-036": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422",
+          "edition": "42 CFR Part 422, eCFR December 2026",
+          "locator": "422.2267(e)(4)",
+          "quote": "The PECL is a standardized communications material that plans must provide to prospective enrollees with the enrollment form, so that the enrollees understand important plan benefits and rules.",
+          "claim": "The checklist accompanies the enrollment form so the applicant can review the benefits and rules before deciding."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e70cba00f42a965989a09bd71f82f1bcb0de43aae85b3e2527bcd08b9372e2e3",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 422.2267 ties the paper checklist to the enrollment form itself. An introductory mailer, returned signed application or later confirmation misses that specified delivery point.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422": "a119ee1c333921ff2efe8024bc75f54e5af3baa8361d8b1795dc48204bdb298a"
+      }
+    }
+  }
+}

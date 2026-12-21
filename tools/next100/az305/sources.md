@@ -604,3 +604,69 @@ Cloud limits, tiers and SLAs change; each fact below is dated by the fetch date 
 ## Score interpretation checked 2026-12-14
 
 [Microsoft exam scoring](https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports) explains why a scaled score cannot be read as a percentage correct. The practice target belongs to Tigertest.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources
+
+https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/failover-group-sql-mi?view=azuresql
+
+https://learn.microsoft.com/en-us/azure/governance/management-groups/how-to/protect-resource-hierarchy
+
+https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-overview
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources
+  AZ305-BDR-009
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/failover-group-sql-mi?view=azuresql
+  AZ305-BDR-018
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/training/modules/describe-high-availability-disaster-recovery-strategies/5-describe-high-availability-disaster-recovery-options
+  AZ305-BDR-018
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree
+  AZ305-CMP-001
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/azure/governance/management-groups/how-to/protect-resource-hierarchy
+  AZ305-GOV-009
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/azure/storage/common/storage-redundancy
+  AZ305-HAV-011
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/choose-ad-authn
+  AZ305-IDN-003
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/training/modules/design-authentication-authorization-solutions/9-one-design-managed-identities
+  AZ305-IDN-014
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/training/modules/design-authentication-authorization-solutions/8-design-for-access-reviews
+  AZ305-IDN-017
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/training/modules/design-authentication-authorization-solutions/4-design-business-business
+  AZ305-IDN-020
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-gb/training/modules/design-solution-to-log-monitor-azure-resources/2-design-for-azure-monitor-data-sources
+  AZ305-MON-004
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/data-sources
+  AZ305-MON-010
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/azure/azure-monitor/data-platform
+  AZ305-MON-010
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/hybrid-networking/hybrid-connectivity-options
+  AZ305-NET-002
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-overview
+  AZ305-NET-010
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/azure/architecture/guide/technology-choices/load-balancing-overview
+  AZ305-NET-010
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview
+  AZ305-NRL-003
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/training/modules/design-data-storage-solution-for-relational-data/7-design-security-for-data-at-rest-data-transmission-data-use
+  AZ305-REL-020

@@ -270,14 +270,14 @@
     "state": "ALL",
     "questionId": "UK2391-REQ-020",
     "category": "uk2391Requirements",
-    "question": "Before a condition report starts, the client agrees the outbuildings will not be inspected. How is this recorded?",
+    "question": "The signed inspection brief excludes testing fixed appliances. Where should this restriction appear on the condition report?",
     "optionA": "Operational limitation",
     "optionB": "Departure from BS 7671",
     "optionC": "FI observation",
     "optionD": "Agreed limitation",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Limitations agreed beforehand are agreed limitations, recorded with the reason and the person they were agreed with."
+    "explanation": "Record a restriction settled before work starts as an agreed limitation. A restriction that arises on the day is operational."
   },
   {
     "type": "UK2391",
@@ -536,14 +536,14 @@
     "state": "ALL",
     "questionId": "UK2391-REQ-039",
     "category": "uk2391Requirements",
-    "question": "A condition report is ordered for a licensed house in multiple occupation. Who else may need to agree its extent?",
-    "optionA": "Previous tenant",
-    "optionB": "Meter reader",
+    "question": "Who does the IET name as a possible interested party when setting the extent of a condition report?",
+    "optionA": "Electricity supplier",
+    "optionB": "Distribution network operator",
     "optionC": "Licensing authority",
-    "optionD": "Builders' merchant",
+    "optionD": "Local building control officer",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Licensing authorities, insurers and mortgage providers may be interested parties in the extent and limitations of a report."
+    "explanation": "The IET identifies a licensing authority as one party that may have an interest in the scope and limitations before inspection."
   },
   {
     "type": "UK2391",
@@ -564,14 +564,14 @@
     "state": "ALL",
     "questionId": "UK2391-REQ-041",
     "category": "uk2391Requirements",
-    "question": "A socket-outlet faceplate is cracked. Which observation wording suits a condition report?",
-    "optionA": "Socket-outlet faceplate cracked",
-    "optionB": "Replace socket-outlet faceplate",
-    "optionC": "Fit new socket and retest",
-    "optionD": "Upgrade to an RCD socket",
+    "question": "Which entry follows Best Practice Guide 4 for reporting damage at a socket-outlet?",
+    "optionA": "Crack across faceplate in kitchen",
+    "optionB": "Kitchen socket in poor condition",
+    "optionC": "New faceplate needed in kitchen",
+    "optionD": "Kitchen socket requires replacement",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "An observation states what was found. The remedy is for the person who orders the work."
+    "explanation": "Describe the specific damage found. A general condition rating lacks detail, and a repair proposal belongs outside the observation."
   },
   {
     "type": "UK2391",
@@ -760,14 +760,14 @@
     "state": "ALL",
     "questionId": "UK2391-SAF-011",
     "category": "uk2391Safety",
-    "question": "Diverted neutral current is found on the main earthing conductor. Who is told at once?",
-    "optionA": "Building control, by email",
-    "optionB": "HSE, within ten days",
-    "optionC": "Network operator, on 105",
-    "optionD": "Network operator, within 28 days",
+    "question": "Diverted neutral current is found on the main earthing conductor. Who must be notified immediately?",
+    "optionA": "Electricity supplier",
+    "optionB": "Meter operator",
+    "optionC": "Distribution network operator",
+    "optionD": "Electrical registration body",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Diverted neutral currents on earthing or bonding conductors are reported immediately to the distribution network operator by calling 105."
+    "explanation": "Best Practice Guide 2 directs immediate reporting to the local distribution network operator by calling 105."
   },
   {
     "type": "UK2391",

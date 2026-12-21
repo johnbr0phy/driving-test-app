@@ -1,0 +1,499 @@
+{
+  "bank": "data/az-305-questions.json",
+  "sources": "tools/next100/az305/sources.md",
+  "items": {
+    "AZ305-BDR-009": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Lock types",
+          "quote": "CanNotDelete means authorized users can read and modify a resource, but they can't delete it. ReadOnly means authorized users can read a resource, but they can't delete or update it.",
+          "claim": "A CanNotDelete lock on the storage account lets authorized users modify the account while blocking its deletion. ReadOnly also blocks updates."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa29601d47ece913bfc55aaf83d05dd4bed3244484cfc57e3c204b99e0e05240",
+        "reviewer": "independent-g3-review",
+        "reason": "The resource in scope is the account. CanNotDelete permits authorized updates there, while ReadOnly blocks them and child-level locks target a different resource.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources": "c0201565a22f9e69dfc430ed813f0ab2d8cad86f9ed5a0521e636fc5bed30885"
+      }
+    },
+    "AZ305-BDR-018": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/failover-group-sql-mi?view=azuresql",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Failover groups overview",
+          "quote": "The failover groups feature allows you to manage the replication and failover of all user databases in a SQL managed instance to another Azure region.",
+          "claim": "Failover groups manage replication and failover for all user databases on a managed instance. Active geo-replication applies to Azure SQL Database."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/training/modules/describe-high-availability-disaster-recovery-strategies/5-describe-high-availability-disaster-recovery-options",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Azure SQL high availability and disaster recovery",
+          "quote": "options are active geo-replication (Azure SQL Database only) and auto-failover groups (Azure SQL Database or Azure SQL Managed Instance).",
+          "claim": "Failover groups manage replication and failover for all user databases on a managed instance. Active geo-replication applies to Azure SQL Database."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26d84b59ae263eb9790de5abb18ed1ea3fa199fb581811e57e6b8c89a02022d6",
+        "reviewer": "independent-g3-review",
+        "reason": "Managed Instance failover groups handle all user databases across regions. Active geo-replication targets SQL Database, a restore has no group switch and zone redundancy stays within one region.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/failover-group-sql-mi?view=azuresql": "566fd88530056c3f0a8918023ed901dd13f6f3bb1ac9ecc4c88977891892a3aa",
+        "https://learn.microsoft.com/en-us/training/modules/describe-high-availability-disaster-recovery-strategies/5-describe-high-availability-disaster-recovery-options": "56331ee36424edc0c38c4e7f1054718806e99609ce17bbad7263fac0fb14ab86"
+      }
+    },
+    "AZ305-CMP-001": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Choose a compute service, managed containers",
+          "quote": "Azure Kubernetes Service (AKS) is a managed Kubernetes service for running containerized applications. It provides direct access to the Kubernetes API and control plane. Azure Container Apps is a managed service built on Kubernetes, which simplifies the deployment of containerized applications in a serverless environment. It doesn't provide direct access to the underlying Kubernetes APIs.",
+          "claim": "AKS exposes the Kubernetes API and control plane. Container Apps runs on Kubernetes but does not expose its underlying APIs."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9282cacfd7ae5de710fac63d18c30182bdb276bd736de7121eefe165be7a4ac2",
+        "reviewer": "independent-g3-review",
+        "reason": "AKS provides the requested Kubernetes API and control-plane access. Container Apps hides those interfaces and the other container hosting options do not expose a managed Kubernetes control plane.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree": "a15aa72ced29f9b89a1f301820f1bf39fbf927268f9174a30cc928bbd688ea94"
+      }
+    },
+    "AZ305-GOV-009": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/governance/management-groups/how-to/protect-resource-hierarchy",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Define the default management group",
+          "quote": "By default, a new subscription that you add in a tenant becomes a member of the root management group.",
+          "claim": "Change the default management group in the root group settings. New subscriptions otherwise join the root group."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/governance/management-groups/how-to/protect-resource-hierarchy",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Define the default management group in the portal",
+          "quote": "Select the root management group. Select Settings on the left side of the page. Select the Change default management group button.",
+          "claim": "Change the default management group in the root group settings. New subscriptions otherwise join the root group."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fbe5682553d5b930d633802f277caf7bcf8a3b8fe902392152d1e4e3ffa09364",
+        "reviewer": "independent-g3-review",
+        "reason": "Microsoft locates the default-group selector in root management group settings. The destination group, subscription policy and billing screens cannot set that tenant placement default.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/governance/management-groups/how-to/protect-resource-hierarchy": "af45139f8640904eab4d201302f0081ed363708d671fb30e09f1f70fd8b498c4"
+      }
+    },
+    "AZ305-HAV-011": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/azure/storage/common/storage-redundancy",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Redundancy in a secondary region",
+          "quote": "Geo-zone-redundant storage (GZRS) copies your data synchronously across three or more Azure availability zones in the primary region by using ZRS. It then copies your data asynchronously to the secondary region.",
+          "claim": "GZRS uses synchronous zone redundancy in the primary region. It copies the data to the secondary region asynchronously."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3d3bfd45f40b81bf732002df75a8d2110340284672fa2b6cd1fe84fab2ab9ac",
+        "reviewer": "independent-g3-review",
+        "reason": "GZRS synchronously spans primary-region zones and then asynchronously copies to the other region. A single datacenter or reversing either replication mode contradicts that sequence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/azure/storage/common/storage-redundancy": "6b91ae188fee92ed129a12ddd30819c4a55ebf76305974e4b4996a421cb50821"
+      }
+    },
+    "AZ305-IDN-003": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/choose-ad-authn",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Federated authentication",
+          "quote": "Microsoft Entra ID hands off the authentication process to a separate trusted authentication system, such as on-premises Active Directory Federation Services (AD FS), to validate the user's password.",
+          "claim": "With federation, Entra hands authentication to another trusted system such as AD FS. Pass-through authentication instead uses an on-premises agent to verify the password."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/choose-ad-authn",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Comparing methods",
+          "quote": "Comparing methods Consideration Password hash synchronization Pass-through Authentication Federation with AD FS Where does authentication happen? In the cloud - password hash is synchronized and Microsoft Entra ID validates credentials In the cloud, after a secure password verification exchange with the on-premises authentication agent On-premises",
+          "claim": "With federation, Entra hands authentication to another trusted system such as AD FS. Pass-through authentication instead uses an on-premises agent to verify the password."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a0be855d113174ec4e2d268c29170b7c02aa9be418ae24c979f9a41ba472ee4f",
+        "reviewer": "independent-g3-review",
+        "reason": "AD FS federation hands off authentication. Password hash sync and pass-through both authenticate in the cloud, and seamless SSO is not the separate trusted authentication authority.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/choose-ad-authn": "429ef9e95cc499c072b17c7773f9aea0edf69e96569ec3366a9637c6c3f38553"
+      }
+    },
+    "AZ305-IDN-014": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/training/modules/design-authentication-authorization-solutions/9-one-design-managed-identities",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Design managed identities",
+          "quote": "Choose user-assigned managed identities for workloads that run on multiple resources that can share a single identity. This type of identity is also good for workloads that need preauthorization to a secure resource as part of a provisioning flow.",
+          "claim": "A user-assigned identity can be created and authorized in advance, then shared across the apps. A system-assigned identity belongs to its own resource."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/training/modules/design-authentication-authorization-solutions/9-one-design-managed-identities",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "System-assigned identities",
+          "quote": "By design, only that Azure resource can use that identity to request tokens from Microsoft Entra ID.",
+          "claim": "A user-assigned identity can be created and authorized in advance, then shared across the apps. A system-assigned identity belongs to its own resource."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00f2469e77ad2871cb0985dff56cdf35165f98ccef85f384d9c14043617256d0",
+        "reviewer": "independent-g3-review",
+        "reason": "One user-assigned identity can be preauthorized and shared. A system-assigned identity belongs exclusively to the app, storage or hosting resource that owns it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/training/modules/design-authentication-authorization-solutions/9-one-design-managed-identities": "61699e29d26674c4a9c1a38b0e4f6be8d3d785c28c3122d5fe37cd65aaadb858"
+      }
+    },
+    "AZ305-IDN-017": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/training/modules/design-authentication-authorization-solutions/8-design-for-access-reviews",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Design for access reviews",
+          "quote": "Access reviews can also be used for Microsoft Entra roles and Azure Resource roles as defined in Privileged Identity Management (PIM).",
+          "claim": "Access reviews let designated reviewers reassess existing Azure role assignments in PIM. A review can recur."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/training/modules/design-authentication-authorization-solutions/8-design-for-access-reviews",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Determine who conducts the access reviews",
+          "quote": "The creator of the access review decides who conducts the review. Supported reviewer changes depend on the reviewer type. For recurring reviews, updates can apply to the current review or future occurrences.",
+          "claim": "Access reviews let designated reviewers reassess existing Azure role assignments in PIM. A review can recur."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d03044925ccea34f558f02ec51c7eb617a5bf1e34b21c8d883e93a3a3ec7eed",
+        "reviewer": "independent-g3-review",
+        "reason": "PIM role assignments support recurring access reviews by designated reviewers. Sign-in conditions, packages and activation approvals do not periodically revalidate standing membership.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/training/modules/design-authentication-authorization-solutions/8-design-for-access-reviews": "4c60f7f8d3678e99049b0c52eee715aa15d2a4e8abadcd98540c8b75f403a655"
+      }
+    },
+    "AZ305-IDN-020": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/training/modules/design-authentication-authorization-solutions/4-design-business-business",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Microsoft Entra B2B",
+          "quote": "Your partner users are invited as guest users. You remain in control of what they have access to, and for how long.",
+          "claim": "Guests use their own identities, managed by the partner or its identity provider. The inviting organization controls access to its app."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/training/modules/design-authentication-authorization-solutions/4-design-business-business",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "External users",
+          "quote": "The identities are managed by the partner themselves, or by another external identity provider on their behalf. Guest users sign in to the Tailwind Traders apps and services with their own work, school, or social identities.",
+          "claim": "Guests use their own identities, managed by the partner or its identity provider. The inviting organization controls access to its app."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a19fef157e27c175cafd84552b9d2ca8ecf51f62c287b567da96ed6da36b3524",
+        "reviewer": "independent-g3-review",
+        "reason": "Partner-managed identities supply credentials while the host controls the app grant. This split excludes host-managed sign-in and either organization handling both functions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/training/modules/design-authentication-authorization-solutions/4-design-business-business": "f42f19452e0245e2f64050bfa0180ad2d48a833618e4263bcfba9ac75b1fb646"
+      }
+    },
+    "AZ305-MON-004": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-gb/training/modules/design-solution-to-log-monitor-azure-resources/2-design-for-azure-monitor-data-sources",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Azure Monitor data sources",
+          "quote": "Create DCRs in Azure Monitor and assign them to your VMs and hybrid machines using resource associations. Use Azure Policy to enforce DCR assignment at scale.",
+          "claim": "Use Azure Policy to enforce rule assignments at scale. A resource association links a data collection rule to a machine."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cefd7fb29a0ed82d10c3fd5055ef0d269b306f2b0b98a5699504e036baef3c1c",
+        "reviewer": "independent-g3-review",
+        "reason": "The monitoring guidance expressly recommends Azure Policy for fleet-wide DCR assignment. Alerts report conditions, Advisor recommends changes and diagnostic settings route telemetry.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-gb/training/modules/design-solution-to-log-monitor-azure-resources/2-design-for-azure-monitor-data-sources": "a3566358d6211882715b5ff0f1b9f70530a9b67015ffe12dc2b2b231b60c8a59"
+      }
+    },
+    "AZ305-MON-010": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/data-sources",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Diagnostic settings",
+          "quote": "Create diagnostic settings for each of the following data types to send them to a Log Analytics workspace, archive them to a storage account, or stream them to an event hub for ingestion by services outside of Azure.",
+          "claim": "Diagnostic settings send events to Event Hubs for external ingestion. A storage account is the archive destination."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/data-platform",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Forwarding data to external systems",
+          "quote": "information and event management product. This forwarding is typically done directly from monitored resources through Azure Event Hubs.",
+          "claim": "Diagnostic settings send events to Event Hubs for external ingestion. A storage account is the archive destination."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "76790ca6be44ce719090dddd843ae8f1f1f4dd35dca814fff64e5e39083ce4a3",
+        "reviewer": "independent-g3-review",
+        "reason": "Microsoft identifies Event Hubs for external SIEM streaming. The other choices are analytics, archival or metric destinations rather than the documented direct event stream.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/data-sources": "c001d2da0e6a7db2e420fdd3ec26be0b37105480a304065064673d500f0ff06d",
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/data-platform": "50b0ecacf66e195c06162a869d70d68a7336d43256dee7941fe5adcb7f242e62"
+      }
+    },
+    "AZ305-NET-002": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/hybrid-networking/hybrid-connectivity-options",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Azure VPN connectivity",
+          "quote": "An Azure VPN gateway is a type of virtual network gateway that sends encrypted traffic between an Azure virtual network and an on-premises location, typically over the public internet.",
+          "claim": "Site-to-site VPN connects an on-premises network to Azure through IPsec tunnels. Point-to-site is for individual remote users."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/hybrid-networking/hybrid-connectivity-options",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Azure VPN scenarios",
+          "quote": "Azure VPN is most commonly used for site-to-site (S2S) VPN connectivity, which provides encrypted, routed connectivity between an on-premises network and Azure virtual networks over IPsec/IKE tunnels. Azure VPN also supports point-to-site (P2S) and VNet-to-VNet scenarios, but those scenarios address remote user access and inter-VNet connectivity respectively",
+          "claim": "Site-to-site VPN connects an on-premises network to Azure through IPsec tunnels. Point-to-site is for individual remote users."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ab360b4ac3d2513c202e06891cbf6ca1ee9fe3d84a213078ee1a594c9b64ddd",
+        "reviewer": "independent-g3-review",
+        "reason": "A routed on-premises network over public IPsec fits site-to-site. Remote-user and two-VNet tunnels have different endpoints, and private peering conflicts with internet transport.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/hybrid-networking/hybrid-connectivity-options": "39e3311f597a1701febdd8cabb246da38b618b6b32da86db687c4b764a1e42f8"
+      }
+    },
+    "AZ305-NET-010": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-overview",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Overview",
+          "quote": "Use Azure Load Balancer when you need to distribute Layer 4 TCP or UDP traffic across VMs or virtual machine scale sets.",
+          "claim": "Azure Load Balancer distributes TCP or UDP traffic across VMs at layer 4. Traffic Manager routes through DNS."
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/architecture/guide/technology-choices/load-balancing-overview",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Load balancing services",
+          "quote": "Traffic Manager is a Domain Name System (DNS)-based traffic load balancer",
+          "claim": "Azure Load Balancer distributes TCP or UDP traffic across VMs at layer 4. Traffic Manager routes through DNS."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cec89fd1d7344df217d5514c86a56b6eab0730000db5a2d529aab9d9640632cb",
+        "reviewer": "independent-g3-review",
+        "reason": "Layer 4 TCP distribution to VMs matches Azure Load Balancer. DNS steering, web routing and address translation cannot provide that transport-layer distribution.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-overview": "173bccd88324b4a08edb2f5c967b434a211526a666ddcb1a1d80560b8dacd1eb",
+        "https://learn.microsoft.com/azure/architecture/guide/technology-choices/load-balancing-overview": "0b8c808f72ea1abba74907a9c65d10124052df13038f403e6b3dce94cc505133"
+      }
+    },
+    "AZ305-NRL-003": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Archive access tier",
+          "quote": "To read or download a blob in the archive tier, you must first rehydrate it to an online tier, either hot, cool, or cold. Data in the archive tier can take up to 15 hours to rehydrate, depending on the priority you specify for the rehydration operation.",
+          "claim": "Archived data must be rehydrated before reading. Depending on priority, that can take up to 15 hours, so a four-hour deadline is at risk."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b143352b006056a810c2852ae1098c9817c611d2e6c5b49c61fcd2e2c427b88e",
+        "reviewer": "independent-g3-review",
+        "reason": "Microsoft gives fifteen hours as the possible archive rehydration time. One or four hours understate the documented span and twenty-four overstates it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview": "1f8a0bba150af9cb2aaa247589f6f9c787919c01bd2b7382bd11526ee82996d7"
+      }
+    },
+    "AZ305-REL-020": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/training/modules/design-data-storage-solution-for-relational-data/7-design-security-for-data-at-rest-data-transmission-data-use",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Design security for data at rest",
+          "quote": "TDE performs real-time encryption and decryption of the database, associated backups, and transaction log files at rest without requiring changes to the application.",
+          "claim": "Transparent data encryption covers the database, associated backups and transaction logs without requiring application changes."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/training/modules/design-data-storage-solution-for-relational-data/7-design-security-for-data-at-rest-data-transmission-data-use",
+          "edition": "Microsoft Learn, Azure architecture and service guidance",
+          "locator": "Encryption methods by data state",
+          "quote": "Data at rest Transparent data encryption (TDE)",
+          "claim": "Transparent data encryption covers the database, associated backups and transaction logs without requiring application changes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5b609282e013c7d5b4d49d5c800955d44f93acbc1e57496b14ed20093ffa1b8a",
+        "reviewer": "independent-g3-review",
+        "reason": "The TDE description includes backups and transaction logs at rest without client changes. Column encryption, transport security and display masking do not provide that combination.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/training/modules/design-data-storage-solution-for-relational-data/7-design-security-for-data-at-rest-data-transmission-data-use": "fc55027314f206339bb769e72774fc1e854d96013eb9a19bf0c580427f158c2f"
+      }
+    }
+  }
+}

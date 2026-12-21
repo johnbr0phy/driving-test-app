@@ -1,0 +1,349 @@
+{
+  "bank": "data/aws-data-engineer-questions.json",
+  "sources": "tools/next100/awsdea/sources.md",
+  "items": {
+    "DEA-OPS-004": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/athena/latest/ug/performance-tuning-query-optimization-techniques.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Athena, Optimize queries by using approximations",
+          "quote": "Use these functions whenever exact values are not needed. Unlike COUNT(DISTINCT col) operations, approx_distinct uses much less memory and runs faster.",
+          "claim": "Athena estimates the distinct count with approx_distinct. When an exact result is unnecessary, this function saves memory and runs faster."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f42128cf8de0ac472f248c9d70e0ecb642fadf83b28ea767aa54cc8ee399e191",
+        "reviewer": "independent-g3-review",
+        "reason": "Athena documents both a memory saving and shorter execution with the estimate. All other pairings reverse at least one of those effects.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/athena/latest/ug/performance-tuning-query-optimization-techniques.html": "38a1d826318c91ddad58bd85027b130a1297bfda2f346d8109b6c574bff270ce"
+      }
+    },
+    "DEA-OPS-035": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/dqdl.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "DQDL, How Composite rules work",
+          "quote": "By default, Composite Rules are evaluated as individual rules across the entire dataset or table and then the results are combined.",
+          "claim": "The default method combines two whole-dataset failures. ROW evaluates the OR for each record, so every record passes."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/dqdl.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "DQDL, ROW example",
+          "quote": "\"compositeRuleEvaluation.method\":\"ROW\" } \"\"\" ) ) } In Amazon Glue Data Catalog, you can easily configure this option in the user interface as shown below. Once set, the composite rules will behave as a single rule evaluating the entire row.",
+          "claim": "The default method combines two whole-dataset failures. ROW evaluates the OR for each record, so every record passes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "31d09e8f9d971f401ae9660a9ac39aabd3d3d39b4f3c63c4e3a7098a4608714d",
+        "reviewer": "independent-g3-review",
+        "reason": "Whole-column evaluation fails both individual conditions here. Row evaluation applies the disjunction before combining records, giving a pass only for ROW as in the documented example.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/glue/latest/dg/dqdl.html": "520cb9c7c77e09c68240b6e582c58fa41f32360502d829cbdf971267b63e33b2"
+      }
+    },
+    "DEA-OPS-036": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/dqdl.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "DQDL, Dynamic rules",
+          "quote": "RowCount > avg(last(5)) will check whether the current dataset’s row count is strictly greater than the average of the last five row counts for the same dataset.",
+          "claim": "The rule compares the current count with the mean of the five previous counts for the same dataset. Equality fails the strict comparison."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6e2fcb8ea4b3f2676cb8eec8da15ac69b9a8c0a1f70f0598c620861b70d22e60",
+        "reviewer": "independent-g3-review",
+        "reason": "The comparison is strictly against the five historical counts. The window is measured in observations, excludes the current run, and imposes no literal five-row minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/glue/latest/dg/dqdl.html": "520cb9c7c77e09c68240b6e582c58fa41f32360502d829cbdf971267b63e33b2"
+      }
+    },
+    "DEA-OPS-039": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/tutorial-data-quality.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Evaluate Data Quality, failure actions",
+          "quote": "Fail job without loading to target data – This option fails the job immediately when a data quality error occurs. It does not load any data targets, including the results from the data quality transform.",
+          "claim": "The action stops the job immediately. It writes no targets, including the results of the data quality transform."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9791cc548b7ee64ff558d996f38a0b0189e856a7fc49860aab06aa1510570682",
+        "reviewer": "independent-g3-review",
+        "reason": "The selected failure action aborts immediately and suppresses even the transform output, eliminating every choice that writes records or results.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/glue/latest/dg/tutorial-data-quality.html": "2e73b99f08de3756ee603905d9cdcb58936ada4ef713bf66106683545187cb11"
+      }
+    },
+    "DEA-OPS-040": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/tutorial-data-quality.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Add new columns to indicate data quality errors",
+          "quote": "DataQualityRulesPass (string array) – Provides an array of rules that passed data quality checks. DataQualityRulesFail (string array) – Provides an array of rules that failed data quality checks.",
+          "claim": "RowCount measures the dataset. A failed count makes the overall result fail while the record still receives Passed for the individual checks."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/tutorial-data-quality.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Row-level status",
+          "quote": "DataQualityRulesSkip (string array) – Provides an array of rules that were skipped.",
+          "claim": "RowCount measures the dataset. A failed count makes the overall result fail while the record still receives Passed for the individual checks."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/tutorial-data-quality.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Evaluation result",
+          "quote": "DataQualityEvaluationResult – Provides “Passed” or “Failed” status at the row level. Note that your overall results can be FAIL, but a certain record might pass. For example, the RowCount rule might have failed, but all other rules might have been successful. In such instances, this field status is 'Passed'.",
+          "claim": "RowCount measures the dataset. A failed count makes the overall result fail while the record still receives Passed for the individual checks."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "449e0378474a9637e4a38229bc53b85c130ad99aba60f849fce5ba4227dbec58",
+        "reviewer": "independent-g3-review",
+        "reason": "The exact documented count failure example preserves a Passed record status when individual checks succeed. The dataset failure neither skips, suppresses nor fails that record.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/glue/latest/dg/tutorial-data-quality.html": "2e73b99f08de3756ee603905d9cdcb58936ada4ef713bf66106683545187cb11"
+      }
+    },
+    "DEA-SEC-002": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/lake-formation/latest/dg/data-filtering.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Data filtering, row-level security",
+          "quote": "When you specify the \"all columns\" wildcard and provide a row filter expression, you are establishing row-level security (row filtering) only.",
+          "claim": "The country condition limits which records are visible. Access to every column makes this row-level security."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7ed254b4141fb6c99abd64cd130f567e1119ba0251e8114d7f0849ce4b00cceb",
+        "reviewer": "independent-g3-review",
+        "reason": "All fields satisfy the all-columns condition. France selects records, leaving no column restriction that could produce cell filtering or any database-wide grant.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/lake-formation/latest/dg/data-filtering.html": "b5d186f611f058301b0f29ca837201ac511887b26d87729c671a7b8406899879"
+      }
+    },
+    "DEA-SEC-003": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/lake-formation/latest/dg/data-filtering.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Data filtering, cell-level security",
+          "quote": "When you include or exclude specific columns and also provide a row filter expression, you are establishing cell-level security (cell filtering).",
+          "claim": "The amount is a selected column and the EU condition restricts rows. Together they produce cell-level security."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8c6a976257d9d2508e5e54f3fc258833dc6b884c9228fdc93a4226764f356eec",
+        "reviewer": "independent-g3-review",
+        "reason": "The sales amount projection plus the geographic predicate meets both requirements for cell filtering. Neither dimension alone nor table-wide access does.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/lake-formation/latest/dg/data-filtering.html": "b5d186f611f058301b0f29ca837201ac511887b26d87729c671a7b8406899879"
+      }
+    },
+    "DEA-STO-001": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/redshift/latest/dg/c_choosing_dist_sort.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Distribution styles, KEY and ALL",
+          "quote": "If you distribute a pair of tables on the joining keys, the leader node collocates the rows on the slices according to the values in the joining columns. This way, matching values from the common columns are physically stored together. ALL distribution A copy of the entire table is distributed to every node.",
+          "claim": "Using the join key on both sides places matching values on the same slice. EVEN ignores column values, while ALL replicates a whole table."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/redshift/latest/dg/c_choosing_dist_sort.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Distribution styles, EVEN",
+          "quote": "EVEN distribution The leader node distributes the rows across the slices in a round-robin fashion, regardless of the values in any particular column.",
+          "claim": "Using the join key on both sides places matching values on the same slice. EVEN ignores column values, while ALL replicates a whole table."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "30384d51bf3ff13b8a411ca1594b36e58044f0946c1a07f60dae2a6ff8d956f7",
+        "reviewer": "independent-g3-review",
+        "reason": "Consistent KEY distribution on the shared join column colocates its values. EVEN disregards values on either side, and the unrelated order key cannot guarantee a match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/redshift/latest/dg/c_choosing_dist_sort.html": "1c74a35cda796eb750b55203b48d0b59aed7211f63ce2585e4dd6d9a5f4c71ef"
+      }
+    },
+    "DEA-STO-008": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/redshift/latest/dg/r_SVV_TABLE_INFO.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "SVV_TABLE_INFO, skew_rows",
+          "quote": "skew_rows numeric(19,2) Ratio of the number of rows in the slice with the most rows to the number of rows in the slice with the fewest rows.",
+          "claim": "The skew_rows field of SVV_TABLE_INFO reports the highest slice row count divided by the lowest."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/redshift/latest/dg/r_SVV_TABLE_INFO.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "SVV_TABLE_INFO, sample query",
+          "quote": "skew_sortkey1, skew_rows from svv_table_info",
+          "claim": "The skew_rows field of SVV_TABLE_INFO reports the highest slice row count divided by the lowest."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eba44b9b4fe4878ef5df45f022abecc6a2cda0a681489d0f42f680fa67f14a04",
+        "reviewer": "independent-g3-review",
+        "reason": "The documented SVV_TABLE_INFO query selects skew_rows with the specified fullest-to-emptiest ratio. A column list, privileges or Redshift table listing is not that statistics view.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/redshift/latest/dg/r_SVV_TABLE_INFO.html": "fba54e04108e0c22847b7a2f297e53a21e6df272c725ace6c848ecec0683ba8d"
+      }
+    },
+    "DEA-STO-018": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/redshift/latest/dg/materialized-view-streaming-ingestion-getting-started.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Streaming ingestion, Kinesis",
+          "quote": "To turn on auto refresh, use AUTO REFRESH YES. The default behavior is manual refresh.",
+          "claim": "Manual refresh is the default for streaming ingestion. Specify AUTO REFRESH YES to opt in to automatic refresh."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1415e3df5e4fb6ed281e7ebf28b8eaca6230efa78a8a4266919fde84ebe39695",
+        "reviewer": "independent-g3-review",
+        "reason": "The Kinesis streaming documentation explicitly defaults to manual refresh, ruling out record, query and scheduled triggers when AUTO REFRESH is omitted.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/redshift/latest/dg/materialized-view-streaming-ingestion-getting-started.html": "36792a97c93d263b3e96b5d54789107faa28b56f9176d2e8ca2e3c219aa5f060"
+      }
+    },
+    "DEA-STO-032": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/update-from-job.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Update the Data Catalog from a job",
+          "quote": "You can also set the updateBehavior value to LOG if you want to prevent your table schema from being overwritten, but still want to add the new partitions. The default value of updateBehavior is UPDATE_IN_DATABASE, so if you don’t explicitly define it, then the table schema will be overwritten. If enableUpdateCatalog is not set to true, regardless of whichever option selected for updateBehavior, the ETL job will not update the table in the Data Catalog.",
+          "claim": "Enable catalog updates and set updateBehavior to LOG. The default overwrites the schema, and disabling catalog updates prevents partition registration."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d9df6f1739906a6dbbb6ec52ea5d140360b3b28b62167ca6ea9b3899ff85ca57",
+        "reviewer": "independent-g3-review",
+        "reason": "The catalog flag must be true to register partitions. LOG preserves the schema while the implicit UPDATE_IN_DATABASE mode overwrites it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/glue/latest/dg/update-from-job.html": "3196fbca5f2450043be87cca4ba6a2529ee0c9fa6de30358c9a2a7512c0af1e6"
+      }
+    }
+  }
+}

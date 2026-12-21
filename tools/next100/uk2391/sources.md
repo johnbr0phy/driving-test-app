@@ -217,3 +217,21 @@ withdrawn on 15 October 2026, so A4:2026 is the only current edition and every f
   Distractors that matched outdated or rival guidance (10%, C3 for 6 mm2 bonding, C2, LIM) were replaced.
 - UK2391-REQ-028 now asks about concealed cables in conduit (F018, FORMS EICR Section D); the A4:2026 C3/FI
   outcome rule stays tested by UK2391-REQ-029.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://select.org.uk/common/Uploaded%20files/Technical/FreeDownloads/Best_Practice_Guide_2.pdf
+
+- IET Wiring Matters, issue 85, EICR myths, read 2026-12-21. https://electrical.theiet.org/wiring-matters/years/2021/85-may-2021/eicr-myths/
+  UK2391-REQ-020
+
+- IET BS 7671:2018+A4:2026 Model Forms, read 2026-12-21. https://electrical.theiet.org/media/kr3l5ztm/bs7671_all_forms_a4.pdf
+  UK2391-REQ-039
+
+- Electrical Safety First, Best Practice Guide 4, issue 7.4, read 2026-12-21. https://select.org.uk/common/uploaded%20files/Technical/FreeDownloads/Best_Practice_Guide_4.pdf
+  UK2391-REQ-041
+
+- Electrical Safety First, Best Practice Guide 2, issue 4.2, read 2026-12-21. https://select.org.uk/common/Uploaded%20files/Technical/FreeDownloads/Best_Practice_Guide_2.pdf
+  UK2391-SAF-011

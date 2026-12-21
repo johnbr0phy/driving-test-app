@@ -166,7 +166,8 @@ answer during integration. A source change also requires new verification.
 ### 7. Integrate
 Exams are wired eight at a time. One agent scaffolds each passed exam in its group, records its
 review, and commits it alone. It rebuilds the generated files, runs
-`scripts/automerge-checks.sh` and pushes, then the next group starts, so a run that is stopped
+`bash scripts/automerge-checks.sh --push` on the final committed group, then the next group starts.
+The command checks source evidence first and only pushes if all checks pass, so a run that is stopped
 keeps every finished group. No landing screenshots: the try card replaces them. The scaffolder
 takes the nearest free theme colour when the spec's is taken. A build never edits
 `lib/testSearch.ts`. A last step commits `tools/next100/<id>/` for every deferred exam, with a

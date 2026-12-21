@@ -15,7 +15,11 @@ repository. They are the same rules Claude Code follows.
 3. **New or changed questions:** after the last edit follow
    [the source evidence guide](tools/evidence/README.md). For backfills use
    [verify-banks](.agents/skills/verify-banks/SKILL.md). Never approve your own work.
-4. **Before you open a PR, run `bash scripts/automerge-checks.sh`.** It is the same list of checks
+4. **Push PR branches with `bash scripts/automerge-checks.sh --push`.** Run it from a clean,
+   committed worktree for each new or updated PR, including revisions to existing banks. It runs
+   strict source evidence first, then the other checks; a failure leaves the commit local. Do not
+   retry the same commit on a repeat source denial: verify a different official source or leave the
+   affected questions unchanged. Use the no-flag command for checks only. It is the same list of checks
    CI runs. Do not lower a threshold or add your bank to a baseline file to make a check pass.
 
 Run the [blind difficulty review](docs/difficulty.md) for new questions. Require a fresh novice read, a plausible mistake for each wrong option and an independent investigation of unusually successful guesses. Commit the difficulty record with the bank. Expert agreement alone cannot establish difficulty.

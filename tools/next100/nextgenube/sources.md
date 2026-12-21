@@ -180,3 +180,15 @@ The House Code pages below report laws in effect through Public Law 119-154 of D
 - [California Civil Code 1709-1710, deceit and intent to perform](https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?division=3.&chapter=&part=3.&lawCode=CIV&title=), fetched 2026-12-16. F192, F200.
 
 Primary passages for the revised questions were checked on 2026-12-20.
+
+## California Civil Code texts
+
+The following links reproduce the statutes. Each full section was checked against the current text on California Legislative Information linked above. The Legislature's text controls.
+
+- Civil Code section 1582. Authorized methods of acceptance. <https://california.public.law/codes/civil_code_section_1582> (checked 2026-12-21).
+- Civil Code section 1583. Communication by dispatch. <https://california.public.law/codes/civil_code_section_1583> (checked 2026-12-21).
+- Civil Code section 1054. Delivery of grants. <https://california.public.law/codes/civil_code_section_1054> (checked 2026-12-21).
+- Civil Code section 1057. Delivery by an escrow holder. <https://california.public.law/codes/civil_code_section_1057> (checked 2026-12-21).
+- Civil Code section 806. Scope of a servitude. <https://california.public.law/codes/civil_code_section_806> (checked 2026-12-21).
+- Civil Code section 1007. Public property and title by prescription. <https://california.public.law/codes/civil_code_section_1007> (checked 2026-12-21).
+- Civil Code section 2936. Assignment of a mortgage-secured debt. <https://california.public.law/codes/civil_code_section_2936> (checked 2026-12-21).

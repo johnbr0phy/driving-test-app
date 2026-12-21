@@ -145,6 +145,28 @@ export function firebaseCharges(skus: FirebaseSku[], day = "") {
     .sort((a, b) => b.cents - a.cents || a.service.localeCompare(b.service) || a.sku.localeCompare(b.sku));
 }
 
+/** Use two matched weeks from the cached UTC series. Today's and yesterday's exports can still change. */
+export function firebaseWeekChanges(skus: FirebaseSku[], days: CostDay[]) {
+  const span = days.slice(-16, -2);
+  if (span.length !== 14 || span.some((row, i) => i > 0 &&
+      Date.parse(row.day) - Date.parse(span[i - 1].day) !== 86_400_000)) return null;
+  const previous = span.slice(0, 7);
+  const recent = span.slice(7);
+  const changes = skus.map(({ service, sku, byDay }) => {
+    const sum = (rows: CostDay[]) => rows.reduce((n, row) => n + (byDay[row.day] ?? 0), 0);
+    const before = sum(previous);
+    const cents = sum(recent);
+    return { service, sku, before, cents, delta: cents - before };
+  }).filter((r) => r.delta !== 0).sort((a, b) =>
+    b.delta - a.delta || a.service.localeCompare(b.service) || a.sku.localeCompare(b.sku));
+  // Use the daily totals for the headline to avoid rounding once per SKU per day.
+  return {
+    previous: { from: previous[0].day, to: previous[6].day, cents: sumRows(previous, "firebase") },
+    recent: { from: recent[0].day, to: recent[6].day, cents: sumRows(recent, "firebase") },
+    changes,
+  };
+}
+
 /** Adds a ledger's `days` map (US dollars by UTC day) into cents by day. */
 export function addDailyUsd(into: Record<string, number>, days: Record<string, number> | undefined): Record<string, number> {
   for (const [day, usd] of Object.entries(days ?? {})) {

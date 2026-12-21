@@ -5,7 +5,7 @@ import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContaine
 import {
   CARD, ROW, STICKY_COL, ShowAllButton, TabError, TabHeader, TabLoading, TableScroll, fmtUpdated, useAdminFetch, useTopN,
 } from "@/components/admin/AdminTabParts";
-import { COST_SOURCES, COST_SOURCE_LABELS, firebaseCharges, fmtUsd, sumRows, type CostSource, type CostsPayload } from "@/lib/costs";
+import { COST_SOURCES, COST_SOURCE_LABELS, firebaseCharges, firebaseWeekChanges, fmtUsd, sumRows, type CostSource, type CostsPayload } from "@/lib/costs";
 
 // What running the site costs a day (lib/server/costsAdmin.ts, /api/admin/costs).
 
@@ -35,11 +35,17 @@ function Tile({ label, cents, sub }: { label: string; cents: number; sub?: strin
   );
 }
 
+const signedUsd = (cents: number) => (cents > 0 ? "+" : "") + fmtUsd(cents);
+type ChargeRow = ReturnType<typeof firebaseCharges>[number];
+type WeeklyRow = NonNullable<ReturnType<typeof firebaseWeekChanges>>["changes"][number];
+
 function FirebaseBreakdown({ data }: { data: CostsPayload }) {
   const [selected, setSelected] = useState("");
   const days = data.days.map((row) => row.day).reverse();
   const day = days.includes(selected) ? selected : "";
-  const charges = useTopN(firebaseCharges(data.firebaseSkus ?? [], day));
+  const weeks = data.sources.firebase.state === "ok" ? firebaseWeekChanges(data.firebaseSkus ?? [], data.days) : null;
+  const comparison = selected === "weekly" ? weeks : null;
+  const charges = useTopN<ChargeRow | WeeklyRow>(comparison ? comparison.changes : firebaseCharges(data.firebaseSkus ?? [], day));
   if (!data.firebaseSkus?.length) return null;
   return (
     <div className={`${CARD} mb-3 sm:mb-4`}>
@@ -48,15 +54,28 @@ function FirebaseBreakdown({ data }: { data: CostsPayload }) {
         <select
           aria-label="Firebase billing period"
           className="rounded-md border border-gray-300 bg-white p-2 text-sm text-gray-900 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-50"
-          value={day}
+          value={comparison ? "weekly" : day}
           onChange={(event) => setSelected(event.target.value)}
         >
           <option value="">Last {days.length} days</option>
+          {weeks && <option value="weekly">Week over week</option>}
           {days.map((d) => <option key={d} value={d}>{fmtDay(d)}</option>)}
         </select>
       </div>
       <p className={SUB}>Google Cloud charges after credits. The latest two days can change. Rounding can cause small differences in totals.</p>
-      {charges.shown.length === 0 && <p className={SUB}>No charges of one cent or more reported for this period.</p>}
+      {comparison && (
+        <div className={SUB}>
+          <p className="font-medium tabular-nums text-gray-900 dark:text-gray-50">
+            {fmtDay(comparison.recent.from)} to {fmtDay(comparison.recent.to)} · {fmtUsd(comparison.recent.cents)}
+            {" "}({signedUsd(comparison.recent.cents - comparison.previous.cents)})
+          </p>
+          <p>Compared with {fmtDay(comparison.previous.from)} to {fmtDay(comparison.previous.to)} · {fmtUsd(comparison.previous.cents)}</p>
+          <p>Excludes today and yesterday (UTC). Increases appear first, followed by savings.</p>
+        </div>
+      )}
+      {charges.shown.length === 0 && <p className={SUB}>{comparison
+        ? "No changes of one cent or more by service and SKU."
+        : "No charges of one cent or more reported for this period."}</p>}
       <ul className="mt-3 divide-y divide-gray-100 text-sm dark:divide-gray-800">
         {charges.shown.map((r) => (
           <li key={JSON.stringify([r.service, r.sku])} className="flex justify-between gap-3 py-2 text-gray-900 dark:text-gray-50">
@@ -64,7 +83,12 @@ function FirebaseBreakdown({ data }: { data: CostsPayload }) {
               <p>{r.sku}</p>
               <p className="text-xs text-gray-500 dark:text-gray-400">{r.service}</p>
             </div>
-            <span className="shrink-0 font-medium tabular-nums">{fmtUsd(r.cents)}</span>
+            {"delta" in r ? (
+              <div className="shrink-0 text-right tabular-nums">
+                <p className="font-medium">{signedUsd(r.delta)}</p>
+                <p className="text-xs text-gray-500 dark:text-gray-400">{fmtUsd(r.before)} to {fmtUsd(r.cents)}</p>
+              </div>
+            ) : <span className="shrink-0 font-medium tabular-nums">{fmtUsd(r.cents)}</span>}
           </li>
         ))}
       </ul>

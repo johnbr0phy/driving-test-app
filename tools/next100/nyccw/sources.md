@@ -170,3 +170,69 @@ York law.
 - Assault weapon features, ammunition background checks, semiautomatic rifle licenses and
   dealer rules, which the course standards do not name.
 - The live-fire assessment figures, which appear only in `facts` and the landing FAQ.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf
+
+https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29
+
+https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf
+
+https://www.supremecourt.gov/DocketPDF/20/20-843/164031/20201217110236046_2020-12-17%20NRA%20Corlett%20Appendix%20FINAL.pdf
+
+https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf
+
+https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf
+
+https://www.supremecourt.gov/DocketPDF/26/26-374/424541/20260916143943154_26-%20Petition.pdf
+
+https://www.govinfo.gov/content/pkg/USCOURTS-nynd-1_23-cv-00220/pdf/USCOURTS-nynd-1_23-cv-00220-0.pdf
+
+https://www.supremecourt.gov/DocketPDF/18/18-280/108869/20190722151524926_18-280%20Suggestion%20of%20Mootness.pdf
+
+https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_24-cv-02168/pdf/USCOURTS-nyed-1_24-cv-02168-1.pdf
+
+- CISA, De-Escalation Series for Critical Infrastructure Owners and Operators, read 2026-12-21. https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf
+  NYCCW-AWR-001, NYCCW-AWR-003, NYCCW-AWR-007, NYCCW-AWR-013
+
+- Ohio Attorney General, Concealed-Carry Laws, June 2022, read 2026-12-21. https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29
+  NYCCW-AWR-018, NYCCW-POL-008, NYCCW-POL-004
+
+- U.S. Court of Appeals for the Second Circuit, Brown v. James, 23-7864, May 7, 2026, read 2026-12-21. https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf
+  NYCCW-FRC-001, NYCCW-FRC-004, NYCCW-FRC-008, NYCCW-FRC-011, NYCCW-FRC-027, NYCCW-FRC-029, NYCCW-FRC-030, NYCCW-FRC-035
+
+- New York Penal Law 400.00(2), statutory appendix to petition in U.S. Supreme Court docket 20-843, read 2026-12-21. https://www.supremecourt.gov/DocketPDF/20/20-843/164031/20201217110236046_2020-12-17%20NRA%20Corlett%20Appendix%20FINAL.pdf
+  NYCCW-LAW-008
+
+- United States Code, Title 18, read 2026-12-21. https://www.govinfo.gov/link/uscode/18/922?type=usc&year=mostrecent&link-type=html
+  NYCCW-LAW-010
+
+- Supreme Court of the United States, United States v. Hemani, No. 24-1234, June 18, 2026, read 2026-12-21. https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf
+  NYCCW-LAW-012
+
+- New York State Legislature, enacted A.3005-C, 2023, read 2026-12-21. https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf
+  NYCCW-PLC-006, NYCCW-PLC-011, NYCCW-PLC-015, NYCCW-PLC-029
+
+- New York Penal Law 265.01-e, statutory appendix to petition in U.S. Supreme Court docket 26-374, read 2026-12-21. https://www.supremecourt.gov/DocketPDF/26/26-374/424541/20260916143943154_26-%20Petition.pdf
+  NYCCW-PLC-028
+
+- California DOJ Firearm Safety Certificate Study Guide, 2025, read 2026-12-21. https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
+  NYCCW-SAF-013, NYCCW-SUI-012
+
+- 988 Suicide & Crisis Lifeline, read 2026-12-21. https://988lifeline.org/
+  NYCCW-SUI-005
+
+- U.S. District Court, Northern District of New York, Skeen v. City of Troy, 1:23-cv-00220, June 29, 2026, read 2026-12-21. https://www.govinfo.gov/content/pkg/USCOURTS-nynd-1_23-cv-00220/pdf/USCOURTS-nynd-1_23-cv-00220-0.pdf
+  NYCCW-FRC-035
+
+- New York Laws of 2019, Chapter 104, reproduced in U.S. Supreme Court docket 18-280, Suggestion of Mootness, read 2026-12-21. https://www.supremecourt.gov/DocketPDF/18/18-280/108869/20190722151524926_18-280%20Suggestion%20of%20Mootness.pdf
+  NYCCW-LAW-028
+
+- U.S. District Court, Eastern District of New York, Khan v. City of New York, 1:24-cv-02168, April 6, 2026, read 2026-12-21. https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_24-cv-02168/pdf/USCOURTS-nyed-1_24-cv-02168-1.pdf
+  NYCCW-STO-002
+
+- National Institute of Mental Health, Warning Signs of Suicide, read 2026-12-21. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
+  NYCCW-SUI-003

@@ -1,6 +1,7 @@
 """Review packets and records for a fast-build exam. One script does every step that needs no judgement.
 
     python3 -I tools/fastbuild/review.py quotes  <dir>
+    python3 -I tools/fastbuild/review.py sample  <dir> [--score]
     python3 -I tools/fastbuild/review.py packets <dir> --round N [--all]
     python3 -I tools/fastbuild/review.py score   <dir> --round N --reads opts,novice,blind
     python3 -I tools/fastbuild/review.py seed    <dir> --round N
@@ -12,6 +13,8 @@
 
 quotes   Fetch every source in EVIDENCE (facts.py) and check each quote is in it, word for word.
          Run it during research, while the page is at hand.
+sample   Options-only packet of the first 36 to 60 questions, written before the rest of the bank.
+         --score counts the giveaways three readers found and a checker confirmed.
 packets  Write the three readers' files for the bank as it stands. Without --all only questions with
          no finished options-only and novice read of their present wording go in, so a fixer never
          has to report what it changed. Prints the number of questions.
@@ -43,6 +46,7 @@ import json
 from pathlib import Path
 import re
 import shutil
+import subprocess
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -149,6 +153,68 @@ def latest(exam, name, views):
 
 def surface_hits(answers, views):
     return {q for q, a in answers.items() if a["pick"] == views[q]["key"] and a["why"] == "S"}
+
+
+SAMPLE = (36, 60)      # questions written before the rest of the bank
+SAMPLE_LIMIT = 0.15    # confirmed giveaways, all three readers together, as a share of the sample
+SAMPLE_READS = ("answers", "scout-1", "scout-2")
+
+
+def sample(exam):
+    """Options packet for the first questions of each q file, before the rest are written."""
+    folder = exam.work / "sample"
+    if folder.exists():
+        shutil.rmtree(folder)
+    folder.mkdir(parents=True)
+    spec = read(exam.dir / "spec.json")
+    known = {f[0] for f in exam.sheet().FACTS}
+    total = 0
+    for c in spec["categories"]:
+        name = f"q_{c['segment'].lower()}.py"
+        require((exam.dir / name).exists(), f"the sample needs questions in every category: {name} is missing")
+        shutil.copy(exam.dir / name, folder / name)
+        mod = check_facts.load(exam.dir / name, name[:-3])
+        c["pool"] = len(mod.Q) - len(getattr(mod, "DROPPED", ()))
+        total += c["pool"]
+        bad = [q[4] for q in mod.Q if q[4].split()[0] not in known]
+        require(not bad, f"{name}: source tags must start with an approved fact id: {bad[:3]}")
+    require(SAMPLE[0] <= total <= SAMPLE[1], f"the sample has {total} questions, needs {SAMPLE[0]} to {SAMPLE[1]}")
+    spec["bankFile"] = str(folder / "bank.json")
+    write(folder / "spec.json", spec)
+    build = Path(__file__).with_name("build_bank.py")
+    made = subprocess.run([sys.executable, "-I", str(build), str(folder)], capture_output=True, text=True)
+    require(made.returncode == 0, made.stdout + made.stderr)
+    with contextlib.redirect_stdout(io.StringIO()):
+        options_only.make(spec["bankFile"], str(folder / "opts"))
+    print(f"{total} sample questions to read in {folder}")
+    return total
+
+
+def sample_score(exam):
+    """Every confirmed giveaway counts here, whoever found it: the sample predicts the whole bank."""
+    folder = exam.work / "sample/opts"
+    key = read(folder / "private-key.json")
+    hits, missing = set(), {}
+    for name in SAMPLE_READS:
+        path = folder / f"{name}.json"
+        answers = _answers(folder, "opts", path)
+        left = [t for t in key if not isinstance(answers.get(t), dict)
+                or answers[t].get("pick") not in tuple("ABCD") or answers[t].get("why") not in ("K", "S", "G")]
+        if left:
+            missing[name] = len(left)
+            continue
+        hits |= {k["questionId"] for t, k in key.items() if answers[t]["why"] == "S" and answers[t]["pick"] == k["key"]}
+    out = dict(complete=not missing, missing=missing)
+    if missing:
+        return out
+    path = folder / "confirm.json"
+    confirm = read(path) if path.exists() else {}
+    out["confirm"] = sorted(q for q in hits if type(confirm.get(q, {}).get("cue")) is not bool)
+    if not out["confirm"]:
+        cues = sorted(q for q in hits if confirm[q]["cue"])
+        out.update(cues=cues, overall=f"{len(cues)}/{len(key)}", **{"pass": len(cues) <= SAMPLE_LIMIT * len(key)},
+                   verdict=f"{len(cues)} of {len(key)} sample questions give the answer away (limit {SAMPLE_LIMIT:.0%})")
+    return out
 
 
 def packets(exam, n, everything=False):
@@ -465,10 +531,12 @@ def record(exam):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest="action", required=True)
-    for name in ("quotes", "packets", "score", "seed", "subject", "lint", "record"):
+    for name in ("quotes", "sample", "packets", "score", "seed", "subject", "lint", "record"):
         p = commands.add_parser(name)
         p.add_argument("dir", type=Path)
-        if name not in ("quotes", "record"):
+        if name == "sample":
+            p.add_argument("--score", action="store_true")
+        if name not in ("quotes", "sample", "record"):
             p.add_argument("--round", type=int, required=True)
         if name == "packets":
             p.add_argument("--all", action="store_true")
@@ -480,6 +548,12 @@ def main():
     exam = Exam(args.dir)
     if args.action == "quotes":
         return quotes(exam)
+    if args.action == "sample":
+        if args.score:
+            print(json.dumps(sample_score(exam), ensure_ascii=False, indent=1))
+        else:
+            sample(exam)
+        return True
     if args.action == "record":
         return record(exam)
     if args.action == "packets":

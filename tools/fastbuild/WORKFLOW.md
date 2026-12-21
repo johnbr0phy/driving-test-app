@@ -113,6 +113,14 @@ The builder ends with `review.py packets`, which writes the readers' files. Ever
 same after its last edit. No agent runs only to start a script, and no reader is told where the
 bank is.
 
+### Sample, between the fact gate and the full write
+The writer first writes about 40 questions across every category. Three options-only readers and a
+checker read them (`review.py sample`). If more than 15% give the key away, whoever found it, the
+writer gets one fix and a fresh read; a sample that still fails defers the exam with 160 questions
+unwritten. A sample that passes stays as the first questions of the bank, and its giveaway shapes go
+into the writer's prompt. The 15% is a first setting (Dec 21 2026: cfer's whole bank had 25% in round
+1 and 17% in round 2, and never passed the gate). A resumed exam has no sample.
+
 ### 5. Options-only gate
 A reader sees only the options and picks the answer a test-wise guesser would pick. Each round
 reads the whole bank, because the ceiling is a share of the bank, and has four parts:

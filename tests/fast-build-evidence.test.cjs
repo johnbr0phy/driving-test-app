@@ -8,7 +8,7 @@ const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
 const run = new AsyncFunction("args", "phase", "log", "agent", "pipeline", "parallel",
   readFileSync(".claude/workflows/fast-build-tests.js", "utf8").replace(/^export /, ""));
 
-async function scenario({ absent, partial, objections = 0, checks = [], fixed = 1, parts = 2, ids, resume, factsReady, added = "" } = {}) {
+async function scenario({ absent, partial, objections = 0, checks = [], fixed = 1, parts = 2, ids, resume, factsReady, added = "", samples = [] } = {}) {
   const calls = [];
   const prompts = {};
   const models = {};
@@ -26,6 +26,7 @@ async function scenario({ absent, partial, objections = 0, checks = [], fixed = 
       if (step === "fact-gate") return { cut: [], short: [] };
       if (step === "research") return { ...ok, notes: added };
       if (step === "packets" || step === "write") return { ...ok, notes: "data/demo-questions.json" };
+      if (step === "sample-check") return { ...clean, ...samples.shift() };
       if (step === "read-check") return { ...clean, ...checks.shift() };
       if (step === "evidence-collect") return { ...ok, parts };
       if (step === "evidence-read") return { ...ok, objections: objections-- > 0 ? [{ questionId: "D-1", problem: "Two keys" }] : [] };
@@ -135,4 +136,17 @@ test("two scouts look for giveaways in every options-only round, the pass comes 
   assert.ok(run.prompts["read-check"].every(p => !/--reads [^ ]*scout/.test(p)));
   const stuck = await scenario({ ids: ["demo"], checks: [found, found, found] });
   assert.match(stuck.failed[0].notes, /after 3 rounds: FAIL; confirmed giveaways to rewrite: D-1/);
+});
+
+test("a weak sample stops the exam before the bank is written", async () => {
+  const weak = { pass: false, verdict: "10 of 40", cues: ["D-1"] };
+  const off = await scenario({ ids: ["demo"], samples: [weak, weak] });
+  assert.equal(off.ready.length, 0);
+  assert.ok(!off.calls.includes("write"));
+  assert.match(off.failed[0].notes, /sample still failing after 2 rounds: 10 of 40; D-1/);
+  const fixed = await scenario({ ids: ["demo"], samples: [weak, {}] });
+  assert.equal(fixed.ready.length, 1);
+  assert.equal(fixed.calls.filter(c => c === "sample-read").length, 6);
+  assert.match(fixed.prompts.write[0], /already hold the sample/);
+  assert.ok(!(await scenario({ ids: ["demo"], resume: ["demo"] })).calls.includes("sample-write"));
 });

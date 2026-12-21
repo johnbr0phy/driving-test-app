@@ -178,6 +178,30 @@ class ReviewTests(unittest.TestCase):
         again = r.score(self.exam, 2, ["opts", "novice", "blind"])
         self.assertEqual((again["cues"], len(again["giveaways"])), (["D-001"], N))
 
+    def test_a_sample_is_read_before_the_bank_exists(self):
+        spec = dict(bankFile="data/later.json", stateCode="DEMO", questionIdPrefix="D-",
+                    categories=[dict(key="demoA", segment="AAA", perTest=50)])
+        verify.write(self.dir / "spec.json", spec)
+        q = lambda k: [(f"What is the limit in case {i}?", f"{i} m", [f"{i + j} m" for j in (100, 200, 300)], "Why.", "F001 manual") for i in range(k)]
+        (self.dir / "q_aaa.py").write_text(f"Q = {q(10)!r}")
+        with self.assertRaisesRegex(ValueError, "needs 36"):
+            r.sample(self.exam)
+        (self.dir / "q_aaa.py").write_text(f"Q = {q(40)!r}")
+        self.assertEqual(r.sample(self.exam), 40)
+        self.assertFalse((self.root / "data/later.json").exists())
+        opts = self.exam.work / "sample/opts"
+        key = verify.read(opts / "private-key.json")
+        self.assertFalse(r.sample_score(self.exam)["complete"])
+        for i, name in enumerate(r.SAMPLE_READS):  # three readers, three different finds each
+            verify.write(opts / f"{name}.json", {t: dict(pick=k["key"], why="S" if i * 3 <= n < i * 3 + 3 else "K")
+                                                 for n, (t, k) in enumerate(key.items())})
+        found = r.sample_score(self.exam)["confirm"]
+        self.assertEqual(len(found), 9)
+        verify.write(opts / "confirm.json", {x: dict(cue=True, why="longest") for x in found})
+        self.assertFalse(r.sample_score(self.exam)["pass"])
+        verify.write(opts / "confirm.json", {x: dict(cue=n < 6, why="longest") for n, x in enumerate(found)})
+        self.assertTrue(r.sample_score(self.exam)["pass"])
+
     def test_scouts_add_cues_to_fix_but_do_not_move_the_gate(self):
         r.packets(self.exam, 1, True)
         self.answer(1)

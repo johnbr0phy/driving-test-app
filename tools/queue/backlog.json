@@ -7989,6 +7989,97 @@
     "flexible endoscope reprocessor"
    ],
    "notDuplicate": "CFER is the CBSPD's own exam with its own candidate bulletin and outline. The CER (hspacer) is a different certification from HSPA with a different outline, and cbspd covers the CBSPD's sterile processing technician exam."
-  }
- ]
+  },
+    {
+      "id": "faaatp",
+      "name": "FAA Airline Transport Pilot Multiengine Airplane (ATM) knowledge test",
+      "owner": "FAA",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "faaadx",
+        "faaifr"
+      ],
+      "sells": 1.0,
+      "search": [
+        "airline transport pilot",
+        "atp written"
+      ],
+      "note": "Four-option knowledge questions only; the figure-based performance items are not modelled. Confirm questions and time on the current FAA testing matrix.",
+      "notDuplicate": "The ATM test is for the ATP certificate under 14 CFR 61. The ADX (faaadx) is the dispatcher test under Part 65; the instrument and commercial tests are lower certificates."
+    },
+    {
+      "id": "uscgab",
+      "name": "US Coast Guard Able Seaman deck exam",
+      "owner": "US Coast Guard",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "able seaman",
+        "uscg able seaman"
+      ],
+      "note": "Build from the National Maritime Center exam guide, 46 CFR and the Navigation Rules. Write original questions; do not copy the NMC sample exams."
+    },
+    {
+      "id": "dp700",
+      "name": "Microsoft Fabric Data Engineer Associate (DP-700)",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "pl300"
+      ],
+      "sells": 1.0,
+      "search": [
+        "dp-700",
+        "fabric data engineer"
+      ],
+      "note": "Confirm on Microsoft Learn that DP-700 has no retirement date."
+    },
+    {
+      "id": "awsans",
+      "name": "AWS Certified Advanced Networking - Specialty",
+      "owner": "AWS",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "aws advanced networking",
+        "ans-c01"
+      ],
+      "note": "Confirm on the AWS certification page that the exam is still offered and which guide version applies."
+    },
+    {
+      "id": "awsdop",
+      "name": "AWS Certified DevOps Engineer - Professional",
+      "owner": "AWS",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "aws devops engineer",
+        "dop-c02"
+      ],
+      "note": "Confirm on the AWS certification page that the exam is still offered and which guide version applies."
+    },
+    {
+      "id": "gcpdevops",
+      "name": "Google Cloud Professional Cloud DevOps Engineer",
+      "owner": "Google Cloud",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "gcpace"
+      ],
+      "sells": 1.0,
+      "search": [
+        "google cloud devops engineer"
+      ],
+      "note": "Confirm on the Google Cloud certification page that the exam is still offered."
+    }
+  ]
 }

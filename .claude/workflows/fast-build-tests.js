@@ -6,6 +6,7 @@ export const meta = {
     { title: 'Duplicate check', detail: 'scripts/check-duplicates.ts drops every pick Tigertest already has (state versions included); the builder checks first that the owner still offers the exam' },
     { title: 'Research', detail: 'one builder per exam: official sources and a fact sheet with the passage behind each fact (facts.py), no questions yet' },
     { title: 'Fact gate', detail: 'a fresh reader cuts facts that are common sense, trivia, planner-level, single-study, unstable or not in their passage' },
+    { title: 'Sample', detail: 'the first 40 questions are written and read by three options-only readers; an exam whose sample gives too many keys away stops here' },
     { title: 'Write', detail: 'the builder writes every question from approved facts; check_bank --require-facts' },
     { title: 'Options-only gate', detail: 'a reader sees options only; surface flags are confirmed by a second reader; fixes come from the fact sheet' },
     { title: 'Reads', detail: 'a keyless blind reader and a novice reader on the final bank; every fix is re-read, on the changed questions only, until a read comes back clean' },
@@ -50,6 +51,7 @@ if (IDS.length > 64) throw new Error('at most 64 exams per run')
 // Gates, in one place (tools/fastbuild/WORKFLOW.md, "Gates").
 const GATE = {
   factRounds: 2, // fact gate rounds before the exam is deferred
+  sampleRounds: 2, // reads of the first 40 questions before the exam is deferred unwritten
   optsRounds: 3, // options-only rounds (each: read, confirm, fix) before the exam is deferred
   blindFloor: 0.9, // blind agreement below this on the first full read: the bank is off, defer it
   readFixRounds: 3, // fix, then re-read the changed items; still not clean after this many: defer
@@ -162,8 +164,11 @@ if (!BUILD_IDS.length && !PREBUILT.length) return { ready: [], failed: DROPPED }
 
 // One set of reads on the packets of a round. The options-only read also serves as the choices
 // read of the difficulty record (docs/difficulty.md), so nobody reads the options twice.
-const optsReader = (id, n, file, label) => agent(`Options-only review. Read ONLY ${WORK(id, n)}/opts/blind.json (never private-key.json or any other file). Do not use web tools. For each item pick the option a test-wise candidate would pick without the stem and tag why: K (you recognise a true fact), S (a surface cue: length, tone, odd one out, most complete, safest, repeated wording) or G (guess). Write ${WORK(id, n)}/opts/${file}.json as {"X001": {"pick": "C", "why": "K"}}, one entry per item. Return "done".`,
-  { label: `${label}:${id}:${n}`, phase: 'Options-only gate', model: SURFACE_MODEL })
+const optsRead = (dir, file, label, phase) => agent(`Options-only review. Read ONLY ${dir}/blind.json (never private-key.json or any other file). Do not use web tools. For each item pick the option a test-wise candidate would pick without the stem and tag why: K (you recognise a true fact), S (a surface cue: length, tone, odd one out, most complete, safest, repeated wording) or G (guess). Write ${dir}/${file}.json as {"X001": {"pick": "C", "why": "K"}}, one entry per item. Return "done".`,
+  { label, phase, model: SURFACE_MODEL })
+const optsReader = (id, n, file, label) => optsRead(`${WORK(id, n)}/opts`, file, `${label}:${id}:${n}`, 'Options-only gate')
+const sampleReader = (id, n, file) => optsRead(`/tmp/fastbuild/${id}/sample/opts`, file, `sample-read:${id}:${n}`, 'Sample')
+const CUE_TEST = "would a candidate with no subject knowledge find the key from the options' form alone (length, tone, echo of the stem, the only hedged, safe-sounding or most complete one, the odd one out by kind)? If a guesser would still have to choose between two or more plausible options, the answer is false."
 // One reader notices only part of the giveaways, so each round of the gate used to turn up new ones
 // on questions nobody had touched (Dec 21 2026: 47 of 47, fortianalyzer and cfer, both deferred).
 // Two scouts read the same options. What they find is confirmed and fixed like the rest; the
@@ -186,7 +191,7 @@ async function readRound(id, bankFile, n, need, have = []) {
   // 29 mostly different ones on a nearly unchanged bank. The checker confirms every flag.
   const check = () => agent(`${COMMON} Change nothing under the repo.
 1. Run ${REVIEW} score tools/next100/${id} --round ${n} --reads ${all.join(',')}. If "complete" is false, return that and stop.
-2. If "confirm" lists questionIds, read each of those whole questions in ${bankFile} and decide strictly: would a candidate with no subject knowledge find the key from the options' form alone (length, tone, echo of the stem, the only hedged, safe-sounding or most complete one, the odd one out by kind)? If a guesser would still have to choose between two or more plausible options, the answer is false. Write ${WORK(id, n)}/opts/confirm.json as {"<questionId>": {"cue": true|false, "why": "one line"}} for every one of them, keeping entries already there, and run the score command again.
+2. If "confirm" lists questionIds, read each of those whole questions in ${bankFile} and decide strictly: ${CUE_TEST} Write ${WORK(id, n)}/opts/confirm.json as {"<questionId>": {"cue": true|false, "why": "one line"}} for every one of them, keeping entries already there, and run the score command again.
 3. Return the fields of the last output as printed. In flagged, list the questionIds whose note says the item is flawed or has two defensible answers.`,
     { label: `read-check:${id}:${n}`, phase: 'Reads', schema: SCORE, model: SURFACE_MODEL })
   let s = await check()
@@ -335,10 +340,39 @@ Remove these facts from tools/next100/${id}/facts.py and add nothing (also from 
     if (!newFacts.length) break
   }
 
+  // The first 40 questions are read before the other 160 are written. On Dec 21 2026 cfer and
+  // fortianalyzer cost over 7M tokens and were deferred on giveaways that a sample would have shown.
+  let learned = ''
+  if (!RESUME.includes(id)) {
+    let cues = []
+    for (let n = 1; ; n++) {
+      const sw = await agent(`${COMMON} ${ONLY(id)}
+${n === 1 ? `Write a sample of about 40 questions for exam "${id}", spread over its categories by pool size with at least 2 in each, following tools/fastbuild/BUILDER.md sections 4 and 5. The fact sheet tools/next100/${id}/facts.py is approved: every key is one of its facts and every source tag starts with that fact id. Do not add facts. Pick facts that represent the whole sheet, not the easiest ones: the sample decides whether the other 160 are worth writing. The questions go in the q_<segment>.py files and stay as the first questions of the bank.` : `Readers who saw only the options found the key of these sample questions of exam "${id}": ${JSON.stringify(cues)}. The reasons are in /tmp/fastbuild/${id}/sample/opts/confirm.json; copy them before you run the command below, which clears that folder. Rewrite all four options of each to one shape, or move the item to another approved fact whose key is a number, an order, a role or a named thing. Then check every other sample question for the same shapes and fix those too.`}
+Do not write more than 60 questions in all, and do not run check_bank.py yet. As your last command run ${REVIEW} sample tools/next100/${id}; it must print the number of sample questions. In notes, name the giveaway shapes to avoid in the rest of the bank.`,
+        { label: `sample-write:${id}:${n}`, phase: 'Sample', schema: STEP, model: BUILD_MODEL })
+      if (!sw || sw.status !== 'ok') return fail(sw?.reason || 'sample writer died', kinds)
+      learned = sw.notes || learned
+      const readSample = () => parallel(['answers', ...SCOUTS].map((f) => () => sampleReader(id, n, f)))
+      const check = () => agent(`${COMMON} Change nothing under the repo.
+1. Run ${REVIEW} sample tools/next100/${id} --score. If "complete" is false, return that and stop.
+2. If "confirm" lists questionIds, read each of those whole questions in /tmp/fastbuild/${id}/sample/bank.json and decide strictly: ${CUE_TEST} Write /tmp/fastbuild/${id}/sample/opts/confirm.json as {"<questionId>": {"cue": true|false, "why": "one line"}} for every one of them and run the command again.
+3. Return the fields of the last output as printed.`,
+        { label: `sample-check:${id}:${n}`, phase: 'Sample', schema: SCORE, model: SURFACE_MODEL })
+      await readSample()
+      let s = await check()
+      if (s && s.complete === false) { await readSample(); s = await check() }
+      if (!s || !s.complete) return fail('sample: no complete read, twice', kinds)
+      cues = s.cues || []
+      if (s.pass) break
+      if (n >= GATE.sampleRounds) return fail(`sample still failing after ${n} rounds: ${s.verdict}; ${cues.join(', ')}`, kinds)
+    }
+    learned = `The q files already hold the sample, about 40 questions that passed an options-only read: keep them first in each file and write the rest after them. ${cues.length ? `Rewrite these, which still gave the key away: ${cues.join(', ')}. ` : ''}Shapes to avoid, from the sample: ${learned || 'none noted'}\n`
+  }
+
   // Questions from approved facts only.
   const w = await agent(`${COMMON} ${ONLY(id)}
 Write the questions for exam "${id}": tools/fastbuild/BUILDER.md sections 4 and 5. The fact sheet tools/next100/${id}/facts.py is approved: every key is one of its facts and every source tag starts with that fact id. Do not add facts. ${RESUME.includes(id) ? 'The q_*.py files there hold this exam\'s questions from the earlier run, written from the same sheet: keep them, and change only what check_bank.py needs to pass, using the facts added since, and the options of every question DEFERRED.md lists as a giveaway (BUILDER.md section 4, "Giveaway shapes"). ' : ''}Before handing off, read each category's options with the stems covered and rewrite any item whose key you can pick from form alone.
-${DRAFT_IDS.includes(id) ? `The old draft's questions are in ${DRAFTS}/${id}/ (read only). Reuse one only when its key is an approved fact and it meets every rule in section 4, usually after rewriting its wrong options; write the rest new. If its review notes say the options gave the key away, do not carry those option sets over.\n` : ''}Lessons from earlier runs (Dec 2026): prefix every category key with the exam id; a US display name must not start with "New"; keep options that open with The/A/An under 25% of the bank; never add a search alias that opens your exam for another exam's name (check with tests/test-search-aliases.test.cjs); the stem states every condition the key depends on (the Act, the jurisdiction, the version, the deciding detail of the case); an explanation claims no more than the fact and its source say.
+${learned}${DRAFT_IDS.includes(id) ? `The old draft's questions are in ${DRAFTS}/${id}/ (read only). Reuse one only when its key is an approved fact and it meets every rule in section 4, usually after rewriting its wrong options; write the rest new. If its review notes say the options gave the key away, do not carry those option sets over.\n` : ''}Lessons from earlier runs (Dec 2026): prefix every category key with the exam id; a US display name must not start with "New"; keep options that open with The/A/An under 25% of the bank; never add a search alias that opens your exam for another exam's name (check with tests/test-search-aliases.test.cjs); the stem states every condition the key depends on (the Act, the jurisdiction, the version, the deciding detail of the case); an explanation claims no more than the fact and its source say.
 Finish when python3 -I tools/fastbuild/check_bank.py tools/next100/${id} --require-facts prints ALL PASS. ${PACKETS(id, 1, true)}. Return ok with the bank file path in notes, or failed with the reason.`,
     { label: `write:${id}`, phase: 'Write', schema: STEP, model: BUILD_MODEL })
   if (!w || w.status !== 'ok') return fail(w?.reason || 'writer died')

@@ -102,3 +102,67 @@ class DifficultyTests(unittest.TestCase):
     def test_v2(self):
         self.assertEqual(d.view(dict(format='single', stem='Test', options=['A', 'B'], correct=[0]))['key'], 0)
         self.assertIsNone(d.view(dict(format='numeric')))
+
+    def test_bad_single_keys(self):
+        for keys in ([], [0, 1], [True], ['0'], [-1], [2], None):
+            with self.subTest(keys=keys), self.assertRaises(ValueError):
+                d.view(dict(format='single', options=['A', 'B'], correct=keys))
+        with self.assertRaises(ValueError):
+            d.view(dict(options=['A', 'B'], correctIndex=False))
+
+    def test_copied_record_does_not_cover_a_second_bank(self):
+        d.write(self.review, self.log)
+        d.write(self.root / 'data/state.json', self.bankrows)
+        d.write(self.root / d.log_path('data/state.json'), self.log)
+        self.git('add', '.')
+        with self.assertRaisesRegex(ValueError, 'stale'):
+            d.gate(self.root, 'HEAD')
+
+    def test_image_change_invalidates_only_covered_questions(self):
+        image = self.root / 'public/figures/a.png'
+        image.parent.mkdir(parents=True)
+        image.write_bytes(b'old')
+        self.bankrows[0]['figure'] = {'src': '/figures/a.png'}
+        d.write(self.path, self.bankrows)
+        self.log['items']['0']['revision'] = d.digest(d.questions(self.root, self.bank)['0'])
+        d.write(self.review, self.log)
+        d.write(self.root / 'data/legacy.json', self.bankrows)
+        self.git('add', '.')
+        self.git('commit', '-qm', 'existing')
+        (image.parent / 'unrelated.png').write_bytes(b'other')
+        self.git('add', '.')
+        d.gate(self.root, 'HEAD')
+        image.write_bytes(b'new')
+        with self.assertRaisesRegex(ValueError, '0: stale'):
+            d.gate(self.root, 'HEAD')
+
+    def test_new_basics_bank_requires_blind_review(self):
+        self.git('commit', '-qm', 'legacy')
+        bank = 'data/v2/basics/demo.json'
+        lesson = dict(id='skill', rule='Secret rule', examples=['Secret example'],
+                      table={'rows': [['a', 'b']]}, questions=[
+                          dict(blank='Word __', options=['A', 'B'], answer=0, why='Secret key'),
+                          dict(stem='Which?', options=['X', 'Y'], answer=1)])
+        d.write(self.root / bank, [lesson])
+        self.git('add', '.')
+        with self.assertRaisesRegex(ValueError, 'missing'):
+            d.gate(self.root, 'HEAD')
+        rows = d.questions(self.root, bank)
+        self.assertEqual(rows['skill-1']['context'], {'blank': 'Word __'})
+        self.assertEqual(rows['skill-2']['context']['table'], lesson['table'])
+        d.prepare(rows, self.folder)
+        for role in ('novice', 'choices'):
+            packet = d.read(self.folder / role / 'packet.json')
+            self.assertNotIn('Secret', str(packet))
+            self.assertNotIn(bank, str(packet))
+
+    def test_mixed_v2_bank_requires_review_of_single_items(self):
+        self.git('commit', '-qm', 'legacy')
+        bank = 'data/v2/demo/a.json'
+        d.write(self.root / bank, [dict(id='n', format='numeric'),
+                                   dict(id='s', format='single', stem='Select one.',
+                                        options=['A', 'B'], correct=[1])])
+        self.git('add', '.')
+        self.assertEqual(set(d.questions(self.root, bank)), {'s'})
+        with self.assertRaisesRegex(ValueError, 'missing'):
+            d.gate(self.root, 'HEAD')

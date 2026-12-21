@@ -70,9 +70,13 @@ rules for four-choice banks, not measured human pass rates or psychometric cutof
 The existing options-only ceilings and source checks still apply.
 
 Checks and the local automerge script verify review coverage for new single-answer
-banks and additions, including state copies, v1 translations and v2 single-choice
-items. Once a bank is covered, changes to prompts, options, keys or resolved
-context require current evidence. Legacy corrections without new IDs do not force
+banks and additions, including state copies, v1 translations, quizzes, v2 single-choice
+items and Basics exercises. Each record covers one bank path. Run a separate
+review for a copy, even if its IDs and wording match another bank. The novice
+sees the Basics prompt and any applicable table, without the worked lesson.
+Once a bank is covered, changes to prompts, options, keys or resolved context
+require current evidence. Changing an illustration or sign description by itself
+also triggers the check. Legacy corrections without new IDs do not force
 an entire backfill. Optional study overlays and other formats still need the
 appropriate independent editorial review. CI checks recorded decisions and hashes.
 It cannot prove who wrote a review or guarantee a convincing misconception.

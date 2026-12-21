@@ -119,7 +119,11 @@ export function ProgressCard({
 
   if (href) {
     return (
-      <Link href={href} className="block">
+      <Link
+        href={href}
+        prefetch={stepNumber === 1 || stamp?.color === "amber" || href.endsWith("/test/1") ? true : null}
+        className="block"
+      >
         {content}
       </Link>
     );

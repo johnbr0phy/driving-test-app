@@ -5,6 +5,10 @@ import Link from "next/link";
 import { Check, ChevronDown, ChevronRight, MousePointerClick, X, Zap } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 import { useTranslation } from "@/contexts/LanguageContext";
+import { getExamById } from "@/lib/exams";
+import { fetchQuestionBank, type BankRequest } from "@/lib/fetchQuestionBank";
+import { useIsPremium } from "@/hooks/useIsPremium";
+import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
 import { useStore } from "@/store/useStore";
 import { useV2Store } from "@/store/useV2Store";
 import { inheritedDrillState } from "@/lib/v2/training";
@@ -92,6 +96,27 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   const prompt = first && answerFirstCopy(copyLang);
   const answered = picked !== null;
   const correct = picked === q.correctIndex;
+  const { isPremium } = useIsPremium();
+  const state = useStore(s => s.selectedState);
+  const { lang: dmvLanguage } = useDmvTestLanguage();
+
+  // Start with an actual answer, not every landing view. This covers both
+  // Keep going destinations while the learner reads the explanation.
+  useEffect(() => {
+    if (!answered || !recorded || loading) return;
+    const id = q.examId;
+    let request: BankRequest;
+    if (id === "dmv") {
+      if (!state) return;
+      request = { kind: "dmv", id, state, language: dmvLanguage };
+    } else if (q.v2) {
+      request = { kind: "v2", id };
+    } else {
+      request = { kind: "v1", id, family: getExamById(id)?.variantOf };
+    }
+    void fetchQuestionBank(request, isPremium).catch(() => { /* The destination retries. */ });
+  }, [answered, recorded, loading, q.examId, q.v2, state, dmvLanguage, isPremium]);
+
   const feedbackRef = useRef<HTMLDivElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
   // Pulse the answer letters when the card comes into view, without moving
@@ -265,6 +290,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
           <div className="mt-4 flex flex-wrap items-center gap-3">
             <Link
               href={continueHref ?? q.practiceHref}
+              prefetch={true}
               // Switching language refreshes the page, so it waits for this tap.
               onClick={() => lang && switchLanguage && setLanguage(lang)}
               className={`inline-flex items-center rounded-full bg-gray-900 dark:bg-white px-6 py-3 text-base font-medium text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 ${continueHref ? "w-full justify-center" : ""}`}

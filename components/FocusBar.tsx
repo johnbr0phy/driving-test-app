@@ -86,7 +86,7 @@ export function FocusBar({ exitHref, title, subtitle, progress, right, confirmEx
             <X className="h-5 w-5" />
           </button>
         ) : (
-          <Link href={exitHref} className={exitClass} aria-label={exitLabel ?? copy.leave}>
+          <Link href={exitHref} prefetch={true} className={exitClass} aria-label={exitLabel ?? copy.leave}>
             <X className="h-5 w-5" />
           </Link>
         )}

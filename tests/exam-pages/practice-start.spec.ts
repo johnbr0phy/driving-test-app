@@ -15,6 +15,8 @@ for (const id of ["ukhs2", "nailtech-pa"].filter(id => selected.includes(id))) {
       }));
     });
 
+    const errors: string[] = [];
+    page.on("pageerror", error => errors.push(error.message));
     let failNext = false;
     let requests = 0;
     await page.route("**/*", async route => {
@@ -31,7 +33,7 @@ for (const id of ["ukhs2", "nailtech-pa"].filter(id => selected.includes(id))) {
       }
       return route.continue();
     });
-    const answers = page.locator('button[aria-pressed="false"]:not([disabled])');
+    const answers = page.locator('main button[aria-pressed="false"][aria-disabled="false"]:not([disabled])');
     // Exclude the one-off Next.js compilation from the comparison.
     await page.goto(routes.training(1), { waitUntil: "domcontentloaded" });
     await expect(answers.first()).toBeVisible();
@@ -50,7 +52,10 @@ for (const id of ["ukhs2", "nailtech-pa"].filter(id => selected.includes(id))) {
       await link.evaluate(el => el.addEventListener("click", () => {
         performance.mark("practice-tap");
         const ready = () => {
-          const buttons = document.querySelectorAll('button[aria-pressed="false"]:not([disabled])');
+          if (document.querySelector('main .question-progress, main [role=status] .animate-pulse')) {
+            performance.mark("practice-loading");
+          }
+          const buttons = document.querySelectorAll('main button[aria-pressed="false"][aria-disabled="false"]:not([disabled])');
           if (location.pathname.endsWith("/practice/1") && buttons.length >= 2 && buttons[0].getClientRects().length) {
             performance.measure("practice-ready", "practice-tap");
           } else {
@@ -63,10 +68,14 @@ for (const id of ["ukhs2", "nailtech-pa"].filter(id => selected.includes(id))) {
       await expect(answers.first()).toBeVisible();
       await page.waitForFunction(() => performance.getEntriesByName("practice-ready").length > 0);
       const ms = await page.evaluate(() => Math.round(performance.getEntriesByName("practice-ready")[0].duration));
+      if (mode === "preloaded") {
+        expect(await page.evaluate(() => performance.getEntriesByName("practice-loading").length)).toBe(0);
+      }
       samples[mode].push(ms);
       expect(requests, `${mode} bank requests including dashboard`).toBe(mode === "cold" ? 2 : 1);
       console.log(`practice-start ${id} ${mode}: ${ms} ms, ${requests} bank requests`);
     }
+    expect(errors).toEqual([]);
     for (const mode of ["cold", "preloaded"] as const) {
       console.log(`practice-start ${id} ${mode} median: ${samples[mode].sort((a, b) => a - b)[1]} ms`);
     }

@@ -2,7 +2,7 @@
 
 import { trackLayoutCompletion } from "@/lib/funnel";
 
-import { useState, useEffect, Suspense, useRef, useCallback } from "react";
+import { useState, useEffect, useLayoutEffect, Suspense, useRef, useCallback } from "react";
 import { noteStatsSource } from "@/lib/statsViews";
 import { usePathname, useRouter, useSearchParams, useParams } from "next/navigation";
 import { TrainingCard } from "@/components/TrainingCard";
@@ -160,7 +160,7 @@ function ExamTrainingContent({ exam: source }: { exam: ExamConfig }) {
 
   // Moving on to the next part keeps this page mounted: start it fresh.
   const firstPartRender = useRef(true);
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (firstPartRender.current) {
       firstPartRender.current = false;
       return;
@@ -177,7 +177,7 @@ function ExamTrainingContent({ exam: source }: { exam: ExamConfig }) {
   const handleFireworksComplete = useCallback(() => setShowFireworks(false), []);
 
   // Load first question on mount
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (hydrated && locks.settled && isSetMode && !needsPart && !currentQuestion && !accessLocked) {
       loadNextQuestion();
     }

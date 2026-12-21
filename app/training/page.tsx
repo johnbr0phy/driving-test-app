@@ -2,7 +2,7 @@
 
 import { useCheckoutActions } from "@/hooks/useCheckoutActions";
 import { noteStatsSource } from "@/lib/statsViews";
-import { useState, useEffect, Suspense, useRef, useCallback } from "react";
+import { useState, useEffect, useLayoutEffect, Suspense, useRef, useCallback } from "react";
 import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { TrainingCard } from "@/components/TrainingCard";
 import { Button } from "@/components/ui/button";
@@ -39,14 +39,13 @@ import { SharePromptStep } from "@/components/SharePromptStep";
 import { useIsPremium } from "@/hooks/useIsPremium";
 import { v1GuestCounts } from "@/components/GuestSaveCard";
 
-function TrainingPageContent() {
+function TrainingPageContent({ bank, failed }: ReturnType<typeof useDmvBank>) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const { user, ready: hydrated, loadFailed } = useAccountNavigation();
   useClassMissRecovery(DMV_EXAM_ID);
   const { playCorrectSound, playIncorrectSound } = useSound();
   const { t, language } = useTranslation();
-  const { lang: questionLanguage } = useDmvTestLanguage();
 
   const selectedState = useStore((state) => state.selectedState);
   const isGuest = useStore((state) => state.isGuest);
@@ -118,7 +117,6 @@ function TrainingPageContent() {
   const setMasteredIds = setData?.masteredIds || [];
   const setWrongQueue = setData?.wrongQueue || [];
 
-  const { bank, failed } = useDmvBank(selectedState, questionLanguage, inClass);
   const accessLocked = hydrated && isSetMode && !isTrainingSetUnlocked(setNumber);
 
   // Redirect to onboarding if no state selected, or gate locked sets
@@ -129,7 +127,7 @@ function TrainingPageContent() {
   const handleFireworksComplete = useCallback(() => setShowFireworks(false), []);
 
   // Load first question on mount
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (hydrated && selectedState && bank && !currentQuestion && !accessLocked) {
       loadNextQuestion();
     }
@@ -500,9 +498,14 @@ function TrainingPageContent() {
 }
 
 export default function TrainingPage() {
+  // Join a pending dashboard request outside the search-params boundary so
+  // the previous page stays visible until this one has questions.
+  const state = useStore(s => s.selectedState);
+  const { lang } = useDmvTestLanguage();
+  const status = useDmvBank(state, lang);
   return (
     <Suspense fallback={<div className="flex-1 bg-gradient-to-br from-brand-light to-brand-gradient-to" />}>
-      <TrainingPageContent />
+      <TrainingPageContent {...status} />
     </Suspense>
   );
 }

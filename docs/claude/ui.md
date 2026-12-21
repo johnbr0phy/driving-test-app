@@ -24,6 +24,10 @@ While that opening answer is the learner's only progress, both exam dashboards o
 
 Animated product illustrations are built with the Stageshow skill (`.claude/skills/stageshow`, MIT, installed with `npx skills add benjitaylor/skills --skill stageshow`; `skills-lock.json` pins it). Its React kit is copied to `components/stageshow/kit/` (brand-mark artwork removed); demos live in `components/stageshow/demos/`, each a `"use client"` component with its own CSS scoped under one class: `CreateQuizDemo` (the `/create` hero: a chat makes a quiz, the link card opens into the quiz on a phone) and `TeachClassDemo` (the `/teach` hero: a student's wrong answer on a phone rolls the counts on the teacher's class page; below 640px a phone-led design with a small class-page card). Both play once in view and show their `poster` under reduced motion; the stage grounds have `.dark` overrides while the screens stay light. Read the skill's SKILL.md and `references/` before building or changing one, and film it with `scripts/film.mjs` (needs `playwright-core`; point `CHROME_PATH` at `/opt/pw-browsers/...` in cloud sessions). Its "kit override" lines on these pages are a false positive: Next bundles the kit's layered CSS, which the checker can't tell from a demo's own.
 
+### Practice navigation
+
+Preload the likely next route (first or current step, first test, stats and dashboard) when the link comes into view. Search warms only the highlighted route after a pause. Keep question downloads separate from route prefetching (see `premium.md`). A tap can join an active download. A warm response installs before paint, and slow starts have a delayed, slim progress indicator. Keep the answer buttons' double-tap protection.
+
 ### Languages
 
 Links to `/unsubscribe` and `/request-test` can include a supported `lang` for readers on a different device. This changes the current page, header, footer and document language only. See `email.md` for the email preference.

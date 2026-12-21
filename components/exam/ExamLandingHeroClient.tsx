@@ -3,6 +3,7 @@
 import { useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
+import { useStartDashboard } from "@/hooks/useDashboardNavigation";
 import { useLandingLayoutTest } from "@/hooks/useLandingLayoutTest";
 import { rememberFirstQuestion } from "./FirstQuestionStep";
 import { LANDING_LAYOUT_SCRIPT } from "@/lib/landingLayoutTest";
@@ -207,7 +208,9 @@ function useStartCta(dashboardHref: string, lang?: Language, examId?: string) {
   const id = examId ?? getExamByPath(dashboardHref)?.id ?? "";
   const started = useExamStarted(id);
   const hasSession = (!!user || isGuest) && started;
+  const start = useStartDashboard();
   const onStart = () => {
+    start(dashboardHref);
     if (lang) setLanguage(lang);
     if (!loading && !user && !isGuest) startGuestSession();
   };
@@ -263,7 +266,7 @@ export function ExamLandingHeroClient({
   };
   const startPill = (offerResume = false) => (
     <Button asChild className="bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 px-8 py-6 text-lg rounded-full">
-      <Link href={dashboardHref} onClick={onStart}>
+      <Link href={dashboardHref} onClick={onStart} prefetch={true}>
         {offerResume ? <>
           <span className="landing-start-label">{label}</span>
           <span className="landing-resume-label">{copy.dashboard}</span>
@@ -365,7 +368,7 @@ export function ExamLandingCTA({ dashboardHref, lang }: { dashboardHref: string;
 
   return (
     <Button asChild className="bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 px-8 py-6 text-lg rounded-full">
-      <Link href={dashboardHref} onClick={onStart}>
+      <Link href={dashboardHref} onClick={onStart} prefetch={true}>
         {hasSession ? copy.dashboard : copy.start}
       </Link>
     </Button>

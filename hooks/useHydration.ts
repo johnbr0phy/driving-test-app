@@ -1,15 +1,11 @@
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
 
-/**
- * Hook to ensure components only render after Zustand store hydration
- * This prevents hydration mismatches in Next.js SSR
- */
+const subscribe = () => () => {};
+const client = () => true;
+const server = () => false;
+
+// Match server HTML during hydration. On a client-side navigation the store
+// is already available, so the new page can read it on its first render.
 export function useHydration() {
-  const [hydrated, setHydrated] = useState(false);
-
-  useEffect(() => {
-    setHydrated(true);
-  }, []);
-
-  return hydrated;
+  return useSyncExternalStore(subscribe, client, server);
 }

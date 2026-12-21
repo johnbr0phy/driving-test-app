@@ -1,3 +1,4 @@
+import { hasV2Ui } from "./ui/registry";
 import type { ExamV2Config, QuestionBank, QuestionV2, Stimulus } from "./types";
 
 // Only server code imports the modules under lib/v2/banks/. The browser
@@ -10,11 +11,11 @@ export function registerBank(examId: string, bank: QuestionBank) {
   delete INDEX[examId];
 }
 
-export async function installV2Bank(exam: ExamV2Config, bank: QuestionBank, fullAccess: boolean) {
+export function installV2Bank(exam: ExamV2Config, bank: QuestionBank, fullAccess: boolean) {
   // Install synchronously so a superseded request cannot overwrite a later
   // account's bank when the language module finishes loading.
   registerBank(exam.id, { ...bank, fullAccess });
-  if (exam.language && exam.language !== "en") await import(`./ui/${exam.language}`);
+  if (exam.language && exam.language !== "en" && !hasV2Ui(exam.language)) return import(`./ui/${exam.language}`);
 }
 
 /** Plain array banks: QuestionV2[] with any passage inline. */

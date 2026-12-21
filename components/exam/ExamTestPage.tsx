@@ -1,6 +1,6 @@
 "use client";
 
-import { QuestionSkeleton } from "@/components/QuestionSkeleton";
+import { QuestionProgress } from "@/components/QuestionProgress";
 
 // Shared practice-test page for registry exams, driven by an ExamConfig.
 // The final test is Premium (lib/examLocks.ts) and shows ExamLockScreen.
@@ -8,7 +8,7 @@ import { QuestionSkeleton } from "@/components/QuestionSkeleton";
 // on a clock from the session's saved start time, so a reload keeps it; at
 // zero the test is scored with unanswered questions wrong.
 
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useLayoutEffect, useRef } from "react";
 import { noteStatsSource } from "@/lib/statsViews";
 import { useRouter } from "next/navigation";
 import { useExamTestParam } from "@/hooks/useExamTestParam";
@@ -70,14 +70,14 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
   const locked = locks.testLocked(testId);
 
   // Reset when test changes
-  useEffect(() => {
+  useLayoutEffect(() => {
     initialized.current = false;
     setLoading(true);
     setCurrentQuestionIndex(0);
   }, [testId]);
 
   // Load questions on mount (wait for hydration)
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!hydrated || !locks.settled || locked || initialized.current) return;
 
     if (!routes.testIds.includes(testId)) {
@@ -188,7 +188,7 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
   }
 
   if (loading) {
-    return <QuestionSkeleton />;
+    return <QuestionProgress />;
   }
 
   if (mock && questions.length === 0 && !started) {

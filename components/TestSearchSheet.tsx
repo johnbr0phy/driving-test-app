@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useSearchNavigation } from "@/hooks/useDashboardNavigation";
 import { ArrowUpRight, ChevronRight, History, Search, X } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { FLAGS, readRegionCookie } from "@/components/CountryPills";
@@ -30,7 +30,6 @@ function progressLine(copy: ReturnType<typeof navigationCopy>, mastered: number,
  * country) with the person's own tests above it. It replaced the All tests menu.
  */
 export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
-  const router = useRouter();
   const { language } = useTranslation();
   const copy = navigationCopy(language);
   const lang = language === "hu" ? "hu" : "en";
@@ -52,13 +51,14 @@ export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenC
   const searching = q.length > 0;
   const found = result.partial ? 0 : result.hits.length;
   useEffect(() => setActive(0), [query]);
+  const navigate = useSearchNavigation(q, !open || result.partial ? undefined : result.hits[active]?.href);
 
   // One row per search, sent when they open a test, clear the box or close the sheet.
   const tracking = useSearchTracking(q, found, region, user?.email);
 
   const go = (href: string) => {
     onOpenChange(false);
-    router.push(href);
+    navigate(href);
   };
   const pick = (hit: SearchHit) => {
     tracking.picked(q, found, hit.key);

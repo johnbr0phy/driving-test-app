@@ -50,7 +50,7 @@ function DashboardContent() {
   const communityOn = useCommunityAvailable("dmv");
   const selectedState = useStore((state) => state.selectedState);
   // Best effort only. An activity will retry if this preload fails.
-  useDmvBank(hydrated ? selectedState : null, dmvLanguages.lang, false);
+  useDmvBank(hydrated ? selectedState : null, dmvLanguages.lang, true);
   const firestoreLoaded = useStore((state) => state.firestoreLoaded);
   const getTestSession = useStore((state) => state.getTestSession);
   const getTestAttemptStats = useStore((state) => state.getTestAttemptStats);
@@ -694,7 +694,7 @@ function DashboardContent() {
         {/* Personal stats include a preview once a guest has answers. */}
         {hydrated && !authLoading && (user || !!guestProgress?.answered) && (
           <div className="mb-6">
-            <Link href={DMV_ROUTES.stats} data-guest-stats="dashboard" ref={observeGuestStats} className="block">
+            <Link href={DMV_ROUTES.stats} data-guest-stats="dashboard" ref={observeGuestStats} prefetch={true} className="block">
               <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 flex items-center gap-3 hover:shadow-md transition-shadow">
                 <div className="w-8 h-8 rounded-full bg-brand-light flex items-center justify-center flex-shrink-0">
                   <BarChart3 className="h-4 w-4 text-brand-dark" />

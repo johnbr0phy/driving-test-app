@@ -38,7 +38,7 @@ function StartButton({ heldLabel, offerResume = false }: { heldLabel?: string | 
   const label = heldLabel ?? (hasSession ? t("common.goToDashboard") : t("common.startPracticing"));
   return (
     <Button asChild className="bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 px-8 py-6 text-lg rounded-full">
-      <Link href={DMV_ROUTES.dashboard} onClick={onStart}>
+      <Link href={DMV_ROUTES.dashboard} onClick={onStart} prefetch={true}>
         {offerResume ? <>
           <span className="landing-start-label">{label}</span>
           <span className="landing-resume-label">{t("common.goToDashboard")}</span>

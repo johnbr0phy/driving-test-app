@@ -1,10 +1,10 @@
 "use client";
 
-import { QuestionSkeleton } from "@/components/QuestionSkeleton";
+import { QuestionProgress } from "@/components/QuestionProgress";
 
 import { useCheckoutActions } from "@/hooks/useCheckoutActions";
 import { noteStatsSource } from "@/lib/statsViews";
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useLayoutEffect, useRef } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { QuestionCard } from "@/components/QuestionCard";
 import { Button } from "@/components/ui/button";
@@ -61,7 +61,7 @@ export default function TestPage() {
   const isTestUnlocked = useStore((state) => state.isTestUnlocked);
 
   const saved = useStore(state => state.currentTests[testId]);
-  const { bank, failed } = useDmvBank(saved?.questions?.length ? null : selectedState || "CA", questionLanguage, inClass);
+  const { bank, failed } = useDmvBank(saved?.questions?.length ? null : selectedState || "CA", questionLanguage);
 
   const [questions, setQuestions] = useState<Question[]>([]);
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
@@ -73,14 +73,14 @@ export default function TestPage() {
   const [loading, setLoading] = useState(true);
 
   // Reset when test changes
-  useEffect(() => {
+  useLayoutEffect(() => {
     initialized.current = false;
     setLoading(true);
     setCurrentQuestionIndex(0);
   }, [testId]);
 
   // Load questions on mount (wait for hydration)
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!accountReady || initialized.current) {
       return; // Wait for the current account's entitlement and saved work.
     }
@@ -192,7 +192,7 @@ export default function TestPage() {
   if (loadFailed && user) return <AccountLoadRetry uid={user.uid} />;
   if (loading && failed) return <DmvBankStatus failed />;
   if (loading || !accountReady) {
-    return <QuestionSkeleton />;
+    return <QuestionProgress />;
   }
 
   if (questions.length === 0) {

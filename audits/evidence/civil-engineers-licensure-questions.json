@@ -1183,9 +1183,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e0b753610675f8f145c1f4ba322dfe7a96e1fbcf2262e32ecc3702a61d160d4b",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "Caltrans defines balance by simultaneous attainment of steel yield and the concrete compression limit. Both first-to-limit choices impose a sequence, and an uncracked elastic state does not describe these limits.",
+        "revision": "617eb354ce98921b7e02c84009cba5f63a1b0ad1ad187fd59856bcc78ed1edec",
+        "reviewer": "independent-temp1",
+        "reason": "Caltrans defines simultaneous steel yield and concrete strain 0.003 as balanced. Under-reinforcement reaches steel yield earlier, over-reinforcement later, and an elastic section cannot describe this limiting state.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1193,7 +1193,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/bridge-design-practices/202406bdpchapter51concretedesigntheorya11y.pdf": "0e29578b44843c832bcfa2c949730449162cdbb527b66c666f71b00b93296bcb"
       }
@@ -1670,17 +1670,17 @@
           "target": "explanation"
         },
         {
-          "expression": "80/200+95/150",
-          "result": "1.033",
+          "expression": "60/200+115/150",
+          "result": "1.067",
           "unit": "",
           "places": 3,
           "target": "explanation"
         }
       ],
       "review": {
-        "revision": "82f7cd3afc5f8280c153fccd14bb4fe922933055a319c99168ef2c8e35fd6146",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "Evaluating the stipulated biaxial interaction expression gives 1.233, 0.967, 1.033 and 1.167 in option order. Only the 80 and 85 pair fits, even though each individual component is below its intercept.",
+        "revision": "44b80f86495c5fd2d9d5c62ec2ae66777a1b83513cff7553eb62daeacd406793",
+        "reviewer": "independent-temp1",
+        "reason": "Dividing each moment by its same-axis capacity cancels kN·m. The four sums are 1.06667, 0.96667, 1.03333 and 1.06667. Only 80 and 85 pass, and the two stated three-place roundings are correct.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1688,7 +1688,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/bridge-design-practices/202210bdpchapter57concretecolumna11y.pdf": "c46c9010e94b48c038de69a65752dc09db04cd82c38752edf1d0caa09003ecff"
       }
@@ -5486,9 +5486,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7282b155782133675fa1320f108288d78f19a48fcd475635a721bce4118a4115",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "WSDOT requires the same baseline and elevation datum for repeated excavation measurements. Chainage already agrees and changing drawing scale resolves neither mismatch. Pairing datum with scale omits the lateral reference, and baseline with chainage omits height.",
+        "revision": "4ecd9c76a88f189e30adbc2be0fc30580b8a3395c2c19cb0c0b4390732507e8e",
+        "reviewer": "independent-temp1",
+        "reason": "WSDOT requires the same baseline and elevation datum. Scale plus interval supplies neither, datum plus scale lacks a lateral origin, and baseline plus interval lacks a vertical reference.",
         "math": "none",
         "official": true,
         "question": true,
@@ -5496,7 +5496,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://wsdot.wa.gov/publications/manuals/fulltext/M22-97/Chapter13.pdf": "d26f7818ba21046a56ebc317c2aca217d93743cfb9ec9d857e2adbb484749423",
         "https://wsdot.wa.gov/publications/manuals/fulltext/M41-01/Chapter10.pdf": "191d20a1bad8a8a10e07ef2accd6f3aaca78fff4cd91b635060323bf95d714a8",
@@ -5820,9 +5820,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "443d38ed61a1afeec6ee41dce607cecf8b5550ea1ffba1b4036f1a6061497c0c",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "NIST defines conditioning by sensitivity to perturbations. A high condition number permits amplified observation errors. The matrix is invertible, so it has a unique solution, sufficient independent equations and an elimination order with nonzero pivots.",
+        "revision": "b5120f2c94eace94342fdb031f4036222005211dc7240e22a75c71a9edad2db6",
+        "reviewer": "independent-temp1",
+        "reason": "NIST identifies sensitivity to perturbations as the condition-number risk. A nonsingular system remains unique, and neither rounding toward zero nor uniformly low estimates follows from sensitivity.",
         "math": "none",
         "official": true,
         "question": true,
@@ -5830,7 +5830,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://dlmf.nist.gov/3.2": "b39cd95541bd31a4f0608a2395e77a787aac06932214cb34c33acd7dd9a489d2"
       }
@@ -7005,11 +7005,18 @@
       "author": "phce-publication-collector",
       "citations": [
         {
-          "edition": "US Energy Information Administration, Glossary, Passenger-miles traveled",
-          "url": "https://www.eia.gov/tools/glossary/index.php?id=P",
-          "locator": "Passenger-miles traveled",
-          "claim": "At the same distance, multiplying each vehicle count by its occupancy gives the corresponding count of people.",
-          "quote": "Passenger-miles traveled: The total distance traveled by all passengers. It is calculated as the product of the occupancy rate in vehicles and the vehicle miles traveled."
+          "edition": "NIST/SEMATECH e-Handbook of Statistical Methods",
+          "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+          "locator": "1.3.5.1 Measures of Location, Definition of Location, mean",
+          "quote": "the mean is the sum of the data points divided by the number of data points.",
+          "claim": "Mean occupancy is the total number of occupants divided by the vehicle count. Multiplying the given mean by the vehicle count recovers the number of people in each mode over the hour."
+        },
+        {
+          "edition": "Washington State Department of Transportation, Design Manual M 22-01.24, November 2026",
+          "url": "https://wsdot.wa.gov/publications/manuals/fulltext/M22-01/320.pdf",
+          "locator": "Chapter 320, Traffic Analysis, p. 320-16, measures of effectiveness",
+          "quote": "Duration of congestion Throughput (by mode) System Preservation",
+          "claim": "Throughput can be compared by mode. The requested unit here is people per hour, so counting vehicles alone cannot answer the question."
         }
       ],
       "calculations": [
@@ -7041,9 +7048,9 @@
         }
       ],
       "review": {
-        "revision": "1968b43d7bec6760a559b310be6d0bc89021d2e3ff475c4479838421780845de",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "Applying the occupancy factor to counts across the same corridor gives 1,260 people per hour in cars and 1,400 in buses, hence 140 more by bus. The difference of 865 counts vehicles, and neither option favoring cars has the right sign.",
+        "revision": "721d8d9f536dc0cb145b14479cdc14092dc205f225dac916507d9fa76cb14a56",
+        "reviewer": "reader-engineering-81",
+        "reason": "WSDOT lists throughput by mode on printed page 320-16. Under NIST 1.3.5.1, multiplying mean occupancy by vehicles counted recovers total occupants for the hour. Cars carry 900 times 1.4 = 1,260 people and buses carry 35 times 40 = 1,400. Buses therefore carry exactly 140 more people per hour. Assigning that difference to cars reverses the result. Both choices using 865 subtract vehicle counts, 900 minus 35, without accounting for occupancy.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -7051,9 +7058,10 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.eia.gov/tools/glossary/index.php?id=P": "db0e2aa103d62e0c5baf2c057db0e95efbf3c16b52b5391490d5eb3f52867a14"
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm": "e6516bb1b7e40a11a7461c0cec1a896565612284cc3c93cb40d7b9f7c29df0cf",
+        "https://wsdot.wa.gov/publications/manuals/fulltext/M22-01/320.pdf": "e11dffa71a09f4a06a0ba852a891f0e865ef235c925b0644ca54c7a5c7cb4c79"
       }
     },
     "PHCE-APP-067": {
@@ -7351,11 +7359,11 @@
           "quote": "Cost when fully loaded = (215 bhp) x (0.746) x (6800 hrs) x ($0.05/kWh) x (0.85) x (1.0) .95 = $48,792 Cost when unloaded = (215 bhp) x (0.746) x (6800 hrs) x ($0.05/kWh) x (0.15) x (0.25) = $2,272 .90"
         },
         {
-          "edition": "US Energy Information Administration, Measuring Electricity",
-          "url": "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
-          "locator": "Measuring electricity, kilowatthours",
-          "claim": "Multiply power in kilowatts by operating hours to obtain kilowatthours.",
-          "quote": "One kWh is one kilowatt generated for one hour."
+          "edition": "US Department of Energy, Compressed Air Tip Sheet 1 (2004)",
+          "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/compressed_air1.pdf",
+          "locator": "Determine the Cost of Compressed Air for Your Plant, cost formula, PDF page 1",
+          "claim": "The state cost is the input power in kW multiplied by operating hours at that load and the cost per kWh. When electrical input is given, no motor efficiency conversion is necessary.",
+          "quote": "Cost ($) = (bhp) x (0.746) x (# of operating hours) x ($/kWh) x (% time) x (% full-load bhp) Motor Efficiency"
         }
       ],
       "calculations": [
@@ -7387,9 +7395,9 @@
         }
       ],
       "review": {
-        "revision": "1e9c552e2e23109b662096884ef8f05976fe0c6b34abfdfcb6818555dce80f68",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "DOE separates loaded and unloaded operation. The inputs already give electrical kW, so the two intervals use 108 and 10 kWh. At ₱11/kWh, 118 kWh costs ₱1,298. ₱1,188 omits the idle draw, ₱1,584 assumes eight loaded hours and ₱1,012 buys only 92 kWh.",
+        "revision": "1007dca2c12b9cfdbfe41b8ab49be4c89b77aadb263952de7d19dc5073c40565",
+        "reviewer": "reader-engineering-81",
+        "reason": "The August 2004 DOE example on page 1 charges both operating states. The stated draws already give electrical input in kW, so the horsepower and efficiency conversions are unnecessary. Six hours at 18 kW give 108 kWh and two at 5 kW add 10 kWh. At ₱11 per kWh the 118 kWh cost exactly ₱1,298. ₱1,188 omits unloaded use, ₱1,584 charges all eight hours at full load, and ₱1,012 buys only 92 kWh, below loaded use alone.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -7397,10 +7405,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.energy.gov/sites/prod/files/2014/05/f16/compressed_air1.pdf": "0578f6355ea4a070fdb1bbd7c952a109cac7b18219f462c3776da6eaf340aaec",
-        "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php": "64a7f9a6ec692cd6308345864d8179311f809a886e2ace29eda460bd855fc667"
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/compressed_air1.pdf": "0578f6355ea4a070fdb1bbd7c952a109cac7b18219f462c3776da6eaf340aaec"
       }
     },
     "PHCE-HYD-001": {
@@ -7979,35 +7986,21 @@
       }
     },
     "PHCE-HYD-011": {
-      "author": "phce-source-collector",
+      "author": "difficulty-repair-phce",
       "citations": [
         {
-          "edition": "University of Newcastle, Fundamentals of Foundation Engineering, 4.4 Components of settlement due to structural loading",
-          "url": "https://newcastle.pressbooks.pub/fundamentals-of-foundation-engineering/chapter/4-4-components-of-settlement-due-to-structural-loading/",
-          "locator": "4.4",
-          "claim": "For saturated fine-grained soil, immediate undrained settlement may occur through shear deformation even before volume decreases during primary consolidation.",
-          "quote": "Shear distortion due to the application of the pressure e.g., from a shallow footing takes place without volume change ΔV = 0 under undrained conditions (Figure 4.9)."
-        },
-        {
-          "edition": "University of Newcastle, Fundamentals of Foundation Engineering, 4.4 Components of settlement due to structural loading",
-          "url": "https://newcastle.pressbooks.pub/fundamentals-of-foundation-engineering/chapter/4-4-components-of-settlement-due-to-structural-loading/",
-          "locator": "4.4",
-          "claim": "Unrestricted lateral strains permit heave around a settling footing.",
-          "quote": "Rather, in 3-D conditions below a shallow footing lateral strains are not restricted, and immediate settlement will indeed develop, but will be combined with heave of soil around the footing (Figure 4.9)."
-        },
-        {
-          "edition": "University of Newcastle, Fundamentals of Foundation Engineering, 4.4 Components of settlement due to structural loading",
-          "url": "https://newcastle.pressbooks.pub/fundamentals-of-foundation-engineering/chapter/4-4-components-of-settlement-due-to-structural-loading/",
-          "locator": "4.4",
-          "claim": "Consolidation involves gradual dissipation of excess pore pressure.",
-          "quote": "As time passes, the excess pore water pressure that developed due to the application of the pressure dissipates gradually, at a rate which depends on the permeability of soil."
+          "claim": "At three inches of uniform bridge settlement, the design must tolerate movement. Special approval is required above four inches of total settlement.",
+          "url": "https://wsdot.wa.gov/publications/manuals/fulltext/M46-03/Chapter8.pdf",
+          "edition": "WSDOT Geotechnical Design Manual M 46-03.09, December 2013",
+          "locator": "8.6.5.1, Table 8-4, page 8-15",
+          "quote": "Settlement at Pier or Abutment Differential Settlement Over 100 Feet within Pier or Abutment, and Differential Settlement Between Piers Action ΔH ≤ 1 in ΔH100 ≤ 0.75 in Design and Construct 1 in < ΔH ≤ 4 in 0.75 in < ΔH100 ≤ 3 in Ensure structure can tolerate settlement ΔH100 > 3 in Obtain Approval1 prior to proceeding with design and Construction ΔH > 4 in 1Approval of WSDOT State Geotechnical Engineer and WSDOT Bridge Design Engineer required. Settlement Criteria for Bridges Table 8-4"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "0548cf87aaf0aaadb285e4763d80285014ce28efcb0ea8b4c47f84ea5b5e5ec5",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "Figure 4.9 and the adjacent text show lateral distortion giving heave and immediate settlement at constant volume. Both water escape and elastic compression of drained pores conflict with the specified undrained state. Secondary compression after drainage also misses the timing.",
+        "revision": "6380693969174094e4b8693035782f62ca93fcc628064eac6f2670415c657bae",
+        "reviewer": "independent-temp1",
+        "reason": "WSDOT includes both 3 and exactly 4 inches in its structural tolerance band, with no differential trigger here. Approval at either value is premature and routine treatment at 3 exceeds the 1-inch limit.",
         "math": "none",
         "official": true,
         "question": true,
@@ -8015,9 +8008,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
-        "https://newcastle.pressbooks.pub/fundamentals-of-foundation-engineering/chapter/4-4-components-of-settlement-due-to-structural-loading/": "ad785f82a744250b89d3644cfdf19a362e203b5e030004dc3c4e937db557d61f"
+        "https://wsdot.wa.gov/publications/manuals/fulltext/M46-03/Chapter8.pdf": "9b5290487a34092cbe751a728109ec90a6376dcb54d14e4000fe66e22b018eee"
       }
     },
     "PHCE-HYD-012": {

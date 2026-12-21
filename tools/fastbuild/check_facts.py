@@ -1,6 +1,6 @@
 """Fact sheet check for a fast-build exam. Usage:
 
-    python3 -I tools/fastbuild/check_facts.py <dir> [--used]
+    python3 -I tools/fastbuild/check_facts.py <dir> [--used] [--evidence]
 
 <dir> holds spec.json and facts.py. facts.py is the builder's fact sheet, written after research
 and before any question (tools/fastbuild/BUILDER.md, section 2):
@@ -22,6 +22,18 @@ point is a document number or a study result is not a candidate-level fact.
 With --used it also reads keysources.json (written by build_bank.py) and checks that every
 question's source tag starts with a fact id from the sheet and that no fact carries more than
 two questions. check_bank.py runs it that way when called with --require-facts.
+
+facts.py also holds the passage each fact was read from, saved while the page is open:
+
+    EVIDENCE = {
+        "F001": {"url": "https://...", "edition": "2025 guidelines", "locator": "Adult BLS, step 4",
+                 "quote": "Compress the chest to a depth of at least 5 cm but not more than 6 cm"},
+    }
+
+A fact that needs two passages has a list of them. Every fact needs an entry, the URL must be in
+sources.md and the quote is 20 characters or more, copied word for word. Older sheets have no
+EVIDENCE and still pass; --evidence requires it. tools/fastbuild/review.py quotes checks each quote
+against the live page, and review.py seed copies the passages into the evidence record.
 
 When <dir> has a topics.json (exams whose blueprint lists tasks, not subject matter), facts.py
 also defines TOPICS = {"F001": "asthma"}: every fact belongs to a planned topic, every topic has a
@@ -55,6 +67,38 @@ def load(path, name):
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
+
+
+PASSAGE = {"url", "edition", "locator", "quote"}
+
+
+def evidence(mod):
+    """EVIDENCE as {fact id: [passage, ...]}, empty for a sheet from before Dec 21 2026."""
+    return {f: c if isinstance(c, list) else [c] for f, c in getattr(mod, "EVIDENCE", {}).items()}
+
+
+def check_evidence(d, mod, ids, required, errors):
+    if not hasattr(mod, "EVIDENCE"):
+        if required:
+            errors.append("facts.py must define EVIDENCE = {fact id: {url, edition, locator, quote}}")
+        return
+    if not isinstance(mod.EVIDENCE, dict):
+        errors.append("EVIDENCE must be a dict")
+        return
+    path = os.path.join(d, "sources.md")
+    listed = open(path, encoding="utf-8").read() if os.path.exists(path) else ""
+    urls = {u.rstrip(".,;:") for u in re.findall(r"https://[^\s)>\]`\"']+", listed)}
+    known = evidence(mod)
+    errors.extend(f"{f}: no passage in EVIDENCE" for f in sorted(ids) if not known.get(f))
+    errors.extend(f"EVIDENCE has {f}, which is not a fact" for f in sorted(set(known) - ids))
+    for fid, cites in known.items():
+        for c in cites:
+            if not (isinstance(c, dict) and set(c) == PASSAGE and all(isinstance(v, str) and v.strip() for v in c.values())):
+                errors.append(f"{fid}: a passage needs url, edition, locator and quote")
+            elif c["url"] not in urls:
+                errors.append(f"{fid}: {c['url']} is not in sources.md")
+            elif len(" ".join(c["quote"].split())) < 20:
+                errors.append(f"{fid}: quote under 20 characters")
 
 
 # A case: a person in the stem, then the question ("A 62-year-old has ... What is next?").
@@ -169,6 +213,7 @@ def main():
                 if n > 2:
                     errors.append(f"{fid}: carries {n} questions (at most 2)")
 
+    check_evidence(d, mod, ids, "--evidence" in args, errors)
     check_topics(d, mod, ids, counts, used, errors, spec.get("bankFile", ""))
 
     if errors:

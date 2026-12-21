@@ -18,18 +18,21 @@ replacement through the full flow. Count only successful builds toward the targe
 ```mermaid
 flowchart TD
   P[Picks] --> D[Duplicate check]
-  D --> R[Research: sources.md + facts.py]
+  D --> R[Research: sources.md + facts.py with passages]
   R --> FG{Fact gate}
   FG -- cut facts --> RF[Replace facts] --> FG
   FG -- pass --> W[Write questions from approved facts]
   W --> OO{Options-only gate}
   OO -- fail --> OF[Fix from the fact sheet] --> OO
-  OO -- pass --> SC[Source check: key, stem, options, explanation] --> BR{Blind review}
-  BR -- disagreements --> BF[Settle against sources] --> RR{Re-read changed items}
+  OO -- pass --> BR{Blind read + novice read}
+  BR -- findings --> BF[Fix against sources] --> RR{Re-read changed items}
   RR -- not clean --> BF
-  RR -- clean --> E{Final evidence verified?}
-  BR -- pass --> E
-  PB[Prebuilt] --> E
+  RR -- clean --> SR{Subject reader}
+  BR -- clean --> SR
+  PB[Prebuilt: options-only + novice] --> SR
+  SR -- objections --> SF[Fix, re-read changed items] --> SR
+  SR -- clean --> E{Both records verified?}
+  SR -- 2 fix rounds --> X
   E -- yes --> I[Integrate: scaffold, checks, commit, eight at a time]
   E -- no --> X
   OO -- 3 rounds failed --> X[Defer: commit research]
@@ -47,13 +50,12 @@ every gate reach Integrate.
 | # | Step | Who (model) | Writes | Done when |
 |---|---|---|---|---|
 | 1 | Duplicate check | script runner (Sonnet) | nothing | `check-duplicates.ts` clears the id |
-| 2 | Research | builder (Fable) | `sources.md`, `facts.py`, `spec.json` | `check_facts.py` PASS |
+| 2 | Research | builder (Fable) | `sources.md`, `facts.py`, `spec.json` | `check_facts.py --evidence` and `review.py quotes` PASS |
 | 3 | Fact gate | fresh reader (Fable) | nothing | no fact fails the level test |
 | 4 | Write | builder (Fable) | `q_<segment>.py`, the bank | `check_bank.py --require-facts` ALL PASS |
-| 5 | Options-only gate | reader, confirmer, scorer (Sonnet); fixer (Fable) | fixes only | `options_only.py score` PASS |
-| 5b | Source check | two readers, half the bank each (Fable); fixer (Fable) | fixes only | every finding settled against the sources |
-| 6 | Blind review | blind reader (Fable); fixer (Fable) | fixes only | disagreements settled, the last re-read of changed items clean, agreement at or above the floor |
-| 6b | Evidence | collector, independent reader, verifier | evidence file per bank | strict verification passes on every final item |
+| 5 | Options-only gate | reader, checker (Sonnet); fixer (Fable) | fixes only | `options_only.py score` PASS |
+| 6 | Reads | blind reader (Fable), novice reader and checker (Sonnet); fixer (Fable) | fixes only | disagreements settled, no giveaway left, the last re-read of changed items clean, agreement at or above the floor |
+| 6b | Evidence | collector, subject reader per 100 questions, fixer (Fable); verifier (Sonnet) | evidence and difficulty records | every final item accepted, strict verification passes |
 | 7 | Integrate | one agent per eight exams (Fable) | wiring, commits, deferred research | `automerge-checks.sh` PASS, pushed after each group |
 | 8 | Learn | one agent (Fable) | `BUILDER.md`, this file | rules committed, run logged |
 
@@ -67,6 +69,10 @@ The builder reads the exam owner's own documents and records each one, dated, in
 It then writes `facts.py`: one plain sentence per fact, with a type and a source tag. It writes
 no questions yet.
 
+- `EVIDENCE` in `facts.py` holds the passage behind each fact: URL, edition, locator and quote,
+  copied while the page is open. `review.py quotes` checks each quote against the live page, so a
+  source the verifier cannot open is found here and not after the bank is written. Sheets from
+  before Dec 21 2026 have none; the collector then finds the passages in step 6b.
 - At least 60% as many facts per category as the category's pool. A fact carries at most two
   questions.
 - Definitions at most 30% of the sheet.
@@ -86,6 +92,8 @@ when it is:
 4. One study's result.
 5. Unstable, or source-dependent with no source named.
 
+A fact its saved passage does not state is cut too.
+
 The builder drops the cut facts and adds one only where a category would fall under its count. A
 second round reads only the facts the builder added; when the fix only removed facts, there is no
 second round. In the last round the facts that still fail are dropped and the exam goes on (since
@@ -101,67 +109,75 @@ on the built question file to catch wordy outliers. Cut repeated wording where t
 and all plausible mistakes survive. Preserve material conditions, units and authentic scenarios.
 Recheck that length no longer gives the key away.
 
+The builder ends with `review.py packets`, which writes the readers' files. Every fixer does the
+same after its last edit. No agent runs only to start a script, and no reader is told where the
+bank is.
+
 ### 5. Options-only gate
 A reader sees only the options and picks the answer a test-wise guesser would pick. Each round
-has four parts:
+reads the whole bank, because the ceiling is a share of the bank, and has four parts:
 
 1. **Read.** The reader tags each pick K (recognises a true fact), S (surface cue) or G (guess).
-2. **Confirm.** A second reader judges each S flag on the whole question. Only confirmed cues
+2. **Confirm.** The checker, a second reader, judges each S flag on the whole question. Only confirmed cues
    count, because S flags vary a lot between readers.
-3. **Score.** `options_only.py score` with the confirmations in place.
+3. **Score.** The checker runs `review.py score`, which uses `options_only.py`, with the confirmations in place.
 4. **Fix.** The fixer acts on the score:
    - Over the ceiling: items the reader recognised get a different approved fact. Rewriting only
      the wrong options does not fix this.
    - Confirmed cues: all four options get one shape.
 
-After three failed rounds, the exam is deferred.
+After three failed rounds, the exam is deferred. Confirmed cues left in a passing bank (up to 3%)
+go to the first fix in step 6. This read is also the choices read of the difficulty record.
 
-### 5b. Source check
-Two readers, half the bank each, read every question beside the fact sheet and `sources.md`. They
-check four things: the key states its fact exactly; the stem gives every condition the key
-depends on; no wrong option is also true; the explanation says nothing false, outdated or
-stronger than the source. For a fact that can change, they open the owner's page. The fixer
-settles each finding against the source, and changed items get an options-only re-read.
-
-### 6. Blind review
+### 6. Blind and novice reads
 Use a new shuffle for each review and keep its private key with that run. A fixed shuffle once
 gave the same answer letters across two different banks (fdnyf02 and faaamg, Dec 13 2026).
 If the reviewer notices a repeated pattern, regenerate the files and send them to a fresh reader.
 
-A blind reader answers the final bank from subject knowledge alone. The fixer then works through
-the results:
+Two readers work side by side. A blind reader answers the final bank from subject knowledge alone. A
+novice reader says of each question whether a test-wise beginner could answer it without the
+knowledge it tests, and by which shortcut ([the difficulty review](../../docs/difficulty.md)). If
+blind agreement is under the floor, the exam is deferred at once. The fixer then works through the
+results:
 
 - **Disagreements and flagged items:** check each against the source. Fix a wrong key or make an
   ambiguous item single-answer. Keep a key the source confirms: a reader who does not know a
   specific rule is not a reason to change it.
+- **Giveaways and ambiguities the novice names:** every one is rewritten.
 - **Rereads:** rewrite in plain words, same fact and key.
-- **Changed items:** a fresh options-only read and a fresh blind read on those items only. A
+- **Changed items:** fresh options-only, novice and blind reads on those items only. The script finds
+  them by a hash of stem, options and key, so a fixer cannot forget one, and a cue or giveaway left
+  unchanged stays on the list. A
   confirmed giveaway or a new disagreement gets another fix and another re-read. The exam passes
   only when a re-read comes back clean; after three fix rounds it is deferred.
 - **A reader that wrote no complete answers file** is run once more. A score from a missing or
   half-written file is not a review.
 
-If agreement on the first full read is under the floor, the exam is deferred.
-
 ### 6b. Final evidence
 
-Use [the verification guide](../evidence/README.md) on the **finished bank**, including
-every `prebuilt` bank. Use the spec's `bankFile` and the same exam's `sources.md`.
+Follow [the verification guide](../evidence/README.md) on the **finished bank**, including every
+`prebuilt` bank (it gets step 5 and the novice read first). `tools/fastbuild/review.py` does the
+mechanical work.
 
-1. The collector runs `prepare`, records exact quotations, editions, locations and calculations
-   for each item, then runs `packet` for the full bank in a fresh private directory.
-2. A fresh independent reader checks the cited documents in context. For every question,
-   check the conditions in the stem, why the key follows, why each alternative fails and
-   every claim in the explanation. Recompute the numbers. Edit only the packet's review fields.
-3. The verifier runs `record`, then `verify` on the complete bank. Include coverage in the
-   report. Commit the verified file under `audits/evidence/` with the bank. Keep packets private.
+1. **Collect.** `review.py seed` copies each fact's saved passage to its questions. The collector adds
+   passages for conditions, wrong options and explanations the fact's passage does not cover, and
+   the calculations. `review.py subject` checks every quote and calculation and writes one file per
+   100 questions, with the text around each quote.
+2. **Read.** One fresh subject reader per question. It checks the authority, the conditions in the stem,
+   the key, why each other option fails and every claim in the explanation, and recomputes the
+   numbers. In the same read it names the mistake behind each wrong option and defends each question
+   a reader got right from the options alone. Until Dec 21 2026 this took a source check by two readers and
+   then a third full read.
+3. **Fix.** An objection goes to a fixer, at most twice. Changed items get fresh options-only, novice
+   and blind reads (step 6), then the subject reader reads only the questions whose wording or
+   evidence changed. An edit to `facts.py` or `sources.md` sends the whole bank back to the reader, so
+   the fixer uses spare approved facts instead and names any wrong fact in its notes.
+4. **Record.** `review.py record` writes `audits/evidence/<bank>` and `audits/difficulty/<bank>` and
+   verifies the complete bank. It fails when any question is unread, changed since its read or
+   objected to. Commit both files with the bank. Keep packets private.
 
-A reader objection allows one replacement attempt using spare approved facts. The
-rebuilt bank needs fresh options-only and blind reviews and a new evidence packet.
-A missing reviewer, unreadable source, remaining dispute or failed command defers the exam.
-On retry, replace unsupported items in the source files, rebuild and repeat the affected
-checks including options-only, blind review and the final evidence gate. Never patch an
-answer during integration. A source change also requires new verification.
+A missing reader, unreadable source, remaining objection or failed command defers the exam. Never
+patch an answer during integration.
 
 ### 7. Integrate
 Exams are wired eight at a time. One agent scaffolds each passed exam in its group, records its
@@ -195,9 +211,10 @@ It adds one line to the run log at the end of this file.
 | Bank checks | `check_bank.py --require-facts` ALL PASS | builder fixes | `check_bank.py` |
 | Options-only overall | at or under the live-bank ceiling (82%); aim for 75% or lower | 3 | `tools/options_only.py` |
 | Confirmed surface cues | at most 3% of items | (same rounds) | `tools/options_only.py` |
-| Source check | every finding settled against the sources | 1 fix, then an options-only re-read of changed items | the Source check step |
-| Blind agreement | at or above 0.90 on the first full read, every disagreement settled against sources | fix and re-read changed items until clean, at most 3 | `GATE.blindFloor`, `GATE.blindFixRounds` |
-| Final evidence | every final item passes live verification | defer on any gap | `tools/evidence/verify.py` |
+| Blind agreement | at or above 0.90 on the first full read, every disagreement settled against sources | fix and re-read changed items until clean, at most 3 | `GATE.blindFloor`, `GATE.readFixRounds` |
+| Novice read | no giveaway or ambiguous item left | (same rounds) | `docs/difficulty.md`, `GATE.readFixRounds` |
+| Subject reader | no objection to any item | 2 fixes, each re-read | `GATE.evidenceFixRounds` |
+| Final records | every final item passes live verification and the difficulty check | defer on any gap | `tools/evidence/verify.py`, `tools/evidence/difficulty.py` |
 | Site checks | `automerge-checks.sh` PASS | integration fixes | `scripts/automerge-checks.sh` |
 
 The reviewer models set the scale. The 82% ceiling was calibrated on Sonnet options-only
@@ -235,7 +252,7 @@ was deferred. Each row is a failure from that run and the step that now prevents
 | Re-checks re-read the whole bank | one changed fact would have cost two full 200-item reads | Post-fix re-checks read only the changed items |
 | Whole exams deferred over a few facts | nine deferrals on Dec 6 2026 over 1 to 4 replacement facts each | The last fact-gate round drops the facts and goes on; only a short category defers |
 | Deferred research was lost | aucapstone, nzewrb, ieelect2, cswip (#1170) | A step commits `tools/next100/<id>/` and a `DEFERRED.md` for every deferred exam |
-| Nobody read keys and explanations against the sources | 59 issues in the Dec 1 batch, one a wrong key (#1124); about 20 false or outdated lines in awssap (#1167) | Source check on every exam (step 5b) |
+| Nobody read keys and explanations against the sources | 59 issues in the Dec 1 batch, one a wrong key (#1124); about 20 false or outdated lines in awssap (#1167) | A subject reader on every exam (step 6b) |
 | The last fix was never read | #1163 and #1164 shipped final edits unread and claimed re-checks | Fix and re-read loop until a read is clean (step 6) |
 | A reader wrote no answers | uksiaguard: 59 "disagreements" from a missing file (#1122) | The scorer checks the answers file is complete; one rerun |
 | Too easy for the exam's tier | awssap: Associate-level recall in a Professional exam (#1163, #1167) | Level test point 3 cuts facts from the tier below; `caseShareMin` for professional exams |
@@ -243,6 +260,8 @@ was deferred. Each row is a failure from that run and the step that now prevents
 | Theme colour clashes fixed by hand | #1122, #1124, #1138, #1146, #1164 | The scaffolder takes the nearest free colour |
 | A build changed search ranking | #1132 edited `lib/testSearch.ts`, #1133 reverted it | Integration rule: only the exam's own aliases |
 | A test with no keyed answers was picked | postal474 | The duplicate step and the builder drop it |
+| The same questions were read again for each gate | options twice (gate, difficulty) and sources twice (source check, evidence) | One read per purpose, shared by the gates that need it (Dec 21 2026) |
+| A finished bank would have failed at the push | CI has required a difficulty record since Dec 2026 and no build step made one | The novice read (step 6) and the record (step 6b) |
 | Model names in commits and PR text | 76 commit trailers since Nov 29 | Integration and Learn prompts ban them; the coordinator writes the PR without them |
 
 ## Running it by hand
@@ -254,8 +273,8 @@ with the same models. Three rules hold:
 2. Never run the blind review before the options-only gate passes.
 3. Run step 6b after the last edit and before integration, even for prebuilt banks.
 
-Make each review file fresh (`make` again) after any change to the bank. A score from an old
-file is not a pass.
+Run `review.py packets` again after any change to the bank. A score from an old file is not a
+pass, and the script refuses one.
 
 ## Taking out an exam that was already wired
 
@@ -289,6 +308,11 @@ Old flow (Dec 4 2026, for comparison):
 
 The new flow adds one fact gate read (about 50k to 100k). It is meant to remove most fix rounds.
 Check this against the first run's numbers and record them in the run log.
+
+The Dec 21 2026 change has not been measured on a real build. A clean exam of 200 questions
+starts 12 agents where it started 15, and those 15 made no difficulty record. Write the
+first run's tokens per exam here, with the novice reader's giveaway count: that reader is new and its
+strictness is not calibrated. If it sends sound recall questions back, sharpen its prompt.
 
 ## Open changes
 
@@ -408,9 +432,9 @@ Check this against the first run's numbers and record them in the run log.
   shows none of its question faults (sgsecurity on Dec 7 2026: three blind fix rounds, no reason
   given; nodrosje on Dec 8 2026: 36 cuts left room for four question faults). Pass a count of cuts per level test with a few examples, and every question fault.
 
-- Clinical exams: the source check (step 5b) reads against the fact sheet and opens a source only
-  for facts that change or look doubtful. The fnp rebuild used one reviewer per 50 questions who
-  opened every cited source; add that depth for clinical exams if the lighter check misses keys.
+- Clinical exams: the subject reader now sees the passage behind every key (step 6b, Dec 21 2026).
+  The fnp rebuild went further, with one reviewer per 50 questions who opened every cited source. Lower
+  `PART` in `review.py` for clinical exams if the read misses keys.
 
 - The fact top-up should see the facts already cut (Dec 10 2026: fltlsae and huvadasz were each
   three facts short in one segment, and all five top-up facts of each failed the gate). Its prompt

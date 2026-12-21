@@ -29,6 +29,7 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
 - For the [evidence gate](../evidence/README.md), cite the final public HTTPS document,
   its edition and the precise page or section for each fact. Use passages whose text can
   be retrieved and matched. If a fact cannot be supported, replace it before writing.
+  Save that passage in `EVIDENCE` (section 2) while the page is open; nobody looks for it again.
 - **If no official outline, handbook or primary law can be fetched, stop and return
   `failed: <why>`.**
 - **A test with no right answers is not built** (Dec 6 2026, postal474): a personality,
@@ -56,6 +57,19 @@ FACTS = [
     ("F001", "CPR", "number", "Adult chest compressions are 5 to 6 cm deep.", "RCUK 2025 adult BLS"),
 ]
 ```
+```python
+EVIDENCE = {
+    "F001": {"url": "https://...", "edition": "2025 guidelines", "locator": "Adult BLS, step 4",
+             "quote": "Compress the chest to a depth of at least 5 cm but not more than 6 cm"},
+}
+```
+Every fact has a passage (a list of them when one is not enough): the final public URL as listed in
+`sources.md`, the edition, the page or section, and 20 or more characters copied word for word that
+state the whole fact, its condition and exception included. It becomes the evidence of every
+question on that fact. Check with `check_facts.py <dir> --evidence` and
+`python3 -I tools/fastbuild/review.py quotes tools/next100/<id>`, which opens each page. A page it
+cannot open cannot support a fact: find the rule on another official page.
+
 Fields: id, the category's segment, type (number, sequence, role, rule, condition, sign,
 definition), the fact as one plain sentence, and its source tag. Each fact carries at most two
 questions, so `check_facts.py` needs 60% as many facts per category as its pool. Write 75%, so cuts

@@ -8,46 +8,103 @@ const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
 const run = new AsyncFunction("args", "phase", "log", "agent", "pipeline", "parallel",
   readFileSync(".claude/workflows/fast-build-tests.js", "utf8").replace(/^export /, ""));
 
-async function scenario({ absent, partial, objections = 0 } = {}) {
+async function scenario({ absent, partial, objections = 0, checks = [], fixed = 1, parts = 2, ids } = {}) {
   const calls = [];
-  const result = await run({ branch: "trial", prebuilt: ["demo"] }, () => {}, () => {},
-    async (_, { label }) => {
+  const prompts = {};
+  const models = {};
+  const clean = { complete: true, pass: true, overall: "120/200 (60%)", agreement: 1, cues: [], giveaways: [], disagreements: [], reread: [], flagged: [] };
+  const picks = ids ? { ids } : { prebuilt: ["demo"] };
+  const result = await run({ branch: "trial", ...picks }, () => {}, () => {},
+    async (prompt, { label, model }) => {
       const step = label.split(":")[0];
       calls.push(step);
+      (prompts[step] ||= []).push(prompt);
+      models[step] = model;
       if (absent === step) return null;
-      const ok = { id: "demo", status: "ok" };
-      if (step === "evidence-collect") return { ...ok, notes: "/tmp/fastbuild/evidence.Z19/packet.json" };
-      if (step === "evidence-read" && objections-- > 0) return { ...ok, status: "failed", reason: "Two keys" };
-      if (step === "evidence-fix") return { ...ok, changed: 1, notes: "data/demo-questions.json" };
-      if (step === "opts-score") return { complete: true, pass: true };
-      if (step === "blind-score") return { complete: true, agreement: 1, disagreements: [] };
-      if (step === "evidence-verify") return { ...ok, notes: partial || "200/200 verified, 0 missing, 0 blocked" };
+      const ok = { id: "demo", status: "ok", reason: "" };
+      if (step === "duplicate-check") return { buildable: ids, dropped: [] };
+      if (step === "fact-gate") return { cut: [], short: [] };
+      if (step === "packets" || step === "write") return { ...ok, notes: "data/demo-questions.json" };
+      if (step === "read-check") return { ...clean, ...checks.shift() };
+      if (step === "evidence-collect") return { ...ok, parts };
+      if (step === "evidence-read") return { ...ok, objections: objections-- > 0 ? [{ questionId: "D-1", problem: "Two keys" }] : [] };
+      if (/-fix$/.test(step)) return { ...ok, changed: fixed };
+      if (step === "evidence-verify") return { ...ok, notes: partial || "difficulty: 200/200 recorded; 200/200 verified, 0 missing, 0 blocked" };
       return ok;
     },
-    async () => [], async jobs => Promise.all(jobs.map(job => job())));
-  return { calls, ...result };
+    async (items, build) => Promise.all(items.map(build)), async jobs => Promise.all(jobs.map(job => job())));
+  return { calls, prompts, models, ...result };
 }
+const reads = calls => calls.filter(c => /^(evidence|opts|novice|blind|read)-/.test(c));
+const REREAD = ["opts-read", "novice-read", "blind-read", "read-check"];
 
 test("even prebuilt exams need the collector, reader and whole-bank verdict", async () => {
-  for (const absent of ["evidence-collect", "evidence-read", "evidence-verify"]) {
+  for (const absent of ["packets", "read-check", "evidence-collect", "evidence-read", "evidence-verify"]) {
     const outcome = await scenario({ absent });
-    assert.equal(outcome.failed.length, 1);
+    assert.equal(outcome.failed.length, 1, absent);
     assert.ok(!outcome.calls.includes("integrate"));
   }
-  for (const partial of ["0/0 verified, 0 missing, 0 blocked", "199/200 verified, 1 missing, 0 blocked"]) {
-    assert.equal((await scenario({ partial })).ready.length, 0);
+  for (const partial of [
+    "difficulty: 200/200 recorded; 0/0 verified, 0 missing, 0 blocked",
+    "difficulty: 200/200 recorded; 199/200 verified, 1 missing, 0 blocked",
+    "200/200 verified, 0 missing, 0 blocked",
+    "difficulty: 199/200 recorded; 200/200 verified, 0 missing, 0 blocked",
+  ]) {
+    assert.equal((await scenario({ partial })).ready.length, 0, partial);
   }
   assert.equal((await scenario()).ready.length, 1);
 });
 
-test("one replacement triggers new reviews, a second objection defers the exam", async () => {
-  const result = await scenario({ objections: 1 });
+test("a clean build reads each kind once and gives no reader the bank or its key", async () => {
+  const result = await scenario({ ids: ["demo"] });
   assert.equal(result.ready.length, 1);
-  assert.deepEqual(result.calls.filter(c => /^(evidence|blind-score|opts-score)/.test(c)), [
-    "evidence-collect", "evidence-read", "evidence-fix", "opts-score", "blind-score",
+  assert.deepEqual(reads(result.calls), [
+    "opts-read", "read-check", "novice-read", "blind-read", "read-check",
+    "evidence-collect", "evidence-read", "evidence-read", "evidence-verify",
+  ]);
+  for (const step of ["opts-read", "novice-read", "blind-read"]) {
+    for (const prompt of result.prompts[step]) assert.doesNotMatch(prompt, /questions\.json[^;]*data\/|data\/demo|tools\/next100/);
+  }
+  assert.ok(Object.values(result.models).every(Boolean), "every agent names its model");
+  assert.match(result.prompts.integrate[0], /audits\/evidence\/.*audits\/difficulty\//);
+});
+
+test("an objection is fixed and re-read, a third one defers the exam", async () => {
+  const result = await scenario({ objections: 1, parts: 1 });
+  assert.equal(result.ready.length, 1);
+  assert.deepEqual(reads(result.calls), [
+    "opts-read", "read-check", "novice-read", "read-check",
+    "evidence-collect", "evidence-read", "evidence-fix", ...REREAD,
     "evidence-collect", "evidence-read", "evidence-verify",
   ]);
-  const blocked = await scenario({ objections: 2 });
+  const wording = await scenario({ objections: 1, parts: 1, fixed: 0 }); // explanation only
+  assert.equal(wording.calls.filter(c => c === "opts-read").length, 1);
+  assert.equal(wording.calls.filter(c => c === "evidence-read").length, 2);
+  const blocked = await scenario({ objections: 3, parts: 1 });
   assert.equal(blocked.failed.length, 1);
   assert.ok(!blocked.calls.includes("integrate"));
+});
+
+test("novice giveaways and leftover form cues must be rewritten and read again", async () => {
+  const give = { giveaways: [{ id: "D-1", verdict: "giveaway", rule: "Only one choice fits" }] };
+  for (const found of [give, { cues: ["D-1"] }]) {
+    const result = await scenario({ ids: ["demo"], checks: [{}, found] });
+    assert.equal(result.ready.length, 1);
+    assert.deepEqual(reads(result.calls).slice(5, 10), ["read-fix", ...REREAD]);
+    assert.equal((await scenario({ ids: ["demo"], checks: [{}, found], fixed: 0 })).ready.length, 0);
+    const never = await scenario({ ids: ["demo"], checks: [{}, found, found, found, found] });
+    assert.equal(never.ready.length, 0);
+    assert.equal(never.calls.filter(c => c === "read-fix").length, 3);
+  }
+  // The source can settle a blind disagreement in the key's favour. Nothing changes then.
+  assert.equal((await scenario({ ids: ["demo"], checks: [{}, { disagreements: ["D-1"] }], fixed: 0 })).ready.length, 1);
+});
+
+test("a bank far off its source is deferred before anyone fixes it, an unfinished read is run once more", async () => {
+  const off = await scenario({ ids: ["demo"], checks: [{}, { agreement: 0.8, disagreements: ["D-1"] }] });
+  assert.equal(off.ready.length, 0);
+  assert.ok(!off.calls.includes("read-fix"));
+  const half = { complete: false };
+  assert.equal((await scenario({ ids: ["demo"], checks: [half] })).ready.length, 1);
+  assert.equal((await scenario({ ids: ["demo"], checks: [half, half] })).ready.length, 0);
 });

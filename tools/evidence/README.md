@@ -7,6 +7,9 @@ Reviewers run in separate agent sessions. The program never calls a paid model.
 
 ## Verify a bank
 
+In a fast build, `tools/fastbuild/review.py` runs these steps: it fills the ledger from the passages
+saved with each fact, splits the packet between readers, and records and verifies the result.
+
 Do this after the last edit. Keep the existing fact, options-only and blind reviews.
 Use a private working directory for documents and packets. Only the evidence file
 belongs in the PR. The examples use ACCA Law. Substitute the actual paths.

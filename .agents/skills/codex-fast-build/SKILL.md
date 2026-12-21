@@ -26,6 +26,9 @@ from the global ranking and apply the same quality checks to the replacement.
    Record the verdicts and verify the whole bank. Replace unsupported items from
    approved facts, rebuild and repeat the affected reviews, or defer the exam.
    Commit the verified evidence file with each passing bank.
+   A new bank also needs the [difficulty record](../../../docs/difficulty.md). Reuse the
+   finished choices-only answers with `--options` and let the evidence reader write the
+   mistakes and defences in the same read. Only the novice read is extra.
 5. Require a successful `verify` for every final bank, run the repository checks
    and report the results and remaining limitations in the PR. If a reader or source
    is unavailable, report the gap and leave the review incomplete.

@@ -114,6 +114,11 @@ two tests holds out only Test 2 (`tests/v2-held-out.test.cjs`). Check each findi
 official source, fix real ones in the bank's source files and rebuild. Then fact-check the landing
 and `examFacts` against the owner's pages.
 
+Then run the [difficulty review](../../../docs/difficulty.md) on the final bank and commit its record;
+CI fails a new bank without one. Pass the finished options-only folder as `--options`, so only the
+novice read and the subject reviewer's notes are new. The reader who checks the evidence can write
+those notes in the same read.
+
 Record it in `tools/queue/reviews.json`:
 `"<id>": [{ "date": "YYYY-MM-DD", "kind": "blind review at build", "pr": <number>, "findings": <n> }]`.
 

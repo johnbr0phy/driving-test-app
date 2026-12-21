@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f9aee2aae06e5a73d88ab2c25c33f9609b6309479506151612cada84a70ef0a7",
+        "revision": "039f4d9647faa215cba2b409674570ea864e1d28f0d59b726d2f9bd77dcf67b8",
         "reviewer": "independent-source-reader",
-        "reason": "The California framework links the statehood bid and the balance of slave and free representation to the Compromise of 1850. It identifies none of the Missouri, Connecticut or 1877 settlements with this admission.",
+        "reason": "The California framework links statehood and the congressional balance over slavery to the 1850 compromise. Missouri, 1877 and Connecticut denote different compromises outside that statehood account.",
         "math": "none",
         "official": true,
         "question": true,
@@ -34,25 +34,18 @@
       "author": "earlier100-cset",
       "citations": [
         {
-          "url": "https://www.cde.ca.gov/ci/cl/litroadmapglossary.asp",
-          "edition": "California Department of Education literacy glossary",
-          "locator": "Base Word",
-          "quote": "Base Word: A free morpheme (one that can stand alone in word formation), usually of Anglo-Saxon origin, to which affixes can be added.",
-          "claim": "The glossary calls a base word a free morpheme. It uses root word for a morpheme that cannot stand on its own."
-        },
-        {
-          "url": "https://www.cde.ca.gov/ci/cl/litroadmapglossary.asp",
-          "edition": "California Department of Education literacy glossary",
-          "locator": "Root word",
-          "quote": "Root word: A morpheme, usually of Latin origin in English, that cannot stand alone but that is used to form a family of words with related meanings.",
-          "claim": "The glossary calls a base word a free morpheme. It uses root word for a morpheme that cannot stand on its own."
+          "url": "https://nces.ed.gov/sites/default/files/rel-southeast/document/2025/01/Prefix%2C%20Base%20Word%2C%20Suffix.pdf",
+          "edition": "Institute of Education Sciences, Regional Educational Laboratory Southeast",
+          "locator": "Prefix, Base Word, Suffix, p. 1",
+          "quote": "A base word can stand alone and has meaning (for example, help). A suffix is a word part added to the end of a word (for example, -ful). If you add the suffix -ful to the base word, help, the word is helpful. A prefix is a word part added to the beginning of a word or base word (for example, un-). If the prefix un- is added to helpful, the word is unhelpful.",
+          "claim": "Help can stand alone and has meaning. Un- is the prefix and -ful is the suffix."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "66623cff7f865da092707ac428bad0a04e854742bf2bedf66c2c101948e93253",
+        "revision": "82de2de920d85fdf040705e86f8754bc72efc42b4e5c04e07ab720b3a56c653c",
         "reviewer": "independent-source-reader",
-        "reason": "The glossary distinguishes a base that stands alone from a root that cannot. It permits affixes on bases, which rules out a ban on them and also means neither a prefix nor a suffix is required.",
+        "reason": "The IES example explicitly identifies help as the independent meaningful base. Un- precedes it and -ful follows it as affixes, and help itself is a single base rather than a compound.",
         "math": "none",
         "official": true,
         "question": true,
@@ -62,7 +55,7 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://www.cde.ca.gov/ci/cl/litroadmapglossary.asp": "9c8c9156fdc848a837de8ee5de4c78d984cdd14f6a02d30fac5e8e765d3b12c1"
+        "https://nces.ed.gov/sites/default/files/rel-southeast/document/2025/01/Prefix%2C%20Base%20Word%2C%20Suffix.pdf": "919a51348fed7d2835f12cf732b3ae582b072ec869f546eea96a439103d5e2de"
       }
     },
     "CSETMS-PED-005": {
@@ -85,9 +78,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2de1be74c63acc5ba06b86271c905fac4288890025ec26dc495ded2f1ee46b75",
+        "revision": "04d64e3acbd4a546b879f0d8ecb6db4ecd8184dae999a39ff6e36e6fb8515088",
         "reviewer": "independent-source-reader",
-        "reason": "The FITT definitions measure frequency by sessions per week and time by session duration. The weekly count drops from three to two and duration increases from 20 to 30 minutes. Running and pace remain the same, excluding pairs with type or intensity.",
+        "reason": "UConn defines frequency by sessions and time by duration per session. Three changes to two and 20 minutes to 30, while the exercise and pace stay fixed, excluding every option with type or intensity.",
         "math": "none",
         "official": true,
         "question": true,
@@ -113,9 +106,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "490f4d32f44084e289e25d8c84219fe1289805209ee5ffc3d8d7121f3fe23537",
+        "revision": "9e7bb2c4ed7a19aee5efc037c4960500c95f5ae30f5260706a669beea9901757",
         "reviewer": "independent-source-reader",
-        "reason": "The motor skills section specifically groups balancing and jumping as large-muscle activities. Each rival pairs a gross movement with one of the listed fine tasks, grasping a toy, writing or using a spoon.",
+        "reason": "OpenStax classifies balancing and jumping together as large-muscle skills. Each other pair includes a fine-motor example such as grasping a toy, writing or using a spoon.",
         "math": "none",
         "official": true,
         "question": true,
@@ -155,9 +148,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d776ef6ab194a33b636149d22788910c3ee3e24c154a486a7b86eb1d246f49b8",
+        "revision": "ac8f79e94b09c769e779715659814dcb766cf4df7d1fa35d102d03544c4e415d",
         "reviewer": "independent-source-reader",
-        "reason": "Sections 2.6 and 3.1 distinguish speed from loudness. Allegro conveys fast pace and a metronome marking gives beats per minute. Forte indicates loudness and crescendo a gradual increase in it, excluding every pair containing either one.",
+        "reason": "Allegro gives a relative speed and the metronome gives beats per minute. Forte and crescendo concern loudness, so any pair containing them lacks two tempo indications.",
         "math": "none",
         "official": true,
         "question": true,

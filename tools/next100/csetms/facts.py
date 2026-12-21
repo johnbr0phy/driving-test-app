@@ -28,7 +28,7 @@ FACTS = [
     ('F025', 'RLL', 'condition', 'California standards first expect children to decode two-syllable words and words with common prefixes and suffixes in grade 2, after the digraphs, vowel teams and final-e spellings of grade 1.', 'CDE foundational skills guide, grade 2 focus'),
     ('F026', 'RLL', 'condition', 'California grade 3 standards add derivational suffixes and Latin suffixes, and grades 4 and 5 add Greek and Latin roots.', 'CDE foundational skills guide, grades 3 to 5 focus'),
     ('F030', 'RLL', 'definition', 'A morpheme is the smallest unit of meaning in a word; it cannot be split into smaller meaningful parts.', 'CDE California Literacy glossary, morpheme'),
-    ('F031', 'RLL', 'condition', 'The California literacy glossary defines a base word as a free morpheme and uses root word for a bound morpheme that forms a word family.', 'CDE California Literacy glossary, base word and root word'),
+    ('F031', 'RLL', 'condition', 'A base word has a meaning and can stand alone. A prefix comes before the base word and a suffix after it.', 'IES REL Southeast, Prefix, Base Word, Suffix'),
     ('F032', 'RLL', 'definition', 'A grapheme is the smallest written unit that stands for a phoneme, and it may be one letter or several.', 'CDE California Literacy glossary, grapheme'),
     ('F033', 'RLL', 'rule', 'Every syllable has a rime, but not every syllable has an onset.', 'CDE California Literacy glossary, onset and rime'),
     ('F034', 'RLL', 'definition', 'A syllable is a unit of speech built around one vowel sound, with or without consonants around it.', 'CDE California Literacy glossary, syllable'),

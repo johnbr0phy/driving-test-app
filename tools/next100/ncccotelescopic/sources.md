@@ -139,19 +139,19 @@ https://www.hanford.gov/files.cfm/hr_chapter_22.pdf
 - DOE/RL-92-36, Hanford Site Hoisting and Rigging Manual, Rev 1, read 2026-12-21. https://www.hanford.gov/files.cfm/hr_chapter_22.pdf
   NCTEL-CHT-030
 
-Rechecked the following sources on 2026-12-21.
+Federal regulations checked against the printed CFR on 2026-12-21.
 
-- https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1402
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1402.pdf
   NCTEL-SIT-003
 
-- https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1404
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1404.pdf
   NCTEL-SIT-008, NCTEL-SIT-010, NCTEL-SIT-018
 
-- https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1417
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1417.pdf
   NCTEL-OPS-003, NCTEL-OPS-026, NCTEL-OPS-027
 
-- https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1416
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1416.pdf
   NCTEL-OPS-016
 
-- https://www.ecfr.gov/current/title-29/section-1910.180
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-180.pdf
   NCTEL-OPS-028

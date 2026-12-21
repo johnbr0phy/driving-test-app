@@ -198,12 +198,14 @@ Sources re-read for this fix (searches used: 4 of 4):
 
 Rechecked the following items against the primary sources listed below.
 
+https://nces.ed.gov/sites/default/files/rel-southeast/document/2025/01/Prefix%2C%20Base%20Word%2C%20Suffix.pdf
+
 https://exerciseprescription.online.uconn.edu/fitt/
 
 - California History and Social Science Framework, read 2026-12-21. https://www.cde.ca.gov/ci/HS/cf/documents/hssfwchapter7.pdf
   CSETMS-HSS-007
 
-- California Department of Education literacy glossary, read 2026-12-21. https://www.cde.ca.gov/ci/cl/litroadmapglossary.asp
+- Institute of Education Sciences, Regional Educational Laboratory Southeast, read 2026-12-21. https://nces.ed.gov/sites/default/files/rel-southeast/document/2025/01/Prefix%2C%20Base%20Word%2C%20Suffix.pdf
   CSETMS-RLL-024
 
 - University of Connecticut, FITT principle, read 2026-12-21. https://exerciseprescription.online.uconn.edu/fitt/

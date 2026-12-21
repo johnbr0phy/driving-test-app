@@ -1,0 +1,202 @@
+{
+  "bank": "data/sgm8a-questions.json",
+  "sources": "tools/next100/sgm8a/sources.md",
+  "items": {
+    "SGM8A-CAS-001": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "In this structure an early sale uses the current market value of the contracts. Applying the formula to the shares assumes the fund has reached maturity.",
+          "url": "https://www.esma.europa.eu/sites/default/files/library/2015/11/10_1318.pdf",
+          "edition": "www.esma.europa.eu primary text, accessed 2026-12-20",
+          "locator": "SCEN Annex Example B, price before maturity",
+          "quote": "If units are sold before maturity: the price will be based on the market value of the financial derivative instruments used and not the value of the underlying shares."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9820eb6e7d1e7fb55f008c5ff7c45fc74a6838cfd15cd347c436d8311c34ca9d",
+        "reviewer": "independent-round0",
+        "reason": "ESMA Example B uses the derivatives' current market value of $94 before maturity. The $108 underlying-share value and both blended or netted valuations depart from that basis.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.esma.europa.eu/sites/default/files/library/2015/11/10_1318.pdf": "6c81bf13de952c65599bb8a1a1bfb5f3c9b1784419cab0b58e43d3b3aaea7050"
+      }
+    },
+    "SGM8A-CAS-021": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "A cash-based ETF may lend its securities for extra income. A borrower that defaults may fail to return the shares.",
+          "url": "https://www.moneysense.gov.sg/guide-to-etfs-understanding-exchange-traded-funds/",
+          "edition": "www.moneysense.gov.sg primary text, accessed 2026-12-20",
+          "locator": "ETF Securities lending risk and Cash-based vs synthetic ETFs",
+          "quote": "Some cash-based ETFs lend out the securities they hold to generate additional income. If the borrower defaults and cannot return the securities, the ETF — and therefore you — may suffer a loss."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c65b3ea35ffbac837464cf826974180592ba46fd1f3913908007c4c3ff2ce874",
+        "reviewer": "independent-legreview1",
+        "reason": "MoneySense identifies the borrower's failure to return lent securities. Reweighting, moving a valuation date and reinvesting dividends do not create this lending exposure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.moneysense.gov.sg/guide-to-etfs-understanding-exchange-traded-funds/": "db6ed99f3cfd068379e8b915fea02deca5004fc02dcf1122b309fcf81649f6e4"
+      }
+    },
+    "SGM8A-RSK-013": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "Some deposits are valued only periodically. An investor may have to wait for the next valuation before withdrawing.",
+          "url": "https://www.moneysense.gov.sg/investments/understanding-structured-deposits/",
+          "edition": "www.moneysense.gov.sg primary text, accessed 2026-12-20",
+          "locator": "DEP What are the risks, Withdrawal before maturity date",
+          "quote": "You should also bear in mind that structured deposits may be subject to periodic valuation, which may not be on a daily basis. This means that you may not be able to withdraw your deposit immediately"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f5c080037082e34cb3e7121980fe84d795b3ec5ed88ad59169fe38ca7c565104",
+        "reviewer": "independent-legreview1",
+        "reason": "MoneySense expressly links delayed withdrawal to periodic valuation. Interest credits, statement dates and promotional reviews do not establish when a withdrawal value becomes available.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.moneysense.gov.sg/investments/understanding-structured-deposits/": "0623c9c14d481f2e69a7dd9e403a5ffb3f7b9f1694a8e5b807e7a27094a5103c"
+      }
+    },
+    "SGM8A-EXA-026": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "Purchases and sales of access products may each incur commissions or maintenance charges. Frequent trades can therefore widen the performance gap.",
+          "url": "https://www.moneysense.gov.sg/investments/guide-to-etfs-how-synthetic-etfs-work/",
+          "edition": "www.moneysense.gov.sg primary text, accessed 2026-12-20",
+          "locator": "SYN Access products, Tracking error",
+          "quote": "Tracking error This may be greater for access products because the structure has potentially greater inefficiency. For example, access product commissions and maintenance charges may be levied on the ETF for each purchase or sale of the access products."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5dafb5690b5b4daf72c61a2bb4411b3f912980f5273e84fb0d40a3826b893d96",
+        "reviewer": "independent-legreview1",
+        "reason": "MoneySense identifies per-transaction access commissions as a source of tracking error. Annual licensing, a quarterly retainer and an opening fee do not recur with each note trade.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.moneysense.gov.sg/investments/guide-to-etfs-how-synthetic-etfs-work/": "24b3e9a7501d30b1a0af24a6c0a41625d92ca1d2bac21f091f1a31b0d4f1faa9"
+      }
+    },
+    "SGM8A-RSK-018": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "Returns can depend on the market value of assets securing the note. Those assets can lose value independently of the airline's credit.",
+          "url": "https://www.moneysense.gov.sg/understanding-structured-notes/",
+          "edition": "www.moneysense.gov.sg primary text, accessed 2026-12-20",
+          "locator": "NOTES Types of structured notes, Credit-linked",
+          "quote": "Credit-linked Return may be linked to the occurrence of a \"credit event\" (for example, if a specified entity (or entities) becomes insolvent or defaults on its loans); and/or to the credit risk or falling market value of any collateral"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b9d1f87624b17a2d37fcd4a9e360b02ffa688dbb7701127806dcd1eb7ad39743",
+        "reviewer": "independent-legreview1",
+        "reason": "The securing bonds are collateral whose falling market value is a listed risk. The facts identify no reference default, issuer insolvency or inability to trade the note.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.moneysense.gov.sg/understanding-structured-notes/": "f878e6a68c2aca0d5d7dc3e6f7531e81a7a423ed7faf3ecb73808f3119f4eaee"
+      }
+    },
+    "SGM8A-CAS-033": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "Market makers supply continuous quotes. Their absence can make a fair sale difficult, and the traded price can diverge from net asset value.",
+          "url": "https://www.moneysense.gov.sg/guide-to-etfs-understanding-exchange-traded-funds/",
+          "edition": "www.moneysense.gov.sg primary text, accessed 2026-12-20",
+          "locator": "ETF Liquidity risk, CIS Eighth Schedule Part 1 p145",
+          "quote": "Liquidity risk ETFs rely on designated market makers to provide continuous “buy” and “sell” quotes. If a market maker fails to perform, it may become difficult to sell your ETF units at a fair price. Price vs Net Asset Value (NAV) divergence An ETF’s traded price can deviate from its NAV — the underlying value of the assets per unit — due to market supply and demand."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7ebd161ad9d6ae424c29205a677352f17f795669582da621a3f2a37bf8202767",
+        "reviewer": "independent-legreview1",
+        "reason": "Loss of continuous quotes can impair fair pricing and leave bids below NAV. It need not alter portfolio tracking, depress underlying holdings or change settlement of completed trades.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.moneysense.gov.sg/guide-to-etfs-understanding-exchange-traded-funds/": "db6ed99f3cfd068379e8b915fea02deca5004fc02dcf1122b309fcf81649f6e4"
+      }
+    },
+    "SGM8A-STR-014": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "A call buyer benefits from a sufficient rise in the underlying share price. The position has limited downside and theoretically unlimited profit potential.",
+          "url": "https://www.optionseducation.org/strategies/all-strategies/long-call",
+          "edition": "www.optionseducation.org primary text, accessed 2026-12-20",
+          "locator": "OIC Long Call, Outlook, Maximum Gain and Maximum Loss",
+          "quote": "A call buyer is definitely bullish in the near term, anticipating gains in the underlying stock during the life of the option. Maximum Gain The profit potential is theoretically unlimited. Maximum Loss The maximum loss is limited and occurs if the investor still holds the call at expiration and the stock is below the strike price."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d29cb248c2faec93068f5935509153fda52f8958e975b4e94a390958b6b3b9e2",
+        "reviewer": "independent-legreview1",
+        "reason": "OIC describes the bullish long call with capped loss and uncapped profit. Selling a call reverses that exposure, a purchased put benefits from declines and a sold put has capped upside.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.optionseducation.org/strategies/all-strategies/long-call": "0b20dca9df7abc6ed09ae97be1566524f22a25b59add6f8cf6e65f9403b0e7b4"
+      }
+    }
+  }
+}

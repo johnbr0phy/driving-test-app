@@ -1,0 +1,62 @@
+{
+  "bank": "data/jaiib-questions.json",
+  "sources": "tools/next100/injaiib/sources.md",
+  "items": {
+    "INJAIIB-IEF-001": {
+      "author": "repair-injaiib",
+      "citations": [
+        {
+          "claim": "Investment in plant and machinery or equipment must not exceed ₹2.5 crore and turnover must not exceed ₹10 crore. Both ceilings are inclusive.",
+          "url": "https://www.rbi.org.in/commonperson/English/Scripts/FAQs.aspx?Id=966",
+          "edition": "www.rbi.org.in primary text, accessed 2026-12-20",
+          "locator": "msme Q1",
+          "quote": "a micro enterprise, where the investment in plant and machinery or equipment does not exceed ₹2.5 crore and turnover does not exceed ₹10 crore;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3b80a915d8a7074aaaf911f561ddcf48affaefc511f53f42b9301ee46ca228fe",
+        "reviewer": "independent-india-banking-reader",
+        "reason": "The RBI MSME FAQ of July 29, 2025, question 1, gives the classification introduced by the March 2025 notification. Both limits are inclusive, with investment in plant and machinery or equipment up to 2.5 crore rupees and turnover up to 10 crore. The pair with 25 overstates turnover, the pair with 5 as investment doubles that limit, and 1 and 5 fall short of both 2025 ceilings.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.rbi.org.in/commonperson/English/Scripts/FAQs.aspx?Id=966": "ff93536bf85fa067fe39908b6a02b1945dc6d80c4a35bef4e2caa950ec39f5cd"
+      }
+    },
+    "INJAIIB-PPB-001": {
+      "author": "repair-injaiib",
+      "citations": [
+        {
+          "claim": "The controlling ownership test requires more than 10% of profits. Raj is exactly at the threshold, so only Meena qualifies on this basis.",
+          "url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=29709e474fe6b066fc0cb19f7db21df2&fileName=Master_Guidelines_as_on_03_Aug_2026_20260804_0158.pdf",
+          "edition": "International Financial Services Centres Authority, AML, CFT and KYC Guidelines, 2022, updated August 3, 2026",
+          "locator": "Page 5, section 1.3.3(a), explanation (i). Footnote 4 marks the substitution of ten for twenty-five.",
+          "quote": "“Controlling ownership interest” means ownership of or entitlement to more than 4[ten] per cent. of the shares or capital or profits of the company;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "229ee4133bd3e7a629609e050cb1efbf63e080478f158555207aa560b0f554dd",
+        "reviewer": "independent-india-banking-reader",
+        "reason": "IFSCA section 1.3.3(a), explanation (i) and footnote 4 define the company threshold as more than ten percent, also confirmed by RBI commercial bank KYC paragraph 5(1)(iv)(a). The question limits the comparison to separate profit entitlements. Meena at 11% qualifies. Including Raj at exactly 10% would treat the boundary as inclusive, including all three also admits Ali below it at 9%, and selecting none overlooks Meena.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ifsca.gov.in/CommonDirect/DownloadFile?id=29709e474fe6b066fc0cb19f7db21df2&fileName=Master_Guidelines_as_on_03_Aug_2026_20260804_0158.pdf": "932d53d34afd38bb911a5785cec90b0599bf11414f34561f12863985e98285db"
+      }
+    }
+  }
+}

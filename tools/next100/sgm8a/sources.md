@@ -128,3 +128,5 @@ SCI directs candidates to MAS Notice FAA-N26 on competency requirements for repr
 The version history is inside SCI's eBook, which requires sign-in. The public outline gives no edition date or question count for individual chapters. No claim is made about unpublished content. The bank leaves basic M8 topics and the other parts of combined exams to their own syllabuses.
 
 Singapore legal questions concern retail offers covered by the cited rules. Examples in disclosure forms illustrate how a product works. Their dates, charges and percentages are specific to those examples. The international sources support contract mechanics, risk measures and payout calculations only. Foreign legal requirements, tax rules, specific exchange contract sizes, live prices and fees are outside scope.
+
+Primary passages for the revised questions were checked on 2026-12-20.

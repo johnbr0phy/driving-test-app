@@ -69,3 +69,8 @@ The following are the German federal consolidated texts from Gesetze im Internet
 - Sozialgerichtsgesetz (SGG). https://www.gesetze-im-internet.de/sgg/BJNR012390953.html (fetched 2026-12-16). § 51 Abs. 1 Nr. 1 assigns statutory pension disputes to the social courts.
 
 - Wasserhaushaltsgesetz (WHG). https://www.gesetze-im-internet.de/whg_2009/BJNR258510009.html (fetched 2026-12-16). § 89 Abs. 2 on liability for storage installations and the exception for force majeure.
+
+Primary passages for the revised questions were checked on 2026-12-20.
+Bundesministerium der Justiz und für Verbraucherschutz, Versicherungsvertragsgesetz, § 154 Abs. 2 Modellrechnung, fetched 2026-12-20. https://www.gesetze-im-internet.de/vvg_2008/VVG.pdf
+
+- VVG § 154 Abs. 2, Modellrechnung. Statutory text reproduced at https://dejure.org/gesetze/VVG/154.html, checked on 2026-12-21 against https://www.gesetze-im-internet.de/vvg_2008/__154.html (Federal Ministry of Justice).

@@ -446,3 +446,26 @@ all grade 4 to 6 conventions and research rules.
 ## Review on 2026-12-14
 
 - TEA / Pearson Core Subjects EC-6 (391) framework, https://tx.nesinc.com/Content/StudyGuide/TX_SG_obj_391.htm, fetched 2026-12-14. The mathematics framework includes linear functions represented by graphs and tables. TXCORE-MTH-019 now specifies a line through the given points.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://yc.yccd.edu/wp-content/uploads/2018/04/SpellingRulesTip.pdf
+
+https://musicweb.ucsd.edu/~trsmyth/timbre175/Timbre.html
+
+- Texas Administrative Code, Title 19, section 110.6, read 2026-12-21. https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-110-6
+  TXCORE-ELA-003, TXCORE-ELA-004
+
+- Yuba College, Five spelling tips, read 2026-12-21. https://yc.yccd.edu/wp-content/uploads/2018/04/SpellingRulesTip.pdf
+  TXCORE-ELA-003, TXCORE-ELA-004
+
+- Palomar College, School-Age Curriculum, read 2026-12-21. https://pressbooks.palomar.edu/schoolagecurriculum/chapter/reading-foundations/
+  TXCORE-ELA-010
+
+- University of California San Diego, Music 175, read 2026-12-21. https://musicweb.ucsd.edu/~trsmyth/timbre175/Timbre.html
+  TXCORE-FAH-008
+
+- CK-12 Earth Science via Lumen Learning, read 2026-12-21. https://courses.lumenlearning.com/earthscienceck12/chapter/the-carbon-cycle-and-the-nitrogen-cycle/
+  TXCORE-SCI-016

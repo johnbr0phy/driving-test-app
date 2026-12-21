@@ -1,0 +1,62 @@
+{
+  "bank": "data/no-samfunnskunnskap-questions.json",
+  "sources": "tools/next100/nosamfunn/sources.md",
+  "items": {
+    "NOSAM-DEM-017": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.domstol.no/no/meddommer/kva-er-ein-meddommar",
+          "edition": "Norges domstoler, Kva er ein meddommar?",
+          "locator": "Straffesaker",
+          "quote": "Meddommarane er med på å vurdere om den tiltalte er skuldig og kva slags straff vedkomande eventuelt skal få. I avgjerda tel meddommarane sine stemmer like mykje som fagdommarane sine stemmer.",
+          "claim": "Meddommerne vurderer både skyld og eventuell straff. Stemmene deres teller like mye som fagdommernes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f3c5969f91bbfca816bc0ddff5bb437056a0c15345ac50a0414cb68b52833a6",
+        "reviewer": "independent-jb-review",
+        "reason": "Domstol confirms equal lay votes on both guilt and any sentence. The single-issue and preliminary trial choices each omit a decision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.domstol.no/no/meddommer/kva-er-ein-meddommar": "9c2e307be40d8caf472152a5dac81bbfaf4301a9e05a94ca58c9b2e402f65c63"
+      }
+    },
+    "NOSAM-NOR-033": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.miljodirektoratet.no/ansvarsomrader/arter-naturtyper/fiske/nar-kan-jeg-fiske-laks-sjoorret-og-sjoroye/betale-fiskeravgift/",
+          "edition": "Miljødirektoratet, Betale fiskeravgift for laksefiske",
+          "locator": "Slik betaler du fiskekort",
+          "quote": "Et fiskekort gir deg tillatelse fra grunneier til å fiske i et bestemt område eller vassdrag.",
+          "claim": "Fiskekortet gir tillatelse fra grunneieren til å fiske i et bestemt område."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a31141c7676dc378513248e5e78590bfc9e72d0e31409913716aff8599ba6fb7",
+        "reviewer": "independent-jb-review",
+        "reason": "The environmental agency describes a fishing card as permission from the owner for the specified stretch. None of the three public authorities supplies that private consent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.miljodirektoratet.no/ansvarsomrader/arter-naturtyper/fiske/nar-kan-jeg-fiske-laks-sjoorret-og-sjoroye/betale-fiskeravgift/": "9fee5618c052040760054caf3de4029905cd87248513687550aaf8ded8e3a94f"
+      }
+    }
+  }
+}

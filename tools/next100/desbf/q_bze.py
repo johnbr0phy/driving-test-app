@@ -173,7 +173,7 @@ Q = [
  "Spaltung der Fahrrinne", ["Einzelgefahr", "Mitte des Fahrwassers", "Gesperrte Wasserfläche"],
  "Rot-grün waagerecht gestreifte Tonnen mit rot-grünem Ball bezeichnen eine Fahrrinnenspaltung. Ihr Feuer ist ein weißes Funkel- oder Gleichtaktfeuer.",
  "BinSchStrO Anlage 8 II Nr. 3"),
-("Am rechten Ufer steht eine feste Stange mit rotem Kegel, Spitze unten. Was zeigt sie an?",
+('Eine feste rote Stange trägt einen roten Kegel mit der Spitze nach unten. Was zeigt sie nach BinSchStrO an?',
  "Rechte Seite der Wasserstraße", ["Linke Seite der Wasserstraße", "Spaltung der Fahrrinne", "Übergang der Fahrrinne zum anderen Ufer"],
  "Feste Zeichen der rechten Seite sind rote Stangen mit rotem Kegel, Spitze unten. Die linke Seite trägt einen grünen Kegel mit der Spitze oben.",
  "BinSchStrO Anlage 8 III A Nr. 1 und 2"),

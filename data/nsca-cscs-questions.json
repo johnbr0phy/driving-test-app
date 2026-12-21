@@ -130,14 +130,14 @@
     "state": "ALL",
     "questionId": "NSCACS-EXS-010",
     "category": "nscsExercise",
-    "question": "Which fiber type fatigues fastest and relies mainly on anaerobic glycolysis for ATP?",
+    "question": "Which fiber type has a large diameter, high glycogen stores and rapid fatigue?",
     "optionA": "Slow oxidative",
     "optionB": "Fast glycolytic",
     "optionC": "Fast oxidative",
     "optionD": "Cardiac",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Fast glycolytic fibers are large, store glycogen and make forceful contractions for short periods."
+    "explanation": "Fast glycolytic fibers use stored glycogen to produce high tension and fatigue faster than the oxidative types."
   },
   {
     "type": "NSCACS",
@@ -242,14 +242,14 @@
     "state": "ALL",
     "questionId": "NSCACS-EXS-018",
     "category": "nscsExercise",
-    "question": "Which receptor in the tendon senses the stretch that a contracting muscle produces?",
-    "optionA": "Muscle spindle",
-    "optionB": "Golgi tendon organ",
-    "optionC": "Bulbous corpuscle",
-    "optionD": "Pacinian corpuscle",
+    "question": "Which stretch receptors are found in tendons and joint capsules, respectively?",
+    "optionA": "Muscle spindles and bulbous corpuscles",
+    "optionB": "Golgi tendon organs and bulbous corpuscles",
+    "optionC": "Golgi tendon organs and muscle spindles",
+    "optionD": "Bulbous corpuscles and muscle spindles",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Golgi tendon organs sit in tendons and transduce tendon stretch. Spindles sit inside the muscle."
+    "explanation": "Golgi tendon organs detect tendon stretch. Bulbous corpuscles detect stretch in joint capsules, while spindles are in muscle tissue."
   },
   {
     "type": "NSCACS",
@@ -1138,14 +1138,14 @@
     "state": "ALL",
     "questionId": "NSCACS-NUT-010",
     "category": "nscsNutrition",
-    "question": "Why do the IOC and anti-doping bodies urge caution with supplements for athletes under a code?",
-    "optionA": "Anti-doping labs verify every label",
+    "question": "Which problem with supplement labels does the USADA handbook specifically warn athletes about?",
+    "optionA": "Labels may omit the detection window",
     "optionB": "Labels may omit banned substances",
-    "optionC": "Retail products are screened before sale",
-    "optionD": "Only injectable products are affected",
+    "optionC": "Labels may omit anti-doping cutoffs",
+    "optionD": "Labels may omit the competition ban period",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Contamination with prohibited substances is a known risk, and strict liability applies even to unintentional intake."
+    "explanation": "Manufacturers may misidentify prohibited substances on the label or leave them off altogether."
   },
   {
     "type": "NSCACS",
@@ -1236,14 +1236,14 @@
     "state": "ALL",
     "questionId": "NSCACS-PRD-005",
     "category": "nscsDesign",
-    "question": "An intermediate lifter uses a split routine that trains each muscle group twice weekly. How many sessions is that?",
+    "question": "What weekly frequency does ACSM's 2009 intermediate split routine example use to train each muscle group twice?",
     "optionA": "4",
     "optionB": "2",
     "optionC": "3",
     "optionD": "6",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "ACSM suggests 3 to 4 days for intermediate trainees: 3 for total-body workouts or 4 for a split training each group twice."
+    "explanation": "The ACSM example uses four training days for the split routine. It gives three days for a total-body program."
   },
   {
     "type": "NSCACS",
@@ -1488,14 +1488,14 @@
     "state": "ALL",
     "questionId": "NSCACS-PRD-023",
     "category": "nscsDesign",
-    "question": "To lower overtraining risk when raising volume, which approach does ACSM suggest?",
-    "optionA": "Double all sets for two weeks",
-    "optionB": "Drop all rest days",
-    "optionC": "Avoid a dramatic jump in volume",
-    "optionD": "Add a second daily session",
+    "question": "Which change in resistance training does ACSM specifically caution against because of overtraining risk?",
+    "optionA": "Unequal sets across exercises",
+    "optionB": "Planned changes in intensity",
+    "optionC": "A sharp increase in total volume",
+    "optionD": "Alternating high and low volumes",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "ACSM advises against dramatic volume jumps, and rest days allow recovery between training."
+    "explanation": "ACSM cautions against dramatic volume increases. It recommends systematic variation and allows different set counts across exercises."
   },
   {
     "type": "NSCACS",
@@ -1852,14 +1852,14 @@
     "state": "ALL",
     "questionId": "NSCACS-TEC-001",
     "category": "nscsTechnique",
-    "question": "Which lift needs attentive spotting under the NSCA standard on free weights?",
+    "question": "Which free-weight exercise falls under the attentive spotting requirement in NSCA Standard 3.2?",
     "optionA": "Barbell overhead press",
-    "optionB": "Seated cable row",
-    "optionC": "Machine chest fly",
-    "optionD": "Plate-loaded calf machine",
+    "optionB": "Barbell bent-over row",
+    "optionC": "Standing dumbbell curl",
+    "optionD": "Dumbbell suitcase carry",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Standard 3.2 requires attentive spotting when free weights are supported on the trunk or moved over the head or face."
+    "explanation": "The press moves free weights overhead. The rule covers free weights supported on the trunk or moved over the head or face."
   },
   {
     "type": "NSCACS",
@@ -1922,14 +1922,14 @@
     "state": "ALL",
     "questionId": "NSCACS-TEC-006",
     "category": "nscsTechnique",
-    "question": "Where should every repetition begin, according to the NSCA youth statement?",
-    "optionA": "From a bounce at the bottom",
-    "optionB": "From the proper start position",
-    "optionC": "From a momentum swing start",
-    "optionD": "From a shortened partial range",
+    "question": "Why does the NSCA youth statement suggest a brief pause between repetitions for young weightlifters?",
+    "optionA": "To maintain a constant lifting speed",
+    "optionB": "To reset their starting position",
+    "optionC": "To estimate their remaining repetitions",
+    "optionD": "To check their perceived exertion",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Each lift should be performed in a controlled manner with every repetition initiated from the proper starting position."
+    "explanation": "The pause lets the lifter reset so that each repetition starts in the proper position."
   },
   {
     "type": "NSCACS",
@@ -2426,14 +2426,14 @@
     "state": "ALL",
     "questionId": "NSCACS-IMP-014",
     "category": "nscsImplement",
-    "question": "The NSCA youth statement says 1RM strength in youth can be estimated how?",
-    "optionA": "It cannot be estimated at all",
-    "optionB": "Predicted from submaximal tests",
-    "optionC": "It requires a maximal lift test",
-    "optionD": "It needs bone age scans first",
+    "question": "Which input does the NSCA youth statement describe for predicting 1RM on selected exercises?",
+    "optionA": "Perceived effort after a single repetition",
+    "optionB": "Repetitions to fatigue with a submaximal load",
+    "optionC": "Peak speed of the first loaded repetition",
+    "optionD": "Recovery time after a fixed number of repetitions",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "1RM strength on selected exercises may be predicted with reasonable accuracy in children and adolescents."
+    "explanation": "The prediction equations discussed use the repetition count to fatigue at a submaximal load."
   },
   {
     "type": "NSCACS",

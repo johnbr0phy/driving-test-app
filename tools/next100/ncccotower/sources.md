@@ -85,3 +85,28 @@ written exams with different outlines.
   definition and unit conversion.
 - ASME B30.3 and other paid consensus standards: not free, so no fact rests on them.
 - CCO's pass score: not published in the handbook.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- OSHA, 29 CFR 1926.1402, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1402
+  NCTWR-SIT-007, NCTWR-SIT-008
+
+- OSHA, 29 CFR 1926.1435, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1435
+  NCTWR-ECD-002, NCTWR-ECD-003, NCTWR-ECD-026, NCTWR-OPA-009, NCTWR-OPA-046
+
+- OSHA, 29 CFR 1926.1404, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404
+  NCTWR-ECD-002, NCTWR-ECD-003
+
+- OSHA, 29 CFR 1926.1401, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401
+  NCTWR-ECD-024, NCTWR-ECD-025, NCTWR-TEC-003
+
+- OSHA, 29 CFR 1926.1412, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1412
+  NCTWR-OPA-009
+
+- OSHA, 29 CFR 1926.1417, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417
+  NCTWR-OPA-052
+
+- OSHA, 29 CFR 1910.147, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147
+  NCTWR-TEC-024

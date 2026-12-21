@@ -139,3 +139,29 @@ NCCPT banks on this site were not reused. Fetched 2026-12-04.
 - 10-minute minimum bouts: Garber 2011 recommends bouts of at least 10 minutes, HHS 2018 dropped
   the minimum; the sources disagree, so it is not asked.
 - Specific state rules on licensure; the scope items stay general.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://lni.wa.gov/safety-health/grants-committees-partnerships/FIIRE/_docs/FIIRE_OnDutyFitness.pdf
+
+https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf
+
+- OpenStax Anatomy and Physiology, read 2026-12-21. https://openstax.org/books/anatomy-and-physiology/pages/19-4-cardiac-physiology
+  ACSM-CRD-015
+
+- Washington State FF / EMS On-Duty Fitness Best Practices, November 2021, read 2026-12-21. https://lni.wa.gov/safety-health/grants-committees-partnerships/FIIRE/_docs/FIIRE_OnDutyFitness.pdf
+  ACSM-CRD-015
+
+- Garber et al., ACSM position stand, 2011, read 2026-12-21. https://acikders.ankara.edu.tr/mod/resource/view.php?id=4289
+  ACSM-CRD-021
+
+- HHS Covered Entities and Business Associates, read 2026-12-21. https://www.hhs.gov/hipaa/for-professionals/covered-entities/index.html
+  ACSM-LEG-004
+
+- ACSM Progression Models in Resistance Training for Healthy Adults, 2009, read 2026-12-21. https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf
+  ACSM-RES-020
+
+- Physical Activity Guidelines for Americans, second edition, read 2026-12-21. https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf
+  ACSM-SPC-015

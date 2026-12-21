@@ -1,0 +1,217 @@
+{
+  "bank": "data/nccco-rigger-signalperson-questions.json",
+  "sources": "tools/next100/ncccorigger/sources.md",
+  "items": {
+    "NCRIG-CRN-022": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425",
+          "edition": "OSHA, 29 CFR 1926.1425",
+          "locator": "(c) through (c)(3)",
+          "quote": "When employees are engaged in hooking, unhooking, or guiding the load, or in the initial connection of a load to a component or structure and are within the fall zone, all of the following criteria must be met: 1926.1425(c)(1) The materials being hoisted must be rigged to prevent unintentional displacement. 1926.1425(c)(2) Hooks with self-closing latches or their equivalent must be used. Exception: \"J\" hooks are permitted to be used for setting wooden trusses. 1926.1425(c)(3) The materials must be rigged by a qualified rigger.",
+          "claim": "The materials must be rigged by a qualified rigger. Holding a different crane role alone does not meet this requirement."
+        },
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401",
+          "edition": "OSHA, 29 CFR 1926.1401",
+          "locator": "Qualified rigger",
+          "quote": "Qualified rigger is a rigger who meets the criteria for a qualified person.",
+          "claim": "The materials must be rigged by a qualified rigger. Holding a different crane role alone does not meet this requirement."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69fb5985d70eed44b974543e66936542c8253c2040e54d44040020254b3a58bd",
+        "reviewer": "independent-source-reader",
+        "reason": "Guiding within the fall zone invokes the qualified rigger rule, and OSHA defines that by the qualified person criteria. Crane certification, site competence or designation for signalling cannot establish task-specific rigging qualifications by itself.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425": "1fb7757a8fcb71b208b07cebf8c0d59a5dea0439b82832bcb9700e68c16d1d66",
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401": "948d2f2cd43bc1c3997a8908b195e9f7f66ad7899513ad044e2dc0e6e331c0e9"
+      }
+    },
+    "NCRIG-EXE-034": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://ccocert.org/wp-content/uploads/2026/09/nccco-rigger-reference-manual_060419a-1.pdf",
+          "edition": "NCCCO Rigger Reference Manual, RGR RM 06/19",
+          "locator": "ASME B30.10, 10-1.11.2(b)",
+          "quote": "Duplex (sister) hooks shall be loaded equally on both sides unless the hook is specifically designed for single-point loading.",
+          "claim": "A duplex hook normally shares the load equally between its two sides. The exception depends on the hook design."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3a59454e5eeacf3be212eb2e3916da1fdaefab43a430b9c00ba5725a0eb1ed08",
+        "reviewer": "independent-source-reader",
+        "reason": "The manual makes specific design for single-point loading the exception to equal loading of a duplex hook. Halving the rating, using articulation or fitting a collector ring is not that design exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ccocert.org/wp-content/uploads/2026/09/nccco-rigger-reference-manual_060419a-1.pdf": "31340613b3c99f1fc6c43d7326ae511ee2e84ee3d61def1731ef784c5f919490"
+      }
+    },
+    "NCRIG-EXE-037": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://tpub.com/steelworker2/67.htm",
+          "edition": "US Navy, Steelworker, volume 2",
+          "locator": "Spreader Bars, figures 6-31 and 6-32",
+          "quote": "By setting spreader bars in the sling legs above the top of the load (fig. 6-31), you change the angle of the sling leg and avoid crushing the load, particularly in the upper portion. Spreader bars are also used in lifting long or oversized objects to control the sling angle, as shown in figure 6-32.",
+          "claim": "A spreader beam controls sling angles and helps prevent crushing the load."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "454571b91107b34ff7ae724d03c6dc2a4883d8b930f8ee597ac578991935d7f0",
+        "reviewer": "independent-source-reader",
+        "reason": "The Navy describes a spreader changing sling angles to avoid crushing a long load. It addresses the shallow sling geometry, not rotation around the hoist, loading the hook tip or crossing parts of rope.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://tpub.com/steelworker2/67.htm": "c9cccfee84bcb7f1f37ddc164fd9197598fc1dc3bce0e5a7721164b0928ebeee"
+      }
+    },
+    "NCRIG-SCP-007": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://ccocert.org/wp-content/uploads/2026/09/nccco-rigger-reference-manual_060419a-1.pdf",
+          "edition": "NCCCO Rigger Reference Manual, RGR RM 06/19",
+          "locator": "ASME B30.10, 10-1.11.1(c)",
+          "quote": "Load shall be centered in the base (bowl/saddle) of the hook to prevent point loading of the hook.",
+          "claim": "Centering the load in the bowl prevents point loading. Loading the tip, back or side is prohibited."
+        },
+        {
+          "url": "https://ccocert.org/wp-content/uploads/2026/09/nccco-rigger-reference-manual_060419a-1.pdf",
+          "edition": "NCCCO Rigger Reference Manual, RGR RM 06/19",
+          "locator": "ASME B30.10, 10-1.11.1(f)",
+          "quote": "Hooks shall not be used in such a manner as to place a side load, back load, or tip load on the hook.",
+          "claim": "Centering the load in the bowl prevents point loading. Loading the tip, back or side is prohibited."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a490725ea2a98910e92a51e423e6403cbe26492a6e210baa07a6f83480d00d89",
+        "reviewer": "independent-source-reader",
+        "reason": "The reference manual centers the force in the hook's bowl or saddle and forbids tip, side and back loading. The inside tip and latch junction concentrate load at the tip and the shank back loads the wrong surface.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ccocert.org/wp-content/uploads/2026/09/nccco-rigger-reference-manual_060419a-1.pdf": "31340613b3c99f1fc6c43d7326ae511ee2e84ee3d61def1731ef784c5f919490"
+      }
+    },
+    "NCRIG-SIT-011": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1424",
+          "edition": "OSHA, 29 CFR 1926.1424",
+          "locator": "(a)(2)(ii)",
+          "quote": "Erect and maintain control lines, warning lines, railings or similar barriers to mark the boundaries of the hazard areas. Exception: When the employer can demonstrate that it is neither feasible to erect such barriers on the ground nor on the equipment, the hazard areas must be clearly marked by a combination of warning signs (such as \"Danger--Swing/Crush Zone\") and high visibility markings on the equipment that identify the hazard areas. In addition, the employer must train each employee to understand what these markings signify.",
+          "claim": "When the employer demonstrates that barriers are infeasible in both places, OSHA requires signs plus high-visibility markings on the equipment. Employees must also be trained to understand them."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c556db7043eae516d3511ad51eae72bf2c8181141591b4bb3c13e3cc7d2549c",
+        "reviewer": "independent-source-reader",
+        "reason": "The double infeasibility exception requires both warning signs and conspicuous equipment markings with employee training. Ground arcs omit the equipment markings, and neither beacons nor reflective stakes replace the signs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1424": "d4b16294dcf7de12e2028ed9e2f066c0a090d388089ba2921d252ac51fe9e965"
+      }
+    },
+    "NCRIG-STD-001": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/sites/default/files/publications/CRANES-SIGNAL-PERSON-FACTSHEET.pdf",
+          "edition": "OSHA Fact Sheet, Signal Person Qualification",
+          "locator": "What does a signal person need to know?",
+          "quote": "Passes an oral or written test and a practical test.",
+          "claim": "A practical test is required in addition to either an oral or a written test."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6422590f1cc731847ae1cbabeedf0444060599e92a19fafa1461524fb62666b0",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA pairs a practical test with either oral or written examination. Oral with practical meets both requirements. Written plus oral lacks the demonstration, and neither hearing nor vision testing substitutes for either required part.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/sites/default/files/publications/CRANES-SIGNAL-PERSON-FACTSHEET.pdf": "1c63420409f0282c1ae4b49428b33a24e31cc0dd814866b563cdf9c1959f0f88"
+      }
+    },
+    "NCRIG-STD-007": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1431",
+          "edition": "OSHA, 29 CFR 1926.1431",
+          "locator": "(n)",
+          "quote": "Hoisting personnel within 20 feet of a power line that is up to 350 kV, and hoisting personnel within 50 feet of a power line that is over 350 kV, is prohibited, except for work covered by subpart V of this part (Power Transmission and Distribution).",
+          "claim": "OSHA 1926.1431(n) bars hoisting personnel within 20 feet of lines up to 350 kV, except for work covered by Subpart V, Power Transmission and Distribution."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7f9d53413ea6806a9fb59f3e9cdcac190511355fb0d1b08fb5e7458cd8b2d341",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1431(n) names Subpart V power transmission and distribution as the exception to the stated 20-foot limit up to 350 kV. Power generation, building wiring and telecommunications are distinct from that named work.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1431": "17078e8ae2dfd906eff3d1d0befed0abb4b95a54e4a3172d3120b6a45945350a"
+      }
+    }
+  }
+}

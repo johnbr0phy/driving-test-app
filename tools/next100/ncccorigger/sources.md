@@ -224,3 +224,36 @@ Marine Corps crane operations handout (403), Texas TDI crane booklet, Reclamatio
 Two separate 60-question exams share one bank: 25 of each 50-question practice test follow the
 Rigger Level I proportions and 25 the Signalperson proportions (4, 3, 7, 11 and 8, 4, 6, 4, 3).
 Pools are four times that: 16, 12, 28, 44, 32, 16, 24, 16, 12. Topic plan in `topics.json`.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425
+
+https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401
+
+https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1424
+
+https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1431
+
+- OSHA, 29 CFR 1926.1425, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425
+  NCRIG-CRN-022
+
+- OSHA, 29 CFR 1926.1401, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401
+  NCRIG-CRN-022
+
+- NCCCO Rigger Reference Manual, RGR RM 06/19, read 2026-12-21. https://ccocert.org/wp-content/uploads/2026/09/nccco-rigger-reference-manual_060419a-1.pdf
+  NCRIG-EXE-034, NCRIG-SCP-007
+
+- US Navy, Steelworker, volume 2, read 2026-12-21. https://tpub.com/steelworker2/67.htm
+  NCRIG-EXE-037
+
+- OSHA, 29 CFR 1926.1424, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1424
+  NCRIG-SIT-011
+
+- OSHA Fact Sheet, Signal Person Qualification, read 2026-12-21. https://www.osha.gov/sites/default/files/publications/CRANES-SIGNAL-PERSON-FACTSHEET.pdf
+  NCRIG-STD-001
+
+- OSHA, 29 CFR 1926.1431, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1431
+  NCRIG-STD-007

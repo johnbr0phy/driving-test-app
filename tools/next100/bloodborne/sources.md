@@ -82,3 +82,19 @@ question was used, reworded or otherwise.
   explanations.
 - Penalty amounts, compliance dates from 1992, bleach dilution ratios (not on the pages read)
   and brand comparisons beyond the CDC dose counts.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- OSHA 29 CFR 1910.1030, Bloodborne pathogens, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030
+  BBP-CTL-016, BBP-CTL-022, BBP-HSK-024, BBP-LBL-008, BBP-LBL-009, BBP-PPE-005, BBP-PPE-022, BBP-SCP-006, BBP-SCP-010, BBP-SCP-020, BBP-SCP-031, BBP-VAC-005, BBP-VAC-016
+
+- CDC Clinical Overview of Hepatitis B, read 2026-12-21. https://www.cdc.gov/hepatitis-b/hcp/clinical-overview/index.html
+  BBP-DIS-009
+
+- OSHA Bloodborne Pathogens interpretation, 1993, updated 2011, read 2026-12-21. https://www.osha.gov/laws-regs/standardinterpretations/1993-02-01-0
+  BBP-LBL-002, BBP-PEX-024, BBP-SCP-005
+
+- OSHA Bloodborne Pathogens and Needlestick Prevention, read 2026-12-21. https://www.osha.gov/bloodborne-pathogens/general
+  BBP-SCP-026

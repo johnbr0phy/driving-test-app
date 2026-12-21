@@ -1,0 +1,385 @@
+{
+  "bank": "data/nccco-overhead-crane-questions.json",
+  "sources": "tools/next100/ncccooverhead/sources.md",
+  "items": {
+    "NCOVH-WRK-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.energy.gov/sites/prod/files/2014/01/f6/HoistingRigging_Fundamentals.pdf",
+          "edition": "US DOE, Hoisting and Rigging Fundamentals, TR244C Rev 5",
+          "locator": "p. 53",
+          "quote": "The formula to figure square feet is length x width. The basic weight is that of 1 square foot of steel an inch thick is approximately 40 Ibs.",
+          "claim": "Each square foot per inch of thickness weighs about 40 lb. Multiply 3 x 6 x 2 x 40 to get about 1,440 lb."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3*6*2*40",
+          "result": "1,440",
+          "unit": "lb",
+          "format": "grouped-en",
+          "target": "answer"
+        },
+        {
+          "expression": "3*6*2*40",
+          "result": "1,440",
+          "unit": "lb",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "569471ffc6522c7fa7bd170521be7dfc13fdbce7a60cb835e54006a6c4f694e8",
+        "reviewer": "independent-source-reader",
+        "reason": "The DOE estimate is 40 lb per square foot per inch. Eighteen square feet times two inches gives 36 such units, or about 1,440 lb in both answer and explanation. The lower weights use too little steel and 2,880 doubles the estimate.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.energy.gov/sites/prod/files/2014/01/f6/HoistingRigging_Fundamentals.pdf": "65445da2844e7567fdbdd0f1e76a8362a5fed139b36c93cfcd0d45eefc5da96f"
+      }
+    },
+    "NCOVH-WRK-026": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
+          "edition": "OSHA, 29 CFR 1910.179",
+          "locator": "(n)(2)(iii)",
+          "quote": "Care shall be taken to make certain that the sling clears all obstacles.",
+          "claim": "The sling must clear every obstacle. Padding does not create an exception."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "145ed0a4946914e47d51ab3b4ab05a367eed5595f9ab610c46e04ab065688a17",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1910.179(n) requires sling clearance from every obstacle. Padding, a guard, a rope limiting pressure and a roller may reduce abrasion but do not establish the required separation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+      }
+    },
+    "NCOVH-WRK-035": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.energy.gov/sites/prod/files/2014/01/f6/HoistingRigging_Fundamentals.pdf",
+          "edition": "US DOE, Hoisting and Rigging Fundamentals, TR244C Rev 5",
+          "locator": "p. 46",
+          "quote": "If the load line (rope or chain) is slack, ensure that the line seats on the sheaves, sprockets, etc., as the slack is removed.",
+          "claim": "The DOE guide calls for checking that the rope seats on the sheaves as the operator removes slack."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "62019b8fa08417e1ade19e247a6ed7eb225442bace9123359f00a290cd3d2fb3",
+        "reviewer": "independent-source-reader",
+        "reason": "DOE calls for the line to seat on the sheaves as slack is removed. Flange contact is outside the groove, and matching sheave speeds or spacing does not show proper seating.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.energy.gov/sites/prod/files/2014/01/f6/HoistingRigging_Fundamentals.pdf": "65445da2844e7567fdbdd0f1e76a8362a5fed139b36c93cfcd0d45eefc5da96f"
+      }
+    },
+    "NCOVH-WRK-036": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
+          "edition": "OSHA, 29 CFR 1910.179",
+          "locator": "(n)(3)(i)",
+          "quote": "The load shall be well secured and properly balanced in the sling or lifting device before it is lifted more than a few inches.",
+          "claim": "Balance and security must be established before lifting more than a few inches, even for a vertical lift."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "03a75c7aea9356e9ce6c637117e2781eb3a71f71040462488ce5fb3501afc106",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA sets the check before the load rises more than a few inches. Bridge motion, trolley travel and reaching an obstruction can all occur later or never occur on a vertical lift.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+      }
+    },
+    "NCOVH-PRE-034": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
+          "edition": "OSHA, 29 CFR 1910.179",
+          "locator": "(j)(2)(iv)",
+          "quote": "Hoist chains, including end connections, for excessive wear, twist, distorted links interfering with proper function, or stretch beyond manufacturer's recommendations.",
+          "claim": "Inspect for stretch beyond the manufacturer's recommendation. OSHA 1910.179 does not give one percentage for all hoist chains."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cae1ad98759c804a865a9e12f97d4dd7d429bf3035bffc42e06994a8b27f189d",
+        "reviewer": "independent-source-reader",
+        "reason": "The hoist chain inspection rule refers to the manufacturer's stretch recommendation. It sets neither a five percent length increase, a ten percent pitch increase nor a one-link allowance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+      }
+    },
+    "NCOVH-PRE-038": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
+          "edition": "OSHA, 29 CFR 1910.179",
+          "locator": "(m)(1)(ii)",
+          "quote": "A number of broken outside wires and the degree of distribution or concentration of such broken wires.",
+          "claim": "The inspector considers both the number and distribution of broken outside wires. Concentrated breaks matter."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f80a820fe195cdf21497abd1728c58c087e2181eb22b4549275030d7cdcfd9c4",
+        "reviewer": "independent-source-reader",
+        "reason": "The running rope provision pairs broken outside wire count with concentration or distribution. Lay direction, operating speed at breakage and strand age do not measure clustering.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+      }
+    },
+    "NCOVH-PRE-040": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.energy.gov/sites/prod/files/2014/01/f6/HoistingRigging_Fundamentals.pdf",
+          "edition": "US DOE, Hoisting and Rigging Fundamentals, TR244C Rev 5",
+          "locator": "p. 28",
+          "quote": "Hooks shall be provided with a safety latch to bridge the throat opening to prevent the release of load lines (28).",
+          "claim": "The latch bridges the throat to help retain load lines."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f8bead34aa40e35739e1fdfeb7f0bec9534ff447f4d4f887d0002b45f7766707",
+        "reviewer": "independent-source-reader",
+        "reason": "DOE names the throat opening as the gap that the latch spans to retain the load lines. A swivel gap, shank slot and block cheek are not the line's exit through the hook opening.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.energy.gov/sites/prod/files/2014/01/f6/HoistingRigging_Fundamentals.pdf": "65445da2844e7567fdbdd0f1e76a8362a5fed139b36c93cfcd0d45eefc5da96f"
+      }
+    },
+    "NCOVH-PRE-044": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.energy.gov/sites/prod/files/2014/01/f6/HoistingRigging_Fundamentals.pdf",
+          "edition": "US DOE, Hoisting and Rigging Fundamentals, TR244C Rev 5",
+          "locator": "p. 47",
+          "quote": "During initial load application, lift the load only a few inches at which time brake function] load balance and slinglrigging hardware integrity can be checked. There shall be no downward drift of the load during this stop.",
+          "claim": "The guide requires the load to hold its position at this stop. A short downward movement still counts as drift."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8df828d74f6e149702a34da1fc1d1016e6f0233a7a53d54c93e7c0940c806927",
+        "reviewer": "independent-source-reader",
+        "reason": "The DOE initial stop permits no downward drift. A one-inch, one-link or half-lift allowance would each allow the load to descend despite the hold requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.energy.gov/sites/prod/files/2014/01/f6/HoistingRigging_Fundamentals.pdf": "65445da2844e7567fdbdd0f1e76a8362a5fed139b36c93cfcd0d45eefc5da96f"
+      }
+    },
+    "NCOVH-LDH-008": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
+          "edition": "OSHA, 29 CFR 1910.179",
+          "locator": "(g)(3)(iv)",
+          "quote": "As far as practicable, the movement of each controller handle shall be in the same general directions as the resultant movements of the load.",
+          "claim": "OSHA matches handle direction to the resulting load movement as far as practicable."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "80aff78a63e8b2eb7e7edc45a5cb531f91f1b56ee3bdfd6df4a856c346f93b6b",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA relates handle direction to the resulting motion of the load as far as practicable. Drum rotation, free rope travel and drive chain travel are intermediate motions outside that instruction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+      }
+    },
+    "NCOVH-LDH-013": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf",
+          "edition": "Harrington SMR Series Motorized Trolley manual, December 2024",
+          "locator": "p. 26, operator precautions",
+          "quote": "Make sure the load is free to move and will clear all obstructions.",
+          "claim": "The check covers freedom of movement as well as a path clear of obstructions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2941405db0f345383ed323a03d6739d59e45b54d393ce7a3d711cbcee0bc3660",
+        "reviewer": "independent-source-reader",
+        "reason": "Harrington pairs clearing obstructions with ensuring the load itself is free to move. Equal sling tension, hook rotation and brake engagement are separate matters and do not supply the other clearance condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf": "2df6ac29fe2c1c3ca96e499670bd9e44443661ebc0803a790eb6e6fc6dfecd5f"
+      }
+    },
+    "NCOVH-LDH-014": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
+          "edition": "OSHA, 29 CFR 1910.179",
+          "locator": "(n)(3)(ii)(c)",
+          "quote": "The hook shall be brought over the load in such a manner as to prevent swinging.",
+          "claim": "OSHA requires positioning the hook over the load in a way that prevents swinging."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18af51a8a4f4921076a02b7d3ad77b3df5ec16dbab5423b9705708b6552e7d9a",
+        "reviewer": "independent-source-reader",
+        "reason": "The hook placement clause explicitly aims to prevent load swing at hoisting. Swivel rotation, tension in loaded slings and positioning travel of the trolley are not the specified hazard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+      }
+    },
+    "NCOVH-LDH-041": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
+          "edition": "OSHA, 29 CFR 1910.179",
+          "locator": "(a)(3)",
+          "quote": "A cab-operated crane is a crane controlled by an operator in a cab located on the bridge or trolley.",
+          "claim": "For a cab-operated crane the operator controls the crane from a cab on its bridge or trolley."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3d254a56003d750c8480fa29feec0a39cf9856f7fefcfb320a4c7e88c0f100fd",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA defines cab operation by a cab on the crane bridge or trolley. Runway ends, a fixed bay column and the building wall all describe locations outside those members.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179": "3e52244345f223039aa377a0f62a42c3f8b8c720337b6a8ea7a3649948ca8784"
+      }
+    },
+    "NCOVH-LDH-052": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf",
+          "edition": "Harrington SMR Series Motorized Trolley manual, December 2024",
+          "locator": "p. 26, operator precautions",
+          "quote": "Maintain a firm footing or be otherwise secured when operating the hoist.",
+          "claim": "The operator must have firm footing or be otherwise secured. The guide does not prescribe a harness for every lift."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9e9f60e34edcc6bd84bf23fbe43998d3f38cb49dc78cead5f3c047a0ee94c01",
+        "reviewer": "independent-source-reader",
+        "reason": "The SMR precautions require firm footing or other security. They allow a stable stance without prescribing a harness on every lift, and neither a marked station nor a spotter supplies that requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf": "2df6ac29fe2c1c3ca96e499670bd9e44443661ebc0803a790eb6e6fc6dfecd5f"
+      }
+    }
+  }
+}

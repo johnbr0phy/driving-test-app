@@ -100,3 +100,32 @@ publication: "Ausbildungsplan" (LfL training plan with section number), "LfU FFH
 - Fees, fines and the Fischereiabgabe amounts are not stated anywhere.
 - District (Bezirk) ordinances that change closed seasons and minimum sizes locally are
   mentioned as a rule but their values are not asked.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.lfl.bayern.de/ifi/flussfischerei/334440/index.php
+
+https://www.lfu.bayern.de/wasser/auen/grundlagen/auen_naturhaushalt/doc/ringelnatter.pdf
+
+- Brandenburg, Friedfischangeln, 6. Auflage 2020, read 2026-12-21. https://mleuv.brandenburg.de/sixcms/media.php/9/Friedfischangeln6Auflage2020.pdf
+  DEFSH-FIS-001, DEFSH-GER-017
+
+- LfU Bayern, Fische der FFH-Richtlinie, read 2026-12-21. https://www.lfu.bayern.de/natur/natura_2000/ffh/tier_pflanzenarten/doc/fische.pdf
+  DEFSH-FIS-036
+
+- LfL, Digitalisierung und Automatisierung der Schuppenanalyse bei Coregonen, read 2026-12-21. https://www.lfl.bayern.de/ifi/flussfischerei/334440/index.php
+  DEFSH-FIS-038
+
+- AVBayFiG, read 2026-12-21. https://www.gesetze-bayern.de/Content/Document/BayAVFiG/true
+  DEFSH-GER-033, DEFSH-HEG-004, DEFSH-HEG-017, DEFSH-HEG-031
+
+- LfL, Fischzustandsbericht 2024, read 2026-12-21. https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/fischzustandsbericht-2024_lfl-information.pdf
+  DEFSH-GEW-027, DEFSH-HEG-016, DEFSH-HEG-029
+
+- LfU Bayern, Ringelnatter, read 2026-12-21. https://www.lfu.bayern.de/wasser/auen/grundlagen/auen_naturhaushalt/doc/ringelnatter.pdf
+  DEFSH-GEW-038
+
+- Bayerisches Fischereigesetz, read 2026-12-21. https://www.gesetze-bayern.de/Content/Document/BayFischG/true
+  DEFSH-HEG-027, DEFSH-HEG-032

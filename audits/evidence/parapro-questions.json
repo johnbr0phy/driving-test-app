@@ -1,0 +1,188 @@
+{
+  "bank": "data/parapro-questions.json",
+  "sources": "tools/next100/parapro/sources.md",
+  "items": {
+    "PARAPRO-DAT-005": {
+      "author": "earlier100-parapro",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+          "edition": "OpenStax Introductory Statistics 2e",
+          "locator": "2.5, Measures of the Center of the Data",
+          "quote": "To calculate the mean weight of 50 people, add the 50 weights together and divide by 50.",
+          "claim": "The original mean and median are both 80. With the new score the mean is 66. The middle value is still 80."
+        },
+        {
+          "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+          "edition": "OpenStax Introductory Statistics 2e",
+          "locator": "2.5, Measures of the Center of the Data",
+          "quote": "If n is an odd number, the median is the middle value of the ordered data (ordered smallest to largest). If n is an even number, the median is equal to the two middle values added together and divided by two after the data has been ordered.",
+          "claim": "The original mean and median are both 80. With the new score the mean is 66. The middle value is still 80."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(78+80+80+82)/4",
+          "result": "80",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(80+80)/2",
+          "result": "80",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(10+78+80+80+82)/5",
+          "result": "66",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "b0554523b2ef96564162d6069623df0daf6634435b6715d89bd26f1ea32e7b7f",
+        "reviewer": "independent-source-reader",
+        "reason": "The original sum is 320, giving a mean of 80 and middle pair 80 and 80. The new sum is 330, so five scores average 66. The ordered third score stays 80. Only the mean drops, excluding both unchanged-mean and both falling-median choices.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data": "980998cf80ad6b191970f8be03c926af07a69fadbe653ed5dea74617cd23f0af"
+      }
+    },
+    "PARAPRO-RCS-011": {
+      "author": "earlier100-parapro",
+      "citations": [
+        {
+          "url": "https://ctlm.uni.edu/sites/default/files/inline-files/roachzilla_signal_words.pdf",
+          "edition": "University of Northern Iowa, Description Nonfiction Text Structure",
+          "locator": "Main idea and details",
+          "quote": "Description Nonfiction Text Structure. It is the structure that authors use when they want to describe characteristics, features, attributes, or examples of a person, place, thing, or idea.",
+          "claim": "The paragraph groups features of one subject. That organizing pattern is description."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "260b71c88fb7312944b368cc89331452e8569ca30b07a154f1448d1ece7795d8",
+        "reviewer": "independent-source-reader",
+        "reason": "The cited structure groups characteristics of one subject, as size, coat, diet and habitat do here. The summary contains no event order, comparison between subjects or causal relationship.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ctlm.uni.edu/sites/default/files/inline-files/roachzilla_signal_words.pdf": "bdd4e9038557554f4cdedaea762674820db5c7f0db08c4f2aea7ec2cf5740fda"
+      }
+    },
+    "PARAPRO-RCS-044": {
+      "author": "earlier100-parapro",
+      "citations": [
+        {
+          "url": "https://www.cdc.gov/cove/data-visualization-types/line-chart.html",
+          "edition": "CDC COVE, Line Chart",
+          "locator": "Key points",
+          "quote": "The primary use of a line chart is to reveal trends or progress over time for a variety of categorical data.",
+          "claim": "A line chart connects observations in date order to show how temperature changes over time."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "06c0e63497f08faeb69cae267bce922f5add57aa1b130180b3065518c00f75d6",
+        "reviewer": "independent-source-reader",
+        "reason": "CDC identifies line charts for change over time. A dated line retains the day-by-day sequence. The frequency table and histogram summarize counts, and a monthly box plot summarizes distribution without that order.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cdc.gov/cove/data-visualization-types/line-chart.html": "5cf2b4e35bb10ef51d58bb2b379c89b150b3b0f3aa117da9480552bbe4ebb9e4"
+      }
+    },
+    "PARAPRO-WRS-015": {
+      "author": "earlier100-parapro",
+      "citations": [
+        {
+          "url": "https://owl.purdue.edu/owl/general_writing/grammar/pronouns/",
+          "edition": "Purdue OWL, Using Pronouns Clearly",
+          "locator": "Agree in number",
+          "quote": "use a plural noun as your antecedent and thus use \"they\" as your pronoun",
+          "claim": "The blank needs a plural subject pronoun referring to both girls. Use \"they\" before \"would bring\"."
+        },
+        {
+          "url": "https://owl.purdue.edu/owl/general_writing/grammar/pronouns/pronoun_case.html",
+          "edition": "Purdue OWL, Pronoun Case",
+          "locator": "Subject, object and possessive forms",
+          "quote": "Pronouns as Subjects Pronouns as Objects Pronouns that show Possession I me my (mine) you you your (yours) he, she, it him, her, it his, her (hers), it (its) we us our (ours) they them their (theirs)",
+          "claim": "The blank needs a plural subject pronoun referring to both girls. Use \"they\" before \"would bring\"."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "952f124998f0b91fc242b1385c8956f71269fb2e6b0a1801d6e69cd3d73bd6a1",
+        "reviewer": "independent-source-reader",
+        "reason": "Two girls require plural reference and the clause needs a subject. Purdue gives they in that position. She is singular, them is objective and their is possessive.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://owl.purdue.edu/owl/general_writing/grammar/pronouns/": "0723bc9207493c3343839c0868ec1dc1c0ea6946a57e02e2ced34e7cb6791723",
+        "https://owl.purdue.edu/owl/general_writing/grammar/pronouns/pronoun_case.html": "489b49cb38b04eae7a938ce2c9000ac901280aaf31659840a403e98fbeb20427"
+      }
+    },
+    "PARAPRO-WRS-026": {
+      "author": "earlier100-parapro",
+      "citations": [
+        {
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+          "edition": "Cambridge English Grammar Today",
+          "locator": "Present perfect simple, form",
+          "quote": "We use have/has + the -ed form of the verb.",
+          "claim": "The present perfect uses has with the past participle. The participle of see is seen, while saw is the simple past."
+        },
+        {
+          "url": "https://www.delmar.edu/offices/swc/grammar-and-punctuation/irregular-verbs.html",
+          "edition": "Del Mar College, Stone Writing Center",
+          "locator": "Commonly Used Irregular Verbs, see",
+          "quote": "say said said see saw seen show showed shown",
+          "claim": "The present perfect uses has with the past participle. The participle of see is seen, while saw is the simple past."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f53b799d80e111507acb61af1dd970c71ded462ff6569925f05df25c160bde4b",
+        "reviewer": "independent-source-reader",
+        "reason": "The perfect construction calls for a past participle after has. Del Mar's irregular verb row gives seen for that slot, distinguishing the base see and past saw. Seeing is the present participle.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked": "d45b10882b4c7d20281ec35fd965e8c27ebb03394df075a057f3753024a20790",
+        "https://www.delmar.edu/offices/swc/grammar-and-punctuation/irregular-verbs.html": "cf2e83e0f93ee691c7ada3e091a83f27ae3d647370dece1f7718940935c1ed1a"
+      }
+    }
+  }
+}

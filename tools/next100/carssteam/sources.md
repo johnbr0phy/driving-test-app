@@ -161,3 +161,16 @@ All fetched 2026-12-06.
 - Task A-4 (communication and mentoring, 2 of 130): its answers are common sense.
 - Task E-21 (fire protection): no questions on the exam.
 - Fees, booking and retake rules.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- HSE INDG327, Working safely with acetylene, read 2026-12-21. https://www.hse.gov.uk/PUBNS/indg327.pdf
+  CASFP-COM-008
+
+- Thompson Rivers University, low-pressure steam systems, read 2026-12-21. https://b-heating-bcplumbingapprl2.pressbooks.tru.ca/?p=39
+  CASFP-STM-004
+
+- DOE-HDBK-1018/2-93, Mechanical Science, read 2026-12-21. https://www.energy.gov/documents/doe-hdbk-1018-93vol2
+  CASFP-SYS-040

@@ -1,0 +1,405 @@
+{
+  "bank": "data/nccco-lattice-boom-questions.json",
+  "sources": "tools/next100/ncccolattice/sources.md",
+  "items": {
+    "NCLAT-SIT-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1402",
+          "edition": "OSHA, 29 CFR 1926.1402",
+          "locator": "(c)(1) and (2)",
+          "quote": "The controlling entity must: 1926.1402(c)(1) Ensure that ground preparations necessary to meet the requirements in paragraph (b) of this section are provided. 1926.1402(c)(2) Inform the user of the equipment and the operator of the location of hazards beneath the equipment set-up area (such as voids, tanks, utilities) if those hazards are identified in documents (such as site drawings, as-built drawings, and soil analyses) that are in the possession of the controlling entity (whether at the site or off-site) or the hazards are otherwise known to that controlling entity.",
+          "claim": "OSHA assigns the controlling entity responsibility for reporting the location of known underground hazards to the user and operator."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6866249bd7e994e661e54b2d66b7dfe5a02e6ddff308a9ddd93d69af91fd74f3",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA expressly includes known tanks beneath the setup and directs the controlling entity to warn both user and operator. Directing assembly, supervising a lift or holding the safety post alone does not create that duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1402": "4b8a8f8665a7d7b42026ad994d68ba78349a8c4091467c75b0f08a3efb4a0fda"
+      }
+    },
+    "NCLAT-SIT-007": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1402",
+          "edition": "OSHA, 29 CFR 1926.1402",
+          "locator": "(b)",
+          "quote": "The equipment must not be assembled or used unless ground conditions are firm, drained, and graded to a sufficient extent so that, in conjunction (if necessary) with the use of supporting materials, the equipment manufacturer's specifications for adequate support and degree of level of the equipment are met.",
+          "claim": "Ground and any necessary supports together must meet the equipment manufacturer's specifications for support and level."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5b426e561ba34ef224ae7307b4be1a813496c063db633a72c5e31be212ce8a51",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1402(b) measures the prepared ground together with supports against the crane manufacturer's level and support specifications. The site controller, rigging supplier and assembly director cannot set substitute criteria.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1402": "4b8a8f8665a7d7b42026ad994d68ba78349a8c4091467c75b0f08a3efb4a0fda"
+      }
+    },
+    "NCLAT-SIT-010": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404",
+          "edition": "OSHA, 29 CFR 1926.1404",
+          "locator": "(a)(1)",
+          "quote": "Assembly/disassembly must be directed by a person who meets the criteria for both a competent person and a qualified person, or by a competent person who is assisted by one or more qualified persons (\"A/D director\").",
+          "claim": "OSHA allows a competent person to direct the work with qualified assistance. Reversing those roles does not satisfy the rule."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "448e45ebf725d4b0f1ee5cd623b59936d3b57f8ad0511c59431f2eae5ce5ebb2",
+        "reviewer": "independent-source-reader",
+        "reason": "With neither person meeting both criteria, OSHA needs the competent person leading and a qualified person assisting. Reversal puts the wrong person in charge and two of a single category leave a qualification missing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404": "86b1a13757b83d8c18185e0b5236dd72bb82516bd56ac201e2484c0ebe8a1535"
+      }
+    },
+    "NCLAT-SIT-015": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404",
+          "edition": "OSHA, 29 CFR 1926.1404",
+          "locator": "(h)",
+          "quote": "The A/D director supervising the assembly/disassembly operation must address the hazards associated with the operation",
+          "claim": "OSHA identifies unintended movement during hoisting or from inadequate support as a risk of being struck by counterweights."
+        },
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404",
+          "edition": "OSHA, 29 CFR 1926.1404",
+          "locator": "(h)(9)",
+          "quote": "Struck by counterweights. The potential for unintended movement from inadequately supported counterweights and from hoisting counterweights.",
+          "claim": "OSHA identifies unintended movement during hoisting or from inadequate support as a risk of being struck by counterweights."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9253ffc8980d0ec62a617402833a2d870d3215b1790654b9771d4b11c716314a",
+        "reviewer": "independent-source-reader",
+        "reason": "Paragraph (h)(9) names an impact hazard from unintended movement of hoisted or inadequately supported counterweights. Storage marking loss, corrosion and sheave wear are outside that specific hazard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404": "86b1a13757b83d8c18185e0b5236dd72bb82516bd56ac201e2484c0ebe8a1535"
+      }
+    },
+    "NCLAT-OPS-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401",
+          "edition": "OSHA, 29 CFR 1926.1401",
+          "locator": "Boom stop",
+          "quote": "Boom stop includes boom stops, (belly straps with struts/standoff), telescoping boom stops, attachment boom stops, and backstops. These devices restrict the boom from moving above a certain maximum angle and toppling over backward.",
+          "claim": "A belly strap with struts is one type of boom stop. It restricts upward travel to prevent the boom from toppling backward."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91eb98212b90b7800ebd501f4cd55efc09b1fb2322b1c00371c1ac48d53b829e",
+        "reviewer": "independent-source-reader",
+        "reason": "The boom stop definition includes belly straps with struts to arrest excessive upward travel. A hoist brake, jib suspension line and angle indicator are not the device OSHA identifies for preventing backward toppling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401": "948d2f2cd43bc1c3997a8908b195e9f7f66ad7899513ad044e2dc0e6e331c0e9"
+      }
+    },
+    "NCLAT-OPS-010": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401",
+          "edition": "OSHA, 29 CFR 1926.1401",
+          "locator": "Luffing jib limiting device",
+          "quote": "Luffing jib limiting device is similar to a boom hoist limiting device, except that it limits the movement of the luffing jib.",
+          "claim": "OSHA compares the jib limiter with the boom hoist limiting device. Each restricts motion of its own member."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd5ed0e71e0512858832f0dc4c9605dcd48632a1a66def25b14c3cea9040875f",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA draws the analogy to the boom hoist limiting device because each restricts movement of its respective member. Load moment and line pull limit different quantities and an angle indicator only reports position.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401": "948d2f2cd43bc1c3997a8908b195e9f7f66ad7899513ad044e2dc0e6e331c0e9"
+      }
+    },
+    "NCLAT-OPS-014": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417",
+          "edition": "OSHA, 29 CFR 1926.1417",
+          "locator": "(f)(2)(i)",
+          "quote": "If there is a warning (tag-out or maintenance/do not operate) sign on the equipment or starting control, the operator must not activate the switch or start the equipment until the sign has been removed by a person authorized to remove it, or until the operator has verified that: 1926.1417(f)(2)(i)(A) No one is servicing, working on, or otherwise in a dangerous position on the machine. 1926.1417(f)(2)(i)(B) The equipment has been repaired and is working properly.",
+          "claim": "For a do-not-operate sign on the equipment or starting control, OSHA requires authorized removal or operator verification that nobody is servicing, working on or in danger on the machine and that repairs are complete and it works properly."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3b00135e4d2b5824c6be619e91b1b35ced802c37ed406cb2bb16e6aa9935b2b2",
+        "reviewer": "independent-source-reader",
+        "reason": "The second verification alongside completed repair and proper operation concerns everyone on the machine being clear of work and danger. A repair log, supervisor signature or shift inspector's clearance cannot replace that personnel check.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417": "531734f80bf419b4d8fa33645686660c7bc4b4bd9aa951fcafad197591e39fd5"
+      }
+    },
+    "NCLAT-OPS-016": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417",
+          "edition": "OSHA, 29 CFR 1926.1417",
+          "locator": "(d)",
+          "quote": "The operator must not engage in any practice or activity that diverts his/her attention while actually engaged in operating the equipment, such as the use of cellular phones (other than when used for signal communications).",
+          "claim": "OSHA bars distracting activities during operation. Its cell phone exception covers signal communications."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f2640d1c34d9fbd68ceee33f1afdcb3789cb0e529379c8fdaf6dfc11ee676f1f",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1417(d) expressly excepts signal communications from the cell phone restriction during actual operation. A load confirmation, rigging review or weather alert is outside that named exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417": "531734f80bf419b4d8fa33645686660c7bc4b4bd9aa951fcafad197591e39fd5"
+      }
+    },
+    "NCLAT-TEC-020": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1416",
+          "edition": "OSHA, 29 CFR 1926.1416",
+          "locator": "(e)(2)",
+          "quote": "Jib angle indicator if the equipment has a luffing jib.",
+          "claim": "The specified aid is a jib angle indicator. Height alone does not meet that requirement."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b27fba18bac28c49563c499325be0f9c1f3b2ffb4abd8aaadfbc17ec38e14182",
+        "reviewer": "independent-source-reader",
+        "reason": "The specific aid for a luffing jib in 1416(e)(2) indicates jib angle. Tip height, line speed and tip clearance are distinct quantities and none supplies the required indication.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1416": "aa1a4a3aeaff38f3389024e97b770439ce58c7d8b926e97afb1d5382e3f8c037"
+      }
+    },
+    "NCLAT-CHT-006": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://enginemechanics.tpub.com/14081/css/Load-Capacity-329.htm",
+          "edition": "US Navy, Equipment Operator Basic, NAVEDTRA 14081",
+          "locator": "12-31, Load Capacity",
+          "quote": "The rated capacities of mobile cranes are based on both strength and stability. Manufacturers of cranes will normally denote on the load charts a shaded area or a bold line across the chart dividing the lifting capacities based on strength or stability of the crane. It is extremely important to know the difference for, in one case, one of the structural components of the crane will break and, in the other case, the crane will tip over.",
+          "claim": "Strength limits protect components against breakage. Stability limits address tipping."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3f8702bbc8eed3e5db6379de7075ae6b6ef13b9aecc198f91b8c591b46e042db",
+        "reviewer": "independent-source-reader",
+        "reason": "The Navy distinguishes structural component breakage from overturning, which represents instability. Soil bearing failure and pad sinking concern ground support rather than structural strength of crane members.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://enginemechanics.tpub.com/14081/css/Load-Capacity-329.htm": "595275ecf1f58bde04e39841c360f7740e4191d1ed5eaafabffd731bb275b1b6"
+      }
+    },
+    "NCLAT-CHT-007": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://enginemechanics.tpub.com/14081/css/Load-Capacity-329.htm",
+          "edition": "US Navy, Equipment Operator Basic, NAVEDTRA 14081",
+          "locator": "12-31, Load Capacity, item 1",
+          "quote": "Do not use stability to determine lifting capacity. Use the load chart installed by the crane manufacturer.",
+          "claim": "The Navy guide directs the operator to the installed manufacturer chart. Apparent stability cannot establish a safe capacity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a39fd9d92ab16178c40622c1f03aae040a89f13f56dcb92645db89eba22b4228",
+        "reviewer": "independent-source-reader",
+        "reason": "The Navy instructs operators to use the manufacturer's installed load chart instead of apparent stability. A site stability calculation, proof test report and line rating plate are not substitutes for that chart.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://enginemechanics.tpub.com/14081/css/Load-Capacity-329.htm": "595275ecf1f58bde04e39841c360f7740e4191d1ed5eaafabffd731bb275b1b6"
+      }
+    },
+    "NCLAT-CHT-026": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://enginemechanics.tpub.com/14081/css/Load-Rating-Chart-330.htm",
+          "edition": "US Navy, Equipment Operator Basic, NAVEDTRA 14081",
+          "locator": "12-32, Load Rating Chart",
+          "quote": "The number of part lines reeved on the main hoist block can affect the capacity of the crane. If the crane is capable of being reeved with an eight-part line and the reeving is changed to a six-part line, the capacity of the crane changes. On newer models of cranes, the capacity for different parts of line configurations is noted on the load charts. On older models, you must refer to the manufacturer’s manual.",
+          "claim": "Changing reeving can change crane capacity. Use the rating for the actual configuration in the chart or manufacturer manual."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c6ff8d326e213526b1597c19d2dafe997159a4d9b2270037c51ca038935d5f81",
+        "reviewer": "independent-source-reader",
+        "reason": "The passage explains the effect of changing the parts reeved and directs operators of older cranes to the manufacturer's manual. Rope certification, block rating and hook inspection records concern components rather than the specified crane configuration.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://enginemechanics.tpub.com/14081/css/Load-Rating-Chart-330.htm": "c06df51ed75f7dc518eeea1647b8204ffa1f518aa341652929dd042b2319fb8e"
+      }
+    },
+    "NCLAT-CHT-029": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.hanford.gov/files.cfm/hr_chapter_22.pdf",
+          "edition": "DOE/RL-92-36, Hanford Site Hoisting and Rigging Manual, Rev 1",
+          "locator": "Chapter 22, p. 21, Line Pull",
+          "quote": "Line Pull--The pulling force attainable in a rope leading off a rope drum or lagging at a particular pitch diameter (number of layers).",
+          "claim": "Line pull is the force attainable in the rope leaving the drum at that pitch diameter."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5eb6d881298ba0d90a88d1064e949f1632221324f0ed524f00d0449e8fb39ff5",
+        "reviewer": "independent-source-reader",
+        "reason": "The Hanford definition measures available pulling force in the rope as it leaves the drum at a stated pitch diameter. It does not measure breaking strength, combined hook force or pendant rating.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.hanford.gov/files.cfm/hr_chapter_22.pdf": "eb194e821d3e0403311dcf3a6b5bcb162f9373e4af42114eacb46203f4fbd388"
+      }
+    },
+    "NCLAT-CHT-034": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_133.htm",
+          "edition": "US Army TM 5-3810-306-10, Appendix F",
+          "locator": "F-2, General, note 1",
+          "quote": "Rated loads as shown on lift chart pertain to this machine as originally manufactured and equipped. Modifications to the machine or use of optional equipment other than that specified can result in a reduction of capacity.",
+          "claim": "Ratings apply to the original equipment. The notes warn that extra equipment outside that specification can reduce capacity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "02ef1ba4c55e1e4200722b36ef220a17c4832f00cd2ae91616efc845f236db85",
+        "reviewer": "independent-source-reader",
+        "reason": "The Army notes warn that unspecified extra equipment can reduce the original rated capacity. They give no assurance that capacity stays fixed or increases at short radii and do not limit the warning to radius.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_133.htm": "f9252f00295813cb052421b248828717b4a3fe70794c6b961b9c84a3cd120455"
+      }
+    }
+  }
+}

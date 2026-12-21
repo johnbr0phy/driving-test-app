@@ -217,3 +217,27 @@ Additional NICE recommendations chapters fetched 2026-12-13:
   A separate automated read with shuffled choices and hidden keys matched
   all 200 final answers, including a fresh read of all 24 professional items
   after the last edits. This measures agreement, not clinical accreditation.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.gov.uk/government/publications/medical-certificate-of-cause-of-death-mccd-guidance-for-medical-practitioners/guidance-for-medical-practitioners-completing-medical-certificates-of-cause-of-death-in-england-and-wales
+
+https://www.gov.uk/make-decisions-for-someone/assessing-mental-capacity
+
+https://www.gov.uk/power-of-attorney
+
+https://www.gov.uk/lasting-power-attorney-duties/health-welfare
+
+- DHSC, Guidance for medical practitioners completing MCCDs in England and Wales, read 2026-12-21. https://www.gov.uk/government/publications/medical-certificate-of-cause-of-death-mccd-guidance-for-medical-practitioners/guidance-for-medical-practitioners-completing-medical-certificates-of-cause-of-death-in-england-and-wales
+  UKPLAB-PRO-015
+
+- GOV.UK Make decisions on behalf of someone, read 2026-12-21. https://www.gov.uk/make-decisions-for-someone/assessing-mental-capacity
+  UKPLAB-PRO-019
+
+- GOV.UK Make, register or end a lasting power of attorney, read 2026-12-21. https://www.gov.uk/power-of-attorney
+  UKPLAB-PRO-021
+
+- GOV.UK Act as an attorney, health and welfare, read 2026-12-21. https://www.gov.uk/lasting-power-attorney-duties/health-welfare
+  UKPLAB-PRO-021

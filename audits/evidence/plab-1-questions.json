@@ -1,0 +1,105 @@
+{
+  "bank": "data/plab-1-questions.json",
+  "sources": "tools/next100/ukplab1/sources.md",
+  "items": {
+    "UKPLAB-PRO-015": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.gov.uk/government/publications/medical-certificate-of-cause-of-death-mccd-guidance-for-medical-practitioners/guidance-for-medical-practitioners-completing-medical-certificates-of-cause-of-death-in-england-and-wales",
+          "edition": "DHSC, Guidance for medical practitioners completing MCCDs in England and Wales",
+          "locator": "Terminology",
+          "quote": "Under the Coroners and Justice Act 2009, the medical practitioner responsible for completing an MCCD is also referred to as the ‘attending practitioner’.",
+          "claim": "The attending practitioner completes the medical certificate of cause of death. Part 2 records conditions that contributed outside the direct sequence."
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/medical-certificate-of-cause-of-death-mccd-guidance-for-medical-practitioners/guidance-for-medical-practitioners-completing-medical-certificates-of-cause-of-death-in-england-and-wales",
+          "edition": "DHSC, Guidance for medical practitioners completing MCCDs in England and Wales",
+          "locator": "Part 2",
+          "quote": "You should also enter any other diseases, injuries, conditions or events that contributed to the death, but were not part of the direct sequence, in part 2 of the MCCD.",
+          "claim": "The attending practitioner completes the medical certificate of cause of death. Part 2 records conditions that contributed outside the direct sequence."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4c51a55ee02d2296ae9229c12817dfb739ed03dd7d20b4bc13c580c094cc65d2",
+        "reviewer": "independent-source-reader",
+        "reason": "DHSC assigns the MCCD to the attending practitioner and puts contributing conditions outside the causal sequence in part 2. The examiner scrutinises the certificate. Neither the health protection consultant nor registrar normally certifies the medical cause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gov.uk/government/publications/medical-certificate-of-cause-of-death-mccd-guidance-for-medical-practitioners/guidance-for-medical-practitioners-completing-medical-certificates-of-cause-of-death-in-england-and-wales": "0f7e8643be18ff7e12d22a4985e13bf145761450dd71d9f067667fb41d171f5c"
+      }
+    },
+    "UKPLAB-PRO-019": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.gov.uk/make-decisions-for-someone/assessing-mental-capacity",
+          "edition": "GOV.UK Make decisions on behalf of someone",
+          "locator": "Checking mental capacity, What you must check",
+          "quote": "You must check that a person has mental capacity to make a decision at the time it needs to be made. They can make the decision if they can: understand the information they need - for example, what the consequences will be remember the information for long enough to make the decision weigh up the options and make a choice communicate their decision in any way - for example, by blinking or squeezing a hand You cannot decide a person lacks mental capacity because you think they have made a bad or strange decision. If the person cannot make a decision at a certain time, they may still be able to: make it at another time make decisions about other things",
+          "claim": "Capacity depends on the decision. He must be able to weigh the options, retain information long enough to decide and communicate by any means."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "daad0bb786e468d476c5e1fea22c9f5fd9cb73e47e8197cd9280151ee8a23911",
+        "reviewer": "independent-source-reader",
+        "reason": "The decision-specific test requires weighing the options for this procedure despite any financial incapacity. Retention need only last through the decision and communication can use any means, excluding next-day recall, unaided signing and spoken explanation as requirements.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gov.uk/make-decisions-for-someone/assessing-mental-capacity": "cb51b6d6f27ddea03614f267f56f7746f0e3302fe0c755ba5b549a05f54c624d"
+      }
+    },
+    "UKPLAB-PRO-021": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.gov.uk/power-of-attorney",
+          "edition": "GOV.UK Make, register or end a lasting power of attorney",
+          "locator": "Types of LPA",
+          "quote": "Health and welfare lasting power of attorney Use this LPA to give an attorney the power to make decisions about things like: your daily routine, for example washing, dressing, eating medical care moving into a care home life-sustaining treatment It can only be used when you’re unable to make your own decisions. Property and financial affairs lasting power of attorney Use this LPA to give an attorney the power to make decisions about money and property for you",
+          "claim": "A health and welfare lasting power of attorney can cover medical treatment. The document must cover this decision. Financial authority deals with money and property."
+        },
+        {
+          "url": "https://www.gov.uk/lasting-power-attorney-duties/health-welfare",
+          "edition": "GOV.UK Act as an attorney, health and welfare",
+          "locator": "Refusing or consenting to treatment",
+          "quote": "Check the LPA for instructions about refusing or consenting to treatment. You’ll need to: show the LPA to care staff sign medical consent forms",
+          "claim": "A health and welfare lasting power of attorney can cover medical treatment. The document must cover this decision. Financial authority deals with money and property."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb90bb5243b4053f4aab3f82b30a060ac603cde49d5978e65ca2d9e77b9e0c7c",
+        "reviewer": "independent-source-reader",
+        "reason": "A health and welfare LPA can confer medical consent authority on loss of capacity if its terms cover surgery. A financial LPA governs property, and neither kinship designation nor emergency contact status confers the required treatment authority.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gov.uk/power-of-attorney": "70a64bbe31df936c25f9442c31062a98090366e29803445e5166ba8e7288716b",
+        "https://www.gov.uk/lasting-power-attorney-duties/health-welfare": "66fe0d869b45afc1769f50c8436aa45c3e37e055e40136c49d966bd5d59b52e5"
+      }
+    }
+  }
+}

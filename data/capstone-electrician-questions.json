@@ -1922,14 +1922,14 @@
     "state": "ALL",
     "questionId": "AUCAP-TST-002",
     "category": "aucapTesting",
-    "question": "Under WA guidance, the visual inspection of a new installation includes checking what?",
-    "optionA": "Fault-loop impedance is low",
-    "optionB": "MEN connection has been made",
-    "optionC": "Insulation is above 1 megohm",
-    "optionD": "RCDs trip within 300 ms",
+    "question": "The earth fault-loop reading is acceptable. What does WA guidance still require for the MEN connection?",
+    "optionA": "Confirm it by the RCD test",
+    "optionB": "Check it during visual inspection",
+    "optionC": "Accept the loop result as verification",
+    "optionD": "Check it only after an abnormal reading",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "WA guidance puts the MEN connection check in the visual inspection. Loop impedance, insulation and RCD trip times are measured tests, not visual checks."
+    "explanation": "An acceptable reading suggests the MEN connection is intact. The visual inspection must still include the connection."
   },
   {
     "type": "AUCAP",
@@ -1992,14 +1992,14 @@
     "state": "ALL",
     "questionId": "AUCAP-TST-007",
     "category": "aucapTesting",
-    "question": "In installation verification under UEEEL0039, what does the correct-connections test check for?",
-    "optionA": "Cable sizes that suit the connected load",
-    "optionB": "Earth electrode resistance to the soil",
-    "optionC": "Transposed conductors that could liven metal parts",
-    "optionD": "Voltage drop on long final subcircuits",
+    "question": "Which fault does UEEEL0039 list under testing for correct connections?",
+    "optionA": "Undersized earthing conductor",
+    "optionB": "Excessive earth electrode resistance",
+    "optionC": "Unintended link between circuits",
+    "optionD": "Damaged insulation between cable cores",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The correct-connections test checks for short circuits between conductors, transposed conductors that could energise exposed conductive parts, and conductors interconnected between circuits."
+    "explanation": "The check covers interconnection between circuits, short circuits and transposed conductors that could energise exposed conductive parts."
   },
   {
     "type": "AUCAP",

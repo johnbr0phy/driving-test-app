@@ -1,0 +1,174 @@
+{
+  "bank": "data/nsw-heavy-vehicle-questions.json",
+  "sources": "tools/next100/auhr/sources.md",
+  "items": {
+    "AUHR-FAT-002": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf",
+          "edition": "Transport for NSW, Heavy Vehicle Driver Handbook, July 2022",
+          "locator": "Page 20",
+          "quote": "A ‘fatigue regulated heavy vehicle’ is a: • heavy truck with a Gross Vehicle Mass (GVM) of more than 12 tonnes",
+          "claim": "The GVM must exceed 12 t. A truck rated at exactly 12 t falls outside that threshold."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "473a91bcace8661a3bed2d0f345ef88712e7ba497c46e4233e01191bad052e55",
+        "reviewer": "independent-jb-review",
+        "reason": "Page 20 uses a strict greater-than-12-tonne GVM test. Only the 13 t rigid truck meets it and neither is a combination.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf": "c01ef1c10efaba4b8fb13efef45dcfaf42dae27bb9113f9566607d49860a5da4"
+      }
+    },
+    "AUHR-RUL-010": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf",
+          "edition": "Transport for NSW, Heavy Vehicle Driver Handbook, July 2022",
+          "locator": "Page 39",
+          "quote": "A road train that is travelling behind a long vehicle (a vehicle 7.5m or longer) must maintain a minimum following distance of 200m. All other long vehicles travelling behind another long vehicle must maintain a minimum following distance of 60m. This minimum following distance requirement does not apply on multilane roads, in built up areas or when overtaking.",
+          "claim": "A truck at least 7.5 m long must leave 60 m behind another long vehicle here unless overtaking. The 55 m gap is too short at that length."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "791733af95d4c1311ece579eb6d0050446a8098d7967307150afbd7c4853592a",
+        "reviewer": "independent-jb-review",
+        "reason": "Page 39 includes 7.5 m in long vehicles. A rigid truck follows another long vehicle, with none of the multilane, overtaking or built-up-area exceptions. The other lengths start too early or too late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf": "c01ef1c10efaba4b8fb13efef45dcfaf42dae27bb9113f9566607d49860a5da4"
+      }
+    },
+    "AUHR-RUL-035": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf",
+          "edition": "Transport for NSW, Heavy Vehicle Driver Handbook, July 2022",
+          "locator": "Page 51",
+          "quote": "When passing or overtaking a bicycle rider, you must allow a distance of at least: • 1m when the speed limit is 60km/h or less • 1.5m when the speed limit is more than 60km/h.",
+          "claim": "The posted limit sets the minimum. It is 1.5 m above 60 km/h, even when the truck is moving more slowly."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f1a9a0a970de9a29145b8a1d9d88a32e1ebfac94e8d30ee1e86f90f63caabe56",
+        "reviewer": "independent-jb-review",
+        "reason": "The handbook bases clearance on the 80 km/h posted limit, above the 60 threshold. The lower travel speed cannot substitute the 1 m rule, and 1.2 m and 2 m are not the stated minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf": "c01ef1c10efaba4b8fb13efef45dcfaf42dae27bb9113f9566607d49860a5da4"
+      }
+    },
+    "AUHR-SGN-007": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf",
+          "edition": "Transport for NSW, Heavy Vehicle Driver Handbook, July 2022",
+          "locator": "Page 54",
+          "quote": "Drivers of long or heavy vehicles except buses must not drive past a no truck sign unless the vehicle is equal to or less than the mass or length specified on the sign. When the sign does not provide detailed information, no truck (ie GVM greater than 4.5 tonnes) is permitted to drive past the sign, unless the drivers’ destination lies beyond the sign and it is the only route.",
+          "claim": "The truck is at the posted mass limit, so it may pass. The restriction exempts buses."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9dff582dfb00694404a84a2e2b974c85a8d7f138d423a972975ced378ab671ca",
+        "reviewer": "independent-jb-review",
+        "reason": "The specified mass is inclusive for the truck and buses are excepted on page 54. Neither is barred, eliminating all single-vehicle outcomes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf": "c01ef1c10efaba4b8fb13efef45dcfaf42dae27bb9113f9566607d49860a5da4"
+      }
+    },
+    "AUHR-SGN-008": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf",
+          "edition": "Transport for NSW, Heavy Vehicle Driver Handbook, July 2022",
+          "locator": "Page 54",
+          "quote": "Drivers of long or heavy vehicles except buses must not drive past a no truck sign unless the vehicle is equal to or less than the mass or length specified on the sign. When the sign does not provide detailed information, no truck (ie GVM greater than 4.5 tonnes) is permitted to drive past the sign, unless the drivers’ destination lies beyond the sign and it is the only route.",
+          "claim": "In ordinary through traffic the sign applies to trucks over 4.5 t GVM. A truck may still reach a destination beyond the sign if this is the only route."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "215b89f1bb6664b4d61a3c319f7dc37ca206ec0ae2f723d28a2b76c0d7ed46cb",
+        "reviewer": "independent-jb-review",
+        "reason": "The default sign on page 54 bars trucks above 4.5 t for through trips. The only-route destination exception has no application and all higher threshold choices omit covered trucks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf": "c01ef1c10efaba4b8fb13efef45dcfaf42dae27bb9113f9566607d49860a5da4"
+      }
+    },
+    "AUHR-SGN-014": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf",
+          "edition": "Transport for NSW, Heavy Vehicle Driver Handbook, July 2022",
+          "locator": "Page 56",
+          "quote": "Public buses constructed principally to carry persons and equipped to seat more than eight adults, including the driver, and used to convey passengers for hire or reward, or in the course of trade or business, may use these lanes.",
+          "claim": "The NSW handbook requires more than eight adult seats including the driver, a passenger vehicle and carriage for hire, reward or business. Seat count alone does not qualify a private family trip."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2acc9910664ee7e90f412e5bf2330ff91d3579293b6535912e1cf430ad61f0d8",
+        "reviewer": "independent-jb-review",
+        "reason": "The ten-person minibus meets the capacity condition on page 56. Of these trips, only paid carriage supplies the hire or reward condition. The social trips have no business purpose.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf": "c01ef1c10efaba4b8fb13efef45dcfaf42dae27bb9113f9566607d49860a5da4"
+      }
+    }
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "bank": "data/de-fischerpruefung-questions.json",
+  "sources": "tools/next100/defisch/sources.md",
+  "items": {
+    "DEFSH-FIS-001": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://mleuv.brandenburg.de/sixcms/media.php/9/Friedfischangeln6Auflage2020.pdf",
+          "edition": "Brandenburg, Friedfischangeln, 6. Auflage 2020",
+          "locator": "S. 19, Plötze",
+          "quote": "Plötze spindelförmiger Körper, silbrig glänzend, Ansatz der Rückenflosse über der Basis der Bauchflosse",
+          "claim": "Bei der Plötze liegt der Ansatz der Rückenflosse genau über der Basis der Bauchflosse."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd2ccd8613752d9eb71a22ae72ac4a8bc48bec008d7b9fb48c040e67009e2c62",
+        "reviewer": "independent-jb-review",
+        "reason": "The Brandenburg identification entry places the dorsal origin above the pelvic base. A posterior origin, pectoral alignment or anal alignment changes the diagnostic landmark.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://mleuv.brandenburg.de/sixcms/media.php/9/Friedfischangeln6Auflage2020.pdf": "303d570d9e51c5179de506083af36edbbd79fcd4f8ba6dfae5fee7f1e066acd3"
+      }
+    },
+    "DEFSH-FIS-036": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.lfu.bayern.de/natur/natura_2000/ffh/tier_pflanzenarten/doc/fische.pdf",
+          "edition": "LfU Bayern, Fische der FFH-Richtlinie",
+          "locator": "S. 2, Mairenke",
+          "quote": "Die Mairenke ist ein kleiner heringsähnlicher Fisch mit schwarzgrünem Rücken und silbrigen Flanken. Der Körper ist schlank und abgeflacht, das Maul ist oberständig.",
+          "claim": "Die Mairenke hat ein oberständiges Maul und einen schlanken, abgeflachten Körper."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3bca82e804ef5f62aa7ca88238fe33b7f7b1ac990974c0a6724a024df8213548",
+        "reviewer": "independent-jb-review",
+        "reason": "The species sheet describes a slender flattened fish with an upward mouth, excluding the terminal, inferior and lateral positions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.lfu.bayern.de/natur/natura_2000/ffh/tier_pflanzenarten/doc/fische.pdf": "c0c9f39b7ce5b9eaf8674f4ad0de1f7dfb9fa12d6f87f72d20f0c1262ccf215f"
+      }
+    },
+    "DEFSH-FIS-038": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.lfl.bayern.de/ifi/flussfischerei/334440/index.php",
+          "edition": "LfL, Digitalisierung und Automatisierung der Schuppenanalyse bei Coregonen",
+          "locator": "Einleitung und Zielsetzung",
+          "quote": "werden jährlich Altersbestimmungen an bis zu 3.000 Renken durchgeführt. Dies erfolgt bisher durch die manuelle Zählung der Jahresringe unter der Stereolupe. Unter anderem aufgrund des verlangsamten Wachstums in Folge der Reoligotrophierung der Seen wird dies zunehmend erschwert. Um die Altersbestimmung arbeitsextensiver und transparent zu gestalten, wurde eine Software zur automatisierten Schuppenanalyse programmiert. Zielsetzung An bis zu zehn Coregonenschuppen sollen gleichzeitig folgende biometrische Zielgrößen softwarebasiert automatisch erfasst und analysiert werden: Zentrum Jahresringe",
+          "claim": "Die Landesanstalt zählt unter der Stereolupe die Jahresringe auf den Schuppen."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3b8c3cb43fba02637955142e9f3c4515c60eeb0160b01b08d99bc8aba64bf9c8",
+        "reviewer": "independent-jb-review",
+        "reason": "LfL describes ring counting under the stereomicroscope and its replacement by analysis of Coregonus scales. The structures examined are scales rather than bones, covers or rays.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.lfl.bayern.de/ifi/flussfischerei/334440/index.php": "603de6331ea2d37872a25c473faba1acb0785e91bdbbe071e3dd178ffe6d4e9b"
+      }
+    },
+    "DEFSH-GER-017": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://mleuv.brandenburg.de/sixcms/media.php/9/Friedfischangeln6Auflage2020.pdf",
+          "edition": "Brandenburg, Friedfischangeln, 6. Auflage 2020",
+          "locator": "S. 15 und 16, Behandlung der gefangenen Fische",
+          "quote": "Hakenlöser oder geeignete BEHANDLUNG DER GEFANGENEN FISCHE 15 Spitzzangen zum fachgerechten Entfernen von Haken aus dem Fischmaul",
+          "claim": "Die Broschüre nennt Hakenlöser und geeignete Spitzzangen zum fachgerechten Entfernen eines Hakens."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a2f83058f83df5ded359fbd3428a21ffe4da2c26d1ec34b2c44d82a27b59bcaa",
+        "reviewer": "independent-jb-review",
+        "reason": "The guide pairs the disgorger with suitable long-nose pliers for removal. Crimping, cutting and split-ring tools are outside that list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://mleuv.brandenburg.de/sixcms/media.php/9/Friedfischangeln6Auflage2020.pdf": "303d570d9e51c5179de506083af36edbbd79fcd4f8ba6dfae5fee7f1e066acd3"
+      }
+    },
+    "DEFSH-GER-033": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayAVFiG/true",
+          "edition": "AVBayFiG",
+          "locator": "§ 16 Abs. 1",
+          "quote": "Die Handangel darf höchstens fünf Anbissstellen, d.h. Einfach-, Doppel- oder Drillingshaken, haben",
+          "claim": "Als Anbissstelle zählt der gesamte Haken. Das gilt ebenso für Einfach- und Doppelhaken."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "72199496917adf9e26b2af9396fc8eb1ae04b33556daee517c3900cbb98cc021",
+        "reviewer": "independent-jb-review",
+        "reason": "Section 16 enumerates single, double and treble hooks as units. One treble hook counts once regardless of its points, excluding two or more.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gesetze-bayern.de/Content/Document/BayAVFiG/true": "190b1fc4f83a7dd4dc9cf72bb8e4b53efd824a2c86071955cbee09880f0cb14c"
+      }
+    },
+    "DEFSH-GEW-027": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/fischzustandsbericht-2024_lfl-information.pdf",
+          "edition": "LfL, Fischzustandsbericht 2024",
+          "locator": "S. 14, Barbe",
+          "quote": "Die Barbe bewohnt kiesige, mäßig bis schnell fließende Mittelläufe der Flüsse. Dieser Flussabschnitt wird als Barbenregion bezeichnet.",
+          "claim": "Die Barbenregion ist typisch für kiesige Mittelläufe mit mäßiger bis schneller Strömung."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "28a990ad855774db275155518989f22f11f482b208742725df65ec77c4174527",
+        "reviewer": "independent-jb-review",
+        "reason": "LfL explicitly names the moderately to swiftly flowing gravel middle reach as the barbel zone. The flow and substrate description identify that zone among the four.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/fischzustandsbericht-2024_lfl-information.pdf": "433b0603a9fcb9bb1434319f21db887f6f833a6d5c894fffb66d0013c302f10a"
+      }
+    },
+    "DEFSH-GEW-038": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.lfu.bayern.de/wasser/auen/grundlagen/auen_naturhaushalt/doc/ringelnatter.pdf",
+          "edition": "LfU Bayern, Ringelnatter",
+          "locator": "S. 1, Nahrung",
+          "quote": "Ringelnattern ernähren sich hauptsächlich von Amphibien, bevorzugt werden Frösche z. T. auch Kröten. Fische, Eidechsen, Kleinsäuger und auch Vögel werden dagegen eher selten erbeutet.",
+          "claim": "Die Ringelnatter erbeutet vor allem Amphibien, besonders Frösche. Fische, Kleinsäuger und Eidechsen frisst sie seltener."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "818f56386707cf6268f4311a72c2e7b61d90b8f18146f7d6fb3aa1f57e628853",
+        "reviewer": "independent-jb-review",
+        "reason": "The state environment agency identifies amphibians, especially frogs, as the primary prey and explicitly places each of the other three groups among rarer prey.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.lfu.bayern.de/wasser/auen/grundlagen/auen_naturhaushalt/doc/ringelnatter.pdf": "4e453546154c8a0d979e036b45bd1c06b044e5e11c9d157d5f3af1be6f398864"
+      }
+    },
+    "DEFSH-HEG-004": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayAVFiG/true",
+          "edition": "AVBayFiG",
+          "locator": "§ 22 Abs. 1 Satz 3",
+          "quote": "Ein Besatz mit Ausnahme von Regenbogenforelle, Bachsaibling, Schleie, Karpfen und Aal muss aus Beständen oder Nachzuchten erfolgen, die dem zu besetzenden Gewässer ökologisch möglichst nahe zugeordnet werden können.",
+          "claim": "Entscheidend ist die ökologische Nähe zum Zielgewässer. Die Bachforelle gehört nicht zu den Ausnahmen von dieser Regel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9bdf811038391ffa28870c8f3fb3e5642d029dc8276d167bdde5d3193b63401a",
+        "reviewer": "independent-jb-review",
+        "reason": "Brown trout is absent from section 22 exceptions. Ecological proximity is the criterion, without an absolute same-river, closest-hatchery or county requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gesetze-bayern.de/Content/Document/BayAVFiG/true": "190b1fc4f83a7dd4dc9cf72bb8e4b53efd824a2c86071955cbee09880f0cb14c"
+      }
+    },
+    "DEFSH-HEG-016": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/fischzustandsbericht-2024_lfl-information.pdf",
+          "edition": "LfL, Fischzustandsbericht 2024",
+          "locator": "PDF S. 46, Krebssperren",
+          "quote": "Querbauwerke, die teilweise auch mit Krebssperren ausgestattet werden können die flussaufwärtsgerichtete Ausbreitung nichtheimischer Krebsarten, die als Überträger der für heimische Krebse tödlichen Krebspest fungieren, verhindern – sie können aber die für Fische bedeutende Durchwanderbarkeit der Bäche einschränken.",
+          "claim": "Das Wehr kann den Aufstieg fremder Krebsarten verhindern, die die Krebspest übertragen. Zugleich kann es die Wanderung von Fischen erschweren."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f27d3718b24f41714b3c1d350b5df0c444cae1f079e59808b1298be7035614ea",
+        "reviewer": "independent-jb-review",
+        "reason": "The cited report links barriers to limiting upstream invasion by plague vectors and identifies the fish passage tradeoff. Temperature, shelter and juvenile drift do not explain the cited protection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/fischzustandsbericht-2024_lfl-information.pdf": "433b0603a9fcb9bb1434319f21db887f6f833a6d5c894fffb66d0013c302f10a"
+      }
+    },
+    "DEFSH-HEG-017": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayAVFiG/true",
+          "edition": "AVBayFiG",
+          "locator": "§ 24",
+          "quote": "In Gewässern mit einem Bestand an Flussperlmuscheln oder Bachmuscheln gehören die Erfüllung der Lebensansprüche dieser streng geschützten Arten sowie die Erhaltung und Pflege eines für die Sicherung des Muschelvorkommens erforderlichen Fischbestands zu den vorrangigen Zielen der Hege",
+          "claim": "Vorrangig sind die Lebensansprüche der Muscheln und die Erhaltung des Fischbestands, auf den sie angewiesen sind."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4b34e1d49c400ef990d67a96e82aa254bd116e990719dc16ead62bfd9997ac60",
+        "reviewer": "independent-jb-review",
+        "reason": "Section 24 expressly protects the fish population needed by the mussels, a narrower category than all fish or predators and distinct from gravel beds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gesetze-bayern.de/Content/Document/BayAVFiG/true": "190b1fc4f83a7dd4dc9cf72bb8e4b53efd824a2c86071955cbee09880f0cb14c"
+      }
+    },
+    "DEFSH-HEG-027": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayFischG/true",
+          "edition": "Bayerisches Fischereigesetz",
+          "locator": "Art. 53 Abs. 2",
+          "quote": "Die Fischereiberechtigten, die Fischereiausübenden, die Fischereiaufseher und die sonstigen mit der Fischereiaufsicht beauftragten Personen haben Fischsterben unverzüglich der Kreisverwaltungsbehörde oder bei Gefahr in Verzug einer Polizeidienststelle anzuzeigen.",
+          "claim": "Melden Sie das Fischsterben unverzüglich der Kreisverwaltungsbehörde. Bei Gefahr im Verzug ist eine Polizeidienststelle zuständig."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e66d507dcbc0fb185ed506ee4c54ef760ecfcd8f80f0c862baa61dd6c04c7e7",
+        "reviewer": "independent-jb-review",
+        "reason": "Article 53(2) makes the district administrative authority the ordinary recipient. The police exception requires imminent danger. None of the specialist agencies is designated here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gesetze-bayern.de/Content/Document/BayFischG/true": "0839eb049d2bb1f65a0a8554bd77d0e06a33d6f6ce19ea2737d92b472b69df3a"
+      }
+    },
+    "DEFSH-HEG-029": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/fischzustandsbericht-2024_lfl-information.pdf",
+          "edition": "LfL, Fischzustandsbericht 2024",
+          "locator": "PDF S. 47, Fang- und Besatzstatistik",
+          "quote": "Zur besseren Abschätzung der Fischbestandsentwicklung ist neben der Angabe der gefangenen Fische auch der hierfür betriebene Fangaufwand (z. B. Angeltage) zu dokumentieren.",
+          "claim": "Die LfL empfiehlt, zusätzlich den Fangaufwand zu dokumentieren, zum Beispiel die Zahl der Angeltage. So lassen sich Bestandsänderungen besser einschätzen."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6926ad9ee4c1cd2ba1f4ea22475fdd1031d34430551bc8e025c007145d4fc885",
+        "reviewer": "independent-jb-review",
+        "reason": "LfL specifies fishing effort in days alongside catch. Membership, permits and stock prices omit the effort underlying those catches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/fischzustandsbericht-2024_lfl-information.pdf": "433b0603a9fcb9bb1434319f21db887f6f833a6d5c894fffb66d0013c302f10a"
+      }
+    },
+    "DEFSH-HEG-031": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayAVFiG/true",
+          "edition": "AVBayFiG",
+          "locator": "§ 19 Abs. 1 und 2",
+          "quote": "Die Erlaubnis wird auf Antrag als Berechtigungsschein dem Fischereiausübungsberechtigten befristet und in stets widerruflicher Weise für bestimmte Gewässer und für mit Gleichstrom oder Impulsstrom arbeitende ortsveränderliche Geräte erteilt. (2) 1Von dem Berechtigungsschein darf der Inhaber nur Gebrauch machen, wenn 1. der für den Betrieb des Elektrofischereigeräts persönlich Verantwortliche (Elektrofischer) einen Fischereischein nach Art. 46 BayFiG sowie einen gültigen Bedienungsschein besitzt, 2. eine anerkannte Einrichtung für das Elektrofischereigerät einen Zulassungsschein erteilt hat",
+          "claim": "Der Elektrofischer braucht einen gültigen Bedienungsschein. Der Zulassungsschein gilt für das Gerät, der Berechtigungsschein für den Fischereiausübungsberechtigten."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aba9f24259cbd5d1b32f97556964467d9e8bbf1cfe3f97ef036fbc94cf26dcf3",
+        "reviewer": "independent-jb-review",
+        "reason": "Section 19 requires the personal Bedienungsschein. The other documents cover the device, fishing entitlement or a different supervisory role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gesetze-bayern.de/Content/Document/BayAVFiG/true": "190b1fc4f83a7dd4dc9cf72bb8e4b53efd824a2c86071955cbee09880f0cb14c"
+      }
+    },
+    "DEFSH-HEG-032": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayFischG/true",
+          "edition": "Bayerisches Fischereigesetz",
+          "locator": "Art. 59 Abs. 1",
+          "quote": "zu Schonbezirken erklären 1. Gewässer oder Gewässerstrecken, die für die fischereiliche Bewirtschaftung sowie den Schutz und die Entwicklung des Fischbestands und seiner Lebensgrundlagen von besonderer Bedeutung sind (Fischschonbezirke), 2. Gewässerstrecken, die besonders geeignete Laich- und Aufwuchsplätze für die Fische bieten (Laichschonbezirke), 3. Gewässerabschnitte, die als Winterlager für Fische besonders geeignet sind (Winterlager).",
+          "claim": "Geeignete Gewässerabschnitte können als Winterlager ausgewiesen werden. Aufwuchsplätze gehören zu den Laichschonbezirken."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7bfda3a1c69596937d21fcb9c39eb1f6035c2fe1e8a40eba429c67e165bca8e3",
+        "reviewer": "independent-jb-review",
+        "reason": "Article 59 lists winter refuges third and includes growth areas in spawning sanctuaries. Neither feeding nor migration is a separate listed class.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gesetze-bayern.de/Content/Document/BayFischG/true": "0839eb049d2bb1f65a0a8554bd77d0e06a33d6f6ce19ea2737d92b472b69df3a"
+      }
+    }
+  }
+}

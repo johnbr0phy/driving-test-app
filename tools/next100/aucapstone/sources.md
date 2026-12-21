@@ -389,3 +389,15 @@ re-added or reworded.
   done before locking and tagging; NSW ALT 3/2026 re-read, it gives only the hotplate and water heater
   examples (socket and fitting repair cases are ERAC ALT example 3); NSW FLOOD 4/2023 re-read, it says
   plugged-in appliances are removed from outlets (F402 reworded).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.wa.gov.au/media/56469/download
+
+- WA Building and Energy, MEN connection and earth fault loop impedance verification, August 2023, read 2026-12-21. https://www.wa.gov.au/media/56469/download
+  AUCAP-TST-002
+
+- UEEEL0039, Assessment Requirements, Release 2, read 2026-12-21. https://training.gov.au/TrainingComponentFiles/UEE/UEEEL0039_AssessmentRequirements_R2.pdf
+  AUCAP-TST-007

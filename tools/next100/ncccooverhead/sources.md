@@ -65,3 +65,18 @@ written exams with different outlines.
 - CCO's pass score: not published in the handbook.
 - Practice tests have 40 questions, not the real 65, so each test keeps the domain balance in a
   shorter set.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf
+
+- US DOE, Hoisting and Rigging Fundamentals, TR244C Rev 5, read 2026-12-21. https://www.energy.gov/sites/prod/files/2014/01/f6/HoistingRigging_Fundamentals.pdf
+  NCOVH-WRK-003, NCOVH-WRK-035, NCOVH-PRE-040, NCOVH-PRE-044
+
+- OSHA, 29 CFR 1910.179, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179
+  NCOVH-WRK-026, NCOVH-WRK-036, NCOVH-PRE-034, NCOVH-PRE-038, NCOVH-LDH-008, NCOVH-LDH-014, NCOVH-LDH-041
+
+- Harrington SMR Series Motorized Trolley manual, December 2024, read 2026-12-21. https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf
+  NCOVH-LDH-013, NCOVH-LDH-052

@@ -1,0 +1,34 @@
+{
+  "bank": "data/nomc-questions.json",
+  "sources": "tools/next100/nomc/sources.md",
+  "items": {
+    "NOMC-KJO-011": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/sikker-pa-mc/teknisk-sjekk-mc/",
+          "edition": "Statens vegvesen, Teknisk sjekk av motorsykkel",
+          "locator": "Sjekk hjullager og styrelager",
+          "quote": "Sjekk hjullager. Ha hjulet opp i lufta. Snurr hjulet og lytt etter ulyder. Kjenn etter slakk ved å ta tak i øvre og nedre del av hjulet og beveg hjulet frem og tilbake. Sjekk styrelager. Ha hjulet opp i lufta. Beveg styret fra side til side. Det skal ikke være ulyder, og du skal ikke møte ekstra motstand noe sted når du beveger styret.",
+          "claim": "Sving fra side til side og kjenn etter motstand. Å snurre hjulet og kjenne etter slakk ved felgen tester hjullageret."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "61be4a9f270085332b14dcc90479819c0086b24904f18fbd910a25117ba20107",
+        "reviewer": "independent-jb-review",
+        "reason": "Vegvesen distinguishes moving the steering from side to side against resistance from spinning and rocking to check wheel bearings. Axial compression does not turn the steering.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/sikker-pa-mc/teknisk-sjekk-mc/": "79dcefba20c12235c599cb67ade1416d6d35580420eec73910186c6c00b02b8e"
+      }
+    }
+  }
+}

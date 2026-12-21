@@ -1,0 +1,174 @@
+{
+  "bank": "data/de-sportbootfuehrerschein-questions.json",
+  "sources": "tools/next100/desbf/sources.md",
+  "items": {
+    "DESBF-BVR-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gesetze-im-internet.de/binschstro_2012/BinSchStrO.pdf",
+          "edition": "BinSchStrO, Fassung vom 14.10.2025",
+          "locator": "§ 6.28 Nr. 2",
+          "quote": "Bei Annäherung an den Schleusenbereich muss ein Fahrzeug seine Fahrt verlangsamen. Kann oder will es nicht sogleich in die Schleuse einfahren, hat es, wenn am Ufer das Tafelzeichen B.5 (Anlage 7) aufgestellt ist, vor diesem anzuhalten.",
+          "claim": "Bei Annäherung verlangsamen Sie die Fahrt. Ist B.5 am Ufer aufgestellt, halten Sie vor diesem Zeichen an."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5202ee54c7c91cdf543715430ed841d321463462dcdd24eaf7e166d2d5846787",
+        "reviewer": "independent-jb-review",
+        "reason": "BinSchStrO 6.28(2) pairs slowing down with stopping before B.5 when immediate entry is impossible. None of the neighbouring sign numbers is the prescribed marker.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gesetze-im-internet.de/binschstro_2012/BinSchStrO.pdf": "4f24911846501b8f1f1c67a932bf1c3737f0a5f73fdff71109e2440f75a4a7a0"
+      }
+    },
+    "DESBF-BVR-031": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gesetze-im-internet.de/binschstro_2012/BinSchStrO.pdf",
+          "edition": "BinSchStrO, Fassung vom 14.10.2025",
+          "locator": "§ 6.28 Nr. 6",
+          "quote": "Sind mehrere Schleusen vorhanden, muss ein Fahrzeug die ihm zugewiesene Schleuse ansteuern. Die Weisung hierzu kann bei Tag und bei Nacht durch die in § 6.28a beschriebenen Richtungsweiser gegeben werden. Ein Fahrzeug, dessen Abmessungen kleiner als diejenigen einer vorhandenen Bootsschleuse sind, hat diese zu benutzen, sofern die Schleusenaufsicht keine andere Weisung erteilt.",
+          "claim": "Das kleinere Fahrzeug benutzt grundsätzlich die Bootsschleuse. Weist die Schleusenaufsicht ihm eine andere Kammer zu, ist diese Weisung maßgeblich."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7765a2c3248c376d33c953ce92944fea6a2440ad4f7847d6be169ab01c25513",
+        "reviewer": "independent-jb-review",
+        "reason": "Paragraph 6 requires the smaller lock by size unless the lock supervisor assigns another. Waiting time, a barge entering or an approaching skipper cannot give that order.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gesetze-im-internet.de/binschstro_2012/BinSchStrO.pdf": "4f24911846501b8f1f1c67a932bf1c3737f0a5f73fdff71109e2440f75a4a7a0"
+      }
+    },
+    "DESBF-BVR-041": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gesetze-im-internet.de/binschstro_2012/BinSchStrO.pdf",
+          "edition": "BinSchStrO, Fassung vom 14.10.2025",
+          "locator": "§ 1.17 Nr. 1",
+          "quote": "Der Schiffsführer eines festgefahrenen oder gesunkenen Fahrzeugs oder eines festgefahrenen oder gesunkenen Schwimmkörpers muss unverzüglich für die Benachrichtigung der nächsten Dienststelle der Wasserstraßen- und Schifffahrtsverwaltung des Bundes oder der nächsten Dienststelle der Wasserschutzpolizei sorgen.",
+          "claim": "Benachrichtigen Sie unverzüglich die nächste Dienststelle der Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV) oder der Wasserschutzpolizei."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f6af5d47226fec79120554c5c78e760fefc103c6f68c8e1225a2c07171a18944",
+        "reviewer": "independent-jb-review",
+        "reason": "Paragraph 1.17(1) names the nearest WSV or water police office for grounding. Each alternative substitutes the harbour authority or fire brigade for a named recipient.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gesetze-im-internet.de/binschstro_2012/BinSchStrO.pdf": "4f24911846501b8f1f1c67a932bf1c3737f0a5f73fdff71109e2440f75a4a7a0"
+      }
+    },
+    "DESBF-BZE-042": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gesetze-im-internet.de/binschstro_2012/BinSchStrO.pdf",
+          "edition": "BinSchStrO, Fassung vom 14.10.2025",
+          "locator": "Anlage 8 III A Nr. 1 und 2, S. 486 bis 487",
+          "quote": "A. Feste Zeichen 1. Rechte Seite - Seite 486 von 519 - Ein Service des Bundesministerium der Justiz und für Verbraucherschutz sowie des Bundesamts für Justiz ‒ www.gesetze-im-internet.de Farbe: rot Form: Stange mit Toppzeichen Toppzeichen: roter Kegel - Spitze unten (in der Regel als Radarreflektor) Feuer (wenn vorhanden): rotes Taktfeuer 2. Linke Seite Farbe: grün Form: Stange mit Toppzeichen Toppzeichen: grüner Kegel Spitze oben (in der Regel als Radarreflektor) Feuer (wenn vorhanden): grünes Taktfeuer",
+          "claim": "Feste Zeichen der rechten Seite sind rote Stangen mit rotem Kegel, Spitze unten. Die linke Seite trägt einen grünen Kegel mit der Spitze oben."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cda555212c7e7156378dab7f8b9b80074e16c9bca82c4baba4445c40269538c4",
+        "reviewer": "independent-jb-review",
+        "reason": "Annex 8 specifies red point down for the fixed right-side marker. The left uses green point up and the described marker denotes a side rather than a split or crossing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gesetze-im-internet.de/binschstro_2012/BinSchStrO.pdf": "4f24911846501b8f1f1c67a932bf1c3737f0a5f73fdff71109e2440f75a4a7a0"
+      }
+    },
+    "DESBF-SVR-014": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-II/Regel-17/Regel-17-node",
+          "edition": "ELWIS, Kollisionsverhütungsregeln",
+          "locator": "Regel 17",
+          "quote": "Muss von zwei Fahrzeugen eines ausweichen, so muss das andere Kurs und Geschwindigkeit beibehalten (Kurshalter). Der Kurshalter darf jedoch zur Abwendung eines Zusammenstoßes selbst manövrieren, sobald klar wird, dass der Ausweichpflichtige nicht angemessen nach diesen Regeln handelt.",
+          "claim": "Nach Regel 17 behalten Sie zunächst Kurs und Geschwindigkeit bei. Handelt der Ausweichpflichtige erkennbar nicht angemessen, dürfen Sie selbst manövrieren."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fab9bb1f14be6505453a75cfe6aee6938afdbf93b3f0eb8341ceb432e3f458ec",
+        "reviewer": "independent-jb-review",
+        "reason": "Rule 17 initially preserves both course and speed. Every other response changes one before the circumstances justifying intervention have arisen.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-II/Regel-17/Regel-17-node": "73d5106120c665f6555d57bce115ac3cbcd9c349dae7ca320a0690d334b3ca10"
+      }
+    },
+    "DESBF-SVR-018": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-II/Regel-18/Regel-18-node",
+          "edition": "ELWIS, Kollisionsverhütungsregeln",
+          "locator": "Regel 18",
+          "quote": "Sofern in den Regeln 9, 10 und 13 nicht etwas anderes bestimmt ist, gilt folgendes: Ein Maschinenfahrzeug in Fahrt muss ausweichen einem manövrierunfähigen Fahrzeug; einem manövrierbehinderten Fahrzeug; einem fischenden Fahrzeug; einem Segelfahrzeug. Ein Segelfahrzeug in Fahrt muss ausweichen einem manövrierunfähigen Fahrzeug; einem manövrierbehinderten Fahrzeug; einem fischenden Fahrzeug. Ein fischendes Fahrzeug in Fahrt muss, soweit möglich, ausweichen einem manövrierunfähigen Fahrzeug; einem manövrierbehinderten Fahrzeug.",
+          "claim": "Regel 18 c nennt manövrierunfähige und manövrierbehinderte Fahrzeuge. Die Regeln 9, 10 und 13 gehen vor, soweit sie etwas anderes bestimmen."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "67263702f1b889126f9df992a487529ddd262b3662b569a7013d4e0a9c6c0bae",
+        "reviewer": "independent-jb-review",
+        "reason": "Rule 18(c) only names vessels unable to manoeuvre or restricted in manoeuvrability. Only the latter appears among the options. The explanation respects the overriding rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-II/Regel-18/Regel-18-node": "0c417d699b2222f6535468310b73e6a67a2243daf2adbf4cfdfe8645d12ce882"
+      }
+    }
+  }
+}

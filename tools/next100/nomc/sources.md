@@ -70,3 +70,10 @@ Lovdata pages were read as full text, not as summaries. Statens vegvesen web pag
 ## Left out
 
 Fines and fees; questions about the test itself; mandatory course hours; photo questions; private training material (a NAF course deck was opened and not used); accident shares and injury multiples from campaign pages; the A1 power-to-weight limit and full trailer length, to keep number facts few.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- Statens vegvesen, Teknisk sjekk av motorsykkel, read 2026-12-21. https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/sikker-pa-mc/teknisk-sjekk-mc/
+  NOMC-KJO-011

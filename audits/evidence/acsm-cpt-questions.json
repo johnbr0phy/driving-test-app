@@ -1,0 +1,185 @@
+{
+  "bank": "data/acsm-cpt-questions.json",
+  "sources": "tools/next100/acsmcpt/sources.md",
+  "items": {
+    "ACSM-CRD-015": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-4-cardiac-physiology",
+          "edition": "OpenStax Anatomy and Physiology",
+          "locator": "19.4 Heart Rates",
+          "quote": "This may be estimated by taking the maximal value of 220 bpm and subtracting the individual’s age. So a 40-year-old individual would be expected to hit a maximum rate of approximately 180",
+          "claim": "Estimated maximum is 180 bpm. Subtracting the resting rate gives a reserve of 130 bpm. Half the reserve is 65 bpm, which you add to the resting rate to get the target of 115 bpm."
+        },
+        {
+          "url": "https://lni.wa.gov/safety-health/grants-committees-partnerships/FIIRE/_docs/FIIRE_OnDutyFitness.pdf",
+          "edition": "Washington State FF / EMS On-Duty Fitness Best Practices, November 2021",
+          "locator": "Common terminology, p. 2, target calculation",
+          "quote": "Target heart rate intensity goal is a percentage of the heart rate reserve (HRR) added back to the resting heart rate. HRR = MHR – RHR. % Target Goal calculation: ___%(MHR-RHR) + RHR = Target heart rate.",
+          "claim": "Estimated maximum is 180 bpm. Subtracting the resting rate gives a reserve of 130 bpm. Half the reserve is 65 bpm, which you add to the resting rate to get the target of 115 bpm."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "220-40",
+          "result": "180",
+          "unit": "bpm",
+          "target": "explanation"
+        },
+        {
+          "expression": "180-50",
+          "result": "130",
+          "unit": "bpm",
+          "target": "explanation"
+        },
+        {
+          "expression": "130*0.50",
+          "result": "65",
+          "unit": "bpm",
+          "target": "explanation"
+        },
+        {
+          "expression": "130*0.50+50",
+          "result": "115",
+          "unit": "bpm",
+          "target": "explanation"
+        },
+        {
+          "expression": "(220-40-50)*0.50+50",
+          "result": "115",
+          "unit": "bpm",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "d99c888d3e15427613be0e77025a9823019643613029506942053a789afd7278",
+        "reviewer": "independent-source-reader",
+        "reason": "Subtracting age 40 from 220 gives 180 bpm. The reserve is 180 minus 50 or 130 bpm. Half is 65 bpm and adding back 50 gives 115 bpm. The other options give half the reserve alone, half the maximum or the full reserve.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology/pages/19-4-cardiac-physiology": "f2d4467bb29743b252f742aa068dcebdea7a3ac7a4a63a5708d5c25c3e2e574d",
+        "https://lni.wa.gov/safety-health/grants-committees-partnerships/FIIRE/_docs/FIIRE_OnDutyFitness.pdf": "413c373934cecc837056f1f32d05fdf863025705e3730e5302d0384d4ff0787a"
+      }
+    },
+    "ACSM-CRD-021": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://acikders.ankara.edu.tr/mod/resource/view.php?id=4289",
+          "edition": "Garber et al., ACSM position stand, 2011",
+          "locator": "Table 1, aerobic exercise type, PDF p. 3",
+          "quote": "Regular, purposeful exercise that involves major muscle groups and is continuous and rhythmic in nature is recommended.",
+          "claim": "The position stand recommends continuous, rhythmic activity involving major muscle groups."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "175a969d490312ba5dc1bc17ceaeb6cd670ca36b2724e17870786cdc29efff45",
+        "reviewer": "independent-source-reader",
+        "reason": "The position stand combines rhythmic, continuous activity and major muscle groups. Isolated small-muscle work misses the muscle criterion, and both static options miss rhythm even if large muscles participate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://acikders.ankara.edu.tr/mod/resource/view.php?id=4289": "1d48e3278f15678211cf5bdcc00539ea1a32ab2d607aee55f550c86a81a5ff57"
+      }
+    },
+    "ACSM-LEG-004": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/covered-entities/index.html",
+          "edition": "HHS Covered Entities and Business Associates",
+          "locator": "Fast Facts for Covered Entities",
+          "quote": "A Covered Entity is one of the following: A Health Care Provider A Health Plan A Health Care Clearinghouse This includes providers such as: Doctors Clinics Psychologists Dentists Chiropractors Nursing Homes Pharmacies ...but only if they transmit any information in an electronic form in connection with a transaction for which HHS has adopted a standard.",
+          "claim": "HIPAA lists health care clearinghouses, health plans and providers that transmit information electronically for a covered transaction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ce214fd6f9f4903a31fee791b68e5e4f39ddb8e625fad6fcc2effe59c52d4b13",
+        "reviewer": "independent-source-reader",
+        "reason": "HHS lists clearinghouses with plans and providers conducting specified electronic transactions. Providing storage, billing advice or software does not itself put a vendor in any of the three covered categories.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.hhs.gov/hipaa/for-professionals/covered-entities/index.html": "0d1887f080558d37bb6554d99a3b6c498c87a07d95f03bd66fbde8b1d4b7c00c"
+      }
+    },
+    "ACSM-RES-020": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf",
+          "edition": "ACSM Progression Models in Resistance Training for Healthy Adults, 2009",
+          "locator": "Specificity, PDF p. 2",
+          "quote": "The specific physiological adaptations to RT are determined by various factors, including 1) muscle actions involved (56), 2) speed of movement (39,44), 3) range of motion (145), 4) muscle groups trained (156), 5) energy systems involved (259), and 6) intensity and volume of training (225).",
+          "claim": "Adaptations depend on the stimulus, including the movement, range of motion, muscles trained, intensity and volume."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50550063aa1290f20b9df27ceba609a86784a94840344996d2f591267057b3a8",
+        "reviewer": "independent-source-reader",
+        "reason": "ACSM ties adaptations to the actual muscle actions, movement range, muscles and loading stimulus. Progressive increases concern overload, while rotating exercises and alternating workloads concern scheduling rather than the stimulus-specific response.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf": "f348bfebc9c49728a081e818b28712a5254ab98e4f5e1ff6b84a7011c7fd64e6"
+      }
+    },
+    "ACSM-SPC-015": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+          "edition": "Physical Activity Guidelines for Americans, second edition",
+          "locator": "Key guidelines for adults with chronic health conditions, PDF p. 10",
+          "quote": "Adults with chronic conditions or symptoms should be under the care of a health care provider.",
+          "claim": "The guidance applies when a chronic condition or symptoms are present. A person does not need both."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b7eaf2338b7420b47f83c2b38d122a39aa65d2f8382bd76752dea48d5963297b",
+        "reviewer": "independent-source-reader",
+        "reason": "The guideline uses the inclusive condition of chronic illness or symptoms. Neither exercise restrictions nor symptoms during exertion alone define the group, and requiring both illness and symptoms would omit eligible adults.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf": "0147d4dfc5ae76613a8b8d9d1c95244477527989f1d841845866ae5b5340cda5"
+      }
+    }
+  }
+}

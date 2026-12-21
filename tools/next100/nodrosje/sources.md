@@ -369,3 +369,27 @@ This list replaces "Not confirmed or left out" in the first pass and "Topics for
 - Kundedifferensiert service, kulturelle forskjeller and betydning av god regularitet: only common-sense or disputed material, so no own fact, except punctuality as an example of systemservice.
 - Raising the legs in shock: disputed between NHI and Røde Kors.
 - Trygg Trafikk's statement that ACC switches off under 30 km/h: not true of newer cars, left out. Shares and accident effects from campaign pages: left out.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-assistance-vehicles-ecall/index_en.htm
+
+- Datatilsynet, Hva er en personopplysning?, read 2026-12-21. https://www.datatilsynet.no/rettigheter-og-plikter/personopplysninger/
+  NODRO-SER-019, NODRO-SER-021
+
+- NDLA, Kjennetegn på god helseservice, read 2026-12-21. https://ndla.no/r/kommunikasjon-og-samhandling-hs-hes-vg2/kjennetegn-pa-god-helseservice/4acd505118
+  NODRO-SER-022
+
+- NDLA, Ikke-verbal kommunikasjon, read 2026-12-21. https://ndla.no/nb/r/kommunikasjon-og-samhandling-hs-hsf-vg1/ikke-verbal-kommunikasjon/20d1e7d962
+  NODRO-SER-030
+
+- EU, Your Europe, eCall 112-based emergency assistance, read 2026-12-21. https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-assistance-vehicles-ecall/index_en.htm
+  NODRO-SER-034
+
+- Forskrift om bruk av kjøretøy, read 2026-12-21. https://lovdata.no/dokument/SF/forskrift/1990-01-25-92
+  NODRO-SIK-031
+
+- Trafikkreglene, read 2026-12-21. https://lovdata.no/dokument/SF/forskrift/1986-03-21-747
+  NODRO-TRA-008

@@ -1,0 +1,162 @@
+{
+  "bank": "data/texes-core-subjects-questions.json",
+  "sources": "tools/next100/texescore/sources.md",
+  "items": {
+    "TXCORE-ELA-003": {
+      "author": "earlier100-texas",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-110-6",
+          "edition": "Texas Administrative Code, Title 19, section 110.6",
+          "locator": "Grade 4, spelling words with suffixes",
+          "quote": "spelling words using knowledge of suffixes, including how they can change base words such as dropping e, changing y to i, and doubling final consonants;",
+          "claim": "Drop the final e of hope before adding the vowel ending -ing. This gives hoping."
+        },
+        {
+          "url": "https://yc.yccd.edu/wp-content/uploads/2018/04/SpellingRulesTip.pdf",
+          "edition": "Yuba College, Five spelling tips",
+          "locator": "Rule 2",
+          "quote": "Drop the final e when adding an ending that begins with a vowel. Examples hope + ing = hoping",
+          "claim": "Drop the final e of hope before adding the vowel ending -ing. This gives hoping."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a26d1f9d3ff64a49d893d2a47f2c6b44ed9edc560d7f1af3d46719342754e6e3",
+        "reviewer": "independent-source-reader",
+        "reason": "The fourth-grade suffix standard covers final e deletion, and Yuba's rule specifically shows hope becoming hoping before ing. Retaining e, doubling p or doing both would each change the required form.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-110-6": "6134c9db60bfa87ffba74a95229633632ffb90c6f8f512cdb2266b4a2159eed2",
+        "https://yc.yccd.edu/wp-content/uploads/2018/04/SpellingRulesTip.pdf": "3987805f7bb3104fae45774e3097f14544fdff5d9e09256634c750f246dc24d5"
+      }
+    },
+    "TXCORE-ELA-004": {
+      "author": "earlier100-texas",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-110-6",
+          "edition": "Texas Administrative Code, Title 19, section 110.6",
+          "locator": "Grade 4, spelling words with suffixes",
+          "quote": "spelling words using knowledge of suffixes, including how they can change base words such as dropping e, changing y to i, and doubling final consonants;",
+          "claim": "A consonant comes before the y in happy. Change the y to i before adding -ness to form happiness."
+        },
+        {
+          "url": "https://yc.yccd.edu/wp-content/uploads/2018/04/SpellingRulesTip.pdf",
+          "edition": "Yuba College, Five spelling tips",
+          "locator": "Rule 4",
+          "quote": "When adding an ending to a word that ends in y, change the y to i when a consonant comes before the y.",
+          "claim": "A consonant comes before the y in happy. Change the y to i before adding -ness to form happiness."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "192fa3d3e86c7c5ce5271bd63c5f2b4810e4554459005e60f6e650e24903d48c",
+        "reviewer": "independent-source-reader",
+        "reason": "A consonant precedes the final y of happy and the suffix is ness, so the rule substitutes i to make happiness. Keeping y, deleting it without replacement or inserting ie all fail this substitution.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-110-6": "6134c9db60bfa87ffba74a95229633632ffb90c6f8f512cdb2266b4a2159eed2",
+        "https://yc.yccd.edu/wp-content/uploads/2018/04/SpellingRulesTip.pdf": "3987805f7bb3104fae45774e3097f14544fdff5d9e09256634c750f246dc24d5"
+      }
+    },
+    "TXCORE-ELA-010": {
+      "author": "earlier100-texas",
+      "citations": [
+        {
+          "url": "https://pressbooks.palomar.edu/schoolagecurriculum/chapter/reading-foundations/",
+          "edition": "Palomar College, School-Age Curriculum",
+          "locator": "Reading Foundations, Latin roots",
+          "quote": "spect Root see inspect, spectator",
+          "claim": "The root spect means see. Both inspect and spectator contain it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f47dc19c674d30304fb1363f810cb54ebcff9cec99a5ad70f4245d862bf5fdea",
+        "reviewer": "independent-source-reader",
+        "reason": "The root table pairs spect with see and identifies both examples. The same table assigns carry to port, build to struct and throw to ject, none of which is the shared root.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pressbooks.palomar.edu/schoolagecurriculum/chapter/reading-foundations/": "c31c7d870abc2fe3fdd54ecadaa47d4a11458e775361482d06fcdc59812a5b0c"
+      }
+    },
+    "TXCORE-FAH-008": {
+      "author": "earlier100-texas",
+      "citations": [
+        {
+          "url": "https://musicweb.ucsd.edu/~trsmyth/timbre175/Timbre.html",
+          "edition": "University of California San Diego, Music 175",
+          "locator": "Timbre",
+          "quote": "Timbre: That quality of a sound that distinguishes it from other sounds having the same pitch and loudness.",
+          "claim": "Timbre is what distinguishes sounds even when pitch and loudness match."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91ed17515622515099459de98113f13fa54081e1ecafd1b5459924b05619213e",
+        "reviewer": "independent-source-reader",
+        "reason": "The UCSD definition gives timbre for the remaining sound distinction at matched pitch and loudness. Dynamics concern loudness, while tempo and meter concern timing and beat organization rather than a sustained note's quality.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://musicweb.ucsd.edu/~trsmyth/timbre175/Timbre.html": "d1dd71c3bbc85a7efe49db8e8a007a674323d8b6a3a90da9026fe138d8525028"
+      }
+    },
+    "TXCORE-SCI-016": {
+      "author": "earlier100-texas",
+      "citations": [
+        {
+          "url": "https://courses.lumenlearning.com/earthscienceck12/chapter/the-carbon-cycle-and-the-nitrogen-cycle/",
+          "edition": "CK-12 Earth Science via Lumen Learning",
+          "locator": "The Carbon Cycle and the Nitrogen Cycle, nitrogen fixation",
+          "quote": "Nitrogen fixing bacteria either live free or in a symbiotic relationship with leguminous plants (peas, beans, peanuts). The symbiotic bacteria use carbohydrates from the plant to produce ammonia that is useful to the plant.",
+          "claim": "Symbiotic bacteria fix nitrogen and supply ammonia the plant can use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2e56559f406851da4ad715e56a1a57aa7dfaf1dac16f6985efe6ecd90c62420a",
+        "reviewer": "independent-source-reader",
+        "reason": "The text specifically describes legume symbionts fixing nitrogen into usable ammonia. Both gas-producing options run away from that product, and oxidizing nitrite to nitrate describes a different nitrogen transformation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://courses.lumenlearning.com/earthscienceck12/chapter/the-carbon-cycle-and-the-nitrogen-cycle/": "f8301397f194e23b16c0367b881bca366b7d8719184856f2f6e3f387561a4429"
+      }
+    }
+  }
+}

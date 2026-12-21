@@ -1,0 +1,51 @@
+{
+  "NCLE-INS-007": {
+    "evidence": {
+      "bank": "data/ncle-questions.json",
+      "id": "NCLE-INS-007",
+      "item": {
+        "type": "NCLE",
+        "state": "ALL",
+        "questionId": "NCLE-INS-007",
+        "category": "ncleInstruments",
+        "question": "Which slit lamp technique best locates a finding within the individual layers of the cornea?",
+        "optionA": "Diffuse illumination",
+        "optionB": "Retro-illumination",
+        "optionC": "Optic section",
+        "optionD": "Sclerotic scatter",
+        "correctAnswer": "C",
+        "correctIndex": 2,
+        "explanation": "An optic section uses a narrow, oblique beam to reveal the different corneal layers."
+      },
+      "inputs": {
+        "sources": "tools/next100/ncle/sources.md",
+        "list_hash": "db04a1a4023d7cbab3025994de8016bc1f7a7ec2ea67c43663875f1a5ce6936b",
+        "facts_hash": "5f711037cc1a869a27c2f4234dce289e9e4fd19fc78c1356dd387bfac0f5fae7"
+      },
+      "fact": "F045 EW Slit Lamp Examination, optic section",
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://eyewiki.org/Slit_Lamp_Examination",
+          "edition": "AAO EyeWiki Slit Lamp Examination",
+          "locator": "Cornea",
+          "quote": "For examination of the cornea, shift the illumination arm to a more oblique angle and narrow the beam. This will produce an optical cross-section of the cornea, with partial reflection as the light passes through the tear film, epithelium, stroma,",
+          "claim": "An optic section uses a narrow, oblique beam to reveal the different corneal layers.",
+          "sha256": "387b3f4646a8c8f26afa5f2af4d4f052f8ec0049481b498130d481a28a22c854"
+        }
+      ],
+      "calculations": []
+    },
+    "review": {
+      "revision": "aecd0bd48af145c9a31889c3fc1b7c847c4e7a036d9f89e70a07310301bfe13a",
+      "reviewer": "ncle-reread-dec21b",
+      "reason": "EyeWiki's Cornea section says a narrowed, more oblique beam produces an optical cross-section through tear film, epithelium, stroma, Descemet membrane and endothelium, and that a finding's layer is judged by its proximity to the light source, so optic section (C) is the key. The same page uses the diffuser for even, wide-field views of the adnexa and ocular surface (A, no depth information) and retroillumination for iris transillumination defects and posterior subcapsular cataracts (B); sclerotic scatter (D) is only named on the page, but standard slit lamp optics use it to show diffuse corneal opacity or edema by internal reflection, not to localise depth.",
+      "math": "none",
+      "official": true,
+      "question": true,
+      "answer": true,
+      "alternatives": true,
+      "explanation": true
+    }
+  }
+}

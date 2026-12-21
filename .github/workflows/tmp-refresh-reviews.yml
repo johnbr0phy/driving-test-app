@@ -16,5 +16,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git add -f .refresh/o20
+          git add -f .refresh/o21
           git commit -qm "Temporary refresh outputs" && git push origin HEAD:tmp/refresh-reviews-ci

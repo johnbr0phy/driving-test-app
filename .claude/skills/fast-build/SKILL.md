@@ -55,7 +55,7 @@ What is different:
    `args: {ids: [...], branch: "<branch>", repo: "<checkout path>", prebuilt: [...]}`. Per exam:
    research and fact sheet, fact gate, write, options-only gate, source check, blind review with
    a fix and re-read loop, then the evidence gate. Integration agents wire only exams that passed every gate,
-   eight at a time with a push after each group (no screenshots: the try card replaces them), a
+   eight at a time with `bash scripts/automerge-checks.sh --push` after each committed group (no screenshots: the try card replaces them), a
    step commits the research of every deferred exam, and a Learn step turns new kinds of fault
    into rules. `prebuilt` lists exams that passed the earlier reviews in a previous run.
    They still require the full evidence gate. The checkout must be a worktree under `~/tt-work/` (kept out of Spotlight), never /tmp (a wiped /tmp

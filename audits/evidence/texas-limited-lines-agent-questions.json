@@ -1,0 +1,273 @@
+{
+  "bank": "data/texas-limited-lines-agent-questions.json",
+  "sources": "tools/next100/txlimited/sources.md",
+  "items": {
+    "TXLIMITED-POL-015": {
+      "author": "gather-texas-sources",
+      "citations": [
+        {
+          "claim": "TDI describes a signed, notarized proof of loss listing the items lost or damaged.",
+          "url": "https://www.tdi.texas.gov/pubs/consumer/cb025.html",
+          "edition": "www.tdi.texas.gov primary text, accessed 2026-12-20",
+          "locator": "home After I file my claim, what can I expect?",
+          "quote": "The company may ask you for a signed, notarized proof of loss form. You’ll need to list your damaged or lost items."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0b269191408a6c4416e959549a6405791642980838b57675c2dd48487abafcf",
+        "reviewer": "independent-reader-77",
+        "reason": "TDI's home claims guidance calls for a signature, notarization and identification of the specific lost or damaged items when the insurer requests proof of loss. Both unnotarized lists fail the authentication requirement. Even a notarized inventory of all belongings alone fails to identify the losses from this burglary.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.tdi.texas.gov/pubs/consumer/cb025.html": "8fcf92ae28813f8163e204c4ec7b72c09ad4e622cd3f76a6d3bc55e942072070"
+      }
+    },
+    "TXLIMITED-MKT-014": {
+      "author": "gather-texas-sources",
+      "citations": [
+        {
+          "claim": "Falsely claiming that Texas mandates optional coverage to close a sale materially misstates a legal requirement.",
+          "url": "https://tcss.legis.texas.gov/resources/IN/htm/IN.541.htm",
+          "edition": "tcss.legis.texas.gov primary text, accessed 2026-12-20",
+          "locator": "TIC541 541.061(4)",
+          "quote": "making a material misstatement of law"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "804991c53dec6e6e3268937eddfe75c59f4b98ecca09881ceb416adf727156bc",
+        "reviewer": "independent-reader-77",
+        "reason": "The agent invents a legal duty to buy the policy to influence the sale. That is the material misstatement of law addressed by Texas Insurance Code 541.061(4). The statement makes no claim about benefits, the insurer's finances or criteria for the buyer's eligibility.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://tcss.legis.texas.gov/resources/IN/htm/IN.541.htm": "dd68d3eecc124854b526a7875b7ea6ca383aad782bfbcaf3e4d20be40aa6efde"
+      }
+    },
+    "TXLIMITED-PRD-001": {
+      "author": "gather-texas-sources",
+      "citations": [
+        {
+          "claim": "The highway vehicle designation includes a semitrailer and vehicle equipment. The merchandise it carries is cargo.",
+          "url": "https://tcss.legis.texas.gov/resources/IN/htm/IN.4051.htm",
+          "edition": "tcss.legis.texas.gov primary text, accessed 2026-12-20",
+          "locator": "Texas Insurance Code, section 4051.101(a)(4)(A)",
+          "quote": "the ownership, operation, maintenance, or use of a motor vehicle designed for use on the public highways, including a trailer or semitrailer, and the motor vehicle's accessories or equipment"
+        },
+        {
+          "claim": "The agent may write only the kind of insurance listed on the license.",
+          "url": "https://tcss.legis.texas.gov/resources/IN/htm/IN.4051.htm",
+          "edition": "tcss.legis.texas.gov primary text, accessed 2026-12-20",
+          "locator": "TIC4051 4051.102",
+          "quote": "A person who holds a limited property and casualty license may write only the kind of insurance designated on the license."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "74d4f0abe34e15ecc411b104406af91982f80fb56d614c1de0fd8e47243c5951",
+        "reviewer": "independent-reader-77",
+        "reason": "Section 4051.101(a)(4)(A) expressly includes highway trailers, semitrailers, accessories and equipment. Thus the semitrailer qualifies, eliminating merchandise alone and neither. Merchandise carried as cargo is outside that equipment category. Section 4051.102 limits the agent to the designated kind of insurance, excluding both risks together.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://tcss.legis.texas.gov/resources/IN/htm/IN.4051.htm": "885e6c57a3c9606684d78f7f0c7592cddf6cd3ebe6f654712a62169958bc1a03"
+      }
+    },
+    "TXLIMITED-REG-016": {
+      "author": "repair-txlimited",
+      "citations": [
+        {
+          "claim": "Texas permits a formal reprimand for a rule violation. The agent can remain licensed.",
+          "url": "https://tcss.legis.texas.gov/resources/IN/htm/IN.4005.htm",
+          "edition": "tcss.legis.texas.gov primary text, accessed 2026-12-20",
+          "locator": "TIC4005 4005.102(2)-(5)",
+          "quote": "for a violation of this code, another insurance law of this state, or a rule of the commissioner, the department may"
+        },
+        {
+          "claim": "Texas permits a formal reprimand for a rule violation. The agent can remain licensed.",
+          "url": "https://tcss.legis.texas.gov/resources/IN/htm/IN.4005.htm",
+          "edition": "tcss.legis.texas.gov primary text, accessed 2026-12-20",
+          "locator": "TIC4005 4005.102(2)-(5)",
+          "quote": "assess an administrative penalty; (5) reprimand a license holder"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "af7f986b999e93abebe141e6a35341cedb4ef25182174ac4a04ddbf8c9c429f1",
+        "reviewer": "independent-reader-77",
+        "reason": "Texas Insurance Code 4005.102 lists a reprimand for a rule violation as an independent remedy, so suspension need not accompany it. Neither a renewal extension nor a conversion to temporary status appears among these sanctions. The separate power to require product certification does not reclassify the license holder's lines of authority.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://tcss.legis.texas.gov/resources/IN/htm/IN.4005.htm": "6a920864c0a4c674f32930af3a1a293b497d72873878a557846cc79ebb345640"
+      }
+    },
+    "TXLIMITED-CON-034": {
+      "author": "gather-texas-sources",
+      "citations": [
+        {
+          "claim": "An increase in a charge for existing insurance during underwriting is an adverse action.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII.htm",
+          "edition": "United States Code, 2024 edition, Title 15, Chapter 41, Subchapter III, U.S. Government Publishing Office",
+          "locator": "15 USC 1681a(k)(1)(B)(i)",
+          "quote": "an increase in any charge for, or a reduction or other adverse or unfavorable change in the terms of coverage or amount of, any insurance, existing or applied for, in connection with the underwriting of insurance"
+        },
+        {
+          "claim": "The duty applies even when the report influences only part of the decision.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII.htm",
+          "edition": "United States Code, 2024 edition, Title 15, Chapter 41, Subchapter III, U.S. Government Publishing Office",
+          "locator": "15 USC 1681m(a), introductory clause",
+          "quote": "If any person takes any adverse action with respect to any consumer that is based in whole or in part on any information contained in a consumer report, the person shall"
+        },
+        {
+          "claim": "The insurer must notify the consumer of the adverse action.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII.htm",
+          "edition": "United States Code, 2024 edition, Title 15, Chapter 41, Subchapter III, U.S. Government Publishing Office",
+          "locator": "15 USC 1681m(a)(1)",
+          "quote": "(1) provide oral, written, or electronic notice of the adverse action to the consumer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "215c5da8533207e97e7f96ab32013c66953acb484b9cf5e9b61215f4a02e9fbe",
+        "reviewer": "independent-reader-77",
+        "reason": "The FCRA includes an underwriting increase in the price of existing insurance as adverse action. Section 1681m(a) requires notice even when a consumer report is only a partial basis for that increase. The policy is being renewed, no credit is being priced, and a routine annual privacy notice would not disclose this adverse action.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII.htm": "3b8e5128b0f60d0294f4aa95f4393ed812bbe3bedf5b0755c41fe498dfbf186d"
+      }
+    },
+    "TXLIMITED-CON-007": {
+      "author": "gather-texas-sources",
+      "citations": [
+        {
+          "claim": "The FCRA limits when a consumer reporting agency may provide a report.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII.htm",
+          "edition": "United States Code, 2024 edition, Title 15, Chapter 41, Subchapter III, U.S. Government Publishing Office",
+          "locator": "15 USC 1681b(a), introductory clause",
+          "quote": "Subject to subsection (c), any consumer reporting agency may furnish a consumer report under the following circumstances and no other:"
+        },
+        {
+          "claim": "Pricing insurance for that consumer is underwriting. Marketing an upgrade alone does not assess the risk or price the coverage.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII.htm",
+          "edition": "United States Code, 2024 edition, Title 15, Chapter 41, Subchapter III, U.S. Government Publishing Office",
+          "locator": "15 USC 1681b(a)(3)(C)",
+          "quote": "(C) intends to use the information in connection with the underwriting of insurance involving the consumer"
+        },
+        {
+          "claim": "An insurer uses underwriting to determine the price of the auto policy.",
+          "url": "https://www.tdi.texas.gov/pubs/consumer/cb020.html",
+          "edition": "Texas Department of Insurance, Auto insurance guide, accessed 2026-12-20",
+          "locator": "How do companies decide what to charge me?",
+          "quote": "Insurance companies use a process called underwriting to decide whether to sell you a policy and how much to charge you."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6bf448594b18f6307412b31f90ae4d50f0b60899b84402fd427579649d5196ac",
+        "reviewer": "independent-reader-77",
+        "reason": "Under 15 USC 1681b(a)(3)(C) the underwriting purpose must involve that consumer. TDI expressly includes setting the price of auto insurance, so Ava's request qualifies and the option excluding both applicants fails. Marketing an upgrade alone does not decide whether to offer coverage or what rate to charge. Eli's request therefore fails this purpose both alone and in combination with Ava's.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII.htm": "3b8e5128b0f60d0294f4aa95f4393ed812bbe3bedf5b0755c41fe498dfbf186d",
+        "https://www.tdi.texas.gov/pubs/consumer/cb020.html": "99dfcddc360c3c2a4273ee6f48d8f4b9e2b5d6594cbedb5ccf3122d971fedf17"
+      }
+    },
+    "TXLIMITED-REG-004": {
+      "author": "repair-txlimited",
+      "citations": [
+        {
+          "claim": "The commissioner can direct the authorization holder to make complete restitution to each Texas insured harmed by the violation.",
+          "url": "https://tcss.legis.texas.gov/resources/IN/htm/IN.82.htm",
+          "edition": "tcss.legis.texas.gov primary text, accessed 2026-12-20",
+          "locator": "TIC82 82.052(4), 82.053",
+          "quote": "The commissioner may direct the holder of an authorization to make complete restitution to each Texas resident, each Texas insured, and each entity operating in this state that is harmed by a violation of, or failure to comply with, this code or a rule of the commissioner."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "12f856d71b790dd84e977ece1f71bb72ac5d94d84a35bf6b01a60611a0eb51e6",
+        "reviewer": "independent-reader-77",
+        "reason": "Section 82.053(a) allows complete restitution for each Texas insured harmed by the violation. Equal division can undercompensate people with larger losses. Neither total premiums nor the last monthly payment sets the measure of each insured's actual loss.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://tcss.legis.texas.gov/resources/IN/htm/IN.82.htm": "a084a85b7a62182a61eb81d5a57516dca15d77054b29f858e7454e2ca6c99f05"
+      }
+    },
+    "TXLIMITED-LIC-017": {
+      "author": "repair-txlimited",
+      "citations": [
+        {
+          "claim": "An individual must be at least 18 and have passed within the past 12 months. The 21-year-old meets both conditions.",
+          "url": "https://tcss.legis.texas.gov/resources/IN/htm/IN.4001.htm",
+          "edition": "tcss.legis.texas.gov primary text, accessed 2026-12-20",
+          "locator": "TIC4001 4001.105(1)-(2)",
+          "quote": "is at least 18 years of age; (2) has passed the licensing examination required under this code within the past 12 months"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "253901e181273b9fc0d878df0952ad4ff9c00245c2be2901524b9228c155d6f5",
+        "reviewer": "independent-reader-77",
+        "reason": "Section 4001.105 requires age 18 or above and an exam pass within the past 12 months. Age 21 and a pass 11 months ago satisfy both. A pass six months ago cannot cure being 17. The 18-year-old and 25-year-old meet the age rule but their 13-month and 15-month results are too old.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://tcss.legis.texas.gov/resources/IN/htm/IN.4001.htm": "f5c9dc26e82a2600fc832797d4ce57474753db290d70c550d80b78ad1bf1f2d1"
+      }
+    }
+  }
+}

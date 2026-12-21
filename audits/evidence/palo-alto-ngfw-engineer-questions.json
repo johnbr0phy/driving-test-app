@@ -1,0 +1,118 @@
+{
+  "bank": "data/palo-alto-ngfw-engineer-questions.json",
+  "sources": "tools/next100/pangfweng/sources.md",
+  "items": {
+    "NGFW-GPT-003": {
+      "author": "repair-pangfweng",
+      "citations": [
+        {
+          "claim": "Auto discovery covers external gateways the app discovers automatically. Gateways configured as Manual have a separate option.",
+          "url": "https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/ngfw/ngfw-help-10-2.pdf",
+          "edition": "Palo Alto Networks, PAN-OS Web Interface Help 10.2, revised May 8, 2026",
+          "locator": "Page 921, GlobalProtect, Components that Require Dynamic Passwords, External gateways",
+          "quote": "External gateways - manual only Select this option to use dynamic passwords to connect to external gateways that are configured as Manual gateways. External gateways-auto discovery Select this option to use dynamic passwords to connect to any remaining external gateways that the app can automatically discover (gateways which are not configured as Manual)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a155b1cf232f14b377088735cf9da3f83bb6c533ae121608a8fe3701de2409ea",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "PAN-OS Web Interface Help 10.2, page 921, places discoverable external gateways without the Manual setting in auto discovery. Manual external gateways have their own dynamic password option. Portal and internal connections each have separate selections, so neither the all-gateways choice nor the portal and internal combination describes auto discovery.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/ngfw/ngfw-help-10-2.pdf": "87e3547c60bf53dc75da2fffa2b1cf82fa2235adf7beb8b24b7397a0a4a13e7c"
+      }
+    },
+    "NGFW-GPT-008": {
+      "author": "repair-pangfweng",
+      "citations": [
+        {
+          "claim": "No allows fallback to the physical adapter's DNS server when the gateway DNS server cannot resolve the initial query.",
+          "url": "https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/ngfw/ngfw-help-10-2.pdf",
+          "edition": "Palo Alto Networks, PAN-OS Web Interface Help 10.2, revised May 8, 2026",
+          "locator": "Page 943, GlobalProtect, Resolve All FQDNs Using DNS Servers Assigned by the Tunnel (Windows Only), No",
+          "quote": "Select No to allow Windows endpoints to send DNS queries to the DNS server set on the physical adapter if the initial query to the DNS server configured on the gateway is not resolved."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d1a1666fec43084e91db0ce2d2a5dd24a3f72222f2fbcaa6b8f093f3f45e928",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "On page 943 the Windows description of No permits querying DNS on the physical adapter when gateway DNS fails to resolve a name. The setting retains native Windows fallback. A tunnel-only retry restriction would prevent this, and neither a prior reconnection nor sending the request to the portal is the fallback described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/ngfw/ngfw-help-10-2.pdf": "87e3547c60bf53dc75da2fffa2b1cf82fa2235adf7beb8b24b7397a0a4a13e7c"
+      }
+    },
+    "NGFW-LOG-004": {
+      "author": "repair-pangfweng",
+      "citations": [
+        {
+          "claim": "Traffic must match a WildFire Analysis profile on the security rule. Session logging by itself does not satisfy that condition.",
+          "url": "https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/panorama/panorama-administration.pdf",
+          "edition": "Palo Alto Networks, Panorama Administration, revised April 10, 2026",
+          "locator": "Page 239, Manage Log Collection, Configure Log Forwarding to Panorama, step 4, items 3 and 4",
+          "quote": "WildFire logs—Traffic must match a WildFire Analysis profile assigned to the rule. 4. For Traffic logs, select Log At Session Start and/or Log At Session End."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "441a55886069a2e0a85b56884f683e6f798bfbe38fc79fd67a905af8be846f15",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "Panorama Administration step 4 on page 239 requires a match to the rule's WildFire Analysis profile for WildFire logs. This is the file analysis condition. File blocking, antivirus and URL filtering do not meet that specific match requirement. Logging at session start or end addresses Traffic logs separately.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/panorama/panorama-administration.pdf": "be159223d8ab78e45fe83e3542db51cae45e14e6617d5f735c73d5a3ff86c751"
+      }
+    },
+    "NGFW-GPT-011": {
+      "author": "repair-pangfweng",
+      "citations": [
+        {
+          "claim": "The IP Pools tab requires enabling the Retrieve Framed-IP-Address setting before configuring the Authentication Server IP Pool.",
+          "url": "https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/ngfw/ngfw-help-10-2.pdf",
+          "edition": "Palo Alto Networks, PAN-OS Web Interface Help 10.2, revised May 8, 2026",
+          "locator": "Page 966, GlobalProtect, IP Pools tab, Authentication Server IP Pool",
+          "quote": "You can enable and configure Authentication Server IP Pool only if you enable Retrieve Framed-IP-Address attribute from authentication server."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0651719a27ee9df46c2c8eac5e2dd995930441c0257dabf4daee0d6f82d4395",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "The IP Pools table on page 966 makes enabling Retrieve Framed-IP-Address from the authentication server a prerequisite for configuring the Authentication Server IP Pool. The question concerns enabling that setting, distinct from later assignment at tunnel establishment. A netmask attribute, a cookie acceptance setting and a local address pool each fail to enable retrieval of the specified address attribute.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/ngfw/ngfw-help-10-2.pdf": "87e3547c60bf53dc75da2fffa2b1cf82fa2235adf7beb8b24b7397a0a4a13e7c"
+      }
+    }
+  }
+}

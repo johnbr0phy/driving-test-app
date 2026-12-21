@@ -1,0 +1,97 @@
+{
+  "bank": "data/series57-questions.json",
+  "sources": "tools/next100/series57/sources.md",
+  "items": {
+    "SERIES57-NMS-005": {
+      "author": "repair-series57",
+      "citations": [
+        {
+          "claim": "Rule 611 lists an exception for a trade-through under the conditions that follow.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol5/pdf/CFR-2025-title17-vol5-sec242-611.pdf",
+          "edition": "Code of Federal Regulations, Title 17, vol. 5, April 1, 2025 edition",
+          "locator": "17 CFR 242.611(b)(1), p. 82",
+          "quote": "(b) Exceptions. (1) The transaction that constituted the trade-through was"
+        },
+        {
+          "claim": "At execution, the trading center displaying the protected quotation must have a systems or equipment failure, material delay or malfunction.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol5/pdf/CFR-2025-title17-vol5-sec242-611.pdf",
+          "edition": "Code of Federal Regulations, Title 17, vol. 5, April 1, 2025 edition",
+          "locator": "17 CFR 242.611(b)(1), continued on p. 83",
+          "quote": "effected when the trading center displaying the protected quotation that was traded through was experiencing a failure, material delay, or malfunction of its systems or equipment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8ec019fde2f6601c49ce3644c1b3fbffc2dac548b54a1ea1ea80e478f613eef3",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "The two portions of Rule 611(b)(1) across pages 82 and 83 put the qualifying failure, material delay or malfunction at the center displaying the traded-through quote at execution. A material delay there qualifies. Ordinary venue latency lacks the requisite severity, and neither routine latency nor material delay at the routing broker establishes a problem at that center.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol5/pdf/CFR-2025-title17-vol5-sec242-611.pdf": "9a920f27d5b34f0211afc7501b09d8b2b4b0e4bc6d0a2dfcaf047db8fe73b035"
+      }
+    },
+    "SERIES57-QUO-015": {
+      "author": "repair-series57",
+      "citations": [
+        {
+          "claim": "A firm can show that correcting a genuine prior error was unrelated to the block information. Trades prompted by that information lack that independence.",
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5270",
+          "edition": "www.finra.org primary text, accessed 2026-12-20",
+          "locator": "FINRA 5270.04(a)",
+          "quote": "Rule 5270 does not preclude transactions that the member can demonstrate are unrelated to the material, non-public market information received in connection with the customer order. These types of transactions may include: (1) transactions where the member has information barriers established to prevent internal disclosure of such information; (2) transactions in the same security related to a prior customer order in that security; (3) transactions to correct bona fide errors;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26468fcb09b717ad14365f94b4940a566c159d020dc7627ebd954da9b3709d0d",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "FINRA 5270.04(a)(3) specifically includes correction of a bona fide error among transactions the firm can demonstrate were independent of the imminent block information. Matching the purchase to a prior booking error documents such a purpose. The position limit and size approval concern exposure, while the best offer concerns price. None explains an independent reason to buy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5270": "80a610bfbf8d94372829579066d7ad105444af3e6eed343bad643f77b5ed42ee"
+      }
+    },
+    "SERIES57-REC-012": {
+      "author": "repair-series57",
+      "citations": [
+        {
+          "claim": "The daily thresholds are at least 2 million shares or $20 million in fair market value. Exactly 2 million shares qualifies by volume.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol4/pdf/CFR-2025-title17-vol4-sec240-13h-1.pdf",
+          "edition": "Code of Federal Regulations, Title 17, vol. 4, April 1, 2025 edition",
+          "locator": "17 CFR 240.13h-1(a)(7)(i), p. 228",
+          "quote": "(7) The term identifying activity level means: aggregate transactions in NMS securities that are equal to or greater than: (i) During a calendar day, either two million shares or shares with a fair market value of $20 million;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "41acdef8efbcb141c721df21bad2a4730e70fdc201ae2ba0b4451b060fc290dc",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "Rule 13h-1(a)(7)(i) uses inclusive daily thresholds of two million NMS shares or $20 million in fair market value. Two million shares at $19 million meets only the share threshold. The 1.9 million at $21 million meets only the dollar threshold, 2.4 million at $20 million meets both, and 1.8 million at $17 million meets neither. These are direct comparisons of stated totals.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol4/pdf/CFR-2025-title17-vol4-sec240-13h-1.pdf": "5b5dc320a8d4f38876aa8cde01c1a036276839431c5de210f710fe04269992c4"
+      }
+    }
+  }
+}

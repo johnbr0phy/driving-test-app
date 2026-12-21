@@ -28,7 +28,7 @@ The practice goal uses 70 divided by the scale maximum of 100, or 70 percent. Th
 - TIC1201. Texas Legislature, Texas Insurance Code Chapter 1201. Accident And Health Insurance. https://tcss.legis.texas.gov/resources/IN/htm/IN.1201.htm (fetched 2026-12-16). 1201.003, 1201.051.
 - TIC1104. Texas Legislature, Texas Insurance Code Chapter 1104. Life Insurance And Annuity Contracts Issued To Certain Persons. https://tcss.legis.texas.gov/resources/IN/htm/IN.1104.htm (fetched 2026-12-16). 1104.001-.004.
 - TIC1101. Texas Legislature, Texas Insurance Code Chapter 1101. Life Insurance. https://tcss.legis.texas.gov/resources/IN/htm/IN.1101.htm (fetched 2026-12-16). 1101.002-.003, 1101.002, 1101.007.
-- FCRALaw. Federal Trade Commission, Fair Credit Reporting Act, statutory compilation. https://www.ftc.gov/system/files/ftc_gov/pdf/fcra-may2023-508.pdf (fetched 2026-12-16). 604(a)(3)(C), 604(g)(1)(A), 604(g)(4), 615(a).
+- FCRALaw. U.S. Government Publishing Office, Fair Credit Reporting Act, 15 USC Chapter 41, Subchapter III, 2024 edition. https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII.htm (fetched 2026-12-20). 1681a(k)(1)(B)(i), 1681b(a)(3)(C), 1681b(g)(1)(A), 1681b(g)(4), 1681m(a)(1).
 
 General vocabulary follows the regulators' glossary. The Texas consumer guides illustrate policy-specific coverage. Federal credit-report rules address insurance underwriting and adverse actions. Consent refers to medical information beyond specially treated medical contact data. Texas legal-reserve life contracts and individual accident and health provisions illustrate state contract rules. No generic contract taxonomy or unsupported common-law exception is assumed.
 
@@ -95,3 +95,5 @@ Apply ordinary Texas prompt payment periods only to covered first-party claims o
 - TIC961. Texas Legislature, Texas Insurance Code Chapter 961. Nonprofit Legal Services Corporations. https://tcss.legis.texas.gov/resources/IN/htm/IN.961.htm (fetched 2026-12-16). 961.001(2), (5), 961.253, 961.254, 961.301.
 
 Limited authority follows the exact designation. The calendar-year thresholds exempt the writer from Section 4051.101 only. Section 911.251 separately governs farm mutual crop agents, who cannot be appointed under the exclusive growing crop route. Job protection applies to the enumerated transport occupations. Use the specified county mutual industrial fire writer. Chapter 1153 credit examples assume a regular debtor-funded short consumer installment plan, excluding transactions over ten years, qualifying commercial real estate first liens and isolated non-plan sales. Chapter 961 facts address nonprofit legal services contracts only.
+
+Primary passages for the revised questions were checked on 2026-12-20.

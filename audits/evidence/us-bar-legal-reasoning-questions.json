@@ -1,0 +1,1219 @@
+{
+  "bank": "data/us-bar-legal-reasoning-questions.json",
+  "sources": "tools/next100/nextgenube/sources.md",
+  "items": {
+    "NEXTGENUBE-BUS-011": {
+      "author": "gather-us-authorities",
+      "citations": [
+        {
+          "claim": "Without a separate effective time, board action occurs when the corporation receives consents signed by every director.",
+          "url": "https://www.legis.iowa.gov/docs/code/490.pdf",
+          "edition": "www.legis.iowa.gov primary text, accessed 2026-12-20",
+          "locator": "Iowa Code 490.821(2)",
+          "quote": "Action taken under this section is the act of the board of directors when one or more consents signed by all the directors are delivered to the corporation. The consent may specify the time at which the action taken is to be effective."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ea99cb37f2a1ec5e353b75464a2f53c4d4e8e9fdb2781994a1578b507dc2c275",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Section 490.821 requires all directors' signed consents to reach the corporation. The last delivery on Monday completes the action absent another specified time. Saturday's assent and Sunday's signature precede delivery, and entering minutes on Tuesday adds no condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.legis.iowa.gov/docs/code/490.pdf": "006573b5ffc2b15f5685c3c40a321098f51e3b034ad21642b67c9db1c7d713ab"
+      }
+    },
+    "NEXTGENUBE-BUS-024": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "The child may collect the transferred distributions. The transfer alone does not confer management authority.",
+          "url": "https://www.legis.iowa.gov/docs/code/489.pdf",
+          "edition": "www.legis.iowa.gov primary text, accessed 2026-12-20",
+          "locator": "Iowa Code 489.502(1)-(2), (5)",
+          "quote": "it does not entitle the transferee to do any of the following: (1) Participate in the management or conduct of the limited liability company’s activities and affairs."
+        },
+        {
+          "claim": "The child may collect the transferred distributions. The transfer alone does not confer management authority.",
+          "url": "https://www.legis.iowa.gov/docs/code/489.pdf",
+          "edition": "www.legis.iowa.gov primary text, accessed 2026-12-20",
+          "locator": "Iowa Code 489.502(1)-(2), (5)",
+          "quote": "A transferee has the right to receive, in accordance with the transfer, distributions to which the transferor would otherwise be entitled."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b78cf4fefe21d69b82ff84375473639247d6550525a7b51e008e505efd23c82",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Under section 489.502 the notified LLC must recognize the transferred distribution rights. Admission as a member is unnecessary to collect them. A gift of this interest alone carries no management rights, defeating both answers that include management and the one withholding all rights.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.legis.iowa.gov/docs/code/489.pdf": "2b6f35cde3b6aeee11d692dcdb4b47c54c4d939ab8cb64fd3036204e792409ef"
+      }
+    },
+    "NEXTGENUBE-CON-016": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "Just compensation uses the property's market value when the government takes it. The filing and payment dates do not control that valuation.",
+          "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep292/usrep292246/usrep292246.pdf",
+          "edition": "tile.loc.gov primary text, accessed 2026-12-20",
+          "locator": "Olson v. United States, 292 US 246, 255",
+          "quote": "market value of the property at the time of the taking"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0aeba049f061b5cafea891ad59d388f8ca9a34f0314b3836817f8fbb964db6de",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "The Olson opinion itself at page 255 ties market value to the taking. The stated taking occurs in June. Filing in March, trial in September and later payment in October are different procedural or payment events and do not reset the valuation date.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://tile.loc.gov/storage-services/service/ll/usrep/usrep292/usrep292246/usrep292246.pdf": "4670355fe91f66a8c0b216ce5df480bc73fb37339473aaace86b8d87e55302f6"
+      }
+    },
+    "NEXTGENUBE-CRM-021": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "The judge tests whether a reasonable juror could believe evidence negating an element. Personal doubts do not defeat the right to an instruction.",
+          "url": "https://delcode.delaware.gov/title11/c003/index.html",
+          "edition": "delcode.delaware.gov primary text, accessed 2026-12-20",
+          "locator": "11 Del C 302(b)",
+          "quote": "if the court finds that a reasonable juror might believe that evidence, the defendant is entitled to a jury instruction that the jury must consider whether the evidence raises a reasonable doubt as to the defendant’s guilt."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7d666b88b90de8125c95d99b593fef8cc19ac14d960292f1368bb4deeff671b5",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Section 302(b) asks whether a reasonable juror might believe the evidence negating intent. That condition is met despite the judge's doubts, so jurors must consider reasonable doubt. Corroboration, defense proof of missing intent and a majority standard of innocence are not prerequisites.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://delcode.delaware.gov/title11/c003/index.html": "22a5c9a6b1c330e095d20a76816fc7a4aabbe0b66dda41b01e9595bfa2416683"
+      }
+    },
+    "NEXTGENUBE-MIX-001": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "Lark owes the duty to account for the gain to the company. Taking an LLC opportunity falls within that duty of loyalty.",
+          "url": "https://www.legis.iowa.gov/docs/code/489.pdf",
+          "edition": "www.legis.iowa.gov primary text, accessed 2026-12-20",
+          "locator": "Iowa Code 489.409(1)-(2)(a)(3), (6)",
+          "quote": "To account to the limited liability company and to hold as trustee for it any property, profit, or benefit derived by the member regarding any of the following:"
+        },
+        {
+          "claim": "Lark owes the duty to account for the gain to the company. Taking an LLC opportunity falls within that duty of loyalty.",
+          "url": "https://www.legis.iowa.gov/docs/code/489.pdf",
+          "edition": "www.legis.iowa.gov primary text, accessed 2026-12-20",
+          "locator": "Iowa Code 489.409(1)-(2)(a)(3), (6)",
+          "quote": "From the appropriation of a limited liability company opportunity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c97f556eb91302f4d655053b29bd0ba8a528d3259503e4e3e8dcf4f433a1e20",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "Iowa Code 489.409(2)(a)(3) directs a member of a member-managed LLC to account to the company for profit from taking its opportunity. Mason LLC is the named beneficiary of that accounting. The general loyalty duty does not redirect the gain to the largest investor, every member separately or the person who identified the opportunity. No informed authorization or ratification is described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.legis.iowa.gov/docs/code/489.pdf": "2b6f35cde3b6aeee11d692dcdb4b47c54c4d939ab8cb64fd3036204e792409ef"
+      }
+    },
+    "NEXTGENUBE-MIX-007": {
+      "author": "gather-us-authorities",
+      "citations": [
+        {
+          "claim": "A modification of a sales contract needs no new consideration. The agreed June 7 deadline therefore controls.",
+          "url": "https://delcode.delaware.gov/title6/c002/sc02/index.html",
+          "edition": "delcode.delaware.gov primary text, accessed 2026-12-20",
+          "locator": "6 Del C 2-209(1)",
+          "quote": "An agreement modifying a contract within this Article needs no consideration to be binding."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "97673491cfad09daa5cba264708032335660ea4c1d2d23bf7e848f38b9780063",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "Under Delaware's UCC 2-209(1), the signed good-faith modification of a sale does not require new consideration. Both parties therefore have the agreed June 7 deadline. The buyer need not pay extra, the original June 2 term does not survive, and shipment is not a condition for the amendment to operate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://delcode.delaware.gov/title6/c002/sc02/index.html": "f9adba8362e212bf4acdfe649a67ca650bff4cb4418984cecceb093b278785df"
+      }
+    },
+    "NEXTGENUBE-RPT-024": {
+      "author": "gather-ca-statutes",
+      "citations": [
+        {
+          "claim": "Assigning a mortgage-secured debt carries the security with it, even when the document mentions only the debt.",
+          "url": "https://california.public.law/codes/civil_code_section_2936",
+          "edition": "California Civil Code, California.Public.Law reprint checked against California Legislative Information on 2026-12-21",
+          "locator": "Civil Code section 2936",
+          "quote": "The assignment of a debt secured by mortgage carries with it the security."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "428f1d33eaa30897a1c3d60eb70e7908f61657f43c441d7b75b5b9fff9cf1512",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "California Civil Code 2936 carries mortgage security with assignment of the secured debt. The debt has been assigned and the security follows, even without a separate reference to the mortgage. This excludes isolating either interest, requiring a second assignment or holding both transfers ineffective until the mortgage is named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://california.public.law/codes/civil_code_section_2936": "f91a05224cc70fa42ebf489d2a49eb32cd702b138bcc76c4317c74dc59c3b6a8"
+      }
+    },
+    "NEXTGENUBE-TOR-017": {
+      "author": "gather-california-opinions",
+      "citations": [
+        {
+          "claim": "The buyer first proves causation. The defendant then bears the burden of proving the design benefits outweigh the risks.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 1204, Sources and Authority, p. 750, Kim v. Toyota Motor Corp., 6 Cal.5th 21, 30",
+          "quote": "The risk-benefit test requires the plaintiff to first ‘demonstrate[] that the product’s design proximately caused his injury.’ If the plaintiff makes this initial showing, the defendant must then ‘establish, in light of the relevant factors, that, on balance, the benefits of the challenged design outweigh the risk of danger inherent in such design.’"
+        },
+        {
+          "claim": "The manufacturer must justify the design itself under the risk-benefit test. Proof of reasonable care does not answer the design question.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 1204, p. 749, strict liability for design defect, elements 1-3 and shifting burden of proof",
+          "quote": "1. That [name of defendant] [manufactured/distributed/sold] the [product]; 2. That [name of plaintiff] was harmed; and 3. That the [product]’s design was a substantial factor in causing harm to [name of plaintiff]. If [name of plaintiff] has proved these three facts, then your decision on this claim must be for [name of plaintiff] unless [name of defendant] proves that the benefits of the [product]’s design outweigh the risks of the design."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2059261be87124faa9c5a4f9ab70c234d3cae152e5647728516553f7c8299951",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "CACI 1204 and Kim put the design balance on the defendant manufacturer after the buyer shows the design proximately caused injury. The manufacturer must prove the benefits outweigh the dangers. Requiring the buyer to prove the opposite reverses that allocation. Neither reasonable care by the manufacturer nor proof of its negligence resolves the strict liability design inquiry.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
+      }
+    },
+    "NEXTGENUBE-BUS-004": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "A routine purchase binds the partnership when the supplier neither knew of the lack of authority nor received notice before contracting.",
+          "url": "https://www.legis.iowa.gov/docs/code/486A.pdf",
+          "edition": "www.legis.iowa.gov primary text, accessed 2026-12-20",
+          "locator": "Iowa Code 486A.301(1)",
+          "quote": "An act of a partner, including the execution of an instrument in the partnership name, for apparently carrying on in the ordinary course the partnership business or business of the kind carried on by the partnership binds the partnership, unless the partner had no authority to act for the partnership in the particular matter and the person with whom the partner was dealing knew or had received a notification that the partner lacked authority."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4631849685f152cf9a102d8e3b724c5ad17c78209693640327c49c28c58b1bf0",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Under Iowa Code 486A.301(1) the routine order is ordinary partnership business. The mill learned of the private limit afterward, so the exception for known or notified limits fails. The partnership is the principal without ratification, regardless of which partners signed or approved the limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.legis.iowa.gov/docs/code/486A.pdf": "60a0295cffdfb47b88b427db88db63eb43984cbadf8a54a179ba3e857982bfb7"
+      }
+    },
+    "NEXTGENUBE-BUS-012": {
+      "author": "gather-us-authorities",
+      "citations": [
+        {
+          "claim": "Ordinary decisions belong to a majority of managers, each with an equal vote. Two managers can select Elm.",
+          "url": "https://www.legis.iowa.gov/docs/code/489.pdf",
+          "edition": "www.legis.iowa.gov primary text, accessed 2026-12-20",
+          "locator": "Iowa Code 489.407(3)(a)-(b)",
+          "quote": "In a manager-managed limited liability company, all of the following rules apply: a. Except as expressly provided in this chapter, any matter relating to the activities and affairs of the limited liability company is decided exclusively by the manager, or, if there is more than one manager, by a majority of the managers. b. Each manager has equal rights in the management and conduct of the activities and affairs of the limited liability company."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7ea4c10fa1b35a3b6c2d62422c272e286c60e6255992003dbdada5e7443555ff",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Section 489.407(3) allocates ordinary supply purchases to the managers by equal vote. The two choosing Elm constitute a majority of three. This is outside the extraordinary matters reserved for members, so their preference for Oak, a joint vote and manager unanimity have no role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.legis.iowa.gov/docs/code/489.pdf": "2b6f35cde3b6aeee11d692dcdb4b47c54c4d939ab8cb64fd3036204e792409ef"
+      }
+    },
+    "NEXTGENUBE-BUS-022": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "Filing starts corporate existence unless the articles specify a delayed effective date. The May 8 provision controls.",
+          "url": "https://www.legis.iowa.gov/docs/code/490.pdf",
+          "edition": "www.legis.iowa.gov primary text, accessed 2026-12-20",
+          "locator": "Iowa Code 490.203(1)",
+          "quote": "Unless a delayed effective date is specified, the corporate existence begins when the articles of incorporation are filed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "93879c50b7aa0f086bdb13cde94953ffc3402157cae206e5dea6742df33e6c7e",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Iowa Code 490.203(1) makes filing the default but expressly preserves a delayed effective date. May 8 is within the permitted delay under section 490.123. Neither signing on May 1 nor issuing shares on May 9 creates the corporation, and the delay displaces May 3.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.legis.iowa.gov/docs/code/490.pdf": "006573b5ffc2b15f5685c3c40a321098f51e3b034ad21642b67c9db1c7d713ab"
+      }
+    },
+    "NEXTGENUBE-CON-005": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "Unsubstantiated neighborhood fears cannot justify treating the group home differently from comparable housing.",
+          "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep473/usrep473432/usrep473432.pdf",
+          "edition": "tile.loc.gov primary text, accessed 2026-12-20",
+          "locator": "City of Cleburne, 473 US 432, 446-50",
+          "quote": "mere negative attitudes, or fear, unsubstantiated by factors which are properly cognizable in a zoning proceeding, are not permissible bases for treating a home for the mentally retarded differently from apartment houses, multiple dwellings, and the like."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "11ef924f52995e13b89eec6ea56e6af31950c39fb6c89cdfdc1f2b5c2d359979",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Cleburne finds unsupported neighborhood fears incapable of supplying a rational zoning distinction from comparable housing. Neither local opposition itself nor a hearing supplies the missing justification. The Court applied rational basis analysis without a categorical strict scrutiny rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://tile.loc.gov/storage-services/service/ll/usrep/usrep473/usrep473432/usrep473432.pdf": "c38135ca3da2544e1cf511e1775f5ec4eb5b2ba537907eb0380cdff78286d505"
+      }
+    },
+    "NEXTGENUBE-CON-009": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "Under McCulloch, a state cannot burden the execution of valid federal laws through taxation. That limit follows from federal supremacy.",
+          "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep017/usrep017316/usrep017316.pdf",
+          "edition": "tile.loc.gov primary text, accessed 2026-12-20",
+          "locator": "McCulloch, 17 US 316, 436-37",
+          "quote": "States have no power, by taxation or otherwise, to retard, impede,, burden, or in any manner control, the operations of the constitutional laws enacted by Congress to carry into execution the powers vested in the general government."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "295ab45b80494d6addd46f88146a96431cc590f4d80f2cfb6a69feb1ebdb4b5f",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "McCulloch expressly grounds protection of lawful federal operations from direct state taxation in constitutional supremacy. This is a tax on the agency's work without federal consent. Interstate commerce, immunity of a state from suit and unequal treatment are not the grounds for that protection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://tile.loc.gov/storage-services/service/ll/usrep/usrep017/usrep017316/usrep017316.pdf": "b0496fefea52c7d4b8999f10b2ef99d05be9a64f61f7938bd18c69dabb5fcd70"
+      }
+    },
+    "NEXTGENUBE-CRM-010": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "Delaware grades each participant according to individual culpability and responsibility for aggravating facts. Only Lee bears responsibility for the injury.",
+          "url": "https://delcode.delaware.gov/title11/c002/index.html",
+          "edition": "delcode.delaware.gov primary text, accessed 2026-12-20",
+          "locator": "11 Del C 274",
+          "quote": "each person is guilty of an offense of such degree as is compatible with that person’s own culpable mental state and with that person’s own accountability for an aggravating fact or circumstance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0154648fb55910408e170b960bf417b8f360e530adf9886bff4fdbf7d5954ce8",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Under Delaware section 274 each participant's own accountability for the aggravating injury determines the degree alongside mental state. Shared intent does not transfer the injury to the other accomplice. Only Lee bears it, excluding a common grade for both or enhancement of the other alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://delcode.delaware.gov/title11/c002/index.html": "a068132179ab677f09c64c5fd45b9d8dd5b0b2948b81d0d5da0da68ff6a69f2e"
+      }
+    },
+    "NEXTGENUBE-CTR-011": {
+      "author": "gather-california-opinions",
+      "citations": [
+        {
+          "claim": "The employer must show substantial similarity before refusing a job can reduce lost wages.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 3963, Sources and Authority, p. 1005, Parker v. Twentieth Century-Fox Film Corp., 3 Cal.3d 176, 181-182",
+          "quote": "the employer must show that the other employment was comparable, or substantially similar, to that of which the employee has been deprived; the employee’s rejection of or failure to seek other available employment of a different or inferior kind may not be resorted to in order to mitigate damages."
+        },
+        {
+          "claim": "Pay is one factor. Cooking and bookkeeping differ in duties and skills.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 3963, p. 1004, factors (a) through (e)",
+          "quote": "In deciding whether the employment was substantially similar, you should consider, among other factors, whether: (a) The nature of the work was different from [name of plaintiff]’s employment with [name of defendant]; (b) The new position was substantially inferior to [name of plaintiff]’s former position; (c) The salary, benefits, and hours of the job were similar to [name of plaintiff]’s former job; (d) The new position required similar skills, background, and experience; (e) The job responsibilities were similar;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "119aa4a3c2c851482799c4f2f8b7b95c377b5eeb2d927f20e4483548e31e03f8",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "CACI 3963 and Parker require substantial similarity before projected earnings from a refused job can reduce lost wages. The work, responsibilities and skills of bookkeeping differ from cooking even at equal pay. Refusal therefore supplies neither full nor partial mitigation, and different work need not also pay less to be excluded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
+      }
+    },
+    "NEXTGENUBE-RPT-023": {
+      "author": "gather-ca-statutes",
+      "citations": [
+        {
+          "claim": "Possession cannot ripen into title against a California public entity. The county's continued ownership controls regardless of duration.",
+          "url": "https://california.public.law/codes/civil_code_section_1007",
+          "edition": "California Civil Code, California.Public.Law reprint checked against California Legislative Information on 2026-12-21",
+          "locator": "Civil Code section 1007",
+          "quote": "no possession by any person, firm or corporation no matter how long continued of any land, water, water right, easement, or other property whatsoever dedicated to a public use by a public utility, or dedicated to or owned by the state or any public entity, shall ever ripen into any title, interest or right against the owner thereof."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7928b5bf7eaf7ea39218a65d7c841d65e50e32f58691cc8c9759d4a7b85d7c10",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "The public ownership exception in California Civil Code 1007 bars prescriptive title against a county regardless of the length of possession. Meeting a private statutory period cannot overcome it. Disuse does not end county ownership, and the statute supplies no exception for the portion a farmer cultivates.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://california.public.law/codes/civil_code_section_1007": "a212fba3ba534c97941ee078e665e29286f17eda2992dfb3c4084fbb1267760a"
+      }
+    },
+    "NEXTGENUBE-TOR-021": {
+      "author": "gather-california-opinions",
+      "citations": [
+        {
+          "claim": "A visitor can exceed permission even after a lawful entry.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 2000, p. 1250, trespass, element 3",
+          "quote": "3. That [name of plaintiff] did not give permission for the entry [or that [name of defendant] exceeded [name of plaintiff]’s permission];"
+        },
+        {
+          "claim": "The owner can limit permission to a particular purpose. Seizing tools exceeds permission to inspect a pump, even in the same room.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 2000, Sources and Authority, p. 1253, Cassinos v. Union Oil Co., 14 Cal.App.4th 1770, 1780",
+          "quote": "Where one has permission to use land for a particular purpose and proceeds to abuse the privilege, or commits any act hostile to the interests of the lessor, he becomes a trespasser."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dbf05847c9ce7472b52b3108f490edb6b8e94e89ef24da41eb2de363cec6fb65",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "CACI 2000 element 3 allows a finding of excess permission. Cassinos and Civic Western recognize that permission can be restricted by purpose. The initial entry and the room were authorized for pump inspection, but neither permits staying to seize tools. Crossing that existing limit can support trespass without separate revocation by the owner.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
+      }
+    },
+    "NEXTGENUBE-CIV-014": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "The recipient must live at the dwelling and have suitable age and discretion. Kinship alone is insufficient.",
+          "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+          "edition": "www.uscourts.gov primary text, accessed 2026-12-20",
+          "locator": "FRCP 4(e)(1)-(2)",
+          "quote": "leaving a copy of each at the individual’s dwelling or usual place of abode with someone of suitable age and discretion who resides there;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c90730b1d6c8b13d4e964c43a5df6c8ae236bd3684cb8ebf58419e77142b8843",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Rule 4(e)(2)(B) requires a recipient of suitable age and discretion who resides at the home. The competent adult housemate qualifies without kinship. A visiting parent, a neighbor collecting mail and a landlord making repairs are there temporarily.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf": "bd8705fc038d87e4fe222a7ea2e4324222c9430e2373fce56826bd2dfa2f8baf"
+      }
+    },
+    "NEXTGENUBE-CIV-022": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "Rule 26 excludes a witness used solely for impeachment. Lee also supplies evidence supporting the delivery claim.",
+          "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+          "edition": "www.uscourts.gov primary text, accessed 2026-12-20",
+          "locator": "FRCP 26(a)(1)(A)(i)-(ii)",
+          "quote": "each individual likely to have discoverable information—along with the subjects of that information—that the disclosing party may use to support its claims or defenses, unless the use would be solely for impeachment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bf5413b85ef579f8ff78ab41d9e7645b4921d257507d51c3ea874569eddb3d2a",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Rule 26(a)(1)(A)(i) exempts a person used solely for impeachment. Lee also proves delivery, so omitting Lee fails the disclosure rule. Jo has only the exempt purpose, making identification of Jo alone or both as mandatory incorrect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf": "bd8705fc038d87e4fe222a7ea2e4324222c9430e2373fce56826bd2dfa2f8baf"
+      }
+    },
+    "NEXTGENUBE-CIV-020": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "The period runs from sending the waiver request. Waiving service itself leaves personal jurisdiction objections intact.",
+          "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+          "edition": "www.uscourts.gov primary text, accessed 2026-12-20",
+          "locator": "FRCP 4(d)(3), (5) and 12(a)(1)(A)(ii)",
+          "quote": "timely returns a waiver need not serve an answer to the complaint until 60 days after the request was sent"
+        },
+        {
+          "claim": "The period runs from sending the waiver request. Waiving service itself leaves personal jurisdiction objections intact.",
+          "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+          "edition": "www.uscourts.gov primary text, accessed 2026-12-20",
+          "locator": "FRCP 4(d)(3), (5) and 12(a)(1)(A)(ii)",
+          "quote": "Waiving service of a summons does not waive any objection to personal jurisdiction or to venue."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e4f4933ac7db9c3036773173dd83d6873c6b2f0c62589c8c2f8b1bfc676523c5",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Rules 4(d)(3) and 12(a)(1)(A)(ii) allow 60 days from sending the domestic waiver request. Receipt and filing do not start that period, and 21 days is the ordinary service rule. Rule 4(d)(5) preserves the jurisdiction objection, ruling out either forfeiture answer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf": "bd8705fc038d87e4fe222a7ea2e4324222c9430e2373fce56826bd2dfa2f8baf"
+      }
+    },
+    "NEXTGENUBE-CON-018": {
+      "author": "gather-us-authorities",
+      "citations": [
+        {
+          "claim": "A ban on arguments against fee increases singles out one opinion on the permitted subject. That is viewpoint discrimination.",
+          "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep515/usrep515819/usrep515819.pdf",
+          "edition": "tile.loc.gov primary text, accessed 2026-12-20",
+          "locator": "Rosenberger, 515 US 819, 829, opinion of the Court",
+          "quote": "Viewpoint discrimination is thus an egregious form of content discrimination. The government must abstain from regulating speech when the specific motivating ideology or the opinion or perspective of the speaker is the rationale for the restriction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cfc26b49335fae980604271fc6255562b64a54b515c59aef5057e0c46fc54aec",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Rosenberger distinguishes restricting a topic from excluding a perspective within an allowed topic. Opposing a fee increase is a view on tuition. Excluding parking addresses subject matter, five minutes addresses duration and student enrollment addresses eligibility, none of which selects a tuition viewpoint.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://tile.loc.gov/storage-services/service/ll/usrep/usrep515/usrep515819/usrep515819.pdf": "7ea2429985fddbb7a8c896f9b6d3c4f6919ee79c131a4e90ccb4bba3c78523b1"
+      }
+    },
+    "NEXTGENUBE-CRM-003": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "A factual mistake is a defense when it negates the required state of mind. Belief in renewal contradicts knowledge that approval was missing.",
+          "url": "https://delcode.delaware.gov/title11/c004/index.html",
+          "edition": "delcode.delaware.gov primary text, accessed 2026-12-20",
+          "locator": "11 Del C 441(1)",
+          "quote": "The ignorance or mistake negatives the state of mind for the commission of the offense"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6f5d40ae83adc878eadde4f85209653891ff415e130c7e66943990072699daf6",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Delaware section 441(1) makes a factual mistake relevant when it negates the required mental state. Jo's belief in renewal defeats knowledge of missing approval. Lee knows of expiration and mistakes only enforcement prospects. Both, neither and Lee alone therefore fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://delcode.delaware.gov/title11/c004/index.html": "1909107226843cc2b202acaa7b66c05731be601e1d1eda6fae8f9ac04bcad56e"
+      }
+    },
+    "NEXTGENUBE-CTR-016": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "Pending adequate assurance, commercially reasonable suspension applies only to performance for which the seller has yet to receive the agreed return. The rugs are prepaid.",
+          "url": "https://delcode.delaware.gov/title6/c002/sc06/index.html",
+          "edition": "delcode.delaware.gov primary text, accessed 2026-12-20",
+          "locator": "UCC 2-609(1)-(2), 6 Del C 2-609",
+          "quote": "other may in writing demand adequate assurance of due performance and until he or she receives such assurance may if commercially reasonable suspend any performance for which he or she has not already received the agreed return."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d7444721f5f5fb871b2541fc11ed91da794115e8dbae8189d2988261ebce678a",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "The justified written demand invokes UCC 2-609. Pending assurance, commercially reasonable suspension extends only to performance still awaiting the agreed return. Payment for rugs excludes suspension of rugs alone or of both shipments. Payment for lamps remains due on credit, making their suspension available and excluding the view that no shipment may be suspended.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://delcode.delaware.gov/title6/c002/sc06/index.html": "458d996e7a632370406d34fd637e46d14a9d6861ef8b2fca2bad7dc72bdf3289"
+      }
+    },
+    "NEXTGENUBE-TOR-022": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "A maker who anticipates danger to others using the product without new tests owes them care even without a direct contract.",
+          "url": "https://www.nycourts.gov/reporter/archives/macpherson_buick.htm",
+          "edition": "www.nycourts.gov primary text, accessed 2026-12-20",
+          "locator": "MacPherson, 217 NY 382, 389-91",
+          "quote": "If the nature of a thing is such that it is reasonably certain to place life and limb in peril when negligently made, it is then a thing of danger."
+        },
+        {
+          "claim": "A maker who anticipates danger to others using the product without new tests owes them care even without a direct contract.",
+          "url": "https://www.nycourts.gov/reporter/archives/macpherson_buick.htm",
+          "edition": "www.nycourts.gov primary text, accessed 2026-12-20",
+          "locator": "MacPherson, 217 NY 382, 389-91",
+          "quote": "If to the element of danger there is added knowledge that the thing will be used by persons other than the purchaser, and used without new tests, then, irrespective of contract, the manufacturer of this thing of danger is under a duty to make it carefully."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3b94ea7076c24cce76b1c48b629737d73968fffd3d828b2f672cf07c1632fac9",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "MacPherson extends a finished product maker's duty of care to expected users beyond the purchaser when negligent manufacture creates probable danger and use without further testing is anticipated. That includes the buyers and their children here. Limiting the duty to purchasers or named contracting parties ignores foreseeable users, and requiring dealer inspection inverts the stated no-new-tests premise.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nycourts.gov/reporter/archives/macpherson_buick.htm": "87739c7386e62b87a39c599e717b16cc91bf18265d2d7a690c8e8cd7b8c438e1"
+      }
+    },
+    "NEXTGENUBE-CRM-006": {
+      "author": "gather-us-authorities",
+      "citations": [
+        {
+          "claim": "The official can reasonably expect privacy in records in his custody even when colleagues share his office. Exclusive occupancy is unnecessary.",
+          "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep392/usrep392364/usrep392364.pdf",
+          "edition": "tile.loc.gov primary text, accessed 2026-12-20",
+          "locator": "Mancusi v. DeForte, 392 US 364, 369, opinion of the Court",
+          "quote": "In such a \"private\" office, DeForte would have been entitled to expect that he would not be disturbed except by personal or business invitees, and that records would not be taken except with his permission or that of his union superiors. It seems to us that the situation was not fundamentally changed because DeForte shared an office with other union officers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f274dd456954a48d557e85adc68233d206fe8231be04dc5609f41b89c9ae8f39",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Mancusi at page 369 recognizes the official's expectation concerning records in personal custody and explains that sharing the office with other officials does not fundamentally change it. Both may assert privacy, so neither office arrangement alone excludes the other and denying both is incorrect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://tile.loc.gov/storage-services/service/ll/usrep/usrep392/usrep392364/usrep392364.pdf": "eacb10acfb545224c8b942ba92b8846ec1ffd5506a28c4d7f793eecdc60bef45"
+      }
+    },
+    "NEXTGENUBE-CTR-001": {
+      "author": "gather-ca-statutes",
+      "citations": [
+        {
+          "claim": "The offer permits mail as the method for communicating acceptance.",
+          "url": "https://california.public.law/codes/civil_code_section_1582",
+          "edition": "California Civil Code, California.Public.Law reprint checked against California Legislative Information on 2026-12-21",
+          "locator": "Civil Code section 1582",
+          "quote": "If a proposal prescribes any conditions concerning the communication of its acceptance, the proposer is not bound unless they are conformed to; but in other cases any reasonable and usual mode may be adopted."
+        },
+        {
+          "claim": "Properly mailing acceptance puts it into transmission by an authorized method. California ordinarily treats that step as communication.",
+          "url": "https://california.public.law/codes/civil_code_section_1583",
+          "edition": "California Civil Code, California.Public.Law reprint checked against California Legislative Information on 2026-12-21",
+          "locator": "Civil Code section 1583",
+          "quote": "Consent is deemed to be fully communicated between the parties as soon as the party accepting a proposal has put his acceptance in the course of transmission to the proposer, in conformity to the last section."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0a82d33332a743e4142d364e176f227fa449b6dc026f2abc0db4f8b0af4b0748",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "California Civil Code 1582 and 1583 treat acceptance as communicated when placed into authorized transmission. Mail was permitted, making Thursday's dispatch the operative event. Wednesday's signature was only preparation. Monday's delivery and Tuesday's reading would each postpone communication beyond the statutory point.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://california.public.law/codes/civil_code_section_1582": "f1ec14f54a406849d869ff2b9a32d6042fde5ed45f354886b2e27ad519073b0a",
+        "https://california.public.law/codes/civil_code_section_1583": "37491ec7774baa89678023e0b221c14f1d57c7e8abb27e1a132a90d14d464138"
+      }
+    },
+    "NEXTGENUBE-EVD-003": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "Rule 608 allows truthful-character evidence after an attack on the witness's character for truthfulness. Mistakes of memory or perception alone do not meet that test.",
+          "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+          "edition": "www.uscourts.gov primary text, accessed 2026-12-20",
+          "locator": "FRE 608(a)",
+          "quote": "evidence of truthful character is admissible only after the witness’s character for truthfulness has been attacked."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "06b56b064410ec44668573d6d96c3b7e644e274b2466494c3bb861cfb4ea6372",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Under Rule 608(a) truthful reputation evidence responds to an attack on character for truthfulness. Repeated lies to clients attack honesty. Money and friendship suggest bias, and inaccurate recollection suggests faulty memory. Those three do not themselves allege a dishonest character.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf": "f6876184ae53b0e268cd5688e5bd7dba768ce15b12f5cfbb7ba6db0650de4ad1"
+      }
+    },
+    "NEXTGENUBE-EVD-022": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "A nonexpert must know the handwriting independently of the current litigation. Familiarity from ordinary payroll work qualifies.",
+          "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+          "edition": "www.uscourts.gov primary text, accessed 2026-12-20",
+          "locator": "FRE 901(a), (b)(2)",
+          "quote": "A nonexpert’s opinion that handwriting is genuine, based on a familiarity with it that was not acquired for the current litigation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "741bfd40381bce687f99e9d8d64b455ca89781acbba9465ae99e6033f7a6f86e",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Rule 901(b)(2) permits a nonexpert handwriting opinion based on familiarity gained independently of this litigation. Lee's routine work predates the dispute, whereas Jo studied signatures for trial. That excludes every choice including Jo and also the one excluding Lee.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf": "f6876184ae53b0e268cd5688e5bd7dba768ce15b12f5cfbb7ba6db0650de4ad1"
+      }
+    },
+    "NEXTGENUBE-TOR-008": {
+      "author": "gather-california-opinions",
+      "citations": [
+        {
+          "claim": "Res ipsa loquitur shifts the burden of producing evidence.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 417, Sources and Authority, p. 261, Brown v. Poway Unified School Dist., 4 Cal.4th 820, 825-826",
+          "quote": "In California, the doctrine of res ipsa loquitur is defined by statute as ‘a presumption affecting the burden of producing evidence.’"
+        },
+        {
+          "claim": "The defendant can rebut the presumption by producing contrary evidence.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 417, Sources and Authority, p. 261, Brown v. Poway Unified School Dist., 4 Cal.4th 820, 825-826",
+          "quote": "A presumption affecting the burden of producing evidence ‘require[s] the trier of fact to assume the existence of the presumed fact’ unless the defendant introduces evidence to the contrary."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6204c405779376bbfae1e888274bbbb4bca827ba6e2e7788839b3fe62060733d",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "Under Brown as quoted in CACI 417, the stipulated res ipsa showing shifts the burden of producing evidence contrary to presumed negligent causation. The warehouse can meet that burden without persuading by a preponderance that it used due care. Neither conclusive disproof of damages nor identifying a different wrongdoer is required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
+      }
+    },
+    "NEXTGENUBE-TOR-013": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "A visible hazard must persist long enough for employees to discover and correct it. The earlier video establishes that opportunity.",
+          "url": "https://www.nycourts.gov/reporter/archives/gordon_amrican_museum.htm",
+          "edition": "www.nycourts.gov primary text, accessed 2026-12-20",
+          "locator": "Gordon, 67 NY 2d 836, 837-38",
+          "quote": "To constitute constructive notice, a defect must be visible and apparent and it must exist for a sufficient length of time prior to the accident to permit defendant's employees to discover and remedy it"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4aa6b15a418749c1bd7620d3dcda0fe354fed8e57620069cf5ea33a9f184bccd",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "Gordon requires a visible, apparent hazard persisting long enough for discovery and correction. Three hours of video of this spill supplies the strongest evidence of that opportunity. Seconds before the fall give little opportunity, another spill elsewhere does not show notice of this one, and a cleanup photograph does not establish how long the spill existed before the fall.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nycourts.gov/reporter/archives/gordon_amrican_museum.htm": "3cccef32e7edd4f5add88caa171836d338803ceae9ec19f3305a8b25382453ed"
+      }
+    },
+    "NEXTGENUBE-TOR-015": {
+      "author": "gather-us-authorities",
+      "citations": [
+        {
+          "claim": "A tenant can establish the required interest through a lease. The student need not own the studio outright.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "courts.ca.gov primary text, accessed 2026-12-20",
+          "locator": "CACI No. 2000, p. 1250, trespass, element 1",
+          "quote": "That [name of plaintiff] [owned/leased/occupied/controlled] the property;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a330a39537405bc9d0bb85deb8559c6d171100599d253340bea7b46a14db3661",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "CACI 2000 element 1 expressly recognizes a current lease as an interest in the premises sufficient to support a trespass claim. A future option to buy and a deposit toward a later rental do not establish present possession. Ownership of equipment concerns personal property inside the studio rather than possession of the studio itself.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
+      }
+    },
+    "NEXTGENUBE-TOR-019": {
+      "author": "gather-california-opinions",
+      "citations": [
+        {
+          "claim": "A bystander must be present and recognize the harm to the victim as the event occurs.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 1621, Sources and Authority, p. 996, Thing v. La Chusa, 48 Cal.3d 644, 647",
+          "quote": "is present at the scene of the injury-producing event at the time it occurs and is then aware that it is causing injury to the victim"
+        },
+        {
+          "claim": "A parent qualifies as a close relative.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 1621, Sources and Authority, p. 997, Thing v. La Chusa, 48 Cal.3d 644, 668, footnote 10",
+          "quote": "Absent exceptional circumstances, recovery should be limited to relatives residing in the same household, or parents, siblings, children, and grandparents of the victim."
+        },
+        {
+          "claim": "A bystander need not suffer a separate physical injury.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 1621, Directions for Use, p. 994, emotional distress without physical injury",
+          "quote": "It simply allows certain persons to recover damages for emotional distress only on a negligence cause of action even though they were not otherwise injured or harmed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "328d944e0690dd500638f3d30ddcccfd3cd58d9c891a42c2abe4a61a8b3b8b48",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "CACI 1621 and Thing require contemporaneous awareness of injury to the relative. Witnessing the crash shows presence and being a parent supplies the relationship. Learning of injury hours afterward fails the awareness element. The instructions allow a bystander to claim serious emotional distress without a separate physical injury to the bystander.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
+      }
+    },
+    "NEXTGENUBE-CTR-004": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "When the contract requires delivery at a particular destination, risk passes on proper tender there so the buyer can take delivery.",
+          "url": "https://delcode.delaware.gov/title6/c002/sc05/index.html",
+          "edition": "delcode.delaware.gov primary text, accessed 2026-12-20",
+          "locator": "UCC 2-509(1), 6 Del C 2-509(1)",
+          "quote": "if it does require him or her to deliver them at a particular destination and the goods are there duly tendered while in the possession of the carrier, the risk of loss passes to the buyer when the goods are there duly so tendered as to enable the buyer to take delivery."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1eaf5861d862fa5230fa9b815b966c8da8ac7466f091ca586d5a433d21afc521",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "Under 6 Del. C. 2-509(1)(b) conforming goods shipped under a destination contract remain at the seller's risk until properly tendered at the destination so the buyer can take them. First-carrier delivery is the shipment rule in (1)(a). Dispatching papers is not destination tender, and completion of inspection is not required for the risk to pass.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://delcode.delaware.gov/title6/c002/sc05/index.html": "c2779f597456976d65aeace01a2b28204297da57f59227c1d085ebefa43431c3"
+      }
+    },
+    "NEXTGENUBE-CTR-005": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "A court may order specific performance for unique goods. The artist's original work has no interchangeable substitute.",
+          "url": "https://delcode.delaware.gov/title6/c002/sc07/index.html",
+          "edition": "delcode.delaware.gov primary text, accessed 2026-12-20",
+          "locator": "UCC 2-716(1), 6 Del C 2-716",
+          "quote": "Specific performance may be decreed where the goods are unique or in other proper circumstances."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "04ab9497514f04bfc55384aaf066ac7c5b75b1d4234daeaad82e6d21fc3b55c7",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "Section 2-716(1) permits specific performance for unique goods, which allows the court to direct delivery of this original portrait. Its discretionary language excludes a mandatory delivery order, its express availability excludes a damages-only limitation, and the subsection imposes no unsuccessful resale prerequisite.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://delcode.delaware.gov/title6/c002/sc07/index.html": "63cd55126d0039827c039dc112f495c1efb124905949f84e07ff3a34fde0356e"
+      }
+    },
+    "NEXTGENUBE-EVD-010": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "In a federal civil case, the state supplying the rule of decision for a claim also supplies the privilege law for that claim.",
+          "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+          "edition": "www.uscourts.gov primary text, accessed 2026-12-20",
+          "locator": "FRE 501",
+          "quote": "state law governs privilege regarding a claim or defense for which state law supplies the rule of decision."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cd8c2c900d088273d4a49e255aa2d3385fbb6c1ac8872f201d0a7a0a5f7b3b7e",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "The civil proviso of Rule 501 follows the law supplying the rule of decision on each claim or defense. State law supplies both here, so either single-issue answer omits a covered issue and applying it to neither ignores the proviso.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf": "f6876184ae53b0e268cd5688e5bd7dba768ce15b12f5cfbb7ba6db0650de4ad1"
+      }
+    },
+    "NEXTGENUBE-EVD-015": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "Lay opinion must rest on the witness's perception and require no specialized knowledge. An observed change in speed fits those limits.",
+          "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+          "edition": "www.uscourts.gov primary text, accessed 2026-12-20",
+          "locator": "FRE 701(a)-(c)",
+          "quote": "rationally based on the witness’s perception; (b) helpful to clearly understanding the witness’s testimony or to determining a fact in issue; and (c) not based on scientific, technical, or other specialized knowledge within the scope of Rule 702."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ae871629a23fb04cab9d62a0f14ce755ef8ba77e083c544aef2f98f955fbab0d",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Rule 701 permits a helpful firsthand observation of the van slowing. Deriving speed from skid marks uses technical reconstruction beyond lay observation, excluding the calculation alone and both conclusions. Excluding both would also discard the ordinary observation. The question supplies the speed and asks only about admissibility.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf": "f6876184ae53b0e268cd5688e5bd7dba768ce15b12f5cfbb7ba6db0650de4ad1"
+      }
+    },
+    "NEXTGENUBE-EVD-020": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "A criminal jury may reject a noticed fact. A civil jury must accept it as conclusive.",
+          "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+          "edition": "www.uscourts.gov primary text, accessed 2026-12-20",
+          "locator": "FRE 201(b), (f)",
+          "quote": "In a civil case, the court must instruct the jury to accept the noticed fact as conclusive. In a criminal case, the court must instruct the jury that it may or may not accept the noticed fact as conclusive."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "46a3b96ffd011806bfefcfd659673748c0b00c43b8a342c1cae1170df98ca0a4",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Rule 201(f) requires civil jurors to accept the noticed fact conclusively but gives criminal jurors a choice. Permission to reject is thus proper in a criminal trial alone. Both and civil alone contradict the civil instruction, and neither ignores the required criminal instruction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf": "f6876184ae53b0e268cd5688e5bd7dba768ce15b12f5cfbb7ba6db0650de4ad1"
+      }
+    },
+    "NEXTGENUBE-EVD-023": {
+      "author": "repair-nextgenube",
+      "citations": [
+        {
+          "claim": "The opponent may introduce any portion related to the testimony. Unrelated matter can be removed after the court reviews it.",
+          "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+          "edition": "www.uscourts.gov primary text, accessed 2026-12-20",
+          "locator": "FRE 612(a)(1), (b)",
+          "quote": "when a witness uses a writing to refresh memory: (1) while testifying"
+        },
+        {
+          "claim": "The opponent may introduce any portion related to the testimony. Unrelated matter can be removed after the court reviews it.",
+          "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+          "edition": "www.uscourts.gov primary text, accessed 2026-12-20",
+          "locator": "FRE 612(a)(1), (b)",
+          "quote": "to introduce in evidence any portion that relates to the witness’s testimony. If the producing party claims that the writing includes unrelated matter, the court must examine the writing in camera, delete any unrelated portion"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ac5da35ccfa80cbab712a15d27ae700148f4e46a86894088b359cfdfe5d02b4",
+        "reviewer": "independent-federal-iowa-delaware-reader",
+        "reason": "Rule 612(a)(1) and (b) allow the adverse party to introduce relevant portions of the log used during testimony. The court removes unrelated material after private review if challenged. Neither quotation aloud nor contradiction is required, and the rule does not authorize every unrelated entry.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf": "f6876184ae53b0e268cd5688e5bd7dba768ce15b12f5cfbb7ba6db0650de4ad1"
+      }
+    },
+    "NEXTGENUBE-RPT-021": {
+      "author": "gather-ca-statutes",
+      "citations": [
+        {
+          "claim": "Delivery is necessary for a grant to take effect.",
+          "url": "https://california.public.law/codes/civil_code_section_1054",
+          "edition": "California Civil Code, California.Public.Law reprint checked against California Legislative Information on 2026-12-21",
+          "locator": "Civil Code section 1054",
+          "quote": "A grant takes effect, so as to vest the interest intended to be transferred, only upon its delivery by the grantor."
+        },
+        {
+          "claim": "A conditional escrow grant takes effect on delivery by the depositary. Payment on June 12 precedes delivery and does not by itself make the grant effective.",
+          "url": "https://california.public.law/codes/civil_code_section_1057",
+          "edition": "California Civil Code, California.Public.Law reprint checked against California Legislative Information on 2026-12-21",
+          "locator": "Civil Code section 1057",
+          "quote": "A grant may be deposited by the grantor with a third person, to be delivered on performance of a condition, and, on delivery by the depositary, it will take effect."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e51fb448d4f902209d1496f5720fbce25f87319369bdda51d23c46c85a54ef92",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "California Civil Code 1054 requires delivery and 1057 makes the escrow holder's delivery effective. That occurred on June 13. The June 10 signature and June 11 deposit with a third party were earlier steps, and the June 12 payment did not itself deliver the deed. The express delivery chronology defeats any presumption of delivery at execution.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://california.public.law/codes/civil_code_section_1054": "5c9e8b7569bdd014eee358ee286ec247c0d2265b083ce493d1c2f84b937b96ac",
+        "https://california.public.law/codes/civil_code_section_1057": "34240514b61f19cdd4d88d794f4bd77b252edb95b98e43f4996c03e5071cb131"
+      }
+    },
+    "NEXTGENUBE-RPT-022": {
+      "author": "gather-ca-statutes",
+      "citations": [
+        {
+          "claim": "The grant defines the scope of an express easement. Paving alone does not expand foot passage into driving rights.",
+          "url": "https://california.public.law/codes/civil_code_section_806",
+          "edition": "California Civil Code, California.Public.Law reprint checked against California Legislative Information on 2026-12-21",
+          "locator": "Civil Code section 806",
+          "quote": "The extent of a servitude is determined by the terms of the grant, or the nature of the enjoyment by which it was acquired."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f16989a70fc05a1cf4dd0314829a0a5fb2a34ef1a4adc1c4676ab6b47fb0e3dd",
+        "reviewer": "independent-bar-substantive-law-reader",
+        "reason": "California Civil Code 806 measures an express easement by the original grant. The alternative acquired-use standard concerns how rights arose through enjoyment. Later pavement, the convenience of driving and traffic on adjoining land do not amend a grant limited to passage on foot.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://california.public.law/codes/civil_code_section_806": "c2a2bcdc47aec8c41466bbd146f225eada7d4fe85497e97b7f9d85712fab57e5"
+      }
+    }
+  }
+}

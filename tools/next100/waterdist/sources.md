@@ -38,3 +38,9 @@ Tags below identify the source and printed page. "PDF" means one-based file page
 ## Coverage limits
 
 WPI links the AWWA distribution texts and Sacramento State's distribution manual. AWWA store pages led to sign-in, and the Sacramento State course page did not provide a readable manual. The field facts use the public regulator manuals and standards above. No claim that WPI endorses those supplemental texts. Exclude unsupported manufacturer-specific settings, exact AWWA C651 protocols, construction design standards, local sampling rules, custom exams and Canadian law.
+
+Primary passages for the revised questions were checked on 2026-12-20.
+
+- U.S. Government Publishing Office, 29 CFR 1910.146, 2025 edition. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-146.pdf (fetched 2026-12-20).
+
+- U.S. Government Publishing Office, 29 CFR 1910.147, 2025 edition. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf (fetched 2026-12-20).

@@ -121,3 +121,6 @@ A Series 99 candidate needs association with and sponsorship by a FINRA member o
 ## Scope limits
 
 The test covers each numbered topic but samples individual tasks. It omits fees, retake changes, indexed retirement limits, state escheat deadlines, firm-specific systems and changing ACATS processing schedules. The FINRA Notices index did not expose a full list in its static text. The exam page, qualification list and linked outline agree on the scored question count. Separate pages sought for DWAC, medallion guarantees and street-name holding supplied no usable text. Direct registration and certificate delivery are covered from DTCC and FINRA. No question assumes an unverified DWAC procedure, guarantee program detail or universal transfer timetable. The new intraday margin rules have a transition period, so the prior pattern day trader minimum is omitted.
+
+Primary passages for the revised questions were checked on 2026-12-20.
+- [17 CFR 240.17a-3(a)(17)(i)(A), SEC joint account records](https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol4/pdf/CFR-2025-title17-vol4-sec240-17a-3.pdf). GovInfo, April 1, 2025 edition. Checked 2026-12-20 against the eCFR through 2026-12-17.

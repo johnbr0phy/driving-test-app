@@ -704,14 +704,14 @@
     "state": "ALL",
     "questionId": "NGFW-GPT-003",
     "category": "pangfwGlobalProtect",
-    "question": "Under Components that Require Dynamic Passwords, which option covers external gateways that are not set as Manual?",
-    "optionA": "External gateways - manual only",
-    "optionB": "Internal gateways - all",
-    "optionC": "External gateways - auto discovery",
-    "optionD": "Portal",
+    "question": "A GlobalProtect portal requires dynamic passwords for External gateways - auto discovery. Which connections trigger that setting?",
+    "optionA": "External gateways with Manual enabled",
+    "optionB": "All internal and external gateways",
+    "optionC": "External gateways without Manual enabled",
+    "optionD": "Portal and internal gateways only",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "'External gateways - manual only' applies to external gateways set as Manual, and 'External gateways - auto discovery' to the remaining external gateways."
+    "explanation": "Auto discovery covers external gateways the app discovers automatically. Gateways configured as Manual have a separate option."
   },
   {
     "type": "PANGFW",
@@ -774,14 +774,14 @@
     "state": "ALL",
     "questionId": "NGFW-GPT-008",
     "category": "pangfwGlobalProtect",
-    "question": "Which Windows app setting, when No, lets the endpoint use the physical adapter's DNS server after the gateway's DNS server fails to resolve a query?",
-    "optionA": "Enforce GlobalProtect Connection for Network Access",
-    "optionB": "No direct access to local network",
-    "optionC": "Detect Proxy for Each Connection",
-    "optionD": "Resolve All FQDNs Using DNS Servers Assigned by the Tunnel",
+    "question": "GlobalProtect's Resolve All FQDNs Using DNS Servers Assigned by the Tunnel is set to No on Windows. What follows an unresolved gateway query?",
+    "optionA": "Windows must retry only the tunnel DNS",
+    "optionB": "Windows must reconnect the tunnel first",
+    "optionC": "Windows forwards the query to the portal",
+    "optionD": "Windows may try the physical adapter's DNS",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "On Windows, setting Resolve All FQDNs Using DNS Servers Assigned by the Tunnel to No lets the endpoint fall back to the physical adapter's DNS server when the gateway's DNS server does not resolve a query."
+    "explanation": "No allows fallback to the physical adapter's DNS server when the gateway DNS server cannot resolve the initial query."
   },
   {
     "type": "PANGFW",
@@ -816,14 +816,14 @@
     "state": "ALL",
     "questionId": "NGFW-GPT-011",
     "category": "pangfwGlobalProtect",
-    "question": "What must be enabled before a gateway's Authentication Server IP Pool can be configured?",
-    "optionA": "Authentication override cookie generation",
-    "optionB": "No direct access to local network",
-    "optionC": "Retrieve Framed-IP-Address attribute from authentication server",
-    "optionD": "Advanced Internal Host Detection",
+    "question": "Which setting must you enable to configure the Authentication Server IP Pool on a GlobalProtect gateway?",
+    "optionA": "Retrieve Framed-IP-Netmask",
+    "optionB": "Accept authentication cookies",
+    "optionC": "Retrieve Framed-IP-Address",
+    "optionD": "Use a local tunnel pool",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The gateway's Authentication Server IP Pool can be configured only when Retrieve Framed-IP-Address attribute from authentication server is enabled."
+    "explanation": "In the IP Pools tab, enable \"Retrieve Framed-IP-Address attribute from authentication server\" before configuring the pool."
   },
   {
     "type": "PANGFW",
@@ -1502,14 +1502,14 @@
     "state": "ALL",
     "questionId": "NGFW-LOG-004",
     "category": "pangfwLogging",
-    "question": "A rule allows file downloads, but no WildFire logs appear. What must the traffic match for those logs to be generated?",
-    "optionA": "Log Forwarding profile on the rule",
-    "optionB": "File Blocking profile set to alert",
-    "optionC": "Antivirus profile",
-    "optionD": "WildFire Analysis profile on the rule",
+    "question": "A security rule already logs sessions. What additional condition must traffic meet to produce WildFire logs?",
+    "optionA": "Match the rule's file blocking profile",
+    "optionB": "Match the rule's antivirus profile",
+    "optionC": "Match the rule's URL filtering profile",
+    "optionD": "Match the rule's file analysis profile",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "WildFire logs are generated only when traffic matches a WildFire Analysis profile assigned to the rule."
+    "explanation": "Traffic must match a WildFire Analysis profile assigned to the rule. Session logging alone does not meet that requirement."
   },
   {
     "type": "PANGFW",

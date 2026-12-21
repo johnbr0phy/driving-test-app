@@ -1,0 +1,125 @@
+{
+  "bank": "data/cacire-questions.json",
+  "sources": "tools/next100/cacire/sources.md",
+  "items": {
+    "CACIRE-ETH-010": {
+      "author": "repair-cacire",
+      "citations": [
+        {
+          "claim": "When a client is unrelated, the client must be a financial institution that lends to the public and the borrowing must be in the normal course of its business.",
+          "url": "https://www.osc.ca/sites/default/files/2022-11/csa_20221124_25-307_8-Appendix-C-Schedule-2ib-Investment-Dealer-Rules-Clean.pdf",
+          "edition": "Investment Dealer and Partially Consolidated Rules, CSA Notice of Approval 25-307, Appendix C, Schedule 2(i)(b), effective January 1, 2023",
+          "locator": "IDPC 3115(2)(iii)(a)(I), PDF p. 105",
+          "quote": "Borrowing money or receiving a guarantee in relation to borrowing money, securities or any other assets from a client, unless: (I) the client is a financial institution whose business includes lending money to the public and the borrowing is in the normal course of the institution’s business, or (II) the client is a Related Person as defined by the Income Tax Act (Canada) and the transaction is addressed in accordance with the Dealer Member’s policies and procedures,"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "982815690ac53e99b9c37efbb0874a578274b55295d475201fe5dffb5d44c739",
+        "reviewer": "reader-regulations-77",
+        "reason": "Rule 3115(2)(iii)(a)(I) on page 105 retains the same conditions in the August 2026 rulebook. The unrelated bank lends to the public and this is a routine loan, so excluding both lenders fails. The finance company lends only to affiliates and cannot qualify alone or together with the bank. Neither client falls within the separate related-person exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2022-11/csa_20221124_25-307_8-Appendix-C-Schedule-2ib-Investment-Dealer-Rules-Clean.pdf": "d979bf290eccc452e85c4d5941d662854db84d4411585787893be1733801f2df"
+      }
+    },
+    "CACIRE-SEC-030": {
+      "author": "repair-cacire",
+      "citations": [
+        {
+          "claim": "The fund resets exposure daily. Compounding those returns over a volatile period can produce a different multiple of the monthly index return.",
+          "url": "https://www.getsmarteraboutmoney.ca/learning-path/etfs/what-are-the-different-types-of-exchange-traded-funds-etfs/",
+          "edition": "www.getsmarteraboutmoney.ca primary text, accessed 2026-12-20",
+          "locator": "OSC Types, Leveraged ETFs",
+          "quote": "The objective of leveraged ETFs is to double or triple the daily return of an index. This means the ETF must rebalance — or “re-leverage” — its position every day"
+        },
+        {
+          "claim": "The fund resets exposure daily. Compounding those returns over a volatile period can produce a different multiple of the monthly index return.",
+          "url": "https://www.getsmarteraboutmoney.ca/learning-path/etfs/what-are-the-different-types-of-exchange-traded-funds-etfs/",
+          "edition": "www.getsmarteraboutmoney.ca primary text, accessed 2026-12-20",
+          "locator": "OSC Types, Leveraged ETFs",
+          "quote": "But because of the “daily reset” compoundingCompounding A way to grow your money faster. Instead of spending the money you make investing,…+ read full definition is affected, creating a drag on returns over the longer term."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "22ba6472dc1891bffa606ee9ae3bd81f3d459a7d489c33d993cb20037698f9ba",
+        "reviewer": "reader-regulations-77",
+        "reason": "The OSC explains that a daily leveraged ETF rebalances each day and its longer-period return depends on compounding along the price path. Volatility can therefore change the monthly multiple despite meeting each daily target. A month-end reset or fixed monthly borrowing would omit daily rebalancing, while adding returns ignores compounding.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.getsmarteraboutmoney.ca/learning-path/etfs/what-are-the-different-types-of-exchange-traded-funds-etfs/": "ffb0af1a7ff0220f840534332ea073ef241c906a4a335d0b5c324fc3b338e1eb"
+      }
+    },
+    "CACIRE-SEC-034": {
+      "author": "repair-cacire",
+      "citations": [
+        {
+          "claim": "The issuer determines who can redeem directly. Other holders may have to accept a market price below the reference value.",
+          "url": "https://www.getsmarteraboutmoney.ca/learning-path/crypto-assets/the-unsteady-truth-about-stablecoins/",
+          "edition": "www.getsmarteraboutmoney.ca primary text, accessed 2026-12-20",
+          "locator": "OSC Stablecoins, Redemption rights",
+          "quote": "However, these rights do not apply to everyone who has the VCRA. You should be aware that the redemption rights on VRCAs are left to the discretion of the issuer and are not always clearly disclosed. You may not be able to redeem a VRCA directly with the issuer and must sell your position through a crypto asset trading platform."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9846a00af2d5714ffa5c3a03347db4dbe3398f6f38b1bf06bc2930cd11b5566a",
+        "reviewer": "reader-regulations-77",
+        "reason": "The OSC describes a token pegged to a reference currency as a value-referenced crypto asset and places direct redemption rights at the issuer's discretion. The platform provides an alternative market for holders without those rights. Neither a custodian holding assets nor a bank settling payments grants the issuer's redemption right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.getsmarteraboutmoney.ca/learning-path/crypto-assets/the-unsteady-truth-about-stablecoins/": "88fc5e5b013f7e224c2fbe0dc0dfafec2bbfe351dc95826ebbe4c2f94e352b1a"
+      }
+    },
+    "CACIRE-ETH-009": {
+      "author": "repair-cacire",
+      "citations": [
+        {
+          "claim": "The exception covers compensation for services provided through an approved outside activity. Reconciling accounts falls within the bookkeeping approval.",
+          "url": "https://www.osc.ca/sites/default/files/2022-11/csa_20221124_25-307_8-Appendix-C-Schedule-2ib-Investment-Dealer-Rules-Clean.pdf",
+          "edition": "Investment Dealer and Partially Consolidated Rules, CSA Notice of Approval 25-307, Appendix C, Schedule 2(i)(b), effective January 1, 2023",
+          "locator": "IDPC 3115(2)(i)(a)(II), PDF p. 105",
+          "quote": "Compensation received from a client in exchange for services provided through an approved outside activity would not be considered to be consideration for the purpose of sub‐clause 3115(2)(i)(a)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2185d84d5fe251eef0243cf58cf5195ba62b9fad3aeee93ef9815cc1923547b7",
+        "reviewer": "reader-regulations-77",
+        "reason": "The approved outside activity exception in rule 3115(2)(i)(a)(II) remains in the August 2026 consolidation. Business account reconciliation is a service within the stated bookkeeping approval. The approval excludes tax preparation. Brokerage account bonuses and securities trade commissions both pay for brokerage work outside that approval.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2022-11/csa_20221124_25-307_8-Appendix-C-Schedule-2ib-Investment-Dealer-Rules-Clean.pdf": "d979bf290eccc452e85c4d5941d662854db84d4411585787893be1733801f2df"
+      }
+    }
+  }
+}

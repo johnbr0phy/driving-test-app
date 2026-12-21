@@ -134,3 +134,8 @@ The citations below identify the sources for each fact. PDF page counts start wi
 - **MEDATOPIC**. NIH NLM MedlinePlus, [Atopic dermatitis: MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/atopic-dermatitis/), updated 2017-10-01, checked 2026-12-16. Epidermal barrier function and FLG (F194).
 - **MEDHID**. NIH NLM MedlinePlus, [Hidradenitis suppurativa: MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/hidradenitis-suppurativa/), updated 2021-10-27, checked 2026-12-16. Recurrent painful lesions in skin folds (F190).
 - **MEDVIT**. NIH NLM MedlinePlus, [Vitiligo: MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/vitiligo/), updated 2022-02-24, checked 2026-12-16. Melanocyte loss and patchy depigmentation (F199).
+
+Primary passages for the revised questions were checked on 2026-12-20.
+- [38 CFR 17.32(c)(4), VA informed consent for novel or unorthodox treatment](https://www.govinfo.gov/content/pkg/CFR-2025-title38-vol1/pdf/CFR-2025-title38-vol1-sec17-32.pdf). GovInfo, July 1, 2025 edition. Checked 2026-12-20 against the eCFR through 2026-12-17.
+- American Thoracic Society, [What is Acute Respiratory Distress Syndrome?](https://www.thoracic.org/patients/patient-resources/resources/acute-respiratory-distress-syndrome.pdf), updated April 2020, checked 2026-12-21. Page 1, alveolar fluid and impaired oxygen transfer.
+- Matthay et al., [A New Global Definition of Acute Respiratory Distress Syndrome](https://pmc-oa-opendata.s3.amazonaws.com/PMC10870872.1/PMC10870872.1.txt), 2024, PMC10870872 version 1, checked 2026-12-21. Conceptual Model, pulmonary vascular and alveolar epithelial permeability.

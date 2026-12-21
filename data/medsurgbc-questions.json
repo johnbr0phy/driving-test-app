@@ -620,14 +620,14 @@
     "state": "ALL",
     "questionId": "MSBC-EXA-005",
     "category": "msbcAssessment",
-    "question": "A patient's admission orders match the prescription list. Which question checks for a medication missing from both lists?",
-    "optionA": "Which supplements do you take at home?",
-    "optionB": "Which prescriptions use automatic refills?",
-    "optionC": "Which pills come in blister packs?",
-    "optionD": "Which doses are hardest to remember?",
+    "question": "A patient takes a daily vitamin and an occasional nonprescription pain reliever. Which belong on the medication list alongside prescriptions?",
+    "optionA": "Both products",
+    "optionB": "The vitamin alone",
+    "optionC": "The pain reliever alone",
+    "optionD": "Neither product",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Herbal and other nonprescription products can be absent from prescription lists. Reconciliation includes what the patient actually takes."
+    "explanation": "A medication list should include vitamins and supplements as well as prescription and nonprescription medicines."
   },
   {
     "type": "MEDSURGBC",
@@ -1866,14 +1866,14 @@
     "state": "ALL",
     "questionId": "MSBC-CAR-014",
     "category": "msbcCare",
-    "question": "A patient can tolerate pain up to 3/10 to walk to the bathroom. Which entry captures this comfort-function goal?",
-    "optionA": "Pain at most 3/10 before the walk",
-    "optionB": "Pain at most 3/10 during the walk",
-    "optionC": "Pain at most 5/10 during the walk",
-    "optionD": "Pain at most 5/10 before the walk",
+    "question": "A surgical patient plans to walk to the nurses’ station. Which question best establishes a comfort-function goal?",
+    "optionA": "What was your highest pain score while walking yesterday?",
+    "optionB": "What level of pain would let you complete that walk?",
+    "optionC": "What is your pain score now with your legs supported?",
+    "optionD": "How much did your pain decrease after your last walk?",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The goal combines the acceptable pain limit with performance of the activity. A comfortable rating before walking cannot establish how the patient feels while walking."
+    "explanation": "A comfort-function goal connects tolerable pain with an activity the patient wants to perform. A past or resting score describes symptoms without setting that target."
   },
   {
     "type": "MEDSURGBC",
@@ -2398,14 +2398,14 @@
     "state": "ALL",
     "questionId": "MSBC-ROL-012",
     "category": "msbcPractice",
-    "question": "A capable inpatient verbally permits disclosure to a friend helping solely with home dressing changes. What does HIPAA allow the nurse to share?",
-    "optionA": "Instructions for monitoring blood pressure",
-    "optionB": "Results of a prior sleep study",
-    "optionC": "Details of scheduled hearing tests",
-    "optionD": "Instructions for cleaning the wound",
+    "question": "A patient verbally permits a friend to help with dressing changes. Under HIPAA, which wound care details may the nurse share on that basis?",
+    "optionA": "Billing details but no cleaning instructions",
+    "optionB": "Both cleaning instructions and billing details",
+    "optionC": "Neither cleaning instructions nor billing details",
+    "optionD": "Cleaning instructions but no billing details",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Informal permission can allow sharing information directly relevant to the friend's role. Assistance with dressings does not justify broader disclosure."
+    "explanation": "Informal permission covers information directly relevant to the friend's role. Cleaning instructions support dressing changes, while billing details concern payment."
   },
   {
     "type": "MEDSURGBC",
@@ -2790,13 +2790,13 @@
     "state": "ALL",
     "questionId": "MSBC-ROL-040",
     "category": "msbcPractice",
-    "question": "A nurse delegates repositioning for incisional discomfort and confirms completion. Under NCSBN and ANA guidance, which outcome measures that goal?",
-    "optionA": "Assistance needed to turn",
-    "optionB": "Skin color over the sacrum",
-    "optionC": "Range of motion at the hip",
-    "optionD": "Patient-reported pain intensity",
+    "question": "A nurse delegates repositioning for incisional pain. Which finding best evaluates relief in an alert, communicative patient?",
+    "optionA": "Aide's observation during the turn",
+    "optionB": "Patient's pain rating before the turn",
+    "optionC": "Number of completed position changes",
+    "optionD": "Patient's pain rating after repositioning",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The delegating nurse must evaluate the patient outcome after confirming completion. Comparing pain ratings before and after repositioning shows whether the intervention relieved discomfort."
+    "explanation": "The nurse remains responsible for evaluating the outcome. Comparing the patient's current pain rating with the goal assesses relief after the turn."
   }
 ]

@@ -1,10 +1,7 @@
 CAT = "nccercorePowerTools"; SEG = "PWR"
 O = " OSHA 3080 "
 Q = [
-("On a portable circular saw, what must the lower guard do when the saw is lifted from the work?",
- "Return by itself to cover the teeth", ["Stay drawn back until reset", "Lock open for the next cut", "Swing up above the upper guard"],
- "The lower guard draws back for the cut and must return by itself to cover the teeth when the saw is lifted from the work.",
- "F120" + O + "Guards"),
+("When should a portable circular saw's lower guard automatically cover the exposed teeth again?", 'As the saw leaves the work', ['As the blade stops turning', 'When the trigger is released', 'When the saw rests on its base'], 'The lower guard must return automatically when the tool is withdrawn from the material. Blade speed does not determine when coverage resumes.', 'F120 OSHA 3080 Guards'),
 ("In a ring test, what does a clear ring from an abrasive wheel mean?",
  "The wheel is sound", ["The wheel is well dressed", "The wheel is cracked", "The wheel is loose"],
  "A clear ring means the wheel is sound. A cracked or dead sound means it must not be used.",
@@ -21,10 +18,7 @@ Q = [
  "Shuts off the power", ["Locks the tool on", "Slows the tool to idle", "Reverses the motor"],
  "A constant-pressure switch shuts the power off as soon as the operator releases it.",
  "F122" + O + "Operating controls and switches"),
-("How tight is the spindle nut on an abrasive wheel?",
- "Just enough to hold the wheel", ["As tight as the wrench allows", "Finger tight, then backed off", "Until the flange bends slightly"],
- "The spindle nut is tightened only enough to hold the wheel without distorting the flange.",
- "F129" + O + "Portable abrasive wheel tools"),
+("Which observation marks the stopping point when tightening an abrasive wheel's spindle nut?", 'The flanges first hold the wheel firmly', ['The nut first contacts the outer flange', 'The spindle first resists rotation', 'The flange edge first begins to deflect'], 'Tighten just enough for the flanges to secure the wheel. Further tightening can crack the wheel.', 'F129 OSHA 3080 Portable abrasive wheel tools'),
 ("Per OSHA, an air hose over what diameter needs an excess flow valve at the air source?",
  "1/2 inch", ["1/4 inch", "3/4 inch", "1 inch"],
  "An air hose more than 1/2 inch in diameter needs a safety excess flow valve at the source of the air supply.",

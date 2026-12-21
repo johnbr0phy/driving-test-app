@@ -1,0 +1,161 @@
+{
+  "bank": "data/medsurgbc-questions.json",
+  "sources": "tools/next100/medsurgbc/sources.md",
+  "items": {
+    "MSBC-CAR-014": {
+      "author": "gather-msbc-sources",
+      "citations": [
+        {
+          "claim": "A comfort-function goal links the patient's tolerable pain level to a specific activity, such as walking.",
+          "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_%28OpenRN%29/11%3A_Comfort/11.03%3A_Pain_Assessment_Methods",
+          "edition": "med.libretexts.org primary text, accessed 2026-12-20",
+          "locator": "Open RN Nursing Fundamentals, 11.3 Comfort-Function Goals",
+          "quote": "Comfort-function goals encourage the patient to establish their level of comfort needed to achieve functional goals based on their current health status. For example, one patient may be comfortable ambulating after surgery and their pain level is 3 on a 0-to-10 pain intensity rating scale"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8436c02cdf15c1cdc8a458dae78ada07dfb1dd8d1d984a3354905ef72c5a210d",
+        "reviewer": "independent-medical-surgical-practice-reader",
+        "reason": "Open RN 11.3 uses postoperative walking to illustrate that the patient sets the pain level tolerable for a specific activity. Asking what would allow completion of this walk sets that target. Yesterday’s peak pain and the change after a previous walk describe past experience. A current resting score measures pain in another position. None establishes the patient’s goal for the planned walk.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_%28OpenRN%29/11%3A_Comfort/11.03%3A_Pain_Assessment_Methods": "ecee2585fff9e500412fda12356a2a808e258f75a315de059ba90ff232f2d6b1"
+      }
+    },
+    "MSBC-ROL-012": {
+      "author": "gather-msbc-sources",
+      "citations": [
+        {
+          "claim": "The nurse may obtain oral agreement for disclosures covered by this rule.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-510.pdf",
+          "edition": "45 CFR 164.510, October 1, 2025 annual edition, U.S. Government Publishing Office",
+          "locator": "164.510, opening paragraph",
+          "quote": "The covered entity may orally inform the individual of and obtain the individual’s oral agreement or objection to a use or disclosure permitted by this section."
+        },
+        {
+          "claim": "Only information directly relevant to the friend's role may be shared. Dressing care involves cleaning, while billing concerns payment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-510.pdf",
+          "edition": "45 CFR 164.510, October 1, 2025 annual edition, U.S. Government Publishing Office",
+          "locator": "164.510(b)(1)(i)",
+          "quote": "A covered entity may, in accordance with paragraphs (b)(2), (b)(3), or (b)(5) of this section, disclose to a family member, other relative, or a close personal friend of the individual, or any other person identified by the individual, the protected health information directly relevant to such person’s involvement with the individual’s health care or payment related to the individual’s health care."
+        },
+        {
+          "claim": "The agreement rule applies when the patient is available and has capacity to decide.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-510.pdf",
+          "edition": "45 CFR 164.510, October 1, 2025 annual edition, U.S. Government Publishing Office",
+          "locator": "164.510(b)(2), p. 703",
+          "quote": "If the individual is present for, or otherwise available prior to, a use or disclosure permitted by paragraph (b)(1) of this section and has the capacity to make health care decisions"
+        },
+        {
+          "claim": "The nurse can rely on the agreement the patient gave.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-510.pdf",
+          "edition": "45 CFR 164.510, October 1, 2025 annual edition, U.S. Government Publishing Office",
+          "locator": "164.510(b)(2)(i), p. 704",
+          "quote": "or disclose the protected health information if it: (i) Obtains the individual’s agreement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac1e594f49993c58391b0923f5fbc3c101ef0a2043bfd8721893c6cc7ede138d",
+        "reviewer": "independent-medical-surgical-practice-reader",
+        "reason": "45 CFR 164.510 permits oral agreement. Under (b)(1)(i) and (b)(2)(i), the patient’s stated permission to involve this friend in dressing changes permits sharing directly relevant cleaning instructions. Withholding both would overlook that permission. The patient gave the friend no payment role, so neither billing alone nor billing together with cleaning instructions is within its scope.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-510.pdf": "c6ccec040dab165bd8164f39b0c93b444bd68281058eaa460c6bd94d02ae43b5"
+      }
+    },
+    "MSBC-ROL-040": {
+      "author": "repair-medsurgbc",
+      "citations": [
+        {
+          "claim": "The nurse remains responsible for evaluating the outcome. Comparing the patient's current pain rating with the goal assesses relief after the turn.",
+          "url": "https://www.ncsbn.org/public-files/NGND-PosPaper_06.pdf",
+          "edition": "www.ncsbn.org primary text, accessed 2026-12-20",
+          "locator": "NCSBN and ANA, National Guidelines for Nursing Delegation, 2019, p. 3, final paragraph",
+          "quote": "The licensed nurse must be responsible for determining patient needs and when to delegate, ensure availability to delegate, evaluate outcomes of and maintain accountability for delegated responsibility."
+        },
+        {
+          "claim": "The nurse remains responsible for evaluating the outcome. Comparing the patient's current pain rating with the goal assesses relief after the turn.",
+          "url": "https://openstax.org/books/fundamentals-nursing/pages/30-4-pain-assessment",
+          "edition": "openstax.org primary text, accessed 2026-12-20",
+          "locator": "OpenStax Fundamentals of Nursing, 30.4 Pain Assessment",
+          "quote": "Pain is a subjective experience, which means it cannot always be observed externally."
+        },
+        {
+          "claim": "The nurse remains responsible for evaluating the outcome. Comparing the patient's current pain rating with the goal assesses relief after the turn.",
+          "url": "https://openstax.org/books/fundamentals-nursing/pages/30-4-pain-assessment",
+          "edition": "openstax.org primary text, accessed 2026-12-20",
+          "locator": "OpenStax Fundamentals of Nursing, 30.4 Pain Assessment",
+          "quote": "The comfort-function goal is an individualized patient goal identifying their acceptable pain tolerance while maintaining their daily functions. This goal provides the basis for the patient’s individualized pain treatment plan and is used to evaluate the effectiveness of interventions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5d311fdd77aac0e1282b1d03b504ef2c611d337e6b8d7436e0509061e6073059",
+        "reviewer": "independent-medical-surgical-practice-reader",
+        "reason": "The 2019 NCSBN and ANA guidelines retain outcome evaluation with the delegating nurse. OpenStax 30.4 describes subjective pain and the patient’s goal as a measure of effectiveness. The alert patient’s rating after the turn lets the nurse assess the result against that goal. The earlier score supplies only a baseline. The aide’s observation during movement may miss subjective pain, and counting turns measures completion alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ncsbn.org/public-files/NGND-PosPaper_06.pdf": "5c4a5ac3d97161310343215f569572d9611996584e8b759709e6c732c9c595e7",
+        "https://openstax.org/books/fundamentals-nursing/pages/30-4-pain-assessment": "1e4f175e30458310f82150bef95f91fcfbd05eedaff8f12b66bc2285c74f74e6"
+      }
+    },
+    "MSBC-EXA-005": {
+      "author": "gather-medication-history",
+      "citations": [
+        {
+          "claim": "The medication history includes a list of the medicines the patient currently takes.",
+          "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/2-6-current-and-past-medical-history/",
+          "edition": "Open RN, Nursing Skills, second edition, WisTech Open, 2023",
+          "locator": "2.6 Current and Past Medical History, medication reconciliation",
+          "quote": "Medication reconciliation is a comparison of a list of current medications with a previous list and is completed at every hospitalization and clinic visit."
+        },
+        {
+          "claim": "The current medication list includes prescriptions, over-the-counter medicines, vitamins and supplements. Both the vitamin and the occasional pain reliever belong on it.",
+          "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/2-6-current-and-past-medical-history/",
+          "edition": "Open RN, Nursing Skills, second edition, WisTech Open, 2023",
+          "locator": "Table 2.6, Sample Focused Questions for Current and Past Health History, Medications",
+          "quote": "What are your current medications, including prescriptions, over-the-counter medications, vitamins, and herbal supplements and why are you taking them (to establish the patient’s understanding of their medications)?"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4c0eb49c478dd1475965dd76ed87ad4532d8128ae776155dada2894970e4c6f4",
+        "reviewer": "independent-medical-surgical-practice-reader",
+        "reason": "Open RN Nursing Skills 2e section 2.6 reconciles current medications with the prior list. Table 2.6 includes prescriptions, over-the-counter drugs, vitamins and herbal supplements. The daily vitamin and occasional nonprescription analgesic are both current products. Recording only the vitamin omits the over-the-counter drug, recording only the analgesic omits the vitamin, and recording neither omits two named categories.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://wtcs.pressbooks.pub/nursingskills/chapter/2-6-current-and-past-medical-history/": "ce7c1d0f1ab91657eb3958dc3fcfbb29eaf083e1170101d3808c4d71d3ed6916"
+      }
+    }
+  }
+}

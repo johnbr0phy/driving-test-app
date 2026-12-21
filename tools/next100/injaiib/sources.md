@@ -146,3 +146,10 @@ The source codes in facts.py identify the documents below. References point to p
 The public 2026 IIBF booklet directs candidates to regulator publications alongside its separately sold courseware. The courseware was unavailable for this review. ICAI technical chapters supply accounting rules, statutory extracts and formulas. Use their principles with independent figures. The selections span all four papers without claiming full coverage of every module topic. Exclude personal tax slabs, changing policy rates, transient market figures and future capital rules. The RBI securities primer supports enduring features and calculations only.
 
 This review reflects information available on 16 December 2026, including RBI updates after June. IIBF uses the preceding 30 June for September to February papers and the preceding 31 December for March to August papers. Recheck subsequent notices, directions through 31 December 2026 and any replacement syllabus before claiming coverage of a 2027 sitting.
+
+Primary passages for the revised questions were checked on 2026-12-20.
+
+### Company ownership threshold
+
+- International Financial Services Centres Authority, AML, CFT and KYC Guidelines, 2022, updated August 3, 2026, page 5, section 1.3.3(a), read 2026-12-21. The company profit threshold in this definition matches paragraph 5(1)(iv)(a) of the RBI commercial bank KYC directions above (F049). Footnote 4 records the 2023 amendment.
+  https://ifsca.gov.in/CommonDirect/DownloadFile?id=29709e474fe6b066fc0cb19f7db21df2&fileName=Master_Guidelines_as_on_03_Aug_2026_20260804_0158.pdf

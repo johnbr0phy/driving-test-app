@@ -1,0 +1,230 @@
+{
+  "bank": "data/cslbb-questions.json",
+  "sources": "tools/next100/cslbb/sources.md",
+  "items": {
+    "CSLBB-FIN-012": {
+      "author": "repair-cslbb",
+      "citations": [
+        {
+          "claim": "ASTM F2170 uses a relative humidity probe in a drilled or cast hole at a specified depth.",
+          "url": "https://www.nrmca.org/wp-content/uploads/2021/01/28pr.pdf",
+          "edition": "www.nrmca.org primary text, accessed 2026-12-20",
+          "locator": "cip28 page 2, ASTM F2170",
+          "quote": "Relative Humidity Probe (ASTM F2170): This procedure involves measuring the relative humidity of concrete at a specific depth from the slab surface inside a drilled or cast hole."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "13b80666515a3061fb9e937603440071b9cd8e6ebbc4514570c176c2413252b4",
+        "reviewer": "independent-legreview2",
+        "reason": "NRMCA identifies F2170 as the in-hole humidity probe at depth. F1869, D4263 and F2420 do not identify that specified probe procedure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nrmca.org/wp-content/uploads/2021/01/28pr.pdf": "6eaa18e258415f34f0e0b248bb7fb6bcb07bf02ae313295cee6dfa2d3217b06b"
+      }
+    },
+    "CSLBB-PLN-025": {
+      "author": "repair-cslbb",
+      "citations": [
+        {
+          "claim": "The estimator prices materials and calculates labor and equipment costs from production rates. Overhead and profit follow.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/design/documents/cost-estimating-guidance-05-06-2024-a11y.pdf",
+          "edition": "dot.ca.gov primary text, accessed 2026-12-20",
+          "locator": "pricing page 10, overhead and profit",
+          "quote": "The cost of materials is determined using available price lists. Labor and equipment hours are determined based on production rates multiplied by the Preparation Guidelines for Project Capital Cost Estimates 5/6/2024 9 Preparation Guidelines for Project Capital Cost Estimates respective labor rates and equipment rental rates to determine the costs. Overhead costs and profit are then added to obtain the final estimate of cost."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "305204ec057255ab821de87be9328787a8f6cec5a674df45294608798768b80c",
+        "reviewer": "independent-legreview2",
+        "reason": "Caltrans prices materials, labor and equipment before adding overhead and profit. The overhead combinations omit labor or equipment, while the profit combination omits materials.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/design/documents/cost-estimating-guidance-05-06-2024-a11y.pdf": "58f579f39ca4c0b9f6c362fe1d3780686f59dea951aa73760db7f76a810a39d3"
+      }
+    },
+    "CSLBB-COR-016": {
+      "author": "repair-cslbb",
+      "citations": [
+        {
+          "claim": "The exception requires controlled power below 20 watts. A circuit at exactly 20 watts misses that cutoff.",
+          "url": "https://www.energy.ca.gov/sites/default/files/2026-07/CEC-400-2025-010-F.pdf",
+          "edition": "www.energy.ca.gov primary text, accessed 2026-12-20",
+          "locator": "energy 150.0(k)2F, exception 2",
+          "quote": "Exception 2 to Section 150.0(k)2F: Luminaires connected to a circuit with controlled lighting power less than 20 watts or controlled by an occupancy or vacancy sensor providing automatic-off functionality."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3625e2c27063d6242d99bbbabf0b94f19d742ef545a8efab11e2f0352765519e",
+        "reviewer": "independent-legreview2",
+        "reason": "California sets a strict cutoff below 20 watts. Including 20 incorrectly admits the boundary, and either 25-watt formulation also admits loads above the cutoff.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.energy.ca.gov/sites/default/files/2026-07/CEC-400-2025-010-F.pdf": "83c43852d3b72e89386fabdb7562b3dd077df90a7bec0b4c332fdae833f8afaa"
+      }
+    },
+    "CSLBB-COR-042": {
+      "author": "repair-cslbb",
+      "citations": [
+        {
+          "claim": "The prescriptive demonstration of U-factor compliance uses R-21 for 2x6 framing and R-15 for 2x4 framing at this spacing.",
+          "url": "https://www.energy.ca.gov/sites/default/files/2026-07/CEC-400-2025-010-F.pdf",
+          "edition": "www.energy.ca.gov primary text, accessed 2026-12-20",
+          "locator": "energy 150.0(c)6",
+          "quote": "In wood framed assemblies, compliance with U-factors may be demonstrated by installing wall insulation with an R-value of R-15 in 2x4 assemblies and R-21 in 2x6 assemblies, with 16 inches on center spacing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "07de6cf963986f83794d1c44db027727abaf1994a98d975b83920079b5366ccd",
+        "reviewer": "independent-legreview2",
+        "reason": "At the stated spacing the California demonstration specifies R-21 for 2x6 wood framing. R-15 belongs to 2x4 framing and neither R-19 nor R-23 is the specified rating.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.energy.ca.gov/sites/default/files/2026-07/CEC-400-2025-010-F.pdf": "83c43852d3b72e89386fabdb7562b3dd077df90a7bec0b4c332fdae833f8afaa"
+      }
+    },
+    "CSLBB-COR-043": {
+      "author": "repair-cslbb",
+      "citations": [
+        {
+          "claim": "A raised wood floor separating conditioned space from outside air can demonstrate compliance with insulation of R-19 or greater.",
+          "url": "https://www.energy.ca.gov/sites/default/files/2026-07/CEC-400-2025-010-F.pdf",
+          "edition": "www.energy.ca.gov primary text, accessed 2026-12-20",
+          "locator": "energy 150.0(d)",
+          "quote": "Raised floors separating conditioned space from unconditioned space or ambient air shall have an overall assembly U-factor not exceeding U-0.037. In a wood framed assembly, compliance with the U-factor may be demonstrated by installing insulation with an R-value of 19 or greater."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "36cbf27a172c362712844bb0e6bd57c0ae264f97da794d134bd362ba2b414ce0",
+        "reviewer": "independent-legreview2",
+        "reason": "The wood assembly option requires at least R-19 between conditioned space and outside air. R-15 falls short and R-21 and R-30 both exceed the minimum requested.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.energy.ca.gov/sites/default/files/2026-07/CEC-400-2025-010-F.pdf": "83c43852d3b72e89386fabdb7562b3dd077df90a7bec0b4c332fdae833f8afaa"
+      }
+    },
+    "CSLBB-SAF-014": {
+      "author": "repair-cslbb",
+      "citations": [
+        {
+          "claim": "The excavation must be less than 5 feet deep and the examination must reveal no indication of a potential cave-in.",
+          "url": "https://www.dir.ca.gov/title8/1541_1.html",
+          "edition": "www.dir.ca.gov primary text, accessed 2026-12-20",
+          "locator": "d1541a (a)(1)",
+          "quote": "Excavations are less than 5 feet in depth and examination of the ground by a competent person provides no indication of a potential cave-in."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1be51b65b7f1c54176c2bfbc4a43990eaadbea7cdde548c0e2c1c450b66627ba",
+        "reviewer": "independent-legreview2",
+        "reason": "The examination must find no potential cave-in and depth must be strictly below five feet. Inclusive five and under six admit excessive depths, while under four alone discards the soil finding.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.dir.ca.gov/title8/1541_1.html": "8eb71084624d4da32498623af3339ac6f7672f561f2105b0da5dea11451a783a"
+      }
+    },
+    "CSLBB-FIN-036": {
+      "author": "repair-cslbb",
+      "citations": [
+        {
+          "claim": "The bevel provision covers changes above 1/4 inch through 1/2 inch, with a slope no steeper than 1:2.",
+          "url": "https://www.access-board.gov/ada/guides/chapter-3-floor-and-ground-surfaces/",
+          "edition": "www.access-board.gov primary text, accessed 2026-12-20",
+          "locator": "dba3 changes in level, ADA 303",
+          "quote": "Changes in level can be up to ¼″ without treatment or ½″ if beveled with a slope no steeper than 1:2."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4831e986281020a1d5abbb6f18def24e91d73930897eb583adc251f915583f5c",
+        "reviewer": "independent-legreview2",
+        "reason": "ADA permits up to half an inch with a bevel no steeper than 1:2. Three eighths is below the maximum and five eighths and three quarters exceed it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.access-board.gov/ada/guides/chapter-3-floor-and-ground-surfaces/": "330de29c67b3cde9c289c379a6682a3f7f029aacb4c1af3f5e8f5b2c4f2db2a1"
+      }
+    },
+    "CSLBB-FIN-003": {
+      "author": "repair-cslbb",
+      "citations": [
+        {
+          "claim": "The prohibition applies at 1,100 F and above.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-85.pdf",
+          "edition": "Code of Federal Regulations, Title 40, vol. 34, July 1, 2025 edition",
+          "locator": "40 CFR 745.85(a)(3)(iii), p. 82",
+          "quote": "Operating a heat gun on painted surfaces is permitted only at temperatures below 1,100 degrees Fahrenheit."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c12039220065a3a73e69ff3b65bb851615c1af03f49bf3cd41aaac71ba8b893",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "EPA's renovation rule in 40 CFR 745.85(a)(3)(iii) permits a heat gun on paint only below 1,100 degrees Fahrenheit. The limit itself is excluded, so the prohibition begins at 1,100 F. At 1,000 F the temperature is still below the limit. Both 1,150 F and 1,200 F are already within the prohibited range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-85.pdf": "a4054ca7b1a0d4170570f4ab3e1f25e7557269985748e8ad1b5839c1eb9ea2c1"
+      }
+    }
+  }
+}

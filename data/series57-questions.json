@@ -760,14 +760,14 @@
     "state": "ALL",
     "questionId": "SERIES57-QUO-015",
     "category": "series57Quotations",
-    "question": "A trader knows an imminent customer block. Which same-stock transaction can qualify as unrelated under FINRA rules?",
-    "optionA": "Positioning for the expected price move",
-    "optionB": "Hedging the anticipated block",
-    "optionC": "Correcting a prior booking error",
-    "optionD": "Buying inventory for the client's fill",
+    "question": "A desk learns of an imminent customer block. Which record best supports the unrelated-trade provision of FINRA 5270 for a same-stock purchase?",
+    "optionA": "A purchase within the desk's approved position limit",
+    "optionB": "A purchase at the current national best offer",
+    "optionC": "A prior booking error reconciled to the purchase",
+    "optionD": "A supervisor's approval of the purchase size",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A firm can demonstrate that a genuine error correction is unrelated. A facilitation hedge arises from the block and needs separate analysis."
+    "explanation": "A documented correction of a genuine error can establish an independent reason for the trade. Price and position limits alone do not establish independence."
   },
   {
     "type": "SERIES57",
@@ -2132,14 +2132,14 @@
     "state": "ALL",
     "questionId": "SERIES57-NMS-005",
     "category": "series57National",
-    "question": "A trading center bypasses a protected offer. Which problem at the quoting venue can support the systems exception?",
-    "optionA": "Material processing delay",
-    "optionB": "Brief lack of customer flow",
-    "optionC": "Sudden increase in displayed size",
-    "optionD": "Change in the maker's inventory",
+    "question": "A trade bypasses a protected offer. Under Rule 611, which systems condition at execution can support the exception?",
+    "optionA": "Material delay at the venue displaying the offer",
+    "optionB": "Routine latency at the venue displaying the offer",
+    "optionC": "Material delay at the broker routing the order",
+    "optionD": "Routine latency at the broker routing the order",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A material systems delay at the center showing the better offer can qualify. A change in displayed interest alone does not establish a malfunction."
+    "explanation": "The trading center displaying the bypassed quotation must be experiencing a systems failure, material delay or malfunction at the time of the trade."
   },
   {
     "type": "SERIES57",
@@ -2678,14 +2678,14 @@
     "state": "ALL",
     "questionId": "SERIES57-REC-012",
     "category": "series57Records",
-    "question": "Which daily NMS activity meets the large trader volume threshold while falling below the value threshold?",
-    "optionA": "1.9 million shares worth $18 million",
-    "optionB": "2.1 million shares worth $21 million",
-    "optionC": "1.9 million shares worth $21 million",
-    "optionD": "2.1 million shares worth $18 million",
+    "question": "Which daily NMS totals meet the large trader share threshold but fall below the dollar threshold?",
+    "optionA": "1.9 million shares worth $21 million",
+    "optionB": "2.4 million shares worth $20 million",
+    "optionC": "1.8 million shares worth $17 million",
+    "optionD": "2 million shares worth $19 million",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Two million shares or $20 million is enough. At 2.1 million shares and $18 million, the trader meets the share threshold alone."
+    "explanation": "The daily thresholds are at least 2 million shares or $20 million in fair market value. Exactly 2 million shares qualifies by volume."
   },
   {
     "type": "SERIES57",

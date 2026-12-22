@@ -1,0 +1,300 @@
+{
+ "_": "Topic plan for the CCNA Cybersecurity 200-201 bank (2026-12-22). Topics follow the numbered objectives of Cisco's exam topics v1.2 (2 July 2025); group is the category segment, one per exam domain. Targets sum to each category's pool (perTest x 4). Cisco does not describe a case-per-question exam, so caseShareMin is 0.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "access control models",
+   "group": "SEC",
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "AAA protocols",
+   "group": "SEC",
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "CVSS",
+   "group": "SEC",
+   "target": 10,
+   "min": 6,
+   "max": 13
+  },
+  {
+   "name": "detection methods",
+   "group": "SEC",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "SIEM and log management",
+   "group": "SEC",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "cloud and container deployments",
+   "group": "SEC",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "risk concepts",
+   "group": "SEC",
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "threat intelligence",
+   "group": "SEC",
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "5-tuple and data loss",
+   "group": "SEC",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "NetFlow, logs and packet capture",
+   "group": "MON",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "email authentication and filtering",
+   "group": "MON",
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "NAT, tunnels, Tor and encrypted DNS",
+   "group": "MON",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "denial of service and spoofing",
+   "group": "MON",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "password and MFA attacks",
+   "group": "MON",
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "web application attacks",
+   "group": "MON",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "social engineering",
+   "group": "MON",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "endpoint attacks and malware types",
+   "group": "MON",
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "evasion and C2 channels",
+   "group": "MON",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "certificates and TLS",
+   "group": "MON",
+   "target": 7,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "Windows logon events",
+   "group": "HBA",
+   "target": 7,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "Windows audit and system events",
+   "group": "HBA",
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "Windows components",
+   "group": "HBA",
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "Linux components",
+   "group": "HBA",
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "host protection",
+   "group": "HBA",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "evidence and attribution",
+   "group": "HBA",
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "malware analysis reports",
+   "group": "HBA",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "firewalls and packet inspection",
+   "group": "NIA",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "inline sensors, taps and SPAN",
+   "group": "NIA",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "alert classification",
+   "group": "NIA",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "IP headers and fragmentation",
+   "group": "NIA",
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "TCP, UDP, ICMP and ARP",
+   "group": "NIA",
+   "target": 7,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "DNS",
+   "group": "NIA",
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "email protocols",
+   "group": "NIA",
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "HTTP",
+   "group": "NIA",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "Wireshark and file extraction",
+   "group": "NIA",
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "regular expressions",
+   "group": "NIA",
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "incident response phases",
+   "group": "POL",
+   "target": 7,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "incident response organization and metrics",
+   "group": "POL",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "evidence collection and integrity",
+   "group": "POL",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "asset, configuration and patch management",
+   "group": "POL",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "protected data and profiling",
+   "group": "POL",
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "kill chain and Diamond Model",
+   "group": "POL",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  }
+ ]
+}

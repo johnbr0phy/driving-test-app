@@ -1,0 +1,250 @@
+{
+  "id": "secai",
+  "stateCode": "SECAI",
+  "idBase": "auto",
+  "slug": "/comptia-secai-plus",
+  "landingPath": "/comptia-secai-plus-practice-test",
+  "bankFile": "data/comptia-secai-plus-questions.json",
+  "sourcesDir": "tools/next100/secai",
+  "name": "CompTIA SecAI+ Practice Test",
+  "shortName": "CompTIA SecAI+",
+  "examLabel": "CompTIA SecAI+ exam",
+  "fullName": "CompTIA SecAI+ (CY0-001) certification exam",
+  "questionIdPrefix": "SECAI-",
+  "icon": "cpu",
+  "passPct": 67,
+  "blueprintComment": "CompTIA SecAI+ CY0-001 V1 exam objectives, document version 4.0 (checked 2026-12-22): 1.0 Basic AI Concepts Related to Cybersecurity 17%, 2.0 Securing AI Systems 40%, 3.0 AI-assisted Security 24%, 4.0 AI Governance, Risk, and Compliance 19%. Maximum of 60 questions, 60 minutes, 600 to pass on a scale of 100 to 900 (600 of 900 shown as a 67% practice target). Scaled to 50: 8.5, 20, 12, 9.5, rounded to 9, 20, 12, 9 (domains 1 and 4 tie for the last question; domain 1 takes it). Domain 2 is split in two so training sets stay under 60 questions: objectives 2.1 to 2.4 (threat modeling, controls, access, data) 10 and 2.5 to 2.6 (monitoring, attacks) 10.",
+  "categories": [
+    {
+      "key": "secaiBasics",
+      "label": "AI Concepts for Security",
+      "perTest": 9,
+      "segment": "BAS"
+    },
+    {
+      "key": "secaiControls",
+      "label": "AI Controls, Access & Data",
+      "perTest": 10,
+      "segment": "CTL"
+    },
+    {
+      "key": "secaiAttacks",
+      "label": "AI Attacks & Monitoring",
+      "perTest": 10,
+      "segment": "ATK"
+    },
+    {
+      "key": "secaiAssisted",
+      "label": "AI-assisted Security",
+      "perTest": 12,
+      "segment": "AIS"
+    },
+    {
+      "key": "secaiGovernance",
+      "label": "AI Governance, Risk & Compliance",
+      "perTest": 9,
+      "segment": "GRC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "AI Concepts for Security",
+      "categories": [
+        "secaiBasics"
+      ]
+    },
+    {
+      "name": "AI Controls, Access & Data",
+      "categories": [
+        "secaiControls"
+      ]
+    },
+    {
+      "name": "AI Attacks & Monitoring",
+      "categories": [
+        "secaiAttacks"
+      ]
+    },
+    {
+      "name": "AI-assisted Security",
+      "categories": [
+        "secaiAssisted"
+      ]
+    },
+    {
+      "name": "AI Governance, Risk & Compliance",
+      "categories": [
+        "secaiGovernance"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your SecAI+ progress and track every question you miss",
+    "trainingSub": "Five sets that follow the CY0-001 objectives, from model basics and guardrails to prompt injection, AI-assisted security work and the EU AI Act. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the CY0-001 domain weights, 67% practice target",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with AI Concepts for Security.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Time to book your SecAI+ exam."
+    ],
+    "sourceLine": "Based on the CompTIA SecAI+ CY0-001 exam objectives, NIST and OWASP guidance, MITRE ATLAS and the EU AI Act. Original questions; not affiliated with CompTIA."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 250,
+    "saturation": 85,
+    "lightness": 8,
+    "comment": "CompTIA SecAI+ theme (global): midnight indigo"
+  },
+  "mascot": "secplus",
+  "catalog": {
+    "blurb": "Practice for the CompTIA SecAI+ exam (CY0-001): machine learning basics, prompt injection, data poisoning and model theft, guardrails, agent and MCP access, RAG controls, AI coding tools, deepfakes, the NIST AI RMF and the EU AI Act.",
+    "org": "CompTIA · CY0-001 exam objectives",
+    "group": "IT certifications",
+    "aliases": "secai secai+ secai plus comptia secai comptia secai+ comptia secai plus comptia ai security comptia security ai cy0-001 cy0 001 cy0001",
+    "searchCases": [
+      [
+        "secai+",
+        "US"
+      ],
+      [
+        "comptia secai plus",
+        "US"
+      ],
+      [
+        "cy0-001",
+        "US"
+      ]
+    ],
+    "related": [
+      "secplus",
+      "cysa",
+      "securityx",
+      "awsaif"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice for CompTIA SecAI+ CY0-001: prompt injection, model attacks, guardrails, AI agents, AI-assisted security, NIST AI RMF and the EU AI Act."
+  },
+  "teacherLed": "a SecAI+ or AI security training program",
+  "facts": {
+    "answer": "CompTIA SecAI+ (CY0-001) is CompTIA's certification exam on securing AI systems and using AI in security work. It launched on February 17, 2026. The exam has a maximum of 60 multiple-choice and performance-based questions in 60 minutes, and the passing score is 600 on a scale of 100 to 900.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "Maximum of 60, multiple choice and performance-based"
+      },
+      {
+        "label": "Time",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "600 on a scale of 100 to 900"
+      },
+      {
+        "label": "Recommended experience",
+        "value": "3 to 4 years in IT and about 2 years of hands-on cybersecurity"
+      },
+      {
+        "label": "Languages",
+        "value": "English and Japanese"
+      }
+    ],
+    "basedOn": "the CompTIA SecAI+ certification page and the CY0-001 V1 exam objectives, document version 4.0, checked December 2026",
+    "source": {
+      "name": "CompTIA: SecAI+ certification",
+      "url": "https://www.comptia.org/en-us/certifications/secai/"
+    }
+  },
+  "landing": {
+    "title": "Free CompTIA SecAI+ Practice Test 2026 - CY0-001 Prep",
+    "metaDescription": "CompTIA SecAI+ CY0-001 practice: 200 original questions on AI attacks, guardrails, agents, AI-assisted security and governance, with explanations. Start free.",
+    "description": "Practice for the CompTIA SecAI+ exam (CY0-001): 200 original questions across the four exam domains, from AI concepts and model training to prompt injection, poisoning, model theft, guardrails, agent and MCP permissions, RAG access control, AI coding tools, deepfakes, the NIST AI Risk Management Framework and the EU AI Act. Four 50-question tests in the official domain weights, with an explanation on every question.",
+    "keywords": "CompTIA SecAI+ practice test, CY0-001 practice exam, SecAI+ practice questions, SecAI plus exam prep, CompTIA AI security certification, SecAI+ study guide 2026, prompt injection exam questions",
+    "currency": "USD",
+    "subtitle": "200 SecAI+ questions in the CY0-001 domain weights. Free to start, no account needed.",
+    "featureList": [
+      "200 CompTIA SecAI+ practice questions",
+      "4 practice tests of 50 questions",
+      "Tests weighted like the CY0-001 exam domains",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from AI Concepts for Security to AI Governance, Risk & Compliance. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the four CY0-001 domains, with a 67% practice target and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the CY0-001 Exam Objectives",
+    "blueprintIntro": "CompTIA publishes a percentage for each of the four SecAI+ domains, and the practice tests here keep that split in 50 questions. Securing AI Systems is the largest domain at 40%, so it gets two training sets: one on controls, access and data, and one on attacks and monitoring.",
+    "contentAreas": [
+      {
+        "name": "1.0 Basic AI Concepts Related to Cybersecurity",
+        "weight": "17%"
+      },
+      {
+        "name": "2.0 Securing AI Systems",
+        "weight": "40%"
+      },
+      {
+        "name": "3.0 AI-assisted Security",
+        "weight": "24%"
+      },
+      {
+        "name": "4.0 AI Governance, Risk, and Compliance",
+        "weight": "19%"
+      }
+    ],
+    "studyHeading": "How to Pass the CompTIA SecAI+ Exam",
+    "studyTips": [
+      {
+        "title": "Tell the attacks apart",
+        "body": "Many questions describe what an attacker did and ask for its name or its best control. Sort attacks by when they happen (training or deployment), what they change (data, model or prompt) and what they steal (records, the model or the system prompt)."
+      },
+      {
+        "title": "Know what each control cannot do",
+        "body": "A prompt filter is not a permission check, a rate limit does not protect an offline copy of a model, and a matching hash does not mean a file is safe. For every control, learn the gap it leaves and the second control that covers it."
+      },
+      {
+        "title": "Learn the frameworks by their job",
+        "body": "Know what you would open each one for: MITRE ATLAS for attacker behavior, OWASP for application risks, the MIT AI Risk Repository for a list of risks by cause and domain, the NIST AI RMF for managing risk, and the EU AI Act for legal duties."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the passing score. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "CompTIA SecAI+ Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the passing score for CompTIA SecAI+?",
+        "a": "CompTIA sets the passing score at 600 on a scale of 100 to 900. That is a scaled score, not a percentage of questions, and CompTIA does not publish a conversion. The practice tests here use 67% as a practice target."
+      },
+      {
+        "q": "How many questions are on the SecAI+ exam?",
+        "a": "CompTIA lists a maximum of 60 questions, a mix of multiple-choice and performance-based items, in 60 minutes. The practice tests here have 50 multiple-choice questions each and do not include interactive performance-based items, so use CompTIA's own materials to practice that format."
+      },
+      {
+        "q": "What does the CY0-001 exam cover?",
+        "a": "Four domains: basic AI concepts related to cybersecurity 17%, securing AI systems 40%, AI-assisted security 24%, and AI governance, risk, and compliance 19%. The practice tests here keep those weights in 50 questions."
+      },
+      {
+        "q": "Do I need Security+ before SecAI+?",
+        "a": "It is recommended, not listed as a requirement. CompTIA recommends 3 to 4 years in IT, two or more years of hands-on cybersecurity, and Security+, CySA+, PenTest+ or equivalent knowledge before you sit SecAI+."
+      },
+      {
+        "q": "When did SecAI+ launch and how long will CY0-001 last?",
+        "a": "CompTIA launched CY0-001 on February 17, 2026 and estimates that it will retire about three years after launch. Check CompTIA's certification page for the current version before you book."
+      },
+      {
+        "q": "Are these the real SecAI+ exam questions?",
+        "a": "No. Every question here is written by Tigertest from the published CY0-001 objectives and from public sources such as NIST, OWASP, MITRE ATLAS and the EU AI Act. None is copied from CompTIA. Tigertest is not affiliated with CompTIA."
+      }
+    ],
+    "ctaHeading": "Ready for SecAI+?",
+    "ctaText": "Start for free. No account required. 200 questions across the four CY0-001 domains.",
+    "teachClass": "a SecAI+ class",
+    "teachWhat": "AI security topics"
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "id": "ccnacyber",
+  "stateCode": "CCNACBR",
+  "idBase": "auto",
+  "slug": "/ccna-cybersecurity",
+  "landingPath": "/ccna-cybersecurity-practice-test",
+  "bankFile": "data/ccna-cybersecurity-questions.json",
+  "sourcesDir": "tools/next100/ccnacyber",
+  "name": "CCNA Cybersecurity Practice Test",
+  "shortName": "CCNA Cybersecurity",
+  "examLabel": "Cisco 200-201 exam",
+  "fullName": "Cisco CCNA Cybersecurity: 200-201 CCNACBR, Understanding Cisco Cybersecurity Operations Fundamentals",
+  "questionIdPrefix": "CCNACBR-",
+  "icon": "shield",
+  "passPct": null,
+  "blueprintComment": "Cisco exam topics v1.2 for 200-201 CCNACBR (learningcontent.cisco.com, July 2, 2025; checked 2026-12-22, no newer version or retirement notice found): 120 minutes. Security Concepts 20%, Security Monitoring 25%, Host-Based Analysis 20%, Network Intrusion Analysis 20%, Security Policies and Procedures 15%. Scaled to 50: 10, 12.5, 10, 10, 7.5; the one spare seat between the two halves goes to the larger domain, so 10, 13, 10, 10, 7. Cisco publishes no pass mark or question count in the topics, so practice reports raw scores.",
+  "categories": [
+    {
+      "key": "ccnacyberConcepts",
+      "label": "Security Concepts",
+      "perTest": 10,
+      "segment": "SEC"
+    },
+    {
+      "key": "ccnacyberMonitoring",
+      "label": "Security Monitoring",
+      "perTest": 13,
+      "segment": "MON"
+    },
+    {
+      "key": "ccnacyberHost",
+      "label": "Host-Based Analysis",
+      "perTest": 10,
+      "segment": "HBA"
+    },
+    {
+      "key": "ccnacyberNetwork",
+      "label": "Network Intrusion Analysis",
+      "perTest": 10,
+      "segment": "NIA"
+    },
+    {
+      "key": "ccnacyberPolicy",
+      "label": "Security Policies & Procedures",
+      "perTest": 7,
+      "segment": "POL"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Security Concepts",
+      "categories": [
+        "ccnacyberConcepts"
+      ]
+    },
+    {
+      "name": "Security Monitoring",
+      "categories": [
+        "ccnacyberMonitoring"
+      ]
+    },
+    {
+      "name": "Host-Based Analysis",
+      "categories": [
+        "ccnacyberHost"
+      ]
+    },
+    {
+      "name": "Network Intrusion Analysis",
+      "categories": [
+        "ccnacyberNetwork"
+      ]
+    },
+    {
+      "name": "Security Policies & Procedures",
+      "categories": [
+        "ccnacyberPolicy"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CCNA Cybersecurity progress and track every question you miss",
+    "trainingSub": "Five sets that follow the five domains of Cisco's 200-201 exam topics, from security concepts to incident response. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the proportions of Cisco's exam topics",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Security Concepts.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then try another test.",
+      "All done. Retake any test before you book the 200-201 exam."
+    ],
+    "sourceLine": "Based on Cisco's 200-201 exam topics v1.2 and the standards behind them, such as NIST SP 800-61, NIST SP 800-86 and CVSS v3.1. Original questions; not affiliated with Cisco."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 246,
+    "saturation": 85,
+    "lightness": 8,
+    "comment": "Cisco CCNA Cybersecurity theme: night-shift indigo"
+  },
+  "mascot": "ccsp",
+  "catalog": {
+    "blurb": "Practice for Cisco's 200-201 CCNACBR exam, formerly CyberOps Associate: read logs, packet captures and alerts, score flaws with CVSS, spot attacks on hosts and networks, and work through incident handling.",
+    "org": "Cisco · 200-201 CCNACBR exam topics v1.2",
+    "group": "IT certifications",
+    "aliases": "ccna cybersecurity cisco 200-201 200201 ccnacbr cbrops cyberops associate ccna cyberops ccna cyber ops cisco certified cybersecurity associate understanding cisco cybersecurity operations fundamentals",
+    "searchCases": [
+      [
+        "ccna cybersecurity",
+        "US"
+      ],
+      [
+        "200-201",
+        "US"
+      ],
+      [
+        "cbrops",
+        "GB"
+      ],
+      [
+        "cyberops associate",
+        "US"
+      ]
+    ],
+    "related": [
+      "ccna",
+      "cysa",
+      "secplus"
+    ]
+  },
+  "teacherLed": "a CCNA Cybersecurity program",
+  "facts": {
+    "answer": "Cisco 200-201 CCNACBR is the exam for the CCNA Cybersecurity certification, formerly CyberOps Associate. It is a 120-minute exam on security concepts, security monitoring, host-based analysis, network intrusion analysis, and security policies and procedures.",
+    "rows": [
+      {
+        "label": "Time",
+        "value": "120 minutes"
+      },
+      {
+        "label": "Largest domain",
+        "value": "Security Monitoring, 25%"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Not given in Cisco's exam topics"
+      }
+    ],
+    "basedOn": "Cisco's 200-201 CCNACBR exam topics v1.2, dated July 2, 2025, checked December 2026",
+    "source": {
+      "name": "Cisco: 200-201 CCNACBR exam topics v1.2",
+      "url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-201-CCNACBR-v1.2_02July2025.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free CCNA Cybersecurity Practice Test 2026 - Cisco 200-201 CCNACBR",
+    "metaDescription": "CCNA Cybersecurity 200-201 practice: 200 original questions on monitoring, host and network analysis, CVSS and incident response. Start for free.",
+    "description": "Practice for Cisco's 200-201 CCNACBR exam (CCNA Cybersecurity, formerly CyberOps Associate): 200 original questions across the five domains of exam topics v1.2, from CVSS and access control to Windows and Linux logs, packet headers, Wireshark, TLS, web attacks, evidence collection and incident handling. Four 50-question tests in the proportions of Cisco's outline, with an explanation on every question.",
+    "keywords": "CCNA Cybersecurity practice test, 200-201 practice exam, CCNACBR practice questions, CBROPS practice test, CyberOps Associate practice test, Cisco cybersecurity exam 2026, SOC analyst certification practice",
+    "currency": "USD",
+    "subtitle": "200 questions on Cisco's 200-201 exam topics, from log analysis to incident response. Free to start, no account needed.",
+    "featureList": [
+      "200 original CCNA Cybersecurity practice questions",
+      "4 practice tests of 50 questions",
+      "Tests weighted like Cisco's 200-201 exam topics v1.2",
+      "5 training sets, one per exam domain",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets, one for each exam domain, from Security Concepts to Security Policies & Procedures. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like Cisco's exam topics, with an explanation of the right answer on every question and your score by domain.",
+    "blueprintHeading": "Built on Cisco's 200-201 Exam Topics",
+    "blueprintIntro": "Cisco publishes the weight of each domain in its 200-201 exam topics v1.2, and the practice tests here keep those proportions in 50 questions. Security monitoring carries the most weight. The other domains test how you read evidence from hosts, networks and logs, and what to do with it.",
+    "contentAreas": [
+      {
+        "name": "1.0 Security Concepts",
+        "weight": "20%"
+      },
+      {
+        "name": "2.0 Security Monitoring",
+        "weight": "25%"
+      },
+      {
+        "name": "3.0 Host-Based Analysis",
+        "weight": "20%"
+      },
+      {
+        "name": "4.0 Network Intrusion Analysis",
+        "weight": "20%"
+      },
+      {
+        "name": "5.0 Security Policies and Procedures",
+        "weight": "15%"
+      }
+    ],
+    "studyHeading": "How to Prepare for the CCNA Cybersecurity Exam",
+    "studyTips": [
+      {
+        "title": "Learn what each data source can show",
+        "body": "Flow records, full packet capture, proxy logs and endpoint logs answer different questions. For each one, know what it records, what it leaves out, and how NAT, tunnels and encryption change what you see."
+      },
+      {
+        "title": "Read real output",
+        "body": "Open a packet capture in Wireshark, follow a TCP stream and export a file from it. Look at Windows Security events and Linux authentication logs until the common event IDs, logon types and paths are familiar."
+      },
+      {
+        "title": "Know the models by their steps",
+        "body": "Learn the NIST SP 800-61 Rev. 2 incident phases, the order for collecting volatile data in NIST SP 800-86, the seven Cyber Kill Chain phases and the four Diamond Model features. Then practise placing an event in the right step."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by domain. After each test, drill the questions you missed and retrain your weakest domain before the next one."
+      }
+    ],
+    "faqHeading": "CCNA Cybersecurity 200-201 Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the 200-201 CCNACBR exam?",
+        "a": "It is Cisco's Understanding Cisco Cybersecurity Operations Fundamentals exam, the one associated with the CCNA Cybersecurity certification. Cisco describes it as certifying knowledge and skills in security concepts, security monitoring, host-based analysis, network intrusion analysis, and security policies and procedures."
+      },
+      {
+        "q": "Is CCNA Cybersecurity the same as CyberOps Associate?",
+        "a": "It is the same exam code under a new name. Exam 200-201 was called CBROPS and led to CyberOps Associate, later Cisco Certified Cybersecurity Associate. Cisco now calls the certification CCNA Cybersecurity and the exam CCNACBR."
+      },
+      {
+        "q": "How long is the exam and what is the pass mark?",
+        "a": "Cisco's exam topics give 120 minutes. They do not state a pass mark or the number of questions, so the practice tests here show your raw score instead of a pass or fail result."
+      },
+      {
+        "q": "How is it different from the CCNA 200-301?",
+        "a": "CCNA 200-301 covers networking: switching, routing, addressing and network services. CCNA Cybersecurity 200-201 is for security operations work: reading logs, alerts and packet captures, recognizing attacks and handling incidents. Tigertest has a separate practice test for each."
+      },
+      {
+        "q": "Does the exam still use the NIST SP 800-61 Rev. 2 phases?",
+        "a": "Cisco's exam topics v1.2 list preparation; detection and analysis; containment, eradication and recovery; and post-incident analysis, which are the Rev. 2 phases. NIST published Rev. 3 in April 2025 with a different structure, so questions here name Rev. 2 when they use its phases."
+      },
+      {
+        "q": "Are these real Cisco exam questions?",
+        "a": "No. Every question is written by Tigertest from the published exam topics and public standards and documentation. Tigertest is not affiliated with Cisco."
+      }
+    ],
+    "ctaHeading": "Ready to Practice for 200-201?",
+    "ctaText": "Start for free. No account required. 200 questions across all five exam domains.",
+    "teachClass": "a CCNA Cybersecurity class",
+    "teachWhat": "exam domains"
+  }
+}

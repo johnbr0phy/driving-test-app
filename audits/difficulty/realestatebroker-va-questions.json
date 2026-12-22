@@ -188,16 +188,16 @@
     },
     "REBRVA-TITLE-044": {
       "mistakes": {
-        "1": "Thinks a standard policy covers every hidden claim",
-        "2": "Thinks insurance pays even for a defect the owner hid",
-        "3": "Rightly adds forgery but thinks unrecorded easements come with it"
+        "1": "A standard owner's policy protects against any interest that a records search would miss, including easements.",
+        "2": "Title insurance pays for every existing title defect, whatever the owner knew and withheld from the insurer.",
+        "3": "Forgery and unrecorded easements are both off the record, so a standard policy treats them the same way."
       },
-      "defence": "Unrecorded easements look like the hidden risk a policy exists for; the standard form's limits must be known.",
-      "revision": "2de0d7900ff836a4aa44c2a68fa3f79495d133c9b339cf56283ab03a622beed6",
+      "defence": "Forgery and unrecorded easements are both hidden from the records, and a combined option is offered, so the reader must know that standard coverage takes in one and leaves out the other. The options-only reader tagged the pick as knowledge.",
+      "revision": "4fcab6e534e58ca9713dd678256a722143136503d35dbbf1ca4589696054998c",
       "novice": "knowledge",
-      "rule": "Must know the standard owner's policy covers forgery but not unrecorded easements or known defects.",
-      "pick": 3,
-      "why": "S"
+      "rule": "Must know a standard owner's policy covers forgery in the chain of title but excludes unrecorded easements, which rules out the tempting 'both' option.",
+      "pick": 0,
+      "why": "K"
     },
     "REBRVA-TITLE-045": {
       "mistakes": {
@@ -357,16 +357,16 @@
     },
     "REBRVA-FIN-043": {
       "mistakes": {
-        "1": "Uses the 80% level at which a borrower may ask to cancel",
-        "2": "Uses 75%, a common loan-to-value limit",
-        "3": "Uses 90%, thinking 10% equity is enough"
+        "1": "Mortgage insurance ends automatically at 80% of original value, which is actually the level at which the borrower may ask to cancel it.",
+        "2": "Mortgage insurance must stay until the owner has 25% equity, so it ends at 75% of original value.",
+        "3": "Mortgage insurance ends automatically once the balance is down to 90% of original value."
       },
-      "defence": "The 80 percent request level competes with the 78 percent automatic level.",
-      "revision": "61059b88a088cd4a88078ef5c1692a52d608fa611e68b116c2c44c5ab6b8be64",
+      "defence": "The well-known 80% level is offered as $240,000, so the reader must know that automatic termination uses 78% and then compute it. The options-only reader tagged the pick as a guess.",
+      "revision": "006cf135c7b55470419cb6a46446e389031b6b1aa81e0827637b7bc208e54f08",
       "novice": "knowledge",
-      "rule": "Must know automatic PMI termination at 78 percent of original value.",
-      "pick": 2,
-      "why": "K"
+      "rule": "Must know automatic PMI termination is at 78% of original value (234,000), not the 80% request point (240,000).",
+      "pick": 0,
+      "why": "G"
     },
     "REBRVA-FIN-044": {
       "mistakes": {
@@ -513,15 +513,15 @@
     },
     "REBRVA-AGENCY-045": {
       "mistakes": {
-        "0": "Thinks the question changed the price",
-        "2": "Treats any mention of another price as a counteroffer",
-        "3": "Thinks the seller had to wait for a reply"
+        "0": "Signing an offer accepts it, and the seller's change becomes part of the contract.",
+        "2": "The seller's signature binds both sides to the original offer and the change is only a request.",
+        "3": "The buyer's offer survives a counteroffer, so the seller can still fall back on it."
       },
-      "defence": "It mirrors the counteroffer case, so the reader must tell an inquiry from a counteroffer.",
-      "revision": "d93f396a416f9947590f8d472933b959d6228fc3843a52d6979b3a9fb0f77d26",
+      "defence": "Each other option is a common belief about signing with changes, and nothing in the wording rules it out, so the reader must know that a changed term ends the original offer. The options-only reader tagged the pick as a guess.",
+      "revision": "6b78920f5795b06f3221ee38d083849afb70f260157088d98a8c33222aace269",
       "novice": "knowledge",
-      "rule": "Must know an inquiry is not a counteroffer, so signing accepts the $300,000 offer; a careful reader could reason it but needs that rule.",
-      "pick": 0,
+      "rule": "Must know a signed return with a changed closing date is a counteroffer that ends the original offer, so it is neither accepted nor left open.",
+      "pick": 1,
       "why": "G"
     },
     "REBRVA-AGENCY-046": {
@@ -695,16 +695,16 @@
     },
     "REBRVA-PRACT-012": {
       "mistakes": {
-        "0": "Adds the outstanding payment back instead of deducting it",
-        "1": "Thinks the bank figure is always right",
-        "2": "Reports the difference instead of the balance"
+        "0": "The $50 fee missing from the books must also be taken off the bank balance, even though the bank has already charged it.",
+        "1": "An uncleared check is added back to the bank balance and an uncleared deposit is taken off.",
+        "2": "Only the outstanding check changes the bank balance, and a deposit in transit is left out until it clears."
       },
-      "defence": "The reader must know that a payment outstanding is deducted from the bank side.",
-      "revision": "72c2c2624664de49698b0836c07fab016e46197c226c12b472102f68249a4c2b",
+      "defence": "All four amounts have the same form and each wrong one comes from a real reconciling error, so the key follows only from knowing which items adjust the bank side and which adjust the books. The options-only pick had no confirmed cue.",
+      "revision": "30d9c9bc75e3169be9c635ca1027e386eb39bc0d678b1ec72db7dddd9f7f3eef",
       "novice": "knowledge",
-      "rule": "Must know the recorded outstanding payment is subtracted from the bank balance to reconcile (18,600).",
+      "rule": "Must know the bank balance takes only the deposit in transit added and outstanding check subtracted (19,500), and the unrecorded fee adjusts the books, not the bank.",
       "pick": 3,
-      "why": "G"
+      "why": "S"
     },
     "REBRVA-PRACT-023": {
       "mistakes": {
@@ -721,16 +721,16 @@
     },
     "REBRVA-PRACT-032": {
       "mistakes": {
-        "0": "Uses scheduled rent and ignores what was not collected",
-        "1": "Uses net income after expenses",
-        "2": "Deducts expenses from scheduled rent and forgets vacancy"
+        "0": "The fee percentage applies to scheduled rent, including rent that was never collected.",
+        "1": "The fee percentage applies to net operating income, after vacancy and operating expenses.",
+        "2": "The fee percentage applies to scheduled rent less operating expenses, with vacancy ignored."
       },
-      "defence": "The base of the fee must be known; each option uses a different one.",
-      "revision": "0bcecd8b3d0b56cca2b88069b108c652b1b377995a9f41566228e56115a0178b",
+      "defence": "",
+      "revision": "2cb0670d5adf86962a901ac47905540e6c68a0344573849eb8b7d7344238f39c",
       "novice": "knowledge",
-      "rule": "Must know the management fee is on collected rent (90,000), not scheduled rent or NOI.",
-      "pick": 3,
-      "why": "S"
+      "rule": "Must know management fees are usually based on effective gross income (100,000 minus 10,000, times 7% = 6,300), not scheduled rent (7,000) or income after expenses (3,500).",
+      "pick": 2,
+      "why": "G"
     },
     "REBRVA-PRACT-041": {
       "mistakes": {
@@ -773,15 +773,15 @@
     },
     "REBRVA-PRACT-044": {
       "mistakes": {
-        "0": "Thinks where the agent works decides the status",
-        "1": "Thinks experience as a licensee decides it",
-        "2": "Thinks an agent with several firms is independent by law"
+        "0": "The special rule uses the common law control test, so the agent must set her own hours.",
+        "1": "The agent must carry her own business expenses before the special rule treats her as a nonemployee.",
+        "2": "Nonemployee status must be elected by filing a statement with the IRS."
       },
-      "defence": "Office, experience and number of firms sound like tests of independence; only the tax statute points to output-based pay.",
-      "revision": "39436d34ceafe10a300f00d36965b294ccb9e8e105a42d0c39d673054ecd2b2f",
+      "defence": "",
+      "revision": "cdcc022164b83a61c1036d2948e4949f6fa06103b3821da91049c894b42f5042",
       "novice": "knowledge",
-      "rule": "Must know the IRS statutory nonemployee test ties pay to sales output rather than hours; a beginner could also pick work for several brokerages as independence.",
-      "pick": 3,
+      "rule": "Must know the federal statutory nonemployee rule requires a written contract saying the agent is not treated as an employee for federal tax purposes, in addition to output-based pay.",
+      "pick": 0,
       "why": "K"
     },
     "REBRVA-PRACT-045": {
@@ -851,14 +851,14 @@
     },
     "REBRVA-PRACT-050": {
       "mistakes": {
-        "0": "Thinks stating the APR triggers more terms, though it is the required term",
-        "2": "Thinks a vague claim about payments states an amount",
-        "3": "Thinks naming a type of financing is a trigger"
+        "0": "Any stated rate, including the annual percentage rate, triggers the extra credit disclosures.",
+        "2": "Mentioning monthly payments is a trigger even when the ad gives no payment amount.",
+        "3": "Saying that credit is available is enough by itself to trigger the extra disclosures."
       },
-      "defence": "An APR looks like the most technical claim, yet it is not a trigger; the list must be known.",
-      "revision": "8a72f8a18673f24aee6077c41cdad5e22bdde5fb7f89196eef53ef6b7e991ae0",
+      "defence": "",
+      "revision": "5a4067a83f2d5021f56ba044f5bcff85afaa74620aa01c55a71f2c2927795e1e",
       "novice": "knowledge",
-      "rule": "Must know Regulation Z trigger terms (down payment percentage) and that APR and general phrases are not triggers.",
+      "rule": "Must know a stated down payment percentage is a Regulation Z triggering term, while the APR, 'seller financing available' and 'low monthly payments' are not.",
       "pick": 0,
       "why": "K"
     },
@@ -1176,15 +1176,15 @@
     },
     "REBRVA-ESC-003": {
       "mistakes": {
-        "0": "Thinks earned money must leave each month",
-        "2": "Remembers a quarterly sweep",
-        "3": "Thinks a yearly sweep is enough"
+        "0": "The firm must take its own money out of escrow monthly, on the same cycle as account reconciliation.",
+        "2": "The firm's money must be withdrawn from escrow once each quarter.",
+        "3": "One withdrawal a year is enough as long as the firm's money is identified."
       },
-      "defence": "All four are normal sweep intervals; six months is set by the regulation.",
-      "revision": "9b1a80ce79287fa39761e560fa32b1472fe5c14bfee7316a9194cd8d77dcf6e1",
+      "defence": "All four options are ordinary compliance intervals, and only the Virginia regulation sets six months. The options-only reader tagged the pick as a guess.",
+      "revision": "bbea3f99044b1d4f96716bbd39487851a363e2849bd60186783ab80afc96532b",
       "novice": "knowledge",
-      "rule": "Must know the required withdrawal frequency for earned commissions.",
-      "pick": 0,
+      "rule": "Must know Virginia requires a firm to withdraw its own identified funds from escrow at least every six months.",
+      "pick": 1,
       "why": "G"
     },
     "REBRVA-ESC-004": {
@@ -1488,29 +1488,29 @@
     },
     "REBRVA-FAIR-001": {
       "mistakes": {
-        "1": "Remembers a duplex limit",
-        "2": "Uses the three-house limit of the by-owner exemption",
-        "3": "Thinks small landlord means up to ten"
+        "1": "The exemption is only for owners of a duplex or two rentals.",
+        "2": "The limit matches the three-house limit in the separate fair housing exemption for single-family owners.",
+        "3": "The exemption reaches small landlords with as many as ten rental units."
       },
-      "defence": "The three-house exemption competes; four units is specific to source of funds.",
-      "revision": "11de5a1c5396239edbe4a933ecdd1e5b6fd6e6a1cf14dfcdee3b00e136484cb1",
+      "defence": "",
+      "revision": "d928424679c554bcd2770692d664907d92ae580fb2aca41ef620b160c56c0cb8",
       "novice": "knowledge",
-      "rule": "Must know the unit count of the Virginia voucher exemption.",
-      "pick": 3,
+      "rule": "Must know the Virginia source of funds exemption limit is four rental units; the numbers two, three, four and ten give no clue.",
+      "pick": 2,
       "why": "G"
     },
     "REBRVA-FAIR-002": {
       "mistakes": {
-        "0": "Remembers a ten-day wait",
-        "2": "Remembers a one-month wait",
-        "3": "Remembers a longer agency review"
+        "0": "The approval period is ten days, so the landlord may refuse before the statute allows.",
+        "2": "The landlord must allow a full month for the outside agency to approve the voucher.",
+        "3": "The landlord must hold the unit for a typical agency processing time of about 45 days."
       },
-      "defence": "All four are normal waiting times; 15 days is statutory.",
-      "revision": "b2c25ec2a9b3d7a120c431cd9e27d8deea78a9d585036d39a89a7c04da39513e",
+      "defence": "",
+      "revision": "bcc5c782737d69e24b09e5621ee5980cf64d97b3c2b7ca03cd2b00daa32790c2",
       "novice": "knowledge",
-      "rule": "Must know the waiting period for voucher outside approval.",
-      "pick": 3,
-      "why": "S"
+      "rule": "Must know Virginia's 15 day wait for outside approval before a landlord may reject a voucher tenant; the other day counts are equally believable.",
+      "pick": 2,
+      "why": "G"
     },
     "REBRVA-FAIR-003": {
       "mistakes": {

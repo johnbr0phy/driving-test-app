@@ -7494,60 +7494,6 @@
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
       "note": "Michigan Cosmetology, PSI Test Taker Guide, COSMETOLOGY v1.2 effective 5/20/26, 100 scored plus 10 unscored in 120 minutes, pass 70 of 100. Practice matches the scored topic counts and omits unscored items and the practical test. 39 shared items and 61 items written for this form, most from the Michigan Cosmetology General Rules (R 338.2101 to R 338.2195). Dashboard: 4 training sets plus 3 short tests and the full exam, 8 steps."
-    },
-    {
-      "code": "CO",
-      "name": "Colorado",
-      "idBase": 14244350,
-      "examLabel": "Colorado Cosmetologist Theory",
-      "fullName": "Colorado cosmetologist theory exam",
-      "total": 100,
-      "general": 53,
-      "passPct": 70,
-      "blueprint": {
-        "psiSafety": 30,
-        "psiConsult": 19,
-        "psiStyle": 2,
-        "psiCut": 3,
-        "psiColor": 10,
-        "psiTexture": 12,
-        "psiSkin": 4,
-        "psiLash": 4,
-        "psiRemove": 8,
-        "psiNails": 8
-      },
-      "vendor": "PSI",
-      "sourceLine": "Based on the June 2026 PSI Colorado Cosmetology Test Taker Guide and the Colorado Office of Barber and Cosmetology Licensure rules. Independent practice, unaffiliated with PSI or the Office.",
-      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
-      "setNames": {
-        "1": "Safety & Infection Control",
-        "2": "Consultation, Cutting & Styling",
-        "3": "Haircoloring & Chemical Texture",
-        "4": "Skin, Lashes, Hair Removal & Nails"
-      },
-      "setCategories": {
-        "1": [
-          "psiSafety"
-        ],
-        "2": [
-          "psiConsult",
-          "psiCut",
-          "psiStyle"
-        ],
-        "3": [
-          "psiColor",
-          "psiTexture"
-        ],
-        "4": [
-          "psiSkin",
-          "psiLash",
-          "psiRemove",
-          "psiNails"
-        ]
-      },
-      "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
-      "testsHeading": "Full practice exam with 100 questions",
-      "note": "Colorado Cosmetologist, PSI National Cosmetology Theory, Colorado Cosmetology Test Taker Guide v1.6 effective 6/23/2026, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 53 shared items and 47 items written for this form, 19 of them on 4 CCR 731-1. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
     }
   ],
   "esthetician": [
@@ -7763,52 +7709,6 @@
       "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 75 questions",
       "note": "Michigan Esthetician, PSI Test Taker Guide, ESTHETICIAN v1.2 effective 5/20/26, 75 scored plus 10 unscored in 90 minutes, pass 56 of 75. passPct 74 = ceil(0.74 x 75) = 56, the real line. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 29 shared items and 46 items written for this form, 22 of them from the Michigan Cosmetology General Rules (R 338.2101 to R 338.2195) and MCL 339.1210. Dashboard: 4 training sets plus 3 short tests and the full exam, 8 steps."
-    },
-    {
-      "code": "CO",
-      "name": "Colorado",
-      "idBase": 18131050,
-      "examLabel": "Colorado Esthetician Theory",
-      "fullName": "Colorado esthetician theory exam",
-      "total": 75,
-      "general": 31,
-      "passPct": 70,
-      "blueprint": {
-        "psiSafety": 30,
-        "psiConsult": 14,
-        "psiSkin": 13,
-        "psiMakeup": 2,
-        "psiLash": 5,
-        "psiRemove": 11
-      },
-      "vendor": "PSI",
-      "sourceLine": "Based on the August 2026 PSI Colorado Esthetician Test Taker Guide and the Colorado Office of Barber and Cosmetology Licensure rules. Independent practice, unaffiliated with PSI or the Office.",
-      "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
-      "setNames": {
-        "1": "Safety & Infection Control",
-        "2": "Client Consultation & Skin Analysis",
-        "3": "Skin Care & Makeup",
-        "4": "Lashes, Brows & Hair Removal"
-      },
-      "setCategories": {
-        "1": [
-          "psiSafety"
-        ],
-        "2": [
-          "psiConsult"
-        ],
-        "3": [
-          "psiSkin",
-          "psiMakeup"
-        ],
-        "4": [
-          "psiLash",
-          "psiRemove"
-        ]
-      },
-      "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
-      "testsHeading": "Full practice exam with 75 questions",
-      "note": "Colorado Esthetician, PSI National Esthetician Theory, Colorado Esthetician Test Taker Guide v1.6 effective 8/12/26, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 31 shared items and 44 items written for this form, 35 of them on 4 CCR 731-1. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
     },
     {
       "code": "OH",
@@ -8470,48 +8370,6 @@
       "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
       "testsHeading": "Full practice exam with 60 questions",
       "note": "Michigan Manicurist, PSI Test Taker Guide, MANICURIST v1.2 effective 5/20/26, 60 scored plus 5 unscored in 90 minutes, pass 45 of 60. Practice matches the scored topic weights (50, 18, 10 and 22 percent as 30, 11, 6 and 13 items) and omits unscored items and the practical test. 15 shared items and 45 items written for this form, 24 of them from the Michigan Cosmetology General Rules (R 338.2101 to R 338.2195) and MCL 339.1201. Dashboard: 4 training sets plus 3 short tests and the full exam, 8 steps."
-    },
-    {
-      "code": "CO",
-      "name": "Colorado",
-      "idBase": 14065500,
-      "examLabel": "Colorado Nail Technician Theory",
-      "fullName": "Colorado nail technician theory exam",
-      "total": 60,
-      "general": 27,
-      "passPct": 70,
-      "blueprint": {
-        "psiSafety": 30,
-        "psiConsult": 11,
-        "psiSkin": 6,
-        "psiNails": 13
-      },
-      "vendor": "PSI",
-      "sourceLine": "Based on the June 2026 PSI Colorado Nail Technician Test Taker Guide and the Colorado Office of Barber and Cosmetology Licensure rules. Independent practice, unaffiliated with PSI or the Office.",
-      "trainingCovers": "safety, client consultation, skin care and nail services",
-      "setNames": {
-        "1": "Safety & Infection Control",
-        "2": "Client Consultation & Nail Analysis",
-        "3": "Skin Care",
-        "4": "Nail Care"
-      },
-      "setCategories": {
-        "1": [
-          "psiSafety"
-        ],
-        "2": [
-          "psiConsult"
-        ],
-        "3": [
-          "psiSkin"
-        ],
-        "4": [
-          "psiNails"
-        ]
-      },
-      "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
-      "testsHeading": "Full practice exam with 60 questions",
-      "note": "Colorado Nail Technician, PSI National Nail Technician Theory, Colorado Nail Technician Test Taker Guide v1.6 effective 6/23/2026, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 27 shared items and 33 items written for this form, 22 of them on 4 CCR 731-1. Dashboard: four training sets (30, 11, 6 and 13 questions), three short tests and the full exam, eight steps."
     },
     {
       "code": "OH",

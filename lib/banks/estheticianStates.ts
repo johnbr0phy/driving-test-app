@@ -7,6 +7,5 @@ import "./states/esthetician-tx";
 import "./states/esthetician-pa";
 import "./states/esthetician-md";
 import "./states/esthetician-mi";
-import "./states/esthetician-co";
 import "./states/esthetician-oh";
 import "./states/esthetician-va";

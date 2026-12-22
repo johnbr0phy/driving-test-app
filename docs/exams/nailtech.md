@@ -37,3 +37,7 @@ All three states use the PSI national outline: 60 scored plus 5 unscored questio
 ## Minnesota nail technician written exams
 
 - `nailtech-mn` (`/nail-technician/mn/dashboard`, landing `/nail-technician-practice-test/minnesota`): state `NAILTECH_MN`, block 17655950, prefix `NAILMN-`, pass at 75% on each paper. PSI gives three written exams: General Theory (60 scored, 90 minutes), State Exam (30 scored, 60 minutes) and Written Practical (45 scored, 90 minutes). The practice forms follow the [bulletin effective December 15, 2026](../nailtech-state-sources/mn.md) and omit the 20 unscored questions. Four training sets, with Minnesota law first, three short tests, three timed papers and the combined test (eleven steps).
+
+## Arkansas manicurist written exam
+
+- `nailtech-ar` (`/nail-technician/ar/dashboard`, landing `/nail-technician-practice-test/arkansas`): state `NAILTECH_AR`, block 11745150, prefix `NAILAR-`. Follows the [Prov bulletin revised December 21, 2026](../nailtech-state-sources/ar.md): 115 scored questions, 15 of them on Arkansas law; the 10 pilot ones are omitted. The bulletin gives no time limit for this exam, so none is stated. The rules set a passing score of 70 without a scale. Arkansas law is set 1. The practical exam is not modelled.

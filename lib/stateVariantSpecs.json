@@ -10203,6 +10203,67 @@
         }
       ],
       "passLine": "Each of the three exams requires 75%."
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "idBase": 11745150,
+      "examLabel": "Arkansas Nail Technician Written Exam",
+      "fullName": "Arkansas Nail Technology written exam",
+      "total": 115,
+      "general": 10,
+      "passPct": null,
+      "blueprint": {
+        "arNailLaw": 15,
+        "arNailInfection": 15,
+        "arNailAnatomy": 15,
+        "arNailChemistry": 10,
+        "arNailClientCare": 9,
+        "arNailTools": 13,
+        "arNailManiPedi": 18,
+        "arNailEnhance": 20
+      },
+      "categoryLabels": {
+        "arNailLaw": "Arkansas State Law",
+        "arNailInfection": "Infection Control and Safety",
+        "arNailAnatomy": "Anatomy and Physiology",
+        "arNailChemistry": "Chemistry of Nail Products",
+        "arNailClientCare": "Pre-Service and Post-Service",
+        "arNailTools": "Nail Service Tools",
+        "arNailManiPedi": "Manicure and Pedicure Services",
+        "arNailEnhance": "Nail Enhancements"
+      },
+      "vendor": "Prov",
+      "sourceLine": "Based on the Arkansas cosmetology law (Ark. Code Title 17, Chapter 26), the Rules for Cosmetology and Body Art in Arkansas and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Arkansas Department of Health, NIC or Prov.",
+      "trainingCovers": "Arkansas law, scientific concepts, tools, manicures, pedicures and enhancements",
+      "setNames": {
+        "1": "Arkansas State Law",
+        "2": "Scientific Concepts",
+        "3": "Client Care, Tools & Manicures",
+        "4": "Nail Enhancements"
+      },
+      "setCategories": {
+        "1": [
+          "arNailLaw"
+        ],
+        "2": [
+          "arNailInfection",
+          "arNailAnatomy",
+          "arNailChemistry"
+        ],
+        "3": [
+          "arNailClientCare",
+          "arNailTools",
+          "arNailManiPedi"
+        ],
+        "4": [
+          "arNailEnhance"
+        ]
+      },
+      "heroLead": "115 scored questions cover 100 national theory questions and 15 Arkansas law questions. The real exam adds 10 unscored pilot questions.",
+      "testsHeading": "Full practice exam with 115 questions",
+      "note": "Arkansas Nail Technology 2025 written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 125 questions, 10 unscored pilot items. The bulletin states no time limit or passing score for this exam. Practice matches the 115 scored topic counts (Scientific Concepts 40, Nail Technology Procedures 60, State Law 15), split by the NIC nail technology outline. 10 adapted national items and 105 items written for this form. Written practice only.",
+      "passLine": "Practice shows raw scores. Arkansas rules require a grade of 70 on the written examination."
     }
   ],
   "realestatebroker": [

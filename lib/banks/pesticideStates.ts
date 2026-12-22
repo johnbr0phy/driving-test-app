@@ -2,7 +2,6 @@
 // Every state version of the pesticide applicator family, for the state landings, tests and
 // lib/banks/all.ts. App pages never import this: they load one state's chunk
 // on demand through lib/stateBankLoader.ts.
-import "./states/pesticide-ca";
 import "./states/pesticide-nc";
 import "./states/pesticide-va";
 import "./states/pesticide-ga";

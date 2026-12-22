@@ -4,7 +4,6 @@
 
 The pesticide test is a state family since Dec 22 2026: rows under `pesticide` in `lib/stateVariantSpecs.json`, sources in `tools/pesticide/`, official sources in `docs/pesticide-state-sources/`, routes `app/pesticide-applicator/[state]/*` and `app/pesticide-applicator-practice-test/[state]`, question prefix `PEST<ST>-`. State law is in set 1. The national bank is the "Other states" version.
 
-- `pesticide-ca` (`/pesticide-applicator/ca/dashboard`): block 15670700, 100 questions, 50 on California rules, 70% to pass. The state publishes no question count.
 - `pesticide-nc` (`/pesticide-applicator/nc/dashboard`): block 19207450, 100 questions, 30 on North Carolina rules, 70% to pass. The state publishes no question count.
 - `pesticide-va` (`/pesticide-applicator/va/dashboard`): block 17361150, 100 questions, 29 on Virginia rules. The state publishes no count or pass mark, so 70% is a practice target.
 - `pesticide-ga` (`/pesticide-applicator/ga/dashboard`): block 18232500, 100 questions on the ten areas of Rule 40-21-3-.01 (amended December 21, 2026), 70% to pass. The state publishes no question count.

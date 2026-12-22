@@ -243,13 +243,20 @@
           "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
           "locator": "1910.1200(f)(8), p. 548",
           "quote": "The employer is not required to label portable containers into which hazardous chemicals are transferred from labeled containers, and which are intended only for the immediate use of the employee who performs the transfer."
+        },
+        {
+          "claim": "Minnesota requires legible labels on salon products not in the original container.",
+          "url": "https://www.revisor.mn.gov/rules/2105/full",
+          "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
+          "locator": "Minn. R. 2105.0375, subp. 7(D)",
+          "quote": "All products must be legibly labeled if not in the original container."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "8977b87d33959c0ebb35ce186de43a890c989058ccece18e45ea7eddb30cd89b",
+        "revision": "54661c07b206ec91ea4f03a4a441dc63b78aa189fdd68453cdbcd5774e82e1ae",
         "reviewer": "reader-cosmetology-mn",
-        "reason": "Paragraph (f)(8) exempts a portable container meant for the immediate use of the person who fills it, and paragraph (c) limits immediate use to the work shift of the transfer. The service, 24-hour and until-empty limits do not match that definition.",
+        "reason": "29 CFR 1910.1200(f)(8) lifts the label duty for a portable container filled from a labeled one for the transferring employee's immediate use, and paragraph (c) limits immediate use to that person and the work shift of the transfer. I also read the current eCFR text of December 18, 2026, and both provisions are unchanged after the 2026 amendments. One service is shorter than the limit, while 24 hours or until empty can run past the shift. Minn. R. 2105.0375, subp. 7(D) requires legible labels on all products outside the original container with no single-user exception, which supports calling Minnesota stricter; the stem asks for the federal limit only.",
         "math": "none",
         "official": true,
         "question": true,
@@ -259,7 +266,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed",
+        "https://www.revisor.mn.gov/rules/2105/full": "b0f37915f1b2ff71cf0bedf1d72c112fbe0cb0983fe481b77e26c8fe4bcb7707"
       }
     },
     "COSMOMN-SAF-001": {
@@ -537,21 +545,21 @@
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec701-3.pdf",
           "edition": "21 CFR 701.3, April 1, 2024 edition (GPO)",
           "locator": "21 CFR 701.3(f)(1)",
-          "quote": "present at a concentration greater than 1 percent, in descending order of predominance"
+          "quote": "Ingredients, other than color additives, present at a concentration greater than 1 percent, in descending order of predominance"
         },
         {
           "claim": "At 1 percent or less, any order",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec701-3.pdf",
           "edition": "21 CFR 701.3, April 1, 2024 edition (GPO)",
           "locator": "21 CFR 701.3(f)(2)",
-          "quote": "present at a concentration of not more than 1 percent, without respect to order of predominance"
+          "quote": "Ingredients, other than color additives, present at a concentration of not more than 1 percent, without respect to order of predominance"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "cf36ce90a9bc034e75a361b81ff3980152b4001ac993e646483612c9b2b5b8ad",
+        "revision": "320c27fe62691e4f06b6ee5f3120bcf99006fd8d0970f5587510bdad6adb3842",
         "reviewer": "reader-cosmetology-mn",
-        "reason": "21 CFR 701.3(f) puts ingredients above 1 percent in descending order and lets those at not more than 1 percent follow without regard to order. At 2, 5 or 10 percent the descending order still applies.",
+        "reason": "21 CFR 701.3(f)(1) puts ingredients above 1 percent, other than color additives, in descending order, and (f)(2) lets those at not more than 1 percent follow without respect to order. The eCFR history shows no amendment since 2016. A cutoff of 2, 5 or 10 percent would free ingredients that (f)(1) still orders by predominance. The stem and explanation both set aside color additives, which (f)(3) treats separately at any level.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3628,39 +3636,25 @@
       "author": "builder-cosmetology-mn",
       "citations": [
         {
-          "claim": "No waxing",
+          "claim": "Lower-leg massage is allowed in conjunction with another nail practice, and that is the only condition the item sets",
           "url": "https://www.revisor.mn.gov/rules/2105/full",
           "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
-          "locator": "Minn. R. 2105.0105, subp. 3",
-          "quote": "Nail technician services do not include waxing, eyelash or eyebrow enhancements, or any other esthetician service."
+          "locator": "Minn. R. 2105.0105, subp. 3, item E",
+          "quote": "massaging the hands, feet, and lower arms and legs in conjunction with any practice described in items A to F"
         },
         {
-          "claim": "Paraffin",
+          "claim": "Trimming the toenails is one of the nail practices the massage can accompany",
           "url": "https://www.revisor.mn.gov/rules/2105/full",
           "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
-          "locator": "Minn. R. 2105.0105, subp. 3",
-          "quote": "cosmetic care of the skin of the hands and feet including paraffin treatments"
-        },
-        {
-          "claim": "Callus filing",
-          "url": "https://www.revisor.mn.gov/rules/2105/full",
-          "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
-          "locator": "Minn. R. 2105.0105, subp. 3",
-          "quote": "callus removal by the use of callus removal products, sanding, buffing, or filing"
-        },
-        {
-          "claim": "Massage",
-          "url": "https://www.revisor.mn.gov/rules/2105/full",
-          "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
-          "locator": "Minn. R. 2105.0105, subp. 3",
-          "quote": "massaging the hands, feet, and lower arms and legs"
+          "locator": "Minn. R. 2105.0105, subp. 3, item A",
+          "quote": "cleansing, removing polish, cutting, trimming, polishing, tinting, coloring, or manicuring the fingernails or toenails"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "bdbe829407a7c5565e08607a407114a726ac1c229058f842d5fc64c619088865",
+        "revision": "762e27be24029874b3b8b19a367574b4f4ba480ad1c9275e1b069ce0d9fe4f9c",
         "reviewer": "reader-cosmetology-mn",
-        "reason": "Rule 2105.0105, subp. 3 says nail technician services do not include waxing. The same subpart lists foot paraffin, callus filing and massage of the lower legs, which places all three other options inside the scope.",
+        "reason": "Minn. R. 2105.0105, subp. 3, item E puts massaging the hands, feet, and lower arms and legs in nail technology in conjunction with any practice in items A to F, and item A lists trimming toenails. Read in full, subpart 3 sets no extra massage training, written consent or esthetician supervision for it, so those three options are not the scope rule's condition. Item C allows hand and foot massage by itself but does not reach the lower legs, so the stem's body area matters and the key holds.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3747,18 +3741,53 @@
       "author": "builder-cosmetology-mn",
       "citations": [
         {
-          "claim": "Three-year limit",
+          "claim": "Ordinary renewal ends after three years",
           "url": "https://www.revisor.mn.gov/rules/2105/full",
           "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
           "locator": "Minn. R. 2105.0200, subp. 1",
-          "quote": "If more than three years have passed since the expiration date of the license, the license is not eligible for renewal"
+          "quote": "If more than three years have passed since the expiration date of the license, the license is not eligible for renewal under this section, and the requirements of part 2105.0215 apply."
+        },
+        {
+          "claim": "Expired less than three years: renewed under part 2105.0200 with renewal and late fees",
+          "url": "https://www.revisor.mn.gov/rules/2105/full",
+          "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
+          "locator": "Minn. R. 2105.0215, subp. 1",
+          "quote": "If an operator's, salon manager's, instructor's, or school manager's license has been expired for less than three years, a new license cycle will be issued upon renewal of the license."
+        },
+        {
+          "claim": "Expired three years or more: retest path",
+          "url": "https://www.revisor.mn.gov/rules/2105/full",
+          "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
+          "locator": "Minn. R. 2105.0215, subp. 2",
+          "quote": "If an operator's or salon manager's license has been expired three years or more, a license with a new license cycle shall be issued by the board when the expired licensee submits a renewal application"
+        },
+        {
+          "claim": "Laws and rules test",
+          "url": "https://www.revisor.mn.gov/rules/2105/full",
+          "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
+          "locator": "Minn. R. 2105.0215, subp. 2(A)",
+          "quote": "original passing test results no more than one year old of the laws and rules test for an operator."
+        },
+        {
+          "claim": "Written practical exam",
+          "url": "https://www.revisor.mn.gov/rules/2105/full",
+          "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
+          "locator": "Minn. R. 2105.0215, subp. 2(B)",
+          "quote": "original passing test results no more than one year old of a board-approved written practical exam"
+        },
+        {
+          "claim": "Initial license fees",
+          "url": "https://www.revisor.mn.gov/rules/2105/full",
+          "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
+          "locator": "Minn. R. 2105.0215, subp. 2(C)",
+          "quote": "payment of the initial license fees required by Minnesota Statutes, section 155A.25."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "30761efe941f848aa011848c3b37813941f6f65e05272993d0f86e4a0cf62f9e",
+        "revision": "fe0ee7ae12dc6047ebb1ae4c05cab74fcf827f412cca3f73e8a378f2482bd29e",
         "reviewer": "reader-cosmetology-mn",
-        "reason": "Rule 2105.0200 says a license more than three years past expiration is not eligible for renewal, and 2105.0215 treats those under three years as renewable. After that a tested new cycle is needed, so shorter limits are wrong.",
+        "reason": "Minn. R. 2105.0215, subp. 1 renews an operator license expired less than three years on the part 2105.0200 requirements plus renewal and late fees, and neither part asks for a test there. Subpart 2 starts at three years or more and requires fresh laws and rules and written practical results plus the initial license fees, as the explanation says. A cosmetologist's standard license is an operator license under part 2105.0010. Thirty days, six months and one year all fall inside the period, so none is the full time asked for; six months is the salon license cutoff, not the individual one.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3803,7 +3832,7 @@
       "author": "builder-cosmetology-mn",
       "citations": [
         {
-          "claim": "Notice of departure",
+          "claim": "Written notice within ten business days, and 60 days from the date of the change to register a new manager",
           "url": "https://www.revisor.mn.gov/rules/2105/full",
           "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
           "locator": "Minn. R. 2105.0322, subp. 10",
@@ -3812,9 +3841,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "bbe8ad818a9bad766e0a931b92e42cc34c124e4c5230454746f8725e0fb63026",
+        "revision": "17973c5f47958fdae41b7be74c30ff5f72c3ec8b861770051d0b3441dc228eda",
         "reviewer": "reader-cosmetology-mn",
-        "reason": "Subpart 10 of 2105.0322 requires written notice within ten business days of the manager's departure, then 60 days to register a replacement. Three, twenty and thirty business days are not in the subpart.",
+        "reason": "Minn. R. 2105.0322, subp. 10, read live in the current chapter 2105, tells the salon owner to inform the board in writing within ten business days of the DLSM's departure or resignation; DLSM is the designated licensed salon manager the stem calls the designated manager. Three business days is stricter than the rule, and twenty and thirty overrun it. The 60 days in the explanation is the same subpart's separate time to register the replacement, counted from the date of the change, so it does not compete with the key.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4787,7 +4816,7 @@
           "claim": "Wet hair should stretch as much as 50 percent and regain its shape.",
           "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit VI, Hair, How to Analyze Hair",
+          "locator": "Unit V, The Hair and Scalp, How to Analyze Hair",
           "quote": "Will the hair stretch and regain its shape without breaking? This will vary from head to head, but hair should stretch as much as 50% of its natural length when it is wet."
         },
         {
@@ -4819,9 +4848,9 @@
         }
       ],
       "review": {
-        "revision": "e1d3c970ffd72b80f5d66a95230da6853a35cf8d4574f5698adb3235a75deb91",
+        "revision": "21b3145d17915e2be3691321b981d48d6772038f18c20d2086dceaca78aa5bc1",
         "reviewer": "reader-cosmetology-mn",
-        "reason": "The text says wet hair should stretch as much as 50 percent and regain its shape, and the second guide caps wet hair at 40 to 50 percent. I recomputed 6 + 3 = 9. The stem now asks for the greatest length, so 7 and 8 are below it and 12 is above.",
+        "reason": "Unit V of the New Jersey text, under How to Analyze Hair, says wet hair should stretch as much as 50 percent of its natural length and regain its shape; the 1977 haircutting guide gives normal wet hair 40 to 50 percent, so 50 is the upper limit. I worked it separately: 6 x 0.5 = 3 inches of stretch, and 6 + 3 = 9 inches. Seven inches is about 17 percent and 8 inches about 33 percent, both short of the greatest length, and 12 inches is 100 percent, beyond normal elasticity. The dry-hair 20 percent figure is correct and does not enter the calculation.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -6009,18 +6038,25 @@
           "quote": "Cutibacterium acnes emits orange-red fluorescence"
         },
         {
-          "claim": "A green glow points to Pseudomonas.",
+          "claim": "Pseudomonas glows green.",
           "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12158097.1/PMC12158097.1.txt",
           "edition": "Kwaśny M and others, Application of Wood's Lamp in Dermatological and Dental Photodiagnostics, Sensors (Basel) 2025;25(11):3253, PMC12158097 version 1",
           "locator": "Section 2.2, Wood's Lamp in the Diagnosis of Skin Infections",
           "quote": "Pseudomonas secretes fluorescein, a phosphor that glows green under a Wood’s lamp."
+        },
+        {
+          "claim": "Some fungal infections glow light green.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12158097.1/PMC12158097.1.txt",
+          "edition": "Kwaśny M and others, Application of Wood's Lamp in Dermatological and Dental Photodiagnostics, Sensors (Basel) 2025;25(11):3253, PMC12158097 version 1",
+          "locator": "Section 2.2, Wood's Lamp in the Diagnosis of Skin Infections",
+          "quote": "Light green fluorescence is seen in infections with Microsporum audouinii, Microsporum canis"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "64bf9a48854f6c4004a4b30ed0c0eb8537bf57e616a63160ec7bfec22bbc59d5",
+        "revision": "63772133f007948a8ed4d05ad5b72b7a65a43f3958f7c0fe312d81f7f8d90199",
         "reviewer": "reader-cosmetology-mn",
-        "reason": "The Wood's lamp review says Cutibacterium acnes gives orange-red fluorescence in the follicles and Pseudomonas glows green. Blue-white and pale yellow are not the colors it reports for acne bacteria.",
+        "reason": "Section 2.2 of the review says a Wood's lamp over the hair-sebaceous follicles shows Cutibacterium acnes, which it links to acne vulgaris, emitting orange-red fluorescence. The other colors belong to other findings there: green to Pseudomonas, pale yellow to trichomycosis axillaris, light green to several Microsporum species and blue-green to that genus generally; blue-white is not given for this organism. The Pseudomonas and fungal clauses of the explanation each have their own quoted sentence.",
         "math": "none",
         "official": true,
         "question": true,

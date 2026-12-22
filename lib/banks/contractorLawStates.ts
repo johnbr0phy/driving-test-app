@@ -2,3 +2,7 @@
 // Every state version of the contractor business and law family, for the state landings, tests and
 // lib/banks/all.ts. App pages never import this: they load one state's chunk
 // on demand through lib/stateBankLoader.ts.
+import "./states/contractorlaw-fl";
+import "./states/contractorlaw-va";
+import "./states/contractorlaw-ga";
+import "./states/contractorlaw-nc";

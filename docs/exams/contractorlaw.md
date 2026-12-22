@@ -5,3 +5,9 @@
 `contractorlaw` is a state family: the national test above is unchanged and serves as its "Other states" version. A state version is a row under `"contractorlaw"` in `lib/stateVariantSpecs.json` plus `tools/contractorlaw/states/<st>.json`, with `docs/contractorlaw-state-sources/<st>.md` for its sources. Banks are `data/contractor-business-law-<st>-questions.json`, built by `python3 -I tools/statefamily/build.py contractorlaw`; the editable national bank is `tools/contractorlaw/national.json` (exported from the shipped bank, so edit it there, no longer in `tools/build-run-2026-11-18/contractorlaw/`). Question ids `CBL<ST>-`, type `CONTRLAW`, state codes `CONTRLAW_<ST>`, state license and lien law in set 1.
 
 California is not a row: `cslblaw` already covers it, and a California contractor search opens that test (`standaloneStates` in `lib/stateFamilies.ts`). The NASCLA guide is a paid book and is never cited or paraphrased; state versions use state statutes and rules, the IRS, the Department of Labor, the SBA and other open official pages.
+
+State versions:
+- `contractorlaw-fl` (`/contractor-business-law/fl/dashboard`): block 12973150, 120 questions on the DBPR Business and Finance outline, 70% to pass. The 60-question Service Pool form is not modelled.
+- `contractorlaw-va` (`/contractor-business-law/va/dashboard`): block 16481600, 98 questions on the Class A outlines (24 Virginia, 50 General, 24 Advanced). The real exam passes each part on its own; practice shows one score with a 71% target.
+- `contractorlaw-ga` (`/contractor-business-law/ga/dashboard`): block 18832650, 50 questions on the PSI Georgia outline, 70% to pass.
+- `contractorlaw-nc` (`/contractor-business-law/nc/dashboard`): block 13381500, 40 questions on the PSI North Carolina outline, 70% to pass, 21 of them on licensing.

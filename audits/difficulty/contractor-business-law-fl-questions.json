@@ -1,0 +1,1568 @@
+{
+  "author": "builder-contractorlaw-fl",
+  "novice": "novice-contractorlaw-fl",
+  "choices": "choices-contractorlaw-fl",
+  "reviewer": "reader-contractorlaw-fl",
+  "items": {
+    "CBLFL-BUS-001": {
+      "mistakes": {
+        "0": "Thinks a residential license covers only single-story homes.",
+        "1": "Counts the permitted uninhabitable ground story as a third habitable story.",
+        "3": "Believes any small multifamily house up to four stories is residential work, as in some building code definitions."
+      },
+      "defence": "Three-family in the stem pulls toward three, so a guess from the wording goes wrong; the two-story limit has to be known.",
+      "revision": "badf5eefafab2bdad6a1cae60f494797382fe0b7c7fc005cefc1069c0e9b0436",
+      "novice": "knowledge",
+      "rule": "Must know residential contractors are limited to two habitable stories.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-BUS-002": {
+      "mistakes": {
+        "1": "Carries over the two habitable story limit that applies to residential contractors.",
+        "2": "Believes the general contractor license starts at five stories, so four are still allowed.",
+        "3": "Confuses the license limit with the five-story ceiling commonly met for wood-frame construction."
+      },
+      "defence": "Two is the real limit for another license class and four or five sound ordinary, so the class definition must be known.",
+      "revision": "1e68ea5cabbcdede5fdfd222c50f8d4dcdba487522747cb57ba2c849f5e8396c",
+      "novice": "knowledge",
+      "rule": "Must know the building contractor's three-story limit for new commercial work.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-BUS-003": {
+      "mistakes": {
+        "0": "Applies the 30-day period used for reporting changes and convictions to replacing the agent.",
+        "1": "Assumes the company gets a full quarter to find a replacement agent.",
+        "3": "Thinks the 60-day period is automatically doubled for a company with open jobs."
+      },
+      "defence": "",
+      "revision": "772c2c825db840283f4f90469835079012515385fc7c1b62452c250083944110",
+      "novice": "knowledge",
+      "rule": "Must know the 60-day period to replace a sole qualifying agent.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-BUS-004": {
+      "mistakes": {
+        "1": "Extends the joint and equal responsibility for field work to every agent and to the firm's finances.",
+        "2": "Reverses the roles and thinks secondary agents take over the back-office side.",
+        "3": "Believes responsibility for money follows the permit, as field supervision does for a secondary agent."
+      },
+      "defence": "Equal responsibility of all agents is true for field work, so the reader must know that financial matters are treated differently.",
+      "revision": "a78372523cf239f3899dbd29cd1ff48368f49e0c430b10e1c38a7829454afe11",
+      "novice": "knowledge",
+      "rule": "Must know the primary qualifier alone is responsible for finances absent a financially responsible officer.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLFL-BUS-005": {
+      "mistakes": {
+        "0": "Thinks a fictitious name is renewed every year like an annual report.",
+        "1": "Adds five years to 2026 without counting the registration year as the first.",
+        "3": "Assumes a ten-year registration term, like a trademark."
+      },
+      "defence": "",
+      "revision": "08ba58a59447877888841cb8a795d83b826ac38491a4197ead7dccdea531a442",
+      "novice": "knowledge",
+      "rule": "Must know fictitious names last five years, expiring December 31 of the fifth year.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-BUS-006": {
+      "mistakes": {
+        "1": "Believes the first report must be filed in the calendar year of formation.",
+        "2": "Uses the federal partnership return date as the state report date.",
+        "3": "Counts twelve months from formation, as if the report were due on the anniversary."
+      },
+      "defence": "",
+      "revision": "299d9563f81cedde940419c8812455a6ce0bb9aab8399634821bd9b61ed9396a",
+      "novice": "knowledge",
+      "rule": "Must know LLC annual reports are due by May 1 of the year after formation.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLFL-BUS-007": {
+      "mistakes": {
+        "0": "Applies the older control rule, under which a limited partner who managed the business lost her liability shield.",
+        "1": "Thinks taking part in management raises exposure to a multiple of the capital contribution.",
+        "3": "Believes occasional management is protected but long-term management turns her into a general partner."
+      },
+      "defence": "Both yes answers match the older control rule still taught in many books, so choosing no with management allowed requires current partnership law.",
+      "revision": "49217aa3411f1cfc0d24224a57d757183f57699d417b7869dadd729b93d08c17",
+      "novice": "knowledge",
+      "rule": "Must know whether current Florida law keeps a limited partner's shield despite management participation; the intuitive answer is the old control rule.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLFL-BUS-008": {
+      "mistakes": {
+        "0": "Thinks a business week of notice is enough for shareholders.",
+        "1": "Assumes a two-week statutory minimum, as many association bylaws use.",
+        "2": "Assumes shareholders are entitled to a full month of notice."
+      },
+      "defence": "Five, ten, fourteen and thirty days are all usual notice periods, so the corporation statute's minimum must be known.",
+      "revision": "615aea1df1d920e1ec3dd47418b2a447e9f975d17aa4dd8f0418c62b9d9daf69",
+      "novice": "knowledge",
+      "rule": "Must know the Florida statutory minimum of 10 days' notice for a shareholders' meeting; 5, 10, 14 and 30 are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-BUS-009": {
+      "mistakes": {
+        "1": "Believes the venture inherits the license of whichever member is qualified.",
+        "2": "Thinks a joint venture is only a new trade name for two existing companies.",
+        "3": "Believes an entity without its own payroll is not contracting and needs no qualification."
+      },
+      "defence": "The idea that one member's license covers the venture is widespread, so the strict sounding key is not a safe guess without the qualification rule.",
+      "revision": "355059e93a27de1497202eb7757bd755576fe5ae517ddf35ec3aee5aed900496",
+      "novice": "knowledge",
+      "rule": "Must know a joint venture of qualified companies must itself be qualified.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLFL-BUS-010": {
+      "mistakes": {
+        "0": "Takes the general $5,000 administrative fine figure for the financial minimum.",
+        "1": "Uses the cap for Division II certificateholders.",
+        "3": "Assumes general contractors must show assets on the scale of a typical bond, $50,000."
+      },
+      "defence": "",
+      "revision": "dc19336cdcf389e6e441406e6e17f61d04818e37c0c3964d9a2cd1c08cd9c412",
+      "novice": "knowledge",
+      "rule": "Must know the statutory $20,000 cap on Division I financial minimums.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-BUS-011": {
+      "mistakes": {
+        "0": "Believes the course gives only a small credit of one quarter.",
+        "1": "Thinks the course leaves just a quarter of the requirement to be shown in assets.",
+        "2": "Believes finishing the course replaces the financial requirements entirely."
+      },
+      "defence": "All four quarters of the scale are offered with no cue in the stem, so the half credit must be known.",
+      "revision": "fcf495bd5ab644b46c929d4cf31b039b214f9ea43ba5a5ea0aeaac97ba5474bb",
+      "novice": "knowledge",
+      "rule": "Must know the share of financial requirements the 14-hour course satisfies (50 percent).",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-BUS-012": {
+      "mistakes": {
+        "0": "Confuses the S corporation election with the C corporation election.",
+        "2": "Thinks an LLC picks its tax status on the partnership return it files by default.",
+        "3": "Believes choosing how the business is taxed is done on the form where an owner sets withholding choices."
+      },
+      "defence": "",
+      "revision": "09b874f607bf3bd5b6dc432c0dc7d73e55d857a47d5b1172fb816b8228e12d33",
+      "novice": "knowledge",
+      "rule": "Must know Form 8832 is the entity classification election, not 2553.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-BUS-013": {
+      "mistakes": {
+        "1": "Thinks the officer who answers for finances steps into the whole primary role.",
+        "2": "Confuses the temporary certificate an officer may receive with becoming the qualifying agent.",
+        "3": "Assumes seniority decides which one secondary agent is promoted."
+      },
+      "defence": "",
+      "revision": "17946180565b99084d81a97cd6dcbdf820d8a88d85129b0256cd4b6eced00815",
+      "novice": "knowledge",
+      "rule": "Must know the statute makes the president assume primary qualifying duties when the agreement is silent.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLFL-LAW-001": {
+      "mistakes": {
+        "0": "Believes a first-tier citation amount of $2,500 is the ceiling.",
+        "2": "Uses the general chapter 455 limit, which the contracting chapter exceeds.",
+        "3": "Assumes serious violations carry a penalty on the scale of a civil court judgment, $25,000."
+      },
+      "defence": "",
+      "revision": "48d493c73fcfb2d65783b669fde2a4ad1152907455162cf44dffcb252521a82f",
+      "novice": "knowledge",
+      "rule": "Must know the $10,000 per violation cap under chapter 489.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-LAW-002": {
+      "mistakes": {
+        "0": "Thinks criminal matters must be reported almost at once, within 10 days.",
+        "1": "Applies the 60-day period that governs replacing a qualifying agent.",
+        "3": "Waits for sentencing or appeal time to pass and assumes a 90-day window."
+      },
+      "defence": "Four ordinary reporting periods give no hint, and the stem does not suggest how urgent the duty is, so the 30-day rule must be known.",
+      "revision": "676a856ee9d4e1b169d1353b73415ea3b425a4486c7b629abffcba3654fb7734",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day reporting deadline for a plea.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-LAW-003": {
+      "mistakes": {
+        "0": "Takes 14 hours as spread over two cycles, or half of it as the whole requirement.",
+        "1": "Believes the hours are seven for each of three required subjects.",
+        "2": "Reads 14 hours as a yearly figure and doubles it for two years."
+      },
+      "defence": "All options are multiples of seven, which removes any numeric clue and leaves only knowledge of the biennial requirement.",
+      "revision": "997971f54584c63185802a4614238db6336fd19ec0beeff93581ba557c8a4ca2",
+      "novice": "knowledge",
+      "rule": "Must know Florida requires 14 CE hours per two-year cycle; 7, 21 and 28 are equally plausible multiples.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-LAW-004": {
+      "mistakes": {
+        "1": "Matches record keeping to the two-year license cycle.",
+        "2": "Uses the five-year period known from injury logs and state payroll records.",
+        "3": "Applies the common seven-year advice for keeping tax files."
+      },
+      "defence": "",
+      "revision": "d01f134b8e1cdbe8e58c257618e2ddea1064786b0f5bce89bc5774d417979bd5",
+      "novice": "knowledge",
+      "rule": "Must know the board's 3-year record retention rule.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-LAW-005": {
+      "mistakes": {
+        "0": "Thinks revocation works like a one-year suspension.",
+        "2": "Assumes a three-year bar that matches the business records period.",
+        "3": "Believes revocation is close to permanent and lasts a decade."
+      },
+      "defence": "All four are common disciplinary periods and the stem gives no length, so the revocation bar has to be recalled.",
+      "revision": "0d173fb575422a81c6f7a91cf5bd604fc4300fcc1744b2c60f8439b7de4011f6",
+      "novice": "knowledge",
+      "rule": "Must know the 5-year bar on reapplying after revocation.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-LAW-006": {
+      "mistakes": {
+        "0": "Confuses the 10 percent deposit trigger with a 10-day deadline.",
+        "1": "Thinks the contractor has two months to prepare plans before applying.",
+        "3": "Uses the 90-day period for starting work as the permit deadline."
+      },
+      "defence": "Sixty and ninety days are equally plausible and ninety is the companion deadline, so the reader must know which period governs permits.",
+      "revision": "d06dbeee217eaafd288e19b47167647ef7bda913f71aa7d311372e0989830129",
+      "novice": "knowledge",
+      "rule": "Must know permits must be applied for within 30 days after a deposit over 10 percent.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-LAW-007": {
+      "mistakes": {
+        "0": "Uses the 30-day permit application period as the start-work deadline.",
+        "1": "Believes the start date is two months after permits, splitting the two statutory periods.",
+        "2": "Adds the 30-day and 90-day periods together."
+      },
+      "defence": "",
+      "revision": "5d76d569548fcc48e88d36321808d5cdd984ce0defce4b603375b163765ad7db",
+      "novice": "knowledge",
+      "rule": "Must know the 90-days-after-permits start requirement for deposits.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-LAW-008": {
+      "mistakes": {
+        "1": "Uses the 30-day refund period that applies to abandoned jobs.",
+        "2": "Confuses it with the 45-day period for a notice to owner.",
+        "3": "Believes the contractor may wait until close to the end of the supplier's time to sue."
+      },
+      "defence": "",
+      "revision": "ef79a2addf2a86920fed28993021f1b7412ad19da801ab3abb4b663b9eb1b4c1",
+      "novice": "knowledge",
+      "rule": "Must know the deadline to remove a supplier lien after the customer has paid (statutory days from the lien date).",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-LAW-009": {
+      "mistakes": {
+        "0": "Thinks disaster-related contractor crime carries the most serious felony grade offered.",
+        "2": "Gives the ordinary first-offense grade and misses the emergency increase.",
+        "3": "Believes working without a license is a minor misdemeanor whatever the circumstances."
+      },
+      "defence": "",
+      "revision": "dc44fab53e739cf954db269b4572540b06ea2b43aeced11fd694f1da99cec85c",
+      "novice": "knowledge",
+      "rule": "Must know unlicensed contracting during a declared emergency is elevated to a third-degree felony; the other grades remain plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-LAW-010": {
+      "mistakes": {
+        "0": "Assumes notice is due within one monthly billing cycle.",
+        "1": "Uses the 60-day period tied to a notice of contest of lien.",
+        "3": "Confuses the notice to owner with the 90-day period for recording the lien."
+      },
+      "defence": "The four periods are typical notice windows and three have uses elsewhere in lien law, so the 45-day rule must be known.",
+      "revision": "30bddbbc008ff2cc2e7fe7fbbf24db632a2ba767917729ea6291792353e376dd",
+      "novice": "knowledge",
+      "rule": "Must know the 45-day notice to owner deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-LAW-011": {
+      "mistakes": {
+        "0": "Uses the notice to owner period, which runs from first furnishing.",
+        "1": "Uses the 60-day period to sue after a contest notice.",
+        "2": "Believes a lien claimant has half a year to record."
+      },
+      "defence": "The options are all lien law or half-year periods and 45 and 60 have real uses, so the recording deadline must be known.",
+      "revision": "2e72e1b2368643ad47c0880559723dae0fb1f39572b751a99f1a455ec04eeb75",
+      "novice": "knowledge",
+      "rule": "Must know the 90-day claim of lien recording deadline.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-LAW-012": {
+      "mistakes": {
+        "1": "The learner mixes up the notice of contest with a court summons to show cause, which a lienor must answer within 20 days.",
+        "2": "The learner reuses the 90 day period for recording a claim of lien as the period for suing on it.",
+        "3": "The learner believes a notice of contest halves the ordinary one year life of a lien."
+      },
+      "defence": "",
+      "revision": "1d589de67c3a2b88aa0a3ffa9700396259972f0349f766ebd7b51f6a75f5b415",
+      "novice": "knowledge",
+      "rule": "Must know that serving a notice of contest of lien shortens the lienor's time to sue to 60 days; 20, 90 and 180 days are all believable deadlines.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-LAW-013": {
+      "mistakes": {
+        "0": "The learner believes nearly every permitted job, even a very small one, needs the notice copy on file.",
+        "2": "The learner knows small contracts are exempt but believes the exemption runs up to $10,000.",
+        "3": "The learner believes the heating and air-conditioning replacement threshold covers every trade, roofing included."
+      },
+      "defence": "",
+      "revision": "7838ec53733e36c0d6e4c987ac230ab9570824e56b51e026f214228a8e6ec778",
+      "novice": "knowledge",
+      "rule": "Must know the dollar threshold of the direct contract that triggers filing the notice of commencement before first inspection ($5,000); all four amounts look plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-LAW-014": {
+      "mistakes": {
+        "0": "Thinks coverage starts when the owner has at least two helpers.",
+        "1": "Applies the threshold for employers outside construction.",
+        "3": "Borrows the five-employee figure used for farm labor."
+      },
+      "defence": "",
+      "revision": "2b17eb9b566992ed505d5c4d542411b94515ad9534d72c11464ee45c39b175cb",
+      "novice": "knowledge",
+      "rule": "Must know construction employers need coverage at one employee, unlike other industries at four.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-LAW-015": {
+      "mistakes": {
+        "0": "Thinks only the company president can opt out.",
+        "1": "Believes a small board of up to five officers may be exempt.",
+        "2": "Turns the 10 percent ownership rule into a cap of ten officers."
+      },
+      "defence": "One, five and ten are natural caps too, and the ownership share in the rule makes ten tempting, so the limit of three must be known.",
+      "revision": "947e41c7dc3f91c41021dc1b7efdbd7ad6391ae94315fcd9b2a6775950f50eca",
+      "novice": "knowledge",
+      "rule": "Must know the cap of three exempt officers per construction corporation.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-LAW-016": {
+      "mistakes": {
+        "1": "Thinks the employer only has to pay the premium it avoided.",
+        "2": "Uses a multiplier of 1.5, which does not match the current statute.",
+        "3": "Believes the penalty triples the unpaid premium, like treble damages."
+      },
+      "defence": "Single, one and a half, double and triple multiples are all offered, so the statutory multiplier must be known.",
+      "revision": "94f4b7c50e01d0072e2ee2031d5a06ed4d181df3884044a1e67f88f953b4bd31",
+      "novice": "knowledge",
+      "rule": "Must know the penalty is a multiple of avoided premium (two times) with its conditions.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-LAW-017": {
+      "mistakes": {
+        "0": "Thinks tax on materials falls due when the job is paid for in full.",
+        "2": "Believes the owner is the buyer of materials as soon as they reach the site.",
+        "3": "Treats a lump-sum job as a retail sale on which the contractor adds sales tax to its bill."
+      },
+      "defence": "Two options blame each party and give a credible time, so the reader must know that a lump-sum contractor is the taxed consumer at purchase.",
+      "revision": "2180f0fa1f1a94e4e6c497ac2d5843b44b389cc2210aeb2929f2d2140dd7c6d8",
+      "novice": "knowledge",
+      "rule": "Must know the contractor is the consumer of materials under lump-sum real property contracts.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-LAW-018": {
+      "mistakes": {
+        "0": "Believes any site near half an acre is already regulated on its own.",
+        "1": "Uses the original large-construction threshold of five acres.",
+        "3": "Thinks only major developments of ten acres need stormwater coverage."
+      },
+      "defence": "Five acres is a real threshold from the same regulation and half an acre is plausible, so the small-site limit must be known.",
+      "revision": "07a53b519c623cf3b19416f6b2da7ccd95c73804ba86fca7250b3af125dbc6c5",
+      "novice": "knowledge",
+      "rule": "Must know the one-acre NPDES construction threshold.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-BID-001": {
+      "mistakes": {
+        "1": "Applies the base figure for general public construction works to electrical work.",
+        "2": "Confuses the award threshold with the $200,000 figure for local bid advertising and discretionary bond exemptions.",
+        "3": "Confuses the award threshold with the $100,000 limit under which state work needs no bond."
+      },
+      "defence": "",
+      "revision": "595dd15d133fa5fb2b27d6a9d6a89aea5e40b1065c0be26ed1ffcb2ee6dff539",
+      "novice": "knowledge",
+      "rule": "Must know Florida sets a separate base threshold of $75,000 for electrical work (versus $300,000 for general public construction); the four dollar amounts are all plausible and neither the stem nor their order points to one.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-BID-002": {
+      "mistakes": {
+        "0": "Adds the two percentages and applies 33 percent to direct cost once.",
+        "2": "Stops after adding overhead and leaves out the profit.",
+        "3": "Treats overhead as 25 percent of the total instead of cost, then adds 8 percent profit."
+      },
+      "defence": "The surface clue is weak because three other bids are also plausible totals; the reader must apply profit to cost plus overhead, not add the percentages.",
+      "revision": "2ea7a78f98e0f3b125870019a60a30cc7d4373753d25ea3307b4396db8c7e07a",
+      "novice": "knowledge",
+      "rule": "The stem gives the order of markups, but a beginner can simply compute 180,000 x 1.25 x 1.08 = 243,000. This is straightforward arithmetic from the stem, though it needs care to compound rather than add (239,400).",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLFL-BID-003": {
+      "mistakes": {
+        "0": "Marks up cost by 20 percent and treats markup as margin.",
+        "1": "Uses the equivalent 25 percent markup as if it were the margin and divides cost by 0.75.",
+        "3": "Adds 20 percent to cost and then also divides by 0.80."
+      },
+      "defence": "",
+      "revision": "cc276514ab5d660bf1988925a33bdf078ea95212d49f1b2a1fea1d00c2c4a2ac",
+      "novice": "knowledge",
+      "rule": "Must know margin is on price (cost divided by 0.80), not markup on cost ($72,000).",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-BID-004": {
+      "mistakes": {
+        "0": "Uses an $8,000 wage base, a figure from earlier years.",
+        "1": "Assumes a $15,000 wage base, a larger base than Florida uses.",
+        "2": "Applies the rate to the whole $30,000 with no wage base."
+      },
+      "defence": "",
+      "revision": "4a1f725547776e70cb665844e2802fa3264529f404f13a9826198e027dc6dd51",
+      "novice": "knowledge",
+      "rule": "Must know Florida reemployment tax applies only to the first $7,000 of wages.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-BID-005": {
+      "mistakes": {
+        "0": "Gives the gross rate before the credit.",
+        "2": "Confuses the credit with the rate left after it.",
+        "3": "Doubles the net rate, as if employer and employee each owed FUTA tax."
+      },
+      "defence": "",
+      "revision": "dbd9340f05540ffaa5c8e2d6501d74fb679f54da3e5b39fa7128b4769f8911a9",
+      "novice": "knowledge",
+      "rule": "Must know FUTA is 6.0 percent less the 5.4 percent credit.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-BID-006": {
+      "mistakes": {
+        "0": "Includes the Medicare rate in the Social Security share.",
+        "2": "Gives the employer and employee shares together.",
+        "3": "Gives the Medicare rate."
+      },
+      "defence": "",
+      "revision": "663fad0b708a6ffd628ae0a9ea6b6949acb48d5e71352a0a08cf845b8ac98d87",
+      "novice": "knowledge",
+      "rule": "Must know the employer Social Security share alone is 6.2 percent, excluding Medicare.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-BID-007": {
+      "mistakes": {
+        "1": "Believes any sale of goods must be written, whatever the price.",
+        "2": "Thinks the dollar size of a service contract triggers the writing rule.",
+        "3": "Believes the limit is six months, so a 10-month job needs a writing."
+      },
+      "defence": "",
+      "revision": "11a6a8163eaf9ddd019c0e717c8e39f95a6c26c76e5bb9e291952130c3fc80c2",
+      "novice": "knowledge",
+      "rule": "Must know the one-year rule and the $500 goods threshold to see which oral deal needs a writing.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-BID-008": {
+      "mistakes": {
+        "0": "Thinks an objection must be sent within three days, like a consumer's cancellation right.",
+        "2": "Assumes the usual 30-day invoice period also governs objections.",
+        "3": "Borrows the 45-day notice to owner period from lien law."
+      },
+      "defence": "Nothing in the phone order points to a length, and all four periods are used in commercial or lien rules, so the merchant rule must be known.",
+      "revision": "4a611706033211129fbbc351256998deee1d8259d10d6f117b8e772e61ce76c1",
+      "novice": "knowledge",
+      "rule": "Must know the UCC merchant confirmation rule gives 10 days to object.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-BID-009": {
+      "mistakes": {
+        "0": "Believes risk follows payment of the price.",
+        "1": "Applies the F.O.B. destination rule, under which risk stays with the seller until delivery.",
+        "3": "Thinks risk depends on which party hired the trucker."
+      },
+      "defence": "The options split evenly between buyer and seller with a reason each, so the meaning of the shipment term decides it, not the wording.",
+      "revision": "745d0871dc3e1951f53fde0f339d9b93c0279d90cc5b437821cab88251408972",
+      "novice": "knowledge",
+      "rule": "Must know F.O.B. shipment passes risk to the buyer on delivery to the carrier.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLFL-BID-010": {
+      "mistakes": {
+        "0": "Thinks an unpaid promise to hold a price can be withdrawn at any time.",
+        "1": "Assumes a standard 30-day quote period limits every offer.",
+        "2": "Takes the time stated in the offer at face value and misses the legal cap."
+      },
+      "defence": "The stated six months and the unpaid zero are the natural guesses, so the three-month cap on a merchant offer must be known.",
+      "revision": "70ee422564db5c55919302c7cd33304ebf10a37de64385772049d472a21cb5bf",
+      "novice": "knowledge",
+      "rule": "Must know the UCC merchant firm offer rule caps irrevocability without consideration at 3 months; a beginner would likely pick 6 months (restating the stem) or 0 (no deposit paid).",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLFL-BID-011": {
+      "mistakes": {
+        "1": "Uses the average cost of $11 for all 250 fittings.",
+        "2": "Uses the latest units first, which is LIFO.",
+        "3": "Prices every fitting at the most recent cost of $12."
+      },
+      "defence": "",
+      "revision": "a96d329eb6bd4f8c14d949cd5bdf20b94cda7590313346b03fed887e044120cf",
+      "novice": "knowledge",
+      "rule": "Must know FIFO uses the oldest layer first: 200 at $10 then 50 at $12.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-BID-012": {
+      "mistakes": {
+        "0": "Reads the 10 in 2/10 as the discount percentage.",
+        "2": "Reads 2/10 as two discounts of 10 percent and takes 20 percent off.",
+        "3": "Thinks the discount applies only if payment is made on the invoice date."
+      },
+      "defence": "The full price and a ten percent discount both fit a careless reading of 2/10, so the trade term must be understood.",
+      "revision": "a2c2bc40e8f2bab88894685ff6921e9580cfbc095b64d5d74521a8566326f86f",
+      "novice": "knowledge",
+      "rule": "One has to know that 2/10, n/30 means a 2% discount if paid within 10 days; a beginner could read it as 20% and pick $6,800.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLFL-BID-013": {
+      "mistakes": {
+        "0": "Assumes almost every public job above a small-purchase limit must be bonded.",
+        "1": "Believes the state exemption ends at $50,000.",
+        "3": "Applies the discretionary county and city limit to work for the state."
+      },
+      "defence": "",
+      "revision": "05c21317e42d53fda16d72c6e1bea28c30b6a7ecc2119f905db3b5590ba44225",
+      "novice": "knowledge",
+      "rule": "Must know the state-work bond exemption ceiling ($100,000) as distinct from the $200,000 general one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-BID-014": {
+      "mistakes": {
+        "0": "Thinks one week of newspaper notice is enough.",
+        "1": "Assumes a two-week advertising period.",
+        "2": "Applies the 30-day rule for projects over $500,000."
+      },
+      "defence": "",
+      "revision": "008f255b8e8235b00d8c5b080681f94faa92f1519f2b532d80896226d1e171ca",
+      "novice": "knowledge",
+      "rule": "Must know the advertising period for county projects at this dollar level (21 days).",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-BID-015": {
+      "mistakes": {
+        "1": "Thinks the number is needed only once the contract is signed, not on a proposal.",
+        "2": "Believes the number belongs in advertising and not in the contract itself.",
+        "3": "Believes print advertising is treated like promotional items and left out."
+      },
+      "defence": "",
+      "revision": "d07ceffca1ccb6cb2c900feea49d9238d56b7391b6600e6797e221f141c4fb4f",
+      "novice": "knowledge",
+      "rule": "Must know which items the statute lists for license numbers; business stationery is not one.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLFL-BID-016": {
+      "mistakes": {
+        "0": "Computes 30 percent of the bid and misses the higher minimum.",
+        "2": "Assumes the loser recovers half of its bid.",
+        "3": "Thinks the damages equal the full bid that was lost."
+      },
+      "defence": "The 30 percent figure of $12,000 is offered as a trap, so the reader must know the rule has a higher fixed minimum.",
+      "revision": "d6c01c85b24012c89cb9c767934b3685bc2fb3e6a0e969ad91814149c64cde39",
+      "novice": "knowledge",
+      "rule": "Must know the statute's liquidated damages formula (percent of bid or a fixed floor) for bids lost to an uninsured firm.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-CON-001": {
+      "mistakes": {
+        "0": "Holds back 10 percent of the work instead of the stated 5 percent.",
+        "1": "Applies retainage only to the unpaid balance instead of to all work to date.",
+        "3": "Subtracts prior payments but forgets retainage."
+      },
+      "defence": "",
+      "revision": "c1b3c6a9dd6d1792ed813d1dd2fec0320dfa009dab0735ee0c50140209adf112",
+      "novice": "knowledge",
+      "rule": "Must deduct retainage from work to date and then subtract prior payments.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-CON-002": {
+      "mistakes": {
+        "0": "Uses the owner's 10-day notice before paying bills listed in the affidavit.",
+        "1": "Uses the 15-day period for serving a recorded claim of lien.",
+        "2": "Assumes the owner is given a month to pay after the affidavit."
+      },
+      "defence": "",
+      "revision": "d347dd1f01952da6526cccac38cab4fd530448f155d764f17a79ebb4e3d182e5",
+      "novice": "knowledge",
+      "rule": "Must know the affidavit must be served 5 days before suit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-CON-003": {
+      "mistakes": {
+        "1": "Believes accepting a note replaces the debt and gives up the lien.",
+        "2": "Thinks the lien period is suspended until the note matures.",
+        "3": "Believes the owner must approve a note for the lien to survive."
+      },
+      "defence": "Common sense says a note settles the claim, so choosing continuation needs the statute's rule that only an express written waiver ends it.",
+      "revision": "f43bfe684c6b3720532e753baba6ddc52f706ae02012c17bde202814d3d00afd",
+      "novice": "knowledge",
+      "rule": "Must know taking an unsecured note does not waive lien rights unless expressly waived in writing.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-CON-004": {
+      "mistakes": {
+        "0": "Thinks subcontractors rank ahead because they usually hold the largest unpaid claims.",
+        "2": "Applies the first-to-record rule that governs mortgages.",
+        "3": "Believes the party with the direct contract is paid first and pays the rest."
+      },
+      "defence": "First recorded and general contractor both fit familiar priority ideas, so the statutory class order must be known although laborers sound sympathetic.",
+      "revision": "e7b2f40437d842bab6e5d30181bcffc52b44a23259b0ac3929810f49090fccde",
+      "novice": "knowledge",
+      "rule": "Must know Florida lien priority puts laborers first.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLFL-CON-005": {
+      "mistakes": {
+        "0": "Uses 10 percent of the lien as the cushion for costs.",
+        "1": "Uses the $5,000 minimum without comparing it with 25 percent.",
+        "3": "Uses 30 percent of the lien amount."
+      },
+      "defence": "",
+      "revision": "9ec71cbcc454def7086bb9460add7cade22fca183201ea469856e5e9aa14603b",
+      "novice": "knowledge",
+      "rule": "Must know the bond adds the greater of $5,000 or 25 percent for attorney fees and costs.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-CON-006": {
+      "mistakes": {
+        "0": "Assumes the floor matches a small liability policy limit of $250,000.",
+        "1": "Believes half a million dollars per occurrence satisfies the statute.",
+        "2": "Confuses the per-occurrence floor with a common $2 million aggregate policy limit."
+      },
+      "defence": "",
+      "revision": "e4efc25c15b901190c5073afecbefb370c7f9470b1ce6a796bc959e0d78615a5",
+      "novice": "knowledge",
+      "rule": "Must know the Florida statutory floor for the monetary cap when indemnity covers the owner's own negligence ($1 million per occurrence); $500,000 and $2 million are just as believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-CON-007": {
+      "mistakes": {
+        "1": "Uses the short two-year period known from negligence claims.",
+        "2": "Uses the period for unwritten contracts and store accounts, or the uniform sales code period.",
+        "3": "Thinks written contracts carry a ten-year period."
+      },
+      "defence": "",
+      "revision": "1d732c3659aaf425d31c39d9af464ef26add6942175b29c2a2271a1a2879a74a",
+      "novice": "knowledge",
+      "rule": "Must know Florida's five-year period for written contracts versus the UCC four years for sale of goods; equipment purchase makes the rival plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-CON-008": {
+      "mistakes": {
+        "0": "Assumes the contractor needs only about two weeks to respond.",
+        "2": "Believes a month's notice opens the right to sue.",
+        "3": "Applies the period for an association with more than 20 parcels."
+      },
+      "defence": "",
+      "revision": "bada49902c4d9905d7bbabad2c320dc245d1a478c7be8531ebf847c772d31d7c",
+      "novice": "knowledge",
+      "rule": "Must know the 60-day pre-suit notice under the construction defect statute.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-CON-009": {
+      "mistakes": {
+        "0": "The learner applies pure comparative negligence and only reduces the loss by the visitor's 60 percent share.",
+        "1": "The learner reads the 50 percent rule as a cap that limits recovery to half of the loss.",
+        "3": "The learner awards the visitor her own share of fault instead of the share caused by others."
+      },
+      "defence": "",
+      "revision": "0407a11c2ca2c7cb2b91c2ff1f3c2c000ea2e6c7eeacf7a0934f5720bccc1a20",
+      "novice": "knowledge",
+      "rule": "Must know Florida's modified comparative negligence bar: a party more than 50 percent at fault recovers nothing. A beginner would likely reduce the loss by 60 percent and pick $40,000.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLFL-CON-010": {
+      "mistakes": {
+        "0": "Thinks the owner is the principal because it is the main party to the project.",
+        "1": "Confuses the party protected with the company that guarantees performance.",
+        "2": "Treats a bond as an insurance policy with the owner as the insured."
+      },
+      "defence": "",
+      "revision": "65dee46dfdbc7aad4a6d5e8ebc8ccd98f807adca25053b046f04747ffe238b8f",
+      "novice": "knowledge",
+      "rule": "Must know the owner on a performance bond is called the obligee, not principal, surety or insured.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-CON-011": {
+      "mistakes": {
+        "1": "The learner believes the policy on the work in progress also insures the contractor's own movable tools and equipment.",
+        "2": "The learner believes the policy covering injured crew members also pays for the tools they use.",
+        "3": "The learner takes employment practices cover to insure items used by employees, not claims employees bring against the firm."
+      },
+      "defence": "",
+      "revision": "5a87df2fcf5b5384a03ee7c29cd203ce6a90c7f96201d9cc3b7815b8a9703cc9",
+      "novice": "knowledge",
+      "rule": "Must know that movable tools and equipment are insured under inland marine, a name that does not suggest job-site tools. Employment practices and workers' compensation can be ruled out, but builder's risk remains tempting.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-CON-012": {
+      "mistakes": {
+        "0": "The learner believes transferring contract rights to someone else also releases the original party from its duties.",
+        "1": "The learner believes releasing the old party cancels the contract, when here it continues with a new party.",
+        "3": "The learner takes everyone's agreement to the change as ratification, which is really approving an earlier unauthorized act."
+      },
+      "defence": "All four choices are single legal nouns ending in -tion, so without the stem nothing sets novation apart. The stem describes the arrangement in plain words and repeats no part of the term. Assignment is the familiar word for bringing in someone new, so a learner has to know that full consent plus release of the old party makes it a novation, since handing over duties alone leaves the original party liable.",
+      "revision": "982fbb0f3d4346cba1f67feacb080250ebf4cf1f80f41fb3d16583edbc60afe0",
+      "novice": "knowledge",
+      "rule": "Must know the term novation and tell it apart from assignment, which also swaps a party but does not by itself release the old one; the stem uses no wording that points to the term.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-CON-013": {
+      "mistakes": {
+        "0": "Thinks the exemption is renewed every year with the insurance policy.",
+        "1": "Believes the certificate lasts three years, mixing it with the three-officer cap.",
+        "2": "Assumes a five-year term like a fictitious name registration."
+      },
+      "defence": "",
+      "revision": "bfeea5fa1979e6f2879474592082d3d4628e630ef284ca374753a26b36eeb819",
+      "novice": "knowledge",
+      "rule": "Must know exemption certificates last 2 years.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-CON-014": {
+      "mistakes": {
+        "1": "Thinks ten days is enough for employees to read the policy.",
+        "2": "Assumes a one-month notice as for many workplace changes.",
+        "3": "Believes a full quarter must pass before testing begins."
+      },
+      "defence": "",
+      "revision": "0fec27d751891d7c7e46c9acab227c019092857e78bafe13f96e8ee3b02e2cd0",
+      "novice": "knowledge",
+      "rule": "One has to know the required notice period (60 days) before testing begins in a new Florida drug-free workplace program.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-CON-015": {
+      "mistakes": {
+        "0": "Uses the $500 writing threshold for sales of goods.",
+        "2": "Uses the $1,000 handyman-scale figure as the cutoff.",
+        "3": "Confuses it with the $5,000 notice of commencement threshold."
+      },
+      "defence": "",
+      "revision": "4997b57ebfce43b40b716c776c13ba62611516cf3ca4d4df0fc9b258bdb971f4",
+      "novice": "knowledge",
+      "rule": "Must know the $2,500 threshold for the recovery fund notice.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-TRD-001": {
+      "mistakes": {
+        "1": "Picks path A-B-E because B is the longest single activity.",
+        "2": "Adds all five activity durations as if none overlapped.",
+        "3": "Totals A, C and D and leaves out the final activity E."
+      },
+      "defence": "",
+      "revision": "eea386c3bc5a6fcb08aa308a0a12d328f2a75405d62266612d81c883c432e51b",
+      "novice": "knowledge",
+      "rule": "Must find the longest path through the network (critical path).",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-TRD-002": {
+      "mistakes": {
+        "0": "Gives W's own duration as its float.",
+        "1": "Gives the duration of the parallel activity Y as W's float.",
+        "2": "Assumes every activity feeding Z is critical."
+      },
+      "defence": "",
+      "revision": "b88fb3108a06985e5aeaef18284494759fe40e6ccdcc6b2d767d9f82a37a4f50",
+      "novice": "knowledge",
+      "rule": "Must compare the parallel paths to find W's float (7 minus 3).",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-TRD-003": {
+      "mistakes": {
+        "0": "Thinks the log must be handed over before the worker's shift ends.",
+        "2": "Believes employees see injury logs only when they are posted from time to time.",
+        "3": "Confuses a request for the log with the yearly posting of the 300A summary."
+      },
+      "defence": "The end of the same shift is as urgent and plausible as the next business day; the surface guess was luck between the two, and the regulation's wording is needed.",
+      "revision": "6cadf3ee37fbedc0f41fe8c4a82586ac525ad2e1c5d783e812d32f5bb9e5d099",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA 300 Log copy is due by the end of the next business day, not the same shift.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLFL-TRD-004": {
+      "mistakes": {
+        "0": "Extends the next-business-day rule for employee requests to inspectors.",
+        "2": "Confuses the inspector's request with the seven-day period for entering a case.",
+        "3": "Uses the 15 working day period for contesting a citation."
+      },
+      "defence": "",
+      "revision": "646c3b112f5af0804588e6ee33339b66a5d86b00fca81fa38b91565e383f4fff",
+      "novice": "knowledge",
+      "rule": "Must know the 4-business-hour rule for providing records to an inspector.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-TRD-005": {
+      "mistakes": {
+        "0": "Confuses logging a case with reporting a hospitalization to OSHA.",
+        "2": "Thinks entries are made once a month.",
+        "3": "Believes the log is completed only when the yearly summary is prepared."
+      },
+      "defence": "A 24-hour limit exists for reporting severe cases and month-end or year-end entry sounds routine, so the seven-day entry rule must be known.",
+      "revision": "db82c57984ede5327218492c80395942f791cff8904dada2926705f4dca9e738",
+      "novice": "knowledge",
+      "rule": "Must know the 7-calendar-day recording deadline.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-TRD-006": {
+      "mistakes": {
+        "0": "Believes the log can be discarded once the next annual summary is posted.",
+        "1": "Uses the three-year contractor business records period.",
+        "3": "Uses the common seven-year habit for tax files."
+      },
+      "defence": "",
+      "revision": "5cb8e143fc6b4b0d5af6e608ee738a7a6fa4e4fad89fb753a272fefbb5ebf8b1",
+      "novice": "knowledge",
+      "rule": "Must know OSHA logs are kept 5 years.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-TRD-007": {
+      "mistakes": {
+        "0": "Uses straight-line depreciation on cost less salvage.",
+        "1": "Uses the straight-line rate of 20 percent on full cost without doubling.",
+        "2": "Doubles the rate but subtracts salvage value first."
+      },
+      "defence": "",
+      "revision": "044ada62db38ad432fde2652d6519136d72864f9877f65c020f9d438e27b820c",
+      "novice": "knowledge",
+      "rule": "Must know double-declining uses 40 percent of full cost, ignoring salvage.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-TRD-008": {
+      "mistakes": {
+        "1": "Subtracts the salvage value twice before dividing by the hours.",
+        "2": "Divides the full cost by the hours and ignores salvage.",
+        "3": "Divides by the 7,500 hours still left instead of the full 9,000-hour life."
+      },
+      "defence": "All four amounts are close and plausible, and only subtracting salvage once and using the full life hours gives the key.",
+      "revision": "0a9d9a9dabe8b21274f6c0345b1511a96b7f06196e3c44d6dd04df3b4d767ac5",
+      "novice": "knowledge",
+      "rule": "Must know to subtract salvage, divide by life hours and multiply by hours used.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-TRD-009": {
+      "mistakes": {
+        "0": "Thinks a call the day before digging is enough.",
+        "2": "Believes utilities get a full working week to mark lines.",
+        "3": "Applies the notice period for digging beneath state waters."
+      },
+      "defence": "One, two and ten business days are all believable notice periods and ten is real for underwater work, so the land rule must be known.",
+      "revision": "17e0a9befd5b1632beb0645f6229faf9f37356465edcba63efc68b116dfa25fb",
+      "novice": "knowledge",
+      "rule": "Must know the two full business days one-call notice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-TRD-010": {
+      "mistakes": {
+        "0": "Confuses validity with the 10-day underwater notice period.",
+        "1": "Believes locate marks and information last about three weeks.",
+        "3": "Thinks one notice covers two months of digging."
+      },
+      "defence": "Ten, twenty, thirty and sixty days could each limit a ticket and the stem gives no hint, so the validity period must be known.",
+      "revision": "7453da94520c915a1499bc6a1e83459796bfaf2e603a67eaaf2dd4f4fb1a0542",
+      "novice": "knowledge",
+      "rule": "Must know the 30-calendar-day validity of a one-call ticket.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-TRD-011": {
+      "mistakes": {
+        "0": "Divides the fixed cost by the sum of the two hourly rates.",
+        "1": "Divides the fixed cost by the rental rate and ignores the owner's hourly cost.",
+        "2": "Divides the fixed cost by the owner's hourly cost and ignores the rental rate."
+      },
+      "defence": "",
+      "revision": "108dc32598d63ca3f91ef2dbf176af4caa1061476f6cca572808dca370739fac",
+      "novice": "knowledge",
+      "rule": "Must set up the break-even: fixed cost divided by the hourly rate difference.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-TRD-012": {
+      "mistakes": {
+        "1": "Records only the purchase price and expenses tax and shipping.",
+        "2": "Adds sales tax but treats shipping as an expense.",
+        "3": "Also capitalizes the routine repair made after purchase."
+      },
+      "defence": "Every total is a real sum of some of the listed costs, so the reader must know that tax and freight are capitalized and a routine repair is not.",
+      "revision": "e877a88b4bd41d31e92fda4b45597668fb0e5ce5ab0bfd2c9237664844e778da",
+      "novice": "knowledge",
+      "rule": "Must know that acquisition cost includes sales tax and shipping but excludes later routine repairs; the distractors are each a plausible inclusion rule.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLFL-ACC-001": {
+      "mistakes": {
+        "1": "Thinks quick assets are only those that still have to be turned into cash.",
+        "2": "Believes receivables are left out because customers have not paid yet.",
+        "3": "Believes securities are long-term investments and not quick assets."
+      },
+      "defence": "All four are current assets on the same balance sheet, and receivables look just as slow to collect, so the quick ratio definition is required.",
+      "revision": "236bbc593ff389d007daf7fb92ab4be41d17ad8ae6f6eb07d83fc105ecfa603b",
+      "novice": "knowledge",
+      "rule": "Must know the quick ratio excludes inventory.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLFL-ACC-002": {
+      "mistakes": {
+        "0": "Divides by the variable cost share of 70 percent.",
+        "1": "Adds 30 percent to fixed costs.",
+        "2": "Multiplies fixed costs by 3 as a rough inverse of 30 percent."
+      },
+      "defence": "",
+      "revision": "af937c5048567bfc2d6dfee7ec9fe421f6645e86e6f6db199ec0328ee9d42162",
+      "novice": "knowledge",
+      "rule": "Must know break-even revenue is fixed costs divided by margin ratio.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-ACC-003": {
+      "mistakes": {
+        "0": "Takes cost to date as the revenue earned.",
+        "1": "Gives the gross profit earned to date instead of revenue.",
+        "2": "Adds the $25,000 profit earned on top of the $125,000 that already includes it."
+      },
+      "defence": "",
+      "revision": "816981bd9cf003db165a64c268b88609e2693e38c68c73afc496e50f6c423cad",
+      "novice": "knowledge",
+      "rule": "Must know percentage of completion by cost: 25 percent of contract price.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-ACC-004": {
+      "mistakes": {
+        "0": "Thinks everything paid on a loan, interest as well as principal, is a financing flow.",
+        "1": "Follows the equipment and classes the interest with the purchase of the long-term asset.",
+        "3": "Treats interest as an accrual adjustment like depreciation, although cash was paid."
+      },
+      "defence": "The loan in the stem points toward financing and the equipment toward investing, so the reader must know that U.S. GAAP treats interest paid as an operating flow.",
+      "revision": "364f6732b32b70f3fb477f4678b4f2d831084408f0c305ead561505598e46319",
+      "novice": "knowledge",
+      "rule": "Must know U.S. GAAP classifies interest paid as operating; the equipment loan wording pulls a beginner toward financing or investing.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-ACC-005": {
+      "mistakes": {
+        "1": "Depreciates the full cost and ignores salvage.",
+        "2": "Gives accumulated depreciation as the book value.",
+        "3": "Gives the depreciable base, cost less salvage, as the book value."
+      },
+      "defence": "",
+      "revision": "a1717cbd7a783443ec25fc6a1d1a5c4dbf316bbf64d11b738865bd91e5c089a2",
+      "novice": "knowledge",
+      "rule": "Must compute annual straight-line depreciation net of salvage and subtract three years.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-ACC-006": {
+      "mistakes": {
+        "0": "Counts only cash as a quick asset.",
+        "2": "Counts cash and inventory but leaves out receivables.",
+        "3": "Includes inventory, which gives the current ratio."
+      },
+      "defence": "Each ratio comes from a different choice of assets, and 2.0 is the familiar current ratio, so the definition of quick assets is needed.",
+      "revision": "6c8fc90e07365afe16c8e790e74e4b4fe54d25f9ea511487c7c46d8738860d98",
+      "novice": "knowledge",
+      "rule": "Must exclude inventory and divide cash plus receivables by current liabilities.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-ACC-007": {
+      "mistakes": {
+        "0": "Divides by the sum of the two balances without halving it.",
+        "1": "Divides by the closing balance only.",
+        "3": "Divides by the opening balance only and rounds."
+      },
+      "defence": "Opening, closing, summed and averaged balances each produce an option, so knowing that turnover uses the average is what decides.",
+      "revision": "315e258c8f1d8249f597890e6b180daed0b99b3fcf2168dd4cb7277afa9fc7d6",
+      "novice": "knowledge",
+      "rule": "Must divide net credit sales by average receivables.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-ACC-008": {
+      "mistakes": {
+        "0": "Thinks the damages only match the face amount of the check.",
+        "1": "Believes a bad check carries double damages.",
+        "2": "Adds the $2,000 check itself to the triple damages, although the question asks for damages besides the check."
+      },
+      "defence": "",
+      "revision": "fceaaae1d1737d835aafd589158720d67a2f4f958242612fa68136dfc3a1060e",
+      "novice": "knowledge",
+      "rule": "Must know Florida's bad-check remedy adds treble damages (three times the check, $6,000) on top of the face amount; $2,000, $4,000, $6,000 and $8,000 are all plausible multiples and the stem gives no multiplier.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-ACC-009": {
+      "mistakes": {
+        "1": "Subtracts both the deposits in transit and the checks.",
+        "2": "Subtracts the deposits and adds the checks, reversing both adjustments.",
+        "3": "Adds both items to the bank balance."
+      },
+      "defence": "The four results are the four possible sign combinations, so the reader must know which way each reconciling item moves the bank balance.",
+      "revision": "7f1d696a933740281160d0f6b69bdc65c592af71ca2b9734766a9d2614c65989",
+      "novice": "knowledge",
+      "rule": "Must know to add deposits in transit and subtract outstanding checks.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-ACC-010": {
+      "mistakes": {
+        "0": "Leaves out one of the $4,000 groups and adds only the other two.",
+        "2": "Applies the middle rate of 10 percent to all $150,000.",
+        "3": "Applies the simple average of the three rates to the total balance."
+      },
+      "defence": "Each amount comes from a different way of applying the three rates, so the reader must know that aging works group by group.",
+      "revision": "8453e79692dfb9687c36ef70f00b4298f7bcf1dba7c5f3fc66a79a5df6310118",
+      "novice": "knowledge",
+      "rule": "Must apply each aging loss rate to its own bucket and add them.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-ACC-011": {
+      "mistakes": {
+        "0": "Takes 10 percent retainage out of the price before applying the 40 percent completion.",
+        "1": "Applies the completion percentage to billings instead of to the contract price.",
+        "3": "Gives the part of the contract not yet billed."
+      },
+      "defence": "",
+      "revision": "542dca78a70ffbc7ed99fcd4ee93e8297e6ff8bdb3ec885aca0cdbf9d34c689e",
+      "novice": "knowledge",
+      "rule": "Must compute earned revenue as 40 percent of contract and subtract it from billings.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-ACC-012": {
+      "mistakes": {
+        "0": "Uses net income without adding back interest or tax.",
+        "1": "Adds back tax but not interest.",
+        "2": "Adds back interest but not income tax."
+      },
+      "defence": "",
+      "revision": "b24e3e94543efe953784d0507c09633ec8576a1509ffb3505f93bb475ea5f0fe",
+      "novice": "knowledge",
+      "rule": "Must add interest and tax back to get EBIT before dividing by interest.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-ACC-013": {
+      "mistakes": {
+        "1": "Gives the insurance used up instead of the part still prepaid.",
+        "2": "Counts four months of use instead of three.",
+        "3": "Leaves the whole premium as an asset until the policy ends."
+      },
+      "defence": "The used and unused parts of the premium are both options, so the reader must know that prepaid means the unexpired months.",
+      "revision": "5fe283a51864aec322285affada6ee494551a1bc904aa585b1637b726215dda5",
+      "novice": "knowledge",
+      "rule": "Must know how to expire prepaid insurance month by month (3 months used).",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-ACC-014": {
+      "mistakes": {
+        "0": "Thinks a small 10 percent share can always be garnished.",
+        "2": "Applies the 25 percent federal limit without the head of family exemption.",
+        "3": "Believes a creditor may take half of a debtor's pay."
+      },
+      "defence": "",
+      "revision": "348d6a1013b948adaebd2f707e1f24498d9506ddec9a2f006d53cbfa2e2a45fb",
+      "novice": "knowledge",
+      "rule": "Must know Florida exempts a head of family earning $750 or less a week.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-ACC-015": {
+      "mistakes": {
+        "0": "Uses 10 percent of disposable earnings.",
+        "1": "Uses a 50 percent share, which belongs to support orders.",
+        "3": "Uses the amount over 30 times the minimum wage without taking the lesser figure."
+      },
+      "defence": "",
+      "revision": "836abd8f97ac2cc6f2e5e011db2bd3390380a28ed4e5f93a8ba5012a711f682d",
+      "novice": "knowledge",
+      "rule": "Must know the federal garnishment limit: lesser of 25 percent or the excess over 30 times minimum wage.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-ACC-016": {
+      "mistakes": {
+        "0": "Gives the length of the discount period.",
+        "1": "Subtracts the 2 percent figure from the 30 days.",
+        "2": "Counts the whole 30 days without allowing for the 10 that come with the discount."
+      },
+      "defence": "The discount period and the net period are both options, so a reader must understand that only the time between them is gained.",
+      "revision": "c2982f2e9ccbc72f20d83092af03f82097933f81afbf52e62d34e9ea2e5c882d",
+      "novice": "knowledge",
+      "rule": "Must know skipping a 2/10, n/30 discount buys 30 minus 10 days.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-ACC-017": {
+      "mistakes": {
+        "1": "Borrows the 30-day point at which the lien chapter opens court remedies for unpaid work.",
+        "2": "Assumes subcontractors wait out a 60-day billing cycle.",
+        "3": "Confuses payment with the 90-day period for recording a lien."
+      },
+      "defence": "The payment rule is new and the other periods are common billing cycles; the informed blind reader was unsure, so it cannot be inferred from the wording.",
+      "revision": "3b898349c6dabdf45761a990ce7a96ed1f1c744733582fdb102cea5701d24de2",
+      "novice": "knowledge",
+      "rule": "Must know the chapter 489 default deadline for paying a subcontractor on undisputed work when no pay date was agreed; 30, 45, 60 and 90 days are all plausible and the stem gives no cue.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLFL-ACC-018": {
+      "mistakes": {
+        "0": "Subtracts net income and adds dividends.",
+        "2": "Adds net income but ignores the declared dividends.",
+        "3": "Adds the dividends as well as the net income."
+      },
+      "defence": "The options cover every sign treatment of income and dividends, so the reader must know that dividends reduce the balance and income raises it.",
+      "revision": "81cc166dfb099b720d336074ac38caf6152539f9648d703543955ec1dc2a02c4",
+      "novice": "knowledge",
+      "rule": "Must know ending retained earnings is beginning plus income minus dividends.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-ACC-019": {
+      "mistakes": {
+        "0": "Divides by the 75 percent variable cost share.",
+        "1": "Finds only the break-even revenue and omits the profit.",
+        "3": "Adds the profit to break-even revenue without dividing it by the margin."
+      },
+      "defence": "",
+      "revision": "9b4be96946c8306f1d5725ce4703de8a1688351579dc9fbed70a4c3cdd550b87",
+      "novice": "knowledge",
+      "rule": "Must add target profit to fixed costs and divide by the margin ratio.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-ACC-020": {
+      "mistakes": {
+        "0": "Adds the new debt to liabilities but forgets the new asset.",
+        "1": "Adds liabilities to assets instead of subtracting them.",
+        "2": "Adds the truck to assets but forgets the new debt."
+      },
+      "defence": "",
+      "revision": "ced5726d9473d37be611a566abf63637fa493e932b48f37cbb42c8f377dcf7b7",
+      "novice": "knowledge",
+      "rule": "One has to know equity is assets minus liabilities and that a purchase entirely on credit raises both equally, leaving $180,000.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-ACC-021": {
+      "mistakes": {
+        "1": "Records the revenue again when the cash arrives, as under cash accounting.",
+        "2": "Reverses the debit and credit for a collection.",
+        "3": "Treats the collection as a refund that reduces revenue."
+      },
+      "defence": "All four entries use the same two or three accounts, so the reader must know that revenue was already booked and which side reduces a receivable.",
+      "revision": "53f07248eeb87082d5bb6328129be49bae25ead8455601be2dabde8ceb6c44d1",
+      "novice": "knowledge",
+      "rule": "Must know collection of a recorded receivable credits receivables, not revenue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-ACC-022": {
+      "mistakes": {
+        "0": "Reverses the entry, as if the payment brought cash in.",
+        "2": "Repeats the entry made when the bill was received.",
+        "3": "Records the cost at payment and leaves the liability on the books."
+      },
+      "defence": "",
+      "revision": "b9044af30c2e6710c70ebc1103192ea295fd30dcb3d9f9419a3affce456867e1",
+      "novice": "knowledge",
+      "rule": "Must know paying a recorded liability debits payables and credits cash, not expense again.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLFL-ACC-023": {
+      "mistakes": {
+        "0": "Subtracts both depreciation and the increase in receivables.",
+        "1": "Subtracts depreciation and adds the increase in receivables.",
+        "3": "Adds back depreciation but also adds the rise in receivables."
+      },
+      "defence": "",
+      "revision": "b3a60fb36ffd619f0ddda69dd9ea089698e0a1636e06d3e180adb6931574d1e1",
+      "novice": "knowledge",
+      "rule": "Must know depreciation is added back and a receivables increase subtracted.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-TAX-001": {
+      "mistakes": {
+        "0": "Thinks the tax is due on the last day of the quarter itself.",
+        "1": "Uses the 15th, the monthly deposit date for income and FICA taxes.",
+        "3": "Believes FUTA is paid once a year with Form 940."
+      },
+      "defence": "",
+      "revision": "2dc4635911bc46b1d42654ce933c803e7783e87aa955f27b5b65307b11b0b3f6",
+      "novice": "knowledge",
+      "rule": "Must know FUTA quarterly deposits are due the last day of the month after the quarter (July 31).",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-TAX-002": {
+      "mistakes": {
+        "0": "Uses the individual income tax date.",
+        "1": "Thinks the return is due on the last day of the quarter.",
+        "2": "Confuses the extended May filing date for timely depositors with the 15th."
+      },
+      "defence": "All four are real spring filing or period-end dates and only the 941 rule, last day of the month after the quarter, separates April 30 from the 15th-of-the-month dates.",
+      "revision": "07c3ddaae54d200b55f4bb3f7e6cc74dad1771cb5591730d32be3da850bb8200",
+      "novice": "knowledge",
+      "rule": "Must know Form 941 is due the last day of the month after the quarter.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-TAX-003": {
+      "mistakes": {
+        "0": "Uses the two-year federal period for time cards and wage computation records.",
+        "1": "Uses the general three-year period for income tax assessments.",
+        "3": "Applies the popular seven-year advice for all tax papers."
+      },
+      "defence": "Two, three and seven years are all familiar record periods, so the four-year employment tax minimum has to be known.",
+      "revision": "af6563968bb559aae4bfff792aa81a1ca5f59d3a2c0561301357ac96cffd1f6c",
+      "novice": "knowledge",
+      "rule": "Must know the IRS minimum retention for employment tax records is 4 years; 3 and 7 years are familiar record-keeping periods that compete with it.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-TAX-004": {
+      "mistakes": {
+        "0": "Confuses it with the backup withholding rate.",
+        "2": "Uses the top rate that applies only to supplemental wages over $1 million.",
+        "3": "Uses the lowest income tax bracket as the flat rate."
+      },
+      "defence": "The 24 and 37 percent options are real withholding rates from the same publication, so the supplemental wage rate must be known.",
+      "revision": "3ec6b013cfaee95e9af49ee3056f12bfda46a81aef5b7b9e541f77bff32b41e2",
+      "novice": "knowledge",
+      "rule": "Must know the 22 percent flat supplemental wage withholding rate; 24 percent is a live rival.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-TAX-005": {
+      "mistakes": {
+        "0": "Uses the flat rate for supplemental wages.",
+        "2": "Uses the backup withholding rate from before 2018.",
+        "3": "Uses the rate for payments to certain foreign persons."
+      },
+      "defence": "All four rates are or were real federal withholding rates, so nothing but the current backup rate settles it.",
+      "revision": "e11b12367aa687f2e6e8f97d59f28908e6ed2940fc31d320d959c45a66fe9ac4",
+      "novice": "knowledge",
+      "rule": "Must know the 24 percent backup withholding rate.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-TAX-006": {
+      "mistakes": {
+        "1": "Thinks a monthly depositor keeps its usual due date whatever the amount.",
+        "2": "Applies the timing of the semiweekly schedule to a next-day liability.",
+        "3": "Believes large liabilities can be paid with Form 941."
+      },
+      "defence": "The three-day and monthly options follow real deposit schedules, so the special next-day rule for $100,000 must be known.",
+      "revision": "ff3f78ca24affdbd514b5c2ad8138df41dba616573e302e33bff9abc3d20961a",
+      "novice": "knowledge",
+      "rule": "Must know the $100,000 next-day deposit rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-TAX-007": {
+      "mistakes": {
+        "0": "Counts only the employer's or the employee's half.",
+        "1": "Counts both shares of Social Security and leaves out Medicare.",
+        "2": "Counts one share of Social Security only."
+      },
+      "defence": "",
+      "revision": "fa5f394e820246cd4f2a6fa46e1c5d8919a4c0a539dfd74d8c7fc3bd16bb04f7",
+      "novice": "knowledge",
+      "rule": "Must know combined FICA is 15.3 percent, both halves.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-TAX-008": {
+      "mistakes": {
+        "0": "Pays all 48 hours at the straight rate.",
+        "1": "Pays time and a half for all 48 hours.",
+        "2": "Pays double time for the eight overtime hours."
+      },
+      "defence": "Every total is a clean result of a different overtime treatment, so the forty-hour line and the 1.5 rate must be known before the arithmetic helps.",
+      "revision": "45011d0ec9e3b3e54ca59fd6a044f53bf20bce9217394d8e1171a386a0ff147e",
+      "novice": "knowledge",
+      "rule": "Must know FLSA overtime is time and a half over 40 hours.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-TAX-009": {
+      "mistakes": {
+        "0": "Takes the date the tax first becomes due as the last timely day.",
+        "1": "Uses the federal monthly payroll deposit date.",
+        "2": "Believes the return is due by the end of the following month."
+      },
+      "defence": "",
+      "revision": "29c39ce0f47fd8f6b825ad2a3b1b014f95bbabe8a5afa209240293bb17039920",
+      "novice": "knowledge",
+      "rule": "Must know Florida returns are late after the 20th of the month following the reporting period; July 1, 15, 20 and 31 are all plausible tax deadlines.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-TAX-010": {
+      "mistakes": {
+        "1": "Applies 2.5 percent to the $800 above the cap instead of to the first $1,200.",
+        "2": "Applies 2.5 percent to the whole $2,000 with no cap.",
+        "3": "Uses 10 percent, the rate of the late-filing penalty."
+      },
+      "defence": "",
+      "revision": "6fdda6cc1c7d03d0e972adb1ff710be60a14b74004c18a783dcc04d463a15c45",
+      "novice": "knowledge",
+      "rule": "Must know the collection allowance is 2.5 percent of the first $1,200, capped at $30.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-TAX-011": {
+      "mistakes": {
+        "0": "Leaves out the county surtax.",
+        "2": "Applies the 1 percent surtax to the full price.",
+        "3": "Adds both a full surtax of $120 and the capped $50."
+      },
+      "defence": "",
+      "revision": "b908a1579dd837bcd27ad144c2c9894d7ed9fa499fbb29a9f265e6d87b25f78f",
+      "novice": "knowledge",
+      "rule": "Must know the county surtax applies only to the first $5,000 of a single item.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-TAX-012": {
+      "mistakes": {
+        "0": "Confuses the date property is valued with the date the return is due.",
+        "1": "Uses the March 1 deadline for exemption applications.",
+        "3": "Thinks the return is due by early summer, shortly before the county completes its assessments."
+      },
+      "defence": "March 1 and January 1 are real dates in the same property tax calendar, so the return date itself must be known.",
+      "revision": "a1704539cdad9d9b3d8b82cc519730ac08b1d52c05e4507a145927d422f05e23",
+      "novice": "knowledge",
+      "rule": "Must know Florida tangible personal property returns are due April 1.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-TAX-013": {
+      "mistakes": {
+        "0": "Applies the 4 percent November discount to a payment made in mid December.",
+        "1": "Applies the 2 percent January discount.",
+        "2": "Thinks early payment earns no discount."
+      },
+      "defence": "",
+      "revision": "b528188f690aa4e6db64d498e58293ddf8ddc4a840a23c91cdbf16b07519fe73",
+      "novice": "knowledge",
+      "rule": "Must know Florida's early payment discount schedule by month (4% November, 3% December, and so on) to get $5,820 for a December 15 payment; all four amounts look plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-TAX-014": {
+      "mistakes": {
+        "1": "The learner applies the 5.5 percent rate to the $50,000 exemption instead of to the income left after it.",
+        "2": "The learner adds the $50,000 exemption to income instead of subtracting it, and taxes $200,000.",
+        "3": "The learner applies the rate to the whole $150,000 and forgets to subtract the exemption."
+      },
+      "defence": "The four amounts are equal steps of $2,750, so nothing in their form marks $5,500. The stem never gives the exemption amount, and using only its two figures leads to $8,250; reaching $5,500 takes knowing that Florida exempts $50,000 and that it comes off income before the rate is applied.",
+      "revision": "5f44e380846637aa6437b81453aa2ac2bb151f23df1379bccfdd4928c11d1ffb",
+      "novice": "knowledge",
+      "rule": "Must know the Florida corporate income tax exemption is $50,000 and subtract it before applying 5.5 percent; the stem does not give the amount, and skipping it yields the offered $8,250.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLFL-TAX-015": {
+      "mistakes": {
+        "0": "Counts four months, the period for a C corporation or individual.",
+        "2": "Counts two months after the year end.",
+        "3": "Thinks the return is due one month after the year end, like a payroll return."
+      },
+      "defence": "Four consecutive month positions are offered and only knowing that S returns fall due in the third month selects December.",
+      "revision": "97f670e7cd79e884a64576498865be8914d32ad27723461599a1ace9abd7978d",
+      "novice": "knowledge",
+      "rule": "Must know S corporation returns are due the 15th of the third month after year end.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-TAX-016": {
+      "mistakes": {
+        "0": "Applies the 50 percent limit twice.",
+        "1": "Uses the 80 percent rate for workers under federal hours of service limits.",
+        "3": "Treats a client meal as fully deductible like other business costs."
+      },
+      "defence": "The 80 percent and full deduction figures are real rules for other cases, so the reader needs the general 50 percent limit.",
+      "revision": "70a4abb78d0fbfb9fa80ad2d603d29383634758de2aedf4ed04f0177625e3d01",
+      "novice": "knowledge",
+      "rule": "Must know business meals are 50 percent deductible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-STF-001": {
+      "mistakes": {
+        "0": "Thinks the job must last at least a full working week.",
+        "1": "Believes receipts are only for employment of at least a month.",
+        "2": "Confuses the 90 days for bringing the replacement with the minimum length of employment."
+      },
+      "defence": "The version read gives four plain minimum periods and 90 days is the number most associated with receipts, so the three-day floor must be known.",
+      "revision": "9266efced8d156433644d4f30acd56949515fc40e080200887d8aabfe6341ad6",
+      "novice": "knowledge",
+      "rule": "Must know a receipt cannot be accepted when the job lasts under 3 business days; 5 business days, 30 days and 90 days (the familiar receipt replacement window) are equally plausible to a beginner.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-STF-002": {
+      "mistakes": {
+        "0": "Repeats the 50-employee number as the mileage.",
+        "2": "Assumes a round 100-mile radius.",
+        "3": "Assumes only nearby commuting distance counts."
+      },
+      "defence": "",
+      "revision": "15290f8d1ffbbe9ff9d3a2ae683bcbdc43a10267b106f6730bbe3307d03680a0",
+      "novice": "knowledge",
+      "rule": "Must know the 50 employees within 75 miles test.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLFL-STF-003": {
+      "mistakes": {
+        "0": "Assumes the duty begins for very small firms with ten workers.",
+        "1": "Uses the 15-employee threshold of federal discrimination law.",
+        "2": "Uses the 50-employee threshold of family leave law."
+      },
+      "defence": "Fifteen and fifty are well-known federal thresholds and look more familiar than the key, so the state number must be known.",
+      "revision": "164c1ff76b02e0fee2693e0f40af6880503096571d3d068b4180e03347ec6d47",
+      "novice": "knowledge",
+      "rule": "Must know the 25-employee E-Verify threshold for private employers.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLFL-STF-004": {
+      "mistakes": {
+        "1": "Uses the three business days for completing Form I-9.",
+        "2": "Uses the seven-day injury report period.",
+        "3": "Assumes new hires are reported monthly."
+      },
+      "defence": "",
+      "revision": "693db48c2f26582204f75f504dc07b28b50cfb57ed29c2a6291c06ebeea9bdd7",
+      "novice": "knowledge",
+      "rule": "Must know the 20-day new hire reporting deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLFL-STF-005": {
+      "mistakes": {
+        "0": "Thinks an injury must reach the carrier within three days.",
+        "2": "Assumes the report can wait for a two-week payroll cycle.",
+        "3": "Uses the employee's period for telling the employer."
+      },
+      "defence": "The employee's 30-day period is among the options and three days sounds equally official, so the employer's own seven-day duty must be known.",
+      "revision": "47eb79cc91dce28dc772a730172e2ed87546ede881e921eb0f284f4d4e4123bb",
+      "novice": "knowledge",
+      "rule": "Must know the employer has 7 days to report to the carrier.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-STF-006": {
+      "mistakes": {
+        "0": "Believes nothing is paid until disability passes 21 days.",
+        "1": "Gives the waiting period itself as the days paid.",
+        "3": "Applies back payment from the first day, which needs more than 21 days."
+      },
+      "defence": "",
+      "revision": "bda161f82f9518750703d175585b4588dc481245dd513e914174412800c1e5ab",
+      "novice": "knowledge",
+      "rule": "Must know the 7-day waiting period and that it is paid back only if disability exceeds 21 days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLFL-STF-007": {
+      "mistakes": {
+        "0": "Thinks a notice printed on the application form is enough.",
+        "1": "Believes the disclosure can wait and be combined with the job offer.",
+        "2": "Believes the agency that prepares the report gives the notice."
+      },
+      "defence": "The application form is where most applicants expect the notice, so the unusual stand-alone requirement must be known despite its distinct wording.",
+      "revision": "68b5a265113872e986db07cefbcf86fc3c0a413a7e6751db5f295e64c8617b35",
+      "novice": "knowledge",
+      "rule": "Must know the FCRA stand-alone disclosure requirement.",
+      "pick": 3,
+      "why": "S"
+    }
+  }
+}

@@ -45,6 +45,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  faacfii: {
+    answer:
+      "The FAA Flight Instructor Instrument Airplane knowledge test (test code FII) has 50 questions, a time limit of 2.5 hours and a passing score of 70%. Applicants must be at least 16, and no instructor endorsement is needed to take it. A passed knowledge test counts toward the practical test for 24 calendar months.",
+    rows: [
+      { label: "Test code", value: "FII" },
+      { label: "Questions", value: "50" },
+      { label: "Time", value: "2.5 hours" },
+      { label: "Passing score", value: "70%" },
+      { label: "Minimum age", value: "16" },
+      { label: "Result valid for", value: "24 calendar months" },
+    ],
+    basedOn: "the FAA Airman Knowledge Testing Matrix revised September 25, 2026 and FAA-S-8081-9E, checked December 2026",
+    source: { name: "FAA Airman Knowledge Testing Matrix", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
   dp700: {
     answer:
       "Microsoft Exam DP-700, Implementing Data Engineering Solutions Using Microsoft Fabric, earns the Microsoft Certified: Fabric Data Engineer Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers implementing and managing an analytics solution, ingesting and transforming data, and monitoring and optimizing the solution, using SQL, PySpark and KQL. Microsoft does not publish a fixed question count.",

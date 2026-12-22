@@ -242,6 +242,13 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    faacfiiReg: "Regulations, endorsements and instructor duties",
+    faacfiiIns: "Flight instruments",
+    faacfiiNav: "Navigation systems",
+    faacfiiAtc: "Clearances, departures, en route and holding",
+    faacfiiApp: "Arrivals and instrument approaches",
+    faacfiiWxr: "Weather and weather services",
+    faacfiiHum: "Aeromedical factors and emergencies",
     dp700Manage: "Workspace Settings & Lifecycle",
     dp700Security: "Security & Governance",
     dp700Orchestrate: "Orchestration",

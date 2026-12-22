@@ -8018,6 +8018,52 @@
       "heroLead": "105 scored questions cover scientific concepts, skin care services and New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 105 questions",
       "note": "New Jersey Skin Care Theory Examination for the skin care specialist license, Candidate Information Bulletin effective December 1, 2026: 115 items, 10 unscored, 120 minutes. N.J.A.C. 13:28-1.2 sets 75 percent on the theory portion. Practice matches the 105 scored section counts (Scientific Concepts 55, Skin Care and Services 45, New Jersey State Law 5); the split inside the first two sections is ours, as the bulletin prints none. 53 national items and 52 items written for this form. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 10936950,
+      "examLabel": "Kentucky Esthetician Theory",
+      "fullName": "Kentucky esthetician theory exam",
+      "total": 75,
+      "general": 25,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 14,
+        "psiSkin": 13,
+        "psiMakeup": 2,
+        "psiLash": 5,
+        "psiRemove": 11
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the September 2026 PSI Kentucky Esthetician Test Taker Guide and the Kentucky Board of Cosmetology infection control regulation. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Skin Analysis",
+        "3": "Skin Care & Makeup",
+        "4": "Lashes, Brows & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin",
+          "psiMakeup"
+        ],
+        "4": [
+          "psiLash",
+          "psiRemove"
+        ]
+      },
+      "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 75 questions",
+      "note": "Kentucky Esthetician, PSI National Esthetician Theory, Kentucky Esthetician Test Taker Guide V1.3 effective 9/8/2026, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 25 shared items and 50 items written for this form, 24 of them on 201 KAR 12:100 or KRS 317A.130. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
     }
   ],
   "barber": [

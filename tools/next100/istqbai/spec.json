@@ -1,0 +1,275 @@
+{
+  "id": "istqbai",
+  "stateCode": "CTAI",
+  "idBase": "auto",
+  "slug": "/istqb-ct-ai",
+  "landingPath": "/istqb-ct-ai-practice-test",
+  "bankFile": "data/istqb-ct-ai-questions.json",
+  "sourcesDir": "tools/next100/istqbai",
+  "name": "ISTQB CT-AI Practice Test",
+  "shortName": "ISTQB CT-AI",
+  "examLabel": "ISTQB AI Testing (CT-AI) exam",
+  "fullName": "ISTQB Certified Tester AI Testing (CT-AI) v2.0",
+  "questionIdPrefix": "CTAI-",
+  "icon": "cpu",
+  "passPct": 65,
+  "blueprintComment": "ISTQB CT-AI syllabus v2.0 (GA 2026/04/17) and Exam Structures and Rules Tables v1.21 (9 November 2026), checked 2026-12-22: 40 questions, 44 points, 29 to pass (at least 65%), 60 minutes. Questions by chapter 6, 3, 7, 7, 6, 9, 2. Scaled to 50 by largest remainder: 7, 4, 9, 9, 8, 11, 2 (the tie for the last question between chapters 1, 5 and 7 goes to chapter 5, which has a two-point K3 question). Tigertest scores one point a question.",
+  "categories": [
+    {
+      "key": "ctaiIntro",
+      "label": "Introduction to AI",
+      "perTest": 7,
+      "segment": "INT"
+    },
+    {
+      "key": "ctaiQuality",
+      "label": "Quality Characteristics for AI",
+      "perTest": 4,
+      "segment": "QUA"
+    },
+    {
+      "key": "ctaiMl",
+      "label": "Machine Learning",
+      "perTest": 9,
+      "segment": "MLN"
+    },
+    {
+      "key": "ctaiTesting",
+      "label": "Testing AI-Based Systems",
+      "perTest": 9,
+      "segment": "TST"
+    },
+    {
+      "key": "ctaiInput",
+      "label": "Input Data Testing",
+      "perTest": 8,
+      "segment": "INP"
+    },
+    {
+      "key": "ctaiModel",
+      "label": "Model Testing",
+      "perTest": 11,
+      "segment": "MOD"
+    },
+    {
+      "key": "ctaiDev",
+      "label": "ML Development Testing",
+      "perTest": 2,
+      "segment": "DEV"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "AI Basics & Quality Characteristics",
+      "categories": [
+        "ctaiIntro",
+        "ctaiQuality"
+      ]
+    },
+    {
+      "name": "Machine Learning & Metrics",
+      "categories": [
+        "ctaiMl"
+      ]
+    },
+    {
+      "name": "Testing AI & Red Teaming",
+      "categories": [
+        "ctaiTesting"
+      ]
+    },
+    {
+      "name": "Model Testing",
+      "categories": [
+        "ctaiModel"
+      ]
+    },
+    {
+      "name": "Input Data & Development Testing",
+      "categories": [
+        "ctaiInput",
+        "ctaiDev"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your ISTQB CT-AI progress and track every question you miss",
+    "trainingSub": "Five sets that follow the seven chapters of the CT-AI v2.0 syllabus, from AI basics and machine learning to input data and model testing. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the CT-AI exam's proportions, 65% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with AI Basics & Quality Characteristics.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CT-AI exam."
+    ],
+    "sourceLine": "Based on the ISTQB CT-AI syllabus v2.0 and exam structure tables. Original questions; not affiliated with ISTQB."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 254,
+    "saturation": 75,
+    "lightness": 8,
+    "comment": "ISTQB CT-AI theme: near-black violet, a darker cousin of the Foundation Level violet"
+  },
+  "mascot": "itil",
+  "catalog": {
+    "blurb": "Practice for the ISTQB Certified Tester AI Testing (CT-AI) v2.0 exam: machine learning basics, confusion matrix metrics, test oracles, red teaming, input data testing, metamorphic and adversarial testing and drift, weighted like the real 40-question exam with its 65% pass mark.",
+    "org": "ISTQB · CT-AI syllabus v2.0",
+    "group": "IT certifications",
+    "aliases": "istqb ct-ai ctai ct ai v2 istqb ai testing istqb ai tester certified tester ai testing istqb specialist",
+    "searchCases": [
+      [
+        "istqb ct-ai",
+        "US"
+      ],
+      [
+        "istqb ai testing",
+        "GB"
+      ],
+      [
+        "certified tester ai testing",
+        "US"
+      ]
+    ],
+    "related": [
+      "istqb",
+      "awsaif",
+      "ai901"
+    ]
+  },
+  "shareCard": {
+    "description": "200 original ISTQB CT-AI v2.0 practice questions with explanations, weighted like the real exam."
+  },
+  "teacherLed": "an AI testing course",
+  "facts": {
+    "answer": "The ISTQB Certified Tester AI Testing (CT-AI) v2.0 exam has 40 multiple-choice questions worth 44 points and lasts 60 minutes. You need 29 points, at least 65%, to pass. You must hold the ISTQB Foundation Level certificate to take it.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "40 multiple choice, 44 points"
+      },
+      {
+        "label": "Time",
+        "value": "60 minutes, 75 if the exam is not in your native language"
+      },
+      {
+        "label": "Pass mark",
+        "value": "29 of 44 points (at least 65%)"
+      },
+      {
+        "label": "Entry requirement",
+        "value": "ISTQB Foundation Level certificate (CTFL)"
+      },
+      {
+        "label": "Version",
+        "value": "Syllabus v2.0, April 2026"
+      }
+    ],
+    "basedOn": "the ISTQB CT-AI syllabus v2.0 and the ISTQB Exam Structures and Rules Tables v1.21, checked December 2026",
+    "source": {
+      "name": "ISTQB: AI Testing certification",
+      "url": "https://istqb.org/certifications/artificial-inteligence-tester/"
+    }
+  },
+  "landing": {
+    "title": "Free ISTQB CT-AI Practice Test 2026 - AI Testing v2.0 Questions",
+    "metaDescription": "ISTQB CT-AI v2.0 practice: 200 original questions on ML metrics, red teaming, input data testing, metamorphic testing and drift. Start free.",
+    "description": "Practice for the ISTQB Certified Tester AI Testing (CT-AI) v2.0 exam: 200 original questions across the seven chapters of the 2026 syllabus, from AI and machine learning basics and ISO/IEC 25059 quality characteristics to test oracles, red teaming, input data testing, model testing and deployment testing. Four 50-question tests in the real exam's proportions with a 65% pass mark and an explanation on every question.",
+    "keywords": "ISTQB CT-AI practice test, CT-AI v2.0 practice questions, ISTQB AI testing exam, ISTQB Certified Tester AI Testing, CT-AI mock exam, ISTQB AI tester certification, CT-AI syllabus 2026",
+    "currency": "USD",
+    "subtitle": "200 CT-AI v2.0 questions weighted like the real exam, with a 65% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 original ISTQB CT-AI v2.0 practice questions",
+      "4 practice tests of 50 questions with a 65% pass mark",
+      "Tests weighted like the ISTQB exam structure tables",
+      "5 training sets that follow the syllabus chapters",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from AI Basics & Quality Characteristics to Input Data & Development Testing. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that keep the real exam's split between the seven syllabus chapters, with a 65% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the CT-AI v2.0 Exam Structure",
+    "blueprintIntro": "ISTQB publishes how many of the 40 questions come from each syllabus chapter, and the practice tests here keep that split in 50 questions. Model testing carries the most, followed by machine learning and testing AI-based systems.",
+    "contentAreas": [
+      {
+        "name": "1. Introduction to Artificial Intelligence",
+        "weight": "6 of 40"
+      },
+      {
+        "name": "2. Quality Characteristics for AI-Based Systems",
+        "weight": "3 of 40"
+      },
+      {
+        "name": "3. Machine Learning",
+        "weight": "7 of 40"
+      },
+      {
+        "name": "4. Testing AI-Based Systems",
+        "weight": "7 of 40"
+      },
+      {
+        "name": "5. Input Data Testing for Machine Learning Systems",
+        "weight": "6 of 40"
+      },
+      {
+        "name": "6. Model Testing for Machine Learning Systems",
+        "weight": "9 of 40"
+      },
+      {
+        "name": "7. Machine Learning Development Testing",
+        "weight": "2 of 40"
+      }
+    ],
+    "studyHeading": "How to Prepare for the ISTQB CT-AI Exam",
+    "studyTips": [
+      {
+        "title": "Study the right syllabus",
+        "body": "Version 2.0 replaced a syllabus of eleven chapters with seven and dropped the part about using AI to do testing. Check that your notes and course say v2.0. If you booked a v1.0 exam, its content is different."
+      },
+      {
+        "title": "Put time into the two-point questions",
+        "body": "Four questions ask you to apply a method and are worth two points each: calculating metrics from a confusion matrix, red teaming, dataset constraint testing and metamorphic testing. Practise each one until you can do it on a new example."
+      },
+      {
+        "title": "Learn the pairs people mix up",
+        "body": "Precision and recall, data drift and concept drift, A/B and back-to-back testing, shadow and canary testing, validation and test datasets, fine-tuning and retrieval-augmented generation. For each pair, learn the one detail that tells them apart."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the 65% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "ISTQB CT-AI Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the ISTQB CT-AI v2.0 exam, and what is the pass mark?",
+        "a": "There are 40 multiple-choice questions worth 44 points in total. You need 29 points, which is at least 65%. Thirty-six questions carry one point and four carry two. The practice tests here have 50 questions and score one point each, with the same 65% line."
+      },
+      {
+        "q": "How long is the CT-AI exam?",
+        "a": "It lasts 60 minutes. If the exam is not in your native language you get 25% more time, which makes 75 minutes."
+      },
+      {
+        "q": "Do I need the Foundation Level certificate first?",
+        "a": "Yes. ISTQB requires the Certified Tester Foundation Level (CTFL) certificate before you take CT-AI. You do not need earlier experience with AI or machine learning, though ISTQB recommends some background in testing or development."
+      },
+      {
+        "q": "What is the difference between CT-AI v1.0 and v2.0?",
+        "a": "Version 2.0 was released in April 2026. It follows the machine learning workflow in seven chapters, adds testing of generative AI and red teaming, and drops using AI for testing, which now sits in the separate CT-GenAI certificate. ISTQB keeps v1.0 available in English until 21 April 2027 and in other languages until 21 October 2027. Certificates earned on v1.0 stay valid."
+      },
+      {
+        "q": "What does the CT-AI exam cover?",
+        "a": "Of the 40 questions, 9 are on model testing, 7 on machine learning, 7 on testing AI-based systems, 6 on the introduction to AI, 6 on input data testing, 3 on quality characteristics and 2 on machine learning development testing. The practice tests here keep those proportions."
+      },
+      {
+        "q": "Are these the real ISTQB exam questions?",
+        "a": "No. Every question here is written by Tigertest from the published CT-AI v2.0 syllabus and exam structure tables, without using ISTQB's sample exam. Tigertest is not affiliated with ISTQB."
+      }
+    ],
+    "ctaHeading": "Ready for the CT-AI Exam?",
+    "ctaText": "Start for free. No account required. 200 questions across all seven chapters of the v2.0 syllabus.",
+    "teachClass": "an AI testing class",
+    "teachWhat": "syllabus chapters"
+  }
+}

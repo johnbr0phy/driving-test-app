@@ -1,0 +1,354 @@
+{
+ "round": 1,
+ "verdict": "FAIL: surface-cue hits 16 > 3% of items",
+ "overall": "103/200 (52%)",
+ "cues": {
+  "CTAI-DEV-007": "Only hedged, modest option; the other three are absolute amounts.",
+  "CTAI-INP-016": "Only option about bias: outcomes across sensitive groups.",
+  "CTAI-INP-017": "Only option that combines the two attributes named in the stem.",
+  "CTAI-INP-031": "Odd one out: the other three describe a well represented data point.",
+  "CTAI-INT-022": "Faster with less power is the all-benefit option a guesser picks.",
+  "CTAI-MOD-016": "Echoes dataset in the stem; only sensible question about the data itself.",
+  "CTAI-MOD-032": "Odd one out: other three are distributions or statistics.",
+  "CTAI-MOD-036": "Only option naming a lack, which matches the under in underfitting.",
+  "CTAI-MOD-038": "A/B in the stem points to which of two variants is better.",
+  "CTAI-MOD-044": "Only option saying the same problem; others say related or similar.",
+  "CTAI-QUA-007": "Safe-sounding acceptable thresholds against deadlines, levels and zero tolerance.",
+  "CTAI-QUA-013": "Only option with a margin of error, matching statistical.",
+  "CTAI-QUA-015": "Veto is a direct form of the stem word intervenability.",
+  "CTAI-TST-003": "Safe-sounding middle timing: checked first, not yet released.",
+  "CTAI-TST-013": "Only option naming a system that changes by itself.",
+  "CTAI-TST-014": "Only option that explains mismatches without a defect.",
+  "CTAI-TST-016": "Direct expected results unavailable is the natural opposite of proxy.",
+  "CTAI-TST-017": "Only option stating a limit, matching boundary.",
+  "CTAI-TST-019": "The other three are plainly needed by any such testing.",
+  "CTAI-TST-020": "Only option that can differ between two testers' sessions.",
+  "CTAI-TST-026": "Only adaptive action; the others are what a fixed suite does.",
+  "CTAI-TST-029": "Only option that keeps red teaming going after a refusal.",
+  "CTAI-TST-030": "Broad safe-sounding option, mitigations and improvements.",
+  "CTAI-TST-031": "Only option that is input data.",
+  "CTAI-TST-035": "Odd one out: the other three are project risks.",
+  "CTAI-TST-036": "Adjusts in use paraphrases adaptive."
+ },
+ "giveaways": [
+  {
+   "id": "CTAI-INT-028",
+   "verdict": "giveaway",
+   "rule": "Only one option is a law; 'EU AI Act' versus principles, a standard and a report means a beginner picks the Act for financial penalties."
+  },
+  {
+   "id": "CTAI-TST-026",
+   "verdict": "giveaway",
+   "rule": "Only 'change prompts in response to outputs' describes something a fixed benchmark cannot do; the other three are exactly what an automated suite does, so they rule themselves out."
+  },
+  {
+   "id": "CTAI-QUA-006",
+   "verdict": "giveaway",
+   "rule": "The stem says stay correct despite spoiled input, which is the plain meaning of 'AI robustness'; adaptability, controllability and societal risk are clearly unrelated."
+  },
+  {
+   "id": "CTAI-TST-014",
+   "verdict": "giveaway",
+   "rule": "The stem says the system keeps learning and has no defect yet expected results no longer match, so only 'what counts as correct behavior' explains it; storage, comparison strictness and randomness are not credible."
+  },
+  {
+   "id": "CTAI-TST-008",
+   "verdict": "giveaway",
+   "rule": "'Blue' versus 'red' is the familiar defence versus attack split, and filtering live inputs is the only defensive task among the options."
+  },
+  {
+   "id": "CTAI-MOD-027",
+   "verdict": "giveaway",
+   "rule": "The stem states that more smoking must lower the predicted age from 78, and 79 is the only option that is not lower."
+  },
+  {
+   "id": "CTAI-INP-026",
+   "verdict": "giveaway",
+   "rule": "'At least 5,000 non-null values' is a requirement on how many values there are, which paraphrases 'Count'; Sum and Useful do not fit and Missing counts the opposite."
+  },
+  {
+   "id": "CTAI-INP-018",
+   "verdict": "giveaway",
+   "rule": "Sending corrupted records in on purpose is a plain paraphrase of 'fault injection'."
+  },
+  {
+   "id": "CTAI-INP-023",
+   "verdict": "giveaway",
+   "rule": "A limit on the 'total' of the hours is the definition of a sum, so the word total in the stem points to Sum."
+  },
+  {
+   "id": "CTAI-TST-035",
+   "verdict": "giveaway",
+   "rule": "Three options are project management problems (cost, late delivery, staff training) and only biased training data is a flaw in the product itself."
+  },
+  {
+   "id": "CTAI-TST-009",
+   "verdict": "giveaway",
+   "rule": "The stem asks what stops it being fully adaptive, and 'locked at runtime' is the direct opposite of adaptive; the other options do not concern change."
+  },
+  {
+   "id": "CTAI-TST-017",
+   "verdict": "giveaway",
+   "rule": "The stem asks for an output boundary, and 'within an agreed distance' is the only option stating a limit instead of a comparison with another reference."
+  },
+  {
+   "id": "CTAI-INT-013",
+   "verdict": "giveaway",
+   "rule": "Finding the shortest of many possible routes is a search, and 'Search algorithm' is the only option that says so."
+  },
+  {
+   "id": "CTAI-MOD-016",
+   "verdict": "giveaway",
+   "rule": "A datasheet for datasets is about the dataset, and 'How was the data collected?' is the only fitting data question; two options ask about the model and drift is about live data."
+  },
+  {
+   "id": "CTAI-INP-002",
+   "verdict": "giveaway",
+   "rule": "Bias plainly means a sensitive attribute affects the outcome, so 'changing a sensitive attribute changes the output' needs no study."
+  },
+  {
+   "id": "CTAI-TST-013",
+   "verdict": "giveaway",
+   "rule": "Expected results go stale when behavior changes, and 'self-learning systems' is the only option that says the system changes by itself."
+  },
+  {
+   "id": "CTAI-TST-036",
+   "verdict": "giveaway",
+   "rule": "'Adaptive' is paraphrased by 'adjusts in use'; the others describe vendor updates, noise or release retraining, none of which is self-adaptation."
+  },
+  {
+   "id": "CTAI-DEV-008",
+   "verdict": "giveaway",
+   "rule": "Installation and configuration naturally pair with 'uninstallation'; the other three are not part of installing anything."
+  },
+  {
+   "id": "CTAI-TST-030",
+   "verdict": "giveaway",
+   "rule": "Testing findings are meant to fix the system, and the broad 'mitigations and improvements' is the obvious purpose over choosing red teamers or comparing models."
+  },
+  {
+   "id": "CTAI-MLN-035",
+   "verdict": "giveaway",
+   "rule": "A value going below a training minimum is outside a boundary, so the stem points to 'neuron boundary coverage' by name."
+  },
+  {
+   "id": "CTAI-TST-020",
+   "verdict": "giveaway",
+   "rule": "With the same LLM, prompt and temperature, only the earlier conversation turns can differ between the two testers; the other options are fixed properties of the model or benchmark."
+  },
+  {
+   "id": "CTAI-TST-016",
+   "verdict": "giveaway",
+   "rule": "A 'proxy' is a stand-in, so it is used when direct expected results are unavailable; the other options have nothing to do with an oracle."
+  },
+  {
+   "id": "CTAI-MOD-034",
+   "verdict": "ambiguous",
+   "rule": "'Metrics' does not say whether they are error/loss or performance measures: underfitting is high/high for error but low/low for accuracy, and both options are offered."
+  },
+  {
+   "id": "CTAI-INP-029",
+   "verdict": "giveaway",
+   "rule": "Annotators disagreeing points to unclear labeling instructions, the only option that concerns annotation at all."
+  },
+  {
+   "id": "CTAI-MOD-018",
+   "verdict": "giveaway",
+   "rule": "More tests giving a smaller margin of error is everyday statistical intuition, and zero is implausible."
+  },
+  {
+   "id": "CTAI-TST-023",
+   "verdict": "giveaway",
+   "rule": "Resource use happens when a model is trained and run; every other pair includes rollback or labeling, which are not compute stages of interest."
+  },
+  {
+   "id": "CTAI-INT-011",
+   "verdict": "giveaway",
+   "rule": "The other options (tiny datasets, easy explanations, hand-written rules) are well-known opposites of large language models, leaving the long-range linking."
+  },
+  {
+   "id": "CTAI-MOD-009",
+   "verdict": "giveaway",
+   "rule": "The stem says the back-to-back testing is functional, so non-functional requirements are plainly the thing that need not match."
+  },
+  {
+   "id": "CTAI-INP-007",
+   "verdict": "ambiguous",
+   "rule": "Both a range check and a greater-than check can be applied to one value at a time, so 'single-value constraint' fits B as well as C unless a particular syllabus grouping is assumed."
+  },
+  {
+   "id": "CTAI-MOD-022",
+   "verdict": "giveaway",
+   "rule": "An 'attack' implies hostile intent, so 'malicious use' is what turns examples into an attack."
+  },
+  {
+   "id": "CTAI-QUA-014",
+   "verdict": "giveaway",
+   "rule": "A yes/no criterion is deterministic and AI is commonly known to be probabilistic, which is the natural 'instead'."
+  },
+  {
+   "id": "CTAI-MOD-019",
+   "verdict": "giveaway",
+   "rule": "Strong evidence that the target is missed during sequential testing obviously allows stopping and rejecting; lowering the target or restarting is unreasonable."
+  },
+  {
+   "id": "CTAI-TST-019",
+   "verdict": "giveaway",
+   "rule": "Testing cannot do without inputs, a running system or comparing outputs here, so only 'explicit expected output' is a reasonable thing to lack."
+  },
+  {
+   "id": "CTAI-QUA-013",
+   "verdict": "giveaway",
+   "rule": "'Statistical' points to the only option that states a percentage with a margin of error."
+  },
+  {
+   "id": "CTAI-TST-005",
+   "verdict": "giveaway",
+   "rule": "Security is commonly associated with malicious inputs, so the option giving safety ordinary use and security malicious inputs is the only natural pairing."
+  },
+  {
+   "id": "CTAI-QUA-007",
+   "verdict": "giveaway",
+   "rule": "Since AI results cannot be perfect, 'acceptable thresholds' is the common-sense choice over zero tolerance, deadlines or severity levels."
+  },
+  {
+   "id": "CTAI-TST-015",
+   "verdict": "giveaway",
+   "rule": "An LLM that judges another system's answers is acting as an oracle, and 'proxy oracle' is the only option that judges anything."
+  },
+  {
+   "id": "CTAI-INP-024",
+   "verdict": "giveaway",
+   "rule": "'Must fall after' is a direct paraphrase of 'greater than'."
+  },
+  {
+   "id": "CTAI-MLN-018",
+   "verdict": "giveaway",
+   "rule": "Criteria are agreed up front, and 'understanding the objectives' is the only planning activity among the four."
+  },
+  {
+   "id": "CTAI-MOD-025",
+   "verdict": "giveaway",
+   "rule": "The stem states that a larger flat costs more than one priced 200,000, so 'more than 200,000' just repeats the relation."
+  },
+  {
+   "id": "CTAI-MOD-038",
+   "verdict": "giveaway",
+   "rule": "The name A/B itself signals comparing two variants, and the other options are about failures, shared defects and installation."
+  },
+  {
+   "id": "CTAI-TST-012",
+   "verdict": "giveaway",
+   "rule": "The stem stresses many processors, which points directly to 'parallel execution'."
+  },
+  {
+   "id": "CTAI-INP-032",
+   "verdict": "giveaway",
+   "rule": "A rule-based automated check can only test a geometric condition, and 'stay inside the image' is the only option needing no judgment about content."
+  },
+  {
+   "id": "CTAI-TST-024",
+   "verdict": "giveaway",
+   "rule": "Measuring memory use is plainly a performance, hence non-functional, matter and the other options do not concern resources."
+  },
+  {
+   "id": "CTAI-INT-006",
+   "verdict": "giveaway",
+   "rule": "Lower-level programming interfaces commonly mean more control and more coding skill, which is general computing knowledge."
+  },
+  {
+   "id": "CTAI-INP-027",
+   "verdict": "giveaway",
+   "rule": "'Integers, not text' is a data type requirement, matching 'Type'."
+  },
+  {
+   "id": "CTAI-TST-021",
+   "verdict": "giveaway",
+   "rule": "Only the context window depends on how long the chat already is; weights, training data and temperature are the same in a new and a long chat."
+  },
+  {
+   "id": "CTAI-INP-017",
+   "verdict": "giveaway",
+   "rule": "After testing each sensitive attribute alone, testing 'gender and age combined' is the only option that adds anything meaningful."
+  },
+  {
+   "id": "CTAI-INP-014",
+   "verdict": "giveaway",
+   "rule": "Anyone would say test cases to avoid are the 'unrealistic' ones; unlabeled, synthetic or uncommon are not clear faults in a counterfactual."
+  },
+  {
+   "id": "CTAI-TST-029",
+   "verdict": "giveaway",
+   "rule": "A red teamer is probing for weaknesses, so persisting with the dialogue is the only reasonable response to a first refusal."
+  },
+  {
+   "id": "CTAI-QUA-015",
+   "verdict": "giveaway",
+   "rule": "'Intervenability' paraphrases as being able to intervene, and an engineer vetoing a critical action is exactly that."
+  },
+  {
+   "id": "CTAI-INT-014",
+   "verdict": "giveaway",
+   "rule": "Classification, clustering and association are a set of machine learning tasks, leaving 'optimization' as the obvious match for searching for a best solution."
+  },
+  {
+   "id": "CTAI-TST-022",
+   "verdict": "giveaway",
+   "rule": "A benchmark is by ordinary meaning a standard yardstick for comparison, which gives 'consistent comparison across models'."
+  },
+  {
+   "id": "CTAI-MOD-014",
+   "verdict": "giveaway",
+   "rule": "The stem describes a robot gaming its points, and 'reward hacking' is the only option about rewards."
+  },
+  {
+   "id": "CTAI-TST-011",
+   "verdict": "giveaway",
+   "rule": "'Reinforcement' learning is tied to rewards in everyday language and 'reward function' is the only option that fits."
+  }
+ ],
+ "knownRight": [
+  "CTAI-DEV-001",
+  "CTAI-DEV-007",
+  "CTAI-INP-012",
+  "CTAI-INP-028",
+  "CTAI-INT-003",
+  "CTAI-INT-004",
+  "CTAI-INT-005",
+  "CTAI-INT-006",
+  "CTAI-INT-010",
+  "CTAI-INT-011",
+  "CTAI-INT-017",
+  "CTAI-INT-018",
+  "CTAI-INT-019",
+  "CTAI-INT-020",
+  "CTAI-INT-024",
+  "CTAI-INT-025",
+  "CTAI-INT-026",
+  "CTAI-MLN-007",
+  "CTAI-MLN-008",
+  "CTAI-MLN-009",
+  "CTAI-MLN-014",
+  "CTAI-MLN-019",
+  "CTAI-MLN-026",
+  "CTAI-MLN-032",
+  "CTAI-MOD-014",
+  "CTAI-MOD-021",
+  "CTAI-MOD-038",
+  "CTAI-MOD-043",
+  "CTAI-QUA-007",
+  "CTAI-QUA-014",
+  "CTAI-QUA-015",
+  "CTAI-TST-005",
+  "CTAI-TST-006",
+  "CTAI-TST-012",
+  "CTAI-TST-013",
+  "CTAI-TST-016",
+  "CTAI-TST-018",
+  "CTAI-TST-022",
+  "CTAI-TST-023",
+  "CTAI-TST-026",
+  "CTAI-TST-030",
+  "CTAI-TST-035"
+ ]
+}

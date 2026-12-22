@@ -1,0 +1,262 @@
+{
+  "id": "sfagentforce",
+  "stateCode": "SFAGENTFORCE",
+  "idBase": "auto",
+  "slug": "/salesforce-agentforce-specialist",
+  "landingPath": "/salesforce-agentforce-specialist-practice-test",
+  "bankFile": "data/salesforce-agentforce-specialist-questions.json",
+  "sourcesDir": "tools/next100/sfagentforce",
+  "name": "Salesforce Agentforce Specialist Practice Test",
+  "shortName": "Salesforce Agentforce Specialist",
+  "examLabel": "Agentforce Specialist exam",
+  "fullName": "Salesforce Certified Agentforce Specialist",
+  "questionIdPrefix": "SFAGENTFORCE-",
+  "icon": "cloud",
+  "passPct": 72,
+  "blueprintComment": "Salesforce Certified Agentforce Specialist Exam Guide, aligned to Spring '26 (checked 2026-12-22): Prompt Engineering 20%, Data 360 Fundamentals 20%, AI Agents 35%, Testing, Deployment and Maintenance 10%, Governance and Observability 10%, Multi-Agent Orchestration 5%. Scaled to 50 by largest remainder with the tie going to the earlier section: 10, 10, 18, 5, 5 and 2. AI Agents is split into two categories of 8 and 10 so that no training set passes 60 questions.",
+  "categories": [
+    {
+      "key": "sfagentforcePro",
+      "label": "Prompt Engineering",
+      "perTest": 10,
+      "segment": "PRO"
+    },
+    {
+      "key": "sfagentforceDat",
+      "label": "Data 360 Fundamentals",
+      "perTest": 10,
+      "segment": "DAT"
+    },
+    {
+      "key": "sfagentforceAgs",
+      "label": "AI Agents: Reasoning and Agent Script",
+      "perTest": 8,
+      "segment": "AGS"
+    },
+    {
+      "key": "sfagentforceAga",
+      "label": "AI Agents: Actions, Channels and Access",
+      "perTest": 10,
+      "segment": "AGA"
+    },
+    {
+      "key": "sfagentforceTdm",
+      "label": "Testing, Deployment and Maintenance",
+      "perTest": 5,
+      "segment": "TDM"
+    },
+    {
+      "key": "sfagentforceGov",
+      "label": "Governance and Observability",
+      "perTest": 5,
+      "segment": "GOV"
+    },
+    {
+      "key": "sfagentforceMas",
+      "label": "Multi-Agent Orchestration",
+      "perTest": 2,
+      "segment": "MAS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Prompts and the Trust Layer",
+      "categories": [
+        "sfagentforcePro"
+      ]
+    },
+    {
+      "name": "Grounding with Data 360",
+      "categories": [
+        "sfagentforceDat"
+      ]
+    },
+    {
+      "name": "Agent Script and Multi-Agent Design",
+      "categories": [
+        "sfagentforceAgs",
+        "sfagentforceMas"
+      ]
+    },
+    {
+      "name": "Actions, Channels and Access",
+      "categories": [
+        "sfagentforceAga"
+      ]
+    },
+    {
+      "name": "Testing, Deployment and Monitoring",
+      "categories": [
+        "sfagentforceTdm",
+        "sfagentforceGov"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Agentforce Specialist progress and track every question you miss",
+    "trainingSub": "Five sets that follow the exam guide, from prompt templates and Data 360 grounding to Agent Script, actions, testing and monitoring. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the exam guide's proportions, 72% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Prompts and the Trust Layer.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Agentforce Specialist exam."
+    ],
+    "sourceLine": "Original practice based on the Salesforce exam guide and public Trailhead training. Independent of Salesforce."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 326,
+    "saturation": 85,
+    "lightness": 10,
+    "comment": "Salesforce Agentforce Specialist deep plum"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice for the Agentforce Specialist exam: prompt templates, Data 360 grounding, Agent Script, agent actions, Testing Center and agent analytics, weighted like the Spring '26 exam guide with its 72% pass mark.",
+    "org": "Salesforce",
+    "group": "IT certifications",
+    "aliases": "salesforce certified agentforce specialist agentforce specialist certification salesforce ai specialist certification agentforce exam",
+    "searchCases": [
+      [
+        "agentforce specialist",
+        "GLOBAL"
+      ],
+      [
+        "salesforce ai specialist",
+        "GLOBAL"
+      ],
+      [
+        "salesforce certified agentforce specialist",
+        "US"
+      ]
+    ],
+    "related": [
+      "sfadmin",
+      "sfservice",
+      "sfsales",
+      "sfappbuilder"
+    ]
+  },
+  "facts": {
+    "answer": "The Salesforce Certified Agentforce Specialist exam has 60 scored multiple-choice questions and up to five unscored ones, with 105 minutes to finish and a passing score of 72%. There is no prerequisite certification.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "60 multiple choice plus up to 5 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "105 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "72%"
+      },
+      {
+        "label": "Prerequisite",
+        "value": "None"
+      }
+    ],
+    "basedOn": "the Salesforce Certified Agentforce Specialist Exam Guide for Spring '26, checked December 2026",
+    "source": {
+      "name": "Salesforce Certified Agentforce Specialist Exam Guide",
+      "url": "https://help.salesforce.com/s/articleView?id=005298924&language=en_US&type=1"
+    }
+  },
+  "landing": {
+    "title": "Free Salesforce Agentforce Specialist Practice Test 2026 - Spring '26 Outline",
+    "metaDescription": "Agentforce Specialist practice: 200 original questions on prompt templates, Data 360 grounding, Agent Script, actions, testing and analytics. Start free.",
+    "description": "Practice for the Salesforce Certified Agentforce Specialist exam with 200 original questions across all six sections of the Spring '26 exam guide: prompt engineering, Data 360 fundamentals, AI agents, testing and deployment, governance and observability, and multi-agent orchestration. Four 50-question tests in the guide's proportions with the 72% pass mark and an explanation on every question.",
+    "keywords": "Agentforce Specialist practice test, Salesforce Agentforce Specialist exam questions, Salesforce AI Specialist practice exam, Agentforce certification 2026, Agent Script questions, Data 360 retriever questions, Prompt Builder exam questions",
+    "currency": "USD",
+    "subtitle": "200 Agentforce Specialist questions with the real 72% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 original Agentforce Specialist practice questions",
+      "4 practice tests of 50 questions with the 72% pass mark",
+      "Tests weighted like the Spring '26 exam guide",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Prompts and the Trust Layer to Testing, Deployment and Monitoring. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the exam guide. A score of 36 out of 50 meets the 72% pass mark, and every question explains the right answer.",
+    "blueprintHeading": "Built on the Spring '26 Exam Guide",
+    "blueprintIntro": "Salesforce publishes a weight for each of the six exam sections, and the practice tests here keep those proportions in 50 questions. AI Agents is the largest section, followed by Prompt Engineering and Data 360 Fundamentals.",
+    "contentAreas": [
+      {
+        "name": "Prompt Engineering",
+        "weight": "20%"
+      },
+      {
+        "name": "Data 360 Fundamentals",
+        "weight": "20%"
+      },
+      {
+        "name": "AI Agents",
+        "weight": "35%"
+      },
+      {
+        "name": "Testing, Deployment, and Maintenance",
+        "weight": "10%"
+      },
+      {
+        "name": "Governance and Observability",
+        "weight": "10%"
+      },
+      {
+        "name": "Multi-Agent Orchestration",
+        "weight": "5%"
+      }
+    ],
+    "studyHeading": "How to Prepare for the Agentforce Specialist Exam",
+    "studyTips": [
+      {
+        "title": "Know who the agent runs as",
+        "body": "An employee agent uses the access of the person signed in. A service agent uses its own agent user. Many problems with missing data or actions come down to which of the two is short of a permission."
+      },
+      {
+        "title": "Separate rules from reasoning",
+        "body": "Practise spotting which requirements belong in a filter, a variable or an if condition, and which can be left to natural language instructions. Be clear about what the model never gets to see."
+      },
+      {
+        "title": "Pick the grounding route",
+        "body": "For each scenario, decide between a Data Library and a custom Data 360 setup, then between vector and hybrid search, and between one retriever and several. The data source usually settles it."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests so you have room above the 72% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Agentforce Specialist Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the format of the Agentforce Specialist exam?",
+        "a": "The Salesforce Certified Agentforce Specialist exam has 60 scored multiple-choice questions and up to five unscored ones, with 105 minutes to finish and a passing score of 72%. There is no prerequisite certification. You can take it at a testing center or online with a proctor, in English, French or Japanese."
+      },
+      {
+        "q": "What does the Agentforce Specialist exam cover?",
+        "a": "The Spring '26 exam guide has six sections: AI Agents 35%, Prompt Engineering 20%, Data 360 Fundamentals 20%, Testing, Deployment, and Maintenance 10%, Governance and Observability 10%, and Multi-Agent Orchestration 5%. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Do I need another Salesforce certification first?",
+        "a": "No. Salesforce lists no prerequisite. It recommends the Platform Administrator and Platform App Builder certifications, but neither is required."
+      },
+      {
+        "q": "Is a topic the same as a subagent?",
+        "a": "Yes. Salesforce has called agent topics subagents since April 2026, and nothing about how they work changed. The exam guide and older training still say topics, so expect to see both words. The questions here use subagent."
+      },
+      {
+        "q": "Is this the same as the Salesforce AI Specialist exam?",
+        "a": "Agentforce Specialist is the name on the current exam guide. Older Salesforce pages used the name AI Specialist for this credential, and their outline had different sections and weights, so AI Specialist study material can be out of date."
+      },
+      {
+        "q": "Are these official Salesforce exam questions?",
+        "a": "No. Every question is written by Tigertest from the published exam guide and public Trailhead training. Tigertest is not affiliated with Salesforce."
+      }
+    ],
+    "ctaHeading": "Ready to Become an Agentforce Specialist?",
+    "ctaText": "Start for free. No account required. 200 questions across all six sections of the exam guide."
+  }
+}

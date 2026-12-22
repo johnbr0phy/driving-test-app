@@ -42,7 +42,7 @@ import { ExamLockScreen } from "@/components/exam/ExamLockScreen";
 // content-area sets. Set mode only, no state selection. The final training
 // step is Premium (lib/examLocks.ts) and shows ExamLockScreen.
 function ExamTrainingContent({ exam: source }: { exam: ExamConfig }) {
-  const { exam, routes, ui, lang } = useLocalizedExam(source);
+  const { exam, routes, ui, lang, interfaceLang } = useLocalizedExam(source);
   const router = useRouter();
   const searchParams = useSearchParams();
   const hydrated = useHydration();
@@ -299,7 +299,7 @@ function ExamTrainingContent({ exam: source }: { exam: ExamConfig }) {
     return null;
   }
 
-  const setLabel = partInfo ? trainingPartName(partInfo, lang) : setDef?.name ?? ui.setN(setNumber ?? 0);
+  const setLabel = partInfo ? trainingPartName(partInfo, interfaceLang) : setDef?.name ?? ui.setN(setNumber ?? 0);
 
   if (accessLocked) {
     return <ExamLockScreen exam={source} routes={routes} ui={ui} title={setLabel} where="set" itemKey={`set_${setNumber}`} />;
@@ -307,6 +307,8 @@ function ExamTrainingContent({ exam: source }: { exam: ExamConfig }) {
   const followingPart = part ? unfinishedPart(part) : undefined;
   const dashboardHref = `${routes.dashboard}?completed=training:${setNumber}${part ? `&part=${part}` : ""}`;
   const celebrationCopy = {
+    ru: { title: "Этап пройден!", part: "Часть пройдена", set: "Тренировка завершена", progress: "Мои результаты", description: "На странице курса этот этап теперь отмечен зелёным.", remaining: "Часть пройдена. Продолжайте тренировку.", resetPart: "Сбросить прогресс только в этой части?" },
+    bn: { title: "এই ধাপ শেষ!", part: "অংশ শেষ", set: "অনুশীলন শেষ", progress: "অগ্রগতি দেখুন", description: "ড্যাশবোর্ডে এই ধাপটি এখন সবুজ।", remaining: "এই অংশ শেষ। বাকি অংশগুলো অনুশীলন করুন।", resetPart: "শুধু এই অংশের অগ্রগতি মুছে ফেলবেন?" },
     en: { title: "You turned this step green!", part: "Part complete", set: "Training complete", progress: "See your progress", description: "Your practice paid off. This step is now green on your dashboard.", remaining: "You finished this part. Keep going to complete the rest of the set.", resetPart: "This will reset your progress in this part only. Are you sure?" },
     es: { title: "¡Este paso ya está en verde!", part: "Parte completada", set: "Entrenamiento completado", progress: "Ver tu progreso", description: "Tu práctica dio resultado. Este paso ya está en verde en tu panel.", remaining: "Terminaste esta parte. Sigue para completar el resto del grupo.", resetPart: "Esto reiniciará tu progreso solo en esta parte. ¿Estás seguro/a?" },
     vi: { title: "Bước này đã chuyển sang màu xanh!", part: "Hoàn thành phần", set: "Hoàn thành luyện tập", progress: "Xem tiến độ của bạn", description: "Việc luyện tập đã mang lại kết quả. Bước này giờ đã có màu xanh trên bảng tiến độ.", remaining: "Bạn đã hoàn thành phần này. Hãy tiếp tục để hoàn thành các phần còn lại.", resetPart: "Thao tác này chỉ đặt lại tiến độ của phần này. Bạn có chắc không?" },
@@ -358,7 +360,7 @@ function ExamTrainingContent({ exam: source }: { exam: ExamConfig }) {
               </Button>
               {followingPart && setNumber && (
                 <Button asChild variant="outline" className="h-auto min-h-11 w-full whitespace-normal py-3">
-                  <Link href={routes.training(setNumber, followingPart.part)}>{ui.nextPart(trainingPartName(followingPart, lang))}</Link>
+                  <Link href={routes.training(setNumber, followingPart.part)}>{ui.nextPart(trainingPartName(followingPart, interfaceLang))}</Link>
                 </Button>
               )}
               <div className="flex flex-wrap items-center justify-center gap-2">
@@ -459,7 +461,7 @@ function ExamTrainingContent({ exam: source }: { exam: ExamConfig }) {
                 />
               </div>
               {partInfo && (
-                <p className="text-xs text-gray-500 dark:text-gray-400 mt-2">{trainingPartName(partInfo, lang)}</p>
+                <p className="text-xs text-gray-500 dark:text-gray-400 mt-2">{trainingPartName(partInfo, interfaceLang)}</p>
               )}
             </>
           ) : !isOnboardingComplete() ? (

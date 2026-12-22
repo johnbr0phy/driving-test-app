@@ -1,7 +1,6 @@
-import type { Language } from "@/i18n";
 import type { Question } from "@/types";
 import { getExamQuestions, type ExamBankPayload } from "@/lib/examData";
-import { examTestIds, examTrainingParts, type ExamConfig } from "@/lib/exams";
+import { examPracticeLanguages, examTestIds, examTrainingParts, type ExamConfig } from "@/lib/exams";
 import { lockedTestIds, lockedTrainingParts } from "@/lib/examLocks";
 import { examTestQuestions, getExamTrainingSetQuestions } from "@/lib/examTestGenerator";
 
@@ -33,7 +32,7 @@ export function v1BankForAccess(exam: ExamConfig, fullAccess: boolean): ExamBank
     return { questionId, type, state, category, sourceQuestionId };
   });
   const translations: ExamBankPayload["translations"] = {};
-  for (const lang of Object.keys(exam.translations ?? {}) as Language[]) {
+  for (const lang of examPracticeLanguages(exam).slice(1)) {
     translations[lang] = select(getExamQuestions(exam.id, lang));
   }
   return { questions: select(getExamQuestions(exam.id)), translations };

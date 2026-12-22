@@ -19,7 +19,8 @@
 import { PSI_LABELS } from "./psiTheory";
 import TRAINING_PARTS from "./trainingParts.json";
 import STATE_VARIANT_SPECS from "./stateVariantSpecs.json";
-import type { Language } from "@/i18n";
+import type { Language, TestLanguage } from "@/i18n";
+import { nycFoodCopy } from "@/i18n/nycfood/copy";
 import foodhandlerEs from "./examTranslations/foodhandler.es.json";
 import foodhandlerVi from "./examTranslations/foodhandler.vi.json";
 import foodhandlerKo from "./examTranslations/foodhandler.ko.json";
@@ -185,6 +186,8 @@ export interface ExamConfig {
    *  exam's app pages only when there is at least one. Any language but the
    *  base one: a German-base exam may carry `en`. */
   translations?: Partial<Record<Language, ExamTranslation>>;
+  /** Interactive test languages that share the base landing page. */
+  practiceTranslations?: Partial<Record<TestLanguage, Omit<ExamTranslation, "landingPath">>>;
 }
 
 /** Everything a person reads in an ExamConfig, in one other language. */
@@ -235,7 +238,9 @@ function testSets(setBase: number, testCount: number, size = 50): ExamTrainingSe
 /** True when the exam trains DMV-style, one set per practice test. */
 export const hasTestSets = (exam: ExamConfig) => exam.trainingSets.some((s) => s.test !== undefined);
 
-const TEST_SET_NAMES: Record<Language, (n: number) => string> = {
+const TEST_SET_NAMES: Record<TestLanguage, (n: number) => string> = {
+  ru: (n) => `Задания ${n}`,
+  bn: (n) => `অনুশীলন ${n}`,
   en: (n) => `Training Set ${n}`,
   es: (n) => `Entrenamiento ${n}`,
   vi: (n) => `Bộ luyện tập ${n}`,
@@ -17269,6 +17274,7 @@ const fdnys12: ExamConfig = {
 
 const nycfood: ExamConfig = {
   id: "nycfood",
+  practiceTranslations: nycFoodCopy,
   stateCode: "NYCFOOD",
   idBase: 65800,
   slug: "/nyc-food-protection",
@@ -44893,6 +44899,13 @@ export function examLanguages(exam: ExamConfig): Language[] {
   return [base, ...(Object.keys(exam.translations ?? {}) as Language[]).filter((l) => l !== base)];
 }
 
+/** Choices for the dashboard and server, including exams without separate localized landing URLs. */
+export function examPracticeLanguages(exam: ExamConfig): TestLanguage[] {
+  const languages = examLanguages(exam);
+  if (!exam.practiceTranslations) return languages;
+  return [...new Set([...languages, ...Object.keys(exam.practiceTranslations) as TestLanguage[]])];
+}
+
 /** The language an exam's content shows in: the person's choice when the
  *  exam is offered in it, the exam's base language otherwise (an English-UI
  *  person opening a German exam gets German questions). */
@@ -44909,8 +44922,10 @@ const localized = new Map<string, ExamConfig>();
 
 /** The exam with its copy, set names and category labels in `lang`. IDs,
  *  blueprint and everything else stay as they are. */
-export function localizeExam(exam: ExamConfig, lang: Language): ExamConfig {
-  const tr = lang === examBaseLanguage(exam) ? undefined : exam.translations?.[lang];
+export function localizeExam(exam: ExamConfig, lang: TestLanguage): ExamConfig {
+  if (lang === examBaseLanguage(exam)) return exam;
+  const tr = exam.practiceTranslations?.[lang] ??
+    (lang === "ru" || lang === "bn" ? undefined : exam.translations?.[lang]);
   if (!tr) return exam;
   const key = `${exam.id}:${lang}`;
   const cached = localized.get(key);

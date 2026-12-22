@@ -8,7 +8,9 @@ import { QuestionProgress } from "@/components/QuestionProgress";
 // on a clock from the session's saved start time, so a reload keeps it; at
 // zero the test is scored with unanswered questions wrong.
 
-import { useState, useEffect, useLayoutEffect, useRef } from "react";
+import { translateAttempt } from "@/lib/examData";
+import { TEST_LANGUAGES } from "@/i18n";
+import { useState, useEffect, useLayoutEffect, useMemo, useRef } from "react";
 import { noteStatsSource } from "@/lib/statsViews";
 import { useRouter } from "next/navigation";
 import { useExamTestParam } from "@/hooks/useExamTestParam";
@@ -29,7 +31,7 @@ import { useExamLocks } from "@/hooks/useExamLocks";
 import { ExamLockScreen } from "@/components/exam/ExamLockScreen";
 
 export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
-  const { exam, routes, ui, lang } = useLocalizedExam(source);
+  const { exam, routes, ui, lang, testLanguages, setTestLanguage } = useLocalizedExam(source);
   const router = useRouter();
   const testId = useExamTestParam(routes, "test");
   const testNumber = routes.displayTestNumber(testId);
@@ -124,6 +126,12 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
     }
   }, [hydrated, locks.settled, locked, testId, testNumber, exam, lang, routes, getCurrentTest, startTest, router, mock, started]);
 
+  // Keep the store's original question array for answer sync. Changing
+  // language must not recreate the attempt or reshuffle its options.
+  const displayed = useMemo(() => source.practiceTranslations && questions.length
+    ? translateAttempt(source.id, questions, lang)
+    : questions, [source, questions, lang]);
+
   const finish = (finalAnswers: { [key: number]: string }) => {
     if (finished.current) return;
     finished.current = true;
@@ -131,7 +139,7 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
     questions.forEach((question, index) => {
       if (finalAnswers[index] === question.correctAnswer) correctCount++;
     });
-    completeTest(testId, correctCount, questions, finalAnswers);
+    completeTest(testId, correctCount, displayed, finalAnswers);
     recordClassTest(exam.id, testNumber, correctCount, questions.length);
     router.push(routes.results(testId));
   };
@@ -148,7 +156,7 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [remaining, questions.length]);
 
-  const currentQuestion = questions[currentQuestionIndex];
+  const currentQuestion = displayed[currentQuestionIndex];
   const totalQuestions = questions.length;
 
   const handleAnswerChange = (answer: string) => {
@@ -267,6 +275,20 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
         }
       />
       <div className="relative container mx-auto px-4 py-8 max-w-lg md:max-w-2xl lg:max-w-4xl">
+        {source.practiceTranslations && (
+          <label className="mb-4 flex items-center justify-end gap-2 text-sm">
+            {t("languageChoice.questionsIn")}
+            <select className="rounded-lg border bg-white px-2 py-2 dark:bg-gray-900" value={lang}
+              onChange={event => {
+                const next = testLanguages.find(code => code === event.target.value);
+                if (next) setTestLanguage(next);
+              }}>
+              {TEST_LANGUAGES.filter(l => testLanguages.includes(l.code)).map(l =>
+                <option key={l.code} lang={l.code} value={l.code}>{l.label}</option>
+              )}
+            </select>
+          </label>
+        )}
         <div className="mb-6">
           <QuestionCard
             key={currentQuestion.questionId}

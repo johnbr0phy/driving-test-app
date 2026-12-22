@@ -2,7 +2,9 @@
 
 import { createContext, useContext, useEffect, useMemo, useCallback, useState } from "react";
 import { useParams, usePathname, useRouter } from "next/navigation";
-import { Language, createT, type EnglishLocale } from "@/i18n";
+import { Language, createT, interfaceForTest, type EnglishLocale } from "@/i18n";
+import { bn } from "@/i18n/nycfood/bn";
+import { ru } from "@/i18n/nycfood/ru";
 import { useStore } from "@/store/useStore";
 import { isDmvLandingPath, pageLanguage, testPageLanguage, pageEnglishLocale } from "@/lib/pageLanguage";
 import { interfaceLanguageChoice, emailPageLanguage, languageIsChosen, readLanguageCookie, writeLanguageCookie } from "@/lib/language";
@@ -75,10 +77,11 @@ export function LanguageProvider({ children, documentRoot = false }: {
   // Keep email links' language on the header, footer and document too.
   // Read after mount so the root layout still supports static rendering.
   const emailLang = mounted ? emailPageLanguage(pathname, window.location.search) : null;
+  const testLang = testPageLanguage(pathname, preferredLanguage, testLanguages ?? {}, dmvState);
   const language =
     emailLang ??
     homeLang ??
-    testPageLanguage(pathname, preferredLanguage, testLanguages ?? {}, dmvState) ??
+    (testLang && interfaceForTest(testLang)) ??
     pageLanguage(pathname, pagePreferred, chosen);
 
   // Cookie-only visitors (including geo-selected UK) may not have an account
@@ -107,11 +110,15 @@ export function LanguageProvider({ children, documentRoot = false }: {
   const brazilian = language === "pt" && (
     pathname === "/br" || urlLang === "pt-BR" || getExamByPath(pathname)?.locale === "pt-BR"
   );
-  const pageLang = urlLang ?? (brazilian ? "pt-BR" : language);
+  const pageLang = urlLang ?? (brazilian ? "pt-BR" : testLang ?? language);
   const documentLang = pageLang === "en" ? englishLocale : pageLang;
 
   const locale = brazilian ? "pt-BR" : englishLocale;
-  const t = useMemo(() => createT(language, locale), [language, locale]);
+  const t = useMemo(() => {
+    const fallback = createT(language, locale);
+    const labels: Record<string, string> | undefined = testLang === "ru" ? ru : testLang === "bn" ? bn : undefined;
+    return labels ? (key: string) => labels[key] ?? fallback(key) : fallback;
+  }, [language, locale, testLang]);
 
   const value = useMemo(
     () => ({ language, englishLocale, preferredLanguage, setLanguage, t }),

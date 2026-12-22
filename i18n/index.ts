@@ -24,6 +24,12 @@ import { el } from './el';
 
 export type Language = 'en' | 'es' | 'vi' | 'ko' | 'zh' | 'de' | 'fr' | 'it' | 'pl' | 'nl' | 'pt' | 'sv' | 'da' | 'ja' | 'nb' | 'fi' | 'hu' | 'ro' | 'el';
 
+/** Russian and Bengali are available within specific exams, not as site preferences. */
+export type TestLanguage = Language | "ru" | "bn";
+export function interfaceForTest(lang: TestLanguage): Language {
+  return lang === "ru" || lang === "bn" ? "en" : lang;
+}
+
 const translations: Record<Language, TranslationKeys> = { en, es, vi, ko, zh, de, fr, it, pl, nl, pt, sv, da, ja, nb, fi, hu, ro, el };
 
 /** Every supported language, in the order the switcher lists them. */
@@ -55,6 +61,12 @@ export const LANGUAGES: { code: Language; flag: string; label: string; englishNa
  * reads the DMV in English (contexts/LanguageContext.tsx).
  */
 export const DMV_LANGUAGES: Language[] = ['en', 'es', 'vi', 'ko', 'zh'];
+
+export const TEST_LANGUAGES: { code: TestLanguage; flag: string; label: string; englishName: string }[] = [
+  ...LANGUAGES,
+  { code: "ru", flag: "🇷🇺", label: "Русский", englishName: "Russian" },
+  { code: "bn", flag: "🇧🇩", label: "বাংলা", englishName: "Bengali" },
+];
 
 export function isLanguage(value: unknown): value is Language {
   return typeof value === 'string' && Object.prototype.hasOwnProperty.call(translations, value);

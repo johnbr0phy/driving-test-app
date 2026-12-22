@@ -116,7 +116,7 @@ const jsonLd = {
           name: "What language is the exam in?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The online course is offered in English, Spanish and Chinese, and the Health Department says the study guide and exam are available in English and 36 other languages. The practice questions here are in English.",
+            text: "The online course is offered in English, Spanish and Chinese, and the Health Department says the study guide and exam are available in English and 36 other languages. You can take all four Tigertest practice tests in English, Spanish, Simplified Chinese, Russian or Bengali. Choose a language on the dashboard.",
           },
         },
         {
@@ -153,7 +153,17 @@ export default function NycfoodLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
-        <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
+        <nav aria-label="Practice test languages" className="relative flex flex-wrap justify-center gap-x-4 gap-y-1 px-3 pt-4 text-sm font-semibold">
+          {[
+            ["en", "English"], ["es", "Español"], ["zh", "简体中文"], ["ru", "Русский"], ["bn", "বাংলা"],
+          ].map(([lang, label]) => (
+            <Link key={lang} href={`/nyc-food-protection/dashboard?lang=${lang}`} prefetch={false}
+              lang={lang} className="py-2 text-brand-dark underline underline-offset-4 hover:decoration-2">
+              {label}
+            </Link>
+          ))}
+        </nav>
+        <div className="relative max-w-4xl mx-auto px-6 pt-6 pb-20 md:pt-12 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free NYC Food Protection Certificate Practice Test 2026
           </h1>
@@ -163,7 +173,7 @@ export default function NycfoodLandingPage() {
             subtitle="200 NYC food protection questions with the real 70% pass mark. Free to start, no account needed."
             shots={{ mobile: "/landing/nycfood-mobile.png", desktop: "/landing/nycfood-desktop.png" }}
           />
-          <NycFoodChinesePdf />
+          <div className="col-span-full text-center"><NycFoodChinesePdf /></div>
         </div>
       </div>
 
@@ -326,7 +336,7 @@ export default function NycfoodLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What language is the exam in?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The online course is offered in English, Spanish and Chinese, and the Health Department says the study guide and exam are available in English and 36 other languages. The practice questions here are in English.
+              The online course is offered in English, Spanish and Chinese, and the Health Department says the study guide and exam are available in English and 36 other languages. You can take all four Tigertest practice tests in English, Spanish, Simplified Chinese, Russian or Bengali. Choose a language on the dashboard.
             </p>
           </div>
           <div>

@@ -1,0 +1,39 @@
+name: Source reachability (scratch, delete after)
+
+# Temporary: checks that public pages cited by the next state banks open from a GitHub runner.
+on:
+  push:
+    branches: [claude/serene-babbage-dgjcw6]
+    paths: [".github/workflows/source-reach-scratch.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  reach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-evidence
+      - name: Open each page three times with the evidence reader
+        run: |
+          cat > "$RUNNER_TEMP/pages.json" <<'JSON'
+          ["https://iga.in.gov/ic/2026/Title_25/Article_8.pdf", "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbo&section=4-101&enactments=false", "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbo&section=4-302&enactments=false", "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbo&section=4-312&enactments=false", "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbo&section=4-507&enactments=false", "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbo&section=4-605&enactments=false", "https://pub.njleg.state.nj.us/Bills/2018/PL18/126_.PDF", "https://pub.njleg.state.nj.us/Bills/2022/PL23/231_.PDF", "https://pub.njleg.state.nj.us/Bills/2024/PL25/171_.PDF", "https://pub.njleg.state.nj.us/Bills/2024/PL25/207_.PDF", "https://www.in.gov/pla/files/Barber%20Sanitation%20Rules%207.22.26.pdf", "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-28-1-3", "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-28-2-13", "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-28-3-2", "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-28-3-4", "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-28-3-5", "https://www.law.cornell.edu/regulations/north-carolina/21-N-C-Admin-Code-06J-0108", "https://www.law.cornell.edu/regulations/north-carolina/21-N-C-Admin-Code-06J-0110", "https://www.law.cornell.edu/regulations/north-carolina/21-N-C-Admin-Code-06L-0118", "https://www.law.cornell.edu/regulations/north-carolina/21-N-C-Admin-Code-06L-0120", "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_86B.html"]
+          JSON
+          cat > "$RUNNER_TEMP/reach.py" <<'PY'
+          import hashlib, json, sys, time
+          sys.path.insert(0, "tools/evidence")
+          import passages
+          for url in json.load(open(sys.argv[1])):
+              seen = []
+              for _ in range(3):
+                  start = time.time()
+                  try:
+                      seen.append(hashlib.sha256(str(passages.Sources().document(url)).encode()).hexdigest()[:8] + f" {time.time() - start:.0f}s")
+                  except Exception as error:
+                      seen.append(f"FAILED {error}")
+                  time.sleep(1)
+              print("RESULT", url, seen, flush=True)
+          PY
+          python3 "$RUNNER_TEMP/reach.py" "$RUNNER_TEMP/pages.json"

@@ -576,7 +576,7 @@
       "author": "builder-cosmetology-mi",
       "citations": [
         {
-          "claim": "Towels are machine washed in water of at least 160 degrees Fahrenheit.",
+          "claim": "Towels are machine washed with detergent in water of at least 160 degrees Fahrenheit for at least 25 minutes.",
           "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
           "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
           "locator": "R 338.2171a(4)",
@@ -585,9 +585,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f358f567317ae22bffa945dfdc26cb20c4de8f994f23727d40adaf30db001b11",
+        "revision": "fba9bc7ed5b50e7b1c14d17e9e0cbb4c916af1014c799df4fbad34609cbff832",
         "reviewer": "reader-cosmetology-mi",
-        "reason": "R 338.2171a(4) reads \"water of not less than 160 degrees Fahrenheit\" for towels, capes and neck strips. That is the single minimum in the rule, so 120, 140 and 180 are wrong. Detergent is in the same sentence.",
+        "reason": "R 338.2171a(4) sets not less than 160 degrees Fahrenheit for not less than 25 minutes with a detergent, so 120 and 140 fall below the minimum and 180 is allowed but is not the minimum. The exceptions in (a) to (c) cover disinfectant detergent, plastic capes and commercial laundry and give no other temperature. The explanation restates the rule.",
         "math": "none",
         "official": true,
         "question": true,
@@ -938,13 +938,20 @@
           "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
           "locator": "R 338.2171a(4)",
           "quote": "Towels, capes, and neck strips must be machine washed with a detergent in water of not less than 160 degrees Fahrenheit for not less than 25 minutes during a wash and rinse cycle."
+        },
+        {
+          "claim": "Plastic or nylon capes that are disinfected after each use do not have to be machine washed.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(4)(b)",
+          "quote": "Machine washing is not required for plastic or nylon capes that are disinfected after each use by scrubbing all surfaces using a disinfectant wipe or a disinfect spray and clean towel."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "585cddb843b640baad89bd98c8fa8dd01d21b00a6ca17cb965df8114c17063f5",
+        "revision": "1dd9ef95324bd5dc9bca6c3edff1df0ebeefd0aa4e9b33fa6d1a0229538bcb19",
         "reviewer": "reader-cosmetology-mi",
-        "reason": "R 338.2171a(4)(c) presumes commercially laundered towels meet the subrule, so B. Paragraph (4)(a) only says a disinfectant detergent is not required, and nothing gives a presumption for home washing or drying. The other loads sentence restates the 160 degree, 25 minute wash.",
+        "reason": "R 338.2171a(4)(c) attaches the word presumed only to commercial laundry services. Paragraph (a) merely says a disinfectant detergent is not required, so using one earns no presumption and the 160 degree, 25 minute wash still applies. Home washing on a hot setting has to meet that figure in fact, and the 25 minutes belong to the wash and rinse cycle, not to drying. The cape exception in the explanation is paragraph (b).",
         "math": "none",
         "official": true,
         "question": true,
@@ -996,11 +1003,18 @@
           "quote": "Shampoo bowls must be disinfected after each use in the following sequential manner: (a) Remove all visible debris. (b) Scrub all surfaces with a disinfectant wipe or disinfectant spray and clean towel."
         },
         {
-          "claim": "The 10 minute period applies to a pedicure basin.",
+          "claim": "For a pedicure basin the period is 10 minutes or the period the disinfectant maker recommends.",
           "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
           "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
           "locator": "R 338.2171a(7)(c)",
-          "quote": "Circulate a disinfectant in the basin for not less than 10 minutes"
+          "quote": "Circulate a disinfectant in the basin for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant."
+        },
+        {
+          "claim": "For immersion in a wet sanitizer the period is 10 minutes or the period the disinfectant maker recommends.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(1)(b)(i)",
+          "quote": "Full immersion in a wet-sanitizer for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant."
         },
         {
           "claim": "The 160 degree figure and detergent apply to machine washing towels.",
@@ -1012,9 +1026,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "20059bfe04b545590784b76c2d3b72727218458b459c58e7ef0acbe23e62948f",
+        "revision": "d57e50f8345417926213641f4251a3c2ccb3846f60defff224b823ad959b17cd",
         "reviewer": "reader-cosmetology-mi",
-        "reason": "R 338.2171a(9) says to remove debris, then scrub all surfaces with a disinfectant wipe or spray and clean towel, so B. A 10 minute period belongs to immersion and pedicure basins, and 160 degrees and detergent belong to laundry in subrule (4).",
+        "reason": "R 338.2171a(9) gives two steps for shampoo bowls: remove debris, then scrub all surfaces with a disinfectant wipe or a spray and clean towel. It has no soak time, unlike subrule (7)(c) for pedicure basins and (1)(b)(i) for immersion, both quoted for the 10 minute or manufacturer period. The 160 degree water and detergent belong to towels in subrule (4), so neither of those options is the bowl method.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1555,7 +1569,7 @@
           "claim": "Wet hair should stretch as much as 50 percent and regain its shape.",
           "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit VI, Hair, How to Analyze Hair",
+          "locator": "Unit V, The Hair and Scalp, How to Analyze Hair",
           "quote": "Will the hair stretch and regain its shape without breaking? This will vary from head to head, but hair should stretch as much as 50% of its natural length when it is wet."
         },
         {
@@ -1568,9 +1582,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "92f47abcf54f0b3a03e7cf3d06883daefd9090d43e2c71be3f595823034c41ba",
+        "revision": "2fcd223909bc5115aba3341ccec51437ada3635491da79663df66160284a6129",
         "reviewer": "reader-cosmetology-mi",
-        "reason": "ED072245 says hair should stretch as much as 50 percent when wet and regain its shape, and ED138745 gives 40 to 50 percent for normal wet hair, so C. Twenty percent is the dry figure in ED138745. Ten is too low and 80 is above any stated normal range.",
+        "reason": "The New Jersey text says wet hair should stretch as much as 50 percent and regain its shape without breaking. The Haircutting Guide agrees in context, with 40 to 50 percent for normal wet hair and 20 percent for dry hair. So 20 percent is the dry figure, 10 is below both and 80 is beyond the limit. No calculation is needed: both percentages are quoted.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1623,25 +1637,32 @@
       "author": "builder-cosmetology-mi",
       "citations": [
         {
-          "claim": "Hair is analyzed by texture, elasticity, porosity and density.",
+          "claim": "The four qualities judged in a hair analysis are texture, elasticity, porosity and density.",
           "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit VI, Hair, summary",
+          "locator": "Unit V, The Hair and Scalp, summary",
           "quote": "Hair is analyzed by judging its texture, elasticity, porosity, and density."
         },
         {
-          "claim": "The analysis decides how the hair will take chemical services.",
+          "claim": "The analysis answers which permanent wave to give.",
           "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit VI, Hair, How to Analyze Hair",
-          "quote": "The answers to these and many other questions of this type is in the proper use of a hair analysis."
+          "locator": "Unit V, The Hair and Scalp, How to Analyze Hair",
+          "quote": "What kind of permanent wave should you give a patron when you have never performed on her before?"
+        },
+        {
+          "claim": "The analysis answers how much bleaching the hair can take.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit V, The Hair and Scalp, How to Analyze Hair",
+          "quote": "much bleaching can a particular head of hair take before the hair weakens and breaks? The answers to these and many other questions of this type is in the proper use of a hair analysis."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "9a7082ee2761a9f105a2a249e471f1fe27e2140b07923aa4f158228530c28f08",
+        "revision": "2991c78cd52be13215795df576a245d6b306dfa07f752b4940185f30fc1453c7",
         "reviewer": "reader-cosmetology-mi",
-        "reason": "ED072245 states that hair is analyzed by judging its texture, elasticity, porosity and density, the four in A. B, C and D list appearance, scalp or styling traits that are not the four in the analysis. The same chapter ties the analysis to choosing waves and bleaching.",
+        "reason": "The New Jersey text says hair is analyzed by judging texture, elasticity, porosity and density, and its four analysis steps are the same four, so porosity is the missing one. Acidity, growth phase and keratin content are not steps in it. The stem now asks about a hair analysis, which is what the source describes, and the permanent wave and bleaching uses are both in the quoted opening questions.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1707,25 +1728,25 @@
       "author": "builder-cosmetology-mi",
       "citations": [
         {
+          "claim": "ABCDE is a mnemonic for the warning signs of early-stage melanoma.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "5.4 Diseases, Disorders, and Injuries of the Integumentary System, Melanoma",
+          "quote": "Doctors often give their patients the following ABCDE mnemonic to help with the diagnosis of early-stage melanoma."
+        },
+        {
           "claim": "A mole larger than 6 mm in diameter is an ABCDE warning sign that calls for a doctor.",
           "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system",
           "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
           "locator": "5.4 Diseases, Disorders, and Injuries of the Integumentary System, Melanoma",
           "quote": "If you observe a mole on your body displaying these signs, consult a doctor. Asymmetry – the two sides are not symmetrical Borders – the edges are irregular in shape Color – the color is varied shades of brown or black Diameter – it is larger than 6 mm (0.24 in) Evolving – its shape has changed"
-        },
-        {
-          "claim": "A Michigan licensee may not perform services limited to the scope of a licensed health profession.",
-          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
-          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
-          "locator": "R 338.2179g(1)(i)",
-          "quote": "Perform services that are limited to the scope of practice of a licensed health profession regulated under article 15 of the public health code"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d3bcbb27a8f3f565c6d8a04961ae26a6693631209a62218d002ec8ec9d90280f",
+        "revision": "1cfd99e04d473f7174f5f72708b3c2729d433f6918d8a807a3fe8eaac57607e3",
         "reviewer": "reader-cosmetology-mi",
-        "reason": "OpenStax 5.4 gives the ABCDE diameter sign as larger than 6 mm with advice to consult a doctor, so C, and 2, 4 and 10 mm are not that threshold. R 338.2179g(1)(i) supports the licensing sentence. Its exception for services delegated by a health professional does not change sending a mole to a physician.",
+        "reason": "OpenStax 5.4 introduces ABCDE as a mnemonic for early-stage melanoma, says to consult a doctor about a mole showing the signs, and gives Diameter as larger than 6 mm. The thresholds 2, 4 and 10 mm are not the D sign. The sentence naming ABCDE and melanoma is now quoted, so both explanation sentences are covered.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1735,8 +1756,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system": "1441708314f1f89a26a0f5614a4930027dcbc3b293dd228c8fd1546bd9ed0e25",
-        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system": "1441708314f1f89a26a0f5614a4930027dcbc3b293dd228c8fd1546bd9ed0e25"
       }
     },
     "COSMOMI-NAL-002": {
@@ -3311,7 +3331,7 @@
       "author": "builder-cosmetology-mi",
       "citations": [
         {
-          "claim": "The alert says to use sunscreen and limit sun exposure during use and for a week afterwards.",
+          "claim": "The alert as first drafted says to use sunscreen and limit sun exposure during use and for a week afterwards.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf",
           "edition": "FDA, notice of draft guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, December 2, 2002 (67 FR 71577)",
           "locator": "draft guidance, Sunburn Alert statement",
@@ -3325,18 +3345,32 @@
           "quote": "This product contains an alpha hydroxy acid (AHA) that may increase your skin’s sensitivity to the sun and particularly the possibility of sunburn."
         },
         {
-          "claim": "The FDA then issued the final guidance recommending the labeling statement.",
+          "claim": "The final guidance adds protective clothing to the alert's list of actions.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
           "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
-          "locator": "Summary",
-          "quote": "The guidance recommends content for a labeling statement for cosmetic products containing alpha hydroxy acids (AHAs) as ingredients."
+          "locator": "page 1723, changes to the Sunburn Alert statement",
+          "quote": "the agency has modified the ‘‘Sunburn Alert’’ labeling statement that we recommended in our draft guidance to add the words ‘‘wear protective"
+        },
+        {
+          "claim": "The added words are part of the list of actions against sunburn.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "page 1723, changes to the Sunburn Alert statement",
+          "quote": "clothing’’ to the list of actions that may be taken to reduce the possibility of sunburn when using cosmetic products that contain an AHA as an ingredient."
+        },
+        {
+          "claim": "The final notice confirms that the raised sensitivity lasts during use and up to a week after.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "page 1723, conclusion on the evidence",
+          "quote": "topically applied cosmetic products containing AHAs as ingredients may increase skin sensitivity to the sun while the products are used and for up to a week after use is stopped"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "ab55aeff4d6e0251fd938a1fa19e96d00cff53a3c570c7e1e2e8a97a8cc45049",
+        "revision": "de9fc3a7f43b56bd9c0b80e7159bef064261701f020fe655bf2622ce290fdc85",
         "reviewer": "reader-cosmetology-mi",
-        "reason": "FDA's 2002 notice prints the Sunburn Alert with \"while using this product and for a week afterwards\", so B and not 24 hours, three days or a month. The 2005 notice of the final guidance keeps the statement's elements. Sunscreen and raised sun sensitivity are in the same alert.",
+        "reason": "The 2002 notice prints the FDA statement in full: limit sun exposure while using this product and for a week afterwards. The 2005 notice on the final guidance adds only wear protective clothing to that statement and again concludes that sensitivity lasts up to a week after use stops. That excludes 24 hours, three days and one month, and covers the sunscreen, clothing and week in the explanation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3578,7 +3612,7 @@
       "author": "builder-cosmetology-mi",
       "citations": [
         {
-          "claim": "Skin waxed within the last 24 hours is not waxed again.",
+          "claim": "The leaflet lists areas waxed within the last 24 hours among the places not to wax.",
           "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
           "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
           "locator": "Do not wax list",
@@ -3587,9 +3621,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fc70c679df293f2011d79f34540f06dc0f66099db8226f8d0256f4e3a576f61d",
+        "revision": "4d844d5b97a8ef4969000befb3b1af51eb7c035c0f13c6e2913abc71fe823cf7",
         "reviewer": "reader-cosmetology-mi",
-        "reason": "The California board's waxing leaflet lists \"Anywhere that has been waxed within the last 24 hours\" among the places not to wax, so D. Twelve hours, 48 hours and 7 days are not in it. The stem names the guide, so the answer does not claim a Michigan rule.",
+        "reason": "The stem now names the leaflet by its title. The Do not wax column of the California Board's Waxing Safety Tips, checked on the page image, lists anywhere waxed within the last 24 hours. The leaflet has no 12 hour, 48 hour or 7 day interval, and a search found no other state board leaflet with this title and a different figure.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3613,21 +3647,21 @@
           "quote": "While you are pregnant or taking birth control, hormone replacement, or antibiotics medications. During this time, your skin can be more sensitive to waxing. you may consider having your licensee perform a patch test before they attempt a full service."
         },
         {
-          "claim": "Areas recently treated with glycolic acid are not waxed.",
+          "claim": "Clients using prescription creams or acne medication are not waxed.",
           "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
           "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
           "locator": "Do not wax list",
-          "quote": "Areas where you have recently used skin care products that contain salicylic acid, glycolic acid, and/or alpha hydroxyl acids of any kind."
+          "quote": "If you have taken or are using prescription medications, such as antibiotics, topical ointments or creams (e.g., Renova), and/or acne medication."
         },
         {
-          "claim": "Clients in chemotherapy are not waxed.",
+          "claim": "Clients with lupus are not waxed.",
           "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
           "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
           "locator": "Do not wax list",
           "quote": "If you have lupus or AIDS or you are in cancer therapy getting chemotherapy or radiation."
         },
         {
-          "claim": "Sunburned skin is not waxed.",
+          "claim": "Clients who used a tanning bed within the last 24 hours are not waxed.",
           "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
           "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
           "locator": "Do not wax list",
@@ -3636,9 +3670,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "684595c61aead15ca2837e62f77eb27dd3bddd5366f1a4bc1c186f803c16e03d",
+        "revision": "a58eb1040d2b407bad611ef6d420b902212e8b87e4621cf1f11b3737d9ad336c",
         "reviewer": "reader-cosmetology-mi",
-        "reason": "The California leaflet puts pregnancy under services you may want to skip and suggests a patch test before a full service, so A. Recent glycolic acid areas, chemotherapy and sunburned skin sit in its list of what not to wax, so B, C and D are refusals.",
+        "reason": "On the page image pregnancy is under You may want to skip, with the suggestion of a patch test before a full service. Prescription creams and acne medication, lupus, and a tanning bed within the last 24 hours, which covers this morning, are all under Do not wax. Some salons might patch test over a mild acne cream, but the stem asks what the leaflet suggests, and that puts the cream under Do not wax.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3669,11 +3703,11 @@
           "quote": "If you are a smoker or have rosacea. Dilated capillaries can be sensitive to the waxing process."
         },
         {
-          "claim": "Pregnancy is a reason for a patch test.",
+          "claim": "A cold sore is an area that is not waxed, with no doctor visit named.",
           "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
           "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "You may want to skip a waxing service",
-          "quote": "While you are pregnant or taking birth control, hormone replacement, or antibiotics medications."
+          "locator": "Do not wax list",
+          "quote": "Any area that has a rash, recent scar tissue, skin graft, cold sore, mole, wart, or pimple."
         },
         {
           "claim": "Legs with varicose veins are not waxed.",
@@ -3685,9 +3719,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "679f1ea39995634f83b5059d54659599050c59697705dec81c9fe3114f6b7338",
+        "revision": "8ae1de199383b66fc22a501252358282ea4e5553e1e3536d59280c0c5522a9b4",
         "reviewer": "reader-cosmetology-mi",
-        "reason": "The California leaflet tells people who take blood thinners or have diabetes or phlebitis to consult their doctor before waxing, so B. Rosacea gets a sensitivity caution, pregnancy a patch test and legs with varicose veins are not waxed, none with a doctor consultation.",
+        "reason": "The California leaflet, under You may want to skip a waxing service, says of blood thinners, diabetes or phlebitis: consult with your doctor before receiving a waxing procedure, with no body area named. Rosacea is in the same list with only a note on dilated capillaries. Cold sore and varicose veins sit under Do not wax and are limited to the sore area and the legs. A trainer may want a doctor's note for varicose veins, but only for leg waxing, and the stem asks about waxing any part of the body, so phlebitis alone fits. Each explanation clause matches one of the four passages.",
         "math": "none",
         "official": true,
         "question": true,

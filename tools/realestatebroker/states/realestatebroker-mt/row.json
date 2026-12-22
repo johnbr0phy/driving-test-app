@@ -1,0 +1,73 @@
+{
+  "code": "MT",
+  "name": "Montana",
+  "examLabel": "Montana Broker",
+  "fullName": "Montana real estate broker exam",
+  "total": 120,
+  "general": 80,
+  "passPct": 75,
+  "blueprint": {
+    "rebProperty": 10,
+    "rebTitle": 8,
+    "rebValue": 10,
+    "rebAgency": 15,
+    "rebPractice": 12,
+    "rebEnvironment": 9,
+    "rebFinance": 8,
+    "rebMath": 8,
+    "rebMTAgency": 2,
+    "rebMTLicensing": 2,
+    "rebMTConduct": 26,
+    "rebMTTopics": 4,
+    "rebMTBroker": 6
+  },
+  "vendor": "Pearson VUE",
+  "sourceLine": "Source-checked practice on the Pearson VUE Montana broker outlines (national Apr 2025, state Jan 2025) and current Montana law. Not affiliated with the Montana Board of Realty Regulation or Pearson VUE; confirm rules in official Board materials.",
+  "passLine": "The real exam needs a scaled score of 75 on each part, national and Montana. If you fail one part you retake only that one.",
+  "trainingCovers": "Montana law and national broker topics",
+  "setNames": {
+    "1": "Montana License Law & Broker Rules",
+    "2": "Property, Title & Value",
+    "3": "Contracts, Agency & Practice",
+    "4": "Disclosures, Finance & Math"
+  },
+  "setCategories": {
+    "1": [
+      "rebMTAgency",
+      "rebMTLicensing",
+      "rebMTConduct",
+      "rebMTTopics",
+      "rebMTBroker"
+    ],
+    "2": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue"
+    ],
+    "3": [
+      "rebAgency",
+      "rebPractice"
+    ],
+    "4": [
+      "rebEnvironment",
+      "rebFinance",
+      "rebMath"
+    ]
+  },
+  "note": "80 national and 40 Montana items, the scored counts in the Pearson VUE handbook #092700 (January 2026) and outlines #092701 (04/2025). Each part is passed on its own with a scaled 75; practice shows one score. 14 adapted national items and 106 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck the Board's rule notices in 2027.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebMTAgency": "Montana: Board Powers",
+    "rebMTLicensing": "Montana: Licensing",
+    "rebMTConduct": "Montana: Licensee Conduct",
+    "rebMTTopics": "Montana: Insurance, Leases & Foreclosure",
+    "rebMTBroker": "Montana: Trust Accounts & Supervision"
+  }
+}

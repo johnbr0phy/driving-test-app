@@ -40,6 +40,7 @@ const OTHER_NOTE: Record<string, string> = {
   esthetician: "National NIC theory practice. Check which exam your state uses.",
   barber: "National NIC theory practice. Check which exam your state uses.",
   nailtech: "National NIC theory practice. Check which exam your state uses.",
+  contractorlaw: "National topics only. Check your own board's license and lien rules too.",
   notary: "Your state has no notary exam. These general questions cover notary basics.",
 };
 

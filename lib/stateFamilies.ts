@@ -29,6 +29,11 @@ export interface StateFamilyEntry {
   terms: { exam: string; title: string; licence: string };
   /** Search words that mean this family. */
   searchPattern: RegExp;
+  /**
+   * States whose own exam is a standalone test, not a row here: state code -> its ExamId.
+   * Search and the duplicate check send that state there instead of to this family.
+   */
+  standaloneStates?: Record<string, string>;
 }
 
 export const STATE_FAMILY_REGISTRY = [
@@ -132,6 +137,17 @@ export const STATE_FAMILY_REGISTRY = [
     bankLabel: "manicurist",
     terms: { exam: "manicurist exam", title: "Manicurist Practice Test", licence: "manicurist license" },
     searchPattern: /\bnail ?tech(?:nician|nology)?s?\b|\bmanicurists?\b|\bnails\b/,
+  },
+  {
+    // Trade contractor searches ("roofing contractor", "electrical contractor license") keep their own exams.
+    id: "contractorlaw",
+    stateOnly: false,
+    bankStem: "contractor-business-law",
+    bankModule: "contractorLawStates",
+    bankLabel: "contractor business and law",
+    terms: { exam: "contractor business and law exam", title: "Contractor Business and Law Practice Test", licence: "contractor license" },
+    searchPattern: /(?<!\b(?:roof\w*|electric\w*|plumb\w*|hvac|mechanical|landscap\w*|pool|solar|paint\w*|drywall|concrete|masonry) )\bcontractor'?s?'? (?:business|licen[cs]es?|licensing|law|exam)\b(?: (?:and|&) (?:law|finance|management))?|\bbusiness (?:and|&) law\b/,
+    standaloneStates: { CA: "cslblaw" },
   },
 ] as const satisfies readonly StateFamilyEntry[];
 

@@ -43,6 +43,7 @@ FAMILIES = {
     "contractorlaw": {"folder": "contractorlaw", "stem": "contractor-business-law", "label": "contractor business and law"},
     "adjuster": {"folder": "adjuster", "stem": "adjuster", "label": "claims adjuster"},
     "titleagent": {"folder": "titleagent", "stem": "title-agent", "label": "title insurance agent"},
+    "pesticide": {"folder": "pesticide", "stem": "pesticide-applicator", "label": "pesticide applicator"},
     "nailtech": {"folder": "nailtech", "stem": "nail-technician", "label": "manicurist"},
 }
 

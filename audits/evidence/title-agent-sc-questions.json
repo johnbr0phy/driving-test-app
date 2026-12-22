@@ -1,0 +1,2394 @@
+{
+  "bank": "data/title-agent-sc-questions.json",
+  "sources": "tools/titleagent/states/titleagent-sc/sources.md",
+  "items": {
+    "TIASC-LAW-001": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Producer records are kept five years.",
+          "url": "https://www.scstatehouse.gov/code/t38c043",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 43, as posted 2026-12-22",
+          "locator": "Section 38-43-250",
+          "quote": "These records must be kept for a minimum of five years."
+        },
+        {
+          "claim": "Producers must keep a full record of their business.",
+          "url": "https://www.scstatehouse.gov/code/t38c043",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 43, as posted 2026-12-22",
+          "locator": "Section 38-43-250",
+          "quote": "All producers shall make and keep a full and correct record of the business done by them"
+        },
+        {
+          "claim": "Disclosure forms are kept three years.",
+          "url": "https://www.scstatehouse.gov/code/t38c075",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 75, as posted 2026-12-22",
+          "locator": "Section 38-75-960(A)",
+          "quote": "The title insurer or agent shall maintain the disclosure forms for a period of three years."
+        },
+        {
+          "claim": "The record lists each policy issued.",
+          "url": "https://www.scstatehouse.gov/code/t38c043",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 43, as posted 2026-12-22",
+          "locator": "Section 38-43-250",
+          "quote": "showing the number, date, term, amount insured, premiums, and the person to whom issued of every policy or certificate of renewal"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "05e9a2386e132608eba24ea7c1d25818ffb41c8e05d2771509f30b3bfcbc4f96",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 38-43-250 lists every policy issued among the records a producer must keep and sets a minimum of five years. Two, three and seven years do not match it; the three-year period in 38-75-960(A) is for disclosure forms only, and the title insurance article sets no other period for policy records.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t38c043": "320961b92c20f225d4e9e0d88037c76fbb672eaa1c03a5291af3f4106a3f0679",
+        "https://www.scstatehouse.gov/code/t38c075": "11dca959e7896d76a35f8caf843c08ec2d377653956b601d0ff6aaea781cc70c"
+      }
+    },
+    "TIASC-LAW-002": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The producer limit is $2,500.",
+          "url": "https://www.scstatehouse.gov/code/t38c002",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 2, as posted 2026-12-22",
+          "locator": "Section 38-2-10(A)(2)",
+          "quote": "the director or his designee shall fine the person in an amount not to exceed two thousand five hundred dollars"
+        },
+        {
+          "claim": "The wilful limit is $5,000.",
+          "url": "https://www.scstatehouse.gov/code/t38c002",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 2, as posted 2026-12-22",
+          "locator": "Section 38-2-10(A)(2)",
+          "quote": "If the violation is wilful, the director or his designee shall fine the person in an amount not to exceed five thousand dollars"
+        },
+        {
+          "claim": "The insurer limit is $15,000.",
+          "url": "https://www.scstatehouse.gov/code/t38c002",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 2, as posted 2026-12-22",
+          "locator": "Section 38-2-10(A)(1)",
+          "quote": "the director or his designee shall fine the violator in an amount not to exceed fifteen thousand dollars"
+        },
+        {
+          "claim": "The limits apply unless another law sets a penalty, per violation.",
+          "url": "https://www.scstatehouse.gov/code/t38c002",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 2, as posted 2026-12-22",
+          "locator": "Section 38-2-10(A)",
+          "quote": "Unless otherwise specifically provided by law, the following administrative penalties apply for each violation"
+        },
+        {
+          "claim": "The $15,000 insurer limit is for a violation that is not wilful; the wilful limit is $30,000.",
+          "url": "https://www.scstatehouse.gov/code/t38c002",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 2, as posted 2026-12-22",
+          "locator": "Section 38-2-10(A)(1)",
+          "quote": "If the violation is wilful, the director or his designee shall fine the violator in an amount not to exceed thirty thousand dollars"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "94cb061b969476228d7fd192981c0ee2a51019e98ff3fa6915924c388e10c6d8",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 38-2-10(A)(2) covers a licensed person other than an insurer and caps the fine at $2,500 per violation, $5,000 if wilful. $15,000 is the non-wilful cap in (A)(1) for insurers and $1,000 appears nowhere. The opening words of the section support 'absent another penalty', and the explanation now labels the insurer figure as the non-wilful one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t38c002": "e870961336435073c2efe4ec9e50348d8ec08169c0963892f1871b16bd84a4cd"
+      }
+    },
+    "TIASC-LAW-003": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The threshold is one percent.",
+          "url": "https://www.scstatehouse.gov/code/t38c075",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 75, as posted 2026-12-22",
+          "locator": "Section 38-75-905(2)",
+          "quote": "entitles the holder directly or indirectly to one percent or more of the net profits or net worth of the entity in which the interest is held"
+        },
+        {
+          "claim": "A mortgage lender is a producer of title business.",
+          "url": "https://www.scstatehouse.gov/code/t38c075",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 75, as posted 2026-12-22",
+          "locator": "Section 38-75-905(3)(b)",
+          "quote": "making loans secured by interests in real property"
+        },
+        {
+          "claim": "The order may be accepted only after disclosure.",
+          "url": "https://www.scstatehouse.gov/code/t38c075",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 75, as posted 2026-12-22",
+          "locator": "Section 38-75-960(A)",
+          "quote": "unless the producer has disclosed to the buyer, seller, or lender the financial interest of the producer of title business or associate referring the title business"
+        },
+        {
+          "claim": "The disclosure is written.",
+          "url": "https://www.scstatehouse.gov/code/t38c075",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 75, as posted 2026-12-22",
+          "locator": "Section 38-75-960(A)",
+          "quote": "The disclosure must be made in writing on forms prescribed by the director or his designee."
+        },
+        {
+          "claim": "The rule applies when the agency knows of the interest.",
+          "url": "https://www.scstatehouse.gov/code/t38c075",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 75, as posted 2026-12-22",
+          "locator": "Section 38-75-960(A)",
+          "quote": "if it knows or has reason to believe that the applicant was referred to it by any producer of title business"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b04e395322c96f8157ad946931979ad9b24917c9d5510fa65552db257483b6b8",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 38-75-905(2) defines a financial interest as one percent or more of net profits or net worth. Five percent belongs to the separate owner test in 905(3), so 5, 10 and 25 percent start too high. A lender is a producer of title business under 905(3)(b), and 38-75-960(A) supports the knowledge and written disclosure sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t38c075": "11dca959e7896d76a35f8caf843c08ec2d377653956b601d0ff6aaea781cc70c"
+      }
+    },
+    "TIASC-LAW-004": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The commission cap is sixty percent.",
+          "url": "https://www.scstatehouse.gov/code/t38c075",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 75, as posted 2026-12-22",
+          "locator": "Section 38-75-1000",
+          "quote": "A title insurer may not pay a commission, directly or indirectly, of greater than sixty percent on a title insurance policy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f34888de83549b0199a4acb4f8b51af7e7bb23597e74cea6cd1015981a135a2d",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 38-75-1000 forbids a commission of greater than sixty percent on a title policy, directly or indirectly, so 60% is the highest lawful rate. 50% is lawful but not the maximum, and 70% and 80% break the cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t38c075": "11dca959e7896d76a35f8caf843c08ec2d377653956b601d0ff6aaea781cc70c"
+      }
+    },
+    "TIASC-LAW-005": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Fees are capped at one-third of the judgment.",
+          "url": "https://www.scstatehouse.gov/code/t38c059",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 59, as posted 2026-12-22",
+          "locator": "Section 38-59-40(1)",
+          "quote": "The amount of the attorneys' fees may not exceed one-third of the amount of the judgment."
+        },
+        {
+          "claim": "The refusal lasts 90 days after demand.",
+          "url": "https://www.scstatehouse.gov/code/t38c059",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 59, as posted 2026-12-22",
+          "locator": "Section 38-59-40(1)",
+          "quote": "to pay the claim within ninety days after a demand has been made by the holder of the policy"
+        },
+        {
+          "claim": "The refusal is without reasonable cause or in bad faith.",
+          "url": "https://www.scstatehouse.gov/code/t38c059",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 59, as posted 2026-12-22",
+          "locator": "Section 38-59-40(1)",
+          "quote": "that the refusal was without reasonable cause or in bad faith"
+        },
+        {
+          "claim": "More may be allowed on appeal.",
+          "url": "https://www.scstatehouse.gov/code/t38c059",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 59, as posted 2026-12-22",
+          "locator": "Section 38-59-40(2)",
+          "quote": "shall allow to the respondent an additional sum"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0514d44c8b4c2470da9058ad33ae85405e42b57746502a612cdb1cee862bbca1",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 38-59-40(1) lets the trial judge add fees after a refusal without reasonable cause or in bad faith and caps them at one-third of the judgment, which rules out a quarter, a half and the full amount. Subsection (1) has the 90 days after demand and subsection (2) the added sum on appeal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t38c059": "98ccf0d773625d1245e419159d99d3894d4d2193fa6b50079f7565358b4815d1"
+      }
+    },
+    "TIASC-LAW-006": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The wait is two years from the effective date.",
+          "url": "https://www.scstatehouse.gov/code/t38c043",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 43, as posted 2026-12-22",
+          "locator": "Section 38-43-130(D)",
+          "quote": "may not reapply for another license until a two-year period of time has lapsed from the effective date of the revocation or refusal"
+        },
+        {
+          "claim": "With judicial review it runs from the final order.",
+          "url": "https://www.scstatehouse.gov/code/t38c043",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 43, as posted 2026-12-22",
+          "locator": "Section 38-43-130(D)",
+          "quote": "after two years from the date of a final court order or decree affirming the revocation or suspension"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7f8cfd29d888e34c0e1a1ad0356df2fdd036c830597b2819832b9ad95248cc30",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 38-43-130(D) bars a new application until two years after the effective date of the revocation, or two years after the final order if judicial review is sought. The stem excludes review, so the first branch applies and one, three and five years are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t38c043": "320961b92c20f225d4e9e0d88037c76fbb672eaa1c03a5291af3f4106a3f0679"
+      }
+    },
+    "TIASC-LAW-007": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The limit is 180 days without an exam.",
+          "url": "https://www.scstatehouse.gov/code/t38c043",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 43, as posted 2026-12-22",
+          "locator": "Section 38-43-102(A)",
+          "quote": "may issue a temporary insurance producer license for a period not to exceed one hundred eighty days without requiring an examination"
+        },
+        {
+          "claim": "A surviving spouse may hold it while the business is sold.",
+          "url": "https://www.scstatehouse.gov/code/t38c043",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 43, as posted 2026-12-22",
+          "locator": "Section 38-43-102(A)(1)",
+          "quote": "to the surviving spouse or court-appointed personal representative of a licensed insurance producer who dies or becomes mentally or physically disabled to allow adequate time for the sale of the insurance business"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "79ea01f225af00193ff31cf05dddd0a106b8787875125447cee97625cb81217c",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 38-43-102(A) allows a temporary license for not more than one hundred eighty days without an examination. 90 and 120 days are below that limit and 365 days exceeds it. Item (1) supports the surviving spouse example with time for the sale of the business.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t38c043": "320961b92c20f225d4e9e0d88037c76fbb672eaa1c03a5291af3f4106a3f0679"
+      }
+    },
+    "TIASC-LAW-008": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Renewal is due by the end of the birth month.",
+          "url": "https://www.scstatehouse.gov/code/t38c043",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 43, as posted 2026-12-22",
+          "locator": "Section 38-43-110(A)(1)",
+          "quote": "an individual producer license must be renewed by the last day of the licensee's month of birth based on the producer's year of birth"
+        },
+        {
+          "claim": "Appointment fees are due September 30 of even years.",
+          "url": "https://www.scstatehouse.gov/code/t38c043",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 43, as posted 2026-12-22",
+          "locator": "Section 38-43-80(B)(2)",
+          "quote": "fees are due on a biennial basis and must be paid to the department by September thirtieth of an even-numbered year"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1f10b34233bb65c6d0222e16322bb3df307854103eff730f27d449c70072611a",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 38-43-110(A)(1) requires an individual license to be renewed by the last day of the licensee's month of birth. The issue month and December 31 are not in the section, and September 30 of an even year is the appointment fee date in 38-43-80(B)(2), as the explanation says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t38c043": "320961b92c20f225d4e9e0d88037c76fbb672eaa1c03a5291af3f4106a3f0679"
+      }
+    },
+    "TIASC-LAW-009": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Liability is for the coverage limits.",
+          "url": "https://www.scstatehouse.gov/code/t38c043",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 43, as posted 2026-12-22",
+          "locator": "Section 38-43-180",
+          "quote": "is personally liable for the limits of the coverage provided for in the policy if the producer fails to comply with the provisions of this title relating to policies issued by insurers not licensed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26374ff9c5d3758c9301d72d90b091d7d031a504a382ffa45f848e5273f0d503",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 38-43-180 makes the producer personally liable for the limits of the coverage in the policy when the rules on unlicensed insurers were not followed, which 'unlawfully' in the stem supplies. The section does not measure liability by the premium, double premium or commission.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t38c043": "320961b92c20f225d4e9e0d88037c76fbb672eaa1c03a5291af3f4106a3f0679"
+      }
+    },
+    "TIASC-PROP-001": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Ten years of adverse possession is needed.",
+          "url": "https://www.scstatehouse.gov/code/t15c067",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 67, as posted 2026-12-22",
+          "locator": "Section 15-67-210",
+          "quote": "unless it appear that such premises have been held and possessed adversely to such legal title for ten years before the commencement of such action"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4b88f78b52a6942725b952ea9368f96cc90f8d6b6278bf37f86c33eeb3d55905",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 15-67-210 treats another's occupation as subordinate to the legal title unless the land was held adversely for ten years before the action, and 15-67-220 repeats ten years for a claim under a written instrument. Seven, fifteen and twenty years are not the statutory period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t15c067": "38e33e288e28cd959c4f0a584a286d5d0b84159dce6c557929f90f1a78359a49"
+      }
+    },
+    "TIASC-PROP-002": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Without express survivorship the share is a tenancy in common share.",
+          "url": "https://www.scstatehouse.gov/code/t62c002",
+          "edition": "South Carolina Code of Laws, Title 62, Chapter 2, as posted 2026-12-22",
+          "locator": "Section 62-2-804",
+          "quote": "the joint tenancy is deemed to have been severed by the death of the joint tenant and the real property is distributable as a tenancy in common unless the instrument which creates the joint tenancy in real property"
+        },
+        {
+          "claim": "Express survivorship wording changes the result.",
+          "url": "https://www.scstatehouse.gov/code/t62c002",
+          "edition": "South Carolina Code of Laws, Title 62, Chapter 2, as posted 2026-12-22",
+          "locator": "Section 62-2-804",
+          "quote": "expressly provides for a right of survivorship, in which case the severance does not occur"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8b72e589bacfec02befc287b6b3e3684eca6213d3a1b8a45e9cb20150187da80",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 62-2-804 deems the joint tenancy severed at death and the land distributable as a tenancy in common unless the instrument expressly provides survivorship, which the stem says it does not. So Bo does not take by survival or by filing a certificate, and nothing sends the share back to the grantor.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t62c002": "442d89633b956618ccce095745a5184787224bf044f9a8949eab5ae62661283e"
+      }
+    },
+    "TIASC-PROP-003": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Filing the divorce decree severs the spouses' joint tenancy into a tenancy in common unless a court provides otherwise.",
+          "url": "https://www.scstatehouse.gov/code/t27c007",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 7, as posted 2026-12-22",
+          "locator": "Section 27-7-40(a)(vii)",
+          "quote": "is severed upon the filing of an order or decree dissolving their marriage and vests the interest in both the parties as tenants in common, unless an order or decree of a court of competent jurisdiction otherwise provides"
+        },
+        {
+          "claim": "The rule covers spouses who are the only joint tenants.",
+          "url": "https://www.scstatehouse.gov/code/t27c007",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 7, as posted 2026-12-22",
+          "locator": "Section 27-7-40(a)(vii)",
+          "quote": "Any joint tenancy in real estate held by a husband and wife with no other joint tenants"
+        },
+        {
+          "claim": "The section was enacted in 2000, before the 2015 deed.",
+          "url": "https://www.scstatehouse.gov/code/t27c007",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 7, as posted 2026-12-22",
+          "locator": "Section 27-7-40, history",
+          "quote": "HISTORY: 2000 Act No. 398, SECTION 2; 2002 Act No. 362, SECTION 7."
+        },
+        {
+          "claim": "The section does not create a tenancy by the entireties.",
+          "url": "https://www.scstatehouse.gov/code/t27c007",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 7, as posted 2026-12-22",
+          "locator": "Section 27-7-40(c)",
+          "quote": "Nothing contained in this section shall be construed to create the estate of tenancy by the entireties."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6023322310ce6607659721628ec9925d742305d66c4e951cf826496e87279dbe",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "The stem now dates the deed to 2015, after section 27-7-40 was enacted in 2000, so the page's validity note on Williams v. Jeffcoat, which concerned a deed older than the statute, no longer leaves the common law result open. Paragraph (a)(vii) severs a joint tenancy of a husband and wife with no other joint tenants when the decree dissolving the marriage is filed and vests them as tenants in common unless a court order otherwise provides. A decree that omits the home provides nothing else, so survivorship has ended; subsection (c) says the section creates no tenancy by the entireties, and nothing in it turns the shares into life estates. The explanation states the same rule with its exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t27c007": "eb0ba1ec6d377d709597f882266fc8714a71183b4954b36bcbe549cd13fea1eb"
+      }
+    },
+    "TIASC-PROP-004": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "With issue the share is one-half.",
+          "url": "https://www.scstatehouse.gov/code/t62c002",
+          "edition": "South Carolina Code of Laws, Title 62, Chapter 2, as posted 2026-12-22",
+          "locator": "Section 62-2-102(2)",
+          "quote": "if there are surviving issue, one-half of the intestate estate"
+        },
+        {
+          "claim": "With no issue the spouse takes all.",
+          "url": "https://www.scstatehouse.gov/code/t62c002",
+          "edition": "South Carolina Code of Laws, Title 62, Chapter 2, as posted 2026-12-22",
+          "locator": "Section 62-2-102(1)",
+          "quote": "if there is no surviving issue of the decedent, the entire intestate estate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b104de64ae973b4f57fb0d8977b3daa9bb0c3e6a914009b11f0c9c4c8d4b160e",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 62-2-102(2) gives the surviving spouse one-half of the intestate estate if there are surviving issue, whatever their number, so two children do not make it a third or leave her two-thirds. The whole estate is hers only under item (1), with no issue.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t62c002": "442d89633b956618ccce095745a5184787224bf044f9a8949eab5ae62661283e"
+      }
+    },
+    "TIASC-PRO-003": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The remainderman takes possession when the life tenant dies.",
+          "url": "https://www.law.cornell.edu/wex/remainder",
+          "edition": "Wex legal encyclopedia, Cornell Legal Information Institute",
+          "locator": "Definition",
+          "quote": "The remainderman has the ability to possess the property at the natural end of a previous property formed by the same instrument."
+        },
+        {
+          "claim": "A reversion returns title to the grantor instead.",
+          "url": "https://www.law.cornell.edu/wex/remainder",
+          "edition": "Wex legal encyclopedia, Cornell Legal Information Institute",
+          "locator": "Definition",
+          "quote": "A remainder is distinguished from a \"reversion,\" which gives the title back to the grantor of the property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1994320b57d423363172b05b47601a1dd27ca05c73d7cb7eabd8f979c7d36af7",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "The niece is a third party named in the same deed to take when the estate for the son's life ends, which is the Wex definition of a remainder. A reversion goes back to the grantor or her descendants, the niece's interest is not itself measured by a life, and no lease was made.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/wex/remainder": "0066853fc035c610b72acdb4ec76bc415300d33ce29f1de39fe336ac914b8602"
+      }
+    },
+    "TIASC-PROP-006": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Two or more witnesses must subscribe.",
+          "url": "https://www.scstatehouse.gov/code/t27c007",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 7, as posted 2026-12-22",
+          "locator": "Section 27-7-10",
+          "quote": "if it shall be executed in the presence of and be subscribed by two or more credible witnesses"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d2a6c5ea4ef1b01b4d4129e2f0cd3b692ef328aa54a19dd2eb8325db943f61c7",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 27-7-10 makes the statutory form effective to carry the fee simple if executed in the presence of and subscribed by two or more credible witnesses. One is too few, three is more than required, and the section has no notary substitute for witnesses.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t27c007": "eb0ba1ec6d377d709597f882266fc8714a71183b4954b36bcbe549cd13fea1eb"
+      }
+    },
+    "TIASC-PROP-007": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Deeds must include a derivation clause.",
+          "url": "https://www.scstatehouse.gov/code/t30c005",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 30-5-35(a)",
+          "quote": "must include a derivation clause in the property description"
+        },
+        {
+          "claim": "The clause names the prior grantor and recording date.",
+          "url": "https://www.scstatehouse.gov/code/t30c005",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 30-5-35(a)",
+          "quote": "the derivation clause must include the name of the grantor and the recording date of that deed"
+        },
+        {
+          "claim": "A quitclaim deed is exempt.",
+          "url": "https://www.scstatehouse.gov/code/t30c005",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 30-5-35(a)",
+          "quote": "a derivation clause is not required on a quitclaim or non-warranty deed of real property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2ee418cddad973043b2bf102e3a663b6c0eb5af505d92d8f527c0d5a9ff7c8f9",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 30-5-35(a) says deeds must include a derivation clause in the property description, naming the prior grantor and that deed's recording date when title came by deed. It mentions no map number, surveyor's certificate or zoning statement, and its last sentence exempts quitclaim and non-warranty deeds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t30c005": "57bed40f78bd9abca2270af72e531adb60301fa1b564eb1b005e35e20557cb71"
+      }
+    },
+    "TIASC-PROP-008": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "A subscribing witness can prove execution by affidavit.",
+          "url": "https://www.scstatehouse.gov/code/t30c005",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 30-5-30(A)(1)",
+          "quote": "must be first proved by the affidavit of a subscribing witness to the instrument, taken before some officer within this State competent to administer an oath"
+        },
+        {
+          "claim": "Acknowledgment or proof is required.",
+          "url": "https://www.scstatehouse.gov/code/t30c005",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 30-5-30",
+          "quote": "it must be acknowledged or proved by the method described in"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9c1926d51997b579a8843ee7c043dbac2b01441b608128d9a3b3ca081e07cb7",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 30-5-30 requires acknowledgment or proof, and (A)(1) provides proof by the affidavit of a subscribing witness before an officer who can administer an oath. No branch of the section accepts the grantee's affidavit, an attorney's certificate or an auditor's stamp as proof.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t30c005": "57bed40f78bd9abca2270af72e531adb60301fa1b564eb1b005e35e20557cb71"
+      }
+    },
+    "TIASC-PROP-009": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The later deed must be filed.",
+          "url": "https://www.scstatehouse.gov/code/t30c007",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 7, as posted 2026-12-22",
+          "locator": "Section 30-7-10",
+          "quote": "the instrument evidencing the subsequent conveyance or subsequent lien must be filed for record in order for its holder to claim under this section as a subsequent creditor or purchaser for value without notice"
+        },
+        {
+          "claim": "Priority goes by time of filing.",
+          "url": "https://www.scstatehouse.gov/code/t30c007",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 7, as posted 2026-12-22",
+          "locator": "Section 30-7-10",
+          "quote": "the priority is determined by the time of filing for record"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3d6600c3ad548982595121657efecd34abdd45591477800d76685cd879eeb12",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 30-7-10 protects a later buyer for value without notice only if the later deed is filed, and sets priority by time of filing, so Bell wins by recording before Ames. Delivery alone and possession are not enough, and the section has no 30-day grace period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t30c007": "c771812d4357f34d7f6b84cf76d69cd0d3bc4980579aa943e2475c4e65006ae4"
+      }
+    },
+    "TIASC-PROP-010": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Possession is not notice.",
+          "url": "https://www.scstatehouse.gov/code/t30c007",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 7, as posted 2026-12-22",
+          "locator": "Section 30-7-90",
+          "quote": "No possession of real property described in any instrument of writing required by law to be recorded shall operate as notice of such instrument."
+        },
+        {
+          "claim": "Actual notice must be of the instrument.",
+          "url": "https://www.scstatehouse.gov/code/t30c007",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 7, as posted 2026-12-22",
+          "locator": "Section 30-7-90",
+          "quote": "only when such notice is of the instrument itself or of its nature and purport"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4878ac39fd9a72e09aa62097926f71d25709cf5dbc2572599f10ef0eaee94d5f",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 30-7-90 says no possession of land described in a recordable instrument operates as notice of it, and that only actual notice of the instrument or its nature and purport replaces recording. That defeats both 'yes' answers, and tax payment is not an exception in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t30c007": "c771812d4357f34d7f6b84cf76d69cd0d3bc4980579aa943e2475c4e65006ae4"
+      }
+    },
+    "TIASC-PROP-011": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Recording without indexing is not notice.",
+          "url": "https://www.scstatehouse.gov/code/t30c009",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 9, as posted 2026-12-22",
+          "locator": "Section 30-9-40",
+          "quote": "is not notice as to the purport and effect of the deed, mortgage, or other written instrument unless the filing of the instrument for record is entered as required in the indexes"
+        },
+        {
+          "claim": "Indexes are a necessary part of recording.",
+          "url": "https://www.scstatehouse.gov/code/t30c009",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 9, as posted 2026-12-22",
+          "locator": "Section 30-9-40",
+          "quote": "which constitute an integral, necessary, and inseparable part of the recordation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1ab558dc10edd280e69491b0cf7dab828b286faeb3d822b5ea3405cfb78ebe97",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 30-9-40 says recordation is not notice of a mortgage's purport and effect unless its filing is entered in the indexes, which are an inseparable part of recording. Handing it in, copying it into the book or returning it to the lender therefore does not give that notice without the index entry.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t30c009": "c73abe9b4f483c498f2cbf0f10f6c2d0c7d5237df9eeff9cd491be129b4aebf5"
+      }
+    },
+    "TIASC-PROP-012": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The fee is $1.85 per $500.",
+          "url": "https://www.scstatehouse.gov/code/t12c024",
+          "edition": "South Carolina Code of Laws, Title 12, Chapter 24, as posted 2026-12-22",
+          "locator": "Section 12-24-10(A)",
+          "quote": "The fee is one dollar eighty-five cents for each five hundred dollars, or fractional part of five hundred dollars, of the realty's value"
+        },
+        {
+          "claim": "Value means the price paid.",
+          "url": "https://www.scstatehouse.gov/code/t12c024",
+          "edition": "South Carolina Code of Laws, Title 12, Chapter 24, as posted 2026-12-22",
+          "locator": "Section 12-24-30(A)",
+          "quote": "the term \"value\" means the consideration paid or to be paid in money or money's worth for the realty"
+        },
+        {
+          "claim": "A lien that stays on the land is deducted, so the stem says free of liens.",
+          "url": "https://www.scstatehouse.gov/code/t12c024",
+          "edition": "South Carolina Code of Laws, Title 12, Chapter 24, as posted 2026-12-22",
+          "locator": "Section 12-24-30(B)",
+          "quote": "A deduction from value is allowed for the amount of any lien or encumbrance existing on the land, tenement, or realty before the transfer and remaining on the land, tenement, or realty after the transfer."
+        },
+        {
+          "claim": "The state part is $1.30 per $500.",
+          "url": "https://www.scstatehouse.gov/code/t12c024",
+          "edition": "South Carolina Code of Laws, Title 12, Chapter 24, as posted 2026-12-22",
+          "locator": "Section 12-24-90(A)(1)",
+          "quote": "a state fee equal to one dollar thirty cents for each five hundred dollars"
+        },
+        {
+          "claim": "The county part is 55 cents per $500.",
+          "url": "https://www.scstatehouse.gov/code/t12c024",
+          "edition": "South Carolina Code of Laws, Title 12, Chapter 24, as posted 2026-12-22",
+          "locator": "Section 12-24-90(A)(2)",
+          "quote": "a county fee equal to fifty-five cents for each five hundred dollars"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200000/500*1.85",
+          "result": "740",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "200000/500*1.30",
+          "result": "520",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "200000/500*0.55",
+          "result": "220",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "200000/500*1.85",
+          "result": "740",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "64138f2873d2bb6cdbce5cd0e32233f821de0b81212839ee07b8a949317aeaf2",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 12-24-10(A) sets the fee at $1.85 per $500 or part of $500 of the realty's value, and 12-24-30(A) makes value the price paid; the stem's 'free of liens' removes the only deduction, in 12-24-30(B), and none of the 12-24-40 exemptions fits an ordinary cash sale. I recomputed 200,000 / 500 = 400 units, exactly, so 400 x 1.85 = $740. The 12-24-90(A) parts are 400 x 1.30 = $520 state and 400 x 0.55 = $220 county, which add to $740 and are wrong because the stem asks for the total. $370 results only from charging per $1,000. The fee is separate from 'all other recording fees', and the stem names the deed recording fee, so no flat filing charge belongs in the total.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t12c024": "f86d519461423bf63b7116fd0de50500705512b4da4fe98298d5c940971c415a"
+      }
+    },
+    "TIASC-PROP-013": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Leases over twelve months are listed.",
+          "url": "https://www.scstatehouse.gov/code/t30c007",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 7, as posted 2026-12-22",
+          "locator": "Section 30-7-10",
+          "quote": "all leases or contracts in writing made between landlord and tenant for a longer period than twelve months"
+        },
+        {
+          "claim": "Listed papers bind such buyers only from recording.",
+          "url": "https://www.scstatehouse.gov/code/t30c007",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 7, as posted 2026-12-22",
+          "locator": "Section 30-7-10",
+          "quote": "purchasers for valuable consideration without notice, only from the day and hour when they are recorded"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1ba6561ff2c0aa03d8f325c770fc1dd43a5b793bff368297b0a62db95f93e222",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 30-7-10 lists written landlord and tenant leases for a longer period than twelve months among papers valid against later buyers without notice only from recording. A six-month lease is outside the list, and three or five years states too high a threshold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t30c007": "c771812d4357f34d7f6b84cf76d69cd0d3bc4980579aa943e2475c4e65006ae4"
+      }
+    },
+    "TIASC-PROP-014": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Recording is in the county of residence.",
+          "url": "https://www.scstatehouse.gov/code/t62c008",
+          "edition": "South Carolina Code of Laws, Title 62, Chapter 8, as posted 2026-12-22",
+          "locator": "Section 62-8-109(c)",
+          "quote": "only if the power of attorney has been recorded in the same manner as a deed in the county where the principal resides at the time the instrument is recorded"
+        },
+        {
+          "claim": "The agent cannot act before recording.",
+          "url": "https://www.scstatehouse.gov/code/t62c008",
+          "edition": "South Carolina Code of Laws, Title 62, Chapter 8, as posted 2026-12-22",
+          "locator": "Section 62-8-109(c)",
+          "quote": "After the principal's incapacity and before recordation, the agent's authority cannot be exercised."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8f0ed3745396ee93bcc74fc7f94448108df20f72d3e35b0aecf6f1c609a30ae9",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 62-8-109(c) allows the agent of an incapacitated principal to act only if the power is recorded as a deed is in the county where the principal resides. The county of the land matters only for a principal living out of state, which the stem excludes; the agent's county and place of signing are not named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t62c008": "e0d5bbbd32a15673687a563f10cf1d64468b4fd856b7413f7de9fc58fba4e588"
+      }
+    },
+    "TIASC-PROP-015": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "A deed after 1993 passes the entire interest.",
+          "url": "https://www.scstatehouse.gov/code/t27c005",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 27-5-130(A)",
+          "quote": "Every deed of real estate executed after December 31, 1993, passes to the grantee the entire interest of the grantor in the property described in the deed, unless provided to the contrary in the deed."
+        },
+        {
+          "claim": "Words of inheritance are unnecessary.",
+          "url": "https://www.scstatehouse.gov/code/t27c005",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 27-5-130(B)",
+          "quote": "Words of inheritance or succession are unnecessary to convey property in fee simple absolute."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "325cedfa7fbd75b5a7aaa3a9d19d945e55c11331a958117f1d77abccf263486b",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 27-5-130 applies to deeds executed after December 31, 1993, so the 2020 deed passes the fee owner's entire interest, and words of inheritance are unnecessary for a fee simple absolute. No contrary wording, event limit or tenancy appears in the stem to support the other three.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t27c005": "678222cf643e0dfd3bd864b4390dd42ae432db8517a3412583ed4df78726d60c"
+      }
+    },
+    "TIASC-PROP-016": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The rule does not affect legality or record notice.",
+          "url": "https://www.scstatehouse.gov/code/t30c005",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 30-5-35(c)",
+          "quote": "intended to be regulatory in nature and will not affect the legality, force, effect or record notice of any instrument recorded in violation hereof"
+        },
+        {
+          "claim": "The clause is required.",
+          "url": "https://www.scstatehouse.gov/code/t30c005",
+          "edition": "South Carolina Code of Laws, Title 30, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 30-5-35(a)",
+          "quote": "must include a derivation clause in the property description"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1c70b6783d250b0e8339a636d1f8f9473203336226badb806a5520145af9b0d2",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 30-5-35(c) says the section is regulatory and does not affect the legality, force, effect or record notice of an instrument recorded in violation of it. The recorded deed therefore keeps both title and notice, and each other option removes at least one of them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t30c005": "57bed40f78bd9abca2270af72e531adb60301fa1b564eb1b005e35e20557cb71"
+      }
+    },
+    "TIASC-PROP-017": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "A chain is 66 feet or 4 rods.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, CHAIN",
+          "quote": "The chain is equivalent to 66 feet or 4 rods, poles or perches."
+        },
+        {
+          "claim": "A rod is 16.5 feet.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, ROD",
+          "quote": "One rod equals 16.5 feet or 25 links."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10*66",
+          "result": "660",
+          "unit": "feet",
+          "target": "answer"
+        },
+        {
+          "expression": "66/4",
+          "result": "16.5",
+          "unit": "feet",
+          "target": "explanation"
+        },
+        {
+          "expression": "10*66",
+          "result": "660",
+          "unit": "feet",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d1bcca6dcae4841b0874156885e45ca2099e3c8e1d780f753518b1dfb2319853",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "The BLM glossary gives a chain as 66 feet or 4 rods and a rod as 16.5 feet. I recomputed 10 x 66 = 660 feet and 66 / 4 = 16.5 feet. 165 feet is ten rods, 330 uses half a chain and 1,000 uses a 100-foot chain.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf": "b602a6032c15a249ba51083b0b207c673a269afb082813e55655587628b24dea"
+      }
+    },
+    "TIASC-PROP-018": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The first letter is the starting end, the last is the turn.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, BEARING",
+          "quote": "A bearing is identified by naming the end of the meridian from which it is reckoned, either north or south, and the direction of that reckoning, either east or west."
+        },
+        {
+          "claim": "A direction is reckoned clockwise from the meridian, so south is 180 degrees.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, AZIMUTH",
+          "quote": "The horizontal direction reckoned clockwise from the meridian plane."
+        },
+        {
+          "claim": "The number in a bearing is the angle from the named end of the meridian.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, BEARING",
+          "quote": "a line in the northeast quadrant making an angle of 50o from the reference meridian will have a bearing of N. 50o E."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180-30",
+          "result": "150",
+          "unit": "degrees",
+          "target": "answer"
+        },
+        {
+          "expression": "180-30",
+          "result": "150",
+          "unit": "degrees",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "8823fd24c3d282c8f9105f6ee6e556b44f05d571e23667bde0c017f6d822bb9d",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "The BLM glossary reads a bearing from the named end of the meridian toward the named side, and an azimuth clockwise from the meridian. South is 180 and the turn toward east reduces it: 180 - 30 = 150 degrees. 120 turns from east, 210 is S 30 W and 330 is N 30 W.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf": "b602a6032c15a249ba51083b0b207c673a269afb082813e55655587628b24dea"
+      }
+    },
+    "TIASC-PROP-019": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Any manager may sign a deed.",
+          "url": "https://www.scstatehouse.gov/code/t33c044",
+          "edition": "South Carolina Code of Laws, Title 33, Chapter 44, as posted 2026-12-22",
+          "locator": "Section 33-44-301(c)",
+          "quote": "any member of a member-managed company or manager of a manager-managed company may sign and deliver any instrument transferring or affecting the company's interest in real property"
+        },
+        {
+          "claim": "The articles may limit this.",
+          "url": "https://www.scstatehouse.gov/code/t33c044",
+          "edition": "South Carolina Code of Laws, Title 33, Chapter 44, as posted 2026-12-22",
+          "locator": "Section 33-44-301(c)",
+          "quote": "Unless the articles of organization limit their authority"
+        },
+        {
+          "claim": "A member as such is not an agent.",
+          "url": "https://www.scstatehouse.gov/code/t33c044",
+          "edition": "South Carolina Code of Laws, Title 33, Chapter 44, as posted 2026-12-22",
+          "locator": "Section 33-44-301(b)(1)",
+          "quote": "A member is not an agent of the company for the purpose of its business solely by reason of being a member."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "267e62cf364b8e9bda6a4ceb7b26c7e9964ade30e36d3469a46f266c2c308449",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 33-44-301(c) lets any manager of a manager-managed company sign and deliver an instrument transferring its land unless the articles limit authority, and the stem says there are no limits. One manager is enough, so a majority, unanimity or joinder of members is not needed; (b)(1) supports the member sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t33c044": "a8c9055f61339b055593376ef1acb8f773a2db4373b0549fbfd7d863b26a8ece"
+      }
+    },
+    "TIASC-PROP-020": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "A deed of distribution is required for land.",
+          "url": "https://www.scstatehouse.gov/code/t62c003",
+          "edition": "South Carolina Code of Laws, Title 62, Chapter 3, as posted 2026-12-22",
+          "locator": "Section 62-3-907(A)",
+          "quote": "the personal representative must execute a deed of distribution with respect to real property"
+        },
+        {
+          "claim": "It is evidence of title.",
+          "url": "https://www.scstatehouse.gov/code/t62c003",
+          "edition": "South Carolina Code of Laws, Title 62, Chapter 3, as posted 2026-12-22",
+          "locator": "Section 62-3-907(A)",
+          "quote": "assigning, transferring, or releasing the assets to the distributee as evidence of the distributee's title to the property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f2e2e7e92b4ec483d87b2c017b9395e4134277a9315b7b85576fb412ec228ade",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 62-3-907(A) requires the personal representative to execute a deed of distribution for real property as evidence of the distributee's title. A certificate of title, heirship affidavit or quitclaim deed is not the instrument the section names.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t62c003": "a4d24c265d0c87d43e057d68ba133f171a2b2e91ccbb6a6d910bf68bb2a3c3fe"
+      }
+    },
+    "TIASC-POL-002": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Part I lists requirements.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Schedule B, Part I",
+          "quote": "All of the following Requirements must be met:"
+        },
+        {
+          "claim": "Part II lists exceptions.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Schedule B, Part II",
+          "quote": "will include the following Exceptions unless cleared to the satisfaction of the Company:"
+        },
+        {
+          "claim": "A lien payoff needs a recorded release.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf",
+          "edition": "7 CFR part 1927, January 1, 2026 edition",
+          "locator": "Section 1927.58(a)",
+          "quote": "Loan funds for the payment of a lien may be disbursed only upon the recording of a discharge, satisfaction, or release of prior lien interests"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2c996b906974b080edff4140e7ba3c4330e84f366571c7a0e22fa7ea97727f9c",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "In the 2021 commitment, Schedule B, Part I holds the Requirements that must be met, including listed documents, while Part II holds Exceptions the policy will carry unless cleared. A mortgage that has to be paid and released first is a requirement, as 7 CFR 1927.58(a) illustrates; Schedule A and the Conditions do not list payoffs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf": "6b5f516a35329759897875aba33eecbe6430161a7f984bb781e1e66b87bc1310",
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf": "a242648490c94aeb36d59177c50f33dc9635efc953a305e033b835536afb110d"
+      }
+    },
+    "TIASC-POL-007": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Liability is limited to good faith reliance expense in the interval.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 5.a.",
+          "quote": "is limited to the Proposed Insured’s actual expense incurred in the interval between the Company’s delivery to the Proposed Insured of the Commitment and the delivery of the amended Commitment, resulting from the Proposed Insured’s good faith reliance to:"
+        },
+        {
+          "claim": "It is capped at the amount of insurance if that is less.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 5.d.",
+          "quote": "does not exceed the lesser of the Proposed Insured’s actual expense incurred in good faith"
+        },
+        {
+          "claim": "The condition applies to earlier recorded matters added by amendment.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 4",
+          "quote": "recorded in the Public Records prior to the Commitment Date, any liability of the Company is limited by Commitment Condition 5"
+        },
+        {
+          "claim": "A buyer who knew and did not tell the insurer recovers nothing.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 5.b.",
+          "quote": "had Knowledge of the matter and did not notify the Company about it in writing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "73b313a947252abc4ae6a47bbb59feaee0f31489ea190434bc54e74d1ad49c49",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Commitment Condition 4 sends a recorded lien added by amendment to Condition 5, where 5.a. covers only good-faith reliance expense between delivery of the commitment and of the amended one. That excludes costs up to closing, the lien amount and lost profit. Condition 5.b. fits the word unaware, and 5.d. supports the insurance amount cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf": "6b5f516a35329759897875aba33eecbe6430161a7f984bb781e1e66b87bc1310"
+      }
+    },
+    "TIASC-POL-018": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The increase is 15% when the insurer fails to establish title.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "Comments, Condition 8.d.",
+          "quote": "The 2021 ALTA Owner’s Policy provides that the Amount of Insurance will be increased by 15% if the Company is unsuccessful in establishing the Title as insured."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5efaab01061fcfebccc9d98394cec947e3199de6be96fde7042f8a853a2a8631",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "The 2021 column at Condition 8.d.i. raises the Amount of Insurance by 15% when the Company pursues its rights under 5.b. and does not establish the Title. 10% is the 2006 form, and 25% and 50% appear in neither column.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIASC-POL-040": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Payment is due within 30 days after liability and loss are determined.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "Condition 12",
+          "quote": "When liability and the extent of loss or damage are determined in accordance with the Conditions, the Company will pay the loss or damage within 30 days."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "05d5ce5914de0c00844446772851f3fbbbad9330d448109cd23112c3921260e4",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "The 2021 owner's policy column, Condition 12, says the Company will pay within 30 days once liability and the extent of loss are determined. Ten, 60 and 90 days are not in the condition. The stem and explanation now name the owner's policy, which matches the chart and its condition number.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIASC-POL-021": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "A divorcing spouse is an Insured.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 1.g.",
+          "quote": "a spouse who receives the Title because of a dissolution of marriage;"
+        },
+        {
+          "claim": "Coverage does not pass to a buyer or donee who is not an Insured.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 2",
+          "quote": "This policy does not continue in force or effect in favor of any person or entity that is not the Insured and acquires the Title"
+        },
+        {
+          "claim": "A grantee is an Insured only if it is on the listed kinds of grantee, which do not include a child given the land or a co-buyer.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 1.g.",
+          "quote": "the grantee of an Insured under a deed or other instrument transferring the Title, if the grantee is:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "491e144989bf898b48948a9576c65921c086d4c9292611226cfcd5a206c4751a",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Read in the 2021 column, Condition 1.g. makes a grantee an Insured only if it is an affiliate, a trustee or beneficiary of an estate planning trust, a spouse who receives the Title because of a dissolution of marriage, or another listed transferee or successor. A child given the land in the owner's lifetime, a buyer under a warranty deed and a partner buying a half share are none of these, and Condition 2 says the policy does not continue for a person who is not the Insured and acquires the Title. The seller stays covered for its own warranties, but that does not make the buyer an Insured. The explanation is limited to an ordinary buyer and a donee, which the added citations support.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIASC-PRI-014": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The issuing agent role is limited to commitments and policies.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 7",
+          "quote": "The issuing agent is the Company’s agent only for the limited purpose of issuing title insurance commitments and policies."
+        },
+        {
+          "claim": "It does not cover closing, settlement or escrow services.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 7",
+          "quote": "The issuing agent is not the Company’s agent for the purpose of providing closing"
+        },
+        {
+          "claim": "The agency does not cover escrow or any other purpose.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 7",
+          "quote": "escrow, or any other purpose."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4e3f67458c605343aa56acab86dd032b1dc9b0a6a15290a5ed9b4d87097ca06f",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Condition 7 of the 2021 commitment, read in the redline, makes the issuing agent the Company's agent only for issuing commitments and policies and not for closing, settlement, escrow or any other purpose; the word escrow is part of the adopted 2021 text. Holding and losing a deposit is escrow work, so B follows. The Condition has no exception for a buyer who holds a commitment, for an agent that will also issue the policy, or for premium mixed into the deposit. The stem limits the question to the commitment, so any separate closing protection letter does not matter. The explanation tracks the Condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf": "6b5f516a35329759897875aba33eecbe6430161a7f984bb781e1e66b87bc1310"
+      }
+    },
+    "TIASC-PRI-008": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Performance depends on a chance event.",
+          "url": "https://www.law.cornell.edu/wex/aleatory",
+          "edition": "Wex legal encyclopedia, Cornell Legal Information Institute",
+          "locator": "Definition",
+          "quote": "An aleatory contract is a contract where performance of the promise is dependent on the occurrence of a fortuitous event."
+        },
+        {
+          "claim": "A premium may bring a much larger payment.",
+          "url": "https://www.law.cornell.edu/wex/aleatory",
+          "edition": "Wex legal encyclopedia, Cornell Legal Information Institute",
+          "locator": "Example",
+          "quote": "in consideration of A’s payment of a premium, it will pay A $20,000 if A’s house burns down by a fire caused by lightning"
+        },
+        {
+          "claim": "One-sided drafting describes adhesion instead.",
+          "url": "https://www.law.cornell.edu/wex/adhesion_contract",
+          "edition": "Wex legal encyclopedia, Cornell Legal Information Institute",
+          "locator": "Definition",
+          "quote": "These contracts are prepared by the party with greater bargaining power"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b1d39ea567711f8929607955446b40f11929155a7a158275999df94989ccd022",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Wex defines an aleatory contract by performance dependent on a fortuitous event and gives a premium that may bring a $20,000 fire payment, which is an unequal exchange. Simultaneous performance and a writing are not part of the definition, and drafting by one side is the adhesion entry.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/wex/aleatory": "f552581389c83015b79901af7cf28cbdf19bbed652c3790bd3d7653caa4c00f8",
+        "https://www.law.cornell.edu/wex/adhesion_contract": "79c935b742c98fce741f1bd56a709d2dd81a4c90a6163482eec0b87ed3c62140"
+      }
+    },
+    "TIASC-PRI-010": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "After paying, the insurer takes over the insured rights against others.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 13.a.",
+          "quote": "it is subrogated and entitled to the rights and remedies of the Insured Claimant in the Title and all other rights and remedies in respect to the claim that the Insured Claimant has against any person, entity, or property"
+        },
+        {
+          "claim": "Recovery is limited to what it paid.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 13.a.",
+          "quote": "limited to the amount of any loss, costs, attorneys’ fees, and expenses paid by the Company"
+        },
+        {
+          "claim": "Subrogation is taking over another party right to sue.",
+          "url": "https://www.law.cornell.edu/wex/subrogation",
+          "edition": "Wex legal encyclopedia, Cornell Legal Information Institute",
+          "locator": "Definition",
+          "quote": "Subrogation can also occur when one party takes over another's right to sue."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0378cda9dc7aee9ce00048f3ebb4be2fd0e2bd6e316d0a399f15223cac6e4fe8",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Condition 13.a. gives an insurer that has paid the claim the insured's rights against any person, limited to what it paid, and Wex uses the same word for taking over a right to sue. Rescission undoes the contract, contribution divides a loss among those jointly liable, and estoppel bars a denial.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af",
+        "https://www.law.cornell.edu/wex/subrogation": "853ed456bf933acb9337b948aa7edfc4eb38ea2ab730faa9f628726a3348373a"
+      }
+    },
+    "TIASC-POL-009": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The insurer has fully performed and owes no loss.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 9.a.",
+          "quote": "The Company fully performs its obligations and is not liable for any loss or damage caused to the Insured if the Company accomplishes any of the following in a reasonable manner:"
+        },
+        {
+          "claim": "Removing the lien is one of those acts.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 9.a.i.",
+          "quote": "removes the alleged defect, lien, encumbrance, adverse claim, or other matter;"
+        },
+        {
+          "claim": "Litigation is one of the methods the insurer may use.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 9.a.",
+          "quote": "The Company may do so by any method, including litigation and the completion of any appeals."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "20a02c2800b74b884d4765b8a6fc504a803586a2b7d0790459ce5e3981322358",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Condition 9.a. of the 2021 owner's policy says the Company fully performs and is not liable for any loss caused to the Insured if it removes the lien in a reasonable manner, by any method including litigation. The stem gives a covered lien removed by reasonable litigation, so neither the profit on the lost sale nor the interim fall in value is owed. The release depends on removing the lien, not on an earlier settlement offer, so A states a condition the policy does not have. The explanation names the policy form and repeats the Condition accurately.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIASC-POL-010": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Coverage continues for warranty liability.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 2.c.",
+          "quote": "has liability for warranties given by the Insured in any transfer or conveyance of the Insured’s Title"
+        },
+        {
+          "claim": "Coverage does not pass to the buyer.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 2",
+          "quote": "This policy does not continue in force or effect in favor of any person or entity that is not the Insured and acquires the Title"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dbaa8e0cd3703948b1a81564d515a88a1fc7ddf986180745857046b713eb2a7d",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Condition 2.c. continues the policy while the Insured has liability for warranties in her conveyance, and the closing sentence denies coverage to a person who acquires the Title and is not the Insured. So she stays covered and the buyer does not; the other three combinations each break one half.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIASC-POL-011": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The gap before the deed is recorded is a covered risk.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Covered Risk 10",
+          "quote": "subsequent to the Date of Policy and prior to the recording of the deed or other instrument vesting the Title in the Public Records"
+        },
+        {
+          "claim": "The exclusion for later matters does not limit it.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Exclusion 3.d.",
+          "quote": "Exclusion 3.d. does not modify or limit the coverage provided under Covered Risk 9 or 10"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3c76cb19d77c088f9488d267ac86cc8de7effc15122707b7a5949e83f064b7c5",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Covered Risk 10 covers a lien recorded after the Date of Policy and before the vesting deed is recorded, and Exclusion 3.d. says it does not limit Covered Risk 10. The coverage is in the base form, so no endorsement is needed, and seller concealment is not a condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIASC-POL-012": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The principal leads the third party to believe there is authority.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s42-01-principal-s-contract-liability.html",
+          "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
+          "locator": "Section 39.1, apparent authority",
+          "quote": "the situation in which a principal leads a third party to believe that an agent has authority to bind the principal, even where the agent lacks the actual authority to bind the principal"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cd174812094b44d7fb90b2c59666c72235018c1a326eb8bef7780d550a31a736",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 39.1 of the text defines apparent authority as the principal leading a third party to believe in authority the agent lacks, which is what the sign left up does. Express and implied authority are actual authority that ended with the agency, and ratification needs the principal's later approval.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s42-01-principal-s-contract-liability.html": "75ecde875f2b07074cc1618dbdc7e8f275768e15d93081d94f3b65b472f2116d"
+      }
+    },
+    "TIASC-POL-013": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Keeping the policy waives the objection.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s40-03-insurer-s-defenses.html",
+          "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
+          "locator": "Section 37.3, Requirement of Insurer's Good Faith",
+          "quote": "the insurer had waived its right to object, since it could have cancelled the policy when it learned of the misrepresentation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a2c5bd46ca3cd0aeada813e4efe04bac24affe9d960e2013ebbca5f0e3f3af2",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 37.3 of the text says an insurer that could have cancelled on learning of a misrepresentation but did not has waived its right to object. Rescission is the right it gave up, subrogation concerns third parties, and concealment is a fault of the insured that would help the denial.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s40-03-insurer-s-defenses.html": "5d77e3b7e92e7ad88b081f91b5c981eebdde9a5646dca972fca7e6d465576a9a"
+      }
+    },
+    "TIASC-CLR-001": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The lien ends 20 years after maturity.",
+          "url": "https://www.scstatehouse.gov/code/t29c001",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 1, as posted 2026-12-22",
+          "locator": "Section 29-1-10",
+          "quote": "shall constitute a lien upon any real estate after the lapse of twenty years from the date for the maturity of the lien"
+        },
+        {
+          "claim": "A recorded payment or acknowledgment renews it.",
+          "url": "https://www.scstatehouse.gov/code/t29c001",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 1, as posted 2026-12-22",
+          "locator": "Section 29-1-10",
+          "quote": "a lien for twenty years from the date of the record of that payment on account or acknowledgment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f8db3269b78eea63c4b801d6943cf70f6a7eac06729694f01c6e507fc55f0278",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 29-1-10 ends a mortgage lien after twenty years from maturity unless a payment or written acknowledgment is recorded, which starts twenty years from that record. The stem excludes such a record, and 'ordinary' sets aside the utility exception, so 10, 15 and 30 years are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c001": "636ff496e57cf61f3672a0eb03c78813e8c8044fb6734e4511abe310fff45a18"
+      }
+    },
+    "TIASC-CLR-002": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Satisfaction is due within three months.",
+          "url": "https://www.scstatehouse.gov/code/t29c003",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 3, as posted 2026-12-22",
+          "locator": "Section 29-3-310",
+          "quote": "within three months after the certified mail, or other form of delivery, with a proof of delivery, request is made, enter satisfaction in the proper office"
+        },
+        {
+          "claim": "The recording office's fees must be tendered.",
+          "url": "https://www.scstatehouse.gov/code/t29c003",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 3, as posted 2026-12-22",
+          "locator": "Section 29-3-310",
+          "quote": "on tender of the fees of office for entering satisfaction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4196df8559fa447f580e0326d66ef0fc4c5df14fd5c3715e73dd03e2103e710a",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 29-3-310 requires a holder of record who has been paid in full to enter satisfaction within three months after the request is made by certified mail or other delivery with proof of delivery, on tender of the fees of office. The stem states payment, a proper request and the tender, so every condition is met. The section has no 30-day, 60-day or six-month period, and 29-3-320 imposes the forfeiture on the same three-month limit, so no other option can be defended. The explanation restates only the tender, the delivery method and the period, all in the quoted passages. No calculation is needed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c003": "1ae461c3ece18db58980102a708e964be343a764f2fb9eb34bb60c5d272730d9"
+      }
+    },
+    "TIASC-CLR-003": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The lien reaches land where the judgment is entered and indexed.",
+          "url": "https://www.scstatehouse.gov/code/t15c035",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 35, as posted 2026-12-22",
+          "locator": "Section 15-35-810",
+          "quote": "situate in any county in this State in which the judgment or transcript thereof is entered upon the book of abstracts of judgments and duly indexed"
+        },
+        {
+          "claim": "The lien starts with that entry and lasts ten years from judgment.",
+          "url": "https://www.scstatehouse.gov/code/t15c035",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 35, as posted 2026-12-22",
+          "locator": "Section 15-35-810",
+          "quote": "the lien to begin from the time of such entry on the book of abstracts and indices and to continue for a period of ten years from the date of such final judgment or decree"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7c7dbc6eb96783380ffc1f3dc410ed7bbf699bac00060fe6f00dcd059fb25b51",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 15-35-810 places the lien on land in a county in which the judgment or transcript is entered on the abstract book and indexed, beginning from that entry, for ten years from the judgment. A Richland entry does not reach Horry land, and neither levy nor the end of appeal time starts the lien.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t15c035": "12f46d75353b8da980fcc164dafe3add9f5a8545ee9c67869fdd10873cb0a0a3"
+      }
+    },
+    "TIASC-CLR-004": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The statement is due within ninety days.",
+          "url": "https://www.scstatehouse.gov/code/t29c005",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 29-5-90",
+          "quote": "within ninety days after he ceases to labor on or furnish labor or materials for such building or structure"
+        },
+        {
+          "claim": "Suit is due within six months.",
+          "url": "https://www.scstatehouse.gov/code/t29c005",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 29-5-120(A)",
+          "quote": "within six months after the person desiring to avail himself of it ceases to labor on or furnish labor or material"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8b76c438a9b8014a660f0c9ed550acadc8c69f8011ec2002e48e1f3cd9f3eb4",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 29-5-90 dissolves the lien unless the statement is served and filed within ninety days after the claimant stops furnishing labor or materials. Thirty and 60 days understate the period, and six months is the 29-5-120(A) limit for suit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
+    },
+    "TIASC-CLR-005": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Suit and notice are due within six months.",
+          "url": "https://www.scstatehouse.gov/code/t29c005",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 29-5-120(A)",
+          "quote": "Unless a suit for enforcing the lien is commenced and notice of pendency of the action is filed within six months after the person desiring to avail himself of it ceases to labor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f76c7d412e339707bf0a1f1656f40e36c1291973eb142e18f676a7ba8cc0984",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 29-5-120(A) dissolves the lien unless both suit and notice of pendency come within six months after the claimant stops furnishing labor or material. Ninety days is the limit for the lien statement in 29-5-90, and one or two years is too late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
+    },
+    "TIASC-CLR-006": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The amount is one and one-third times the claim.",
+          "url": "https://www.scstatehouse.gov/code/t29c005",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 29-5-110",
+          "quote": "in an amount equal to one and one-third times the amount claimed in such statement"
+        },
+        {
+          "claim": "The bond takes the place of the property.",
+          "url": "https://www.scstatehouse.gov/code/t29c005",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 29-5-110",
+          "quote": "the lien shall be discharged and the cash, securities or surety bond deposited shall take the place of the property"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30000*4/3",
+          "result": "40,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "30000*4/3",
+          "result": "40,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "362ea358daac313e1bfb355fece3977e11c5b940a384229e0feba42ede7abf73",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 29-5-110 sets the undertaking at one and one-third times the amount claimed and moves the lien to the bond. I recomputed 30,000 x 4 / 3 = $40,000. $30,000 is one times, $45,000 one and a half times and $60,000 twice the claim.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
+    },
+    "TIASC-CLR-007": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The earlier recorded mortgage prevails.",
+          "url": "https://www.scstatehouse.gov/code/t29c005",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 29-5-70",
+          "quote": "is not enforceable against any mortgage recorded before the filing of the notice"
+        },
+        {
+          "claim": "There is an exception in the future advance section.",
+          "url": "https://www.scstatehouse.gov/code/t29c005",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 5, as posted 2026-12-22",
+          "locator": "Section 29-5-70",
+          "quote": "Except as otherwise provided in Section 29-3-50, a lien claimed by any mechanic or materialman"
+        },
+        {
+          "claim": "The exception covers later mortgage disbursements.",
+          "url": "https://www.scstatehouse.gov/code/t29c003",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 3, as posted 2026-12-22",
+          "locator": "Section 29-3-50(A)",
+          "quote": "is superior to the lien of a recorded mortgage as to disbursements made after filing of the notice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e23ec9dccaacb247c931d3bb4d0497ec72c40bec1b9b796cad94e44b4ce4d761",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 29-5-70 makes the lien unenforceable against a mortgage recorded before the lien notice was filed, so June recording beats July filing and the May start is irrelevant. The mortgage was fully funded, so the later-disbursement exception in 29-3-50(A) does not apply. A fails because priority turns on recording, not on the type of claim.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594",
+        "https://www.scstatehouse.gov/code/t29c003": "1ae461c3ece18db58980102a708e964be343a764f2fb9eb34bb60c5d272730d9"
+      }
+    },
+    "TIASC-CLR-008": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Service or publication must follow within sixty days.",
+          "url": "https://www.scstatehouse.gov/code/t15c011",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 11, as posted 2026-12-22",
+          "locator": "Section 15-11-30",
+          "quote": "Such notice shall be of no avail unless it shall be followed by the first publication of the summons or an order therefor or by the personal service thereof on a defendant within sixty days after such filing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca02b61a093d3704ce4b82cadc87f4cdbd7cac7f2c6da237395ddc307c1bf198",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 15-11-30 makes the notice of no avail unless the first publication of the summons, an order for it, or personal service on a defendant follows within sixty days after filing. Twenty days in 15-11-10 concerns filing before the complaint, and 30 and 120 days are not in the chapter's rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t15c011": "10df3d9cd4efa66c1645923af82e14ad40ebbc40af73df3e87e222f8ff5f127e"
+      }
+    },
+    "TIASC-CLR-009": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Bidding stays open thirty days.",
+          "url": "https://www.scstatehouse.gov/code/t15c039",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 39, as posted 2026-12-22",
+          "locator": "Section 15-39-720",
+          "quote": "the bidding shall not be closed upon the day of sale but shall remain open until the thirtieth day after such sale, exclusive of the day of sale"
+        },
+        {
+          "claim": "The rule does not apply when a deficiency is waived.",
+          "url": "https://www.scstatehouse.gov/code/t15c039",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 39, as posted 2026-12-22",
+          "locator": "Section 15-39-760",
+          "quote": "if the complaint therein states that no personal or deficiency judgment is demanded and that any right to such judgment is expressly waived"
+        },
+        {
+          "claim": "Bidding does not stay open when a deficiency judgment is waived.",
+          "url": "https://www.scstatehouse.gov/code/t15c039",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 39, as posted 2026-12-22",
+          "locator": "Section 15-39-760",
+          "quote": "that no personal or deficiency judgment is demanded and that the bidding will not remain open after the sale"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b2c67526b3e7db079e7214bcbd1f9c06b0f2ce488ebf6b69f0967e9015968eb3",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 15-39-720 keeps bidding in a mortgage foreclosure sale open until the thirtieth day after the sale, not counting the sale day. Section 15-39-760 removes that period where the complaint waives a deficiency judgment, or a fiduciary party gets leave to waive it; the stem says a deficiency is demanded, so those exceptions do not apply and no extra days is wrong. Neither section gives 10 or 60 days. The closing hour and the Monday rule do not change the 30 day answer, and both sentences of the explanation match the two sections.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t15c039": "ccaf7edc35411bf473dd7ba58ba28ad90b0e9cb33cf48e6a1c0ba0c1a7bf04ee"
+      }
+    },
+    "TIASC-CLR-010": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Redemption runs twelve months.",
+          "url": "https://www.scstatehouse.gov/code/t12c051",
+          "edition": "South Carolina Code of Laws, Title 12, Chapter 51, as posted 2026-12-22",
+          "locator": "Section 12-51-90(A)",
+          "quote": "may within twelve months from the date of the delinquent tax sale redeem each item of real estate"
+        },
+        {
+          "claim": "These people may redeem.",
+          "url": "https://www.scstatehouse.gov/code/t12c051",
+          "edition": "South Carolina Code of Laws, Title 12, Chapter 51, as posted 2026-12-22",
+          "locator": "Section 12-51-90(A)",
+          "quote": "The defaulting taxpayer, any grantee from the owner, or any mortgage or judgment creditor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "072d23812815aa01313d080c6f73905e85a472bf2604b821d659bc54361b1010",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 12-51-90(A) lets the taxpayer, a grantee from the owner, or a mortgage or judgment creditor redeem within twelve months from the tax sale. Six months is too short; the added twelve months in (C) concerns when the tax deed becomes incontestable, not redemption, so 24 and 36 are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t12c051": "921357a4f828c66c7c075094eeed800c015ace3b6adc0e2b2156ced6d113d856"
+      }
+    },
+    "TIASC-CLR-011": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The tax lien period is 120 days or the longer state period.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title28/pdf/USCODE-2024-title28-partVI-chap161-sec2410.pdf",
+          "edition": "28 U.S.C. 2410, 2024 edition",
+          "locator": "28 U.S.C. 2410(c)",
+          "quote": "except that with respect to a lien arising under the internal revenue laws the period shall be 120 days or the period allowable for redemption under State law, whichever is longer"
+        },
+        {
+          "claim": "Most other federal liens have one year.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title28/pdf/USCODE-2024-title28-partVI-chap161-sec2410.pdf",
+          "edition": "28 U.S.C. 2410, 2024 edition",
+          "locator": "28 U.S.C. 2410(c)",
+          "quote": "Where a sale of real estate is made to satisfy a lien prior to that of the United States, the United States shall have one year from the date of sale within which to redeem"
+        },
+        {
+          "claim": "Some federal liens carry no redemption right, so one year is not universal.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title28/pdf/USCODE-2024-title28-partVI-chap161-sec2410.pdf",
+          "edition": "28 U.S.C. 2410, 2024 edition",
+          "locator": "28 U.S.C. 2410(c)",
+          "quote": "the right to redeem does not arise, there shall be no right of redemption"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "92a5d325a905c7e901b5289e3a55cd30e160743b165ae18a4ab0d9b9a3684ef7",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "28 U.S.C. 2410(c) sets 120 days or the state redemption period, whichever is longer, for an internal revenue lien after a sale on a prior lien, so the shortest period is 120 days and 30 and 90 are too short. One year is the general rule, and 'most other federal liens' now allows for the housing and veterans liens with no redemption right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title28/pdf/USCODE-2024-title28-partVI-chap161-sec2410.pdf": "a8bcd9ff1790b61340f374a621b7bc830a6e837e85f7d21f786d28a584d2c923"
+      }
+    },
+    "TIASC-CLR-012": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The foreclosure buyer is not liable for the share.",
+          "url": "https://www.scstatehouse.gov/code/t27c031",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 31, as posted 2026-12-22",
+          "locator": "Section 27-31-210(b)",
+          "quote": "shall not be liable for the share of the common expenses or assessments by the co-owners chargeable to such apartment accruing after the date of recording such mortgage but prior to the acquisition of title"
+        },
+        {
+          "claim": "All owners bear it as a common expense.",
+          "url": "https://www.scstatehouse.gov/code/t27c031",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 31, as posted 2026-12-22",
+          "locator": "Section 27-31-210(b)",
+          "quote": "shall be deemed to be common expenses collectible from all of the apartment owners, including such acquirer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a31364c693a516ec48ae24516e8ffceb65dd69a0d1369609b4421e53406baa0c",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 27-31-210(b) frees the buyer at foreclosure from the unit's share accruing after the mortgage was recorded and before title passed, and makes that share a common expense collectible from all apartment owners including the buyer. So neither the buyer nor the lender bears it alone, and it is not cancelled.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t27c031": "22e493fafc8c45e999fa679133059b89c3910da31c7bab1982cc265063a50f51"
+      }
+    },
+    "TIASC-CLR-013": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Filing makes the home real property.",
+          "url": "https://www.scstatehouse.gov/code/t56c019",
+          "edition": "South Carolina Code of Laws, Title 56, Chapter 19, as posted 2026-12-22",
+          "locator": "Section 56-19-510(C)",
+          "quote": "Upon the filing of the affidavit, the manufactured home is to be treated for all purposes except condemnation as real property"
+        },
+        {
+          "claim": "The affidavit retires the title certificate.",
+          "url": "https://www.scstatehouse.gov/code/t56c019",
+          "edition": "South Carolina Code of Laws, Title 56, Chapter 19, as posted 2026-12-22",
+          "locator": "Section 56-19-510(A)(2)",
+          "quote": "for the county in which the manufactured home is located the Manufactured Home Affidavit for the Retirement of Title Certificate"
+        },
+        {
+          "claim": "The affidavit is filed with the register of deeds.",
+          "url": "https://www.scstatehouse.gov/code/t56c019",
+          "edition": "South Carolina Code of Laws, Title 56, Chapter 19, as posted 2026-12-22",
+          "locator": "Section 56-19-510(A)(2)",
+          "quote": "filing with the register of deeds or clerk of court, as appropriate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "368dcf087045613b79a4fcecaf8cb470473973a3fe0217538c0514d59d1364f9",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 56-19-510(A)(2) names the Manufactured Home Affidavit for the Retirement of Title Certificate, filed with the register of deeds, and (C) treats the home as real property for all purposes except condemnation once it is filed. A fixture filing, bill of sale or deed with the serial number is not given that effect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t56c019": "a8de6ae19060da55a8031c700aecdf71c7de9687282dfece5d720f6b9f6bd936"
+      }
+    },
+    "TIASC-CLR-014": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Loan modifications need no attorney supervision.",
+          "url": "https://www.sccourts.org/media/opinions/HTMLFiles/SC/27727.pdf",
+          "edition": "Boone v. Quicken Loans, Inc., Opinion No. 27727, filed July 19, 2017",
+          "locator": "Opinion, discussion of Crawford",
+          "quote": "attorney supervision over loan modifications is not required"
+        },
+        {
+          "claim": "The named steps must be done or supervised by an attorney.",
+          "url": "https://www.sccourts.org/media/opinions/HTMLFiles/SC/27727.pdf",
+          "edition": "Boone v. Quicken Loans, Inc., Opinion No. 27727, filed July 19, 2017",
+          "locator": "Opinion, discussion of Buyers Service",
+          "quote": "practice of law and, therefore, must be performed or supervised by a South Carolina-licensed attorney"
+        },
+        {
+          "claim": "Title examination is a named step.",
+          "url": "https://www.sccourts.org/media/opinions/HTMLFiles/SC/27727.pdf",
+          "edition": "Boone v. Quicken Loans, Inc., Opinion No. 27727, filed July 19, 2017",
+          "locator": "Opinion, discussion of Buyers Service, step 2",
+          "quote": "examination and the \"preparation of title abstracts for persons other than"
+        },
+        {
+          "claim": "Recording instructions are one of the steps.",
+          "url": "https://www.sccourts.org/media/opinions/HTMLFiles/SC/27727.pdf",
+          "edition": "Boone v. Quicken Loans, Inc., Opinion No. 27727, filed July 19, 2017",
+          "locator": "Opinion, discussion of Buyers Service, step 4",
+          "quote": "the manner of recording\" documents"
+        },
+        {
+          "claim": "Disbursement must be supervised.",
+          "url": "https://www.sccourts.org/media/opinions/HTMLFiles/SC/27727.pdf",
+          "edition": "Boone v. Quicken Loans, Inc., Opinion No. 27727, filed July 19, 2017",
+          "locator": "Footnote 19",
+          "quote": "the disbursement of loan proceeds constitutes the practice of law and must be supervised by an attorney"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "875c8e357e6afe206e0a63a2ad4c0518358e8735ae6024d92b18f8839c556631",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Boone reports the court's holding in Crawford that attorney supervision over loan modifications is not required. The same opinion lists title examination and recording instructions as steps needing an attorney's supervision, and footnote 19 reaffirms it for disbursement of loan proceeds, which excludes the other three.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sccourts.org/media/opinions/HTMLFiles/SC/27727.pdf": "1f6f057832c77fcc80f2ff375d72c7d46cafcdf76c76ed5f5c3ee0b5cbc7c7a9"
+      }
+    },
+    "TIASC-CLR-015": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The period is 180 days after the petition.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec541.pdf",
+          "edition": "11 U.S.C. 541, 2024 edition",
+          "locator": "11 U.S.C. 541(a)(5)",
+          "quote": "that the debtor acquires or becomes entitled to acquire within 180 days after such date"
+        },
+        {
+          "claim": "It covers property by will or inheritance.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec541.pdf",
+          "edition": "11 U.S.C. 541, 2024 edition",
+          "locator": "11 U.S.C. 541(a)(5)(A)",
+          "quote": "by bequest, devise, or inheritance;"
+        },
+        {
+          "claim": "The 180 days run from the date the petition was filed.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec541.pdf",
+          "edition": "11 U.S.C. 541, 2024 edition",
+          "locator": "11 U.S.C. 541(a)(5)",
+          "quote": "on the date of the filing of the petition, and that the debtor acquires"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b9ad74179291d04f78efab752e9fad7fa82e81063ca188b1c828404db1badad1",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 541(a)(5)(A) of title 11 brings into the estate an interest the debtor acquires or becomes entitled to acquire by bequest, devise or inheritance within 180 days after the date the petition was filed. The stem is limited to Chapter 7, so the wider after-acquired property rules of the reorganization chapters cannot support 1 year, and 30 and 60 days fall short of the statute. The explanation gives the same period, measures it from the petition date as the added citation shows, and says will or inheritance as the statute does.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec541.pdf": "1ba342821df1ee6fbf616d4658f7b1b3fa1f1c475fe69df549387f6ac548c2ca"
+      }
+    },
+    "TIASC-CLR-016": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "After ten years the estate passes by intestacy.",
+          "url": "https://www.scstatehouse.gov/code/t62c003",
+          "edition": "South Carolina Code of Laws, Title 62, Chapter 3, as posted 2026-12-22",
+          "locator": "Section 62-3-108(B)",
+          "quote": "it is incontestable that the decedent left no will and that the decedent's estate passes by intestate succession"
+        },
+        {
+          "claim": "The period is ten years after death.",
+          "url": "https://www.scstatehouse.gov/code/t62c003",
+          "edition": "South Carolina Code of Laws, Title 62, Chapter 3, as posted 2026-12-22",
+          "locator": "Section 62-3-108(B)",
+          "quote": "If no informal probate and no formal testacy proceedings are commenced within ten years after the decedent's death"
+        },
+        {
+          "claim": "The rule yields to the late proceedings the section allows.",
+          "url": "https://www.scstatehouse.gov/code/t62c003",
+          "edition": "South Carolina Code of Laws, Title 62, Chapter 3, as posted 2026-12-22",
+          "locator": "Section 62-3-108(B)",
+          "quote": "and no proceedings under subsection (A)(2) are commenced within the applicable period of time"
+        },
+        {
+          "claim": "A missing person's estate is one of those exceptions.",
+          "url": "https://www.scstatehouse.gov/code/t62c003",
+          "edition": "South Carolina Code of Laws, Title 62, Chapter 3, as posted 2026-12-22",
+          "locator": "Section 62-3-108(A)(2)(b)",
+          "quote": "appropriate probate, appointment, or testacy proceedings may be maintained in relation to the estate of an absent, disappeared, or missing person for whose estate a conservator has been appointed, at any time within three years after the conservator becomes able to establish the death of the protected person"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "81c0bad4459c8fbee5584f35bcc95a35487381e114572a4f4b559ae50687e7bc",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Read 62-3-108 in full, with 62-3-101 and 62-3-102. Subsection (B) makes it incontestable after ten years without informal probate or formal testacy proceedings that there was no will and that the estate passes by intestacy; twelve years have run and the stem says no probate was opened. Option A fails because a will needs an order of probate to prove a transfer (62-3-102) and (A)(1) bars starting one now; option B fails because no provision lets heirs' silence replace that order; escheat fails because the statute sends the estate to intestate succession. The late routes need facts the stem excludes or does not give: an earlier dismissed proceeding, an informal probate already granted, probate at a domicile elsewhere, or a missing person with a conservator; (A)(2)(d) allows an appointment only. An unmentioned conservatorship is not a fair reading of a plain death twelve years ago, and the explanation states that the exceptions exist, quoting the missing-person one. No calculation is needed beyond seeing that twelve exceeds ten.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t62c003": "a4d24c265d0c87d43e057d68ba133f171a2b2e91ccbb6a6d910bf68bb2a3c3fe"
+      }
+    },
+    "TIASC-CLR-017": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "The cap is half the debt or $25,000, whichever is less.",
+          "url": "https://www.scstatehouse.gov/code/t29c003",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 3, as posted 2026-12-22",
+          "locator": "Section 29-3-320",
+          "quote": "a sum of money not exceeding one-half of the amount of the debt secured by the mortgage, or twenty-five thousand dollars, whichever is less, plus actual damages, costs, and attorney's fees in the discretion of the court"
+        },
+        {
+          "claim": "It applies after three months without satisfaction.",
+          "url": "https://www.scstatehouse.gov/code/t29c003",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 3, as posted 2026-12-22",
+          "locator": "Section 29-3-320",
+          "quote": "within three months after such certified mail, or other form of delivery, with a proof of delivery, request and tender of fees of office, repair to the proper office and enter satisfaction"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40000/2",
+          "result": "20,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "40000/2",
+          "result": "20,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "79c53e36500c813bcdb23411f858133276178cbe06fa295aa2d20aa914c18b31",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "Section 29-3-320 applies once three months pass after a proper request and tender of fees, and four months have passed here. The forfeiture is a sum not exceeding one-half of the secured debt or $25,000, whichever is less, with actual damages, costs and attorney's fees added separately, which the stem excludes. I recomputed 40,000 / 2 = $20,000, below $25,000, so $20,000 is the cap. $25,000 is the higher of the two limits, $40,000 is the whole debt and $45,000 adds the two limits together; each exceeds the statutory maximum. Both explanation sentences follow the quoted text.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c003": "1ae461c3ece18db58980102a708e964be343a764f2fb9eb34bb60c5d272730d9"
+      }
+    },
+    "TIASC-CLR-018": {
+      "author": "builder-titleagent-sc",
+      "citations": [
+        {
+          "claim": "Such a covenant is not binding.",
+          "url": "https://www.scstatehouse.gov/code/t27c001",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 1, as posted 2026-12-22",
+          "locator": "Section 27-1-70(C)",
+          "quote": "A transfer fee covenant recorded after the effective date of this section"
+        },
+        {
+          "claim": "The section took effect February 1, 2012.",
+          "url": "https://www.scstatehouse.gov/code/t27c001",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 1, as posted 2026-12-22",
+          "locator": "Section 27-1-70, history",
+          "quote": "2012 Act No. 106, SECTION 1, eff February 1, 2012."
+        },
+        {
+          "claim": "It cannot be enforced against the land or later owners.",
+          "url": "https://www.scstatehouse.gov/code/t27c001",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 1, as posted 2026-12-22",
+          "locator": "Section 27-1-70(C)",
+          "quote": "is not binding on or enforceable against the affected real property or any subsequent owner, purchaser, or mortgagee of an interest in the property"
+        },
+        {
+          "claim": "It is a fee to a third person on transfer.",
+          "url": "https://www.scstatehouse.gov/code/t27c001",
+          "edition": "South Carolina Code of Laws, Title 27, Chapter 1, as posted 2026-12-22",
+          "locator": "Section 27-1-70(A)(4)",
+          "quote": "obligates a transferee or transferor of all or part of the property to pay a fee or charge to a third person upon transfer of an interest in all or part of the property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0aa9e247cf015fdddbb2d343257faf8b872448030751bbf0e0611d9d9e8e963f",
+        "reviewer": "reader-titleagent-sc",
+        "reason": "A fee payable to the developer by each later seller is a charge to a third person on transfer under section 27-1-70(A)(4). Under (C) such a covenant recorded after the February 1, 2012 effective date does not bind the land or any later owner, so recording, a first-sale limit and a 20-year term do not save it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t27c001": "926f26f2fd5d8708593aa592c9deeabbdd0c8f3e9b5979423e5e74128246e729"
+      }
+    }
+  }
+}

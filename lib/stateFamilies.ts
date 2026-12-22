@@ -172,6 +172,16 @@ export const STATE_FAMILY_REGISTRY = [
     searchPattern: /(?<!\b(?:roof\w*|electric\w*|plumb\w*|hvac|mechanical|landscap\w*|pool|solar|paint\w*|drywall|concrete|masonry) )\bcontractor'?s?'? (?:business|licen[cs]es?|licensing|law|exam)\b(?: (?:and|&) (?:law|finance|management))?|\bbusiness (?:and|&) law\b/,
     standaloneStates: { CA: "cslblaw" },
   },
+  {
+    // California calls its commercial licence the Qualified Applicator License.
+    id: "pesticide",
+    stateOnly: false,
+    bankStem: "pesticide-applicator",
+    bankModule: "pesticideStates",
+    bankLabel: "pesticide applicator",
+    terms: { exam: "pesticide applicator exam", title: "Pesticide Applicator Practice Test", licence: "pesticide applicator license" },
+    searchPattern: /\bpesticides?(?: (?:applicators?|core))?\b|\b(?:commercial|qualified) applicators?\b/,
+  },
 ] as const satisfies readonly StateFamilyEntry[];
 
 export type StateFamily = (typeof STATE_FAMILY_REGISTRY)[number]["id"];

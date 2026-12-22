@@ -57,6 +57,21 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the CBSPD GI Scope Candidate Bulletin (2026 Version) and the CBSPD GI Scope exam page, checked December 2026",
     source: { name: "CBSPD: GI Scope (C.F.E.R.) exam", url: "https://www.cbspd.net/gi-scope/" },
   },
+  huvadasz: {
+    answer:
+      "A first Hungarian hunting card (vadászjegy) needs a passed state hunting exam after a course of at least 100 hours, finished within two years before the exam. The exam is run by the territorial organisations of the Országos Magyar Vadászkamara. The practical part comes first: three rifle shots at 50 m with at least 21 ring points and a skeet round of 15 targets with at least 6 hits. The theory part follows: a written test of 50 multiple-choice questions in 50 minutes, passed with at least 40 right, a written task naming the seasons of 10 huntable species (at least 9 right), and an oral part with 15 species and trophy pictures and one drawn topic. A failed theory part can be retaken twice within a year. Candidates must be at least 16.",
+    rows: [
+      { label: "Run by", value: "Országos Magyar Vadászkamara territorial organisations" },
+      { label: "Course", value: "At least 100 hours, within 2 years before the exam" },
+      { label: "Written test", value: "50 multiple-choice questions in 50 minutes" },
+      { label: "Pass mark", value: "At least 40 correct answers" },
+      { label: "Also in the theory part", value: "Seasons of 10 species in writing, oral part" },
+      { label: "Language", value: "Hungarian" },
+      { label: "Tigertest mock tests", value: "4 x 50 questions in Hungarian, 40 to pass" },
+    ],
+    basedOn: "19/2022. (VII. 29.) AM rendelet on the hunting exam, the hunting act (1996. évi LV. törvény) and its implementing decree 79/2004. (V. 4.) FVM rendelet, checked December 2026",
+    source: { name: "Nemzeti Jogszabálytár: 19/2022. (VII. 29.) AM rendelet (in Hungarian)", url: "https://njt.jog.gov.hu/jogszabaly/2022-19-20-7R" },
+  },
   careco: {
     answer:
       "To register as a real estate salesperson in Ontario you first pass six RECO exams: four course exams and two simulation exams. Exam 1 has 75 multiple-choice questions in 2 hours, and Exams 2, 3 and 4 have 115 each in 3 hours. Results are pass or fail, and RECO does not publish the pass mark.",

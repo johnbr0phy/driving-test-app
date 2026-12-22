@@ -23,7 +23,7 @@
         "2": "Gives the sales associate postlicensing hours",
         "3": "Gives the broker postlicensing hours"
       },
-      "defence": "",
+      "defence": "All four are real Florida course lengths, one for each stage of the two licenses.",
       "revision": "8f48be1a6352cd83e850bace173b86ec599e4a80abac58ff4c5f0bf26e66f790",
       "novice": "knowledge",
       "rule": "Must know the broker prelicensing course length; all hour figures look plausible.",
@@ -33,7 +33,7 @@
     "REBRFL-LIC-003": {
       "mistakes": {
         "1": "Confuses first-renewal postlicensing with the 14-hour continuing education of later renewals",
-        "2": "Thinks postlicensing is about half of the prelicensing course",
+        "2": "Adds two 14-hour continuing education cycles and rounds, missing that postlicensing has its own cap",
         "3": "Applies the sales associate postlicensing cap to a broker"
       },
       "defence": "Every choice is a real Florida education figure or a near one, and 45 is the sales associate cap.",
@@ -62,12 +62,12 @@
         "2": "Uses the 12 hours a year figure for voluntarily inactive licenses",
         "3": "Uses the 14 hours that apply to 12 months or less"
       },
-      "defence": "",
-      "revision": "5b271ade535da076e79d0874964df783df78860bad92f415e5c21cb82193250a",
+      "defence": "14 and 28 hours are both real reactivation figures; the 18 months must be matched to the right band.",
+      "revision": "a1408467247c3db35395dc634cab5f99a9a91c51de028db736daaa80ec760fd7",
       "novice": "knowledge",
-      "rule": "Must know the reactivation hours for this length of involuntary inactivity.",
-      "pick": 3,
-      "why": "K"
+      "rule": "Must know that involuntary inactivity of more than 12 but under 24 months takes 28 hours of reactivation education rather than 14.",
+      "pick": 0,
+      "why": "G"
     },
     "REBRFL-LIC-006": {
       "mistakes": {
@@ -102,9 +102,9 @@
         "2": "Confuses the rental term with the two-year license period"
       },
       "defence": "Four ordinary rental lengths, and the shorter ones fit the idea of a narrow exemption.",
-      "revision": "ab98e6776dd2492a80f3069bf266063e1e5753d1847a1659bfc3c76199f8b582",
+      "revision": "f6b66825ebd321445b87be693f52d27cce42795d8dc27d43037c49c8cb29dd98",
       "novice": "knowledge",
-      "rule": "Must know the maximum rental term allowed under the salaried condominium manager license exemption; all four durations are plausible.",
+      "rule": "Must know the unlicensed salaried condo manager exemption covers rentals of no more than 1 year; 30 days, 6 months and 2 years are all plausible caps.",
       "pick": 3,
       "why": "G"
     },
@@ -154,9 +154,9 @@
         "3": "Treats a relocated branch like a licensee's mailing address change"
       },
       "defence": "Transfer, no-fee registration and an address change are all common office rules, and the no-fee result exists for reopening the first branch. The rule must be known.",
-      "revision": "da8f655ae092423ff1aabd0d22d238594f70a55b8e40a04528dd806095144509",
+      "revision": "f9e934850184a57d4acd7d11752b7e1a31ceac70f52230193295c4e36e67f9a1",
       "novice": "knowledge",
-      "rule": "Must know a replacement branch needs new registration with a fee; an address change looks just as likely.",
+      "rule": "Must know whether Florida transfers a branch registration or charges a new fee for the replacement office; 'new fee' and 'address change' are equally tempting.",
       "pick": 1,
       "why": "S"
     },
@@ -167,9 +167,9 @@
         "2": "Uses the 7 days for surrendering a license on taking corporate office"
       },
       "defence": "",
-      "revision": "1da2a37bc72046cb2e14f981d8d084c47b2b9e548c74fc1afbeb5a0ae90df376",
+      "revision": "bc0efc9b5e68af21992f67287cb0f85fa290d36ea716732174ce6e14761b785a",
       "novice": "knowledge",
-      "rule": "Must know the days allowed to fill a sole broker vacancy.",
+      "rule": "Must know the 14 calendar day limit for filling a sole broker vacancy; 7, 30 and 60 are all plausible.",
       "pick": 0,
       "why": "G"
     },
@@ -193,9 +193,9 @@
         "3": "Thinks control always needs a majority of the stock"
       },
       "defence": "",
-      "revision": "8e57de77d269b793ae6ccd99483868b41e0dc7deca59f2bdd06bc19f6fecfda9",
+      "revision": "7734a5453aa48bd597c17da0584e90419ce8e20a2da38e3fc2b332aeb37d1d31",
       "novice": "knowledge",
-      "rule": "Must know the ownership percentage defining control.",
+      "rule": "Must know the Florida control threshold for voting stock (more than 40 percent or the statutory figure); 10, 25 and 50 percent are all familiar thresholds.",
       "pick": 1,
       "why": "G"
     },
@@ -279,15 +279,15 @@
     },
     "REBRFL-MGT-004": {
       "mistakes": {
-        "0": "Divides fixed costs by the 60 percent paid out",
-        "1": "Multiplies the fixed costs by the 40 percent kept instead of dividing",
-        "2": "Adds 40 percent of the fixed costs to them"
+        "0": "Uses the five-year period that applied to start-up costs before the law changed",
+        "1": "Uses the 39-year depreciation period for a commercial building",
+        "2": "Uses the seven-year depreciation class for office furniture"
       },
-      "defence": "The learner must know to divide by the share kept; dividing by the share paid out or adding it gives other choices.",
-      "revision": "e99db7501d63f253479cbd48eaf2e87e9126a89a211fb18c28e9600b9e4f5d62",
+      "defence": "Each period is a real federal tax recovery period and nothing in the stem favors 180. The start-up cost rule must be known.",
+      "revision": "c3b1bc807b1716674364dd8ea9dac400c8deeeeaa1a4aa1dfecea90831d7bcc7",
       "novice": "knowledge",
-      "rule": "Must know that break-even commission income is fixed costs divided by the retained share ($12,000 / 0.40 = $30,000), not divided by the associates' 60% ($20,000) or marked up by 40% ($16,800); only $4,800 is obviously too low.",
-      "pick": 2,
+      "rule": "Must know start-up costs above the first-year allowance are amortized over 180 months.",
+      "pick": 0,
       "why": "G"
     },
     "REBRFL-MGT-005": {
@@ -319,10 +319,10 @@
     "REBRFL-ESC-001": {
       "mistakes": {
         "0": "Gives the limit for a sales escrow account",
-        "1": "Thinks the limit is half of the real $5,000 cap",
+        "1": "Knows management accounts allow more than the $1,000 sales limit but underestimates how much more",
         "3": "Thinks only a small bank service charge float is allowed"
       },
-      "defence": "",
+      "defence": "The $1,000 sales account limit is a real and better known figure, so the two account types must be told apart.",
       "revision": "a701dd64c6af927a55b6883471eec97702256a638435679d0ac8743b103e4d9d",
       "novice": "knowledge",
       "rule": "Must know the cap on broker funds in a property management escrow account.",
@@ -331,7 +331,7 @@
     },
     "REBRFL-ESC-002": {
       "mistakes": {
-        "0": "Assumes two reconciliation cycles are allowed",
+        "0": "Thinks the fix may wait until the second monthly reconciliation after the error",
         "1": "Uses the three business days for depositing funds",
         "2": "Uses the 15 business days for reporting conflicting demands"
       },
@@ -357,7 +357,7 @@
     },
     "REBRFL-ESC-004": {
       "mistakes": {
-        "0": "Assumes mediation gets two 30-day periods",
+        "0": "Knows mediation outlasts the 30-day start of a procedure but thinks only one more month is added",
         "1": "Thinks mediation may run for six months",
         "3": "Uses the 30 business days for starting a settlement procedure"
       },
@@ -375,9 +375,9 @@
         "3": "Thinks a seller's default always frees the broker from the dispute procedure"
       },
       "defence": "An inspection complaint and a seller default are also common contract exits, and the stem names all three clauses. Only the statute singles out the financing clause.",
-      "revision": "1bb57cdd4dba250287d133b94819a08b37b6c6e0d21c81d6e87f5ea69dafdae6",
+      "revision": "6890a81c5e42cb084c14f9becc028c5dc6d2ad6a652a21dd806938dd145660ef",
       "novice": "knowledge",
-      "rule": "One has to know that Florida exempts the broker from notifying the commission only when a buyer in good faith fails to get financing; a seller's missed repair deadline or an inspection objection also sound like valid refund reasons.",
+      "rule": "Must know that good-faith failure to meet the financing clause allows a refund without notifying the commission. Financing is a mild hunch as the reason outside the buyer's control, but a missed seller repair deadline looks just as fair a ground.",
       "pick": 0,
       "why": "S"
     },
@@ -401,9 +401,9 @@
         "3": "Applies the associate's next-business-day deadline to the bank deposit"
       },
       "defence": "Counting from the wrong day gives Wednesday, Friday or Tuesday. It needs both the constructive receipt rule and the three-business-day count.",
-      "revision": "0ea55202c7dbe602b3e83ba377a93eacb61158aac6f60e7d65fb2d7f67351499",
+      "revision": "7c8d18d6888d8426b3a2c021ee5476fa51f83fd6e719c01ad39d99ba4f99c476",
       "novice": "knowledge",
-      "rule": "Must know the broker's three business day escrow clock starts when the sales associate receives the deposit, not when the broker does.",
+      "rule": "Must know the broker has until the end of the third business day after the associate receives the deposit (Thursday); the Tuesday handoff to the broker does not show it.",
       "pick": 1,
       "why": "G"
     },
@@ -466,9 +466,9 @@
         "3": "Thinks notice may wait for sentencing about three months later"
       },
       "defence": "Four plausible notice periods, with 14 days used elsewhere in the rules. Nothing in the stem favors 30.",
-      "revision": "effe68659720f22423886ef1bef700b65a040a8b6cc10ee28d856b505700517d",
+      "revision": "d52fd0913bcdf6d6d0fc9dd6d3aca8dd1baf9a63f2fe526b149c0d9ab14b83da",
       "novice": "knowledge",
-      "rule": "Must know the written notice period after a felony plea.",
+      "rule": "Must know the 30-day written notice period for a plea or conviction; 10 and 14 days are plausible.",
       "pick": 2,
       "why": "G"
     },
@@ -479,11 +479,11 @@
         "2": "Uses the one-year look-back for unlicensed activity"
       },
       "defence": "Two years and one year are real limits elsewhere in the same chapter, so 5 must be known.",
-      "revision": "a0538a1632b91e6c937d84e1b289ac550475488f947abceea38cc1adc0cbf136",
+      "revision": "69d61a4293754f74d92fbaab233eea3e6bd96d819a2f3df6320f7a4353604291",
       "novice": "knowledge",
-      "rule": "Must know the limitation period for administrative complaints.",
+      "rule": "Must know the 5-year limit for filing an administrative complaint.",
       "pick": 3,
-      "why": "K"
+      "why": "G"
     },
     "REBRFL-DIS-004": {
       "mistakes": {
@@ -492,10 +492,10 @@
         "3": "Confuses it with the 10-day wait before notifying an employer"
       },
       "defence": "",
-      "revision": "31b1b3234c161570344b0cdf6c2f4a880d77aa21f939a2ceabb6398e34fdcc1e",
+      "revision": "38c7da8db423412b018f7a54f69f077159ec77703ab56daa0d6014e0c144f9c5",
       "novice": "knowledge",
-      "rule": "Must know the response time to a complaint under investigation.",
-      "pick": 0,
+      "rule": "Must know the 20-day response period after service of a complaint.",
+      "pick": 3,
       "why": "G"
     },
     "REBRFL-DIS-005": {
@@ -530,7 +530,7 @@
         "1": "Thinks the firm's registration makes its judgments payable",
         "2": "Thinks an LLC brokerage counts because it is registered"
       },
-      "defence": "",
+      "defence": "Corporate and LLC brokerages look like the natural defendants, and only the fund statute excludes them.",
       "revision": "5cfbaa5b2247901c4347758e81cb56963b583819ba8e2e40f11fa3f6aca5a629",
       "novice": "knowledge",
       "rule": "Must know recovery fund claims require a judgment against an individual licensee, not an entity.",
@@ -557,11 +557,11 @@
         "3": "Uses the felony for operating with no license"
       },
       "defence": "Four penalty grades from the same subject are offered, and first-degree and felony grades apply to nearby offenses.",
-      "revision": "647ca697b574bed0f193ecada266fdf2f077a5badd1ce2933c65212948bb9259",
+      "revision": "1a2fe898cf8ea3791a52977ced860c829b40b2b9c0f363d77aa84ad9e8b1759e",
       "novice": "knowledge",
-      "rule": "Must know the offense degree for working for an unregistered employer.",
+      "rule": "Must know the penalty level chapter 475 gives this violation; the four penalty classes are all plausible.",
       "pick": 0,
-      "why": "S"
+      "why": "G"
     },
     "REBRFL-VAL-001": {
       "mistakes": {
@@ -661,9 +661,9 @@
         "3": "Applies the gross multiplier to the subject's rent after expenses (160 x $1,350)"
       },
       "defence": "The expense figures are given for both houses and every net-rent route leads to another choice, so the learner must know that the multiplier uses gross rent.",
-      "revision": "4d1ffc22185f37ecd7500c1685b1f5fb79367ad297f7824e53718eb68e7602fe",
+      "revision": "5ea6b47760c1be508d138d140193bb6e05a7f7ce56d8b4779cb7a423a6191956",
       "novice": "knowledge",
-      "rule": "One has to know that a monthly rent multiplier is sale price divided by gross monthly rent, with running costs ignored (240,000/1,500 = 160, times 1,800 = 288,000). The word 'rent' in the name hints at this, but with both cost figures given, the net-rent answer of 270,000 is just as plausible to a beginner.",
+      "rule": "Must know the rent multiplier uses gross monthly rent and ignores costs: 240,000/1,500 = 160, times 1,800 = 288,000; 270,000 is the net-of-costs trap.",
       "pick": 0,
       "why": "G"
     },
@@ -726,11 +726,11 @@
         "3": "Thinks nothing in writing means no relationship"
       },
       "defence": "Single agency and no relationship are the usual rules a beginner expects. Only the Florida presumption gives transaction brokerage.",
-      "revision": "9cd48856182c86c371c9a806867e42b6fdb6ccf69d205f5b7b20fda43a02dc47",
+      "revision": "4a41a98d43dda364977934318145064e2d11cfc1a52b88d71fc785af70207469",
       "novice": "knowledge",
-      "rule": "One has to know that Florida presumes a licensee is a transaction broker unless another relationship is set up in writing; with nothing written, a beginner could as easily pick no brokerage relationship or single agency.",
+      "rule": "Must know Florida presumes transaction brokerage; 'no brokerage relationship' is a tempting reading of nothing in writing.",
       "pick": 0,
-      "why": "K"
+      "why": "S"
     },
     "REBRFL-AGY-005": {
       "mistakes": {
@@ -777,11 +777,11 @@
         "2": "Uses the 90 days for leasing commissions",
         "3": "Uses the owner's 5 days to dispute the commission"
       },
-      "defence": "",
-      "revision": "97a13d72a278bca075735a9034f8bf6b42ac74793f9ab2075fbd915e7e4ce2d2",
+      "defence": "5, 30 and 90 days are all periods in the commission lien law, so the sales notice rule must be known.",
+      "revision": "913c50441fa8efe94122beb01218b1ea1116627609cfb35aeda55daafb23f206",
       "novice": "knowledge",
-      "rule": "Must know the Florida commercial sales commission lien notice deadline tied to when the commission is earned; all four day counts are plausible.",
-      "pick": 1,
+      "rule": "Must know the deadline for delivering the commercial commission lien notice when closing is distant; the day counts are all plausible.",
+      "pick": 0,
       "why": "G"
     },
     "REBRFL-CON-003": {
@@ -791,11 +791,11 @@
         "3": "Thinks it follows the rent stream like the sales lien follows proceeds"
       },
       "defence": "The landlord's title is the usual target of a property lien. The tenant-owes rule must be known.",
-      "revision": "c5b763dbb5f72f98e157b8addb0bc1586f52f94d1173f2155f44ec3eb143c032",
+      "revision": "dd09e8688a9f78a33b81fcbaf3de55f50f4241e082ea3910b8f7bb30da2a9841",
       "novice": "knowledge",
-      "rule": "Must know the unpaid-tenant lien attaches to the leasehold, not the landlord's rent, title or equipment.",
+      "rule": "Must know that for an unpaid leasing commission owed by the tenant the lien attaches to the leasehold; the stem's 'tenant owes' narrows it to two choices but equipment versus leasehold still needs the lien rule.",
       "pick": 1,
-      "why": "K"
+      "why": "S"
     },
     "REBRFL-CON-004": {
       "mistakes": {
@@ -825,8 +825,8 @@
     },
     "REBRFL-CON-006": {
       "mistakes": {
-        "1": "Assumes a four-month start period",
-        "2": "Assumes a 30-day start period",
+        "1": "Thinks the broker gets a few months of slack because the listing runs for years",
+        "2": "Treats it like the 30-day notice deadline for a commercial sales commission",
         "3": "Assumes a 45-day start period like construction notice deadlines"
       },
       "defence": "Four round day counts with no cue in the stem; the residential loan alternative agreement statute must be known.",
@@ -855,7 +855,7 @@
         "1": "Uses the developer sale period",
         "3": "Uses the former resale period or the homeowners' association period"
       },
-      "defence": "",
+      "defence": "3, 7 and 15 days are all real Florida cancellation periods for different sales.",
       "revision": "9658925dc27b6a3807899a6f71cd7d58bee1d71bdb8cdc352c6e605b8ed13ccf",
       "novice": "knowledge",
       "rule": "Must know the resale condominium voidability period.",
@@ -895,9 +895,9 @@
         "3": "Thinks only a Florida licensee can share the commission"
       },
       "defence": "",
-      "revision": "a14d3841e0c83ba109ab4830d505f679a268c5b7d4a0dd23a10a6dabbe44c7fa",
+      "revision": "0ce464cd1059018da7f48b1d1b360b1b6d38f6e7ae31ad4acde6003c353163b1",
       "novice": "knowledge",
-      "rule": "Must know the only condition on the foreign broker is not violating Florida law.",
+      "rule": "Must know Florida lets a foreign broker share commission if no Florida law is violated; a legal-papers agent or Florida license sound just as likely.",
       "pick": 2,
       "why": "S"
     },
@@ -920,7 +920,7 @@
         "1": "Thinks fraud on a lender is always the gravest felony",
         "2": "Thinks false paperwork is only a misdemeanor"
       },
-      "defence": "",
+      "defence": "The base grade is third degree, so the $100,000 step must be known.",
       "revision": "d7a1182deff06be4e0b2a4ef920ca58bdfb0d16eb2c8950ccf1b1658c4a517a7",
       "novice": "knowledge",
       "rule": "Must know the felony degree for mortgage fraud at this loan amount.",
@@ -973,9 +973,9 @@
         "3": "Uses the 35-cent documentary rate on the new note"
       },
       "defence": "",
-      "revision": "72aa30e8d4afe4ef75429c01c63258f07b3bdb53c5a66f05b038474f91a51ecc",
+      "revision": "681ed9392df27727af57da08081c9821c049ba69e944b5d5f90751b49a55274f",
       "novice": "knowledge",
-      "rule": "Must know assumed mortgages owe no new nonrecurring intangible tax and apply 2 mills to 60,000.",
+      "rule": "Must know the 2 mills intangible tax rate and that it applies only to the new $60,000 mortgage, not the assumption, giving $120.",
       "pick": 3,
       "why": "G"
     },
@@ -1051,10 +1051,10 @@
         "3": "Assumes a ten-year lien like some judgment liens"
       },
       "defence": "",
-      "revision": "4f536160f1366657e042d4788b1445740045467dae118c1766165e813d6b2ef6",
+      "revision": "815e84ef6ed1d997ed3666ca9633f8bd42bc0afbb7720f81d28b00f7c26823da",
       "novice": "knowledge",
-      "rule": "Must know how many years after stated maturity a mortgage lien expires.",
-      "pick": 1,
+      "rule": "Must know a recorded mortgage with a shown maturity ends 5 years after it; 20, 10 and 30 years are plausible.",
+      "pick": 3,
       "why": "G"
     },
     "REBRFL-CLO-009": {
@@ -1064,9 +1064,9 @@
         "2": "Thinks the lien starts when the buyer takes title"
       },
       "defence": "November 1, April 1 and the closing date are all real tax or sale dates. The lien date must be known.",
-      "revision": "57b47c4db155691eb899423cce72d6fbcc815d020ee46a3dfc157825b90c5407",
+      "revision": "e5c8549391131f868881fc758ede04136d0cef7221c26f2e5b0a917612da82e5",
       "novice": "knowledge",
-      "rule": "Must know property tax becomes a lien on January 1.",
+      "rule": "Must know Florida property tax becomes a lien on January 1, not on the November billing date, the April delinquency date or at closing.",
       "pick": 3,
       "why": "G"
     },
@@ -1076,7 +1076,7 @@
         "2": "Thinks priority starts with visible work",
         "3": "Thinks the subcontract date sets priority"
       },
-      "defence": "",
+      "defence": "The claim of lien date is the default most people expect; relation back to the notice must be known.",
       "revision": "3efce5a0644f86b009dbeeaa77610ecca280f7f0566686680bc12e99344657d8",
       "novice": "knowledge",
       "rule": "Must know a subcontractor lien relates back to the notice of commencement.",
@@ -1141,11 +1141,11 @@
         "1": "Assumes a 30-day identification period",
         "3": "Halves the 180-day period"
       },
-      "defence": "",
-      "revision": "ebf0aad7256c084e5a605fe346b4d30493c1b9c4882c901044ed926e6f5468f8",
+      "defence": "180 days is a real limit in the same section, so identification must be told apart from receipt.",
+      "revision": "2ba1abd97d58c34c7dae4376dc258570a6aeff441149eac74c9b6354a7815acb",
       "novice": "knowledge",
       "rule": "Must know the 45-day identification period as distinct from the 180-day completion period.",
-      "pick": 1,
+      "pick": 3,
       "why": "G"
     },
     "REBRFL-TAX-004": {
@@ -1155,10 +1155,10 @@
         "2": "Uses the residential life and includes the land"
       },
       "defence": "",
-      "revision": "2ef48c79f3a8866ebe9462e44bd10f5ae88c8e7a6f746a30e29496cf3f2aeadf",
+      "revision": "de0edbbb8336744bc3dcdc751528d40fd841bc95335c04e69067dab398b037e3",
       "novice": "knowledge",
-      "rule": "Must remove land and know the 39-year nonresidential recovery period.",
-      "pick": 0,
+      "rule": "Must know land is not depreciable and nonresidential property uses 39 years: 780,000 / 39 = $20,000.",
+      "pick": 2,
       "why": "G"
     },
     "REBRFL-TAX-005": {
@@ -1168,10 +1168,10 @@
         "3": "Gives the part of the payment that is return of basis"
       },
       "defence": "",
-      "revision": "4685b88691e7dcdb3e2045ba230e54f169eb22aff9835695423c6073b119e57c",
+      "revision": "46d374689db17efc6bae85be345065610b5e648c4e8e6576dac8a97bf2fc3b49",
       "novice": "knowledge",
-      "rule": "Must apply the gross profit ratio of 40 percent to the payment.",
-      "pick": 3,
+      "rule": "Must compute the gross profit ratio 80,000/200,000 = 40 percent and apply it to the 60,000 received, giving 24,000.",
+      "pick": 0,
       "why": "G"
     },
     "REBRFL-INV-001": {
@@ -1181,10 +1181,10 @@
         "3": "Skips operating expenses"
       },
       "defence": "",
-      "revision": "ca67179ba49e3a6e47f87e114bb40df4b424ca6d766471c618f40bf58fff98e0",
+      "revision": "6fc22e0599f50a8984e60a60205236ce0ac1c219fb07bead380c2d8b5cc4427a",
       "novice": "knowledge",
-      "rule": "Must deduct vacancy and expenses before capitalizing.",
-      "pick": 3,
+      "rule": "Must know to deduct vacancy and expenses from potential rent for NOI ($88,000) and divide by the cap rate.",
+      "pick": 2,
       "why": "G"
     },
     "REBRFL-INV-002": {
@@ -1232,7 +1232,7 @@
         "2": "Thinks park levels of service are required statewide",
         "3": "Thinks road concurrency is still mandatory statewide"
       },
-      "defence": "",
+      "defence": "Schools, parks and roads are common local concurrency items; only the statute shows which are statewide.",
       "revision": "1ad556bd405fcd6a6c93de7b7ee64f10361d3b14e71cc7796e7a5737263664d3",
       "novice": "knowledge",
       "rule": "Must know which facility is mandatory statewide for concurrency; schools and transportation both look plausible.",
@@ -1246,10 +1246,10 @@
         "3": "Assumes a pre-closing inspection within a month"
       },
       "defence": "All four are ordinary periods, and one year is the report's own life in the stem. The 180-day update rule must be known.",
-      "revision": "87331dc4a4660de21c89f8b57e9ef0d657a43f1bc5a44bfe9e8ff0e1b71e5205",
+      "revision": "8ccc343dd57f635a08966c0d0de47e9c22c5e71ffa4e673b3ced7edfd70b22b5",
       "novice": "knowledge",
-      "rule": "Must know the site visit is one of the components that has to be done or updated within 180 days before acquisition, although the report may be up to a year old.",
-      "pick": 2,
+      "rule": "Must know the all appropriate inquiries rule that the site visual inspection is recent within 180 days; 90 days, 1 year and 30 days are all plausible.",
+      "pick": 3,
       "why": "G"
     },
     "REBRFL-PRA-001": {
@@ -1298,9 +1298,9 @@
         "3": "Takes the 25 percent off twice"
       },
       "defence": "",
-      "revision": "4c97c2ac92f6390b371a698acf31c5d2a1b3361a0a2773e76a19bf8a4228463f",
+      "revision": "53a72ee931618cd281de70565fb8646eb1fc2e22ea174fe1a53aa7e01942ef55",
       "novice": "knowledge",
-      "rule": "Must know 43,560 square feet per acre and deduct streets.",
+      "rule": "Must know an acre is 43,560 square feet, then take 75% and divide by 10,890.",
       "pick": 0,
       "why": "G"
     }

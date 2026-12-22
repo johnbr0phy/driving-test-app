@@ -278,8 +278,9 @@ REBR-PRACT-012, REBR-ENV-010, REBR-ENV-006, REBR-ENV-015, REBR-ENV-008, REBR-ENV
 REBR-FIN-002
 
 Each keeps its number under the `REBRTX-` prefix. Every explanation was rewritten to say
-only what the cited passage supports. Wording also changed in REBR-VALUE-017,
-REBR-PRACT-012, REBR-ENV-010, REBR-ENV-015 and REBR-FIN-002. Other items may share a number with a national
+only what the cited passage supports. Wording also changed in REBR-PROP-024,
+REBR-VALUE-017, REBR-AGENCY-008, REBR-AGENCY-021, REBR-AGENCY-031, REBR-PRACT-012,
+REBR-ENV-010, REBR-ENV-015 and REBR-FIN-002. Other items may share a number with a national
 question without using it.
 
 ## Left out and next check

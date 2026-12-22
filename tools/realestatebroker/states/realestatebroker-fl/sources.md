@@ -38,7 +38,6 @@ subsections A to E of the outline.
 - [CFPB Your home loan toolkit, last updated August 2015](https://files.consumerfinance.gov/f/201503_cfpb_your-home-loan-toolkit-web.pdf): 1 question
 - [12 CFR 1026.37, January 1, 2026 edition](https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-37.pdf): 1 question
 - [California Department of Real Estate Reference Book, chapter 4](https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf): 2 questions
-- [California Department of Real Estate Reference Book, chapter 12](https://www.dre.ca.gov/files/pdf/refbook/ref12.pdf): 1 question
 - [California Department of Real Estate Reference Book, chapter 15](https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf): 12 questions
 - [2026 Florida Statutes](https://www.flsenate.gov/Laws/Statutes/2026/Chapter163/All): 1 question
 - [2026 Florida Statutes](https://www.flsenate.gov/Laws/Statutes/2026/Chapter197/All): 3 questions
@@ -64,6 +63,7 @@ subsections A to E of the outline.
 - [U.S. Code, 2024 edition](https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partIII-sec121.pdf): 1 question
 - [U.S. Code, 2024 edition](https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partIX-sec280A.pdf): 1 question
 - [U.S. Code, 2024 edition](https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partVI-sec168.pdf): 1 question
+- [U.S. Code, 2024 edition](https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partVI-sec195.pdf): 1 question
 - [U.S. Code, 2024 edition](https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapE-partII-subpartB-sec453.pdf): 1 question
 - [U.S. Code, 2024 edition](https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapE-partII-subpartC-sec469.pdf): 1 question
 - [U.S. Code, 2024 edition](https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapO-partIII-sec1031.pdf): 1 question
@@ -102,7 +102,7 @@ do not vary by state, never for state law.
 | REBRFL-MGT-001 | Code of Federal Regulations, 2025 edition, Section 1.451-2(a) |
 | REBRFL-MGT-002 | U.S. Code, 2024 edition, Section 3508(b)(1); U.S. Code, 2024 edition, Section 3508(a)(1); U.S. Code, 2024 edition, Section 3508(b)(1)(A) |
 | REBRFL-MGT-003 | 2026 Florida Statutes, Section 475.42(1)(d) |
-| REBRFL-MGT-004 | California Department of Real Estate Reference Book, chapter 12, Break-even ratio |
+| REBRFL-MGT-004 | U.S. Code, 2024 edition, Section 195(b)(1)(B); U.S. Code, 2024 edition, Section 195(b)(1)(A) |
 | REBRFL-MGT-005 | 2026 Florida Statutes, Section 475.5015 |
 | REBRFL-MGT-006 | Florida Real Estate Commission law book, 2022, Rule 61J2-10.028(1) |
 | REBRFL-ESC-001 | Florida Real Estate Commission law book, 2022, Rule 61J2-14.010(2) |
@@ -176,7 +176,7 @@ do not vary by state, never for state law.
 | REBRFL-INV-003 | IRS Publication 527, 2025, Advance rent; IRS Publication 527, 2025, Security deposits |
 | REBRFL-INV-004 | U.S. Code, 2024 edition, Section 280A(d)(1) |
 | REBRFL-ENV-001 | 2026 Florida Statutes, Section 163.3180(1) |
-| REBRFL-ENV-002 | 40 CFR 312.20, July 1, 2025 edition, Paragraph (b) (from REBR-ENV-015) |
+| REBRFL-ENV-002 | 40 CFR 312.20, July 1, 2025 edition, Paragraph (b); 40 CFR 312.20, July 1, 2025 edition, Paragraph (a) (from REBR-ENV-015) |
 | REBRFL-PRA-001 | 2026 Florida Statutes, Section 83.57(3); 2026 Florida Statutes, Section 83.57(4) |
 | REBRFL-MKT-001 | California Department of Real Estate Reference Book, chapter 15, Principle of supply and demand |
 | REBRFL-MKT-002 | California Department of Real Estate Reference Book, chapter 4, Township and section measurements |

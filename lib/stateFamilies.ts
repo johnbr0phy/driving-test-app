@@ -50,6 +50,17 @@ export const STATE_FAMILY_REGISTRY = [
     standaloneStates: { TX: "txadjuster", FL: "fladjuster" },
   },
   {
+    // "florida title insurance" is this exam, never the life and health or property and casualty
+    // ones, although it says "insurance" (lib/testSearch.ts).
+    id: "titleagent",
+    stateOnly: false,
+    bankStem: "title-agent",
+    bankModule: "titleAgentStates",
+    bankLabel: "title insurance agent",
+    terms: { exam: "title insurance agent exam", title: "Title Insurance Agent Practice Exam", licence: "title insurance agent license" },
+    searchPattern: /\btitle (?:insurance\b(?: (?:agents?|producers?))?|(?:agents?|producers?|examiners?)\b)/,
+  },
+  {
     // "florida real estate broker" is this exam, so the real estate pattern leaves it out.
     id: "realestatebroker",
     stateOnly: false,

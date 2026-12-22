@@ -45,16 +45,16 @@
     },
     "COSMOMD-INF-007": {
       "mistakes": {
-        "0": "Reads the last block of digits as a lot or batch code, as on food and drug packaging.",
-        "1": "Thinks the number encodes which EPA list, such as List H, the product belongs to.",
-        "3": "Assumes a trailing number records when the registration was last renewed."
+        "0": "The learner takes the registration number for a lot code that traces one production run.",
+        "1": "The learner believes the number itself encodes which EPA list, such as List H, the disinfectant belongs to.",
+        "3": "The learner believes the last group of digits is a date stamp showing how current the registration is."
       },
-      "defence": "Every option is a plausible meaning for a block of digits. Only the EPA rule on supplemental distributors settles it.",
+      "defence": "The options-only reader chose it from its wording, but all four options are short noun phrases of similar length and each is something a label code could hold. Only knowing that the first two parts are the primary registration and the third is a distributor's company number settles it.",
       "revision": "355838f1a0bf912edf2d5e2958ba2c70407bd193ad138e0a61cc39b9ce2b132d",
       "novice": "knowledge",
-      "rule": "Must know that the third segment of an EPA registration number identifies the supplemental distributor.",
-      "pick": 1,
-      "why": "G"
+      "rule": "Must know that a third segment in an EPA registration number marks a supplemental (distributor) registration, the first two being registrant and product. Batch, renewal year and pathogen list all sound like plausible number parts, so the stem gives nothing away.",
+      "pick": 2,
+      "why": "S"
     },
     "COSMOMD-INF-014": {
       "mistakes": {
@@ -513,29 +513,29 @@
     },
     "COSMOMD-CON-010": {
       "mistakes": {
-        "0": "Uses the smaller stretch that applies to dry hair.",
-        "2": "Overestimates how far healthy wet hair extends before it breaks.",
-        "3": "Thinks good elasticity means hair can double in length."
+        "0": "The learner recalls the smaller stretch expected of dry hair and applies it to wet hair.",
+        "2": "The learner thinks very high stretch is a sign of strong hair, not knowing that stretching that far breaks it.",
+        "3": "The learner believes healthy wet hair should double in length and spring back like a rubber band."
       },
-      "defence": "Four round percentages. The wet stretch figure is a number to be learned.",
-      "revision": "d140908f7b7baa07509aacffd8cbc2dc70900d7cba43ba955692c8486da5181c",
+      "defence": "The options-only reader marked this pick a guess, and four bare percentages carry no wording cue. The learner must know the elasticity figure the named text gives for wet hair.",
+      "revision": "a096ebeb54907d9386fafafd338138cb9a1a1f2398392d5f241a7375748aaa07",
       "novice": "knowledge",
-      "rule": "Must know the wet-hair elasticity figure; 20, 50, 80 and 100 percent are all plausible and order gives no cue.",
-      "pick": 3,
+      "rule": "Must know the textbook elasticity figure for wet hair (commonly taught as about 50% of length). 20%, 50%, 80% and 100% are all believable, and neither the middle nor an extreme stands out.",
+      "pick": 1,
       "why": "G"
     },
     "COSMOMD-CON-013": {
       "mistakes": {
-        "1": "Uses texture in the everyday sense of straight, wavy or curly.",
-        "2": "Confuses texture with density.",
-        "3": "Confuses texture with porosity."
+        "1": "The learner uses texture in its everyday sense of curl pattern instead of the thickness of each strand.",
+        "2": "The learner confuses texture with density, thinking thick hair means many hairs instead of thick strands.",
+        "3": "The learner confuses texture with porosity, judging it by how the hair takes in water or product."
       },
-      "defence": "In daily speech texture means curl pattern, so B is the natural guess. The technical meaning has to be taught.",
+      "defence": "",
       "revision": "62df6460d5d130628af1bb4a68655d78664ebbb53aee62e85bcb926961d0663c",
       "novice": "knowledge",
-      "rule": "Must know texture means strand thickness (coarse, medium, fine), not curl pattern, which everyday usage would suggest.",
-      "pick": 0,
-      "why": "G"
+      "rule": "Must know that texture means strand diameter (coarse, medium, fine), not wave pattern, which everyday speech also calls texture, nor density or porosity.",
+      "pick": 3,
+      "why": "S"
     },
     "COSMOMD-INF-019": {
       "mistakes": {
@@ -721,15 +721,15 @@
     },
     "COSMOMD-CHM-005": {
       "mistakes": {
-        "1": "Reverses the two halves of a redox pair.",
-        "2": "Takes the product name neutralizer as the name of its chemical reaction.",
-        "3": "Thinks mixing color with developer into a cream is the reaction."
+        "1": "The learner thinks lightening reduces the pigment in the everyday sense, or confuses the developer with perm waving lotion, which works by reduction.",
+        "2": "The learner thinks developer cancels the pigment the way a toner cancels an unwanted tone or a neutralizer ends a perm.",
+        "3": "The learner confuses mixing developer and lightener into a cream with the chemical change that happens to the melanin."
       },
-      "defence": "The word neutralizer in the stem pulls a guesser to C. Seeing that the chemistry is oxidation takes knowledge.",
-      "revision": "df57582e28db76bc52ec33584d3ae36bc0292bb8f28dde156f1fc73d52aac042",
+      "defence": "",
+      "revision": "0db7fe7cfef1220d02dab1feff872081d1ef4b38cbab96d7c238a37489977cfa",
       "novice": "knowledge",
-      "rule": "Must know releasing oxygen is named oxidation from the peroxide side; reduction is a real trap.",
-      "pick": 0,
+      "rule": "Must know that developer is an oxidizer and that lightening melanin is oxidation. Neutralization, reduction and emulsification are all real hair-chemistry terms a beginner could pick.",
+      "pick": 1,
       "why": "G"
     },
     "COSMOMD-MDCOL-001": {
@@ -1098,14 +1098,14 @@
     },
     "COSMOMD-SKN-004": {
       "mistakes": {
-        "0": "Thinks the drug is gone from the body within a month.",
-        "1": "Thinks a few full cycles of skin renewal are enough for the drug effect to pass.",
-        "3": "Takes the most cautious figure, a full year."
+        "0": "The learner believes skin is safe to wax once the drug itself has cleared the body, about a month after the last dose.",
+        "1": "The learner assumes one season of normal skin renewal is enough and does not know the scarring precaution runs twice as long.",
+        "3": "The learner believes isotretinoin calls for a full year's wait, treating the longest figure as the official precaution."
       },
-      "defence": "Four waiting periods that all sound cautious. The six month figure is a specific fact.",
+      "defence": "",
       "revision": "45fc1aeb131af0014ceb0331cd9735fc91c2b97e442dfece4c8fffeba1f83cf4",
       "novice": "knowledge",
-      "rule": "One has to know the six month wait after isotretinoin.",
+      "rule": "Must know the specific wait after isotretinoin before waxing (taught as 6 months, with other figures in circulation). 1, 3, 6 and 12 months are all plausible, and picking a middle or long value does not single out one.",
       "pick": 1,
       "why": "G"
     },
@@ -1124,14 +1124,14 @@
     },
     "COSMOMD-SKN-012": {
       "mistakes": {
-        "0": "Thinks skipping the product the night before is enough.",
-        "1": "Assumes about a week is needed for skin to recover.",
-        "2": "Uses the multi-week pause advised before stronger procedures."
+        "0": "The learner thinks a retinoid cream only irritates while it sits on the skin, so skipping it the night before is enough.",
+        "1": "The learner applies the longer wait some salons use for strong exfoliating treatments and credits it to the Academy.",
+        "2": "The learner thinks the skin must go through a whole renewal cycle after a retinoid cream before it can be waxed."
       },
-      "defence": "Four ranges in rising order with no outlier. The Academy's own range has to be remembered.",
-      "revision": "8baaa62488ca22c4cef48a98af11fb99052c43657ee36b2d7fceed6b50ea2733",
+      "defence": "The options-only reader marked this pick a guess, and four plain time ranges give no cue. The learner must know the Academy's own range for creams and keep it apart from the six months for oral isotretinoin.",
+      "revision": "03d8f202df49e13cbe3631eee958112e5b9f5d7c53b03101e194d8e9e2cb4ad6",
       "novice": "knowledge",
-      "rule": "One has to know the American Academy of Dermatology interval of 2 to 5 days; all four durations sound plausible and their order does not point to the answer (cautious guessing would favor a longer one).",
+      "rule": "Must know the AAD's 2 to 5 day figure. A cautious beginner would more likely pick 7 to 10 days or 2 to 4 weeks, so order of values does not point to the key.",
       "pick": 3,
       "why": "G"
     },

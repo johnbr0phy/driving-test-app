@@ -773,14 +773,14 @@
       "author": "builder-barber-pa",
       "citations": [
         {
-          "claim": "Electrodes are sanitized with 70 percent alcohol",
-          "url": "https://files.eric.ed.gov/fulltext/ED112217.pdf",
-          "edition": "Pace F, Barbering: A Teacher's Guide, New Jersey Department of Education and Rutgers (April 1975), ERIC ED112217",
-          "locator": "Student Information Sheet F, Facials, item 27",
-          "quote": "Sanitize all electrodes properly with 70% alcohol after each use."
+          "claim": "Alcohols are used as disinfectants",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Alcohols",
+          "quote": "Alcohols make up another group of chemicals commonly used as disinfectants and antiseptics."
         },
         {
-          "claim": "About 70 percent works better than 100 percent",
+          "claim": "Alcohol is typically used at about 70 percent and works better than at 100 percent",
           "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
           "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
           "locator": "Section 13.3, Alcohols",
@@ -789,9 +789,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f96e17672a9eb725778aff8b2cf662de64289a957694d94e4bf4164ec6fee01c",
+        "revision": "c4f4332e9d97c568a6d676bcb6538cb326fdc5066e698ba55cb4a3c5ba710af6",
         "reviewer": "reader-barber-pa",
-        "reason": "The barbering sheet, item 27, sets 70% alcohol for electrodes after each use. OpenStax confirms about 70% works better than 100%, which rules out the strongest-is-best option as well as 30 and 50.",
+        "reason": "Read the Alcohols part of OpenStax Microbiology 13.3 in context. It calls alcohols common disinfectants and antiseptics and says they are 'typically used at concentrations of about 70% aqueous solution', which matches the stem's 'about' and 'typically' and gives 70 percent. The 100 percent option is ruled out by the same sentence, which says aqueous solutions work better than 100% alcohol because fast surface coagulation stops penetration. The 30 and 50 percent options are not the typical strength the passage names, and the section gives neither figure for alcohol. Both explanation clauses, about 70 percent in water and better than 100 percent, restate that one sentence. The stem asks for general practice and not a Pennsylvania rule, so a microbiology textbook is a fitting source, and the figure is read directly with nothing to compute.",
         "math": "none",
         "official": true,
         "question": true,
@@ -801,7 +801,6 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://files.eric.ed.gov/fulltext/ED112217.pdf": "336fdd49896f5590384fe03ad3c84abb12dcbc4eea07ddb10e615f18e7c2f348",
         "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
       }
     },
@@ -3213,13 +3212,27 @@
           "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
           "locator": "Chapter 7, Unit 1, Hydroxide Neutralization",
           "quote": "the application of an acid-balanced shampoo or a normalizing lotion neutralizes any remaining hydroxide ions to lower the pH of the hair and scalp."
+        },
+        {
+          "claim": "Shampooing with an acid-balancing shampoo after a hydroxide relaxer returns the hair to its normal acid state",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 7, Unit 1, The principles of relaxing hair, One-step process",
+          "quote": "the hair shampooed with an acid-balancing neutralizing shampoo, which returns to its normal acid state."
+        },
+        {
+          "claim": "The pH of hydroxide-relaxed hair can return to normal",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 7, Unit 1, Hydroxide Neutralization",
+          "quote": "Some neutralizing shampoos intended for use after hydroxide relaxers have a built-in pH indicator that changes color to show when the pH of the hair has returned to normal."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "df69acbc4e3e7996f732f687b600a281911e805acba4af211b1de7a81031938a",
+        "revision": "39103174eab3e9a13b700e907e9d071fe1e2c1f234e16b6600ce87ccb4bd8fd2",
         "reviewer": "reader-barber-pa",
-        "reason": "The guide says hydroxide neutralization does not rebuild the disulfide bonds and such hair can never be permed. Hydrogen bonds re-form on drying and an acid-balanced shampoo lowers pH, so the other claims fail.",
+        "reason": "Read Chapter 7, Unit 1 of the guide in context. Hydroxide Neutralization says neutralizing 'does not rebuild the disulfide bonds', the Science Bit says sodium hydroxide leaves lanthionine and other single sulphur links so the hair 'can never be permed', and it contrasts this with thio waving, where the disulphide bridges re-form by oxidation. That makes the lost disulfide bonds the reason, and supports the first explanation sentence. The pH option fails because the same section says acid-balanced shampoo lowers the pH and an indicator shows when it 'has returned to normal', which also supports the second sentence. The hydrogen option fails because the guide's hair structure chapter says hydrogen bonds re-form when the hair dries. The cuticle option fails because that chapter says a high pH swells and lifts the cuticle so liquid gets in, the opposite of blocking lotion. One nearby sentence in the guide is garbled ('re-formed by oxidation' with the negative missing), but the sentences on both sides make the meaning clear and the citation does not rest on it. This is general hair chemistry from a government teaching guide, with no Pennsylvania rule involved.",
         "math": "none",
         "official": true,
         "question": true,

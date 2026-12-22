@@ -19,15 +19,15 @@
     },
     "ESTHAL-INF-006": {
       "mistakes": {
-        "0": "Assumes a bloodborne risk means the vaccine is due within the first days on the job.",
-        "1": "Applies a one-month new-hire window to the vaccine offer.",
-        "2": "Applies a two-month benefits or probation period to the vaccine offer."
+        "0": "The learner believes the vaccine must be offered almost at once, confusing the offer at hiring with the urgent follow-up required after an exposure incident.",
+        "1": "The learner assumes OSHA gives employers about a month for new-hire health steps, as many workplace onboarding deadlines do.",
+        "2": "The learner believes the vaccine offer can wait until the end of a probation period of two or three months, although exposure starts with the assignment."
       },
-      "defence": "Four counts of working days in the same form give no cue; the 10-day figure has to be known from the OSHA rule.",
-      "revision": "d2fe61895e2c4eccbca9021d9e7ca5e1c2a09bc2c5a72f7129bf9201c98c249a",
+      "defence": "",
+      "revision": "a59a6606bb077cc0a279771b71a7b594712d2e3a07995b70184c45abcc2e4232",
       "novice": "knowledge",
-      "rule": "OSHA offers the HBV vaccine within 10 working days.",
-      "pick": 3,
+      "rule": "Has to know the OSHA bloodborne pathogens deadline of 10 working days from initial assignment; 3, 30 and 60 are all plausible deadlines and no stem wording or option pattern points to 10.",
+      "pick": 1,
       "why": "G"
     },
     "ESTHAL-INF-009": {
@@ -682,16 +682,16 @@
     },
     "ESTHAL-ALSKIN-003": {
       "mistakes": {
-        "1": "Thinks the pH of a strong professional peel is allowed in a cosmetic.",
-        "2": "Thinks the limit is the milder pH many acid products are sold at.",
-        "3": "Thinks the product must match the skin's own pH of about 5.5."
+        "1": "The learner believes the panel accepted the strongly acidic pH of an unbuffered acid peel in everyday cosmetic products as long as the strength stayed at 10 percent or less.",
+        "2": "The learner believes the floor for a leave-on acid product is the skin's own mildly acidic surface pH of about 4.5, rather than a limit below it.",
+        "3": "The learner confuses the lowest pH allowed for an acid product with the pH 5.5 advertised for skin-balanced cleansers."
       },
-      "defence": "",
+      "defence": "The options-only reader marked its pick of 3.5 as a guess, and nothing in the four numbers or the stem points to it. Someone who does not know the panel's limit can defend 4.5 or 5.5 as a gentler minimum, so the item needs the actual alpha hydroxy acid pH limit.",
       "revision": "5fcd54a988f98369693bf1fbdb57186634a8f4a6221e5225cd02735df3184f67",
       "novice": "knowledge",
-      "rule": "The CIR minimum pH of 3.5 for AHAs.",
-      "pick": 3,
-      "why": "S"
+      "rule": "Has to know the CIR limit of final pH 3.5 or higher for glycolic and lactic acid at up to 10 percent; 4.5 and 5.5 are equally reasonable guesses for a minimum pH, and picking a middle value does not single out 3.5.",
+      "pick": 0,
+      "why": "G"
     },
     "ESTHAL-ALSKIN-004": {
       "mistakes": {
@@ -747,16 +747,16 @@
     },
     "ESTHAL-ALMAKE-001": {
       "mistakes": {
-        "1": "Uses shade for any darker or duller version of a color.",
-        "2": "Confuses adding gray with adding white.",
-        "3": "Thinks a muted color is an undertone, which describes skin."
+        "1": "The learner thinks any darkening or dulling of a hue makes a shade, and does not know that a shade is made with black while gray makes a tone.",
+        "2": "The learner thinks tint is the general word for any softened or muted hue, and does not know that it means white has been added.",
+        "3": "The learner believes gray sits beneath the hue as an undertone, confusing a color mixture with the warm or cool cast of the skin."
       },
-      "defence": "Tone, tint, shade and undertone are used loosely in everyday speech, and shade is the natural guess for gray.",
+      "defence": "",
       "revision": "6d64949502269cdda5a907bb2d992760c46cc7ddc87b50acf7b1caa3998569af",
       "novice": "knowledge",
-      "rule": "One has to know that adding gray makes a tone, as opposed to a tint (white) or a shade (black); everyday use of 'shade' pulls a beginner the wrong way.",
-      "pick": 0,
-      "why": "G"
+      "rule": "Has to know that adding gray makes a tone, while white makes a tint and black a shade; the word 'tone' does not appear in the stem and tint, shade and undertone all sound plausible.",
+      "pick": 3,
+      "why": "S"
     },
     "ESTHAL-ALMAKE-002": {
       "mistakes": {

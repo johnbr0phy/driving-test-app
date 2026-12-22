@@ -1875,7 +1875,21 @@
           "quote": "The medulla forms the central core of the hair, which is surrounded by the cortex, a layer of compressed, keratinized cells that is covered by an outer layer of very hard, keratinized cells known as the cuticle."
         },
         {
-          "claim": "The cuticle scales must open for a chemical to get in.",
+          "claim": "The cuticle consists of overlapping scales.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
+          "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
+          "locator": "HAIR section",
+          "quote": "The cuticle is a chemically resistant region and consists of flap overlapping scales (keratinocytes) like shingles on the roof."
+        },
+        {
+          "claim": "The cuticle protects the inner cortex: removing it exposes the cortex to damage.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
+          "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
+          "locator": "HAIR DAMAGE section",
+          "quote": "If the cuticle is removed, the exposure of the cortex and further cortex damage may lead to hair fiber fracture."
+        },
+        {
+          "claim": "An alkaline relaxer swells the hair and opens the cuticle scales so it can penetrate.",
           "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
           "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
           "locator": "Hair straightening section",
@@ -1887,13 +1901,20 @@
           "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
           "locator": "5.2 Accessory Structures of the Skin, Hair",
           "quote": "The rest of the hair, which is anchored in the follicle, lies below the surface of the skin and is referred to as the hair root."
+        },
+        {
+          "claim": "The follicle is a pocket of epidermis reaching into the dermis, and the hair grows from it.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "5.2 Accessory Structures of the Skin, Hair",
+          "quote": "Strands of hair originate in an epidermal penetration of the dermis called the hair follicle."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "902d9b39a1b7648180482e110a37fc9f972d9afd5d4fab8a12b8bda9caf5e307",
+        "revision": "9a560062e4ebd62e41a0a11f4cf322f5cc0ec73e94be117b39c89c9e1a2ce59c",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "OpenStax describes the medulla as the core, the cortex around it and the cuticle as the hard outer layer. The review article mentions cuticle scales opened by high pH. The follicle is where the root sits, not a layer of the strand.",
+        "reason": "OpenStax 5.2, read in context, describes the hair from the inside out: medulla as central core, cortex around it, and the cuticle as the outer layer of very hard keratinized cells. The hair cosmetics review (PMC4387693, HAIR section) says the cuticle consists of flap overlapping scales like shingles on a roof, so both marks in the stem, outer and overlapping scales, fit only the cuticle. The cortex is excluded because it lies under the cuticle and is made of elongated fusiform cells, the medulla because it is the core, and the follicle because OpenStax defines it as an epidermal penetration of the dermis that anchors the hair, not a layer of the hair. Explanation: protection of the cortex follows from the passage that removing the cuticle exposes the cortex to damage and fracture; the relaxer passage states that the high pH swells the hair and opens the cuticle scales, allowing the alkaline agent to penetrate; the follicle sentence matches the OpenStax definition.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3543,7 +3564,7 @@
           "quote": "All licensed facility service stations and chairs shall be clean and free of dirt and debris before beginning a service."
         },
         {
-          "claim": "Shampoo bowls and boards are disinfected after each use.",
+          "claim": "Shampoo bowls and boards are cleaned and disinfected after each use.",
           "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-04, effective February 16, 2018, page read 2026-12-22",
           "locator": "Whole rule",
@@ -3552,9 +3573,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "80f8a7079f7c67609ecd1e6c6b6be7a1d6c72238c26e66a87be0ca1b4e848e72",
+        "revision": "ce0115f8a36428f7a34ad77b8edbee8c6c11de2f87f06d23ce6ef18a6b0981c2",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Rule 4713-15-03 (A)(3) has stations and chairs cleaned and disinfected at least once daily. Before each service (A)(2) asks only for clean and debris-free. After-each-use disinfection in 4713-15-04 is for shampoo bowls, and weekly is too seldom.",
+        "reason": "OAC 4713-15-03(A)(3), in the version effective January 1, 2026 on the state's own code site, says all service stations and chairs shall be cleaned and disinfected with an appropriate disinfectant at least once daily. A styling chair is a service chair, and no other rule in the chapter sets a different interval for it. After each patron is excluded because the per-service duty in (A)(2) is only that the chair be clean and free of dirt and debris, and disinfection after each use is required of shampoo bowls and boards by 4713-15-04, not of chairs. After each chemical service has no basis, since the rule does not tie chair disinfection to a type of service. At least once a week falls short of the daily minimum. The blind reader's low confidence was unfamiliarity with the rule; the text itself is explicit. Each clause of the explanation restates (A)(3), (A)(2) or 4713-15-04.",
         "math": "none",
         "official": true,
         "question": true,

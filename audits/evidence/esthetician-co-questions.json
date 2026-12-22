@@ -41,11 +41,11 @@
       "author": "builder-esthetician-co",
       "citations": [
         {
-          "claim": "Hepatitis B vaccination is made available within 10 working days of initial assignment.",
+          "claim": "Hepatitis B vaccination is made available within 10 working days of initial assignment to employees with occupational exposure, unless already vaccinated, immune or medically unable.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
           "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
           "locator": "29 CFR 1910.1030(f)(2)(i)",
-          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure"
+          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure unless the employee has previously received the complete hepatitis B vaccination series, antibody testing has revealed that the employee is immune, or the vaccine is contraindicated for medical reasons."
         },
         {
           "claim": "Employees who decline the vaccination sign a statement.",
@@ -64,9 +64,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7db194699272d6fe292bce054e9eaf39877fdf952dea9012f796b7ed55498b1a",
+        "revision": "0b77a108b5268041f155adefa5af402be468722667d1ac7d120ef38eda06e476",
         "reviewer": "reader-esthetician-co",
-        "reason": "(f)(2)(i) says within 10 working days of initial assignment, after the training, for employees with occupational exposure. The figures 3, 30 and 60 appear nowhere in the vaccination paragraph; (f)(2)(iv) supports the declination sentence.",
+        "reason": "29 CFR 1910.1030(f)(2)(i) requires the vaccine to be made available after training and within 10 working days of initial assignment to employees with occupational exposure. The stem limits itself to unvaccinated exposed workers; 3 days is stricter than the rule and 30 or 60 would breach it. The three exceptions are in the same sentence and the signed declination is (f)(2)(iv). The period is stated in the text, so nothing is computed.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1613,11 +1613,11 @@
       "author": "builder-esthetician-co",
       "citations": [
         {
-          "claim": "A predisposition patch test is given 24 hours before the procedure for clients with a listed condition.",
+          "claim": "A predisposition patch test is given 24 hours before a chemical or manual resurfacing exfoliation for clients with a listed condition.",
           "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
           "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
           "locator": "4 CCR 731-1, Rule 1.9(D)(3)",
-          "quote": "a predisposition patch test must be administered to the client twenty-four hours prior to the initiation of chemical"
+          "quote": "a predisposition patch test must be administered to the client twenty-four hours prior to the initiation of chemical and/or manual resurfacing exfoliating procedure."
         },
         {
           "claim": "Laser treatment within the previous 6 weeks is a listed condition.",
@@ -1639,13 +1639,20 @@
           "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
           "locator": "4 CCR 731-1, Rule 1.9(D)(2)(c)",
           "quote": "laser treatment(s), IPL or plastic/reconstructive surgery within the previous 6 weeks."
+        },
+        {
+          "claim": "A physician's prior written approval lifts the ban on the procedure for a client with a listed condition.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(D)(2)",
+          "quote": "Unless the cosmetologist or esthetician has received prior written approval from a licensed physician, physician assistant or advanced practice nurse with knowledge of the client’s condition, chemical or manual resurfacing exfoliating procedures are prohibited if any of the following conditions exist:"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "25b484276671915bffdf840b6e389f4c1aa7cb92b15eb1f256a51c815597751a",
+        "revision": "c10ec5f66aa9e7da14a088360c3931dd89be87a62d15ac6fc2fdaa94e8297140",
         "reviewer": "reader-esthetician-co",
-        "reason": "Laser within 6 weeks is a 1.9(D)(2)(c) condition. Written approval lifts the ban, but (D)(3) still requires a predisposition patch test twenty-four hours before. No shorter test, in-service spot or second approval is offered.",
+        "reason": "Read Rule 1.9(D) in full. (D)(2) prohibits resurfacing within 6 weeks of laser treatment unless there is prior written approval, so six weeks is not needed here. (D)(3) separately requires a patch test 24 hours before the procedure for a client with any (D)(2) condition, with no exception for approval, so starting once the approval is signed is barred and 48 hours is not the earliest time. The adverse reaction sentence is also in (D)(3). The rule states the 24 hours, so nothing is computed.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2374,18 +2381,46 @@
       "author": "builder-esthetician-co",
       "citations": [
         {
-          "claim": "The patch test is left 24 hours and then observed.",
+          "claim": "Lash extensions should not usually be applied to a client with trichotillomania, an urge to pull out lashes or other hair.",
           "url": "https://www.barbercosmo.ca.gov/forms_pubs/eyelash_safetytips.pdf",
           "edition": "California Board of Barbering and Cosmetology, Eyelash Extensions Safety Tips, revised 04/25",
-          "locator": "Do not get eyelash extensions",
-          "quote": "apply a small amount of the adhesive to a part of your skin, wait 24 hours, and observe the area for allergic reaction"
+          "locator": "When to be cautious",
+          "quote": "Suffer from a condition called trichotillomania (a disorder characterized by the urge to pull out eyelashes or other hair)."
+        },
+        {
+          "claim": "The list that names trichotillomania is of people to whom lashes usually should not be applied.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/eyelash_safetytips.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Eyelash Extensions Safety Tips, revised 04/25",
+          "locator": "When to be cautious",
+          "quote": "In most cases, lashes should not be applied to individuals who:"
+        },
+        {
+          "claim": "Hypertrichosis is hair growth where there is normally little or none.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit V, The Hair and Scalp, Common hair problems",
+          "quote": "It means a growth of hair on a part of the body which normally has none or a very short, fine growth"
+        },
+        {
+          "claim": "Canities is gray hair.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit V, The Hair and Scalp, Gray Hair",
+          "quote": "and \"canities\" (ka-'NISH-i-eez) is the technical term` for grayness of the hair."
+        },
+        {
+          "claim": "Chloasma is large brown patches on the skin.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, word list",
+          "quote": "large brown patches on the skin"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "0617185405c9e75123ab55888fd6f6808c80ab6fcc22c4d445ed382c26657a1a",
+        "revision": "93f6105007e7ee9a8b7e185cc7e50e1a6778be0a69cce3e3adbf307cedc70d4e",
         "reviewer": "reader-esthetician-co",
-        "reason": "The sheet, under when not to get extensions, describes applying a little adhesive, waiting 24 hours and observing for a reaction. The stem names the sheet, so the 72-hour medical reading is not a rival.",
+        "reason": "The California board's safety tips say that in most cases lashes should not be applied to people who have alopecia, are in chemotherapy or radiation, or suffer from trichotillomania, defined there as the urge to pull out eyelashes or other hair. The word usually matches that wording. The New Jersey text defines hypertrichosis as hair growth where there is normally none or very little, canities as grayness and chloasma as large brown patches, none of which is on the board's caution or do-not-get lists.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2395,25 +2430,26 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.barbercosmo.ca.gov/forms_pubs/eyelash_safetytips.pdf": "07ff1a609140294d0c524be016d3944add977b06422d78e14fa15ccd8fc3e56a"
+        "https://www.barbercosmo.ca.gov/forms_pubs/eyelash_safetytips.pdf": "07ff1a609140294d0c524be016d3944add977b06422d78e14fa15ccd8fc3e56a",
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
       }
     },
     "ESTHCO-COLASH-002": {
       "author": "builder-esthetician-co",
       "citations": [
         {
-          "claim": "Lash extensions are kept dry for 24 to 48 hours after application, because the adhesive may reactivate.",
+          "claim": "Extensions shed as natural lashes do and are maintained with touch-ups about every three to four weeks.",
           "url": "https://www.barbercosmo.ca.gov/forms_pubs/eyelash_safetytips.pdf",
           "edition": "California Board of Barbering and Cosmetology, Eyelash Extensions Safety Tips, revised 04/25",
-          "locator": "After the service",
-          "quote": "Do not get your lashes wet for 24 to 48 hours after application. This includes avoiding workouts, steam rooms, or hot yoga. The adhesive may reactivate and cause the lashes to stick together."
+          "locator": "What are eyelash extensions?",
+          "quote": "The lash extension eventually sheds just as your natural lashes do or can be maintained with touch-ups about every three to four weeks."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "81f2374149e4c159248d649a76377e53cadf983627c64ac1fdd0c8c23d0df0a5",
+        "revision": "2d3a32cee2f0b3822ec37b4cd55e696506e225777f1c98c29f7c902b94369954",
         "reviewer": "reader-esthetician-co",
-        "reason": "The sheet's after-service list says not to get lashes wet for 24 to 48 hours because the adhesive may reactivate and stick lashes together. The two shorter ranges end too soon and 5 to 7 days is not its advice.",
+        "reason": "The California board's safety tips say lash extensions shed just as natural lashes do or can be maintained with touch-ups about every three to four weeks. Weekly, 6 to 8 and 10 to 12 weeks do not overlap that interval, and the shorter 2 to 3 week fills some salons quote still sit nearest to the key and match no other option. The one explanation sentence restates the quoted line. The interval is quoted, not calculated.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2528,32 +2564,39 @@
       "author": "builder-esthetician-co",
       "citations": [
         {
-          "claim": "Do not wax sunburned skin.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "Do not wax",
-          "quote": "If you have been in direct sunlight for a long period of time or in a tanning bed within the last 24 hours or your skin is sunburned."
+          "claim": "The Academy says laser hair removal is permanent on an area after 6 or more treatments, except on a woman's face, so legs, underarms and bikini line are not the exception.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23, page read 2026-12-22",
+          "locator": "Laser hair removal, fast facts",
+          "quote": "After 6 or more treatments to an area, laser hair removal is permanent, except for on a woman’s face."
         },
         {
-          "claim": "Do not wax irritated skin or open wounds.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "Do not wax",
-          "quote": "Irritated, inflamed, or open wounds"
+          "claim": "The pigment in the hair absorbs the laser's light.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23, page read 2026-12-22",
+          "locator": "Laser hair removal",
+          "quote": "The laser emits a beam of light, which the pigment (color) in your hair absorbs."
         },
         {
-          "claim": "The sheet says not to wax anywhere waxed within the last 24 hours.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "Do not wax",
-          "quote": "Anywhere that has been waxed within the last 24 hours."
+          "claim": "Over time this can destroy the hair follicle.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23, page read 2026-12-22",
+          "locator": "Laser hair removal",
+          "quote": "Over time, this can destroy the hair follicle, so the hair cannot grow back."
+        },
+        {
+          "claim": "The Academy says laser treatment does not work on blonde, white, gray or red hair.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23, page read 2026-12-22",
+          "locator": "Laser hair removal, fast facts",
+          "quote": "blonde, white, gray, or red hair because lasers cannot effectively target light-colored hair."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "3575e689f5915f929aa340f04611689ec5e53d620f7584c69668a2f604bd3980",
+        "revision": "d8b641842e859176c21d54b75c45f63726537e4466a98d0fc12b276b8dc33a5a",
         "reviewer": "reader-esthetician-co",
-        "reason": "I viewed the printed sheet: anywhere waxed within the last 24 hours is under DO NOT WAX, beside irritated, inflamed and sunburned skin. No 12, 48 or 72 hour interval is given.",
+        "reason": "Read the AAD page in context. Under Laser hair removal, fast facts, it says that after 6 or more treatments to an area removal is permanent, except on a woman's face, so Face is the single named exception and legs, underarms and bikini line fall under the general statement. The stem attributes the claim to the Academy. Pigment absorbing the beam, follicle destruction over time and the blonde, white, gray and red hair limit are all in the quoted lines.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2563,53 +2606,46 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf": "64834b4b5baa5fea2f4521a7f75deac57896a4634f0855b01f56b42f17a16263"
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair": "c0aaed0af4b29a67d34a503c90165efbd02bced1615be0dba2d9572b495ab6b7"
       }
     },
     "ESTHCO-CON-018": {
       "author": "builder-esthetician-co",
       "citations": [
         {
-          "claim": "Prescription and acne medications are a reason not to wax.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "Do not wax",
-          "quote": "If you have taken or are using prescription medications, such as antibiotics, topical ointments or creams (e.g., Renova), and/or acne medication."
+          "claim": "The Academy's list of clients for whom waxing is not recommended.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23, page read 2026-12-22",
+          "locator": "Waxing, how to get the best results",
+          "quote": "Waxing is not recommended if you are currently:"
         },
         {
-          "claim": "Medications can leave skin thin enough to lift.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "After the service",
-          "quote": "Some skin layers can thin and possibly lift off when waxed, especially if you recently received another service or use skin care products or medications described in this brochure."
+          "claim": "Isotretinoin now or within the past 6 months is on that list.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23, page read 2026-12-22",
+          "locator": "Waxing, how to get the best results",
+          "quote": "Taking isotretinoin (a prescription medication approved to treat severe acne) or have taken it within the past 6 months."
         },
         {
-          "claim": "Blood thinners call for a doctor's advice first.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "You may want to skip a waxing service",
-          "quote": "If you take blood thinners, or have diabetes or phlebitis."
+          "claim": "Using an antibiotic and applying tretinoin are on that list.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23, page read 2026-12-22",
+          "locator": "Waxing, how to get the best results",
+          "quote": "Using an antibiotic Applying tretinoin (also known as retinoic acid) to your skin."
         },
         {
-          "claim": "Pregnancy is on the may want to skip list, with a patch test suggested.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "You may want to skip a waxing service",
-          "quote": "While you are pregnant or taking birth control, hormone replacement, or antibiotics medications."
-        },
-        {
-          "claim": "Rosacea is on the may want to skip list.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "You may want to skip a waxing service",
-          "quote": "If you are a smoker or have rosacea."
+          "claim": "The listed medications thin the skin, which could tear when wax is removed.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23, page read 2026-12-22",
+          "locator": "Waxing, how to get the best results",
+          "quote": "These medications thin your skin. When the wax is removed, your skin could tear."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "380e4a85a941c47c945204c419eb49900935f0039d546b4bb1346953a8041eb0",
+        "revision": "b50189f50a025b698fe00841af4f9f214e12ec2dc5214f3e87c9898d33c3bb29",
         "reviewer": "reader-esthetician-co",
-        "reason": "On the printed sheet the prescription and acne medication bullet is in the DO NOT WAX column, while pregnancy, rosacea and diabetes are in the YOU MAY WANT TO SKIP column. The thinning and lifting warning is in the after-service text and refers to the medications.",
+        "reason": "The AAD waxing section lists three cases where waxing is not recommended: isotretinoin now or in the past 6 months, using an antibiotic, and applying tretinoin. Antihistamines, antidepressants and blood pressure drugs are not on the page's list, and the stem asks what the Academy advises. The page then says these medications thin the skin and it could tear when wax is removed, as the explanation states.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2619,7 +2655,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf": "64834b4b5baa5fea2f4521a7f75deac57896a4634f0855b01f56b42f17a16263"
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair": "c0aaed0af4b29a67d34a503c90165efbd02bced1615be0dba2d9572b495ab6b7"
       }
     },
     "ESTHCO-COREMO-001": {
@@ -2759,32 +2795,39 @@
       "author": "builder-esthetician-co",
       "citations": [
         {
-          "claim": "Smokers and clients with rosacea may want to skip a wax because dilated capillaries can be sensitive to it.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "You may want to skip a waxing service",
-          "quote": "If you are a smoker or have rosacea. Dilated capillaries can be sensitive to the waxing process."
+          "claim": "Telogen is the resting stage and lasts about 3 to 4 months.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 4, Depilation Services, The growth cycle of hair, page 134",
+          "quote": "This is the period of rest for hair follicles. This stage lasts for about 3-4 months."
         },
         {
-          "claim": "Diabetes and phlebitis are medical conditions for which the sheet says to consult a doctor.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "You may want to skip a waxing service",
-          "quote": "If you take blood thinners, or have diabetes or phlebitis. These are medical conditions. Please consult with your doctor before receiving a waxing procedure."
+          "claim": "In anagen the hair is actively growing.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 4, Depilation Services, The growth cycle of hair, page 134",
+          "quote": "During the anagen phase, the hair follicle is active and the hair is growing continuously."
         },
         {
-          "claim": "Lupus is on the do not wax list.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "Do not wax",
-          "quote": "If you have lupus or AIDS or you are in cancer therapy getting chemotherapy or radiation."
+          "claim": "In catagen the follicle changes and does not grow, for about 2 weeks.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 4, Depilation Services, The growth cycle of hair, page 134",
+          "quote": "During this cycle, hair follicle undergoes a period of change and do not grow. This phase lasts for about 2 weeks."
+        },
+        {
+          "claim": "Exogen comes after the resting period.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 4, Depilation Services, The growth cycle of hair, page 134",
+          "quote": "Exogen After the resting period, follicles begin to lengthen."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "b52cd49c422cb4466fa977526d65905527fc4c62a1624beb5ad06e817f0171b9",
+        "revision": "f881051ca0a0521a9ab6df5a655320a870120aef467f550cd132d0c8d68b3ba7",
         "reviewer": "reader-esthetician-co",
-        "reason": "The printed sheet puts smoker and rosacea in one bullet with the dilated capillaries reason. Diabetes and phlebitis share a separate consult-your-doctor bullet, and lupus is in the DO NOT WAX column.",
+        "reason": "Page 134 of the CBSE beauty therapist handbook defines Telogen as the period of rest for hair follicles lasting about 3-4 months, and its glossary and exercises repeat that. The same page calls anagen active, catagen a 2 week period of change without growth, and puts exogen after the resting period, so none of the three is the rest stage. Each explanation sentence matches those lines.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2794,39 +2837,32 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf": "64834b4b5baa5fea2f4521a7f75deac57896a4634f0855b01f56b42f17a16263"
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
       }
     },
     "ESTHCO-COREMO-006": {
       "author": "builder-esthetician-co",
       "citations": [
         {
-          "claim": "The brow area is softened with a small amount of oil or cleansing cream before tweezing.",
+          "claim": "Brow hair is tweezed in the direction in which it grows, with the skin held taut.",
           "url": "https://dos.ny.gov/list-tasks-evaluated-esthetics",
           "edition": "New York Department of State, Division of Licensing Services, Esthetics Practical Task List for Examination Procedures (10/27/25), page read 2026-12-22",
           "locator": "Part II, Removal of Superfluous Hair, tweezing",
-          "quote": "The brow area is softened by applying a small amount of oil or cleansing cream prior to tweezing."
+          "quote": "The skin is held taut with one hand while the brow is tweezed (simulated) with the other hand; brow hair is tweezed in the direction in which it grows."
         },
         {
-          "claim": "Before the lip wax the area is cleansed with antiseptic or witch hazel and powdered.",
+          "claim": "A wax strip is pulled in the opposite direction of hair growth.",
           "url": "https://dos.ny.gov/list-tasks-evaluated-esthetics",
           "edition": "New York Department of State, Division of Licensing Services, Esthetics Practical Task List for Examination Procedures (10/27/25), page read 2026-12-22",
           "locator": "Part II, Removal of Superfluous Hair, waxing",
-          "quote": "the area is cleansed (using mild antiseptic or witch hazel) and powdered (with talcum powder, cornstarch, or any other appropriate powder) to remove all excess oil before waxing."
-        },
-        {
-          "claim": "Soothing lotion or cream follows the wax.",
-          "url": "https://dos.ny.gov/list-tasks-evaluated-esthetics",
-          "edition": "New York Department of State, Division of Licensing Services, Esthetics Practical Task List for Examination Procedures (10/27/25), page read 2026-12-22",
-          "locator": "Part II, Removal of Superfluous Hair, waxing",
-          "quote": "Soothing lotion/cream is applied to the upper lip where the waxing procedure was demonstrated."
+          "quote": "The skin is held taut with one hand while the other hand grasps the free edge of the strip and is pulled in the opposite direction of hair growth."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "c0c40f4e758afc7078d5bb9347d25928dbb36ed8eea917ebadb6b72edcd74258",
+        "revision": "91435aaa806786f17112bac6a030ab76b690571e47914b47c5d065a10b1ea7fb",
         "reviewer": "reader-esthetician-co",
-        "reason": "New York's Part II has the brow softened with oil or cleansing cream prior to tweezing, right after mapping. Antiseptic or witch hazel and powder prepare the lip wax, and soothing lotion is applied after it.",
+        "reason": "The New York esthetics practical task list says brow hair is tweezed in the direction in which it grows while the skin is held taut, which directly excludes against, across and straight up. The waxing task just before it has the strip pulled in the opposite direction of hair growth, which supports the contrast in the explanation.",
         "math": "none",
         "official": true,
         "question": true,

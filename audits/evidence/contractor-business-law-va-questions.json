@@ -1,0 +1,3636 @@
+{
+  "bank": "data/contractor-business-law-va-questions.json",
+  "sources": "tools/contractorlaw/states/contractorlaw-va/sources.md",
+  "items": {
+    "CBLVA-LIC-001": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Class A covers a single contract of $150,000 or more.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1100, Class A contractors",
+          "quote": "when (i) the total value referred to in a single contract or project is $150,000 or more, or (ii)"
+        },
+        {
+          "claim": "Class B covers $30,000 or more but less than $150,000.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1100, Class B contractors",
+          "quote": "the total value referred to in a single contract or project is $30,000 or more, but less than $150,000"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7603bf33f95f4087e347da99efd3722ad9ead8b825bb4d12213739c99d10e9fc",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 54.1-1100 in the DPOR booklet and the current Code both set Class A at a single contract of $150,000 or more and stop Class B just below it. $100,000 and $120,000 fall in the Class B range and $250,000 is only a yearly Class B figure, so $150,000 is the lowest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-LIC-002": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Class A covers a 12-month total of $1 million or more.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1100, Class A contractors",
+          "quote": "the total value of all such construction, removal, repair, or improvements undertaken by such person within any 12-month period is $1 million or more"
+        },
+        {
+          "claim": "The Class B range ends below $1 million.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1100, Class B contractors",
+          "quote": "undertaken by such person within any 12-month period is $250,000 or more, but less than $1 million"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a6bd1417f72222b686d61ac2e40349c57183141339880e853ab44b7d2cd5dc91",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The second limb of the Class A definition is $1 million or more in any 12 months, and Class B covers $250,000 up to less than $1 million. $500,000 and $750,000 stay in Class B, and $1.5 million is above the point where the duty begins. The stem keeps each job under $150,000, so only the yearly test applies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-LIC-003": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "For wells and irrigation, Class A starts at $120,000.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1103 C 3",
+          "quote": "A Class A license is required when the total value referred to in a single contract or project is $120,000 or more"
+        },
+        {
+          "claim": "For wells and irrigation, Class B covers $10,000 to under $120,000.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1103 C 2",
+          "quote": "A Class B license is required when the total value referred to in a single contract is $10,000 or more, but less than $120,000"
+        },
+        {
+          "claim": "The scale applies to landscape irrigation and water wells.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1103 C",
+          "quote": "When the contracting work is for the purpose of landscape irrigation or the construction of a water well"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6626d316e03c9b3f7c7e8a1759e60c403b887e605e2d5cb07f21d0b2499bce6f",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 54.1-1103 C gives landscape irrigation its own scale: Class A from $120,000, Class B from $10,000 to less than $120,000. The current Code still reads this way after the 2025 change to the general thresholds. $150,000 and $30,000 belong to the general scale and $10,000 starts Class B.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-LIC-004": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A $50,000 bond replaces the net worth showing.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1106 C",
+          "quote": "an applicant may demonstrate financial responsibility by electing to obtain and maintain a bond in the amount of $50,000. Proof of current bond shall come from a corporate surety"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3931ea6621a7357c1c36ff89ab8d2c42c24775dac3f9ddc0124fcc57ef60332",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 54.1-1106 C lets a Class A applicant keep a $50,000 corporate surety bond in lieu of the net worth showing in subsection B, and 18VAC50-22-60 D repeats the amount. $45,000 is the net worth itself, and the text has no $25,000 or $100,000 bond.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-LIC-005": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The fine is up to $500 a day on top of misdemeanor penalties.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1115 B",
+          "quote": "shall be fined an amount not to exceed $500 per day for each day that such person is in violation, in addition to the authorized penalties for the commission of a Class 1 misdemeanor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "994c321bb8effdf4ceb6d8a6f12cef975537167e2f2bd0405ee4f6fe343855a4",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 54.1-1115 B caps the fine at $500 for each day of violation, in addition to the Class 1 misdemeanor penalties, which is the split the stem makes. The other amounts are not a daily figure in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-LIC-006": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Good faith substantial performance and no actual knowledge are both needed.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1115 C",
+          "quote": "(i) gives substantial performance within the terms of the contract in good faith and (ii) did not have actual knowledge that a license or certificate was required"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a5d751bd692eff57468e285c4d8cd3c818c0df17af91da4a485c7e6585fe9b02",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 54.1-1115 C has two conditions, good faith substantial performance and no actual knowledge that a license was required. The stem grants the first, so the second is what is left. Owner knowledge, price and a later license are not in the subsection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-LIC-007": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "One primary residence for own use in any 24-month period is exempt.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1101 A 7",
+          "quote": "no more than one primary residence owned by him and for his own use during any 24-month period"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d6e71dd4171eb550991955ceadad9aabb609e887feda0a09ab9ee9559f6a8a5",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 54.1-1101 A 7 exempts no more than one primary residence owned by the person and for his own use during any 24-month period. The number is fixed by the text, so 12, 36 and 60 months fail. Construct is one of the listed verbs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-RUL-001": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Class A needs a net worth or equity of $45,000.",
+          "url": "https://register.dls.virginia.gov/vol41/iss23/v41i23.pdf",
+          "edition": "Virginia Register, volume 41, issue 23, final regulation effective September 1, 2025",
+          "locator": "18VAC50-22-60 D",
+          "quote": "verify a net worth or equity of $45,000 by submitting a completed financial statement"
+        },
+        {
+          "claim": "Class B needs $15,000.",
+          "url": "https://register.dls.virginia.gov/vol41/iss23/v41i23.pdf",
+          "edition": "Virginia Register, volume 41, issue 23, final regulation effective September 1, 2025",
+          "locator": "18VAC50-22-50 D",
+          "quote": "verify a net worth or equity of $15,000 or more by submitting a completed financial statement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6bb56fa27bb9fabffce659a6d10d64f0e025e255e68a9aa251e421cd6ef87bfb",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "18VAC50-22-60 D as amended September 1, 2025 requires a verified net worth or equity of $45,000, with a $50,000 bond as the substitute the stem rules out. $15,000 is the Class B figure in 18VAC50-22-50 D, and $75,000 appears nowhere.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/vol41/iss23/v41i23.pdf": "946ad3de7c43c7aee14208e814ec4edc809e751d7306a2d2485b3469129c77c3"
+      }
+    },
+    "CBLVA-RUL-002": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Class A needs five years.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "18VAC50-22-60 C 2",
+          "quote": "Has a minimum of five years of experience in the classification or specialty for which the individual is the qualifier"
+        },
+        {
+          "claim": "Class B needs three years.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "18VAC50-22-50 C 2",
+          "quote": "Has a minimum of three years of experience in the classification or specialty for which the individual is the qualifier"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1a302d6c80e217978daf752cb50546746c805533ef6cf3b89633815840e96260",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "18VAC50-22-60 C 2 asks for at least five years in the classification or specialty. Three years is the Class B rule in 18VAC50-22-50 C 2. I read both sections in the booklet and the current Administrative Code; two and ten years do not meet the Class A text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-RUL-003": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Abandonment is 30 days or more without justification.",
+          "url": "https://register.dls.virginia.gov/vol41/iss25/v41i25.pdf",
+          "edition": "Virginia Register, volume 41, issue 25, final regulation effective September 1, 2025",
+          "locator": "18VAC50-22-260 B 14",
+          "quote": "Abandonment, defined as the unjustified cessation of work under the contract for a period of 30 days or more"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "145ff95c007a4ae08d5f24dba95065b99d39d4165403402847734e7156f57db9",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "18VAC50-22-260 B 14 defines abandonment as unjustified cessation of work for 30 days or more. Work stopped 14 days is short of it, and by 45 or 60 days it has already been abandonment, so 30 is the answer to after how many days.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/vol41/iss25/v41i25.pdf": "eb810e9b5ef4de121f281c413cd737afad439f52bd206b2a8e85eb6f99d0ae8c"
+      }
+    },
+    "CBLVA-RUL-004": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A change of qualified individual is reported within 60 days.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "18VAC50-22-220 C",
+          "quote": "Any change of qualified individual must be reported on a form provided by the board within 60 days of the change"
+        },
+        {
+          "claim": "The designated employee has a separate rule.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "18VAC50-22-220 B",
+          "quote": "Any change of designated employee must be reported on a form provided by the board"
+        },
+        {
+          "claim": "A change of designated employee has a 120-day limit.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "18VAC50-22-220 B",
+          "quote": "within 120 days of the change. The new designated employee"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "66ce7aa9884ab96d7ad8ef4c1e2d3e1785afb2b870c1ea862e458c239ff5e7ad",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "18VAC50-22-220 C gives 60 days for a qualified individual. Subsections A and B give 120 days for principals and the designated employee, which is why the 120-day option is wrong; the statutory 90 days also concerns the designated employee. The stem names the qualified individual clearly.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-RUL-005": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A license may be reinstated for up to 24 months.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "18VAC50-22-160 B",
+          "quote": "A license may be reinstated for up to 24 months following the expiration date. After 24 months, the license may not be reinstated and the firm must meet all current entry requirements and apply as a new applicant."
+        },
+        {
+          "claim": "Renewal must be received within 30 days of expiration; later the license is reinstated for a fee.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "18VAC50-22-160 A",
+          "quote": "are not completed within 30 days of the license expiration date, the licensee will be required to reinstate the license by meeting all renewal requirements and by paying the reinstatement fee"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50f2ffe7e5e5edc0b33bf8f64ffac29ddb8546cfc81f86675a958e78ee523789",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "18VAC50-22-160 requires reinstatement and its fee once 30 days have passed and allows it for up to 24 months. At 14 months ordinary renewal is over and a new application is not yet needed, and the section does not ask for a new exam.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-COD-001": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Sheds up to 256 square feet are exempt.",
+          "url": "https://register.dls.virginia.gov/vol40/iss09/v40i09.pdf",
+          "edition": "Virginia Register, volume 40, issue 9, 2021 Uniform Statewide Building Code, effective January 18, 2024",
+          "locator": "13VAC5-63-80, Section 108.2, item 2",
+          "quote": "One story detached structures used as tool and storage sheds, playhouses, or similar uses, provided the building area does not exceed 256 square feet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f266a0cbfc1237ed6c907899a23089cb96f0fd85adcd344b4c3484ed607b430",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Section 108.2 item 2 exempts one-story detached tool and storage sheds up to 256 square feet. The explanation adds the word detached. 120 and 200 are below the Virginia limit and 400 is above it. The current Administrative Code has the same number.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/vol40/iss09/v40i09.pdf": "4c9fdcfb4eaf3a0138dd9c8282552681c655ee595074fc90fbf0494cbdf383c9"
+      }
+    },
+    "CBLVA-COD-002": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A permit may be revoked if work has not started in six months.",
+          "url": "https://register.dls.virginia.gov/vol40/iss09/v40i09.pdf",
+          "edition": "Virginia Register, volume 40, issue 9, 2021 Uniform Statewide Building Code, effective January 18, 2024",
+          "locator": "13VAC5-63-100, Section 110.6",
+          "quote": "A building official shall be permitted to revoke a permit if work on the site authorized by the permit is not commenced within six months after issuance of the permit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5cf4ce6205eace83edf209973941ae6ea608beefb6debf091034a821dffa69c7",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Section 110.6 permits revocation when work is not commenced within six months after issuance. The one-year figure there is the longest single extension, not the starting period, and 3 and 18 months are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/vol40/iss09/v40i09.pdf": "4c9fdcfb4eaf3a0138dd9c8282552681c655ee595074fc90fbf0494cbdf383c9"
+      }
+    },
+    "CBLVA-COD-003": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The appeal is due within 30 calendar days of receiving the decision.",
+          "url": "https://register.dls.virginia.gov/vol37/iss14/v37i14.pdf",
+          "edition": "Virginia Register, volume 37, issue 14, Uniform Statewide Building Code amendments effective July 1, 2021",
+          "locator": "13VAC5-63-190, Section 119.5",
+          "quote": "submit a written request for appeal to the LBBCA within 30 calendar days of the receipt of the decision being appealed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a1f2f1b03f2150df7d0e76b0a186e9c84c963423acece978b65db3198acc660",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Section 119.5 requires a written appeal to the local board within 30 calendar days of receipt of the decision. Fourteen days in this part is the notice of hearing. The stem concerns a builder and a building official, so the construction code rule applies; the current text is unchanged.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/vol37/iss14/v37i14.pdf": "d079456590aa2cb4ac3ee9c3dc9f2c9e9b39e9b3d55358b0abd90d43fbc79e62"
+      }
+    },
+    "CBLVA-COD-004": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The cutoff is an initial permit before January 1, 1985.",
+          "url": "https://register.dls.virginia.gov/vol40/iss09/v40i09.pdf",
+          "edition": "Virginia Register, volume 40, issue 9, 2021 Uniform Statewide Building Code, effective January 18, 2024",
+          "locator": "13VAC5-63-100, Section 110.3",
+          "quote": "allowing a building for which an initial building permit was issued before January 1, 1985, to be renovated or demolished"
+        },
+        {
+          "claim": "The rule is the asbestos inspection rule.",
+          "url": "https://register.dls.virginia.gov/vol40/iss09/v40i09.pdf",
+          "edition": "Virginia Register, volume 40, issue 9, 2021 Uniform Statewide Building Code, effective January 18, 2024",
+          "locator": "13VAC5-63-100, Section 110.3",
+          "quote": "Asbestos inspection in buildings to be renovated or demolished; exceptions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a33de6d5471caef8d8044ee14bf67e61c59280d941d125f6eecb71305a531183",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Section 110.3 bars a renovation permit without an asbestos inspection where the initial building permit was issued before January 1, 1985. The stem uses an office building, which avoids the small residential exception. 1978, 1981 and 1990 are not the cutoff.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/vol40/iss09/v40i09.pdf": "4c9fdcfb4eaf3a0138dd9c8282552681c655ee595074fc90fbf0494cbdf383c9"
+      }
+    },
+    "CBLVA-COD-005": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Emergency work: apply by the end of the first working day after work commences.",
+          "url": "https://register.dls.virginia.gov/vol40/iss09/v40i09.pdf",
+          "edition": "Virginia Register, volume 40, issue 9, 2021 Uniform Statewide Building Code, effective January 18, 2024",
+          "locator": "13VAC5-63-80, Section 108.1",
+          "quote": "applications for emergency construction, alterations, or equipment replacement shall be submitted by the end of the first working day that follows the day such work commences"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7215372e1be5ce4e50f30e8b874cea06452f2a0699231c4d72609a0d0d96f21c",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Section 108.1 lets emergency equipment replacement start first, with the application due by the end of the first working day after work commences, which is the next working day. That displaces the usual before-work rule, and no 48-hour or five-day period is given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/vol40/iss09/v40i09.pdf": "4c9fdcfb4eaf3a0138dd9c8282552681c655ee595074fc90fbf0494cbdf383c9"
+      }
+    },
+    "CBLVA-FND-001": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "One claimant may recover at most $30,000 per transaction.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1123 A",
+          "quote": "in connection with a single transaction involving contracting is limited to $30,000, including any amount paid from a contractor's surety bond under § 54.1-1120.1, regardless of the amount of the unpaid judgment of the claimant"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "849d4621b51fa035224ed10de5ed44b4e21bfc3d5d7c55790755e1213ce91a86",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 54.1-1123 A limits one claimant in a single transaction to $30,000 whatever the size of the judgment. I confirmed it in the current Code, amended in 2025. $20,000, $50,000 and $75,000 are not the present cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-FND-002": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The aggregate for one regulant is $100,000 during any biennium.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1123 B",
+          "quote": "improper or dishonest conduct of any one regulant involving contracting, is limited by the Board to $100,000 during any biennium"
+        },
+        {
+          "claim": "A biennium is a two-year period.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1118",
+          "quote": "\"Biennium\" means a two-year period beginning on July 1 of an even-numbered year"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "41ba00f5260ea4794911d417ccec25d0ae9ee470763595f08220b1623172296f",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 54.1-1123 B limits all claims from one regulant to $100,000 in any biennium, and § 54.1-1118 defines a biennium as two years. $400,000 is the minimum Fund balance, and $40,000 and $150,000 are not in the subsection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-FND-003": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The claim is due within 12 months of the final judgment.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1120 B 3",
+          "quote": "no later than 12 months after the date of entry of the final judgment from which no further right of appeal exists"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "41b7e666d25c743bd2235dec4491ae0e5c0bc046e7ff14638651f3703ebd0c54",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 54.1-1120 B 3 requires the verified claim no later than 12 months after entry of the final judgment from which no appeal remains. The stem says the judgment has become final, so the clock is clear and 6, 24 and 36 months do not fit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-FND-004": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Debtor's interrogatories come before the claim.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1120 B 4",
+          "quote": "Conduct or make a reasonable attempt to conduct debtor's interrogatories to determine whether the judgment debtor has any assets that may be sold or applied in whole or partial satisfaction of the judgment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "06cccfaa6dcf7af3976087bb49c22d1dea37a3749c8acd00bff9fcc850a11c72",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 54.1-1120 B 4 requires debtor's interrogatories, or a reasonable attempt, before the verified claim. The section has no mediation, Board hearing or repeat inspection step, so nothing else listed is a precondition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-FND-005": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Interest, punitive damages and non-monetary loss are excluded; court costs and attorney fees may be included.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1123 C",
+          "quote": "shall be any sums representing interest, or punitive damages, or any amounts that do not constitute actual monetary loss to the claimants. Such claim against the Fund may include court costs and attorney fees."
+        },
+        {
+          "claim": "The listed sums are excluded from a claim.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "§ 54.1-1123 C",
+          "quote": "Excluded from the amount of any unpaid judgment upon which a claim against the Fund is based shall be any sums representing interest"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "58aaf0cb073ad2e4dd05c7ea61dcdf44bcc4820e749be1db441334f11d448cb7",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 54.1-1123 C expressly includes court costs and attorney fees and expressly excludes interest, punitive damages and anything that is not actual monetary loss. Those three exclusions are exactly the three other options.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-ERO-001": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Areas dormant over 14 days need temporary stabilization within seven days.",
+          "url": "https://register.dls.virginia.gov/vol40/iss08/v40i08.pdf",
+          "edition": "Virginia Register, volume 40, issue 8, Virginia Erosion and Stormwater Management Regulation, effective July 1, 2024",
+          "locator": "9VAC25-875-560 A 1",
+          "quote": "Temporary soil stabilization shall be applied within seven days to denuded areas that may not be at final grade but will remain dormant for longer than 14 days"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1ee5f7a0eb062c4533aa13d690edcc4e23aa33883553ef4b84930904ae3fb314",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "9VAC25-875-560 A 1 requires temporary stabilization within seven days where ground will stay dormant for longer than 14 days. Twenty idle days meets that test. Fourteen days is the dormancy trigger and not the deadline; 3 and 20 days are not in the standard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/vol40/iss08/v40i08.pdf": "d4ec21be8a7d36575d051d79779e5f6707479cddd2a751dda59986a0668c5976"
+      }
+    },
+    "CBLVA-ERO-002": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "At most 500 linear feet of trench may be open.",
+          "url": "https://register.dls.virginia.gov/vol40/iss08/v40i08.pdf",
+          "edition": "Virginia Register, volume 40, issue 8, Virginia Erosion and Stormwater Management Regulation, effective July 1, 2024",
+          "locator": "9VAC25-875-560 A 16 a",
+          "quote": "No more than 500 linear feet of trench may be opened at one time"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "918fff9f0952cdc51fc4813ab9e5d9a19f7b9c6067ff8bf7b7425f3adcf80e40",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "9VAC25-875-560 A 16 a allows no more than 500 linear feet of utility trench open at one time. The stem asks for that maximum under the state standards, so 100 and 300 are too low and 1,000 breaks the limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/vol40/iss08/v40i08.pdf": "d4ec21be8a7d36575d051d79779e5f6707479cddd2a751dda59986a0668c5976"
+      }
+    },
+    "CBLVA-LIE-001": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A lien memorandum is due 90 days from the last day of the month of last work.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?191+ful+CHAP0243+pdf",
+          "edition": "2019 Acts of Assembly, chapter 243",
+          "locator": "§ 43-4",
+          "quote": "not later than 90 days from the last day of the month in which he last performs labor or furnishes material, and in no event later than 90 days from the time such building, structure, or railroad is completed"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30+31+29",
+          "result": "90",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "44f7b2a30978d4aa67caec2a0bf32f98aed2d40c4ac9b22911ea9baaec7b975a",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 43-4 runs 90 days from the last day of the month of last work. From May 31, June gives 30, July 31 and August 29, which is August 29. August 8 is 90 days from May 10, July 30 is 60 days and September 28 is 120 days from May 31. The December completion makes the outer limit irrelevant.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?191+ful+CHAP0243+pdf": "44d185c7b1db9b0798d32cb38efec7f97e5f1503b20785da9fffb1aa5dcb7cdd"
+      }
+    },
+    "CBLVA-LIE-002": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Sums older than 150 days before the last work are excluded.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?191+ful+CHAP0243+pdf",
+          "edition": "2019 Acts of Assembly, chapter 243",
+          "locator": "§ 43-4",
+          "quote": "no memorandum filed pursuant to this chapter shall include sums due for labor or materials furnished more than 150 days prior to the last day on which labor was performed"
+        },
+        {
+          "claim": "Retainage may be included separately.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?191+ful+CHAP0243+pdf",
+          "edition": "2019 Acts of Assembly, chapter 243",
+          "locator": "§ 43-4",
+          "quote": "any memorandum may include (i) sums withheld as retainages with respect to labor performed or materials furnished at any time before it is filed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6dfd8fabf7ea6b22dd783e342c584a0e7688e075b615606f95aa61ece36bf2ee",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 43-4 bars sums for labor or materials furnished more than 150 days before the last day of work, and a later sentence treats retainage separately, as the stem says. Ninety days is the filing period, and 120 and 180 are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?191+ful+CHAP0243+pdf": "44d185c7b1db9b0798d32cb38efec7f97e5f1503b20785da9fffb1aa5dcb7cdd"
+      }
+    },
+    "CBLVA-ORG-004": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The S election is made on Form 2553.",
+          "url": "https://www.irs.gov/pub/irs-pdf/i2553.pdf",
+          "edition": "IRS Instructions for Form 2553 (Rev. December 2020)",
+          "locator": "Purpose of Form",
+          "quote": "A corporation or other entity eligible to elect to be treated as a corporation must use Form 2553 to make an election under section 1362(a) to be an S corporation."
+        },
+        {
+          "claim": "Form 8832 is the entity classification election.",
+          "url": "https://www.irs.gov/pub/irs-prior/f8832--2013.pdf",
+          "edition": "IRS Form 8832 (Rev. December 2013)",
+          "locator": "Purpose of Form",
+          "quote": "An eligible entity uses Form 8832 to elect how it will be classified for federal tax purposes, as a corporation, a partnership, or an entity disregarded as separate from its owner."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "faf9c38377072175e101ea78919068736456769147529cb4e72b569dfdf55430",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The Form 2553 instructions say an eligible corporation must use that form for the section 1362(a) election. Form 8832 chooses an entity class, and its own instructions send S elections to Form 2553. Forms 1120-S and 1065 are yearly returns, not elections.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-pdf/i2553.pdf": "763b540a616086edcecf3a87d5edf98dff1e05704299a9736a42a918435cd4d3",
+        "https://www.irs.gov/pub/irs-prior/f8832--2013.pdf": "bc7f2715e631b5bc3fc60eedaace27f68bd71cfc9236589f1e08f600dc37507f"
+      }
+    },
+    "CBLVA-ORG-007": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "With no election a single-owner entity is disregarded.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol20/pdf/CFR-2025-title26-vol20-sec301-7701-3.pdf",
+          "edition": "26 CFR, revised as of April 1, 2025",
+          "locator": "26 CFR 301.7701-3(b)(1)",
+          "quote": "unless the entity elects otherwise, a domestic eligible entity is— (i) A partnership if it has two or more members; or (ii) Disregarded as an entity separate from its owner if it has a single owner."
+        },
+        {
+          "claim": "The owner of a disregarded LLC reports its income on the owner's return, such as Schedule C.",
+          "url": "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf",
+          "edition": "IRS Publication 3402 (Rev. March 2020)",
+          "locator": "LLCs Classified as Disregarded Entities",
+          "quote": "If an LLC has only one member and is classified as an entity disregarded as separate from its owner, its income, deductions, gains, losses, and credits are reported on the owner's income tax return. For example, if the owner of the LLC is an individual, the LLC's income and expenses would be reported on the following schedules filed with the owner's Form 1040: • Schedule C, Profit or Loss from Business"
+        },
+        {
+          "claim": "A single-member LLC can elect corporate treatment on Form 8832.",
+          "url": "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf",
+          "edition": "IRS Publication 3402 (Rev. March 2020)",
+          "locator": "LLCs Classified as Corporations",
+          "quote": "An LLC with either a single member or more than one member can elect to be classified as a corporation rather than be classified as a partnership or disregarded entity under the default rules discussed earlier. File Form 8832 to elect classification as a C corporation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "86c90e4b39d57fadfc06a973fdd4c01f527c7583e48f85fee2462f8e98a97786",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "26 CFR 301.7701-3(b)(1)(ii) disregards a domestic entity with a single owner unless it elects otherwise. Partnership needs two members, and corporate or S treatment needs an election the stem says was not made. Publication 3402 confirms the Form 8832 statement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol20/pdf/CFR-2025-title26-vol20-sec301-7701-3.pdf": "3ffc863e4292aec10a2c44c46b5bd1f2113a844721bf964f89d97e2a57f80d6f",
+        "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf": "ba39598b20b9e6be43ff9783792007f11b3af54bd3284edbe422d4a968d02c36"
+      }
+    },
+    "CBLVA-EST-011": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A percentage markup is worked on cost and added to it.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax",
+          "edition": "OpenStax, Contemporary Mathematics",
+          "locator": "Section 6.2, Markups",
+          "quote": "The price of the item after the markup is retail price=cost+ markup"
+        },
+        {
+          "claim": "A profit margin is a share of the price, not of cost.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross profit margin ratio",
+          "quote": "Gross profit margin ratio=($293,500–$180,000)$293,500=0.39"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "150000*1.20",
+          "result": "180,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150000*1.20/0.90",
+          "result": "200,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150000*1.20/0.90",
+          "result": "200,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150000*1.20*1.10",
+          "result": "198,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "236cc700949797b98eb64f9960f39c7c3796b1756641846e91411e9830120110",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "I recomputed 150,000 x 1.20 = 180,000 and, since profit is 10% of the price, 180,000 / 0.90 = 200,000, where profit is 20,000. $198,000 marks up cost, $195,000 adds 30% to direct cost and $180,000 has no profit. The two texts support markup on cost and margin on price.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax": "9c3f6aaa11abc5b51d5cf2642e0e1443deac9d492adff4700b2e508803cd22f5",
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies": "59f77372c1b258c4fb4f815de1177b8ecaf884745acb812fdf095dd0bb8621ca"
+      }
+    },
+    "CBLVA-EST-041": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Written withdrawal notice is due within two business days of the bid opening.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?111+ful+CHAP0717+pdf",
+          "edition": "2011 Acts of Assembly, chapter 717",
+          "locator": "§ 2.2-4330 B 1",
+          "quote": "The bidder shall give notice in writing of his claim of right to withdraw his bid within two business days after the conclusion of the bid opening procedure and shall submit original work papers with such notice"
+        },
+        {
+          "claim": "Another procedure applies when bids are opened a day after the deadline.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?111+ful+CHAP0717+pdf",
+          "edition": "2011 Acts of Assembly, chapter 717",
+          "locator": "§ 2.2-4330 B 2",
+          "quote": "Where the public body opens the bids one day following the time fixed for the submission of bids"
+        },
+        {
+          "claim": "That procedure gives two hours.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?111+ful+CHAP0717+pdf",
+          "edition": "2011 Acts of Assembly, chapter 717",
+          "locator": "§ 2.2-4330 B 2",
+          "quote": "The bidder shall have two hours after the opening of bids within which to claim in writing any mistake as defined herein and withdraw his bid"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "54663b966352d1533281ef77629ec0ed564cf8a2e4ef96c6fae789b5b83f26a6",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 2.2-4330 B 1 gives two business days after the opening with the original work papers. B 2, the two-hour rule, applies only when bids open a day after the deadline, which the stem rules out. Five business days is the public body's own time to answer and ten is not in the section. A building is not a highway job, so the section applies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?111+ful+CHAP0717+pdf": "e0798b1069d1fd73a675132a54c953f65996bd57bb6731f2342e79a76c8b87ff"
+      }
+    },
+    "CBLVA-EST-042": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The correct total replaces a wrong written total.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 11, Factual determination of the low bid",
+          "quote": "The normal rule in this situation is that the correct total be substituted for the figure written in the bid form and be considered the bidder’s intended bid."
+        },
+        {
+          "claim": "This applies when the item prices do not add up to the written total.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 11, Factual determination of the low bid",
+          "quote": "when the price extensions and lump sum prices in a schedule-of-bid-items bid are totaled, they sometimes do not equal the written bid total"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0c0344f2d5b25bd3cf3c55b2f1d20d3ea1d0b4d06d5f2b10d0db0399091ddc1a",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The Virginia Tech text says the normal rule is to replace the written total with the correct sum and treat it as the intended bid. The items sum to $310,000. The passage corrects the error instead of rejecting or releasing the bid, so the other three fail, and the stem says normally.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-EST-043": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Cost plus a percentage of cost is barred except in an emergency.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?131+ful+CHAP0496+pdf",
+          "edition": "2013 Acts of Assembly, chapter 496",
+          "locator": "§ 2.2-4331 B",
+          "quote": "Except in case of emergency affecting the public health, safety, or welfare, no public contract shall be awarded on the basis of cost plus a percentage of cost."
+        },
+        {
+          "claim": "Fixed price, cost reimbursement and other pricing is allowed.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?131+ful+CHAP0496+pdf",
+          "edition": "2013 Acts of Assembly, chapter 496",
+          "locator": "§ 2.2-4331 A",
+          "quote": "public contracts may be awarded on a fixed price or cost reimbursement basis, or on any other basis that is not prohibited"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9df6e6304fd3f1bcb4c7b99b87e3d0e89b85cce82bf6fde4a644e7a1feccd45c",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 2.2-4331 B prohibits cost plus a percentage of cost except in an emergency, and subsection A allows fixed price, cost reimbursement and any basis not prohibited. That leaves fixed fee, unit prices and a guaranteed maximum lawful.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?131+ful+CHAP0496+pdf": "120770d3b8a48698e8f8aa74dbeeee704495dcdf062009dc0e9a01d9ecac2143"
+      }
+    },
+    "CBLVA-EST-044": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The owner pays the costs and the agreed fee.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 3, Guaranteed maximum price terms",
+          "quote": "The owner then reimburses the provider for all costs of the services as they are incurred and makes pro rata payments of the agreed-upon fee"
+        },
+        {
+          "claim": "The owner keeps the savings.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 3, Guaranteed maximum price terms",
+          "quote": "outlay is less than the GMP, the owner receives the total benefit of the savings"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca394343c8d844d9d9d0d74d04d6a05a5a9e756555c498bbd56ed14ca8d6dcee",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Chapter 3 says that when the owner's outlay ends below the GMP the owner receives the total benefit of the savings. The stem removes any sharing clause, so an equal split or an added contractor fee has no basis.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-EST-045": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Both parties share overruns and underruns.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 3, Target estimate terms",
+          "quote": "the parties will share the benefits or penalties of any underruns or overruns in the actual costs incurred in providing the services compared to the target estimate"
+        },
+        {
+          "claim": "The split can be 50-50.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 3, Target estimate terms",
+          "quote": "the formula could provide that the parties split underruns or overruns 50-50"
+        },
+        {
+          "claim": "Another name is cost plus incentive fee.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 3, Target estimate terms",
+          "quote": "the target estimate form, sometimes called cost plus incentive fee (CPIF) terms"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd2124c7bf16726d4b288674a99c0c7aca7785ca259325da01fac057db5d8a3d",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Chapter 3 defines target estimate terms by the sharing of overruns and underruns and gives 50-50 as its example. Under a GMP the contractor alone carries the overrun, and under fixed or percentage fee the owner reimburses it, so no other listed terms fit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-EST-046": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A responsible bidder has the resources for the work.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 11, Responsive and Responsible Bidders",
+          "quote": "A responsible bidder is one who possesses sufficient financial resources"
+        },
+        {
+          "claim": "A responsive bidder has submitted a conforming bid.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 11, Responsive and Responsible Bidders",
+          "quote": "A responsive bidder is one who has filled out and signed the bid forms in accordance with the bidding instructions and who has submitted an unqualified bid in full conformance with the requirements of the bid documents."
+        },
+        {
+          "claim": "Both are needed for award.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 11, Responsive and Responsible Bidders",
+          "quote": "A public contract cannot be properly awarded to a bidder who has not been determined by the public owner to be both responsive and responsible."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2c4d91b90610cab5db2a0fa6985435b150a26cefd54702df421899d887d57509",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Chapter 11 ties responsibility to financial resources and ability, and responsiveness to a signed, unqualified, conforming bid. The stem describes a conforming bid from a firm without means, so nonresponsive and conditional are excluded, and nothing suggests distorted item prices.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-EST-047": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The bid bond may not exceed five percent of the bid.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+ful+CHAP0413+pdf",
+          "edition": "2022 Acts of Assembly, chapter 413",
+          "locator": "§ 2.2-4336 A",
+          "quote": "The amount of the bid bond shall not exceed five percent of the amount bid"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2000000*0.05",
+          "result": "100,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "2000000*0.05",
+          "result": "100,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "b5a80d317b778286b660b5fd63760b085eb9821b753cf01b4ea60ce65be441ca",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 2.2-4336 A caps the bid bond at five percent of the amount bid. I computed 2,000,000 x 0.05 = 100,000. $40,000 is 2%, $200,000 is 10% and $300,000 is 15%, so the last two exceed the cap and the first is not the largest allowed.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+ful+CHAP0413+pdf": "aaf802b57e06b5893371cc28a3b6766cbdb59562b84eb72d685ccb629995a2f5"
+      }
+    },
+    "CBLVA-EST-048": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Forfeiture is the lesser of the bid difference and the bond amount.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+ful+CHAP0413+pdf",
+          "edition": "2022 Acts of Assembly, chapter 413",
+          "locator": "§ 2.2-4336 B (printed as C in the act)",
+          "quote": "No forfeiture under a bid bond shall exceed the lesser of (i) the difference between the bid for which the bond was written and the next low bid, or (ii) the face amount of the bid bond"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "930000-900000",
+          "result": "30,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "930000-900000",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "3871cce6b2a19d814931dd667d0f2f36d6b3eec4e01d5c898432c4e909d70281",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 2.2-4336 B limits forfeiture to the lesser of the gap to the next low bid and the bond. The gap is 930,000 - 900,000 = 30,000, below the $45,000 bond. The whole bond, the difference of the two figures and their sum all contradict the lesser-of rule.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+ful+CHAP0413+pdf": "aaf802b57e06b5893371cc28a3b6766cbdb59562b84eb72d685ccb629995a2f5"
+      }
+    },
+    "CBLVA-EST-049": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Gross margin is revenue above cost, divided by revenue.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "The gross profit margin ratio shows the margin of revenue above the cost of goods sold that can be used to cover operating expenses and profit."
+        },
+        {
+          "claim": "The ratio divides by sales.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "net sales equaled $293,500 and cost of goods sold equaled $180,000. Therefore, the Gross Profit Margin Ratio is computed as 0.39"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40000/0.80",
+          "result": "50,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "40000/0.80",
+          "result": "50,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "40000*1.20",
+          "result": "48,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "5c66eefa308a7fabe87a8acfdc47a7091df7f48208be1c5f4ba58ac39179dda2",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The accounting text measures gross margin against sales. A price of $50,000 less $40,000 cost leaves $10,000, which is 20% of price. $48,000 gives 16.7%, $200,000 gives 80% and $32,000 is below cost, so only one option meets the stated margin.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies": "59f77372c1b258c4fb4f815de1177b8ecaf884745acb812fdf095dd0bb8621ca"
+      }
+    },
+    "CBLVA-EST-050": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The bid price holds within 15% of the estimated quantity.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 5, Variation in quantities clause",
+          "quote": "applies for all actual measured final quantities of work that fall within 15% under or over the estimated quantity"
+        },
+        {
+          "claim": "Below 85% the price may go up to recover fixed costs.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 5, Variation in quantities clause",
+          "quote": "If the actual measured final quantity turns out to be less than 85% of the bid quantity, the unit price will be renegotiated upward if necessary to enable the contractor to recover the distributed fixed costs that would otherwise be lost."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7b001be3a6f2c7b23ecbc03edb01c4635d2e763b1c94159111f4d43942be2e43",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Chapter 5 says that below 85% of the bid quantity the unit price is renegotiated upward if necessary to recover fixed costs. At 75% the job is outside the 15% band. The text does not lower the price for an underrun or switch to cost plus, and the word may matches if necessary.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-CON-003": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Quantum meruit awards the reasonable value of services to prevent unjust enrichment.",
+          "url": "https://www.law.cornell.edu/wex/quantum_meruit",
+          "edition": "Wex, Legal Information Institute",
+          "locator": "Quantum meruit",
+          "quote": "Quantum meruit is Latin for \"as much as one has deserved.\" Quantum meruit is an equitable remedy that provides restitution for unjust enrichment, often employed in contract law. Quantum meruit damages are awarded in an amount considered reasonable to compensate a person who has provided services in a quasi-contractual relationship. This amount may also be described as the reasonable value of services rendered by one party to another."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "92a88ece0fa5bcc33669f1f04c4e596739169c2a9546ce7563c8714f626283de",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The Wex entry defines quantum meruit as the reasonable value of services given in a quasi-contractual relationship. Estoppel rests on a relied-on promise, specific performance compels performance, and nominal damages are a token sum, so none matches the stem.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/wex/quantum_meruit": "267ff5eb5a5fd6256b7d20e3dc800aefa98b1b9971c6e6bbf50150bc636487a4"
+      }
+    },
+    "CBLVA-CON-019": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The parol evidence rule bars prior or contemporaneous agreements that conflict with a complete written contract.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s16-02-the-parol-evidence-rule.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Parol Evidence at Common Law",
+          "quote": "a written contract intended to be the parties’ complete understanding discharges all prior or contemporaneous promises, statements, or agreements that add to, vary, or conflict with it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8303110731a5923296ea0a30f37994b500b2009a057418f11626bf920faba513",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The Saylor text states that a complete written contract discharges prior or contemporaneous promises that add to, vary or conflict with it, and names this the parol evidence rule. The statute of frauds, mailbox rule and limitations deal with writing, acceptance and time to sue.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s16-02-the-parol-evidence-rule.html": "93149399638b86029f731892088f8c7f22132ec9c17f94e875b578dd3ac4c8be"
+      }
+    },
+    "CBLVA-CON-022": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A novation replaces a party with the consent of the others and discharges the original party.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Substituted Agreement",
+          "quote": "either a new contract or one whereby a new person is substituted for the original obligor, and the latter is discharged."
+        },
+        {
+          "claim": "Without a novation, the party who hands over a duty stays liable.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Such delegation, however, does not discharge the delegator, who remains liable on the contract absent a novation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee4f693b6ef8e1cf01b88c844309dd1cd5dc855f9c1a5494ceb5aec15e5741e2",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The Saylor discharge chapter describes a novation as substituting a new person for the original obligor, who is discharged. The delegation chapter says the delegator stays liable without one, which excludes assignment. Rescission would end the contract and ratification approves an unauthorized act.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html": "7cf3c4c035e57aaec3a4ede73b0c2e36bc60b31531db0e6b7ecdabbf76185f95",
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html": "89f3c0a72b9ae093267269c5438ebbde6a7be35dc9251e32a928afd7ddfc4efd"
+      }
+    },
+    "CBLVA-CON-041": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The owner pays within 60 days of the invoice.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0675+pdf",
+          "edition": "2023 Acts of Assembly, chapter 675",
+          "locator": "§ 11-4.6 B 1",
+          "quote": "requires the owner to pay such general contractor within 60 days of the receipt of an invoice following satisfactory completion of the portion of the work for which the general contractor has invoiced"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50cbd5cfe66e9635b7308e1825c205d1ceaf183e21e2d0be94846863090fdfe4",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 11-4.6 B 1 requires a contract term that the owner pay within 60 days of receiving the invoice after satisfactory completion. The section covers owners other than public bodies, which matches private. Forty-five days is the owner's notice of withholding; 30 and 90 are not in it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0675+pdf": "347a893523105e4969b7ca8c0e4608c423ca621a5dea171d1af55ab4dea17a96"
+      }
+    },
+    "CBLVA-CON-042": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The subcontractor is paid at the earlier of 60 days from invoice.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0675+pdf",
+          "edition": "2023 Acts of Assembly, chapter 675",
+          "locator": "§ 11-4.6 B 2",
+          "quote": "within the earlier of (i) 60 days of the receipt of an invoice following satisfactory completion of the portion of the work"
+        },
+        {
+          "claim": "Or seven days after the owner pays.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0675+pdf",
+          "edition": "2023 Acts of Assembly, chapter 675",
+          "locator": "§ 11-4.6 B 2",
+          "quote": "(ii) seven days after receipt of amounts paid by the owner to the general contractor"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20+7",
+          "result": "27",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "20+7",
+          "result": "27",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "b8b5774ec5b992295a3d0cae91fe797f3436284f9a53e9c55c4c2a7e6baec8ba",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 11-4.6 B 2 uses the earlier of 60 days from the invoice, August 30, and seven days after the owner's money is received. July 20 plus 7 is July 27, which is earlier. July 30 and August 20 match neither limb and August 30 is the later one.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0675+pdf": "347a893523105e4969b7ca8c0e4608c423ca621a5dea171d1af55ab4dea17a96"
+      }
+    },
+    "CBLVA-CON-043": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Written notice is due within 50 days of the invoice.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0675+pdf",
+          "edition": "2023 Acts of Assembly, chapter 675",
+          "locator": "§ 11-4.6 B 2",
+          "quote": "the contractor shall notify the subcontractor within 50 days of the receipt of such invoice, in writing, of his intention to withhold all or a part of the subcontractor's payment with the reason for nonpayment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0a97fd47545d90a456ff1330c93d322c32113374fd4db1c8854984abe4bbba7f",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 11-4.6 B 2 gives the contractor 50 days from receipt of the subcontractor's invoice to send written notice with the reason. Seven and 60 days are payment periods in the same subdivision and 30 is not used, so each other option is a different rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0675+pdf": "347a893523105e4969b7ca8c0e4608c423ca621a5dea171d1af55ab4dea17a96"
+      }
+    },
+    "CBLVA-CON-044": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Owner payment cannot be a condition precedent unless the owner is insolvent or bankrupt.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0675+pdf",
+          "edition": "2023 Acts of Assembly, chapter 675",
+          "locator": "§ 11-4.6 B 2",
+          "quote": "Payment by the party contracting with the contractor shall not be a condition precedent to payment to any"
+        },
+        {
+          "claim": "Insolvency or bankruptcy is the exception.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0675+pdf",
+          "edition": "2023 Acts of Assembly, chapter 675",
+          "locator": "§ 11-4.6 B 2",
+          "quote": "contracting with the contractor is insolvent or a debtor in bankruptcy"
+        },
+        {
+          "claim": "The bar gives way only where the paying party meets the insolvency exception.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0675+pdf",
+          "edition": "2023 Acts of Assembly, chapter 675",
+          "locator": "§ 11-4.6 B 2",
+          "quote": "receiving payment for amounts owed to that"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7bc4c48ffb45a89df17f5a54e4a44a7fb916a8c2bdf297ea6aa7040613056f1e",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 11-4.6 B 2 says owner payment is not a condition precedent unless the party contracting with the contractor is insolvent or a debtor in bankruptcy, and contrary provisions are unenforceable. A signature or an owner dispute is no exception, and $500,000 concerns lower-tier contracts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0675+pdf": "347a893523105e4969b7ca8c0e4608c423ca621a5dea171d1af55ab4dea17a96"
+      }
+    },
+    "CBLVA-CON-045": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Unwritten contracts: three years.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+ful+CHAP0800+pdf",
+          "edition": "2024 Acts of Assembly, chapter 800",
+          "locator": "§ 8.01-246 A 4",
+          "quote": "(ii) any unwritten contract, express or implied, within three years"
+        },
+        {
+          "claim": "Signed written contracts: five years.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+ful+CHAP0800+pdf",
+          "edition": "2024 Acts of Assembly, chapter 800",
+          "locator": "§ 8.01-246 A 2",
+          "quote": "that is in writing and signed by the party to be charged thereby, or by his agent, within five years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ed05eb3c7125f1a0274fb163aab21286069592492401f161b13335ab65367aa0",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 8.01-246 A 4 sets three years for an unwritten contract. Five years in A 2 needs a writing signed by the party charged. The section has no two or six year period for an oral construction contract, and the 2024 change concerns medical debt.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+ful+CHAP0800+pdf": "60f7bc9dcd87a9b39e6c14837ff283b60310c91f6a4d09288ab0d75870ceacf3"
+      }
+    },
+    "CBLVA-CON-046": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A constructive change is unacknowledged by the owner.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 14, Constructive changes",
+          "quote": "A constructive change is a change that is not acknowledged by the owner as such when it occurs, but which nonetheless is a change."
+        },
+        {
+          "claim": "The contractor recovers cost plus reasonable profit.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 14, Constructive changes",
+          "quote": "If the contractor is correct, courts will deem that a constructive change has occurred, and the contractor will be awarded the costs incurred plus a reasonable profit thereon."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "28bbf6477897cc8b9141d26ca0d1444c127491d88b3f4cf9f1d67e6e5def8dfc",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Chapter 14 describes the owner insisting that the work is already required and the contractor later proving it was a change, which is a constructive change. A cardinal change is about scope, and a site condition or an excusable delay is not what the stem describes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-CON-047": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A cardinal change is clearly beyond the general scope.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 14, Cardinal changes",
+          "quote": "A cardinal change is a change to the contract that, because of its size or the nature of the changed work, is clearly beyond the general scope of the contract."
+        },
+        {
+          "claim": "It cannot be forced on the contractor.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 14, Cardinal changes",
+          "quote": "even in private work, a cardinal change cannot be forced upon the contractor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "96c79b954c33cb510dc063776c54652b558179c8174553b29ab0509ccc4aa974",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Chapter 14 says a change clearly beyond the general scope is cardinal and, even in private work, cannot be forced on the contractor. That defeats both options that make it do the work and the one that depends on the owner's funds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-CON-048": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "An owner cannot assess liquidated damages for days it was also delaying the job.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 18, First Principle",
+          "quote": "An owner cannot properly assess liquidated damages (LD) for periods of time during which the owner was concurrently delaying the project."
+        },
+        {
+          "claim": "Only delay caused by the contractor alone counts.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 18, First Principle",
+          "quote": "contractor can properly be assessed liquidated damages for only that part of any delay to completion of the project that was exclusively caused by or was exclusively the contractual responsibility of the contractor."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "15*600",
+          "result": "9,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "15*600",
+          "result": "9,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "260ad9c0ed7005814bc2d676a5f0de6a1c8693b578d33c1b3825703960df2647",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The First Principle in Chapter 18 lets liquidated damages run only for delay exclusively caused by the contractor. 15 x 600 = 9,000. $15,000 charges the shared days, $12,000 charges half of them and $6,000 charges only them, all against the word exclusively.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-CON-049": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A performance specification leaves the design to the contractor.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 13, The Spearin Doctrine",
+          "quote": "Performance specifications are those that simply define the requirements that the finished product must meet, leaving it to the contractor to devise the design, means, methods, and materials required to meet the specified requirements."
+        },
+        {
+          "claim": "The contractor is then liable.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 13, The Spearin Doctrine",
+          "quote": "if the finished product does not meet project requirements, the contractor bears the liability"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c5cb7cd6ad042ede6eb15d356c1cb8c4a961e940afee4cb66f12d6cc57e751a",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Chapter 13 makes performance specifications the exception to the Spearin rule, because the contractor devises the design and bears liability if requirements are not met. For design, proprietary and referenced requirements the party that furnished the specification keeps that risk.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-CON-050": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Cross-contract withholding clauses are void.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+ful+CHAP0873+pdf",
+          "edition": "2020 Acts of Assembly, chapter 873",
+          "locator": "§ 43-13",
+          "quote": "Any contract or subcontract provision that allows a contracting party to withhold funds due under one contract or subcontract for alleged claims or damages due on another contract or subcontract is void as against public policy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f4abd53a85f5d2cdcb1c75ec7b9597d22505b7b8f5c9810a9d073b0d442f8490",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The last sentence of § 43-13, added in 2020 and still current, makes a clause allowing withholding on one contract for claims on another void as against public policy. It has no exception for signatures, a percentage or private jobs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+ful+CHAP0873+pdf": "874458bde1e252ce36e47d201620d7c79f5b74c04642ea6feede72b7a20a5da1"
+      }
+    },
+    "CBLVA-CON-051": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Relief for unexpected site conditions is not an implied right.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 15, Other Differing Site Conditions Clauses",
+          "quote": "The right to relief based on differing site conditions is not an implied right of the contract."
+        },
+        {
+          "claim": "A clause must promise the relief.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 15, Other Differing Site Conditions Clauses",
+          "quote": "There is no right of relief unless the contract contains a differing site conditions clause promising relief."
+        },
+        {
+          "claim": "Without the clause the subsurface risk is the contractor's.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 15, Other Differing Site Conditions Clauses",
+          "quote": "the absence of a differing site condition clause in the contract placed the risk of subsurface conditions squarely with the"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2fdf994338a03d50e814432c77ecbd47132110427f472d07a6a78eaa1d74fa6b",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "I read the passage in Chapter 15. It says relief is not an implied right, exists only if the contract promises it, and that without the clause a court put subsurface risk squarely on the contractor. The stem gives a silent contract and alleges no misrepresentation, so notice, surprise and an equal split give no right to payment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-PRJ-003": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The path with the longest total duration sets the project duration.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The critical path is the path through the network that has the longest duration and therefore determines the duration of the project. The sums of the durations along all other paths through the network are shorter than the critical path"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3+2+4+2",
+          "result": "11",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "3+2+4+2",
+          "result": "11",
+          "unit": "days",
+          "target": "explanation"
+        },
+        {
+          "expression": "3+5+2",
+          "result": "10",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "1804b74be55dd396a7f17578bbb2439adb5650eb96721a9a41973a7c383f0e22",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "I traced the network. A-B-E is 3 + 5 + 2 = 10 and A-C-D-E is 3 + 2 + 4 + 2 = 11. The FTA handbook says the longest path sets the duration. 10 is the shorter path, 16 adds every task and 9 leaves out E.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf": "7182d8e69bdf9aa4e83788a43c253e61539e204a743a717e6625fa0b86229597"
+      }
+    },
+    "CBLVA-PRJ-004": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Float is how many days an activity can be delayed before it becomes critical; critical activities have none.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The float is the number of days the activity can be delayed before it becomes critical. Activities with little float are near critical (and by definition activities on the critical path have zero float"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "7-3",
+          "result": "4",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "7-3",
+          "result": "4",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "592c06ebfc61bcb22dc0f479a15c6464436c901e4dce71c5318b6141ebf11ce7",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "W and Y both follow X and both lead to Z, so the only slack is 7 - 3 = 4 days. The FTA handbook defines float as the delay possible before an activity becomes critical. 3 and 7 are the task durations, and 0 belongs to Y.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf": "7182d8e69bdf9aa4e83788a43c253e61539e204a743a717e6625fa0b86229597"
+      }
+    },
+    "CBLVA-PRJ-041": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Excusable delay gives time without payment.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 16, Compensable v. excusable delay",
+          "quote": "An excusable delay is a non-compensable loss of time for which the contractor will receive an extension of time but no additional payment."
+        },
+        {
+          "claim": "Weather beyond the normal is a common example.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 16, Compensable v. excusable delay",
+          "quote": "inclement weather over and above the normal inclement weather"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a31bbfb2f46eecae21bf1abbe40ddd4cae83a6512fdf3ed639a1a41e1976084e",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Chapter 16 lists weather beyond the normal as a common excusable delay and says such delay earns time but no additional payment. The other combinations would treat it as compensable or as unexcused. The stem asks what is normal, so special clauses do not disturb it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-PRJ-042": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Wait three hours after the extra contact.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0299+pdf",
+          "edition": "2023 Acts of Assembly, chapter 299",
+          "locator": "§ 56-265.24 C",
+          "quote": "observes clear evidence of the presence of an unmarked utility line in the area of the proposed excavation, the excavator shall not begin excavating until three hours after an additional"
+        },
+        {
+          "claim": "The three hours run from the additional contact with the notification center.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0299+pdf",
+          "edition": "2023 Acts of Assembly, chapter 299",
+          "locator": "§ 56-265.24 C",
+          "quote": "contact is made to the notification center for the area"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3ee29fa8cb0d9a9db8187651c2d6f28f1e5e83ab48d924c96a0d83870761212",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 56-265.24 C says no excavation until three hours after the additional contact with the notification center, and the 2023 text is current. The 48 hours there is the earlier wait on the first request, not the wait after this report. 1 and 24 hours are not given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0299+pdf": "aa65bcbc7097b62d2480e740ef9b3bc1f4448531fe2d70ab2c3819a4bf443d59"
+      }
+    },
+    "CBLVA-PRJ-043": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Construction starts when only limited design is complete.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 3, fast-track",
+          "quote": "A fast-track project is one in which the construction phase is started at a point when only limited design work has been completed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3da442da909224fb950d3d3d07ed316fbd3bdcc6a6aa50dcace86fe1021dc86c",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Chapter 3 defines a fast-track project as one where construction starts with only limited design work completed. Extra shifts are acceleration, a single firm supplying design and equipment is turnkey, and early buying is only a tactic.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-PRJ-044": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A locate request is valid for 15 working days.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0299+pdf",
+          "edition": "2023 Acts of Assembly, chapter 299",
+          "locator": "§ 56-265.17 D",
+          "quote": "15 working days from 7:00 a.m. on the next working day following"
+        },
+        {
+          "claim": "Re-marking adds another 15 working days.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0299+pdf",
+          "edition": "2023 Acts of Assembly, chapter 299",
+          "locator": "§ 56-265.17 D",
+          "quote": "Such re-marking shall be valid for an additional"
+        },
+        {
+          "claim": "The validity period belongs to the excavator's notification.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0299+pdf",
+          "edition": "2023 Acts of Assembly, chapter 299",
+          "locator": "§ 56-265.17 D, opening words",
+          "quote": "The excavator's notification shall be valid for"
+        },
+        {
+          "claim": "The excavator asks for re-marking before the period ends.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0299+pdf",
+          "edition": "2023 Acts of Assembly, chapter 299",
+          "locator": "§ 56-265.17 D",
+          "quote": "the excavator intending to excavate shall contact the notification center and request the re-marking of lines"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eef9a316ef4e80ce16074de39bb1a72aa5e3e02477b1f45ba00b69ea39a72193",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 56-265.17 D makes the notification valid for 15 working days from 7:00 a.m. on the next working day, and re-marking gives an additional 15. Ten, 21 and 30 are not the validity period; the thirty in § 56-265.24 F limits requests made too early.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0299+pdf": "aa65bcbc7097b62d2480e740ef9b3bc1f4448531fe2d70ab2c3819a4bf443d59"
+      }
+    },
+    "CBLVA-PRJ-045": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "No mechanized equipment within two feet of exposed lines.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0299+pdf",
+          "edition": "2023 Acts of Assembly, chapter 299",
+          "locator": "§ 56-265.24 A 2",
+          "quote": "Not utilizing mechanized equipment within two feet of the extremities of all exposed utility lines"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "054e9bc24e40698f44232f269c373c4e0fe4c34b17671a1f85e6109ef15effa5",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 56-265.24 A 2 bars mechanized equipment within two feet of the extremities of an exposed line in a non-parallel excavation, which a crossing trench is. One foot and 18 inches are inside the barred zone, and 5 feet is farther than the law requires.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0299+pdf": "aa65bcbc7097b62d2480e740ef9b3bc1f4448531fe2d70ab2c3819a4bf443d59"
+      }
+    },
+    "CBLVA-PRJ-046": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Early and late dates match on the critical path.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 18, Network schedule terms",
+          "quote": "Early and late start dates and early and late finish dates are the same points in time for work activities on the critical path (i.e., activities that contain no float)."
+        },
+        {
+          "claim": "The critical path controls the completion date.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 18, Network schedule terms",
+          "quote": "The critical path is a path of work activities that contains no float and thus controls the completion date of the project."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a4183f1c0b4a6782d5868df64fc18310011ed9054149114d94e275d51e1fdbeb",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Chapter 18 states that early and late dates are the same for activities on the critical path, which have no float. Duration or number of successors does not decide float, and activities with the most float have the widest gap between the dates.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-RSK-014": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A claimant with no contract with the contractor must first give it written notice.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?111+ful+CHAP0544+pdf",
+          "edition": "2011 Acts of Assembly, chapter 544",
+          "locator": "§ 2.2-4341 B",
+          "quote": "may bring an action on the contractor's payment bond only if he has given written notice to the contractor within"
+        },
+        {
+          "claim": "The notice period is 90 days from the last labor or materials (the act strikes out 180).",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?111+ful+CHAP0544+pdf",
+          "edition": "2011 Acts of Assembly, chapter 544",
+          "locator": "§ 2.2-4341 B",
+          "quote": "90 days from the day on which the claimant performed the last of the labor or furnished the last of the materials for which he claims payment, stating with substantial accuracy the amount claimed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1053d4c12172aa48b49686dc51e572f6e1fa5e80e408af5fc07494b4a389a16",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 2.2-4341 B lets a claimant whose contract is only with a subcontractor use the bond only after written notice to the contractor within 90 days of its last materials. The supplier in the stem is that claimant. 30, 60 and 180 days are not in the current text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?111+ful+CHAP0544+pdf": "38121505e67f430aee02ff994b35d2cc786118acbf49b35f8a0b3655b8ee207f"
+      }
+    },
+    "CBLVA-RSK-041": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Bonds are required above $500,000 on nontransportation work and $350,000 on transportation work.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0211+pdf",
+          "edition": "2023 Acts of Assembly, chapter 211",
+          "locator": "§ 2.2-4337 A",
+          "quote": "(i) nontransportation-related public construction contract exceeding $500,000 awarded to any prime contractor or (ii) transportation-related project authorized pursuant to Article 2 (§ 33.2-208 et seq.) of Chapter 2 of Title 33.2 exceeding $350,000"
+        },
+        {
+          "claim": "The bonds are a performance bond and a payment bond.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0211+pdf",
+          "edition": "2023 Acts of Assembly, chapter 211",
+          "locator": "§ 2.2-4337 A",
+          "quote": "the contractor shall furnish to the public body the following bonds: 1. A performance bond in the sum of the contract amount"
+        },
+        {
+          "claim": "The second required bond is a payment bond.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0211+pdf",
+          "edition": "2023 Acts of Assembly, chapter 211",
+          "locator": "§ 2.2-4337 A 2",
+          "quote": "A payment bond in the sum of the contract amount"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "76563805b72944b041b7a278ffbbddd2cd514a7bf1abbd6a495f05b04615b8ff",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 2.2-4337 A requires both bonds on a nontransportation contract exceeding $500,000. The stem says building, so the $350,000 transportation figure does not apply, and $100,000 and $250,000 are below the present statutory trigger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0211+pdf": "d91c3685072f11e6d4095855aeecfbe00d4f6eec1b45086d8768995bd511418a"
+      }
+    },
+    "CBLVA-RSK-042": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Firms with fewer than three regular employees are outside the law unless they elect in.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?191+ful+CHAP0210+pdf",
+          "edition": "2019 Acts of Assembly, chapter 210",
+          "locator": "§ 65.2-101, Employee, 2 h",
+          "quote": "has regularly in service less than three employees in the same business within this Commonwealth, unless such employees and their employers voluntarily elect to be bound by this title"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f62a2b5dda3f87847ff0c90bce73ac8ae6be86aa873cbccf0f7cb74cdb822d21",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 65.2-101 excludes employees of a firm that regularly has less than three employees in the business in Virginia unless it elects coverage, so three is the first number that brings it in. One falls in the exclusion, and five and ten are not the smallest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?191+ful+CHAP0210+pdf": "e2d7301cab93e4876bd40a3df0cc113aca4927c1f644ee3932e9d34fc07c0a8b"
+      }
+    },
+    "CBLVA-RSK-043": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The surety pays the cost to complete less the unpaid balance.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Penal sum",
+          "quote": "the surety to agree to pay the obligee’s actual costs to complete the contract work, less any unpaid contract balance, plus any liquidated damages that may be due under the contract"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400000-150000",
+          "result": "250,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "310000-(400000-150000)",
+          "result": "60,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "310000-(400000-150000)",
+          "result": "60,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "9f30f9ea3942d3646a190b04792c2bce1449c84c0b452ddbc540136e3b719727",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Chapter 9 gives completion cost less the unpaid contract balance. 400,000 - 150,000 = 250,000 and 310,000 - 250,000 = 60,000, well within a full penal sum, with no liquidated damages stated. The others ignore the balance, use the paid amount or subtract from the contract price.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLVA-RSK-044": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Suit on a payment bond is due within one year of the last labor or materials.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?111+ful+CHAP0544+pdf",
+          "edition": "2011 Acts of Assembly, chapter 544",
+          "locator": "§ 2.2-4341 C",
+          "quote": "Any action on a payment bond shall be brought within one year after the day on which the person bringing such action last performed labor or last furnished or supplied materials."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ae96731ec885e9dcea4f1dc80977c1805ade517d60d8d390fb74a06f364da86",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 2.2-4341 C requires any action on the payment bond within one year after the claimant last performed labor or supplied materials. The stem asks for that limit from that date, so six months, two and three years do not fit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?111+ful+CHAP0544+pdf": "38121505e67f430aee02ff994b35d2cc786118acbf49b35f8a0b3655b8ee207f"
+      }
+    },
+    "CBLVA-SAF-003": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Entries are due within seven calendar days of learning of the case.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-29.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.29(b)(3)",
+          "quote": "within seven (7) calendar days of receiving information that a recordable injury or illness has occurred."
+        },
+        {
+          "claim": "Each recordable case goes on the 300 Log and the 301 report.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-29.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.29(b)(3)",
+          "quote": "ou must enter each recordable injury or illness on the OSHA 300 Log and 301 Incident Report"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "97cc919bc482c5df6c05b312f12d081d2d278c08b5621cacc58eb942eeefc889",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "29 CFR 1904.29(b)(3) requires entry on the 300 Log and 301 report within seven calendar days of receiving the information. The page order of the PDF splits the sentence but both halves are there. Twenty-four hours is a reporting duty, and 14 and 30 days are too late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-29.pdf": "980cdc4ffb78e2715816b4aa2e05523ebd7747801c8d3f123629e0be9d46c5b7"
+      }
+    },
+    "CBLVA-SAF-005": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The ladder base is set out about one-quarter of the working length.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1053.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1926.1053(b)(5)(i)",
+          "quote": "Non-self-supporting ladders shall be used at an angle such that the horizontal distance from the top support to the foot of the ladder is approximately one-quarter of the working length of the ladder (the distance along the ladder between the foot and the top support)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20/4",
+          "result": "5",
+          "unit": "feet",
+          "target": "answer"
+        },
+        {
+          "expression": "20/4",
+          "result": "5",
+          "unit": "feet",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "c05d371eb8e03dd10c1ae0f24ff9cfcb4b3f2c4d267641a744f19eb3b4e95919",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "29 CFR 1926.1053(b)(5)(i) puts the foot about one-quarter of the working length out. 20 / 4 = 5 feet. An extension ladder is non-self-supporting, so this paragraph applies and not the job-made ladder ratio. 2 and 4 feet are too steep and 10 is too flat.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1053.pdf": "acbbae97a0a2314806d3f8b4d89289d5d00db67113872d0a71ac57354fc61ff2"
+      }
+    },
+    "CBLVA-SAF-041": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Scaffold fall protection starts above 10 feet.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-451.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1926.451(g)(1)",
+          "quote": "Each employee on a scaffold more than 10 feet (3.1 m) above a lower level shall be protected from falling to that lower level."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ba9158d8b84e659dcf2505107a06899046aea4576474739387e1f4ff26cd5efc",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "29 CFR 1926.451(g)(1) protects each employee on a scaffold more than 10 feet above a lower level. The stem asks above what height under the construction rules, so 4, 6 and 15 feet, which come from other subparts, do not answer it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-451.pdf": "dfb567e3b2cdbc2f517fbebfb8cd092a8aed179e47b261a6a207f7e06fbba247"
+      }
+    },
+    "CBLVA-SAF-042": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Egress within 25 feet of lateral travel in trenches 4 feet or deeper.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-651.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1926.651(c)(2)",
+          "quote": "safe means of egress shall be located in trench excavations that are 4 feet (1.22 m) or more in depth so as to require no more than 25 feet (7.62 m) of lateral travel for employees"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f6b59c1c1e9583ef9de83a2716698222f9bfb245afdcbf509a1aa12a3dbcd32a",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "29 CFR 1926.651(c)(2) requires egress in trenches 4 feet or more deep so that lateral travel is no more than 25 feet. At 6 feet deep the rule applies. Ten feet is stricter than the limit, and 50 and 100 feet exceed it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-651.pdf": "8d4240b86d701f5eadd3bcd1ddf6237070bd80a01ea9ac1ba252e717df91a42d"
+      }
+    },
+    "CBLVA-SAF-043": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The summary is posted by February 1 and stays until April 30.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-32.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.32(b)(6)",
+          "quote": "no later than February 1 of the year following the year covered by the records and keep the posting in place until April 30"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b921bed75c7c0f5b7e0dd27051b7f2b6303559a67b3fe40d9d7fbee4ba5f8a81",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "29 CFR 1904.32(b)(6) requires posting no later than February 1 and keeping it in place until April 30. February 28 and March 31 take it down early, and the rule does not require it to stay up to the next January.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-32.pdf": "decd77069d2e0ee9a0bf39c38255262348b8b275eb9c42e38551e04ac8940a75"
+      }
+    },
+    "CBLVA-SAF-044": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Fatalities are reported within eight hours.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?161+ful+CHAP0336+pdf",
+          "edition": "2016 Acts of Assembly, chapter 336",
+          "locator": "§ 40.1-51.1 D",
+          "quote": "Every employer shall report to the Virginia Department of Labor and Industry within eight hours any work-related incident resulting in"
+        },
+        {
+          "claim": "Amputations are reported within 24 hours.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?161+ful+CHAP0336+pdf",
+          "edition": "2016 Acts of Assembly, chapter 336",
+          "locator": "§ 40.1-51.1 D",
+          "quote": "within 24 hours any work-related incident resulting in (i) the inpatient hospitalization of one or more persons"
+        },
+        {
+          "claim": "A fatality is the eight-hour report.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?161+ful+CHAP0336+pdf",
+          "edition": "2016 Acts of Assembly, chapter 336",
+          "locator": "§ 40.1-51.1 D",
+          "quote": "within eight hours any work-related incident resulting in (i) a fatality"
+        },
+        {
+          "claim": "An amputation is in the 24-hour list (the act prints struck and new item numbers side by side).",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?161+ful+CHAP0336+pdf",
+          "edition": "2016 Acts of Assembly, chapter 336",
+          "locator": "§ 40.1-51.1 D",
+          "quote": "the inpatient hospitalization of one or more persons, (iii) (ii) an amputation, or (iv) (iii) the loss of an eye"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "76eb6fb89acdba7810be25f10304f1d577e00d59b60cee42b9d36e681c04b218",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 40.1-51.1 D gives 24 hours for an amputation and eight hours only for a fatality, with reports to the Virginia Department of Labor and Industry. The current Code shows the clean text of the struck-through act. 48 hours and seven days are later than allowed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?161+ful+CHAP0336+pdf": "82fa41cebbb3e062abbafacb8f815697674f2d66d4b30b4f83f839aecdc0e89f"
+      }
+    },
+    "CBLVA-SAF-045": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Protection is required unless in stable rock or under 5 feet with no indication of a cave-in.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-652.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1926.652(a)(1)",
+          "quote": "except when: (i) Excavations are made entirely in stable rock; or (ii) Excavations are less than 5 feet (1.52m) in depth and examination of the ground by a competent person provides no indication of a potential cave-in"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2c7caaef5ba34c90782d20281f47da6c0e70edc71101d237685a6d2989e10be1",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "29 CFR 1926.652(a)(1) excuses protection only in stable rock or in excavations less than 5 feet deep with no sign of cave-in. Clay is not rock, so at 5 feet protection is required despite the good appearance. Four feet is still within the exception, and 6 and 8 are past the first required depth.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-652.pdf": "0ff9cccb6b777724bb1b3a90bea58a9a6c4b26ae5d619a9257cb8210666f125f"
+      }
+    },
+    "CBLVA-LAB-002": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "A production bonus is part of the regular rate.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec778-110.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 778.110(b)",
+          "quote": "the addition of the $46 bonus makes a total of $598; this total divided by 46 hours yields a regular rate of $13"
+        },
+        {
+          "claim": "Overtime is then figured on the higher rate.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec778-110.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 778.110(b)",
+          "quote": "The employee is then entitled to be paid a total wage of $637 for 46 hours"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(45*18+90)/45",
+          "result": "20",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "40*20+5*30",
+          "result": "950",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "40*20+5*30",
+          "result": "950",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "40*18+5*27+90",
+          "result": "945",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "679c5650c0df76d1920dca1324765f74932f4ba37f207bfd4748c2d95650ca70",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "I followed the 778.110(b) method. 45 x 18 + 90 = 900, over 45 hours is a $20 regular rate, and 40 x 20 + 5 x 30 = 950. $945 leaves the bonus out of the rate, $900 has no premium and $1,050 pays the overtime hours twice.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec778-110.pdf": "8e9dbbdf45700098c34433310161d2560aaf58064bf39f0c33e60ede545a3297"
+      }
+    },
+    "CBLVA-LAB-007": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Minors of 16 and 17 may only work in trenches of four feet or less.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(a)(1), Order 17",
+          "quote": "Excavating, working in, or backfilling (refilling) trenches, except (i) manually excavating or manually backfilling trenches that do not exceed four feet in depth at any point, or (ii) working in trenches that do not exceed four feet in depth at any point."
+        },
+        {
+          "claim": "The trench limit does not apply to apprentices or student-learners who meet the exemption conditions.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(b), Order 17",
+          "quote": "(b) Exemptions. This section shall not apply to the employment of apprentices or student-learners under the conditions prescribed in § 570.50 (b) and (c)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f70153dceb294178be4f04becec1f008292e27ff9ebc43d4a93a117af43c4444",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Read 29 CFR 570.68 and 570.50 in the July 1, 2025 edition. Order 17, paragraph (a)(1), bars 16 and 17 year olds from trench work except in trenches that do not exceed four feet in depth at any point, so 5, 6 and 8 feet are all over the limit. The allowance for shored or sloped side walls sits in (a)(2), which is about building excavations, and does not raise the trench limit. The explanation now states the paragraph (b) exemption for apprentices and student-learners, which 570.50(b) and (c) define, so it is accurate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf": "31f649414619949044fdbd0555a1532ddbefdc5dcb628c1ea1348971ed796127"
+      }
+    },
+    "CBLVA-LAB-010": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "An ADEA employer has twenty or more employees in twenty or more weeks.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title29/pdf/USCODE-2023-title29-chap14-sec630.pdf",
+          "edition": "United States Code, 2023 edition",
+          "locator": "29 U.S.C. 630(b)",
+          "quote": "a person engaged in an industry affecting commerce who has twenty or more employees for each working day in each of twenty or more calendar weeks in the current or preceding calendar year"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "36c6ac0e0cc3abd33fd62fa7d57da6fa47a6b0e3d90a3bcbf3ae79e3a3fe4872",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "29 U.S.C. 630(b) defines an employer as having twenty or more employees for each working day in twenty or more weeks of the current or preceding year. Fifteen is below it, and 50 and 100 are above the first number covered. The old fifty-employee proviso ended in 1968.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title29/pdf/USCODE-2023-title29-chap14-sec630.pdf": "ae1c017fb0b5f6086da1362f1177fdc80b5deb5c651f6accfc8b1cafb065ba3a"
+      }
+    },
+    "CBLVA-LAB-014": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The worksite needs 50 employees within 75 miles.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec825-110.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 825.110(a)(3)",
+          "quote": "Is employed at a worksite where 50 or more employees are employed by the employer within 75 miles of that worksite."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "efa938c87a330dd70dfbef4142a0abd406736b48fdc6c32a3732dcb713ade414",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "29 CFR 825.110(a)(3) requires 50 or more employees within 75 miles of the worksite. The stem gives the 50 employees and asks only for the distance, so 25, 50 and 100 miles do not match the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec825-110.pdf": "eb184959113864dec0c6d0f870c34d600bed7b8be42bbdc58d5139a9d0b2b6a0"
+      }
+    },
+    "CBLVA-LAB-041": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Written notice is due within thirty days, with a reasonable-excuse exception.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?971+ful+CHAP0288+pdf",
+          "edition": "1997 Acts of Assembly, chapter 288",
+          "locator": "§ 65.2-600 D",
+          "quote": "No compensation or medical benefit shall be payable unless such written notice is given within thirty days after the occurrence of the accident or death, unless reasonable excuse is made to the satisfaction of the Commission for not giving such notice and the Commission is satisfied that the employer has not been prejudiced thereby"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "15be42a25dda13fd0dfcc91cc788c9487b5df5f774f573c3381c95d587c3104e",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 65.2-600 D bars benefits unless written notice is given within thirty days, subject to a reasonable excuse without prejudice, which the explanation states and the word normally allows for. The section has no 10, 60 or 90 day period for the worker's notice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?971+ful+CHAP0288+pdf": "cd6882dea557ef51f2c8bd399903248c73aa440fefc5d236b2f5600a09fdfcbf"
+      }
+    },
+    "CBLVA-LAB-042": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Davis-Bacon applies to contracts over $2,000.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title40/pdf/USCODE-2023-title40-subtitleII-partA-chap31-subchapIV-sec3142.pdf",
+          "edition": "United States Code, 2023 edition",
+          "locator": "40 U.S.C. 3142(a)",
+          "quote": "The advertised specifications for every contract in excess of $2,000, to which the Federal Government or the District of Columbia is a party, for construction, alteration, or repair"
+        },
+        {
+          "claim": "The covered contracts must state minimum wages.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title40/pdf/USCODE-2023-title40-subtitleII-partA-chap31-subchapIV-sec3142.pdf",
+          "edition": "United States Code, 2023 edition",
+          "locator": "40 U.S.C. 3142(a)",
+          "quote": "shall contain a provision stating the minimum wages to be paid various classes of laborers and mechanics"
+        },
+        {
+          "claim": "Those minimum wages are the prevailing wages.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title40/pdf/USCODE-2023-title40-subtitleII-partA-chap31-subchapIV-sec3142.pdf",
+          "edition": "United States Code, 2023 edition",
+          "locator": "40 U.S.C. 3142(b)",
+          "quote": "The minimum wages shall be based on the wages the Secretary of Labor determines to be prevailing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e5a01dde69155588dd52dcb9a632bfbef2e7bfd15487caf36fb177608945e430",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "40 U.S.C. 3142(a) applies to federal construction, alteration or repair contracts in excess of $2,000, and (b) ties the wage to the prevailing rate. The three larger amounts would leave out contracts the statute covers.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title40/pdf/USCODE-2023-title40-subtitleII-partA-chap31-subchapIV-sec3142.pdf": "fdfc6009db23df6d3c091cff620e1542b9f9ed9fc2c9f43f1522c519fa862be1"
+      }
+    },
+    "CBLVA-LAB-043": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Keep Form I-9 three years or one year after termination, whichever is later.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/pdf/CFR-2025-title8-vol1-sec274a-2.pdf",
+          "edition": "8 CFR, revised as of January 1, 2025",
+          "locator": "8 CFR 274a.2(c)(2)",
+          "quote": "for a period of three years commencing from the date of the initial execution of the Form I–9 or one year after the individual’s employment is terminated, whichever is later"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37f10754af7dd309251dd98ecc4e402b03184ee7af9c18d9316d6169e5d86efd",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "8 CFR 274a.2(c)(2) gives three years from the form or one year after employment ends, whichever is later. I worked out March 1, 2026 and June 1, 2027, so the second controls. June 1, 2026 is the leaving date and June 1, 2029 counts three years from it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/pdf/CFR-2025-title8-vol1-sec274a-2.pdf": "26ea641275bc3a5e9bfc447cbc964604eeb5aaff12c959e36925b66c5e10b1e1"
+      }
+    },
+    "CBLVA-FIN-004": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Working capital is current assets less current liabilities.",
+          "url": "https://openstax.org/books/introduction-business/pages/14-7-analyzing-financial-statements",
+          "edition": "OpenStax, Introduction to Business",
+          "locator": "Section 14.7, Net working capital",
+          "quote": "It is calculated by subtracting total current liabilities from total current assets."
+        },
+        {
+          "claim": "Current assets turn to cash within 12 months.",
+          "url": "https://openstax.org/books/introduction-business/pages/14-4-the-balance-sheet",
+          "edition": "OpenStax, Introduction to Business",
+          "locator": "Section 14.4, Assets",
+          "quote": "Current assets are assets that can or will be converted to cash within the next 12 months."
+        },
+        {
+          "claim": "Long-term liabilities come due after a year.",
+          "url": "https://openstax.org/books/introduction-business/pages/14-4-the-balance-sheet",
+          "edition": "OpenStax, Introduction to Business",
+          "locator": "Section 14.4, Liabilities",
+          "quote": "Long-term liabilities come due more than one year after the date of the balance sheet."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f9f8c4b0eb781d7fdecce0c2945e4ab19a4d52d98006dd66a7b8b1177990cdc6",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Working capital is current assets less current liabilities. A loan due in five years raises cash and only long-term debt. Collecting a receivable leaves current assets unchanged, paying suppliers lowers both sides equally and buying a truck for cash lowers current assets.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/introduction-business/pages/14-7-analyzing-financial-statements": "cbedc5729e0d7d5136300426fff2883c29e7061708875c459269b507397a0358",
+        "https://openstax.org/books/introduction-business/pages/14-4-the-balance-sheet": "3212d59540f70f1ba52cb40d5a5b58c03e3bfb80919d197acfb8fd6edd4c3031"
+      }
+    },
+    "CBLVA-FIN-005": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The quick ratio excludes inventory because it takes time to turn into cash.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.3, Quick Ratio",
+          "quote": "The quick ratio, also known as the acid-test ratio, is similar to the current ratio except current assets are more narrowly defined as the most liquid assets, which exclude inventory and prepaid expenses."
+        },
+        {
+          "claim": "Inventory may be slow to turn into cash.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.3, Quick Ratio",
+          "quote": "The conversion of inventory and prepaid expenses to cash can sometimes take more time than the"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dacef8ebca80cead8109e7ed47fc1355f92eabdc8be0c166b48a4ebfb1685ec7",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The finance text narrows quick assets to exclude inventory and prepaid expenses, while its quick ratio formula adds cash, short-term investments and receivables. Inventory is the only option left out of the quick ratio but counted in the current ratio.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios": "b84eaca7c0f50ef735c39697b75d57d710c8add4d3ff738a8e5d220502149a24"
+      }
+    },
+    "CBLVA-FIN-009": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Straight-line depreciation is cost less salvage value over useful life.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Straight-line method",
+          "quote": "Straight-line method: ($10,000 – $1,000)/5 = $1,800 per year for both years."
+        },
+        {
+          "claim": "Book value is historical cost less accumulated depreciation.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Accumulated depreciation",
+          "quote": "Accumulated depreciation is subtracted from the historical cost of the asset on the balance sheet to show the asset at book value."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(90000-10000)/8",
+          "result": "10,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3*(90000-10000)/8",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "61439eb950a7f5586ad34a9f899c199db9c46fa3eb7df7d8cdd4d0eaaca7ae72",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "I computed (90,000 - 10,000) / 8 = 10,000 a year and 90,000 - 30,000 = 60,000. The text defines book value as cost less accumulated depreciation. $56,250 ignores salvage, $30,000 is accumulated depreciation and $80,000 is the depreciable base.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs": "8b6fc3ac6ada4193b10e8560d9f1645a756f9949e3dff1f243398e76aa0d34d9"
+      }
+    },
+    "CBLVA-FIN-012": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The rate is budgeted overhead over budgeted activity.",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/6-1-calculate-predetermined-overhead-and-total-cost-under-the-traditional-allocation-method",
+          "edition": "OpenStax, Principles of Accounting, Volume 2",
+          "locator": "Section 6.1",
+          "quote": "The predetermined overhead rate is set at the beginning of the year and is calculated as the estimated (budgeted) overhead costs for the year divided by the estimated (budgeted) level of activity for the year."
+        },
+        {
+          "claim": "Actual above applied overhead is underapplied.",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/4-6-determine-and-dispose-of-underapplied-or-overapplied-overhead",
+          "edition": "OpenStax, Principles of Accounting, Volume 2",
+          "locator": "Section 4.6",
+          "quote": "Dinosaur Vinyl had actual overhead expenses of $256,500 and applied overhead expenses of $250,000, as shown: Since manufacturing overhead has a debit balance, it is underapplied"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "240000/16000",
+          "result": "15",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "15000*15",
+          "result": "225,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "230000-15000*240000/16000",
+          "result": "5,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "230000-15000*240000/16000",
+          "result": "5,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "2b15115eae867655588d221c9a87c7e6fd8bb4ee6697b7ba03e1805a46ddf2bf",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "240,000 / 16,000 = $15, and 15,000 x 15 = 225,000 applied. Actual cost of 230,000 is 5,000 more, a debit balance the text calls underapplied. Overapplied reverses the sign, and 10,000 and 15,000 compare the budget with actual or applied cost.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-managerial-accounting/pages/6-1-calculate-predetermined-overhead-and-total-cost-under-the-traditional-allocation-method": "88d4d21b6d52e8efc0e98f3f69fb3140eb2b8cd00265f91ed79f6dae712364f6",
+        "https://openstax.org/books/principles-managerial-accounting/pages/4-6-determine-and-dispose-of-underapplied-or-overapplied-overhead": "556a9d637869a60a59827b77ffb45db91585d860bfd1bd578df349bb3964fdb8"
+      }
+    },
+    "CBLVA-FIN-013": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Break-even sales are fixed costs divided by the contribution margin ratio.",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+          "edition": "OpenStax, Principles of Accounting, Volume 2",
+          "locator": "Section 3.2, break-even point in dollars",
+          "quote": "we know that Hicks had $18,000 in fixed costs and a contribution margin ratio of 80% for the Blue Jay model. We will use this ratio (Figure 3.9) to calculate the break-even point in dollars. Figure 3.9 Break-Even Point in Dollars. (attribution: Copyright Rice University, OpenStax, under CC BY-NC-SA 4.0 license) Applying the formula to Hicks gives this calculation: $18,0000.80=$22,500"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.70",
+          "result": "257,143",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "b337a325dfbd7511da245d0cb9e0caccb364344f84e0e98963c9fe98f0bcb386",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The text divides fixed costs by the contribution margin ratio. 180,000 / 0.30 = 600,000, and 30% of that covers fixed costs exactly. $257,143 divides by 0.70, while $234,000 and $540,000 leave a loss.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars": "424a0e277f5c1c12a934004a9cb0be3ba4fd3d6aa101021820b3646446205f53"
+      }
+    },
+    "CBLVA-FIN-014": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Debt-to-equity divides liabilities by equity.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.4, Debt-to-Equity Ratio",
+          "quote": "Both the debt-to-assets and debt-to-equity ratio have total liabilities in the numerator. The difference in the two ratios is the denominator. The denominator for the debt-to-equity ratio is total stockholder equity."
+        },
+        {
+          "claim": "Total assets equal liabilities plus equity, and are the base of debt-to-assets.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.4, Debt-to-Equity Ratio",
+          "quote": "The denominator for the debt-to-assets ratio is total assets, or total liabilities plus total equity."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "450000-200000",
+          "result": "250,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "200000/(450000-200000)",
+          "result": "0.8",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "200000/(450000-200000)",
+          "result": "0.8",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "200000/450000",
+          "places": 2,
+          "result": "0.44",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4b4fd1b11b75c002c42d16795c6eb33f81752cd22749038a8811fcddd56c626f",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Equity is 450,000 - 200,000 = 250,000 and 200,000 / 250,000 = 0.8. The text puts liabilities over equity. 1.25 is the inverse, 0.44 uses total assets as the denominator and 1.8 is assets over equity.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios": "47eabc95693341b9aaeec8a3c8c654e09f5183ae77a61488d8978d9635bf4c75"
+      }
+    },
+    "CBLVA-FIN-015": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Percentage-of-completion revenue is the contract price times cost incurred over estimated total cost.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf",
+          "edition": "26 CFR, revised as of April 1, 2025",
+          "locator": "26 CFR 1.460-4(b)(2)",
+          "quote": "Computes the completion factor for the contract, which is the ratio of the cumulative allocable contract costs that the taxpayer has incurred through the end of the taxable year to the estimated total allocable contract costs that the taxpayer reasonably expects to incur under the contract; (ii) Computes the amount of cumulative gross receipts from the contract by multiplying the completion factor by the total contract price"
+        },
+        {
+          "claim": "Costs and estimated earnings above billings are an asset; billings above them are a liability.",
+          "url": "https://www.irs.gov/pub/irs-pdf/p5522.pdf",
+          "edition": "IRS Publication 5522 (Rev. 4-2021), Construction Industry Audit Technique Guide",
+          "locator": "Page 99, B.4 Balance Sheet Reporting",
+          "quote": "The net balance, for each contract, will be a debit if the total costs and estimated earnings exceed the billings and a credit if the billings exceed the costs and estimated earnings. • All contracts that have a debit balance are added together with the total shown as an asset on the balance sheet."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100000/400000*100",
+          "result": "25",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "500000*100000/400000",
+          "result": "125,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*100000/400000-110000",
+          "result": "15,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*100000/400000-110000",
+          "result": "15,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "110000-100000",
+          "result": "10,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "484a8cb528de027c5b4f7ec35b2c43e8bad06c67abaca7c632b38335e69c7d73",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Costs are 100,000 of 400,000, or 25%, so 125,000 is earned. The billings of 110,000 leave 15,000 unbilled, a debit that Publication 5522 shows as an asset. A liability needs billings above earned revenue, $25,000 ignores the billings and $10,000 compares billings with cost.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf": "8d0c3eeb473113f273fbe11246263f60f402f23d693ad68ab5a0d89ece861789",
+        "https://www.irs.gov/pub/irs-pdf/p5522.pdf": "84c6cdbc9765b4e9d821e99c6737eb96c5c00925789b611dc3a5a51e36f0c0b5"
+      }
+    },
+    "CBLVA-FIN-041": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Net worth excludes property not titled in the business name.",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf",
+          "edition": "DPOR Board for Contractors, Regulations and Statutes booklet, last updated September 1, 2025",
+          "locator": "18VAC50-22-10, Net worth",
+          "quote": "\"Net worth\" means assets minus liabilities. Assets do not include any property owned as tenants by the entirety or property not titled in the name of the business entity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "222025dc3638c684ac3f5322df708d86a87a28fffbf3208b1bae0f6c6214273d",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "18VAC50-22-10 says assets do not include any property owned as tenants by the entirety, so none of the house counts. The rule excludes the whole property, not one spouse's half, and a mortgage deduction does not bring it back.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
+    },
+    "CBLVA-FIN-042": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The quick ratio uses cash, short-term investments and receivables.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.3, Quick Ratio",
+          "quote": "Quick Ratio=Cash + Short-Term Investments + Accounts Receivable"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(40000+110000)/100000",
+          "result": "1.5",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "(40000+110000)/100000",
+          "result": "1.5",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "927d2691c15232ce739da817178f152cdceea77611e01f11d617bd0b4e236807",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "(40,000 + 110,000) / 100,000 = 1.5 by the text's formula, which leaves inventory out. 2.0 adds the inventory, 1.1 uses receivables alone and 0.4 uses cash alone, so only one option is the quick ratio.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios": "b84eaca7c0f50ef735c39697b75d57d710c8add4d3ff738a8e5d220502149a24"
+      }
+    },
+    "CBLVA-FIN-043": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Turnover is credit sales over the average of beginning and ending receivables.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-2-operating-efficiency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.2, Accounts Receivable Turnover Ratio",
+          "quote": "Average Accounts Receivable = $20,000 + $30,0002=$25,000"
+        },
+        {
+          "claim": "Dividing credit sales by average receivables gives the number of times.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-2-operating-efficiency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.2, Accounts Receivable Turnover Ratio",
+          "quote": "Accounts Receivable Turnover=$100,000$25,000=4 times"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(80000+120000)/2",
+          "result": "100,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "900000/((80000+120000)/2)",
+          "result": "9",
+          "unit": "times",
+          "target": "answer"
+        },
+        {
+          "expression": "900000/((80000+120000)/2)",
+          "result": "9",
+          "unit": "times",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "423ed2a8f9fe307cd9fcd6d46ef3b2552a41fc77387278a0138c7827ec937d93",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Average receivables are (80,000 + 120,000) / 2 = 100,000, and 900,000 / 100,000 = 9. The finance text uses the average of opening and closing balances. 7.5 and 11.25 use one balance and 4.5 uses their sum.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-2-operating-efficiency-ratios": "b2b7002fa9acf7f51212727cf5c79354bd9da801cbdb276b6fbb374e2f412476"
+      }
+    },
+    "CBLVA-TAX-005": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "FUTA tax over $500 for a quarter is deposited by April 30, July 31, October 31 and January 31; $500 or less carries over.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Calendar",
+          "quote": "By April 30, July 31, October 31, and January 31 Deposit FUTA tax. Deposit FUTA tax for the quarter (including any amount carried over from other quarters) if over $500. If $500 or less, carry it over to the next quarter."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7426257a08a9a55c9664b45239e8e6b83160b26a0c051b81c268140bb3e03b0e",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The 2026 Publication 15 calendar says to deposit FUTA tax for the quarter, with amounts carried over, if over $500, and to carry over $500 or less. $2,500 there is a Form 941 rule, and $100 and $1,000 are not the FUTA trigger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    },
+    "CBLVA-TAX-014": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Backup withholding is 24% when the payee gives no correct TIN.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Backup withholding",
+          "quote": "You must generally withhold 24% of certain taxable payments if the payee fails to furnish you with their correct TIN."
+        },
+        {
+          "claim": "Backup withholding is reported on Form 945.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Nonpayroll Federal Income Tax Withholding",
+          "quote": "Nonpayroll federal income tax withholding (reported on Forms 1099 and Form W-2G, Certain Gambling Winnings) must be reported on Form 945, Annual Return of Withheld Federal Income Tax."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "874b3e2530dc6a1f277602071780cc7a1e524ed6933ba9870927b0dfd8343514",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Publication 15 for 2026 sets 24% where the payee does not furnish a correct TIN and lists nonemployee compensation among the payments covered. 22% is for supplemental wages, 28% is no longer the rate and 30% is for foreign payees.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    },
+    "CBLVA-TAX-018": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "$100,000 of tax on one day is deposited by the next business day by either kind of depositor.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 11, $100,000 Next-Day Deposit Rule",
+          "quote": "If you accumulate $100,000 or more in taxes on any day during a monthly or semiweekly deposit period (see Deposit period, earlier in this section), you must deposit the tax by the next business day, whether you’re a monthly or semiweekly schedule depositor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "46c842548da35d5a1fbe060f2ada4d39e95b6f1a20c4dfb7aa6b1b263796ace0",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Section 11 of Publication 15 requires a deposit by the next business day once $100,000 or more accumulates on any day, for monthly and semiweekly depositors alike. The 15th, three business days and Wednesday are the ordinary schedules that this rule overrides.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    },
+    "CBLVA-TAX-041": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The contractor is deemed to buy for its own use or consumption.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0516+pdf",
+          "edition": "2023 Acts of Assembly, chapter 516",
+          "locator": "§ 58.1-610 A",
+          "quote": "shall be deemed to have purchased such tangible personal property for use or consumption"
+        },
+        {
+          "claim": "The dealer collects the tax; the sale is not for resale.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0516+pdf",
+          "edition": "2023 Acts of Assembly, chapter 516",
+          "locator": "§ 58.1-610 A",
+          "quote": "for the ultimate consumer and not for resale, and the dealer making the sale, distribution, or lease to or storage for such person shall be obligated to collect the tax"
+        },
+        {
+          "claim": "The rule covers anyone contracting for real estate work who also furnishes the materials.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0516+pdf",
+          "edition": "2023 Acts of Assembly, chapter 516",
+          "locator": "§ 58.1-610 A",
+          "quote": "to perform construction, reconstruction, installation, repair, or any other service with respect to real estate or fixtures thereon, and in connection therewith to furnish tangible personal property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0df34212d7de926a74c9f1f8b8c10c805ec9ece3d1ef9e539da7a28e6f1438e7",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 58.1-610 A deems the contractor to have bought the lumber for its own use, treats the sale as not for resale and makes the dealer collect the tax. That excludes a resale purchase and any sales tax charged to the customer on the job or the lumber.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0516+pdf": "2f86d2c0b7246ecba5f04ae2d5249a02c79bf345a759d0435a1823d37164130d"
+      }
+    },
+    "CBLVA-TAX-042": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The contractor is the user or consumer.",
+          "url": "https://register.dls.virginia.gov/vol39/iss24/v39i24.pdf",
+          "edition": "Virginia Register, volume 39, issue 24, regulation effective September 30, 2023",
+          "locator": "23VAC10-210-410 A",
+          "quote": "the law treats every contractor as the user or consumer of all tangible personal property furnished to"
+        },
+        {
+          "claim": "A government customer does not make the sale exempt.",
+          "url": "https://register.dls.virginia.gov/vol39/iss24/v39i24.pdf",
+          "edition": "Virginia Register, volume 39, issue 24, regulation effective September 30, 2023",
+          "locator": "23VAC10-210-410 A",
+          "quote": "No sale to a contractor is exempt on the ground that the other party to the contract is a governmental agency"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "998ff802aef7a61cfaffea38293dd8285f67a3ec314f032fccbd9665b5fc5432",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "23VAC10-210-410 A treats the contractor as consumer of the material it furnishes and says no sale is exempt because the other party is a governmental agency. Both exempt options are contradicted, and the rule gives the county no refund. Here the contractor buys the steel itself.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/vol39/iss24/v39i24.pdf": "b386b27e150d33ae1e781b252f8290a9b87468cf5adea4263a9953ddcf3a1b5a"
+      }
+    },
+    "CBLVA-TAX-043": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "The penalty steps are $1,000, $2,500 and $5,000 per individual.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+ful+CHAP0681+pdf",
+          "edition": "2020 Acts of Assembly, chapter 681",
+          "locator": "§ 58.1-1901",
+          "quote": "a civil penalty of up to $1,000 per misclassified individual for a first offense, up to $2,500 per misclassified individual for a second offense, and up to $5,000 per misclassified individual for a third or subsequent offense"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "048c5546a778835b3edf428fee9ceb1a84652740dc5943e1ab78dcdfa8438c20",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "§ 58.1-1901 sets up to $1,000 per misclassified individual for a first offense. $2,500 and $5,000 are the second and later offense maximums in the same sentence, and $500 is not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+ful+CHAP0681+pdf": "5d4874c0a87929aebcda2e44cdc0e3c8dd7e164205d84116918cf979bd3e45fe"
+      }
+    },
+    "CBLVA-TAX-044": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "Over $50,000 in the lookback period means semiweekly deposits; $50,000 or less means monthly.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 11, When to deposit",
+          "quote": "If you reported $50,000 or less of taxes for the lookback period, you’re a monthly schedule depositor; if you reported more than $50,000, you’re a semiweekly schedule depositor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8ff8569cf1402f9f71c951e63445173cf33a70b2251e6f0feafd85b775ec7f30",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "Section 11 of Publication 15 makes an employer that reported more than $50,000 in the lookback period a semiweekly depositor. $62,000 is above the line, so monthly fails, and neither a weekly nor a quarterly deposit schedule is offered for it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    },
+    "CBLVA-TAX-045": {
+      "author": "builder-contractorlaw-va",
+      "citations": [
+        {
+          "claim": "FUTA applies to the first $7,000.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 14, Figuring FUTA tax",
+          "quote": "The tax applies to the first $7,000 you pay to each employee as wages during the year."
+        },
+        {
+          "claim": "The rate after the full credit is 0.6%.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 14, Figuring FUTA tax",
+          "quote": "If you’re entitled to the maximum 5.4% credit, the FUTA tax rate after credit is 0.6%."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "7000*0.006",
+          "result": "42",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "7000*0.006",
+          "result": "42",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "7d3737685b4934ae2046e18f1fa542c572589559dd6bd7f5510144d90b44a50f",
+        "reviewer": "reader-contractorlaw-va",
+        "reason": "The 2026 Publication 15 taxes the first $7,000 and gives 0.6% after the maximum credit. 7,000 x 0.006 = 42. $240 applies the rate to all wages, $420 uses 6.0% with no credit and $378 is the credit itself.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    }
+  }
+}

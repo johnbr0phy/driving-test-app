@@ -152,7 +152,6 @@ export const KO: V2UiTranslation = {
     tigerAlt: "호랑이 마스코트",
     complete: "완료",
     goalChangeTitle: "목표 바꾸기",
-    goalAskTitle: "목표 점수가 몇 점인가요?",
     goalPickHint: "목표를 고르세요. 전체 모의고사에서 이 점수에 도달하면 계획이 끝납니다.",
     keepGoal: (goal: number) => `${goal} 유지`,
     goalLabel: "목표",

@@ -169,7 +169,6 @@ export const ES: V2UiTranslation = {
     complete: "completado",
 
     goalChangeTitle: "Cambia tu meta",
-    goalAskTitle: "¿Qué puntuación quieres sacar?",
     goalPickHint: "Elige una meta. Tu plan termina cuando un examen de práctica completo la alcanza.",
     keepGoal: (goal: number) => `Mantener ${goal}`,
 

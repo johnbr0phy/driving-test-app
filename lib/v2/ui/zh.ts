@@ -151,7 +151,6 @@ export const ZH: V2UiTranslation = {
     tigerAlt: "老虎吉祥物",
     complete: "已完成",
     goalChangeTitle: "修改目标",
-    goalAskTitle: "你的目标分数是多少？",
     goalPickHint: "选一个目标。当一次完整模拟考试达到这个分数，你的计划就完成了。",
     keepGoal: (goal: number) => `保持 ${goal}`,
     goalLabel: "目标",

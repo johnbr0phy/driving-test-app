@@ -174,7 +174,6 @@ export const EL: V2UiTranslation = {
     complete: "ολοκληρώθηκαν",
 
     goalChangeTitle: "Άλλαξε τον στόχο σου",
-    goalAskTitle: "Ποια βαθμολογία στοχεύεις;",
     goalPickHint: "Διάλεξε έναν στόχο. Το πλάνο σου ολοκληρώνεται όταν ένα πλήρες δοκιμαστικό τεστ τον πιάσει.",
     keepGoal: (goal: number) => `Κράτα το ${goal}`,
 

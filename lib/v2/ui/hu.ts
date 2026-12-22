@@ -171,7 +171,6 @@ export const HU: V2UiTranslation = {
     complete: "kész",
 
     goalChangeTitle: "Módosítsd a célodat",
-    goalAskTitle: "Milyen pontszámot szeretnél elérni?",
     goalPickHint: "Válassz egy célt. A terved akkor teljesül, amikor egy teljes gyakorló teszten eléred.",
     keepGoal: (goal: number) => `Marad: ${goal}`,
 

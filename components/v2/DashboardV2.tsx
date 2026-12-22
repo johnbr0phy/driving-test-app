@@ -3,7 +3,7 @@
 import { observeGuestStats } from "@/lib/guestStatsEntry";
 import { FirstQuestionStep, practiceCopy, useDashboardSteps } from "@/components/exam/FirstQuestionStep";
 
-// v2 dashboard in the Tigertest style: goal first, then a numbered step list
+// v2 dashboard in the Tigertest style: progress and goal, then a numbered step list
 // (one mastery drill per skill area, then the full timed test) with stamps
 // that turn green, and the tiger calming down as steps complete. Built on the
 // same ProgressCard and tiger artwork as the v1 exam dashboards.
@@ -126,9 +126,6 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
     exam.id, completedPractice, phoneSteps.length + testSteps.length, drills,
   );
   const justStarted = first === 1 && !completedPractice && guestAnswered === 1;
-  // C lands directly on the numbered steps. Show the existing default in
-  // the editable goal strip without saving a choice on the learner's behalf.
-  const hasGoal = hydrated && (first === 1 || fixedGoal || savedGoal !== undefined);
   const anyProgress = drillSteps.some((s) => s.started) || testSteps.some((s) => s.attempts.length > 0 || s.session);
   const bestOverall = history.length ? Math.max(...history.map((r) => r.composite)) : null;
 
@@ -158,19 +155,21 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
     window.history.replaceState(window.history.state, "", `${url.pathname}${url.search}${url.hash}`);
   }, [hydrated, exam.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // ---- Goal picker: the first thing a new student sees ----
+  // ---- Goal picker: opened from Change on the goal strip. Nobody is asked
+  // up front: the strip shows the exam's default until the learner picks one,
+  // and no choice is saved on their behalf. ----
   const goalPicker = (
     <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 mb-6">
       <div className="flex items-center gap-4">
         <Image src={getTigerAsset(exam.id, 3)} alt={ui.tigerAlt} width={48} height={48} className="w-12 h-12 flex-shrink-0" />
         <div className="flex-1 min-w-0">
-          <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{editingGoal ? ui.goalChangeTitle : ui.goalAskTitle}</h1>
+          <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{ui.goalChangeTitle}</h1>
           <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{ui.goalPickHint}</p>
         </div>
       </div>
       <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
         {exam.goalChoices.map((g) => {
-          const selected = hasGoal && g === goal;
+          const selected = g === goal;
           return (
             <button
               key={g}
@@ -190,11 +189,9 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
         })}
       </div>
       {exam.copy.progressNote && <p className="mt-3 text-xs text-gray-600 dark:text-gray-300">{exam.copy.progressNote}</p>}
-      {editingGoal && (
-        <button type="button" onClick={() => setEditingGoal(false)} className="mt-3 w-full text-center text-xs font-semibold text-gray-500 dark:text-gray-400">
-          {ui.keepGoal(goal)}
-        </button>
-      )}
+      <button type="button" onClick={() => setEditingGoal(false)} className="mt-3 w-full text-center text-xs font-semibold text-gray-500 dark:text-gray-400">
+        {ui.keepGoal(goal)}
+      </button>
     </div>
   );
 
@@ -221,7 +218,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
           </Suspense>
           {!hydrated ? (
             <div className="h-40" />
-          ) : !fixedGoal && (!hasGoal || editingGoal) ? (
+          ) : !fixedGoal && editingGoal ? (
             goalPicker
           ) : (
             /* Hero: tiger, steps title, counter, then the goal strip */
@@ -266,7 +263,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
               const gated = s.locked;
               const stamp = step.complete
                 ? { label: ui.stampComplete, color: "green" as const }
-                : isStartHere && hasGoal
+                : isStartHere
                   ? { label: ui.stampStartHere, color: "amber" as const }
                   : !justStarted && step.started
                     ? { label: ui.stampKeepGoing, color: "amber" as const }

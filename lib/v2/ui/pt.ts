@@ -169,7 +169,6 @@ export const PT: V2UiTranslation = {
     complete: "concluído",
 
     goalChangeTitle: "Mude o seu objetivo",
-    goalAskTitle: "Que pontuação quer alcançar?",
     goalPickHint: "Escolha um objetivo. O seu plano termina quando um teste de treino completo o alcança.",
     keepGoal: (goal: number) => `Manter ${goal}`,
 

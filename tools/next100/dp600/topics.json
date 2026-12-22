@@ -1,0 +1,272 @@
+{
+ "_": "Topic plan for the DP-600 bank (2026-12-22). Microsoft's study guide lists skills without subdomain weights, so each category's pool is spread over its skill topics in proportion to the facts on the sheet. Groups follow the spec categories (1 SEC, 2 ALM, 3 GET, 4 MDL, 5 CLN, 6 QRY, 7 SEM, 8 OPT). tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "workspace and item access",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "row, column, object and file-level access",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "semantic model row-level and object-level security",
+   "group": 1,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "sensitivity labels and endorsement",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "version control",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "Power BI Desktop projects",
+   "group": 2,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "deployment pipelines",
+   "group": 2,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "impact analysis",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "XMLA endpoint",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "templates, data source files and shared semantic models",
+   "group": 2,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "connections and ingestion choices",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "OneLake catalog and Real-Time hub",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "choosing a data store",
+   "group": 3,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "shortcuts and mirroring",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "OneLake integration for Eventhouse and semantic models",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "views, functions and stored procedures",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "enrich data with new columns or tables",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "star schema for a lakehouse or warehouse",
+   "group": 4,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "denormalize data",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "aggregate data",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "merge or join data",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "duplicate, missing and null values",
+   "group": 5,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "convert column data types",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "filter data",
+   "group": 5,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "visual query editor",
+   "group": 6,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "SQL queries",
+   "group": 6,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "KQL queries",
+   "group": 6,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "DAX queries",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "storage modes",
+   "group": 7,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "star schema and relationships",
+   "group": 7,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "DAX calculations",
+   "group": 7,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "calculation groups, format strings and field parameters",
+   "group": 7,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "large storage format and composite models",
+   "group": 7,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Direct Lake fallback and refresh",
+   "group": 8,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Direct Lake on OneLake or on SQL endpoint",
+   "group": 8,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "incremental refresh",
+   "group": 8,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "DAX performance",
+   "group": 8,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "query and visual performance",
+   "group": 8,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  }
+ ]
+}

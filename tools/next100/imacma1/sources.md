@@ -281,6 +281,9 @@ https://digital.gov/s3/files/m-files/rpa-playbook.pdf
 - AASB 138 incorporating IAS 38, read 2026-12-21. https://standards.aasb.gov.au/aasb-138-dec-2022
   IMACMA1-EXT-015
 
+- AASB 138 Intangible Assets, compilation 30 June 2026, incorporating IAS 38, read 2026-12-22. https://www.legislation.gov.au/F2015L01558/2026-06-30/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html
+  IMACMA1-EXT-015
+
 - FASB Statement 2, Accounting for Research and Development Costs, read 2026-12-21. https://storage.fasb.org/fas2.pdf
   IMACMA1-EXT-015
 

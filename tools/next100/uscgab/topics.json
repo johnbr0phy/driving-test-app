@@ -1,0 +1,146 @@
+{
+ "_": "Topic plan for the USCG Able Seaman bank (2026-12-21). 46 CFR 12.405 and 12.407 list the exam subjects without weights, so this spread is Tigertest's own, by category. tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "lights and shapes",
+   "group": 1,
+   "target": 28,
+   "min": 20,
+   "max": 34
+  },
+  {
+   "name": "maneuvering and warning signals",
+   "group": 1,
+   "target": 12,
+   "min": 8,
+   "max": 16
+  },
+  {
+   "name": "fog signals",
+   "group": 1,
+   "target": 12,
+   "min": 8,
+   "max": 16
+  },
+  {
+   "name": "distress signals",
+   "group": 1,
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "helm orders",
+   "group": 2,
+   "target": 13,
+   "min": 9,
+   "max": 17
+  },
+  {
+   "name": "engine order telegraph",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "compass",
+   "group": 2,
+   "target": 10,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "handling line",
+   "group": 3,
+   "target": 10,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "knots and splices",
+   "group": 3,
+   "target": 12,
+   "min": 8,
+   "max": 15
+  },
+  {
+   "name": "wire rope",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "ground tackle",
+   "group": 4,
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "anchoring and weighing",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "mooring",
+   "group": 4,
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "deck gear and soundings",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "survival craft equipment",
+   "group": 5,
+   "target": 14,
+   "min": 10,
+   "max": 18
+  },
+  {
+   "name": "drills and musters",
+   "group": 5,
+   "target": 10,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "lifesaving appliances",
+   "group": 5,
+   "target": 12,
+   "min": 8,
+   "max": 15
+  },
+  {
+   "name": "oil pollution",
+   "group": 6,
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "garbage",
+   "group": 6,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "fire and person overboard",
+   "group": 6,
+   "target": 7,
+   "min": 4,
+   "max": 9
+  }
+ ]
+}

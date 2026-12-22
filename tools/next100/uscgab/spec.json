@@ -1,0 +1,254 @@
+{
+  "id": "uscgab",
+  "stateCode": "USCGAB",
+  "idBase": 4330000,
+  "slug": "/uscg-able-seaman",
+  "landingPath": "/uscg-able-seaman-practice-test",
+  "bankFile": "data/uscg-able-seaman-questions.json",
+  "sourcesDir": "tools/next100/uscgab",
+  "name": "USCG Able Seaman Practice Test",
+  "shortName": "USCG Able Seaman",
+  "examLabel": "USCG Able Seaman exam",
+  "fullName": "US Coast Guard Able Seaman (Able Seafarer) deck rating exam",
+  "questionIdPrefix": "USCGAB-",
+  "icon": "lifebuoy",
+  "passPct": 70,
+  "blueprintComment": "46 CFR 12.405 and 12.407 (2025 CFR edition, GPO; checked 2026-12-21) list the Able Seafarer and Lifeboat Operator exam subjects but give no weights. The NMC exam guide (seen in search summaries only; dco.uscg.mil returned 403) gives exam AB01 two 50-question modules, Q450 Navigation General and Rules of the Road and Q451 Deck General and Safety, 70 percent each. Weights are Tigertest's estimate from the listed subjects: Navigation Rules 15, helm, compass and telegraph 7 (22 for Q450); marlinespike 7, deck seamanship and ground tackle 7, lifeboats, liferafts and drills 9, pollution prevention and emergencies 5 (28 for Q451). Chart navigation, weather and tides are not modelled.",
+  "categories": [
+    {
+      "key": "uscgabRules",
+      "label": "Navigation Rules: Lights & Signals",
+      "perTest": 15,
+      "segment": "ROR"
+    },
+    {
+      "key": "uscgabHelm",
+      "label": "Helm, Compass & Telegraph",
+      "perTest": 7,
+      "segment": "HLM"
+    },
+    {
+      "key": "uscgabMarline",
+      "label": "Marlinespike Seamanship",
+      "perTest": 7,
+      "segment": "MAR"
+    },
+    {
+      "key": "uscgabDeck",
+      "label": "Deck Seamanship & Ground Tackle",
+      "perTest": 7,
+      "segment": "DCK"
+    },
+    {
+      "key": "uscgabLifeboat",
+      "label": "Lifeboats, Liferafts & Drills",
+      "perTest": 9,
+      "segment": "LBT"
+    },
+    {
+      "key": "uscgabPollution",
+      "label": "Pollution Prevention & Emergencies",
+      "perTest": 5,
+      "segment": "SAF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Navigation Rules: Lights & Signals",
+      "categories": [
+        "uscgabRules"
+      ]
+    },
+    {
+      "name": "Helm, Compass & Marlinespike",
+      "categories": [
+        "uscgabHelm",
+        "uscgabMarline"
+      ]
+    },
+    {
+      "name": "Deck Seamanship, Pollution & Emergencies",
+      "categories": [
+        "uscgabDeck",
+        "uscgabPollution"
+      ]
+    },
+    {
+      "name": "Lifeboats, Liferafts & Drills",
+      "categories": [
+        "uscgabLifeboat"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Able Seaman progress and track every question you miss",
+    "trainingSub": "Four sets that follow the Able Seaman exam subjects in 46 CFR 12.405, from running lights and whistle signals to helm orders, knots, ground tackle and lifeboats. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the Able Seaman exam subjects, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Navigation Rules: Lights & Signals.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Time to book your Coast Guard exam."
+    ],
+    "sourceLine": "Based on the Able Seafarer exam subjects in 46 CFR 12.405, the Navigation Rules, 46 CFR 199 and 33 CFR 151 to 156, and Navy and Coast Guard seamanship manuals. Original questions; follow your vessel's own procedures."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 192,
+    "saturation": 78,
+    "lightness": 8,
+    "comment": "USCG Able Seaman theme (US): night-watch deep sea teal"
+  },
+  "mascot": "boating",
+  "catalog": {
+    "blurb": "Practice for the US Coast Guard Able Seaman (Able Seafarer) deck rating exam: running lights, whistle and fog signals, distress signals, helm orders and the compass, knots, line and wire rope, anchoring and mooring, lifeboats and liferafts, and pollution rules.",
+    "org": "US Coast Guard National Maritime Center · 46 CFR 12.405",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "able seaman able seafarer uscg able seaman ab seaman ab unlimited ab limited ab special able bodied seaman lifeboatman lifeboat operator deck rating q450 q451 ab01 nmc able seaman rfpnw marlinespike",
+    "searchCases": [
+      [
+        "able seaman",
+        "US"
+      ],
+      [
+        "uscg able seaman",
+        "US"
+      ],
+      [
+        "able seafarer",
+        "US"
+      ]
+    ],
+    "related": [
+      "uscgoupv",
+      "boating"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice for the Coast Guard Able Seaman deck exam: Navigation Rules, helm orders, knots, ground tackle, lifeboats and pollution rules."
+  },
+  "teacherLed": "an able seaman or lifeboatman course",
+  "facts": {
+    "answer": "The Able Seaman exam is the US Coast Guard written exam for the Able Seafarer deck rating on a merchant mariner credential. Under 46 CFR 12.405 it covers nautical terms, use of the compass, running lights, passing signals, fog signals and distress signals, helm orders and the engine room telegraph, plus pollution rules, and the duties of a Lifeboat Operator. Knots, bends, splices and hitches are shown by making them.",
+    "rows": [
+      {
+        "label": "Credential",
+        "value": "Able Seafarer (Able Seaman) rating endorsement"
+      },
+      {
+        "label": "Exam subjects",
+        "value": "46 CFR 12.405, with Lifeboat Operator subjects in 12.407"
+      },
+      {
+        "label": "Language",
+        "value": "English only"
+      },
+      {
+        "label": "Unlimited rating",
+        "value": "Three years of deck service on oceans or the Great Lakes"
+      }
+    ],
+    "basedOn": "46 CFR 12.401 to 12.407 in the 2025 Code of Federal Regulations (GPO), checked December 2026",
+    "source": {
+      "name": "46 CFR 12.405: Examination for Able Seafarer endorsements",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec12-405.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free USCG Able Seaman Practice Test 2026 - AB Deck Exam Prep",
+    "metaDescription": "USCG Able Seaman practice: 200 original questions on running lights, whistle signals, helm orders, knots, ground tackle, lifeboats and pollution rules. Start free.",
+    "description": "Practice for the US Coast Guard Able Seaman (Able Seafarer) deck rating exam: 200 original questions on the Navigation Rules for lights, shapes, whistle, fog and distress signals, helm orders, the compass and engine order telegraph, marlinespike seamanship, anchoring and mooring, lifeboats, liferafts and drills, and pollution prevention. Four 50-question tests with a 70% pass line and an explanation on every question.",
+    "keywords": "able seaman practice test, USCG able seaman exam questions, AB seaman test, able seafarer exam, lifeboatman practice questions, Coast Guard deck rating exam 2026, able seaman rules of the road",
+    "currency": "USD",
+    "subtitle": "200 Able Seaman deck exam questions with explanations. Free to start, no account needed.",
+    "featureList": [
+      "200 Able Seaman practice questions",
+      "4 practice tests of 50 questions with a 70% pass line",
+      "Navigation Rules questions for International and Inland waters",
+      "4 training sets by exam subject",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by subject, from Navigation Rules: Lights & Signals to Lifeboats, Liferafts & Drills. Master a subject, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests spread across the Able Seaman exam subjects, with a 70% pass line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Able Seaman Exam Subjects",
+    "blueprintIntro": "The Coast Guard lists the Able Seafarer exam subjects in 46 CFR 12.405 and the Lifeboat Operator subjects in 46 CFR 12.407. It does not publish how many questions come from each subject, so the tests here spread 50 questions over those subjects, with running lights and sound signals carrying the most. The split below is Tigertest's own.",
+    "contentAreas": [
+      {
+        "name": "Navigation Rules: lights, shapes, whistle, fog and distress signals",
+        "weight": "15 of 50 here"
+      },
+      {
+        "name": "Helm orders, compass and engine order telegraph",
+        "weight": "7 of 50 here"
+      },
+      {
+        "name": "Marlinespike seamanship: line, knots, splices and wire rope",
+        "weight": "7 of 50 here"
+      },
+      {
+        "name": "Deck seamanship: ground tackle, anchoring and mooring",
+        "weight": "7 of 50 here"
+      },
+      {
+        "name": "Lifeboats, liferafts, lifesaving gear and drills",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Pollution prevention, fire classes and person overboard",
+        "weight": "5 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Pass the Able Seaman Exam",
+    "studyTips": [
+      {
+        "title": "Learn lights by what the vessel is doing",
+        "body": "Group the lights and shapes by vessel: towing, fishing, trawling, not under command, restricted in her ability to maneuver, at anchor, aground. For each one learn the night lights and the day shape together, then drill them until red over white and green over white no longer blur."
+      },
+      {
+        "title": "Keep International and Inland signals apart",
+        "body": "One short blast means a change of course under the International Rules and a proposal to pass under the Inland Rules. Every signal question here names the rule set, and so does the real exam. Learn the whistle and fog signals as two lists and note where they differ."
+      },
+      {
+        "title": "Say the orders out loud",
+        "body": "Helm orders, engine orders and line-handling orders are easier to keep when you say them and picture what your hands do: shift your rudder, meet her, check, hold, single up. A helmsman repeats every order word for word, so practise it that way."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by subject. Aim for 80% or better on all four practice tests before you sit the exam, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest subject."
+      }
+    ],
+    "faqHeading": "Able Seaman Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What does the Coast Guard Able Seaman exam cover?",
+        "a": "46 CFR 12.405 lists the subjects: nautical terms, use of the compass, running lights, passing signals and fog signals for the high seas, inland waters and the Great Lakes, distress signals, helm orders and the engine room telegraph, and pollution laws with discharge containment and cleanup. An Able Seafarer must also show the knowledge of a Lifeboat Operator: lifeboats and liferafts, their equipment, launching and davits."
+      },
+      {
+        "q": "Is Able Seaman the same as Able Seafarer?",
+        "a": "Yes. A Coast Guard rule published in November 2024 renamed the rating Able Seafarer in 46 CFR part 12. Most mariners and schools still say Able Seaman or AB, and the exam subjects are the same."
+      },
+      {
+        "q": "What is the pass mark for the Able Seaman exam?",
+        "a": "The National Maritime Center's exam guide lists the Able Seaman exam as two multiple-choice modules, one on navigation and the Rules of the Road and one on deck general and safety, each with a 70% pass mark. The practice tests here use the same 70% line. The NMC sets the current format, so confirm it with the NMC or your Regional Exam Center before you sit."
+      },
+      {
+        "q": "Do I have to tie knots for the exam?",
+        "a": "Yes. Under 46 CFR 12.405 you show your knowledge of the principal knots, bends, splices and hitches by actually making them, either for the Coast Guard or in an approved course. The questions here cover which knot or splice suits which job, so practise the tying itself with a length of line."
+      },
+      {
+        "q": "How much sea service does an Able Seafarer rating need?",
+        "a": "It depends on the category in 46 CFR 12.403. Unlimited needs three years of deck service on oceans or the Great Lakes, Limited needs 18 months on vessels of 100 gross register tons or more, Special needs 12 months, and the OSV, Sail and Fishing Industry categories need six months. Approved training can replace part of the service."
+      },
+      {
+        "q": "Are these the real Coast Guard exam questions?",
+        "a": "No. Every question here is written by Tigertest from the Navigation Rules, the Code of Federal Regulations and Navy and Coast Guard seamanship manuals. None is copied from the Coast Guard's question bank or sample exams. Tigertest is not affiliated with the US Coast Guard."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your AB Ticket?",
+    "ctaText": "Start for free. No account required. 200 questions across the Able Seaman exam subjects.",
+    "teachClass": "an able seaman course",
+    "teachWhat": "deck skills"
+  }
+}

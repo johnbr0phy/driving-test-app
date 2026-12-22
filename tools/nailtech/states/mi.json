@@ -1,0 +1,936 @@
+[
+  {
+    "nationalId": "NAIL-INF-009",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-INF-009",
+      "category": "psiSafety",
+      "sourceQuestionId": "NAIL-INF-009",
+      "explanation": "Quats are an important class of disinfectants, and state boards of cosmetology have recommended them for salons. Endospores are unaffected by quats."
+    }
+  },
+  {
+    "nationalId": "NAIL-INF-010",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-INF-010",
+      "category": "psiSafety",
+      "sourceQuestionId": "NAIL-INF-010",
+      "question": "Michigan's blood spill rule allows household bleach on blood-soiled floors. Bleach is a solution of which chemical?",
+      "optionD": "Quaternary ammonium",
+      "explanation": "The rule calls for a sodium hypochlorite solution such as household bleach, or another approved hospital grade disinfectant, on floors and durable surfaces soiled with blood."
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-001",
+      "category": "psiSafety",
+      "question": "A Michigan manicurist soaks metal pushers in a wet sanitizer. The label gives no soak time. What is the shortest soak allowed?",
+      "optionA": "5 minutes",
+      "optionB": "10 minutes",
+      "optionC": "15 minutes",
+      "optionD": "25 minutes",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Michigan requires full immersion for not less than 10 minutes, or for the period the disinfectant maker recommends. The 25 minute figure is the towel wash cycle.",
+      "sourceQuestionId": "NAILMI-MISAFE-001"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-002",
+      "category": "psiSafety",
+      "question": "Under Michigan rules, what must be done to a metal pusher right after it is disinfected?",
+      "optionA": "Rinse it in hot water",
+      "optionB": "Remove visible debris",
+      "optionC": "Seal it in a pouch",
+      "optionD": "Dry it fully",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The order is remove visible debris, disinfect, then fully dry by air or with a clean towel. Debris comes off before the disinfectant is used.",
+      "sourceQuestionId": "NAILMI-MISAFE-002"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-003",
+      "category": "psiSafety",
+      "question": "Michigan gives one alternative to soaking nail clippers in a wet sanitizer. What is it?",
+      "optionA": "Scrubbing with a disinfectant wipe",
+      "optionB": "Storing in a UV sanitizer",
+      "optionC": "Heating in a glass bead unit",
+      "optionD": "Washing in hot soapy water",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A non-electrical tool may be immersed in a wet sanitizer or have all surfaces scrubbed with a disinfectant wipe, or with a disinfectant spray and clean towel. A UV sanitizer may only store tools that are already disinfected.",
+      "sourceQuestionId": "NAILMI-MISAFE-003"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-004",
+      "category": "psiSafety",
+      "question": "In Michigan, which tools must be sterilized, not just disinfected, after every use?",
+      "optionA": "Tools used on more than one patron",
+      "optionB": "Tools with a metal cutting edge",
+      "optionC": "Tools used during any pedicure",
+      "optionD": "Tools that go beneath the top skin layer",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Tools and supplies that go beneath the top layer of the skin are sterilized after each use, in a liquid sterilant or an autoclave. Other non-electrical tools and the removable parts of electrical tools are disinfected.",
+      "sourceQuestionId": "NAILMI-MISAFE-004"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-005",
+      "category": "psiSafety",
+      "question": "Michigan rules define an autoclave as a sterilizer registered and listed with which agency?",
+      "optionA": "EPA",
+      "optionB": "FDA",
+      "optionC": "OSHA",
+      "optionD": "CDC",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "An autoclave or dry-heat sterilizer is registered and listed with the Food and Drug Administration. Disinfectants and sterilants are the products registered with the EPA.",
+      "sourceQuestionId": "NAILMI-MISAFE-005"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-006",
+      "category": "psiSafety",
+      "question": "Michigan salons machine wash manicure towels with detergent. What is the lowest water temperature the rules allow?",
+      "optionA": "120°F",
+      "optionB": "140°F",
+      "optionC": "160°F",
+      "optionD": "180°F",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Towels are machine washed with detergent in water of not less than 160 degrees Fahrenheit for not less than 25 minutes during a wash and rinse cycle.",
+      "sourceQuestionId": "NAILMI-MISAFE-006"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-007",
+      "category": "psiSafety",
+      "question": "Which statement about laundering manicure towels matches Michigan rules?",
+      "optionA": "Bleach must be added to every load",
+      "optionB": "Towels must be laundered on site",
+      "optionC": "A hot dryer cycle may replace machine washing",
+      "optionD": "The detergent need not be a disinfectant",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A detergent registered as a disinfectant with the EPA is not required. Towels sent to a commercial laundry service are presumed to meet the rule, and machine washing is required.",
+      "sourceQuestionId": "NAILMI-MISAFE-007"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-008",
+      "category": "psiSafety",
+      "question": "A Michigan salon must keep a first aid kit. Which manufacturer stamp on the kit satisfies the rule?",
+      "optionA": "OSHA 1910.151",
+      "optionB": "NFPA 10",
+      "optionC": "ANSI/ISEA Z308.1",
+      "optionD": "ASTM F2100",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An establishment must have at least 1 first aid kit labeled by its manufacturer as meeting the ANSI/ISEA standard for workplace first aid kits. A kit stamped ANSI/ISEA Z308.1 satisfies the rule. The rule names no OSHA, NFPA or ASTM stamp.",
+      "sourceQuestionId": "NAILMI-MISAFE-008"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-009",
+      "category": "psiSafety",
+      "question": "After a pedicure in Michigan, the basin is drained. What comes next, before disinfectant is circulated?",
+      "optionA": "Rinsing and drying the basin",
+      "optionB": "Soaking the screen in sanitizer",
+      "optionC": "Removing all visible debris",
+      "optionD": "Refilling with hot soapy water",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The basin is drained, visible debris is removed, disinfectant is circulated for at least 10 minutes or the maker's time, and the basin is then drained, rinsed and fully dried.",
+      "sourceQuestionId": "NAILMI-MISAFE-009"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-010",
+      "category": "psiSafety",
+      "question": "A Michigan pedicure basin has a disposable liner that keeps water and skin off it. What must still be disinfected after each patron?",
+      "optionA": "Screens and removable parts",
+      "optionB": "The whole basin surface",
+      "optionC": "The basin rim and drain",
+      "optionD": "Nothing further",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A lined basin is exempt from the basin disinfection steps. A screen and any other removable parts that contact the water or skin must still be disinfected.",
+      "sourceQuestionId": "NAILMI-MISAFE-010"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-011",
+      "category": "psiSafety",
+      "question": "Michigan lets metal tools be disinfected with a wipe. How must a nail duster be disinfected after each use?",
+      "optionA": "Soaked in a wet sanitizer",
+      "optionB": "Scrubbed with a disinfectant wipe",
+      "optionC": "Sprayed and towel dried",
+      "optionD": "Washed in hot soapy water",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Nail dusters are cleared of debris and immersed in a wet sanitizer for at least 10 minutes or the period the disinfectant maker recommends. The wipe and spray methods are for other non-electrical tools.",
+      "sourceQuestionId": "NAILMI-MISAFE-011"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-012",
+      "category": "psiSafety",
+      "question": "A patron's finger starts bleeding during a Michigan manicure. Under the blood spill rule, who stops the bleeding and covers the wound?",
+      "optionA": "The manicurist, wearing fresh gloves",
+      "optionB": "The salon owner on duty",
+      "optionC": "Another licensee who is free",
+      "optionD": "The patron, using supplies provided",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The licensee suspends the service and gives the bleeding person adequate first aid supplies, so that the bleeding person can stop the bleeding and cover the wound.",
+      "sourceQuestionId": "NAILMI-MISAFE-012"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-013",
+      "category": "psiSafety",
+      "question": "Nail clippers touch blood during a Michigan manicure. What do the rules require for the clippers?",
+      "optionA": "Disinfecting them for 10 minutes",
+      "optionB": "Discarding them at once",
+      "optionC": "Wiping them with bleach solution",
+      "optionD": "Sterilizing them",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Any equipment, tool or implement that comes into contact with blood must be sterilized. Immediate discarding is the rule for porous materials, and bleach solution is for floors and durable surfaces.",
+      "sourceQuestionId": "NAILMI-MISAFE-013"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-014",
+      "category": "psiSafety",
+      "question": "A client books leg waxing and a pedicure together. Per EPA foot spa guidance, when is the waxing done?",
+      "optionA": "After the foot bath soak",
+      "optionB": "Before the foot bath soak",
+      "optionC": "During the foot bath soak",
+      "optionD": "Either before or after the soak",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "EPA guidance says to complete a pedicure or wax after the foot bath soak. A procedure that risks damage to the client's skin should not be done before the feet soak in the basin.",
+      "sourceQuestionId": "NAILMI-MISAFE-014"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-015",
+      "category": "psiSafety",
+      "question": "Michigan bans the styptic pencil for stopping bleeding. Which other product does the same rule ban?",
+      "optionA": "Powdered alum",
+      "optionB": "Liquid styptic",
+      "optionC": "Silver nitrate",
+      "optionD": "Lump alum",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A student, apprentice or licensee may not use lump alum or a styptic pencil to stop bleeding. The rule names no powdered or liquid product.",
+      "sourceQuestionId": "NAILMI-MISAFE-015"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-016",
+      "category": "psiSafety",
+      "question": "What may an ultraviolet ray sanitizer be used for in a Michigan salon?",
+      "optionA": "Disinfecting metal tools",
+      "optionB": "Storing disinfected tools",
+      "optionC": "Sterilizing sharp tools",
+      "optionD": "Drying freshly soaked tools",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A UV ray electrical sanitizer may not be used to disinfect or sterilize. Items already disinfected or sterilized under the rules may be stored in one.",
+      "sourceQuestionId": "NAILMI-MISAFE-016"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-017",
+      "category": "psiSafety",
+      "question": "Michigan rules bar one storage place for a clean electric file that has a cord. Which one?",
+      "optionA": "A container of other clean tools",
+      "optionB": "A clean stand",
+      "optionC": "A hook",
+      "optionD": "Between two clean towels",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The disinfected parts of an electrical tool are dried and stored in a clean place such as a stand, a hook or on a clean towel covered by a clean towel. Electrical items with a cord must not be stored in a container used for other clean items.",
+      "sourceQuestionId": "NAILMI-MISAFE-017"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-018",
+      "category": "psiSafety",
+      "question": "A Michigan salon's waste container has no plastic liner. How often must it be disinfected, at least?",
+      "optionA": "After every patron",
+      "optionB": "Every 8 hours",
+      "optionC": "Every 24 hours",
+      "optionD": "Once a week",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Waste containers are disinfected at least once every 24 hours, unless lined with a plastic bag that is thrown out each time the container is emptied.",
+      "sourceQuestionId": "NAILMI-MISAFE-018"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-019",
+      "category": "psiSafety",
+      "question": "Under Michigan's blood spill rule, how is waste from the spill, such as soiled cotton, disposed of?",
+      "optionA": "In the covered waste bin at the station",
+      "optionB": "Autoclaved, then put in regular waste",
+      "optionC": "In clearly labeled containers or bags",
+      "optionD": "Double bagged, in any waste bin",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The blood spill rule says to dispose of blood spill waste in clearly labeled containers or bags. Sterilizing is the step for tools that touched blood, not for the waste.",
+      "sourceQuestionId": "NAILMI-MISAFE-019"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-020",
+      "category": "psiSafety",
+      "question": "What must a Michigan manicurist apply to her own hands before performing any service?",
+      "optionA": "Antiseptic",
+      "optionB": "Disinfectant",
+      "optionC": "Barrier cream",
+      "optionD": "Sterilant",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The patron protection rule requires antiseptic on the hands before any cosmetology service. Antiseptics are safe for living skin, unlike disinfectants.",
+      "sourceQuestionId": "NAILMI-MISAFE-020"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-021",
+      "category": "psiSafety",
+      "question": "For each disinfectant it uses, what must a Michigan salon have and maintain?",
+      "optionA": "A dated mixing log",
+      "optionB": "A posted soak-time chart",
+      "optionC": "A printed EPA certificate",
+      "optionD": "Its manufacturer-labeled container",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "An establishment must have and maintain the manufacturer-labeled container of each disinfectant and sterilant that is used.",
+      "sourceQuestionId": "NAILMI-MISAFE-021"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-022",
+      "category": "psiSafety",
+      "question": "Which monomer may a Michigan manicurist neither use nor possess?",
+      "optionA": "Ethyl methacrylate",
+      "optionB": "Ethyl cyanoacrylate",
+      "optionC": "Methyl methacrylate",
+      "optionD": "Methacrylic acid",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Michigan prohibits using or possessing methyl methacrylate monomers. The EPA nail salon guide lists ethyl methacrylate and methacrylic acid as artificial nail ingredients, and ethyl cyanoacrylate as a fingernail glue ingredient.",
+      "sourceQuestionId": "NAILMI-MISAFE-022"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-023",
+      "category": "psiSafety",
+      "question": "Per the EPA nail salon guide, what does a surgical mask protect a nail technician from?",
+      "optionA": "Dust but not vapors",
+      "optionB": "Neither dust nor vapors",
+      "optionC": "Vapors but not dust",
+      "optionD": "Both dust and vapors",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The guide says surgical masks may help prevent the spread of germs but will not protect from dusts or vapors. A dust mask stops dust but not vapors.",
+      "sourceQuestionId": "NAILMI-MISAFE-023"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-024",
+      "category": "psiSafety",
+      "question": "Which glove material does the EPA nail salon guide say protects best against nail products?",
+      "optionA": "Latex",
+      "optionB": "Nitrile",
+      "optionC": "Vinyl",
+      "optionD": "Polyethylene",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The guide says nitrile gloves provide the best protection. Latex and vinyl gloves are permeable to many nail product ingredients.",
+      "sourceQuestionId": "NAILMI-MISAFE-024"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-025",
+      "category": "psiSafety",
+      "question": "What kind of trash can does the EPA nail salon guide recommend at every work station?",
+      "optionA": "Metal with a self-closing lid",
+      "optionB": "Plastic with a swing lid",
+      "optionC": "Metal with an open top",
+      "optionD": "Plastic with a foot-operated lid",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The guide tells owners to place a metal trash can with a self-closing lid at every work station.",
+      "sourceQuestionId": "NAILMI-MISAFE-025"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-026",
+      "category": "psiSafety",
+      "question": "On a Safety Data Sheet in OSHA's required format, which section holds first-aid measures?",
+      "optionA": "Section 2",
+      "optionB": "Section 4",
+      "optionC": "Section 6",
+      "optionD": "Section 8",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Section 4 is first-aid measures. Section 2 identifies hazards, section 6 covers accidental release and section 8 covers exposure controls and personal protection.",
+      "sourceQuestionId": "NAILMI-MISAFE-026"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-027",
+      "category": "psiSafety",
+      "question": "Which microbes tend to survive typical disinfection but not sterilization?",
+      "optionA": "Vegetative bacteria",
+      "optionB": "Bacterial endospores",
+      "optionC": "Enveloped viruses",
+      "optionD": "Skin fungi",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Typical disinfection does not reach sterilization because endospores tend to survive even when all vegetative cells are killed. Sterilization removes or kills all vegetative cells, endospores and viruses.",
+      "sourceQuestionId": "NAILMI-MISAFE-027"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISAFE-028",
+      "category": "psiSafety",
+      "question": "Which ingredient of a nail polish needs FDA approval before the polish goes on sale?",
+      "optionA": "The solvent blend",
+      "optionB": "The color additives",
+      "optionC": "The film-forming resin",
+      "optionD": "The plasticizer",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The FDA cannot require approval of cosmetic products and ingredients before they go on the market, nail polish included. Color additives are the exception. They must be listed by regulation as safe for the use.",
+      "sourceQuestionId": "NAILMI-MISAFE-028"
+    }
+  },
+  {
+    "nationalId": "NAIL-DIS-001",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-DIS-001",
+      "category": "psiConsult",
+      "sourceQuestionId": "NAIL-DIS-001",
+      "question": "Deep grooves running across the nail after a serious illness are:",
+      "explanation": "Beau's lines are horizontal depressions across the nail. Severe illness or surgery can cause them."
+    }
+  },
+  {
+    "nationalId": "NAIL-DIS-002",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-DIS-002",
+      "category": "psiConsult",
+      "sourceQuestionId": "NAIL-DIS-002",
+      "question": "MedlinePlus links koilonychia, or spoon-shaped nails, to a shortage of which nutrient?",
+      "optionA": "Calcium",
+      "optionB": "Iron",
+      "optionC": "Biotin",
+      "optionD": "Vitamin D",
+      "explanation": "MedlinePlus associates koilonychia with iron deficiency anemia and lists spoon-shaped nails as a physical sign of lack of iron."
+    }
+  },
+  {
+    "nationalId": "NAIL-DIS-010",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-DIS-010",
+      "category": "psiConsult",
+      "sourceQuestionId": "NAIL-DIS-010"
+    }
+  },
+  {
+    "nationalId": "NAIL-DIS-011",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-DIS-011",
+      "category": "psiConsult",
+      "sourceQuestionId": "NAIL-DIS-011",
+      "explanation": "Warts, including plantar warts on the soles of the feet, are caused by human papillomavirus (HPV). They can spread from person to person by contact."
+    }
+  },
+  {
+    "nationalId": "NAIL-DIS-012",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-DIS-012",
+      "category": "psiConsult",
+      "sourceQuestionId": "NAIL-DIS-012",
+      "explanation": "Pitting is the presence of small depressions on the nail surface. MedlinePlus associates it with psoriasis, which can also split the plate from the nail bed."
+    }
+  },
+  {
+    "nationalId": "NAIL-STR-016",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-STR-016",
+      "category": "psiConsult",
+      "sourceQuestionId": "NAIL-STR-016"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MICON-001",
+      "category": "psiConsult",
+      "question": "A client has a red, swollen, painful nail fold after picking a hangnail. Which condition does this suggest?",
+      "optionA": "Onycholysis",
+      "optionB": "Onychorrhexis",
+      "optionC": "Paronychia",
+      "optionD": "Pterygium",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Paronychia is a skin infection around the nail. It often follows an injury such as picking a hangnail or trimming the cuticle, and shows as a painful, red, swollen area.",
+      "sourceQuestionId": "NAILMI-MICON-001"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MICON-002",
+      "category": "psiConsult",
+      "question": "Which part of the nail unit holds the dividing cells that make the nail grow?",
+      "optionA": "Nail bed",
+      "optionB": "Nail matrix",
+      "optionC": "Hyponychium",
+      "optionD": "Lateral nail fold",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The nail forms at the nail root, where a matrix of dividing cells lets it grow continuously. The hyponychium lies under the free edge and the lateral folds anchor the sides.",
+      "sourceQuestionId": "NAILMI-MICON-002"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MICON-003",
+      "category": "psiConsult",
+      "question": "A client's nail plate is loose at the free edge, where it has come away from the nail bed. What is this called?",
+      "optionA": "Onycholysis",
+      "optionB": "Onychomadesis",
+      "optionC": "Onychorrhexis",
+      "optionD": "Koilonychia",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Onycholysis is the nail plate splitting away from the nail bed. The AAD lists fungal infection, psoriasis and injury from an aggressive manicure among its causes. Koilonychia is a thin nail that curves inward.",
+      "sourceQuestionId": "NAILMI-MICON-003"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MICON-004",
+      "category": "psiConsult",
+      "question": "The AAD advises one test nail before a first full dip powder set. How long is the wait to watch for a reaction?",
+      "optionA": "24 hours",
+      "optionB": "48 hours",
+      "optionC": "7 days",
+      "optionD": "14 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The AAD recommends applying the powders to one nail and waiting 7 days. With no skin reaction after 7 days, the rest of the nails can be done.",
+      "sourceQuestionId": "NAILMI-MICON-004"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MICON-005",
+      "category": "psiConsult",
+      "question": "A client asks when to shave her lower legs before a pedicure. Per the AAD, she should not shave for at least how long beforehand?",
+      "optionA": "12 hours",
+      "optionB": "24 hours",
+      "optionC": "48 hours",
+      "optionD": "72 hours",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The AAD says to shave the lower legs after a pedicure, not before, which means not shaving for at least 24 hours before the pedicure. A nick from shaving could put the client at risk for an infection.",
+      "sourceQuestionId": "NAILMI-MICON-005"
+    }
+  },
+  {
+    "nationalId": "NAIL-MAN-011",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-MAN-011",
+      "category": "psiSkin",
+      "sourceQuestionId": "NAIL-MAN-011",
+      "explanation": "Effleurage is a long, gliding stroke. A hand massage begins with light effleurage, carried right up to the elbow.",
+      "question": "Which movement is the long, gliding stroke that begins a hand massage?"
+    }
+  },
+  {
+    "nationalId": "NAIL-MAN-029",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-MAN-029",
+      "category": "psiSkin",
+      "sourceQuestionId": "NAIL-MAN-029"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISKIN-001",
+      "category": "psiSkin",
+      "question": "Under Michigan law, manicuring services include massaging the skin of which areas?",
+      "optionA": "Hands and feet only",
+      "optionB": "Hands, feet and lower legs",
+      "optionC": "Hands, arms, feet and legs",
+      "optionD": "Hands, arms and feet",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The Occupational Code defines manicuring services to include cleansing, massaging, stimulating, exercising or beautifying the skin of the hands, arms and feet.",
+      "sourceQuestionId": "NAILMI-MISKIN-001"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISKIN-002",
+      "category": "psiSkin",
+      "question": "A Michigan manicurist keeps a credo blade in her pedicure kit but never uses it. What do the rules say?",
+      "optionA": "Prohibited to use, allowed to possess",
+      "optionB": "Allowed with a new blade per patron",
+      "optionC": "Allowed on thick heel skin only",
+      "optionD": "Prohibited to use or to possess",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Michigan prohibits using or possessing a blade in manicuring or pedicuring. The rules define a blade to include razors, callus shavers, graters and credo blades.",
+      "sourceQuestionId": "NAILMI-MISKIN-002"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISKIN-003",
+      "category": "psiSkin",
+      "question": "Per MedlinePlus foot care advice for diabetes, where should lotion not be applied unless a provider says so?",
+      "optionA": "Between the toes",
+      "optionB": "On the heels",
+      "optionC": "On the soles",
+      "optionD": "Over the ankles",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "MedlinePlus says to use lotion on dry skin but not to put lotion, oil or cream between the toes unless a provider instructs it.",
+      "sourceQuestionId": "NAILMI-MISKIN-003"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MISKIN-004",
+      "category": "psiSkin",
+      "question": "Per the EPA nail salon guide, what should not be in the water while a client's feet soak?",
+      "optionA": "Antibacterial liquid soap",
+      "optionB": "EPA-registered disinfectant",
+      "optionC": "Antiseptic foot soak",
+      "optionD": "Tea tree oil",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The guide says not to put clients' feet into water that contains an EPA-registered disinfectant and to avoid skin contact with the disinfectant.",
+      "sourceQuestionId": "NAILMI-MISKIN-004"
+    }
+  },
+  {
+    "nationalId": "NAIL-CHM-011",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-CHM-011",
+      "category": "psiNails",
+      "sourceQuestionId": "NAIL-CHM-011",
+      "explanation": "DBP is a phthalate used as a plasticizer, which improves the flexibility of polish and helps prevent chipping. It was once the plasticizer the nail polish industry used most."
+    }
+  },
+  {
+    "nationalId": "NAIL-CHM-012",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-CHM-012",
+      "category": "psiNails",
+      "sourceQuestionId": "NAIL-CHM-012",
+      "question": "Which side effect can the formaldehyde in a nail hardener cause?",
+      "optionA": "Nail fungus",
+      "optionB": "Nail softening",
+      "optionC": "Spoon-shaped nails",
+      "optionD": "Nail lifting",
+      "explanation": "Formaldehyde can cause onycholysis, where the nail separates from the nail bed. It hardens the nail by bonding with keratin, so it does not soften it. Nail fungus is an infection, and spoon-shaped nails are a sign of low iron."
+    }
+  },
+  {
+    "nationalId": "NAIL-CHM-019",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-CHM-019",
+      "category": "psiNails",
+      "sourceQuestionId": "NAIL-CHM-019",
+      "explanation": "Trace amounts of water on a surface are enough to start cyanoacrylate polymerizing and bind articles together."
+    }
+  },
+  {
+    "nationalId": "NAIL-CON-011",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-CON-011",
+      "category": "psiNails",
+      "sourceQuestionId": "NAIL-CON-011",
+      "optionA": "1 week",
+      "optionB": "10 days",
+      "optionD": "4 to 6 weeks",
+      "explanation": "The American Academy of Dermatology says artificial nails need touch-ups every 2 to 3 weeks to fill the gaps that appear as the nails grow."
+    }
+  },
+  {
+    "nationalId": "NAIL-ENH-029",
+    "overrides": {
+      "state": "MI",
+      "questionId": "NAILMI-ENH-029",
+      "category": "psiNails",
+      "sourceQuestionId": "NAIL-ENH-029",
+      "question": "Per the AAD, which way of applying dip powder avoids double dipping?",
+      "optionA": "Sprinkling powder from the jar onto each nail",
+      "optionB": "Dipping each finger into the jar only once",
+      "optionC": "Wiping each nail with alcohol before it is dipped",
+      "optionD": "Tapping loose powder back into the jar",
+      "explanation": "The AAD defines double dipping as dipping nails into a container that someone else has dipped into, so one dip per finger in a shared jar still counts. Powder is sprinkled from the original container onto the nails, or poured into a disposable container."
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MAN-030",
+      "category": "psiNails",
+      "question": "A handled nail buffer is used with buffing paste. What covers its pad?",
+      "optionA": "Emery paper",
+      "optionB": "Chamois leather",
+      "optionC": "Pumice stone",
+      "optionD": "Silicone rubber",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The handled nail buffer has a pad covered with chamois leather and works with buffing paste to add sheen. Emery belongs on the board used to shorten and shape nails.",
+      "sourceQuestionId": "NAILMI-MAN-030"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MINAIL-001",
+      "category": "psiNails",
+      "question": "Per the AAD, sunscreen of at least what SPF goes on a client's hands before a gel manicure?",
+      "optionA": "SPF 15",
+      "optionB": "SPF 20",
+      "optionC": "SPF 30",
+      "optionD": "SPF 50",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The AAD recommends a broad-spectrum, water-resistant sunscreen with an SPF of 30 or higher on the hands before a gel manicure, to protect the skin from the ultraviolet light used to cure the polish.",
+      "sourceQuestionId": "NAILMI-MINAIL-001"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MINAIL-002",
+      "category": "psiNails",
+      "question": "Which nail product do Michigan rules prohibit a manicurist from using?",
+      "optionA": "Nail bleach",
+      "optionB": "Ridge filler",
+      "optionC": "Cuticle remover",
+      "optionD": "Nail white pencil",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The Michigan prohibitions name the nail white pencil. A student, apprentice or licensee may not use one.",
+      "sourceQuestionId": "NAILMI-MINAIL-002"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MINAIL-003",
+      "category": "psiNails",
+      "question": "In the AAD's gel polish removal steps, what goes on the cuticle and nearby skin before the acetone-soaked cotton?",
+      "optionA": "Cuticle oil",
+      "optionB": "Hand cream",
+      "optionC": "Petroleum jelly",
+      "optionD": "Base coat",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The AAD steps start with a thin layer of petroleum jelly on each cuticle and the surrounding skin, to help protect the skin from the acetone.",
+      "sourceQuestionId": "NAILMI-MINAIL-003"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MINAIL-004",
+      "category": "psiNails",
+      "question": "Per the AAD, how does the UV output of an LED curing lamp compare with that of a UV curing lamp?",
+      "optionA": "Lower levels of UV",
+      "optionB": "No UV at all",
+      "optionC": "The same levels of UV",
+      "optionD": "Higher levels of UV",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The AAD says an LED light emits lower levels of UV radiation than a UV curing light. It also cures more quickly, which reduces UV exposure. An LED lamp still emits some UV.",
+      "sourceQuestionId": "NAILMI-MINAIL-004"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MINAIL-005",
+      "category": "psiNails",
+      "question": "Which room air cleaner does the EPA nail salon guide tell salons to avoid?",
+      "optionA": "Charcoal filter units",
+      "optionB": "Dust filter units",
+      "optionC": "Outdoor-vented exhaust units",
+      "optionD": "Ozone generating units",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The guide says to use professional quality room air cleaning devices but to avoid ozone generating ones. Even fairly low ozone levels can cause breathing problems.",
+      "sourceQuestionId": "NAILMI-MINAIL-005"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MINAIL-006",
+      "category": "psiNails",
+      "question": "Which manicure product is caustic, so it is applied sparingly and kept off the surrounding skin?",
+      "optionA": "Cuticle remover",
+      "optionB": "Polish remover",
+      "optionC": "Nail dehydrator",
+      "optionD": "Polish thinner",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Cuticle remover is caustic. It is applied sparingly with a cotton bud and is not spread onto the surrounding skin.",
+      "sourceQuestionId": "NAILMI-MINAIL-006"
+    }
+  },
+  {
+    "item": {
+      "type": "NAILTECH",
+      "state": "MI",
+      "questionId": "NAILMI-MINAIL-007",
+      "category": "psiNails",
+      "question": "Per the AAD, what prevents nail discoloration under bright red or orange polish?",
+      "optionA": "An extra layer of top coat",
+      "optionB": "A ridge filler under the color",
+      "optionC": "A thinner coat of color",
+      "optionD": "An extra layer of base coat",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The AAD says to prevent discoloration from a bright red or orange polish by applying an extra layer of base coat.",
+      "sourceQuestionId": "NAILMI-MINAIL-007"
+    }
+  }
+]

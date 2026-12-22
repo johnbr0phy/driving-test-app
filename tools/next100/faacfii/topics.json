@@ -1,0 +1,101 @@
+{
+ "_": "Topic plan for the FAA Flight Instructor Instrument Airplane (FII) bank (2026-12-22). FAA-S-8081-9E Areas of Operation II to X list tasks with no weights, so this spread is Tigertest's own: topics come from the PTS tasks and the regulations, AIM sections and handbooks the PTS names. tools/fastbuild/check_facts.py --used enforces min and max questions per topic. No caseShareMin: the knowledge test is mostly direct rule, number and system questions, and the case pattern in check_facts.py looks for patients, not flights.",
+ "topics": [
+  {
+   "name": "Instructor privileges, records and endorsements",
+   "target": 18,
+   "min": 16,
+   "max": 20
+  },
+  {
+   "name": "Instrument currency and rating requirements",
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "IFR flight rules",
+   "target": 17,
+   "min": 15,
+   "max": 19
+  },
+  {
+   "name": "IFR equipment and inspections",
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "Pitot-static instruments and errors",
+   "target": 16,
+   "min": 14,
+   "max": 18
+  },
+  {
+   "name": "Gyroscopic instruments, compass and electronic displays",
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "Weather hazards and theory",
+   "target": 16,
+   "min": 14,
+   "max": 18
+  },
+  {
+   "name": "Weather reports, forecasts and advisories",
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "VOR, DME and ILS",
+   "target": 13,
+   "min": 11,
+   "max": 15
+  },
+  {
+   "name": "GPS and WAAS",
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "Clearances and departure procedures",
+   "target": 16,
+   "min": 14,
+   "max": 18
+  },
+  {
+   "name": "En route reports and holding",
+   "target": 16,
+   "min": 14,
+   "max": 18
+  },
+  {
+   "name": "Approach clearances and procedure turns",
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "Minimums, visual maneuvers and missed approach",
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "Spatial disorientation and visual illusions",
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "Physiology and emergencies",
+   "target": 5,
+   "min": 3,
+   "max": 7
+  }
+ ]
+}

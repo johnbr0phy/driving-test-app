@@ -1,0 +1,269 @@
+{
+  "id": "cfer",
+  "stateCode": "CFER",
+  "idBase": "auto",
+  "slug": "/cfer",
+  "landingPath": "/cbspd-cfer-practice-test",
+  "bankFile": "data/cbspd-cfer-questions.json",
+  "sourcesDir": "tools/next100/cfer",
+  "name": "CBSPD CFER Practice Test",
+  "shortName": "CFER (CBSPD)",
+  "examLabel": "CFER exam",
+  "fullName": "Certified Flexible Endoscope Reprocessor (CFER) Exam",
+  "questionIdPrefix": "CFER-",
+  "icon": "microscope",
+  "passPct": 70,
+  "blueprintComment": "CBSPD GI Scope Candidate Bulletin, 2026 Version (outline from the 2016 job analysis; checked 2026-12-21): 100 scored multiple-choice questions (120 with 20 unscored pretest items) in 2 hours at PSI. 1 Rules and Regulations and Safety 14%, 2 Life Sciences 8%, 3 Scopes and Accessories for Endoscopic Procedures 13%, 4 Handling and Cleaning of Scopes and Accessories 21%, 5 Reprocessing of Scopes and Accessories 22%, 6 Documentation 12%, 7 Ethics 10%. Of 50: 7/4/6.5/10.5/11/6/5, rounded by Tigertest to 7/4/6/11/11/6/5. Passing scaled score 70, which is not a percent correct, so 70% here is a readiness marker. The 2022 job analysis weights (17/10/8/23/28/10/4) are recorded in sources.md for when a bulletin adopts them.",
+  "categories": [
+    {
+      "key": "cferRules",
+      "label": "Rules, Regulations & Safety",
+      "perTest": 7,
+      "segment": "RUL"
+    },
+    {
+      "key": "cferLife",
+      "label": "Life Sciences",
+      "perTest": 4,
+      "segment": "LIF"
+    },
+    {
+      "key": "cferScopes",
+      "label": "Scopes & Accessories",
+      "perTest": 6,
+      "segment": "SCO"
+    },
+    {
+      "key": "cferHandling",
+      "label": "Handling & Cleaning",
+      "perTest": 11,
+      "segment": "HAN"
+    },
+    {
+      "key": "cferReprocess",
+      "label": "Reprocessing",
+      "perTest": 11,
+      "segment": "REP"
+    },
+    {
+      "key": "cferDocs",
+      "label": "Documentation",
+      "perTest": 6,
+      "segment": "DOC"
+    },
+    {
+      "key": "cferEthics",
+      "label": "Ethics",
+      "perTest": 5,
+      "segment": "ETH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Rules, Regulations & Safety",
+      "categories": [
+        "cferRules"
+      ]
+    },
+    {
+      "name": "Life Sciences, Scopes & Accessories",
+      "categories": [
+        "cferLife",
+        "cferScopes"
+      ]
+    },
+    {
+      "name": "Handling & Cleaning",
+      "categories": [
+        "cferHandling"
+      ]
+    },
+    {
+      "name": "Reprocessing",
+      "categories": [
+        "cferReprocess"
+      ]
+    },
+    {
+      "name": "Documentation & Ethics",
+      "categories": [
+        "cferDocs",
+        "cferEthics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CFER progress and track every question you miss",
+    "trainingHeading": "Train by CBSPD outline area",
+    "trainingSub": "Five sets covering the seven areas of the CBSPD flexible endoscope reprocessor outline, from safety rules to cleaning, high-level disinfection, storage and records. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions weighted like the real exam",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Rules, Regulations & Safety.",
+      "Master each set, then take a practice test.",
+      "Keep going. Every area you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Keep your weakest areas fresh until exam day."
+    ],
+    "sourceLine": "Based on the CBSPD GI Scope (CFER) examination outline in the 2026 candidate bulletin. Original questions written from SGNA, ASGE, FDA and OSHA sources; 50 per test, weighted like the real exam. Not affiliated with the Certification Board for Sterile Processing and Distribution."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 191,
+    "saturation": 80,
+    "lightness": 8,
+    "comment": "CBSPD CFER theme: deep endoscopy teal ink"
+  },
+  "mascot": "crcst",
+  "catalog": {
+    "blurb": "Practice for the CBSPD Certified Flexible Endoscope Reprocessor (CFER) exam: safety rules, microbiology, scopes and accessories, precleaning, leak testing, manual cleaning, high-level disinfection, drying, storage, records and ethics, weighted like the real 100-question exam.",
+    "org": "Certification Board for Sterile Processing and Distribution (CBSPD) · GI Scope exam",
+    "group": "Healthcare certification exams",
+    "aliases": "cfer c.f.e.r. cbspd cfer cbspd gi scope exam certified flexible endoscope reprocessor cbspd endoscope reprocessor cbspd flexible endoscope cfer certification cfer exam",
+    "searchCases": [
+      [
+        "cfer",
+        "US"
+      ],
+      [
+        "cbspd cfer",
+        "US"
+      ],
+      [
+        "cbspd gi scope",
+        "US"
+      ]
+    ],
+    "related": [
+      "hspacer",
+      "cbspd",
+      "crcst"
+    ]
+  },
+  "teacherLed": "an endoscope reprocessing or sterile processing program",
+  "facts": {
+    "answer": "The CFER (Certified Flexible Endoscope Reprocessor) exam is the GI Scope certification of the Certification Board for Sterile Processing and Distribution (CBSPD). It is taken by computer at PSI test centers: 100 scored multiple-choice questions plus 20 unscored pretest questions in 2 hours, with a passing scaled score of 70.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "100 scored multiple choice, plus 20 unscored pretest"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Passing score",
+        "value": "Scaled score of 70"
+      },
+      {
+        "label": "Delivery",
+        "value": "Computer, at PSI test centers"
+      }
+    ],
+    "basedOn": "the CBSPD GI Scope Candidate Bulletin (2026 Version) and the CBSPD GI Scope exam page, checked December 2026",
+    "source": {
+      "name": "CBSPD: GI Scope (C.F.E.R.) exam",
+      "url": "https://www.cbspd.net/gi-scope/"
+    }
+  },
+  "landing": {
+    "title": "Free CBSPD CFER Practice Test 2027 - Flexible Endoscope Reprocessor",
+    "metaDescription": "CBSPD CFER practice: 200 original questions on endoscope cleaning, leak testing, high-level disinfection, storage, safety rules and records. Start free.",
+    "description": "Practice for the CBSPD Certified Flexible Endoscope Reprocessor (CFER) exam: 200 original questions across the seven areas of the CBSPD GI Scope outline, from OSHA safety rules and microbiology to scopes and accessories, precleaning, leak testing, manual cleaning, high-level disinfection, drying, storage, documentation and ethics. Four 50-question tests weighted like the real exam, with a 70% readiness line and an explanation on every question.",
+    "keywords": "CFER practice test, CBSPD CFER exam questions, certified flexible endoscope reprocessor practice exam, CBSPD GI scope exam, CFER certification 2027, flexible endoscope reprocessing questions, CBSPD endoscope practice test",
+    "currency": "USD",
+    "subtitle": "200 original CFER questions on cleaning, high-level disinfection, storage and safety, weighted like the CBSPD outline. Free to start, no account needed.",
+    "featureList": [
+      "200 original CBSPD CFER practice questions",
+      "4 practice tests of 50 questions with a 70% readiness line",
+      "Tests weighted like the CBSPD GI Scope outline",
+      "5 training sets by outline area",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by outline area, from Rules, Regulations & Safety to Documentation & Ethics. Master an area, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the CBSPD GI Scope outline, with a 70% readiness line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the CBSPD GI Scope Outline",
+    "blueprintIntro": "CBSPD publishes the share of the exam that comes from each of seven areas in its GI Scope candidate bulletin, and the practice tests here keep that split in 50 questions. Reprocessing and handling and cleaning carry the most questions, with safety rules, scopes and accessories, and documentation close behind.",
+    "contentAreas": [
+      {
+        "name": "1. Rules and Regulations and Safety",
+        "weight": "14%"
+      },
+      {
+        "name": "2. Life Sciences",
+        "weight": "8%"
+      },
+      {
+        "name": "3. Scopes and Accessories for Endoscopic Procedures",
+        "weight": "13%"
+      },
+      {
+        "name": "4. Handling and Cleaning of Scopes and Accessories",
+        "weight": "21%"
+      },
+      {
+        "name": "5. Reprocessing of Scopes and Accessories",
+        "weight": "22%"
+      },
+      {
+        "name": "6. Documentation",
+        "weight": "12%"
+      },
+      {
+        "name": "7. Ethics",
+        "weight": "10%"
+      }
+    ],
+    "studyHeading": "How to Prepare for the CFER Exam",
+    "studyTips": [
+      {
+        "title": "Learn the steps in order, with the reason for each",
+        "body": "Precleaning at the point of use, leak testing, manual cleaning, rinsing, inspection, high-level disinfection, rinsing, drying and storage. Exam questions often describe a shortcut and ask what goes wrong, so know why each step comes where it does."
+      },
+      {
+        "title": "Know what each test and check proves",
+        "body": "A leak test, a cleaning verification test and a minimum effective concentration test strip each answer a different question. Learn what a pass and a fail mean and what you do next after a fail."
+      },
+      {
+        "title": "Read the safety rules as a worker",
+        "body": "The OSHA bloodborne pathogens and hazard communication rules decide what your employer provides, what you wear and what a label or safety data sheet tells you. Learn them from the point of view of the person at the sink."
+      },
+      {
+        "title": "Do not skip records and ethics",
+        "body": "Documentation and ethics make up more than a fifth of the outline. Know what a reprocessing log links together, how long competency is tracked, and what to do when you see a breach."
+      }
+    ],
+    "faqHeading": "CFER Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the CBSPD CFER exam?",
+        "a": "The CBSPD candidate bulletin describes 100 multiple-choice questions in 2 hours, and the CBSPD exam page adds 20 unscored pretest questions, for 120 in all. The exam is given by computer at PSI test centers."
+      },
+      {
+        "q": "What score do you need to pass the CFER exam?",
+        "a": "CBSPD sets a passing scaled score of 70. A scaled score is not a percent correct, and CBSPD does not publish a raw cut. The 70% line on the practice tests here is Tigertest's own readiness guide, not a CBSPD figure."
+      },
+      {
+        "q": "What does the CFER exam cover?",
+        "a": "Seven areas: rules, regulations and safety (14%), life sciences (8%), scopes and accessories (13%), handling and cleaning (21%), reprocessing (22%), documentation (12%) and ethics (10%). The practice tests here keep the same proportions."
+      },
+      {
+        "q": "Is the CFER the same as the HSPA CER?",
+        "a": "No. The CFER is the flexible endoscope reprocessor certification of the Certification Board for Sterile Processing and Distribution (CBSPD). The CER is a separate certification from the Healthcare Sterile Processing Association (HSPA), with its own outline. Tigertest has a separate practice test for each."
+      },
+      {
+        "q": "Are these real CFER questions?",
+        "a": "No. Every question here is written by Tigertest from public sources such as the SGNA standards, the multisociety reprocessing guideline, FDA pages and OSHA rules. No CBSPD exam items, study guide questions or commercial prep materials were used. Tigertest is not affiliated with CBSPD."
+      },
+      {
+        "q": "Is this CFER practice test free?",
+        "a": "It is free to start with no account, and Test 1 is always free. One Premium purchase opens the locked sets and tests and full statistics."
+      }
+    ],
+    "ctaHeading": "Ready to Start CFER Practice?",
+    "ctaText": "Start for free. No account required. 200 questions across every area of the CBSPD GI Scope outline.",
+    "teachClass": "an endoscope reprocessing class",
+    "teachWhat": "outline areas"
+  }
+}

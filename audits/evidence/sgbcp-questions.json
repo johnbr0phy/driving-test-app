@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a7be74efbbace74be2463fba94d93ff560e996de71de8b1ce648e77a92aeaf0d",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The GIA personal lines provision requires payment to the insurer or intermediary on or before inception. July 1 is the only listed date no later than inception.",
+        "revision": "b98ed82193ffcd8b0f331c364cd5cfd54302c1b10cbcc8a3fe91d896d2ed3001",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "Section 4.1 of the framework applies payment before cover to all personal lines policies and says cover is not in force unless premium reaches the insurer or intermediary on or before inception. Inception is 1 July, so 15 July, 31 July and 30 August are too late. The endorsement wording says later payment has no effect. The 2025 agent regulations still require agents to follow this framework.",
         "math": "none",
         "official": true,
         "question": true,
@@ -25,27 +25,48 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://mail.gia.org.sg/images/resources/For-Agents/Agents_PremiumPaymentFramework.pdf": "8e1ef7d415816aefbe67b476a4fbaaece0787748a0b092dd2c8c18225fb339e0"
       }
     },
     "SGBCP-LAW-008": {
-      "author": "writer-1",
+      "author": "citation-refresh-20261222",
       "citations": [
         {
-          "url": "https://www.singaporelawwatch.sg/Headlines/ch-08-the-law-of-contract",
-          "edition": "Singapore Law Watch, The Law of Contract",
-          "locator": "8.3.2, Consideration",
-          "quote": "Thus, consideration cannot consist of something that was already done before the promise was made. However, whether this is so is not determined solely by the chronology of events. An act performed the making of a firm promise may still be good consideration if it was done on the understanding that it would form part of a binding exchange.",
-          "claim": "The neighbour had already returned the watch without any understanding that payment was due. That act is past consideration."
+          "url": "https://www.elitigation.sg/gd/s/2009_SGCA_3",
+          "edition": "Gay Choon Ing v Loh Sze Ti Terence Peter [2009] SGCA 3, Court of Appeal of Singapore",
+          "locator": "Paragraph 83",
+          "quote": "an absence of linkage between the parties can also occur if the consideration is past – hence, the oft-cited principle that “past consideration is no consideration”.",
+          "claim": "An act already done when the promise is made is past consideration and does not support the promise."
+        },
+        {
+          "url": "https://www.elitigation.sg/gd/s/2009_SGCA_3",
+          "edition": "Gay Choon Ing v Loh Sze Ti Terence Peter [2009] SGCA 3, Court of Appeal of Singapore",
+          "locator": "Paragraph 83",
+          "quote": "there is, in effect, a single (contemporaneous) transaction (the common understanding of the parties being that consideration would indeed be furnished at the time the promisor made his or her promise to the promisee).",
+          "claim": "The exception needs a common understanding of an exchange. A favour done with none stays past consideration."
+        },
+        {
+          "url": "https://www.elitigation.sg/gd/s/2009_SGCA_3",
+          "edition": "Gay Choon Ing v Loh Sze Ti Terence Peter [2009] SGCA 3, Court of Appeal of Singapore",
+          "locator": "Paragraph 48",
+          "quote": "simply an attempt to initiate negotiations, to induce offers",
+          "claim": "An invitation to treat only invites offers. The owner promised a reward."
+        },
+        {
+          "url": "https://www.elitigation.sg/gd/s/2009_SGCA_3",
+          "edition": "Gay Choon Ing v Loh Sze Ti Terence Peter [2009] SGCA 3, Court of Appeal of Singapore",
+          "locator": "Paragraph 86",
+          "quote": "the court will not inquire into the actual adequacy of the consideration concerned so long as there is sufficient consideration",
+          "claim": "Unequal value is not the reason a promise fails."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "e57c96359bc72f71b7c9e9b56868d31c562cc5d6cda4c03c7602645043a3b8d0",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The completed favour preceded the offer without an expectation of exchange, so the prior act is past consideration. Value, invitation to treat and counteroffer do not address that timing.",
+        "revision": "bebb3308362b3938898a4a27909ac151121705b1ddf97f6935d03aa4dbbed46f",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "The Court of Appeal at [83] holds that past consideration is no consideration unless there was a common understanding of payment, and quotes Pao On requiring request and expected remuneration. The watch was returned as a favour before any promise, so neither exists and D follows. At [48] an invitation to treat only induces offers, unlike this promise. At [86] adequacy is not examined, which removes C. No offer preceded the return, so it cannot be a counteroffer.",
         "math": "none",
         "official": true,
         "question": true,
@@ -53,9 +74,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
-        "https://www.singaporelawwatch.sg/Headlines/ch-08-the-law-of-contract": "1104054cb088724c275bc01af2ed02db8b978c0e5924753085454989391286e2"
+        "https://www.elitigation.sg/gd/s/2009_SGCA_3": "e65aad2c5f045203d9ac9cf3b3c4decb8c4d40210104b3cb6171e7204799b1db"
       }
     },
     "SGBCP-MKT-013": {
@@ -71,9 +92,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8c0c7ff6e091929ab27b7af5db4cf7f5d2d3f6a3a7f5148468963a6ca22a7806",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "Clause 3.7(b) restricts the agent to the business registered or licensed by the relevant authority. Insurer approval, existing accounts and training cannot expand that boundary.",
+        "revision": "fa19ada5ed299eb182725101c25fad5d0fec4ee0a7430466b1ab435898fa1925",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "Regulation 3.7(b) lets a Trade Specific Agent act only for policies relating to the business for which a government or licensing authority has registered or licensed it. The principal is already willing in the stem, so its approval cannot be the limit, and the word only means it cannot widen the scope. Customer lines and training are not in the rule.",
         "math": "none",
         "official": true,
         "question": true,
@@ -81,7 +102,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025.pdf": "f8fc31ee920ebe2c9d909f94fc1248550eaab0a732495d493c29db25e8a527b2"
       }
@@ -99,9 +120,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7ec0d112c0ce442ec696d013a60b6842ffd552030ba719590efe0769a96a37da",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The archived text matches Singapore Statutes Online section 92(1)(a). A licensed bank is exempt from broker registration under that provision, which confers neither form of agent status.",
+        "revision": "bbad0a16a66026f3a652db7c5fa266441bec134fd85f58f2a19a373891f43055",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "Section 92(1)(a) names a bank licensed under the Banking Act 1970 as an exempt insurance broker, exempt from registration, so A fails, and the section confers no agent status, so B and C fail. The text read is an archived copy of the official 2020 revised edition with amendments to December 2021. Singapore Statutes Online refused my request, so I did not repeat the comparison with the current text stated in the edition line.",
         "math": "none",
         "official": true,
         "question": true,
@@ -109,7 +130,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://littdb.sfo2.cdn.digitaloceanspaces.com/litt/SG/SSOStatutes/acts/IA1966.html": "631b53cc71fbab4488d80db7723a0b34afd4379cb6db4ad2bf2b2a93f4099ea8"
       }
@@ -127,9 +148,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3a7f677acde9702afd1c563caa7699eb954b231d5cff63b32af43bc3a3651d6f",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "Regulation 13.12 sets seven days from cancellation for the agent. Thirty days is the Board’s response period and neither 14 nor 21 is the representation window.",
+        "revision": "45ed39b0413f0e9ee8c4371b69726f23bf3102691a8ed620eb2a0a781107fe63",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "Regulation 13.12(a) gives 7 days from the cancellation to ask the Board to reconsider and applies to any cancellation under Regulation 13. The 30 days in 13.12(b) is the Board's time to reply, counted from the representation, so C confuses the two. The regulation gives no period of 14 or 21 days for this step.",
         "math": "none",
         "official": true,
         "question": true,
@@ -137,7 +158,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025.pdf": "f8fc31ee920ebe2c9d909f94fc1248550eaab0a732495d493c29db25e8a527b2"
       }
@@ -155,9 +176,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fa6f67f860771222460157a8c313917ede8273c6ccbf7dfc42f649dbb24baa3a",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The routine process complaint concerns Y, so clause c selects that secondary principal. There is no serious issue or escalation request justifying X and nothing involves Z.",
+        "revision": "1faee13cb4f4e57ecd41f75b67a696394315abb320f0043e9299aede757282cc",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "Clause 3.4(d)(iii)(c) sends a complaint traceable to the primary principal's product or process to that principal, and otherwise to the secondary principal it relates to. The process is Y's, so X and Z are not recipients. The stem says routine and confines the question to this rule, which keeps out the serious categories in point d that go to X.",
         "math": "none",
         "official": true,
         "question": true,
@@ -165,7 +186,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025---Appendix-D---Code-of-Practice.pdf": "95f736f8c969e8d24850035d9c4df6a67687f8988eceb80f2f3a2340148dcae4"
       }

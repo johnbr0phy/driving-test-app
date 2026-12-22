@@ -1,0 +1,2608 @@
+{
+  "author": "builder-onmortgage",
+  "novice": "novice-onmortgage",
+  "choices": "choices-onmortgage",
+  "reviewer": "reader-onmortgage",
+  "items": {
+    "ONMTG-MTG-001": {
+      "revision": "1259c1dfb5d9722cd642dc2a0e2ac7f5f64c2310634033540a2e564c4702c305",
+      "novice": "knowledge",
+      "rule": "Must know conventional means at most 80% of lending value.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses the 65% credit line limit as the conventional cap",
+        "2": "Assumes 10% down is enough for a conventional loan",
+        "3": "Applies the 5% minimum down payment as the conventional test"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-002": {
+      "revision": "7134156bbfae015114f81278b253f87e3c3ba4f020acccf8ed078955f4dbe451",
+      "novice": "knowledge",
+      "rule": "Must know a standalone HELOC is capped at 65%, not the 80% combined limit.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Recalls the reverse mortgage limit in place of the line",
+        "2": "Uses the combined line and mortgage ceiling",
+        "3": "Uses the maximum insured purchase loan percentage"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-003": {
+      "revision": "c311e8a5326986a053ce7468c0089ce6485f2cb1d0a9b3648baf8389aade1c89",
+      "novice": "knowledge",
+      "rule": "Must know that under a variable rate the payment stays fixed and only the interest share rises.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Applies the adjustable rate rule, where the payment itself moves",
+        "1": "Thinks a higher rate automatically extends the term",
+        "3": "Thinks the lender collects more often when rates rise"
+      },
+      "defence": "The payment amount is the intuitive pick; one must know CMHC separates variable from adjustable mortgages."
+    },
+    "ONMTG-MTG-004": {
+      "revision": "20ad80901b1195317306a8d41d80209b232365b2807d5db622060f75bfb674bf",
+      "novice": "knowledge",
+      "rule": "Must know the lender obtains the insurance even though the borrower pays; a novice would likely say borrower or broker.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes the person who bears the cost must buy the policy",
+        "1": "Thinks arranging the loan includes buying the insurance",
+        "2": "Confuses this with title insurance bought through a lawyer"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-005": {
+      "revision": "b6e0d13cb3b079f3f54e406130b4e713c13554e88343f7c1f70b4a3f5c516f3a",
+      "novice": "knowledge",
+      "rule": "Must know Ontario sales tax applies to the premium and cannot be added to the loan.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes the tax can be financed along with the premium",
+        "2": "Thinks financing the premium removes the tax",
+        "3": "Thinks a one-time payment is outside the tax"
+      },
+      "defence": "The premium itself can be financed, so adding the tax too seems natural; one must know the Ontario tax is kept out."
+    },
+    "ONMTG-MTG-006": {
+      "revision": "e6685a893eac0c447f479cba13afdce534ccbc4c36cc45b339229b4bcf8039cf",
+      "novice": "knowledge",
+      "rule": "Must know CMHC's minimum down payment for a co-op share; 5, 10 and 20 percent are all plausible.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the general minimum down payment for insured homes",
+        "2": "Applies the 10% rate used on the upper part of a price",
+        "3": "Subtracts the 65% credit line cap from the full value"
+      },
+      "defence": "The figures are all familiar mortgage percentages; one must know that co-operatives cannot be insured and so need a conventional down payment."
+    },
+    "ONMTG-MTG-007": {
+      "revision": "495f512426878e86c9d2d0e4efd2e87f936158f4ac5680998bb9e27789af707d",
+      "novice": "knowledge",
+      "rule": "Must know that a reverse mortgage usually requires no principal or interest payments while the borrower lives in the home.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the interest-only minimum of a home equity line",
+        "1": "Thinks accumulated interest is settled each year",
+        "3": "Applies regular mortgage repayment to a reverse mortgage"
+      },
+      "defence": "Three options describe repayment patterns of real loans; one must know a reverse mortgage defers both parts until sale or death."
+    },
+    "ONMTG-MTG-008": {
+      "revision": "053c82a17ce436d441be96d3992720a22de74e12c31bb13ec48b97e539defa00",
+      "novice": "knowledge",
+      "rule": "Must know portability applies to a repeat buyer who previously had CMHC insurance; the word 'portability' suggests carrying over earlier insurance, but same-lender is a strong rival reading.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the saving with a first-time buyer benefit",
+        "1": "Thinks portability depends on keeping the lender",
+        "2": "Thinks a larger down payment triggers the saving"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-009": {
+      "revision": "74d1a48b23670009ba34978e454c9a49abeedbb6863e3107c796ee7296ca1769",
+      "novice": "knowledge",
+      "rule": "Must know high-ratio means over 80% loan to value, giving $480,000.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Applies the 65% credit line ceiling to a high-ratio test",
+        "2": "Believes the line falls at 75% of value, a 25% down payment",
+        "3": "Believes the line falls at 90% of value, a 10% down payment"
+      },
+      "defence": "All four are plausible percentages of 600,000, so the reader must know the threshold is 80% rather than 75% or 90%."
+    },
+    "ONMTG-MTG-010": {
+      "revision": "f399497998810b93d7ed3690941f3dae97dd75915d20c6a009c0f9050a84002b",
+      "novice": "knowledge",
+      "rule": "Must know CMHC's 80 per cent refinance limit, giving $360,000 less $300,000 which is $60,000.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Refinances to 75% of the value instead of 80%",
+        "2": "Refinances to 90% of the value instead of 80%",
+        "3": "Takes the whole difference between value and mortgage"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-011": {
+      "revision": "aaca160b6dfa4468a5f7016b54b2e1f75d190cff34d09f835b17ee28db12b89a",
+      "novice": "knowledge",
+      "rule": "Must know mortgage loan insurance protects the lender, not the borrower; a novice is drawn to the borrower.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes whoever bears the premium cost is the protected party",
+        "1": "Thinks the insurance covers the intermediary who arranged the loan",
+        "3": "Confuses loan insurance with mortgage life insurance for the family"
+      },
+      "defence": "Every option is a real party to the deal; one must know loan insurance covers default loss, unlike borrower life cover."
+    },
+    "ONMTG-MTG-012": {
+      "revision": "6c90ebfe50e4c49711053fb48f4fb65f2f1cc2351981e238b79259065e0b5869",
+      "novice": "knowledge",
+      "rule": "Must know that mortgage loan insurance protects the lender and pays nothing toward the family's balance on death.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Treats loan insurance as mortgage life insurance",
+        "1": "Thinks insurance pays only the high-ratio slice for the family",
+        "2": "Thinks it takes over payments until the term ends"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-013": {
+      "revision": "e5d6d2fb6735c0e61fec3d155c4d081f844fcd71b14e9f3b4fcc2a28b031431c",
+      "novice": "knowledge",
+      "rule": "Must know CMHC's open mortgage definition includes renegotiating the loan without penalty; porting and assumption are plausible.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses the open feature with portability to another home",
+        "2": "Confuses the open feature with an assumption by the buyer",
+        "3": "Thinks open means revolving, like a home equity line"
+      },
+      "defence": "Each option is a flexible loan feature; one must know which feature the word open covers and which belong to portability or assumption."
+    },
+    "ONMTG-MTG-014": {
+      "revision": "28d38de837fe3f0fa969eee35486c44920a879686ef83fe4ffc583cc606e725d",
+      "novice": "knowledge",
+      "rule": "Must know the HELOC minimum payment is usually interest only, then compute 6% of $40,000 divided by 12, which is $200.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Charges interest on the full limit, not the amount drawn",
+        "2": "Divides the yearly interest by two in place of twelve",
+        "3": "Forgets to turn yearly interest into a monthly amount"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-015": {
+      "revision": "b417d8a08be5c8b5b57f95edfc92533fc344f2fa0ca94c855c3cf0ee5e50b380",
+      "novice": "knowledge",
+      "rule": "Must know the end of a term is called the maturity date; discharge and closing dates are the rivals.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks closing refers to the close of the mortgage term",
+        "1": "Assumes the loan is discharged when the term ends",
+        "3": "Mixes up the end of the term with the end of the amortization"
+      },
+      "defence": "Four date labels are offered; the reader must separate the end of a term from full repayment and from the purchase closing."
+    },
+    "ONMTG-MTG-016": {
+      "revision": "504a74bd3cf96b305f276eb71af6b73f50d77d9f3535a311830510f722ea3611",
+      "novice": "knowledge",
+      "rule": "Must know CMHC distinguishes adjustable (payment changes) from variable (payment fixed); a novice would likely pick variable.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Treats variable and adjustable as the same product",
+        "1": "Thinks a fixed rate can still reset with the market mid term",
+        "2": "Takes blended principal and interest payments for a rate type"
+      },
+      "defence": "Variable is the everyday word for this; one must know the glossary keeps it for loans whose payment stays level."
+    },
+    "ONMTG-MTG-017": {
+      "revision": "75e108650f16bbd46d137af6e467d8d89fb744d5d467834191eca1cfa1e1c3c2",
+      "novice": "knowledge",
+      "rule": "Must know the payment stays fixed, so a lower rate means more goes to principal.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes every part of a payment shrinks along with the rate",
+        "2": "Carries the constant total payment over to the principal part",
+        "3": "Thinks principal is postponed when the rate moves"
+      },
+      "defence": "Direction words alone settle nothing; the reader must hold the payment fixed and work out how the split shifts when rates drop."
+    },
+    "ONMTG-MTG-018": {
+      "revision": "c24b672a9d0c98be52b361e7cc86674e2a6f455a5f8f7112951feb79c10b5152",
+      "novice": "knowledge",
+      "rule": "Must know the term vendor take-back; 'vendor' equals seller, but a novice without that word link cannot be sure, though the other three clearly describe other things.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks reverse means the seller and lender roles are reversed",
+        "2": "Thinks an open mortgage is one open to private lenders",
+        "3": "Thinks the seller is passing his own mortgage to the buyer"
+      },
+      "defence": "The stem never uses the word vendor; the reader must know a vendor is the seller and what the other three products do."
+    },
+    "ONMTG-MTG-019": {
+      "revision": "6d5a4388774610dc24fdf2a4a441850abf5467378035c898453bc5d73ac88307",
+      "novice": "knowledge",
+      "rule": "One has to know that CMHC's adjustable rate mortgage changes the payment when rates move, while a variable rate mortgage generally keeps the payment fixed and changes the interest share.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Swaps the definitions of variable and adjustable mortgages",
+        "1": "Assumes any floating rate loan raises the payment",
+        "3": "Applies the level payment rule to the adjustable loan too"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-020": {
+      "revision": "37d5b6e5320de84821090324aec19b6d1a64ea72249c9ac0de30906fff5ce12e",
+      "novice": "knowledge",
+      "rule": "Must know which ownership form CMHC excludes (co-operative); leasehold is an equally natural guess.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks shared common areas make a condo uninsurable",
+        "1": "Thinks outright ownership falls outside the program",
+        "2": "Thinks a limited land right rules out insurance"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-021": {
+      "revision": "fdb7c8c8deb55f8f8532d9e2cb0658074aec1d4468737716d4739ff0d871bc2b",
+      "novice": "knowledge",
+      "rule": "Must know the term portability; the word 'moves' hints at it but assumption is a plausible confusion for a novice.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses keeping the loan with a buyer taking it over",
+        "2": "Thinks moving the loan is a renewal of its term",
+        "3": "Thinks a new home always means replacing the loan"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-022": {
+      "revision": "de41d184ee6bc3605c658bca83065bcfa982650cd331089de54fc4ce7fbf8ae4",
+      "novice": "knowledge",
+      "rule": "Must know CMHC says mortgage loan insurance can be ported with the mortgage; life insurance is a plausible rival.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the lender default cover with life cover on the borrower",
+        "2": "Thinks a title policy follows the owner to another property",
+        "3": "Thinks the builder warranty follows the owner"
+      },
+      "defence": "Three options are insurance products on a mortgage deal; one must know which one CMHC ties to the ported loan."
+    },
+    "ONMTG-MTG-023": {
+      "revision": "6e34445f191a14ab52aa5d092051474b22beb5b43db58d34f1cf4a2a47c22917",
+      "novice": "knowledge",
+      "rule": "Must know approved lenders are authorized under the National Housing Act; Bank Act and Trust and Loan Companies Act are plausible.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes that a bank gets this authority from banking law",
+        "1": "Associates mortgage lending rules with the Interest Act",
+        "3": "Assumes trust company legislation governs insured lending"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-024": {
+      "revision": "4c89aee62e0b378e19f82a7b45eed60c19cc51abd963b44259758a69d480c3d6",
+      "novice": "knowledge",
+      "rule": "Must know approved lenders are authorized by the Government of Canada; CMHC is federal which helps, but Bank of Canada is a plausible rival.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes mortgage lending approval is a provincial matter",
+        "1": "Thinks the central bank licenses mortgage lenders",
+        "2": "Thinks the brokerage regulator also approves insured lenders"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-025": {
+      "revision": "dca08197958330ab0553be1d7ef26c1673dfe7cfaf68c6ac81373ccd9d3e7afe",
+      "novice": "knowledge",
+      "rule": "Must know the refinance cap is 80% and not the 65% HELOC figure.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Recalls the reverse mortgage limit in place of refinancing",
+        "2": "Recalls the stand-alone home equity line limit",
+        "3": "Assumes a refinance needs 25% equity left in the home"
+      },
+      "defence": "All four are believable limits, and three products on the page have their own; the refinance figure has to be known."
+    },
+    "ONMTG-MTG-026": {
+      "revision": "97fa488ff69f9efc87ff5722fdc34718ae58afc1f3ce5565d6585b5f97da6cfe",
+      "novice": "knowledge",
+      "rule": "Must know combined borrowing is capped at 80% of value, giving $400,000 less $250,000.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the 55% reverse mortgage limit to the total",
+        "2": "Applies the 65% stand-alone line limit to the total",
+        "3": "Applies the 95% insured purchase limit to the total"
+      },
+      "defence": "The amounts correspond to four different percentage limits; the reader must know the combined cap is 80% and subtract the mortgage."
+    },
+    "ONMTG-MTG-027": {
+      "revision": "641e7a064a088dd8ebfbb8aff6a707c63419fce6aef98a9b5f1d4831fe05bbed",
+      "novice": "knowledge",
+      "rule": "Must know a HELOC minimum is interest only on the drawn amount; interest-only versus interest plus principal is a real doubt.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the lender charges on the whole approved limit",
+        "1": "Applies ordinary mortgage repayment to a credit line",
+        "3": "Assumes a line has level payments as an instalment loan does"
+      },
+      "defence": "Interest plus some principal looks natural from credit cards; one must know a home equity line needs interest on the drawn sum only."
+    },
+    "ONMTG-MTG-028": {
+      "revision": "23538960738e2241badca4736c89975a4a5259c81cddaebce84d21f11bdcc9a2",
+      "novice": "knowledge",
+      "rule": "Must know the reverse mortgage maximum is 55% of home value.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes the owner can borrow only half the value",
+        "1": "Applies the 65% home equity line limit",
+        "2": "Applies the 80% refinancing limit"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-029": {
+      "revision": "888435adcd2f9e1a887ea508598134ff5c979961e05af95005a2092ee5020a59",
+      "novice": "knowledge",
+      "rule": "Must know the other payout form is fixed monthly payments; a line of credit style draw is a plausible rival.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses the reverse mortgage with a home equity line",
+        "2": "Confuses when the loan is repaid with when it is paid out",
+        "3": "Thinks advances are tied to renewals as in a term loan"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-030": {
+      "revision": "c1f4d458b67257aeff69ee083a644472f5e59ff37451a704815229a1db472089",
+      "novice": "knowledge",
+      "rule": "Must know the lender pays the premium to CMHC (and usually passes it on); a beginner would likely pick the borrower.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses bearing the passed-on cost with paying CMHC",
+        "2": "Thinks the premium is a closing disbursement by the lawyer",
+        "3": "Thinks the brokerage remits it from its commission"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-031": {
+      "revision": "a47c7ea9eb9af6ad0d9b1c74772616c5332e40437f27e88c34bd1110e415c688",
+      "novice": "knowledge",
+      "rule": "Must know the premium can be added to the loan but the provincial sales tax cannot.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the premium cannot be added to the loan",
+        "1": "Adds the tax and leaves out the premium",
+        "3": "Adds both the premium and its sales tax"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-032": {
+      "revision": "5ac720abd35c2d9e8a40baf85585434873e937efaf259d92e1442bf4776cbb88",
+      "novice": "knowledge",
+      "rule": "One has to know that the lender, not the borrower, usually pays the brokerage, and that it is paid as a commission rather than a share of the interest.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes the occasional borrower fee for the usual pay",
+        "1": "Thinks the borrower owes a percentage of the loan",
+        "2": "Thinks the lender shares its interest income over time"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-033": {
+      "revision": "e60661cb78d7e3d3855a0ae77376dd8060141dfb3ee9982a31385fd0c84bec43",
+      "novice": "knowledge",
+      "rule": "Must know the Home Buyers' Plan repayment period is 15 years.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Mixes the plan up with a longer repayment schedule",
+        "2": "Confuses the period with a 25-year amortization",
+        "3": "Confuses the period with a 30-year amortization"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-034": {
+      "revision": "ec410bc572e27f9d3306e9d7d188423f2d3a94fe671feba0adf132a9480081fc",
+      "novice": "knowledge",
+      "rule": "Must know Home Buyers' Plan withdrawals are repaid to the RRSP in instalments rather than taxed.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks repayment is due when the home is sold",
+        "2": "Applies the normal tax on an RRSP withdrawal",
+        "3": "Thinks tax on the withdrawal is spread over years"
+      },
+      "defence": "Tax on withdrawals is the normal RRSP rule; one must know this plan replaces tax with repayments."
+    },
+    "ONMTG-MTG-035": {
+      "revision": "4be4b97dd7991f9c28246bd25dd8c5fa20233016fc1ef6a5d413bf060dc413de",
+      "novice": "knowledge",
+      "rule": "Must know the 80% line: $310,000 of $400,000 is 77.5%, so conventional.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks any loan above 75% of value is high-ratio",
+        "1": "Confuses a purchase loan with borrowing against a home already owned",
+        "3": "Reads the large down payment as something the seller financed"
+      },
+      "defence": "The options only name loan types; the choice needs the 80% line and the division of 310,000 by 400,000."
+    },
+    "ONMTG-MTG-036": {
+      "revision": "6b15f1928cadc4239e3a4a73683ceae46ece17bf0d4fc8ddbdfee124c59ee682",
+      "novice": "knowledge",
+      "rule": "Must know CMHC Purchase caps amortization at 25 years.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses it with a shorter period that borrowers may choose",
+        "1": "Applies the Home Start limit to CMHC Purchase",
+        "2": "Remembers the 35 year limit from earlier insurance rules"
+      },
+      "defence": "30 years is the limit of the sister product, so the learner must know which product has which maximum."
+    },
+    "ONMTG-MTG-037": {
+      "revision": "526501577d8e93182a435ee2c2a175f1512c58df71726805e8fa15676c2c1910",
+      "novice": "knowledge",
+      "rule": "Must know which named CMHC product offers the 30-year amortization (Home Start); Newcomers and Purchase are plausible to someone unaware.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the main purchase product carries the longer period",
+        "2": "Thinks financing renovations is what allows a longer repayment",
+        "3": "Thinks newcomers to Canada are given the longer period"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-038": {
+      "revision": "b63f74d15830694666d4af6addeb79e9df70cf7580eb91bd511d4b9137fedb01",
+      "novice": "knowledge",
+      "rule": "Must know the current price cap of $1,500,000; $1,000,000 is the older figure.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes insurance is only meant for modestly priced homes",
+        "2": "Remembers the $1,000,000 cap in force before the limit was raised",
+        "3": "Guesses a middle figure between the old and new caps"
+      },
+      "defence": "The former $1,000,000 cap is offered next to the current one, so the learner must know the limit in force now."
+    },
+    "ONMTG-MTG-039": {
+      "revision": "4c75b1528e3bbd48c26a4bbfcceb628d09ae47be14cac992de1ae23e87a7805c",
+      "novice": "knowledge",
+      "rule": "Must know newly built unoccupied homes qualify for Home Start without a first-time buyer.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the entry-level price band opens the product to anyone",
+        "1": "Confuses the 95% loan to value units rule with eligibility",
+        "3": "Thinks a larger down payment makes up for not being a first-time buyer"
+      },
+      "defence": ""
+    },
+    "ONMTG-MTG-040": {
+      "revision": "fa921516f12d2e55bd9fa370f88bc69207ca4f07bc13382491111dfe92df5745",
+      "novice": "knowledge",
+      "rule": "Must know the Home Start look-back is four calendar years before the current one.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a brief gap from ownership restores first-time status",
+        "1": "Leaves out one year, counting three before the current one",
+        "2": "Counts the current year in the five year span and then adds it again"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-001": {
+      "revision": "90c936fc0fda265c1047b28b0f14f4b77306399d65b895b55c03f199a9d8cda2",
+      "novice": "knowledge",
+      "rule": "Must know level 2 needs 12 months of level 1 experience within the last 24.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Gives the broker applicant rule for level 2",
+        "2": "Joins the 12 months to the broker window of 36",
+        "3": "Doubles both numbers of the level 2 rule"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-002": {
+      "revision": "bb9b3126ffae37e17bb246b60aaa4c0eaf7a10342b5e1a10e60799cc758e5461",
+      "novice": "knowledge",
+      "rule": "Must know which renewal years FSRA ties continuing education to (odd years).",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes education is due each time the licence is renewed",
+        "2": "Has the two-year cycle but the wrong years",
+        "3": "Thinks education is a one-time duty for new agents"
+      },
+      "defence": "Yearly education is the natural guess; one must know the two-year cycle and that it falls in even years."
+    },
+    "ONMTG-LIC-003": {
+      "revision": "fa067d80ff8d5b4c03c79f8f1c1de93befc457411a35442cd8734a195e78a9e9",
+      "novice": "knowledge",
+      "rule": "Must know collecting and remitting payments is mortgage administration; the term 'administrator' is a lean but brokerage is plausible to a novice.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks arranging mortgages includes servicing them",
+        "1": "Picks an individual licence for a servicing business",
+        "3": "Thinks the wider agent licence covers collections"
+      },
+      "defence": "All four are real licences; the reader must know that servicing payments is separate from arranging loans."
+    },
+    "ONMTG-LIC-004": {
+      "revision": "7aab5401dedb59d961b92177be4b9e730fa952e2aa02ee54f2bc47eda3dbda92",
+      "novice": "knowledge",
+      "rule": "Must know the period is six years and that it runs from creation of the documents for an unfunded file.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Starts the period at the refusal and not at creation",
+        "1": "Thinks unfunded files have a shorter retention period",
+        "2": "Combines a shorter period with the date of refusal"
+      },
+      "defence": "The options cross two periods with two start dates; both the six years and the creation date have to be known."
+    },
+    "ONMTG-LIC-005": {
+      "revision": "644501a4804e9be94e908dc73e9fe6a3fac2343fafb99dc934a45fc3778f5c8c",
+      "novice": "knowledge",
+      "rule": "Must know the agent's own licence number is not a required advertising item while the brokerage's is.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks only the personal number is needed",
+        "2": "Treats a job title as an optional extra",
+        "3": "Thinks the agent name alone identifies the advertiser"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-006": {
+      "revision": "caced611c36262ef38d596b46460bb44d6f91887427d9ec4365b189257513931",
+      "novice": "knowledge",
+      "rule": "Must know advertising needs the brokerage's approval and no FSRA pre-approval; an authorized agent approving her own is a plausible wrong reading.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the regulator vets every advertisement",
+        "2": "Thinks both the firm and the regulator must approve",
+        "3": "Reads authority to create as authority to release"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-007": {
+      "revision": "fecda77bff9c75bd6c2aabfcd2bac205ebd2ea62175cb0df39d12fb76b280398",
+      "novice": "knowledge",
+      "rule": "Must know which licence levels may review a private mortgage renewal.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a renewal is routine enough for a level 1 agent",
+        "1": "Thinks private loans must go to the principal broker",
+        "3": "Thinks the original agent keeps the file whatever the level"
+      },
+      "defence": "The original agent or any agent seems natural; one must know private lending is outside level 1, renewals included."
+    },
+    "ONMTG-LIC-008": {
+      "revision": "62ee6f2a19e0881c7ed3af8ce6b95cd3e6a8ab4668d9282fe8a01598d31670c6",
+      "novice": "knowledge",
+      "rule": "Must know level 1 may deal with financial institutions and CMHC-approved lenders only.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks an FSRA licence brings a private lender within level 1",
+        "1": "Confuses anti-money laundering registration with lender approval",
+        "2": "Thinks the brokerage can widen the scope of a level 1 licence"
+      },
+      "defence": "Four bodies could plausibly approve lenders; the reader must know the level 1 scope is tied to National Housing Act approval."
+    },
+    "ONMTG-LIC-009": {
+      "revision": "903795f504ce2cacc3a992717f9422aa64583c46fcbed296eebbc2d5019e6767",
+      "novice": "knowledge",
+      "rule": "Must know a broker applicant needs 24 months as level 2 within the last 36.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Keeps the 36-month window with the level 2 amount of 12",
+        "2": "Has the right amount but a window of five years",
+        "3": "Uses the level 2 amount with a five-year window"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-010": {
+      "revision": "589c13f8648ecc41b3965746781bfd6376eeee6d990b7113981216c78da3f6a3",
+      "novice": "knowledge",
+      "rule": "Must know the two-year window to apply after the program.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the March 31 renewal date as the deadline",
+        "2": "Counts one year in place of two",
+        "3": "Counts three years in place of two"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-011": {
+      "revision": "2871e81bdd87f8e1c4cc60f88e66c45b3711895708f1f2c8f8809ad1ea1326b8",
+      "novice": "knowledge",
+      "rule": "Must know advance fees are deemed trust funds; refundable retainer and unearned revenue are plausible.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Applies ordinary bookkeeping, where prepaid fees sit as unearned revenue",
+        "1": "Thinks of a lawyer's retainer that is simply returned if work is not done",
+        "3": "Treats the advance as security against the client walking away from the deal"
+      },
+      "defence": "All four are real labels for money taken early; the learner has to know that FSRA deems this money trust funds instead of brokerage money."
+    },
+    "ONMTG-LIC-012": {
+      "revision": "bf61352cae91f922611951f3bbc426326d17995c5bb55a947c68dfa90d2dfc8d",
+      "novice": "knowledge",
+      "rule": "Must know the application window after the education program is two years.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the deadline with the yearly licence renewal",
+        "1": "Overstates the life of the course certificate",
+        "2": "Assumes a five-year validity common to other certificates"
+      },
+      "defence": "All four are ordinary validity periods; the two-year limit is a rule that must be remembered."
+    },
+    "ONMTG-LIC-013": {
+      "revision": "6d2505c0c1a1c90c79687cf317d7d17076d63740ca5149bfb595e803c3bdd456",
+      "novice": "knowledge",
+      "rule": "Must know the level 2 agent holds accountability; a senior-agent lean exists but 'both equally' is plausible.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks whoever does the work answers to the client",
+        "2": "Thinks accountability is shared by everyone engaged",
+        "3": "Thinks first contact with the client sets accountability"
+      },
+      "defence": "Shared responsibility sounds fair; one must know a trainee outside the level 1 scope carries no accountability to the client."
+    },
+    "ONMTG-LIC-014": {
+      "revision": "901e23d17de6c73b3f16324332c7eb702eee219cd0b1680e9ae38a8e7af231ed",
+      "novice": "knowledge",
+      "rule": "Must know an agent may be authorized with only one brokerage; one is a common-sense lean but two or more are plausible.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks an agent may hold a second part-time affiliation",
+        "2": "Assumes a cap of several brokerages applies",
+        "3": "Assumes agents are independent and may use many firms"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-015": {
+      "revision": "80985b808d25d81169223eaa006a8ea203a20d170af0252955689e422a201337",
+      "novice": "knowledge",
+      "rule": "Must know the broker licence is the one that permits supervising level 1 and level 2 agents; 'brokerage' is a plausible trap.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks level 2 status includes supervising lower levels",
+        "1": "Confuses servicing mortgages with supervising agents",
+        "3": "Picks the firm licence although a person is asked for"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-016": {
+      "revision": "072a8933eb5e5cc97c1d9caf4b48be862075a1ab5ec31a2662292841503e6838",
+      "novice": "knowledge",
+      "rule": "Must know FSRA's licence renewal deadline is March 31.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Recalls the date just before renewals open",
+        "1": "Assumes a mid-year renewal date",
+        "2": "Assumes the licence follows the calendar year"
+      },
+      "defence": "Each option is a common year or quarter end; the March 31 date is specific to the FSRA licence year."
+    },
+    "ONMTG-LIC-017": {
+      "revision": "e029d5f547a0e4737bc600b64e8527a7eee7d0d39082293289144d959e1a6e3e",
+      "novice": "knowledge",
+      "rule": "Must know FSRA licences renew every year; two years is equally plausible.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses renewal with the two-year education cycle",
+        "2": "Confuses renewal with a multi-year licence term",
+        "3": "Assumes the licence lasts as long as a mortgage term"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-018": {
+      "revision": "21b5aebfd0df870dc92463c017fc3892bff2e7223b1fa4e050b440f4586e39d3",
+      "novice": "knowledge",
+      "rule": "Must know agents are covered under the brokerage's errors and omissions policy; an own policy is plausible.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes each licensee buys personal liability cover",
+        "2": "Thinks the funding lender insures the people who sell its loans",
+        "3": "Thinks the supervising individual carries the cover"
+      },
+      "defence": "Professionals often carry personal cover, so A is tempting; one must know the duty sits with the firm in this sector."
+    },
+    "ONMTG-LIC-019": {
+      "revision": "47bd39beec01de2fd2a3158c55a0f31a78936a57a393e45f111f5e3cf7bf0eb0",
+      "novice": "knowledge",
+      "rule": "Must know that telling the borrower of a default is allowed without an administrator licence while collecting or enforcing is administration; a beginner could also choose to contact no one.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a one-off collection is only a courtesy",
+        "1": "Thinks acting on the lender request makes enforcement allowed",
+        "3": "Thinks any contact about a default is unlicensed activity"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-020": {
+      "revision": "6494ca813c025b56f478f3e3214ff5620c3511e087f2c14d2d1559d80fe7ff3e",
+      "novice": "knowledge",
+      "rule": "Must know the requirement is 24 months as level 2 agent within a set look-back period, leaving 10 months after 14.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Subtracts the 22 elapsed months from 24",
+        "1": "Subtracts 14 from the 36-month window",
+        "2": "Restarts the count and ignores the 14 months worked"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-021": {
+      "revision": "2d4ef0e61a1c5fc8456f02796e86e6b09572af3d683e7aee2d966831f873b244",
+      "novice": "knowledge",
+      "rule": "Must know the six years run from expiry of the mortgage term.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Starts the period at the application signature",
+        "2": "Applies the rule for deals that never complete",
+        "3": "Thinks the end of the client relationship starts the clock"
+      },
+      "defence": "All four are sensible starting points; one must know the funded-loan rule differs from the one for unfunded files."
+    },
+    "ONMTG-LIC-022": {
+      "revision": "ed45e3ae5791cf4f7f2ce6eef2d2504f8a5ea8c04a1b540fc3757f29a2ddc5af",
+      "novice": "knowledge",
+      "rule": "Must know the principal broker needs access; privacy officer is a plausible rival.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks email access is a privacy role",
+        "2": "Thinks day-to-day supervision gives the access duty",
+        "3": "Thinks access arises only when a complaint is made"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-023": {
+      "revision": "d11c75ed309a19b512b39e6c413b2495cee9d0a5c9255655f4a6abf6bbecbe2f",
+      "novice": "knowledge",
+      "rule": "Must know the approved licence title is required while the agent's licence number is not.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the personal licence number is mandatory",
+        "1": "Thinks a business address is a required item",
+        "3": "Thinks the supervising broker must be named"
+      },
+      "defence": "The personal licence number looks official; one must recall the four items to see that the title is the gap."
+    },
+    "ONMTG-LIC-024": {
+      "revision": "1bc6fc8945546de2a94b74edcb0843b5bb5e9cb7dd9034dcb51631477f75cd15",
+      "novice": "knowledge",
+      "rule": "Must know the approved title must appear at least once rather than beside every other title.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks each secondary title must be paired with the approved one",
+        "1": "Thinks the approved title must be the most prominent",
+        "2": "Thinks the approved title need only be disclosed on request"
+      },
+      "defence": "The options are four plausible display rules; the at least once condition is a specific FSRA statement."
+    },
+    "ONMTG-LIC-025": {
+      "revision": "d967be6675489fb6e1d1e093ded822bb6e39cfe697af3385a0baa3379fd97b2e",
+      "novice": "knowledge",
+      "rule": "Must know a team may use its own name only if licensed as a brokerage; consent or name registration are plausible.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks internal approval is enough for a team name",
+        "2": "Thinks registering the name with the province is enough",
+        "3": "Thinks a higher licence level gives naming rights"
+      },
+      "defence": "Principal broker consent is the natural guess; one must know FSRA treats a team name as needing its own brokerage licence."
+    },
+    "ONMTG-LIC-026": {
+      "revision": "954a3a55c69251d2c495101036c17aa024575cfb62009078da78e3856830cde6",
+      "novice": "knowledge",
+      "rule": "Must know franchise advertising has to state the office is independently owned and operated; common real estate franchise wording may help, but it is that fact that decides.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the franchisor must be shown as endorsing the ad",
+        "2": "Thinks a franchise number replaces ownership disclosure",
+        "3": "Thinks franchise offices share liability with the franchisor"
+      },
+      "defence": "All options are parallel statements about a franchise; the reader must know the disclosure is about separate ownership."
+    },
+    "ONMTG-LIC-027": {
+      "revision": "1ae743e72d8adcc60fc3addef0227c659e699573e0719f2e0ff8febf7ac1138b",
+      "novice": "knowledge",
+      "rule": "Must know a franchise name may be advertised only if it is the brokerage's licensed name; a trademark or franchisor approval are plausible.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses the franchise contract with the FSRA condition",
+        "1": "Thinks the franchisor needs the licence, not the office",
+        "3": "Thinks trademark ownership settles licensing names"
+      },
+      "defence": "Franchisor approval and trademarks are real franchise matters; one must know that the regulator looks at the licensed name."
+    },
+    "ONMTG-LIC-028": {
+      "revision": "7afa0f6c838be5e3e6e3a35a5ecc91fd660f7b8340dde80209c25e4870487c16",
+      "novice": "knowledge",
+      "rule": "Must know the brokerage's authorized name plus licence number is the required pair; a novice can guess it is about the brokerage and licence but two other pairings remain plausible.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks an address is needed in place of the licence number",
+        "1": "Thinks the principal broker identifies the firm",
+        "2": "Combines two items that FSRA does not require"
+      },
+      "defence": "The options pair two names with two details; the right pairing is the authorized name with the licence number."
+    },
+    "ONMTG-LIC-029": {
+      "revision": "cea951b756299b284968ab531605b24048c23a09ee57d5c935f55554347b0d2f",
+      "novice": "knowledge",
+      "rule": "Must know a website domain name need not be the licensed name; the domain is a fair lean but email signature or social profile are plausible.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks only signed communications need the licensed name",
+        "2": "Thinks the signature is personal and outside the rule",
+        "3": "Thinks social media is outside public relations materials"
+      },
+      "defence": "Social media could look exempt; one must know public materials are covered and that the domain itself is the exception."
+    },
+    "ONMTG-LIC-030": {
+      "revision": "7da0196be7e48948f4fb846d69cf7fdd654e5edb332c47cde12295993156e6d1",
+      "novice": "knowledge",
+      "rule": "Must know lending through a licensed brokerage exempts a lender from licensing even when done as a business.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks lending own money is always outside licensing",
+        "2": "Stops at the business rule and misses the brokerage exception",
+        "3": "Thinks real estate security alone triggers licensing"
+      },
+      "defence": ""
+    },
+    "ONMTG-LIC-031": {
+      "revision": "a9375d41f4bed449dfd9cf3e84c447606f8e87781e53c9074858960fe4c46a76",
+      "novice": "knowledge",
+      "rule": "Must know credit unions are exempt from Ontario mortgage brokering licensing.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Reads absence from the list as a lapsed licence",
+        "1": "Confuses CMHC lender approval with licensing",
+        "3": "Thinks lending through brokers explains the absence"
+      },
+      "defence": "A lapsed licence is the common reading of a missing name; one must know credit unions are exempt and not listed."
+    },
+    "ONMTG-LIC-032": {
+      "revision": "1ba31ebaef8981582aebb7404cead390b5f041cf5883d3c4296980ab26183cb9",
+      "novice": "knowledge",
+      "rule": "Must know FSRA names lawyers in the conditional exemption; real estate agents are also plausible.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes financial professionals share the exemption",
+        "1": "Assumes those who value the home are exempt",
+        "2": "Assumes a real estate licence covers mortgages as well"
+      },
+      "defence": "All four professions touch home purchases; the reader must know which one the FSRA exemption names."
+    },
+    "ONMTG-LAW-001": {
+      "revision": "e5739cbd02e3b98c3f6c3f5bd257f6ef72a6d5e3562588fa7a21858210143287",
+      "novice": "knowledge",
+      "rule": "Must know the large cash report deadline is 15 calendar days.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Recalls a five-day deadline used for other reports",
+        "2": "Confuses it with the 30-day limit for verifying entities",
+        "3": "Overstates the time allowed after receipt"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-002": {
+      "revision": "0d44ae07e588504e4da20674cc0431bfa8465ec77c447b9094e1caface9b1d37",
+      "novice": "knowledge",
+      "rule": "One has to know that cash of $10,000 or more from one client is reportable and that separate cash payments within the same 24-hour window are added together, while cheques do not count.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Adds $6,000 and $5,000 across midnight, treating the window as any two neighbouring days rather than the fixed one in the stem",
+        "2": "Counts the $4,000 cheque as cash and so reaches $12,000 instead of $8,000",
+        "3": "Thinks a single payment just below $10,000 must be reported as a large cash transaction because it looks like avoidance"
+      },
+      "defence": "The totals alone do not settle it, since two other choices add up to more than $10,000. The choice needs the knowledge that exactly $10,000 is enough, that cheques are not cash, and that separate windows are not added together."
+    },
+    "ONMTG-LAW-003": {
+      "revision": "00aebe4adb5d6ecd06878427d695c9f9ac70abf58f4f501027e0bf5abb9a1cb6",
+      "novice": "knowledge",
+      "rule": "Must know the FINTRAC timing for verifying a corporation on a receipt of funds is within 30 days after the transaction.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the rule for individuals to a corporation",
+        "1": "Confuses it with the 15-day large cash deadline",
+        "3": "Thinks nothing can be taken before verification"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-004": {
+      "revision": "223ad86762a8dff738e90b03b578a10c67a00b074cda574d59e848abdb4c924b",
+      "novice": "knowledge",
+      "rule": "Must know foreclosure differs from power of sale in that the borrower loses all equity.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a power of sale also wipes out equity",
+        "1": "Confuses release of a paid mortgage with loss of the home",
+        "2": "Confuses a buyer taking over the loan with a lender remedy"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-005": {
+      "revision": "742be04b6ab7e8c488ab1606ac3e245c3f87830b24607debeea5e826de1d251c",
+      "novice": "knowledge",
+      "rule": "Must know title insurance is not among FSRA's listed obligations; it is the odd one out as a one-time purchase, but a novice cannot be sure against maintenance.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks taxes are only a matter with the municipality",
+        "2": "Confuses property insurance with an optional cover",
+        "3": "Thinks upkeep is a private matter for the owner"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-006": {
+      "revision": "3d8f48fb2da91de9122409fb7c85d38d55af01f479ba9a7c443df0a78520f666",
+      "novice": "knowledge",
+      "rule": "Must know PIPEDA requires purposes identified at or before collection; a novice can lean to collection, but first use is plausible.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks notice can wait until the data is used",
+        "2": "Thinks notice is owed only when data is shared",
+        "3": "Confuses stating purposes with answering an access request"
+      },
+      "defence": "The options are successive stages in handling data; one must know which stage PIPEDA sets as the limit."
+    },
+    "ONMTG-LAW-007": {
+      "revision": "8dfe1f8966f9bcc3afc5c9d7a5cecc7249c2a98c53a0c69eede8231bd9caddd7",
+      "novice": "knowledge",
+      "rule": "Must know FINTRAC's beneficial ownership threshold of 25 per cent or more, which counts Ana and Ben.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Reads the rule as more than 25% and drops Ben",
+        "1": "Uses a 20% threshold and includes Cy",
+        "3": "Counts every shareholder as a beneficial owner"
+      },
+      "defence": "The count depends on the 25% threshold and on whether exactly 25% is included, neither of which the options show."
+    },
+    "ONMTG-LAW-008": {
+      "revision": "5eb766274a91e48dbac2a1d87b1ed8a9397b74faecaf2857169426eed9331e44",
+      "novice": "knowledge",
+      "rule": "Must know whether CMHC describes common elements as owned by unit owners together or by the condominium corporation.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses maintaining the common property with owning it",
+        "1": "Thinks the builder keeps the shared parts",
+        "2": "Thinks whoever runs the building owns it"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-009": {
+      "revision": "47abdfca8ab1d9c467460940b83d60d2d1b402246bcc39781053a7436a0d488a",
+      "novice": "knowledge",
+      "rule": "Must know co-op buyers buy a share in the whole building rather than title to a unit.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Assumes every home purchase conveys a unit",
+        "2": "Reads the assigned unit as a leasehold purchase",
+        "3": "Applies the condominium form to a co-operative"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-010": {
+      "revision": "09a6fe66a43cc8aa1344170fd550f65114c77aa1dbe4f168b561edfb3eb2bf2a",
+      "novice": "knowledge",
+      "rule": "Must know the FINTRAC receipt of funds identification threshold of $3,000 or more.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Recalls the 1,000 threshold of money transfer rules",
+        "2": "Recalls a 3,000 threshold used in other sectors",
+        "3": "Applies the large cash threshold to receipts of funds"
+      },
+      "defence": "The three dollar figures appear in other FINTRAC rules; the reader must know that mortgage receipts have no floor."
+    },
+    "ONMTG-LAW-011": {
+      "revision": "5a1d715b8a4c13c9be38f7ffa6d22d94d5d22ca74d5155014b5c951a8e7d046f",
+      "novice": "knowledge",
+      "rule": "Must know the 24-hour rule uses a 24 consecutive hour window, and these payments are 25 hours apart; the stem's times must be compared against that rule.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks only single payments of 10,000 matter",
+        "1": "Adds the amounts and ignores the time between them",
+        "3": "Reads the window as two neighbouring dates"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-012": {
+      "revision": "e1d7cbb2d16d8abe98b699e56ba79535e9b7d6f34f9c0d89b0fd9caabaf16938",
+      "novice": "knowledge",
+      "rule": "Must know the condominium status certificate is the document; the other names are unfamiliar to a novice and Form 1 is plausible.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses loan approval with a report on the corporation",
+        "1": "Confuses taking over a mortgage with a condo report",
+        "2": "Confuses the lender disclosure form with condo disclosure"
+      },
+      "defence": "The words disclosure and commitment sound relevant; one must know which paper a condominium corporation issues."
+    },
+    "ONMTG-LAW-013": {
+      "revision": "474dcba369c463d4b8cfccda16f1e913b521043210391dddb73ee4e77d3d18ba",
+      "novice": "knowledge",
+      "rule": "Must know FINTRAC's credit file method requires the information to be obtained directly from a credit bureau or vendor, not supplied by the client.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks a credit file is never an accepted method",
+        "2": "Thinks a fresh printout meets the current search rule",
+        "3": "Checks only the three-year age of the file"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-014": {
+      "revision": "5815ab3f6c7c023fc486a6935464a4d93586f4e69919bbb347e02bf059c92904",
+      "novice": "knowledge",
+      "rule": "Must know that the signed letter of commitment is the binding contract; a beginner could also lean to the application or pre-approval. 'Commitment' hints at binding but the term still has to be known.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a preapproval already binds the lender",
+        "2": "Thinks applying commits both sides",
+        "3": "Thinks acknowledging the costs forms the contract"
+      },
+      "defence": "Each document is signed or issued in the process; the reader must know the point at which both sides become bound."
+    },
+    "ONMTG-LAW-015": {
+      "revision": "dd0a6566ba4b1ccba30d7a733096b4d57435ffd6b5e313b7ef6efd86f25f3c8a",
+      "novice": "knowledge",
+      "rule": "Must know that surplus returns to the borrower under power of sale but not after foreclosure.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Swaps the results of the two remedies",
+        "1": "Assumes any surplus always belongs to the borrower",
+        "3": "Assumes default forfeits the surplus either way"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-016": {
+      "revision": "cd0727c487c28fd12561af2f586378f96668d6fd5f168e09a0bac02fc6c297e8",
+      "novice": "knowledge",
+      "rule": "Must know public bodies are excepted from identity verification for receipt of funds; the stem's mention of 'public body' hints at it, but the threshold and timing options remain believable without the rule.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Reaches no verification through the cash threshold",
+        "1": "Applies the timing rule for individuals",
+        "2": "Applies the entity rule and misses the exception"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-017": {
+      "revision": "a208d8026633298e4cf04f13df0812e0f3a512975c22ceb21199db5f8dfca473",
+      "novice": "knowledge",
+      "rule": "Must know a money order is not cash under FINTRAC's definition.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Counts the money order and leaves out the notes",
+        "2": "Gives the reporting threshold as the cash amount",
+        "3": "Counts the money order together with the notes"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-018": {
+      "revision": "b56b3c7726b6dd0b5ec62e91b2fbf6b82d34373a6e6c425b73ea05dbb8b1146a",
+      "novice": "knowledge",
+      "rule": "Must know suspicious transaction reporting has no dollar threshold and is not limited to cash.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Carries the cash condition over from large cash reports",
+        "2": "Applies the large cash threshold to suspicious ones",
+        "3": "Thinks a pattern is needed before reporting"
+      },
+      "defence": "The 10,000 figure is the best known FINTRAC number; one must know it does not apply to suspicious transactions."
+    },
+    "ONMTG-LAW-019": {
+      "revision": "464fe282979aa199bd93453473c60ba91fd10c558bca7f02901c13d5b80efd15",
+      "novice": "knowledge",
+      "rule": "Must know the STR standard is reasonable grounds to suspect, not believe or simple suspicion.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a hunch alone triggers the report",
+        "1": "Picks the higher standard, which needs verified facts",
+        "3": "Thinks the offence must be shown before reporting"
+      },
+      "defence": "Four steps of certainty are offered; the reader must know which step FINTRAC sets, not just that a middle one exists."
+    },
+    "ONMTG-LAW-020": {
+      "revision": "582f5b4b4fccb4d2a5eb153f489be9f596286c7d215c1c63a26aae713534c37b",
+      "novice": "knowledge",
+      "rule": "Must know the tipping-off offence turns on prejudicing a criminal investigation; it is a lean since laundering is a crime, but regulatory investigation competes.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the rule protects regulator inquiries",
+        "1": "Thinks the rule protects FINTRAC compliance reviews",
+        "2": "Thinks the rule protects private lawsuits"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-021": {
+      "revision": "3aae1c0308b769555aaaaedc878c920d76a9f0eb3773186d1125a77254270b5a",
+      "novice": "knowledge",
+      "rule": "Must know FINTRAC places suspicious transaction reporting on employees as well as the employer.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the cash report binds the person who takes the cash",
+        "2": "Thinks whoever writes the record holds the duty",
+        "3": "Thinks the person who meets the client holds the duty"
+      },
+      "defence": "Staff carry out all four tasks in practice; one must know which one the rules also place on them personally."
+    },
+    "ONMTG-LAW-022": {
+      "revision": "8dfc57f81ed5e858279d1af9268c60c210b4e9282bf830f3a37fe3ce5073eafc",
+      "novice": "knowledge",
+      "rule": "Must know a financial entity is exempt from identity verification for receipt of funds; it is a fair lean but not certain for a novice.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a FINTRAC-registered money business is exempt",
+        "2": "Thinks lending money makes someone a financial entity",
+        "3": "Thinks another reporting business is exempt"
+      },
+      "defence": "All four handle money and seem known to FINTRAC; one must know that the exception is confined to financial entities and public bodies."
+    },
+    "ONMTG-LAW-023": {
+      "revision": "7237cc1e7b61807a1bcd717357765a024366a7e8b81567e218685fbfbebbaad5",
+      "novice": "knowledge",
+      "rule": "One has to know the property term easement and tell it apart from encroachment, lien and leasehold.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses a legal right with a structure over the line",
+        "1": "Confuses a debt claim with a right of use",
+        "3": "Confuses a limited use with occupying the land"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-024": {
+      "revision": "5023ed95eb9d3c65bcfa5c48e68db64b561264209121489e026af4150450c5b0",
+      "novice": "knowledge",
+      "rule": "Must know FINTRAC records are kept at least 5 years, distinct from FSRA's 6.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Applies the FSRA six-year record period",
+        "1": "Uses a seven-year business record habit",
+        "2": "Assumes the longest period for laundering controls"
+      },
+      "defence": "FSRA uses six years for brokerage files, so the pick needs knowledge that the FINTRAC period differs."
+    },
+    "ONMTG-LAW-025": {
+      "revision": "d8ced14b8b1265b5e63ca28a4f6132d45a336999378f81af4d1f080a9c0e1081",
+      "novice": "knowledge",
+      "rule": "Must know the credit file must be at least three years old.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a recent file is enough if it is current",
+        "2": "Thinks one year of history is enough",
+        "3": "Confuses the file age with the five-year record rule"
+      },
+      "defence": ""
+    },
+    "ONMTG-LAW-026": {
+      "revision": "bd66b9742af6877fac5e74863e8d039c2f97002d145a292246b64a0b7daef821",
+      "novice": "knowledge",
+      "rule": "Must know the credit file search must be done at the time of verification, not an older report.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses it with the 30-day limit for entities",
+        "2": "Thinks a recent earlier search remains valid",
+        "3": "Thinks the file must be ready before meeting the client"
+      },
+      "defence": "Validity windows are common for documents; one must know that FINTRAC accepts no earlier search at all."
+    },
+    "ONMTG-LAW-027": {
+      "revision": "d04290594802a3fddaab79c32677615686210f51b7126ab28e5949b1450b31f1",
+      "novice": "knowledge",
+      "rule": "Must know the credit file needs at least two sources.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks one creditor is enough if the file is old",
+        "1": "Confuses the three-year file age with the source count",
+        "3": "Overstates what more than one source means"
+      },
+      "defence": "Small numbers alone decide nothing; one must know the rule is more than one, not the three attached to file age."
+    },
+    "ONMTG-LAW-028": {
+      "revision": "d81d4645e63f10979bf9ad09c1bb81dd8a6012045bba5ed31c587605d10d2a1e",
+      "novice": "knowledge",
+      "rule": "Must know the beneficial ownership threshold is 25%.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses a 10% significant shareholder test",
+        "1": "Sets the ownership threshold at too low a level",
+        "2": "Uses a 20% influence test in place of 25%"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-001": {
+      "revision": "38323fb92709aa418b6f9d6f0aa11627e6200928ebd454a8994de05d6f61325a",
+      "novice": "knowledge",
+      "rule": "Must know the lead time is two business days.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Takes the reduced waiting period for the standard rule",
+        "2": "Confuses it with a one-week notice period",
+        "3": "Confuses it with a two-week notice period"
+      },
+      "defence": "One business day appears in the same rules as a reduced period, so the reader must know which figure is standard."
+    },
+    "ONMTG-DIS-002": {
+      "revision": "78d4b68f46c6c4d6942d8efeed8d41c7bb2163eb62b0f907c75854cd30f622b1",
+      "novice": "knowledge",
+      "rule": "Must know the advance fee ban covers principal of $400,000 or less.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Remembers a lower cut-off and assumes only small mortgages are protected",
+        "2": "Confuses it with the $500,000 step in the minimum down payment rule",
+        "3": "Confuses it with the $1,000,000 cap CMHC uses for small rental loans"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-003": {
+      "revision": "2d1536c653d8e0077c68f7705e5ef912b52b10dde447c18a191b2a130e7e1d7d",
+      "novice": "knowledge",
+      "rule": "Must know whether the lender's name is disclosed in every transaction or only when recommended.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses it with the number of lenders, which is disclosed in all transactions",
+        "1": "Thinks the duty arises as a conflict of interest when that lender is chosen",
+        "3": "Imports the $400,000 threshold from the advance fee rule"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-004": {
+      "revision": "ba761a1f394437584a564452cdba75fedbb35ac35e3de2d3ba7d1f396476db51",
+      "novice": "knowledge",
+      "rule": "Must know Form 1 needs a licensed broker's signature, not an agent's.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks authority over private lending includes signing",
+        "1": "Confuses independent legal advice with signing the form",
+        "2": "Thinks the person who did the deal signs"
+      },
+      "defence": "Level 2 agents may arrange private loans, so A is tempting; one must know that signing is reserved for a broker."
+    },
+    "ONMTG-DIS-005": {
+      "revision": "66852b647148db953dc375d213fe8534577b597ceade7f6456d68792cf8bfd0c",
+      "novice": "knowledge",
+      "rule": "Must know independent legal advice is mandatory for reverse mortgages; reverse is a fair guess but second mortgage competes.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the extra risk of ranking behind a first mortgage triggers legal advice",
+        "2": "Thinks short-term high-cost bridge loans carry the legal advice rule",
+        "3": "Confuses the Form 1.1 construction addendum with a legal advice statement"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-006": {
+      "revision": "2c74a31c782b8e5ee1eb07a5e8acb02169b9e769d1630a51bed4b303a16493fd",
+      "novice": "knowledge",
+      "rule": "Must know lender commissions go to the brokerage; this is a fair lean but paying the agent is plausible to a novice.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks an agent may route commission through a personal company for tax reasons",
+        "2": "Assumes that whoever did the work is paid directly by the lender",
+        "3": "Confuses responsibility for the brokerage's compliance with receiving its money"
+      },
+      "defence": "Paying the agent, the agent's company or the principal broker all sound workable; the learner must know the brokerage is the only permitted recipient."
+    },
+    "ONMTG-DIS-007": {
+      "revision": "346270b3fe0f0c834efd96ea79898972364af07f46baf9d625b401bdefe3f131",
+      "novice": "knowledge",
+      "rule": "Must know disclosures must be written but without a prescribed form.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the Form 1 rule for lenders to borrowers",
+        "1": "Thinks a verbal explanation meets the duty",
+        "3": "Combines verbal disclosure with a required form"
+      },
+      "defence": "The options cross two yes or no points; both the writing rule and the absence of a borrower form must be known."
+    },
+    "ONMTG-DIS-008": {
+      "revision": "25793592bf34cb5e622a5fd3652618811ba293f36e0a4df7ec1855384e817fac",
+      "novice": "knowledge",
+      "rule": "Must know FSRA's business day definition, including whether Saturday counts, to choose between Monday and Tuesday.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts calendar days straight after Friday",
+        "1": "Counts the Friday itself as the first day",
+        "2": "Skips Monday and starts counting on Tuesday"
+      },
+      "defence": "The weekdays alone reveal nothing; one must know weekends do not count and that counting starts after the Friday."
+    },
+    "ONMTG-DIS-009": {
+      "revision": "733eae838689ed75daa75220f10cf52851d68782d6e7a3ae4915e3a1c6105e9f",
+      "novice": "knowledge",
+      "rule": "Must know whether the two business day period may be waived as well as shortened under FSRA's rule.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Carries over the lender or investor rule, where the wait can only drop from two days to one",
+        "2": "Thinks the wait protects the lender, so the lender has to approve giving it up",
+        "3": "Treats the two days as a fixed statutory cooling-off period nobody can change"
+      },
+      "defence": "Three other regimes are plausible, including the lender rule that only allows a cut to one day; the learner must know the borrower can go all the way to a waiver."
+    },
+    "ONMTG-DIS-010": {
+      "revision": "293a35f684fc5ff5f9f6ba004e14a7f8eed1af170295c8db2391149499355e60",
+      "novice": "knowledge",
+      "rule": "Must know the advance fee must be deposited within 5 business days.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies a general one working week banking period to trust money",
+        "2": "Assumes a longer calendar-day period like other administrative deadlines",
+        "3": "Borrows the 15 day period used for reports to FINTRAC and similar filings"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-011": {
+      "revision": "f896dac3d7cf2c118a2c100a47fb29d8d96d5b780b94772edc55b5b7719eff85",
+      "novice": "knowledge",
+      "rule": "Must know a simple referral is limited to passing on contact information; a test-wise reader may guess it as the least involved activity, but the other limits are conceivable rules.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks 'simple' means steering the client to just one lender",
+        "1": "Thinks 'simple' refers to the number of people being referred",
+        "3": "Assumes a small finder's fee falls beneath the licensing rules"
+      },
+      "defence": "The word simple could describe lenders, clients or fee size; only knowledge of the licensing exemption shows that it turns on what information is passed."
+    },
+    "ONMTG-DIS-012": {
+      "revision": "aada631a4f9744189c2ee939101cb297b3ed1f60880f8958670a53bba9d872ab",
+      "novice": "knowledge",
+      "rule": "Must know the brokerage fee enters the annual percentage rate; APR is a lean but principal is also plausible.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes the fee is always financed and so added to the loan balance",
+        "1": "Thinks the stress test rate captures all borrowing costs including fees",
+        "2": "Treats the fee as one more housing cost in the affordability ratio"
+      },
+      "defence": "Each figure is a genuine number on a mortgage file; the learner must know that APR is the one built to capture fees as well as interest."
+    },
+    "ONMTG-DIS-013": {
+      "revision": "25a978404103e176eb458003f50fa4d8f0e8bdd5522f38d8c79f89506682dd40",
+      "novice": "knowledge",
+      "rule": "Must know the every-transaction disclosure is the number of lenders, not volumes or commissions.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the volume placed with each lender has to be itemised",
+        "2": "Mixes this up with the disclosure of fees payable on the borrower's own deal",
+        "3": "Mistakes the on-request 50 per cent disclosure for one owed to everybody"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-014": {
+      "revision": "bb13462fa45e05cf002be3804457d39b57fe3890e350afa0c822da4b0bcfb710",
+      "novice": "knowledge",
+      "rule": "Must know the fiscal-year disclosure concerns whether the brokerage was itself a lender; administering and lending are both plausible.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Flips the brokerage's role from lending money to borrowing it",
+        "2": "Confuses a brokerage's role with that of a mortgage administrator",
+        "3": "Thinks a management change is reported to borrowers as well as to FSRA"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-015": {
+      "revision": "f445b66504e55ea6e48f382a3f90172b0be9437883caa2a7239f570e60502db9",
+      "novice": "knowledge",
+      "rule": "Must know whether FSRA's 50 per cent test is measured by number of deals or by dollar value; A leads on count (55%) and B on value, so arithmetic alone does not settle it.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Measures by dollar volume, where Lender B holds 57 per cent",
+        "1": "Counts a lender that passes 50 per cent on either deals or dollars",
+        "3": "Averages the two measures or expects a lender to pass both tests"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-016": {
+      "revision": "8ee84d65e944982d663d6be00a788870d64567df82bca9cfc78cd2b45e30fa74",
+      "novice": "knowledge",
+      "rule": "One has to know that the disclosures are due at least two business days before the event, so for a Monday event the weekend is skipped and the last day is Thursday.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies a one business day period, the shortened wait that needs a written waiver, and stops at Friday",
+        "1": "Counts two calendar days back from Monday and lands on Saturday, ignoring that weekends are excluded",
+        "2": "Uses a three business day period, or insists on two full business days plus an extra day before Friday"
+      },
+      "defence": "Four nearby weekdays are offered with nothing marking one out. The choice needs the two business day period itself and the rule that Saturday and Sunday are not counted."
+    },
+    "ONMTG-DIS-017": {
+      "revision": "3d340c195daa2d8946b0c4086aa98f2b5f016bbdd68931a63d2675fa816b7c92",
+      "novice": "knowledge",
+      "rule": "Must know the material risk disclosure attaches once an option is recommended; application or commitment timing are plausible.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks all disclosure is triggered by taking the client's application",
+        "2": "Waits until the terms are final before describing any risks",
+        "3": "Treats risk disclosure as closing paperwork that follows registration"
+      },
+      "defence": "All four are true milestones in a file, so the learner has to know that FSRA fixes this duty to the recommendation."
+    },
+    "ONMTG-DIS-018": {
+      "revision": "cb56abc52cdd275bf4a293ba020075eada7291ea2eb6966989e6a159e3907196",
+      "novice": "knowledge",
+      "rule": "Must know FSRA singles out the standard terms and conditions; Form 1 and cost of borrowing statements are plausible.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a brokerage's own summary cannot count because the lender did not write it",
+        "2": "Knows Form 1 is not for borrowers and assumes that is FSRA's warning",
+        "3": "Thinks FSRA's warning is about the cost disclosure leaving out other risks"
+      },
+      "defence": "Several documents fall short for risk purposes in general; the learner must recall which one FSRA names, the contract's standard terms."
+    },
+    "ONMTG-DIS-019": {
+      "revision": "86a3f622f3331a4e5bfd5d3a5383dcffbe66f6b0ff157132a2f097abc1602b95",
+      "novice": "knowledge",
+      "rule": "One has to know that in a co-brokered deal an agreement about who delivers the disclosures does not remove either brokerage's duty to keep them on file.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the brokerage that gave the disclosures is the only one keeping them",
+        "1": "Extends the freedom to delegate giving disclosures to keeping them",
+        "3": "Treats B's record keeping as a favour done for A"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-020": {
+      "revision": "14eb2cced329e674a6d8882f43333bc6ab1f2187f45b62bf04c694f2db76bbfa",
+      "novice": "knowledge",
+      "rule": "Must know whether co-brokering brokerages may have one deliver the disclosures and on what condition; agreement, borrower consent and each giving its own are all plausible.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the borrower's consent is what lets one brokerage step back",
+        "1": "Thinks FSRA has to be told whenever a duty is delegated",
+        "2": "Reads joint responsibility as two separate sets of disclosure"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-021": {
+      "revision": "7fd84d8f7b1b7e9930affd362d9c7e6f59578ae8a7d2f25f668864d9de9053de",
+      "novice": "knowledge",
+      "rule": "Must know the cost of borrowing rules apply only to personal, family or household borrowing, not business purposes.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the regulation covers only mortgages used to purchase a home",
+        "2": "Stops at the actual person test and misses the business purpose exception",
+        "3": "Looks at the property securing the loan instead of the purpose of the loan"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-022": {
+      "revision": "dbd0895f471754fd21ad4bec4a18dc0fc8110ec0d82d17a4a4656d81dc90efc3",
+      "novice": "knowledge",
+      "rule": "Must know whether designated class borrowers get reduced duties and disclosures.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks sophisticated clients of any kind can be given less paperwork",
+        "2": "Thinks only suitability work is relaxed while the paperwork stays",
+        "3": "Applies the designated class exemption for lenders and investors to a borrower"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-023": {
+      "revision": "6a24294a5759b726618fb866d8f38fdbc3110d48b1f26643c75272157be33ec3",
+      "novice": "knowledge",
+      "rule": "One has to know whether consent to use file information for insurance must be written or whether consent given by phone is enough under FSRA.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks mortgage information can never be put to a second use",
+        "1": "Thinks any clear consent, spoken included, is enough",
+        "3": "Thinks informed consent matters and its form does not"
+      },
+      "defence": "Two options say yes and two say no; the learner must know both that another use can be permitted and that the consent has to be written."
+    },
+    "ONMTG-DIS-024": {
+      "revision": "055a343fa9c0841ccf48c37e21cdf66016e4b06ae949d63b1d32fc321f104ac8",
+      "novice": "knowledge",
+      "rule": "Must know an estimate must be flagged to the reader in writing rather than consented to or reported; telling the reader is a moderate lean.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses telling the reader with needing the reader's agreement",
+        "1": "Thinks the lender has to stand behind any figure that is estimated",
+        "2": "Treats an estimate as a departure from the rules to report to FSRA"
+      },
+      "defence": "Every option is a written step with someone; only the rule itself shows it is notice, and that it goes to the reader."
+    },
+    "ONMTG-DIS-025": {
+      "revision": "f09d2d8c87a68289ff64d4306827259215b95e783dfb5a4c92aad4698e8ccd8c",
+      "novice": "knowledge",
+      "rule": "Must know the role disclosure is not needed when the brokerage itself is the lender.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks dealing with a regulated bank removes the brokerage's duties",
+        "2": "Confuses this with the cost of borrowing rule, which leaves out corporations",
+        "3": "Thinks a borrower can waive this as with the two day waiting period"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-026": {
+      "revision": "10e33b7f7937ff29b5080465fdc278d249c4b3347134ca034509952e7964b6e9",
+      "novice": "knowledge",
+      "rule": "Must know whether the rule triggers at 50 per cent or only above it (30 versus 31 of 60).",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes half of 30, counting only new mortgages as half of the total, and stops at exactly 50 per cent",
+        "2": "Halves the total to separate renewals, then adds one to pass half of 30",
+        "3": "Reads the rule as 50 per cent or more, so stops at exactly half"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-027": {
+      "revision": "2ca3e0c4e65b9663badb75473ae59347e018d8f2c360ded1e77fb768dc727260",
+      "novice": "knowledge",
+      "rule": "Must know the duty is to tell the other parties rather than FSRA or police.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes an identity problem is a compliance report to the regulator",
+        "1": "Thinks the first step is to have that party's lawyer confirm identity",
+        "3": "Treats an unverified identity as established fraud"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-028": {
+      "revision": "5fdc03d67da2cc7263dd4b96f36996c9959f6bdc7b8107e7d87390df62b0bf68",
+      "novice": "knowledge",
+      "rule": "Must know the principal broker decides what identity verification is reasonable; FSRA and the agent are plausible.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the person who meets the client has the judgement call",
+        "1": "Thinks the party risking its money sets the identity standard",
+        "2": "Thinks the regulator prescribes the exact identity checks"
+      },
+      "defence": "The agent, lender and regulator each have a real stake in identity checks; the learner must know the decision is assigned to the principal broker."
+    },
+    "ONMTG-DIS-029": {
+      "revision": "5ea24aedd7ee7da58a262c2c6d37bd41e4440add726525772a099bae4469190b",
+      "novice": "knowledge",
+      "rule": "Must know a contact-information-only referral fee may be paid to an unlicensed person.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks membership of a profession is what creates the exemption",
+        "2": "Thinks every referral fee needs the recipient to hold a mortgage licence",
+        "3": "Extends the rule for fuller referrals, payable only to brokerages, to simple ones"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-030": {
+      "revision": "f33cd06181c12ccb7640e6e3f42d1eb9986441545b9697d820ef4d49d001c6c3",
+      "novice": "knowledge",
+      "rule": "Must know the $400,000 cut-off and that it is inclusive, giving two.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses $500,000 as the threshold, leaving only the $600,000 mortgage",
+        "2": "Reads the rule as below $400,000, so counts the $400,000 mortgage as allowed",
+        "3": "Thinks a deposit is always allowed as long as it goes into trust"
+      },
+      "defence": "The number two is only reached by knowing the $400,000 threshold and that the mortgage sitting exactly on it is still barred."
+    },
+    "ONMTG-DIS-031": {
+      "revision": "bc4e461daa71cb377b9d8f939cb419f907d45ca40e7352211c2612d909a8817b",
+      "novice": "knowledge",
+      "rule": "Must know a brokerage as lender is exempt from the written conflict disclosure.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks private lenders fall outside the written rule",
+        "1": "Thinks a relative already knows of the relationship",
+        "3": "Thinks lenders acting as a group need less protection"
+      },
+      "defence": ""
+    },
+    "ONMTG-DIS-032": {
+      "revision": "02948f037afddc58ef783d12aa0433f646ec5080908e8da8ad14c26f78796afb",
+      "novice": "knowledge",
+      "rule": "Must know the remedy is disclosure to the lender or investor, not transfer of the file or a report to FSRA.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks conflicts are filed with the regulator",
+        "1": "Thinks the agent must step aside for a colleague",
+        "2": "Thinks the whole brokerage is conflicted and must withdraw"
+      },
+      "defence": "Handing the file over is a common way to handle conflicts; the learner must know FSRA's answer here is disclosure, to the lender side."
+    },
+    "ONMTG-QUA-001": {
+      "revision": "8d1f3ed95122e4926f995fd6653f18b5e281641bdd2a289db22148c18db75e9b",
+      "novice": "knowledge",
+      "rule": "Must know the qualifying rate is the higher of contract plus 2 points and 5.25%.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Adds 2 per cent and forgets to compare it with the floor",
+        "2": "Uses the contract rate as if no stress test applied",
+        "3": "Adds the 2 per cent to the 5.25 per cent floor"
+      },
+      "defence": "The learner has to know both limbs of the test, the 2 point buffer and the 5.25% floor, and that the greater one wins."
+    },
+    "ONMTG-QUA-002": {
+      "revision": "25f7552e0bf1de77325b11bcd883462b43d1d92efbcdbaf9652e1f0848b7aabe",
+      "novice": "knowledge",
+      "rule": "Must know CMHC counts 50% of condo fees.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts only a quarter of the fee as a housing cost",
+        "2": "Counts three quarters, on the view that most of the fee is housing",
+        "3": "Counts the fee in full, as is done with property tax and ground rent"
+      },
+      "defence": "Quarter, half, three quarters and all of the fee are offered, so the learner needs CMHC's 50% share before doing the sum."
+    },
+    "ONMTG-QUA-003": {
+      "revision": "2f79aa9ef6b6606c7e7c1eecad121b3d2bfffa19e206e068fa85a60285572148",
+      "novice": "knowledge",
+      "rule": "One has to know the insured minimum is 5% on the first $500,000 and 10% on the rest ($45,000); flat 5%, 10% and 20% are all offered as believable alternatives.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the 5% rate to the whole $700,000 price and forgets the higher tier above $500,000",
+        "1": "Applies 10% to the whole price, as is done for homes of 3 to 4 units, once the price passes $500,000",
+        "3": "Uses the 20% down payment of an uninsured conventional mortgage"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-004": {
+      "revision": "563a48184027d96a149c0a1fd854fd5188a793446f8e77f883e5361de3c68536",
+      "novice": "knowledge",
+      "rule": "Must know the CMHC limits of 39% GDS and 44% TDS.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Has the right gross limit but the older 42% total limit",
+        "1": "Has the right total limit but the stricter 35% gross limit",
+        "2": "Uses the tighter 35% and 42% pair once required for insured loans"
+      },
+      "defence": "The four pairs mix two gross and two total limits evenly, so the current CMHC figure for each ratio has to be known."
+    },
+    "ONMTG-QUA-005": {
+      "revision": "63dfb79d541cb92d3047ca8856db245d90b18dd2e9c19fe972b7d7352d7e9bf1",
+      "novice": "knowledge",
+      "rule": "Must know three and four unit properties are capped at 90%.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Uses the 80% limit for loans without insurance",
+        "2": "Uses the 85% band from the premium table",
+        "3": "Applies the limit for one and two units to three"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-006": {
+      "revision": "4798edcd185704c1400944d676f351a4066163efcce5d0ad5ab83929c605b0bd",
+      "novice": "knowledge",
+      "rule": "Must know whether the agent may discuss and hand over the credit report (discuss but no copy).",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the client is entitled to a copy from whoever pulled it",
+        "2": "Thinks the agent hands the report over but leaves advice to the bureau",
+        "3": "Thinks the report is confidential to the lender and agent"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-007": {
+      "revision": "9cb7ddb6cd7aec378eb480ccb3ccd7867dcbfe8038b7be1591c1c6ea63c44290",
+      "novice": "knowledge",
+      "rule": "Must know CMHC counts the whole ground rent ($600) rather than half as for condo fees.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the 50% condominium fee share to ground rent",
+        "1": "Counts 80% of the rent, as if some allowance were taken off",
+        "3": "Divides the yearly rent by ten instead of twelve"
+      },
+      "defence": "The division is easy but $300 is the result under the condo fee rule; the learner must know ground rent counts in full."
+    },
+    "ONMTG-QUA-008": {
+      "revision": "41ea7b4824f8b45ea37da4d11b1f67e35910d8f66d0fd3fb71200ddb774e4e32",
+      "novice": "knowledge",
+      "rule": "Must know CMHC counts at least 3% of a card balance, giving $120.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses 1%, close to an interest-only monthly payment",
+        "1": "Uses 2%, a minimum payment some card issuers set",
+        "2": "Uses 5%, an overly cautious share of the balance"
+      },
+      "defence": "All four amounts are reasonable card payments; CMHC's 3% share must be known to pick $120."
+    },
+    "ONMTG-QUA-009": {
+      "revision": "13de341be6e19fdc4c8c2358baf96f3c22ba57fe478e00b6036ad32174f5e517",
+      "novice": "knowledge",
+      "rule": "Must know CMHC uses a 25-year amortization for secured line of credit balances.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Takes the 30 year amortization that Home Start allows for the mortgage",
+        "2": "Remembers the 35 year period once allowed for insured mortgages",
+        "3": "Remembers the 40 year period once allowed for insured mortgages"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-010": {
+      "revision": "733896d334d9e1f4f1a0fe1f638f8fc40de6fc1758270fdb228ac03963ac424f",
+      "novice": "knowledge",
+      "rule": "One has to know which rate CMHC applies to a secured line of credit payment; prime, contract rate and either plus 2% all sound reasonable, and the stress-test habit does not settle it reliably.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Carries the mortgage qualifying test, contract rate plus 2 per cent, over to a separate secured credit line",
+        "2": "Assumes that because credit lines are priced off prime, CMHC uses the bare prime rate for the payment",
+        "3": "Combines prime-based pricing of credit lines with the 2 point stress test margin for mortgages"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-011": {
+      "revision": "2ed15ba9726ef2661914be5ac146b0323f8df51da4b615783bf4810f17cdba23",
+      "novice": "knowledge",
+      "rule": "Must know CMHC allows up to 50% of gross rent for a rental property being insured.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts only a quarter of the gross rent",
+        "1": "Counts 80% of the rent, allowing 20% for vacancy and costs",
+        "3": "Uses the 100% share meant for the suite in an owner-occupied home"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-012": {
+      "revision": "abfcfdd6013380316c6ba70c9506e12cb54726e7412839ace31df836ce8c86b7",
+      "novice": "knowledge",
+      "rule": "Must know CMHC considers up to 100% of secondary suite gross rent; a novice would expect a haircut.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the general 50% share for a property under application",
+        "1": "Picks a mid-range share, as some lenders use as a haircut",
+        "2": "Allows a 20% deduction for vacancies and upkeep"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-013": {
+      "revision": "836537daea9cd7ce890eb83b3af431f343c221e24b26a2a1e100fc7db7391ba4",
+      "novice": "knowledge",
+      "rule": "Must know whether debt service payments include the premium but not its sales tax.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Forgets the premium is normally financed and part of the balance",
+        "2": "Thinks the provincial sales tax on the premium is financed as well",
+        "3": "Thinks legal and other closing costs are rolled into the insured loan"
+      },
+      "defence": "Each option starts from the loan amount; the learner has to know the premium is included and that its sales tax cannot be."
+    },
+    "ONMTG-QUA-014": {
+      "revision": "12a7b394a88c58957c137daf5c9f7304bad8e8cfdb2caeeea4ae8faf5d47d705",
+      "novice": "knowledge",
+      "rule": "Must know non-traditional down payments are allowed only in the 90.01% to 95% band.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks borrowed down payments are only allowed where the loan is lower risk",
+        "2": "Picks the band where the ordinary premium changes just below 90%",
+        "3": "Thinks a borrowed down payment means nothing is really put down, so over 95%"
+      },
+      "defence": "All four are bands of loan to value; the learner must know that borrowed down payments are tied to the highest insurable band."
+    },
+    "ONMTG-QUA-015": {
+      "revision": "3eecf7670b8366bfcbea513c8a3851c15a13c54a5fef445c6f6d11bd9e8de52f",
+      "novice": "knowledge",
+      "rule": "Must know the second condition is arm's length.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a borrowed down payment must not add to the interest cost",
+        "1": "Confuses it with a gift from a relative, a traditional source",
+        "3": "Thinks a borrowed down payment must be backed by collateral"
+      },
+      "defence": "Interest, family source and security are all genuine issues with borrowed money; the learner must know CMHC's arm's length condition."
+    },
+    "ONMTG-QUA-016": {
+      "revision": "6a32b14057abb2dd93490dbcad785185f1906228627a20bab697736e05e7ae2f",
+      "novice": "knowledge",
+      "rule": "Must know CMHC's minimum score is 600; the four thresholds all look plausible, and a novice would likely guess higher.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses a common lender cut-off slightly above CMHC's",
+        "1": "Uses a typical good credit score as if it were the minimum",
+        "2": "Remembers the 680 minimum CMHC applied for a time"
+      },
+      "defence": "Four realistic scores are given, including the 680 CMHC once required, so the current minimum has to be known."
+    },
+    "ONMTG-QUA-017": {
+      "revision": "7c65ac5e156a2685fb8b0783113b54b849a685132b98e99375194de60b9ff514",
+      "novice": "knowledge",
+      "rule": "Must know only at least one borrower or guarantor needs the minimum score.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks everyone who is liable for the loan must qualify",
+        "2": "Thinks a guarantor's score does not count but every borrower's does",
+        "3": "Thinks the score that matters belongs to the main income"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-018": {
+      "revision": "cceb9ec4afc221fd57efaf2f0bfeba6e2b0fce6da2a81df00b6068b88bfe0ca8",
+      "novice": "knowledge",
+      "rule": "Must know CMHC requires non-permanent residents to be legally authorized to work in Canada.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks CMHC needs a period of Canadian residence first",
+        "2": "Thinks a citizen has to share liability for the loan",
+        "3": "Thinks non-permanent residents must qualify for an uninsured loan"
+      },
+      "defence": "Residence time, a co-borrower and a bigger down payment are all things lenders ask for; the learner must know CMHC's own test is work authorization."
+    },
+    "ONMTG-QUA-019": {
+      "revision": "8a6d9020d96fcb6dece98a02fcae3989895fa9d320305fbb7911e9c30e35947a",
+      "novice": "knowledge",
+      "rule": "One has to know that FSRA points self-employed borrowers to Notices of Assessment as income support; T4s can be doubted as employer slips, but business bank statements, HST returns and Notices of Assessment all look like reasonable self-employment records.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Reasons that deposits into the business account show earnings, though FSRA's instruction for this borrower names a CRA document",
+        "1": "Takes sales tax filings as proof of personal income because they report business revenue to the CRA",
+        "3": "Thinks of the usual annual income slip, which an employer issues to employees rather than to a self-employed person"
+      },
+      "defence": "All four are real financial records and three have a tax link, so the wording does not single one out. The choice needs to know which CRA document FSRA names for borrowers without pay stubs."
+    },
+    "ONMTG-QUA-020": {
+      "revision": "0f0de1932d74dcc34bef0322b56cc4ce18f4e0250fdd6a0dabf653ca2e89ba3a",
+      "novice": "knowledge",
+      "rule": "One has to know that total debt service is housing plus car loan plus support paid over gross income (2,280 / 6,000 = 38%), in particular that support paid counts.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Works out the gross debt service ratio, using only housing costs: 1,800 / 6,000 = 30%",
+        "1": "Adds the support payment but omits the car loan: 1,980 / 6,000 = 33%",
+        "2": "Adds the car loan but thinks spousal support is not a debt: 2,100 / 6,000 = 35%"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-021": {
+      "revision": "a7c08febac4ed6e598f14d50d1b0330792fd627eb8a0bb452e2846b4a64124e8",
+      "novice": "knowledge",
+      "rule": "Must know total debt service includes other debts while gross debt service covers housing only.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the gross ratio takes in every monthly obligation",
+        "2": "Confuses a property-based ratio with an affordability ratio",
+        "3": "Thinks a multiple of income captures monthly debts"
+      },
+      "defence": "The learner must know which of two similar service ratios adds non-housing debts to the housing costs."
+    },
+    "ONMTG-QUA-022": {
+      "revision": "cc33a1d863c027a75657fcbbaada2ba0fc11f2ef972c332e3594b6336ce79b9c",
+      "novice": "knowledge",
+      "rule": "Must know the first-time buyer look-back under CMHC Home Start (four-year period) and how calendar years are counted from a 2022 sale.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts three years from the sale, short of the full window",
+        "2": "Adds four to 2022 and forgets the current year must be clear too",
+        "3": "Adds a further year, as if five full years had to pass before the current one"
+      },
+      "defence": "The dates are close together; the learner needs CMHC's four preceding years plus the current one to land on 2027."
+    },
+    "ONMTG-QUA-023": {
+      "revision": "d0813c65acf13a8f8bd2fe40832f8397d14ac0c78f0005d13a26c318b6d95a43",
+      "novice": "knowledge",
+      "rule": "Must know 95% loan to value applies to one and two units only.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the 95% ceiling is only for a single-family home",
+        "1": "Thinks the limit drops only when there are four units",
+        "3": "Uses the four unit cap for homeowner loans in general"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-024": {
+      "revision": "d9127fec284de4a3de9041391802dc6c604952dcc1c36a3a399686925641f450",
+      "novice": "knowledge",
+      "rule": "One has to know that CMHC's gross debt service ratio counts mortgage, property tax, heating and half of the condominium fees, and leaves out the car loan: $2,000 of $5,000 is 40%.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Leaves the condominium fees out altogether: 1,850 / 5,000 = 37%",
+        "1": "Counts the condominium fees in full rather than half: 2,150 / 5,000 = 43%",
+        "2": "Adds the $250 car loan to the housing costs, giving the total ratio: 2,250 / 5,000 = 45%"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-025": {
+      "revision": "8e34a64a8179907992d0c547eaeb7dd191600773be5e28e3b08608594b76e8ef",
+      "novice": "knowledge",
+      "rule": "Must know the 44% total debt service limit to get $3,520.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Applies an old 35% limit to the gross monthly income",
+        "2": "Uses the 39% gross debt service limit instead of the total one",
+        "3": "Uses the former 42% total debt service limit"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-026": {
+      "revision": "fddbb0543729753c2a24b6b079e12012b5021913896636b4b29d0c542cbd288e",
+      "novice": "knowledge",
+      "rule": "Must know the qualifying rate is the higher of contract plus 2% and 5.25%, giving 6.5%.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Takes the contract rate as the rate for qualifying",
+        "2": "Always uses the floor without checking the contract rate plus 2",
+        "3": "Stacks the 2 per cent buffer on top of the floor"
+      },
+      "defence": ""
+    },
+    "ONMTG-QUA-027": {
+      "revision": "52a1e1e4fef4c7442ea4a160aed80ad43d2c5e75ca24e9efb08954e028ba20b3",
+      "novice": "knowledge",
+      "rule": "Must know only at least one applicant needs to be a first-time buyer for Home Start.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks each applicant has to be a first-time buyer",
+        "1": "Thinks Home Start has no first-time buyer test for resale homes",
+        "3": "Thinks the test looks at whoever earns the most"
+      },
+      "defence": "The learner needs to know that resale homes rely on the first-time buyer test and that one qualifying applicant is enough."
+    },
+    "ONMTG-QUA-028": {
+      "revision": "48ed9c55b447a0fd982e77d19ac862cc6f7dd8a58a01038aaf6786c05f749f8b",
+      "novice": "knowledge",
+      "rule": "Must know CMHC will not insure a home priced at $1.5 million or more.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks $200,000 falls short of the minimum down payment",
+        "1": "Thinks 87.5% is too high, using the 80% conventional limit",
+        "2": "Assumes a loan this large must need an amortization beyond the limit"
+      },
+      "defence": ""
+    },
+    "ONMTG-FRD-001": {
+      "revision": "8ed1a0c41f87ff4a3603099fd346c391fcf2b8dce2cb8440f8970611ab5bb191",
+      "novice": "knowledge",
+      "rule": "Must know health cards are not to be accepted as ID; the OHIP card is a known lean because of its restrictions, but a novice without that fact would weigh the permanent resident card too.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks licences are refused because the checklist says to verify them",
+        "2": "Thinks a travel document cannot be used for a domestic loan",
+        "3": "Thinks only citizens' documents are acceptable identification"
+      },
+      "defence": "All four are government-issued cards or documents; the learner must know health cards are the one type the checklist rules out."
+    },
+    "ONMTG-FRD-002": {
+      "revision": "22badb916321b45759ea0639ce5f9a0762605e0c5c4eb04e5f67816e3c370f54",
+      "novice": "knowledge",
+      "rule": "Must know the duty is to advise each prospective lender in writing rather than FSRA or police.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes any doubt goes straight to the regulator in writing",
+        "2": "Treats a doubt over authority as a crime to report",
+        "3": "Thinks the borrower's own lawyer has to clear up title authority"
+      },
+      "defence": "Regulator, police and lawyer are all believable contacts; the learner must know this duty runs to the lenders at risk."
+    },
+    "ONMTG-FRD-003": {
+      "revision": "4a1f55eb9499987c6910a060d8d636dfef87b81c66a50de5d41f25bc6a99d02b",
+      "novice": "knowledge",
+      "rule": "Must know FSRA says the appraisal fee is usually paid straight to the appraisal company; cash to the agent is out but lawyer and brokerage routes remain plausible.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the agent collects small costs in cash for convenience",
+        "1": "Applies the general lawyer-in-trust route to the one exception",
+        "3": "Thinks the brokerage bundles the appraisal with its own fee"
+      },
+      "defence": "Most fees go through the lawyer, so B looks right; the learner must know that the appraisal fee is the exception."
+    },
+    "ONMTG-FRD-004": {
+      "revision": "ae020fc1ffb884377d678a2a1b950255b2c6965bfe0a95f24226e7c6d2bcd1b6",
+      "novice": "knowledge",
+      "rule": "Must know FSRA treats this straw-borrower arrangement as illegal fraud yet Omar, as named borrower, remains responsible for the loan.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the person who makes the payments carries the debt",
+        "1": "Thinks a family arrangement is lawful as long as Omar accepts the debt",
+        "2": "Thinks it is a lawful private deal with Lina as true borrower"
+      },
+      "defence": ""
+    },
+    "ONMTG-FRD-005": {
+      "revision": "d09211bee8e513b426c9102646c2aa5bd9e37967e373f71a9b73a904b4c18cb1",
+      "novice": "knowledge",
+      "rule": "Must know requalification is triggered by a change of names on title; amortization or lender change are plausible.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the move to a new lender is the trigger in the checklist",
+        "2": "Thinks a new repayment period is the trigger in the checklist",
+        "3": "Thinks moving between fixed and variable is the trigger in the checklist"
+      },
+      "defence": ""
+    },
+    "ONMTG-FRD-006": {
+      "revision": "0d3e59bd8ee07fd7dc5efde887ada85b7bc814dcad6450bed5f7e1589e6291ef",
+      "novice": "knowledge",
+      "rule": "Must know the standard is reasonable grounds to suspect rather than to believe.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Mixes it up with the suspicion threshold for FINTRAC reports",
+        "2": "Applies the criminal trial standard of proof",
+        "3": "Waits for an official decision before stepping back"
+      },
+      "defence": ""
+    },
+    "ONMTG-FRD-007": {
+      "revision": "2434106cf78f381a1756213506db1d733b42abb356428a1302157ae5fc6a8329",
+      "novice": "knowledge",
+      "rule": "Must know the checklist says to requalify when a spouse leaves title; requalify is a sensible lean but title insurance is a plausible rival.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a change of owners means the value must be set again",
+        "1": "Thinks title changes are notified to the regulator",
+        "3": "Thinks the risk lies in the title policy, not in who can repay"
+      },
+      "defence": "Appraisal and title cover are natural reactions to a title change; the learner must know the checklist looks at the borrowers' ability to qualify."
+    },
+    "ONMTG-FRD-008": {
+      "revision": "05ac7ccbd9664a267ebcb33ca78162c7b50fec1a2434d6935972058c5c5056d2",
+      "novice": "knowledge",
+      "rule": "Must know FSCO's checklist says to have the borrower sign the supporting documents; in-person delivery and swearing are also plausible anti-fraud steps.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks meeting face to face is what ties the borrower to the papers",
+        "1": "Thinks a sworn statement is needed for documents to count",
+        "2": "Thinks sending them straight to the lender prevents tampering"
+      },
+      "defence": "All four could connect a borrower to documents; the checklist's own step, a signature, has to be known."
+    },
+    "ONMTG-FRD-009": {
+      "revision": "2c3f075c884077b2b02ffed78d2280d786f93323666cac55643f1d32f1a63b30",
+      "novice": "knowledge",
+      "rule": "Must know the checklist puts POA validation on the application and lender disclosure form.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the appraiser's report also records who may sign",
+        "2": "Thinks the lender's commitment is where authority is noted",
+        "3": "Pairs two documents that the agent does not complete"
+      },
+      "defence": ""
+    },
+    "ONMTG-FRD-010": {
+      "revision": "d92adadeb1ad4cf70e0bbbf8839f388da214fc6b3986b2bdb716dc70e0dc3123",
+      "novice": "knowledge",
+      "rule": "Must know the checklist asks the broker to describe steps taken to detect fraud.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the lender's history of fraud losses is the risk to report",
+        "2": "Narrows the steps to a background check on the borrower",
+        "3": "Thinks insurance cover for fraud is what the client must hear about"
+      },
+      "defence": "Each option links risk disclosure with fraud; the learner must know that the checklist asks for the agent's own detection steps."
+    },
+    "ONMTG-FRD-011": {
+      "revision": "a5bc244871d9c13f7cde95c0acad308ea77d9ed7e07493709cd153ed583ca492",
+      "novice": "knowledge",
+      "rule": "Must know the checklist asks for an explanation of the missing designation rather than rejection or a second appraisal.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks an appraisal without a designation is void",
+        "1": "Thinks a second opinion must be bought to cure the gap",
+        "3": "Thinks a missing designation is misconduct to report"
+      },
+      "defence": "Rejecting or repeating the appraisal sounds stricter and safer; the learner must know the checklist only asks for an explanation."
+    },
+    "ONMTG-FRD-012": {
+      "revision": "083328ae2a5a67415a3f10df1bf4115013c41fbac6a53e0a6d6fde32aa434d9f",
+      "novice": "knowledge",
+      "rule": "Must know appraiser designations; CPA as the accounting title stands out to someone who knows it, but CRA, AACI and DAR need recognition and CRA looks like the tax agency.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Reads CRA as the Canada Revenue Agency, not Canadian Residential Appraiser",
+        "1": "Does not recognise AACI as the Accredited Appraiser designation",
+        "2": "Does not recognise DAR as Designated Appraiser Residential"
+      },
+      "defence": ""
+    },
+    "ONMTG-FRD-013": {
+      "revision": "f67496f89c9c0f2b31ad80a9253e6db2b389978702f866a5bdfd5ceb2d7c51c7",
+      "novice": "knowledge",
+      "rule": "Must know the post-closing concern goes to the lender in writing; principal broker is a strong rival.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Applies the general step of taking suspicions to the principal broker",
+        "2": "Thinks doubts after closing become a matter for the regulator",
+        "3": "Thinks the borrower's lawyer has to correct the application"
+      },
+      "defence": ""
+    },
+    "ONMTG-FRD-014": {
+      "revision": "1affc762471cc2e7a8197925e67f238982533cfe065f5938e00ea6e1a29c56ff",
+      "novice": "knowledge",
+      "rule": "Must know an official approval has to be signed or stamped by the lender, not only the broker.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the brokerage's senior officer has to approve the loan",
+        "2": "Thinks the broker can bind the lender by signing",
+        "3": "Thinks holding a licence gives the broker power to approve"
+      },
+      "defence": "Two options say no for different reasons; the learner must know it is the lender, not a more senior broker, who signs."
+    },
+    "ONMTG-FRD-015": {
+      "revision": "597d880d65c2a2049117a3c8cce08e1e57c29e98079007ce911479cdff04853a",
+      "novice": "knowledge",
+      "rule": "Must know the official approval document is the letter of commitment; pre-approval letter is a plausible rival.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses a corporate status document with a mortgage approval",
+        "1": "Thinks the lender and investor disclosure form goes to the borrower",
+        "3": "Thinks the early rate-hold letter is the final approval"
+      },
+      "defence": "A pre-approval letter also comes from a lender; the learner must know that only the commitment letter is the official approval."
+    },
+    "ONMTG-FRD-016": {
+      "revision": "9767095e050d03ccea56003b58a24e691a500cada31607679c3353739b166359",
+      "novice": "knowledge",
+      "rule": "Must know FSRA says the borrower's lawyer collects the brokerage fee and pays it over; lawyer is a lean but lender is a plausible rival.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the lender deducts the brokerage's fee and passes it on",
+        "1": "Thinks an administrator handles all money on a mortgage",
+        "2": "Thinks the title insurer handles closing funds, as in the United States"
+      },
+      "defence": ""
+    },
+    "ONMTG-ETH-001": {
+      "revision": "8cc8c50ef3c7969ad25f2b4eea34ef6164c79ec3e59192abbc4546e34f39089d",
+      "novice": "knowledge",
+      "rule": "Must know FSRA's reviewer standard is another broker; the client or lender are plausible.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Confuses the client's understanding of the options with a file review",
+        "2": "Thinks the file is written to satisfy the lender's underwriter",
+        "3": "Thinks the file is tested by whoever gives legal advice"
+      },
+      "defence": ""
+    },
+    "ONMTG-ETH-002": {
+      "revision": "c3e4fea44766c05ec2e62f511fdfef8671b01991d732cf9f5a6494529367d5f5",
+      "novice": "knowledge",
+      "rule": "Must know the complaint stays with the brokerage the agent worked for at the time; it is a sensible lean but the current brokerage and FSRA are plausible.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks complaints follow the agent to the new firm",
+        "2": "Thinks the lender answers for a mortgage it funded",
+        "3": "Thinks a complaint across two brokerages goes to the regulator"
+      },
+      "defence": "It is tempting to follow the agent to the new firm; the learner must know the incident date decides."
+    },
+    "ONMTG-ETH-003": {
+      "revision": "0a5ae5cd4d1196a8c14ac6c6bb3bdb7146d0299bac2f1bf6f7dd532a200745e9",
+      "novice": "knowledge",
+      "rule": "Must know FSRA's wording that forms show only the information the agent had; verified or understood are tempting.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a completed form proves its contents were checked",
+        "1": "Thinks the forms exist to meet the lender's checklist",
+        "3": "Thinks a signed form proves the client's understanding"
+      },
+      "defence": ""
+    },
+    "ONMTG-ETH-004": {
+      "revision": "15ee791aed3d3c6f8aeca9e2fabe2db2a75d756201901292d41251c87ba3fe71",
+      "novice": "knowledge",
+      "rule": "One has to know FSRA's position on whether a complaint resolved by phone must still go into the complaints log; required, good practice and only on request are all believable.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Extends the record duty for written complaints to verbal ones",
+        "1": "Thinks the client's request creates the duty to record",
+        "2": "Thinks not required means better left unrecorded"
+      },
+      "defence": ""
+    },
+    "ONMTG-ETH-005": {
+      "revision": "412127160badb7e42e469b8e1a8724c283ab95ec7068f49f9b796c409e969f0f",
+      "novice": "knowledge",
+      "rule": "Must know FSRA holds the principal broker responsible; the title is a lean but the owner is a real rival.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks ownership carries responsibility for everyone's conduct",
+        "2": "Thinks the direct supervisor of an agent answers for the firm",
+        "3": "Thinks each agent answers alone for conduct at the brokerage"
+      },
+      "defence": ""
+    },
+    "ONMTG-ETH-006": {
+      "revision": "add1399166df4b241ffb7b0fb2c51971cb3e8a7384f2461f5022f91c62134cb5",
+      "novice": "knowledge",
+      "rule": "Must know the principal broker holds the chief compliance officer role; the title is a fair guess but owner and complaints designate are plausible.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses dealing with complaints with overall compliance",
+        "2": "Thinks the owner automatically holds the compliance role",
+        "3": "Thinks the most senior licensed agent can fill the role"
+      },
+      "defence": "Compliance work could sit with an owner or complaints person in other businesses; the learner must know FSRA gives it to the principal broker."
+    },
+    "ONMTG-ETH-007": {
+      "revision": "710ba9a77285ae8a2ee51ce1b131d99e5885c94dadda276696edaf1ea87474a7",
+      "novice": "knowledge",
+      "rule": "One has to know that FSRA's suitability guidance expects the recommendation to be explained verbally as well as in writing, so an email exchange with written acknowledgement is not enough.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks an electronic acknowledgement is not valid without ink",
+        "1": "Thinks her written acknowledgement cures any gap",
+        "3": "Thinks the guidance only asks for a written explanation"
+      },
+      "defence": ""
+    },
+    "ONMTG-ETH-008": {
+      "revision": "e48c17d831ca0c2d14ce6b4d8f363e63e1f3d439afde8d95c2c013bb0ae22ec0",
+      "novice": "knowledge",
+      "rule": "Must know FSRA's term re-performance; re-underwriting is a very plausible rival.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks of the lender assessing the loan again",
+        "1": "Thinks of matching trust account records",
+        "2": "Thinks of the step for a change of title at refinancing"
+      },
+      "defence": ""
+    },
+    "ONMTG-ETH-009": {
+      "revision": "393dc6937b8be8d39f34f60afcbecaf41b159fe8bc2d32d776d0f255e1d58c4e",
+      "novice": "knowledge",
+      "rule": "Must know FSRA's point that gathering information is not a suitability assessment; identity check and credit assessment give some doubt, though suitability is a lean.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the point is about judging repayment from credit data",
+        "2": "Thinks the point is about checking who the client is",
+        "3": "Thinks the point is about the written disclosures to the client"
+      },
+      "defence": "Collected information feeds all four steps; the learner must know FSRA's warning is about suitability."
+    },
+    "ONMTG-ETH-010": {
+      "revision": "f2c0c121b849f68737e23195e7a2d5091969a370d10d3aa3be301edd71ff844f",
+      "novice": "knowledge",
+      "rule": "Must know the acknowledgement is of understanding the options rather than accepting the recommendation.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses understanding the options with accepting the advice",
+        "2": "Thinks the lowest rate is what proves suitability",
+        "3": "Thinks the acknowledgement secures an exclusive client"
+      },
+      "defence": "Accepting the recommendation is an easy confusion; the learner must know the acknowledgement is about understanding."
+    },
+    "ONMTG-ETH-011": {
+      "revision": "1e2a38a05f7f72695068995ae893eed9f6c773af4c30b19c667c64e7fa626172",
+      "novice": "knowledge",
+      "rule": "Must know which renewals count as needing new-mortgage disclosures (renewals with a new lender yes, same lender no), giving 11.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts only the four renewals",
+        "1": "Counts only the new mortgages",
+        "3": "Leaves out the two renewals with the same lender"
+      },
+      "defence": ""
+    },
+    "ONMTG-ETH-012": {
+      "revision": "dab276152d9b98d9d5a4962a6e23f930453010dd36f5a39c9470f9c37fd18be6",
+      "novice": "knowledge",
+      "rule": "One has to know that in FSRA suitability guidance an exit strategy is the borrower's route back to more traditional financing; everyday meaning would point to ending a contract, withdrawing from the deal or recovering a loan.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks it is the lender's way out of a bad loan",
+        "1": "Thinks it is the borrower backing out before completion",
+        "2": "Thinks it is about leaving the brokerage relationship"
+      },
+      "defence": "Exit could mean leaving the loan, deal or brokerage; the learner must know it means moving out of private lending."
+    },
+    "ONMTG-ETH-013": {
+      "revision": "090fc00a5edd18b2ea2ccdea6e2da7fcfe668cbe6de412cdefe6c80ca1d91972",
+      "novice": "knowledge",
+      "rule": "Must know the exit plan expectation attaches to private mortgages; private is the natural non-traditional guess but reverse competes.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the reverse mortgage legal advice rule includes such a plan",
+        "2": "Thinks a small down payment is what calls for an exit plan",
+        "3": "Thinks payment risk on a variable rate calls for an exit plan"
+      },
+      "defence": "Reverse and high-ratio loans also carry extra duties or risks; the learner must link the plan to private lending."
+    },
+    "ONMTG-ETH-014": {
+      "revision": "06cd6c41b0305f0a28c8a63e2e80a1145cff2e793eeb71bb6120b6224c05f014",
+      "novice": "knowledge",
+      "rule": "One has to know the tied selling rule: making insurance a condition of arranging the mortgage is prohibited even if the borrower agrees in writing.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the lender's agreement can make the tie lawful",
+        "2": "Thinks written agreement by the borrower waives the ban",
+        "3": "Thinks full disclosure of the cost makes the tie lawful"
+      },
+      "defence": "Consent and disclosure cure many problems in this field; the learner must know that tied selling is banned regardless."
+    },
+    "ONMTG-ETH-015": {
+      "revision": "1bca0e66e68f683ca91901754dd544d1f130e11be4e5c2ec262eb28be6290450",
+      "novice": "knowledge",
+      "rule": "Must know FSRA treats a renewal as a new transaction; a novice can lean to renewal but discharge is plausible.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks paying down early creates a new deal",
+        "1": "Thinks ending the mortgage counts as a fresh transaction",
+        "3": "Thinks any amendment to the contract is a new transaction"
+      },
+      "defence": "A renewal can look like a mere continuation of the old loan; the learner must know FSRA rejects that view."
+    },
+    "ONMTG-ETH-016": {
+      "revision": "ed443f24e173c99951ecef971fe36947cdcc8c43141add0e204e57f68f8b7035",
+      "novice": "knowledge",
+      "rule": "Must know the complaints designate only needs to be an employee or authorized representative; licensed or principal broker options are tempting.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks every brokerage role calls for a licence",
+        "1": "Thinks only a senior officer may answer complaints",
+        "2": "Thinks complaints need a neutral outsider"
+      },
+      "defence": "The stricter options sound more proper for complaints; the learner must know that FSRA asks only for employment or authority."
+    },
+    "ONMTG-ETH-017": {
+      "revision": "4cbc25913de7711e1b304631404a4845c2e82af89d1ca0f89a40b1860543f245",
+      "novice": "knowledge",
+      "rule": "Must know the complaints designate need not be licensed; it is the most administrative role but a novice cannot be sure about Form 1 signer.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a principal broker is a management title only",
+        "2": "Thinks Form 1 is clerical and any staff member may sign",
+        "3": "Thinks reviewing a renewal is administrative work"
+      },
+      "defence": ""
+    },
+    "ONMTG-ETH-018": {
+      "revision": "a7094f39513d228003db8b2becc2eb3608b06b1b3b8397e63f6da87e851ed4a1",
+      "novice": "knowledge",
+      "rule": "Must know the referral body is FSRA rather than the Tribunal or federal consumer agency; FSRA is a lean from the chapter but the Tribunal is plausible.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the body hearing appeals of FSRA decisions with the regulator",
+        "2": "Thinks a federal consumer agency covers provincial brokerages",
+        "3": "Thinks the securities regulator handles mortgage complaints"
+      },
+      "defence": ""
+    },
+    "ONMTG-ETH-019": {
+      "revision": "d6b29fb00bb74225c955c0910d586a08d38b2fd7360a0a9e4dfc94b4843c0787",
+      "novice": "knowledge",
+      "rule": "Must know the minimum content of the written response is the proposed resolution; findings are a plausible rival.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a full report of the inquiry must be given",
+        "1": "Thinks the policy itself has to be set out",
+        "3": "Thinks the person complained of must give an answer"
+      },
+      "defence": "Findings and a staff reply are common in complaint letters; the learner must know the resolution is what FSRA makes compulsory."
+    },
+    "ONMTG-ETH-020": {
+      "revision": "b406be114b11da4de34f34cdcca8f84ec0633fae84a25512ac83fa4cca8bf2d0",
+      "novice": "knowledge",
+      "rule": "Must know that the written-response duty attaches to written complaints, not verbal ones.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks contacting FSRA turns it into a written complaint",
+        "1": "Applies the written complaint rule to every complaint",
+        "2": "Thinks entering it in the log creates a duty to write back"
+      },
+      "defence": ""
+    },
+    "ONMTG-ETH-021": {
+      "revision": "1189b60192446319854d5afcb0fe4407cdc9d115dae87fa7cbca067da69e3316",
+      "novice": "knowledge",
+      "rule": "One has to know that FSCO's fraud checklist does not accept signed disclosure documents alone as proof the client was told the risks, even when the documents list them.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks an authenticated signature proves understanding",
+        "2": "Thinks listing the risks above the signature is enough",
+        "3": "Thinks a personal signature settles what she was told"
+      },
+      "defence": "The learner must know that the shortfall is relying on signature alone, not what the document lists or who witnessed it."
+    },
+    "ONMTG-ETH-022": {
+      "revision": "e67e673ad6f8ce2be4f65ba78306418d38669bbef9c0096015256f85f75f0363",
+      "novice": "knowledge",
+      "rule": "Must know a brokerage may not guarantee a mortgage investment at all; the categorical option can be guessed, but signature, Form 1 and coverage conditions are credible.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks writing it on the disclosure form makes it allowed",
+        "2": "Thinks the principal broker's authority extends to guarantees",
+        "3": "Thinks ample security makes the promise a safe one"
+      },
+      "defence": "Disclosure, seniority and security all seem to justify a promise; the learner must know the ban has no exceptions."
+    },
+    "ONMTG-ETH-023": {
+      "revision": "4cf8989df12bdc7cd0523807abe6276fc6e49a27f836b69120ede10523d72d81",
+      "novice": "knowledge",
+      "rule": "Must know the exemption covers financial institutions as well as brokerages; financial institution is a lean but an administrator is plausible.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks any licensed mortgage business is exempt",
+        "1": "Thinks 'another brokerage' stretches to real estate firms",
+        "3": "Thinks companies, unlike individuals, are exempt"
+      },
+      "defence": "Several business investors are offered; the learner must know that only a financial institution joins brokerages in the exemption."
+    },
+    "ONMTG-ETH-024": {
+      "revision": "1e54ceb793d13d83b1cde35d0a053e1484ad2e30c42bef4ccceed72099f7a5c5",
+      "novice": "knowledge",
+      "rule": "Must know FSRA's guidance names private mortgages as training work for level 1 agents; reverse competes.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks reverse mortgages are outside level 1 by product type",
+        "1": "Thinks insured loans need a higher licence",
+        "2": "Thinks the form of security decides the licence level"
+      },
+      "defence": ""
+    }
+  }
+}

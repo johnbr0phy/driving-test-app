@@ -1,0 +1,2081 @@
+{
+  "bank": "data/nail-technician-md-questions.json",
+  "sources": "tools/nailtech/states/nailtech-md/sources.md",
+  "items": {
+    "NAILMD-INF-002": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Cocci are round; in chains they are streptococci, in clusters staphylococci, in pairs diplococci.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Bacteriology unit, three general forms of bacteria",
+          "quote": "Cocci are always round-shaped, bacilli are rod- or stick-shaped, and spirilla are corkscrew -shaped. When cocci are in a chain-like arrangement they are called streptococci, when in a group or cluster they are called staphylococci and when in pairs they are called diplococci."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21ea2dc65ddf7ded7b390178f2f4f786779e08ed08b68e12f0693a94b8d45f92",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The New Jersey guide says cocci are always round and names them by grouping: clusters are staphylococci. The same sentence gives chains to streptococci and pairs to diplococci, and calls bacilli rod-shaped, so each wrong option is excluded by name.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "NAILMD-INF-010": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Sodium hypochlorite is the chemical in household bleach.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Halogens",
+          "quote": "Sodium hypochlorite is the chemical component of common household bleach"
+        },
+        {
+          "claim": "Bleach must never be mixed with ammonia because a toxic gas forms.",
+          "url": "https://medlineplus.gov/ency/article/002488.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Sodium hypochlorite poisoning",
+          "locator": "Paragraph warning against mixing with ammonia",
+          "quote": "NEVER mix ammonia with sodium hypochlorite (bleach or bleach-containing products). This common household error produces chlorine, which is a toxic gas"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "55ac50a9004fc15bf1a9c0df56a40835c6af46a8a417b9745e2b6abacc1761e7",
+        "reviewer": "reader-nailtech-md",
+        "reason": "OpenStax 13.3 states that sodium hypochlorite is the chemical component of common household bleach. Lye, peroxide and baking soda are other compounds. MedlinePlus supports the ammonia warning, naming chlorine as the toxic gas formed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426",
+        "https://medlineplus.gov/ency/article/002488.htm": "291095da44b23c092583760c6d13b5c3bb601b95c46c155ded40037e649d79d6"
+      }
+    },
+    "NAILMD-CHM-013": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "A 3-free polish leaves out dibutyl phthalate, toluene and formaldehyde.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025, PMC12256712",
+          "locator": "Discussion of 3-Free labeling",
+          "quote": "3‐Free refers to the nail polish not containing the “toxic trio”, which is DBP, toluene, and formaldehyde"
+        },
+        {
+          "claim": "Toluene is the solvent among the three.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025, PMC12256712",
+          "locator": "Section 2, Composition of Nail Polish",
+          "quote": "Toluene is a common solvent in nail products."
+        },
+        {
+          "claim": "Many nail polish brands are eliminating toluene.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6565444.1/PMC6565444.1.txt",
+          "edition": "Biological and environmental exposure monitoring of volatile organic compounds among nail technicians in the Greater Boston area, Indoor Air 2019, PMC6565444",
+          "locator": "Discussion, toluene",
+          "quote": "many nail polish brands are eliminating toluene"
+        },
+        {
+          "claim": "Ethyl acetate is a nail polish ingredient.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, ingredients table, Ethyl acetate",
+          "quote": "Ethyl acetate Nail polish,"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a4e6697b1044e4f182fe8b7262c863ec230381ca7ba39bcda1214a276d8238d2",
+        "reviewer": "reader-nailtech-md",
+        "reason": "PMC12256712 defines 3-Free as no DBP, toluene or formaldehyde and calls toluene a common solvent. Acetone, ethyl acetate and butyl acetate are outside the trio. The stem says 'claim', which matters because the same paper found toluene in some 3-Free products. PMC6565444 supports the line on brands eliminating it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt": "51861dea4e0f4744250b1469588d3b0a09149fe388adb48c387aaf6ea6d57c23",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC6565444.1/PMC6565444.1.txt": "9dbc4858619b716ac52fe4f87bbdbc76f100156628689473022d7847c89aaf84",
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMD-CHM-014": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "The FDA has recommended since the late 1970s that pure liquid methyl methacrylate not be used, because of skin reactions.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6565444.1/PMC6565444.1.txt",
+          "edition": "Biological and environmental exposure monitoring of volatile organic compounds among nail technicians in the Greater Boston area, Indoor Air 2019, PMC6565444",
+          "locator": "Discussion, methyl and ethyl methacrylate",
+          "quote": "has recommended since the late 1970s that methyl methacrylate not be used in pure liquid form because of adverse skin reactions (sensitizing)"
+        },
+        {
+          "claim": "In the early 1970s the FDA received injury complaints about liquid methyl methacrylate monomer.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, factsheet on liquid MMA monomer, page v",
+          "quote": "In the early 1970s, the Food and Drug Administration (FDA) received a number of personal injury complaints associated with the use of fingernail extenders containing liquid MMA monomer."
+        },
+        {
+          "claim": "Seizures and recalls of liquid methyl methacrylate products followed.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, factsheet on liquid MMA monomer, page v",
+          "quote": "Court rulings resulted in legal action against one firm, as well as several seizure actions and voluntary recalls to remove products containing liquid MMA monomer from the marketplace."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37805beb56bc2f7f60d3ffecf65b02fbff08ea6059cdcff071df10c579ee8424",
+        "reviewer": "reader-nailtech-md",
+        "reason": "PMC6565444 says the FDA has recommended since the late 1970s that methyl methacrylate not be used in pure liquid form because of sensitizing skin reactions, citing two FDA pages. The EPA factsheet on page v supports the early 1970s complaints, the seizures and the recalls. Neither passage says this of the ethyl, butyl or isobutyl compounds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC6565444.1/PMC6565444.1.txt": "9dbc4858619b716ac52fe4f87bbdbc76f100156628689473022d7847c89aaf84",
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMD-INF-014": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Shaving before a pedicure leaves nicks and cuts that let bacteria in.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/pedicure.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Pedicure Safety Tips",
+          "locator": "Before your pedicure",
+          "quote": "Don’t shave your legs before your appointment. Shaving makes you more susceptible to nicks and cuts, which are gateways for bacteria."
+        },
+        {
+          "claim": "A nick from shaving puts a pedicure client at risk of infection.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Tip on shaving the lower legs",
+          "quote": "If you nick yourself while shaving, a pedicure could put you at risk for an infection."
+        },
+        {
+          "claim": "The AAD says not to shave the lower legs for at least 24 hours before a pedicure.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Tip on shaving the lower legs",
+          "quote": "That means not shaving your lower legs for at least 24 hours before you get a pedicure."
+        },
+        {
+          "claim": "The AAD says to shave after a pedicure, not before.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Tip on shaving the lower legs",
+          "quote": "Shave your lower legs after getting a pedicure, not before."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c07a8ae1c72fb8f0ff1cfffaaae9fbf273789fbf8d884b519cd081d0231f6a88",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The AAD page says not to shave the lower legs for at least 24 hours before a pedicure and to shave afterwards. That fixes the minimum and rules out 12, 48 and 72 hours. The next sentence supports the infection risk from a nick.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.barbercosmo.ca.gov/forms_pubs/publications/pedicure.pdf": "20db4bda884bdfd384f56ae31d1968b91def2071ef8a41f7f4ca98a7da251b71",
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety": "56a76e269fd5a74fd767089f73eb04f4c396c7efadb4f306f81385ed9eea9dd2"
+      }
+    },
+    "NAILMD-MDSAFE-001": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "For the wet sanitizer, Maryland's rule names a hospital-grade tuberculocidal disinfectant or an EPA-registered disinfectant effective against HIV and hepatitis viruses.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.04B(12)",
+          "quote": "Implements shall be disinfected in a wet sanitizer containing an EPA-registered disinfectant effective against HIV and hepatitis viruses, or a hospital-grade tuberculocidal disinfectant"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0364d37d78821dcddf25f7b90ed650fb0855581874fed77ae50c9b48a9622ace",
+        "reviewer": "reader-nailtech-md",
+        "reason": "COMAR 09.22.02.04B(12) reads 'a hospital-grade tuberculocidal disinfectant'. No sporicidal or fungicidal product is named there, and bacteriostatic is not a disinfectant level in the rule. The explanation gives the rule's other choice correctly.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "NAILMD-MDSAFE-002": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "For the wet sanitizer, Maryland's rule names a hospital-grade tuberculocidal disinfectant or an EPA-registered disinfectant effective against HIV and hepatitis viruses.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.04B(12)",
+          "quote": "Implements shall be disinfected in a wet sanitizer containing an EPA-registered disinfectant effective against HIV and hepatitis viruses, or a hospital-grade tuberculocidal disinfectant"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0635e6e7523319f9d9b0587c089e541f62003700fee8518cd16adc9eef480bd1",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .04B(12) describes the EPA-registered choice as effective against HIV and hepatitis viruses. Influenza, staph, strep and fungi do not appear in the rule. The second sentence of the explanation matches the tuberculocidal alternative.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "NAILMD-MDSAFE-003": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Workplace labels must be legible, in English and prominently displayed.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "1910.1200(f)(10)",
+          "quote": "The employer shall ensure that workplace labels or other forms of warning are legible, in English, and prominently displayed on the container"
+        },
+        {
+          "claim": "Other languages may be added as long as the information is in English as well.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "1910.1200(f)(10)",
+          "quote": "Employers having employees who speak other languages may add the information in their language to the material presented, as long as the information is presented in English as well."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3fc1b7453c049a19358ee7048b543bf87012a10a53772c526294f7edff25c813",
+        "reviewer": "reader-nailtech-md",
+        "reason": "1910.1200(f)(10) requires workplace labels to be legible, in English and prominently displayed. Other languages may be added only if English is there as well, which excludes the bilingual, worker and owner options. The current eCFR text (Dec 18, 2026) has the same wording as the cited edition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILMD-MDSAFE-004": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "A salon needs at least one wet sanitizer for each work station being used.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.04B(13)",
+          "quote": "For each work station being used by a licensee or registrant, a salon shall have: (a) At least one wet sanitizer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6ebd4f24d45afe80f3098aaa8d9e6b0e8b2b44dc9b7a4f69c07f1968c8b5b1c4",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .04B(13)(a) calls for at least one wet sanitizer for each work station being used by a licensee or registrant. That excludes one per salon and a payroll count. The second item required at each station is a dry cabinet, not another sanitizer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "NAILMD-MDSAFE-005": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Surgical latex gloves are worn if the licensee or registrant has a cut or open wound.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.04B(10)",
+          "quote": "Surgical latex gloves shall be worn if the licensee or registrant has a cut or open wound."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5234ae71e4b09bee357eb293b3593311c1b95ec7c5b92fe0856d78e8c9df60b0",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .04B(10) requires surgical latex gloves if the licensee or registrant has a cut or open wound. I read .04 and .06 in full and that is their only glove provision, so the client wound, pedicure and acrylic options fail and the line on service type holds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "NAILMD-MDSAFE-006": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Blood-contaminated materials go immediately into a sealed, double-plastic bag.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.04B(21)",
+          "quote": "If bleeding occurs, a tissue or cotton shall be used to collect the blood. Blood-contaminated materials shall be disposed of immediately in a sealed, double-plastic bag."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8b22e97d99c90837f61e08749f445f798f6e13e9b288f618e7083ca82e4bd04b",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .04B(21) sends blood-contaminated tissue or cotton at once into a sealed, double-plastic bag. No sharps box or red bin appears in the rule, and the closed container in B(6) is for ordinary floor waste.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "NAILMD-MDSAFE-007": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "A styptic pencil may not be used on more than one client.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.04B(15)",
+          "quote": "The use of neck dusters, powder puffs, sponges, styptic pencil, and lump alum or any other equipment or implement which cannot be sanitized and disinfected may not be used on more than one client."
+        },
+        {
+          "claim": "A washable file is disinfected after each use.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.06B(10)",
+          "quote": "A sanitizable or washable file shall be properly disinfected"
+        },
+        {
+          "claim": "Metal bits are disinfected after each client.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.06B(14)",
+          "quote": "Metal bits for electric files shall be properly disinfected after each client"
+        },
+        {
+          "claim": "Implements are cleansed and immersed in disinfecting solution before reuse.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.06B(7)",
+          "quote": "all implements used by a nail technician shall be cleansed in hot, soapy water and then immersed in a disinfecting solution"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e0d1bb26e450ed271dbfde37f8e066bc22aca4eb7861ea8e595499ecccbf00f3",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Styptic pencil is listed by name in .04B(15) as not for use on more than one client. A washable file (.06B(10)), a metal bit (.06B(14)) and a metal pusher as an implement (.06B(7)) are all disinfected and reused.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90",
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06": "a4617e8b6ff7118150dac3059af338157c823eb92832380820a78d30bfe7a3b1"
+      }
+    },
+    "NAILMD-MDSAFE-008": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Oils are dropped onto a disinfected hand with a glass or plastic dropper.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.06B(2)",
+          "quote": "Oils used in a nail technology procedure shall be dropped onto a properly disinfected hand with a glass or plastic dropper"
+        },
+        {
+          "claim": "Creams are dipped from a container with a clean spatula.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.04B(20)",
+          "quote": "Creams shall be dipped from a container with a clean spatula"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c4ac56b51b6cf20416308c800d23badfd0caaa47a937f4ae9c7ab9d0967676f",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .06B(2) has oils dropped onto a disinfected hand with a glass or plastic dropper. The spatula in .04B(20) is for creams. The general pouring rule in .04B(16) offers neither a swab nor a pump, so no other option competes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06": "a4617e8b6ff7118150dac3059af338157c823eb92832380820a78d30bfe7a3b1",
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "NAILMD-MDSAFE-009": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Implements that cannot be immersed are cleaned and sprayed with an EPA-registered antimicrobial spray after each use.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.04B(33)",
+          "quote": "other implements which cannot be immersed in a disinfectant shall be cleaned and sprayed with an EPA-registered antimicrobial spray after each use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d655b2230be644b661901190a3dbd7c78a8aff9b6c7b7fcf36e210b0f61fd774",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .04B(33) covers implements that cannot be immersed: clean, then spray with an EPA-registered antimicrobial spray after each use. It names no wipe, alcohol or ultraviolet cabinet.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "NAILMD-MDSAFE-010": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "The disinfectant is kept on the table for contact disinfection of implements that may touch blood.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.06B(8)(a)",
+          "quote": "Kept on the licensee's or registrant's table for contact disinfection of implements that may come in contact with blood"
+        },
+        {
+          "claim": "It is changed immediately upon becoming dirty, cloudy or contaminated with blood.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.06B(8)(b)",
+          "quote": "Changed immediately upon becoming dirty, cloudy, or contaminated with blood."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "884cd3ad80f5b01eb0efd46cce25dec2f8c6eb14ffc9ce94fd766afee0767b19",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .06B(8)(b) says the table disinfectant is changed immediately upon becoming dirty, cloudy or contaminated with blood. The rule has no per-client, daily or weekly change for it. The stem limits itself to the rule's wording, so a product label schedule is not a rival answer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06": "a4617e8b6ff7118150dac3059af338157c823eb92832380820a78d30bfe7a3b1"
+      }
+    },
+    "NAILMD-MDSAFE-011": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Both wear protective eye glasses or goggles when acrylic is clipped, filed or shaped.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.06B(17)",
+          "quote": "During acrylic nail services, both the technician and client shall wear protective eye glasses or goggles when acrylic is being clipped, filed, or shaped."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4ae977e3841517beac47f95f1ae5dd36a082132f132eb2e75223d5a01e3ee2da",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .06B(17) puts eye protection on both technician and client when acrylic is being clipped, filed or shaped. Priming, mixing and acetone removal are not mentioned in that provision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06": "a4617e8b6ff7118150dac3059af338157c823eb92832380820a78d30bfe7a3b1"
+      }
+    },
+    "NAILMD-MDSAFE-012": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "A disinfected set of manicuring implements is stored in an air-tight container or a wet sanitizer.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.06B(9)",
+          "quote": "A complete set of manicuring implements shall be: (a) Properly cleansed and disinfected, as specified in Regulation .04B(12) of this chapter, after use on a client; and (b) Stored in an air-tight container or a wet sanitizer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac16ed48e8e213ca537b57349410fe15def0f060ee0f2fec393005578116d1aa",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .06B(9)(b) stores the manicuring set in an air-tight container or a wet sanitizer. The dry cabinet in the general rule .04B(14) is not among the options and the stem points to the nail rule. Trays, towels and ultraviolet cabinets are not named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06": "a4617e8b6ff7118150dac3059af338157c823eb92832380820a78d30bfe7a3b1"
+      }
+    },
+    "NAILMD-MDSAFE-013": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Surfaces stay wet with disinfectant for 10 minutes or the label time.",
+          "url": "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons",
+          "edition": "US EPA, Recommended Cleaning and Disinfection Procedures for Foot Spa Basins in Salons",
+          "locator": "Step-by-step instructions, after each client",
+          "quote": "Surfaces must remain wet with the disinfectant for 10 minutes or the time stated on the label, which may be shorter."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b5fb41493f9adea43300700617c840f0a02b5f6e38569e68c1a2e7c9f505d780",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The EPA page says surfaces must remain wet for 10 minutes or the time stated on the label, which may be shorter. The stem removes the label case, leaving 10 minutes and excluding 2, 5 and 20.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons": "286136432daca171ac8066740757c01bfa767a4f0aa98a401e894f9271677ae2"
+      }
+    },
+    "NAILMD-MDSAFE-014": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "The filter screen, inlet jets and removable parts of circulating spas are removed and cleaned nightly.",
+          "url": "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons",
+          "edition": "US EPA, Recommended Cleaning and Disinfection Procedures for Foot Spa Basins in Salons",
+          "locator": "Step-by-step instructions, Nightly",
+          "quote": "Nightly: For whirlpool foot spas, air-jet basins, \"pipe-less\" foot spas, and other circulating spas: Remove the filter screen, inlet jets, and all other removable parts from the basin and clean out any debris trapped behind or in them."
+        },
+        {
+          "claim": "After each client the basin is drained, cleaned and disinfected.",
+          "url": "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons",
+          "edition": "US EPA, Recommended Cleaning and Disinfection Procedures for Foot Spa Basins in Salons",
+          "locator": "Step-by-step instructions, after each client",
+          "quote": "Drain the water from the foot spa basin or bowl and remove any visible debris. Clean the surfaces of the foot spa with soap or detergent, rinse with clean water, and drain."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "34fb1339f022a2650a61f8dbf3ae168320208cb1302a38078dcdd006c0a1885e",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Under the heading Nightly, the EPA page tells salons to remove the filter screen, inlet jets and other removable parts and clean behind them. The after-each-client list has only draining, cleaning and disinfecting. Weekly and monthly are not given for this step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons": "286136432daca171ac8066740757c01bfa767a4f0aa98a401e894f9271677ae2"
+      }
+    },
+    "NAILMD-MDSAFE-015": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Nitrile gloves provide the best protection.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Gloves, page 5",
+          "quote": "Nitrile gloves provide the best protection"
+        },
+        {
+          "claim": "Latex and vinyl gloves are permeable to many nail product ingredients.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Gloves, page 5",
+          "quote": "latex and vinyl gloves are permeable to many nail product ingredients and should not be used."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9a252c24aad9d1a0f2b53ca11a9575ebc9284e525e64d1c4603ab4f6517a697a",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Page 5 of the EPA guide says nitrile gloves provide the best protection and that latex and vinyl are permeable to many nail product ingredients. Polyethylene is not mentioned, so it cannot be what the guidance calls best.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMD-MDSAFE-016": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Surgical masks may help prevent the spread of germs but do not protect from dusts or vapors.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Masks and respirators, page 6",
+          "quote": "Surgical masks may help prevent the spread of germs but will not protect you from dusts or vapors."
+        },
+        {
+          "claim": "NIOSH-approved dust masks, such as N95, are the kind to wear for dust.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Masks and respirators, page 6",
+          "quote": "Dust masks approved by the National Institute for Occupational Safety and Health (NIOSH), (e.g., N95 rated)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa4ba6a6c4f1e3b078e48616864f1329c74820331fd58a291f0a2293b8e98256",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Page 6 of the EPA guide says surgical masks will not protect from dusts or vapors, which gives 'neither' and contradicts the other three options. The same page supports the NIOSH-approved N95 as the dust mask.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMD-MDSAFE-017": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Salons should avoid ozone generating air cleaning devices.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "To minimize inhalation, page 2",
+          "quote": "Avoid using ozone generating air cleaning devices. Healthy people, as well as those with respiratory difficulty, can experience breathing problems when exposed to even relatively low levels of ozone."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9cdf927d57fa4fdb0ff3fecd3e23f4c34bf4b13a29317fbb97cc0c6b6b33a2b9",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Page 2 of the EPA guide says to avoid ozone generating air cleaning devices because low ozone levels can affect breathing. It recommends vented tables and wall-mounted exhaust and tells salons to maintain charcoal filters, so those three are not avoided.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMD-MDSAFE-018": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Hepatitis B vaccination is made available after training and within 10 working days of initial assignment, except for a worker already fully vaccinated, shown to be immune or unable to take the vaccine for medical reasons.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
+          "locator": "1910.1030(f)(2)(i)",
+          "quote": "vaccination shall be made available after the employee has received the training required in paragraph (g)(2)(vii)(I) and within 10 working days of initial assignment to all employees who have occupational exposure unless the employee has previously received the complete hepatitis B vaccination series, antibody testing has revealed that the employee is immune, or the vaccine is contraindicated for medical reasons."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a9625f65965d80f4b90f2da512bea4796ff59e7614a68e73199f57da80f9537c",
+        "reviewer": "reader-nailtech-md",
+        "reason": "1910.1030(f)(2)(i) makes the vaccination available after training and within 10 working days of initial assignment. The explanation lists the three exceptions correctly. The current eCFR text is the same, and 5, 30 and 90 days have no basis in it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "NAILMD-MDSAFE-019": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Danger is used for the more severe hazards and warning for the less severe.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "1910.1200(c), Signal word",
+          "quote": "The signal words used in this section are ‘‘danger’’ and ‘‘warning.’’ ‘‘Danger’’ is used for the more severe hazards, while ‘‘warning’’ is used for the less severe."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3cb802cd5aacd1ac4880716fa2d8d4ca137cbbeb550b06bf3c2ab79826024fb7",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The definition of signal word in 1910.1200(c) assigns danger to the more severe hazards and warning to the less severe. It allows only those two words, which removes caution and poison. The eCFR wording is unchanged.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILMD-MDSAFE-020": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Section 8 of an SDS is Exposure controls/personal protection, and Section 7 is Handling and storage.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "1910.1200(g)(2)",
+          "quote": "(vii) Section 7, Handling and storage; (viii) Section 8, Exposure controls/ personal protection;"
+        },
+        {
+          "claim": "The section lists engineering controls and personal protective equipment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "Appendix D, Table D.1, item 8",
+          "quote": "(b) Appropriate engineering controls. (c) Individual protection measures, such as personal protective equipment."
+        },
+        {
+          "claim": "Section 11 of an SDS is Toxicological information.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "1910.1200(g)(2)",
+          "quote": "(xi) Section 11, Toxicological information;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4826749591cab52f52742aeddd4885e0a9624937de8c3fde20c1e587d2ff7358",
+        "reviewer": "reader-nailtech-md",
+        "reason": "1910.1200(g)(2) names Section 8 Exposure controls/personal protection, and Appendix D item 8 lists personal protective equipment there. Sections 4, 7 and 11 carry the headings shown in the options and cover other content.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILMD-MDSAFE-021": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Alcohols are typically used at about 70% and work better in water than at 100%.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Alcohols",
+          "quote": "Alcohols are typically used at concentrations of about 70% aqueous solution and, in fact, work better in aqueous solutions than 100% alcohol solutions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a6578f9a38a16863b112c81ccf587f93dfa5798aca13dc74c5bdf54ca5b001b",
+        "reviewer": "reader-nailtech-md",
+        "reason": "OpenStax 13.3 says alcohols are typically used at about 70 percent aqueous solution and work better than 100 percent alcohol. The stem names that book, so 50 and 90 percent are not competing answers.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "NAILMD-MDSAFE-022": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Indirect contact transmission involves contaminated inanimate objects.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 16.3, Contact transmission",
+          "quote": "Indirect contact transmission involves inanimate objects called fomites that become contaminated by pathogens from an infected individual or reservoir"
+        },
+        {
+          "claim": "Direct contact transmission is person to person.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 16.3, Contact transmission",
+          "quote": "Person-to-person transmission is a form of direct contact transmission."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3f137393afad321452ac12314892b4cc21c7587ca1817ff78053c7580f4ea0c",
+        "reviewer": "reader-nailtech-md",
+        "reason": "OpenStax 16.3 defines indirect contact by contaminated inanimate objects, which fits a nipper. Direct contact is person to person, droplets come from a person nearby, and a vector is an animal carrier in the same section's terms.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission": "ce769f34b304978f9cc70f7661127d2103cad3da2cb2cd7835025ca1e76ae5bf"
+      }
+    },
+    "NAILMD-MDSAFE-023": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "The spatula may not come in contact with the patron.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.04B(20)",
+          "quote": "Creams shall be dipped from a container with a clean spatula, and this instrument may not come in contact with the patron."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "23344867dac5cfec22189d3a458e54fbcf068b9b609b8065124cf4237dd8d80f",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .04B(20) says the spatula may not come in contact with the patron, meaning the client. It sets no limit on the jar wall or a dish, and its other sentence bars removing cream with the fingers, not touching a palm with the spatula.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "NAILMD-MDSAFE-024": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Formaldehyde, formalin and methylene glycol are the label names to look for on a smoothing product.",
+          "url": "https://www.barbercosmo.ca.gov/schools/healthsafety_textbook.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Health and Safety Course textbook, PDF read 2026-12-22",
+          "locator": "Section 7, Health and Safety Laws and Agencies, What Consumers Should Know About Hair Smoothing Products and Formaldehyde, Read the label",
+          "quote": "includes formaldehyde-related ingredients, look for: • Formaldehyde • Formalin • Methylene glycol"
+        },
+        {
+          "claim": "Methylene glycol is another name for formaldehyde or formalin.",
+          "url": "https://www.barbercosmo.ca.gov/schools/healthsafety_textbook.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Health and Safety Course textbook, PDF read 2026-12-22",
+          "locator": "Section 2, Safely Using Chemicals, Chemical Blowouts",
+          "quote": "contain the chemical methylene glycol (formaldehyde, formalin), which, when heated, may release formaldehyde gas into the air"
+        },
+        {
+          "claim": "Formalin is formaldehyde in water.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, table notes, formalin",
+          "quote": "The term formalin describes aqueous solutions, particularly those containing 37 to 50 percent formaldehyde"
+        },
+        {
+          "claim": "Formalin is a nail hardener ingredient.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, ingredients table, Formalin",
+          "quote": "Formalin**† Nail hardener"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "95b4fefc0f2e20e4790ac874774027d71c863d1ffe30eeb69d3d37c2bdd86e96",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Opened both documents. The California textbook's hair smoothing passage, now correctly placed in Section 7, tells buyers to look for formaldehyde, formalin or methylene glycol on the ingredient list, and the Chemical Blowouts passage in Section 2 equates methylene glycol with formaldehyde and formalin. Propylene, ethylene and butylene glycol are different compounds and neither document names them as formaldehyde ingredients. The EPA table lists formalin as a nail hardener ingredient and its note defines formalin as formaldehyde in water, which supports the last sentence of the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.barbercosmo.ca.gov/schools/healthsafety_textbook.pdf": "1edea7b1413f2a6dbfbcd5a5d95d273429052db8c5cb4a38ff83533c9ac7ca17",
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMD-MDSAFE-025": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Circulating spas are best disinfected by filling, adding disinfectant and running the unit for the whole contact time.",
+          "url": "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons",
+          "edition": "US EPA, Recommended Cleaning and Disinfection Procedures for Foot Spa Basins in Salons",
+          "locator": "Step-by-step instructions, after each client, note on circulating spas",
+          "quote": "It is best to disinfect by filling the basin with clean water, adding the appropriate amount of liquid disinfectant, and turning the unit on to circulate the disinfectant for the entire contact time."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f65f1bc14cb5e130e62a8be3b31bdfc769ce508b6dfef241eb24f368731e7af",
+        "reviewer": "reader-nailtech-md",
+        "reason": "For whirlpool and other circulating spas the EPA page says it is best to fill with clean water, add disinfectant and turn the unit on for the entire contact time. Standing solution leaves out the circulation, and a spray or alcohol wipe is not the method given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons": "286136432daca171ac8066740757c01bfa767a4f0aa98a401e894f9271677ae2"
+      }
+    },
+    "NAILMD-DIS-001": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Beau lines are depressions across the nail.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Beau lines (also called Beau's lines) are depressions across the fingernail."
+        },
+        {
+          "claim": "Severe illness causes the horizontal depressions called Beau lines.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Infection and Diseases",
+          "quote": "Severe illness or surgery may cause horizontal depressions in the nails called Beau lines."
+        },
+        {
+          "claim": "Beau's lines are indentations across the nail that signal growth disrupted by illness.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Identification of Nail Conditions, ridged nails",
+          "quote": "One condition, Beau's lines, is characterised by indentations across the nail bed, is a sign of disrupted growth due to illness."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f8c22426c45cc317fdc64dd217aa520ed84c1e3929daa3b5eb0c8bccb4fa1fe9",
+        "reviewer": "reader-nailtech-md",
+        "reason": "MedlinePlus calls Beau lines depressions across the fingernail and says severe illness or surgery may cause them. Koilonychia is described there as a thin inward curve, and onychorrhexis (lengthwise ridging) and pterygium (tissue growth) are not crosswise grooves.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74",
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILMD-DIS-002": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Koilonychia is a thin nail curved inward, linked to iron deficiency anemia.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Koilonychia is an abnormal shape of the fingernail. The nail has raised ridges and is thin and curved inward. This disorder is associated with iron deficiency anemia."
+        },
+        {
+          "claim": "Spoon-shaped nails are a sign of lack of iron.",
+          "url": "https://medlineplus.gov/ency/article/002422.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Iron in diet",
+          "locator": "Side Effects, low iron level",
+          "quote": "Physical signs of lack of iron are a pale tongue and spoon-shaped nails."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "146647512191126a26aa82c13ac0600324f19ab68e9f12084aa99b60140a8ff6",
+        "reviewer": "reader-nailtech-md",
+        "reason": "MedlinePlus links koilonychia to iron deficiency anemia, and its iron page lists spoon-shaped nails as a physical sign of lack of iron. Neither page ties the spoon shape to calcium, biotin or zinc.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74",
+        "https://medlineplus.gov/ency/article/002422.htm": "ab00fb1db58154f9f011e86b3c021dc7dccf247f628089aedada73de1ded15a7"
+      }
+    },
+    "NAILMD-DIS-012": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Pitting is small depressions on the nail surface, associated with psoriasis.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Pitting is the presence of small depressions on the nail surface."
+        },
+        {
+          "claim": "Pitting is associated with psoriasis.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Pitting is associated with psoriasis and alopecia areata."
+        },
+        {
+          "claim": "Psoriasis may cause pitting and splitting of the plate from the bed.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Infection and Diseases",
+          "quote": "Psoriasis may cause pitting, splitting of the nail plate from the nail bed, and chronic (long-term) destruction of the nail plate (nail dystrophy)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bb5fc490618782059a32fa306211c545619f021638e79615bcd9f60670c53ed2",
+        "reviewer": "reader-nailtech-md",
+        "reason": "MedlinePlus defines pitting as small depressions and associates it with psoriasis and alopecia areata; only psoriasis is offered. The same page ties iron deficiency to koilonychia and fungus to changes in color, texture and shape.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74"
+      }
+    },
+    "NAILMD-DIS-011": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Warts are caused by a virus.",
+          "url": "https://medlineplus.gov/ency/article/000885.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Warts",
+          "locator": "Definition",
+          "quote": "They are caused by a virus called human papillomavirus (HPV)."
+        },
+        {
+          "claim": "Plantar warts are on the soles of the feet and warts spread by contact.",
+          "url": "https://medlineplus.gov/ency/article/000885.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Warts",
+          "locator": "Causes and Symptoms",
+          "quote": "Warts can spread from person to person by contact"
+        },
+        {
+          "claim": "Plantar warts are found on the soles of the feet.",
+          "url": "https://medlineplus.gov/ency/article/000885.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Warts",
+          "locator": "Symptoms",
+          "quote": "Plantar warts found on the soles of the feet."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "091b9120b37a71e228f8b76184b056c30dedd034b03f20c1242317869b84edad",
+        "reviewer": "reader-nailtech-md",
+        "reason": "MedlinePlus says warts are caused by human papillomavirus and places plantar warts on the soles of the feet. A virus excludes the fungus, bacterium and parasite options. Person to person spread by contact is on the same page.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/000885.htm": "f65c3a1a78118a0b6910576d3fad6dca4d45092678d3494fc1a53eadee22bc5a"
+      }
+    },
+    "NAILMD-STR-016": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "The stratum lucidum is found only in the thick skin of the palms and soles.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.1, The Epidermis",
+          "quote": "“Thick skin” is found only on the palms of the hands and the soles of the feet. It has a fifth layer, called the stratum lucidum, located between the stratum corneum and the stratum granulosum"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ddc72493c0c7b4098fcb91ea7d222de7b542100eadce30694872dc263bb30f2",
+        "reviewer": "reader-nailtech-md",
+        "reason": "OpenStax 5.1 says thick skin is found only on palms and soles and has a fifth layer, the stratum lucidum, between corneum and granulosum. The other three options are in its list of thin skin layers, so they are not exclusive to thick skin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "NAILMD-MDCON-001": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Yellow, thickened nails that seem to stop growing can be a sign of lung disease or rheumatoid arthritis.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Yellow nail syndrome",
+          "quote": "If your nails turn yellow, thicken, and seem to stop growing, it could be a sign of something going on inside your body. Lung disease and rheumatoid arthritis can cause yellow nails."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "775088b44c18f5589cd44e3fe782840f743e563dd5bb5c2539292e4e3ed2b46a",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The AAD page says nails that turn yellow, thicken and seem to stop growing can be a sign of something inside the body, and that lung disease and rheumatoid arthritis can cause yellow nails. The three other conditions are not given for this sign.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94"
+      }
+    },
+    "NAILMD-MDCON-002": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Apply the powders to just one nail at first.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Get one dip nail your first time",
+          "quote": "they recommend that you apply the powders to just one nail at first"
+        },
+        {
+          "claim": "Wait 7 days, and go ahead if there is no skin reaction.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Get one dip nail your first time",
+          "quote": "Then wait 7 days. What you do next depends on what happens. Here are the possibilities: No skin reaction after 7 days: Go ahead, get a dip powder manicure on the rest of your nails."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c92529cde0ecf0315a647506672fb0784eeaed7951b9c884e0674a39e6a5e328",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The AAD page says to try the powders on one nail, then wait 7 days, and to go ahead if there is no reaction. The later two to four week figure is for a reaction that persists, so 14 days does not compete, and 24 or 48 hours is not given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure": "2cdbb3eaad4878860866445792dac1c61ec67124e12b2eb40712bc10d36e91d1"
+      }
+    },
+    "NAILMD-MDCON-003": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Onycholysis is splitting of the nail bed from the nail plate.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Diseases",
+          "quote": "splitting of the nail bed from the nail plate (onycholysis)"
+        },
+        {
+          "claim": "A dermatologist should examine any nail that is lifting up.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Fingernail lifting up",
+          "quote": "A dermatologist should examine any nail that’s lifting up."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1055024820f6ea2ed879d2c8a033d72c2d92653a254921abb24a178f24d9da32",
+        "reviewer": "reader-nailtech-md",
+        "reason": "MedlinePlus labels splitting of the nail bed from the nail plate onycholysis. Onychomadesis is shedding from the matrix, onychogryphosis is thick curved overgrowth and onychorrhexis is lengthwise splitting. The AAD line on seeing a dermatologist for a lifting nail is verbatim.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74",
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94"
+      }
+    },
+    "NAILMD-MDCON-004": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Artificial nails are not recommended for people prone to fungal infections or with brittle nails.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Tip on artificial nails",
+          "quote": "Artificial nails are not recommended for people who are prone to fungal infections or have brittle nails."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3281f24a51c8f226236338179a48360881052dc655cf94ce082da23934631f63",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The AAD tip says artificial nails are not recommended for people prone to fungal infections or with brittle nails. Bitten, short and stained nails are not named in that advice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety": "56a76e269fd5a74fd767089f73eb04f4c396c7efadb4f306f81385ed9eea9dd2"
+      }
+    },
+    "NAILMD-MDCON-005": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "The area beneath the free edge, furthest from the cuticle, is the hyponychium.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.2, Nails",
+          "quote": "The area beneath the free edge of the nail, furthest from the cuticle, is called the hyponychium."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1118a8870428710ca0367ff2bd74ab808d8988d6eba7136242b4b7eeaf79f8b8",
+        "reviewer": "reader-nailtech-md",
+        "reason": "OpenStax 5.2 calls the area beneath the free edge, furthest from the cuticle, the hyponychium. The same section places the eponychium at the base and the lunula as the crescent over the matrix, and the perionychium is the skin around the plate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "NAILMD-MDCON-006": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "A bacterial nail infection can turn the nail greenish black.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Infection under nail",
+          "quote": "When bacteria cause a nail infection, the nail can turn greenish black"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b628f1f89bdb111153556ccbdbfbaa6f816f31005b5d73fbbfc0ee723c76cf4e",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The AAD page says that when bacteria cause a nail infection the nail can turn greenish black. The stem cites the AAD, so the popular name mold is not a competing answer, and yeast or a virus is not given for that color.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94"
+      }
+    },
+    "NAILMD-MAN-011": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Effleurage is a long, gliding stroke.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Materials and Methods, section 2.6.1, Relaxation Massage",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        },
+        {
+          "claim": "The hand massage starts with effleurage up to the elbow.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 14",
+          "quote": "Massage the hand with light effleurage movements to begin with. Support the hand and massage right up to the elbow."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d659258c449d8fa043375bcd5256eafd1b22835c402f48ae81f33c8c5696c279",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Section 2.6.1 of the massage study defines effleurage as long, gliding strokes and separates it from kneading, tapping and circular rubbing. Step 14 of the student handbook begins the hand massage with light effleurage up to the elbow, which supports the second half of the stem.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a",
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILMD-MAN-012": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Friction is deep, circular rubbing.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Materials and Methods, section 2.6.1, Relaxation Massage",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        },
+        {
+          "claim": "Circular thumb frictions are used in the hand massage.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, steps 15 and 16",
+          "quote": "Apply circular friction techniques over the back of the hand."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a6da2faf92840f240ff566b117ea2306e1d07dbc6616e9d3b68a33cf7364990",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Section 2.6.1 of the massage study gives friction as deep, circular rubbing, petrissage as kneading and squeezing, and tapotement as rhythmic tapping. Vibration is listed as a separate shaking movement, so one option fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a",
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILMD-MDSKIN-001": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Use or possession of a Credo blade is prohibited.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.03I",
+          "quote": "The use or possession of a Credo blade or a similar razor-type implement used to cut growths on the skin"
+        },
+        {
+          "claim": "The muscle stimulator rule prohibits use.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.03E",
+          "quote": "The use of electrical muscle stimulator devices purported to produce nonsurgical face or body lifts"
+        },
+        {
+          "claim": "The microdermabrasion rule prohibits use without a health occupation license.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.03J(1)",
+          "quote": "The use of lasers, microdermabrasion equipment, or any other mechanical device used to remove one or more layers of skin"
+        },
+        {
+          "claim": "Modified craft and hobby drills may not be used in nail services.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.06B(13)(b)",
+          "quote": "Modified craft and hobby drills may not be used during the performance of nail technology services."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "260ffb1ab2bc6c2c5488b0123f1aac175a75b295822ed8d24f74767e2385f273",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .03I bars the use or possession of a Credo blade. I read .03 and .06 in full: muscle stimulators (.03E), microdermabrasion equipment (.03J(1)) and modified hobby drills (.06B(13)(b)) are restricted by use only, and possession appears nowhere else.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03": "1c94b1487b739456e68d29849e52f373582beff9ceb37f191e3b2175971b69ff",
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06": "a4617e8b6ff7118150dac3059af338157c823eb92832380820a78d30bfe7a3b1"
+      }
+    },
+    "NAILMD-MDSKIN-002": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Plastic coverings go on after the dip and before mitts, boots or towels.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.06B(11)(c)",
+          "quote": "Hands or feet shall be covered with disposable plastic coverings after being dipped into the wax and before covering with cloth mitts, boots, or towels"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "58002b8df1561c74525fac163a4ef5312fb0baa97cce07585f6124b969867961",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .06B(11)(c) puts disposable plastic coverings on after the dip and before cloth mitts, boots or towels. That order rules out mitts or towels as the first cover, and lotion is not in the paraffin rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06": "a4617e8b6ff7118150dac3059af338157c823eb92832380820a78d30bfe7a3b1"
+      }
+    },
+    "NAILMD-MDSKIN-003": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Chemical peels that penetrate beyond the epidermis are prohibited without a health occupation license.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.03J(3)",
+          "quote": "(3) Chemical peels that penetrate the skin beyond the epidermis;"
+        },
+        {
+          "claim": "The bar applies unless the individual holds a health occupation license from the Maryland Department of Health.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.03J",
+          "quote": "Unless an individual possesses a valid and appropriate health occupation license issued by the Maryland Department of Health"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4956fcc31b3aa75fbbcbc202dff2a911c2b5c70755ab0fd8c7fe03283c9862f8",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .03J(3) prohibits chemical peels that penetrate beyond the epidermis unless the individual holds a health occupation license. The limit is therefore the epidermis, not its outer layer alone and not the dermis or hypodermis.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03": "1c94b1487b739456e68d29849e52f373582beff9ceb37f191e3b2175971b69ff"
+      }
+    },
+    "NAILMD-MDSKIN-004": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Hands or feet are properly disinfected before the paraffin dip.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.06B(11)(b)",
+          "quote": "(b) Hands or feet of a client shall be properly disinfected before being dipped into paraffin wax;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "62ec5252555a68f72248eda5c7df38495f9dc7350e028408b57cae3b073458f2",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .06B(11)(b) says hands or feet shall be properly disinfected before the paraffin dip. Item (11) contains no wash, lotion or soak step, so the explanation's contrast is accurate for this rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06": "a4617e8b6ff7118150dac3059af338157c823eb92832380820a78d30bfe7a3b1"
+      }
+    },
+    "NAILMD-MAN-029": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Massage follows pushing back and clipping the cuticles, and the cream is wiped off before polish.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, performance guide steps 9 to 14",
+          "quote": "Using orangewood stick, push cuticles back and clip any excess. Clean underneath nails. Apply buffing cream and buff nails. Remove excess cream with water or polish remover. Give hand/finger massage using massage cream. Wipe cream off nails."
+        },
+        {
+          "claim": "Old polish removal and the fingertip soak come before the cuticle work and massage.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, performance guide steps 4 to 7",
+          "quote": "Remove any polish. File nails to desired length. Prepare finger bowl with liquid soak or hot oil. Place right hand in finger bowl and let soak for a few minutes."
+        },
+        {
+          "claim": "Polish starts only after the massage cream has been wiped off.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, performance guide, base coat step after the massage",
+          "quote": "Wipe cream off nails. Repeat Steps 7-15 for left hand. Apply basecoat starting with thumb."
+        },
+        {
+          "claim": "The massage step comes right after cuticle nipping.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, steps 13 and 14",
+          "quote": "Cuticle nippers may be used to trim off the excess cuticle; use a tissue to dispose of the waste. Bevel again, this will give a smooth finish to the free edge of the nail. 14. Select a suitable medium for massage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "85f4fd60d2df6dc1431c689b7043ccfe4fc2d536e6ea98f48e10dbdcdde8039e",
+        "reviewer": "reader-nailtech-md",
+        "reason": "V-TECS 92 orders the steps: remove polish, soak, push back and clip cuticles, buff, massage, wipe off the cream, then base coat. The handbook also massages right after cuticle nipping. The other three positions contradict that sequence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937",
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILMD-MAN-030": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Filing in one direction, from corners to center, avoids splitting.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, evaluation, answer 3",
+          "quote": "Filing with the growth of the nails avoids splitting."
+        },
+        {
+          "claim": "The question behind that answer is about filing from corners to the center.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, evaluation, question 3",
+          "quote": "Why should filing be done from corners to the center of the nail?"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee0fb25a7594d5a3f927c4b5f3a21a3a3fa6bf595402cdf71b2aec4f21afd540",
+        "reviewer": "reader-nailtech-md",
+        "reason": "V-TECS 92 asks why filing should be done from corners to the center and answers that filing with the growth of the nails avoids splitting. This gives the direction in the key; center outward, sawing and filing from beneath are not what it teaches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "NAILMD-CHM-019": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Traces of water on a surface start cyanoacrylate polymerization.",
+          "url": "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers",
+          "edition": "OpenStax, Organic Chemistry (2023)",
+          "locator": "Section 31.1, anionic polymerization and super glue",
+          "quote": "Trace amounts of water or bases on the surface of an object are sufficient to initiate polymerization of the cyanoacrylate and bind articles together."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a09a0d39aecf73a5cf00c99b3cd81e174a8e39b215b6d99c48f420b40ef3e74",
+        "reviewer": "reader-nailtech-md",
+        "reason": "OpenStax Organic Chemistry 31.1 says trace amounts of water or bases on a surface are sufficient to start cyanoacrylate polymerizing and bind articles. Of the options only moisture matches. Light, acetone and dry heat are not the trigger it describes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers": "68457af8a3fdf774db72d30a438c4a9409d434f9183c9e0e97044846d011620e"
+      }
+    },
+    "NAILMD-CHM-012": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Formaldehyde hardens the nail by bonding with its keratin.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025, PMC12256712",
+          "locator": "Section 2, Composition of Nail Polish",
+          "quote": "acts to harden the nail by forming bonds with the naturally occurring keratin in the nails"
+        },
+        {
+          "claim": "Formaldehyde is the active ingredient in nail hardeners.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659",
+          "locator": "Nail hardeners",
+          "quote": "The active ingredient in nail hardeners is up to 5% formaldehyde."
+        },
+        {
+          "claim": "Formaldehyde in nail hardeners can make the nail separate from the nail bed.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659",
+          "locator": "Onycholysis",
+          "quote": "Nail hardeners are another potential cause of onycholysis because they may contain up to 5% formaldehyde"
+        },
+        {
+          "claim": "Toluene is a solvent.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025, PMC12256712",
+          "locator": "Section 2, Composition of Nail Polish",
+          "quote": "Toluene is a common solvent in nail products."
+        },
+        {
+          "claim": "Dibutyl phthalate is a phthalate, used in polish as a plasticizer.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025, PMC12256712",
+          "locator": "Section 2, Composition of Nail Polish",
+          "quote": "Phthalates are used in nail polishes and act as a plasticizer"
+        },
+        {
+          "claim": "Ethyl acetate is a nail polish ingredient.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, ingredients table, Ethyl acetate",
+          "quote": "Ethyl acetate Nail polish,"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "761f2dcde899f274f503a3db82f60d028339faca2bd16f58cf581b7afda580a8",
+        "reviewer": "reader-nailtech-md",
+        "reason": "PMC12256712 says formaldehyde hardens the nail by forming bonds with its keratin, and PMC7105659 names it as the active ingredient of hardeners at up to 5 percent and a cause of onycholysis. Toluene is a solvent, DBP a plasticizer and ethyl acetate a polish ingredient, so none bonds with keratin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt": "51861dea4e0f4744250b1469588d3b0a09149fe388adb48c387aaf6ea6d57c23",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9",
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMD-CON-011": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Artificial nails need touch-ups every 2 to 3 weeks as the nail grows.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
+          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
+          "locator": "Introduction",
+          "quote": "you’ll need touch-ups every 2 to 3 weeks to fill in the gaps that appear as your nails grow"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50153592f3e644645c2cc785969a2382528e1164aa405ecf6aa7432c6d70e5d3",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The AAD introduction says touch-ups are needed every 2 to 3 weeks to fill gaps as the nails grow. Weekly, 4 to 6 weeks and 2 to 3 months all disagree with the stated interval.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80"
+      }
+    },
+    "NAILMD-CHM-011": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Phthalates are plasticizers that make polish more flexible and prevent chipping.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025, PMC12256712",
+          "locator": "Section 2, Composition of Nail Polish",
+          "quote": "Phthalates are used in nail polishes and act as a plasticizer [3], commonly used to improve nail polish flexibility and prevent chipping."
+        },
+        {
+          "claim": "Dibutyl phthalate is a common phthalate in nail polish.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025, PMC12256712",
+          "locator": "Section 2, Composition of Nail Polish",
+          "quote": "Dibutyl phthalate (DBP) is a common phthalate used in nail polishes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fe8c437b16b70c9f6a8902f7aa2b5ac4a5094cdceccbe4a7d1a5f54024c92526",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Section 2 of PMC12256712 says phthalates act as a plasticizer, commonly used to improve flexibility and prevent chipping, and names DBP as a common one. Drying speed, color and film thickness are not given as purposes. The explanation repeats only those points.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt": "51861dea4e0f4744250b1469588d3b0a09149fe388adb48c387aaf6ea6d57c23"
+      }
+    },
+    "NAILMD-MDNAIL-001": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Metal bits and sanding bands are used only on artificial nail enhancement products.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current as of December 21, 2026",
+          "locator": "09.22.02.06B(16)",
+          "quote": "Metal bits and sanding bands shall be used only on the surface of artificial nail enhancement products."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8bce9611a7692761e2bb179b0e95d82ecc0adf7ec68841c55f0ed70a7726da78",
+        "reviewer": "reader-nailtech-md",
+        "reason": "Regulation .06B(16) limits metal bits and sanding bands to the surface of artificial nail enhancement products. That excludes the natural plate, a natural toenail of any thickness and skin. B(15) on natural nail bits does not extend to sanding bands.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.06": "a4617e8b6ff7118150dac3059af338157c823eb92832380820a78d30bfe7a3b1"
+      }
+    },
+    "NAILMD-MDNAIL-002": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Wait one month after removal before another gel or dip powder manicure.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Give your nails time to recover after each dip powder manicure",
+          "quote": "After removing the color, wait one month before getting another one of these manicures."
+        },
+        {
+          "claim": "Acetone removal thins the nails over time.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Give your nails time to recover after each dip powder manicure",
+          "quote": "It peels off layers of nail and thins the nails over time"
+        },
+        {
+          "claim": "Removal uses acetone.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Give your nails time to recover after each dip powder manicure",
+          "quote": "to remove these manicures, you need to put 100% acetone on your nails, which can damage your nails."
+        },
+        {
+          "claim": "The one-month wait covers gel and dip powder manicures.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Give your nails time to recover after each dip powder manicure",
+          "quote": "If you like gel or dip powder manicures, Dr. Lipner recommends, “After removing the color, wait one month before getting another one of these manicures.”"
+        },
+        {
+          "claim": "Regular polish is fine during the wait.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Give your nails time to recover after each dip powder manicure",
+          "quote": "If you like nail color, it’s okay to wear regular nail polish"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c52391408bdc049a6a323deb38f3e9b25fac4dcf253945a797b230375ff15526",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The AAD dip powder page quotes the advice to wait one month after removing the color before another gel or dip manicure. It also supports the acetone thinning and the use of regular polish meanwhile. The 7 day and two to four week figures there concern reactions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure": "2cdbb3eaad4878860866445792dac1c61ec67124e12b2eb40712bc10d36e91d1"
+      }
+    },
+    "NAILMD-MDNAIL-003": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Adhesives are the main culprit in allergic reactions to dip nail products.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Get one dip nail your first time",
+          "quote": "Some people develop an allergic reaction to the dip nail products. Adhesives, which are used to hold the powders in place, are the main culprit."
+        },
+        {
+          "claim": "A reaction may occur hours to days after the manicure.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Get one dip nail your first time",
+          "quote": "An allergic reaction may occur hours to days after your manicure"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f573ebc85350021e6bc15e796bf9610800939a0caaaf90ca61da0afdd5616cb",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The AAD dip powder page says adhesives, which hold the powders in place, are the main culprit in reactions, and that one may occur hours to days later. Pigments, fragrances and preservatives are not blamed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure": "2cdbb3eaad4878860866445792dac1c61ec67124e12b2eb40712bc10d36e91d1"
+      }
+    },
+    "NAILMD-MDNAIL-004": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Apply sunscreen with an SPF of 30 or higher to the hands before a gel manicure.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/gel-manicures",
+          "edition": "American Academy of Dermatology, Gel manicures: tips for healthy nails",
+          "locator": "Wear sunscreen",
+          "quote": "Before getting a gel manicure, apply a broad-spectrum, water-resistant sunscreen with an SPF of 30 or higher to your hands"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4e396c6cec530eb146ce6efb5f0e8b7c191d3e601e902179450930633562996e",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The AAD gel page advises a broad-spectrum, water-resistant sunscreen with an SPF of 30 or higher on the hands before the service. The stem asks for the minimum, so SPF 50 exceeds it, and SPF 8 and 15 fall short.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/gel-manicures": "fc5766c83699edabe48d72b3b89fdaeabb99c4b02647f523e11c02e18acd2d3f"
+      }
+    },
+    "NAILMD-MDNAIL-005": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "LED emits less UV radiation and cures more quickly.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
+          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
+          "locator": "Go to a salon that uses an LED curing light",
+          "quote": "LED emits lower levels of UV radiation than a UV curing light. An LED light also cures more quickly, which reduces your UV exposure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4b250be7e9288a558d733537407a04e070c7eac83aca7651fffb80fea61fbe92",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The AAD artificial nail page says LED emits lower levels of UV radiation than a UV curing light and also cures more quickly. Both halves of the key follow, and each other option gets at least one half wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80"
+      }
+    },
+    "NAILMD-MDNAIL-006": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Liquid MMA does not bond well without heavy filing with coarse abrasives.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, factsheet on liquid MMA monomer, page v",
+          "quote": "Liquid MMA monomer does not bond well to the natural nail without heavy filing with coarse abrasives, which may cause damage to the nail plate and bed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "805d4fbf3c50f6dd02a3d783c06c49f3914e33556d0546fb7c090d5e7d8b106d",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The EPA factsheet on page v says liquid MMA monomer does not bond well to the natural nail without heavy filing with coarse abrasives, which may damage the plate and bed. Primer, a lamp or bonding gel is not offered as the requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMD-MDNAIL-007": {
+      "author": "builder-nailtech-md",
+      "citations": [
+        {
+          "claim": "Fingernails take about six months to grow out and toenails 12 to 18 months.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/removing-gel-polish",
+          "edition": "American Academy of Dermatology, Dermatologist's secret for removing gel nail polish at home",
+          "locator": "Growing your nails offers a safe alternative",
+          "quote": "It takes about six months to grow out your fingernails. Toenails need 12 to 18 months to grow out."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0aeb5d9a5727616b248b172bdd8f468e417a91c7f3fffd00c0a4b7a31d3c0dac",
+        "reviewer": "reader-nailtech-md",
+        "reason": "The AAD gel removal page quotes a dermatologist that fingernails take about six months to grow out and toenails 12 to 18 months. Twelve months is thus a toenail figure, and 6 weeks and 3 months are too short.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/removing-gel-polish": "7dfd15c68635a36d87c19222ff6aa2a7a62a10a6d36802eb04455667080a3798"
+      }
+    }
+  }
+}

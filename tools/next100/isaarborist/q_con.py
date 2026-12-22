@@ -1,5 +1,4 @@
 CAT = "isaarboristConstruction"; SEG = "CON"
-NC11 = "NCSU Gardener Handbook ch.11 Woody Ornamentals"
 TDC = "ISA Treatment of Trees Damaged by Construction"
 PUR = "Purdue FNR-463-W Construction and Trees"
 AG685 = "NC State AG-685 Construction and Tree Protection"
@@ -25,12 +24,12 @@ Q = [
  ["No, unless it sits on a tarp", "Yes, if kept off the trunk", "Yes, if under 6 inches deep"],
  "Nothing is stored inside the tree protection zone: no materials, equipment, soil piles or chemicals.",
  "F158 " + PUR),
-("On the side facing construction traffic, where does NC State's Woody Ornamentals chapter place protective fencing?",
- 'At the branch tips',
- ['Just beyond the root flare', 'Halfway to the branch tips', 'One trunk diameter from the bark'],
- 'Place the fence at the ends of the branches on the traffic side. A trunk barrier alone leaves roots exposed to construction damage.',
- "F159 " + NC11),
 # grade changes, compaction and trenching
+("According to Purdue Extension, what makes residue from washing concrete equipment harmful to soil around trees?",
+ "High pH",
+ ["High acidity", "High salinity", "High nitrogen"],
+ "Purdue Extension says the ingredients in concrete products are high in pH (alkaline, not acidic). They are very caustic and can drastically alter the soil chemistry, so washing down concrete equipment should be prohibited on site.",
+ "F167 " + PUR),
 ("By Purdue Extension, how little fill soil spread over a root zone can lead to a tree's death?",
  "2 inches",
  ["6 inches", "12 inches", "18 inches"],

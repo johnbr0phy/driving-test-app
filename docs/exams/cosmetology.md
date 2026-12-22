@@ -13,3 +13,36 @@
 ## Florida written practice
 
 `cosmetology-fl` uses the existing state picker, `COSMO_FL`, block 35750 and prefix `COSMOFL-`. The 130 questions follow the [Florida outline](../cosmetology-state-sources/fl.md), with four training sets, three short tests and a full practice form. Each of the two written papers has its own timer and raw result. The combined practice form has no official equivalent. The official passing score is scaled. Topic counts follow the published percentages rounded to whole questions for each paper. Rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+## Maryland theory exam
+
+`cosmetology-md` (`/cosmetology/md/dashboard`, landing `/cosmetology-practice-test/maryland`) uses the existing state picker, `COSMO_MD`, block 13358600 and prefix `COSMOMD-`. The 100 questions follow the scored topic counts of the [PSI Maryland Cosmetology Test Taker Guide](../cosmetology-state-sources/md.md) (v1.1, effective July 8, 2026: 100 scored plus 10 unscored in 120 minutes, pass at 75%), with four training sets, three short tests and the full practice exam. 49 questions map to the national bank and 51 were written for this form. The theory outline has no Maryland law section. The 10 unscored questions and the practical test are omitted. Edit `tools/cosmetology/states/md.json`, then rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+Sources checked for national questions that state forms reuse are in `tools/cosmetology/shared-sources.md`. The national list `tools/cosmetology/sources.md` covers the national bank only: changing it makes the national evidence reviews stale.
+
+## Michigan and Colorado theory exams
+
+Both states use the PSI national outline: 100 scored plus 10 unscored questions in 120 minutes, no state law section. Each form follows the scored topic counts, with four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/cosmetology/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+- `cosmetology-mi` (`/cosmetology/mi/dashboard`, landing `/cosmetology-practice-test/michigan`): state `COSMO_MI`, block 15668150, prefix `COSMOMI-`, pass at 70 of 100. Follows the [PSI Michigan Cosmetology Test Taker Guide](../cosmetology-state-sources/mi.md) (v1.2, effective May 20, 2026). 39 questions map to the national bank and 61 were written for this form.
+- `cosmetology-co` (`/cosmetology/co/dashboard`, landing `/cosmetology-practice-test/colorado`): state `COSMO_CO`, block 14244350, prefix `COSMOCO-`, pass at 70%. Follows the [PSI Colorado Cosmetology Test Taker Guide](../cosmetology-state-sources/co.md) (v1.6, effective June 23, 2026). 53 questions map to the national bank and 47 were written for this form, 19 of them on 4 CCR 731-1.
+
+## Ohio Cosmetology Theory exam
+
+- `cosmetology-oh` (`/cosmetology/oh/dashboard`, landing `/cosmetology-practice-test/ohio`): state `COSMO_OH`, block 18068100, prefix `COSMOOH-`. The Ohio State Cosmetology and Barber Board writes and gives its own exam: 100 multiple choice questions in 90 minutes, no unscored questions mentioned. The practice exam follows the shares of the board's [Cosmetology Theory packet](../cosmetology-state-sources/oh.md) (9/2025 revision): infection control 24, chemistry 5, tools 8, anatomy 27, nails 7, skin 7, hair 22. The packet publishes no pass mark, so practice shows raw scores (`passPct: null`). Its categories are `ohInfection` to `ohHair`, named in the row's `categoryLabels`. 37 questions map to the national bank and 63 were written for this form, 20 of them on Ohio Revised Code Chapter 4713 and Ohio Administrative Code 4713. Four training sets, three short tests and the full practice exam. The practical exam is not modelled. Edit `tools/cosmetology/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+## Virginia written exam
+
+- `cosmetology-va` (`/cosmetology/va/dashboard`, landing `/cosmetology-practice-test/virginia`): state `COSMO_VA`, block 12616400, prefix `COSMOVA-`. Prov gives the NIC theory exam plus Virginia state law: 120 questions, 10 of them unscored, in 90 minutes. The practice exam has the 110 scored questions of the [Prov bulletin](../cosmetology-state-sources/va.md) (revised December 21, 2026): state law 10, scientific concepts 35, hair 45, skin 10, nails 10. The bulletin gives a passing score of 75 without a scale, so practice shows raw scores (`passPct: null`). Its categories are `vaLaw` to `vaNails`, named in the row's `categoryLabels`. 22 questions map to the national bank and 88 were written for this form, 10 of them on Virginia law. Four training sets, three short tests and the full practice exam. The practical exam is not modelled. Edit `tools/cosmetology/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+## New Jersey Cosmetologist-Hair Stylist theory exam
+
+- `cosmetology-nj` (`/cosmetology/nj/dashboard`, landing `/cosmetology-practice-test/new-jersey`): state `COSMO_NJ`, block 14375250, prefix `COSMONJ-`, pass at 75% (N.J.A.C. 13:28-1.2). The exam has 110 scored plus 10 unscored questions in 120 minutes, developed by NIC and given by Prometric. The practice exam follows the [bulletin effective December 1, 2026](../cosmetology-state-sources/nj.md): scientific concepts 35, hair 45, skin 10, nails 10, barbering 5, state law 5. 10 questions map to the national bank and 100 were written for this form. New Jersey's beautician licence has its own exam (105 scored questions, no barbering section), which this version does not cover. Four training sets, three short tests and the full practice exam; the practical test is omitted.
+
+## Minnesota cosmetologist written exams
+
+- `cosmetology-mn` (`/cosmetology/mn/dashboard`, landing `/cosmetology-practice-test/minnesota`): state `COSMO_MN`, block 10072900, prefix `COSMOMN-`, pass at 75% on each paper. PSI gives three written exams: General Theory (100 scored, 2 hours), State Exam (30 scored, 1 hour) and Written Practical (60 scored, 2 hours). The practice forms follow the [bulletin effective December 15, 2026](../cosmetology-state-sources/mn.md) and omit the 20 unscored questions. 20 questions map to the national bank and 170 were written for this form. Five training sets, with Minnesota law first, three short tests, three timed papers and the combined test (twelve steps).
+
+## Kentucky cosmetology theory exam
+
+- `cosmetology-ky` (`/cosmetology/ky/dashboard`, landing `/cosmetology-practice-test/kentucky`): state `COSMO_KY`, block 12574050, prefix `COSMOKY-`, pass at 70%. The PSI master cosmetology theory exam has 100 scored plus 10 unscored questions in 120 minutes. The practice exam follows the topic weights of the [test taker guide effective September 8, 2026](../cosmetology-state-sources/ky.md). The outline has no state law section, so Kentucky's infection control rules sit under safety. The practical test is omitted.

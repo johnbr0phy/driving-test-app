@@ -348,6 +348,10 @@ The flat 40% ceiling this replaces failed every factual bank on the site and rew
 puzzles. The pass catches what the word counter cannot, such as "the most cautious option is
 always right". Run it after the blind key review, and again on any item rewritten for an S hit.
 
+A new bank also needs a **difficulty record** (`docs/difficulty.md`; CI fails without it). Give
+`tools/evidence/difficulty.py prepare` the finished options-only folder with `--options`, so the
+options are read once.
+
 ## 4. Wire it in
 
 Follow `references/wiring.md` exactly. In short: `ExamConfig` in `lib/exams.ts` (plus the `ExamId`

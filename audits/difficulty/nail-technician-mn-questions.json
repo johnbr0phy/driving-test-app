@@ -1,0 +1,1763 @@
+{
+  "author": "builder-nailtech-mn",
+  "novice": "novice-reader-nailtech-mn",
+  "choices": "options-reader-nailtech-mn",
+  "reviewer": "reader-nailtech-mn",
+  "items": {
+    "NAILMN-SAF-001": {
+      "mistakes": {
+        "1": "Expects every danger figure to sit with the hazard summary in Section 2.",
+        "2": "Links flash point with fire and so goes to the fire-fighting section.",
+        "3": "Thinks the ignition figure is given with the storage advice that depends on it."
+      },
+      "defence": "",
+      "revision": "5cbd1da5396db8b015ade3199ee47e4bdcb6af6ef9b08c6f14df8fe1dbf047fe",
+      "novice": "knowledge",
+      "rule": "Must know SDS section contents: flash point is in physical and chemical properties; fire-fighting is the trap.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-SAF-002": {
+      "mistakes": {
+        "0": "Assumes any face covering filters whatever is in the salon air.",
+        "1": "Judges the mask by whether it seems to cut the smell of product.",
+        "3": "Confuses a surgical mask with a NIOSH approved dust mask."
+      },
+      "defence": "",
+      "revision": "1d27a2f4df5600014e4bb80973afa1da335d0870b906ad8e5753f34d09b16669",
+      "novice": "knowledge",
+      "rule": "Must know a surgical mask stops neither dust nor vapors per EPA; 'dust but not vapors' is the natural guess.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMN-SAF-003": {
+      "mistakes": {
+        "0": "Knows filing calls for a mask and does not separate dust filters from vapor cartridges.",
+        "2": "Assumes the strongest smelling everyday task is the one named.",
+        "3": "Thinks any mixing of chemicals calls for a respirator."
+      },
+      "defence": "",
+      "revision": "ca2d385228b46ef5a2da47ed02321a4c2389d6040f39bb9be3755a34b2f0d721",
+      "novice": "knowledge",
+      "rule": "Must know which task EPA names; pouring from bulk is a decent vapor-exposure guess but applying polish and mixing disinfectant also involve vapors.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-SAF-004": {
+      "mistakes": {
+        "0": "Knows caution as the mildest word on pesticide and household labels.",
+        "1": "Reverses the two OSHA signal words.",
+        "2": "Borrows notice from workplace safety signs."
+      },
+      "defence": "",
+      "revision": "84127d638b5e2929c26d26e23687a6a425ae5fd50cae12cac0df5a9f006f77ed",
+      "novice": "knowledge",
+      "rule": "Must know OSHA/HazCom uses only Danger and Warning, Warning being the lesser; Caution tempts.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-SAF-005": {
+      "mistakes": {
+        "0": "Assumes an employer gets a month to complete new-hire paperwork.",
+        "1": "Confuses the routine offer with the urgent dose after an exposure.",
+        "3": "Assumes the offer waits until a probation period ends."
+      },
+      "defence": "All four are ordinary workplace deadlines, so the 10 working day figure has to be known.",
+      "revision": "5401eb188e8748e09c392e3fb532b48e1bd22b5c385ea9be014ad8da849086a5",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA 10 working day limit; the other time limits are equally believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMN-SAF-006": {
+      "mistakes": {
+        "1": "Ties the exemption to a single service, like single-use supplies.",
+        "2": "Thinks an unlabeled bottle is fine until it has to be refilled.",
+        "3": "Thinks labels are checked at a weekly cleanup."
+      },
+      "defence": "Each option is a believable end point, and only the definition of immediate use picks the shift.",
+      "revision": "719860bfa123dc5b201fdb2ff3a5625ddfde01af818d9d0cc906e170defd3cd8",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's portable container exemption ends with the work shift; end of shift is a sensible guess but 'when empty' and 'first client' compete.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-SAF-007": {
+      "mistakes": {
+        "0": "Reads damage to skin as corrosion.",
+        "1": "Knows the health hazard symbol covers sensitizers but not that this means the respiratory kind.",
+        "2": "Thinks any allergy risk is a poison symbol matter."
+      },
+      "defence": "The health hazard symbol is the natural pick, so skin and respiratory sensitization must be told apart.",
+      "revision": "ec5c3e5756911cc314216e1c68791d1abe9c5704338ff1d3606ebb1a793078e6",
+      "novice": "knowledge",
+      "rule": "Must know GHS pictograms: skin sensitizer category 1 uses the exclamation mark, respiratory sensitizer uses health hazard.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILMN-SAF-008": {
+      "mistakes": {
+        "0": "Assumes the virus dies overnight once blood dries.",
+        "2": "Overestimates it by thinking of hardy spores.",
+        "3": "Thinks viruses last only about a day outside the body."
+      },
+      "defence": "Most people expect a virus to die quickly on a dry table, so 7 days must be learned.",
+      "revision": "741ed4e47a7743ede5d40ee4a03c12e180aa867e5efbb8c56e2514ad1ea8a59c",
+      "novice": "knowledge",
+      "rule": "Must know hepatitis B survives at least 7 days on surfaces.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-SAF-009": {
+      "mistakes": {
+        "1": "Thinks viruses are the toughest microbes because antibiotics do not work on them.",
+        "2": "Does not know that growing cells are the ones disinfectants kill.",
+        "3": "Thinks stubborn nail fungus must also resist disinfectant."
+      },
+      "defence": "All four are real salon microbes, and only the difference between disinfecting and sterilizing singles out spores.",
+      "revision": "02b46328e0b9ea78f2f47e902a1c5820e3f0cf66278d241f8dce3d9d03003871",
+      "novice": "knowledge",
+      "rule": "Must know endospores survive disinfection; this is the core distinction from sterilization.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-SAF-010": {
+      "mistakes": {
+        "0": "Thinks the color develops slowly and so measures time.",
+        "1": "Treats the tape as proof that the load is sterile.",
+        "2": "Knows air must leave the chamber and thinks the tape checks it."
+      },
+      "defence": "",
+      "revision": "0a93c33f1318dd9be748a7ce02b02dbc34b0b39ccc4dcbf3a9a829a64aae9aa8",
+      "novice": "knowledge",
+      "rule": "Must know that tape color change shows only temperature exposure, not sterility; a beginner is drawn to 'sterile'.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMN-SAF-011": {
+      "mistakes": {
+        "0": "Matches the benz part of the name with phenol, which also has a benzene ring.",
+        "2": "Sees chloride and thinks of chlorine, a halogen.",
+        "3": "Knows peroxide based disinfectants and assumes this one belongs with them."
+      },
+      "defence": "The word chloride pulls toward halogens, so the chemical family must be known.",
+      "revision": "8fb48e6b9799642ca6b7dab75c6d4de54f0dfa266cd5d92f2105211b974ae815",
+      "novice": "knowledge",
+      "rule": "Must know benzalkonium chloride is a quat; 'chloride' misleads toward halogens.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-SAF-012": {
+      "mistakes": {
+        "0": "Knows red biohazard bags and assumes the label is red too.",
+        "1": "Uses the yellow of general caution signs.",
+        "3": "Remembers the magenta of radiation signs."
+      },
+      "defence": "",
+      "revision": "d36b65ed266508077151e321b24666cbe192b3eac6b7fd324bcc7317fc860bf5",
+      "novice": "knowledge",
+      "rule": "Must know OSHA biohazard labels are fluorescent orange or orange-red; a test-wise guess could lean there but yellow, red and magenta compete.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILMN-SAF-013": {
+      "mistakes": {
+        "0": "Applies the 5 year period used for injury logs.",
+        "2": "Confuses training records with exposed employees' medical records.",
+        "3": "Assumes a record is dropped once the yearly refresher replaces it."
+      },
+      "defence": "The 30 and 5 year periods are real recordkeeping figures, so the training period must be known.",
+      "revision": "8514f0b0919b665f8eadf9aefa1659996b35b26785b81cd2ba76a244cb05ed1b",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA 3 year training record retention; 30 years is the medical record trap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-SAF-014": {
+      "mistakes": {
+        "1": "Overestimates how much heat a can is labeled to stand.",
+        "2": "Thinks a hot summer day is already over the limit.",
+        "3": "Takes the boiling point of water as the danger point."
+      },
+      "defence": "Several temperatures sound safe to print on a can, so the printed warning must be known.",
+      "revision": "f109e80f8de91721ba84e7fa80ae4171be9451822db33910cab229b5bc8c2efb",
+      "novice": "knowledge",
+      "rule": "120 F is the familiar aerosol can warning, but 150 F and 90 F are believable; must remember the label figure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-SAF-015": {
+      "mistakes": {
+        "0": "Thinks only trace amounts escape the order rule.",
+        "1": "Assumes a looser cut-off because polish has many small additives.",
+        "3": "Takes a round tenth of the formula as the line."
+      },
+      "defence": "",
+      "revision": "d6de5ca24f90a84ee1fbb720c4863f8d089253346d879d23d5b96bf8fad9cce5",
+      "novice": "knowledge",
+      "rule": "Must know the FDA 1 percent labeling threshold.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-SAF-016": {
+      "mistakes": {
+        "0": "Takes the last letter as the most dangerous fire.",
+        "1": "Thinks any ordinary fire is Class A.",
+        "2": "Confuses the letter for liquids with the one for electrical fires."
+      },
+      "defence": "The letters carry no clue of their own, so the fire classes must be learned.",
+      "revision": "3f6c5dad270a8b6d3826894a866f5a08bc33b5af5e17116c4cb14ca2deda1508",
+      "novice": "knowledge",
+      "rule": "Must know flammable liquids are Class B fires.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILMN-SAF-017": {
+      "mistakes": {
+        "0": "Uses a comfortable bath temperature meant for clients with full feeling.",
+        "2": "Uses a hot soak meant to soften skin.",
+        "3": "Thinks water must be cool to be safe in diabetes."
+      },
+      "defence": "",
+      "revision": "935a8e19b00fc90b8c8803e72412f8f4940fbd88ac863250738f33f0eee0185a",
+      "novice": "knowledge",
+      "rule": "Must know the NIDDK range 90 to 95 F.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMN-SAF-018": {
+      "mistakes": {
+        "0": "Thinks the shot delivers ready-made antibodies.",
+        "1": "Confuses vaccination with antibodies passed from mother to baby.",
+        "2": "Knows the body makes its own antibodies and calls that natural."
+      },
+      "defence": "Two independent terms have to be right, and passive and natural both sound reasonable for a shot.",
+      "revision": "b1769458a34177ce83e457fe4d6ed24fb1e828539f4c0af4263651eecf91f16a",
+      "novice": "knowledge",
+      "rule": "Must know immunity types: vaccine gives artificial active immunity.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILMN-SAF-019": {
+      "mistakes": {
+        "0": "Knows butyl acetate as a strong smelling polish solvent and assumes it was removed.",
+        "1": "Takes ethyl acetate for one of the harsh chemicals.",
+        "3": "Confuses 3-free polish with acetone-free remover."
+      },
+      "defence": "Acetone-free is the claim shoppers know best, so the makeup of the trio must be known.",
+      "revision": "961e0aca6ce4d5f9052a6d9f1b397fbebf2929a3448d5f6a07ec020002240b52",
+      "novice": "knowledge",
+      "rule": "Must know which three chemicals 3-free omits; toluene is the only one of these, and acetone is a tempting consumer guess.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMN-SAF-020": {
+      "mistakes": {
+        "1": "Uses vector for anything that spreads disease, though it means a living agent.",
+        "2": "Thinks the place germs sit is the reservoir.",
+        "3": "Uses the everyday sense of carrying germs."
+      },
+      "defence": "Carrier and vector fit everyday speech, so the technical term for objects must be known.",
+      "revision": "7a10dc80dd6dd3176f3bdb40114f1eab12bfa8068b3081ae453fc9949bce0540",
+      "novice": "knowledge",
+      "rule": "One has to know the term fomite; vectors, carriers and reservoirs all sound like things that pass pathogens.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-SAF-021": {
+      "mistakes": {
+        "0": "Does not know that bacilli are rods.",
+        "1": "Reverses the chain and cluster names.",
+        "3": "Takes a pair as a short chain."
+      },
+      "defence": "",
+      "revision": "86bb1f93f70f9fd3be059e7d8cb10653092f6bfb04eb7a8605f21fa9f5b18bfb",
+      "novice": "knowledge",
+      "rule": "Must know strepto means chains and staphylo means clusters.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-CLI-001": {
+      "mistakes": {
+        "1": "Swaps lifting with the red streaks seen in heart valve infection.",
+        "2": "Knows lung disease changes nails but not that MedlinePlus lists clubbing.",
+        "3": "Thinks thin iron-deficient nails lift off."
+      },
+      "defence": "",
+      "revision": "d851af237c55e920747222005ab460895018a375c6c5a62977e7746d137de566",
+      "novice": "knowledge",
+      "rule": "Must know MedlinePlus links nail separation to thyroid disease.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMN-CLI-002": {
+      "mistakes": {
+        "0": "Connects a blood disorder with red marks.",
+        "2": "Knows thyroid disease alters nails and guesses the sign.",
+        "3": "Remembers that arsenic marks nails, though the marks are white lines."
+      },
+      "defence": "All four illnesses do change nails, so the particular sign has to be matched.",
+      "revision": "c70108ba11bdfe079dd9921deb4a4699db8ce9d4f52c6de392c2b7b5a6b1e84d",
+      "novice": "knowledge",
+      "rule": "Must know that red streaks (splinter hemorrhages) are tied to heart valve infection.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-CLI-003": {
+      "mistakes": {
+        "0": "Thinks careful work without cutting makes hemophilia safe.",
+        "1": "Thinks working around the scar is enough after surgery.",
+        "2": "Takes nail fungus as a cosmetic problem to be polished over."
+      },
+      "defence": "A reader must know that leukonychia is only white spots; the name sounds like a serious disease.",
+      "revision": "017c85f7ec2db0b0ab4122fa98417f953aae023808b5223800b3d47bdccc13e5",
+      "novice": "knowledge",
+      "rule": "One has to know leukonychia means harmless white spots and tinea unguium is nail fungus; hemophilia and hand surgery sound serious but the two technical terms cannot be told apart without study.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMN-STR-001": {
+      "mistakes": {
+        "0": "Mixes up the skin under the free edge with the skin at the sides.",
+        "2": "Takes the cuticle at the base as the side skin.",
+        "3": "Does not know the lunula is the pale half-moon."
+      },
+      "defence": "The three -onychium names look alike, so their positions must be known.",
+      "revision": "4482e46cdb671c5d6659869565ac845f13361802c15e958e1a180966531541b1",
+      "novice": "knowledge",
+      "rule": "Must know perionychium is the skin at the sides of the plate.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-STR-002": {
+      "mistakes": {
+        "0": "Confuses the slot the nail sits in with the skin over the root.",
+        "1": "Confuses the skin under the free edge with the skin over the root.",
+        "2": "Takes the side folds as covering the root."
+      },
+      "defence": "",
+      "revision": "f1074a39c59d2ade8bdfeded3dde53d14169162b5b1087461e0f559d725f7ef9",
+      "novice": "knowledge",
+      "rule": "Must know the term mantle versus nail wall and groove.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-STR-003": {
+      "mistakes": {
+        "1": "Overestimates growth because long toenails seem to appear quickly.",
+        "2": "Assumes toenails need trimming because they grow fastest.",
+        "3": "Gives the fingernail rate for a toenail."
+      },
+      "defence": "The fingernail figure is among the options, so the slower toenail rate must be known.",
+      "revision": "fbd6cd023a4ac233c3bb322f3e4451964851fb76039d4170621b999fe39dd564",
+      "novice": "knowledge",
+      "rule": "Must know toenail growth rate; 1 mm versus 3 mm needs the fact.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMN-STR-004": {
+      "mistakes": {
+        "0": "Places the hyponychium at the base of the nail.",
+        "1": "Takes the skin bordering the half-moon as the structure it shows.",
+        "3": "Thinks the pale area is simply part of the pink bed."
+      },
+      "defence": "",
+      "revision": "766b20003a507b98689fd8a61476479ee86e294654176fdd494dd6b76691cd6f",
+      "novice": "knowledge",
+      "rule": "Must know the lunula is the visible matrix.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-STR-005": {
+      "mistakes": {
+        "0": "Gives the number of tarsal bones in the ankle.",
+        "2": "Gives the number of metacarpals in the palm.",
+        "3": "Gives the number of finger bones."
+      },
+      "defence": "",
+      "revision": "6bb86bfbdb7ec634059cd99298c107bb26f065339fffe1e77d8a2afbaca41b1d",
+      "novice": "knowledge",
+      "rule": "Must know there are eight carpals.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-STR-006": {
+      "mistakes": {
+        "0": "Knows the cuneiforms as foot bones but not that they sit near the arch.",
+        "1": "Knows the cuboid touches the heel bone but in front, not on top.",
+        "3": "Confuses the navicular in front of the talus with the talus."
+      },
+      "defence": "All four are real tarsal bones, so their arrangement must be known.",
+      "revision": "52310486ed8fade103dac22953e58736de1dd8fc92803b05e9d60def44d65428",
+      "novice": "knowledge",
+      "rule": "Must know foot anatomy: talus sits on the calcaneus.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILMN-STR-007": {
+      "mistakes": {
+        "1": "Confuses the shin muscle with the calf.",
+        "2": "Places the outer leg muscle under the calf.",
+        "3": "Does not know the quadriceps is in the thigh."
+      },
+      "defence": "",
+      "revision": "a7cb92166ebe5fb411dce0ba271f52685010763ac582aad91ee9e9ae4ba2fc96",
+      "novice": "knowledge",
+      "rule": "Must know the soleus lies under the gastrocnemius.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-STR-008": {
+      "mistakes": {
+        "0": "Thinks opening the hand is only straightening the fingers.",
+        "1": "Thinks any finger movement comes from the flexors.",
+        "2": "Reverses abductors and adductors."
+      },
+      "defence": "Abductor and adductor differ by one letter and mean opposite actions, so a guess can easily fall on the wrong one.",
+      "revision": "b085e07604b308301112f9bbebfeb05c48494b74296572bff521e352af8c06cd",
+      "novice": "knowledge",
+      "rule": "Must know abductors spread the fingers; everyday 'abduct means away' is anatomy vocabulary.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILMN-STR-009": {
+      "mistakes": {
+        "0": "Knows palms and soles are horny and picks the horny layer.",
+        "2": "Does not know the spinosum is in all skin.",
+        "3": "Picks the neighboring layer, which thin skin also has."
+      },
+      "defence": "",
+      "revision": "058818af0156a3253bd8dd8fc3675253c1df1418023b78ab63386a4408f426fb",
+      "novice": "knowledge",
+      "rule": "Must know stratum lucidum exists only in thick skin.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-CAR-001": {
+      "mistakes": {
+        "0": "Confuses the percussion strokes with kneading.",
+        "1": "Knows effleurage as the best known stroke and applies it to all movements.",
+        "2": "Thinks working a muscle deeply means shaking it."
+      },
+      "defence": "",
+      "revision": "92b5298728456ac804d52a41f36de37365239431c755e1c3f5158b502d0d52db",
+      "novice": "knowledge",
+      "rule": "Must know massage terms: petrissage is kneading.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-CAR-002": {
+      "mistakes": {
+        "0": "Thinks the tool that trims the cuticle also pushes it.",
+        "1": "Knows the knife moves the cuticle but not that it has no rubber end.",
+        "3": "Knows the orange stick also pushes cuticles and forgets that it is plain wood."
+      },
+      "defence": "",
+      "revision": "6bfead567516002817336a39d7a9adfde129d0a3b338bbde02c948a3acf43a7f",
+      "novice": "knowledge",
+      "rule": "Must know the hoof stick has a rubber end; orange stick competes.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMN-CAR-003": {
+      "mistakes": {
+        "1": "Goes by how long polish lasts before chipping.",
+        "2": "Uses a haircut style interval.",
+        "3": "Thinks a manicure is only an occasional treat."
+      },
+      "defence": "Weekly and monthly-plus visits are both common habits, so the advised interval must be known.",
+      "revision": "3b4b1bd296178c8b1e6e775f3f467c9483d158637106d3361ff6b7ea732c1afc",
+      "novice": "knowledge",
+      "rule": "Must know the text's advised frequency; weekly and every 2 to 4 weeks are both sensible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-CAR-004": {
+      "mistakes": {
+        "0": "Takes the plain natural shape as the classic one.",
+        "1": "Links long dramatic acrylics with points.",
+        "2": "Thinks the elegant oval is the traditional enhancement shape."
+      },
+      "defence": "Acrylics are worn in every shape listed, so the term's meaning must be learned.",
+      "revision": "0343cd3bc5d51e47563fccf18f86cc151e47608bfa559a144d4ed12355d5594f",
+      "novice": "knowledge",
+      "rule": "Must know which shape the text names as the classic acrylic shape; square, oval and round are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILMN-CAR-005": {
+      "mistakes": {
+        "0": "Thinks softness comes from excess nail protein.",
+        "1": "Remembers the calcium myth about nail strength.",
+        "3": "Thinks oily nails go soft."
+      },
+      "defence": "Splitting is usually blamed on dryness, so the reader has to separate weak nails from brittle ones.",
+      "revision": "757b99389b4a2dd5397e4c5919b97fee48c46f401d969296a7eb4b2a45eb2bc1",
+      "novice": "knowledge",
+      "rule": "Must know the text attributes soft splitting nails to excess moisture or oil; moisture is a decent guess but natural oil competes.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILMN-CAR-006": {
+      "mistakes": {
+        "0": "Swaps the jobs of the coarse and fine sides.",
+        "2": "Treats the fine side as if it were a buffer.",
+        "3": "Confuses the emery board with the orangewood or hoof stick."
+      },
+      "defence": "",
+      "revision": "eff05e881a15260863935801c0b215e4de3716062851b5a04cc897b660594014",
+      "novice": "knowledge",
+      "rule": "One has to know that the fine side of an emery board bevels (smooths) the free edge while the coarse side shortens it. A beginner is pulled toward buffing the nail plate because 'fine' sounds like polishing, so the stem and options offer no safe shortcut.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-CAR-007": {
+      "mistakes": {
+        "1": "Picks the forearm muscles that turn the palm over.",
+        "2": "Picks the muscles that spread and close the fingers.",
+        "3": "Picks small muscles that lie within the hand, not the forearm."
+      },
+      "defence": "All four are real muscle pairs of the arm and hand, so the pair this friction works on must be known.",
+      "revision": "0f0d4c39f7e10c9ac7e2cc2cc153af046d11c69fc46872ed7cee0c8c51b1df08",
+      "novice": "knowledge",
+      "rule": "Must know which forearm muscle groups the frictions target; all four pairs are real muscle names, though flexors and extensors are the most familiar guess.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMN-CAR-008": {
+      "mistakes": {
+        "0": "Thinks kneading comes first to loosen the hand.",
+        "1": "Knows friction is used on the hand but not that it follows.",
+        "2": "Thinks tapping wakes up the hand first."
+      },
+      "defence": "All four are massage movements, so the order of the routine must be known.",
+      "revision": "c17f8a5513dcbf1afafbd6eb12f2417fc6bf32be5b2eb1c0afabf4c9091ec0f2",
+      "novice": "knowledge",
+      "rule": "One has to know that effleurage (light stroking) opens a massage; the four French terms give no clue from the stem.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILMN-CAR-009": {
+      "mistakes": {
+        "0": "Confuses the skin over the root with the tissue that makes the nail.",
+        "2": "Thinks the pink bed under the buffer grows the plate.",
+        "3": "Thinks a nail grows from its tip."
+      },
+      "defence": "The buffer touches the plate above the bed, so knowing that growth happens at the matrix is needed.",
+      "revision": "c49c4dc86007624460f164fdc6b9d53aa4d80454cf9d9226ce3cf13435379458",
+      "novice": "knowledge",
+      "rule": "Matrix is where nails grow, so anyone knowing that basic fact answers, but that is itself nail anatomy knowledge.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-CAR-010": {
+      "mistakes": {
+        "0": "Knows polish needs something to hold pigment up and assigns it to camphor.",
+        "1": "Links the strong smell of camphor with a solvent.",
+        "3": "Confuses camphor with nitrocellulose, its partner in the film."
+      },
+      "defence": "Every option is a real formula role and the smell suggests a solvent, so the role must be learned.",
+      "revision": "652e54f55b619d72e2884cb66339db23aeacf607653456213096f5c78efc671a",
+      "novice": "knowledge",
+      "rule": "One has to know that camphor acts as a plasticizer in polish; the stem gives no cue, all four options are real formula roles, and a beginner might well guess solvent because camphor has a strong smell.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-CAR-011": {
+      "mistakes": {
+        "1": "Thinks the white pigment makes the coating.",
+        "2": "Confuses the plasticizer with the film.",
+        "3": "Takes the additive that keeps polish flexible for the film."
+      },
+      "defence": "All four are real polish ingredients, so their jobs must be told apart.",
+      "revision": "2cbd4c77043e17120215ebc8e78dda804a07e5dfeda1ede9627a02d340f69813",
+      "novice": "knowledge",
+      "rule": "Must know nitrocellulose is the film former.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-CAR-012": {
+      "mistakes": {
+        "0": "Thinks most of the bottle is pigment and resin.",
+        "1": "Guesses an even split of liquid and solids.",
+        "2": "Gives the film former's share as the solvent's."
+      },
+      "defence": "",
+      "revision": "f278fcf1b76e54f9800df417006c715f3273862da845717b26741384b7434707",
+      "novice": "knowledge",
+      "rule": "Must know the solvent share of polish from the review.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-CAR-013": {
+      "mistakes": {
+        "1": "Thinks shaving the night before is safe enough.",
+        "2": "Overestimates how long nicks need by the salon's advice.",
+        "3": "Uses the 48 hour wait known from waxing or patch tests."
+      },
+      "defence": "Each wait sounds sensible, so the advised minimum has to be known.",
+      "revision": "cf6ffbf304fa48ab990f071e064ddf71ca11e4568bafc71b87dc189825be7127",
+      "novice": "knowledge",
+      "rule": "Must know the AAD shaving interval; 24 and 48 hours compete.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-CAR-014": {
+      "mistakes": {
+        "0": "Confuses the softening cream with the remover.",
+        "1": "Thinks a strong smelling solvent is what caustic means.",
+        "3": "Thinks a gritty paste harms the skin."
+      },
+      "defence": "",
+      "revision": "b73f26f6b616a810434da824432533a84b5b1eef80d78f70948fa6f251466974",
+      "novice": "knowledge",
+      "rule": "'Cuticle remover' as the harsh dissolving product is guessable, but polish thinner is also a believable harsh product; must know removers are alkaline and caustic.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMN-CAR-015": {
+      "mistakes": {
+        "0": "Thinks a full arm massage is part of the manicure.",
+        "2": "Thinks the massage stops halfway up the forearm.",
+        "3": "Takes hand massage literally and stops at the wrist."
+      },
+      "defence": "The name hand massage suggests stopping at the wrist, so the routine must be known.",
+      "revision": "095af49a40629fa8dcd885f3c8bcb0c72be72c88567efd2039de04ab4db6b1f1",
+      "novice": "knowledge",
+      "rule": "Must know the text's massage extent; elbow, wrist and mid-forearm are all plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILMN-ART-001": {
+      "mistakes": {
+        "0": "Thinks the glue needs a primer coat to set.",
+        "1": "Thinks glue dries in air by taking up oxygen.",
+        "2": "Confuses the solvent that softens the glue with what sets it."
+      },
+      "defence": "",
+      "revision": "f524d4ad2e3c4e483e0c9c720d292bb71ce53fbf7107e99d2e3f3cbd56333a45",
+      "novice": "knowledge",
+      "rule": "Must know cyanoacrylate cures with moisture.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-ART-002": {
+      "mistakes": {
+        "1": "Thinks lamp heat cures the gel.",
+        "2": "Confuses the burning band of sunlight with the lamp's band.",
+        "3": "Confuses a curing lamp with a germicidal lamp."
+      },
+      "defence": "All UV bands sound possible, and the reader has to know which one curing lamps use.",
+      "revision": "7f34fdf80b1b88f071d022d12cf5a786011e01274ad2900e91b8f976578cb42f",
+      "novice": "knowledge",
+      "rule": "Must know UV nail lamps use UV-A; UV-C and UV-B are real rivals for a beginner.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-ART-003": {
+      "mistakes": {
+        "0": "Assumes faster curing must mean a stronger UV dose.",
+        "1": "Thinks an LED lamp gives no UV at all.",
+        "3": "Thinks a gentler lamp must work more slowly."
+      },
+      "defence": "",
+      "revision": "9df5c9b1ca358f1b3a17fd2a07b5ef03f569d95db3c33bb6aad7015aa07bc8b3",
+      "novice": "knowledge",
+      "rule": "Must know LED lamps emit less UV and cure faster; 'No UV, slower' and 'more UV, faster' compete for a beginner.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMN-ART-004": {
+      "mistakes": {
+        "0": "Mixes up HPMA with its close relative HEMA.",
+        "2": "Takes another common methacrylate as the usual allergen.",
+        "3": "Knows EMA as the main acrylic liquid and assumes it causes most reactions."
+      },
+      "defence": "Four similar chemical names, one the everyday acrylic monomer, leave a guesser with no cue.",
+      "revision": "252722603d01f01fb2e51c5ce9149e82a69647a2dd92f6677fd916eb840f740f",
+      "novice": "knowledge",
+      "rule": "Must know HEMA is the most frequent patch-test allergen; HEMA name recognition is not something a beginner has.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-ART-005": {
+      "mistakes": {
+        "1": "Confuses a polish solvent with a powder additive.",
+        "2": "Confuses a polish plasticizer with a powder additive.",
+        "3": "Knows DBP from polish warnings and assigns it to powder."
+      },
+      "defence": "",
+      "revision": "3bbe9c6fd81a468d1b7686c086e55d054a635d3017093bbf25a21b8214c50b87",
+      "novice": "knowledge",
+      "rule": "Must know benzoyl peroxide is the powder additive (initiator) among four chemical names.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMN-ART-006": {
+      "mistakes": {
+        "0": "Confuses it with a plasticizer.",
+        "2": "Confuses it with a UV stabilizer.",
+        "3": "Thinks an additive to strong smelling liquid must hide the smell."
+      },
+      "defence": "",
+      "revision": "19085785a03b89409ba33f24eaabdeb3881eca13f372752ae56ba20059500df9",
+      "novice": "knowledge",
+      "rule": "Must know DMPT is an accelerator.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-ART-007": {
+      "mistakes": {
+        "0": "Links the word methacrylic with acrylic powder.",
+        "1": "Thinks the glue is the harsh bonding product.",
+        "3": "Thinks a product that dissolves glue must be the acid."
+      },
+      "defence": "",
+      "revision": "d2acea8c25c43f20bfe2bc74fb6062cb15eb1688680ac4b2c968eeee2655e26b",
+      "novice": "knowledge",
+      "rule": "Must know primers can contain methacrylic acid.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMN-ART-008": {
+      "mistakes": {
+        "0": "Thinks acrylic dries like polish.",
+        "1": "Confuses acrylic with gel.",
+        "2": "Confuses acrylic with cyanoacrylate glue."
+      },
+      "defence": "",
+      "revision": "a5d96e6db2c0f24eb95721d94111d540611f461bc6b9adbf0cab587f6ae1d535",
+      "novice": "knowledge",
+      "rule": "Must know liquid and powder acrylic self-cures; UV light and evaporation are tempting.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-ART-009": {
+      "mistakes": {
+        "1": "Thinks a harder coating protects better.",
+        "2": "Confuses gel with acrylic, the one that needs no light.",
+        "3": "Thinks soak-off means plain water."
+      },
+      "defence": "",
+      "revision": "21ddfc571a33395b092cd34dc0c28753254903141b3e353a5822561137467f53",
+      "novice": "knowledge",
+      "rule": "Must know the AAD reason of flexibility; 'come off without acetone' is contradicted by soak-off but harder and no light remain rivals.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-ART-010": {
+      "mistakes": {
+        "0": "Knows preservatives as a common cosmetic allergen.",
+        "1": "Knows fragrance as the usual cosmetic allergen.",
+        "3": "Blames the colored powder itself."
+      },
+      "defence": "",
+      "revision": "8838d2578cdd12adcc1c4f219f1be19c7455ccdcb2b8b791c6f283a75f2a63d6",
+      "novice": "knowledge",
+      "rule": "Must know AAD blames the adhesives (acrylates); preservatives and fragrances are common allergen guesses.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILMN-ART-011": {
+      "mistakes": {
+        "0": "Thinks the nail must grow out much further first.",
+        "2": "Thinks a few days off polish restores the nail.",
+        "3": "Uses the usual two week manicure cycle as the rest."
+      },
+      "defence": "",
+      "revision": "c195202dca85bc6d104f16953ed080e507126fdf49636b194348f32ade5dcff7",
+      "novice": "knowledge",
+      "rule": "Must know the AAD rest interval between dip manicures.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILMN-ART-012": {
+      "mistakes": {
+        "0": "Confuses fills with a polish change.",
+        "1": "Thinks fills are only needed when half the nail has grown out.",
+        "2": "Overestimates how long a gap stays small."
+      },
+      "defence": "The options run from a week to three months, all believable salon intervals.",
+      "revision": "8a13cb980e03ca1b0adc89e397a0abccb379fe89f139e083a55666cdab6c7af1",
+      "novice": "knowledge",
+      "rule": "Every 2 to 3 weeks is the commonly known salon fill interval, but 5 to 6 weeks is believable and the AAD figure must be recalled.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILMN-LAW-001": {
+      "mistakes": {
+        "0": "Assumes a month is the normal agency turnaround.",
+        "2": "Assumes a slow two to three month review.",
+        "3": "Confuses a standard license with the expedited one."
+      },
+      "defence": "The 5 day option is a real deadline for another license type, so the standard one must be known.",
+      "revision": "b7fcbbfd618157a48d8736c8045e010c794711ae770d7fe5431d6684e48c2a77",
+      "novice": "knowledge",
+      "rule": "Must know the statutory processing time for a complete application.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-LAW-002": {
+      "mistakes": {
+        "0": "Thinks a short time in practice is enough.",
+        "1": "Thinks a board seat needs a long career.",
+        "2": "Confuses it with the three year license period."
+      },
+      "defence": "",
+      "revision": "ae91658caa2da4d021d663444c2ffb1bad71a088f92bc2a34cf40070f8f4e955",
+      "novice": "knowledge",
+      "rule": "Must know the board membership experience requirement.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMN-LAW-003": {
+      "mistakes": {
+        "0": "Thinks toes count as the foot, so waxing them is nail work.",
+        "1": "Thinks foot care extends to treating warts.",
+        "3": "Thinks work on the legs is all part of a pedicure."
+      },
+      "defence": "Toe waxing and leg wraps both seem close to foot care, so the scope rule must be known.",
+      "revision": "6a7d1558f1a269b01250c735611447d5f31d6ffb160a39d95dfa9f5304a7d86b",
+      "novice": "knowledge",
+      "rule": "Must know the scope of practice: leg massage is allowed, toe waxing, body wraps and wart removal are not; wart removal and wrap are easy to drop but toe waxing is a strong rival.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILMN-LAW-004": {
+      "mistakes": {
+        "1": "Thinks a surname is the least that identifies a person.",
+        "2": "Applies the rule for a practitioner's own advertising to the salon's.",
+        "3": "Borrows the license number rule used in other trades."
+      },
+      "defence": "",
+      "revision": "e89c9499b1312a52062b77a50e4d2dee0bc976e2038117f26673e3995bad40ae",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota advertising minimum: first name, full name or license number are all plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMN-LAW-005": {
+      "mistakes": {
+        "0": "Gives the total renewal hours.",
+        "1": "Gives the whole core block.",
+        "2": "Gives the hour on laws and rules."
+      },
+      "defence": "",
+      "revision": "bb21e523d59ccc4d0ee269dbe51f9ba132388128cd225559ff927089fcd01d31",
+      "novice": "knowledge",
+      "rule": "Must know the number of Minnesota health and safety renewal hours.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMN-LAW-006": {
+      "mistakes": {
+        "0": "Confuses the limit with the three year license term.",
+        "2": "Confuses it with the 60 days given to a new owner.",
+        "3": "Assumes a full year of grace."
+      },
+      "defence": "",
+      "revision": "2e2a79593237706b5f7aed918c22e36de68d36b64151e31c4b5313a33c12ac37",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota lapse limit.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-LAW-007": {
+      "mistakes": {
+        "1": "Applies the individual license rule to the salon.",
+        "2": "Assumes licenses follow the calendar year.",
+        "3": "Thinks the exact opening day counts, not the end of the licensing month."
+      },
+      "defence": "",
+      "revision": "47b329f3661e7952872c115f537e8ce64f4517bf2429caa5b95b63dde5b91343",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota salon license expiry date rule.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-LAW-008": {
+      "mistakes": {
+        "0": "Assumes a short notice period.",
+        "1": "Thinks a name is updated only at renewal.",
+        "3": "Confuses it with the 60 days for a change of owner."
+      },
+      "defence": "Waiting until renewal is a natural assumption, and the other periods are used elsewhere in the rules.",
+      "revision": "ed9eac3871ad43abf11fd79f5fbe3bb0a630374d50ea044c3e0bfec551fdbbca",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota name change deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMN-LAW-009": {
+      "mistakes": {
+        "1": "Gives the yearly total instead of the per claim amount.",
+        "2": "Assumes a six figure policy is the legal minimum.",
+        "3": "Underestimates the minimum for a small salon."
+      },
+      "defence": "The yearly total is one of the options, so the two amounts must be told apart.",
+      "revision": "224dff2bf33d946361a3f82d65e6620d159f5806df3cda98931eca2f8d6b2b7b",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota per-claim minimum figure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-LAW-010": {
+      "mistakes": {
+        "0": "Thinks the license comes with the business until it runs out.",
+        "1": "Confuses it with the ten business day inspection deadlines.",
+        "3": "Confuses it with the 30 days for a name change."
+      },
+      "defence": "",
+      "revision": "540ac01f0a0142c680bb744d462a3d29b5dc505d9c6962acc474de856da77937",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota deadline for a new owner to get licensed.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-LAW-011": {
+      "mistakes": {
+        "0": "Thinks being close by is what matters for supervision.",
+        "1": "Thinks one owner may use one manager for all salons.",
+        "2": "Thinks very small salons need less supervision."
+      },
+      "defence": "Common ownership is the everyday reason to share a manager, so the actual exception must be known.",
+      "revision": "1a7bb7978f72f5095a4646ea70b3790efb3cb497de82bca352b1f029d996bbec",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota dual-manager condition; same building, same owner and non-overlapping hours all plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMN-LAW-012": {
+      "mistakes": {
+        "0": "Assumes yearly renewal.",
+        "2": "Overestimates the term.",
+        "3": "Knows two year renewal from many other licenses."
+      },
+      "defence": "One and two year terms are common for licenses, so the three year term must be known.",
+      "revision": "749d487a16905f3757ac3dd6b632ed9c3a58bda5970e80c1188fea375812b768",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota license period length.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-LAW-013": {
+      "mistakes": {
+        "0": "Uses the weekly testing followed in medical offices.",
+        "1": "Thinks every other month is often enough.",
+        "2": "Thinks quarterly checks suffice."
+      },
+      "defence": "Weekly is the usual medical interval and quarterly a usual service interval, so the rule must be known.",
+      "revision": "1b92978b9a66cfafcb7212fb52b87a02244af023f508df92c818610b838f1b43",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota spore test interval.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILMN-LAW-014": {
+      "mistakes": {
+        "0": "Thinks a pumice that cannot be disinfected is banned outright.",
+        "1": "Thinks powered tools are the danger for skin.",
+        "3": "Thinks an abrasive sleeve is a prohibited callus cutter."
+      },
+      "defence": "A rasp is sold openly for home use, so its ban in salons has to be learned.",
+      "revision": "9dcb3a1eef6884202c98d684906362561b3f9fb6426e4df22136bcd7e6bac256",
+      "novice": "knowledge",
+      "rule": "Must know which callus tool Minnesota bans from the premises; electric file, rasp, sleeve and pumice are all candidates.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMN-LAW-015": {
+      "mistakes": {
+        "0": "Thinks watery products rinse the brush clean.",
+        "2": "Thinks cuticle products count as nail products under the exemption.",
+        "3": "Thinks a scrub cleans the brush by abrasion."
+      },
+      "defence": "The reason, that solvents do not support microbial life, has to be known to choose it.",
+      "revision": "c60b8f17652a4d9f812c0cdb879670f0e0b2cdffcfaad87d37365c29fef99983",
+      "novice": "knowledge",
+      "rule": "Must know Minnesota's brush exemption; solvent-based products as self-disinfecting is a reasoned guess but not obvious.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-LAW-016": {
+      "mistakes": {
+        "1": "Thinks half alcohol is enough.",
+        "2": "Thinks stronger is what the rule demands.",
+        "3": "Knows 70 percent rubbing alcohol and takes it as the minimum."
+      },
+      "defence": "",
+      "revision": "5f1f5f1920a199f943c460ceab5f646df56d97164237d673f6412aca82942b6e",
+      "novice": "knowledge",
+      "rule": "60 percent is a well known public health minimum for hand rub, but 70 percent is an equally familiar figure and the Minnesota rule must be recalled.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILMN-LAW-017": {
+      "mistakes": {
+        "0": "Confuses chairs with rolling carts.",
+        "2": "Thinks chairs only need a periodic deep clean.",
+        "3": "Confuses the chair with the foot tub."
+      },
+      "defence": "",
+      "revision": "2638177005dee24e07696bb8a51b53b519e94153c840b2671aee32e517626dc2",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota frequency for throne chairs; after each client and daily compete.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMN-LAW-018": {
+      "mistakes": {
+        "0": "Thinks a clean looking cart can wait a month.",
+        "1": "Treats the cart like the tools it holds.",
+        "2": "Confuses carts with chairs and sinks."
+      },
+      "defence": "",
+      "revision": "cb1cdd07d1c94bf92284eba0886c0d02d56d89ead0b39e1dfb6ab7d026deb2fc",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota frequency for non-soiled surfaces; daily, weekly and per client compete.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILMN-LAW-019": {
+      "mistakes": {
+        "0": "Thinks a home salon keeps household flooring.",
+        "1": "Thinks small salons are exempt.",
+        "3": "Thinks good cleaning makes carpet acceptable."
+      },
+      "defence": "",
+      "revision": "0685060d2945739190072c900432510581eb3f458deb54e12a30a00ed7566373",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota carpet grandfather clause; the private residence and pre-date options compete.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMN-LAW-020": {
+      "mistakes": {
+        "1": "Confuses mixing solution with disinfecting tools.",
+        "2": "Uses the 14 day life printed for some products.",
+        "3": "Thinks a covered jar keeps for a week."
+      },
+      "defence": "",
+      "revision": "45496f4ab73f483ce345debfb299398f0bf060edf1b7aac29cdf6c1002c53062",
+      "novice": "knowledge",
+      "rule": "Must know Minnesota's default for fresh solution; daily is the common-sense guess but per client and 7 or 14 days compete.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILMN-LAW-021": {
+      "mistakes": {
+        "0": "Thinks a copy proves licensure as well as the original.",
+        "1": "Thinks the license number is the identifier that counts.",
+        "3": "Thinks the salon license covers each worker."
+      },
+      "defence": "A photocopy is the common sense stand-in and is expressly refused, so the rule must be known.",
+      "revision": "ca5e3f42dfcad01930c2085173663fa29c565110d81f4477a68c8593b4d6aa02",
+      "novice": "knowledge",
+      "rule": "Must know which substitute Minnesota accepts; a photocopy and either name tag are all reasonable guesses.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMN-LAW-022": {
+      "mistakes": {
+        "0": "Thinks the restroom sink will do in a tiny salon.",
+        "1": "Thinks a utility sink is the natural place for dirty tools.",
+        "2": "Thinks tools used on feet may be washed in the tub."
+      },
+      "defence": "A restroom or utility sink is what many people would use, so the single exception must be known.",
+      "revision": "8d951a21b07287072c1eb9741bad1e7ec94141acff185e951deaaabc7b948de9",
+      "novice": "knowledge",
+      "rule": "Must know the one-practitioner sink exception; restroom sink and shampoo bowl are both plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILMN-LAW-023": {
+      "mistakes": {
+        "0": "Assumes quarterly safety meetings.",
+        "2": "Assumes twice yearly training.",
+        "3": "Thinks a two year refresher is enough, as in some other workplace training."
+      },
+      "defence": "Quarterly and half yearly briefings are common in workplaces, so the interval must be known.",
+      "revision": "5867edca86fadc6696ee5b805b342b56e75d4ee7c7d5356a6acdb322723ad701",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota interval for hazard information; 3, 6, 12 and 24 months are all believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-LAW-024": {
+      "mistakes": {
+        "1": "Assumes a few days of handling time.",
+        "2": "Assumes the public must see it at once.",
+        "3": "Confuses it with the 30 days for a name change."
+      },
+      "defence": "Immediate posting is the common expectation, so the ten business days must be known.",
+      "revision": "adaa4c5f36fbe2e25ea08e4f8027c0a157d4edd8e351bb2e43275112121232e9",
+      "novice": "knowledge",
+      "rule": "Must know the posting deadline for inspection reports; 24 hours, 3 business days, 10 business days and 30 days all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-LAW-025": {
+      "mistakes": {
+        "0": "Thinks rooms clients never enter may be shared.",
+        "2": "Thinks staff areas are outside the license.",
+        "3": "Thinks a common waiting room is allowed."
+      },
+      "defence": "Back rooms clients never see look like the safer guess, so the exception must be known.",
+      "revision": "393120da00efad904ecdd3faa371026c3354d99d55e6418fd02defd53e0ca495",
+      "novice": "knowledge",
+      "rule": "Must know which area Minnesota lets two salons share; restrooms is a good guess but reception, break and laundry rooms are also shareable-sounding.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-LAW-026": {
+      "mistakes": {
+        "0": "Thinks renewal gives a clean slate.",
+        "1": "Thinks posting lasts for a fixed period.",
+        "2": "Thinks a corrected problem no longer needs to be shown."
+      },
+      "defence": "",
+      "revision": "a2a63715f3d1aeba773aa321e525f7bddcc36305a2db9069558c5c4997304fd0",
+      "novice": "knowledge",
+      "rule": "Must know how long the report stays posted; replacement by a new report, fixing violations and 90 days are all plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMN-LAW-027": {
+      "mistakes": {
+        "0": "Takes a single $500 penalty as the cap.",
+        "1": "Gives the manager's cap.",
+        "3": "Gives the salon license cap."
+      },
+      "defence": "Two of the wrong amounts are real caps for others in the same rule.",
+      "revision": "617c1bd1f5d8ee280cdc71704790cdae206f943d1126d897b951e406b409f35a",
+      "novice": "knowledge",
+      "rule": "Must know the dollar cap for an individual practitioner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMN-LAW-028": {
+      "mistakes": {
+        "1": "Confuses it with the practitioner's inspection cap.",
+        "2": "Confuses it with a single inspection penalty.",
+        "3": "Knows $10,000 as a maximum in other licensing laws."
+      },
+      "defence": "The amounts all occur in licensing laws, and only the statute settles which applies.",
+      "revision": "1145cc4cc560684f8ac85e109ff630e5c1db8e7fae8bf21e46d1859b161a0364",
+      "novice": "knowledge",
+      "rule": "Must know the maximum civil penalty figure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-LAW-029": {
+      "mistakes": {
+        "0": "Assumes health orders need a next day answer.",
+        "1": "Assumes a calendar month to respond.",
+        "3": "Confuses it with the 60 days for a change of owner."
+      },
+      "defence": "",
+      "revision": "aeb910a1a42ef99c86a99436ea91b16f4af8f54cd643f96bff7264c2ed8db115",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota reporting window after an order to comply.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-LAW-030": {
+      "mistakes": {
+        "0": "Thinks a short penalty period is enough after paying up.",
+        "1": "Applies one quarter instead of one half.",
+        "2": "Thinks a suspension always runs its full length."
+      },
+      "defence": "",
+      "revision": "a142f27f395228c94cc249dd10acc16d5d610da82371dda58fc282b60e4b109a",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota minimum period before reinstatement; 'after the full year' is the natural guess.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMN-PSA-001": {
+      "mistakes": {
+        "1": "Thinks each worker keeps her own.",
+        "2": "Thinks it belongs with the tools at the table.",
+        "3": "Thinks each new batch gets its own file."
+      },
+      "defence": "One per worker or per station is the ordinary arrangement for tools, so the salon-wide limit must be known.",
+      "revision": "e8bb181efbbb4b94d5ca2e41539e0678e1d7e2b59d6f9d25e0c95872f4213359",
+      "novice": "knowledge",
+      "rule": "Must know the rule's unit for the score file; per workstation, salon or technician are all plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMN-PSA-002": {
+      "mistakes": {
+        "0": "Thinks alcohol disinfects metal.",
+        "2": "Thinks a UV box disinfects tools.",
+        "3": "Applies the general immersion rule for implements to drill bits."
+      },
+      "defence": "",
+      "revision": "7738795b11b8388f8ea9c323db16b72eba4cfa1d89429b34a36951624358223b",
+      "novice": "knowledge",
+      "rule": "Must know metal bits are fully immersed; immersion is the rigorous-sounding guess but spray, alcohol and UV compete for a drill bit.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMN-PSA-003": {
+      "mistakes": {
+        "0": "Thinks waxing first gives the soak time to soothe the skin.",
+        "1": "Thinks doing both at once saves time.",
+        "2": "Thinks a day is enough for the skin to recover before a soak."
+      },
+      "defence": "Waxing first and soothing after seems natural, so the infection reason must be known.",
+      "revision": "62a3147590bf74d813d16ec2c68b085d0245f00f36137d55791bf55b80c96f2f",
+      "novice": "knowledge",
+      "rule": "'The day before' is the cautious guess, supported by the rule against soaking freshly waxed skin, but 'after the foot soak' also avoids waxed skin in the water; EPA timing must be known.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILMN-PSA-004": {
+      "mistakes": {
+        "0": "Assumes records are kept for one year.",
+        "1": "Assumes a five year business record rule.",
+        "3": "Assumes a two year period."
+      },
+      "defence": "One, two and five years are all usual record periods, so the 36 months set for spore tests has to be known.",
+      "revision": "5609529e115828ecc27daf254753bdf0e281934a86ff3b6780075c7ea4697509",
+      "novice": "knowledge",
+      "rule": "One has to know Minnesota's retention period for spore test results; 12, 24, 36 and 60 months are all reasonable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMN-PSA-005": {
+      "mistakes": {
+        "0": "Thinks a shorter wet time is the default.",
+        "2": "Thinks longer is the safe default.",
+        "3": "Uses the short contact time of quick wipes."
+      },
+      "defence": "Contact times vary by product, so EPA's own default must be known.",
+      "revision": "72f0bde4bad241f2d4b2c15cfb05d70d7d23d156a2747783300e7121779ab996",
+      "novice": "knowledge",
+      "rule": "Must know EPA's foot spa default contact time; 10 minutes is a common figure but 5 and 30 compete.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-PSA-006": {
+      "mistakes": {
+        "1": "Thinks clearing the tools ends the cleanup.",
+        "2": "Thinks covering the wound is the end of the procedure.",
+        "3": "Thinks the table is the last thing cleaned."
+      },
+      "defence": "Every option is a real step, so the order must be known.",
+      "revision": "5f09ead96cfe94d9d6f8d4708dbddb8785ffba1d9b5d641de53e3f68ebe556c7",
+      "novice": "knowledge",
+      "rule": "Disinfecting the table is one sensible choice for blood on a table, but washing hands is also a believable last step, so the Minnesota sequence must be known.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-PSA-007": {
+      "mistakes": {
+        "0": "Thinks alcohol is a pre-disinfection step.",
+        "1": "Thinks sterilizing comes before disinfecting.",
+        "3": "Thinks the joint must be oiled before soaking."
+      },
+      "defence": "Drying a tool just before wetting it again seems pointless, so the step must be learned.",
+      "revision": "946ff523256ff02e181fa7d10f53ed30423abfda1cae086c2c376354f2d1b7d9",
+      "novice": "knowledge",
+      "rule": "Must know Minnesota requires drying before immersion; alcohol wipe and sterilizing tempt.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILMN-PSA-008": {
+      "mistakes": {
+        "1": "Confuses it with the weekly cart cleaning.",
+        "2": "Thinks a sound liner makes disinfection unnecessary.",
+        "3": "Applies the rule for unlined tubs."
+      },
+      "defence": "The after-every-client rule for unlined tubs is the better known one.",
+      "revision": "0cf24058d6aeae683442dfca96066c8140b5daebd7c8391326e8a790f6b0a06d",
+      "novice": "knowledge",
+      "rule": "Must know liners do not replace the end-of-day full disinfection; end of day, after every client and weekly are all believable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMN-PSA-009": {
+      "mistakes": {
+        "0": "Thinks a clean pocket keeps tools handy and covered.",
+        "2": "Thinks a sealed bag is the cleanest storage.",
+        "3": "Thinks leaving tools in solution keeps them ready."
+      },
+      "defence": "",
+      "revision": "e12806a0b9d74e6119b3c0937675da2ffb0b7c29e9ca7d58e85970b098b5b3ce",
+      "novice": "knowledge",
+      "rule": "'Under a clean towel' versus sealed bag, disinfectant tray and pocket; a sensible guess but sealed bag or tray are credible, so the Minnesota storage rule is needed.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMN-PSA-010": {
+      "mistakes": {
+        "0": "Uses the word found in general infection control texts.",
+        "1": "Uses the word common for laundry and tools.",
+        "2": "Thinks used tools count as regulated waste."
+      },
+      "defence": "",
+      "revision": "b1843a43ea872a9f2998f675294019e8150f6a5221caa033e03ec3a9d89380ee",
+      "novice": "knowledge",
+      "rule": "Must know Minnesota's required word; Soiled, Used and Contaminated are all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-PSA-011": {
+      "mistakes": {
+        "0": "Thinks a disinfected dry tool may be sealed for cleanliness.",
+        "1": "Thinks a date on the pouch makes it acceptable.",
+        "3": "Thinks a short storage time is harmless."
+      },
+      "defence": "Sealing a clean, dry tool looks like good practice, so the ban must be known.",
+      "revision": "3f9da6d115d38c3ce9f243411bed12067539860dd84fd1d9d6ef771ae6260b38",
+      "novice": "knowledge",
+      "rule": "One has to know a sealed pouch is allowed only for sterilized implements; 'disinfected and dried' is an equally plausible choice for a beginner.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMN-PSA-012": {
+      "mistakes": {
+        "1": "Mixes it up with the 72 hour limit for HIV medicine.",
+        "2": "Thinks only an immediate shot can work.",
+        "3": "Takes the outer limit for a needle injury as the target."
+      },
+      "defence": "The 72 hour and 7 day options are real limits in exposure care, so the 24 hour figure must be known.",
+      "revision": "859d885c3c27884c79a1289d2a1c58f23368e4da87e40534aed1c7deac0496e2",
+      "novice": "knowledge",
+      "rule": "Must know CDC's preferred start window for hepatitis B vaccine after exposure; 1 hour, 24 hours and 72 hours all sound like urgent deadlines, though a beginner might lean to 24 hours.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-PSA-013": {
+      "mistakes": {
+        "0": "Confuses waste with tools waiting to be cleaned.",
+        "2": "Thinks anything bloody goes in the sharps box.",
+        "3": "Thinks a lid alone is enough, as for solvent waste."
+      },
+      "defence": "",
+      "revision": "b206194f86024337cdceef271cfa2655abd62057c76e37854afdd52bbde77c7f",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota handling rule for blood-stained disposables; sealed bag, sharps and covered can all compete.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMN-PAN-001": {
+      "mistakes": {
+        "0": "Thinks a foot fungus pits the nail.",
+        "1": "Confuses pits with the spoon shape of iron deficiency.",
+        "2": "Confuses pits with the clubbing of lung disease."
+      },
+      "defence": "",
+      "revision": "2e7d58a7da2940201625e8942c4f56b1fde28bbe5278f870189c474410a7d0f0",
+      "novice": "knowledge",
+      "rule": "Must know pitting is linked to psoriasis.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-PAN-002": {
+      "mistakes": {
+        "1": "Swaps pitting with spooning.",
+        "2": "Knows thyroid disease alters nails but not how.",
+        "3": "Thinks thin nails come from a lack of vitamin D."
+      },
+      "defence": "All the conditions sound able to weaken nails, so the sign must be matched.",
+      "revision": "a02fc088a57d2465d8984326ce4df802d7209b815c373228dbc880838f88b4f8",
+      "novice": "knowledge",
+      "rule": "Spoon nails to iron deficiency must be known.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMN-PAN-003": {
+      "mistakes": {
+        "0": "Confuses it with onychauxis.",
+        "1": "Confuses it with leukonychia.",
+        "2": "Confuses it with onychorrhexis."
+      },
+      "defence": "All onycho- terms look alike, so the ending has to be known.",
+      "revision": "22fe4a043cfd5de6f3cc8c96124cc52d20a6da6e10348a417b7b453ad38cc5c4",
+      "novice": "knowledge",
+      "rule": "Must know the term onychophagy means nail biting; a Greek root 'phagy' helps only those who studied it.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILMN-PAN-004": {
+      "mistakes": {
+        "0": "Believes the old salon myth that green nails are mold.",
+        "2": "Knows yeast infects nails and applies it to the green color.",
+        "3": "Thinks of warts, the viral nail problem."
+      },
+      "defence": "Mold is the common myth for green nails, so the true cause must be learned.",
+      "revision": "9a318c4c88534b131e3d2c72e99ed260d72f0173fd1f1dc946d51663f18c1982",
+      "novice": "knowledge",
+      "rule": "Must know green-black nails are bacterial (Pseudomonas); mold is the tempting guess.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-PAN-005": {
+      "mistakes": {
+        "0": "Links yellow with jaundice and the liver.",
+        "1": "Knows kidney disease changes nail color.",
+        "3": "Links slow growth with an underactive thyroid."
+      },
+      "defence": "Yellow suggests the liver to most people, so the lung link must be known.",
+      "revision": "9240418f57db88c655c20adf3758816226a7c10a162b0b57ac5fe201e0944b39",
+      "novice": "knowledge",
+      "rule": "Must know thick yellow slow-growing nails signal lung disease; liver is a tempting yellow guess.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMN-PAN-006": {
+      "mistakes": {
+        "1": "Confuses them with the crosswise lines left by illness.",
+        "2": "Confuses ridges with the spoon nails of iron deficiency.",
+        "3": "Thinks surface filing cuts the ridges."
+      },
+      "defence": "Fever, low iron and overfiling all sound able to ridge a nail, so the cuticle picking habit must be known.",
+      "revision": "6b32991e0973cf8d74b71515cac2ac64853e14ac848a821747b5ab5709e8a9e5",
+      "novice": "knowledge",
+      "rule": "One has to know that central washboard ridges (habit-tic deformity) come from repeatedly picking or rubbing the cuticle; fever, filing and low iron are all plausible nail-damage causes to a beginner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-PAN-007": {
+      "mistakes": {
+        "0": "Confuses white spots with overgrowth.",
+        "2": "Confuses the biting term with overgrowth.",
+        "3": "Confuses the splitting term with overgrowth."
+      },
+      "defence": "",
+      "revision": "785717320a010e234547abde76e3e22dc8a8c7e5f161c0a7156c5f0535215ed2",
+      "novice": "knowledge",
+      "rule": "Must know onychauxis means thickened or overgrown nail among four Latin terms.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILMN-PCA-001": {
+      "mistakes": {
+        "0": "Thinks a dry plate gives better control.",
+        "1": "Thinks a smooth plate resists scratches.",
+        "3": "Thinks powder lets the blade glide."
+      },
+      "defence": "",
+      "revision": "8ee59352728208ca7d0ba170976595cd5aa173727b84671dd94b4d9c7e0c0fb4",
+      "novice": "knowledge",
+      "rule": "Must know the plate is kept damp for the cuticle knife.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-PCA-002": {
+      "mistakes": {
+        "0": "Thinks cuticle work starts as soon as the nail is bare.",
+        "1": "Skips the soak that comes between filing and cuticle work.",
+        "2": "Thinks cuticle care is a finishing step."
+      },
+      "defence": "",
+      "revision": "21c8e3fe364ae76e4af345554354cb416ade67734a7ba1c576311ffa6722d543",
+      "novice": "knowledge",
+      "rule": "One has to know the basic manicure sequence: cuticle remover follows the soak (remove polish, file, soak, then remover). Filing, polish removal and soaking all come early and are plausible; a beginner may lean to soaking from salon experience but the stem does not give it away.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMN-PCA-003": {
+      "mistakes": {
+        "0": "Thinks the massage goes with the softening soak.",
+        "1": "Thinks massage is a finishing treat after polish.",
+        "3": "Thinks massage prepares the hand for soaking."
+      },
+      "defence": "",
+      "revision": "0df20a1bf73127b8d437015707510728ed133803cdcd96e118b3defe2c7611a8",
+      "novice": "knowledge",
+      "rule": "Must know where the text places the hand massage in the manicure sequence.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-PCA-004": {
+      "mistakes": {
+        "0": "Thinks the corners are rounded from above.",
+        "1": "Thinks narrowing the sides removes the corners.",
+        "2": "Repeats the stroke that makes a square."
+      },
+      "defence": "Filing from above is what a beginner would do, so the technique must be learned.",
+      "revision": "e23b7ad70bbfc54044bc2b35bcb3a51d90dec0fc13f401a443b080a3ab45def7",
+      "novice": "knowledge",
+      "rule": "One has to know the squoval filing technique of tilting the file under the corners; 'on top of the corners' is just as intuitive.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMN-PCA-005": {
+      "mistakes": {
+        "1": "Thinks polishing the plate seals its edge.",
+        "2": "Thinks oil seals the edge against water.",
+        "3": "Thinks soaking swells the layers shut."
+      },
+      "defence": "Buffing and oiling both sound like sealing, so the term must be known.",
+      "revision": "803206dcd31c8dad2a235bfaf326ff2341b06f2957d09d0b287777c62e347f86",
+      "novice": "knowledge",
+      "rule": "Must know beveling is the step that seals the free edge layers; buffing and oiling also sound like sealing.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-PCA-006": {
+      "mistakes": {
+        "0": "Thinks water smooths wet tissue.",
+        "2": "Thinks oil lets the pusher slide.",
+        "3": "Thinks more of the bonding liquid is needed."
+      },
+      "defence": "",
+      "revision": "231d8e5423789064edbbe8535d74bd919fa1121ecb7b908702fa9955143402f1",
+      "novice": "knowledge",
+      "rule": "Must know the pusher is wetted with polish remover; mending liquid is the tempting wrong guess.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-PCA-007": {
+      "mistakes": {
+        "0": "Thinks the oil softens cuticles and so replaces the remover.",
+        "1": "Thinks the oil gives the shine that buffing cream gives.",
+        "2": "Thinks the oil is used for the massage."
+      },
+      "defence": "",
+      "revision": "7a0fb216891cfcf4b2d0d8ef39176618758e467b24693d5a7c3962d9cd5289ce",
+      "novice": "knowledge",
+      "rule": "Warm oil replacing the liquid soak follows from knowing hands are normally soaked; massage cream and cuticle remover are rivals, so manicure procedure is needed.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-PCA-008": {
+      "mistakes": {
+        "1": "Thinks hard skin needs a longer soak.",
+        "2": "Thinks a spa soak lasts most of the service.",
+        "3": "Uses the few minutes of a finger soak."
+      },
+      "defence": "Soak times differ between services, so the guide's time must be known.",
+      "revision": "3087e6852ac68f52b87a100acc61374cbba9e2e32fb7fe020728cc0c743dc47f",
+      "novice": "knowledge",
+      "rule": "Must know the guide's foot bath soak time; 5 and 15 minutes are both believable and value order does not settle it.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMN-PCA-009": {
+      "mistakes": {
+        "0": "Thinks oil and sealing are the same finishing step.",
+        "1": "Thinks the base coat is what seals the edge.",
+        "3": "Thinks every color coat is sealed at once."
+      },
+      "defence": "Capping after the base or first coat is also heard of, so the text's order must be known.",
+      "revision": "27b7aa3ef86cda929eebab11306d7c26876ceb8c637f9bd2d5fa71dee35129ed",
+      "novice": "knowledge",
+      "rule": "Must know the text's point for sealing the tip; first and second color coat are both plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-PCA-010": {
+      "mistakes": {
+        "0": "Thinks a softened square is the halfway shape.",
+        "2": "Thinks a point is blunted into a round.",
+        "3": "Thinks a round is a shortened oval."
+      },
+      "defence": "",
+      "revision": "4f0757bcc0bcdad67ea32e4b607db89507ddeebdf326737cb6f4974482047687",
+      "novice": "knowledge",
+      "rule": "Must know round nails start from a square shape; oval is a tempting wrong guess.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMN-PCA-011": {
+      "mistakes": {
+        "0": "Thinks the stick that pushes the cuticle clears hangnails.",
+        "1": "Thinks the blade for the cuticle also cuts hangnails.",
+        "2": "Thinks small scissors do any trimming."
+      },
+      "defence": "Scissors and the cuticle knife both cut, so each tool's job must be known.",
+      "revision": "9e713975b84644d44587e39dfa509a0de39a86f3a05ab8e115621766a4307025",
+      "novice": "knowledge",
+      "rule": "Nipper versus nail scissors and cuticle knife requires knowing manicure implements.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILMN-PCA-012": {
+      "mistakes": {
+        "1": "Rubs as with sandpaper or a scrub brush.",
+        "2": "Borrows the crossing strokes used in smoothing wood.",
+        "3": "Borrows the circles used with a scrub."
+      },
+      "defence": "Back and forth is how most people use a pumice, so the advice must be known.",
+      "revision": "73fbb5c981c511fbe9be236e7c86e2bee52450f50287660f070c22aaa2a0828a",
+      "novice": "knowledge",
+      "rule": "Must know NIDDK says one direction only.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-PCA-013": {
+      "mistakes": {
+        "0": "Thinks the cream soothes the skin after cutting.",
+        "2": "Thinks the cream goes on first of all.",
+        "3": "Thinks the soak softens first and the cream follows."
+      },
+      "defence": "Cream after the soak seems the natural order, so the text's order must be known.",
+      "revision": "84cd42169983e5e59b43616089760841029f3433b603d1e489276cfacd8a7686",
+      "novice": "knowledge",
+      "rule": "Must know the manicure step order: whether cream goes on before filing, before or after the soak, or after nipping.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMN-PEN-001": {
+      "mistakes": {
+        "0": "Thinks the nail is thinned underneath so it sits flat.",
+        "1": "Thinks a nail that is too wide is trimmed at both sides.",
+        "3": "Thinks length is cut before gluing."
+      },
+      "defence": "A nail can be trimmed at the sides or the tip as well, so the place the guide names must be known.",
+      "revision": "1e3f40164dac63ed6d92cc091c720f13681be0667eaa63b5db4d987fd0c39a76",
+      "novice": "knowledge",
+      "rule": "Must know which end of a preformed nail is shaped before gluing; everyday habit points to the free edge, and the cuticle edge is a real alternative.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMN-PEN-002": {
+      "mistakes": {
+        "0": "Thinks the whole natural nail is coated so no gap is left.",
+        "1": "Thinks glue goes in the middle and spreads outward under pressure.",
+        "2": "Thinks only the artificial nail is glued."
+      },
+      "defence": "",
+      "revision": "70bbdb9ddb2c5aa37cb6456649b246a4fcc669a00152ee57b3a9ebc3855e1a4b",
+      "novice": "knowledge",
+      "rule": "Must know the guide's gluing step for the natural nail; a beginner would likely guess the whole nail plate, and edges, center and none are all conceivable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-PEN-003": {
+      "mistakes": {
+        "0": "Thinks the stick works like a cuticle pusher from the base.",
+        "1": "Thinks the overhanging tip is the easiest place to pry.",
+        "3": "Thinks the stick follows the same path round the nail as the remover."
+      },
+      "defence": "Prying at the free edge is the natural guess, so the step must be known.",
+      "revision": "d3604bdc0cc2b8de0441c7f5f26eb1284c7bb5570b22d7ffce89a7dea802f2c7",
+      "novice": "knowledge",
+      "rule": "Must know the removal step says which direction to lift the glued nail; side, free edge and cuticle are all plausible places to insert a stick.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMN-PEN-004": {
+      "mistakes": {
+        "1": "Thinks a longer soak is always needed for gel.",
+        "2": "Thinks gel comes off almost like ordinary polish.",
+        "3": "Confuses it with soaking off thick acrylic."
+      },
+      "defence": "",
+      "revision": "c7a1e878da1947a22f1d1edb917a1676c56c9c0096b4aa3eb4821ce5b8a5aaa1",
+      "novice": "knowledge",
+      "rule": "Must know the AAD soak time; 15 minutes is a plausible middle guess but 3 and 30 must be excluded by knowledge.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-PEN-005": {
+      "mistakes": {
+        "0": "Thinks cuticle oil protects as well.",
+        "2": "Thinks a coat over the skin blocks acetone.",
+        "3": "Thinks any moisturizer shields the skin."
+      },
+      "defence": "Cuticle oil is the product people link with nail skin, so the barrier used must be known.",
+      "revision": "382904c4c720b6903afd9d1333a13386fc10767a4f615c084025fd22bf98f84c",
+      "novice": "knowledge",
+      "rule": "Petroleum jelly as a skin barrier against acetone is fairly intuitive, but cuticle oil and hand cream are believable barriers, so the AAD advice must be known.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILMN-PEN-006": {
+      "mistakes": {
+        "0": "Takes double dipping literally as two dips.",
+        "1": "Thinks it is a timing mistake.",
+        "2": "Thinks it means two powders."
+      },
+      "defence": "The everyday meaning, dipping the same thing twice, is among the options, so the hygiene meaning of a shared jar has to be known.",
+      "revision": "5e7b81a825d5010c5fb900579fd9b56ac5627a3f02cc3b78eda3304b5bd08023",
+      "novice": "knowledge",
+      "rule": "'Double dipping' in everyday use means a shared jar another person dipped into, but the stem's service context makes dipping one nail twice a strong rival, so the AAD meaning must be known.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMN-PEN-007": {
+      "mistakes": {
+        "1": "Thinks a very high factor is needed for a lamp.",
+        "2": "Thinks 50 is the lowest useful factor.",
+        "3": "Uses the older everyday minimum."
+      },
+      "defence": "SPF 15 and SPF 50 are both familiar sunscreen figures, so the minimum advised before a gel manicure has to be known.",
+      "revision": "dd7d5a440f219ddc4764cdcc680feb13d149a067bd178f8b53e796ada6222937",
+      "novice": "knowledge",
+      "rule": "SPF 30 is the widely repeated dermatologist minimum, but 50 and 15 are believable and the AAD hand advice must be recalled.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMN-PEN-008": {
+      "mistakes": {
+        "0": "Confuses it with the month of rest between dip manicures.",
+        "1": "Uses the usual 48 hour patch test.",
+        "3": "Thinks an allergy always shows within a day."
+      },
+      "defence": "",
+      "revision": "8df10ea7f70868400ecc03e99c2aadeda83f0e1c9a49df919dadee532d8d72fb",
+      "novice": "knowledge",
+      "rule": "Must know the AAD wait figure; 48 hours, 24 hours and 7 days are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMN-PEN-009": {
+      "mistakes": {
+        "0": "Applies the normal preparation step for acrylics.",
+        "2": "Thinks a stronger primer solves poor bonding.",
+        "3": "Confuses MMA acrylic with light cured gel."
+      },
+      "defence": "Primer and dehydrator are the usual bonding aids, so the MMA problem must be known.",
+      "revision": "75b37b64bee58e772a30c0a93b83a9069a4660d4c8eb253c5debc18f1ce1a180",
+      "novice": "knowledge",
+      "rule": "Must know MMA bonds poorly without roughing the nail with heavy filing; primer and dehydrator are tempting.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILMN-PEN-010": {
+      "mistakes": {
+        "0": "Thinks glue must be almost dry, as with contact cement.",
+        "1": "Thinks a brief tack time is enough.",
+        "2": "Applies the timing of quick setting nail glue."
+      },
+      "defence": "Nail glue is known for bonding within seconds, so the guide's wait of minutes has to be known.",
+      "revision": "1160b532068185650fc0d891dd38eeba316e90951639b72ccfc5d887768696ed",
+      "novice": "knowledge",
+      "rule": "Must know the textbook drying time; glue intuition suggests seconds, and the four durations give no order clue.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILMN-PEN-011": {
+      "mistakes": {
+        "0": "Credits the wrap with what the acetone does.",
+        "1": "Reverses the aim, which is to keep acetone in.",
+        "3": "Thinks the wrap works by warming the nail."
+      },
+      "defence": "Holding heat is a sensible sounding reason, so the actual one must be known.",
+      "revision": "9bc633956b58342dd9990ab9c0496a8bee2734e26704c38dbdf1be17478f5b9c",
+      "novice": "knowledge",
+      "rule": "Must know the dermatologist's reason for plastic wrap; seals more tightly and holds heat both sound plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMN-PEN-012": {
+      "mistakes": {
+        "0": "Confuses the side skin with the skin under the free edge.",
+        "2": "Confuses it with ordinary pterygium, where the cuticle grows forward.",
+        "3": "Thinks the skin over the root sticks to the plate."
+      },
+      "defence": "Ordinary pterygium involves the eponychium, so the inverse form must be known.",
+      "revision": "7114676ad9c00b785f63debfe7407d5efb7b5584d8afd4505b9930ce1bfef9d8",
+      "novice": "knowledge",
+      "rule": "Hyponychium lies under the free edge, which the term 'inversum' implies only to someone who knows nail anatomy.",
+      "pick": 1,
+      "why": "K"
+    }
+  }
+}

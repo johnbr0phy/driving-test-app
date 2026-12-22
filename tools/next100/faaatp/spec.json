@@ -1,0 +1,271 @@
+{
+ "id": "faaatp",
+ "stateCode": "FAAATP",
+ "idBase": "auto",
+ "slug": "/faa-airline-transport-pilot",
+ "landingPath": "/faa-airline-transport-pilot-practice-test",
+ "bankFile": "data/faa-airline-transport-pilot-questions.json",
+ "sourcesDir": "tools/next100/faaatp",
+ "name": "FAA Airline Transport Pilot Practice Test",
+ "shortName": "FAA ATP",
+ "examLabel": "ATP knowledge test",
+ "fullName": "FAA Airline Transport Pilot Multiengine Airplane (ATM) Knowledge Test",
+ "questionIdPrefix": "FAAATP-",
+ "icon": "plane",
+ "passPct": 70,
+ "testCount": 4,
+ "questionsPerTest": 50,
+ "blueprintComment": "FAA ATM knowledge test, Airman Knowledge Testing Matrix revised September 25, 2026: 125 questions, 3.5 hours, 70% to pass. FAA-S-ACS-11A (November 2023) Area of Operation I lists the knowledge elements (systems, performance, weather, high-altitude aerodynamics, air carrier operations, human factors, 14 CFR parts 61, 91, 117, 121 and 49 CFR 830) and gives no weights. The split of 50 across six groups is editorial: REG 12, FDT 6, WXR 9, AER 9, OPS 9, NAV 5.",
+ "categories": [
+  {
+   "key": "faaatpReg",
+   "label": "Air carrier and federal regulations",
+   "perTest": 12,
+   "segment": "REG"
+  },
+  {
+   "key": "faaatpFdt",
+   "label": "Flight time, duty and rest",
+   "perTest": 6,
+   "segment": "FDT"
+  },
+  {
+   "key": "faaatpWxr",
+   "label": "Weather and weather services",
+   "perTest": 9,
+   "segment": "WXR"
+  },
+  {
+   "key": "faaatpAer",
+   "label": "High-altitude aerodynamics and performance",
+   "perTest": 9,
+   "segment": "AER"
+  },
+  {
+   "key": "faaatpOps",
+   "label": "Air carrier operations and human factors",
+   "perTest": 9,
+   "segment": "OPS"
+  },
+  {
+   "key": "faaatpNav",
+   "label": "IFR procedures and navigation",
+   "perTest": 5,
+   "segment": "NAV"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "Air carrier regulations",
+   "categories": [
+    "faaatpReg"
+   ]
+  },
+  {
+   "name": "Duty limits and IFR procedures",
+   "categories": [
+    "faaatpFdt",
+    "faaatpNav"
+   ]
+  },
+  {
+   "name": "Weather",
+   "categories": [
+    "faaatpWxr"
+   ]
+  },
+  {
+   "name": "Aerodynamics and performance",
+   "categories": [
+    "faaatpAer"
+   ]
+  },
+  {
+   "name": "Air carrier operations",
+   "categories": [
+    "faaatpOps"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "to save your FAA ATP practice and track every question you miss",
+  "trainingSub": "Five sets that follow the knowledge areas of the FAA airline transport pilot standard, from Part 121 and Part 117 rules to weather, high-altitude aerodynamics and air carrier operations. Missed questions come back until you master them.",
+  "testsHeading": "Practice tests · 50 questions each, 70% to pass like the ATM test",
+  "heroSubs": [
+   "Five training sets, four practice tests. Start with Air carrier regulations.",
+   "Master each topic, then test yourself.",
+   "Keep going. Every topic you master shows up on the tests.",
+   "Review your mistakes, then retake any test you have not passed.",
+   "All done. Revisit any topic or retake a test before your ATM test."
+  ],
+  "sourceLine": "Original questions based on 14 CFR parts 61, 91, 117 and 121, 49 CFR 830, the Aeronautical Information Manual and FAA handbooks. For knowledge test practice only, never for flight operations."
+ },
+ "region": "US",
+ "nonDriving": true,
+ "theme": {
+  "hue": 58,
+  "saturation": 80,
+  "lightness": 10,
+  "comment": "FAA Airline Transport Pilot (ATM) theme: dark brass, the colour of captain's stripes"
+ },
+ "mascot": "faapvt",
+ "catalog": {
+  "blurb": "Practice for the FAA Airline Transport Pilot Multiengine Airplane (ATM) knowledge test: Part 121 dispatch, alternates and fuel, Part 117 flight and duty limits, weather, high-altitude aerodynamics, turbine engines, TCAS and IFR procedures, with the real 70% pass mark.",
+  "org": "Federal Aviation Administration",
+  "group": "Aviation, radio & trade licenses",
+  "aliases": "FAA ATP ATM airline transport pilot multiengine airplane knowledge test atp written atp ctp written airline pilot written exam part 121 part 117 FAA-S-ACS-11",
+  "searchCases": [
+   [
+    "FAA ATP",
+    "US"
+   ],
+   [
+    "airline transport pilot",
+    "US"
+   ],
+   [
+    "atp written",
+    "US"
+   ],
+   [
+    "FAA ATM knowledge test",
+    "US"
+   ]
+  ],
+  "related": [
+   "faaadx",
+   "faaifr",
+   "faacax"
+  ]
+ },
+ "shareCard": {
+  "description": "Practice for the FAA Airline Transport Pilot knowledge test: Part 121 and 117 rules, weather, high-altitude aerodynamics and air carrier operations."
+ },
+ "facts": {
+  "answer": "The FAA Airline Transport Pilot Multiengine Airplane knowledge test (test code ATM) has 125 questions, a time limit of 3.5 hours and a passing score of 70%. Applicants must be at least 18 and present a graduation certificate from an ATP Certification Training Program. A passed ATM test is valid for 60 calendar months.",
+  "rows": [
+   {
+    "label": "Test code",
+    "value": "ATM"
+   },
+   {
+    "label": "Questions",
+    "value": "125"
+   },
+   {
+    "label": "Time",
+    "value": "3.5 hours"
+   },
+   {
+    "label": "Passing score",
+    "value": "70%"
+   },
+   {
+    "label": "Minimum age",
+    "value": "18"
+   },
+   {
+    "label": "Result valid for",
+    "value": "60 calendar months"
+   }
+  ],
+  "basedOn": "the FAA Airman Knowledge Testing Matrix revised September 25, 2026 and FAA-S-ACS-11A, checked December 2026",
+  "source": {
+   "name": "FAA Airman Knowledge Testing Matrix",
+   "url": "https://www.faa.gov/training_testing/testing/testing_matrix"
+  }
+ },
+ "landing": {
+  "title": "Free FAA Airline Transport Pilot (ATP) Practice Test 2026 - ATM Written Prep",
+  "metaDescription": "FAA ATP multiengine (ATM) knowledge test practice: 200 original questions on Part 121, Part 117, weather, aerodynamics and air carrier operations. Start free.",
+  "description": "Practice for the FAA Airline Transport Pilot Multiengine Airplane (ATM) knowledge test: 200 original questions on Part 121 dispatch, alternates, fuel and crew qualifications, Part 117 flight and duty limits, weather hazards and forecasts, high-altitude aerodynamics and jet performance, turbine engines, TCAS, physiology and IFR procedures. Four 50-question tests with the 70% passing score and an explanation on every question.",
+  "keywords": "FAA ATP practice test, airline transport pilot knowledge test, ATM written test, ATP written exam questions, ATP multiengine knowledge test 2026, Part 121 practice questions, Part 117 flight duty questions",
+  "currency": "USD",
+  "subtitle": "200 airline transport pilot questions with the real 70% passing score. Free to start, no account needed.",
+  "featureList": [
+   "200 original FAA ATP practice questions",
+   "4 practice tests of 50 questions with the 70% passing score",
+   "5 training sets by knowledge area",
+   "Part 121, Part 117, weather, aerodynamics and operations",
+   "An explanation for every question"
+  ],
+  "howTrain": "Five training sets by topic, from Air carrier regulations to Air carrier operations. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+  "howTest": "Four 50-question tests with the same 70% passing score as the ATM test. At the real test's pace, 50 questions take about 84 minutes. Every question explains the right answer.",
+  "blueprintHeading": "What the ATM knowledge test covers",
+  "blueprintIntro": "The FAA standard for airline transport pilots (FAA-S-ACS-11A) lists the knowledge areas but publishes no percentages, so the split below is Tigertest's own for a 50-question test. Regulations get the largest share because the test draws on parts 61, 91, 117 and 121 and on NTSB part 830.",
+  "contentAreas": [
+   {
+    "name": "Air carrier and federal regulations",
+    "weight": "12 of 50"
+   },
+   {
+    "name": "Flight time, duty and rest",
+    "weight": "6 of 50"
+   },
+   {
+    "name": "Weather and weather services",
+    "weight": "9 of 50"
+   },
+   {
+    "name": "High-altitude aerodynamics and performance",
+    "weight": "9 of 50"
+   },
+   {
+    "name": "Air carrier operations and human factors",
+    "weight": "9 of 50"
+   },
+   {
+    "name": "IFR procedures and navigation",
+    "weight": "5 of 50"
+   }
+  ],
+  "studyHeading": "How to study for the FAA ATP knowledge test",
+  "studyTips": [
+   {
+    "title": "Name the operation first",
+    "body": "Many Part 121 rules differ between domestic, flag and supplemental operations. Decide which one the question describes before you pick a number."
+   },
+   {
+    "title": "Learn the Part 117 numbers as pairs",
+    "body": "Flight time, flight duty period and rest limits come in pairs such as hours and look-back window. Learn each pair together so the windows do not swap."
+   },
+   {
+    "title": "Tie each speed to its purpose",
+    "body": "For V1, VR, V2 and VREF, learn what the crew does at that speed. The definitions then stay apart under time pressure."
+   },
+   {
+    "title": "Read the weather code slowly",
+    "body": "Winds aloft, TAF change groups and SIGMET wording each have their own coding rules. Decode every group before you compare the options."
+   }
+  ],
+  "faqHeading": "FAA ATP knowledge test questions and answers",
+  "faqs": [
+   {
+    "q": "How many questions are on the FAA ATP multiengine knowledge test?",
+    "a": "The FAA Airman Knowledge Testing Matrix lists 125 questions for the Airline Transport Pilot Multiengine Airplane test, code ATM."
+   },
+   {
+    "q": "How long is the ATM test and what is the passing score?",
+    "a": "The FAA allows 3.5 hours and the passing score is 70%. On a 50-question practice test here that is 35 correct answers."
+   },
+   {
+    "q": "What do I need before I can take the ATM test?",
+    "a": "You must be at least 18 and present a graduation certificate from an approved ATP Certification Training Program, as 14 CFR 61.156 requires."
+   },
+   {
+    "q": "How long is a passed ATM test valid?",
+    "a": "The FAA matrix gives the ATM knowledge test a validity period of 60 calendar months."
+   },
+   {
+    "q": "Are these the real FAA test questions?",
+    "a": "No. Every question is original and written from the regulations, the Aeronautical Information Manual and FAA handbooks. The figure-based performance problems that use the FAA testing supplement are not modelled."
+   },
+   {
+    "q": "Is the practice free?",
+    "a": "It is free to start with no account: the first training sets and Test 1 are open. Premium adds the remaining sets and tests, timed mocks and full stats."
+   }
+  ],
+  "ctaHeading": "Try your first FAA ATP question",
+  "ctaText": "Start with Air carrier regulations and see how the Part 121 rules fit together."
+ }
+}

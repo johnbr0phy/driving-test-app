@@ -137,6 +137,12 @@ export type TestRegion = Region | "GLOBAL";
 
 const TEST_REGIONS: Record<string, TestRegion> = {
   soap: "GLOBAL",
+  onmortgage: "CA",
+  uscgoiler: "US",
+  uscgab: "US",
+  faacfii: "US",
+  dp700: "GLOBAL",
+  faaatp: "US",
   cabc4: "CA",
   awsscs: "GLOBAL",
   sfservice: "GLOBAL",
@@ -434,6 +440,12 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
   "soap",
+  "onmortgage",
+  "uscgoiler",
+  "uscgab",
+  "faacfii",
+  "dp700",
+  "faaatp",
   "awsscs",
   "sfservice",
   "sfsales",

@@ -1,0 +1,180 @@
+{
+ "_": "Topic plan for the SC-401 bank (2026-12-22). Microsoft's study guide lists skills without subdomain weights, so each category's pool is spread over its skill topics in proportion to the facts on the sheet. Groups follow the spec categories (1 CLS, 2 LBL, 3 INF, 4 DLP, 5 EDP, 6 RET, 7 IRM, 8 ALR, 9 AIS). tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "topics": [
+  {
+   "name": "sensitive info types",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "EDM and fingerprinting",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "classifiers, OCR and explorers",
+   "group": 1,
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "label settings, priority and encryption",
+   "group": 2,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "label policies and containers",
+   "group": 2,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "auto-labeling and Defender for Cloud Apps",
+   "group": 2,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "information protection client and scanner",
+   "group": 3,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "message encryption",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "DLP rule and policy precedence",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "DLP policy design and deployment",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "Adaptive Protection and file policies",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "device requirements and onboarding",
+   "group": 5,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "endpoint DLP settings",
+   "group": 5,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "just-in-time protection and monitoring",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "principles of retention and scopes",
+   "group": 6,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "retention labels and label policies",
+   "group": 6,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "retention policies and recovering content",
+   "group": 6,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "IRM roles, templates and connectors",
+   "group": 7,
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "IRM settings and forensic evidence",
+   "group": 7,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "insider risk levels, alerts and cases",
+   "group": 7,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "Purview Audit and audit retention",
+   "group": 8,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "Activity explorer and alert response",
+   "group": 8,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "eDiscovery search",
+   "group": 8,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "labels and DLP for Copilot and AI apps",
+   "group": 9,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "DSPM for AI prerequisites, roles and policies",
+   "group": 9,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "_": "Topic plan for the gcpdevops bank (2026-12-21). The Professional Cloud DevOps Engineer exam guide lists tasks by section, so the topics are the products and practices those sections name, each with the facts read for it; targets follow each category's pool (36, 60, 36, 44, 24). tools/fastbuild/check_facts.py --used enforces min and max questions per topic and caseShareMin. Professional level: most stems are cases with two or more constraints.",
+ "caseShareMin": 0.6,
+ "topics": [
+  {
+   "name": "hierarchy and organization policy",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "shared networking",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "service accounts and keys",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "infrastructure as code",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "CI/CD architecture",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "GKE fleets and upgrades",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 11
+  },
+  {
+   "name": "development environments",
+   "group": 1,
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "Cloud Build",
+   "group": 2,
+   "target": 12,
+   "min": 10,
+   "max": 15
+  },
+  {
+   "name": "Cloud Deploy releases and approvals",
+   "group": 2,
+   "target": 10,
+   "min": 8,
+   "max": 13
+  },
+  {
+   "name": "canary and verification",
+   "group": 2,
+   "target": 10,
+   "min": 8,
+   "max": 13
+  },
+  {
+   "name": "Artifact Registry and scanning",
+   "group": 2,
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "Binary Authorization and provenance",
+   "group": 2,
+   "target": 9,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "secrets and keys",
+   "group": 2,
+   "target": 9,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "workload identity federation",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "SLIs and SLOs",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "error budgets and risk",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "SLO alerting",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "autoscaling and capacity",
+   "group": 3,
+   "target": 12,
+   "min": 10,
+   "max": 15
+  },
+  {
+   "name": "incidents and postmortems",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 11
+  },
+  {
+   "name": "log routing and storage",
+   "group": 4,
+   "target": 15,
+   "min": 13,
+   "max": 18
+  },
+  {
+   "name": "audit logs and log-based metrics",
+   "group": 4,
+   "target": 9,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "alerting and uptime checks",
+   "group": 4,
+   "target": 11,
+   "min": 9,
+   "max": 14
+  },
+  {
+   "name": "metrics, agents and traces",
+   "group": 4,
+   "target": 9,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "discounts and Spot VMs",
+   "group": 5,
+   "target": 11,
+   "min": 9,
+   "max": 14
+  },
+  {
+   "name": "recommenders and network tiers",
+   "group": 5,
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "workload cost optimization",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 9
+  }
+ ]
+}

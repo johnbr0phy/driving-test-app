@@ -1,0 +1,256 @@
+{
+  "id": "awsdop",
+  "stateCode": "AWSDOP",
+  "idBase": "auto",
+  "slug": "/aws-devops-engineer-professional",
+  "landingPath": "/aws-devops-engineer-professional-practice-test",
+  "bankFile": "data/aws-devops-engineer-professional-questions.json",
+  "sourcesDir": "tools/next100/awsdop",
+  "name": "AWS DevOps Engineer Professional Practice Test",
+  "shortName": "AWS DevOps Professional",
+  "examLabel": "AWS Certified DevOps Engineer - Professional exam",
+  "fullName": "AWS Certified DevOps Engineer - Professional (DOP-C02)",
+  "questionIdPrefix": "AWSDOP-",
+  "icon": "cloud",
+  "passPct": 75,
+  "blueprintComment": "AWS DOP-C02 exam guide checked 2026-12-21. SDLC Automation 22%, Configuration Management and IaC 17%, Resilient Cloud Solutions 15%, Monitoring and Logging 15%, Incident and Event Response 14%, Security and Compliance 17%. Scaled to 50: 11.0, 8.5, 7.5, 7.5, 7.0, 8.5. Floors give 48; the four domains tie on the remainder, so the two 17% domains take the two extra questions: 11, 9, 7, 7, 7, 9. AWS states the pass mark as a scaled 750 on 100 to 1,000; 75% is a practice target only (awsdea convention).",
+  "categories": [
+    {
+      "key": "awsdopSdlc",
+      "label": "SDLC Automation",
+      "perTest": 11,
+      "segment": "SDL"
+    },
+    {
+      "key": "awsdopIac",
+      "label": "Configuration Management and IaC",
+      "perTest": 9,
+      "segment": "CFG"
+    },
+    {
+      "key": "awsdopResilience",
+      "label": "Resilient Cloud Solutions",
+      "perTest": 7,
+      "segment": "RES"
+    },
+    {
+      "key": "awsdopMonitoring",
+      "label": "Monitoring and Logging",
+      "perTest": 7,
+      "segment": "MON"
+    },
+    {
+      "key": "awsdopIncident",
+      "label": "Incident and Event Response",
+      "perTest": 7,
+      "segment": "INC"
+    },
+    {
+      "key": "awsdopSecurity",
+      "label": "Security and Compliance",
+      "perTest": 9,
+      "segment": "SEC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "SDLC Automation",
+      "categories": [
+        "awsdopSdlc"
+      ]
+    },
+    {
+      "name": "Configuration Management and IaC",
+      "categories": [
+        "awsdopIac"
+      ]
+    },
+    {
+      "name": "Resilient Cloud Solutions",
+      "categories": [
+        "awsdopResilience"
+      ]
+    },
+    {
+      "name": "Monitoring and Logging",
+      "categories": [
+        "awsdopMonitoring"
+      ]
+    },
+    {
+      "name": "Incident and Event Response",
+      "categories": [
+        "awsdopIncident"
+      ]
+    },
+    {
+      "name": "Security and Compliance",
+      "categories": [
+        "awsdopSecurity"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AWS DevOps Professional progress and review missed questions",
+    "trainingSub": "Start with SDLC Automation and work through all six DOP-C02 domains. Missed questions return until you master them.",
+    "testsHeading": "Practice tests · 50 questions each, weighted by DOP-C02 domain · 75% practice target",
+    "heroSubs": [
+      "Six training sets, four practice tests. Start with SDLC Automation.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test below your target.",
+      "All sets complete. Revisit any domain you want before exam day."
+    ],
+    "sourceLine": "Original questions based on the AWS DOP-C02 exam guide and AWS service documentation. Check AWS for changes to service behavior."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 39,
+    "saturation": 40,
+    "lightness": 10,
+    "comment": "AWS DevOps Professional dark bronze"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice the release and operations decisions of the DOP-C02 exam. Pick a CodeDeploy configuration, recover a failed CloudFormation rollback, choose a multi-Region failover and trace a failed pipeline.",
+    "org": "Amazon Web Services (AWS) · DOP-C02 exam guide",
+    "group": "IT certifications",
+    "aliases": "aws devops engineer professional dop-c02 dopc02 dop c02 aws certified devops engineer aws devops pro amazon web services devops",
+    "searchCases": [
+      [
+        "dop-c02",
+        "GLOBAL"
+      ],
+      [
+        "aws certified devops engineer professional",
+        "US"
+      ]
+    ],
+    "related": [
+      "awssap",
+      "awssoa",
+      "awsdva"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice the release and operations decisions of the DOP-C02 exam. Pick a CodeDeploy configuration, recover a failed CloudFormation rollback, choose a multi-Region failover and trace a failed pipeline."
+  },
+  "facts": {
+    "answer": "The AWS Certified DevOps Engineer - Professional exam (DOP-C02) gives you 180 minutes for 75 questions. AWS scores 65 of them and does not identify the 10 unscored questions. AWS reports a scaled score from 100 to 1,000 and the minimum passing score is 750. Tigertest uses 75% as a practice benchmark only. It does not convert raw results to official scores or predict an exam result.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "75 total, 65 scored"
+      },
+      {
+        "label": "Time",
+        "value": "180 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "750 on a scale of 100 to 1,000"
+      }
+    ],
+    "basedOn": "the AWS DOP-C02 exam guide and certification page, checked December 2026",
+    "source": {
+      "name": "AWS Certified DevOps Engineer - Professional exam guide",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/devops-engineer-professional-02/devops-engineer-professional-02.html"
+    }
+  },
+  "landing": {
+    "title": "Free AWS DevOps Engineer Professional Practice Test 2026 - DOP-C02",
+    "metaDescription": "Try 200 original AWS DevOps Engineer Professional questions. Study CodePipeline, CodeDeploy, CloudFormation, monitoring and incident response. Start free.",
+    "description": "Practice the release and operations decisions of the DOP-C02 exam. Pick a CodeDeploy configuration, recover a failed CloudFormation rollback, choose a multi-Region failover and trace a failed pipeline. Each practice test follows the weighting in the AWS Certified DevOps Engineer - Professional exam guide. Review an explanation for every answer.",
+    "keywords": "AWS DevOps Engineer Professional practice test, DOP-C02 practice questions, AWS Certified DevOps Engineer Professional exam, AWS DevOps certification test",
+    "currency": "USD",
+    "subtitle": "200 original DOP-C02 questions across six domains. Free to start, no account needed.",
+    "featureList": [
+      "200 original AWS DevOps questions",
+      "Six training sets, one per domain",
+      "Four tests of 50 questions",
+      "An explanation for each answer",
+      "Missed questions come back for review"
+    ],
+    "howTrain": "Choose a domain and work through the scenarios. Missed questions return until you get them right.",
+    "howTest": "Take a 50-question test weighted like the DOP-C02 guide and compare your raw scores across four tests. Each item has one correct answer. Use 75% as a study goal only. AWS scores are scaled.",
+    "blueprintHeading": "The six DOP-C02 domains",
+    "blueprintIntro": "Each practice test uses the weights in the AWS exam guide. SDLC Automation accounts for 11 questions out of 50.",
+    "contentAreas": [
+      {
+        "name": "SDLC Automation",
+        "weight": "22%"
+      },
+      {
+        "name": "Configuration Management and IaC",
+        "weight": "17%"
+      },
+      {
+        "name": "Resilient Cloud Solutions",
+        "weight": "15%"
+      },
+      {
+        "name": "Monitoring and Logging",
+        "weight": "15%"
+      },
+      {
+        "name": "Incident and Event Response",
+        "weight": "14%"
+      },
+      {
+        "name": "Security and Compliance",
+        "weight": "17%"
+      }
+    ],
+    "studyHeading": "How to prepare for AWS DevOps Engineer Professional",
+    "studyTips": [
+      {
+        "title": "Read the constraint before the services",
+        "body": "Most scenarios offer several designs that work. Find the stated limit first, such as no downtime, least operational effort or a recovery time, and judge each option against it."
+      },
+      {
+        "title": "Know how each deployment fails",
+        "body": "For CodeDeploy, CloudFormation, ECS and Lambda, learn what a failed deployment leaves behind and what a rollback restores. Many questions turn on that detail."
+      },
+      {
+        "title": "Follow the event",
+        "body": "For monitoring and incident questions, trace the path from the source through EventBridge, a queue or a function to the action, and check retries and dead-letter handling at each hop."
+      },
+      {
+        "title": "Keep a record of missed questions",
+        "body": "For each miss, write down the detail that ruled out your choice. Try the question again later and explain the decision before reading the options."
+      }
+    ],
+    "faqHeading": "AWS DevOps Engineer Professional practice questions",
+    "faqs": [
+      {
+        "q": "How long is the AWS DevOps Engineer Professional exam?",
+        "a": "The AWS Certified DevOps Engineer - Professional exam (DOP-C02) gives you 180 minutes for 75 questions. AWS scores 65 of them and does not identify the 10 unscored questions."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "AWS reports a scaled score from 100 to 1,000 and the minimum passing score is 750. Tigertest uses 75% as a practice benchmark only. It does not convert raw results to official scores or predict an exam result."
+      },
+      {
+        "q": "Which question formats does AWS use?",
+        "a": "The guide lists multiple choice and multiple response questions. These practice questions use only single-answer multiple choice."
+      },
+      {
+        "q": "How are the practice tests weighted?",
+        "a": "Each 50-question test follows the DOP-C02 domain weights: 11 questions on SDLC Automation, 9 each on Configuration Management and IaC and on Security and Compliance, and 7 each on Resilient Cloud Solutions, Monitoring and Logging, and Incident and Event Response."
+      },
+      {
+        "q": "Is the practice test free?",
+        "a": "It is free to start with no account needed. Premium adds the later training sets and practice tests."
+      },
+      {
+        "q": "Are these official AWS questions?",
+        "a": "No. Tigertest wrote the questions independently from public AWS documentation. Tigertest is not affiliated with AWS."
+      }
+    ],
+    "ctaHeading": "Ready to practice AWS DevOps decisions?",
+    "ctaText": "Start your first training set for free. No account needed.",
+    "teachClass": "an AWS DevOps class",
+    "teachWhat": "domains"
+  }
+}

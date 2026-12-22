@@ -90,7 +90,25 @@ def check(rows, log):
     require(len(set(notes)) == len(notes), 'Use item-specific defences')
 
 
-def prepare(rows, folder):
+def reuse(rows, folder):
+    """A finished options-only read (options_only.py, or Codex review_bank.py's options folder).
+    Returns {question ID: (picked option text, why)}. The options must be the present ones."""
+    public = folder / 'rev' if (folder / 'rev').is_dir() else folder
+    private, answers = read(folder / 'private-key.json'), read(public / 'answers.json')
+    shown = {x['id']: x['options'] for x in read(public / 'blind.json')}
+    require(set(shown) == set(private) == set(answers) and
+            sorted(k['questionId'] for k in private.values()) == sorted(rows), 'Options-only read does not cover the bank')
+    out = {}
+    for token, meta in private.items():
+        i, a, options = meta['questionId'], answers[token], shown[token]
+        require(sorted(options.values()) == sorted(rows[i]['options']), f'{i}: options changed since the options-only read')
+        require(a.get('pick') in options and a.get('why') in ('K', 'S', 'G'), f'{i}: unfinished options-only read')
+        out[i] = options[a['pick']], a['why']
+    return out
+
+
+def prepare(rows, folder, options=None):
+    picks = reuse(rows, options) if options else {}
     rng = secrets.SystemRandom()
     folder.mkdir(parents=True, exist_ok=False)
     private = {}
@@ -110,7 +128,8 @@ def prepare(rows, folder):
             if role == 'novice':
                 packet[token].update(context=v['context'], novice='', rule='')
             else:
-                packet[token].update(pick='', why='')
+                pick, why = picks.get(i, ('', ''))
+                packet[token].update(pick=next((c for c, o in opts.items() if o == pick), ''), why=why)
         write(folder / role / 'packet.json', packet)
     write(folder / 'private.json', private)
     write(folder / 'review.json', dict(author='', novice='', choices='', reviewer='', items={
@@ -188,6 +207,8 @@ def main():
         sub = commands.add_parser(name)
         sub.add_argument('bank')
         sub.add_argument('folder', type=Path)
+        if name == 'prepare':
+            sub.add_argument('--options', type=Path, help='finished options-only folder: fills the choices packet from it')
     args = parser.parse_args()
     if args.action == 'changed':
         gate(ROOT, args.base)
@@ -196,7 +217,7 @@ def main():
     rows = questions(ROOT, args.bank)
     require(rows, 'No single-answer questions')
     if args.action == 'prepare':
-        prepare(rows, args.folder)
+        prepare(rows, args.folder, args.options)
     else:
         write(ROOT / log_path(args.bank), collect(rows, args.folder))
 

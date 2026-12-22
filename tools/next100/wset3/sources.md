@@ -224,7 +224,7 @@ Rechecked the following items against the primary sources listed below.
 
 https://www.bordeaux.com/en/grape-varieties/cabernet-sauvignon/
 
-https://www.prosecco.wine/en/un-viaggio-nella-nostra-adorata-bollicina-il-prosecco-doc/
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11726607.1/PMC11726607.1.txt
 
 https://www.boe.es/doue/2021/435/L00262-00314.pdf
 
@@ -234,7 +234,7 @@ https://www.boe.es/doue/2021/435/L00262-00314.pdf
 - DOCa Rioja, Pliego de condiciones, read 2026-12-21. https://riojawine.com/wp-content/uploads/2023/07/pliego-de-condiciones-de-la-doca-rioja-en-vigor.pdf
   WSET3-IBE-004
 
-- Consorzio Tutela Prosecco DOC, A journey into Prosecco DOC, read 2026-12-21. https://www.prosecco.wine/en/un-viaggio-nella-nostra-adorata-bollicina-il-prosecco-doc/
+- Journal of the Science of Food and Agriculture, rosé sparkling wines by traditional and Charmat methods (PMC11726607, version 1), read 2026-12-22. https://pmc-oa-opendata.s3.amazonaws.com/PMC11726607.1/PMC11726607.1.txt
   WSET3-SPK-018
 
 - OIV International Code of Oenological Practices, 2026/01, read 2026-12-21. https://www.oiv.int/sites/default/files/publication/2026-11/OIV_CODE_2026_EN.pdf

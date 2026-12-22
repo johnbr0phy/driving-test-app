@@ -10577,6 +10577,83 @@
         "rebProperty": "Real Property Characteristics",
         "rebEnvironment": "Disclosures & Environmental Issues"
       }
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 10440500,
+      "examLabel": "Virginia Broker",
+      "fullName": "Virginia real estate broker exam",
+      "total": 125,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 9,
+        "rebTitle": 7,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebVALicense": 13,
+        "rebVAEscrow": 7,
+        "rebVADisclosure": 7,
+        "rebVAAgency": 12,
+        "rebVAFair": 6,
+        "rebVAActs": 5
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Virginia broker outlines (bulletin revised Feb 2026) and current Virginia law. Not affiliated with the Virginia Real Estate Board or PSI; confirm rules in official Board materials.",
+      "passLine": "The real exam needs 60 of 80 national points and 38 of 50 Virginia answers, each part passed on its own.",
+      "trainingCovers": "Virginia law and national broker topics",
+      "setNames": {
+        "1": "Virginia License Law & Escrow",
+        "2": "Virginia Agency, Disclosure & Fair Housing",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebVALicense",
+          "rebVAEscrow"
+        ],
+        "2": [
+          "rebVAAgency",
+          "rebVADisclosure",
+          "rebVAFair",
+          "rebVAActs"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "75 national and 50 Virginia items, the question counts in the PSI bulletin (revised 2/18/2026). The national part is worth 80 points because some questions score up to two; that is not modelled. 22 adapted national items and 103 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebVALicense": "Virginia: Licensing and Supervision",
+        "rebVAEscrow": "Virginia: Escrow Accounts",
+        "rebVADisclosure": "Virginia: Disclosures and Advertising",
+        "rebVAAgency": "Virginia: Agency",
+        "rebVAFair": "Virginia: Fair Housing",
+        "rebVAActs": "Virginia: Specific Acts"
+      }
     }
   ]
 }

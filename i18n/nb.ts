@@ -292,7 +292,7 @@ export const nb: TranslationKeys = {
     drillAllFixed: "Alle {{n}} feil er rettet 🎉",
     postDrillHeading: "Du rettet {{fixed}} av {{total}} feil.",
     postDrillUpgradeSub: "Prøve 4 har 50 nye spørsmål.",
-    postDrillNextSub: "Prøve {{n}} har 50 nye spørsmål.",
+    postDrillNextSub: "Prøve {{n}} har nye spørsmål.",
     correctHeading: "De {{n}} du svarte riktig på",
     correctShow: "Vis",
     correctHide: "Skjul",

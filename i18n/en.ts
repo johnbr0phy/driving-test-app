@@ -242,6 +242,11 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    bcFourPas: "Passengers and licences",
+    bcFourDrv: "Driving and braking",
+    bcFourIns: "Vehicle checks and air brakes",
+    bcFourHrs: "Hours and records",
+    bcFourSgn: "Signs and road markings",
     awsscsDetection: "Detection",
     awsscsResponse: "Incident Response",
     awsscsInfrastructure: "Infrastructure Security",
@@ -6054,7 +6059,7 @@ export const en = {
     planStep1One: "Fix today's miss",
     planStep1Done: "All misses fixed",
     planStep2: "Train Set {{n}} — same material, mastery-style",
-    planStep3: "Take Test {{n}} — a fresh 50 questions",
+    planStep3: "Take Test {{n}} with new questions",
     planStep3Locked: "Unlock Test 4 — your final dress rehearsal",
     planStep3AllDone: "Review your stats across all four tests",
     drillHeading: "Fix your misses",
@@ -6064,7 +6069,7 @@ export const en = {
     drillAllFixed: "All {{n}} misses fixed — that's how gaps close. 🎉",
     postDrillHeading: "You just fixed {{fixed}} of your {{total}} misses.",
     postDrillUpgradeSub: "Test 4 is a fresh 50 questions to prove it stuck — the closest thing to the real one.",
-    postDrillNextSub: "Test {{n}} is a fresh 50 questions to prove it stuck.",
+    postDrillNextSub: "Try Test {{n}} to see what you remember.",
     correctHeading: "The {{n}} you got right",
     correctShow: "Show",
     correctHide: "Hide",

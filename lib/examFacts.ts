@@ -45,6 +45,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cabc4: {
+    answer:
+      "The ICBC Class 4 knowledge test is part of getting a commercial driver's licence in British Columbia. Both restricted and unrestricted applicants study the Class 4 chapters in Driving Commercial Vehicles. ICBC also tests traffic signs.",
+    rows: [
+      { label: "Format", value: "Multiple choice in English" },
+      { label: "Vehicles", value: "Taxis, ride-hailing vehicles, ambulances and certain buses, depending on licence restrictions" },
+      { label: "Tigertest practice", value: "4 sets and 4 tests of 35 questions. Scores show the number correct." },
+    ],
+    basedOn: "ICBC's Driving Commercial Vehicles guide, October 2026, pages 2 to 5 and 9",
+    source: { name: "ICBC Driving Commercial Vehicles", url: "https://www.icbc.com/driver-licensing/documents/drive_commercial_veh_full.pdf" },
+  },
   awsscs: {
     answer:
       "The AWS Certified Security - Specialty exam (SCS-C03) gives you 170 minutes for 65 questions. AWS scores 50 of them and does not identify the 15 unscored questions. AWS requires a scaled score of 750 on a scale of 100 to 1,000. Tigertest uses 75% as a practice benchmark only. It does not convert raw results to official scores or predict an exam result.",

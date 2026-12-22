@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  praxis5165: {
+    answer:
+      "Praxis Mathematics (5165) tests the mathematics needed to teach at the secondary level. ETS allows 180 minutes for 66 questions. About a quarter apply mathematics to teaching tasks. Tigertest offers four shorter practice tests with single-answer questions.",
+    rows: [
+      { label: "Format", value: "Computer delivered" },
+      { label: "Questions", value: "66" },
+      { label: "Time", value: "180 minutes" },
+      { label: "Calculator", value: "On-screen graphing calculator" },
+      { label: "Passing score", value: "Set by the licensing agency" },
+    ],
+    basedOn: "ETS Praxis Mathematics (5165) Study Companion, test overview and content topics.",
+    source: { name: "ETS Praxis Mathematics (5165) Study Companion", url: "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5165.pdf" },
+  },
   mpje: {
     answer:
       "The MPJE (Multistate Pharmacy Jurisprudence Examination) is NABP's pharmacy law exam, used by state boards of pharmacy to license pharmacists. It has 120 questions in 2.5 hours, of which 100 are scored, and a scaled score of 75 passes. It tests federal and state law together; this practice test covers the federal part.",

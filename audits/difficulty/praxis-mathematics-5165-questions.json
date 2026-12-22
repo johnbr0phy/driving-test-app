@@ -1,0 +1,2608 @@
+{
+  "author": "builder-praxis5165",
+  "novice": "beginner-praxis5165",
+  "choices": "choices-praxis5165",
+  "reviewer": "subject-praxis5165",
+  "items": {
+    "PRAXIS5165-NUM-001": {
+      "mistakes": {
+        "1": "Stop at 11 by overlooking the next prime below the bound.",
+        "2": "Try the first prime above the root to detect the stopping point.",
+        "3": "Take the leading digits 18 as the root estimate and choose the next prime."
+      },
+      "defence": "All choices are prime. Only comparing their squares with 181 identifies the largest allowed one.",
+      "revision": "197b7156451a905e2240cbd6f8b19f4fdf61392bdf5907c6bd0b8358d36efd8d",
+      "novice": "knowledge",
+      "rule": "Locate the square root of 181 between consecutive integers and select the greatest prime below it.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-002": {
+      "mistakes": {
+        "0": "Use only two factors of 2 and lose the full 24-minute cycle.",
+        "2": "Keep just one factor of 3 when checking the 18-minute bell.",
+        "3": "Multiply the 18- and 30-minute periods without checking the third bell."
+      },
+      "defence": "All four times match their own cycle descriptions. The three simultaneous divisibility tests decide the time.",
+      "revision": "b9e133d48f969bd03858062ae8fca05c87c17ab5d7d38c77768af735d70a48a1",
+      "novice": "knowledge",
+      "rule": "Each clock time fits its own stated cycle count, so the reader has to check divisibility by all three periods.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-NUM-003": {
+      "mistakes": {
+        "0": "Supply the missing factor of 2 but overlook the missing 3.",
+        "1": "Supply a second 3 without a second factor of 2.",
+        "3": "Multiply by the full 4 from 28 despite the 2 already in 42."
+      },
+      "defence": "Several options multiply 42 to reach a multiple of one divisor. Both divisors and minimality matter.",
+      "revision": "45ea339a88cd1e55b58ef56cbf0ae5f828b7ec07cf41d16e3b04b988a649d2fe",
+      "novice": "knowledge",
+      "rule": "Testing candidates requires checking divisibility by both 36 and 28 and choosing the smallest successful multiplier.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-004": {
+      "mistakes": {
+        "0": "Round the repeating decimal to tenths before expressing it as a fraction.",
+        "1": "Use a place-value sum of 100 + 10 + 1 as the denominator, giving 27/111.",
+        "2": "Treat 027 as the repeating block and reduce 27/999."
+      },
+      "defence": "",
+      "revision": "4e7666f6447dd4c5ee8e44b84882664f482a0f17b53512218f31d41174184ca0",
+      "novice": "knowledge",
+      "rule": "Convert the repeating two-digit block to a fraction over 99 and reduce it, or check the options by division.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-005": {
+      "mistakes": {
+        "1": "Cancel the shared factor of 3 and overlook the leftover root of 14.",
+        "2": "Extract 9 from the root of 162 and drop the residual root of 2.",
+        "3": "Assume any multiple of 6 suffices, overlooking the nonsquare multiplier 3."
+      },
+      "defence": "Each pair contains two nonsquare radicands. Their product must be checked for a perfect square.",
+      "revision": "33d88e45f0c1e94d0d6c5698bf9d818fd7c71f80a3f3a432db793d67e1ccf4d0",
+      "novice": "knowledge",
+      "rule": "The two radicands must multiply to a perfect square to produce a rational number from these irrational factors.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-NUM-006": {
+      "mistakes": {
+        "0": "Reverse the exponent difference and cube the quotient, computing 3(7 − 5).",
+        "2": "Ignore the outer cube and take the magnitude of 5 − 7.",
+        "3": "Subtract the outer 3 from 15 instead of subtracting the divisor exponent 7."
+      },
+      "defence": "",
+      "revision": "7445d720f1c67dd826fa3047cb8e7216fd5b56d23b3afae5da989c165b1c025a",
+      "novice": "knowledge",
+      "rule": "Powers of a power multiply their exponents, while division of like bases subtracts the denominator exponent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-007": {
+      "mistakes": {
+        "0": "Finish after taking the cube root of 125.",
+        "1": "Multiply the cube root by 2 instead of squaring it.",
+        "3": "Use the root index 3 as a multiplier on 5."
+      },
+      "defence": "",
+      "revision": "6e6c72fb6cd238e66fda46232bb355e752ffd13823ca902b97cce049b85fbb43",
+      "novice": "knowledge",
+      "rule": "The reader must take the cube root of 125 and square it to interpret the fractional exponent.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-008": {
+      "mistakes": {
+        "0": "Reverse the whole part and remainder in 5 divided by 3.",
+        "1": "Discard one of the two factors of x left inside the cube root.",
+        "2": "Count two whole powers from the numerator while retaining both residual factors."
+      },
+      "defence": "",
+      "revision": "d9743b20c6ea1a4cb561bb19a7b76e506a7a8e07e3a16c7f2833de12712825ec",
+      "novice": "knowledge",
+      "rule": "The exponent must be split into an integer part and a fractional remainder whose denominator specifies a cube root.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-009": {
+      "mistakes": {
+        "1": "Treat √45 as just √5, summing 6 + 1 − 2.",
+        "2": "Omit the final subtraction of 2√5.",
+        "3": "Misread √45 as 2√5 and cancel the final terms."
+      },
+      "defence": "",
+      "revision": "acbb963fd9b1e3a1ae473ca41f9142e01b28ea963e307804aa6070e4d3bca057",
+      "novice": "knowledge",
+      "rule": "Perfect squares must be extracted from both larger radicals before combining like terms.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-010": {
+      "mistakes": {
+        "0": "Take the branch on which x − 4 is nonpositive.",
+        "2": "Move the constant −4 across zero without changing its sign.",
+        "3": "Solve the nonnegativity condition for −x − 4 instead."
+      },
+      "defence": "",
+      "revision": "5d63c1cc72a24c464d47d625b2b9c2c42831301287b1709eeaeab563320aeeb8",
+      "novice": "knowledge",
+      "rule": "The principal square root of a square is an absolute value, which equals the inner quantity only when it is nonnegative.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-011": {
+      "mistakes": {
+        "0": "Retain the original binomial in the numerator after cancellation.",
+        "1": "Use a denominator of 2 by rounding √7 to 3 before subtracting 1, then attach the conjugate to 6/2.",
+        "3": "Halve the numerator for a two-term denominator and copy the original minus sign."
+      },
+      "defence": "",
+      "revision": "55d1da978ae2bf9a34a4694e9d02886aef5a3d047c46e94b7e79710fabccfa47",
+      "novice": "knowledge",
+      "rule": "Multiplication by the conjugate must be followed by simplifying the numerical denominator against the original numerator.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-012": {
+      "mistakes": {
+        "0": "Shift 32 to 3.2 but leave the power at 2.",
+        "1": "Lower the exponent when moving the decimal left.",
+        "2": "Raise the exponent twice for a one-place shift."
+      },
+      "defence": "All choices have the same normalized coefficient. Adding the given exponents and accounting for normalization fixes the scale.",
+      "revision": "159b1da89a02b337f7b2928ca33cec1396ceeb3d8eafff85c5c03c01ebf41eb4",
+      "novice": "knowledge",
+      "rule": "The powers of ten must be combined and then adjusted when the product of the leading numbers is normalized.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-013": {
+      "mistakes": {
+        "1": "Remove 20% of the final 186 and round 148.8 to a whole count.",
+        "2": "Subtract 20 samples as if the percent were a count.",
+        "3": "Round the final count to 180 before dividing by 1.20."
+      },
+      "defence": "",
+      "revision": "116c04e9d7bf65c84d7393237d26394118316d489fafea6d06ac77946372d136",
+      "novice": "knowledge",
+      "rule": "The final count is 120 percent of the original, so recovering the starting amount requires reversing that scale factor.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-014": {
+      "mistakes": {
+        "0": "Deduct 20% of the original length after the increase.",
+        "2": "Interchange the rates and subtract both changes on the original base.",
+        "3": "Use 20% in both directions instead of increasing by 25%."
+      },
+      "defence": "All stated arithmetic is internally consistent. The successive bases determine which pair of multipliers describes the changes.",
+      "revision": "9ba6bd668b658e7ff2ad21e2ceb42108f933f4fb51de4098b45f768caa2e8826",
+      "novice": "knowledge",
+      "rule": "Both successive percentage changes must be converted into multipliers and applied to the changing base.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-NUM-015": {
+      "mistakes": {
+        "0": "Multiply 2.4 by 45 while treating m/min as cm/s.",
+        "1": "Divide 240 by the fraction 3/4 of a minute.",
+        "3": "Apply the 3/4 time fraction twice to 240."
+      },
+      "defence": "",
+      "revision": "abed812e3681b8f450d5f9dc606302fccc436d1e4da7e47f2506b5e5be67ef87",
+      "novice": "knowledge",
+      "rule": "The given time must be expressed as a fraction of a minute and the resulting distance converted to centimeters.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-016": {
+      "mistakes": {
+        "0": "Add the difference of 12 between bases to the smaller side.",
+        "1": "Interpret the scaling as an increase of one third.",
+        "2": "Apply the ratio 18/12 of two sides of the smaller triangle."
+      },
+      "defence": "",
+      "revision": "5fdb29234d628d7977dca491ee5b71e6ed636956e7ae59028672bed38cf25e44",
+      "novice": "knowledge",
+      "rule": "Multiply the smaller side by the ratio of the larger base to the smaller base.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-017": {
+      "mistakes": {
+        "1": "Treat i³ as i by dropping the sign of i².",
+        "2": "Retain just the last term i⁴⁸ after assuming earlier powers cancel.",
+        "3": "Keep i⁴⁶ alone by treating the last two consecutive powers as opposites."
+      },
+      "defence": "The choices list the whole four-term cycle. The starting exponent and cancellation decide which value survives.",
+      "revision": "b3c4e0d782d0b90f8d1a27d59c951e1cd86bd50e555eda849be08cfb3e270b0e",
+      "novice": "knowledge",
+      "rule": "The exponent cycle of the imaginary unit determines which terms cancel in this sum.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-018": {
+      "mistakes": {
+        "0": "Substitute +1 for i², leaving 8 − 15.",
+        "2": "Add the magnitudes of the cross terms to get 26i.",
+        "3": "Multiply as if the first factor were 4 + 3i."
+      },
+      "defence": "Each real part occurs with each imaginary coefficient. Both distribution and the sign of i² determine the pair.",
+      "revision": "709feb1971da8b1cb9061e3aaadebcf272a9a28dc504f3158685d047c9fcec6b",
+      "novice": "knowledge",
+      "rule": "Distributing the complex factors requires tracking both cross terms and the negative value of i squared.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-NUM-019": {
+      "mistakes": {
+        "0": "Compute 24 − 4 by ignoring the negative second coefficient.",
+        "1": "Count just one cross term per square, obtaining 12 − (−2).",
+        "3": "Use +2i instead of −4i for the second square's cross term."
+      },
+      "defence": "",
+      "revision": "42b3d6796327f92dc3c26cccd0620f9ad8e5a7ce9b3112a0dc10acae8fbce18f",
+      "novice": "knowledge",
+      "rule": "The imaginary coefficients arise from doubling the cross term in each square before taking the indicated difference.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-NUM-020": {
+      "mistakes": {
+        "0": "Multiply the numerator by 2 − i while using the conjugate product below.",
+        "1": "Conjugate the final quotient, reversing its imaginary sign.",
+        "2": "Also conjugate the original numerator, using (7 − i)(2 + i) above 5."
+      },
+      "defence": "",
+      "revision": "d3e76eb31a24fc454f078a44a3976d7add793ee79bf9b4d174d8bf561afebce1",
+      "novice": "knowledge",
+      "rule": "Multiplying by the complex conjugate determines the denominator and the sign of the imaginary part of the quotient.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-001": {
+      "mistakes": {
+        "1": "Divide A by Pt before subtracting an unscaled P.",
+        "2": "Move P to the left without reversing its sign.",
+        "3": "Use the reciprocal ratio Pt divided by the amount gained."
+      },
+      "defence": "The forms share the same symbols. Isolating the product containing r decides the direction and grouping of the quotient.",
+      "revision": "d20fa2e2dc9a82f623e5af8698da908deca849dc1fe9b7f56a03a7dbedc0301b",
+      "novice": "knowledge",
+      "rule": "Subtract P from both sides and divide the entire difference by Pt to isolate r.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-ALG-002": {
+      "mistakes": {
+        "0": "Subtract b when factoring x out of a sum.",
+        "2": "Add c to the output when undoing the constant term.",
+        "3": "Treat the equation as y = ax − bx − c, reversing both signs."
+      },
+      "defence": "All four sign patterns occur. Correct factoring and moving the constant are independent decisions.",
+      "revision": "6f7bb06b3c48dbecdbce9867d36ab3d4b550c7f427f961623fe2720b0691cd92",
+      "novice": "knowledge",
+      "rule": "The two terms containing x must be combined before the constant is moved and the resulting coefficient divided out.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-ALG-003": {
+      "mistakes": {
+        "0": "Round the spending limit up to include a partial week.",
+        "1": "Spend the entire $370 and count completed weeks before depletion.",
+        "3": "Round up the full-budget quotient without protecting the $100 reserve."
+      },
+      "defence": "",
+      "revision": "e659dc45be9fbfd7e18edbc32cf243f13e3f1b7a73a4dc3cc0a69029f8535ea5",
+      "novice": "knowledge",
+      "rule": "The reader must subtract the required reserve and round the available spending time down to full weeks.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-ALG-004": {
+      "mistakes": {
+        "0": "Keep the original direction after dividing by a negative.",
+        "1": "Reverse the inequality but drop the negative sign in 14 divided by −7.",
+        "2": "Replace −7x by 7x before dividing, preserving the original direction."
+      },
+      "defence": "",
+      "revision": "4fe29b19de10ff6402bdc22c0f3f82e114210b1c2d60ad09bbc542db883a5bcb",
+      "novice": "knowledge",
+      "rule": "Collecting terms fixes the numerical bound, and division by a negative reverses the inequality sign.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-005": {
+      "mistakes": {
+        "1": "Make both inequalities strict and omit 4.",
+        "2": "Treat the lower boundary −4 as included.",
+        "3": "Move the lower integer bound inward twice and omit the allowed upper endpoint."
+      },
+      "defence": "",
+      "revision": "60f401821bab268fcb40407b3fb0d4a56dd9c7a1a6bcd194119c7ddfd533bbe7",
+      "novice": "knowledge",
+      "rule": "Solving both bounds requires treating the strict lower endpoint differently from the inclusive upper endpoint when counting integers.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-006": {
+      "mistakes": {
+        "0": "Force both solutions to be positive because the absolute value is positive.",
+        "2": "Subtract 5 from each of the two signed values instead of adding it.",
+        "3": "Force both solutions to be negative by negating the positive branch as well."
+      },
+      "defence": "Every candidate belongs to two pairs. Solving both signed equations selects the correct pair.",
+      "revision": "ffa5e008e3d2a1865574ae9345cb6c011bb21d16ef9ae304c6b36594b35909e1",
+      "novice": "knowledge",
+      "rule": "Both positive and negative values of the inner linear expression can give the stated absolute value.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-007": {
+      "mistakes": {
+        "0": "Accept the extraneous root −1 from the squared equation.",
+        "1": "Read the factor x + 1 as a root of positive 1.",
+        "3": "Mistake the constant in x − 4 for the root and skip the domain check."
+      },
+      "defence": "",
+      "revision": "d3c0b990516c4c64832014035e2dc72bedb725d12c7d46d4c98309754bcdbf09",
+      "novice": "knowledge",
+      "rule": "Substitution must satisfy the original principal square root, since squaring can introduce a spurious negative solution.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-008": {
+      "mistakes": {
+        "0": "Add the right-hand constant 3 to 13 when moving it left.",
+        "1": "Subtract the variable coefficients to get 3t instead of 9t.",
+        "2": "Add the constants and subtract the variable coefficients, obtaining 16 = 3t."
+      },
+      "defence": "",
+      "revision": "4329fb5f46fab3ae243278b82067d226d865e466347410c94d98c9b600245bda",
+      "novice": "knowledge",
+      "rule": "Distribute the negative factor and collect like terms, or substitute each proposed fraction and check both sides.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-009": {
+      "mistakes": {
+        "1": "Reverse the order of the y-values alone.",
+        "2": "Divide the horizontal increase by the vertical change.",
+        "3": "Divide the run by the absolute size of the fall."
+      },
+      "defence": "Each displayed fraction agrees with its own value. The ordered differences of the given coordinates determine which is a slope.",
+      "revision": "aaa4b470d39a7fa94e139e7645f14026d14b562c69d3e3c622a55a0583743182",
+      "novice": "knowledge",
+      "rule": "The changes in y and x must use consistent point order and appear in the correct ratio.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-ALG-010": {
+      "mistakes": {
+        "0": "Give the change in height without adding the initial height 8.",
+        "2": "Increase the height by 14 despite the negative slope.",
+        "3": "Compute 14 − 8 by reversing the subtraction for the final height."
+      },
+      "defence": "",
+      "revision": "82769defe9c75d0c0f75cf4c95a08d20830bb4ebf58dc81dfc425d77523d1799",
+      "novice": "knowledge",
+      "rule": "The signed slope multiplied by the change in x gives the change to apply to the known y-coordinate.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-011": {
+      "mistakes": {
+        "0": "Reverse the flow sign and subtract 12 liters from 76.",
+        "1": "Divide the 20-liter loss by 8 minutes instead of the 5-minute interval.",
+        "3": "Use a positive 20/8 rate and subtract 7.5 liters from the first reading."
+      },
+      "defence": "",
+      "revision": "92a8ea15f2832fc570c94b0b8f515de4bb0f1c958fcce56fd0ffb2bc80e35631",
+      "novice": "knowledge",
+      "rule": "The decreasing amounts narrow the choices to two, and finding the rate requires dividing the change by elapsed time.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-012": {
+      "mistakes": {
+        "0": "Subtract only one hour of $24 from the two-hour bill.",
+        "1": "Divide the increase by 2 rather than the 3-hour difference, then fit the first bill.",
+        "2": "Use a $36 rate and subtract it once from the two-hour total."
+      },
+      "defence": "Both slopes recur and two models fit the first bill. The second bill tests the hourly difference and fixes the fee.",
+      "revision": "796df4dafc4181a69413812b336d407dca9f5d307a762fe8fb07782e0f34c7dc",
+      "novice": "knowledge",
+      "rule": "The change in cost per extra hour sets the slope, and substituting a known bill then fixes the intercept.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-013": {
+      "mistakes": {
+        "1": "Report the 41 tickets at the lower price.",
+        "2": "Start at 40 of each and reduce premium sales by five tickets for a $5 excess.",
+        "3": "Start with an equal split and add five premium tickets for the $5 discrepancy."
+      },
+      "defence": "The choices form complementary pairs summing to 80. Only the weighted revenue distinguishes the correct count and ticket type.",
+      "revision": "965889bfae009e3a458624da4d692ea896546d5ce41a38b38a6e93ce4fd5a204",
+      "novice": "knowledge",
+      "rule": "The total must be compared with the cost of eighty cheaper tickets and the difference divided by the price premium.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-014": {
+      "mistakes": {
+        "0": "Exchange the multipliers needed to reach magnitude 12.",
+        "2": "Negate the second multiplier even though the original signs already oppose.",
+        "3": "Use the multipliers in reverse order and make both resulting y terms positive."
+      },
+      "defence": "",
+      "revision": "28196331a68bc7dbd93c72c2e159bcd7bf2b913de66e57b47c1de45f7df3c8ef",
+      "novice": "knowledge",
+      "rule": "The two scaled y coefficients must have equal magnitude and opposite signs when the equations are added.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PRAXIS5165-ALG-015": {
+      "mistakes": {
+        "0": "Scale the original constant by the reverse x coefficient ratio.",
+        "1": "Compare the second y coefficient in magnitude with the first x coefficient.",
+        "3": "Divide the first x coefficient by the magnitude of the second y coefficient."
+      },
+      "defence": "Every displayed product equals its stated constant. Matching corresponding coefficients in the right direction selects the ratio.",
+      "revision": "146b27722abb71fda127939e4cbf0b6abca1846a8707fb3e2b9d70802222d61b",
+      "novice": "knowledge",
+      "rule": "The reader must apply the same scale factor to the constants as to corresponding coefficients for coincident lines.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-016": {
+      "mistakes": {
+        "0": "Lose the minus sign when evaluating 3 times −1.",
+        "1": "Take −4 from the factor x − 4 and evaluate only the line.",
+        "2": "Negate the positive intersection's x coordinate and keep the parabola's height."
+      },
+      "defence": "",
+      "revision": "fe06d77faee7e64bcf305dc1ef80225dbc5f673666d9d047e80dbe2a51e5f4cc",
+      "novice": "knowledge",
+      "rule": "The equations must agree at the same input, and the negative solution must be paired with its corresponding output.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-017": {
+      "mistakes": {
+        "1": "Swap the residual exponents on x and y after removing the common factor.",
+        "2": "Extract the larger y power while computing the interior as for y².",
+        "3": "Choose y³ outside and assign the remainders of the x and y exponents in reverse."
+      },
+      "defence": "Each proposed outside factor and inside binomial appears twice. Both the common powers and the residual terms must be checked.",
+      "revision": "c87a3fc4e413276a4b20d909aef59fde16506d21418f87509fdec6567727b894",
+      "novice": "knowledge",
+      "rule": "The common factor uses the coefficient divisor and the lower power of each variable, and both remaining terms must divide correctly.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-018": {
+      "mistakes": {
+        "0": "Report the constants from the factors directly as roots.",
+        "2": "Set both roots negative to account for the positive linear coefficient.",
+        "3": "Take the two unsigned factors of 35 as solutions."
+      },
+      "defence": "",
+      "revision": "69711ef82efca6d10138b609f723d4b4783070dae3ae986dc6a2b95480af7a77",
+      "novice": "knowledge",
+      "rule": "The root pair must satisfy both the sum and product relationships given by the coefficients.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-019": {
+      "mistakes": {
+        "0": "Return x itself, the shorter dimension.",
+        "1": "Choose the factor pair 6 and 14 for 84 without checking the difference.",
+        "3": "Make the negative root −12 positive and add 5 again."
+      },
+      "defence": "Both 7 and 12 divide the area. The specified five-centimeter gap and the request for the longer side determine the answer.",
+      "revision": "d3998ff4b09a248abc0f21b11ee784dac27d5f8db32cfa734ff36ddfd7a8a3f6",
+      "novice": "knowledge",
+      "rule": "The positive factor pair of 84 differing by five identifies both sides, of which the longer is requested.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-020": {
+      "mistakes": {
+        "0": "Negate the known x rather than the shifted expression.",
+        "1": "Stop after taking the negative square root of 49.",
+        "2": "Add 3 to −7 but omit division by 2."
+      },
+      "defence": "",
+      "revision": "79c4d0fed877e5875481425f97c99a64f4bf56fa7f63b166472fd68be3597735",
+      "novice": "knowledge",
+      "rule": "The missing solution comes from setting the inner expression equal to the negative square root of 49.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-021": {
+      "mistakes": {
+        "1": "Deduct the inner square 9 without the outer factor of 2.",
+        "2": "Halve −12 before factoring 2, then compensate for two copies of 36.",
+        "3": "Use shift 6 and subtract only 36 from the original constant."
+      },
+      "defence": "Two options have the right linear coefficient and two have the right constant. Expanding or completing the square checks both.",
+      "revision": "908e4bca86bc6ee886f2c69037e83163f1208021783e4c54c1432d569739ef30",
+      "novice": "knowledge",
+      "rule": "Completing the square requires accounting for the outside factor of two when adjusting the constant.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-ALG-022": {
+      "mistakes": {
+        "0": "Keep the inequality direction unchanged when dividing by −12.",
+        "2": "Normalize the quadratic by 3 but leave the constant as k in place of k/3.",
+        "3": "Omit the factor 3 on the constant after normalization and reverse the root criterion."
+      },
+      "defence": "",
+      "revision": "f637812d16775c50a23cc13dbda6fd09bb30251aaf4c4bdf4806b66aac3ad9de",
+      "novice": "knowledge",
+      "rule": "Two distinct real roots require a strictly positive discriminant, which determines both the threshold and inequality direction.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-023": {
+      "mistakes": {
+        "0": "Copy the constant 81 into the linear coefficient.",
+        "1": "Apply the factor 4 outside the root, computing 4√81.",
+        "3": "Double 81 rather than doubling its square root."
+      },
+      "defence": "",
+      "revision": "56dc3193fe138705043724e34ef18ee2cc2bb7a8ab91a9b56a7b94de8fd359dc",
+      "novice": "knowledge",
+      "rule": "A double root requires the discriminant to vanish, with the positive sign selected for the coefficient.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-024": {
+      "mistakes": {
+        "0": "Use b in place of −b in the quadratic formula.",
+        "1": "Divide 6 by 2 but leave the 4i term undivided.",
+        "2": "Keep the sign of −6 and divide only the real term by 2."
+      },
+      "defence": "",
+      "revision": "ac13341fe2d34413c6241a8e953d1d0681f6f316a4c4264c22352c7d4570bcdc",
+      "novice": "knowledge",
+      "rule": "Completing the square or using the quadratic formula determines the real part and imaginary magnitude together.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-025": {
+      "mistakes": {
+        "1": "Skip the −8 contribution from the linear term.",
+        "2": "Evaluate at positive 2 because the divisor shows +2.",
+        "3": "Use positive 2 and omit 4x, leaving 16 − 4 − 3."
+      },
+      "defence": "",
+      "revision": "dc2238e641702f163a702a4e71e6f795f461bc3b5ee95c11f18250bc52f65805",
+      "novice": "knowledge",
+      "rule": "The zero of the linear divisor is negative two, and evaluating the polynomial there gives the remainder.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-026": {
+      "mistakes": {
+        "0": "Reverse 3 − 13 when isolating 2a.",
+        "2": "Report the value of 2a without halving it.",
+        "3": "Take the unsigned gap 13 − 3 as the coefficient a."
+      },
+      "defence": "",
+      "revision": "bd547e2dda542556652615a6bad4ecaa1a68b91e8aafd0400fa89ad1ee0d35f2",
+      "novice": "knowledge",
+      "rule": "The remainder theorem gives an equation for the coefficient by evaluating the polynomial at the divisor's zero.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-027": {
+      "mistakes": {
+        "0": "Find zero 3 but write a factor with the same sign.",
+        "1": "Accept the near-zero result at 2 by adding 8 + 4 + 3 as 16.",
+        "3": "Read the coefficient +2 of the linear term as a binomial constant."
+      },
+      "defence": "",
+      "revision": "761ff5d1854f3e7b907aed98020137e0285ddf36f34deadff79af586972dbe49",
+      "novice": "knowledge",
+      "rule": "A candidate binomial is a factor precisely when its zero also makes the cubic vanish.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-028": {
+      "mistakes": {
+        "0": "Verify the numerator 7 alone and allow 9 in the denominator.",
+        "1": "Check that 4 divides 12 but skip the constant-term test.",
+        "2": "Treat having relatively prime numerator and denominator as sufficient."
+      },
+      "defence": "",
+      "revision": "514681df14a59c6b9358dae4bbf9313d975b115ab416374c1c9b1ca5d740deee",
+      "novice": "knowledge",
+      "rule": "The numerator must divide 35 and the denominator must divide 12, so only 7/4 qualifies.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-029": {
+      "mistakes": {
+        "1": "Choose the first listed intercept without testing its squared factor.",
+        "2": "Equate the largest multiplicity with crossing behavior.",
+        "3": "Check whether the positive zero 5 itself is odd instead of checking its multiplicity."
+      },
+      "defence": "",
+      "revision": "2dd53e1a5c72e876e383c875ea420fb988bb3744799081ad460a7959c273cc91",
+      "novice": "knowledge",
+      "rule": "The reader must link crossing to an odd multiplicity and find the zero of the cubed factor.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-030": {
+      "mistakes": {
+        "0": "Assign the repeated factor to the opposite root −3.",
+        "2": "Treat 9 as the root of x² − 9 and assume repetition from the square.",
+        "3": "Use the constant −9 directly as a double root."
+      },
+      "defence": "The two actual zeros have equal magnitudes. Factoring the quadratic and tracking the extra linear factor distinguish their behavior.",
+      "revision": "6ca0a4f20d11e298f6a15b0585ddfc3af996ccbc44f1690f920ec8159f892b3d",
+      "novice": "knowledge",
+      "rule": "Factoring the quadratic reveals which zero occurs twice and therefore produces contact without a crossing.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-031": {
+      "mistakes": {
+        "0": "Report the three distinct real roots as the number requested.",
+        "1": "Count x² − 4 once, leaving 9 − 3 − 2 degrees.",
+        "3": "Subtract just the three distinct real zeros from 9."
+      },
+      "defence": "",
+      "revision": "14dedfa488ceb7d5780558c4bd8d8249c9bc79308f0ac92007b0dbb58cb8e17c",
+      "novice": "knowledge",
+      "rule": "The degrees of the displayed real-root factors must be counted with multiplicity before determining the remaining degree of Q.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-032": {
+      "mistakes": {
+        "0": "Take the magnitude of the difference between 6 and 5.",
+        "1": "Treat the remainder as the value at zero rather than at 2.",
+        "2": "Substitute +2 for the divisor's value at zero."
+      },
+      "defence": "",
+      "revision": "61c3080c143548aa88b9e3462e42f8b3fc6c39696716f6776246f39d54cf989b",
+      "novice": "knowledge",
+      "rule": "Reconstructing the dividend requires multiplying the divisor by the quotient and then adding the remainder.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-033": {
+      "mistakes": {
+        "1": "Read −2 from the remaining factor as its zero.",
+        "2": "Use the zero of the remaining numerator x + 3 instead of the canceled factor's zero.",
+        "3": "Report both factor constants without solving for their zeros."
+      },
+      "defence": "",
+      "revision": "342adcfe8a25987b3f2be310720dd37a6667530abeb0afc6de400c63b3b8a4f4",
+      "novice": "knowledge",
+      "rule": "Find both zeros of the original denominator, including the zero of the canceled factor.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-034": {
+      "mistakes": {
+        "0": "Keep the canceled factor in place of x + 3.",
+        "2": "Divide x² + 2x by x + 2 incorrectly, leaving x + 1.",
+        "3": "Retain the wrong numerator factor and leave an extra 1 in the denominator."
+      },
+      "defence": "",
+      "revision": "cbfab1172ab38f55a9e4844f0e8ba380f92e4253084ea5ee5a5c6ff2154b226e",
+      "novice": "knowledge",
+      "rule": "Both polynomials must be factored to identify which common binomial cancels and what remains in each position.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-035": {
+      "mistakes": {
+        "0": "Treat the difference of squares as (x − 4)².",
+        "1": "Cancel the quadratic against x − 4 as a whole and retain the second numerator.",
+        "3": "Mistake the opposite-sign partner of x + 1 for the leftover factor."
+      },
+      "defence": "All choices are linear with slope one. Only factoring the difference of squares or evaluating the original product fixes the offset.",
+      "revision": "484ae3d717f1a83048d497702c510cd11d720c4b92e3b4835adeb5c1239724bf",
+      "novice": "knowledge",
+      "rule": "The difference of squares has to be factored before both common factors can be removed from the product.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-036": {
+      "mistakes": {
+        "0": "Invert the numerical ratio 60/45 while canceling x correctly.",
+        "1": "Ignore the factor x in the divisor and keep x².",
+        "2": "Invert the coefficient and leave the original squared variable intact."
+      },
+      "defence": "",
+      "revision": "6aec84d4fe39b4a236f02326e4b1895c663fa6f54311e82804c9577e67a7bb46",
+      "novice": "knowledge",
+      "rule": "Division of the rational expressions requires inverting the divisor and canceling one power of x.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-037": {
+      "mistakes": {
+        "1": "Carry the minus sign to 2x alone and subtract 4 as well.",
+        "2": "Add the second scaled numerator instead of subtracting it.",
+        "3": "Add the x coefficients while retaining the positive 4 from multiplication by −2."
+      },
+      "defence": "",
+      "revision": "57d2b6bdbdbacaa20bc60d916e8c0a23cd458fded32bd2d6710f3a8a9d2018af",
+      "novice": "knowledge",
+      "rule": "Each numerator needs the opposite denominator as a factor, and the subtraction applies to the entire second product.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-038": {
+      "mistakes": {
+        "0": "Include only the first rescaled numerator.",
+        "2": "Use x + 2 to scale both original numerators.",
+        "3": "Add a second constant 2 in place of the required second x."
+      },
+      "defence": "",
+      "revision": "2ac7a7ff50d4c90661f2df16bff0ad79dbdf8810f59fa9d37070681dc4548a91",
+      "novice": "knowledge",
+      "rule": "Both fractions need their missing denominator factors in the numerators before the two expressions are added.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-039": {
+      "mistakes": {
+        "0": "Multiply each numerator by its own denominator, reversing the solution sign.",
+        "1": "Use the difference 15 − 6 as x and omit division by the coefficient.",
+        "3": "Record 6 − 15 directly as the answer while collecting the constants."
+      },
+      "defence": "",
+      "revision": "f14ced930dadb7549515784fede257cbe5083eb407cdc1cfd67b31d5045535eb",
+      "novice": "knowledge",
+      "rule": "Cross multiplication must yield a value for which neither original denominator vanishes.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-ALG-040": {
+      "mistakes": {
+        "0": "Use x − 2 as the uncanceled factor, giving 3 − 2.",
+        "1": "Take −3 as the denominator zero and evaluate x + 2 there.",
+        "2": "Reverse both factor signs and evaluate x − 2 at −3."
+      },
+      "defence": "",
+      "revision": "2422cf16b9649d3cdfe295e73fc481af8f77f24da991458248a93dd45d2f0471",
+      "novice": "knowledge",
+      "rule": "The canceled factor gives the missing input and the remaining expression gives the missing output.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-001": {
+      "mistakes": {
+        "1": "Treat the existing output 5 as if it were already an input.",
+        "2": "Assume a pair formed from two existing output values necessarily conflicts.",
+        "3": "Apply one-to-one output uniqueness to an ordinary function and reject another 5."
+      },
+      "defence": "",
+      "revision": "ed99c1f159e652bedce6258eb3f57fb17e9feb3b2be0a79c4af6aeba8fb7ff92",
+      "novice": "knowledge",
+      "rule": "A repeated first coordinate breaks the function rule only when its new output differs from the existing one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-002": {
+      "mistakes": {
+        "0": "Include the boundary 2 in the square branch and sum 4 and 9.",
+        "2": "Use 10 − x at both inputs, summing 8 and 13.",
+        "3": "Evaluate both formulas at 2, adding 4 and 8 while ignoring −3."
+      },
+      "defence": "",
+      "revision": "92141cc44df6993cbe31e90223e8765715da21166c0a88aa9e7fa865d999a70e",
+      "novice": "knowledge",
+      "rule": "The boundary value belongs to the second branch and the negative input belongs to the first, so each needs a different evaluation.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-003": {
+      "mistakes": {
+        "0": "Test just the odd linear term and ignore x⁴.",
+        "1": "Classify the polynomial by the odd degree of its leading term only.",
+        "3": "Confuse symmetry across the vertical axis with symmetry about the origin."
+      },
+      "defence": "The alternatives combine even and odd degrees in both positions. Each nonzero term must satisfy the origin symmetry test.",
+      "revision": "92a9f91a2e7d8d25b8596f325bc116a635aac1434908657a8566059586a537fd",
+      "novice": "knowledge",
+      "rule": "Origin symmetry requires the function to change sign when its input is negated.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PRAXIS5165-FUN-004": {
+      "mistakes": {
+        "0": "Treat both values as unchanged, giving 7 − (−3).",
+        "1": "Negate the first value only and subtract −3 from −7.",
+        "2": "Negate the second value alone, giving 7 − 3."
+      },
+      "defence": "",
+      "revision": "31af1761f43c313c65a36905b2b2ff7ea194ecbb0468743d3af21d555abf59cf",
+      "novice": "knowledge",
+      "rule": "Use the odd function identity g(−x) = −g(x) for both inputs, then subtract 3 from −7.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-005": {
+      "mistakes": {
+        "1": "Move the point four units left following the literal sign inside f.",
+        "2": "Apply the correct right shift but subtract 5 from the height.",
+        "3": "Apply a left shift and lower the height, reversing both moves."
+      },
+      "defence": "",
+      "revision": "b60ec352b51d89c68446f838ba98053c0ffe18be099e02b2363301ceb0fd35d6",
+      "novice": "knowledge",
+      "rule": "A horizontal translation changes the input coordinate in the opposite direction from the sign inside f, while the outer addition shifts the output.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-006": {
+      "mistakes": {
+        "0": "Use an inside subtraction for a left shift.",
+        "2": "Translate left correctly but increase the output by 2.",
+        "3": "Shift right by 3 and up by 2 using both reversed signs."
+      },
+      "defence": "The signs appear in all four combinations. Horizontal input shifts and vertical output shifts obey different sign conventions.",
+      "revision": "8a0f76c2007befd59a0688b7d4a05a4e570cea20d95c565eafa700b318b3f1e1",
+      "novice": "knowledge",
+      "rule": "Both lower shifts use outer subtraction, so the reader must know which inner sign shifts the graph left.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-007": {
+      "mistakes": {
+        "0": "Ignore the negative leading coefficient and take 7 as the minimum.",
+        "1": "Use the vertex's horizontal coordinate as the maximum output.",
+        "3": "Interpret the horizontal coordinate −3 as a minimum height."
+      },
+      "defence": "Both vertex coordinates and both inequality directions occur. The opening direction and vertex height must be determined.",
+      "revision": "b3a4c3b212db8953a0daf5e13959e52be09698126413aaf9296c79ceb91b620b",
+      "novice": "knowledge",
+      "rule": "The squared term is nonnegative and has a negative multiplier, so the vertex determines the maximum output.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-008": {
+      "mistakes": {
+        "0": "Report only the rate 6 for g.",
+        "1": "Subtract the rises without dividing by the interval width.",
+        "2": "Add the two average rates instead of comparing by subtraction."
+      },
+      "defence": "",
+      "revision": "f5bcbc41ccc17ec0b137bde15eafc4bfa33332fa664e12705adf9aa875573684",
+      "novice": "knowledge",
+      "rule": "Two choices use subtraction, and only comparing changes per unit of input distinguishes the rates from raw changes.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PRAXIS5165-FUN-009": {
+      "mistakes": {
+        "1": "Evaluate g after f and square −14.",
+        "2": "Keep g first but add 5 to 27.",
+        "3": "Apply 3x + 5 first and then square −4."
+      },
+      "defence": "All four displayed evaluations are arithmetically correct. Reading the order of composition and the sign in f selects the intended one.",
+      "revision": "bad87962b6a521bb6be072ee68d89bbcd0497060e8b9aae0167f0c426467ccf1",
+      "novice": "knowledge",
+      "rule": "Two choices retain the original minus sign, so the order of evaluation for the nested functions is still essential.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-010": {
+      "mistakes": {
+        "0": "Discount the original price before removing the flat $12.",
+        "2": "Compute the amount of the second discount instead of the final price.",
+        "3": "Take 15% of the starting price and then deduct $12."
+      },
+      "defence": "The paired coefficients and parentheses encode two separate decisions about the retained fraction and the base of the discount.",
+      "revision": "1674d90d3bfccbeac076b4ddc993fd712d3d17d1161e3bd45ca2bec986cc8044",
+      "novice": "knowledge",
+      "rule": "The fixed deduction belongs inside the parentheses and the percentage reduction leaves a factor of 0.85.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-FUN-011": {
+      "mistakes": {
+        "0": "Impose strict positivity and discard the valid zero radicand.",
+        "1": "Treat x² ≤ 9 as a bound of 9 on the magnitude of x.",
+        "3": "Use the radicand's constant as the endpoint magnitude and exclude equality."
+      },
+      "defence": "Each endpoint magnitude has both open and closed choices. Solving the squared inequality and checking the root of zero decide both features.",
+      "revision": "f2ebb5451f065cc718bcc310c79b60e392512b641d6ea948b365edd7d8cf8a62",
+      "novice": "knowledge",
+      "rule": "The inner expression must be nonnegative for the outer square root, including inputs that give zero.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-012": {
+      "mistakes": {
+        "0": "Add 3 to 11 before dividing by 2.",
+        "1": "Reverse the difference 11 − 3 when finding the input.",
+        "2": "Set the inner value to −11 and solve 2x + 3 = −11."
+      },
+      "defence": "",
+      "revision": "48c0f1e1931aea5bb3507dcb27cdf6124b63ba831694a3e560f2a2e081bca578",
+      "novice": "knowledge",
+      "rule": "The excluded input occurs when the inner function sends x to the value that makes the outer denominator zero.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-013": {
+      "mistakes": {
+        "1": "Restrict to nonnegative x as for an unshifted square.",
+        "2": "Choose a smaller injective interval without seeking the full branch.",
+        "3": "Place the vertex at −2 by reading the sign inside the square literally."
+      },
+      "defence": "",
+      "revision": "4da89e23e7cc71a10eda5893bd3e3d5c6979b7a663c0d8795f584c601972894a",
+      "novice": "knowledge",
+      "rule": "The interval must extend to the vertex without including both sides of the parabola.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-014": {
+      "mistakes": {
+        "0": "Add the inverse inputs 9 and 5 without reversing the pairs.",
+        "2": "Reverse the first mapping only, leaving 5 unchanged.",
+        "3": "Use 9 in each position because it appears on both sides of the original mappings."
+      },
+      "defence": "",
+      "revision": "8725b8c70dc9e901fad988c10a5b7aee1345d31cc574f60d96da207b5e705d84",
+      "novice": "knowledge",
+      "rule": "Each inverse evaluation selects the original input associated with the stated output before the sum is taken.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-FUN-015": {
+      "mistakes": {
+        "0": "Flip the slope but retain the subtraction of 5.",
+        "1": "Reverse the sign of 5 without interchanging the roles of 2 and 3.",
+        "3": "Treat the given affine function as its own inverse."
+      },
+      "defence": "",
+      "revision": "1000b0fdf4e2406a7ae82a404d426a145a4a3a82b799bcec192add603faa36eb",
+      "novice": "knowledge",
+      "rule": "The reader must undo the division, subtraction and multiplication to get the correct coefficient and sign.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-016": {
+      "mistakes": {
+        "0": "Replace the composition by g(8), giving 22 − 11.",
+        "1": "Interchange the given and recovered values to compute 22 − 8.",
+        "2": "Treat the standalone g(8) as another inverse composition, giving 16 − 8."
+      },
+      "defence": "",
+      "revision": "71154e304795cd2733321e36dd6333abd0427033f030205cf32e4d7ae4d38927",
+      "novice": "knowledge",
+      "rule": "Apply the inverse relationship f(g(8)) = 8 before evaluating twice that value minus 11.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-017": {
+      "mistakes": {
+        "1": "Subtract four gaps by using the third index plus one.",
+        "2": "Count the three terms as three gaps before term three.",
+        "3": "Report the common difference in place of the starting value."
+      },
+      "defence": "",
+      "revision": "7b003d47b36bc903028c9eec754b59b447c70ea39dce89845a1c676e7fb44a15",
+      "novice": "knowledge",
+      "rule": "The change over five intervals gives the common difference, and the third term is two intervals beyond the first.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PRAXIS5165-FUN-018": {
+      "mistakes": {
+        "0": "Subtract 5 on the first term as well.",
+        "2": "Distribute −5 across n − 1 as −5n − 5.",
+        "3": "Add 5 at each step and count n changes."
+      },
+      "defence": "",
+      "revision": "f3129f0802b183435e3f869b1609e409d5e76780466549a328c815012d6acbf2",
+      "novice": "knowledge",
+      "rule": "The first subtraction occurs between terms one and two, so the formula must account for the starting index.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PRAXIS5165-FUN-019": {
+      "mistakes": {
+        "0": "Divide the earlier term by the later one, obtaining −3/2.",
+        "1": "Use absolute values to infer a positive 2/3 ratio.",
+        "3": "Invert the ratio and drop the negative sign, multiplying by 3/2."
+      },
+      "defence": "",
+      "revision": "47c3ae368ebe5499f250138f15889cad641898b2e554f0abbe61a29191762dcf",
+      "novice": "knowledge",
+      "rule": "The ratio of the third term to the second determines both the sign and the magnitude of the next term.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-020": {
+      "mistakes": {
+        "0": "Use n + 1 as the number of halving steps from 96.",
+        "1": "Start from the second term 48 while retaining first-term indexing.",
+        "2": "Start at 48 and apply two more halvings at n = 1."
+      },
+      "defence": "Both coefficients and both exponents occur twice. Evaluating the first term or counting the transitions is necessary.",
+      "revision": "796ba65b4eba5244582c8f8371ab76d6b6a25c85d12856a18e85bd12f9cbc3fc",
+      "novice": "knowledge",
+      "rule": "The initial value must be recovered when n is one, which fixes both the multiplier and the exponent offset.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PRAXIS5165-FUN-021": {
+      "mistakes": {
+        "1": "Use the arithmetic mean 225 as if the growth were linear.",
+        "2": "Double the factor 3 for two intervals and multiply 45 by 6.",
+        "3": "Return half of the total increase 360 without restoring the starting value."
+      },
+      "defence": "",
+      "revision": "e9c0d3f69aac742ebb450916b6238e3ef3c8028927324a368b323209efd10d3f",
+      "novice": "knowledge",
+      "rule": "An exponential function has equal successive ratios, so the middle output is a geometric mean.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-022": {
+      "mistakes": {
+        "0": "Report the retained percentage as the loss.",
+        "2": "Divide the loss by the reduced amount, giving 18/82 or about 22%.",
+        "3": "Drop the tens digit when subtracting 82 from 100."
+      },
+      "defence": "The complementary pair 82% and 18% leaves two interpretations. The exponential base represents retention, which identifies the loss.",
+      "revision": "e903b0beb3ce7220d358888c7a953255e4e3e8c08ec842cc18abd27a44eb3310",
+      "novice": "knowledge",
+      "rule": "The exponential base gives the fraction retained each year, so the percentage lost is its complement.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PRAXIS5165-FUN-023": {
+      "mistakes": {
+        "0": "Stop after two applications of the 70% retention factor.",
+        "1": "Report the cumulative removal after three passes.",
+        "3": "Give the complement of the two-pass retention 49%."
+      },
+      "defence": "",
+      "revision": "7948898002989399f72689b554ab1c77bced3c395c3627e9b3b7da893d62304c",
+      "novice": "knowledge",
+      "rule": "The reader must compound the retained fraction of 0.70 three times and distinguish it from the total removed.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-FUN-024": {
+      "mistakes": {
+        "0": "Count elapsed minutes from −5 instead of 5.",
+        "1": "Treat 12 minutes per doubling as 12 doublings per minute.",
+        "2": "Shift the reference backward and multiply the elapsed time by 12."
+      },
+      "defence": "Two expressions recover the reading at minute 5 and two double over 12 minutes. Only one meets both conditions.",
+      "revision": "f325b7a85b677530218c83e0756ecefb7b5ba258d1f4a7185e70be85585ea36a",
+      "novice": "knowledge",
+      "rule": "The exponent counts the number of twelve-minute periods elapsed since the given measurement time.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PRAXIS5165-FUN-025": {
+      "mistakes": {
+        "1": "Reverse the ratio between the exponents −3 and 2.",
+        "2": "Invert the exponent ratio and ignore the reciprocal argument.",
+        "3": "Compute the logarithm of 8 in place of 1/8."
+      },
+      "defence": "",
+      "revision": "03ede960b8345b9554f9639b167d46bb644e70cecc60de7ebea5b2a68256033d",
+      "novice": "knowledge",
+      "rule": "Writing both the base and the reciprocal argument as powers of two determines the sign and value of the logarithm.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-026": {
+      "mistakes": {
+        "0": "Take only the square root of 81.",
+        "2": "Divide 81 by 3 once instead of extracting a fourth root.",
+        "3": "Interchange the roles of the base and the given logarithm value."
+      },
+      "defence": "",
+      "revision": "b2e9357133e9bc4158db066665fc0d84f6d586fb3430a129798b43b434166611",
+      "novice": "knowledge",
+      "rule": "The logarithm must be interpreted as an exponent that raises the unknown base to the fourth power.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-027": {
+      "mistakes": {
+        "0": "Add 3 when isolating x from x + 3 = √73.",
+        "1": "Subtract 9 from 64 during completion of the square.",
+        "3": "Use 64 − 9 inside the root and move 3 in the wrong direction."
+      },
+      "defence": "All four proposed values are positive. The logarithm product and the completed square must determine both the radicand and the shift.",
+      "revision": "bdf7f353311bb4cf5d28ded9a5f811566450e5e897fd85652e62ddf8aafba76d",
+      "novice": "knowledge",
+      "rule": "Combine the logarithms into a log of a product, solve the resulting quadratic and retain its positive root.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-028": {
+      "mistakes": {
+        "0": "Count only the three multiplication signs in 3 × 3 × 3 × 3.",
+        "1": "Include the starting 1 when counting powers up to 81.",
+        "2": "Read 81 = 9² and multiply the base 3 by the exponent 2 instead of converting 9 to 3²."
+      },
+      "defence": "The integers are plausible nearby exponents. Forming the quotient and identifying the matching power of 3 are needed.",
+      "revision": "476af3a96811cc00525cdf3ce22b8d1293ddf6d7297683f19c1f956161bd703b",
+      "novice": "knowledge",
+      "rule": "A logarithmic difference with the same base becomes a quotient inside one logarithm, followed by evaluation of a power of three.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-029": {
+      "mistakes": {
+        "1": "Treat 8 as the logarithm of x alone and multiply by 5.",
+        "2": "Square x² to reach x⁴ and overlook the remaining factor x.",
+        "3": "Calculate only the contribution of the three additional powers of x."
+      },
+      "defence": "The given logarithm is for a square. The ratio of target to starting exponents, 5/2, must be applied to 8.",
+      "revision": "00d27d29e0a8f4407fd45e45bb9359fd0a12ea055f5dd8cbebf9014850814b52",
+      "novice": "knowledge",
+      "rule": "The logarithm power rule lets the given square determine the logarithm of x before scaling to the fifth power.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-030": {
+      "mistakes": {
+        "0": "Add each coefficient to its internal exponent to obtain 5.",
+        "2": "Add the exponents and place the subtracted logarithm's argument on top.",
+        "3": "Compute both powers correctly but reverse the quotient."
+      },
+      "defence": "Every power and quotient direction appears twice. Both the logarithm power rule and the order of subtraction determine the expression.",
+      "revision": "ab46e6f0bbfcbccc64fce82bf0e76b715f9b419c843f912528080daf10898531",
+      "novice": "knowledge",
+      "rule": "The reader must distinguish multiplying exponents from adding them and preserve the quotient order for a log difference.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-031": {
+      "mistakes": {
+        "0": "Multiply the logarithm ratio by 2 instead of dividing it by 2.",
+        "1": "Reverse the base and target in the logarithm ratio.",
+        "3": "Reverse the logarithm ratio and move the coefficient 2 to the numerator."
+      },
+      "defence": "Each arrangement of the two logarithms and the factor 2 appears. Applying the logarithm power rule fixes their positions.",
+      "revision": "7378d6387f7bbc7c367c0f5a2a10b3d43c83f9a2c5c6185f2719a316867e8391",
+      "novice": "knowledge",
+      "rule": "Taking logarithms brings the exponent down as a factor, after which x must be isolated.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-032": {
+      "mistakes": {
+        "0": "Subtract 2 from 9 while moving the constant across the equality.",
+        "1": "Distribute the multiplier 2 to x alone, leaving 2x + 1.",
+        "2": "Leave the right constant at −3 instead of multiplying it by 3."
+      },
+      "defence": "",
+      "revision": "db70dd09f76a192075d1ff54499aa4237bead67e9360ae0c1098a4bee10c2a6a",
+      "novice": "knowledge",
+      "rule": "Both bases must be expressed as powers of three so that the transformed exponents can be equated.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-033": {
+      "mistakes": {
+        "1": "Invert the conversion ratio to obtain 180/225 times π.",
+        "2": "Measure 45 degrees back from a full turn instead of past a half turn.",
+        "3": "Use the fourth-quadrant angle 315 degrees and invert 315/180."
+      },
+      "defence": "Each option is a positive multiple of π. Locating 225 degrees in the third quadrant and converting the fraction of a half turn selects the value.",
+      "revision": "6ad77ea161498f1de5b445406821b35b46e17f27d0bb29d4d24a272cae9eb7c7",
+      "novice": "knowledge",
+      "rule": "Converting the rotation requires the equivalence between 180 degrees and π radians.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-034": {
+      "mistakes": {
+        "0": "Add the two signed coordinates instead of subtracting.",
+        "2": "Treat cosine as positive 5/13 and subtract 12/13.",
+        "3": "Swap sine and cosine, subtracting −5/13 from 12/13."
+      },
+      "defence": "",
+      "revision": "b27281f5a3f35ad7c197a63a6c6c584eec3dd13e248bbb89f8ca53e30f16e943",
+      "novice": "knowledge",
+      "rule": "The cosine and sine correspond to the horizontal and vertical coordinates, respectively, and their signed difference is required.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-035": {
+      "mistakes": {
+        "0": "Preserve sine's sign under a 180-degree rotation.",
+        "1": "Use the new horizontal coordinate in place of the vertical one.",
+        "3": "Apply the 90-degree cofunction rule instead of a half turn."
+      },
+      "defence": "",
+      "revision": "88db964b1938d9c8da77fab05e90559ab2227e95da1d0485f81315bbffb35ad9",
+      "novice": "knowledge",
+      "rule": "A half-turn reverses the sign of the sine while preserving its magnitude.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-036": {
+      "mistakes": {
+        "0": "Compute the horizontal coordinate divided by the vertical coordinate.",
+        "1": "Retain a negative sign in the quotient of two negatives.",
+        "2": "Reverse the coordinates and retain only one of the two negative signs."
+      },
+      "defence": "",
+      "revision": "e0401b4ce21bf5e883777bb7102e71534b4708ed498f16df2c9ab0809a79f36a",
+      "novice": "knowledge",
+      "rule": "A unit-circle tangent is the ratio of the vertical coordinate to the horizontal coordinate with the signs retained.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-037": {
+      "mistakes": {
+        "1": "Invert the coefficient 2/3 of π when solving for period.",
+        "2": "Divide the basic 2π period by the amplitude 4.",
+        "3": "Use the tangent period π as the starting period for sine."
+      },
+      "defence": "The numbers 2, 3 and 4 play distinct roles in the model. Only the coefficient on x changes the basic sine period.",
+      "revision": "5ef48f588d8acaae7089ec089bf76eaacfa12dcc0fe7979a8cf821978a524084",
+      "novice": "knowledge",
+      "rule": "The basic sine period must be divided by the magnitude of the input coefficient, independently of both shifts.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-FUN-038": {
+      "mistakes": {
+        "0": "Use π instead of 2π as the angular change for a full cycle.",
+        "2": "Multiply 8 by π/2 rather than dividing 2π by 8.",
+        "3": "Treat the requested period 8 as the coefficient multiplying πt."
+      },
+      "defence": "All four cosine models have the same amplitude. Calculating 2π divided by the input coefficient distinguishes their periods.",
+      "revision": "1fb2c9995dd6e9a7c0db212af3232035fdb5310ce943dfa4a6bef4df16a0cc06",
+      "novice": "knowledge",
+      "rule": "The angular frequency must produce one full turn of 2π radians in eight seconds.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-FUN-039": {
+      "mistakes": {
+        "0": "Interchange the magnitudes of the amplitude and the negative shift.",
+        "1": "Use the magnitude of the midpoint as a positive vertical shift.",
+        "3": "Swap the two magnitudes and place the midline above zero."
+      },
+      "defence": "",
+      "revision": "f31594c8d77ebe0ac9b7fa4413da8bca496b7640d41ae498a9988d2f004d94df",
+      "novice": "knowledge",
+      "rule": "The midpoint of the extremes gives the vertical shift, while half their difference gives the amplitude.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PRAXIS5165-FUN-040": {
+      "mistakes": {
+        "0": "Give the full tidal range as the amplitude.",
+        "1": "List the midline before the amplitude.",
+        "2": "Use the average height as amplitude and the full range as midline."
+      },
+      "defence": "The candidates reuse the mean, full span and half span. The extrema and their relation to the midline determine which measures belong in order.",
+      "revision": "c2c2fc2a5f9dd260dae3bf13c94560f0159a947deb287c8d91b24ff046d8a763",
+      "novice": "knowledge",
+      "rule": "The amplitude equals half the range of heights, while the midline is the average of the two extremes.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-CAL-001": {
+      "mistakes": {
+        "1": "Moves −1 without changing its sign, giving 9 − 1.",
+        "2": "Adds the coefficients of k across the equality to get 4k.",
+        "3": "Combines 3k and k by addition and also uses 9 − 1."
+      },
+      "defence": "Each equation has its own valid solution. The limit condition determines which signs belong in the equation.",
+      "revision": "41ef8f8059873bdcea090223e1af0dfb544be855a723635e06c7ac53db40193b",
+      "novice": "knowledge",
+      "rule": "Existence of the two-sided limit requires equal one-sided limits, giving a linear equation for k.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-CAL-002": {
+      "mistakes": {
+        "0": "Drops the constant in the surviving linear factor.",
+        "2": "Substitutes into the leading numerator term alone.",
+        "3": "Keeps the common factor after cancellation or treats 0/0 as zero."
+      },
+      "defence": "All four values match their stated expressions at 5. Factoring identifies which expression remains near the hole.",
+      "revision": "94d709b6634891f3bebb1bbabcc34fa78150dae14f4fd5e4a61b81b52d4d9e25",
+      "novice": "knowledge",
+      "rule": "The difference of squares supplies a factor that cancels the vanishing denominator near the target input.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-CAL-003": {
+      "mistakes": {
+        "0": "Loses the numerator factor 2 to get 4/3.",
+        "1": "Inverts the ratio of the remaining binomials while keeping the factor 2 outside.",
+        "3": "Reverses the reduced quotient and drops the overall 2."
+      },
+      "defence": "",
+      "revision": "53e789614dff972d791ad10df49551ed43225e5045f40ac3552408be302ce701",
+      "novice": "knowledge",
+      "rule": "The common factor that vanishes at two must be removed before evaluating the limiting quotient.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-CAL-004": {
+      "mistakes": {
+        "0": "Confuses the other root of the numerator with the missing output.",
+        "1": "Evaluates the factor that cancels at the hole.",
+        "2": "Copies the missing input as its own function value."
+      },
+      "defence": "The choices all reference the same gap. Identifying the output requires canceling x − 7 and using continuity.",
+      "revision": "c73472ea8a2fb93dacb3061b4f90118334f9bbfd8e36a0d0d327f988dbee72c2",
+      "novice": "knowledge",
+      "rule": "A continuous extension requires the limiting value of the reduced expression at the omitted input.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PRAXIS5165-CAL-005": {
+      "mistakes": {
+        "1": "Treats a negative inner value at 2 as sufficient to switch branches.",
+        "2": "Uses the difference 6 − 4 as the zero of 4x − 6.",
+        "3": "Rounds the actual corner at 9/4 to the integer 2."
+      },
+      "defence": "Every absolute value shown has a corner. Only solving for the zero of each inner line locates it at 2.",
+      "revision": "f6b463d6f4b5bc4c703ce50548be4372831ce19042d956689d66261e195060ba",
+      "novice": "knowledge",
+      "rule": "An absolute value of a nonconstant linear expression has a corner where its inner expression vanishes.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-CAL-006": {
+      "mistakes": {
+        "0": "Computes horizontal change divided by vertical change.",
+        "2": "Uses the magnitude of the fall as a positive rise.",
+        "3": "Swaps rise with run and discards the negative direction."
+      },
+      "defence": "",
+      "revision": "0107dbf554292831c435a956938b312e064074e907057b8c7c63fc4d694c6ca7",
+      "novice": "knowledge",
+      "rule": "The derivative at the contact point is the ratio of vertical change to horizontal change along the given tangent.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-CAL-007": {
+      "mistakes": {
+        "0": "Lowers the quadratic power without multiplying its coefficient by 2.",
+        "1": "Multiplies 5 by the reduced exponent 3.",
+        "3": "Uses the reduced exponents 3 and 1 as both multipliers."
+      },
+      "defence": "Every option already lowers both degrees. Selecting the coefficients requires applying the power rule to both terms.",
+      "revision": "5d4421cecfbc22b7179bbc17685556cc16d682be7b0f46670a56781a28063d12",
+      "novice": "knowledge",
+      "rule": "The power rule changes both coefficients as well as the exponents, and the constant contributes zero.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PRAXIS5165-CAL-008": {
+      "mistakes": {
+        "0": "Changes the derivative of −5x to positive 5.",
+        "1": "Differentiates x³ but drops its coefficient 2.",
+        "2": "Loses the cubic coefficient and reverses the sign of the linear derivative."
+      },
+      "defence": "",
+      "revision": "2f213372da4ef15bfa58c594525974817abe97b1749008efc44abee47a00120a",
+      "novice": "knowledge",
+      "rule": "Apply the power rule to both terms and evaluate the derivative at the specified input.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-CAL-009": {
+      "mistakes": {
+        "1": "Uses the subtraction from the quotient rule numerator.",
+        "2": "Treats differentiation as distributing over multiplication.",
+        "3": "Pulls a minus sign out of the entire product derivative because g is negative."
+      },
+      "defence": "",
+      "revision": "4ef0c289dede7145b3476685b3e81f6b4a7ecc52f1fbb9e79c2d8de11055e7a9",
+      "novice": "knowledge",
+      "rule": "The product rule requires two cross products involving the original values and their respective partner derivatives.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PRAXIS5165-CAL-010": {
+      "mistakes": {
+        "0": "Uses 3x as the inner derivative by losing the factor 2.",
+        "2": "Brings down 4 but keeps the outer exponent at 4.",
+        "3": "Retains the fourth power while also halving the inner derivative."
+      },
+      "defence": "Both possible coefficients and both powers recur. The inner derivative and the change of outer exponent settle the pairing.",
+      "revision": "e4fb80233ed978e9faf46995fc41328ac779a8f13ba5afd64aee38f72772d801",
+      "novice": "knowledge",
+      "rule": "The chain rule lowers the outer power and introduces the derivative of the inner quadratic as a factor.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-CAL-011": {
+      "mistakes": {
+        "0": "Stops at the velocity 54 − 30 + 4.",
+        "1": "Drops the acceleration contribution from −5t².",
+        "3": "Substitutes into position directly to get 54 − 45 + 12."
+      },
+      "defence": "The identical units cannot distinguish the derivative orders. Evaluating the second derivative rules out the other numerical results.",
+      "revision": "786a832c88b330407018c42b0fb28b9c43223b38f4c9c6abdcc44d162166951b",
+      "novice": "knowledge",
+      "rule": "Acceleration requires differentiating the position twice before substituting the time.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-CAL-012": {
+      "mistakes": {
+        "0": "Assumes a product of two negative factors is negative.",
+        "1": "Tests a point below 6 and overlooks the sign change at 6.",
+        "2": "Checks the portion above −1 and overlooks the increasing part below −1."
+      },
+      "defence": "All intervals have width four. A sign chart must place both endpoints relative to the roots.",
+      "revision": "12a39ba9f8f95e44cbb273cb687b112c6bab66f7b9f17662597e2a296ce7104b",
+      "novice": "knowledge",
+      "rule": "The reader must find where the derivative is negative and distinguish a contained interval from one that crosses a root.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-CAL-013": {
+      "mistakes": {
+        "1": "Identifies the negative to positive transition as a peak.",
+        "2": "Drops the minus sign from the first turning point.",
+        "3": "Negates the location of the minimum as if it reflected to the maximum."
+      },
+      "defence": "The options pair each magnitude with both signs. The direction of the derivative change selects the maximum.",
+      "revision": "3a2e44cf73c0c72807e82952c345d79cf3552bfeeb268996b584a1aa78ed64bd",
+      "novice": "knowledge",
+      "rule": "The two named transition points can be distinguished by identifying where the derivative changes from positive to negative.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-CAL-014": {
+      "mistakes": {
+        "0": "Infers upward curvature from a positive first derivative.",
+        "2": "Takes decreasing slope to mean that f itself decreases.",
+        "3": "Swaps the roles of the first and second derivative signs."
+      },
+      "defence": "All four direction and curvature pairs appear. Two independent derivative sign checks determine the pair.",
+      "revision": "7b6f99c7c8aa07595b9609bada095ec9765002b68dabb50ecb41d56ccb5ccea9",
+      "novice": "knowledge",
+      "rule": "The sign of the first derivative gives the local direction while the second derivative gives the concavity.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-CAL-015": {
+      "mistakes": {
+        "0": "Solves for positive curvature instead of negative curvature.",
+        "1": "Uses the positive root of the first derivative as the inflection boundary.",
+        "3": "Uses the stationary point at 8 and takes the interval to its right."
+      },
+      "defence": "Both boundaries occur in derivative calculations. Choosing the boundary and direction requires testing the second derivative.",
+      "revision": "761d7bb981cddb1396bf30a3a4dc6e4df8fac3887fccd590ed78b871b889d736",
+      "novice": "knowledge",
+      "rule": "The second derivative must be negative throughout the requested interval, which sets both the boundary and the direction.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-CAL-016": {
+      "mistakes": {
+        "0": "Treats the lower region as positive and the upper as negative.",
+        "1": "Finds the area above the axis but omits the lower contribution.",
+        "2": "Subtracts the entire geometric area from the lower portion, negating only the upper area."
+      },
+      "defence": "",
+      "revision": "1d07ee58bce08d8dcaab75a8205202e3df86ae93559f82d4bc0c34a50a27e147",
+      "novice": "knowledge",
+      "rule": "The portion above the axis must be recovered from the total area before subtracting the part below the axis.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-CAL-017": {
+      "mistakes": {
+        "1": "Recovers the upper area and stops at 11.",
+        "2": "Equates the net integral with the sum of areas.",
+        "3": "Treats 7 as the upper portion and removes the lower portion again."
+      },
+      "defence": "The number of corrections depends on converting a negative contribution to a positive one. The labels alone cannot establish that conversion.",
+      "revision": "c6c28c4e738d24dc9c2a0a0b863914cc1009deebec722fe6503f975026c55139",
+      "novice": "knowledge",
+      "rule": "Converting a signed integral to geometric area requires reversing a negative contribution into a positive one.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-CAL-018": {
+      "mistakes": {
+        "0": "Subtracts the squares 16 − 4 without their coefficient 3.",
+        "2": "Differentiates the integrand again and evaluates 6x only at 4.",
+        "3": "Reports only the lower derivative value A′(2)."
+      },
+      "defence": "",
+      "revision": "d6167a16a5b37364c7d5feda3eaab314b12f06ba626d73402c7542bbd8bc4133",
+      "novice": "knowledge",
+      "rule": "The fundamental theorem of calculus connects both derivative values to evaluations of the given integrand.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-CAL-019": {
+      "mistakes": {
+        "0": "Subtracts upper from lower and obtains positive 8.",
+        "1": "Interprets the negative lower input as a negative value of F there.",
+        "3": "Applies an overall negative sign to the sum because the lower bound is negative."
+      },
+      "defence": "",
+      "revision": "0a44ebfe84dcf06d388b92135a87ad96dbcb38d7e34e51d2bef7d09a82dfbb55",
+      "novice": "knowledge",
+      "rule": "The definite integral is the antiderivative at the upper bound minus the antiderivative at the lower bound.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-CAL-020": {
+      "mistakes": {
+        "0": "Adds the magnitude of the displacement to 11.",
+        "1": "Uses final velocity 3 m/s over the entire four seconds.",
+        "2": "Uses initial velocity −5 m/s throughout the trip."
+      },
+      "defence": "",
+      "revision": "ea531f52a6f020dbfc33eaafac6da00c64ee39f7cdaae71c6cca4bf60aab7c7d",
+      "novice": "knowledge",
+      "rule": "The integral of velocity gives signed displacement, which must be combined with the starting position.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PRAXIS5165-GEO-001": {
+      "mistakes": {
+        "1": "Returns the given vertical angle after finding x.",
+        "2": "Solves 2x = 16 − 8 and substitutes 4 into 5x + 8.",
+        "3": "Takes the supplement after the same constant sign error yields 28°."
+      },
+      "defence": "",
+      "revision": "8b47b93cbd2b4833356382a7125b7c4089b2e2e62770e9dff9ef82e28fe7c022",
+      "novice": "knowledge",
+      "rule": "Equate the vertical angles, then take the supplement of their common measure.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-002": {
+      "mistakes": {
+        "0": "Doubles the complement as if both pairs formed right angles.",
+        "2": "Adds the given angle to a straight angle instead of doubling its supplement.",
+        "3": "Adds 37° to a presumed right angle at the intersection."
+      },
+      "defence": "",
+      "revision": "6a3a1b63c8cc0315fa06b62b84bd16773b0291e0adc31bd72dd943e885d3edb9",
+      "novice": "knowledge",
+      "rule": "The two doubled choices require distinguishing supplementary adjacent angles from complementary angles.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-GEO-003": {
+      "mistakes": {
+        "0": "Ignores the two constants in the angle sum.",
+        "1": "Subtracts the combined 10° twice from 180°.",
+        "3": "Adds rather than subtracts the constant total when isolating x."
+      },
+      "defence": "Four consecutive integers fit the format. The supplement relation and the constants determine which integer works.",
+      "revision": "fb09f3737487cf4410583aab0a159c644c138ac4784ffe924dcf5958f5bec1b0",
+      "novice": "knowledge",
+      "rule": "Same-side interior angles of parallel lines are supplementary, which gives the equation for x.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-004": {
+      "mistakes": {
+        "0": "Doubles the vertex angle because two sides match.",
+        "1": "Assumes one base angle and the vertex make a right angle.",
+        "2": "Adds the vertex before dividing, obtaining the exterior base angle."
+      },
+      "defence": "The four computations all start with 38°. The triangle sum and equality of the base angles require halving its supplement.",
+      "revision": "df96e120683659badd0d5edb68007db2b14190c04e5794f5408152adeed55d80",
+      "novice": "knowledge",
+      "rule": "The two equal base angles divide the part of 180 degrees left after the vertex angle.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PRAXIS5165-GEO-005": {
+      "mistakes": {
+        "1": "Includes the equal base measure 53° as a possible apex alongside 74°.",
+        "2": "Computes both remaining angle values but omits the given angle as a possible apex.",
+        "3": "Uses the sum of the base angles and half that sum as possible vertex angles."
+      },
+      "defence": "",
+      "revision": "4ca06c7776e3d1c614b8c37f0285c65445061ccea31f89642621694568a01ef6",
+      "novice": "knowledge",
+      "rule": "The given angle can be either the vertex angle or one of two equal base angles, and both cases must be checked.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PRAXIS5165-GEO-006": {
+      "mistakes": {
+        "0": "Allows 5 even though 11 + 5 equals the longest side.",
+        "2": "Includes 27 even though it equals the sum of the given lengths.",
+        "3": "Permits both equalities as if a flat configuration formed a triangle."
+      },
+      "defence": "All four displayed counts fit their ranges. Deciding strictness at each boundary requires the triangle inequality.",
+      "revision": "4edd39fb3d767da7f4a803a80174245d6e11c88f2bff2e7e6a78e902f4b5ad34",
+      "novice": "knowledge",
+      "rule": "The third side must be strictly between the difference and sum of the two known sides.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-GEO-007": {
+      "mistakes": {
+        "0": "Uses matching vertices Q and Y even though both angles are outside the known side pairs.",
+        "1": "Finds the included angle at P but uses the angle at Y on the other triangle.",
+        "3": "Selects the endpoint Q of just one given side while correctly using X."
+      },
+      "defence": "",
+      "revision": "cecb2dabbfe59a97cf028d56fc0f7a02d4dd5caaf2737b355c1af67d14cf8582",
+      "novice": "knowledge",
+      "rule": "The included angle must have its vertex where the two supplied sides meet in each triangle.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PRAXIS5165-GEO-008": {
+      "mistakes": {
+        "0": "Reports AM alone as the whole diagonal.",
+        "1": "Adds the constant 9 to AM instead of adding the complete expression for MC.",
+        "2": "Stops at 4x before applying the offset and doubling."
+      },
+      "defence": "",
+      "revision": "7d616e5bdfda5be0e28a0563f45010fa41a946d0ae71e7202de7375693f25145",
+      "novice": "knowledge",
+      "rule": "A parallelogram bisects its diagonals, so equal half-lengths determine x before the full diagonal is calculated.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-009": {
+      "mistakes": {
+        "1": "Transfers the additive gap 20 − 12 to the side of length 30.",
+        "2": "Uses the scale from ABC to DEF in the opposite direction.",
+        "3": "Reports the difference 20 − 12 as the unknown length."
+      },
+      "defence": "",
+      "revision": "b1a36458c9ddd32cc95fe95542197c89045a5a577f035ae98a588d890b2fc435",
+      "novice": "knowledge",
+      "rule": "Recognize similarity from the two angle matches and scale EF by the ratio of AB to DE.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-010": {
+      "mistakes": {
+        "0": "Uses the supplement of 65° as a matching interior angle.",
+        "2": "Subtracts 35° from 65° to form the missing angle.",
+        "3": "Doubles the already matched 35° without applying the triangle sum."
+      },
+      "defence": "",
+      "revision": "b9bdac2f0eb3fac3b3e5bffb97b202f0177cd9867a62128c4bd0ccd656dae5be",
+      "novice": "knowledge",
+      "rule": "Find the remaining angle of the first triangle and recognize that a second equal angle guarantees similarity.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-011": {
+      "mistakes": {
+        "0": "Applies the linear factor directly to an area.",
+        "1": "Squares only the denominator of the side ratio.",
+        "3": "Squares just the numerator, making the supposed smaller area larger."
+      },
+      "defence": "Three factors reduce the area. The area scaling theorem determines why both terms of the side ratio need squaring.",
+      "revision": "46d523ae7de73267b4efb5a0c859f26d79e89818bf0b7909d7ccff47ea478096",
+      "novice": "knowledge",
+      "rule": "Square the side ratio to obtain the area ratio before multiplying by the larger area.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PRAXIS5165-GEO-012": {
+      "mistakes": {
+        "0": "Uses the smaller-to-larger area ratio directly for lengths.",
+        "1": "Takes the positive root after reversing the area comparison.",
+        "2": "Reverses the areas and omits the square root."
+      },
+      "defence": "Two choices are below one. Squaring the side ratio or extracting the positive square root distinguishes them.",
+      "revision": "0cc54ebfb5db7b78076f04c5d881d9d2134861d84b673800217940fe1bc6f697",
+      "novice": "knowledge",
+      "rule": "The requested side ratio is the square root of the smaller area divided by the larger area.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PRAXIS5165-GEO-013": {
+      "mistakes": {
+        "1": "Averages the two supplied angle measures to get 58°.",
+        "2": "Treats two angles of the image as equal without an isosceles condition.",
+        "3": "Omits the carry in 47 + 69, obtaining 106 and then 74."
+      },
+      "defence": "",
+      "revision": "1ddfb8892ff76a0e6a5c7a83324e6b04c8eb8518707d8b4d3d80f35e8aca6c63",
+      "novice": "knowledge",
+      "rule": "Use the fact that dilation preserves corresponding angles and subtract the two known angles from 180 degrees.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-014": {
+      "mistakes": {
+        "0": "Adds the absolute coordinate changes as a path along the grid.",
+        "2": "Counts only the vertical displacement.",
+        "3": "Uses 5 − 1 for horizontal change and adds that to 8."
+      },
+      "defence": "Only the image coordinates are given. One must recognize distance preservation and compute the straight-line distance.",
+      "revision": "fbfa5d34b046190a6ac25001fd3423b8246072584cbef271b047fdf619029795",
+      "novice": "knowledge",
+      "rule": "Reflections and translations preserve distance, so the original length can be calculated from the image coordinates.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-015": {
+      "mistakes": {
+        "0": "Interchanges the parallel and intersecting mirror rules.",
+        "1": "Treats the second reflection at an intersection as replacing the first.",
+        "3": "Assumes parallel mirrors cause a turn and intersecting mirrors leave a mirror image."
+      },
+      "defence": "Both orders of translation and rotation occur. Classifying the composition requires using the geometry of the mirror lines in the given order.",
+      "revision": "e5be8e15887eb84370752921e1c19efc9dcb82dae95288572cfb92a6a6064bb3",
+      "novice": "knowledge",
+      "rule": "The composition of two reflections depends on whether the mirror lines are parallel or intersect.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PRAXIS5165-GEO-016": {
+      "mistakes": {
+        "0": "Uses the inverse displacement (−6, 4).",
+        "1": "Takes 4 units of downward change as an upward move.",
+        "2": "Subtracts the horizontal displacement while preserving the downward change."
+      },
+      "defence": "Every description agrees with its proposed coordinates. The original point pair determines the two signs of the translation.",
+      "revision": "2cef13372db0a0e3e5989c2cf1e10a16b5c402bbd6b687d6fdfbd49976599971",
+      "novice": "knowledge",
+      "rule": "The changes in both coordinates must be read from the first pair of points and applied to the second input.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-017": {
+      "mistakes": {
+        "1": "Treats wire and pole as the two perpendicular legs.",
+        "2": "Squares the difference of lengths instead of subtracting their squares.",
+        "3": "Adds the pole and wire lengths as a single straight path."
+      },
+      "defence": "Each radical agrees with its reported value. Recognizing the hypotenuse and subtracting squares select the appropriate expression.",
+      "revision": "6fb048e138e208fa63bc9ffc3d950b5b06552d1d5ba7a902c78f7aedffb5bed0",
+      "novice": "knowledge",
+      "rule": "Identify the wire as the hypotenuse and use the difference of the squared lengths to find the horizontal distance.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-GEO-018": {
+      "mistakes": {
+        "0": "Treats (−3)² as −9, giving the square root of 27.",
+        "2": "Computes distance from the origin to (4, 2), giving the square root of 20.",
+        "3": "Uses only the final coordinates and subtracts 2² from 4²."
+      },
+      "defence": "Both outer coefficients and both radicands repeat. Correct coordinate differences and square factor extraction determine the pairing.",
+      "revision": "6574171115114aa07cb73a21526e650082641080ec0afca6659d66b7b14c4066",
+      "novice": "knowledge",
+      "rule": "The coordinate differences must be combined with the distance formula and the resulting radical simplified.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-019": {
+      "mistakes": {
+        "0": "Divides the hypotenuse by 3 instead of 2 to get the basic length.",
+        "1": "Uses the equal-leg formula for a 45° right triangle.",
+        "3": "Uses one third of the hypotenuse as the basic length and the equal-leg multiplier √2."
+      },
+      "defence": "",
+      "revision": "c80b91d6690792ef0f5eb178bfb161abfa82bc7dd39b760273bc386b54408851",
+      "novice": "knowledge",
+      "rule": "The longer leg of a right triangle with a thirty-degree angle has a fixed ratio to its hypotenuse.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-020": {
+      "mistakes": {
+        "0": "Leaves sine and cosine unchanged at the complementary angle.",
+        "1": "Adds the two cofunction values rather than subtracting.",
+        "2": "Mistakes sin(90° − t) for −cos t, making both terms negative."
+      },
+      "defence": "",
+      "revision": "df79932e27b1f42ba1ce49de010b24e2ec754b58f6b40f8b5e8990645c936162",
+      "novice": "knowledge",
+      "rule": "Use the cofunction identities to exchange sine and cosine at the complementary angle, then subtract 12 from 5.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-021": {
+      "mistakes": {
+        "1": "Divides horizontal run by rise.",
+        "2": "Uses rise over the combined lengths 1.8 + 6.",
+        "3": "Divides the sum of the two legs by the vertical rise."
+      },
+      "defence": "",
+      "revision": "6b0ac5471d39296139c4981c92743b9dc0cf56cf14c1dd96d2857534ccc3168b",
+      "novice": "knowledge",
+      "rule": "The horizontal run is the adjacent leg, so a tangent calculation requires dividing the rise by that run.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-022": {
+      "mistakes": {
+        "0": "Reports the rise above eye level without the extra 1.6 m.",
+        "2": "Applies sine to a supposed 20 m sight line and adds eye height.",
+        "3": "Subtracts eye height from the rise instead of adding it."
+      },
+      "defence": "",
+      "revision": "41acd4edf529ad12d033c53c7103cebb308ba8868385064c3fac9f75ea5c2a51",
+      "novice": "knowledge",
+      "rule": "The tangent of the elevation angle gives the rise relative to eye level, which must then be adjusted to ground level.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-023": {
+      "mistakes": {
+        "0": "Treats the given sides as perpendicular and rounds √274 to 17.",
+        "1": "Applies cos 60° directly to the sum 7 + 15.",
+        "3": "Subtracts the two side lengths as though the included angle were zero."
+      },
+      "defence": "The options supply no cosine term. Its value and sign require using the included angle to find the opposite length.",
+      "revision": "81ac831ad55d663020bd4e338adab64cdaddfdfdb5c291d7c616cfc25f261947",
+      "novice": "knowledge",
+      "rule": "The included angle calls for the cosine rule, with its product term subtracted before taking a square root.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-024": {
+      "mistakes": {
+        "0": "Uses the side difference 18 − 12 as the side opposite A.",
+        "1": "Reports cos A = √(1 − 0.60²) instead of sin A.",
+        "2": "Scales by 12/(12 + 18) instead of 12/18."
+      },
+      "defence": "All the proposed sines are positive and below 0.90. Matching each side to its opposite sine selects the correct value.",
+      "revision": "2192cc32479934d47bd05d74c4463b89cab2c018d9de8a66493ed0ce231d93c7",
+      "novice": "knowledge",
+      "rule": "Use the law of sines to scale sin B by the ratio of the opposite side lengths.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PRAXIS5165-GEO-025": {
+      "mistakes": {
+        "1": "Takes the reciprocal without reversing its sign.",
+        "2": "Negates the existing slope but leaves its magnitude unchanged.",
+        "3": "Retains the slope, giving a parallel direction."
+      },
+      "defence": "Both signs and both reciprocal magnitudes occur. Resolving the given slope and the perpendicular product determines the sign and magnitude.",
+      "revision": "d6b37e6b8e9d9ff92871e450ecb41538ee951b184de0b83b216e73a6d58ee3ec",
+      "novice": "knowledge",
+      "rule": "The slope of the given line must be recovered first and then replaced with its negative reciprocal.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-026": {
+      "mistakes": {
+        "0": "Adds the slope contribution to the given y-value.",
+        "2": "Negates the supplied ordinate before subtracting the slope contribution.",
+        "3": "Reverses the subtraction, reproducing the old intercept."
+      },
+      "defence": "",
+      "revision": "710b4f3947ccb67c1a04bb1710aff7c78e1992e8fc41ccca656d8d23bd4d2394",
+      "novice": "knowledge",
+      "rule": "Parallelism fixes the slope, and substituting the given point determines the remaining intercept with its sign.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PRAXIS5165-GEO-027": {
+      "mistakes": {
+        "0": "Adds the midpoint coordinates to the given endpoint.",
+        "1": "Finds the displacement to the midpoint and reports that as the new point.",
+        "3": "Takes unsigned differences between the magnitudes of the endpoint and doubled midpoint coordinates."
+      },
+      "defence": "Each option is an ordered pair. The midpoint condition must hold on both axes to select the missing endpoint.",
+      "revision": "d42d7d76591a26268e95f7644b5742dc96511e6ff53d542eb51fba9d864994fd",
+      "novice": "knowledge",
+      "rule": "The midpoint is the average of corresponding endpoint coordinates, so both averages must be reversed.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-028": {
+      "mistakes": {
+        "0": "Copies the center signs into the binomials without subtracting them.",
+        "1": "Sets the sum of squares equal to the radius rather than its square.",
+        "2": "Uses both the reflected center and the unsquared radius."
+      },
+      "defence": "The center fixes two possible equations. Computing the squared distance to the supplied point decides between them.",
+      "revision": "f23c9b1d8ff6a3dc24444b93a6107a9f20d673fc6c150d0f1599dfd9788f7ae2",
+      "novice": "knowledge",
+      "rule": "The center determines both signs inside the squares, and the distance to the given point determines the squared radius.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PRAXIS5165-GEO-029": {
+      "mistakes": {
+        "1": "Ignores 11 and computes √(16 + 9), the distance to the center from the origin.",
+        "2": "Takes the horizontal center coordinate as the radius.",
+        "3": "Subtracts 16 because the original x coefficient is negative, leaving 11 − 16 + 9 = 4."
+      },
+      "defence": "",
+      "revision": "4bdb22bf2625abae9f5dbd1c64936a3fc450f3780d51371f68b6d382520751f6",
+      "novice": "knowledge",
+      "rule": "Completing both squares changes the right side to the squared radius, whose square root gives the requested length.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-030": {
+      "mistakes": {
+        "0": "Uses a positive reciprocal for perpendicularity.",
+        "2": "Chooses the radial slope as the tangent slope.",
+        "3": "Changes only the sign of the radial slope."
+      },
+      "defence": "All four stated operations are arithmetically consistent. The tangent theorem and the perpendicular slope criterion select the operation.",
+      "revision": "f662dbacbe2420018b29022baeeeb3a20c24f38464be4571ed6a77f8ecf54c73",
+      "novice": "knowledge",
+      "rule": "The choices supply the radius slope but still require the perpendicular slope rule for a tangent.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-GEO-031": {
+      "mistakes": {
+        "0": "Adds the two chords along the broken path through C.",
+        "1": "Uses BC as hypotenuse and rounds √(225 − 64) to 13.",
+        "3": "Adds half of AC to BC as if only one segment were bisected along the diameter."
+      },
+      "defence": "The chord lengths alone leave several numerical possibilities. Inscription in the semicircle supplies the right angle needed for the length calculation.",
+      "revision": "88db496d527f771fac148d0c6fa5543762267edc35f48ec84abdd96b546c573b",
+      "novice": "knowledge",
+      "rule": "An angle subtended by a diameter is a right angle, making the diameter the hypotenuse of the given triangle.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-032": {
+      "mistakes": {
+        "0": "Multiplies the radius by arc length without halving.",
+        "1": "Uses 8 as both the radius and the arc coefficient in half the product.",
+        "2": "Treats 8 as a disk radius and computes π·8²."
+      },
+      "defence": "Every area is a multiple of π. The arc fraction, or the factor 1/2 in the sector formula, determines its coefficient.",
+      "revision": "9c254e58aeb0533dca299058d6da9ad3ef29b2c6300bbb8ecec9adbb843cf3f9",
+      "novice": "knowledge",
+      "rule": "The reader must relate sector area to half the product of radius and arc length or recover the sector fraction.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-033": {
+      "mistakes": {
+        "1": "Computes the area of the parallelogram alone.",
+        "2": "Assigns both shapes the full base times height.",
+        "3": "Halves the triangle contribution twice and adds 30 to 120."
+      },
+      "defence": "",
+      "revision": "2abf876ccf4ad8d89b35c8457d4f47f2cfb769491619dae8dd36704b450eeddc",
+      "novice": "knowledge",
+      "rule": "The two shapes have the same base-height product but only the triangle uses half that product.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-034": {
+      "mistakes": {
+        "0": "Uses the sloping 10 cm side as the altitude.",
+        "2": "Takes the entire rectangular area with the true height.",
+        "3": "Uses both the sloping side and a parallelogram area formula."
+      },
+      "defence": "Both dimensions appear with full and half products. Correctly identifying the perpendicular altitude and triangular factor is essential.",
+      "revision": "29caef130938bff52efb4af3f2a788c8d666c0dbd61e223c1b9bd576d33dc7ee",
+      "novice": "knowledge",
+      "rule": "The stated height narrows the choices to two, and the reader still needs the triangle area factor of one half.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-GEO-035": {
+      "mistakes": {
+        "0": "Doubles the linear percent and omits the squared increment.",
+        "1": "Applies the 1.20 multiplier only to the original 20% increment.",
+        "3": "Assumes area changes in direct proportion to radius."
+      },
+      "defence": "Every proposed percentage follows its stated calculation. The squared radius in the area formula dictates which calculation measures the growth.",
+      "revision": "f90bf4791a854ce662889098c72b67645c62e85475c41b548fc1a029dd556253",
+      "novice": "knowledge",
+      "rule": "The radius growth factor must be squared before the original area is removed to find percentage growth.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PRAXIS5165-GEO-036": {
+      "mistakes": {
+        "0": "Squares the thickness 10 − 6 as if it were the radius of a disk.",
+        "1": "Adds the areas of the two disks.",
+        "2": "Adds the inner and outer circumferences to get 32π and labels it as area."
+      },
+      "defence": "",
+      "revision": "481938d7c4d6ac5d9266bc564a01a1379ae604c8574d40875873f5682cb86d85",
+      "novice": "knowledge",
+      "rule": "The border area is the difference between the areas of the outer and inner disks.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PRAXIS5165-GEO-037": {
+      "mistakes": {
+        "1": "Uses 3·4·9, the volume, as surface area.",
+        "2": "Counts only the sides of height 9 and omits both 3 by 4 faces.",
+        "3": "Adds one face of each size without including the opposite faces."
+      },
+      "defence": "",
+      "revision": "8b9e85705d8f69e9c72fdf65260dbb80364430927bb12829b20f518b0eff73fc",
+      "novice": "knowledge",
+      "rule": "The three different face areas must each be counted twice for a closed box.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-038": {
+      "mistakes": {
+        "0": "Applies the length multiplier twice as for area.",
+        "2": "Increases the original volume by only 50%.",
+        "3": "Triples the original volume because there are three changed dimensions."
+      },
+      "defence": "",
+      "revision": "91b67e9a6caae15374191ce0d55446fbdc93c16e906630b20bea222bd2c90d21",
+      "novice": "knowledge",
+      "rule": "The volume requires applying the 50 percent increase to all three dimensions and multiplying the new lengths.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-039": {
+      "mistakes": {
+        "0": "Compensates for a doubled radius without squaring it.",
+        "1": "Doubles height along with the radius as for a similar cylinder.",
+        "3": "Multiplies height by the area factor instead of its reciprocal."
+      },
+      "defence": "",
+      "revision": "1da954d5a227d3899a2e30ad6e19698347506116d893c59ae525473649233936",
+      "novice": "knowledge",
+      "rule": "Doubling the radius quadruples the base area, so the height must be one quarter of its original value to preserve volume.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-GEO-040": {
+      "mistakes": {
+        "0": "Uses cylinder volume directly and loses the cone factor of one third.",
+        "1": "Divides 81π by 9π, omitting both the squared radius and the cone correction.",
+        "2": "Triples the volume but divides by πr rather than πr²."
+      },
+      "defence": "Each number is a power of three. The squared radius and the one-third cone factor jointly determine the correct exponent.",
+      "revision": "088e623fdb93ae1e845a645833d911c4cf2a0be80aef4f6597441057a50ef407",
+      "novice": "knowledge",
+      "rule": "The height follows by solving the cone volume formula with a circular base and the one-third factor.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-001": {
+      "mistakes": {
+        "1": "Treats any grouping by school as stratification even when only some groups are chosen.",
+        "2": "Interprets selecting four schools as selecting every fourth school.",
+        "3": "Confuses a random draw of schools with a simple random sample of people."
+      },
+      "defence": "",
+      "revision": "6b5e05f6a32159381ff34bacc1770f485b1c7572ef0051e9b21d54508046ac79",
+      "novice": "knowledge",
+      "rule": "Selecting intact schools and surveying every member must be distinguished from drawing a sample within every school.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-002": {
+      "mistakes": {
+        "0": "Mistakes sampling from every grade for selecting entire grades.",
+        "2": "Interprets proportional allocation as following a fixed interval on a class list.",
+        "3": "Assumes the selected pupils are all members of sampled classrooms."
+      },
+      "defence": "The grade labels appear in two designs. Distinguishing them requires deciding whether groups or individuals are selected and which groups contribute.",
+      "revision": "7e20289fabba8df3c0af5c7f1bbd26bc9ca8d7d90f2ea8dd5865a5014b77a91d",
+      "novice": "knowledge",
+      "rule": "Two choices specify grades, so the reader must distinguish drawing within every grade from choosing whole groups.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-003": {
+      "mistakes": {
+        "0": "Believes systematic sampling requires a new random interval after each draw.",
+        "1": "Uses a separate random draw within every block, like sampling from strata.",
+        "3": "Treats the sampling interval as the number of consecutive entries to include."
+      },
+      "defence": "Three choices refer to a dozen entries or their equivalent. Systematic selection depends on keeping the offset fixed as the list advances.",
+      "revision": "97cb42a2baba6bcd8f14212e986b9c839071e58b4fb1a627b929e11e218c136c",
+      "novice": "knowledge",
+      "rule": "Several choices organize positions into groups of twelve, so the defining fixed sampling interval must be recognized.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-004": {
+      "mistakes": {
+        "0": "Assumes only pupils with meal accounts have relevant food preferences.",
+        "1": "Treats bus users as covering pupils with other transportation.",
+        "2": "Assumes every pupil participates in a club."
+      },
+      "defence": "All four proposals randomize names. The statistical distinction is whether each member of the target population has a chance of selection.",
+      "revision": "b6ccf711d8d9e747f23bb65ecc4d008892630995ff268286f07711c7a52fcd6a",
+      "novice": "knowledge",
+      "rule": "Recognizing that enrollment covers the population while club, bus and meal lists can exclude pupils is the coverage concept itself.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-005": {
+      "mistakes": {
+        "1": "Believes random sampling after lesson choice removes self-selection.",
+        "2": "Randomizes the order of choosing instead of the lesson received.",
+        "3": "Treats an entire achievement band as a treatment group, confounding lesson with achievement."
+      },
+      "defence": "Every plan contains randomization. Identifying which unit is randomized and whether score bands are balanced across lessons is the deciding step.",
+      "revision": "f4698436bea754745d11d9136ab1f4b54587080a40606e80a0350a16d903cd1f",
+      "novice": "knowledge",
+      "rule": "The reader must see why random assignment within each score band balances prior achievement across lessons.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-006": {
+      "mistakes": {
+        "0": "Confuses random recruitment with assignment despite allowing individual choice.",
+        "2": "Uses baseline speed to determine treatment and builds a speed difference into the comparison.",
+        "3": "Lets team membership determine treatment, allowing team effects to obscure the warm-up effect."
+      },
+      "defence": "Recruitment and assignment are different random processes. The comparison requires identifying which process separates treatment from preexisting differences.",
+      "revision": "11298902553c13d2b7611dc55e80a1dbf1307dad69f5cd5c16512573430dad43",
+      "novice": "knowledge",
+      "rule": "The distinction between randomly recruiting runners and randomly assigning their warm-ups determines which design controls treatment selection.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-007": {
+      "mistakes": {
+        "0": "Compares 12/40 with 21/100 by using all pupils as the second denominator.",
+        "1": "Selects the most common advantage among tutored pupils without comparing groups.",
+        "3": "Chooses the doubled reading count in the second group and reverses the comparison direction."
+      },
+      "defence": "All first counts are smaller. Only dividing by the different group sizes reveals which proportion is actually larger for tutored pupils.",
+      "revision": "11526c5c53b9b94a702d8e65db9f3b06e213790c31ecc8f800dca19e2c56a832",
+      "novice": "knowledge",
+      "rule": "Dividing the counts by 40 and 60 respectively shows that only prior mastery is more common among tutored pupils, at 45% versus 40%.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-008": {
+      "mistakes": {
+        "0": "Confuses masking with random assignment used to balance initial health.",
+        "1": "Assumes hidden treatment identity standardizes follow-up schedules.",
+        "2": "Treats blinding after enrollment as a remedy for selection bias."
+      },
+      "defence": "Each option names a source of bias. Knowing what information masking withholds distinguishes expectation effects from allocation, timing and sampling effects.",
+      "revision": "12119f993b9f31ee929cff245e525bd57fae14c38b11e5e314267caa8f06f4d1",
+      "novice": "knowledge",
+      "rule": "Recognize that concealing treatment assignments limits how expectations influence responses. It does not balance prior health or control recruitment and follow-up.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-009": {
+      "mistakes": {
+        "1": "Averages 74 and 84 with equal group weights.",
+        "2": "Assigns the weight 12/20 to the higher mean.",
+        "3": "Adds a fraction (12 − 8)/20 of the ten-point gap to 74 instead of using 8/20."
+      },
+      "defence": "Two options lie below the midpoint of the group means. The exact weighting by group counts selects the combined mean.",
+      "revision": "ba3f11fdbb5a92e8b26bbe90160893ddf3c5a2eaa3b5683020dbc0338ebbf994",
+      "novice": "knowledge",
+      "rule": "Each group mean must be weighted by its number of scores before dividing the combined total by twenty.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-010": {
+      "mistakes": {
+        "0": "Adds the rounded current average deficit of two points to 86 only once.",
+        "2": "Reports the existing four-exam average 337/4.",
+        "3": "Matches the target mean on the final exam without recovering the prior shortfall."
+      },
+      "defence": "",
+      "revision": "dcdbc472af845881ae41223510bedc7b46ccac26014d94ce1f85e25e64ea6ea3",
+      "novice": "knowledge",
+      "rule": "Multiply the desired mean by five and subtract the total of the first four scores.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PRAXIS5165-STA-011": {
+      "mistakes": {
+        "0": "Uses the gap 14 − 5 between the neighbors as the missing value.",
+        "1": "Sets the lower middle observation equal to the median on its own.",
+        "3": "Uses the midrange (2 + 22)/2 as the unknown central entry."
+      },
+      "defence": "",
+      "revision": "de9b72785974e650cbe7de4297393a928ad6930312c4538536935835833ba03d",
+      "novice": "knowledge",
+      "rule": "For an even number of sorted entries, the mean of the two central values determines the missing number.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-012": {
+      "mistakes": {
+        "0": "Takes just the lower central rank after sorting.",
+        "1": "Averages the fourth and fifth sorted entries, 10 and 12, one place too far right.",
+        "2": "Averages the unsorted middle entries 8 and 27."
+      },
+      "defence": "",
+      "revision": "842d9222e115b569d93da0c9ea7bfae291b814536f4868c495a6461e3eab2937",
+      "novice": "knowledge",
+      "rule": "The six values need sorting before averaging the two middle entries.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PRAXIS5165-STA-013": {
+      "mistakes": {
+        "1": "Measures from the median upward to Q3.",
+        "2": "Gives the recovered lower quartile rather than its distance below the median.",
+        "3": "Reports the full interquartile range as the lower half of the box."
+      },
+      "defence": "",
+      "revision": "a556d110e7ec9e514b7c7b7ff8e87297f2b9a6096cea4edfea94b687e61eac84",
+      "novice": "knowledge",
+      "rule": "The first quartile must be inferred from the interquartile range before comparing it with the median.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PRAXIS5165-STA-014": {
+      "mistakes": {
+        "0": "Transfers the full change in the maximum to the average.",
+        "2": "Applies the 15-point change in mean to the median as well.",
+        "3": "Uses the total increase for the mean and the per-observation increase for the median."
+      },
+      "defence": "Both changes in average appear with both median outcomes. One must distinguish a change in the sum from a change in ranks.",
+      "revision": "7f08c110411ec682670dd1b427d2ca422834719c92579bcfff4edcc4ece7e8c2",
+      "novice": "knowledge",
+      "rule": "The change to one observation must be divided among six scores for the mean, while the middle positions must be checked separately for the median.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-015": {
+      "mistakes": {
+        "0": "Takes the root of the number alone, leaving squared seconds.",
+        "1": "Changes the units back to seconds but keeps the variance magnitude.",
+        "3": "Reports the variance unchanged as the standard deviation."
+      },
+      "defence": "",
+      "revision": "e1276cf7568c7a97ff14809a76f1cba5599eaab47bd84041d0d5972f47f3ecc7",
+      "novice": "knowledge",
+      "rule": "The square root of the variance changes both the numerical value and the squared measurement unit.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-016": {
+      "mistakes": {
+        "0": "Adds 6 to both the center and spread.",
+        "1": "Assumes translation changes only spread and leaves the average unchanged.",
+        "2": "Extends the invariance of deviations to the mean itself."
+      },
+      "defence": "All combinations of old and shifted values appear. The effect of translation on the mean and on centered deviations must be considered separately.",
+      "revision": "4320cc53f1427bcdb8eabe035ea9ed2c07338b4b3700534699cc4f0763785ab4",
+      "novice": "knowledge",
+      "rule": "Adding a constant shifts the mean but preserves every deviation from that mean.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-017": {
+      "mistakes": {
+        "1": "Assumes lowering cost requires decreasing the predictor by 5.",
+        "2": "Uses the magnitude of the slope as the increase in h.",
+        "3": "Uses the signed slope itself as the predictor change."
+      },
+      "defence": "",
+      "revision": "545319947cc45acf0a3e1b4bc0e402d69d4125a01bd9131f43083d0880b8f54a",
+      "novice": "knowledge",
+      "rule": "The negative slope determines the direction of the input change, and its magnitude converts the requested cost change to hours.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-018": {
+      "mistakes": {
+        "0": "Adds ten months as ten centimeters, ignoring the slope.",
+        "2": "Multiplies the initial height by 1.5 as though the rate were a scale factor.",
+        "3": "Computes the increase without adding the starting height."
+      },
+      "defence": "",
+      "revision": "887a6a5e20d0b8e687f744a8897a3704e025765a3fd50ac4284255d545efd82c",
+      "novice": "knowledge",
+      "rule": "Multiply the monthly increase by ten and add the starting height.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-019": {
+      "mistakes": {
+        "0": "Uses fitted minus observed, reversing the residual sign.",
+        "1": "Omits the intercept and compares 11 to 12.",
+        "3": "Drops the intercept and then subtracts the observation from the partial fit."
+      },
+      "defence": "Every subtraction matches the displayed number. The fitted line and the signed residual convention determine which subtraction applies.",
+      "revision": "88ace14f116e2115bd4591d11554a83c45100c9c6f1e535e887aa01af688a80e",
+      "novice": "knowledge",
+      "rule": "The fitted line must be evaluated with its intercept, and the predicted value must be subtracted from the observation.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-020": {
+      "mistakes": {
+        "0": "Adds the negative residual directly to the observed weight.",
+        "1": "Subtracts 3 then adds 0.5, treating the negative decimal as −3 + 0.5.",
+        "2": "Reverses the sign of the integer part only when subtracting −3.5."
+      },
+      "defence": "",
+      "revision": "116a39f63da499e9abcb3a3396f36e598f0e313fbce0c46628b9a62eddc4e119",
+      "novice": "knowledge",
+      "rule": "The residual is the observation minus the prediction, so the negative residual must be subtracted from the measured weight.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-021": {
+      "mistakes": {
+        "1": "Selects the positive root despite the downward slope.",
+        "2": "Attaches the direction sign but omits the square root.",
+        "3": "Equates the explained fraction with correlation, also losing direction."
+      },
+      "defence": "Both signs occur at each magnitude. The relation between slope and correlation and the meaning of explained variation are both required.",
+      "revision": "28461d53b301dd91e1f6b51f9a037fc73b8a8b3eac2886b48ad0605b86573951",
+      "novice": "knowledge",
+      "rule": "The magnitude of the correlation is the square root of the explained proportion and its sign comes from the slope.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-022": {
+      "mistakes": {
+        "0": "Converts the absolute correlation directly to a percentage.",
+        "2": "Reports the unexplained fraction 1 − r².",
+        "3": "Subtracts the absolute correlation from one without squaring."
+      },
+      "defence": "Each percentage agrees with its own calculation. The coefficient of determination specifies which operation yields explained variation.",
+      "revision": "15f99681122140fc9a08fe6133d7fefcdb2d02bd554040e95bbfec34bcd3b185",
+      "novice": "knowledge",
+      "rule": "For a simple least-squares line with an intercept, squaring the correlation gives the fraction of variation explained, which is 49%.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-023": {
+      "mistakes": {
+        "0": "Applies the full distance above the mean instead of below.",
+        "1": "Subtracts only one standard deviation, dropping the quarter.",
+        "3": "Adds one deviation and also ignores the fractional part of z."
+      },
+      "defence": "",
+      "revision": "bac45a91fdfef1254839498b7e32ea331da18e07633e31ddd9097bc757d18c62",
+      "novice": "knowledge",
+      "rule": "The reader must interpret a negative z score as a displacement below the mean and multiply 1.25 by 8.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-024": {
+      "mistakes": {
+        "0": "Uses the two tails outside one standard deviation.",
+        "1": "Counts only one of the tails at the correct distance.",
+        "2": "Uses a one-deviation cutoff and halves its outside probability."
+      },
+      "defence": "",
+      "revision": "1e7c97ab22806d3005a6f771bf846d12750dc92b1c1096799d01dbd40bd18694",
+      "novice": "knowledge",
+      "rule": "Determine how many standard deviations separate each endpoint from the mean and include both tails.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-025": {
+      "mistakes": {
+        "1": "Conditions on running by dividing 12 by 24.",
+        "2": "Divides the intersection count by all 80 members.",
+        "3": "Uses the marginal proportion of runners, 24/80."
+      },
+      "defence": "",
+      "revision": "34d0cde79b70de972bf2e4d825dfe548631d59d05877db0115d16f0cc374bf44",
+      "novice": "knowledge",
+      "rule": "Conditioning on swimming restricts the denominator to the swimmers, with the overlap counted in the numerator.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-026": {
+      "mistakes": {
+        "0": "Computes the chance of blue given box A.",
+        "2": "Calculates the red fraction within A.",
+        "3": "Uses the red count from A over the total number of blue pens."
+      },
+      "defence": "",
+      "revision": "63880e2ee23a51ec3ae58c0815f52cc2a90f2f5f0d1feb59c6a317e8720ed08a",
+      "novice": "knowledge",
+      "rule": "The reader must identify blue pens across both boxes as the denominator and blue pens in A as the numerator.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-027": {
+      "mistakes": {
+        "0": "Subtracts the two marginal probabilities.",
+        "1": "Sets the union to one, obtaining the smallest possible overlap.",
+        "3": "Multiplies 0.40 by its own complement 0.60 instead of by 0.65."
+      },
+      "defence": "",
+      "revision": "254605de2c9c6b723270bfa02d01ef9396efca9e6cd1df601f248c8e3fa0f6dd",
+      "novice": "knowledge",
+      "rule": "Independence requires the intersection probability to equal the product of the two marginal probabilities.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PRAXIS5165-STA-028": {
+      "mistakes": {
+        "0": "Subtracts both full language counts without restoring the overlap.",
+        "1": "Counts only French speakers who lack Spanish.",
+        "2": "Counts only Spanish speakers who lack French."
+      },
+      "defence": "",
+      "revision": "be0e1a37e74ba6f9a84a514764683c0902c962631998be4aa02aa51c14d42c70",
+      "novice": "knowledge",
+      "rule": "Count bilingual volunteers only once when finding the union, then subtract the union from the total to find the complement.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PRAXIS5165-STA-029": {
+      "mistakes": {
+        "1": "Subtracts the marginal probabilities from one another.",
+        "2": "Uses 1 − 0.72, the probability of neither event.",
+        "3": "Computes union minus B, leaving the part of A outside B."
+      },
+      "defence": "",
+      "revision": "437f4cc71c3643b902eba62f84eb7ce1186e641a10f03c66b23543e4d2e17ee5",
+      "novice": "knowledge",
+      "rule": "Subtract the union probability from the sum of the two event probabilities to recover their overlap.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-030": {
+      "mistakes": {
+        "0": "Uses the original 5/8 gold chance twice as if replacing the tile.",
+        "2": "Uses 3/8 for a silver first draw but reduces gold to 4 on the second.",
+        "3": "Uses gold then silver probabilities with replacement."
+      },
+      "defence": "The fractions alone conceal the sampling assumptions. Both remaining counts must be updated after a first gold draw.",
+      "revision": "d50a0d4d9362b2c907d3395e8c07cda3c29535a03a3b9140e9410f8822ed390a",
+      "novice": "knowledge",
+      "rule": "Multiply the chance of a gold tile on the first draw by the reduced chance after one gold tile is removed.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-031": {
+      "mistakes": {
+        "0": "Finds the chance of at least one failure.",
+        "1": "Requires success on every puzzle.",
+        "3": "Stops after computing the probability of no successes."
+      },
+      "defence": "",
+      "revision": "25a99edcc2fc6a72275fcbdaed613a48ac06f2015082c0ca0ff91904ef3381b7",
+      "novice": "knowledge",
+      "rule": "The complement of at least one success is three independent failures, so the failure probability must be cubed.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-032": {
+      "mistakes": {
+        "0": "Confuses mutually exclusive events with independent events.",
+        "1": "Returns each conditioning event's marginal as its conditional result.",
+        "2": "Assumes that knowing one occurred guarantees the other."
+      },
+      "defence": "",
+      "revision": "2961f54565b0ab9142e19dd38d2aa06ea6dc9fc8baf7c562bf56fc8eababb2c4",
+      "novice": "knowledge",
+      "rule": "Disjointness rules out the joint event, and positive conditioning probabilities make both conditional probabilities defined.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-033": {
+      "mistakes": {
+        "1": "Allows all six letters again in the second position.",
+        "2": "Treats the two letters as an unordered selection.",
+        "3": "Counts only digits 1 through 9."
+      },
+      "defence": "",
+      "revision": "f6b3ed57462ceae3963411c649d60a78afae64b21a85d51434788ace41ba71d7",
+      "novice": "knowledge",
+      "rule": "The two letter positions are ordered and cannot repeat, while all ten digits remain available for the last position.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-034": {
+      "mistakes": {
+        "0": "Counts only the three-item meals.",
+        "2": "Adds 5·3 sandwich and drink pairs for the shorter meal.",
+        "3": "Adds 4·3 soup and drink pairs instead of the soup and sandwich pairs."
+      },
+      "defence": "",
+      "revision": "3c2c43190cf1a2fdcc65522c46d9720163cc556c21f6f575c407ec205ee31ab7",
+      "novice": "knowledge",
+      "rule": "Meals with drinks and meals without drinks are disjoint choices whose product counts need to be added.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-035": {
+      "mistakes": {
+        "0": "Allows one person to hold multiple roles by using 8³.",
+        "1": "Discards all role ordering and counts committees only.",
+        "3": "Treats two of the named roles as interchangeable."
+      },
+      "defence": "",
+      "revision": "aa3b2fb3897d15f326d435d0956d5403bfc656ac1c7891a99491e295ef3ef47a",
+      "novice": "knowledge",
+      "rule": "Distinct offices make order significant and each appointment reduces the number of people available for the next role.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-036": {
+      "mistakes": {
+        "0": "Counts all 504 ordered selections separately.",
+        "1": "Multiplies the roster size by the number of seats.",
+        "2": "Stops after choosing just two players in order."
+      },
+      "defence": "Recognizing that the order is immaterial eliminates permutations. Calculating the multiplicity of each panel determines the remaining count.",
+      "revision": "5948ed51f472ce27f7f7ea220cb7b01f01c6c3befba4c7de529420951f43aa7f",
+      "novice": "knowledge",
+      "rule": "Choosing an unordered panel requires accounting for the different arrangements that produce the same group of players.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-037": {
+      "mistakes": {
+        "1": "Orders the mentors, counting every mentor pair twice.",
+        "2": "Uses the four individuals as the number of trainee pairs.",
+        "3": "Orders mentor selections and counts single trainees instead of pairs."
+      },
+      "defence": "Every proposed product is numerically correct. Both unordered pair counts must be found to identify which product counts the committees.",
+      "revision": "7c6f5aa56fe3ab02b8746cf4b411b15f70696b239e1cf593dd1c26fb3e223b1e",
+      "novice": "knowledge",
+      "rule": "Count unordered pairs within each group and multiply the two counts to form committees.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PRAXIS5165-STA-038": {
+      "mistakes": {
+        "0": "Assumes each of six first-die values has a valid partner.",
+        "2": "Treats the eleven possible sums as equally likely.",
+        "3": "Includes both impossible pairs involving a 7 and a 1."
+      },
+      "defence": "",
+      "revision": "c00fa6380e295660214cc0e0ba08c7c7b9fcbed7984a2fcf0b275e7a012d4271",
+      "novice": "knowledge",
+      "rule": "Count ordered pairs totaling eight among the 36 equally likely rolls.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PRAXIS5165-STA-039": {
+      "mistakes": {
+        "0": "Splits the remainder equally between two unknown entries.",
+        "1": "Divides the remaining 0.60 by the number of possible outcomes.",
+        "3": "Reports 2p rather than the single share p."
+      },
+      "defence": "All proposed p values and their doubles fit individually between zero and one. Checking the total probability identifies the valid distribution.",
+      "revision": "62f8df8be1b400129459ef94bdaa990e029335168e5e377591a461c9f435408b",
+      "novice": "knowledge",
+      "rule": "All four probabilities sum to one, yielding an equation with a combined coefficient of three on p.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PRAXIS5165-STA-040": {
+      "mistakes": {
+        "0": "Computes the expected payout without accounting for entry.",
+        "1": "Charges the fee only on the larger prize.",
+        "2": "Charges the fee only on the smaller prize."
+      },
+      "defence": "Each option correctly evaluates its own weighted sum. The net gain requires including the entry cost under both outcomes.",
+      "revision": "1e07a800e25ed367ebf73c63c6502a67d35615d410d31c85e12e742e1f3d7cc5",
+      "novice": "knowledge",
+      "rule": "The reader must deduct the play cost from both possible payments and weight the resulting gains by probability.",
+      "pick": 3,
+      "why": "K"
+    }
+  }
+}

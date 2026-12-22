@@ -7602,6 +7602,166 @@
       "heroLead": "Study by topic or take a 110-question practice exam. The real theory test allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 110 questions",
       "note": "New Jersey Cosmetologist-Hair Stylist, NIC theory bulletin effective December 1, 2026: 110 scored plus 10 unscored in 120 minutes, pass at 75% (N.J.A.C. 13:28-1.2). Practice matches the scored topic counts and omits unscored items and the practical test. Not the beautician exam. 10 shared items and 100 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "idBase": 10072900,
+      "examLabel": "Minnesota Cosmetologist Written Exams",
+      "fullName": "Minnesota cosmetologist written exams",
+      "total": 190,
+      "general": 20,
+      "passPct": 75,
+      "blueprint": {
+        "mnSafety": 25,
+        "mnClients": 4,
+        "mnAnatomy": 8,
+        "mnShampoo": 5,
+        "mnStyling": 7,
+        "mnCutting": 12,
+        "mnColor": 12,
+        "mnTexture": 11,
+        "mnEsthetics": 8,
+        "mnNails": 8,
+        "mnGeneral": 4,
+        "mnLicensing": 8,
+        "mnPractice": 14,
+        "mnEnforcement": 4,
+        "mnpSafety": 9,
+        "mnpShampoo": 7,
+        "mnpStyling": 6,
+        "mnpColor": 8,
+        "mnpWaving": 4,
+        "mnpRelaxing": 4,
+        "mnpCutting": 8,
+        "mnpSkin": 5,
+        "mnpRemoval": 3,
+        "mnpNails": 4,
+        "mnpEnhance": 2
+      },
+      "categoryLabels": {
+        "mnSafety": "Safety and Infection Control",
+        "mnClients": "Client Services",
+        "mnAnatomy": "Hair, Skin and Nail Anatomy",
+        "mnShampoo": "Shampooing and Scalp Care",
+        "mnStyling": "Hairstyling",
+        "mnCutting": "Haircutting",
+        "mnColor": "Haircoloring",
+        "mnTexture": "Chemical Texture",
+        "mnEsthetics": "Skin Care",
+        "mnNails": "Nail Care",
+        "mnGeneral": "Minnesota Board and Scope",
+        "mnLicensing": "Minnesota Licensing",
+        "mnPractice": "Minnesota Salon Practice",
+        "mnEnforcement": "Minnesota Enforcement",
+        "mnpSafety": "Practical: Safety",
+        "mnpShampoo": "Practical: Shampoo and Analysis",
+        "mnpStyling": "Practical: Styling",
+        "mnpColor": "Practical: Haircolor",
+        "mnpWaving": "Practical: Permanent Waving",
+        "mnpRelaxing": "Practical: Relaxing",
+        "mnpCutting": "Practical: Haircutting",
+        "mnpSkin": "Practical: Facials and Makeup",
+        "mnpRemoval": "Practical: Hair Removal",
+        "mnpNails": "Practical: Manicure and Pedicure",
+        "mnpEnhance": "Practical: Nail Enhancements"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the December 2026 PSI Minnesota cosmetology bulletin and Minnesota law and rules. Independent practice, unaffiliated with PSI or the Minnesota Board of Cosmetology.",
+      "passLine": "Each of the three exams requires 75%.",
+      "trainingCovers": "safety, hair, haircolor, texture, skin, nails and Minnesota law",
+      "setNames": {
+        "1": "Minnesota Law",
+        "2": "Safety, Clients & Anatomy",
+        "3": "Shampoo, Styling & Cutting",
+        "4": "Haircolor, Perms & Relaxers",
+        "5": "Skin Care & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "mnGeneral",
+          "mnLicensing",
+          "mnPractice",
+          "mnEnforcement"
+        ],
+        "2": [
+          "mnSafety",
+          "mnpSafety",
+          "mnClients",
+          "mnAnatomy"
+        ],
+        "3": [
+          "mnShampoo",
+          "mnpShampoo",
+          "mnStyling",
+          "mnpStyling",
+          "mnCutting",
+          "mnpCutting"
+        ],
+        "4": [
+          "mnColor",
+          "mnpColor",
+          "mnTexture",
+          "mnpWaving",
+          "mnpRelaxing"
+        ],
+        "5": [
+          "mnEsthetics",
+          "mnpSkin",
+          "mnpRemoval",
+          "mnNails",
+          "mnpNails",
+          "mnpEnhance"
+        ]
+      },
+      "heroLead": "Practice General Theory, State and Written Practical separately, with 100, 30 and 60 questions, or take all three together.",
+      "testsHeading": "Combined practice with 190 questions",
+      "note": "Minnesota Cosmetologist, PSI bulletin effective 12/15/2026. General Theory 100 scored in 2 hours, State 30 in 1 hour, Written Practical 60 in 2 hours, 75% on each. Practice omits the 20 unscored items. 20 adapted national items and 170 new items. Dashboard: five training sets (30, 46, 45, 39 and 30 questions), three short tests, three papers and the combined test, twelve steps.",
+      "statePapers": [
+        {
+          "label": "General Theory",
+          "minutes": 120,
+          "categories": [
+            "mnSafety",
+            "mnClients",
+            "mnAnatomy",
+            "mnShampoo",
+            "mnStyling",
+            "mnCutting",
+            "mnColor",
+            "mnTexture",
+            "mnEsthetics",
+            "mnNails"
+          ]
+        },
+        {
+          "label": "State Exam",
+          "minutes": 60,
+          "categories": [
+            "mnGeneral",
+            "mnLicensing",
+            "mnPractice",
+            "mnEnforcement"
+          ]
+        },
+        {
+          "label": "Written Practical",
+          "minutes": 120,
+          "categories": [
+            "mnpSafety",
+            "mnpShampoo",
+            "mnpStyling",
+            "mnpColor",
+            "mnpWaving",
+            "mnpRelaxing",
+            "mnpCutting",
+            "mnpSkin",
+            "mnpRemoval",
+            "mnpNails",
+            "mnpEnhance"
+          ]
+        }
+      ]
     }
   ],
   "esthetician": [

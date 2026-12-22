@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  soap: {
+    answer:
+      "The Society of Actuaries gives candidates three hours to answer 30 multiple-choice questions on Exam P. Each question has five choices and one correct answer. The exam covers general probability, univariate random variables and multivariate random variables.",
+    rows: [
+      { label: "Questions", value: "30, including unscored pilot questions" },
+      { label: "Time", value: "3 hours" },
+      { label: "Choices", value: "5 per question, with 1 correct answer" },
+      { label: "Scoring", value: "SOA scales exam forms and counts unanswered scored questions as incorrect." },
+      { label: "Reference", value: "SOA provides a standard normal table." },
+    ],
+    basedOn: "the Society of Actuaries Exam P syllabuses for November 2026, January 2027 and March 2027, checked December 2026",
+    source: { name: "Society of Actuaries Exam P syllabuses", url: "https://www.soa.org/education/exam-req/edu-exam-p-detail/study" },
+  },
   onmortgage: {
     answer:
       "The Ontario Mortgage Agent Level 1 exam is the final exam of an FSRA-approved Mortgage Agent Level 1 course, which every new mortgage agent in Ontario must pass before applying for a licence. Each approved provider sets its own exam; the Mortgage Professionals Canada exam has 50 multiple-choice questions and a 60% pass mark.",

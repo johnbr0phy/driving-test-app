@@ -242,6 +242,10 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    soapGeneral: "General Probability",
+    soapDiscrete: "Discrete Variables and Moments",
+    soapContinuous: "Continuous Variables and Payments",
+    soapMultiple: "Multivariate Random Variables",
     onmaProducts: "Mortgage Products & Loan Insurance",
     onmaLicensing: "Licensing, Advertising & Records",
     onmaLaw: "Property, Contract, Privacy & Anti-Money Laundering Law",

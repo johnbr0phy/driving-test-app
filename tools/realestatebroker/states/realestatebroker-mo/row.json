@@ -1,0 +1,79 @@
+{
+ "code": "MO",
+ "name": "Missouri",
+ "examLabel": "Missouri Broker",
+ "fullName": "Missouri real estate broker exam",
+ "total": 165,
+ "general": 90,
+ "passPct": 75,
+ "blueprint": {
+  "rebProperty": 11,
+  "rebTitle": 8,
+  "rebValue": 7,
+  "rebAgency": 29,
+  "rebPractice": 16,
+  "rebEnvironment": 6,
+  "rebFinance": 8,
+  "rebMath": 5,
+  "rebMOLicense": 9,
+  "rebMOOffice": 13,
+  "rebMOEscrow": 16,
+  "rebMOPractice": 11,
+  "rebMODiscipline": 8,
+  "rebMOForms": 12,
+  "rebMOAgency": 6
+ },
+ "vendor": "PSI",
+ "sourceLine": "Source-checked practice on the PSI Missouri broker outlines (handbook July 2024) and current Missouri law. Not affiliated with the Missouri Real Estate Commission or PSI; confirm rules in official commission materials.",
+ "passLine": "The real exam needs 75% on the national part and 75% on the Missouri part, each passed on its own.",
+ "trainingCovers": "Missouri law and national broker topics",
+ "setNames": {
+  "1": "Missouri License Law, Offices & Escrow",
+  "2": "Missouri Practice, Discipline & Forms",
+  "3": "Property, Title, Value, Finance & Math",
+  "4": "Contracts, Agency, Practice & Disclosures"
+ },
+ "setCategories": {
+  "1": [
+   "rebMOLicense",
+   "rebMOOffice",
+   "rebMOEscrow"
+  ],
+  "2": [
+   "rebMOPractice",
+   "rebMODiscipline",
+   "rebMOForms",
+   "rebMOAgency"
+  ],
+  "3": [
+   "rebProperty",
+   "rebTitle",
+   "rebValue",
+   "rebFinance",
+   "rebMath"
+  ],
+  "4": [
+   "rebAgency",
+   "rebPractice",
+   "rebEnvironment"
+  ]
+ },
+ "note": "90 national and 75 Missouri items, the question counts in the PSI handbook (7/18/2024). The national part is worth 100 points because some questions score up to two; that is not modelled. 16 adapted national items and 149 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+ "categoryLabels": {
+  "rebProperty": "Real Property Characteristics",
+  "rebTitle": "Ownership, Title & Conveyance",
+  "rebValue": "Valuation & Appraisal",
+  "rebAgency": "Contracts & Agency",
+  "rebPractice": "Real Estate Practice",
+  "rebEnvironment": "Disclosures & Environmental Issues",
+  "rebFinance": "Financing & Settlement",
+  "rebMath": "Real Estate Calculations",
+  "rebMOLicense": "Missouri: Licensing and Education",
+  "rebMOOffice": "Missouri: Offices, Supervision and Advertising",
+  "rebMOEscrow": "Missouri: Escrow and Trust Accounts",
+  "rebMOPractice": "Missouri: Commissions, Closings and Records",
+  "rebMODiscipline": "Missouri: Disciplinary Proceedings",
+  "rebMOForms": "Missouri: Listing, Offer and Closing Forms",
+  "rebMOAgency": "Missouri: Brokerage Relationships"
+ }
+}

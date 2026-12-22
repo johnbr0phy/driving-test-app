@@ -1,0 +1,372 @@
+{
+ "REBRMO-PRACT-041": {
+  "evidence": {
+   "bank": "data/realestatebroker-mo-questions.json",
+   "id": "REBRMO-PRACT-041",
+   "item": {
+    "type": "REBROKER",
+    "state": "MO",
+    "questionId": "REBRMO-PRACT-041",
+    "category": "rebPractice",
+    "question": "A Missouri landlord wrongfully keeps $600 of an apartment tenant's security deposit. How much may the tenant recover?",
+    "optionA": "$600",
+    "optionB": "$1,800",
+    "optionC": "$1,200",
+    "optionD": "$900",
+    "correctAnswer": "C",
+    "correctIndex": 2,
+    "explanation": "A residential tenant recovers twice the amount wrongfully withheld: $600 x 2 = $1,200.",
+    "sourceQuestionId": "REBRMO-PRACT-041"
+   },
+   "inputs": {
+    "sources": "tools/realestatebroker/states/realestatebroker-mo/sources.md",
+    "list_hash": "3575bde74bc4ae02f2711c1cdab3a4d72ed795ab5fe7a388992d4f8b4232c31b"
+   },
+   "fact": null,
+   "author": "builder-realestatebroker-mo",
+   "citations": [
+    {
+     "claim": "Damages are twice the amount wrongfully withheld.",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=535.300&bid=35191",
+     "edition": "Revised Statutes of Missouri, section 535.300, effective 28 Aug 2018, as read 2026-12-22",
+     "locator": "RSMo 535.300.6",
+     "quote": "the tenant shall recover as damages twice the amount wrongfully withheld",
+     "sha256": "5d41876a8515ac4c527b755c2694e18b987bda3a940cedd5486d64bd8dde6192"
+    },
+    {
+     "claim": "The twice-the-deposit remedy is for residential tenants, not commercial ones.",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=535.300&bid=35191",
+     "edition": "Revised Statutes of Missouri, section 535.300, effective 28 Aug 2018, as read 2026-12-22",
+     "locator": "RSMo 535.300, annotation (2007), PDQ Tower Services, Inc. v. Adams",
+     "quote": "Provision allowing award of twice the security deposit for wrongful failure to return deposit does not apply to tenants of commercial property.",
+     "sha256": "5d41876a8515ac4c527b755c2694e18b987bda3a940cedd5486d64bd8dde6192"
+    }
+   ],
+   "calculations": [
+    {
+     "expression": "600*2",
+     "result": "1,200",
+     "unit": "$",
+     "target": "answer",
+     "format": "grouped-en"
+    },
+    {
+     "expression": "600*2",
+     "result": "1,200",
+     "unit": "$",
+     "target": "explanation",
+     "format": "grouped-en"
+    }
+   ]
+  },
+  "review": {
+   "revision": "16aede2cf6b9079ccbd08188a9272d788a15dda4feb7ad5d095585fc6cb83ca9",
+   "reviewer": "reader-realestatebroker-mo",
+   "reason": "RSMo 535.300.6 gives the tenant twice the amount wrongfully withheld, so $600 x 2 = $1,200. Returning only the $600, or paying 1.5 or 3 times it, is not the statutory measure. The stem says apartment, so the annotation excluding commercial tenants does not apply.",
+   "math": "checked",
+   "official": true,
+   "question": true,
+   "answer": true,
+   "alternatives": true,
+   "explanation": true
+  }
+ },
+ "REBRMO-PRACT-044": {
+  "evidence": {
+   "bank": "data/realestatebroker-mo-questions.json",
+   "id": "REBRMO-PRACT-044",
+   "item": {
+    "type": "REBROKER",
+    "state": "MO",
+    "questionId": "REBRMO-PRACT-044",
+    "category": "rebPractice",
+    "question": "A private landlord banks a Missouri apartment tenant's security deposit, and it earns interest. Who owns the interest?",
+    "optionA": "The tenant",
+    "optionB": "Both, in equal shares",
+    "optionC": "The landlord",
+    "optionD": "The state, if unclaimed",
+    "correctAnswer": "C",
+    "correctIndex": 2,
+    "explanation": "In a private residential rental, any interest earned on the deposit is the landlord's property. This rule does not cover a housing authority or other government landlord.",
+    "sourceQuestionId": "REBRMO-PRACT-044"
+   },
+   "inputs": {
+    "sources": "tools/realestatebroker/states/realestatebroker-mo/sources.md",
+    "list_hash": "3575bde74bc4ae02f2711c1cdab3a4d72ed795ab5fe7a388992d4f8b4232c31b"
+   },
+   "fact": null,
+   "author": "builder-realestatebroker-mo",
+   "citations": [
+    {
+     "claim": "Interest belongs to the landlord.",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=535.300&bid=35191",
+     "edition": "Revised Statutes of Missouri, section 535.300, effective 28 Aug 2018, as read 2026-12-22",
+     "locator": "RSMo 535.300.2",
+     "quote": "Any interest earned on a security deposit shall be the property of the landlord.",
+     "sha256": "5d41876a8515ac4c527b755c2694e18b987bda3a940cedd5486d64bd8dde6192"
+    },
+    {
+     "claim": "Government landlords are outside the rule.",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=535.300&bid=35191",
+     "edition": "Revised Statutes of Missouri, section 535.300, effective 28 Aug 2018, as read 2026-12-22",
+     "locator": "RSMo 535.300.2",
+     "quote": "A housing authority created under section 99.040 or any other government entity acting as a landlord shall not be subject to this subsection.",
+     "sha256": "5d41876a8515ac4c527b755c2694e18b987bda3a940cedd5486d64bd8dde6192"
+    }
+   ],
+   "calculations": []
+  },
+  "review": {
+   "revision": "af7e128c72148ef976384b73bb0cca4c82415f9c5d0b5e0c665b238500ac768c",
+   "reviewer": "reader-realestatebroker-mo",
+   "reason": "RSMo 535.300.2 makes any interest on the deposit the landlord's property, which rules out the tenant, a split and the state. The same subsection exempts housing authorities and other government landlords, and the stem says the landlord is private.",
+   "math": "none",
+   "official": true,
+   "question": true,
+   "answer": true,
+   "alternatives": true,
+   "explanation": true
+  }
+ },
+ "REBRMO-PROP-045": {
+  "evidence": {
+   "bank": "data/realestatebroker-mo-questions.json",
+   "id": "REBRMO-PROP-045",
+   "item": {
+    "type": "REBROKER",
+    "state": "MO",
+    "questionId": "REBRMO-PROP-045",
+    "category": "rebProperty",
+    "question": "A stranger openly holds Missouri land as his own. After how long is the owner's suit to recover it barred?",
+    "optionA": "20 years",
+    "optionB": "15 years",
+    "optionC": "10 years",
+    "optionD": "5 years",
+    "correctAnswer": "C",
+    "correctIndex": 2,
+    "explanation": "A suit to recover land needs the plaintiff, or someone the plaintiff claims under, to have been seized or possessed of it within the ten years before the suit.",
+    "sourceQuestionId": "REBRMO-PROP-045"
+   },
+   "inputs": {
+    "sources": "tools/realestatebroker/states/realestatebroker-mo/sources.md",
+    "list_hash": "3575bde74bc4ae02f2711c1cdab3a4d72ed795ab5fe7a388992d4f8b4232c31b"
+   },
+   "fact": null,
+   "author": "builder-realestatebroker-mo",
+   "citations": [
+    {
+     "claim": "Suits to recover land have a ten-year limit.",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=516.010&bid=27817",
+     "edition": "Revised Statutes of Missouri, section 516.010, effective 28 Aug 1939, as read 2026-12-22",
+     "locator": "RSMo 516.010",
+     "quote": "was seized or possessed of the premises in question, within ten years before the commencement of such action",
+     "sha256": "19f40887b654e1f6f61c11313dcd65910aa4c1f24bf9c03197f5009aa32fc360"
+    },
+    {
+     "claim": "Holding land as one's own is adverse to the owner.",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=516.010&bid=27817",
+     "edition": "Revised Statutes of Missouri, section 516.010, effective 28 Aug 1939, as read 2026-12-22",
+     "locator": "RSMo 516.010, annotation (1958), Mooney v. Canter",
+     "quote": "If the possessor occupies land, intending to hold it as his own, his occupancy is adverse",
+     "sha256": "19f40887b654e1f6f61c11313dcd65910aa4c1f24bf9c03197f5009aa32fc360"
+    }
+   ],
+   "calculations": []
+  },
+  "review": {
+   "revision": "bd20144bb4d3f2e338727b5069536ceed20cd4e607990a10d789ec517004ccd1",
+   "reviewer": "reader-realestatebroker-mo",
+   "reason": "RSMo 516.010 bars an action to recover land unless the plaintiff or a predecessor was possessed within ten years before suit. An open holding as one's own is adverse under the Mooney annotation, so 5, 15 and 20 years are wrong for this action.",
+   "math": "none",
+   "official": true,
+   "question": true,
+   "answer": true,
+   "alternatives": true,
+   "explanation": true
+  }
+ },
+ "REBRMO-FIN-044": {
+  "evidence": {
+   "bank": "data/realestatebroker-mo-questions.json",
+   "id": "REBRMO-FIN-044",
+   "item": {
+    "type": "REBROKER",
+    "state": "MO",
+    "questionId": "REBRMO-FIN-044",
+    "category": "rebFinance",
+    "question": "A Missouri lender buys at its own trustee's sale. How long does an owner who meets every requirement have to redeem?",
+    "optionA": "Ten days from the sale",
+    "optionB": "One year from the sale",
+    "optionC": "Six months from the sale",
+    "optionD": "Two years from the sale",
+    "correctAnswer": "B",
+    "correctIndex": 1,
+    "explanation": "When the lender buys, a qualifying owner may redeem within one year of the sale by paying the debt, interest, sale costs and what the holder paid on taxes and prior liens. Written notice is due at the sale or within ten days before the date advertised for it.",
+    "sourceQuestionId": "REBRMO-FIN-044"
+   },
+   "inputs": {
+    "sources": "tools/realestatebroker/states/realestatebroker-mo/sources.md",
+    "list_hash": "3575bde74bc4ae02f2711c1cdab3a4d72ed795ab5fe7a388992d4f8b4232c31b"
+   },
+   "fact": null,
+   "author": "builder-realestatebroker-mo",
+   "citations": [
+    {
+     "claim": "Redemption runs one year when the lender buys.",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=443.410&bid=24530",
+     "edition": "Revised Statutes of Missouri, section 443.410, effective 28 Aug 1993, as read 2026-12-22",
+     "locator": "RSMo 443.410",
+     "quote": "which at such sale shall be brought in by the holder of such debt or obligation or by any other person for such holder shall be subject to redemption",
+     "sha256": "7fee397a471a5d0e5dcbc5500009e80cd43e7ae9312e7dfaa50a7031620234be"
+    },
+    {
+     "claim": "The period is one year with written notice.",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=443.410&bid=24530",
+     "edition": "Revised Statutes of Missouri, section 443.410, effective 28 Aug 1993, as read 2026-12-22",
+     "locator": "RSMo 443.410",
+     "quote": "at any time within one year from the date of the sale; provided, however, that such person so entitled to redeem shall give written notice at the sale or within ten days before the date advertised for the sale",
+     "sha256": "7fee397a471a5d0e5dcbc5500009e80cd43e7ae9312e7dfaa50a7031620234be"
+    },
+    {
+     "claim": "The owner must pay the debt, interest, prior liens, taxes and sale costs within the year.",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=443.410&bid=24530",
+     "edition": "Revised Statutes of Missouri, section 443.410, effective 28 Aug 1993, as read 2026-12-22",
+     "locator": "RSMo 443.410",
+     "quote": "to make the redemption shall within the year pay the debt and interest or other obligation secured by such deed of trust and to accrue thereon together with all sums paid out by any holder thereof or purchaser at such sale or holder of the rights of such purchaser for interest and principal and either of any prior encumbrances, and for taxes and assessments and all legal charges and costs of the sale",
+     "sha256": "7fee397a471a5d0e5dcbc5500009e80cd43e7ae9312e7dfaa50a7031620234be"
+    }
+   ],
+   "calculations": []
+  },
+  "review": {
+   "revision": "689903ae8e7bb03f21040b98ab8c144943f4425fac6f5d9d175204bd8834eb0a",
+   "reviewer": "reader-realestatebroker-mo",
+   "reason": "RSMo 443.410 lets the grantor redeem within one year of the sale when the debt holder buys. Ten days belongs to the notice window before the advertised date, and six months and two years do not appear. The payments and notice in the explanation track the section, and the stem assumes every requirement is met.",
+   "math": "none",
+   "official": true,
+   "question": true,
+   "answer": true,
+   "alternatives": true,
+   "explanation": true
+  }
+ },
+ "REBRMO-PRACT-043": {
+  "evidence": {
+   "bank": "data/realestatebroker-mo-questions.json",
+   "id": "REBRMO-PRACT-043",
+   "item": {
+    "type": "REBROKER",
+    "state": "MO",
+    "questionId": "REBRMO-PRACT-043",
+    "category": "rebPractice",
+    "question": "A Missouri month-to-month tenant pays on the 1st and gets a termination notice March 10. What is the earliest ending date?",
+    "optionA": "May 1",
+    "optionB": "April 10",
+    "optionC": "June 1",
+    "optionD": "April 1",
+    "correctAnswer": "A",
+    "correctIndex": 0,
+    "explanation": "The tenancy ends on a rent-paying date not less than one month after the notice is received, so not before April 10. April 1 is only 22 days after March 10. The next rent date, May 1, is 52 days after, so it is the first that works.",
+    "sourceQuestionId": "REBRMO-PRACT-043"
+   },
+   "inputs": {
+    "sources": "tools/realestatebroker/states/realestatebroker-mo/sources.md",
+    "list_hash": "3575bde74bc4ae02f2711c1cdab3a4d72ed795ab5fe7a388992d4f8b4232c31b"
+   },
+   "fact": null,
+   "author": "builder-realestatebroker-mo",
+   "citations": [
+    {
+     "claim": "The tenancy ends on a rent date at least a month after notice.",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=441.060&bid=24345",
+     "edition": "Revised Statutes of Missouri, section 441.060, effective 28 Aug 1997, as read 2026-12-22",
+     "locator": "RSMo 441.060.4(1)",
+     "quote": "stating that the tenancy shall terminate upon a periodic rent-paying date not less than one month after the receipt of the notice",
+     "sha256": "bb287519f8790ad2c489c9a9e43b5d58a4c6d4b06740d9e0bd760f04b129c1a3"
+    }
+   ],
+   "calculations": [
+    {
+     "expression": "31-10+1",
+     "result": "22",
+     "unit": "days",
+     "target": "explanation"
+    },
+    {
+     "expression": "31-10+30+1",
+     "result": "52",
+     "unit": "days",
+     "target": "explanation"
+    }
+   ]
+  },
+  "review": {
+   "revision": "5d15ddfea78635deea8c06e0979ba6118b237730a0a57a055537ea7cfc7d29eb",
+   "reviewer": "reader-realestatebroker-mo",
+   "reason": "RSMo 441.060.4(1) requires termination on a periodic rent-paying date at least one month after receipt. One month from March 10 is April 10, so April 1 is too soon, April 10 is no rent date and May 1 is first; June 1 is later. The statute names the rent date itself, so April 30 is not the statutory date. The mobile home lot rule in (2) is not raised by the stem.",
+   "math": "checked",
+   "official": true,
+   "question": true,
+   "answer": true,
+   "alternatives": true,
+   "explanation": true
+  }
+ },
+ "REBRMO-DIS-001": {
+  "evidence": {
+   "bank": "data/realestatebroker-mo-questions.json",
+   "id": "REBRMO-DIS-001",
+   "item": {
+    "type": "REBROKER",
+    "state": "MO",
+    "questionId": "REBRMO-DIS-001",
+    "category": "rebMODiscipline",
+    "question": "A Missouri licensee's violation continues for 12 days. What is the most the civil penalty can total?",
+    "optionA": "$25,000",
+    "optionB": "$2,500",
+    "optionC": "$12,500",
+    "optionD": "$30,000",
+    "correctAnswer": "A",
+    "correctIndex": 0,
+    "explanation": "Each day is a separate offense at up to $2,500, which would come to $30,000 for 12 days. But the maximum penalty for a continued violation is $25,000.",
+    "sourceQuestionId": "REBRMO-DIS-001"
+   },
+   "inputs": {
+    "sources": "tools/realestatebroker/states/realestatebroker-mo/sources.md",
+    "list_hash": "3575bde74bc4ae02f2711c1cdab3a4d72ed795ab5fe7a388992d4f8b4232c31b"
+   },
+   "fact": null,
+   "author": "builder-realestatebroker-mo",
+   "citations": [
+    {
+     "claim": "The penalty is $2,500 an offense and $25,000 at most.",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=339.205&bid=18167",
+     "edition": "Revised Statutes of Missouri, section 339.205, effective 28 Aug 2007, as read 2026-12-22",
+     "locator": "RSMo 339.205.2",
+     "quote": "Any civil penalty imposed by the commission shall not exceed two thousand five hundred dollars for each offense. Each day of a continued violation constitutes a separate offense, with a maximum penalty of twenty-five thousand dollars.",
+     "sha256": "0354ced80a4a6feae49b18c8825e7e3973ce3213a5258f7a93827fa58e3effb4"
+    }
+   ],
+   "calculations": [
+    {
+     "expression": "12*2500",
+     "result": "30,000",
+     "unit": "$",
+     "target": "explanation",
+     "format": "grouped-en"
+    }
+   ]
+  },
+  "review": {
+   "revision": "01a11a232a7d024e3d45aec427e6b6b0b59f5f94eab76d799f39d70da2b91669",
+   "reviewer": "reader-realestatebroker-mo",
+   "reason": "RSMo 339.205.2 makes each day a separate offense at up to $2,500 but caps a continued violation at $25,000. Twelve days would reach $30,000, so the cap controls. $2,500 is one day only and $12,500 is below the maximum.",
+   "math": "checked",
+   "official": true,
+   "question": true,
+   "answer": true,
+   "alternatives": true,
+   "explanation": true
+  }
+ }
+}

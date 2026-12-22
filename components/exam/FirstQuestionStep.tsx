@@ -2,14 +2,17 @@
 
 import { useEffect, useState } from "react";
 import { ProgressCard } from "@/components/dashboard/ProgressCard";
-import { createT, type Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
+import { createTestT } from "@/i18n/testOnly";
 import type { LandingTryQuestion } from "@/lib/landingTryQuestion";
 
-export const practiceCopy: Record<Language, { first: string; cost: string; rule: string }> = {
+export const practiceCopy: Record<TestLanguage, { first: string; cost: string; rule: string }> = {
   en: { first: "Answer your first question", cost: "Free", rule: "Get every question in a set right to turn it green." },
   es: { first: "Responde tu primera pregunta", cost: "Gratis", rule: "Acierta todas las preguntas de un bloque para que se ponga verde." },
   vi: { first: "Trả lời câu hỏi đầu tiên", cost: "Miễn phí", rule: "Trả lời đúng mọi câu trong một bộ để chuyển bộ đó sang màu xanh lá." },
   ko: { first: "첫 문제에 답하기", cost: "무료", rule: "한 세트의 모든 문제를 맞히면 초록색으로 바뀝니다." },
+  ru: { first: "Ответьте на первый вопрос", cost: "Бесплатно", rule: "Когда вы правильно ответите на все вопросы раздела, он станет зелёным." },
+  bn: { first: "প্রথম প্রশ্নের উত্তর দিন", cost: "বিনামূল্যে", rule: "সেটের সব প্রশ্নের সঠিক উত্তর দিলে সেটটি সবুজ হবে।" },
   zh: { first: "回答第一道题", cost: "免费", rule: "答对一组中的所有题目，该组就会变成绿色。" },
   de: { first: "Beantworte deine erste Frage", cost: "Kostenlos", rule: "Beantworte alle Fragen einer Einheit richtig, damit sie grün wird." },
   fr: { first: "Réponds à ta première question", cost: "Gratuit", rule: "Répondez correctement à toutes les questions pour que la série passe au vert." },
@@ -61,8 +64,8 @@ export function useDashboardSteps(examId: string, done: number, total: number, p
   return dashboardSteps(done, total, progress, saved?.examId === examId ? saved.opener : undefined);
 }
 
-export function FirstQuestionStep({ lang }: { lang: Language }) {
-  const t = createT(lang);
+export function FirstQuestionStep({ lang }: { lang: TestLanguage }) {
+  const t = createTestT(lang);
   const copy = practiceCopy[lang];
   return (
     <ProgressCard

@@ -1,5 +1,4 @@
-// The language a URL is written in, for pages whose URL says so: the DMV and
-// translated landings under /es, /vi, /ko, /zh and /pt, and the German /de and /at pages.
+// The language a URL is written in, including exam-only landing languages.
 // next.config.ts sends it as a Content-Language header. LanguageProvider
 // renders <html lang> on the server and keeps it while the person browses: such a
 // page's content is in its URL's language even when the header and footer
@@ -15,6 +14,8 @@ export const URL_LANGUAGE_PREFIXES: { prefix: string; lang: string; includeRoot:
   { prefix: "/vi", lang: "vi", includeRoot: false },
   { prefix: "/ko", lang: "ko", includeRoot: false },
   { prefix: "/zh", lang: "zh-Hans", includeRoot: false },
+  { prefix: "/ru", lang: "ru", includeRoot: false },
+  { prefix: "/bn", lang: "bn", includeRoot: false },
   { prefix: "/de", lang: "de", includeRoot: true },
   { prefix: "/it", lang: "it", includeRoot: true },
   { prefix: "/sv", lang: "sv", includeRoot: false },

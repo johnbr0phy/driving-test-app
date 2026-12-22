@@ -1,5 +1,5 @@
-import type { Language } from "@/i18n";
-import { ExamConfig, examLanguages, examSetBase, examTestIds } from "@/lib/exams";
+import type { TestLanguage } from "@/i18n";
+import { ExamConfig, examPracticeLanguages, examSetBase, examTestIds } from "@/lib/exams";
 
 // When a family's dashboard (/cna, /security-guard, /real-estate...) sends someone on to their
 // state's version. A state version keeps its own progress, so forwarding
@@ -34,8 +34,8 @@ export function examHasWork(exam: ExamConfig, work: ExamWork): boolean {
  * study in, and not when they have work on the national exam and none yet on
  * the state version (they can still go there from the state line or picker).
  */
-export function mayForwardToVariant(family: ExamConfig, variant: ExamConfig | undefined, lang: Language, work: ExamWork): boolean {
+export function mayForwardToVariant(family: ExamConfig, variant: ExamConfig | undefined, lang: TestLanguage, work: ExamWork): boolean {
   if (!variant || variant.variantOf !== family.id) return false;
-  if (!examLanguages(variant).includes(lang)) return false;
+  if (!examPracticeLanguages(variant).includes(lang)) return false;
   return !examHasWork(family, work) || examHasWork(variant, work);
 }

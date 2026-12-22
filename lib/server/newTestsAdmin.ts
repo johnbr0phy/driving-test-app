@@ -1,5 +1,5 @@
 import { FieldPath, type Firestore } from "firebase-admin/firestore";
-import { ALL_EXAMS, EXAMS, examEnglishName, examLandingPath } from "@/lib/exams";
+import { translatedLandings, ALL_EXAMS, EXAMS, examEnglishName, examLandingPath } from "@/lib/exams";
 import { EXAMS_V2 } from "@/lib/v2/registry";
 import { getCatalogEntry } from "@/lib/testCatalog";
 import { landingFromKey } from "@/lib/funnelLanding";
@@ -56,7 +56,7 @@ function pagesFor(id: string): TestPages | null {
     const family = ALL_EXAMS.filter((e) => e.id === id || e.variantOf === id);
     const landings = family.flatMap((e) => [
       examLandingPath(e),
-      ...Object.values(e.translations ?? {}).map((t) => t?.landingPath ?? ""),
+      ...translatedLandings(e).map(([, tr]) => tr.landingPath),
     ]);
     return testPages(landings, v1.slug, v1.slug.slice(1));
   }

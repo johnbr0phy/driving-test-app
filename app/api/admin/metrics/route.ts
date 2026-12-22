@@ -7,6 +7,7 @@ import { getInternalUids } from '@/lib/server/internalUsers';
 import type { DocumentSnapshot, QuerySnapshot } from 'firebase-admin/firestore';
 import { FieldPath } from 'firebase-admin/firestore';
 import { sumLandingDays } from '@/lib/funnelLanding';
+import type { TranslationReport } from '@/lib/gscTranslations';
 import { paymentNetUsdCents } from '@/lib/pricing';
 
 // Growth/revenue metrics for the /admin Growth tab. Everything here is derived from two
@@ -76,7 +77,7 @@ export async function GET(request: NextRequest) {
 async function buildMetrics() {
   const db = getAdminDb();
   const landingSince = new Date(Date.now() - 89 * 86_400_000).toISOString().slice(0, 10);
-  const [usersSnapRaw, paymentsSnap, questionsDoc, studyTimesDoc, funnelDoc, originsSnap, internalUids, paywallsDoc, enrolledSnap, landingSnap] = await Promise.all([
+  const [usersSnapRaw, paymentsSnap, questionsDoc, studyTimesDoc, funnelDoc, originsSnap, internalUids, paywallsDoc, enrolledSnap, landingSnap, translations] = await Promise.all([
     db.collection('users')
       .select('selectedState', 'lastUpdated', 'activeDates', 'subscription', 'createdAt', 'paywallHits', '_stats')
       .get(),
@@ -93,6 +94,11 @@ async function buildMetrics() {
     db.collection('enrollments').where('uid', '>', '').select('uid').get(),
     // Visits and first answers by landing page, one doc per UTC day (lib/funnelLanding.ts).
     db.collection('funnelLandings').where(FieldPath.documentId(), '>=', landingSince).get(),
+    // Read only the weekly URL comparison. The rest of Growth can load even
+    // if Search Console has no report yet or the optional read fails.
+    db.collection('gscReports').orderBy('date', 'desc').limit(1).select('translations').get()
+      .then(snap => (snap.docs[0]?.get('translations') as TranslationReport | undefined) ?? null)
+      .catch(() => null),
   ]);
   const enrolledUids = new Set<string>();
   enrolledSnap.forEach((d) => {
@@ -355,6 +361,7 @@ async function buildMetrics() {
       // day's real total (2,886).
       questions: questionsByDay[etToday] || 0,
     },
+    translations,
     visitorFunnel: {
       ...buildVisitorFunnel(funnelDoc, originsSnap, premiumIds, accountStages, internalUids),
       byLanding: buildLandingFunnel(landingSnap),

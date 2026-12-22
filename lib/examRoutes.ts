@@ -3,7 +3,7 @@
  * other exams. DMV_ROUTES reproduces the original behaviour exactly; HTL
  * maps the same flow onto its namespaced IDs (201-204) under /htl.
  */
-import { ALL_EXAMS, ExamConfig, examDashboardTestIds, examTestIds, getExamById, hasTestSets, localizeExam, statePaperAt } from "./exams";
+import { ALL_EXAMS, ExamConfig, examBaseLanguage, examPracticeLanguages, examDashboardTestIds, examTestIds, getExamById, hasTestSets, localizeExam, statePaperAt } from "./exams";
 import type { TestLanguage } from "@/i18n";
 import { isDrillFree as isDmvDrillFree } from "./missedQuestions";
 
@@ -67,7 +67,7 @@ export const DMV_ROUTES: ExamRoutes = {
 };
 
 /** Routes for a registry exam. Personal access is decided by useExamLocks. */
-export function routesForExam(exam: ExamConfig, lang: TestLanguage = "en"): ExamRoutes {
+export function routesForExam(exam: ExamConfig, lang: TestLanguage = examBaseLanguage(exam)): ExamRoutes {
   const base = exam.slug;
   return {
     id: exam.id,
@@ -139,14 +139,15 @@ const LOCALIZED_ROUTES = new Map<string, ExamRoutes>();
 
 /** `lang` only changes labels (examLabel, the plan step), never routes or IDs;
  *  pass the exam's content language from examLanguage(). */
-export function getExamRoutes(examId: string, lang: TestLanguage = "en"): ExamRoutes {
+export function getExamRoutes(examId: string, lang?: TestLanguage): ExamRoutes {
   const routes = EXAM_ROUTES[examId];
   if (!routes) throw new Error(`Unknown exam: ${examId}`);
-  if (lang === "en") return routes;
+  if (!lang) return routes;
+  const exam = getExamById(examId)!;
+  if (lang === examBaseLanguage(exam) || !examPracticeLanguages(exam).includes(lang)) return routes;
   const key = `${examId}:${lang}`;
   let localized = LOCALIZED_ROUTES.get(key);
   if (!localized) {
-    const exam = getExamById(examId)!;
     localized = routesForExam(localizeExam(exam, lang), lang);
     LOCALIZED_ROUTES.set(key, localized);
   }

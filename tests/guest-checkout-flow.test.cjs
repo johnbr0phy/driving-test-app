@@ -12,7 +12,6 @@ const docRef = key => ({
   key,
   get: async () => ({ exists: rows.has(key), data: () => rows.get(key) }),
   set: async (data, opts) => rows.set(key, opts?.merge ? { ...rows.get(key), ...data } : data),
-  create: async data => { await tick(); if (rows.has(key)) { const e = new Error('ALREADY_EXISTS'); e.code = 6; throw e; } rows.set(key, data); },
   update: async data => rows.set(key, { ...rows.get(key), ...data }),
 });
 const db = {
@@ -28,7 +27,15 @@ const db = {
     },
   }),
   getAll: async (...refs) => refs.map(({ key }) => ({ id: key.split('/').pop(), data: () => rows.get(key) })),
-  runTransaction: async fn => fn({ get: r => r.get(), set: (r, d, o) => r.set(d, o), delete: r => rows.delete(r.key) }),
+  runTransaction: async (fn, attempt = 0) => {
+    const creates = [];
+    const result = await fn({ get: r => r.get(), set: (r, d, o) => r.set(d, o), create: (r, d) => creates.push([r, d]), delete: r => rows.delete(r.key) });
+    // As in Firestore: creates land at commit, and a lost race runs the function again.
+    await tick();
+    if (creates.some(([r]) => rows.has(r.key))) { assert.ok(attempt < 5); return db.runTransaction(fn, attempt + 1); }
+    for (const [r, d] of creates) rows.set(r.key, d);
+    return result;
+  },
 };
 const tick = () => new Promise(r => setImmediate(r));
 

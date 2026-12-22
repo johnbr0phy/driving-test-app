@@ -1,6 +1,7 @@
 import { createHash, randomBytes, timingSafeEqual } from 'node:crypto';
 import type Stripe from 'stripe';
 import { getAdminAuth, getAdminDb } from '@/lib/firebase-admin';
+import { createOnce } from '@/lib/server/createOnce';
 
 /**
  * Guest checkout: someone pays for Premium without an account. Stripe
@@ -133,7 +134,8 @@ export async function resolveGuestBuyer(session: Stripe.Checkout.Session): Promi
   const createdForGuest = uid === guestUidFor(session.id);
 
   try {
-    await ref.create({ uid, email, createdForGuest, createdAt: new Date().toISOString() });
+    const pinnedNow = await createOnce(getAdminDb(), ref, { uid, email, createdForGuest, createdAt: new Date().toISOString() });
+    if (!pinnedNow) throw new Error(`Guest checkout ${session.id} already pinned`);
     return { uid, email, createdForGuest };
   } catch (err) {
     // The webhook and the success page raced: the first pin wins. Both
@@ -195,7 +197,8 @@ export async function guestSignInLink(sessionId: string, buyer: GuestBuyer, site
   if (existing.exists) return url(existing.data()!.token);
   const token = randomBytes(32).toString('base64url');
   try {
-    await ref.create({ token, uid: buyer.uid, email: buyer.email, createdAt: now.toISOString(), expiresAt: new Date(now.getTime() + GUEST_LINK_TTL_MS) });
+    const made = await createOnce(getAdminDb(), ref, { token, uid: buyer.uid, email: buyer.email, createdAt: now.toISOString(), expiresAt: new Date(now.getTime() + GUEST_LINK_TTL_MS) });
+    if (!made) throw new Error(`Sign-in link for ${sessionId} already made`);
     return url(token);
   } catch (err) {
     const winner = (await ref.get()).data();

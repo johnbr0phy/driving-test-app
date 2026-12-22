@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useSearchNavigation } from "@/hooks/useDashboardNavigation";
 import { Search, X, ArrowUpRight, Mic, TrendingUp, ChevronRight, History } from "lucide-react";
 import { CountUp } from "@/components/CountUp";
 import { useTestsInProgress } from "@/hooks/useTestsInProgress";
@@ -73,7 +73,6 @@ export function SearchHome({
 }) {
   const s = searchCopy(lang, locale);
   const l = labels ?? { placeholder: "Search for your test", label: "Search for a test", clear: "Clear search", answered: "questions answered this week", findYourTest: "Find your test" };
-  const router = useRouter();
   const { user } = useAuth();
   const [region, setRegion] = useState<Region>(initialRegion);
   const [query, setQuery] = useState("");
@@ -129,13 +128,14 @@ export function SearchHome({
   const foundCount = live.partial ? 0 : live.hits.length;
 
   useEffect(() => setActive(0), [query]);
+  const navigate = useSearchNavigation(q, live.partial ? undefined : live.hits[active]?.href);
 
   // One row per search on the Searches tab, not one per pause (hooks/useSearchTracking).
   const tracking = useSearchTracking(q, foundCount, region, user?.email);
 
   function open(hit: SearchHit) {
     tracking.picked(q, foundCount, hit.key);
-    router.push(hit.href);
+    navigate(hit.href);
   }
 
   function onKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {

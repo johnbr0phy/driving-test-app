@@ -42,12 +42,11 @@ function optionText(q: Question, letter: string): string {
   return map[letter] ?? "";
 }
 
-function StatsContent() {
+function StatsContent({ bank, failed }: ReturnType<typeof useDmvBank>) {
   const price = usePremiumPrice();
   const router = useRouter();
   const hydrated = useHydration();
   const { t } = useTranslation();
-  const { lang: language } = useDmvTestLanguage();
 
   const selectedState = useStore((state) => state.selectedState);
   const returnHref = useRankReturnHref(DMV_ROUTES.dashboard);
@@ -61,8 +60,6 @@ function StatsContent() {
   const [activeTab, setActiveTab] = useState<"yours" | "community">(
     searchParams.get("tab") === "community" ? "community" : "yours"
   );
-
-  const { bank, failed } = useDmvBank(selectedState, language, inClass);
 
   const wantsCommunity = activeTab === "community";
   const { user, guest, loadFailed, showPersonal, isPremium, preview, rows: questionsWithPerformance } =
@@ -320,9 +317,14 @@ function StatsContent() {
 }
 
 export default function StatsPage() {
+  // Join a pending dashboard request outside the search-params boundary so
+  // the previous page stays visible until this one has questions.
+  const state = useStore(s => s.selectedState);
+  const { lang } = useDmvTestLanguage();
+  const status = useDmvBank(state, lang);
   return (
     <Suspense fallback={<div className="flex-1 bg-gray-50 dark:bg-gray-950" />}>
-      <StatsContent />
+      <StatsContent {...status} />
     </Suspense>
   );
 }

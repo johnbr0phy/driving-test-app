@@ -520,7 +520,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
 
         {/* Personal stats include a preview once a guest has answers. */}
         {progressLoaded && (user || !!guestProgress?.answered) && (
-          <Link href={routes.stats} data-guest-stats="dashboard" ref={observeGuestStats} className="block">
+          <Link href={routes.stats} data-guest-stats="dashboard" ref={observeGuestStats} prefetch={true} className="block">
             <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 flex items-center gap-3 hover:shadow-md transition-shadow">
               <div className="w-8 h-8 rounded-full bg-brand-light flex items-center justify-center flex-shrink-0">
                 <BarChart3 className="h-4 w-4 text-brand-dark" />

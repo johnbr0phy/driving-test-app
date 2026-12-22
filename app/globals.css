@@ -21655,3 +21655,16 @@ select:not([multiple]):not([size]) {
     --brand-dark: 258 15% 65%;
     --brand-darker: 258 20% 78%;
   }
+
+/* A slow question request gets a slim indicator without flashing on fast taps. */
+.question-progress {
+  transform-origin: left;
+  animation: question-progress 4s 250ms ease-out both;
+}
+@keyframes question-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(0.95); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .question-progress { animation-duration: 0s; }
+}

@@ -1,0 +1,2608 @@
+{
+  "author": "builder-huvadasz",
+  "novice": "novice-huvadasz",
+  "choices": "choices-huvadasz",
+  "reviewer": "reader-huvadasz",
+  "items": {
+    "HUVAD-JOG-001": {
+      "revision": "9b4929ba01ffa5b0e3f3d5322b62909b5467f0ae1fb3a39514106f3e8329840b",
+      "novice": "knowledge",
+      "rule": "Must know the opening day of the red hind season.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Mixes up the red ünő with the fallow ünő, which opens on 1 June",
+        "2": "Assumes the ünő opens together with the adult red hind",
+        "3": "Thinks the red ünő follows the fallow hind opening of 1 October"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-002": {
+      "revision": "269eed816af75e66eef8846c38baa0f9c506c6ebe1e156ae693a56059e84ac5e",
+      "novice": "knowledge",
+      "rule": "Must know the rule extending a season that ends on Friday through the weekend.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Ignores the weekend extension and stops on the table date",
+        "2": "Uses the one-day extension meant for a season ending on Saturday",
+        "3": "Counts the Monday as part of the extended weekend"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-003": {
+      "revision": "5f7e40e79a868ac553c6fcea6d70fa3c939f8d1eb479032e89e204e4d756a823",
+      "novice": "knowledge",
+      "rule": "One has to know the Hungarian daily bag limit for coot and how it combines with mallard already shot; 8, 5, 3 and 1 are all plausible.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the joint limit of six that applies to geese, leaving 6 - 5 = 1",
+        "1": "Thinks the coot has its own limit equal to the ducks already shot",
+        "3": "Thinks the limit of eight applies to each species separately"
+      },
+      "defence": "The stem does not state the limit or that it is shared; the reader must know that mallard and coot count together towards eight a day, otherwise the separate limit of 8 or the goose limit looks equally good."
+    },
+    "HUVAD-JOG-004": {
+      "revision": "5d031b85741b5f73126a10e4e35477c4bef811c12c51f30d37eeaef382957f4d",
+      "novice": "knowledge",
+      "rule": "One has to know which forms of hunting a 17-year-old licence holder with an escort may join; individual and group walked-up small game hunts are both believable.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Believes the companion's presence also opens a driven small game hunt to a minor",
+        "1": "Thinks a walked-up group hunt counts as individual hunting because there are no beaters",
+        "2": "Thinks holding a hunting card from 16 is enough for every form of hunting"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-005": {
+      "revision": "1646f505586438aa805d15309a19d7ca6e0fe5389b65e94ef1ca4200af353f21",
+      "novice": "knowledge",
+      "rule": "Must know the length of revocation that triggers a new hunting exam.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks half a year without a licence already requires the exam again",
+        "2": "Believes a new exam is needed only after two years away",
+        "3": "Assumes only a long withdrawal of over three years costs the exam"
+      },
+      "defence": "The options are four round periods with no internal hint; the one-year threshold in 65. § (5) has to be recalled."
+    },
+    "HUVAD-JOG-006": {
+      "revision": "1891d1af93f007db0efcd8b01fd325294a4c32c6b4c55a90b2ed64971a6caf47",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for logging a kill after an individual hunt.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Reads the duty to act without delay as a two-hour limit",
+        "2": "Thinks the entry can wait until half a day has passed",
+        "3": "Assumes an entry within one full day is acceptable"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-007": {
+      "revision": "99e2e5eedef4bbe6e75d4d181f2dbe49b952ee36f78a0fc7396255e052f1d598",
+      "novice": "knowledge",
+      "rule": "Must know who logs the kill on an ordinary group hunt.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies the individual hunt rule, where the shooter writes the entry",
+        "1": "Applies the paid and guest hunt rule that the stem has excluded",
+        "3": "Assumes that official records are always kept by the professional hunter"
+      },
+      "defence": "Four hunting roles are offered on equal terms; the division of duties by hunt type in 47. § (3) must be known."
+    },
+    "HUVAD-JOG-008": {
+      "revision": "4d21ec2bde348ed144f66b83c2c23fa373acd3a7fe0d946fb7b6cde7e2bed932",
+      "novice": "knowledge",
+      "rule": "Must know the date from which vineyard hunting is banned until harvest.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Dates the ban from the flowering of the vines in June",
+        "1": "Dates the ban from the start of ripening in August",
+        "2": "Thinks only the harvest month itself is protected"
+      },
+      "defence": "The starting date is a fixed date in the Act; every month offered fits some stage of the grape season."
+    },
+    "HUVAD-JOG-009": {
+      "revision": "819189c82d1f3ecb06dc728bea1e829c34710eeafff967d8966c242d6c27a094",
+      "novice": "knowledge",
+      "rule": "Must know which of these birds may not be sold.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses the wood pigeon with the collared dove in the sales ban",
+        "2": "Thinks all wild ducks are excluded from trade",
+        "3": "Assumes released pheasants may not enter trade"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-010": {
+      "revision": "92670fb345eb015aeac94548b7f48d1742855d79d8911d511a911dcab976fc59",
+      "novice": "knowledge",
+      "rule": "Must know which date fields are removed from the tag when fitting it.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the year is also cut from the tag, though it is encoded in the barcode",
+        "2": "Confuses the tag with the register, where species and sex are written",
+        "3": "Believes the tag carries sex and age marks to be cut out"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-011": {
+      "revision": "0cbc89fc535ca8df7c4ee477282aff62ff057c2d7061e971fac6943f4464a1fd",
+      "novice": "knowledge",
+      "rule": "Must know the mature stag season dates.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes the red opening day but closes on 30 November, the end of the mature fallow buck season",
+        "1": "Thinks the red stag season opens on 1 October like the fallow one while keeping the red closing day",
+        "3": "Gives the whole mature fallow buck season instead of the red one"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-012": {
+      "revision": "f358c1b8f081ea7fd62ee7a2946f9d2ff7872c5b8a262e7d64aa1768b5ce10be",
+      "novice": "knowledge",
+      "rule": "Must know the closing date for the first-head stag season.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies the general red stag closing date to the first-antler stag",
+        "1": "Uses the closing day of the red hind and assumes all young deer share it",
+        "2": "Confuses it with the red calf or the second-year fallow buck, both closing 30 April"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-013": {
+      "revision": "e774e8509b7905bba72eaeae22ea9b0dd8989fc9e303ff9c726da48a3ce71bb7",
+      "novice": "knowledge",
+      "rule": "Must know which red deer class has a season including April.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the long ünő season already covers April, though it reopens only on 1 May",
+        "2": "Assumes the hind stays huntable as long as her calf does",
+        "3": "Remembers that the second-year stag has a spring extension but adds a month to it"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-014": {
+      "revision": "afc1755f1232e59c39da502cea961eaa83071fe6817043263c63e8f4817a658c",
+      "novice": "knowledge",
+      "rule": "Must know the fallow hind season dates.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Gives the season of the red ünő, which opens a month earlier",
+        "2": "Combines the red ünő opening with the stag closing date of 31 January",
+        "3": "Knows the June opening but closes the season with the red stag date"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-015": {
+      "revision": "56287d998be4b0aaf99a8bf31d92cf8053b75e65805d7c0ba6b87d0a7cb78559",
+      "novice": "knowledge",
+      "rule": "Must know the closing date of the fallow calf season.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes the fallow calf closes together with the fallow hind",
+        "1": "Transfers the 31 March closing of the second-year red stag to the fallow calf",
+        "3": "Uses the red calf closing date for the fallow calf"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-016": {
+      "revision": "8c44e4a0506aa10ab172ba1f792dff95201789464353173ce3bacb47afdec643",
+      "novice": "knowledge",
+      "rule": "Must know the exact roe buck season dates.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Rounds the opening to the start of April and closes mid-month by symmetry",
+        "1": "Has the right closing but believes the season opens with the month",
+        "2": "Assumes a mid-month opening is matched by a mid-month closing"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-017": {
+      "revision": "687b72523a730dbd39996f1091044b7cf196ac78e42365bc0611d13ffc36410d",
+      "novice": "knowledge",
+      "rule": "Must know the roe doe season dates.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Closes the doe season on 31 January like waterfowl seasons",
+        "2": "Thinks the doe season starts and stops a month later and earlier than it does",
+        "3": "Believes a rest month separates the buck and doe seasons"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-018": {
+      "revision": "a73bc3e0add5879f26c64d3517306f646cc2611f97ad4d6855164415ef96c770",
+      "novice": "knowledge",
+      "rule": "Must know the hare season dates.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Takes the coot opening of 1 September for the hare",
+        "2": "Mixes the hare with small game open from September to the end of January, such as coot",
+        "3": "Gives the goose season, which shares the opening but closes a month later"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-019": {
+      "revision": "a9d192ac7556c8dc671ea2c1a417982ac9af937b7df245fc909a1a8b2f78ba3d",
+      "novice": "knowledge",
+      "rule": "Must know which season runs to the end of February.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks coot can be hunted through the whole winter like pheasant",
+        "1": "Overlooks that the hare season is already over on 31 December",
+        "3": "Assumes the long mallard season from mid August also runs through February"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-020": {
+      "revision": "35fecc60255d5669ae9cc77f17820e7af3845869f58b6951a14738ac4e7c25eb",
+      "novice": "knowledge",
+      "rule": "Must know the distance limit around the release site for released pheasant hens.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses it with the 300 metre limit for stand hunting near the neighbour's border",
+        "1": "Guesses half the real limit, thinking the released birds stay close",
+        "2": "Confuses it with the three kilometre zone around wild partridge populations"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-021": {
+      "revision": "4c4d9fdb51d9ed874ea5e550c4c870752d91b91409bf6fa1e58df06c5ae83c2c",
+      "novice": "knowledge",
+      "rule": "Must know the condition for November partridge hunting: which release type and which year.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Believes any restocking in the same year opens the hunt, including wild-caught birds",
+        "2": "Thinks a release needs a year to settle before the partridge may be hunted",
+        "3": "Combines both errors, wild stock and last year's release"
+      },
+      "defence": "The options cross the origin of the birds with the year of release evenly; choosing needs the 27. § (3) condition of a same-year release of closed-bred partridge."
+    },
+    "HUVAD-JOG-022": {
+      "revision": "dba13d91e48360603a30881bd2bce997a3f7193eab0e64c2f28b601e63ca9b50",
+      "novice": "knowledge",
+      "rule": "Must know which listed huntable bird is under year-round protection.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Supposes a goose that looks exotic must be spared, though it has a season from 1 October",
+        "2": "Confuses the collared dove with the protected turtle dove",
+        "3": "Transfers the restrictions on grey partridge to the red-legged partridge, open all year"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-023": {
+      "revision": "19a5077fb2bbc6a243b755eb76f328ad4711b0323ae30e497013acd9ee070227",
+      "novice": "knowledge",
+      "rule": "Must know which of these species has no close season.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes the badger has no closed time because it may be hunted at night like fox",
+        "1": "Thinks the magpie is controlled all year as a pest",
+        "3": "Treats the polecat like the similar stone marten, which is open all year"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-024": {
+      "revision": "0d04d90189f5afce1fb39aebbbd7b270b8fbbcf1561371680f5a30d56f50c3dd",
+      "novice": "knowledge",
+      "rule": "Must know the rule that a season opening on Monday starts the preceding weekend, and which day.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts three days back so that Friday is also included",
+        "1": "Applies the one-day extension that belongs to a Sunday opening",
+        "2": "Does not know the weekend extension and takes the table date literally"
+      },
+      "defence": "The four consecutive dates are all plausible; the reader must know that a Monday opening adds two days rather than one."
+    },
+    "HUVAD-JOG-025": {
+      "revision": "74701b5f242cdb45883a4a787a7c8619e5bb29e2be5e4e305434eddf52bdf813",
+      "novice": "knowledge",
+      "rule": "Must know that the hunting year starts on 1 March.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Equates the hunting year with the calendar year",
+        "2": "Believes the hunting year starts a month later, with the spring quarter",
+        "3": "Links the start of the year to the opening of the autumn deer seasons"
+      },
+      "defence": "All four are natural starting days of some year; only knowledge of the statutory hunting year separates March from the calendar year."
+    },
+    "HUVAD-JOG-026": {
+      "revision": "566b202d2ef5f4fada4156f368859208a9a288b35edef1741bd446bcee1e20de",
+      "novice": "knowledge",
+      "rule": "Must know the sub-limit for bean geese within the daily goose bag.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Remembers that the bean goose is restricted and assumes a single bird",
+        "2": "Assumes half of the joint bag may be bean geese",
+        "3": "Assumes a looser share that leaves only two birds for the other species"
+      },
+      "defence": "The sub-limit for bean geese is a specific figure in the decree that cannot be derived from the joint bag of six."
+    },
+    "HUVAD-JOG-027": {
+      "revision": "325853f9ecc3745c6566cc453188e12c103f1adac46e343339dbff6d448d72cf",
+      "novice": "knowledge",
+      "rule": "Must know the distance from water required for August duck flighting.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a shotgun-pattern distance of 20 metres is enough",
+        "1": "Remembers a distance rule but sets it too low",
+        "3": "Doubles the distance, thinking of the disturbance zone around water"
+      },
+      "defence": "The exact shore distance for late August has to be known, since all four are believable buffer widths."
+    },
+    "HUVAD-JOG-028": {
+      "revision": "4158d6d7986df5b23cb79f0e41aae97b5d59483020c69ae44e49fbbedb5ca5bd",
+      "novice": "knowledge",
+      "rule": "Must know which bird has a year-round season.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the native partridge with the red-legged one",
+        "1": "Thinks the collared dove is an urban pest that is always open",
+        "2": "Thinks crows are pests without any season"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-029": {
+      "revision": "2ae5f6fe853fefbca7a20740df8b7718116ccf778c74eb6dd392d0c9b60b8d27",
+      "novice": "knowledge",
+      "rule": "Must know the minimum age for a licence with police certificate.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses it with the minimum age of beaters on small game drives",
+        "2": "Assumes the exception starts three years before adulthood",
+        "3": "Assumes the exception covers only the last year before eighteen"
+      },
+      "defence": "The stem signals an age below eighteen but every option is below eighteen, so the exact threshold in 60. § b) has to be known."
+    },
+    "HUVAD-JOG-030": {
+      "revision": "2edbcba657d2ed12cc0cdfbb7ee74cf33533203bc19ba67ee44db5742cb7ebf1",
+      "novice": "knowledge",
+      "rule": "Must know which body issues the hunting licence; authority and chamber are both plausible.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses the hunting ticket with the firearm licence, which is a police matter",
+        "2": "Thinks the state hunting authority issues every hunting document",
+        "3": "Mixes it up with permission to hunt given by the holder of the hunting right"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-031": {
+      "revision": "5803ac2ea719fa6eb59d8f0158b5e232dcd3a8a9e99b07908da52c3d58de5c2d",
+      "novice": "knowledge",
+      "rule": "Must know how often the licence is validated.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks validation follows the calendar year instead of the hunting year",
+        "1": "Assumes a longer two-year validity counted in calendar years",
+        "3": "Mixes it up with multi-year validity periods of other licences or the five-year escort rule"
+      },
+      "defence": "Calendar and hunting year are both offered with single and multiple periods; the choice needs the wording of 61. § (2)."
+    },
+    "HUVAD-JOG-032": {
+      "revision": "9c8c88c72452af0373a35a071a94004efe1bbde48489ac6a49a6aaef53f86da4",
+      "novice": "knowledge",
+      "rule": "Must know the calibre limit for a 17-year-old licence holder under escort.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes only the smallest rimfire calibre may be lent to a minor",
+        "1": "Thinks a light deer calibre is the limit because it recoils little",
+        "2": "Assumes the minor may use the companion's ordinary big game rifle"
+      },
+      "defence": "All are real rifle calibres in ascending order; the statutory ceiling for hunters under eighteen must be known."
+    },
+    "HUVAD-JOG-033": {
+      "revision": "f46026739cca97da6d4098e62d40b39157330c3c6ca067887c2b81ee02bc1a5b",
+      "novice": "knowledge",
+      "rule": "Must know the years of licence and permit required of the escort.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes a short two-year practice is enough to supervise a minor",
+        "2": "Thinks three years of experience qualifies the companion",
+        "3": "Confuses it with the stricter ten-year licence requirement found elsewhere in the Act"
+      },
+      "defence": "Four ordinary lengths of experience are offered; nothing but the five-year rule of 59. § (2) singles one out."
+    },
+    "HUVAD-JOG-034": {
+      "revision": "cb320d8e656b407bb3493df2e1951ac70582332ee0dfc4bc9c4634df1e285987",
+      "novice": "knowledge",
+      "rule": "Must know which implement the act lists as banned; crossbow, silencer and muzzle-loader all sound plausible.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes historic muzzle-loading guns are banned for hunting",
+        "2": "Remembers the former general ban on silencers, now limited to nonconforming ones",
+        "3": "Lumps the permitted hunting bow together with the crossbow"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-035": {
+      "revision": "a51eb913dbd1e293bf4c888a13c8c7ca2c679f19965957b6c91033abeb604f9e",
+      "novice": "knowledge",
+      "rule": "Must know which firearm type the law bans.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Extends the ban on semi-automatic rifles to semi-automatic shotguns",
+        "1": "Confuses a manually operated repeating rifle with a self-loading one",
+        "3": "Thinks a rimfire rifle is banned as such because it is too weak for big game"
+      },
+      "defence": "The options pair rifle and shotgun with several actions; one must know the ban covers self-loading rifles but not self-loading shotguns."
+    },
+    "HUVAD-JOG-036": {
+      "revision": "6ab93a917f130fa449a5902b7d7b8d734071534edaeb1f7d3192d48bb4b5fff1",
+      "novice": "knowledge",
+      "rule": "Must know the statutory condition for shooting an unmarked dog chasing game.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Believes the dog is property that only its owner can release for shooting",
+        "1": "Thinks the unavailability of the right holder, not of the owner, is decisive",
+        "2": "Assumes prior approval by the right holder is the legal condition"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-037": {
+      "revision": "8fd9a320ea3782e04781656e1d989bb35be72daa45656a4c4af230d71b963d5b",
+      "novice": "knowledge",
+      "rule": "Must know which small game may not be sold.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the ban extends to small mammals like rabbit",
+        "2": "Assumes the rarer partridge is the one barred from sale",
+        "3": "Believes the sex restriction on pheasant shooting also limits sale"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-038": {
+      "revision": "b19de56dad09e5b99d995f3a26ae97082839863074bcac3ecf1ddded18aa9fab",
+      "novice": "knowledge",
+      "rule": "Must know whom to consult before damage control shooting in a vineyard.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Equates the landowner with the person who farms the vineyard",
+        "2": "Thinks an exception to a ban must go through the authority",
+        "3": "Thinks the Chamber arranges damage-control hunts"
+      },
+      "defence": "The Act speaks of the user and not the owner here, a distinction that must be known because elsewhere in the same section both appear."
+    },
+    "HUVAD-JOG-039": {
+      "revision": "dcc5e2f0198549bacb8094d69bc37801c24482382eae9bb02f69f454e6aae4d4",
+      "novice": "knowledge",
+      "rule": "Must know the tag has to go around the Achilles tendon (horgasín).",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the tag is tied round the hoof end so that it cannot slip",
+        "1": "Confuses the hock region with the hollow of the knee higher up",
+        "3": "Places the tag below the hock, around the cannon bone"
+      },
+      "defence": "Four neighbouring parts of the hind leg are offered; the named tendon in 43. § (3) must be known."
+    },
+    "HUVAD-JOG-040": {
+      "revision": "f12c84152777cf171c7708778503a324b0dae12a00893cd101c2b892dc00ef68",
+      "novice": "knowledge",
+      "rule": "Must know the prescribed leg and position for the big game identification tag.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Has the right leg but puts the tag on the cannon below the hock",
+        "1": "Believes the tag belongs on the foreleg above the joint",
+        "2": "Thinks of a ring-like tag on the lower foreleg"
+      },
+      "defence": ""
+    },
+    "HUVAD-JOG-041": {
+      "revision": "b57307dc9a905ec5acf704b4e39066bbc00d07659f28b6d06d0c925155828dfb",
+      "novice": "knowledge",
+      "rule": "Must know the latest moment for tagging on a group hunt; each endpoint is plausible.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks tagging has to be finished in each drive before the next starts",
+        "2": "Believes the tag is fitted when the animal is opened",
+        "3": "Takes the ban on moving untagged game as the only deadline"
+      },
+      "defence": "Each option is a real stage of a driven hunt; the statutory latest point has to be known to choose between them."
+    },
+    "HUVAD-JOG-042": {
+      "revision": "401c4bf7554e36190810e170f6a2ce66bddfeb10a045c567005e7ec1aeb29b3e",
+      "novice": "knowledge",
+      "rule": "Must know who records a wounding by a paying guest.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes the person who fired must record the wounding himself",
+        "2": "Transfers the driven hunt rule to a paid hunt",
+        "3": "Thinks the right holder who sold the hunt keeps the entry"
+      },
+      "defence": "All four people can be present or involved in a paid hunt; the reader must know whom 47. § (3) names for bérvadászat."
+    },
+    "HUVAD-JOG-043": {
+      "revision": "f3723da9f01aad0a240e32a74f9a9ac974bff4b64d5f1d80a9d64fe537e3c911",
+      "novice": "knowledge",
+      "rule": "Must know the legal rule on which hit counts as the kill when several hunters hit big game.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Follows the notion that whoever draws first blood owns the game",
+        "1": "Thinks the finishing hit decides, whoever fired earlier",
+        "3": "Applies the small game rule of the shot that keeps the animal on the spot"
+      },
+      "defence": "First, last, deadly and stopping shot are all credible hunting customs; the legal definition for big game must be known."
+    },
+    "HUVAD-JOG-044": {
+      "revision": "3a19f5423c1606234e5ddab9daccb04e71af021c3977b215218ddf909406f155",
+      "novice": "knowledge",
+      "rule": "Must know the legal rule for which hit counts on small game.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes the first pellet hit gives the claim to the bird",
+        "1": "Believes the nearest shooter has the claim to the bird",
+        "2": "Thinks wounding is enough even if the bird flies on"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-001": {
+      "revision": "b5709cb4220e02c118d4d0b679133444f05923bd7d365decae54b4bda90704d9",
+      "novice": "knowledge",
+      "rule": "Must know the minimum muzzle energy for mouflon.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the mouflon falls between roe deer and red deer at 1,500",
+        "2": "Rounds the limit down to 2,000 because the animal is lighter than a stag",
+        "3": "Thinks all larger game needs 3,000 joules"
+      },
+      "defence": "The legal joule limit for mouflon must be known, in particular that this fairly small animal shares the limit of red deer."
+    },
+    "HUVAD-FEG-002": {
+      "revision": "b501129a04cc049678cb3f989fa86f9435d4079ceca05f34ee4e1555625238cc",
+      "novice": "knowledge",
+      "rule": "Must know the magazine capacity limit for semi-automatic shotguns.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks only a single cartridge in the magazine is legal",
+        "2": "Counts the cartridge in the chamber as part of the magazine limit",
+        "3": "Thinks the factory magazine of five may be used"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-003": {
+      "revision": "5b0ce4f1883a583f5a2e100869e2a14e5df356ea6b10e200a52b72b23237f7cf",
+      "novice": "knowledge",
+      "rule": "One has to know the legal maximum shot diameter for pheasant; the four values give no clue.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes a common pheasant shot size for the legal maximum",
+        "1": "Thinks the limit is the usual coarse winter pheasant shot",
+        "3": "Stops one half-size below the legal limit"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-004": {
+      "revision": "6508bb5d4f96c00b8496c2701cc719e513b86f494c984641579d0ae4db9650d0",
+      "novice": "knowledge",
+      "rule": "Must know the Hungarian shot numbering for size 10.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes the diameter of number 12 shot",
+        "1": "Takes the diameter of number 8 shot",
+        "2": "Moves two steps in the wrong direction along the scale"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-005": {
+      "revision": "c7ca1c8eeaf4e9d4ddb89cf2f13aa60a5550cc43b8de39feb20abf1c5d8dc388",
+      "novice": "knowledge",
+      "rule": "Must know the twilight factor formula (square root of magnification times objective).",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Divides forty by ten and gets the exit pupil",
+        "2": "Adds the two numbers instead of multiplying them",
+        "3": "Forgets to take the square root of the product"
+      },
+      "defence": "The formula with the square root must be known, because the other numbers also follow from operations on 10 and 40."
+    },
+    "HUVAD-FEG-006": {
+      "revision": "7a9a625d94a0ac4d70991c1cb8ef63f53c5effcf3d05e0d361e99e2906dd138f",
+      "novice": "knowledge",
+      "rule": "Must know the aiming correction for steep downhill shots.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks gravity pulls the bullet lower on a slope, so aims high",
+        "2": "Assumes slope matters only at very long range",
+        "3": "Confuses angle correction with lead on a moving animal"
+      },
+      "defence": "Above, below, unchanged and ahead are symmetric choices; intuition usually says higher or different for downhill, so the rule itself is needed."
+    },
+    "HUVAD-FEG-007": {
+      "revision": "1c29831842cc28fb2721297d58963448d5679d0f41d87b46c0be14834663d198",
+      "novice": "knowledge",
+      "rule": "Must know that R marks a rimmed case.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Swaps the letter R with B, the sign of the belted case",
+        "1": "Confuses R with the S of the 8x57 JS cartridge",
+        "3": "Reads R as an abbreviation for \"rövid\""
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-008": {
+      "revision": "c2c1eb564d866cf953b0713c4c94f85ca509df5075a56bc487d6d30b6a0effa8",
+      "novice": "knowledge",
+      "rule": "Must know which small game may legally be taken with a rifle.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks hares may be taken with a small-bore rifle",
+        "1": "Believes a sitting pheasant may be shot with a rifle",
+        "2": "Assumes distant ducks on water may be shot with a rifle"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-009": {
+      "revision": "3c6b42de495a751b0531c805f3d9fb34dcffec684c9baa5b033d3fa2f0e02a17",
+      "novice": "knowledge",
+      "rule": "Must know the legal minimum muzzle energy for roe deer; four plausible joule values.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a small-calibre rifle is enough for roe deer",
+        "2": "Is short of the limit, estimating from the size of the animal",
+        "3": "Thinks roe deer needs a value nearer to the red deer limit"
+      },
+      "defence": "The numeric minimum for roe deer has to be recalled from the Act; the neighbouring figures look just as suitable for a small deer."
+    },
+    "HUVAD-FEG-010": {
+      "revision": "822784fd54affe3b044ac0453bcdf85456ec36a1226d82f3b276c1e9a67f956e",
+      "novice": "knowledge",
+      "rule": "Tudni kell, hogy a sörétes fegyverből kilőtt golyó mely két vadfajra engedélyezett; mind a négy vadpár hihető.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Extends the wild boar exception to mouflon",
+        "2": "Thinks a heavy slug is also lawful for red deer",
+        "3": "Believes slugs are generally allowed for big game"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-011": {
+      "revision": "73d725b4e3e73a38d12f93d7d60fdf6509681d4f8e35288502caaac927b49bce",
+      "novice": "knowledge",
+      "rule": "Must know the legal minimum shot diameter.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Believes there is practically no lower limit for shot",
+        "1": "Thinks the smallest sporting shot is also allowed for hunting",
+        "3": "Takes the usual small game bird shot for the legal minimum"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-012": {
+      "revision": "0da5037c942a0ce38ffd46810976f72e5730f128f4f7bcd7f4e47a5c4548445f",
+      "novice": "knowledge",
+      "rule": "One has to know whether a slug from a shotgun is permitted for wild boar, roe deer, both or neither.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a slug is meant for lighter big game such as roe",
+        "1": "Assumes a slug makes the shotgun lawful for all big game",
+        "2": "Believes shotguns may never be used on big game, whatever is loaded"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-013": {
+      "revision": "34313177aa5a06b4edec81e6da8f6e5bb22a0d3bb395443f78d899f06e98a6e9",
+      "novice": "knowledge",
+      "rule": "Must know which ammunition is allowed for wild rabbit.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Applies the rule for predators and corvids to the rabbit",
+        "2": "Thinks a small-bore rifle is the prescribed rabbit weapon",
+        "3": "Assumes a small calibre makes the bullet lawful beside shot"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-014": {
+      "revision": "6cc769fdeab88bd3b234357a9f28b075fd22d012d747acab6b487fd8f7262711",
+      "novice": "knowledge",
+      "rule": "Must know the minimum legal barrel length.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks of short carbine barrels and sets the limit too low",
+        "2": "Is one step below the statutory length",
+        "3": "Mixes up the minimum with an overall length requirement for firearms"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-015": {
+      "revision": "cc99942de855d1113ee31c62d6b1b9ecba9556058b5fbcccce042ed8300a598b",
+      "novice": "knowledge",
+      "rule": "Must know the rule on carrying a gun by car on one's own ground.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies the general transport rule, which requires a case, to the hunt itself",
+        "1": "Applies the special rule for professional hunters, who may carry it loaded",
+        "3": "Thinks a case makes a loaded gun acceptable in a car"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-016": {
+      "revision": "5a5ae0562fe23f0ed7a7c9e2f4c65d73e5baa0dbcf911c9e66e5348a3ce352e8",
+      "novice": "knowledge",
+      "rule": "Must know the Hungarian shot number for 3.5 mm.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Goes one step too far down the scale, to 4 mm shot",
+        "1": "Takes the number of 3 mm shot",
+        "2": "Thinks a higher number means bigger shot"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-017": {
+      "revision": "37768fc488944b9f0244ce28c9fe32267e8909e661bf7e7925c931e0f67b05b3",
+      "novice": "knowledge",
+      "rule": "Must know the pattern testing distance.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes the pattern is tested at a very short practice distance",
+        "2": "Thinks of a typical shooting distance instead of the test distance",
+        "3": "Rounds the test up to the outer limit of shotgun range"
+      },
+      "defence": "Four round and plausible ranges are given; the standard test distance has to be remembered."
+    },
+    "HUVAD-FEG-018": {
+      "revision": "251ffdb6a7d443275317f704cbd6bb4cac125544c26b0004276f35445ff51307",
+      "novice": "knowledge",
+      "rule": "Must know the diameter of the pattern test board.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a half-metre circle is the reference area",
+        "2": "Picks a circle slightly smaller than the standard one",
+        "3": "Rounds the pattern circle up to one metre"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-019": {
+      "revision": "c59a5af46a35e85aa71be13c52048be09a5d1f1688e0aea41d9a38693c6adc69",
+      "novice": "knowledge",
+      "rule": "Must know the ballistic term razancia for flatness of trajectory.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the term with the sideways drift caused by bullet spin",
+        "1": "Mixes flatness up with the momentum of the bullet",
+        "3": "Confuses it with the wobble of the spinning bullet's axis"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-020": {
+      "revision": "9bd2f583ffe242a3ef4bc9aa2fe577eec8fe11267cc16df8a768a56388d48024",
+      "novice": "knowledge",
+      "rule": "Must know that high sectional density flattens trajectory; low bullet mass is a tempting alternative.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a wider bullet flies flatter because it is heavier",
+        "1": "Believes the rifling twist sets the flatness of the path",
+        "2": "Assumes a light bullet always keeps a flatter path"
+      },
+      "defence": "The other three are genuine bullet or barrel properties; the choice needs the concept that mass per cross section reduces velocity loss."
+    },
+    "HUVAD-FEG-021": {
+      "revision": "3ebf941a72c8500ac194195f3c0c82c014b762ef8fd045dd4bfca4949d2b8a08",
+      "novice": "knowledge",
+      "rule": "Must know that the second number in 7x57 is the case length.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the second number describes the bullet rather than its case",
+        "2": "Confuses case length with the length of the whole loaded cartridge",
+        "3": "Reads the figure like old black powder names that state the charge"
+      },
+      "defence": "Three of the options are lengths in millimetres and one is a charge as in American names; the convention of the metric system must be known."
+    },
+    "HUVAD-FEG-022": {
+      "revision": "8bb2a9251382610a245588407d46ce1d63bdf46d7c2d1ffc6c45c16ff60664b0",
+      "novice": "knowledge",
+      "rule": "Must know that S in JS marks the larger bullet diameter.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks S marks a longer version of the 57 mm case",
+        "2": "Reads S as a sign of a stronger loading",
+        "3": "Links S with the lighter pointed service bullet instead of the bore size"
+      },
+      "defence": "Every option is a plausible slight change to the cartridge; only the meaning of the S bore marking decides."
+    },
+    "HUVAD-FEG-023": {
+      "revision": "76e5e5952c48902604d82b4dbbddd376fcb150e0a2600a7e373a3b8201b6d331",
+      "novice": "knowledge",
+      "rule": "Must know powder types: slow burning progressive for rifle cartridges.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Knows the slow burn but attaches the shotgun powder term",
+        "1": "Knows the word progressive but thinks it means fast burning",
+        "3": "Gives the powder used in shot cartridges"
+      },
+      "defence": "The options cross speed with type completely; both the slow burn and the term progresszív have to be known."
+    },
+    "HUVAD-FEG-024": {
+      "revision": "4ba4f9bcdf40b530176b0ffa8c0c8e037bd25742443ef13b77a6e90a637e520a",
+      "novice": "knowledge",
+      "rule": "Must know the definition of gauge based on one pound of lead.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Remembers the lead ball idea but uses the metric kilogram",
+        "1": "Thinks the gauge counts pellets that fit in the barrel",
+        "2": "Confuses the gauge with the weight of the shot load"
+      },
+      "defence": "Two options share the lead ball idea and differ only in the mass unit, so the historic pound definition must be known."
+    },
+    "HUVAD-FEG-025": {
+      "revision": "b97fdfa123b2d2984978597356771332a505de1d3332b66468792835918b8416",
+      "novice": "knowledge",
+      "rule": "Must know the nominal bore diameter of 12 gauge.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Reads the gauge number directly as millimetres",
+        "2": "Gives the diameter of the smaller 16 bore",
+        "3": "Gives the diameter of the larger 10 bore"
+      },
+      "defence": "Three values are realistic shotgun bores; the diameter belonging to 12 bore must be known."
+    },
+    "HUVAD-FEG-026": {
+      "revision": "56b1e2cffc54089a9b2d3102ccac140d8da0f93a9f81f02bed5eddb6ef7be3c8",
+      "novice": "knowledge",
+      "rule": "Must know the chamber compatibility rule for 67.5 mm shells.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a shorter case is safe only in the longer common chamber",
+        "2": "Thinks each case length needs its own chamber",
+        "3": "Thinks the bridging length suits the shorter old chambers"
+      },
+      "defence": "One needs to know why this odd length was introduced; by size alone it seems too long for a 65 mm chamber."
+    },
+    "HUVAD-FEG-027": {
+      "revision": "019dbf06c19339e0ab36e66a5a4b5f2ddd62bddb7da7cba18971c9ceeee10a2a",
+      "novice": "knowledge",
+      "rule": "Must know how to compute exit pupil (56 divided by 8).",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the result of the common 8x40 glass",
+        "1": "Divides incorrectly or takes the value of a 7x42 glass",
+        "3": "Takes the magnification itself for the exit pupil"
+      },
+      "defence": "The reader needs the formula, objective divided by magnification, and must carry it out for this glass."
+    },
+    "HUVAD-FEG-028": {
+      "revision": "d95f5a8ec419649d1b702fab90c335494aa7ccad34cf78119501b7dc3ef3d96d",
+      "novice": "knowledge",
+      "rule": "Must know the main function of the wad is gas sealing.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the wad shapes the pattern by spreading the pellets",
+        "1": "Thinks the wad is a seal against moisture in storage",
+        "2": "Knows that plastic cups protect the bore and takes that for the main purpose"
+      },
+      "defence": "The reader must know the internal ballistics of a shotshell; protecting the bore is a genuine side benefit, so the main role has to be known."
+    },
+    "HUVAD-FEG-029": {
+      "revision": "fcbd771818aea9f7e6321dc056822a0d8fb0764d95cc2a8ee6468b427c10774a",
+      "novice": "knowledge",
+      "rule": "Must know the mechanism by which an overlong shell is dangerous: the case mouth cannot open fully.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the longer cartridge keeps the action from locking, though unfired it still fits",
+        "2": "Thinks the longer case changes the position of the primer",
+        "3": "Places the problem at the choke at the muzzle instead of the chamber"
+      },
+      "defence": "It has to be known that nominal case length is measured opened out, so the danger arises when the crimp unfolds and not on loading."
+    },
+    "HUVAD-FEG-030": {
+      "revision": "4e2b2284638d17895a9384a475b07d4579df05b31a4e1f4cce6e65eeb69d45d5",
+      "novice": "knowledge",
+      "rule": "Must know the meaning of the suffix B in cartridge designations.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Swaps the letter B with R, the sign of the rimmed case",
+        "2": "Thinks the added letter marks a cut-down case",
+        "3": "Links Magnum cartridges with a longer case instead of a belt"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-031": {
+      "revision": "8e56440df5cdd70112d9bbea5d1972872043db681665fdfe77645d224630b1f8",
+      "novice": "knowledge",
+      "rule": "Must know the reference distance for binocular field of view.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the 100 m reference of telescopic sights to binoculars",
+        "1": "Picks a middle distance typical of observation in the field",
+        "3": "Thinks a longer reference is used because binoculars see far"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-032": {
+      "revision": "4f33f5fd4afb825c313d4f0ae76ff5a6c895e7a551f7c764ce323e350896e431",
+      "novice": "knowledge",
+      "rule": "Must know binocular notation: the second number is the objective diameter.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the eyepiece with the objective lens",
+        "1": "Confuses the printed number with the exit pupil, which would be about 7 mm",
+        "2": "Thinks the second number is how wide a field is seen"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-033": {
+      "revision": "ff8afe8469441d719bce38c25689fa30c3b0afe710b5a2197f6e641279207fb6",
+      "novice": "knowledge",
+      "rule": "One has to know that exit pupil is objective diameter divided by magnification and compute 5, 5, 6 and 4.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Picks the textbook 8x40 example without working out the other quotients",
+        "2": "Judges by the large 50 mm lens and forgets to divide by the tenfold magnification",
+        "3": "Thinks the largest objective, or the largest numbers, always gives the largest exit pupil"
+      },
+      "defence": "The markings do not show which number matters; the reader must know that the exit pupil is the lens diameter divided by the magnification, because intuition favours the big 14x56 glass."
+    },
+    "HUVAD-FEG-034": {
+      "revision": "c1f0d155c2d40d9555d349cb98e6569d78c0b894d53e104dccf4234641ae2ecd",
+      "novice": "knowledge",
+      "rule": "Must know the reference distance for riflescope field of view.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks of the short distance used for sighting in shotguns with slugs",
+        "2": "Thinks of the longest usual shooting distance",
+        "3": "Applies the reference distance of binoculars to rifle scopes"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-035": {
+      "revision": "abef0494524c468650eda8744a4c2c3624ec413d991f99f1268152811f1ca648",
+      "novice": "knowledge",
+      "rule": "Must know that the .22 is rimfire with priming compound in the rim.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Pictures a centre-fire cartridge with a primer in the middle",
+        "1": "Thinks the priming sits directly behind the bullet to ignite the powder",
+        "3": "Confuses the position of the priming with the crimped neck"
+      },
+      "defence": ""
+    },
+    "HUVAD-FEG-036": {
+      "revision": "e42fab68e9e7b0a95755b578cacfb71b0bda8da4abeb8645dbeb631113c03652",
+      "novice": "knowledge",
+      "rule": "Must know the twilight factor formula and compare the four binoculars.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Picks the largest objective without multiplying by the low magnification",
+        "1": "Picks a glass known for a good twilight figure without comparing products",
+        "2": "Picks the highest magnification although its objective is small"
+      },
+      "defence": "No single number decides it: the largest objective and the largest magnification both lose, so the product rule must be applied."
+    },
+    "HUVAD-MOD-001": {
+      "revision": "290f36a3a8e11e5e60657ecab7a2a187b45121f85732c280b40557a737adcde2",
+      "novice": "knowledge",
+      "rule": "Must know which species may be hunted at night.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes the nocturnal stone marten must be on the night list",
+        "2": "Thinks the polecat is on the list because it is active at night",
+        "3": "Believes roe bucks may be taken by moonlight like wild boar"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-002": {
+      "revision": "ca28418025d75470fb74878fd396c5ce267a3b6c7eb4622fe87c9ba54ddfa234",
+      "novice": "knowledge",
+      "rule": "Must know for which species the lamp needs a special authority permit.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the fox needs the permit that applies to the jackal",
+        "2": "Assumes big game needs a permit where predators do not",
+        "3": "Confuses the raccoon dog with the badger, which does need the permit"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-003": {
+      "revision": "4737527279362e1b55f9a0e75140b1decceef70413833d534036dd38ed489e56",
+      "novice": "knowledge",
+      "rule": "Must know the speed limit for hunting from watercraft.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks only an almost still boat may be used",
+        "1": "Remembers a limit but places it at a rowing pace that is too fast",
+        "3": "Rounds the limit to ten as with slow vehicles"
+      },
+      "defence": "The speed threshold is a bare figure in the Act and the others are equally believable boat speeds."
+    },
+    "HUVAD-MOD-004": {
+      "revision": "7fa00382af366f39d2a473b4da330ee8d4915abf913affcc8abd89cf660cd3ca",
+      "novice": "knowledge",
+      "rule": "Must know the width of the boundary strip requiring the neighbour's consent for stand hunting.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a hundred metres is enough distance from the border",
+        "1": "Underestimates the zone at two hundred metres",
+        "2": "Overestimates the zone at five hundred metres"
+      },
+      "defence": "The options are four round distances without any cue; the 300 metre zone has to be known."
+    },
+    "HUVAD-MOD-005": {
+      "revision": "bd3f115712b4476361137e37e05e6d585e8644b143faa3d492308ff445cb0aa3",
+      "novice": "knowledge",
+      "rule": "Must know the minimum number of hunters that makes a small game drive a group hunt.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes any hunt with a companion already counts as a group hunt",
+        "2": "Believes the threshold is one higher than the law states",
+        "3": "Thinks a drive needs at least five guns to count"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-006": {
+      "revision": "cacad7e4ef592855533297b1768a0f5c7a7b6ee8c7fc4b2445949cb639bc7e90",
+      "novice": "knowledge",
+      "rule": "Must know the distance at which forbidden shooting directions are marked.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the marks belong right next to the stand",
+        "2": "Thinks the marks have to stand further out to be useful",
+        "3": "Thinks the marks belong at shotgun range"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-007": {
+      "revision": "58a9079749b79e7ba00b90c4ed805db3157e2e6ee3daea15a82f2b6d2d488847",
+      "novice": "knowledge",
+      "rule": "Must know for which species electronic calls need no authority permit.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Overlooks that the badger is on the permit list",
+        "1": "Thinks magpies may be called freely as pests",
+        "3": "Thinks the jackal is handled like the fox, which needs no permit"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-008": {
+      "revision": "207171227d61fb74bdfeb4aeffa390e85405b4d313185e86483913d790f4c6c6",
+      "novice": "knowledge",
+      "rule": "Must know which age class of stag may be shot on a driven hunt.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks young stags in general are allowed, including second heads",
+        "1": "Thinks a stag of average age and quality may be culled",
+        "2": "Thinks mature stags are the purpose of the drive"
+      },
+      "defence": "The rule that drives open only first-head stags must be known; trophy hunters would find the mature stag more natural."
+    },
+    "HUVAD-MOD-009": {
+      "revision": "67b376a826c190c36de1071624c8c7939f1bba740f399ac638e1eec096a961d5",
+      "novice": "knowledge",
+      "rule": "Must know for which species an aiming lamp needs no separate permit.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Overlooks that the badger is one of the two permit species",
+        "2": "Treats the jackal like the fox, which needs no permit",
+        "3": "Assumes the polecat belongs to the night list with other predators"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-010": {
+      "revision": "102e4da7e33bb99f86dc1ba119419182efef4db1510024df9b25ba51a52c9ae8",
+      "novice": "knowledge",
+      "rule": "Must know which optic or aid is mandatory for daytime individual big game hunting; riflescope is an equally tempting choice.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the riflescope with the compulsory observation binoculars",
+        "2": "Applies the night hunting equipment list to daytime",
+        "3": "Thinks the call used in the rut is a required aid"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-011": {
+      "revision": "066f5fa5adb66db7fd8a448490c5f6062e0e42d3637518a6e751e42197c38bc7",
+      "novice": "knowledge",
+      "rule": "Must know which device is compulsory at night; thermal camera, scope and rangefinder all seem possible.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a steady rest is prescribed for a safe night shot",
+        "1": "Believes modern thermal devices are mandatory for identification",
+        "3": "Assumes distance must be measured at night by rule"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-012": {
+      "revision": "8e717ac1e191450050957522233055fccc5d65201179dfaf4ffcffd1c6a911df",
+      "novice": "knowledge",
+      "rule": "Must know which body permits night image-intensifying sights.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks of the device as a weapon matter, so the police who license guns must allow it",
+        "1": "Assumes the chamber that issues the hunting card also grants equipment permits",
+        "2": "Confuses the rights holder, who submits the request, with the body that grants it"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-013": {
+      "revision": "d0c87412275a0f53e9d5d60dea60c2e3186202bc39c16a892b5aacd63f7af48d",
+      "novice": "knowledge",
+      "rule": "Must know which animal may only be shot while running.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Extends the hare rule to the similar rabbit",
+        "2": "Thinks sporting custom for foxes is a legal rule",
+        "3": "Assumes the rule covers all ground-dwelling small game"
+      },
+      "defence": "Four ground mammals are offered and rabbit is a close twin of the hare; the wording of 71. § (1) must be known."
+    },
+    "HUVAD-MOD-014": {
+      "revision": "ca9b56e2c54e2832c6afb6ebca124ea024f2a4d1ac52ad9a5283ed22892b4382",
+      "novice": "knowledge",
+      "rule": "Must know which bird may only be shot in flight.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes crows too may be shot only on the wing",
+        "2": "Thinks the flight rule covers every huntable bird including magpie",
+        "3": "Believes the jay, a small woodland bird, falls under the flight rule"
+      },
+      "defence": "The three others are corvids, yet the reader still has to know that the flight-only rule covers pigeons and leaves out corvids."
+    },
+    "HUVAD-MOD-015": {
+      "revision": "293ed5662c32376270f9db1649731b999a4fca8b2ae5090a260635cf29032608",
+      "novice": "knowledge",
+      "rule": "Must know the statutory start of night hunting after sunset.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks dark falls and the night rule starts after a quarter of an hour",
+        "1": "Assumes civil twilight of about half an hour is the limit",
+        "3": "Thinks night begins only when it is fully dark, two hours later"
+      },
+      "defence": "The legal offset from sunset has to be known from the Act; natural twilight lengths would support other choices."
+    },
+    "HUVAD-MOD-016": {
+      "revision": "242f1617eb9d22f87773b8647e838a02717a863740107c20a1d8b36068882327",
+      "novice": "knowledge",
+      "rule": "Must know how long before sunrise the night period ends, then subtract.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Subtracts two hours, thinking of the start of dawn",
+        "1": "Uses half an hour before sunrise",
+        "2": "Thinks the night lasts until sunrise itself"
+      },
+      "defence": "The one-hour offset before sunrise must be known and then subtracted; the clock times alone do not show it."
+    },
+    "HUVAD-MOD-017": {
+      "revision": "d4991c78cb14110fcb17ac8cdd4731b54b8bd690e0b866602049a8b67e41d170",
+      "novice": "knowledge",
+      "rule": "Must know for which game a pit blind is permitted.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a dug-in hide is allowed for boar at a bait site like any other stand",
+        "2": "Extends the exception for waterfowl to every winged game species",
+        "3": "Assumes a pit hide is allowed for predators because their numbers must be reduced"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-018": {
+      "revision": "0237d0081f5c0dc491f8beaece581516dc5367d226463dd9ac185547d70c3cc5",
+      "novice": "knowledge",
+      "rule": "One has to know which hunting type the law allows the daytime electronic magnifying sight for; scopes suggest big game, but individual hunting (stalking, high seat) is just as plausible to a beginner, so the two cannot be separated without the rule.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the device is meant for group safety in social hunts",
+        "2": "Thinks it is tied to big game because it is known from boar hunting",
+        "3": "Thinks it is tied to predators and other small game"
+      },
+      "defence": "One has to know the 2025 rule linking daytime use to the form of the hunt; the big-game option matches how the device is usually used."
+    },
+    "HUVAD-MOD-019": {
+      "revision": "5586536b2904d122f1afbf07d3afe46fdcc328a2fc3155385ae898cc4763a0fb",
+      "novice": "knowledge",
+      "rule": "Must know for which predator electronic calling is banned even with a permit.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes the permit requirement for the badger as a total ban",
+        "1": "Thinks the raccoon dog is outside the list of small game",
+        "3": "Takes the permit requirement for the jackal as a total ban"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-020": {
+      "revision": "c95e5651ce27371dc993028e72e0e413c5385c20e33d111d9808a15a8112d98e",
+      "novice": "knowledge",
+      "rule": "Must know which hunt methods count as group hunting with three hunters.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks three hunters stalking together turn stalking into a group hunt",
+        "1": "Believes simultaneous stand hunting is a group hunt",
+        "2": "Assumes the still approach for roe with companions counts as a group hunt"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-021": {
+      "revision": "a2fa634f297c0bba536cf1ff451cd1d1a5c5f0f40189ec1ed85434d866628405",
+      "novice": "knowledge",
+      "rule": "Must know which small game may be hunted at night.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Reasons that rabbits feed at night and may be hunted then",
+        "2": "Counts the nocturnal polecat among the permitted night predators",
+        "3": "Thinks crows may be shot at the roost in the dark"
+      },
+      "defence": "The muskrat is the least obvious predator-like choice while polecat looks natural; the closed list of 69. § (4) must be known."
+    },
+    "HUVAD-MOD-022": {
+      "revision": "50778dd2d83ac2ae77f6ad8a310719596b76bb0524cc25e7ed7f4311909ee0c5",
+      "novice": "knowledge",
+      "rule": "Must know the basis on which a finishing shot is allowed after the drive ends.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the professional hunter on the spot can release the shot",
+        "2": "Assumes a neighbour's request for help justifies a shot",
+        "3": "Believes whoever leads the beaters can allow shots after the drive"
+      },
+      "defence": "Each option names a person with some authority on the hunt; the source of permission in 71. § (4) must be known."
+    },
+    "HUVAD-MOD-023": {
+      "revision": "d57ec4c16d46128dfe70329e67150a75e743bf8bdb899c7f3645df2015dd6c25",
+      "novice": "knowledge",
+      "rule": "Must know from which moment a stand hunter may shoot.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the hunter may shoot once he stands in his place",
+        "1": "Believes the appearance of game opens the shooting",
+        "3": "Relies on the neighbour's sign instead of the start signal"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-024": {
+      "revision": "24b6e679b7ca6f2f68e2cded1b59e21346bcd38b9b02095d7717b3ce562ffd97",
+      "novice": "knowledge",
+      "rule": "Must know the minimum visibility wear rule: conspicuous or reflective, ribbon or vest.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies the vest rule for beaters to the standing hunters",
+        "1": "Confuses conspicuous colour with reflective material",
+        "2": "Combines the beaters' garment with a reflective requirement from road safety"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-025": {
+      "revision": "2e644ca336520e70ef098dd46bfa9646da286764b08fc94250b6c3c91cf331dd",
+      "novice": "knowledge",
+      "rule": "Must know which big game may be shot moving on a driven hunt.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Reads permission to shoot a first-head stag on the drive as permission to shoot it moving",
+        "2": "Thinks a young fallow buck still counts as tarvad because its antlers are small",
+        "3": "Thinks the ram, huntable all year, may be shot on a drive under the same rule as boar"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-026": {
+      "revision": "1697d07e36e13c6b93becbc361f0c961d68d4b6b4a3436a1e37028ba26eedba4",
+      "novice": "knowledge",
+      "rule": "One has to know which big game may be shot while moving on an individual hunt; all four combinations are believable.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Remembers only the tarvad exception and misses that it belongs to the group hunt",
+        "2": "Carries the group hunt rule for tarvad over to individual hunting",
+        "3": "Thinks every healthy big game animal must stand still on an individual hunt"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-027": {
+      "revision": "b7f2c760f6b6aab3e49650cbe73994b4f38e6d0d6a70f0e70a51798d5c2c9ccf",
+      "novice": "knowledge",
+      "rule": "Must know which game is excluded from driven big game hunts.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks roe deer as a whole are excluded from drives",
+        "1": "Thinks heifers are spared to protect breeding stock",
+        "3": "Thinks tusked boars are trophy game that is excluded"
+      },
+      "defence": "The reader must know the closed list for social hunts: does yes, bucks no, and that boar are open whatever their sex."
+    },
+    "HUVAD-MOD-028": {
+      "revision": "c56aa9bda8b962801c16c4c3f1ffa519b861675b7da58771201fad49756f17ec",
+      "novice": "knowledge",
+      "rule": "Must know the statutory exception for shooting from a motor vehicle.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks foxes as predators may be shot from a moving car",
+        "1": "Transfers the standing-vehicle rule for mammals to birds",
+        "2": "Thinks magpies as pests may be shot from a moving car"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-029": {
+      "revision": "309f0a8441a6c7e869c176850b1a2f617557f132c8c25826bdeeafe1fd2e5664",
+      "novice": "knowledge",
+      "rule": "Must know the minimum age for a beater on a driven big game hunt.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Uses the lower age that applies to small-game hunts",
+        "2": "Thinks the limit lies between the two real ages",
+        "3": "Confuses the age of beaters with that of hunters in social hunts"
+      },
+      "defence": ""
+    },
+    "HUVAD-MOD-030": {
+      "revision": "086353c5a012b4e25aa3e995eb99b962731895ce8cb04d35bce2f255b863d376",
+      "novice": "knowledge",
+      "rule": "Must know who may be in the boat besides the person steering.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a loader or helper may ride along as on small game drives",
+        "2": "Believes two guns may shoot from one boat if no dog is aboard",
+        "3": "Assumes the boat may carry as many as it has seats for"
+      },
+      "defence": "Number of hunters and presence of a dog or helper vary independently; the crew allowed by 73. § (1) must be known."
+    },
+    "HUVAD-MOD-031": {
+      "revision": "8b89ff99bfd803dcd935d5446082a1cf7e0986987ab2c592448775f88856bb62",
+      "novice": "knowledge",
+      "rule": "Must know who must carry the category A first aid kit.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks those most exposed, the beaters, must carry the kit",
+        "1": "Confuses the personal kit with the first aid box the leader provides",
+        "3": "Assumes the professional hunter carries safety gear for everyone"
+      },
+      "defence": "All four groups are present on a group hunt and one shared kit seems reasonable; the personal duty in 74. § (1) must be known."
+    },
+    "HUVAD-MOD-032": {
+      "revision": "5b7fb111afc4334f32eea072c69303fefd6142994c961150d98c6b26a9355626",
+      "novice": "knowledge",
+      "rule": "Must know the minimum age for a small game beater.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks children may help from the end of primary classes at twelve",
+        "1": "Is one year below the statutory age",
+        "2": "Uses the higher age that applies to big-game drives"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-001": {
+      "revision": "75176c0bd5e9ac12a6f9e3c8beaa8a9a9acdeb2833e07ec32303abcb4eb5b4c7",
+      "novice": "knowledge",
+      "rule": "Must know that the lesser white-fronted goose is the protected one.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses the two white-fronted geese and picks the huntable one",
+        "2": "Believes the bean goose is protected as a passing migrant",
+        "3": "Thinks the nesting greylag goose is protected"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-002": {
+      "revision": "f7376fed5a9aae0c5e3542fe76c565b151cd959e713c1b3912aa019ace5255e6",
+      "novice": "knowledge",
+      "rule": "Must know that the rook (vetési varjú) is the protected corvid.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Swaps the hooded crow with the protected rook",
+        "2": "Thinks the jay is protected as a colourful forest bird",
+        "3": "Believes the magpie is protected like other familiar songbirds"
+      },
+      "defence": "All are common corvids, and the rook has a reputation as a crop pest; its protected status has to be known."
+    },
+    "HUVAD-FAJ-003": {
+      "revision": "8ce55d006565579d93491d3dea6c2ddcdcd4cd7853ec4eabdc2cbf953e908fc8",
+      "novice": "knowledge",
+      "rule": "Must know which mustelid is huntable.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the steppe polecat with the huntable polecat",
+        "1": "Confuses the pine marten with the huntable stone marten",
+        "3": "Thinks the stoat may be controlled as a small game predator"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-004": {
+      "revision": "b1a3b253550731db33c651387e135829440a3a338f9038ad935460abae5490c8",
+      "novice": "knowledge",
+      "rule": "Must know the origin of the introduced mouflon (Corsica and Sardinia).",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Mixes up the mouflon with the wild goats of Crete",
+        "1": "Knows that it is a Mediterranean island animal but picks the wrong Italian island",
+        "2": "Guesses the Spanish islands as the source of western stocks"
+      },
+      "defence": "All options are Mediterranean islands, so the actual origin of the mouflon must be known."
+    },
+    "HUVAD-FAJ-005": {
+      "revision": "1b295d522b09b337054afe4e642daeee8d9d3626dc16eaf0a30c5450a83b67c9",
+      "novice": "knowledge",
+      "rule": "Must know the length of red deer gestation.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Gives the gestation of the mouflon",
+        "2": "Underestimates the period, placing it between mouflon and deer",
+        "3": "Gives the ten-month gestation of the roe deer"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-006": {
+      "revision": "eaec6c58f974d7ad6a81cf2b871b0bad0937b7fdf5039139ba99f8ee746fd8ae",
+      "novice": "knowledge",
+      "rule": "Must know when roe bucks shed antlers, which differs from other deer.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Transfers the late winter casting of the red stag to roe",
+        "2": "Confuses casting with the completion of the new antlers in April",
+        "3": "Confuses casting with the rut in high summer"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-007": {
+      "revision": "896d778317a0a17411a333a1e46d1f67a49c3d7d1468739e5a875f9215ae2e29",
+      "novice": "knowledge",
+      "rule": "Must know the dressed weight limit for a wild boar piglet.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks only very small striped young count as piglets",
+        "1": "Places the boundary halfway into the süldő class",
+        "3": "Gives the upper limit of the süldő class"
+      },
+      "defence": "Two of the figures sit on either side of the boundary and one is the next class limit; the 20 kg rule must be known."
+    },
+    "HUVAD-FAJ-008": {
+      "revision": "1ce4ddb091c876f4584f75510f4eca6559d6af14dd83b89107aef4592f8662fc",
+      "novice": "knowledge",
+      "rule": "Must know the term for the sow's canine (kampó), distinct from the boar's agyar.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the name of the male tusk for both sexes",
+        "1": "Confuses it with the pearl-like canine trophy of red deer",
+        "2": "Confuses it with the upper tusk of the male, on which the lower one is honed"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-009": {
+      "revision": "ea786bd0d0269a9eafe5dfc3a4d01ef5776acb19a2c6aa4bf93650e120f33ef1",
+      "novice": "knowledge",
+      "rule": "Must know which of these birds is protected.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a non-native goose must be protected as a rarity",
+        "2": "Confuses the white-fronted goose with the protected lesser one",
+        "3": "Overlooks that the mallard is the one huntable duck"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-010": {
+      "revision": "c19aefcdd01539738d15f08f89253b06b5f530ee52560b390e9ecd8e26d9539a",
+      "novice": "knowledge",
+      "rule": "Ismerni kell, hogy a szárcsa, a vetési lúd, a tőkés réce és a csörgő réce közül melyik nem vadászható; a kezdő a két récét esetleg kizárja, de a szárcsa és a vetési lúd között a szöveg nem segít dönteni.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Azt hiszi, hogy a tőkés réce idénye az őszi vonulás kezdetével lezárul, vagy az augusztusi húzási korlátozást novemberre is érvényesnek tartja.",
+        "2": "A szárcsát a védett guvatfélékkel (guvat, vízityúk) egy kalap alá veszi, és nem tudja, hogy hasznos apróvadként szeptembertől januárig lőhető.",
+        "3": "A vetési ludat a védett kis lilikkel vagy vörösnyakú lúddal keveri, vagy a napi két darabos korlátot teljes tilalomnak érti."
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-011": {
+      "revision": "91d3dc915e0ea5cfd0da1e55c86735195693c668c72a190f5ffc5732dd655207",
+      "novice": "knowledge",
+      "rule": "One has to know which geese may be shot; the red-breasted goose is the protected one, and Egyptian goose and bean goose could each look like the exception.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Mixes up the nagy lilik with the strictly protected kis lilik",
+        "1": "Assumes the bean goose is protected because its daily bag has a tight limit of two",
+        "3": "Thinks the Egyptian goose, as a rare exotic bird, is not on the list of game"
+      },
+      "defence": "All four are real geese that can stand in one flock; the reader must know which goose names are on the list of game species and that the red-breasted goose is on the protected list."
+    },
+    "HUVAD-FAJ-012": {
+      "revision": "9da40c12f826498bed6030cfa0a31edffedf2bf9757f91f0c0cb4437466377b9",
+      "novice": "knowledge",
+      "rule": "Must know that the turtle dove is protected.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the two doves and protects the collared one",
+        "1": "Thinks the wood pigeon is protected as a forest bird",
+        "2": "Assumes the colourful jay is protected as a songbird"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-013": {
+      "revision": "ecc7c1f3cc7b59848a70a64a8f4d3ab85bc400575bff198d29b59fc58758ac6f",
+      "novice": "knowledge",
+      "rule": "Must know that the woodpigeon is huntable.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses the stock dove with the wood pigeon",
+        "2": "Assumes the rook is huntable like the hooded crow",
+        "3": "Confuses the jack snipe with the huntable woodcock species"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-014": {
+      "revision": "d39b2a2a91a937a022cfcfe1e36b293d70296ba4000aa2ba8702c6568e86eaf8",
+      "novice": "knowledge",
+      "rule": "Must know that the pine marten (nyuszt) is protected.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Swaps the two martens and protects the stone marten",
+        "2": "Believes the badger enjoys nature protection",
+        "3": "Confuses the raccoon dog with a native rare carnivore"
+      },
+      "defence": "Nyest and nyuszt are near twins in name and look; the reader has to know which of the two is protected."
+    },
+    "HUVAD-FAJ-015": {
+      "revision": "35318a0c91330babde35ade23321ba5c676d9dac9b22ecf7b534ce75594c439a",
+      "novice": "knowledge",
+      "rule": "Must know that the weasel (menyét) is protected, unlike beech marten, polecat and raccoon.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Mixes the huntable stone marten with the protected pine marten",
+        "1": "Confuses the polecat with the protected steppe polecat",
+        "3": "Thinks the raccoon is protected as a rare animal"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-016": {
+      "revision": "d8c21e366b845a9863dbf700ba4d4935242d53034963aa4be692ce858ddd527f",
+      "novice": "knowledge",
+      "rule": "Must know that the stoat (hermelin) is protected.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Believes the badger is a protected mustelid",
+        "1": "Takes the stone marten for the protected pine marten",
+        "2": "Takes the polecat for the protected steppe polecat"
+      },
+      "defence": "All four are native mustelids; the protection status of each has to be known to separate the stoat."
+    },
+    "HUVAD-FAJ-017": {
+      "revision": "e27c5edddfe3db135e646c181f9d3c01e4b84d2f5a9b3d42f7cc74428105246b",
+      "novice": "knowledge",
+      "rule": "Must know that the moorhen (vízityúk) is protected.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses coot and moorhen, which look and live alike",
+        "2": "Assumes the breeding greylag goose is protected",
+        "3": "Thinks the introduced Egyptian goose is a protected rarity"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-018": {
+      "revision": "b5d9c4201953621c7e5270b9780516b60bde7cf24641e3c31ef1109df23d583c",
+      "novice": "knowledge",
+      "rule": "Must know which of these water birds is huntable.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the water rail is huntable as a relative of the coot",
+        "2": "Believes the teal is huntable like the mallard",
+        "3": "Confuses the lesser with the huntable greater white-fronted goose"
+      },
+      "defence": "One bird from each of several waterfowl groups is offered; the status of each species must be known."
+    },
+    "HUVAD-FAJ-019": {
+      "revision": "e88e5cd603c15f10b803270358954f1e4bf9c5ad105b55491613b199da4ca30f",
+      "novice": "knowledge",
+      "rule": "Must know that the quail is the protected field bird.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Concludes from the strict release rule that the grey partridge is protected",
+        "1": "Thinks the restriction on hens means the pheasant is protected",
+        "3": "Assumes the rare red-legged partridge is protected"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-020": {
+      "revision": "07600d4a95a74d978e84e3b3056fedbd313ad1255c13b7d24572432fd3336115",
+      "novice": "knowledge",
+      "rule": "Must know that the muskrat is huntable while the others are protected.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes the beaver is huntable because it causes damage",
+        "1": "Confuses the steppe polecat with the huntable polecat",
+        "2": "Thinks the weasel may be shot as a small predator"
+      },
+      "defence": "Beaver and muskrat are both water rodents and the others small predators, so the reader must know each legal status."
+    },
+    "HUVAD-FAJ-021": {
+      "revision": "c90eebaa0827065e1250ccd1213a7f258d934800f0b1b2aada02a0018ec77ac3",
+      "novice": "knowledge",
+      "rule": "Must know that the jack snipe (kis sárszalonka) is protected.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses the collared dove with the protected turtle dove",
+        "2": "Confuses the hooded crow with the protected rook",
+        "3": "Confuses the coot with the protected moorhen"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-022": {
+      "revision": "372c58bf294b4be1d73d569c5effe746a0ca317bcad8f4d21aa67645b67378df",
+      "novice": "knowledge",
+      "rule": "Must know that the great snipe is on the protected list.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the greater with the protected lesser white-fronted goose",
+        "2": "Assumes the Canada goose is protected as an uncommon visitor",
+        "3": "Thinks the mallard shares the protection of other ducks"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-023": {
+      "revision": "436dc3a58a781fac2ebfd3ac414c356c686a5b0d98a4cf676e4356e6b55d489f",
+      "novice": "knowledge",
+      "rule": "Must know which second sika subspecies is listed as huntable.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the Formosan sika kept in parks is the second listed form",
+        "1": "Confuses the listed form with the Vietnamese subspecies",
+        "3": "Assumes the second form is another Japanese island subspecies"
+      },
+      "defence": "All options are genuine sika subspecies; the decree's list has to be known to select the right one."
+    },
+    "HUVAD-FAJ-024": {
+      "revision": "11290261e205b77b475dd9ea60b92dd5ef555da62f2b7911c5322d2c80aa9851",
+      "novice": "knowledge",
+      "rule": "Must know which of these four geese is on the huntable list.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Mistakes the lesser for the huntable greater white-fronted goose",
+        "1": "Thinks the red-breasted goose is huntable with other passing geese",
+        "2": "Confuses the pink-footed goose with the huntable bean goose"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-025": {
+      "revision": "5c77d215c77f14c255c5a2df060273313383ffa2bdd3ed006219a3025c4e97df",
+      "novice": "knowledge",
+      "rule": "Must know the usual roe litter size.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Transfers the single calf of red and fallow deer to roe",
+        "2": "Overestimates the litter, taking an occasional triplet as usual",
+        "3": "Compares roe with animals that have larger litters"
+      },
+      "defence": "The four numbers carry no cue, and relatives of the roe usually bear one; the usual twin birth has to be known."
+    },
+    "HUVAD-FAJ-026": {
+      "revision": "a26479ed4e53f602963000592cc8b345af9c8c1d204f00e98fe7fc3289ef88fe",
+      "novice": "knowledge",
+      "rule": "One has to know that roe deer have delayed implantation, so a doe mated in early August drops her fawn around early June of the next year; the four months cannot be separated by wording.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the five to six month gestation of the mouflon to the roe deer",
+        "2": "Applies the eight month gestation of the fallow deer to the roe deer",
+        "3": "Thinks pregnancy with delayed implantation lasts a full year"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-027": {
+      "revision": "66e246fe0ca819eaeac6fcf67b321824e46debe26e73931318ba42ef81275758",
+      "novice": "knowledge",
+      "rule": "Must know the roe rut period.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the rut with the fawning period",
+        "1": "Confuses the roe rut with the autumn ruts of red and fallow deer",
+        "3": "Mixes it up with the winter rut of wild boar"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-028": {
+      "revision": "892ccecfbe28f5c25e766d1ac45dfd86b0a9d9160e136e89058bbaa7a57d20b3",
+      "novice": "knowledge",
+      "rule": "Must know that ring-shaped chase tracks in cereals come from the roe rut.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes trampled crops always point to wild boar",
+        "1": "Confuses the rings with fallow rutting pits",
+        "2": "Thinks rutting red stags trample the rings"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-029": {
+      "revision": "8cec9b8c0f72a504cc66d850ab80a706a38e5067c5e0efd400d9bc3e3c91cc91",
+      "novice": "knowledge",
+      "rule": "Must know that the red deer rut begins in early September.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Places the roar in the time of the roe rut",
+        "2": "Gives the start of the fallow rut instead",
+        "3": "Moves the roar to the wild boar rutting season"
+      },
+      "defence": "The options are consecutive autumn months; the time of the red deer roar as distinct from other ruts must be known."
+    },
+    "HUVAD-FAJ-030": {
+      "revision": "2e14ef90cb9a2a52e184ea6bac6f30f84e06a5102f5c2d61a48b5fe60c37f827",
+      "novice": "knowledge",
+      "rule": "Must know the horn cross-section of a mouflon ewe.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Transfers the three-edged horn of the older ram to the ewe",
+        "2": "Imagines a round horn like a simple goat spike",
+        "3": "Confuses horns with the palmate antlers of fallow deer"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-031": {
+      "revision": "239cccc28943a52263ffe27f56dd1ece39f44ff053a13cbd090fa04c4641cb2c",
+      "novice": "knowledge",
+      "rule": "Must know the dressed weight classes of female wild boar.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks any boar under fifty kilograms counts as a piglet",
+        "1": "Reasons that every female is a koca regardless of weight",
+        "3": "Takes the social role of a lead sow for a weight class"
+      },
+      "defence": "The mention of a female draws the reader to koca; the 20 and 50 kg gutted weight limits are needed to reach süldő."
+    },
+    "HUVAD-FAJ-032": {
+      "revision": "d4f035e58d35dfdb7dbefd94efeeca666a1794e929ea670c8b1de3ab45331101",
+      "novice": "knowledge",
+      "rule": "Must know the pheasant's original home is Asia; a plain fact with four continents offered.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the pheasant with the guinea fowl, which comes from Africa",
+        "1": "Associates bright plumage with tropical South American birds",
+        "2": "Confuses the pheasant with the turkey, which comes from North America"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-033": {
+      "revision": "9e2b13db6a59db58ec07b385f3fec7e8aabb5a550bdcab1e7ee8a4800e852208",
+      "novice": "knowledge",
+      "rule": "One has to know that the grey partridge is native to Hungary and the pheasant was introduced.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Swaps the two, taking the common pheasant for the native bird and the rare partridge for the released one",
+        "2": "Assumes the pheasant is native because it is the most widespread small game in Hungary",
+        "3": "Thinks both birds descend from released stock because both are reared for release"
+      },
+      "defence": "The four options cover every pairing of native and introduced in matching form, so wording gives nothing; the reader must know that the pheasant came from Asia and that the partridge did not."
+    },
+    "HUVAD-FAJ-034": {
+      "revision": "87838aaf90621f99a220693cdfb10894a997e8d38ae9433cf709f069bfba1005",
+      "novice": "knowledge",
+      "rule": "Must know by which month the roe buck has regrown antlers.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the antlers cast in autumn regrow within two months",
+        "2": "Underestimates the growth period by two months",
+        "3": "Applies the summer completion of red deer antlers to the roe"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-035": {
+      "revision": "953e7a429b43a1d35ff79576d5da12d5dc8dc427e0809286092aeaf47fb37b24",
+      "novice": "knowledge",
+      "rule": "Must know the roaring pattern of an old stag.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a dominant stag roars seldom but with long calls",
+        "1": "Gets the length right but thinks the old stag calls constantly",
+        "3": "Attributes the behaviour of the young stag without hinds to the old one"
+      },
+      "defence": ""
+    },
+    "HUVAD-FAJ-036": {
+      "revision": "1b2c9059915983886fd15f8b2d096eafdaa0115e62be83567966da2a4363a58d",
+      "novice": "knowledge",
+      "rule": "Must know the point at which a young hind stops being called ünő.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks mating already changes the name, before a calf is born",
+        "1": "Thinks the name depends on a fixed age",
+        "2": "Thinks the name changes after a set number of winters like other age classes"
+      },
+      "defence": "The term is defined by first calving; mating or a fixed age is a natural guess, so the definition has to be known."
+    },
+    "HUVAD-VAD-001": {
+      "revision": "06def2035d84c7825c79622f12fbf6eb8f0bc9d34ff032211ccf5142e4fe04bc",
+      "novice": "knowledge",
+      "rule": "Must know the maximum temperature for small game meat.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks small game needs a stricter limit than the decree sets, close to freezing",
+        "2": "Applies the big-game maximum to small game",
+        "3": "Uses a cool-cellar temperature from before the chilling rules"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-002": {
+      "revision": "f7255eea7e5cbdcfaddeb82c02ba80453277785dc860d4348ee86f79b11788cc",
+      "novice": "knowledge",
+      "rule": "Must know the road distance limit for unrefrigerated game meat.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Halves the limit, mixing it up with a half-hour drive",
+        "2": "Remembers a round figure near the limit instead of the exact 60 km",
+        "3": "Assumes the limit is a county-sized 100 km"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-003": {
+      "revision": "3b2b7388db4559d41b875d2073ca250716194b48298e8da11e5575aedcba407d",
+      "novice": "knowledge",
+      "rule": "Must know that dressing a stag begins with removing the testicles.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Starts with opening the belly because that is the most visible part of gutting",
+        "1": "Remembers that the gullet is closed off early, but that follows the throat cut",
+        "3": "Thinks the chest must be opened first to let the carcass cool"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-004": {
+      "revision": "7275a0f3df89bdec25b4bb4f7fb2d8b58ab45900ec8b7f3fee9affb781f7a811",
+      "novice": "knowledge",
+      "rule": "Must know the blood appearance of a kidney shot.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Takes the lung-shot sign for the kidney",
+        "1": "Takes the liver-shot sign for the kidney",
+        "2": "Mixes heart or muscle blood signs into the kidney hit"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-005": {
+      "revision": "4ee0bed0b989306dc6ea770fceac90dc8c476e77a9d7cefc7e5533f27f80a292",
+      "novice": "knowledge",
+      "rule": "Must know trichinella larvae sit in striated muscle.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Associates parasites with the liver because of liver fluke",
+        "2": "Mixes up trichinella with lungworm, which lives in the airways",
+        "3": "Thinks the parasite settles in marrow like a blood infection"
+      },
+      "defence": "The choice needs parasitology knowledge: larvae of this worm encyst in skeletal muscle, while other game parasites really do occupy liver or lung."
+    },
+    "HUVAD-VAD-006": {
+      "revision": "eeddf2abe10abb88c85e21105e9db6768def5fbb14db0ed336287349cb0dd09c",
+      "novice": "knowledge",
+      "rule": "Must know the degree of spleen enlargement in tularaemia.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the enlargement is mild and just noticeable",
+        "2": "Overestimates the swelling, going past the stated fourfold upper value",
+        "3": "Pictures an extreme enlargement as in chronic spleen disease"
+      },
+      "defence": "The multiple has to be remembered from the post-mortem description of acute tularaemia; all four ranges are possible in size."
+    },
+    "HUVAD-VAD-007": {
+      "revision": "ad5b6a8558461e0199497b4f8dcb3a11866a07528bc653de8e91550d26419281",
+      "novice": "knowledge",
+      "rule": "Must know the hit sign of kicking backwards and moving off slowly.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Mixes up the kick with the rearing leap of a shoulder hit",
+        "1": "Links kicking with the hind leg and so with a thigh hit",
+        "3": "Mixes up the slow start with getting up after a grazed spine"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-008": {
+      "revision": "3c51b1ac07cf06bad247d90cd127fd7d94f67968f757c182ea8f272e7e6dd68b",
+      "novice": "knowledge",
+      "rule": "Must know the required core temperature for big game meat.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes carcasses are lightly frozen until use",
+        "1": "Thinks a slight frost is tolerated because meat freezes just below zero",
+        "2": "Takes the usual fridge setting as the legal minimum"
+      },
+      "defence": "The reader must know that the statutory range for big game begins exactly at freezing point, not at a common fridge setting or below zero."
+    },
+    "HUVAD-VAD-009": {
+      "revision": "ccea623d5f283f62b3f4e37f78c3ecbc8e07499d0019f95bc86adb57e6cf0e19",
+      "novice": "knowledge",
+      "rule": "Must know which part may be removed before inspection without counting as mutilation.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Recalls that the tongue is taken out with the gullet in gutting and assumes it may be kept back",
+        "2": "Thinks skinning is ordinary preparation that may precede the inspection",
+        "3": "Confuses farm-slaughter practice, where feet are cut off early, with the game rule"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-010": {
+      "revision": "e9d54e5fe312c60f5b0044e55bb388e03675d9a6ce6c2bdc7fdc9fc8e4543a47",
+      "novice": "knowledge",
+      "rule": "Must know which document the game meat inspector fills in for a marketable roe deer with no abnormality; the game accompanying ticket, transport certificate and collection certificate all sound plausible.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses the small game certificate with the one for big game, or counts the roe deer as small game",
+        "2": "Thinks the meat examiner issues the transport certificate that the vet issues later",
+        "3": "Thinks the hunter's log entry of the kill doubles as proof of the meat examination"
+      },
+      "defence": "All four are plausible papers around a kill; the reader must know that the examiner's form depends on big or small game and that the transport certificate belongs to the vet."
+    },
+    "HUVAD-VAD-011": {
+      "revision": "aba2ea14fd91516b6053d521e20aae0ffe4b83a80b72dbbd227cfdc35781b35d",
+      "novice": "knowledge",
+      "rule": "Must know the travel time limit that defines a local shop for unrefrigerated transport.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks uncooled meat may only travel half an hour",
+        "1": "Assumes the slower roads justify two hours for the 60 km",
+        "3": "Judges by how long meat stays fresh and guesses three hours"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-012": {
+      "revision": "a1e164086d106bf6003711e2ea86900651f7ee8594d419b10f99da1917d756a6",
+      "novice": "knowledge",
+      "rule": "Tudni kell, hogy a higiéniai rendelet mentessége az ingyenes átadásra, az eladásra vagy mindkettőre vonatkozik-e, ha a vadat a végső fogyasztó kapja.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks money brings the deal under the trading rules",
+        "1": "Thinks only a proper sale is regulated separately and gifts are not",
+        "2": "Thinks the hygiene decree applies to every handover of game"
+      },
+      "defence": "It must be known that the exemption covers gift and sale alike; intuition would exempt only the gift."
+    },
+    "HUVAD-VAD-013": {
+      "revision": "598b947f72e0a87965e03eb9279bd804655a0abdf7fbe1ff917880dad3a3d97f",
+      "novice": "knowledge",
+      "rule": "Tudni kell, hogy az eladásra szánt apróvadról (akár egyetlen fácánról is), ha a vadhúsvizsgáló nem talál rendellenességet, melyik irat jár; a négy irattípus közül a szövegből egyik sem következik, sőt az egyetlen madár a gyűjtőigazolás ellen szólna.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks a single bird needs an individual ticket because 'gyűjtő' suggests several animals",
+        "2": "Thinks sale requires the transport certificate at once, though the vet issues it after meat inspection",
+        "3": "Thinks one bird shot by one hunter is documented by a personal shooting list"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-014": {
+      "revision": "73653440a8e03ec6d9cc5e4b20f310180e6586ba4b45b78a7307a079e4b269df",
+      "novice": "knowledge",
+      "rule": "Must know what the named note says to clean the body cavity with.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes drinking-quality water is the hygienic way to clean a carcass",
+        "2": "Thinks salt in the water disinfects the cavity, though salt is only rubbed on the shot wound",
+        "3": "Follows the old field habit of wiping with vegetation, mixing it up with filling the cavity with foliage"
+      },
+      "defence": "One has to know that these notes forbid water inside the carcass because it promotes souring; without that, rinsing with drinking water looks equally sound."
+    },
+    "HUVAD-VAD-015": {
+      "revision": "73e75946dfcb28146119f35008fd18674ebb6e414fcc7fb44d28d89c65b10f14",
+      "novice": "knowledge",
+      "rule": "Must know how boar field dressing differs from deer.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the thick fat layer should stay closed to protect the meat",
+        "1": "Believes boar should hang overnight before gutting, like small game",
+        "3": "Thinks a dirty boar has to be rinsed out, which the notes forbid"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-016": {
+      "revision": "f56c1922e53eaca8784aebef7339e218f6e0297ed53054b455101a4401326469",
+      "novice": "knowledge",
+      "rule": "Must know that delayed gutting calls for the lékelés incision.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks removing the hide cools the carcass enough to replace gutting",
+        "1": "Thinks smaller pieces cool faster, ignoring the unopened stomach",
+        "2": "Focuses on flies and dirt and misses the gas building up inside"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-017": {
+      "revision": "5625cfcd6feaf41762864682f4082f19726a3722c242764e1b91d7bae7360e30",
+      "novice": "knowledge",
+      "rule": "Must know how long the lékelés incision preserves the meat.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the cut only relieves the first swelling and has no lasting effect",
+        "2": "Treats lékelés as good enough until the next day",
+        "3": "Confuses lékelés with complete gutting and hanging in a cool place"
+      },
+      "defence": "It takes knowledge that lékelés is a stopgap which leaves the innards in place, so its effect is counted in hours and not in days."
+    },
+    "HUVAD-VAD-018": {
+      "revision": "7922202d7813cd98d416e48660a4179e5a881b4391e62c9261982890926e3f43",
+      "novice": "knowledge",
+      "rule": "One has to know that a hind leg is slit to hang the hare on the pole, not tied with string or slit on a foreleg.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the hare hangs by its forelegs",
+        "2": "Follows the customary slitting of a hind leg, which the notes forbid",
+        "3": "Combines the forbidden slit with the wrong pair of legs"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-019": {
+      "revision": "774b97f7e33570b3b8bdb27e31753db0b07a63258d2dc4ad138683a68ce6ff34",
+      "novice": "knowledge",
+      "rule": "One has to know the order of field dressing steps and at which point the pelvis is split.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks bone is cut first, before the belly is open",
+        "1": "Thinks the pelvis is opened only to clean the cavity after emptying it",
+        "3": "Thinks the pelvis is split at the end to help cooling"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-020": {
+      "revision": "1886362a0dccbf861ef4ce3ee286f1a210a81db5c40575e6a47c9a9c7985768e",
+      "novice": "knowledge",
+      "rule": "Must know which organs swell in acute tularaemia of hares; the four organ pairs are all plausible.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Recalls lung nodules, which belong to the chronic form, as enlargement",
+        "1": "Knows about lymph nodes but pairs them with the heart, which is unaffected",
+        "2": "Thinks of breathing difficulty and picks the chest organs"
+      },
+      "defence": "One must know which organs react in acute tularaemia; the pairs overlap, so knowing only one of the two organs does not settle it."
+    },
+    "HUVAD-VAD-021": {
+      "revision": "948ae079e4b6729940b23d61e41aedc080c189ac41440453a48a7be5df4a0982",
+      "novice": "knowledge",
+      "rule": "Tudni kell, hogy a lépfene állatról állatra terjed-e közvetlenül, és hogy a spórák évtizedekig életképesek-e; a hosszú túlélés sejthető, a terjedés nem.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes a deadly infection must be contagious between animals",
+        "2": "Knows it is not contagious but underrates how durable the spores are",
+        "3": "Treats anthrax like an ordinary contagious disease that dies out in the soil within a season"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-022": {
+      "revision": "065c019d7914f466c82f0727ccdb8ec070654a64017d0b499aed7649d1e287d3",
+      "novice": "knowledge",
+      "rule": "Must know which organ pair produces frothy blood; lung alone does not settle between the two lung options.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Knows lung blood but takes the clots of a liver hit for bubbles",
+        "2": "Knows the heart sign but thinks stomach gas makes blood bubbly",
+        "3": "Attributes bubbles to digestive gas from abdominal hits"
+      },
+      "defence": "The reader must know that a heart shot can also show small bubbles; lung alone is common knowledge but appears in two options."
+    },
+    "HUVAD-VAD-023": {
+      "revision": "773e339eaf5da16d7de2119a1b2c3293dcaaac4d74009bf80fc511cde78d9a59",
+      "novice": "knowledge",
+      "rule": "Must know what the named note says appears in heart-shot blood.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Assigns the clots of a liver hit to the heart",
+        "1": "Assigns stomach contents to a heart hit",
+        "3": "Thinks fat round the heart shows up in the blood"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-024": {
+      "revision": "1241da58a6835b0a4fa77189d14a217c6dd0800f0210804b6e3576e616a690e8",
+      "novice": "knowledge",
+      "rule": "Must know which track sign at the shot site suggests a hit; deeper or shallower prints and step length are all arguable.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a wounded animal is weaker and leaves lighter prints",
+        "1": "Thinks longer strides show panic from a wound",
+        "2": "Thinks an even stride is a sign that something is wrong"
+      },
+      "defence": "It must be known that a wounded animal pushes off harder; weakness would suggest the shallow print instead."
+    },
+    "HUVAD-VAD-025": {
+      "revision": "b53883a4fd2daf8c6d32800ded885c823e08f36975819c4e77d640b05993229c",
+      "novice": "knowledge",
+      "rule": "Must know the flight sign of a gut shot; the other hit places cannot be excluded without it.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Takes the shudder for the shock of a spinal hit, which would drop the animal",
+        "2": "Mixes up the reaction with the rearing leap after a shoulder hit",
+        "3": "Thinks the hunched back comes from sparing an injured leg"
+      },
+      "defence": "It requires knowing the hit reactions one by one; the hunched back belongs only to the soft shot, and nothing in the options says so."
+    },
+    "HUVAD-VAD-026": {
+      "revision": "01047e3439e17cc1815a212d6630c092af9c38d9362eee9825aa9047298863d3",
+      "novice": "knowledge",
+      "rule": "Must know the tracking sign: broad smears on thick trunks come from the animal rubbing its wound.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses it with blood on both sides of the trail, the sign of a pass-through",
+        "2": "Thinks smeared blood comes from a superficial graze",
+        "3": "Thinks the animal rubbed the itching wound on the trunk"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-027": {
+      "revision": "13b19625b09412981d4d352a3b54124a1e3a8656f6056b93503a9be5a6a4f086",
+      "novice": "knowledge",
+      "rule": "Must know which hit makes game drop, then recover and flee (spinous process); needs the hunting sign.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Knows a spinal hit drops the animal but forgets it does not get up again",
+        "1": "Confuses slumping to the wounded side after a thigh hit with a full collapse",
+        "3": "Attributes the fall to a broken lower leg, after which flight does not speed up"
+      },
+      "defence": "The case turns on separating a hit on the spinous process from one on the cord itself, which needs the notes on grazing shots."
+    },
+    "HUVAD-VAD-028": {
+      "revision": "94b9c4af053bdc6a776816690e40ca435d88d3630195cbe78f4085d165d674df",
+      "novice": "knowledge",
+      "rule": "Must know what the named study note prescribes when game drops on the spot.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies the half-hour wait for tracking wounded game that has run off",
+        "1": "Thinks a second shot from the stand is always the safe follow-up",
+        "2": "Treats a dropped animal as a tracking case for a bloodhound"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-029": {
+      "revision": "640fdf48ba4176be52e1fc1e6893797ab22b4273ba0d3cdc23083a3dd9e6941d",
+      "novice": "knowledge",
+      "rule": "Must know the reaction sign of a shoulder hit.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Mixes up the shoulder hit with the kidney hit",
+        "2": "Mixes up the shoulder hit with the gut shot reaction",
+        "3": "Mixes up the shoulder hit with a thigh or lower leg hit"
+      },
+      "defence": "All four reactions are genuine hit signs in the notes, so the reader must match rearing and leaping to the shoulder."
+    },
+    "HUVAD-VAD-030": {
+      "revision": "f432be9eaa4e65f4e43283b279e1a17150ebc5ed13f7694db372cd642d70c88c",
+      "novice": "knowledge",
+      "rule": "Must know the reaction of a lung-shot hare.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses the lung shot with the full hit, after which the hare rolls over and dies",
+        "2": "Expects a wounded hare to cry and spin, as when a leg or the spine is hit",
+        "3": "Assumes a hare short of breath from a lung hit must sit down at once"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-031": {
+      "revision": "6c05a9a53b2a929f4009adbedc4be3bc1b7a69bf386661cf34a45b2e7677a8e1",
+      "novice": "knowledge",
+      "rule": "Must know the flight behaviour after a haunch shot.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a slow animal must also stop soon",
+        "1": "Thinks distance requires speed",
+        "3": "Thinks it bolts at first and then collapses quickly"
+      },
+      "defence": ""
+    },
+    "HUVAD-VAD-032": {
+      "revision": "0d279602aa5f72da1b2eda94aba1ba1e1c55953bf1efaa108fea296f1574783e",
+      "novice": "knowledge",
+      "rule": "Must know the waiting time the named note gives before following up wounded game.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a short pause is enough for the animal to lie down",
+        "1": "Thinks a quarter of an hour is the traditional minimum",
+        "2": "Takes the longer wait advised for gut shots as the general minimum"
+      },
+      "defence": "The minimum in these notes must be remembered; hunters quote different waiting times, so several options look sensible."
+    },
+    "HUVAD-GAZ-001": {
+      "revision": "c2409eef0526f6dbd9e14d6d4afde9d437aac28ad1781911c932abf5177a2b51",
+      "novice": "knowledge",
+      "rule": "Must know the presentation deadline for red deer antlers.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks trophies have to be shown within two weeks or so",
+        "2": "Thinks two months are allowed for preparing the skull",
+        "3": "Uses the ninety-day limit of mouflon and sika"
+      },
+      "defence": "Both statutory limits, 30 and 90 days, are among the options, so it must be known which one covers red deer."
+    },
+    "HUVAD-GAZ-002": {
+      "revision": "a822d0069b4f0422bb24e6218ce45bc5ccbcb9c1effe2c0a9c79217e2d04ce82",
+      "novice": "knowledge",
+      "rule": "Must know the tusk length threshold for compulsory trophy presentation.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks any fairly visible tusk must be shown",
+        "2": "Is one step below the statutory length",
+        "3": "Takes a medal-class length for the reporting limit"
+      },
+      "defence": ""
+    },
+    "HUVAD-GAZ-003": {
+      "revision": "1b0e680d6a4aff836445225a8327c1f66671357db3d4a53a6af5c0d216529e9e",
+      "novice": "knowledge",
+      "rule": "Must know from which antler set a roe buck counts as old.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes the first middle-aged head for the start of old age",
+        "1": "Uses the mouflon ram value of seven",
+        "3": "Uses the fallow buck threshold of the ninth head"
+      },
+      "defence": "The age class table must be known by species; three of the figures are real thresholds for another class or species."
+    },
+    "HUVAD-GAZ-004": {
+      "revision": "cb9f9b1afed4f0833b8169b423a96ca17a1b4f8292e9daa1d320ed0b457918f7",
+      "novice": "knowledge",
+      "rule": "Must know whose written consent is needed to collect shed antlers.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Reasons that things lying on land belong to the landowner",
+        "1": "Thinks collecting needs an official permit",
+        "2": "Thinks the professional body for hunters controls trophies and antlers"
+      },
+      "defence": "It needs the legal rule that shed antlers are tied to the hunting right, not to land ownership or an official permit."
+    },
+    "HUVAD-GAZ-005": {
+      "revision": "f022d6fe50c2368ca3e7e0fb41d0f309c7a22c69b004aa3d7dbe4155f731be34",
+      "novice": "knowledge",
+      "rule": "Must know who is obliged to present the trophy; shooter and holder of the hunting right are both plausible.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks the person who shot the stag must have it judged",
+        "2": "Thinks the Chamber collects trophies for judging",
+        "3": "Thinks the hunt leader handles the official follow-up"
+      },
+      "defence": ""
+    },
+    "HUVAD-GAZ-006": {
+      "revision": "e11523389b62dbac8a34d9ce2e9c6060002ca79829c3616ca6398cef4a111af5",
+      "novice": "knowledge",
+      "rule": "One has to know how the hunting act treats the park's target species versus other species in a game park; 'both' and 'only fallow buck' are both believable.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the exception is for the additional species kept in the park",
+        "2": "Thinks killings are judged in game parks as they are outside",
+        "3": "Thinks everything killed in a game park is exempt"
+      },
+      "defence": ""
+    },
+    "HUVAD-GAZ-007": {
+      "revision": "5921b34b7480383630fe74df6de704c6d3fae75a994098b56134b07e8a952ab5",
+      "novice": "knowledge",
+      "rule": "Must know which age class of red stag trophy is exempt from presentation with the cut-off part.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the exemption covers young stags in general, also second heads",
+        "1": "Thinks the exemption covers all fallow bucks",
+        "3": "Thinks the small roebuck trophy needs no accompanying part"
+      },
+      "defence": "The exemption for first heads must be known; the options differ only in species and age, without a hint."
+    },
+    "HUVAD-GAZ-008": {
+      "revision": "34693af40b1bbef668254dce46798a5f0af0cabeaa146632ea5686b8e4899a43",
+      "novice": "knowledge",
+      "rule": "Must know from which antler set culling an outstanding fallow buck is not improper.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the end of the roebuck middle age to fallow buck",
+        "1": "Thinks middle age ends earlier, though the 7th head is still in the 4 to 8 class",
+        "2": "Applies a red deer like age for the old class"
+      },
+      "defence": ""
+    },
+    "HUVAD-GAZ-009": {
+      "revision": "31395b82d3b66c854cd2a8fd11cb456c2d5a55dee98cdea3779950d7108d24cd",
+      "novice": "knowledge",
+      "rule": "Must know the middle-age antler-set range for roe bucks.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks middle age begins one year earlier than in the table",
+        "2": "Thinks the middle class runs to the sixth head, where old age starts",
+        "3": "Carries over the longer middle class of the fallow buck"
+      },
+      "defence": "Someone must know that the roebuck middle class covers just two heads, the fourth and fifth, to separate neighbouring numbers."
+    },
+    "HUVAD-GAZ-010": {
+      "revision": "f79ca05a4428cbb415cb6f48c88993d86914af3613272550186d728e9cd85c09",
+      "novice": "knowledge",
+      "rule": "Must know the middle-age antler-set range for fallow bucks.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a palmated second head already makes the buck middle-aged",
+        "2": "Applies the longer middle class of red deer, which can reach the tenth head",
+        "3": "Judges by antler mass and thinks bucks peak and stay middle-aged to twelve"
+      },
+      "defence": ""
+    },
+    "HUVAD-GAZ-011": {
+      "revision": "b25698ba221cc0c7df58ab929e205a255437c12ad4a4e91c8f64a3f3b8a838d1",
+      "novice": "knowledge",
+      "rule": "Must know the upper antler-set limit of the middle-aged fallow buck class.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the roebuck limit, whose middle class ends at the fifth head",
+        "1": "Is one head short of the end of the class",
+        "3": "Uses the red deer limit, which runs to the ninth or tenth head"
+      },
+      "defence": "The exact last head of the fallow buck middle class has to be known; the wrong figures come from other species or an adjacent year."
+    },
+    "HUVAD-GAZ-012": {
+      "revision": "bc398fbf257138ff93c5c8d8488478e2091ec5924d8f52b1def02b6964e03449",
+      "novice": "knowledge",
+      "rule": "Must know the age from which a mouflon ram counts as old.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks old age starts in the middle of the 4 to 6 class",
+        "1": "Takes the last middle-aged year for the first old one",
+        "2": "Uses the fallow buck threshold of nine"
+      },
+      "defence": ""
+    },
+    "HUVAD-GAZ-013": {
+      "revision": "693b8d6c8e39bde6a102da9d750adf9d95fe47659f191234919bb229d8a927a6",
+      "novice": "knowledge",
+      "rule": "Must know the age at which a mouflon ram enters the middle class.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Takes the last year of the young class as the first middle-aged one",
+        "2": "Expects the class to begin a year later than the table",
+        "3": "Takes the last middle-aged year for the first one"
+      },
+      "defence": ""
+    },
+    "HUVAD-GAZ-014": {
+      "revision": "4a18ff02c51aa7049552f34168ea68a9fb8e5becc27c7e9705bf30a1f02f8404",
+      "novice": "knowledge",
+      "rule": "Must know which trophy has the shorter 30-day deadline.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Groups the sika with the other deer",
+        "2": "Thinks the mouflon is handled like the deer species",
+        "3": "Thinks tusks are quick to clean and therefore due earlier"
+      },
+      "defence": ""
+    },
+    "HUVAD-GAZ-015": {
+      "revision": "6483dfdd94fbf9423edc42ce5146739be21a058021a3bdf1d01c0f72e18723a9",
+      "novice": "knowledge",
+      "rule": "Must know the trophy presentation deadline for sika antlers.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the limit for the other deer to sika",
+        "1": "Thinks there is a middle limit of a month and a half",
+        "3": "Thinks the limit is four months because sika is rare"
+      },
+      "defence": ""
+    },
+    "HUVAD-GAZ-016": {
+      "revision": "0104a784fa93d6a5d8dc0356da94ea2bd5793620ad2031d4c448f254d57d34d7",
+      "novice": "knowledge",
+      "rule": "Must know which predator skull is only optionally presented for scoring.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the marten is judged as a fur trophy",
+        "1": "Thinks the raccoon counts with the other predators",
+        "2": "Thinks the polecat is included as a small mustelid beside the badger"
+      },
+      "defence": "One has to know the short closed list of fox, jackal and badger; the other three are equally hunted or familiar predators."
+    },
+    "HUVAD-GAZ-017": {
+      "revision": "39858fc985e4a3d82a144d1a743f5287db8c5b0ad4f46e353e04e81b9afc7512",
+      "novice": "knowledge",
+      "rule": "Must know the presentation deadline for a golden jackal skull.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a voluntary presentation has a two-week window",
+        "2": "Applies the thirty-day limit of deer antlers",
+        "3": "Thinks voluntary presentation leaves half a year"
+      },
+      "defence": ""
+    },
+    "HUVAD-GAZ-018": {
+      "revision": "564c9dddc5f3b5baecd207b0d29aa78a5faa6b2c01254b9aa730dad1c918cf7b",
+      "novice": "knowledge",
+      "rule": "Must know the hunting custom of the töret (sprig) given with the last bite.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the trail left by game with a term of the ceremony",
+        "2": "Confuses a bait site with the honours because both belong to big-game hunting",
+        "3": "Knows that a twig is involved and picks the branches used to screen a hide"
+      },
+      "defence": "This depends on hunting vocabulary: lesgally also sounds like the ceremonial twig, so the term töret itself must be known."
+    },
+    "HUVAD-GAZ-019": {
+      "revision": "ed61bed4629555d4cdd6ba751168de0efdde87a8ba166e2c0a62921d35931bc6",
+      "novice": "knowledge",
+      "rule": "One has to know which skull cuts are accepted for scoring roebuck antlers.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a frontal bone cut for mounting also meets the rule",
+        "1": "Knows the small skull but thinks the smallest cut, the frontal bone, is the alternative",
+        "3": "Extends the wild boar exemption from the skull rule to roebuck"
+      },
+      "defence": "The reader has to know the two skull forms the decree accepts, since trimmed mounts are common in practice and look acceptable."
+    },
+    "HUVAD-GAZ-020": {
+      "revision": "eafa0cd9ef204ff20cb075020a8d4b086183acc82b0c9eca97995b709bd90579",
+      "novice": "knowledge",
+      "rule": "Must know whether shooting is allowed at a szóró; two opposite options remain without that rule.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Swaps the two and thinks killing is barred at the szóró",
+        "1": "Thinks a szóró is winter feeding like the feeder",
+        "2": "Confuses the szóró with a hay rack"
+      },
+      "defence": ""
+    }
+  }
+}

@@ -12,3 +12,5 @@ import "./states/esthetician-oh";
 import "./states/esthetician-va";
 import "./states/esthetician-nj";
 import "./states/esthetician-ky";
+import "./states/esthetician-mn";
+import "./states/esthetician-al";

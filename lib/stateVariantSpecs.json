@@ -8278,6 +8278,169 @@
       "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 75 questions",
       "note": "Kentucky Esthetician, PSI National Esthetician Theory, Kentucky Esthetician Test Taker Guide V1.3 effective 9/8/2026, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 25 shared items and 50 items written for this form, 24 of them on 201 KAR 12:100 or KRS 317A.130. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "idBase": 12533400,
+      "examLabel": "Minnesota Esthetician Written Exams",
+      "fullName": "Minnesota esthetician written exams",
+      "total": 155,
+      "general": 29,
+      "passPct": 75,
+      "blueprint": {
+        "mnEstSafety": 26,
+        "mnEstClient": 7,
+        "mnEstSkin": 11,
+        "mnEstFacials": 17,
+        "mnEstHairRemoval": 8,
+        "mnEstMakeup": 6,
+        "mnEstGeneral": 4,
+        "mnEstLicensing": 8,
+        "mnEstPractice": 14,
+        "mnEstEnforcement": 4,
+        "mnEstpSafety": 12,
+        "mnEstpAnalysis": 8,
+        "mnEstpFacial": 13,
+        "mnEstpMakeup": 6,
+        "mnEstpHairRemoval": 11
+      },
+      "categoryLabels": {
+        "mnEstSafety": "Safety and Infection Control",
+        "mnEstClient": "Client Consultation and Professional Conduct",
+        "mnEstSkin": "Skin Structure and Physiology",
+        "mnEstFacials": "Basic Facials",
+        "mnEstHairRemoval": "Hair Removal",
+        "mnEstMakeup": "Makeup",
+        "mnEstGeneral": "Minnesota Board and Scope",
+        "mnEstLicensing": "Minnesota Licensing",
+        "mnEstPractice": "Minnesota Salon Practice",
+        "mnEstEnforcement": "Minnesota Enforcement",
+        "mnEstpSafety": "Practical: Safety and Infection Control",
+        "mnEstpAnalysis": "Practical: Skin Analysis",
+        "mnEstpFacial": "Practical: Basic Facial",
+        "mnEstpMakeup": "Practical: Makeup",
+        "mnEstpHairRemoval": "Practical: Hair Removal"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the December 2026 PSI Minnesota cosmetology bulletin and Minnesota law and rules. Independent practice, unaffiliated with PSI or the Minnesota Board of Cosmetology.",
+      "passLine": "Each of the three exams requires 75%.",
+      "trainingCovers": "infection control, skin, facials, hair removal, makeup and Minnesota law",
+      "setNames": {
+        "1": "Minnesota Law",
+        "2": "Safety & Client Care",
+        "3": "Skin & Facials",
+        "4": "Hair Removal & Makeup"
+      },
+      "setCategories": {
+        "1": [
+          "mnEstGeneral",
+          "mnEstLicensing",
+          "mnEstPractice",
+          "mnEstEnforcement"
+        ],
+        "2": [
+          "mnEstSafety",
+          "mnEstpSafety",
+          "mnEstClient"
+        ],
+        "3": [
+          "mnEstSkin",
+          "mnEstpAnalysis",
+          "mnEstFacials",
+          "mnEstpFacial"
+        ],
+        "4": [
+          "mnEstHairRemoval",
+          "mnEstpHairRemoval",
+          "mnEstMakeup",
+          "mnEstpMakeup"
+        ]
+      },
+      "heroLead": "Practice General Theory, State and Written Practical separately, with 75, 30 and 50 questions, or take all three together.",
+      "testsHeading": "Combined practice with 155 questions",
+      "note": "Minnesota Esthetician, PSI bulletin effective 12/15/2026. General Theory 75 scored in 1.5 hours, State 30 in 1 hour, Written Practical 50 in 1.5 hours, 75% on each. Practice omits the 20 unscored items. 29 adapted national items and 126 new items. Advanced Practice Esthetician is a separate license and is not covered. Dashboard: four training sets (30, 45, 49 and 31 questions), three short tests, three papers and the combined test, eleven steps.",
+      "statePapers": [
+        {
+          "label": "General Theory",
+          "minutes": 90,
+          "categories": [
+            "mnEstSafety",
+            "mnEstClient",
+            "mnEstSkin",
+            "mnEstFacials",
+            "mnEstHairRemoval",
+            "mnEstMakeup"
+          ]
+        },
+        {
+          "label": "State Exam",
+          "minutes": 60,
+          "categories": [
+            "mnEstGeneral",
+            "mnEstLicensing",
+            "mnEstPractice",
+            "mnEstEnforcement"
+          ]
+        },
+        {
+          "label": "Written Practical",
+          "minutes": 90,
+          "categories": [
+            "mnEstpSafety",
+            "mnEstpAnalysis",
+            "mnEstpFacial",
+            "mnEstpMakeup",
+            "mnEstpHairRemoval"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 11721500,
+      "examLabel": "Alabama Esthetician Theory",
+      "fullName": "Alabama esthetician theory exam",
+      "total": 75,
+      "general": 27,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 14,
+        "psiSkin": 13,
+        "psiMakeup": 2,
+        "psiLash": 5,
+        "psiRemove": 11
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the June 2026 PSI Alabama Esthetician Test Taker Guide and the Alabama Board of Cosmetology and Barbering health and safety rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Skin Analysis",
+        "3": "Skin Care & Makeup",
+        "4": "Lashes, Brows & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin",
+          "psiMakeup"
+        ],
+        "4": [
+          "psiLash",
+          "psiRemove"
+        ]
+      },
+      "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 75 questions",
+      "note": "Alabama Esthetician, PSI National Esthetician Theory, Alabama Esthetician Test Taker Guide V1.1 effective 6/18/26, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 27 shared items and 48 separate items, 15 of them on Ala. Admin. Code 250-X-3-.02 or 250-X-7-.05. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
     }
   ],
   "barber": [

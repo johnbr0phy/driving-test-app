@@ -253,14 +253,14 @@
     },
     "CBLGA-GATAX-001": {
       "mistakes": {
-        "1": "The candidate uses the state sales tax rate as the withholding rate.",
-        "2": "The candidate confuses the tax withholding with the 5 percent public works retainage cap.",
-        "3": "The candidate confuses the tax withholding with a customary 10 percent retainage."
+        "1": "Uses Georgia's 4 percent state sales tax rate as the withholding rate because the money is held for sales tax.",
+        "2": "Confuses the withholding with retainage, assuming the prime holds back a customary 5 percent of each progress payment.",
+        "3": "Confuses the withholding rate with the bond of 10 percent of the contract price that a nonresident contractor must post."
       },
       "defence": "",
-      "revision": "ac25bbb2fba88b1a2d072e3db66da9c2dc9f14f2582d798683352d71436b1284",
+      "revision": "f407ef475d34afe3506b99db5c24d3e12d9b3fae945de66df5085d5b8e356447",
       "novice": "knowledge",
-      "rule": "Must know Georgia's nonresident or subcontractor withholding percentage; 2, 4, 5 and 10% are all plausible.",
+      "rule": "Must know Georgia's withholding on nonresident subcontractors without a bond is 2% of each payment; 4%, 5% and 10% are equally or more tempting.",
       "pick": 2,
       "why": "G"
     },
@@ -331,27 +331,27 @@
     },
     "CBLGA-GALAB-002": {
       "mistakes": {
-        "1": "The candidate borrows the 15-employee threshold of federal job discrimination law.",
-        "2": "The candidate thinks only mid-size firms of more than 25 are covered.",
-        "3": "The candidate borrows the 50-employee threshold of federal family leave law."
+        "1": "Carries over the 15-employee threshold of federal Title VII and the ADA to Georgia's work authorization rule.",
+        "2": "Thinks Georgia uses the 25-employee threshold found in some other states' E-Verify laws.",
+        "3": "Confuses the E-Verify threshold with the 50-employee threshold of the federal Family and Medical Leave Act."
       },
       "defence": "",
-      "revision": "be45eebf55154be988ce2f0db0d447710e4e7a1ee769a3c7a205f92a2f7fc664",
+      "revision": "8cba22aff1f0fbab535f6d765576d0f89c8b1c4fa2c310a69622b65393f4d3e2",
       "novice": "knowledge",
-      "rule": "Must know Georgia's E-Verify private employer threshold; 10, 15, 25 and 50 are all plausible.",
+      "rule": "Must know Georgia's E-Verify threshold for private employers is more than 10 full-time employees; 15, 25 and 50 are all common legal thresholds.",
       "pick": 1,
       "why": "K"
     },
     "CBLGA-LAB-007": {
       "mistakes": {
-        "0": "The candidate uses the 5-foot depth at which trench protection is required for adults.",
-        "1": "The candidate uses the 6-foot fall protection height as a trench limit.",
-        "2": "The candidate thinks minors are kept out only of trenches deeper than a person can see over."
+        "0": "Confuses the age limit with the OSHA rule that trenches 5 feet or deeper need a protective system.",
+        "1": "Applies the 6-foot height that triggers fall protection in construction to work by minors in trenches.",
+        "2": "Believes a 17-year-old may work in deeper trenches as long as they are shored or sloped, so picks a depth well past the limit."
       },
       "defence": "",
-      "revision": "bf1b8623b5abd477acd9ebd422ad312a31f20c0d1f45de39b5466e735a5bf836",
+      "revision": "dcfffe8cecc81398f0acf96652750d1162f22ebc85129a2d283a301c0c7ebd33",
       "novice": "knowledge",
-      "rule": "Must know the under-18 trench limit of 4 feet; 5 feet, the protective system depth, is a strong trap.",
+      "rule": "Must know the youth hazardous-occupation rule bars excavation work in trenches over 4 feet deep; a beginner would be at least as drawn to 5 feet, the familiar protective-system depth.",
       "pick": 1,
       "why": "K"
     },
@@ -474,15 +474,15 @@
     },
     "CBLGA-GACON-002": {
       "mistakes": {
-        "0": "The candidate assumes a legal rate of about 6 percent a year.",
-        "2": "The candidate uses the 18 percent a year often printed on supplier invoices.",
-        "3": "The candidate thinks the law sets a penalty rate of 2 percent a month."
+        "0": "Believes the statute sets a modest 6 percent a year, like ordinary legal interest, instead of 12 percent a year.",
+        "2": "Assumes the 1.5 percent a month finance charge commonly printed on supplier invoices is also the statutory rate.",
+        "3": "Thinks the prompt payment law sets a penalty-level rate to punish slow payers and picks the highest monthly figure."
       },
-      "defence": "",
+      "defence": "The options-only reader picked 1% from prior knowledge, not from a cue: all four options are plausible monthly rates in the same form, and other states' prompt payment laws use different rates. The candidate must know Georgia's own figure.",
       "revision": "a9cc429e178b8a2dc45ba307184209bd0fec3a8e1c08c6ae82e2c0d15d9c6fe2",
       "novice": "knowledge",
-      "rule": "Must know the default monthly interest rate in Georgia's prompt pay law.",
-      "pick": 2,
+      "rule": "Must know the Georgia Prompt Pay Act default rate is 1% per month; 0.5%, 1.5% and 2% are equally believable late-payment rates.",
+      "pick": 1,
       "why": "K"
     },
     "CBLGA-GACON-003": {
@@ -591,28 +591,28 @@
     },
     "CBLGA-GASAF-001": {
       "mistakes": {
-        "0": "The candidate thinks a narrow strip is enough on an ordinary creek.",
-        "2": "The candidate uses the trout stream buffer for a stream without trout.",
-        "3": "The candidate assumes one wide buffer applies to all waters."
+        "0": "Believes only a narrow strip along the bank has to be left alone, enough to keep equipment out of the water.",
+        "2": "Applies the wider trout stream buffer to every stream, not knowing that ordinary state waters have a smaller one.",
+        "3": "Assumes the state buffer matches the 100-foot setbacks used in some local ordinances and watershed protection rules."
       },
-      "defence": "",
+      "defence": "The options-only reader picked 25 feet from prior knowledge, not from a cue: 10, 50 and 100 feet are equally round widths, and 50 feet is a real Georgia buffer for trout streams. The candidate must know which width belongs to streams without trout.",
       "revision": "1c594f08a0d50cfd128d21c549b706f0b1282c48fc9dc46ef323037acf96f0ce",
       "novice": "knowledge",
-      "rule": "Must know Georgia's 25 foot buffer for non-trout streams; 50 feet is the trout figure.",
-      "pick": 0,
+      "rule": "Must know Georgia's standard state-waters buffer for non-trout streams is 25 feet; 10, 50 and 100 are all plausible widths (50 is the trout-stream figure) and the stem gives no hint.",
+      "pick": 1,
       "why": "K"
     },
     "CBLGA-GASAF-002": {
       "mistakes": {
-        "0": "The candidate uses the 25-foot stream buffer as the permit distance.",
-        "1": "The candidate uses the 50-foot trout stream buffer as the permit distance.",
-        "2": "The candidate assumes a 100-foot setback decides whether a permit is needed."
+        "0": "Thinks staying outside the ordinary 25-foot stream buffer is enough to keep the small-project permit exemption.",
+        "1": "Uses the 50-foot trout stream buffer as the distance that decides whether a small project needs a permit.",
+        "2": "Knows the exemption distance is larger than the buffer but believes it is 100 feet, half the real figure."
       },
       "defence": "",
-      "revision": "1b3ba10a88e7d755bf25080e34bd79ad721e4b6c770915d7af7db0cea232dc85",
+      "revision": "351debaef5e83a362b6973187f7e4928bf44b87ba12244af2f381bcb1a3e8513",
       "novice": "knowledge",
-      "rule": "Must know the stream distance that ends the under-one-acre exemption; 25, 50, 100 and 200 feet are all believable.",
-      "pick": 1,
+      "rule": "Must know the stand-alone sub-acre exemption requires the site to be more than 200 feet from perennial state waters; the other distances are familiar buffer widths and nothing in the stem picks one.",
+      "pick": 2,
       "why": "G"
     },
     "CBLGA-SAF-003": {

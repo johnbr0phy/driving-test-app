@@ -133,6 +133,16 @@ export const STATE_FAMILY_REGISTRY = [
     terms: { exam: "manicurist exam", title: "Manicurist Practice Test", licence: "manicurist license" },
     searchPattern: /\bnail ?tech(?:nician|nology)?s?\b|\bmanicurists?\b|\bnails\b/,
   },
+  {
+    // California calls its commercial licence the Qualified Applicator License.
+    id: "pesticide",
+    stateOnly: false,
+    bankStem: "pesticide-applicator",
+    bankModule: "pesticideStates",
+    bankLabel: "pesticide applicator",
+    terms: { exam: "pesticide applicator exam", title: "Pesticide Applicator Practice Test", licence: "pesticide applicator license" },
+    searchPattern: /\bpesticides?(?: (?:applicators?|core))?\b|\b(?:commercial|qualified) applicators?\b/,
+  },
 ] as const satisfies readonly StateFamilyEntry[];
 
 export type StateFamily = (typeof STATE_FAMILY_REGISTRY)[number]["id"];

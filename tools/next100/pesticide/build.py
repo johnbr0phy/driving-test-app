@@ -1,4 +1,5 @@
-"""Build data/pesticide-applicator-questions.json from q_*.py. Usage: python3 -I build.py [out]
+"""First build of the pesticide bank, kept as a record. Since Dec 22 2026 the bank is edited in
+tools/pesticide/national.json and rebuilt by tools/statefamily/build.py. Usage: python3 -I build.py [out]
 
 Pesticide applicator core exam practice bank, exam id `pesticide`. Every item is original,
 written from the federal certification standards (40 CFR 171.103, 171.105, 171.107, 171.201),

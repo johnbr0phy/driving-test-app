@@ -45058,6 +45058,20 @@ const STATE_FAMILY_TEMPLATES: Record<string, StateFamilyTemplate> = {
       { name: "Financing & Calculations", categories: ["rebFinance", "rebMath"] },
     ],
   },
+  // The national core exam (/pesticide-applicator, block 41600) stays as it is and is the
+  // family's "Other state" version. State law sits with labeling in set 1, the free set; a
+  // row names its own sets where the state's outline differs (Dec 22 2026). Question ids are
+  // PEST<ST>-, apart from the national PESTICIDE-.
+  pesticide: {
+    family: pesticide, idPrefix: "pesticide", stateCodePrefix: "PESTICIDE", questionPrefix: "PEST", slugBase: "/pesticide-applicator",
+    title: "Pesticide Applicator", short: "Pesticide", progress: "pesticide applicator", generalWord: "National",
+    sets: [
+      { name: "Pesticide Laws & Labeling", categories: ["pestLaws", "pestLabel"] },
+      { name: "Pest Management & Formulations", categories: ["pestMgmt", "pestForm"] },
+      { name: "Hazards, First Aid & PPE", categories: ["pestHazard", "pestPpe"] },
+      { name: "Environment, Storage & Application", categories: ["pestEnv", "pestStore", "pestApply"] },
+    ],
+  },
   cosmetology: {
     family: cosmetology, idPrefix: "cosmetology", stateCodePrefix: "COSMO", questionPrefix: "COSMO", slugBase: "/cosmetology",
     title: "Cosmetology", short: "Cosmetology", progress: "cosmetology", generalWord: "National",

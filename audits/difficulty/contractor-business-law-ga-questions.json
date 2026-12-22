@@ -1,0 +1,658 @@
+{
+  "author": "builder-contractorlaw-ga",
+  "novice": "novice-contractorlaw-ga",
+  "choices": "choices-contractorlaw-ga",
+  "reviewer": "reader-contractorlaw-ga",
+  "items": {
+    "CBLGA-GALIC-001": {
+      "mistakes": {
+        "0": "The candidate applies the board rule's 45 days for notifying the division to replacing the agent.",
+        "1": "The candidate assumes the company gets one calendar quarter to replace its agent.",
+        "3": "The candidate believes the license stays good for a full year without an agent."
+      },
+      "defence": "",
+      "revision": "982d0f20b0f4c0951b44a7f9cc1147d92b7d84523d1aa2aa83d1bdcbee8f3706",
+      "novice": "knowledge",
+      "rule": "Must know the current replacement qualifying agent window; 45, 90, 180 and 365 days are all plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLGA-GALIC-002": {
+      "mistakes": {
+        "0": "The candidate reads the height limit as up to and including four stories.",
+        "2": "The candidate thinks a low two-story building may be larger than 25,000 square feet.",
+        "3": "The candidate believes preengineered steel buildings have no size limit for this license."
+      },
+      "defence": "Every option looks like a modest building, so elimination needs the under-four-story limit and both area limits from the definition.",
+      "revision": "b4e3a3b0c8036d46526eaa7377a25960c689fd95665b05abb84f398e1cace5a0",
+      "novice": "knowledge",
+      "rule": "Must know the residential-light commercial license size and story limits; each option varies material, height and area.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-GALIC-003": {
+      "mistakes": {
+        "1": "The candidate assumes the limited tier needs a third of the full general contractor figure.",
+        "2": "The candidate thinks a commercial license of any tier needs six-figure net worth.",
+        "3": "The candidate applies the net worth of the unlimited general contractor license to the limited tier."
+      },
+      "defence": "All four amounts are believable net worth floors, and only the board rule for the limited tier separates $25,000 from the others.",
+      "revision": "508ba5e96489b52ef814b77753cc1e8593df35fd6b018592a81de96f41d85227",
+      "novice": "knowledge",
+      "rule": "Must know the net worth figure for Georgia's limited tier general contractor license.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLGA-GALIC-004": {
+      "mistakes": {
+        "0": "The candidate uses the residential-basic requirement for the light commercial license.",
+        "2": "The candidate assumes one full working day of classes a year is required.",
+        "3": "The candidate gives the total for the two-year renewal cycle instead of one year."
+      },
+      "defence": "3, 6 and 12 are all real figures under the rule (basic, light commercial, two-year total), so the license class and the yearly basis must be known.",
+      "revision": "a8e555c975d5df5e8d8c6ce85f568b0f3b6bad2e4b3c52ed92ff5b4202f3659f",
+      "novice": "knowledge",
+      "rule": "Must know the annual CE hours for Georgia residential-light commercial licensees.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-GALIC-005": {
+      "mistakes": {
+        "0": "The candidate uses 10 percent of the job value as the cap.",
+        "1": "The candidate takes the lesser of the two limits, or thinks $10,000 is a flat cap.",
+        "3": "The candidate thinks anything under half is allowed because the job only has to be mostly exempt work."
+      },
+      "defence": "",
+      "revision": "11113dfd471cd44e6e9cb2ca57c5ac03ea6b8ee81fabcbfb64ff1aaef6783c10",
+      "novice": "knowledge",
+      "rule": "Must know the incidental work cap for exempt specialty contractors; 10%, 25% and 50% style figures are all offered.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-GAEST-001": {
+      "mistakes": {
+        "0": "The candidate uses the 2 percent sales tax withholding rate instead of the bid bond rate.",
+        "2": "The candidate assumes a 10 percent bid bond, common in private bidding.",
+        "3": "The candidate applies the 20 percent federal bid guarantee to a county job."
+      },
+      "defence": "",
+      "revision": "794a8506a6cce459712905b57e0ca1a3ed1de3dbafb0a19e7292b2592177bc2c",
+      "novice": "knowledge",
+      "rule": "Must know the Georgia public bid bond percentage; 2%, 5%, 10% and 20% are offered.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-GAEST-002": {
+      "mistakes": {
+        "0": "The candidate thinks bids are held only for the two weeks it takes to evaluate them.",
+        "1": "The candidate assumes the common 30-day offer period from private bids.",
+        "3": "The candidate confuses the period with the 90-day holding period some owners write into bid forms."
+      },
+      "defence": "",
+      "revision": "bcb5decd22a21194d1209f29524bb07d606226a3b29cb3abc741df9e3ea64deb",
+      "novice": "knowledge",
+      "rule": "Must know the normal Georgia bid irrevocability period; 30, 60 and 90 days are all common figures.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLGA-GAEST-003": {
+      "mistakes": {
+        "0": "The candidate thinks a bid error must be reported by the next day.",
+        "2": "The candidate takes the 72-hour addendum period for the withdrawal deadline.",
+        "3": "The candidate assumes a longer correction period of ten days, like other payment and notice periods."
+      },
+      "defence": "",
+      "revision": "13aef1ef1750f434fbdfb78fb0b04da3869a69247b0e87e0bd67dc56a4adc337",
+      "novice": "knowledge",
+      "rule": "Must know the Georgia deadline for written notice to withdraw a bid for calculation error after opening; 24, 48, 72 hours and 10 days are all believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-GAEST-004": {
+      "mistakes": {
+        "0": "The candidate assumes a single week of public notice is enough for an online posting.",
+        "1": "The candidate takes the two-week gap between newspaper notices as the internet posting time.",
+        "3": "The candidate thinks an online-only notice must run longer than the newspaper's four weeks."
+      },
+      "defence": "",
+      "revision": "49effb562b531467c024b0a8c2784e9704d3f3547b83766e4ddd3ed9d2384cf5",
+      "novice": "knowledge",
+      "rule": "Must know Georgia's minimum advertising period for online-only county public works bids; one, two, four and six weeks are all plausible and neither stem nor order points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-GAEST-005": {
+      "mistakes": {
+        "0": "The candidate confuses the bid affidavit with the lien affidavit given at final payment.",
+        "1": "The candidate thinks the safety history asked for in prequalification must be sworn in every bid.",
+        "2": "The candidate mixes up the licensing net worth affirmation with the bid paperwork."
+      },
+      "defence": "Affidavits on unpaid suppliers, safety and finances are all common in construction, so choosing work authorization needs the Georgia bid rule.",
+      "revision": "a65f52dc03b61d6bc9a2ef8d1ab3c622a36305d6d3e0c48c6595a5e3ae32bf80",
+      "novice": "knowledge",
+      "rule": "Must know Georgia public bids carry an E-Verify work authorization affidavit; lien, safety and net worth affidavits sound equally usual.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLGA-GAEST-006": {
+      "mistakes": {
+        "0": "The candidate adds 25% of cost, which is a markup and not a margin.",
+        "2": "The candidate adds 25% of cost twice, once for overhead and once for profit.",
+        "3": "The candidate divides the cost by the 25% margin instead of by the 75% that cost makes up."
+      },
+      "defence": "Each wrong price comes from a real slip between markup and margin, so the reader must know that margin is a share of price.",
+      "revision": "9ee33db93b65453e5ab2098deebcdfd14b51031db3b7ae660abd2753fed85aaf",
+      "novice": "knowledge",
+      "rule": "Has to know gross margin is a share of the selling price (60,000/0.75 = 80,000), not markup on cost; the markup answer $75,000 is the natural trap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-EST-011": {
+      "mistakes": {
+        "0": "The candidate uses the 48-hour bid withdrawal deadline for the extension.",
+        "2": "The candidate thinks bidders must get a full extra week after a plan change.",
+        "3": "The candidate thinks a plan change restarts a two-week advertising gap."
+      },
+      "defence": "All four are ordinary bid periods and 48 hours is a real one in the same chapter, so the 72-hour addendum rule has to be known.",
+      "revision": "7b70c4da8fe2176bf81ea4845e3b0472e71f2014594fb2c631240c010d87b4f8",
+      "novice": "knowledge",
+      "rule": "One has to know the minimum time Georgia requires the bid opening to be pushed back when a county changes plans shortly before opening; 48 hours, 72 hours, 7 days and 14 days are all plausible and nothing in the stem or the order of values picks one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-ORG-003": {
+      "mistakes": {
+        "0": "The candidate thinks a firm with several owners files the corporate return.",
+        "2": "The candidate confuses the payroll tax return with the income return.",
+        "3": "The candidate treats a partnership like a sole proprietorship that reports on the owner's schedule."
+      },
+      "defence": "",
+      "revision": "940bb712a2cdca84e42e04ed3abbda9593c4d7f0827ce20f9b637ab6ec780d79",
+      "novice": "knowledge",
+      "rule": "Must know partnerships file Form 1065 rather than 1120, Schedule C or 941.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLGA-ORG-006": {
+      "mistakes": {
+        "0": "The candidate uses the S corporation election form for any corporate election.",
+        "2": "The candidate thinks filing the partnership return is how an LLC picks its tax class.",
+        "3": "The candidate confuses an employee's withholding form with a business tax election."
+      },
+      "defence": "",
+      "revision": "471b19a6bb359c695ad7ae82c47f4227d278474ff95ee8e9cf5c44292be53a8b",
+      "novice": "knowledge",
+      "rule": "Must know Form 8832 elects C corporation status while Form 2553 elects S status.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLGA-ORG-007": {
+      "mistakes": {
+        "0": "The candidate thinks forming a company under state law makes it a corporation for tax.",
+        "1": "The candidate believes small LLCs are S corporations automatically.",
+        "2": "The candidate applies the default for an LLC with two or more members."
+      },
+      "defence": "All four are real tax classes an LLC can have, so the reader must know which one applies to one owner with no election.",
+      "revision": "e7198d3516a6203e4886866e371e81eecc42df2f31f433ea43fad4b5450868ac",
+      "novice": "knowledge",
+      "rule": "Must know the default classification of a single-member LLC is a disregarded entity; the term itself is not guessable from the stem.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLGA-FIN-009": {
+      "mistakes": {
+        "1": "The candidate leaves out salvage value and depreciates the full $90,000.",
+        "2": "The candidate gives the accumulated depreciation instead of what is left.",
+        "3": "The candidate stops at cost less salvage and takes the depreciable base as book value."
+      },
+      "defence": "Each wrong amount is the result of a real slip in the calculation, so a clean round answer does not show which steps are right.",
+      "revision": "fe052de9bf2eba90f1af87c39e2dfd9c8f93345c5df5e1f0fde87951f6579d2b",
+      "novice": "knowledge",
+      "rule": "Must compute straight-line: (90,000-10,000)/8 x 3 = 30,000, book value 60,000; 30,000 and 56,250 catch errors.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLGA-FIN-013": {
+      "mistakes": {
+        "0": "The candidate divides fixed costs by the variable cost share, 70%, instead of the margin.",
+        "1": "The candidate adds 30% on top of fixed costs.",
+        "2": "The candidate multiplies fixed costs by the 30% margin instead of dividing, and slips a decimal place."
+      },
+      "defence": "",
+      "revision": "90dc87ded5829fdfb2e2f98a67082327504141b9f8f8f0390a8ae2322b811971",
+      "novice": "knowledge",
+      "rule": "Must know break-even revenue is fixed costs divided by contribution margin; 234,000 and 257,143 match wrong formulas.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLGA-FIN-014": {
+      "mistakes": {
+        "0": "The candidate divides equity by liabilities, turning the ratio upside down.",
+        "1": "The candidate divides liabilities by total assets, which is the debt-to-assets ratio.",
+        "3": "The candidate divides total assets by equity instead of using liabilities."
+      },
+      "defence": "",
+      "revision": "679a5fb334c8a10d9daecb6fa98376d276a787729608abe8b844ab1011a0a5fd",
+      "novice": "knowledge",
+      "rule": "Must know debt-to-equity is liabilities over equity (0.8); 1.25 is the inverse and 0.44 is debt over total.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLGA-FIN-015": {
+      "mistakes": {
+        "0": "The candidate treats the cost spent so far as the revenue earned.",
+        "1": "The candidate gives 25% of the $100,000 expected profit instead of 25% of the price.",
+        "2": "The candidate divides cost by the contract price to get 20% and applies that to the estimated cost."
+      },
+      "defence": "",
+      "revision": "8663693f93be9bbe2653b52c5e7a77c0f6da998648916f06eab029defc8ff767",
+      "novice": "knowledge",
+      "rule": "Has to know percentage of completion is cost-to-cost: 100,000/400,000 = 25% of the $500,000 price. $100,000 (cash spent) and $80,000 (a 20% ratio) are plausible wrong picks.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLGA-GATAX-001": {
+      "mistakes": {
+        "1": "The candidate uses the state sales tax rate as the withholding rate.",
+        "2": "The candidate confuses the tax withholding with the 5 percent public works retainage cap.",
+        "3": "The candidate confuses the tax withholding with a customary 10 percent retainage."
+      },
+      "defence": "",
+      "revision": "ac25bbb2fba88b1a2d072e3db66da9c2dc9f14f2582d798683352d71436b1284",
+      "novice": "knowledge",
+      "rule": "Must know Georgia's nonresident or subcontractor withholding percentage; 2, 4, 5 and 10% are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-GATAX-002": {
+      "mistakes": {
+        "0": "The candidate thinks the return is due within ten days of the month's end.",
+        "1": "The candidate uses the mid-month date for monthly payroll tax deposits.",
+        "3": "The candidate uses the end-of-next-month rule of quarterly payroll returns."
+      },
+      "defence": "",
+      "revision": "80e9753de0352b9c3582f2076c25429cbe4f6cd3b85b64cd9e39ef4072915dac",
+      "novice": "knowledge",
+      "rule": "Must know Georgia's sales tax return is due on the 20th of the following month.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-GATAX-003": {
+      "mistakes": {
+        "0": "The candidate thinks a new small employer pays once a year until told otherwise.",
+        "1": "The candidate confuses the quarterly withholding return with how often the tax itself is paid.",
+        "3": "The candidate thinks every new employer starts on the strictest payment schedule."
+      },
+      "defence": "All four are real Georgia payer classes, so the reader must know which one applies before there is a lookback history.",
+      "revision": "2952d291602507d0046e3712a565e533d663bd9618a4002f3d6e2d69293a688b",
+      "novice": "knowledge",
+      "rule": "Has to know Georgia's default withholding payment frequency for a new employer with no history; monthly, quarterly and semi-weekly all sound reasonable and the stem gives no hint.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-TAX-005": {
+      "mistakes": {
+        "0": "The candidate thinks the deposit is due on the last day of the quarter.",
+        "1": "The candidate uses the 15th-of-the-month rule for monthly income and FICA deposits.",
+        "3": "The candidate thinks FUTA is paid only with the annual Form 940."
+      },
+      "defence": "",
+      "revision": "c660fdfd0b128b7953a2dd3a9fe54d1b7c97e5f79bb829f582aef745c1248ea9",
+      "novice": "knowledge",
+      "rule": "Must know FUTA deposits fall due the last day of the month after the quarter; July 15 and June 30 tempt.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLGA-TAX-018": {
+      "mistakes": {
+        "1": "The candidate thinks a monthly depositor keeps the 15th-of-next-month date whatever the amount.",
+        "2": "The candidate thinks the semiweekly allowance of about three banking days applies to large amounts.",
+        "3": "The candidate thinks payroll taxes may be paid when Form 941 is filed."
+      },
+      "defence": "Each option is a real way some employers pay payroll tax, so knowing the $100,000 trigger is what separates the next business day.",
+      "revision": "e89521cfd7efa20cf0dc5422553b8bdd2da288f2a92e1cf32211bd5e96e7d2ce",
+      "novice": "knowledge",
+      "rule": "Must know the $100,000 next-day deposit rule; three banking days and the monthly due date remain believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLGA-GALAB-001": {
+      "mistakes": {
+        "0": "The candidate thinks hourly construction workers must by law be paid weekly.",
+        "1": "The candidate takes the common biweekly payroll as the legal minimum.",
+        "3": "The candidate thinks a monthly payday is enough, as for salaried managers."
+      },
+      "defence": "Weekly and biweekly pay are what crews usually see, so the legal minimum of two equal periods a month must be known.",
+      "revision": "64efb77da574b4798a1bbce897286a5057ed3cf0ff75c68b8c26f2844e90bbcf",
+      "novice": "knowledge",
+      "rule": "Must know Georgia requires pay at least twice a month; every week and every other week look equally likely.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-GALAB-002": {
+      "mistakes": {
+        "1": "The candidate borrows the 15-employee threshold of federal job discrimination law.",
+        "2": "The candidate thinks only mid-size firms of more than 25 are covered.",
+        "3": "The candidate borrows the 50-employee threshold of federal family leave law."
+      },
+      "defence": "",
+      "revision": "be45eebf55154be988ce2f0db0d447710e4e7a1ee769a3c7a205f92a2f7fc664",
+      "novice": "knowledge",
+      "rule": "Must know Georgia's E-Verify private employer threshold; 10, 15, 25 and 50 are all plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLGA-LAB-007": {
+      "mistakes": {
+        "0": "The candidate uses the 5-foot depth at which trench protection is required for adults.",
+        "1": "The candidate uses the 6-foot fall protection height as a trench limit.",
+        "2": "The candidate thinks minors are kept out only of trenches deeper than a person can see over."
+      },
+      "defence": "",
+      "revision": "bf1b8623b5abd477acd9ebd422ad312a31f20c0d1f45de39b5466e735a5bf836",
+      "novice": "knowledge",
+      "rule": "Must know the under-18 trench limit of 4 feet; 5 feet, the protective system depth, is a strong trap.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLGA-LAB-009": {
+      "mistakes": {
+        "0": "The candidate applies the ordinary three-business-day rule to a job that is shorter than that.",
+        "2": "The candidate thinks paperwork for a short job can be finished on its last day.",
+        "3": "The candidate thinks the form is payroll paperwork due before wages are paid."
+      },
+      "defence": "The three-day rule is the one most employers know, so choosing time of hire needs the exception for very short jobs.",
+      "revision": "8aec7ee63dee628c86af4441ae63259e9e8e5e6d904174209de6cfc70f4efe4a",
+      "novice": "knowledge",
+      "rule": "Must know that for jobs under three days Form I-9 is due at hire; 'within three business days' is the familiar trap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-LAB-010": {
+      "mistakes": {
+        "1": "The candidate uses the 15-employee threshold of Title VII and the ADA.",
+        "2": "The candidate uses the 50-employee threshold of family leave law.",
+        "3": "The candidate uses the 100-employee threshold of the plant closing notice law."
+      },
+      "defence": "15, 50 and 100 are the thresholds of other federal employment laws, so the reader must match 20 to age discrimination.",
+      "revision": "3f1e4ec74bbbe188f786ae156f460fc5e410ad66946a8f84199970363c36096f",
+      "novice": "knowledge",
+      "rule": "Must know ADEA applies at 20 employees; 15 (Title VII) and 50 (FMLA) are strong traps.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLGA-GAPRJ-001": {
+      "mistakes": {
+        "0": "The candidate uses the 30-day notice to contractor period as the lien deadline.",
+        "1": "The candidate uses the 60-day period that follows a notice of contest.",
+        "3": "The candidate thinks a claimant has six months from finishing to file."
+      },
+      "defence": "The other periods also occur in lien practice and 30 and 60 days are in the same Georgia part, so the filing deadline itself must be known.",
+      "revision": "197a9b9961c0be99110557ebc69faae4b4e1a3fe8743efac4017bf5f7e0e5000",
+      "novice": "knowledge",
+      "rule": "Must know the Georgia lien filing deadline; 30, 60, 90 and 180 days are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-GAPRJ-002": {
+      "mistakes": {
+        "0": "The candidate thinks the notice has to be recorded within the first work week.",
+        "2": "The candidate uses the 30-day notice to contractor period.",
+        "3": "The candidate thinks the notice can wait until about the time liens are contested, 60 days."
+      },
+      "defence": "",
+      "revision": "b9cbbfd3a80d4c2969c77b1f3bcdcaec184a7362642bda0889d99876a476000f",
+      "novice": "knowledge",
+      "rule": "Must know the Georgia notice of commencement deadline after work begins.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLGA-GAPRJ-003": {
+      "mistakes": {
+        "0": "The candidate thinks a contested lien must be defended within two weeks.",
+        "1": "The candidate confuses the 30 days for recording a notice of commencement of the lien action with the time to sue.",
+        "3": "The candidate gives the ordinary one-year period that the notice cuts short."
+      },
+      "defence": "",
+      "revision": "30defeac07897be8095c3e0cba2107a4b3b730ece75de463b6a05254249936b2",
+      "novice": "knowledge",
+      "rule": "Must know the deadline to sue after a notice of contest of lien; 30 and 60 days compete.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLGA-GAPRJ-004": {
+      "mistakes": {
+        "0": "The candidate borrows the ten-day pass-through payment period.",
+        "1": "The candidate assumes the affidavit follows the 30-day notice period.",
+        "2": "The candidate uses the 60 days that applied before the statute was amended."
+      },
+      "defence": "",
+      "revision": "192f00cb5505a56f07ef536ac7ff235edee332536d749c53abac607e9cce9d3f",
+      "novice": "knowledge",
+      "rule": "Must know the affidavit of nonpayment window after an interim waiver; several periods are plausible, including older law's figure.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-GAPRJ-005": {
+      "mistakes": {
+        "1": "The candidate uses the 10 percent retainage common in private work and in older law.",
+        "2": "The candidate thinks public owners may hold more than private ones to protect taxpayers.",
+        "3": "The candidate thinks retainage may equal a typical contractor's whole margin."
+      },
+      "defence": "",
+      "revision": "6f7537a1791ca3e29b0229e8e26917a6553db59c7023af4b96194010936a64db",
+      "novice": "knowledge",
+      "rule": "Must know Georgia's public retainage cap; 5% and 10% are both realistic.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLGA-PRJ-004": {
+      "mistakes": {
+        "0": "The candidate gives W's own duration instead of its slack.",
+        "1": "The candidate gives the length of the parallel task Y.",
+        "2": "The candidate thinks every task that leads to Z is critical."
+      },
+      "defence": "",
+      "revision": "bd2f5120c1a67f70adde3d3168623f98d4194b9ccfb0e091675f71dce139a656",
+      "novice": "knowledge",
+      "rule": "Must know float is the longer parallel path minus this one (7 - 3 = 4); 0, 3 and 7 catch those who do not.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLGA-GACON-001": {
+      "mistakes": {
+        "1": "The candidate uses the 15 days that the owner has to pay the contractor.",
+        "2": "The candidate assumes ordinary net-30 invoice terms apply by law.",
+        "3": "The candidate assumes the sub waits longer than the contractor, about 45 days."
+      },
+      "defence": "",
+      "revision": "8cacb4f6e38ff8b2adf68374e325a2cdc5213415e8abc992ffc16982e299476e",
+      "novice": "knowledge",
+      "rule": "Has to know Georgia's prompt pay deadline from contractor to subcontractor after the owner pays; 10, 15, 30 and 45 days are all believable and order gives no clue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-GACON-002": {
+      "mistakes": {
+        "0": "The candidate assumes a legal rate of about 6 percent a year.",
+        "2": "The candidate uses the 18 percent a year often printed on supplier invoices.",
+        "3": "The candidate thinks the law sets a penalty rate of 2 percent a month."
+      },
+      "defence": "",
+      "revision": "a9cc429e178b8a2dc45ba307184209bd0fec3a8e1c08c6ae82e2c0d15d9c6fe2",
+      "novice": "knowledge",
+      "rule": "Must know the default monthly interest rate in Georgia's prompt pay law.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLGA-GACON-003": {
+      "mistakes": {
+        "0": "The candidate uses the 14 days allowed after an inspection is finished.",
+        "2": "The candidate assumes the contractor gets two months to investigate first.",
+        "3": "The candidate confuses the owner's 90-day pre-suit notice with the contractor's response time."
+      },
+      "defence": "14 and 90 days are real periods in the same section, so the reader must know which one governs the first response.",
+      "revision": "80b33f38546e7b2ce0200d6a502c4d1308aadd202dc4c783ebd2f5fa116f2ba3",
+      "novice": "knowledge",
+      "rule": "Must know the Georgia right-to-repair response period; 14, 30, 60 and 90 days all sound reasonable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-GACON-004": {
+      "mistakes": {
+        "1": "The candidate doubles the real threshold, thinking small jobs under $5,000 are exempt.",
+        "2": "The candidate confuses the warranty threshold with the $10,000 incidental work figure.",
+        "3": "The candidate confuses the threshold with the $25,000 net worth figure."
+      },
+      "defence": "All four amounts are ordinary thresholds, and a beginner expects a higher one for a new home, so the $2,500 figure must be known.",
+      "revision": "bedef3b4ae0ed922ea07790f39697a5b8a1131c0f0d8ea281e50202d9317d9fb",
+      "novice": "knowledge",
+      "rule": "Must know the dollar threshold for Georgia's required written residential warranty.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-GACON-005": {
+      "mistakes": {
+        "0": "The candidate uses the two-year period for personal injury claims.",
+        "1": "The candidate assumes a general three-year contract period applies.",
+        "2": "The candidate uses the four-year period for unwritten contracts or sales of goods."
+      },
+      "defence": "",
+      "revision": "e05cdd161ef0690cba7790707822ad1e9dd138ca5732156d6605076b0b07ae25",
+      "novice": "knowledge",
+      "rule": "Must know the Georgia limitation period for a simple written contract; 4 years is a tempting wrong value.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-CON-003": {
+      "mistakes": {
+        "1": "The candidate confuses recovery for value given with enforcing a promise someone relied on.",
+        "2": "The candidate thinks the court orders the deal completed even though no contract covers it.",
+        "3": "The candidate thinks work without a contract earns only a token award."
+      },
+      "defence": "Promissory estoppel also applies without a contract, so the reader must know that payment for reasonable value is the other doctrine.",
+      "revision": "78d62809d567608cbcab82280182ade9074f4d720af6596656225a84b5786a77",
+      "novice": "knowledge",
+      "rule": "Must know the legal term quantum meruit; promissory estoppel is a real competitor.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLGA-GARSK-001": {
+      "mistakes": {
+        "0": "The candidate thinks any employer with a worker is covered, as in some occupations.",
+        "1": "The candidate thinks having more than one worker is enough.",
+        "3": "The candidate thinks small crews under five are exempt."
+      },
+      "defence": "",
+      "revision": "c8ceeef1b29b76c28856f9299842cd633fda1b7ec56b38019f2667a46f5fe54f",
+      "novice": "knowledge",
+      "rule": "Must know Georgia's workers' comp employee threshold; 1, 2, 3 and 5 are all believable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLGA-GARSK-002": {
+      "mistakes": {
+        "0": "The candidate applies the 5 percent bid bond rate to the performance bond.",
+        "1": "The candidate assumes the bond covers a tenth of the price.",
+        "2": "The candidate thinks a bond for half the price is enough because the job is paid in stages."
+      },
+      "defence": "",
+      "revision": "268efa38a18250fd6b19f5fe07b91aa25325d0fe4ccaba3197123cf36582de77",
+      "novice": "knowledge",
+      "rule": "Must know the Georgia public performance bond percentage of the contract price; 10%, 50% and 100% are all offered.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-GARSK-003": {
+      "mistakes": {
+        "1": "The candidate subtracts a three-day waiting period instead of seven.",
+        "2": "The candidate thinks the waiting period is paid back as soon as it is passed.",
+        "3": "The candidate thinks nothing is due until 21 days of disability are reached."
+      },
+      "defence": "Each option is the outcome of a different waiting-period rule, so the seven-day wait and the 21-day condition must both be known.",
+      "revision": "e2880dbcdef54744fb2117e960db47a659f2446fc23d0f67c42bac16c6ac7084",
+      "novice": "knowledge",
+      "rule": "Must know Georgia's 7-day workers' comp waiting period (12 - 7 = 5) and that first-week pay comes only after longer disability; 12, 9, 5 and none are all possible without it.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLGA-RSK-011": {
+      "mistakes": {
+        "1": "The candidate thinks the policy on the building under construction also covers the contractor's tools.",
+        "2": "The candidate thinks liability insurance pays for the contractor's own property.",
+        "3": "The candidate thinks the policy on the office and yard follows tools to every site."
+      },
+      "defence": "",
+      "revision": "669b6427ded65af44db29c52f2102d247601228f0318137d3c8d117e9be2c9c5",
+      "novice": "knowledge",
+      "rule": "Must know that mobile tools fall under inland marine; the name sounds unrelated and Commercial property or Builder's risk look more natural.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLGA-GASAF-001": {
+      "mistakes": {
+        "0": "The candidate thinks a narrow strip is enough on an ordinary creek.",
+        "2": "The candidate uses the trout stream buffer for a stream without trout.",
+        "3": "The candidate assumes one wide buffer applies to all waters."
+      },
+      "defence": "",
+      "revision": "1c594f08a0d50cfd128d21c549b706f0b1282c48fc9dc46ef323037acf96f0ce",
+      "novice": "knowledge",
+      "rule": "Must know Georgia's 25 foot buffer for non-trout streams; 50 feet is the trout figure.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLGA-GASAF-002": {
+      "mistakes": {
+        "0": "The candidate uses the 25-foot stream buffer as the permit distance.",
+        "1": "The candidate uses the 50-foot trout stream buffer as the permit distance.",
+        "2": "The candidate assumes a 100-foot setback decides whether a permit is needed."
+      },
+      "defence": "",
+      "revision": "1b3ba10a88e7d755bf25080e34bd79ad721e4b6c770915d7af7db0cea232dc85",
+      "novice": "knowledge",
+      "rule": "Must know the stream distance that ends the under-one-acre exemption; 25, 50, 100 and 200 feet are all believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-SAF-003": {
+      "mistakes": {
+        "0": "The candidate uses the 24-hour period for reporting a hospitalization to OSHA.",
+        "2": "The candidate thinks the log is updated once a month.",
+        "3": "The candidate thinks the log is filled in only when the annual summary is made."
+      },
+      "defence": "24 hours is a real OSHA deadline, so the reader must separate reporting to OSHA from entering the case on the log.",
+      "revision": "cccd31bc6a2d8a5ad87d800288b0cec80786d41c9c37c3b69d916a78033238c4",
+      "novice": "knowledge",
+      "rule": "Must know the 7 calendar day OSHA 300 entry rule; 24 hours is a tempting reporting figure.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-SAF-006": {
+      "mistakes": {
+        "0": "The candidate knows the 8-hour fatality rule but not its 30-day limit.",
+        "2": "The candidate applies the 24-hour hospitalization rule to a death.",
+        "3": "The candidate thinks an earlier hospital stay makes the later death reportable."
+      },
+      "defence": "",
+      "revision": "772c4587d1b6e1c53ee7d4745d3da00bb188975e98134d6c61be9c0a4f42a273",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day window for reporting fatalities; a beginner would likely report within 8 hours.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLGA-SAF-018": {
+      "mistakes": {
+        "0": "The candidate assumes a 30-day notice window.",
+        "2": "The candidate confuses the seven-day mailing lead time with the outer limit.",
+        "3": "The candidate thinks the pamphlet can be given a full quarter ahead."
+      },
+      "defence": "",
+      "revision": "832225d6c2ff0931c4e0069e41cc244e4536136c6b230c065086208ecfda5a30",
+      "novice": "knowledge",
+      "rule": "Must know the lead pamphlet cannot be given more than 60 days ahead.",
+      "pick": 0,
+      "why": "S"
+    }
+  }
+}

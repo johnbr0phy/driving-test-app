@@ -1,0 +1,63 @@
+{
+ "code": "GA",
+ "name": "Georgia",
+ "examLabel": "Georgia Business & Law Exam",
+ "fullName": "Georgia contractor Business and Law exam",
+ "total": 50,
+ "general": 18,
+ "passPct": 70,
+ "blueprint": {
+  "gaCblLicense": 5,
+  "gaCblEstimate": 7,
+  "gaCblFinance": 7,
+  "gaCblTax": 5,
+  "gaCblLabor": 5,
+  "gaCblProject": 6,
+  "gaCblContract": 6,
+  "gaCblRisk": 4,
+  "gaCblSafety": 5
+ },
+ "categoryLabels": {
+  "gaCblLicense": "Licensing Requirements",
+  "gaCblEstimate": "Estimating and Bidding",
+  "gaCblFinance": "Business Organization and Financial Management",
+  "gaCblTax": "Tax Laws",
+  "gaCblLabor": "Labor Laws",
+  "gaCblProject": "Project Management and Lien Law",
+  "gaCblContract": "Contracts",
+  "gaCblRisk": "Risk Management",
+  "gaCblSafety": "Environmental and Safety"
+ },
+ "vendor": "PSI",
+ "sourceLine": "Based on the PSI Georgia contractor bulletin (updated April 28, 2025), Georgia statutes and board rules, and open federal and textbook sources. Independent practice, unaffiliated with the board or PSI.",
+ "trainingCovers": "Georgia licensing and lien law, bidding, contracts, finance, taxes, labor, risk and safety",
+ "setNames": {
+  "1": "Georgia Licensing & Lien Law",
+  "2": "Bidding & Contracts",
+  "3": "Business, Finance & Tax",
+  "4": "Labor, Risk & Safety"
+ },
+ "setCategories": {
+  "1": [
+   "gaCblLicense",
+   "gaCblProject"
+  ],
+  "2": [
+   "gaCblEstimate",
+   "gaCblContract"
+  ],
+  "3": [
+   "gaCblFinance",
+   "gaCblTax"
+  ],
+  "4": [
+   "gaCblLabor",
+   "gaCblRisk",
+   "gaCblSafety"
+  ]
+ },
+ "heroLead": "Practice the 50-question Georgia Business & Law exam. The real exam is open book and allows 2 hours.",
+ "testsHeading": "Full practice exam with 50 questions",
+ "passLine": "You need 35 of 50 correct (70%) to pass.",
+ "note": "Georgia Business & Law, PSI bulletin updated 4/28/2025: 50 scored questions, 120 minutes, 70%, open book. Georgia's own outline (5/7/7/5/5/6/6/4/5). One to ten unscored experimental questions and the separate trade exams are not modelled. 18 adapted national items and 32 new items. Dashboard: four training sets (11, 13, 12 and 14 questions), three short tests and the full exam, eight steps."
+}

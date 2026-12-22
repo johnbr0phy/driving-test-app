@@ -1,0 +1,100 @@
+"""Exercise both change checks against the same base used by a PR."""
+from pathlib import Path
+import subprocess
+import tempfile
+import unittest
+from unittest.mock import patch
+
+import build_review as review
+import changes
+import difficulty
+import verify
+from verify import ledger, read, write
+
+
+class InitialReviewTests(unittest.TestCase):
+    def setUp(self):
+        self.root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.git("init", "-q")
+        self.git("commit", "--allow-empty", "-qm", "base")
+        self.bank = "data/example-questions.json"
+        self.src = self.root / "tools/next100/example"
+        self.report = review.target(self.root, self.bank)
+        self.rows = [dict(questionId=f"EX-{i}", type="EX", state="ALL", question=f"Which rule {i}?",
+                          optionA="One", optionB="Two", optionC="Three", optionD="Four",
+                          correctAnswer="A", correctIndex=0, explanation="Section 1.") for i in range(10)]
+        write(self.root / self.bank, self.rows)
+        write(self.src / "spec.json", dict(id="example", stateCode="EX", questionIdPrefix="EX-",
+                                           bankFile=self.bank, sourcesDir="tools/next100/example"))
+        write(self.src / "keysources.json", {q["questionId"]: "F001 Rule 1" for q in self.rows})
+        (self.src / "sources.md").write_text("https://example.org/rules")
+        (self.src / "facts.py").write_text("# F001 Rule 1")
+        review.record(self.root, self.bank, "example", self.rows, dict(blind=9, options=8))
+        self.git("add", ".")
+
+    def git(self, *args):
+        subprocess.run(["git", "-c", "user.name=Tests", "-c", "user.email=test@example.org", *args],
+                       check=True, cwd=self.root)
+
+    def rejected(self, message):
+        for gate in (changes.gate, difficulty.gate):
+            with self.subTest(check=gate.__module__), self.assertRaisesRegex(ValueError, message):
+                gate(self.root, "HEAD")
+
+    def test_new_build_and_changed_answer(self):
+        with patch("passages._download") as download:
+            self.assertTrue(changes.gate(self.root, "HEAD"))
+            difficulty.gate(self.root, "HEAD")
+            download.assert_not_called()
+        self.rows[0].update(correctAnswer="B", correctIndex=1)
+        write(self.root / self.bank, self.rows)
+        self.rejected("stale")
+
+    def test_scaffold_accepts_initial_review_but_audit_stays_strict(self):
+        self.git("update-ref", "refs/remotes/origin/main", "HEAD")
+        bank = str(self.root / self.bank)
+        with patch.object(verify, "ROOT", self.root), patch("sys.argv", ["verify.py", "scaffold", bank]):
+            self.assertTrue(verify.main())
+            with patch("sys.argv", ["verify.py", "verify", bank]):
+                self.assertFalse(verify.main())
+            self.git("commit", "-qm", "released")
+            self.git("update-ref", "refs/remotes/origin/main", "HEAD")
+            self.assertFalse(verify.main())
+
+    def test_changed_sources_and_missing_question_tag(self):
+        (self.src / "sources.md").write_text("https://example.org/revised")
+        self.rejected("stale")
+        write(self.src / "keysources.json", {})
+        self.rejected("fact reference")
+
+    def test_new_state_copy_and_wrong_bank(self):
+        self.rows[0].update(state="CA", sourceQuestionId="BASE-1")
+        write(self.root / self.bank, self.rows)
+        self.rejected("standalone")
+        other = "data/copy-questions.json"
+        write(self.root / other, self.rows[1:])
+        write(review.target(self.root, other), read(self.report))
+        self.git("add", ".")
+        self.rejected("Wrong build spec")
+
+    def test_scores_still_must_pass(self):
+        report = read(self.report)
+        for scores in (dict(blind=8, options=4), dict(blind=10, options=9)):
+            write(self.report, dict(report, scores=scores))
+            self.rejected("scores")
+
+    def test_build_summary_cannot_cover_a_later_edit_or_addition(self):
+        self.git("commit", "-qm", "first release")
+        self.rows[0]["explanation"] = "Different rule."
+        write(self.root / self.bank, self.rows)
+        self.assertFalse(changes.gate(self.root, "HEAD"))
+        write(self.root / self.bank, self.rows + [dict(self.rows[0], questionId="EX-10")])
+        with self.assertRaisesRegex(ValueError, "missing"):
+            difficulty.gate(self.root, "HEAD")
+
+    def test_detailed_records_still_require_full_verification(self):
+        write(ledger(self.root, self.bank), {})
+        self.git("add", ".")
+        self.assertFalse(review.accepted(self.root, self.bank, set()))
+        with self.assertRaisesRegex(ValueError, "missing"):
+            difficulty.gate(self.root, "HEAD")

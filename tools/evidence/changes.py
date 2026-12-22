@@ -4,6 +4,7 @@ import json
 import subprocess
 
 import banks
+import build_review
 from passages import Sources
 from verify import LEDGERS, check, digest, ledger, load, require, summary
 
@@ -43,6 +44,8 @@ def gate(root, base, allow_unreachable=False):
     live = Sources()
     for path in sorted(paths if images_changed else affected):
         rows = dict(banks.items(root, path))
+        if build_review.accepted(root, path, prior):
+            continue
         existed = path in prior
         if existed and path == "data/v2/basics/gcse.json":
             existed = git("cat-file", "blob", f"{base}:{path}").strip() != "[]"

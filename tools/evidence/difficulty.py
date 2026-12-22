@@ -7,6 +7,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import banks
+import build_review
 from verify import ROOT, digest, read, require, write
 
 LOG = 'audits/difficulty'
@@ -190,6 +191,8 @@ def gate(root, base):
         rows = questions(root, path)
         target = log_path(path)
         if not rows:
+            continue
+        if build_review.accepted(root, path, prior):
             continue
         if target not in prior and not (root / target).exists() and path in prior:
             old = questions(root, path, base)

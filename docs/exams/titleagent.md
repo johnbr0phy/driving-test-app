@@ -3,5 +3,4 @@
 - `titleagent-pa` (`/title-insurance-agent/pa/dashboard`): block 12924900, 60 questions on PSI Series 16-10, 70% to pass.
 - `titleagent-nc` (`/title-insurance-agent/nc/dashboard`): block 11307100, 50 questions on the Pearson VUE outline, which publishes no weights. The real pass mark is a scaled 70, so 70% is a practice target.
 - `titleagent-fl` (`/title-insurance-agent/fl/dashboard`): block 10898750, 70 questions on the Pearson VUE outline effective January 1, 2027, 70% to pass.
-- `titleagent-oh` (`/title-insurance-agent/oh/dashboard`): block 11865300, 100 questions on PSI Series 11-37, 70% to pass.
 - `titleagent-sc` (`/title-insurance-agent/sc/dashboard`): block 19374950, 60 questions at the counts of the Pearson VUE outline effective September 15, 2026. The real pass mark is a reported score of 70, so 70% is a practice target.

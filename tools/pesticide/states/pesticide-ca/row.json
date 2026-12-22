@@ -1,0 +1,75 @@
+{
+  "code": "CA",
+  "name": "California",
+  "examLabel": "California QAC & QAL Core Exam",
+  "fullName": "California Qualified Applicator core exam (Laws, Regulations, and Basic Principles)",
+  "total": 100,
+  "general": 50,
+  "passPct": 70,
+  "blueprint": {
+    "pestCALicense": 12,
+    "pestCAPermits": 10,
+    "pestCAWork": 10,
+    "pestCASafety": 12,
+    "pestCAEnviro": 6,
+    "pestMgmt": 6,
+    "pestForm": 5,
+    "pestLabel": 5,
+    "pestHazard": 7,
+    "pestPpe": 4,
+    "pestEnv": 6,
+    "pestStore": 5,
+    "pestApply": 12
+  },
+  "categoryLabels": {
+    "pestCALicense": "California: Agencies, Licensing and Businesses",
+    "pestCAPermits": "California: Labels and Restricted Materials",
+    "pestCAWork": "California: Pest Control Work Requirements",
+    "pestCASafety": "California: Handler and Fieldworker Safety",
+    "pestCAEnviro": "California: Protecting the Environment",
+    "pestMgmt": "Pest Management & Identification",
+    "pestForm": "Pesticides & Formulations",
+    "pestLabel": "Pesticide Labels",
+    "pestHazard": "Human Hazards & First Aid",
+    "pestPpe": "Personal Protective Equipment",
+    "pestEnv": "Environmental Hazards & Drift",
+    "pestStore": "Storage, Spills & Fires",
+    "pestApply": "Equipment, Calibration & Mixing"
+  },
+  "vendor": "PSI",
+  "sourceLine": "Based on the Knowledge Expectations for the California Department of Pesticide Regulation (DPR) core exam and the regulations in Title 3, Division 6. DPR publishes no question count, so the 100-question length is our practice choice. Not affiliated with DPR or PSI.",
+  "trainingCovers": "California pesticide regulations, pest management, labels, hazards, protective equipment, the environment, spills and calibration",
+  "setNames": {
+    "1": "California Laws & Regulations",
+    "2": "Pest Management, Products & Labels",
+    "3": "Hazards, PPE & the Environment",
+    "4": "Spills, Equipment & Calibration"
+  },
+  "setCategories": {
+    "1": [
+      "pestCALicense",
+      "pestCAPermits",
+      "pestCAWork",
+      "pestCASafety",
+      "pestCAEnviro"
+    ],
+    "2": [
+      "pestMgmt",
+      "pestForm",
+      "pestLabel"
+    ],
+    "3": [
+      "pestHazard",
+      "pestPpe",
+      "pestEnv"
+    ],
+    "4": [
+      "pestStore",
+      "pestApply"
+    ]
+  },
+  "heroLead": "Start with California pesticide regulations, then cover the safety and application topics on the core exam outline.",
+  "testsHeading": "Full practice exam with 100 questions, a length we chose",
+  "passLine": "The real exam needs 70%. DPR publishes no question count or topic weights, so the length and split here are practice choices.",
+  "note": "California DPR core exam (R - Laws, Regulations, and Basic Principles of Safe and Effective Pesticide Use), given by PSI for the Qualified Applicator Certificate and License and aircraft pilot certificates. 70% to pass (3 CCR 6504(c)). DPR publishes no question count, time or topic weights: the 100-question form and its split over the official Knowledge Expectations are Tigertest's. 50 items on California regulations and 50 general items; 12 reuse national questions and 88 are new. Schoolsite rules, cholinesterase testing and PFAS disclosure are left out because laws on them are recent or changing. Four training sets, three short tests and the full exam make eight steps. Recheck 3 CCR Division 6 each January."
+}

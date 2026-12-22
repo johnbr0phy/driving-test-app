@@ -227,16 +227,16 @@
     },
     "REBRHI-VALUE-043": {
       "mistakes": {
-        "0": "Uses the threshold for commercial real estate for a home loan.",
-        "2": "Remembers the older $250,000 residential threshold that was later raised.",
-        "3": "Uses the $1,000,000 threshold for certain business loans."
+        "2": "Remembers the older residential threshold that applied before it was raised to $400,000.",
+        "0": "Applies the commercial real estate threshold to a home loan.",
+        "3": "Confuses the exception with the $1,000,000 figure used for certain business loans and for requiring a certified appraiser."
       },
-      "defence": "Every option is a dollar threshold that appears in the appraisal rule or did once. Only knowing the current residential figure separates them.",
-      "revision": "4e26bb19da6b6aa6a18b3938384887bb6fbf00e5e3d19e54156d27a98a75bdba",
+      "defence": "",
+      "revision": "fdf9dc5daa1c0dff86e82b2244333300843703e46abd9b7f96c362ec881f4956",
       "novice": "knowledge",
-      "rule": "Know the federal appraisal threshold for residential loans.",
-      "pick": 1,
-      "why": "G"
+      "rule": "Must know the federal residential appraisal exemption threshold; all four dollar values are plausible.",
+      "pick": 2,
+      "why": "K"
     },
     "REBRHI-FIN-014": {
       "mistakes": {
@@ -266,15 +266,15 @@
     },
     "REBRHI-FIN-042": {
       "mistakes": {
-        "0": "Thinks a construction loan on the home is covered because the home secures it.",
-        "2": "Thinks every loan secured by a residence, purchase loans included, can be rescinded.",
-        "3": "Thinks the right follows the type of loan and not whether the borrower lives there."
+        "0": "Thinks any loan secured by the principal residence can be rescinded, missing the exemption for first construction.",
+        "2": "Thinks the three-day right protects home buyers on their purchase mortgage, which is exempt.",
+        "3": "Thinks the right follows every home equity loan, whether or not the borrower lives in the house."
       },
-      "defence": "",
-      "revision": "f0ad10c290de2f5580380fc9f32dc21328d256e710a772ad473904dfe132bf0f",
+      "defence": "The options mix two houses with three loan purposes, so a shared phrase alone does not settle it. The reader must know that purchase and first construction loans are exempt and that the dwelling must be the borrower's principal one.",
+      "revision": "5b55802541ddda76cea62caa7a683b213d6be4d98a2243196d604b5bdada0712",
       "novice": "knowledge",
-      "rule": "Know TILA rescission covers non-purchase loans on the principal dwelling only.",
-      "pick": 3,
+      "rule": "Must know rescission covers non-purchase liens on the principal dwelling: purchase and initial construction loans are exempt, and a rental is not a principal residence. Picking C from the shared option features still leaves the purchase and construction loans to rule out by knowledge.",
+      "pick": 1,
       "why": "K"
     },
     "REBRHI-FIN-043": {
@@ -565,16 +565,16 @@
     },
     "REBRHI-AGENCY-053": {
       "mistakes": {
-        "0": "Thinks a commission is earned only when a sale closes.",
-        "1": "Thinks a full-price offer forces the owner to sell.",
-        "2": "Thinks a broker without a sale can only recover expenses."
+        "0": "Thinks a commission is earned only at closing, even when the owner's own refusal stops the sale.",
+        "1": "Thinks a listing binds the owner to sell to any buyer who meets its terms, when it only binds her to pay the broker.",
+        "2": "Thinks an owner who backs out before a sale contract need only repay the broker's expenses."
       },
-      "defence": "Many people believe no sale means no commission, so A is the common-sense answer. The pick needs the ready, willing and able rule.",
-      "revision": "54e7a3ad13fc28286dff2aa183aa4b8dfa30d4f88a6aee03f87ea0de7c13f3f0",
+      "defence": "Seen alone, each option is a possible result of a failed sale, and the options-only pick was tagged as a guess. The reader must know that finding a ready, willing and able buyer on the listed terms earns the commission.",
+      "revision": "38d0c670cbfafba81c1109bae401340a6d7bd2665c60f0604df479247abf767f",
       "novice": "knowledge",
-      "rule": "Know the broker earns the full commission on producing a ready, willing and able buyer.",
+      "rule": "Must know the broker earns the commission on producing a ready, willing and able buyer on the listing terms even if the owner refuses to sell; 'nothing, no sale closed' is a believable trap.",
       "pick": 3,
-      "why": "S"
+      "why": "G"
     },
     "REBRHI-AGENCY-054": {
       "mistakes": {
@@ -747,14 +747,14 @@
     },
     "REBRHI-PRACT-043": {
       "mistakes": {
-        "1": "Thinks a structural change such as a doorway is what must be put back.",
-        "2": "Thinks the landlord may always have the unit restored in full.",
-        "3": "Thinks no change made for a disability can ever be undone."
+        "1": "Thinks structural work must be reversed while small fixtures such as grab bars may stay.",
+        "2": "Thinks a tenant must always return the unit to its original condition, whatever the change.",
+        "3": "Thinks fair housing law bars a landlord from asking for any restoration of a disability modification."
       },
       "defence": "",
-      "revision": "4d336d6fd72b92570b7a561861b0223a50c69f4eca0d342123c616a5b11a9ab3",
+      "revision": "f95d3da3851f13c84fc7586ffd2ab3ec2ee14459a5667a47462efe2b902225f5",
       "novice": "knowledge",
-      "rule": "Must know which interior modifications a landlord may require restored (grab bars) and which normally stay (widened doorway).",
+      "rule": "Must know that interior modifications may have to be restored only where they affect the next tenant's use: grab bars removed, widened doorway left in place.",
       "pick": 2,
       "why": "S"
     },
@@ -1020,15 +1020,15 @@
     },
     "REBRHI-FACT-004": {
       "mistakes": {
-        "1": "Uses the 15 days a buyer has to rescind after a seller's disclosure statement.",
-        "2": "Uses the 30-day cancellation period for a new condominium contract.",
-        "3": "Uses the seven-day time share cancellation period."
+        "3": "Thinks the buyer gets one week to back out after signing for the lease documents.",
+        "1": "Assumes a half-month review period for lease documents, longer than the statute gives.",
+        "2": "Thinks a long-term ground lease comes with a full month in which the buyer may cancel."
       },
-      "defence": "",
-      "revision": "d029c874aedc83efbba6dcb357ad59dd5e26854ebbb76ef620ac63f99913c918",
+      "defence": "All four periods are ordinary review periods and none stands out, and the options-only pick was tagged as a guess. The answer needs the leasehold residential lot disclosure law.",
+      "revision": "b38714ec1a1fa55b84b9a84f16c6a18301089775f7915f87e9d6eb4ae3ec3b30",
       "novice": "knowledge",
-      "rule": "Know the Hawaii cancellation period for leasehold house lot buyers after receiving lease documents.",
-      "pick": 1,
+      "rule": "Must know the statutory cancellation period after acknowledging receipt of the lease documents; all four day counts are plausible.",
+      "pick": 0,
       "why": "G"
     },
     "REBRHI-FACT-005": {
@@ -1176,15 +1176,15 @@
     },
     "REBRHI-LAND-001": {
       "mistakes": {
-        "0": "Thinks a change in a state district needs the governor's approval.",
-        "2": "Thinks the department that manages state lands decides every land matter.",
-        "3": "Thinks every state district boundary change goes to the commission whatever the size."
+        "3": "Thinks the state commission decides every district boundary change, missing that ordinary farmland under 15 acres goes to the county.",
+        "0": "Thinks changing a state land use district needs the approval of the state's chief executive.",
+        "2": "Thinks the department that manages state-owned land also decides boundary changes for private farmland."
       },
-      "defence": "The districts are state districts, so the Land Use Commission is the natural answer. Choosing the county needs the fifteen-acre rule.",
+      "defence": "",
       "revision": "5de187504c74957fde9cabb9ef19c70407030ff3dcce05b0a007fcf391690f6c",
       "novice": "knowledge",
-      "rule": "Know the 15-acre line that sends small agricultural reclassifications to the county.",
-      "pick": 1,
+      "rule": "Must know Hawaii district boundary changes for farmland areas of this size (15 acres or less goes to the county, with exceptions for certain important agricultural or conservation land) are decided by the county, not the Land Use Commission.",
+      "pick": 3,
       "why": "K"
     },
     "REBRHI-LAND-002": {
@@ -1462,15 +1462,15 @@
     },
     "REBRHI-COND-001": {
       "mistakes": {
-        "0": "Thinks a quarter year away is allowed before anyone must act.",
-        "1": "Thinks two months of absence are allowed.",
-        "2": "Uses the ten-day period for reporting other changes."
+        "2": "Thinks the ten-day limit for reporting changes to the commission also sets the absence that needs a temporary principal broker.",
+        "1": "Thinks a firm may run for two months without its principal broker before the commission has to be told.",
+        "0": "Thinks only an absence of a full quarter counts as long enough to need a temporary principal broker."
       },
-      "defence": "The four counts share one wording. Only the rule on absent brokers shows that thirty days is the line.",
-      "revision": "95edf37e8468b3d9d7466dcac9c025e699a131dd3c81a2b9de8318647fb2a07d",
+      "defence": "",
+      "revision": "5de444ac630d90e7c003b0e4c851d255b24bb8e2a2d9459e72bc8a6f203ff98c",
       "novice": "knowledge",
-      "rule": "Know the absence length that triggers a temporary principal broker.",
-      "pick": 3,
+      "rule": "Must know the Hawaii length of absence that triggers naming a temporary principal broker; all four day thresholds are plausible.",
+      "pick": 0,
       "why": "G"
     },
     "REBRHI-COND-002": {
@@ -1488,14 +1488,14 @@
     },
     "REBRHI-COND-003": {
       "mistakes": {
-        "0": "Uses the thirty-day period for naming a temporary broker.",
-        "1": "Thinks a business letter must be answered within a working week.",
-        "3": "Thinks two weeks is the normal time for paperwork."
+        "1": "Thinks an applicant's written request must be met within a working week, which is stricter than the rule.",
+        "3": "Assumes a two-week turnaround for paperwork instead of the period the commission's rule sets.",
+        "0": "Carries over the 30-day period from the rule on a principal broker's absence to the experience statement."
       },
-      "defence": "Four short periods look equally fair for a letter. The pick needs the ten-day rule.",
-      "revision": "d274ebd7866481f7e49e6af7454ab8b4483ebb1c10fed70052961dc442473a82",
+      "defence": "Four plain day counts give no clue to the period, and the options-only pick was tagged as a guess. The right one has to be known from the commission's rule on experience statements.",
+      "revision": "a2a391f5c7dd78368fa80a6e00002677ccce9a7e072be6adb036037043c43ac5",
       "novice": "knowledge",
-      "rule": "Must know the Hawaii deadline for a principal broker to give an experience statement; the four day counts are all plausible and the stem gives no hint.",
+      "rule": "Must know the Hawaii deadline for a principal broker to give a requested experience statement; 5, 10, 14 and 30 days are all plausible.",
       "pick": 2,
       "why": "G"
     },

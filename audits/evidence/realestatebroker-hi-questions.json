@@ -646,7 +646,7 @@
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec34-43.pdf",
           "edition": "12 CFR 34.43, January 1, 2026 edition",
           "locator": "paragraph (a)(1)",
-          "quote": "The transaction is a residential real estate transaction that has a transaction value of $400,000 or less"
+          "quote": "An appraisal performed by a State certified or licensed appraiser is required for all real estate-related financial transactions except those in which: (1) The transaction is a residential real estate transaction that has a transaction value of $400,000 or less"
         },
         {
           "claim": "The commercial figure is $500,000.",
@@ -654,13 +654,20 @@
           "edition": "12 CFR 34.43, January 1, 2026 edition",
           "locator": "paragraph (a)(13)",
           "quote": "The transaction is a commercial real estate transaction that has a transaction value of $500,000 or less"
+        },
+        {
+          "claim": "Separate exceptions, such as agency insured or guaranteed loans, carry no dollar limit, so the question sets them aside.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec34-43.pdf",
+          "edition": "12 CFR 34.43, January 1, 2026 edition",
+          "locator": "paragraph (a)(9)",
+          "quote": "The transaction is wholly or partially insured or guaranteed by a United States government agency or United States government sponsored agency"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "75e7ed031956313de77daa6efd5fe85ba8ad1cc1eed058ba1c4045fba89a3300",
+        "revision": "d7863502fd9831e197629598750a2997e88b60e5df8e2aeaa6ca565a20c2adc5",
         "reviewer": "reader-realestatebroker-hi",
-        "reason": "Section 34.43(a)(1) excepts residential transactions of $400,000 or less for national banks. $500,000 is the commercial line in (a)(13), $1 million belongs to certain business loans and $250,000 is no longer the residential line.",
+        "reason": "12 CFR 34.43(a)(1) excepts a residential real estate transaction with a transaction value of $400,000 or less from the State certified or licensed appraiser requirement; the OCC rule applies to national banks. $250,000 understates the limit, $500,000 is the commercial figure in (a)(13), and $1,000,000 belongs to business loans in (a)(5) and the certified appraiser rule in (d)(1). The stem sets aside the exceptions without this limit, such as (a)(9) and (a)(10). The eCFR shows no later amendment to the section. The two dollar figures are quoted limits, not computed.",
         "math": "none",
         "official": true,
         "question": true,
@@ -763,9 +770,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e7527f740b52a43b345adc792a0a745419abd6fff68e176c4e0d468bca6fe8c3",
+        "revision": "1709ccfd8e07f89c9c4e6285b71ba7f5b1d291b0a60f573558bf3f63a1e756ff",
         "reviewer": "reader-realestatebroker-hi",
-        "reason": "Rescission attaches to a security interest in the principal dwelling, and paragraph (f)(1) with 1026.2(a)(24) removes loans to buy or first build it. A rental house is not that dwelling, so only the home equity loan on the residence fits.",
+        "reason": "12 CFR 1026.23(a)(1) gives rescission where a security interest is taken in the consumer's principal dwelling, which fits the home equity loan on the residence. Paragraph (f)(1) exempts a residential mortgage transaction, and 1026.2(a)(24) defines that as financing the acquisition or initial construction of the principal dwelling, which removes the purchase and building loans. The rental house is not a principal dwelling, so the right never attaches. No other exemption in (f) is suggested by the stem. Both explanation sentences follow the quoted text.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1455,18 +1462,18 @@
           "quote": "The principal will not be relieved from liability by a capricious refusal to consummate a sale"
         },
         {
-          "claim": "The broker need only find a ready, willing and able buyer.",
+          "claim": "The broker need only find a ready, willing and able buyer within the listing period.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
           "locator": "Right to commission",
-          "quote": "the broker has found a customer ready, willing and able to purchase upon the price and terms in such contract"
+          "quote": "if, within the time specified in the listing agreement, the broker has found a customer ready, willing and able to purchase upon the price and terms in such contract"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "b5c91a091ccef8b5e31ddd7692768cbcaf7906e5f50f04d80ac39d7fea2f1282",
+        "revision": "b362f01f8190970d212975599873ccd0702b027a029fad82776a72299d6ccc10",
         "reviewer": "reader-realestatebroker-hi",
-        "reason": "The broker produced an able buyer on the listed terms, and a capricious refusal does not relieve the principal. Closing is not required, the commission is not cut to costs, and the listing does not itself convey the land to the buyer.",
+        "reason": "Chapter 10 of the Reference Book says a broker who, within the listing's time, finds a customer ready, willing and able on its price and terms keeps the compensation contracted for or its equivalent in damages, and a capricious refusal to complete the sale does not relieve the principal. The stem gives a current listing, its exact terms and a mere change of mind. No closing is needed, so nothing is wrong; the measure is the agreed compensation, not costs; and the claim is the broker's for pay, not the buyer's for a deed. Both explanation sentences are in the quotations. This is the common-law rule tested on the uniform part.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1967,14 +1974,21 @@
           "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol1/pdf/CFR-2025-title24-vol1-sec100-203.pdf",
           "edition": "24 CFR 100.203, April 1, 2025 edition",
           "locator": "paragraph (c), example (2)",
-          "quote": "for the doorway to be narrowed at the end of the lease because a wider doorway will not interfere with the landlord’s or the next ten"
+          "quote": "the landlord may not, in usual circumstances, condition permission for the modification on the applicant paying for the doorway to be narrowed at the end of the lease because a wider doorway will not interfere with the landlord’s or the next"
+        },
+        {
+          "claim": "The landlord may condition permission on an agreement to restore the interior where that is reasonable.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol1/pdf/CFR-2025-title24-vol1-sec100-203.pdf",
+          "edition": "24 CFR 100.203, April 1, 2025 edition",
+          "locator": "paragraph (a)",
+          "quote": "the landlord may, where it is reasonable to do so, condition permission for a modification on the renter agreeing to restore the interior of the premises to the condition that existed before the modification, reasonable wear and tear excepted"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d724c0ef90446c4b0735efc83f7b460062012537f363caf5870cff4b4468938e",
+        "revision": "a2c99ad13143b75740612495f148b941ee7d978f00da3823fc1eea2fe82de882",
         "reviewer": "reader-realestatebroker-hi",
-        "reason": "The examples in 24 CFR 100.203(c) let a landlord require removal of grab bars but not, in usual circumstances, narrowing of a widened doorway. Only the grab bars alone match both examples.",
+        "reason": "24 CFR 100.203(c) answers both halves directly: example (1) says requiring removal of the grab bars at the end of the tenancy is reasonable, and example (2) says the landlord may not in usual circumstances make permission depend on narrowing the doorway again. That rules out the doorway alone, both changes and neither change; the stem's word usually matches the source's usual circumstances. The last quotation stops at the next, but the regulation continues with tenant's use and enjoyment of the premises, so the explanation's reason is the regulation's own.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2780,13 +2794,20 @@
           "edition": "Hawaii Revised Statutes, current text on the Legislature's data server, read 2026-12-22",
           "locator": "§516-71(a)",
           "quote": "for any sale of a leasehold residential lot"
+        },
+        {
+          "claim": "The parties may agree to reduce or extend the period.",
+          "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0516/HRS_0516-0071.htm",
+          "edition": "Hawaii Revised Statutes, current text on the Legislature's data server, read 2026-12-22",
+          "locator": "§516-71(d)",
+          "quote": "The seller and buyer, on a standardized form, may agree to reduce or extend the time period provided herein for production and review of the applicable lease documents"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "4d76dee7bbd145a49b0340c1afeb64977298f186664f96bf73718a6495940ae8",
+        "revision": "ef1988857d1a0e0a5594e6bd111349193364cabdf5bfc1bbd5116f3defef3461",
         "reviewer": "reader-realestatebroker-hi",
-        "reason": "Section 516-71(c) lets the buyer cancel within ten calendar days of acknowledged receipt of the lease documents. Fifteen, thirty and seven days belong to other Hawaii purchases, and no agreed change of period is stated.",
+        "reason": "HRS 516-71(c) lets the buyer of a leasehold residential lot cancel with no loss of deposit within ten calendar days of acknowledged receipt, and (a) gives the same ten calendar days to review, accept or reject after receiving the lease, so either reading of the receipt gives the keyed period. No 7, 15 or 30-day period appears in the section. Subsection (d) allows a change on a standardized form, which the stem sets aside. The 2026 table lists no amendment to 516-71. The explanation restates (c) and (d).",
         "math": "none",
         "official": true,
         "question": true,
@@ -3198,18 +3219,18 @@
           "quote": "may petition the appropriate county land use decision-making authority of the county in which the land is situated for a change in the boundary of a district involving lands less than fifteen acres presently in the rural and urban districts and lands less than fifteen acres in the agricultural district that are not designated as important agricultural lands"
         },
         {
-          "claim": "Over fifteen acres goes to the Land Use Commission.",
+          "claim": "Conservation district land, areas over fifteen acres and important agricultural land go to the Land Use Commission.",
           "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0205/HRS_0205-0003_0001.htm",
           "edition": "Hawaii Revised Statutes, current text on the Legislature's data server, read 2026-12-22",
           "locator": "§205-3.1(a)",
-          "quote": "land areas greater than fifteen acres, or lands delineated as important agricultural lands shall be processed by the land use commission"
+          "quote": "District boundary amendments involving lands in the conservation district, land areas greater than fifteen acres, or lands delineated as important agricultural lands shall be processed by the land use commission"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "0f7742055fdfed9310128be6fa5cfe3a974f7afd4962af0c4c143646cd606859",
+        "revision": "8836b56dc09c1893d0e7fd86da8650ba425ea1a73e490becb702da85ff74731e",
         "reviewer": "reader-realestatebroker-hi",
-        "reason": "Section 205-3.1(b) sends agricultural land under fifteen acres that is not designated important to the county, and 12 ordinary acres fit. The Land Use Commission takes larger or designated land, and neither the governor nor the land department decides.",
+        "reason": "HRS 205-3.1(b) sends a boundary change for less than fifteen acres in the agricultural district, not designated important agricultural land, to the county land use decision-making authority, and (c) says the Land Use Commission need not consider it. Twelve acres of ordinary farmland fits. Subsection (a) reserves for the commission conservation land, areas over fifteen acres and important agricultural land, so that option fails; the Governor and the state land department have no deciding role. The 2026 table lists no amendment to 205-3.1, and the new chapter 205 section from HB1881 only bans ropeways. The explanation's county and commission split is in the two quotations.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3868,14 +3889,14 @@
           "url": "https://cca.hawaii.gov/wp-content/uploads/2026/02/99-C.pdf",
           "edition": "Hawaii Administrative Rules, title 16, chapter 99, compiled December 19, 2016, as posted by the Real Estate Commission 2026-12-22",
           "locator": "§16-99-3(o)",
-          "quote": "absent from the principal place of business for more than thirty calendar days, and no other broker-in-charge is registered for the principal place of business, the principal broker shall submit to the commission a signed, written notification of the absence designating a temporary principal broker"
+          "quote": "Prior to the time the principal broker or the broker-in-charge is absent from the principal place of business for more than thirty calendar days, and no other broker-in-charge is registered for the principal place of business, the principal broker shall submit to the commission a signed, written notification of the absence designating a temporary principal broker"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "1f775c1823f6e882483cd74dc21b9f44435e1a6fdff2eb6290c0b192880ae635",
+        "revision": "d90c2a6fc9a563ec9ff37a2a9edfbf4e6771742629b5030d87c1a638be39d425",
         "reviewer": "reader-realestatebroker-hi",
-        "reason": "Rule 16-99-3(o) requires signed notice naming a temporary broker before an absence over thirty calendar days when no broker-in-charge is registered there. 60 and 90 days are past that trigger and ten is before it.",
+        "reason": "Rule 16-99-3(o) calls for a signed notice designating a temporary principal broker before the principal broker's absence exceeds thirty calendar days when no other broker-in-charge is registered at the principal place of business; the stem's only broker meets that condition. The 10-day option would catch absences of 11 to 30 days that the rule leaves alone, and the 60 and 90-day options would let absences of 31 days or more go without notice. The explanation repeats only the notice, the 30-day limit and the no-other-broker-in-charge condition, all in the passage.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3920,18 +3941,18 @@
       "author": "builder-realestatebroker-hi",
       "citations": [
         {
-          "claim": "Experience statements are due within ten days of a written request.",
+          "claim": "Experience statements for present or former associates are due within ten days of a written request.",
           "url": "https://cca.hawaii.gov/wp-content/uploads/2026/02/99-C.pdf",
           "edition": "Hawaii Administrative Rules, title 16, chapter 99, compiled December 19, 2016, as posted by the Real Estate Commission 2026-12-22",
           "locator": "§16-99-3(q)",
-          "quote": "Within ten days of receiving a written request, it shall be the responsibility of the principal broker or broker-in-charge of the brokerage firm to provide broker applicants"
+          "quote": "Within ten days of receiving a written request, it shall be the responsibility of the principal broker or broker-in-charge of the brokerage firm to provide broker applicants formerly or presently employed by or associated with them with an accurate experience certification statement"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d2453732af0084dd6e4da0455ae6990c5540da947f8f0d7fd457fe742dc61d86",
+        "revision": "0dcc7ac4049d794bf4aefbcdbc184a0e75c21b77d7fc1ef875a3d580a9d0ac09",
         "reviewer": "reader-realestatebroker-hi",
-        "reason": "Rule 16-99-3(q) makes the experience statement due within ten days of the written request. Five days is quicker than required and 14 and 30 days would be late.",
+        "reason": "Rule 16-99-3(q) makes the principal broker or broker-in-charge provide broker applicants formerly or presently employed by or associated with them an accurate experience certification statement within ten days of receiving a written request. The stem supplies a written request from a current associate to the principal broker. Five days is stricter than the rule, and 14 and 30 days would both be late. The blind reader's low confidence was only about recalling the number, which the rule states outright. Every part of the explanation is in that passage.",
         "math": "none",
         "official": true,
         "question": true,

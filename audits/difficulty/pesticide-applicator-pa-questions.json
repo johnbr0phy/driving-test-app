@@ -1,0 +1,658 @@
+{
+  "author": "builder-pesticide-pa",
+  "novice": "novice-reader-pesticide-pa",
+  "choices": "options-reader-pesticide-pa",
+  "reviewer": "subject-reviewer-pesticide-pa",
+  "items": {
+    "PESTPA-LIC-001": {
+      "mistakes": {
+        "0": "The supervisor is thought to need to be close by, as if working alone meant near-constant supervision.",
+        "1": "A short drive of about two hours is assumed to be the limit, as in rules that set a travel radius.",
+        "3": "Reaching the site by the next day is thought to be enough because the technician is registered."
+      },
+      "defence": "",
+      "revision": "81fa1adb726ee630d12c264dddde66e18c73f010c54e8623f0ae9322ff222956",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania response-time limit of 5 hours; a novice would tend to guess 1 or 2 hours.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTPA-LIC-002": {
+      "mistakes": {
+        "1": "Because the spray lands on the ground outside, the work is taken for a lawn treatment.",
+        "2": "Beds and shrubs around the building make the learner think the plantings, not the building, are being protected.",
+        "3": "Ants at a restaurant are assumed to be a public health pest, the category meant for invertebrates such as mosquitoes that affect public health."
+      },
+      "defence": "",
+      "revision": "0e4d4649b968ec936775210ad1d1731a559f01cd2643987d49b84e6c466149e0",
+      "novice": "knowledge",
+      "rule": "Must know Pennsylvania's category assignments; 'household and health related' is suggestive but a restaurant exterior spray could as plausibly be lawn and turf or public health to a beginner, and requires knowing the category covers structural pest control.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTPA-LIC-003": {
+      "mistakes": {
+        "0": "One week of on-the-job training is thought to satisfy the rule.",
+        "2": "The learner doubles the period, treating it as two months of apprenticeship.",
+        "3": "A three month probation period is assumed to apply, as in many jobs."
+      },
+      "defence": "All four periods are ordinary training lengths; only 128.52(a) picks out 30 days, so a correct pick without that rule was a one in four guess.",
+      "revision": "f34b90131bd990ce4366f153f9087801bdfd21d20e6162bb366e586be586672c",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania minimum technician training period of 30 days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTPA-LIC-004": {
+      "mistakes": {
+        "0": "Small lettering is assumed to be enough as long as the number is on the truck.",
+        "1": "Two inches, a common size for vehicle lettering, is taken for the state minimum.",
+        "2": "The learner assumes the number has to be readable from far off, so expects large six inch figures."
+      },
+      "defence": "",
+      "revision": "3e37e99f027361db9f47b98944b5f8a0d29a12bc4bd79fe4b4805ff79930fe42",
+      "novice": "knowledge",
+      "rule": "One has to know the Pennsylvania minimum letter height; 2, 3 and 6 inches are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTPA-LIC-005": {
+      "mistakes": {
+        "1": "The certificate is confused with the business licence, which ends on December 31.",
+        "2": "The certificate is confused with the technician registration, which ends on February 28.",
+        "3": "The certificate is thought to run out at the end of March, just before the spray season."
+      },
+      "defence": "",
+      "revision": "9006943c8d578469d2a1a12c2020f1c9fc27fe3135cf903f782fd5bca838a8b4",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania commercial certificate expiry date (March 31); December 31 is the natural wrong guess.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTPA-LIC-006": {
+      "mistakes": {
+        "0": "Any rental with more than one household is thought to count as an apartment building under the rule.",
+        "2": "The rule is thought to start only at a mid-size building of six units.",
+        "3": "Only large complexes are believed to need a certified applicator."
+      },
+      "defence": "2, 6 and 10 units are all believable cutoffs; the four-unit line comes only from 128.41(a)(3)(vi).",
+      "revision": "5ca728a3383eafceb3b050c56ac75cabde692207fba587a212681401b98fa3bc",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania threshold of 4 or more units.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTPA-RUL-001": {
+      "mistakes": {
+        "0": "One season or year of records is thought to be enough.",
+        "1": "The two year federal record period for restricted use pesticides is applied to the Pennsylvania business.",
+        "3": "A long five year period, as for many business records, is assumed."
+      },
+      "defence": "",
+      "revision": "69691aa53bf8550ffd10e43dcd413bcdefe817b39305b52919cdca7130c40503",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania retention period (3 years) among 1, 2, 3, 5.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTPA-RUL-002": {
+      "mistakes": {
+        "1": "Three days is thought to be allowed for paperwork, by analogy with the 72 hour notice window.",
+        "2": "A two week paperwork deadline is assumed for completing records, as under some federal timelines.",
+        "3": "The deadline for giving a farm customer the record is mistaken for the deadline for writing it."
+      },
+      "defence": "",
+      "revision": "4c60160e1d7dfc0d545c02a60a0da53a11b6eca1e30a2303404463f03382edf3",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania deadline for completing the record (24 hours); 72 hours, 14 and 30 days are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTPA-RUL-003": {
+      "mistakes": {
+        "0": "The 100 foot limit for restricted use sprays near protected lands is mixed up with the registry distance.",
+        "1": "Only near neighbours, within about 250 feet, are thought to be entitled to notice.",
+        "3": "The learner assumes a wider safety circle of 1,000 feet for hypersensitive people."
+      },
+      "defence": "100, 250 and 1,000 feet are all normal notice or buffer distances; the 500 foot figure has to be known from 128.112(a)(1).",
+      "revision": "a97089e01a6ff4b9c73602dafeb5e6c5e7a77df7034bf320d1c81344beaafa67",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania registry distance of 500 feet among 100, 250, 500, 1,000.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTPA-RUL-004": {
+      "mistakes": {
+        "0": "Notice on the same day is thought to be enough to let the person leave.",
+        "2": "A week's warning is assumed, as in the 7 day period used for farm information requests.",
+        "3": "Registry notice is confused with the 14 to 45 day prior notification in the definitions."
+      },
+      "defence": "Each window is one a business could plausibly use, and one is a real Pennsylvania window for another notice; telling them apart takes 128.112(a)(3).",
+      "revision": "5fb39b5a055dc23de87c083d112a6bc0502a0689ac55856f26e568a42365497e",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania registry notice window of 12 to 72 hours; other windows are conceivable (although 12-72 h is the more practical looking one, 7 to 10 days also is).",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTPA-RUL-005": {
+      "mistakes": {
+        "0": "The learner believes the hallway is safe to reopen as soon as the spray has dried and the air has cleared, and assumes the state rule sets about 2 hours for that.",
+        "1": "The learner believes Pennsylvania uses the short 4-hour restricted-entry interval found on some farm labels as the waiting time for schools.",
+        "2": "The learner believes students must be kept out for a full day after any school treatment, so only spraying the day before would be legal."
+      },
+      "defence": "",
+      "revision": "770fa5b584635ba528c6a29632f1ce01158517e53b1d85391de6a3f9e80026da",
+      "novice": "knowledge",
+      "rule": "Has to know Pennsylvania's school rule that students are not expected in the treated area for class within 7 hours; 2, 4, 7 and 24 hours are all believable and the stem gives no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTPA-RUL-006": {
+      "mistakes": {
+        "0": "A narrow 25 foot buffer, the distance used for wells in the farm notice exception, is applied here.",
+        "2": "The 50 foot mixing distance from water in the core manual is taken for the protected land buffer.",
+        "3": "The 500 foot registry notice distance is mistaken for the protected land buffer."
+      },
+      "defence": "25, 50 and 500 feet are real pesticide distances used elsewhere, so the 100 foot buffer has to be known from 128.102(a).",
+      "revision": "ce5e61af6ccd8a0a893986b983e8b3497ea8152440977e0163b161786a96a408",
+      "novice": "knowledge",
+      "rule": "Must know the 100-foot separation from natural areas; 25, 50, 500 feet are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTPA-RUL-007": {
+      "mistakes": {
+        "0": "The brand and filling date are thought to be enough to trace what is in the container.",
+        "1": "General good practice for service containers, which adds the signal word and registration number, is taken for the state marking rule.",
+        "2": "The vehicle marking rule, which is about the business licence number, is carried over to containers."
+      },
+      "defence": "",
+      "revision": "046a0b9e4dbdb3457c1e497fe585d3299a31b885b5fa8887db85459a043b88c8",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania service container marking (business name and license number); a novice would choose product identity items such as active ingredients or EPA number.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTPA-RUL-008": {
+      "mistakes": {
+        "0": "Placards are thought to be needed only on the morning of the job.",
+        "1": "Two full days of notice are assumed, like the 48 hours in federal warning sign rules.",
+        "2": "The outer limit of the 72 hour registry window is mistaken for the placard lead time."
+      },
+      "defence": "",
+      "revision": "aceabe702548927ba1a09673f6090aec648dfb6d14e7306196e6513fecb095c7",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania placard lead time of 18 hours; a novice would lean to 48 or 72.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTPA-LAW-001": {
+      "mistakes": {
+        "1": "The learner believes application details come down on the same schedule as field warning signs, which must be removed or covered within 3 days.",
+        "2": "The learner believes application details stay up for a full year, mixing the display period up with the yearly cycle for worker safety training.",
+        "3": "The learner believes the 2-year period for keeping the application record is also the period for which it must be displayed."
+      },
+      "defence": "",
+      "revision": "4ff8fa32dc052e6805a817ba3d89844dc6be6d0125d293fd3d30c14f434fa16a",
+      "novice": "knowledge",
+      "rule": "Has to know application information stays displayed at least 30 days after the restricted-entry interval ends, and not confuse it with the 2-year record retention period.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTPA-LAW-002": {
+      "mistakes": {
+        "0": "The learner believes the 4-hour posting threshold for greenhouses and other enclosed spaces also applies to an open field.",
+        "1": "The learner believes 12 hours, a common restricted-entry interval on labels, is the point above which an oral warning is no longer enough.",
+        "3": "The learner believes signs become mandatory once entry is restricted for more than one full day, and does not know an oral warning is still allowed up to 48 hours."
+      },
+      "defence": "",
+      "revision": "7fd9b30800652e1e71fdc62b817e3524567e20b0384462285c148b784a14158b",
+      "novice": "knowledge",
+      "rule": "Has to know the Worker Protection Standard outdoor posting trigger is a restricted-entry interval over 48 hours; 4, 12 and 24 hours are equally plausible (4 is the enclosed-space figure, not a field).",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTPA-LAW-005": {
+      "mistakes": {
+        "0": "Training is thought to have to be repeated every season, about every 90 days.",
+        "2": "Training is thought to last two years, like many workplace refreshers.",
+        "3": "The interval is confused with the maximum five year certification period for certified applicators."
+      },
+      "defence": "",
+      "revision": "2f226a74b97c7dac46316b5a010c199ea239a4e4aefe61838b0d16c8e7387ef7",
+      "novice": "knowledge",
+      "rule": "Must know the federal 12-month training interval; 90 days, 24 months and 5 years are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTPA-LBL-001": {
+      "mistakes": {
+        "0": "The order is reversed, so the last number is thought to be the manufacturer.",
+        "1": "The last set of digits is taken for the product number, which is really the second set.",
+        "2": "The registration number is confused with the establishment number, which identifies the producing facility."
+      },
+      "defence": "",
+      "revision": "e6451cc2ccde078545359d4d3574ba7cf99b4cc9ad62ea3ab81a678b1fa90e52",
+      "novice": "knowledge",
+      "rule": "Must know the third number set in a three-part EPA Reg. No. is the distributor; a novice would guess 'specific product' or factory (confusion with Est. No.).",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTPA-LBL-005": {
+      "mistakes": {
+        "0": "WARNING is thought to be the strongest word, so it is put with the most toxic category.",
+        "1": "WARNING and CAUTION are swapped, placing WARNING with slightly toxic products.",
+        "3": "The scale is read upside down, with IV taken as a high hazard."
+      },
+      "defence": "",
+      "revision": "f2dd4a31f7ae9104d73ee9737cb835fe9adf197e08855df3a660b0555950a568",
+      "novice": "knowledge",
+      "rule": "Must know WARNING corresponds to Category II; III is equally guessable as a middle category.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTPA-LBL-019": {
+      "mistakes": {
+        "1": "The 4 hour interval allowed for certain low risk products is thought to be the general one.",
+        "2": "The interval for Categories III and IV is applied to Category II.",
+        "3": "The Category I interval is applied to Category II."
+      },
+      "defence": "",
+      "revision": "71417cab0e013ae9eb62e5eaa6b229ff71752ddbd926cb96125af1dce82eb208",
+      "novice": "knowledge",
+      "rule": "Must know EPA's general REI for Category II is 24 hours (12, 48 are plausible).",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTPA-LBL-004": {
+      "mistakes": {
+        "0": "DANGER alone is read as DANGER-POISON, the mark for products that can kill when swallowed.",
+        "2": "DANGER is confused with WARNING, the word for moderate toxicity.",
+        "3": "Signal words are believed to describe long term illness, although they reflect acute hazards only."
+      },
+      "defence": "",
+      "revision": "c19fc4e795f373cc6c3d9629f7073272ca0100d5ce44a8603a5115a3cec35cda",
+      "novice": "knowledge",
+      "rule": "Must know DANGER without skull and POISON signals corrosive skin or eye damage; a novice would likely associate DANGER with death if swallowed.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTPA-LBL-009": {
+      "mistakes": {
+        "0": "A mid-range figure is picked because the learner thinks 40 is too small a number to mark a dangerous product.",
+        "1": "A value over 1,000 is thought to mark the point where a product becomes highly toxic.",
+        "3": "A higher LD50 is thought to mean a more toxic product."
+      },
+      "defence": "The numbers alone do not help: a learner who does not know that LD50 is a lethal dose naturally picks the largest value, 4,000.",
+      "revision": "1787e35560d71fc6e07a321b2dd4dd8ba0bdeacd2655c5472a5043ccb68f657b",
+      "novice": "knowledge",
+      "rule": "Must know a lower LD50 means more toxic; a beginner could easily pick 4,000 mg/kg as the biggest number.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTPA-LBL-006": {
+      "mistakes": {
+        "0": "The glove rule is thought to sit beside the chemical it protects against.",
+        "1": "Protective equipment is taken as part of how to apply the product, so it is looked for in the directions.",
+        "2": "Protective equipment is linked with handling containers, so it is looked for under storage and disposal."
+      },
+      "defence": "Directions for Use is just as natural a place to look for what to wear; the manual's statement about the heading has to be known.",
+      "revision": "43900c6171c737df5bdb5a6188cddbdba8d8dc8db678a5374329d0a51acb8839",
+      "novice": "knowledge",
+      "rule": "Must know PPE is listed under Precautionary Statements; Directions for Use is an equally attractive heading.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTPA-MGT-002": {
+      "mistakes": {
+        "0": "The economic threshold is confused with the economic injury level, where losses equal the cost of control.",
+        "1": "The threshold is thought to be the point where the crop can no longer be saved.",
+        "3": "Reaching a set pest count is taken as proof that earlier sprays have stopped working."
+      },
+      "defence": "Option A is the textbook definition of the neighbouring term, so a learner who knows only the money idea picks it; the two definitions must be told apart.",
+      "revision": "de8a05dccdd95a94e591bdb7133650ac977ed7a9fd16d87c12e07191f2555707",
+      "novice": "knowledge",
+      "rule": "Must know the economic threshold is the action point; 'losses equal control costs' is the tempting definition of the economic injury level.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTPA-MGT-101": {
+      "mistakes": {
+        "1": "The rule for weeds, which are easiest to control before they flower, is applied to plant diseases.",
+        "2": "Symptoms are taken as the signal to spray, although the plant is already infected by then.",
+        "3": "The insect rule of waiting for a pest count to reach the threshold is applied to fungicides."
+      },
+      "defence": "Treating at the first symptoms or at a threshold is the natural rule from insect control; that disease damage usually cannot be stopped after infection has to be learned.",
+      "revision": "3206bf19dd0bb51398a62f6134554e2be1d353a35abc21ffbd9232a9bd9e13d6",
+      "novice": "knowledge",
+      "rule": "One has to know fungicides are mainly protectants applied before infection; a beginner could well choose first spots or the economic threshold, which echoes 'economic damage' in the stem.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTPA-MGT-102": {
+      "mistakes": {
+        "0": "The purpose of spraying is thought to be killing every last pest.",
+        "2": "Keeping pests out of an area is believed to be what most pesticide use is for.",
+        "3": "Most sprays are thought to be put on before pests appear, as insurance."
+      },
+      "defence": "",
+      "revision": "c3a9c1c7e3d39766a75a7a0aa392bfa8cd312b68f3922bfe1211c143d70f50c9",
+      "novice": "knowledge",
+      "rule": "One has to know most applications aim at suppression; a beginner is likely drawn to Prevention.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTPA-MGT-103": {
+      "mistakes": {
+        "0": "The number is read as one of the toxicity categories I to IV.",
+        "1": "The letter and number are read like a formulation code such as 4F.",
+        "2": "Group is thought to mean a group of crops or sites where the product may be used."
+      },
+      "defence": "",
+      "revision": "9c999e0b1cbc9b2f02b32c14e456cfe71af35a848c7139ff8c1132fbba58703f",
+      "novice": "knowledge",
+      "rule": "One has to know that the Group number on an insecticide label (e.g. 4A) is the resistance-management mode of action code (IRAC); nothing in the stem rules out toxicity category, formulation type or use sites.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTPA-FRM-011": {
+      "mistakes": {
+        "1": "The oily liquid is thought to stick to bees and be carried home as pollen is.",
+        "2": "The word powder suggests pollen-like dust, though the product dissolves in the spray water.",
+        "3": "Any solid particle is thought to be gathered by bees, though granules are much larger than pollen."
+      },
+      "defence": "The words 'particles like pollen' also fit a powder or a granule for someone who has not learned what a microcapsule is.",
+      "revision": "a59b22bcf8f9702fc09bbb854fe312a2f5eef94638c022af97d4b2420b841353",
+      "novice": "knowledge",
+      "rule": "Must know microencapsulated particles are pollen-sized and carried back to the hive; 'particles' also suits granular or soluble powder to a novice.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTPA-FRM-101": {
+      "mistakes": {
+        "0": "The unit is mistaken, taking the figure as ounces because labels often give rates in ounces.",
+        "1": "The rule for dry products, percent by weight, is applied to a liquid.",
+        "3": "The number is taken for the spray volume to put on an acre."
+      },
+      "defence": "The percent rule is right for dry products and is the reading most people know; the liquid rule has to be learned.",
+      "revision": "8bbbc5b54689fcb28a5b65a0512a9aeffe9d51db5048da4a804f0b56321c443e",
+      "novice": "knowledge",
+      "rule": "Must know the number before F/EC means pounds of active ingredient per gallon; ounces per gallon and percent are plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTPA-FRM-102": {
+      "mistakes": {
+        "0": "The dry powder is thought to go in last so that it does not settle out.",
+        "2": "All liquids are treated alike, so a thick flowable is thought to go in after the thinner products.",
+        "3": "A powder that dissolves easily is thought to be safe to leave to the end."
+      },
+      "defence": "",
+      "revision": "433aae4c52a057b9de27807c88223d56a625f06338908fe74dc0d9e2c9cfcc9b",
+      "novice": "knowledge",
+      "rule": "Must know the tank mixing order ends with emulsifiable concentrates; soluble powder or flowable are plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTPA-HAZ-009": {
+      "mistakes": {
+        "0": "Poisoning is thought to widen the pupils, as the antidote atropine does.",
+        "2": "Nerve poisoning is thought to dry up secretions, when it increases them.",
+        "3": "The signs of heatstroke are mistaken for insecticide poisoning."
+      },
+      "defence": "Dilated pupils are the popular picture of a drugged or poisoned person, so the direction of the change must be known.",
+      "revision": "a221d2c5193c6f8c052a93dd83d2755b300086ffeadf4686311d2261efe616d0",
+      "novice": "knowledge",
+      "rule": "Must know organophosphates cause pinpoint pupils; dilated pupils is an equally believable poisoning sign.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTPA-HAZ-101": {
+      "mistakes": {
+        "1": "The palm is thought to absorb most because hands touch pesticide most often.",
+        "2": "The forearm is thought to absorb most because it is bare and has thin skin.",
+        "3": "The foot is thought to absorb most because shoes hold in heat and sweat."
+      },
+      "defence": "",
+      "revision": "de83f01ebccbfad7dbbcaf26ddeb1989871854427f7c40d241d3b715b044973c",
+      "novice": "knowledge",
+      "rule": "Must know the forehead absorbs more than palm, foot or forearm; a novice might pick the palm.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTPA-HAZ-102": {
+      "mistakes": {
+        "0": "The enzyme is believed to recover by the next day.",
+        "1": "The 72 hour gap between the two baseline tests is mistaken for the wait after exposure.",
+        "2": "A week off work is thought to clear the effect."
+      },
+      "defence": "72 hours appears in the same paragraph for another purpose, so the largest number is not safe to assume; the 30 day rule has to be known.",
+      "revision": "299d1f1493db8befb244600c49fc182f7b65fa02e5e0418889308ffb14c8ae05",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day exposure-free wait for a cholinesterase baseline; 72 hours, 7 days are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTPA-HAZ-103": {
+      "mistakes": {
+        "0": "Pyrethroids are thought to share the antidote used for organophosphate insecticides.",
+        "1": "Old, widely used herbicides such as 2,4-D are assumed to have a known antidote.",
+        "3": "Dithiocarbamates are confused with carbamate insecticides, which do have an antidote."
+      },
+      "defence": "",
+      "revision": "f35789e26225f2559742ef2bb436ea82f25b278bffd2a8434bbefb3a624be3fd",
+      "novice": "knowledge",
+      "rule": "Must know anticoagulant rodenticides have vitamin K1 as antidote; the other groups sound equally possible to a novice.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTPA-PPE-004": {
+      "mistakes": {
+        "1": "Gloves outside the sleeves are thought to be enough, without a fold to catch liquid running down.",
+        "2": "The sleeve rule for lowered hands is applied to overhead work, with the cuff fold added.",
+        "3": "The usual rule for work with lowered hands is thought to hold for every job."
+      },
+      "defence": "Sleeves over gloves is the everyday rule, so the overhead exception and the cuff fold both have to be learned or worked out from how liquid runs.",
+      "revision": "a3c2a95a6c4aec44e2fd4531a0927aa2797d581f865ba171375d9491fe6f6028",
+      "novice": "knowledge",
+      "rule": "Must know that for overhead work sleeves and gloves are arranged to stop runoff (gloves over sleeves, cuffs folded up to catch drips); the usual sleeves-over-gloves advice makes the other choices tempting.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTPA-PPE-101": {
+      "mistakes": {
+        "0": "R is thought to stand for restricted, or its eight hour limit is read as a ban with oil.",
+        "1": "P is thought to mean particles only, so not usable with oil.",
+        "3": "The highest efficiency filter is thought to clog with oil and so be barred."
+      },
+      "defence": "",
+      "revision": "09688a25966622fb3258c53b188bfff2de3787c3b44eaca366b2dad2f2548d4e",
+      "novice": "knowledge",
+      "rule": "Must know the N/R/P code (N = not oil resistant); N sounding like 'no oil' is not something an untrained reader relies on reliably among R95, P100, N95, P95.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTPA-PPE-102": {
+      "mistakes": {
+        "0": "The eight hour limit for R-series particulate filters is applied to vapor cartridges on a later day.",
+        "1": "The sign of a clogged particulate filter is applied to a vapor cartridge, which gives no resistance when it is spent.",
+        "2": "The cartridge is thought to last until the season ends if it is stored well."
+      },
+      "defence": "Hard breathing is the natural test for a filter; knowing that vapor can come back out overnight is what makes the workday rule right.",
+      "revision": "9f552bceaa4b11af2630186eaf2d62f2d726f0b508f6119df7d4bc65e54d8753",
+      "novice": "knowledge",
+      "rule": "Must know the rule to discard the cartridge at end of the workday when no schedule exists; 'once breathing gets difficult' is the attractive wrong choice (that is for particulate filters).",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTPA-PPE-007": {
+      "mistakes": {
+        "0": "A stronger signal word is thought to call for a stronger glove material.",
+        "2": "Longer jobs are thought to be what makes the label ask for another material.",
+        "3": "The target pest is thought to decide the protective equipment, as it decides the product."
+      },
+      "defence": "",
+      "revision": "6dff88db3e2a7ea905e8364c6d8d06c95a350a130b5c1313ea7478e6c4724ba4",
+      "novice": "knowledge",
+      "rule": "Must know glove material depends on the product solvent; a beginner would likely pick the signal word.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTPA-ENV-005": {
+      "mistakes": {
+        "1": "The normal daytime pattern, warm air at the ground, is taken for the inversion.",
+        "2": "An inversion is thought to push air upward, when vertical movement nearly stops.",
+        "3": "Drift is linked with gusty air, so the inversion is thought to be turbulent."
+      },
+      "defence": "The word inversion does not say which layer is cooler; one has to know that normal air cools with height.",
+      "revision": "51e766d054630568dc66b78fb5d7f374233e541c6feb4671b819c68a7600cd52",
+      "novice": "knowledge",
+      "rule": "Must know an inversion means cooler air near the ground under warmer air; 'warmer than above' is the tempting opposite.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTPA-ENV-010": {
+      "mistakes": {
+        "0": "The calmest air is thought to give the least drift, ignoring temperature inversions.",
+        "1": "A steady breeze above 10 mph is thought to be fine if it blows away from sensitive sites.",
+        "2": "Strong wind is thought to break up drift by diluting it quickly."
+      },
+      "defence": "Calm air is the common sense answer; rejecting it requires knowing about inversions and the manual's range.",
+      "revision": "244f0674869fa2ae441ee65ade659affebe198b2f5160b22bb85dc55d00df085",
+      "novice": "knowledge",
+      "rule": "One has to know the manual's 3 to 10 mph window; limiting drift makes 0 to 2 mph look right to a beginner.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTPA-ENV-101": {
+      "mistakes": {
+        "0": "A few steps from the water are thought to be enough if nothing is spilled.",
+        "1": "A 25 foot strip, a common buffer width, is taken for the mixing distance.",
+        "3": "A larger setback of the kind used for wells near waste systems is assumed."
+      },
+      "defence": "25 and 200 feet are both real setback distances, so the manual's 50 feet has to be known.",
+      "revision": "fc14763ea7beb47576f8c16fcb9c50b2c25342a1bde847b38362f6ca5bca7a84",
+      "novice": "knowledge",
+      "rule": "Must know the core manual's 50-foot distance; 25 and 200 feet are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTPA-ENV-102": {
+      "mistakes": {
+        "0": "Mild weather is thought to be enough to make these products vaporise badly.",
+        "2": "Ordinary room warmth is taken as the limit for volatile products.",
+        "3": "Only very hot days in the mid 90s are thought to matter."
+      },
+      "defence": "75, 85 and 95 are all believable warm weather limits; the label figure is not something reasoning gives.",
+      "revision": "a66f288cd080fabece240df03acc3acd803a472697532ef8a560a3df28933448",
+      "novice": "knowledge",
+      "rule": "Must know labels use 85 degrees F as the volatility cutoff; 75 and 95 are also believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTPA-STO-011": {
+      "mistakes": {
+        "0": "Stopping the spread is thought to come before stopping the source.",
+        "1": "The product is thought to be cleaned up at once, and containment left for what remains.",
+        "2": "Control is read as a final check on the area after cleanup."
+      },
+      "defence": "Contain first is the most natural guess; that the source is dealt with before the spread has to be known.",
+      "revision": "3c16dbbc4ed023e56f30c5856341db3698aeac2d6343b71fceec3c0c0e497dff",
+      "novice": "knowledge",
+      "rule": "Must know the memorised order control, contain, clean up; 'clean up last' still leaves control-first versus contain-first to know.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTPA-STO-101": {
+      "mistakes": {
+        "1": "A small margin for splashing, 5%, is thought to be enough.",
+        "2": "The learner knows spare room is needed for rain or foam and overestimates it at a quarter of the tank.",
+        "3": "Half a tank extra is thought to be needed for rain and firefighting water."
+      },
+      "defence": "All four margins are plausible design figures and nothing in the stem points to one; the manual's 10% has to be learned.",
+      "revision": "1d9fb5d0c02531ea9e7960b1a18bea3845561036edbac167bceecfd9fbdd7be8",
+      "novice": "knowledge",
+      "rule": "Must know the containment figure of tank volume plus 10 percent (25 percent is an equally likely guess).",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTPA-STO-102": {
+      "mistakes": {
+        "0": "Because its name has Pesticide in it, the general information service is taken for the emergency line.",
+        "2": "The 24-hour poison help line for exposed people is thought to handle spills and fires too.",
+        "3": "A group that deals with pesticide containers is thought to help when a container leaks."
+      },
+      "defence": "",
+      "revision": "54f2f2e4b0621172a5ff34d1181dbeabe00b150f4ad4ab820cc2de7937a70a7a",
+      "novice": "knowledge",
+      "rule": "Must know CHEMTREC is the spill/fire line; a beginner would be drawn to the Poison Control or Pesticide Information Center names.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTPA-APP-101": {
+      "mistakes": {
+        "0": "Flow is thought to rise in direct proportion to pressure.",
+        "1": "The learner knows that more than double is needed but only guesses at the size.",
+        "3": "A cube relation is applied instead of the square relation."
+      },
+      "defence": "",
+      "revision": "65d1e6e6cf8142252ffa8ae7698fe4b4d7ae8ffa8d97340c78ccdbbf4b054ecb",
+      "novice": "knowledge",
+      "rule": "Must know flow varies with the square root of pressure, so doubling flow needs four times pressure; a novice would say two times.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTPA-APP-003": {
+      "mistakes": {
+        "1": "Large droplets are thought to need very low pressure.",
+        "2": "The low pressures used for ordinary drift reduction are applied to air-induction nozzles.",
+        "3": "Drawing in air is thought to need the high pressure of an airblast or handgun sprayer."
+      },
+      "defence": "",
+      "revision": "39568d22d7d5899f2299f491326217553eed747210cab29065a8f314ecace52b",
+      "novice": "knowledge",
+      "rule": "One has to know air-induction nozzles need higher pressure (40 to 100 psi); 15 to 30 psi looks like an ordinary nozzle range and is just as plausible to a beginner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTPA-APP-102": {
+      "mistakes": {
+        "0": "Ceramic is thought to be brittle, so it is expected to break down under abrasion.",
+        "1": "Plastic is thought to be softer than any metal and so to wear first.",
+        "2": "Steel is thought to be scratched and corroded by powder mixes."
+      },
+      "defence": "",
+      "revision": "bea08916572c367685f4a354aa9ece083366baf211f1afdccbe4e4ea2f49e9f8",
+      "novice": "knowledge",
+      "rule": "Must know nozzle wear ratings: brass abrades quickly with wettable powders; a beginner could just as well pick plastic as the 'weak' material.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTPA-APP-103": {
+      "mistakes": {
+        "0": "The base times height product is halved twice.",
+        "2": "The field is worked out as a rectangle, without halving for the triangle.",
+        "3": "The learner multiplies base times height by 2 instead of dividing by 2."
+      },
+      "defence": "The rectangle answer, 4 acres, is offered, and the acre has to be known as 43,560 square feet, so the stem alone does not give the result.",
+      "revision": "cdb524fef1cb137d288ed3306836319f510b91fd05f4b0a52dfb638e5898c727",
+      "novice": "knowledge",
+      "rule": "One has to use half of base times height and know 43,560 square feet per acre (87,120 sq ft = 2 acres); 4 acres traps a missed halving.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTPA-APP-104": {
+      "mistakes": {
+        "0": "The ammonia rinse used to clean out some herbicides is taken for the storage step.",
+        "1": "The tank is thought to need disinfecting before it stands all winter.",
+        "3": "Washing out residue is thought to be the point of the last step, not protecting metal from corrosion."
+      },
+      "defence": "",
+      "revision": "602fe8568772410310495a28e8810fddd8788e583e736224044bb9e5b39bdc0d",
+      "novice": "knowledge",
+      "rule": "Must know a light oil is added before the final flush to prevent corrosion; ammonia, bleach and detergent sound like cleaners a novice would choose.",
+      "pick": 3,
+      "why": "S"
+    }
+  }
+}

@@ -1,0 +1,1939 @@
+{
+  "bank": "data/pesticide-applicator-pa-questions.json",
+  "sources": "tools/pesticide/states/pesticide-pa/sources.md",
+  "items": {
+    "PESTPA-LIC-001": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "A registered technician works under a certified applicator who is available when needed.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.2, definition of under the direct supervision of, (i)",
+          "quote": "by a registered pesticide application technician acting with the instructions and under the control of a certified applicator who is responsible for the actions of the technician and who is available when needed"
+        },
+        {
+          "claim": "Available means able to be at the site within 5 hours of notice.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.2, definition of available if and when needed",
+          "quote": "can be at the application site within 5 hours of receiving notification that his physical presence is necessary"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cf8d3adcf985b4cf1f8e0ef109644830b9c1524f64067c5fc7006f83da138148",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "128.2 lets a registered technician work under a certified applicator who is 'available when needed', and the same section defines that as able to be at the application site within 5 hours of notice. The 1, 2 and 24 hour options match no limit in the definition. The definition's other half (being able to communicate) is not denied by the stem.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-LIC-002": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Household and health related covers use around food handling establishments.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.42(11)",
+          "quote": "The use of a pesticide in, on or around a food handling establishment, a human or nonagricultural animal dwelling"
+        },
+        {
+          "claim": "Outdoor perimeter treatments are in this category.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.42(11)",
+          "quote": "The use of a pesticide in outdoor perimeter treatments to control pests, which may infest the structure, is included."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d92c03bebf9c0d18331dd465b302c4284537887df0b88cef14c7f0a61fb1ae5f",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "128.42(11) covers pesticide use 'in, on or around a food handling establishment' and expressly includes outdoor perimeter treatments against pests that may infest the structure, which is this ant spray. The public health invertebrate category (16) is for pests affecting public health and does not displace that express text; turf and ornamental categories protect plants, not the building.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-LIC-003": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "The training period is at least 30 calendar days.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.52(a)",
+          "quote": "beginning of a training period to consist of at least 30 calendar days of training"
+        },
+        {
+          "claim": "Registration is applied for when training is complete.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.52(b)",
+          "quote": "At the completion of training, the business shall file with the Department an application to register the technician."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "118a28138bd907e4e758438606643c89d3bf8ec4ab2c28a5f0f9f968271c7cbc",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "128.52(a) starts a training period 'of at least 30 calendar days' when the business submits the technician list, and (b) has the business file the registration application at the end of it. 7 days is below that minimum; 60 and 90 are not stated anywhere in 128.51 or 128.52.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-LIC-004": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Figures at least 3 inches high on both sides in a contrasting color.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.31(c)",
+          "quote": "The number must be in figures at least 3 inches high and be located on both sides of the vehicle at a readily visible location in a contrasting color."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a9e6cd98220ba49b5e4f1a8ebb067aff9f40bdfdbbfdb9c9e84786923526d9e1",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "128.31(c) requires the licence number on every vehicle in figures at least 3 inches high, on both sides, in a contrasting colour. That fixes 3 as the minimum: 1 and 2 inches fall short and 6 inches is more than the rule asks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-LIC-005": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "The certificate expires September 30.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.44(b)",
+          "quote": "A certificate will expire on September 30 following the date of application"
+        },
+        {
+          "claim": "Business licenses end December 31.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.31(b)",
+          "quote": "The license period shall end on December 31 each year"
+        },
+        {
+          "claim": "Technician registrations expire February 28.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.52(c)",
+          "quote": "A registration expires on February 28 each year."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bdfc5bb76ed6db113be5b441e97472e4e99c241382c617536f6f65dc7a269464",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "128.44(b) ends a certificate on September 30; December 31 is the business licence date in 128.31(b) and February 28 the technician date in 128.52(c), so both are other credentials. March 31 is no expiry date in these sections. The extra-year option for late filers in 128.44(b) moves the year, not the date.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-LIC-006": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Owners treating apartment structures of four or more units must be certified.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.41(a)(3)(vi)",
+          "quote": "an owner of an apartment building or an employee of an owner who applies a pesticide other than a disinfectant"
+        },
+        {
+          "claim": "The limit is four units.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.41(a)(3)(vi)",
+          "quote": "to an apartment structure of four or more units"
+        },
+        {
+          "claim": "Meeting this test requires certification.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.41(a)",
+          "quote": "A person is deemed to be a commercial or public applicator and required to be certified if one or more of the following criteria are met"
+        },
+        {
+          "claim": "The only exception is a resident owner or employee treating the unit he lives in, not the halls.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.41(a)(3)(vi)",
+          "quote": "Commercial certification is not required if the owner or employee resides in the apartment structure and applies general use pesticides to the unit in which he resides."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa7812f729b37abf22f1bd598dee5f41cf2862a4fcc1c0192a667534bde8148b",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "128.41(a)(3)(vi) makes an apartment owner who applies a non-disinfectant pesticide 'to an apartment structure of four or more units' a person who must be certified. The one exception, a resident treating his own unit, does not reach halls, so the stem closes it off. Two units is under the line; 6 and 10 are above the point where the duty starts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-RUL-001": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Business application records are kept at least 3 years.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.35(e)",
+          "quote": "A record required to be kept under this section shall be maintained for at least 3 years."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "14f5a1e311cf558a5e691f3826e74fc7b3b1d1726ec611df2f011b299091c104",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The section is 128.35, records of pesticide application businesses, and its subsection (e) sets at least 3 years. I checked that the quote sits in 128.35 and not in the similar dealer or private applicator sections. 1 and 2 years are too short and 5 is not required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-RUL-002": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "The record is completed within 24 hours.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.35(d)",
+          "quote": "A pesticide application record must be completed in written or printable form no later than 24 hours after the application date"
+        },
+        {
+          "claim": "The 30-day limit is for the customer's copy.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.35(b)",
+          "quote": "a copy of the record required under this section shall be provided by the application business to the customer within 30 days of the pesticide application"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e2668d0324016a08da8ebfaa2f2d14e162833b205488c7e4c879f84f107c9251",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "128.35(d) says the application record is completed no later than 24 hours after the application date. The 30 day option is the separate duty in 128.35(b) to give a farm customer a copy for a restricted use job, which the explanation states correctly. 72 hours and 14 days do not appear in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-RUL-003": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "The registry distance is 500 feet.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.112(a)(1)",
+          "quote": "Each individual listed on the current registry whose primary residence or secondary locations property line is within 500 feet of the application site shall be notified"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b9e2f5372ef2ff3783b2a819ef3aa1300e027e3d3c221cddf98ea4fea0fda572",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "128.112(a)(1) requires notice to each listed person whose primary residence or secondary location property line is within 500 feet of the application site. 100 feet is the protected lands distance in 128.102, not this one; 250 and 1,000 feet are not in the section. The exceptions in (b) concern the type of application, not the distance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-RUL-004": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Registry notice is 12 to 72 hours before.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.112(a)(3)",
+          "quote": "Notification shall be made between 12 hours and 72 hours prior to the pesticide application."
+        },
+        {
+          "claim": "Prior notification is 14 to 45 days before.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.2, definition of prior notification",
+          "quote": "given not more than 45 days and not less than 14 days prior to the date of application"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dabc16279aad0162e03689284cc61dee38e0dba421ab0f345cf80d028d3044c7",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "128.112(a)(3) sets the registry notice at between 12 and 72 hours before the application. 14 to 45 days is the definition of prior notification in 128.2, a different notice, as the explanation says. 1 to 6 hours is too late and 7 to 10 days too early for the window.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-RUL-005": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Students may not be expected there for classes or organized activities within 7 hours.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.106(a)",
+          "quote": "A pesticide may not be applied in a common access area within a school building or on school grounds when students are expected to be in the common access area for normal academic instruction or organized extracurricular activities within 7 hours following the application."
+        },
+        {
+          "claim": "A longer label time also applies.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.106(a)",
+          "quote": "The applicator shall also comply with reentry time restrictions contained on the pesticide label, whichever is greater"
+        },
+        {
+          "claim": "Disinfectants are exempt.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.106(b)(1)",
+          "quote": "The following type of pesticide applications are exempt from this section. (1) Disinfectants and Sanitizers."
+        },
+        {
+          "claim": "Some baits are exempt.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.106(b)(2) and (3)",
+          "quote": "(2) Self-containerized baits placed in areas not accessible to students. (3) Gel type baits placed in cracks, crevices or voids."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b5f63eb7143fe0d7a58d74e0d15142c7b81ce5b437ffb0716f3cd7fe76f51f7b",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "Read 7 Pa. Code 128.106 whole, with the 128.2 definition of common access area (school building areas students normally congregate in or frequent, excluding blocked areas), which an open hallway where students are due for class meets. 128.106(a) bars application when students are expected within 7 hours following it, so 7 is the cutoff; 2 and 4 hours understate it and 24 hours is not in the section. Insecticide spray is not among the (b) exemptions. The explanation's exemptions (disinfectants, two kinds of bait) and the longer label reentry time are each in the quoted text; 'most pesticides' is right given (b).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-RUL-006": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Restricted use applications within 100 feet need a waiver.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.102(a)",
+          "quote": "An application of a restricted use pesticide within 100 feet of certain publicly-owned or designated lands will not be permitted unless a waiver is granted by the Secretary."
+        },
+        {
+          "claim": "State forest natural areas are covered.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.102(a)(1)",
+          "quote": "State forest land designated as a Conservation Area under 17 Pa. Code Chapter 44 (relating to conservation areas) or as a Natural Area or Wild Area"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8c0cb22fe56cae8d438af620d347ebd8cbc4b29668c418c87742ab1e93f97d21",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "128.102(a) disallows restricted use applications within 100 feet of listed lands without the Secretary's waiver, and (a)(1) lists State forest land designated as a Natural Area. 25, 50 and 500 feet are not the distance in that section; 500 belongs to the registry rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-RUL-007": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Service containers show the name and percentage of active ingredients and have the label available.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.103(i)",
+          "quote": "unless the service container is legibly marked to indicate the name and percentage of active ingredients and is accompanied by a readily available copy of the registered label"
+        },
+        {
+          "claim": "The exception is for end-use dilutions, so undiluted pesticide must be marked.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.103(i)(1)",
+          "quote": "Service containers containing pesticide end-use dilutions when the containers are used as application devices."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "85800a6ab585c73f2ba01b3a26002e29aadf1a0956ace0a6388d97def4609936",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "128.103(i) requires a service container to be marked with the name and percentage of active ingredients and to have the registered label readily available. All three exceptions are for end-use dilutions, so 'undiluted' keeps the rule in force. Brand, fill date, signal word, registration number and licence number are not the marking the rule names.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-RUL-008": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Placards go up at least 18 hours before.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.83a(c)(2)",
+          "quote": "an applicator may post placards at usual points of entry to the application site and at the borders with adjoining properties owners at least 18 hours prior to the time of application"
+        },
+        {
+          "claim": "Placards stay until the reentry time ends.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.83a(c)(2)",
+          "quote": "This placard must remain posted until the conclusion of any restricted reentry time listed on the pesticide label."
+        },
+        {
+          "claim": "The default is newspaper notice for restricted use farm applications.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf",
+          "edition": "7 Pa. Code Chapter 128 (Pesticides), Pennsylvania Code PDF, pages through No. 583 Jun. 23",
+          "locator": "128.83a(a)",
+          "quote": "may not apply a restricted use pesticide for an agricultural purpose without first giving prior notification in the form of a notice published in two newspapers"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ab3fa66f234ec0abd2068d2ae05115699572c2da0e28d66e17efb89bb59eba9b",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "128.83a(a) sets newspaper notice as the default for restricted use farm work, and (c)(2) allows placards instead, at least 18 hours before application and up until the label's reentry time ends. Four hours is too late; 48 and 72 hours exceed the stated minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/007/chapter128/007_0128.pdf": "bda39d6caaaadfb49e4052e1c4c6d2a20920bd808d5b2c0d833f02a71767875a"
+      }
+    },
+    "PESTPA-LAW-001": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Application information stays displayed until at least 30 days after the restricted-entry interval ends.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.311(b)(5)",
+          "quote": "must be displayed continuously from the beginning of the display period until at least 30 days after the end of the last applicable"
+        },
+        {
+          "claim": "The display may end earlier, once workers and handlers have left.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.311(b)(5)",
+          "quote": "or until workers or handlers are no longer on the establishment, whichever is earlier"
+        },
+        {
+          "claim": "Two years is how long the record is kept after the interval ends, not how long it is displayed.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.311(b)(6)",
+          "quote": "on the agricultural establishment for two years after the date of expiration of the restricted-entry interval"
+        },
+        {
+          "claim": "Three days is the limit for taking down or covering warning signs.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.409(b)(3)(iv)",
+          "quote": "Be removed or covered within three days after the end of the application or any restricted-entry interval, whichever is later"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2caa4e453d1826f202b592c0ae5de058bcd96f9309382b3075e14b06c9bce70c",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "Read 40 CFR 170.311(b) in context. Paragraph (b)(5) requires continuous display until at least 30 days after the last applicable restricted-entry interval, or until workers or handlers are gone, whichever is earlier; the stem's farm with workers keeps the 30-day limb in play. Two years in (b)(6) is record retention, not display, three days in 170.409(b)(3)(iv) is for taking down warning signs, and no 12-month display period appears. The explanation gives the earlier-of condition and the 2-year retention as the quoted passages state them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf": "d685314833bee8bd8c867af2fe05f1bb6f780b228583918e1f6a001117f4d616"
+      }
+    },
+    "PESTPA-LAW-002": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Signs are required above 48 hours.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.409(a)(1)(ii)",
+          "quote": "If a pesticide with product labeling that requires a restricted-entry interval greater than 48 hours is applied to an outdoor production area, the agricultural employer must notify workers of the application by posting warning signs"
+        },
+        {
+          "claim": "At 48 hours or less, signs or an oral warning.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.409(a)(1)(iii)",
+          "quote": "If a pesticide with product labeling that requires a restricted-entry interval equal to or less than 48 hours is applied to an outdoor production area, the agricultural employer must notify workers of the application either by posting warning signs in accordance with paragraph (b) of this section or by providing workers with an oral warning"
+        },
+        {
+          "claim": "When the label requires both signs and an oral warning, both must be given.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.409(a)(1)(i)",
+          "quote": "If the pesticide product labeling has a statement requiring both the posting of treated areas and oral notification to workers, the agricultural employer must post signs in accordance with paragraph (b) of this section and must also provide oral notification"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d55b96df2557455c65287209baab99cf9b5b12feb91809314f6d2605005c98e9",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "Read 40 CFR 170.409(a) in context. A field is an outdoor production area, and (a)(1)(ii) requires posted signs when the interval is greater than 48 hours, while (iii) lets the employer choose signs or an oral warning at 48 hours or less, so 12 and 24 hours do not trigger mandatory posting. The 4-hour threshold in (iv) is limited to enclosed space production. Label double notification under (a)(1)(i) can require signs at any interval, but it turns on a label statement and not on an interval length, so it makes no other option right, and the explanation states it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf": "d685314833bee8bd8c867af2fe05f1bb6f780b228583918e1f6a001117f4d616"
+      }
+    },
+    "PESTPA-LAW-005": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Training must be within the last 12 months.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part171.pdf",
+          "edition": "40 CFR part 171, revised as of July 1, 2025",
+          "locator": "171.201(c)(1)",
+          "quote": "in accordance with paragraph (d) of this section within the last 12 months"
+        },
+        {
+          "claim": "Handler training also counts within 12 months.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part171.pdf",
+          "edition": "40 CFR part 171, revised as of July 1, 2025",
+          "locator": "171.201(c)(2)",
+          "quote": "The noncertified applicator has met the training requirements for an agricultural handler under 40 CFR 170.501 of this title within the last 12 months."
+        },
+        {
+          "claim": "An approved program of the certifying authority also counts.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part171.pdf",
+          "edition": "40 CFR part 171, revised as of July 1, 2025",
+          "locator": "171.201(c)(3)",
+          "quote": "The noncertified applicator has met the requirements established by a certifying authority that meet or exceed the standards in § 171.201(c)(1)."
+        },
+        {
+          "claim": "The check comes before RUP use.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part171.pdf",
+          "edition": "40 CFR part 171, revised as of July 1, 2025",
+          "locator": "171.201(c)",
+          "quote": "Before any noncertified applicator uses a restricted use pesticide"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e34cb8ef0aa2eb0fc3bdb27a9896e11c8bf54fa870a99fbbaa72bb21f949431d",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "171.201(c)(1) needs the noncertified applicator's training to be 'within the last 12 months' before restricted use pesticide work under supervision, and handler training under (c)(2) has the same limit. The other routes in (c)(3) and (4) are substitutes for the training, not another federal age limit for it. 90 days, 24 months and 5 years are not in the paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part171.pdf": "a72bdd4d438a2c54e997cd3197983438c68a53a0d43487f8b224d95680f860de"
+      }
+    },
+    "PESTPA-LBL-001": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Order of the numbers in an EPA registration number.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 3, PDF page 52",
+          "quote": "“3120” identifies the manufacturer, “280” identifies the specific product, and “1492” identifies the distributor."
+        },
+        {
+          "claim": "The establishment number identifies the facility.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 3, PDF page 52",
+          "quote": "must be on the pesticide label to identify the facility that produced the product"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2dd28dd43b3502af83d88f3164e42c255c5109f17a0b79b4a0cb116077f27906",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual's own example breaks a three part number into manufacturer, specific product and distributor, in that order, so the third set, 789, is the distributor. The first two options are the other two positions, and the producing facility is shown by the separate establishment number.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-LBL-005": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Category II products carry WARNING.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
+          "edition": "40 CFR part 156, revised as of July 1, 2025",
+          "locator": "156.64(a)(2)",
+          "quote": "Any pesticide product meeting the criteria of Toxicity Category II as the highest category by any route of exposure must bear on the front panel the signal word ‘‘WARNING.’’"
+        },
+        {
+          "claim": "Category I products carry DANGER.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
+          "edition": "40 CFR part 156, revised as of July 1, 2025",
+          "locator": "156.64(a)(1)",
+          "quote": "Any pesticide product meeting the criteria of Toxicity Category I for any route of exposure must bear on the front panel the signal word ‘‘DANGER.’’"
+        },
+        {
+          "claim": "Category III products carry CAUTION.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
+          "edition": "40 CFR part 156, revised as of July 1, 2025",
+          "locator": "156.64(a)(3)",
+          "quote": "Any pesticide product meeting the criteria of Toxicity Category III as the highest category by any route of exposure must bear on the front panel the signal word ‘‘CAUTION.’’"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a94bd53e992e1acaa5d038e829b761750a4059804e844d24f36476ec2efd2c23",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "156.64(a)(2) assigns WARNING to products whose highest category by any route is II. Paragraph (1) gives DANGER to I and (3) gives CAUTION to III; paragraph (4) requires no word for IV and allows only CAUTION, so no other category can carry WARNING.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf": "16b477eef45802d351f8e462eae576f810e3e1ddc7bc8b2affdfa3df5b90e6b5"
+      }
+    },
+    "PESTPA-LBL-019": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "A sole Category II ingredient gets 24 hours.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
+          "edition": "40 CFR part 156, revised as of July 1, 2025",
+          "locator": "156.208(c)(2)(ii)",
+          "quote": "If the product contains only one active ingredient and it is in toxicity category II by the criteria in paragraph (c)(1) of this section, the restrictedentry interval shall be 24 hours."
+        },
+        {
+          "claim": "A sole Category I ingredient gets 48 hours.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
+          "edition": "40 CFR part 156, revised as of July 1, 2025",
+          "locator": "156.208(c)(2)(i)",
+          "quote": "If the product contains only one active ingredient and it is in toxicity category I by the criteria in paragraph (c)(1) of this section, the restricted-entry interval shall be 48 hours."
+        },
+        {
+          "claim": "Category III and IV ingredients get 12 hours.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
+          "edition": "40 CFR part 156, revised as of July 1, 2025",
+          "locator": "156.208(c)(2)(iii)",
+          "quote": "If the product contains only active ingredients that are in toxicity category III or IV by the criteria in paragraph (c)(1) of this section, the restricted-entry interval shall be 12 hours."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "703d9c853a0f8e001ad668b5ed2f2bbe7bb8ff712763ea6614b91119df1c5bd6",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "156.208(c)(2)(ii) sets 24 hours for a sole active ingredient in Category II. 48 hours is the Category I rule and 12 hours the rule for III and IV; 4 hours is not in the paragraph. Product-specific and fumigant intervals under (d) to (f) are set aside by the words 'general rule'.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf": "16b477eef45802d351f8e462eae576f810e3e1ddc7bc8b2affdfa3df5b90e6b5"
+      }
+    },
+    "PESTPA-LBL-004": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "DANGER alone means acute contact injury.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 92",
+          "quote": "because of their potential to cause acute contact injury. DANGER indicates the potential for permanent or severe damage to skin, eyes, or lungs."
+        },
+        {
+          "claim": "DANGER and POISON mark high oral, dermal or inhalation toxicity.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 92",
+          "quote": "Hazard Class 1 pesticides that are highly toxic due to acute oral, dermal, or inhalation toxicity must have the signal words DANGER and POISON"
+        },
+        {
+          "claim": "Moderate toxicity is marked WARNING, not DANGER.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 92",
+          "quote": "A pesticide product considered moderately toxic (Hazard Class II) must have the signal words WARNING"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d66a0c9aab6e7ac3b6cf25fb917a52f2afd6e15747f7b79ff3ecfb4ee67715c5",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual says DANGER without POISON is used for acute contact injury, with permanent or severe damage to skin, eyes or lungs. Death from a small swallowed amount is the DANGER and POISON case, moderate toxicity is WARNING, and signal words do not rate illness from repeated small doses. 156.64(a)(1) makes the same split between skin and eye effects and systemic toxicity.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-LBL-009": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "LD50 kills half the test animals and a lower value is more toxic.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 90",
+          "quote": "The LD50 is the dose of a toxicant required to kill 50% of the population of test animals under a standard set of conditions."
+        },
+        {
+          "claim": "Lower LD50 means greater toxicity.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 90",
+          "quote": "The lower the LD50 value of a pesticide, the less it takes to kill 50% of the population of test animals and the greater the toxicity of the chemical."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "68a880e0519999b76c694d48bbb1aa94cdd5029ef0bbbd482ca44c1a1035d858",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual defines LD50 as the dose killing half the test animals and says a lower value means greater toxicity. 40 mg/kg is the lowest of 40, 400, 1,400 and 4,000. All four figures share a unit and a route, so the comparison is valid.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-LBL-006": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "PPE is typically listed under Precautionary Statements.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 6, PDF page 105",
+          "quote": "listed under the “Precautionary Statements” section of the pesticide label"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c3f7d14b8d29dcc31166e54a19fbba506fa0fa125b15ae5b786cee6a5ee6e207",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "Chapter 6 says PPE requirements are 'typically listed' under the Precautionary Statements section, and the stem says 'usually'. The manual does add that farm labels carry more in the Agricultural Use Requirements box, but that box is not an option and does not make Directions for Use the usual place. Ingredients and storage headings do not cover PPE.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-MGT-002": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "The economic threshold is where control is needed, before the injury level.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 1, PDF page 26",
+          "quote": "The economic threshold is the pest population density (number of pests per unit area) at which control measures are needed to prevent the pest from reaching the economic injury level."
+        },
+        {
+          "claim": "Losses equal control cost at the economic injury level.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 1, PDF page 26",
+          "quote": "The economic injury level (EIL) is the pest population density that causes losses equal to the cost of control measures."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "23c4ca06d88199d1d497616fe859ae9f9c69d3781e0466bc6e8ed1f8a3ff551f",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual defines the economic threshold as the density at which control measures are needed to stop pests reaching the economic injury level. Losses equal to control cost is its definition of the injury level, which it places above the threshold. Total loss and resistance have nothing to do with the count.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-MGT-101": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Damage usually cannot be prevented once plants are infected.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 1, PDF page 27",
+          "quote": "If plant pathogens have already infected susceptible plants, economic damage usually cannot be prevented."
+        },
+        {
+          "claim": "Fungicides are normally applied before infection occurs.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 1, PDF page 27",
+          "quote": "fungicides are normally applied before infection occurs whenever environmental conditions favor infection"
+        },
+        {
+          "claim": "Before flowering is the timing rule for weeds, not for plant diseases.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 1, PDF page 28",
+          "quote": "weeds are most easily controlled before they flower and go to seed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0768263ed39b37050e60ebabc15b7f7590b73603ca417c7291cbd4683b2ee775",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The prevention passage says damage usually cannot be prevented after infection, and that fungicides are therefore normally applied before infection when conditions favour it. First spots means infection has happened; the threshold idea in the manual is a pest count used elsewhere; before flowering is its timing for weeds. 'Normally' covers curative products.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-MGT-102": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Suppression is the goal of most applications.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 1, PDF page 27",
+          "quote": "Suppression is the goal of most pesticide applications."
+        },
+        {
+          "claim": "Suppression reduces pests to a tolerable level.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 1, PDF page 27",
+          "quote": "These methods usually do not eliminate all pests but reduce their populations to a tolerable level or to a point below the EIL."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c69d09ed282a7654e44fc6995b8e7a5944453fb38fafa03f99264ca4bfe4eb19",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual states outright that suppression is the goal of most pesticide applications and that it usually leaves some pests. It says pesticides are only sometimes used for prevention, limits eradication mainly to small confined spaces, and does not list quarantine as a goal of most applications.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-MGT-103": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "The group code on the label is the mode of action.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 1, PDF page 29",
+          "quote": "Most pesticides have a code number at the top of the label indicating the mode of action (e.g., Group 4A Insecticides"
+        },
+        {
+          "claim": "Different modes of action make resistance less likely.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 1, PDF page 29",
+          "quote": "Using new compounds with different modes of action will lessen the likelihood of resistance developing in a population."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7c3067f375afc31d8be1ff045076f2cc5bfa1a835bcac1dd1aff2121e38c4b22",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual says the code number at the top of the label shows the mode of action and uses Group 4A Insecticides as its example. Toxicity is shown by the signal word, formulation by codes such as 4F, and sites by the directions, so none of those is what the group code tells.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-FRM-011": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Capsules the size of pollen are collected and carried to the hive, poisoning the colony.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 4, PDF page 76",
+          "quote": "Highly toxic microencapsulated pesticides may be very hazardous to bees if the particles do not break down quickly and are the same size as pollen grains. Foraging bees may collect them and carry them back to the hive. Later, when the coatings break down and release the pesticide, the colony may be poisoned."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9520ef789b14d83b461c02407dc0f1d40ba0d5e39592d3b2797d168c430f8cf",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The microencapsulated section says capsules the size of pollen grains may be collected by foraging bees and later release the pesticide in the hive. Emulsifiable concentrates and soluble powders are sprayed as liquids, and granules are far coarser than pollen. Dusts are not offered, so no second option competes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-FRM-101": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "4F means 4 pounds of active ingredient per gallon.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 4, PDF page 66",
+          "quote": "For example, 4F means 4 pounds of the a.i. per gallon"
+        },
+        {
+          "claim": "For dry products the number is percent by weight.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 4, PDF page 66",
+          "quote": "80 WDG indicates that this dry product contains 80% by weight of active ingredient"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cede02201d721be79f3302480ae2a6a454eb252b3600bf5844ab4b37457660c7",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual gives 4F as 4 pounds of active ingredient per gallon and 80 WDG as 80% by weight. The percent reading is therefore the dry product rule, and ounces or gallons of spray per acre are not what a number in a product name states.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-FRM-102": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Suspension products go in first, dry before liquid.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, PDF page 161",
+          "quote": "Add suspension products: first, dry formulations"
+        },
+        {
+          "claim": "Liquid suspensions such as flowables come after the dry ones.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, PDF page 161",
+          "quote": "then liquids—flowables (F), liquids (L), microencapsulated (ME)"
+        },
+        {
+          "claim": "Solutions follow.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, PDF page 161",
+          "quote": "Add solution products—solutions (S), soluble powders (SP)."
+        },
+        {
+          "claim": "Emulsifiable concentrates are last.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, PDF page 161",
+          "quote": "Last, add emulsion products—emulsifiable concentrates (EC)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "70311d68839e536840af6045872c0fe6cab134cc278c8ae72afa92c4ba348f14",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual's tank order is dry suspensions, liquid suspensions, solutions including soluble powders, adjuvants, then 'Last, add emulsion products' (EC). Wettable powder is step 3 dry, flowable step 3 liquid and soluble powder step 4, so each goes in before the EC.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-HAZ-009": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Constricted pupils are a sign of poisoning.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 95",
+          "quote": "Severe constriction of pupils"
+        },
+        {
+          "claim": "Sweating and salivation are signs.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 95",
+          "quote": "Excessive sweating/salivation"
+        },
+        {
+          "claim": "Hot dry skin is a heat stress sign.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 100",
+          "quote": "Clammy or hot, dry skin."
+        },
+        {
+          "claim": "Sweating, salivation and tears (lacrimation) are early signs, so dry skin and a dry mouth do not fit.",
+          "url": "https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch5_organophosphates.pdf",
+          "edition": "US EPA, Recognition and Management of Pesticide Poisonings, 6th edition, 2013, Chapter 5",
+          "locator": "Signs and symptoms of poisoning",
+          "quote": "hypersecretion, the latter of which is manifested by sweating, salivation, lacrimation and rhinorrhea"
+        },
+        {
+          "claim": "Constricted pupils (miosis) help in the diagnosis.",
+          "url": "https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch5_organophosphates.pdf",
+          "edition": "US EPA, Recognition and Management of Pesticide Poisonings, 6th edition, 2013, Chapter 5",
+          "locator": "Signs and symptoms of poisoning",
+          "quote": "Miosis is often a helpful diagnostic sign"
+        },
+        {
+          "claim": "A dry mouth and dilated pupils are signs of the atropine treatment, not of the poisoning.",
+          "url": "https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch5_organophosphates.pdf",
+          "edition": "US EPA, Recognition and Management of Pesticide Poisonings, 6th edition, 2013, Chapter 5",
+          "locator": "Treatment, atropine",
+          "quote": "Other signs of atropinization may occur, including flushing, dry mouth, dilated pupils and tachycardia"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "347baaed0d63f2685e4f5b69c2fba99444b5feeebc048b94fbe10ae14238f82f",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "Both sources list constricted pupils (miosis) for organophosphate poisoning, with sweating, salivation and tears. A dry mouth and dilated pupils appear in the EPA text only as effects of atropine treatment, and hot dry skin is listed under heat stress. I read the chapter for mydriasis as a poisoning sign and it is not given as one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee",
+        "https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch5_organophosphates.pdf": "1ce6ea8b1a94c6d9545b518efa0fb84d4e460a6799d661b81a40c9da2768493c"
+      }
+    },
+    "PESTPA-HAZ-101": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "The forehead absorbs 36.3%.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 88",
+          "quote": "forehead 36.3% scalp 32.1% ear canal 46.5%"
+        },
+        {
+          "claim": "Forearm 8.6% and palm 11.8%.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 88",
+          "quote": "abdomen 18.4% forearm 8.6% genital area 100% palm 11.8%"
+        },
+        {
+          "claim": "Foot 13.6%.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 88",
+          "quote": "Some areas of the skin absorb more pesticide than others. foot 13.6%"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2bc3218b3dd93e1de633b1059b6436ee81cd07c552d9181ee9818fce46009e70",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "I viewed figure 5.1 on PDF page 88: forehead 36.3%, foot 13.6%, palm 11.8%, forearm 8.6%. The forehead is the highest of the four offered. The higher areas in the figure, ear canal and genital area, are not options, and the stem limits the choice to 'these skin areas'.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-HAZ-102": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Baseline at least 30 days after exposure.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 95",
+          "quote": "Always conduct baseline testing during the time of year when insecticides are not being used or at least 30 days from the most recent exposure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "538d801f5fabf61d8c36a1ec4e689d3893e0749cb697131b9a8169fa0ebb8c9a",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual says to run baseline testing when insecticides are not in use or at least 30 days from the most recent exposure. 72 hours is its gap between the two baseline tests, not the wait after exposure; 24 hours and 7 days are not given and are too short.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-HAZ-103": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Only a few classes have antidotes.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 99",
+          "quote": "Antidotes are available for only a few classes of pesticides: anticoagulanttype rodenticides and organophosphate or carbamate insecticides."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d2b7f84f0bce80007e084eae500f6dbbf6d768903a6fa9a3119419e977d620a0",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual says antidotes exist for only a few classes and names anticoagulant rodenticides and organophosphate or carbamate insecticides. Pyrethroids and chlorophenoxy herbicides are outside that list, and dithiocarbamate fungicides are a different group from the carbamate insecticides named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-PPE-004": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Lowered hands: sleeves over gloves; overhead: gloves outside with cuff folded.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 6, PDF page 110",
+          "quote": "(1) sleeves over gloves for jobs where your hands are mostly lowered, (2) gloves outside your sleeves with cuff folded up 1 or 2 inches when spraying above your head"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a6a3502e1115cd7e6950c170f28f8f7778bb87f4f2f1303daadb6b31f6a3b37",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "Figure 6.2's caption gives gloves outside the sleeves with the cuff folded up 1 or 2 inches for spraying above the head, and sleeves over gloves for lowered hands. Both sleeve-over options are the wrong case, and the flat cuff leaves out the fold the caption requires.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-PPE-101": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "N filters must not be used with oil.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 6, PDF page 113",
+          "quote": "N-series filters must not be used with pesticide mixes that contain oil"
+        },
+        {
+          "claim": "N filters are not oil-resistant and R filters last eight hours.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 6, PDF page 113",
+          "quote": "R-series filters are oil-resistant for up to eight hours."
+        },
+        {
+          "claim": "N filters are not oil-resistant.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 6, PDF page 113",
+          "quote": "N-series filters are not"
+        },
+        {
+          "claim": "P filters are oil-proof.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 6, PDF page 113",
+          "quote": "P-series filters are oil-proof."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1f86dd0562faef5e0554f652065cdc2c3b5837ff56310cdddc48bdd7746f0dd",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual says N-series filters are not oil-resistant and must not be used with mixes that contain oil. R filters resist oil for up to eight hours and P filters are oil-proof, so R95, P95 and P100 are all allowed with an oily mix.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-PPE-102": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Dispose at the end of the workday unless the manufacturer says otherwise.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 6, PDF page 113",
+          "quote": "Always dispose of chemical cartridges at the end of a workday unless the manufacturer directs otherwise."
+        },
+        {
+          "claim": "Trapped pesticide may desorb overnight.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 6, PDF page 113",
+          "quote": "The pesticide trapped by the sorbent in the cartridge may desorb very easily overnight."
+        },
+        {
+          "claim": "Taste or smell means breakthrough.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 6, PDF page 113",
+          "quote": "Any taste, smell, or irritation indicates that breakthrough of the pesticide has occurred. Cartridges should be changed immediately whenever you detect breakthrough in the mask."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ae699a47386e82fd8b7c2f3838f8a891edd9e8513e4cf6c01da09a591119cf62",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual says to dispose of a used organic vapor cartridge at the end of the workday unless the manufacturer directs otherwise, because trapped pesticide may desorb overnight. The stem removes the manufacturer exception. Eight more hours could run into another day, hard breathing is not the manual's sign for a vapor cartridge, and a season is far too long.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-PPE-007": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "The solvent decides the glove.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 6, PDF page 109",
+          "quote": "The solvent in a pesticide formulation determines the protective glove type."
+        },
+        {
+          "claim": "The wrong glove can degrade quickly.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 6, PDF page 109",
+          "quote": "if the label requires a specific glove type and you wear the wrong one, the glove may degrade quickly from the solvents in the formulated product"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2d8c45dacade5bf22bb82af4017f607a7301a3002e16b4d6d0b329742f59f075",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual states that the solvent in a formulation determines the protective glove type, and that the wrong glove may degrade quickly. The signal word, job length and target pest are not given as the basis; signal word reflects toxicity, not what dissolves the glove.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-ENV-005": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Ground air is cooler than the air above.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 7, PDF page 125",
+          "quote": "A temperature inversion exists when the air at ground level is cooler than the air above it. Under these conditions, the air is considered stable because there is little or no vertical air movement. Almost all air movement during an inversion is sideways (lateral)."
+        },
+        {
+          "claim": "Fine droplets hang near the ground.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 7, PDF page 125",
+          "quote": "This causes a high concentration of small spray droplets to be suspended in this layer of cool air near the ground."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ad2ee6bb9a84ef979b9d0de44c0ccac557b208f1caf41e655433029add103e6e",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual defines an inversion as ground level air cooler than the air above, with almost no vertical movement and mostly sideways flow. That contradicts 'warmer', 'rising quickly' and 'very turbulent' directly, and supports the point about small droplets staying near the ground.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-ENV-010": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Spray at 3 to 10 miles per hour.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 7, PDF page 125",
+          "quote": "Spraying when the wind speed is between 3 and 10 miles per hour."
+        },
+        {
+          "claim": "Low wind can mean more drift.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 7, PDF page 125",
+          "quote": "Applications made under low-wind conditions can sometimes produce more extensive drift than under high winds."
+        },
+        {
+          "claim": "Calm, stable air can be an inversion.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 7, PDF page 125",
+          "quote": "is most often the result of applications made during a temperature inversion (under stable atmospheric conditions)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "157c9b48e2524c7d525c14cd29f3f509f25f6a0acc57a6a7be44c32593e5c073",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual's drift list includes spraying between 3 and 10 miles per hour. It warns that low wind can give more drift through inversions, which rules out 0 to 2 mph, and both higher ranges lie wholly above 10. The stem names the manual, so a label limit does not conflict.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-ENV-101": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Mix at least 50 feet from water.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 7, PDF page 130",
+          "quote": "Mix and load as far as possible (at least 50 feet) from wells, lakes, streams, rivers, and storm drains."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f5460a87e02c41d787ef40b0fe42a04d706ce0b3146803efbf99686d3973884",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual says to mix and load as far as possible, at least 50 feet, from wells, lakes, streams, rivers and storm drains. 10 and 25 feet are inside that distance and 200 feet is not its minimum. The stem ties the figure to the manual.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-ENV-102": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Rising temperature raises vapor drift.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 7, PDF page 126",
+          "quote": "As air temperatures increase, the likelihood that these pesticides will volatilize and drift also increases."
+        },
+        {
+          "claim": "Labels of volatile products advise against use in heat.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 7, PDF page 126",
+          "quote": "Many product labels advise against applying these products when tempera"
+        },
+        {
+          "claim": "The temperature is 85°F.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 7, PDF page 126",
+          "quote": "tures are at or above 85ºF. Remember to check label precautions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4ad0bd5e9d5f79769abb9a62efb67ff09adc28e530c38b10bc40b8f3afe1b3a5",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "On vapor drift the manual says many labels for volatile products advise against applying them at or above 85 degrees F. The sentence is split across a figure, but I read both halves and they join. 65, 75 and 95 are not the figure given, and the rise in volatility with heat is stated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-STO-011": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Containing the spill comes before cleaning it up.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 9, PDF page 153",
+          "quote": "CONTAIN it, and CLEAN it up"
+        },
+        {
+          "claim": "Leaks are stopped first.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 9, PDF page 153",
+          "quote": "If a larger container (such as a drum) is leaking, try to plug the leak."
+        },
+        {
+          "claim": "Then stop it spreading.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 9, PDF page 154",
+          "quote": "Do all you can to keep the spill from spreading or getting worse."
+        },
+        {
+          "claim": "Cleaning up is last.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 9, PDF page 154",
+          "quote": "The last step at the spill site is to clean up the spilled product."
+        },
+        {
+          "claim": "Control is the first of the three Cs in the manual.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 9, PDF page 153, first heading under the Three Cs",
+          "quote": "The Three Cs Control the Spill"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "268f00d7d7f37f50c763d1c7923e45c14ca55678e3c4e7f69d6f669d894ac073",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual gives CONTROL, CONTAIN, CLEAN up in that order, with sections in the same order: plug the leak, keep it from spreading, and cleanup as 'the last step'. The three other orders each move control or cleanup out of that place.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-STO-101": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "The dike holds the tank volume plus an additional amount.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 8, PDF page 142",
+          "quote": "Make the area inside a dike large enough to contain the volume of the liquid in the tank plus at least an addi"
+        },
+        {
+          "claim": "The additional amount is 10%.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 8, PDF page 143",
+          "quote": "tional 10%. Keep valves and pumps as well as transfer hoses within the diked area when not in use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "011fb27be97937f00acab686024842161b3ff8660eeb5f21657c5429f3a8de25",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The storage chapter wants the diked area to hold the tank's liquid 'plus at least an additional 10%', a sentence that runs from PDF page 142 to 143. 5 percent is below it, and 25 and 50 percent are more than the stated minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-STO-102": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "CHEMTREC gives 24-hour chemical emergency information.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Appendix B, PDF page 190",
+          "quote": "that provides 24-hour information for chemical emergencies, such as a spill, leak, fire, or accident. CHEMTREC"
+        },
+        {
+          "claim": "The Poison Control Centers line gives advice on a person poisoned by a pesticide, not on spills or fires.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 97",
+          "quote": "Beyond the label, call the American Association of Poison Control Centers (AAPCC) or a physician for additional advice."
+        },
+        {
+          "claim": "The National Pesticide Information Center gives general pesticide information.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 97",
+          "quote": "NPIC provides a variety of information about pesticides to anyone in the United States"
+        },
+        {
+          "claim": "The Ag Container Recycling Council helps find container recycling.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, PDF page 164",
+          "quote": "to locate a pesticide container recycling program"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c4b275472a739cd9d3069eae027359ef754dac63ffb66d99b4d103dc97496717",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The glossary describes CHEMTREC as giving 24-hour information for a spill, leak, fire or accident, and the spill section lists its number for emergency response. The poison centers' line also runs 24 hours but is given for poisoned people; NPIC is for general pesticide information; the recycling council is for empty containers.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-APP-101": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Four times the pressure doubles the flow.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 11, PDF page 181",
+          "quote": "Doubling the pressure does not double the flow rate. To double the flow rate, you must increase the pressure four times."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "714751e328b51c8ed3301120a656c57d4512cc1bc19fedda09f7aa8d00c25ed7",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual says the pressure must be increased four times to double the flow rate. This matches flow varying with the square root of pressure, which I checked: the square of 2 is 4. Two, three and eight times would give about 1.4, 1.7 and 2.8 times the flow.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-APP-003": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Venturi nozzles need 40 to 100 psi.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 11, PDF page 181",
+          "quote": "These nozzles, however, require higher spray pressures (40 to 100 pounds per square inch) to be effective."
+        },
+        {
+          "claim": "They still cut drift at that pressure.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 11, PDF page 181",
+          "quote": "Even at these higher pressures, venturi nozzles still dramatically reduce the likelihood of drift."
+        },
+        {
+          "claim": "They form larger droplets.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 11, PDF page 181",
+          "quote": "known as venturi nozzles, form a larger spray droplet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d4cdbf5fb1c8167d25e1850b70c27967fef736d94fc4cbe489af98be0edf627",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual says venturi nozzles need 40 to 100 pounds per square inch to be effective, form larger droplets and still sharply cut the chance of drift at those pressures. 5 to 10 and 15 to 30 psi are below the range and 150 to 300 above it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-APP-102": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Brass and aluminum wear too fast.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 11, PDF page 177",
+          "quote": "Never use brass or aluminum tips to apply abrasive materials (such as wettable powders and dry flowables) because they wear too fast."
+        },
+        {
+          "claim": "Hard materials reduce wear.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 11, PDF page 177",
+          "quote": "use nozzle tips made of a hard, wear-resistant material, such as plastic, hardened stainless steel, or ceramic"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "780c9812d328b6ce84512be96e65af810d7647ce9568e5bf8aa7c5bbf3add367",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "The manual says never to use brass or aluminum tips for abrasive materials such as wettable powders because they wear too fast, and recommends plastic, hardened stainless steel or ceramic. Those three recommended materials are exactly the other options.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-APP-103": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "One acre is 43,560 square feet.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 11, PDF page 179",
+          "quote": "Note: 1 acre (A) = 43,560 sq. ft."
+        },
+        {
+          "claim": "A triangle is measured by its base and height.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 11, PDF page 179",
+          "quote": "You are applying a pesticide to a triangular area that has a base of 325 feet and a height of 150 feet."
+        },
+        {
+          "claim": "The worked triangle uses half of base times height.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 11, PDF page 179",
+          "quote": "24,375 sq. ft. = 0.6 A"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "660*264/2",
+          "result": "87,120",
+          "format": "grouped-en",
+          "unit": "square feet",
+          "target": "explanation"
+        },
+        {
+          "expression": "660*264/2/43560",
+          "result": "2",
+          "unit": "acres",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "faef4af1be4eb29ee9b5b97b003c465a9ddfd6ae5c19bc02d09b7c74c5361258",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "I recomputed 660 x 264 = 174,240, halved to 87,120 square feet, and divided by 43,560 to get exactly 2 acres. The manual gives the same half base times height method and the same acre. 4 acres forgets the half, 1 halves twice and 8 doubles instead.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    },
+    "PESTPA-APP-104": {
+      "author": "builder-pesticide-pa",
+      "citations": [
+        {
+          "claim": "Add lightweight oil before the final flushing.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, PDF page 167",
+          "quote": "add 1 to 5 gallons of lightweight oil (depending on the size of the tank) before the final flushing"
+        },
+        {
+          "claim": "The oil protects the inside.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, PDF page 167",
+          "quote": "the oil leaves a protective coating on the inside of the tank, pump, and plumbing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "16ccdccc143ec8c3cf8114ce9354b775d967c5f81370be8aa107bb23712825ee",
+        "reviewer": "reader-pesticide-pa",
+        "reason": "For storage the manual says to add 1 to 5 gallons of lightweight oil, by tank size, before the final flushing, so that a protective coating is left in the tank, pump and plumbing. Ammonia, bleach and detergent are not named for this step and leave no such coating.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+      }
+    }
+  }
+}

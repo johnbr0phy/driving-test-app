@@ -3279,18 +3279,25 @@
       "author": "builder-esthetician-nv",
       "citations": [
         {
-          "claim": "Practicing without a license costs $1,000, $1,500, then $2,000.",
+          "claim": "The schedule lists this offense under the first, second and third offense columns.",
           "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
           "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
           "locator": "NAC 644A.860(1) as amended by R021-26, Sec. 14, PDF p. 36",
-          "quote": "Practicing without a license or certificate ................................................. 1,000 1,500 2,000"
+          "quote": "First Second Third Offense Offense Offense Practicing without a license or certificate"
+        },
+        {
+          "claim": "The amounts printed in that row are 1,000, 1,500 and 2,000.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.860(1) as amended by R021-26, Sec. 14, PDF p. 36",
+          "quote": "........ 1,000 1,500 2,000 500 1,000"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "bbf81cf05ceba8ae4a471e135e873039a1f9d27dd877b943a039125870d2ef14",
-        "reviewer": "reader-esthetician-nv",
-        "reason": "I read the fine table on page 36 of the regulation in its layout: 'Practicing without a license or certificate' is 1,000, 1,500 and 2,000 for first, second and third offenses. The first offense is $1,000. $200 is for practicing with an expired license and $2,000 is the third offense.",
+        "revision": "7bed2c3d3d35a8ad7263e570be67caaf8f818d124a473c2bb4e2ce226f0955f1",
+        "reviewer": "reader-nevada-fines",
+        "reason": "On the rendered page 36 the row Practicing without a license or certificate prints 1,000 under First Offense, 1,500 under Second and 2,000 under Third, which gives $1,000 and the whole explanation. $2,000 is the third-offense fine, and $200 and $500 are the first and second amounts in the next row, for copying or altering a license. The trailing 500 1,000 in the second quotation belong to that next row through extraction order; the three amounts right after the dots are this row's.",
         "math": "none",
         "official": true,
         "question": true,

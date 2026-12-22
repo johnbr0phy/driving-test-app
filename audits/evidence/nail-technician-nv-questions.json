@@ -1,0 +1,2402 @@
+{
+  "bank": "data/nail-technician-nv-questions.json",
+  "sources": "tools/nailtech/states/nailtech-nv/sources.md",
+  "items": {
+    "NAILNV-NVSAF-001": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Section 7 is handling and storage, Section 5 fire-fighting measures and Section 8 exposure controls and personal protection. Section 3 is the composition.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition",
+          "locator": "1910.1200(g)(2)",
+          "quote": "(iii) Section 3, Composition/information on ingredients; (iv) Section 4, First-aid measures; (v) Section 5, Fire-fighting measures; (vi) Section 6, Accidental release measures; (vii) Section 7, Handling and storage; (viii) Section 8, Exposure controls/ personal protection;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "41a1a5fe60a4012f9d94622e4fc40e2b276ffc7021ef5c772389f333659854cd",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "29 CFR 1910.1200(g)(2) fixes heading 7 as Handling and storage, and Appendix D puts conditions for safe storage there. Headings 3, 5 and 8 are ingredients, fire-fighting and exposure controls, so none carries storage advice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILNV-NVSAF-002": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "A surgical mask does not protect from dusts or vapors.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Masks and Respirators",
+          "quote": "Surgical masks may help prevent the spread of germs but will not protect you from dusts or vapors."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e96434f0d9c7fd85b45fb6a452476574dcc361e4b67fec6b83bebb2bdaf287a8",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The EPA list of mask types credits surgical masks with limiting germs only and says they do not protect from dusts or vapors. Each other option credits the mask with at least one of the two.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILNV-NVSAF-003": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The label shows the name and the dilution.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.740(1)(b), PDF page 78",
+          "quote": "Disinfectant solutions must be legibly labeled with the name of the disinfectant and the dilution of the disinfectant."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49b036a9447869dd045aac4675c621a3f774ad435ede2a8b96c7775b9868c8a5",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "NAC 644A.740(1)(b) names exactly two things on a solution label, the disinfectant and its dilution. EPA registration is asked of the product itself, and no initials or time are required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-004": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Solutions are made daily and disposed of at the end of the day, or at once if visible debris is present.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.740(1)(b), PDF page 78",
+          "quote": "Disinfectant solutions must be made daily and disposed of at the end of the day or immediately if visible debris is present."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b0f101a60f22e487571cc24b38f3ab21508c036525bb35c8138e48e0eb9a5234",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The rule has solutions made daily and thrown out at the end of the day, or at once with visible debris. The stem rules out debris, a 24 hour life would pass the end of the day, and neither cloudiness nor a strip is a test in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-005": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Chemical waste is disposed of in a fire-retardant container daily.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.705(1), PDF page 75",
+          "quote": "All chemical waste material must be deposited in a closed container and disposed of in a fire-retardant container at the close of business each day."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "149256615e7a040ddce8682b10fe849d1044655f0fa3cc25652b94d1525a7ff2",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "NAC 644A.705(1) sends chemical waste to a fire-retardant container at the close of business. The other container types are not in the chemical waste subsection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-006": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The tool is washed, rinsed, dried and then placed with disinfectant.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.740(1)(b)(2), PDF page 77",
+          "quote": "(I) Thoroughly washed with soap and hot water; (II) Rinsed in clear hot water; (III) Thoroughly dried; and (IV) Placed with a disinfectant"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4196d5bd8cc776056c52fce844cd205978c465e37947fe7a092a1f2b351416a2",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Steps I to IV read wash, rinse, thoroughly dry, disinfect. With the rinse done, drying is next and immersion follows it. The rule asks for a disinfectant other than alcohol, and pouching is storage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-007": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "A dropped tool goes in a separate labeled container for soiled articles only until disinfected.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.740(1)(d), PDF page 78",
+          "quote": "Any instrument, implement or other tool dropped on the floor or otherwise made unsanitary by use or other contamination must be deposited in a separate labeled container for soiled articles only and must not be used until it has been thoroughly disinfected"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "28d63f9b5d91a9447c022ef1b8e642168897d137f870c87841c36f9f07a2a619",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Paragraph (d) says a tool dropped on the floor must be deposited in a separate labeled container for soiled articles only. Washing and disinfecting come later, and a clean towel is not that container.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-008": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "A corded instrument may hang on a hook or sit covered on a clean towel, but not share a cabinet with nonelectrical instruments.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.745(3), PDF page 78",
+          "quote": "After the instrument is disinfected, the instrument may be stored on a clean towel and covered with a clean towel or hung on a hook. An electrical instrument with a cord may not be placed in a cabinet with disinfected nonelectrical instruments."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69b1532d759dfd75277f0d76c169bb0190f7efbca4d1b6e9353b1380e61e5031",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "NAC 644A.745(3) forbids a corded instrument in a cabinet with disinfected nonelectrical instruments, which nippers are. It expressly allows a hook or a covered clean towel, and says nothing against hanging files together.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-009": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The exclamation mark is used for skin sensitization and the health hazard pictogram for respiratory sensitization.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition",
+          "locator": "1910.1200, Appendix C, C.2.1.4",
+          "quote": "If the health hazard pictogram is included for respiratory sensitization, the exclamation mark pictogram shall not appear where it is used for skin sensitization or for skin or eye irritation."
+        },
+        {
+          "claim": "A skin sensitizer causes an allergic response after skin contact.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition",
+          "locator": "1910.1200, Appendix A, A.4.1.1",
+          "quote": "Skin sensitizer means a chemical that will lead to an allergic response following skin contact."
+        },
+        {
+          "claim": "Respiratory sensitizers, the group that takes the health hazard pictogram, act on the airways.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition",
+          "locator": "1910.1200, Appendix A, A.4.1.1",
+          "quote": "Respiratory sensitizer means a chemical that will lead to hypersensitivity of the airways following inhalation of the chemical."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "65529b085d17e51c10d75d04824a1ae6adad5163a6db22d94902c941efc5dc61",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "C.2.1.4 separates the exclamation mark for skin sensitization from the health hazard symbol for respiratory sensitization, and A.4.1.1 defines the skin type as an allergic response. C.2.1.2 and C.2.1.3 tie the skull to acute toxicity and corrosion to skin and eye damage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILNV-NVSAF-010": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Lotions are removed with cotton, gauze, tissue or other single-use material.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.755(5), PDF page 79",
+          "quote": "Creams, lotions and other preparations must be removed by means of cotton, gauze, facial tissue or other single-use material."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "216bb0486c6ecc0aae1a00b0c8284c0e8e8fc776cfff48386949651fa99c57b6",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "NAC 644A.755(5) lists cotton, gauze, facial tissue or other single-use material. Sponge, washcloth and cloth towel are reusable, however clean, so only gauze qualifies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-011": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The surfaces are cleaned with soap or detergent after draining, and disinfected after that.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.735(2)(a) to (c), PDF page 77",
+          "quote": "(a) Drain the water from the foot spa basin or bowl and remove any visible debris; (b) Clean the surfaces of the foot spa with soap or detergent, rinse with clean water and drain; (c) After cleaning the foot spa, disinfect the surfaces"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b1c866b2c810e47e01e690ecc9bd87c49c594dda214b10bf58be1e3ef9390f3e",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Subsection 2 runs (a) drain and remove debris, (b) clean with soap or detergent, (c) disinfect after cleaning. The stem ends at (a), so both disinfectant options are premature and towel drying is not listed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-012": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The inlet jets and filter screen are removed.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.735(3)(a)(1), PDF page 77",
+          "quote": "Remove the filter screen, inlet jets and all other removable parts from the basin and clean out any debris trapped behind or in the removed parts;"
+        },
+        {
+          "claim": "This is done nightly for whirlpool foot spas.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.735(3)(a), PDF page 77",
+          "quote": "Nightly: (a) For whirlpool foot spas, air-jet basins"
+        },
+        {
+          "claim": "The removed parts are scrubbed with a brush and soap or disinfectant.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.735(3)(a)(2), PDF page 77",
+          "quote": "Using a brush, scrub the removed parts with soap or disinfectant"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a0c5436f134aa33e79ef3253930a9d1774b70d4ccbc63a0a1269f04f45fc3f0e",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The removal and brushing of inlet jets sits under the heading Nightly in 644A.735(3)(a). The after-client list in subsection 2 does not include taking parts out, and no weekly or monthly duty covers it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-013": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The foot spa is drained, rinsed and air dried.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.735(3)(a)(6), PDF page 77",
+          "quote": "After disinfection, drain, rinse and air dry the foot spa."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "072ac90a5c3d4a345289cb1801b9ff6ef2fc843b37b097bd535063c47d757630",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Step (6) reads after disinfection, drain, rinse and air dry. With the rinse done, air drying remains. Towel drying, refilling and dry running do not appear.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-014": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Scabies counts until treatment is completed, impetigo until 24 hours after treatment begins and head lice until the morning after the first treatment.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.775(4)(g) to (i), PDF page 80",
+          "quote": "(g) Impetigo, until 24 hours after treatment has begun. (h) Pediculosis, commonly known as “head lice,” until the morning after the first treatment is received. (i) Scabies, until after treatment has been completed."
+        },
+        {
+          "claim": "A person with an infestation may not work in a salon.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.775(1), PDF page 80",
+          "quote": "with an infestation of animal parasites shall not work or train in a cosmetological establishment or school of cosmetology."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a393ae4dd5e55b71d1ee3c3ebe020775c73aee2215ef12f1625927c7c5d9c71c",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.775(4)(i) runs scabies until after treatment has been completed, and subsection 1 bars working with it. The three other choices are the listed limits for pink eye or tuberculosis, head lice and impetigo.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-015": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Hepatitis B virus remains infectious on surfaces for at least 7 days.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt",
+          "edition": "CDC, Prevention of Hepatitis B Virus Infection in the United States, MMWR Recommendations and Reports 2018;67(1), PMC5837403 version 1",
+          "locator": "Background, passage on transmission of HBV",
+          "quote": "HBV is highly infectious, can be transmitted in the absence of visible blood (22), and remains infectious on environmental surfaces for at least 7 days"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "95cb7bac65e726c251f1ada588fdc6773e0e26da84064f46dff0d7a71831b321",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The recommendation states the virus stays infectious on environmental surfaces for at least 7 days, and dried blood on a table is that case. 12 hours and 1 day fall below the stated minimum and 30 days is not supported.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt": "9fcf15f24fee59639d8d905f8e18c9ec30d759954fe83003fa859e55fc9dcce4"
+      }
+    },
+    "NAILNV-NVSAF-016": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The rule names the client as the user of station sanitizer, which does not replace a licensee's hand washing.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.765, PDF page 79",
+          "quote": "Hand sanitizer must be made available at each station for use by the client. The use of hand sanitizer or gloves is not an acceptable substitute for hand washing for a licensee."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "196c08bfd44d97c347e152b71718a52bbb1ba1b1392bda2176a91d1bff89648c",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "NAC 644A.765 supplies sanitizer at each station for use by the client and tells licensees it does not replace hand washing. It names no apprentice and no general visitor, so only the client fits whose use the rule names.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-017": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The client's name and the service address are recorded.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.825(3), PDF page 83",
+          "quote": "shall record the name of the client and the address at which services are performed in an appointment book or system"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "14e5e09e4d3612e78d3ec06bbf03d2cdbfd94c0e4c17875783af576e0f228496",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.825(3) requires the client's name and the address of the service, and subsection 2 allows a private home and polish work. Phone, products and price are not in the record rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSAF-018": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The lower legs are not shaved for at least 24 hours before a pedicure, since a nick could lead to infection.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Manicure and pedicure safety",
+          "quote": "not shaving your lower legs for at least 24 hours before you get a pedicure. If you nick yourself while shaving, a pedicure could put you at risk for an infection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "576e0f8bc3c03b40a626d8843425bc5d10aef11a2354e45201a8992359c532d6",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The Academy page says not to shave the lower legs for at least 24 hours before a pedicure and gives the nick and infection reason. The stem asks for that page's figure, which excludes 2 hours, 6 hours and 1 week.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety": "56a76e269fd5a74fd767089f73eb04f4c396c7efadb4f306f81385ed9eea9dd2"
+      }
+    },
+    "NAILNV-STR-002": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The lunula is the edge of the germinal matrix.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Structure, Nail Root",
+          "quote": "The edge of the germinal matrix is seen as a white, crescent shaped structure called the lunula."
+        },
+        {
+          "claim": "The hyponychium is beneath the free edge.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.2, Nails",
+          "quote": "The area beneath the free edge of the nail, furthest from the cuticle, is called the hyponychium."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "08e32b3bd0fea0e3ec00e0a740d7a3eeb730edae8b3135f6975b849f8cef635e",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The handbook calls the lunula the visible edge of the germinal matrix and OpenStax places it over the nail matrix. The bed starts beyond that edge, the eponychium is the cuticle and the hyponychium is under the free edge.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "NAILNV-NVSTR-002": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The hyponychium is the area beneath the free edge.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.2, Nails",
+          "quote": "The area beneath the free edge of the nail, furthest from the cuticle, is called the hyponychium."
+        },
+        {
+          "claim": "The lateral nail fold overlaps the sides of the nail.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.2, Nails",
+          "quote": "The lateral nail fold overlaps the nail on the sides, helping to anchor the nail body."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4238bda37500861b231355f548de5f6fb689d343e6c26f1cba9a0e80911deb3f",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "OpenStax gives the name hyponychium to the area beneath the free edge. The same paragraph puts the eponychium at the proximal end, the lunula at the base and the lateral fold at the sides.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "NAILNV-NVSTR-003": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Toenails grow about 1 mm a month and fingernails about 3 mm.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Onychomycosis",
+          "quote": "Fingernails grow more quickly (approximately 3 mm/month) than toenails (approximately 1 mm/month)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a693fecb6c10ba0f4214b6d22d241c6714d511cbe1afa5130a3527ddffcf8e8b",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The review gives about 1 mm a month for toenails against 3 mm for fingernails. So 3 mm is the wrong digit's rate, and 5 and 8 mm match neither figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILNV-DIS-012": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Pitting is linked to psoriasis and alopecia areata.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes",
+          "quote": "Pitting is associated with psoriasis and alopecia areata."
+        },
+        {
+          "claim": "Thin, inward-curving nails are linked to iron deficiency anemia.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes",
+          "quote": "The nail has raised ridges and is thin and curved inward. This disorder is associated with iron deficiency anemia."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d9af48b5261b21b73efc0dcab1561b38475a977710088a5599f4049aa9360535",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "MedlinePlus associates pitting with psoriasis and alopecia areata. It gives spoon nails for iron deficiency, brittle or lifting nails for thyroid disease and red streaks for heart valve infection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74"
+      }
+    },
+    "NAILNV-NVSTR-005": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Yellow, thick nails that seem to stop growing can be a sign of illness such as lung disease.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Yellow nail syndrome",
+          "quote": "If your nails turn yellow, thicken, and seem to stop growing, it could be a sign of something going on inside your body. Lung disease and rheumatoid arthritis can cause yellow nails."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4095480dc0cb2f7eceb0c50d8eaf68239c0a5af3f62ef19671b4a5b0abdbf624",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The yellow nail section names lung disease and rheumatoid arthritis. The page's color table gives white nails for liver disease and half pink, half white for kidney disease, and links iron deficiency to spoon nails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94"
+      }
+    },
+    "NAILNV-NVSTR-006": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Onychoschizia is horizontal splitting in layers.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Review text",
+          "quote": "horizontal lamellar splitting (onychoschizia)"
+        },
+        {
+          "claim": "Onycholysis is separation from the nail bed.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Review text",
+          "quote": "Onycholysis is separation of the nail plate from the nail bed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d9992bc904feabd643bdfd5e58c050ae7381937f28b89508572d3f9c2a1cd6d6",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The review labels horizontal lamellar splitting as onychoschizia and separation from the bed as onycholysis. Onychomycosis is the fungal infection it treats separately, and onychophagy is nail biting.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILNV-NVSTR-007": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Paronychia is a skin infection around the nail.",
+          "url": "https://medlineplus.gov/ency/article/001444.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Paronychia",
+          "locator": "Definition",
+          "quote": "Paronychia is a skin infection that occurs around the nails."
+        },
+        {
+          "claim": "No service is performed on inflamed, infected or broken skin.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.780(1), PDF page 80",
+          "quote": "A licensee shall not perform any service upon a surface of the skin or scalp of a client where such skin is inflamed, infected, broken or otherwise compromised."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c81c3f609be20159d7dfecc886c91860aa109ed4a85d4cd7289229d898be1ef2",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "MedlinePlus defines paronychia as a skin infection around the nails, and NAC 644A.780(1) bars service on infected skin. The other three names are ridges, grooves and white marks of the plate, not infected skin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/001444.htm": "e79e1308f67c5f28c663bd077c12343920cb97986c1162c2648c448812863438",
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSTR-008": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Impetigo counts until 24 hours after treatment begins, and scabies until treatment is completed.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.775(4)(g) to (i), PDF page 80",
+          "quote": "(g) Impetigo, until 24 hours after treatment has begun. (h) Pediculosis, commonly known as “head lice,” until the morning after the first treatment is received. (i) Scabies, until after treatment has been completed."
+        },
+        {
+          "claim": "The dried and crusted rule is for chicken pox.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.775(4)(d), PDF page 80",
+          "quote": "Varicella, commonly known as “chicken pox,” until the lesions have dried and crusted."
+        },
+        {
+          "claim": "A salon may not permit a service on a client with an infectious or communicable disease.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.775(2), PDF page 80",
+          "quote": "to perform any service on a client who is afflicted with any infectious or communicable disease"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "559e5859f8ca1d66fb371fc9323fff30c701a502e3ba1443fa7eb1f511944bb0",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.775(4)(g) ends impetigo's listing 24 hours after treatment has begun, and subsection 2 applies the section to clients. The other options are the listed ends for pink eye, scabies and chicken pox.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSTR-009": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Chicken pox counts until the lesions have dried and crusted.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.775(4)(d), PDF page 80",
+          "quote": "Varicella, commonly known as “chicken pox,” until the lesions have dried and crusted."
+        },
+        {
+          "claim": "A salon may not permit a service on a client with an infectious or communicable disease.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.775(2), PDF page 80",
+          "quote": "to perform any service on a client who is afflicted with any infectious or communicable disease"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5058ed424e4ec57ef1c30f96c480da49da46b56e771b5f1a19063323c136b117",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.775(4)(d) lists chicken pox until the lesions have dried and crusted. The fever limit belongs to respiratory illness and the physician limit to pink eye and tuberculosis. No 5 day count is given for a rash.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVSVC-001": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Carpal tunnel syndrome is excessive pressure on the median nerve at the wrist.",
+          "url": "https://medlineplus.gov/ency/article/000433.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Carpal tunnel syndrome",
+          "locator": "Definition",
+          "quote": "Carpal tunnel syndrome is a condition in which there is excessive pressure on the median nerve at the wrist."
+        },
+        {
+          "claim": "The median nerve serves the thumb side of the hand.",
+          "url": "https://medlineplus.gov/ency/article/000433.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Carpal tunnel syndrome",
+          "locator": "Causes",
+          "quote": "The median nerve typically provides feeling and movement to the thumb side of the hand."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "af26ad244928b27d8aa32bcaf9446a15472092cefc461d1e19e4a979a7563ee1",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "MedlinePlus defines the syndrome as excessive pressure on the median nerve at the wrist and says that nerve serves the thumb side. Ulnar, radial and axillary nerves are not the one in that tunnel.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/000433.htm": "1911833830509ac2b37e23efbef413219f04b2b5248f6e7e35b9228702622673"
+      }
+    },
+    "NAILNV-NVSVC-002": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The sciatic nerve combines the tibial and fibular nerves.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 13.4, Spinal Nerves",
+          "quote": "the sciatic nerve, which is a combination of the tibial nerve and the fibular nerve"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "57806f939c51b6a53751bc7fefd7e9d98bc6c77cd825842eb3efa84448056799",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "OpenStax describes the sciatic nerve as a combination of the tibial and fibular nerves. The femoral comes from the lumbar plexus and the other two belong to the arm.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system": "ed9fe42538d9facfac8989b09c385aafb43ef8e4374b9dfa1bdb1f7a41d030a5"
+      }
+    },
+    "NAILNV-NVSVC-003": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The soleus lies deep to the gastrocnemius.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 11.6, Muscles That Move the Feet and Toes",
+          "quote": "The most superficial and visible muscle of the calf is the gastrocnemius. Deep to the gastrocnemius is the wide, flat soleus."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2721c008a3759cda3300b8d25783074008c6dd7c3de2b1bbe58df9916db65cea",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "OpenStax puts the wide, flat soleus deep to the gastrocnemius. The plantaris also lies there but runs obliquely as a slender muscle, so wide and flat excludes it. The other two are not in the calf's posterior group.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs": "f8acee0c96c968744473bedcea7e9b62e126f755b31488a3eb139e0f11a97129"
+      }
+    },
+    "NAILNV-STR-014": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Abductors separate the fingers.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Figure, muscles of the shoulders, arms and hands",
+          "quote": "ABDUCTORS (separate fingers)"
+        },
+        {
+          "claim": "Adductors draw the fingers together.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Figure, muscles of the shoulders, arms and hands",
+          "quote": "ADDUCTORS (draw fingers together)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "47809bc2df4366aac8aed8ca1907cbc5bea2d48678a737b64058ee49ee3657d2",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The labeled hand figure reads abductors, separate fingers, and adductors, draw fingers together. Flexors and extensors are shown as other groups, so they are not the separating muscles. The fact is general anatomy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "NAILNV-NVSVC-005": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The lower side of the talus meets the calcaneus, the heel bone.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 8.4, Tarsal Bones",
+          "quote": "Inferiorly, the talus articulates with the calcaneus (heel bone), the largest bone of the foot, which forms the heel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d69f23cf22ee6480ef363a3922c10144c894f72d262cbe3580eb5aeaf8eb7b46",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "OpenStax says the talus meets the calcaneus on its lower side and passes body weight down to it. The cuboid, navicular and medial cuneiform lie further forward and do not rest on the heel bone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb": "4a5ef0c44d4e9718271e515205f4a24d3518ff2fcad67ad27d4887310d2c9995"
+      }
+    },
+    "NAILNV-STR-010": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The palm is formed by five metacarpals. The base of the hand has the carpal bones, and the fingers and thumb have the phalanges.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 8.2, introduction",
+          "quote": "The base of the hand contains eight bones, each called a carpal bone, and the palm of the hand is formed by five bones, each called a metacarpal bone. The fingers and thumb contain a total of 14 bones, each of which is a phalanx bone of the hand."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8721b1196431ee8558e603d887148435def2097a8589b64effacaad12d1296dd",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "OpenStax section 8.2 forms the palm from five metacarpals, with carpals at the base of the hand and phalanges in the digits. Metatarsals are foot bones.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb": "a12b3607d1fa0f70d74bc3904b5ac1b7353ec52dba3f39892abeb954fbab07d7"
+      }
+    },
+    "NAILNV-NVSVC-007": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Petrissage kneads and squeezes, effleurage glides and friction rubs in deep circles.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Introduction, Swedish massage techniques",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7eed75c451a7035ba840c79e9b4c7f5e00ed866e51546075b66f7213afbcf503",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The paper's list defines petrissage as kneading and squeezing. The same list gives gliding for effleurage, tapping for tapotement and circular rubbing for friction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a"
+      }
+    },
+    "NAILNV-NVSVC-008": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Cuticle remover goes on after the soak.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, performance guide step 8",
+          "quote": "Remove hand from water and apply cuticle remover to nails."
+        },
+        {
+          "claim": "The cuticles are then pushed back.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, performance guide step 9",
+          "quote": "Using orangewood stick, push cuticles back and clip any excess."
+        },
+        {
+          "claim": "Buffing cream comes later.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, performance guide step 11",
+          "quote": "Apply buffing cream and buff nails."
+        },
+        {
+          "claim": "The finger soak comes right before the cuticle remover.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, performance guide step 7",
+          "quote": "Place right hand in finger bowl and let soak for a few minutes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "994c68516ca781c26336c5b932e779a10088f101e27373fab3e8b10e9794dfa1",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Step 7 is the finger soak and step 8 applies cuticle remover as the hand leaves the water. Buffing cream is step 11, massage cream 13 and base coat 16, so each comes later.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "NAILNV-NVSVC-009": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "A square is made first.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Shapes, The Round, How to File, p. 110",
+          "quote": "To get the round shape, file the side walls straight out to make a square."
+        },
+        {
+          "claim": "The edges are then rounded.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Shapes, The Round, How to File, p. 110",
+          "quote": "Now, round out the edges with moderate angles into a nice curved shape."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8664685705533c27dff09e32e9388a4bcf12f3239d24e7abfc0a961f8e87e1a2",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The Round section tells the reader to file the side walls straight to make a square, then round the edges. The Squoval section adds that all shapes begin from the square, which excludes the other three.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILNV-NVSVC-010": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The file is tilted underneath the corners.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Shapes, The Squoval, p. 110",
+          "quote": "Once the side walls are straight, tilt the file underneath the corners."
+        },
+        {
+          "claim": "This wears the corners off.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Shapes, The Squoval, p. 110",
+          "quote": "This will slowly wear the corners off."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "46035879affa11b4a335d72501642cafb10518d4927eb75455f378b7d5517b9d",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The Squoval section says once the side walls are straight, tilt the file underneath the corners. The upright, flat and over-the-top holds are not the step given for wearing corners off.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILNV-NVSVC-011": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The buffer pad is covered with chamois leather and used with buffing paste.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 3, Session 2, Manicure and Pedicure Equipment and Materials",
+          "quote": "Nail buffer A pad covered with chamois leather and with a handle. Used in conjunction with buffing paste."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "204a13d0c7d0bd43d1b731e48519e8a24007f53dd0e494d46a87f17334883d13",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The equipment table describes a nail buffer as a pad covered with chamois leather, with a handle. Emery is given for the filing board, and felt or lambswool are not mentioned.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILNV-NVSVC-012": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The plate is kept damp so it is not scratched.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 12, p. 106",
+          "quote": "There might be a need to use the cuticle knife to do this. The nail plate should be kept flat and be damp so that the nail plate is not scratched."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9600b0ba478e654784c98ba943df16e542e9716ebcdefc3fb66177db3e51edf",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Step 12 says the plate should be flat and damp when the cuticle knife is used, so it is not scratched. Dry is the opposite, and oiling or buffing is not given as the condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILNV-NVSVC-013": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Weak nails are soft, split and peel.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 3, Session 2, Identification of Nail Conditions, Weak Nails",
+          "quote": "Weak nails are soft. They get split and peeled."
+        },
+        {
+          "claim": "Weak nails have too much moisture, and brittle nails lack it.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 3, Session 2, Identification of Nail Conditions, Brittle Nails",
+          "quote": "A common reason for brittle nails is lack of moisture in the nails as opposed to weak nails that have too much moisture."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "722598fd678e83777ff67b84aa822ecff630d3b17bdc9f86758f21d015915bfd",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The nail condition list calls weak nails soft, split and peeling, and contrasts brittle nails with weak nails that have too much moisture. Oil, calcium and keratin are not given as an excess.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILNV-NVSVC-014": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Beveling follows filing, seals the free edge layers and helps prevent water loss and damage.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, steps 5 and 6, p. 104",
+          "quote": "File the nails using an emery board. 6. Bevelling must be done after that. This seals the free edge layers. This helps in preventing water loss and damage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "268b9da28f29c59549343c787370a21a5827cac27b32bf4c009cc28f65e3e054",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Steps 5 and 6 put beveling after filing to shape and say it seals the free edge layers, limiting water loss and damage. Corners are part of the shaping already done, and ridges and polish grip concern the plate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILNV-NVSVC-015": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Waste soaked with product goes into a sealed container before the trash.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Best shop practices checklist for workers",
+          "quote": "Place waste soaked with product in a sealed container before disposing of it in the trash container."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9877f58204eaf1de2b701503dac615bebfcbfe8c9e1ac75e74557218e61fe242",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The worker checklist puts product-soaked waste in a sealed container before the trash container. The covered can is therefore second, and a towel bin or open tray is not sealed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILNV-NVSVC-016": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Cuticle remover is caustic, used sparingly and kept off the surrounding skin.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 11, p. 105",
+          "quote": "Cuticle remover is caustic, so one must take care while applying it. Using it sparingly and not spread it on to the surrounding skin."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a329c0205e8e81c21c51077f685bb90b4a7aeb1a85fa030258586e58d1d97389",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Step 11 calls cuticle remover caustic, to be used sparingly and kept off the surrounding skin. The handbook does not describe remover, thinner or oil that way, and they are solvents or a conditioner.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILNV-NVENH-001": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "MMA liquid monomer is a prohibited item.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.805(1)(b), PDF page 82",
+          "quote": "Methyl methacrylate liquid monomers, also known as MMA, and fumigants, formalin tablets or formalin liquids; or"
+        },
+        {
+          "claim": "The listed items may not be in the licensed areas.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.805(1), PDF page 81",
+          "quote": "a licensed cosmetological establishment shall not have the following devices within the licensed areas of the cosmetological establishment:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b6098bcd577c90b2340c9f62c1654cfb65c652bfd9f7e44f26099a69bfafa65d",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.805(1)(b) names methyl methacrylate liquid monomers among items barred from licensed areas, retail sales areas aside. The service area is a licensed area. BMA, HEMA and EMA are not named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-CHM-019": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Traces of water on a surface start cyanoacrylate polymerization.",
+          "url": "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers",
+          "edition": "OpenStax, Organic Chemistry (2023)",
+          "locator": "Section 31.1, anionic polymerization and super glue",
+          "quote": "Trace amounts of water or bases on the surface of an object are sufficient to initiate polymerization of the cyanoacrylate and bind articles together."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8b7a017ca1db61b7e1791828d124a1cd59ef10866be33aba478f1f4fda2cac94",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "OpenStax says trace water or bases on a surface are enough to start cyanoacrylate polymerizing. Oil, acetone and dust are not given as initiators, so only moisture fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers": "68457af8a3fdf774db72d30a438c4a9409d434f9183c9e0e97044846d011620e"
+      }
+    },
+    "NAILNV-NVENH-003": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "LED light emits less UV and cures more quickly.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
+          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
+          "locator": "Go to a salon that uses an LED curing light",
+          "quote": "LED emits lower levels of UV radiation than a UV curing light. An LED light also cures more quickly, which reduces your UV exposure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7717fe6c9d6329e43ca8cc3a538ea317406d891fbb7a58b54a55949a8415e7a2",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The Academy says LED emits lower UV levels than a UV curing light and also cures more quickly. No UV contradicts lower levels, and the other two options reverse one half of the statement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80"
+      }
+    },
+    "NAILNV-NVENH-004": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Petroleum jelly goes on the cuticle and surrounding skin to protect them from acetone.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/removing-gel-polish",
+          "edition": "American Academy of Dermatology, Dermatologist's secret for removing gel nail polish at home",
+          "locator": "Follow these steps, step 1",
+          "quote": "Apply a thin layer of petroleum jelly to each cuticle and the surrounding skin. This will help protect your skin from the acetone."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e810cb298f4d6e011e038515b8d7a6b736b3ad49b0af759c0a27d8a2789e5437",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Step 1 of the Academy's removal steps puts a thin layer of petroleum jelly on the cuticle and surrounding skin against the acetone. No base coat, oil or lotion is named for that step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/removing-gel-polish": "7dfd15c68635a36d87c19222ff6aa2a7a62a10a6d36802eb04455667080a3798"
+      }
+    },
+    "NAILNV-CON-011": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Artificial nails need touch-ups every 2 to 3 weeks as the nail grows.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
+          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
+          "locator": "Introduction",
+          "quote": "you’ll need touch-ups every 2 to 3 weeks to fill in the gaps that appear as your nails grow"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f22f2d5542c63086353d9d606ca476b5afbc5f4195cd59079b9b44b777dc719d",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The Academy's page on artificial nails, acrylics among them, gives touch-ups every 2 to 3 weeks to fill gaps from growth. The stem asks for that page's interval, which the other three do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80"
+      }
+    },
+    "NAILNV-NVENH-006": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Liquid-and-powder acrylic nails harden by polymerization that needs no UV light.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt",
+          "edition": "de Paula AC and others, Nail Polishes: A Review on Composition, Presence of Toxic Components, and Inadequate Labeling, Dermatol Res Pract 2025;2025:6330337, PMC11991789 version 1",
+          "locator": "Section 3.2, Nail Cosmetics Based on (Meth)Acrylates",
+          "quote": "acrylic nails are formed from a mixture of powdered polymer mixed with liquid monomer and do not require UV light, as polymerization occurs spontaneously, in the presence of catalyst molecules"
+        },
+        {
+          "claim": "Gel nails and gel polish are the products that need UV light.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt",
+          "edition": "de Paula AC and others, Nail Polishes: A Review on Composition, Presence of Toxic Components, and Inadequate Labeling, Dermatol Res Pract 2025;2025:6330337, PMC11991789 version 1",
+          "locator": "Section 3.2, Nail Cosmetics Based on (Meth)Acrylates",
+          "quote": "Both gel nails and gel polishes require UV light for polymerization"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bc34ca59b111fa3d3e6a4095c2ae5c2444eef00d2be6650e7e1be71dee53d3ab",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Section 3.2 says powder and liquid monomer acrylic nails polymerize spontaneously with a catalyst and do not need UV light, while gel does. That excludes the UV option, and neither evaporation nor air moisture is the mechanism.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt": "ebe698807d2ced631935c26e7d41a4304683ced20207a53f34472df71b73f6b0"
+      }
+    },
+    "NAILNV-NVENH-007": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The pusher is moistened with nail polish remover.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 91, performance guide step 8",
+          "quote": "Smooth wrinkles or bubbles from nail edge with rubber cuticle pusher moistened with nail polish remover."
+        },
+        {
+          "claim": "The tissue is saturated with mending liquid.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 91, performance guide step 5",
+          "quote": "Saturate mending tissue with mending liquid."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b57edb12d76162bf154812ceef2c6d278e80f89e2a4c7d3d98a30af99939601a",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Step 8 of the mending tissue task smooths wrinkles or bubbles with a rubber pusher moistened with nail polish remover. Mending liquid is used earlier, on the tissue, and oil or soapy water is not in the steps.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "NAILNV-NVLAW-001": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "At least 1,200 hours of apprentice service qualify.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.345(4)(c), PDF page 15",
+          "quote": "(c) At least 1,200 hours of service as a nail technologist’s apprentice in a licensed cosmetological establishment in which nail technology is practiced."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6bf0a47b4283f8f06d0a881ca994b44c4cba128ccffd113a79d6880893f90cbf",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Paragraph (c) sets at least 1,200 hours as a nail technologist's apprentice, and the current NRS 644A.345 reads the same. 600 is the school route in (a), and the other totals are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf": "489789018d1e8637445a385b2d253cc7ea2d5ea6d1744684c86c437230018743"
+      }
+    },
+    "NAILNV-NVLAW-002": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "School training is at least 600 hours.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.345(4)(a), PDF page 15",
+          "quote": "(a) Practical training of at least 600 hours under the immediate supervision of a licensed instructor in a licensed school of cosmetology"
+        },
+        {
+          "claim": "The apprentice route is at least 1,200 hours.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.345(4)(c), PDF page 15",
+          "quote": "(c) At least 1,200 hours of service as a nail technologist’s apprentice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b090e4483dfe1e08b899f634e3badece93d437dbe50d1d85cb6a1843e2610a00",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Paragraph (a) sets at least 600 hours in a licensed school, and the current NRS 644A.345 agrees. 1,200 belongs to the apprentice route and 350 and 900 are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf": "489789018d1e8637445a385b2d253cc7ea2d5ea6d1744684c86c437230018743"
+      }
+    },
+    "NAILNV-NVLAW-003": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The nail apprentice needs 100 hours and the esthetician's apprentice 150.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.335(2), PDF page 60",
+          "quote": "150 hours of technical training for an esthetician’s apprentice or 100 hours of technical training for a nail technologist’s apprentice"
+        },
+        {
+          "claim": "The hours come before any work on the public.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.335(2), PDF page 60",
+          "quote": "Perform work on the public until he or she has received at least 300 hours of technical training"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d30f55cfcdf9af44a581b4b94d1b8f490a0cff406957659951544c81ee0d147",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "NAC 644A.335(2) sets 100 hours for a nail technologist's apprentice before public work. Its other figures are 300 for hair and cosmetology, 250 for electrology and 150 for esthetics.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVLAW-004": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Nail services take 1,000 hours.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "R021-26, Section 4, NAC 644A.325(2)(d), PDF page 16",
+          "quote": "(2) Nail services, [1,110] 1,000 hours [;] , which must include the following subjects: (I) Manicures;"
+        },
+        {
+          "claim": "Infection control takes 100 hours for a nail technologist's apprentice.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "R021-26, Section 4, NAC 644A.325(2)(d), PDF page 16",
+          "quote": "(d) For a nail technologist’s apprentice: (1) Infection control and prevention, [40] 100 hours;"
+        },
+        {
+          "claim": "Cosmetology law takes 100 hours.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "R021-26, Section 4, NAC 644A.325(2)(d), PDF page 16",
+          "quote": "(IV) Pedicures; and (3) The provisions of chapter 644A of NRS and the regulations adopted pursuant thereto, [30] 100 hours; and"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2773f25a06395885b6f7484d379739a1e8a0aa0dc548eb9a3689b63b966eb5f9",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "R021-26 section 4 replaces 1,110 with 1,000 hours of nail services and sets 100 each for infection control and law. The adopted figure governs, so 600, 800 and 900 are out.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVLAW-005": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The certificate is valid for 10 months and may be renewed for good cause.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/AB/AB246_EN.pdf",
+          "edition": "Nevada Assembly Bill No. 246, 78th Session (2015), as enrolled",
+          "locator": "NRS 644A.355(4), PDF page 9",
+          "quote": "A certificate of registration as a nail technologist’s apprentice is valid for 10 months after the date on which it is issued and may be renewed by the Board upon good cause shown."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7a041dec1347defbd0f59d868c67474df1afa9a5d8ed5bdac0a7b87aaba33aa8",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The bill's apprentice section makes the certificate valid for 10 months and renewable for good cause, and current NRS 644A.355(4) repeats it. No 6, 12 or 24 month term is given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/78th2015/Bills/AB/AB246_EN.pdf": "0c28ca74d01cd4087a575bb6cae36a59ff1d1b49b87863761ecb403f02ac8624"
+      }
+    },
+    "NAILNV-NVLAW-006": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "A supervisor needs at least 3 years licensed in this State immediately before the application.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.310(2)(a), PDF page 54",
+          "quote": "Has been licensed by the Board to practice cosmetology or any branch thereof in this State for not less than 3 years immediately preceding the date of submittal of an application"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "141bb3710362ee553b6e506144d556dad4e8a9e51c32c340cf8fd8435b28c107",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "NAC 644A.310(2)(a) wants the supervisor licensed by this Board for at least 3 years just before the application, and NRS 644A.355(3) says the same. 1 and 2 years fall short and 5 is not required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVLAW-007": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The limits are 40 hours a week, 10 hours a day and 5 days in 7.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "R021-26, Section 4, NAC 644A.325(7), PDF page 18",
+          "quote": "Limit the training of the apprentice to not more than 40 hours per week, not more than 10 hours per day and not more often than 5 days out of every 7 consecutive days;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f99cc65710374eaa1e62d919f37026e29fc3f6be0582f412faec07ddba5a21c5",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Subsection 7 of 644A.325 as adopted caps training at 10 hours a day, 40 a week and 5 days in 7. 6 and 8 hours are under the cap and 12 is over it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVLAW-008": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "A licensed cosmetologist or nail technologist supervises a nails-only salon.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "R021-26, Section 5, NAC 644A.505(2), PDF page 19",
+          "quote": "Only nail technology is practiced, the establishment must be under the immediate supervision of a licensed cosmetologist or licensed nail technologist."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "efe20fb3b60c21bc28fe4f1e0d08673f922a9ac766843c8eb4da497238b685cf",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.505(2) has a nails-only salon under a licensed cosmetologist or licensed nail technologist. Estheticians and hair designers appear only for their own branches, and owning a salon is not a license.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVLAW-009": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Nail technology covers massage of the hands, forearms, feet and lower legs.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/AB/AB246_EN.pdf",
+          "edition": "Nevada Assembly Bill No. 246, 78th Session (2015), as enrolled",
+          "locator": "NRS 644A.125(4), PDF page 6",
+          "quote": "Massaging of another’s hands, forearms, feet or lower legs."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "99b1beee2936995d8d3b9e8d5f7788c6362e9112e0cd83ef209a7e14e4a63121",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The definition of nail technology covers massage of hands, forearms, feet or lower legs, unchanged in current NRS 644A.125. Upper arms, shoulders and thighs are outside that list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/78th2015/Bills/AB/AB246_EN.pdf": "0c28ca74d01cd4087a575bb6cae36a59ff1d1b49b87863761ecb403f02ac8624"
+      }
+    },
+    "NAILNV-NVLAW-010": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The Board has seven members, four of them cosmetologists.",
+          "url": "https://archive.leg.state.nv.us/Session/75th2009/Bills/AB/AB202_EN.pdf",
+          "edition": "Nevada Assembly Bill No. 202, 75th Session (2009), as enrolled",
+          "locator": "NRS 644A.200(2), PDF page 4",
+          "quote": "1. The State Board of Cosmetology consisting of seven members appointed by the Governor is hereby created. 2. The Board must consist of four cosmetologists"
+        },
+        {
+          "claim": "One member is a nail technologist, one an esthetician and one represents customers.",
+          "url": "https://archive.leg.state.nv.us/Session/75th2009/Bills/AB/AB202_EN.pdf",
+          "edition": "Nevada Assembly Bill No. 202, 75th Session (2009), as enrolled",
+          "locator": "NRS 644A.200(2), PDF page 4",
+          "quote": "nail technologist, one aesthetician and one member representing customers of cosmetology"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a4dc82d958933133d82a779f3e928e0d0a3f076c49d7407a799f0c71e6e5334",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "The Board section lists four cosmetologists, one nail technologist, one esthetician and one customer member, seven in all. Current NRS 644A.200 keeps that, so two, three and four are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/75th2009/Bills/AB/AB202_EN.pdf": "90df976c7fc6ba16c7fdb507981d07ded56a4f03e1c1f4f28d2f9e29e5050476"
+      }
+    },
+    "NAILNV-NVLAW-011": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Notice is due within 30 days of a change of place of business or mailing address.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.510, PDF page 23",
+          "quote": "within 30 days after changing his or her place of business or personal mailing address, as designated in the records of the Board, notify the Board of the new place of business or personal mailing address."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5982c40beab3ce13098b6e3026a6022113e50bd3f282125ce889e2a4759de82d",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "NRS 644A.510 gives 30 days after a change of place of business, which a move to another salon is. The current section agrees, and 10, 60 and 90 days are not its limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf": "489789018d1e8637445a385b2d253cc7ea2d5ea6d1744684c86c437230018743"
+      }
+    },
+    "NAILNV-NVLAW-012": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The penalty applies to each month or part of a month.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.520(3), PDF page 25",
+          "quote": "For each month or fraction thereof after the date for renewal specified by the Board"
+        },
+        {
+          "claim": "The penalty is $50 for a school and $20 for the others.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.520(3), PDF page 25",
+          "quote": "a penalty of $50 for a school of cosmetology and $20 for"
+        },
+        {
+          "claim": "The $20 penalty covers all licensed persons.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.520(3), PDF page 25",
+          "quote": "all persons licensed pursuant to this chapter and persons registered as a shampoo technologist"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "71aa269c753ece886eb894041329cc5f1bbb50411d262d04191a07551743b6e0",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Subsection 3 charges $20 for each month or fraction for all persons licensed under the chapter and $50 for a school. $5 and $100 are not in it, and the current section agrees.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf": "489789018d1e8637445a385b2d253cc7ea2d5ea6d1744684c86c437230018743"
+      }
+    },
+    "NAILNV-NVLAW-013": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "At least 4 hours in a Board-approved course are needed before renewal.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.520(5)(a), PDF page 26",
+          "quote": "(a) Complete at least 4 hours of instruction relating to infection control and prevention in a professional course or seminar approved by the Board"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b004147da64dd18175c358c15be2102f55da1575aa0ff37ddbc386baeaadb5a6",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Subsection 5(a) requires at least 4 hours in a Board-approved infection control course before renewal, unchanged in the current section. 2 falls short, and 8 and 12 are more than required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf": "489789018d1e8637445a385b2d253cc7ea2d5ea6d1744684c86c437230018743"
+      }
+    },
+    "NAILNV-NVLAW-014": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "After more than 4 years retired, no license is restored without examination.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.525(3), PDF page 26",
+          "quote": "or instructor who has retired from practice for more than 4 years may have his or her license or certificate of registration, as applicable, restored without examination"
+        },
+        {
+          "claim": "The rule is a prohibition and names nail technologists.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.525(3), PDF page 26",
+          "quote": "No nail technologist, electrologist, esthetician, advanced esthetician, hair designer, shampoo technologist, hair braider, cosmetologist"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e5bf8d443ee3b71dbc519a619f3abb026535f14d9e2464cca7d7a2c168f621cf",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.525(3) bars restoration without examination after more than 4 years of retirement. Subsection 2 needs only fees and information after more than 1 year, so 1 and 2 years do not trigger the exam and 10 is too late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf": "489789018d1e8637445a385b2d253cc7ea2d5ea6d1744684c86c437230018743"
+      }
+    },
+    "NAILNV-NVLAW-015": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "A license expires on the second anniversary of the birthday.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.515(1)(a), PDF page 23",
+          "quote": "(a) The second anniversary of the birthday of the licensee or holder of the certificate of registration measured"
+        },
+        {
+          "claim": "Or on the fourth anniversary of the birthday.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.515(1)(b), PDF page 24",
+          "quote": "(b) The fourth anniversary of the birthday of the licensee or holder of the certificate of registration measured"
+        },
+        {
+          "claim": "It is counted from the birthday nearest the issue or renewal date.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.515(1)(b), PDF page 24",
+          "quote": "from the birthday of the licensee or holder nearest the date of issuance, restoration or renewal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "027d2145a6dc70d08b05e66010fdbefcf63dc58a659bcdba3453e6a04bffeb8a",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.515(1) ends a license on the second or fourth anniversary of the licensee's birthday. The issue date only decides which birthday counts, and no fiscal or calendar year end applies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf": "489789018d1e8637445a385b2d253cc7ea2d5ea6d1744684c86c437230018743"
+      }
+    },
+    "NAILNV-NVLAW-016": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The schedule lists this offense.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "R021-26, Section 14, NAC 644A.860(1), PDF page 33",
+          "quote": "Failure to display license or registration at a work station"
+        },
+        {
+          "claim": "The amounts printed in that row, the last of its page, are 200, 500 and 1,000.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "R021-26, Section 14, NAC 644A.860(1), PDF page 33",
+          "quote": "........ 200 500 1,000 Violation Allowing a licensee to work with an expired license"
+        },
+        {
+          "claim": "The first amount column of the schedule is for a first offense.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "R021-26, Section 14, NAC 644A.860(1), PDF page 32",
+          "quote": "The Board adopts the following schedule of fines for any violation of the provisions listed: First Second Third Offense Offense Offense"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6fc4c4c2de37b8d1cfdf379735a651f34b4ee8dbba3b8f99daf947d23fc65af6",
+        "reviewer": "reader-nevada-fines",
+        "reason": "On the rendered page 33 the last row, in the group for licensed natural persons, is Failure to display license or registration at a work station, with 200 under First Offense, 500 under Second and 1,000 under Third. The page 32 quotation gives that column order. So $200 is the first-offense fine, $500 and $1,000 are later offenses, and $50 appears nowhere in the row. The separate establishment row for a license not displayed in the place of business is also 200, so it creates no rival answer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVLAW-017": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Notice is due at least 5 days before practice.",
+          "url": "https://archive.leg.state.nv.us/Session/81st2021/Bills/SB/SB291_EN.pdf",
+          "edition": "Nevada Senate Bill No. 291, 81st Session (2021), as enrolled",
+          "locator": "NRS 644A.455(7), PDF page 12",
+          "quote": "Not less than 5 days before practicing cosmetology in this State pursuant to a limited license, the holder of a limited license shall notify the Board"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4447bcc274341b33e62c436d8e295963ce6dc39f50f7603bbd1f6c9c7021fe98",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Subsection 7 requires notice not less than 5 days before practicing under a limited license, and current NRS 644A.455 agrees. 24 hours is too short, and 10 or 30 days are longer than the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/81st2021/Bills/SB/SB291_EN.pdf": "c1f6f21525c62fbc3f5b091e58a8f4bf9aa20758c07b35d648b74f92a4e1c785"
+      }
+    },
+    "NAILNV-NVLAW-018": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Polish removal and application is a listed service.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.825(2)(b)(6), PDF page 83",
+          "quote": "Removal of existing nail polish from and application of nail polish to the nails."
+        },
+        {
+          "claim": "Only the listed services may be offered, and the polish service is the only nail service on the list.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.825(2)(b), PDF page 83",
+          "quote": "(b) Offer only the following services: (1) Techniques which result in tension on hair strands such as twisting, wrapping, weaving, extending, locking or braiding of the hair by hand and which do not include the application of dyes, reactive chemicals or other preparations to alter the color or to straighten, curl or alter the structure of the hair; (2) The nonpermanent manipulation of the hair, such as styling, wrapping, arranging, braiding, twisting, weaving, extending, fusing, dressing, curling, setting or straightening; (3) The application of cosmetic products and hair-arranging services which: (I) Do not include shampooing, haircutting, hair coloring, permanent waving of the hair, hair relaxing or the removal of hair; and (II) Are provided using either disposable hair-arranging implements or a wet or dry disinfecting system approved by the United States Environmental Protection Agency; (4) Application of makeup to the skin; (5) Application of false eyelashes; or (6) Removal of existing nail polish from and application of nail polish to the nails."
+        },
+        {
+          "claim": "Limited license services away from a licensed establishment are restricted.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.825(1), PDF page 83",
+          "quote": "a person who holds a limited license issued pursuant to NRS 644A.455 shall not engage in the practice of cosmetology unless the services are performed in a licensed cosmetological establishment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "344bdbae5452875cc2f04d26574e6a8f768b3bbbdd0d4e015a829e9eea5eeb91",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.825(2)(b) says only the listed services may be offered, and item (6), polish removal and application, is its one nail service. Tips, gel fills and callus work are absent, so a polish change alone fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVLAW-019": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Each establishment displays a sign, legible to the public, stating that it is not a medical facility.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.615(1)(b), PDF page 28",
+          "quote": "(b) At each cosmetological establishment operated by the holder, a sign of sufficient size to be legible to members of the general public stating that the establishment is not a medical facility."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8555aee9620f189a76973440d4f0ceac6c21bc4070d3ca5566a4f9dbe57789ba",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.615(1)(b) requires a public sign that the establishment is not a medical facility, and the current section agrees. It asks for nothing on disinfection, insurance or health risks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf": "489789018d1e8637445a385b2d253cc7ea2d5ea6d1744684c86c437230018743"
+      }
+    },
+    "NAILNV-NVLAW-020": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "An ad lists the salon's licensed name and license number.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.800(1), PDF page 32",
+          "quote": "(a) The name, as it appears on the license, and license number of the cosmetological establishment"
+        },
+        {
+          "claim": "The list applies to an advertisement for cosmetology services.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.800(1), PDF page 32",
+          "quote": "an advertisement for services relating to the practice of cosmetology must list:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "007bc1933ee2591fe722eedda9811c341239d7278dccca075d62369277fa5612",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.800(1)(a) requires the salon's licensed name and license number in an ad for services. The Board's phone, prices and the owner's name are not on the list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf": "489789018d1e8637445a385b2d253cc7ea2d5ea6d1744684c86c437230018743"
+      }
+    },
+    "NAILNV-NVLAW-021": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "A salon that does not pay the renewal fee within 90 days after its license expires must be closed immediately.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf",
+          "edition": "Nevada Senate Bill No. 249, 82nd Session (2023), as enrolled",
+          "locator": "NRS 644A.610(2), PDF page 28",
+          "quote": "If a cosmetological establishment fails to pay the applicable required fee for renewal of its license within 90 days after the date of expiration of the license, the establishment must be immediately closed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d9e61f002758722c1eef3b5ca106a8d9b71b1265b2032cc67cb1a4c67d5ce34c",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.610(2) closes a salon at once if the renewal fee is not paid within 90 days after expiry. 30 and 60 days are still inside that period and 6 months is past it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB249_EN.pdf": "489789018d1e8637445a385b2d253cc7ea2d5ea6d1744684c86c437230018743"
+      }
+    },
+    "NAILNV-NVLAW-022": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "A device that must be uninstalled is removed within 48 hours.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.805(2)(b), PDF page 82",
+          "quote": "(b) Within 48 hours from the premises if the device must be uninstalled or is too large to fit in the vehicle of the licensee."
+        },
+        {
+          "claim": "A small, unmounted device is removed immediately.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.805(2)(a), PDF page 82",
+          "quote": "(a) Immediately from the premises if the device is not permanently mounted and is small enough to fit within the vehicle of the licensee; or"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5e48e99178c8ce772577db6213717202c2518caad1fc25ecc0e5ac42ebce50e6",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.805(2)(b) gives 48 hours when the device must be uninstalled. Small unmounted devices go immediately under (a), and 24 hours, 72 hours and 7 days are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVLAW-023": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "The terms expert, advanced and medical are deceptive in ads.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.870(2), PDF page 88",
+          "quote": "using the terms “expert,” “advanced” or “medical” in connection with any description of a licensee’s practice in any branch of cosmetology"
+        },
+        {
+          "claim": "A licensed advanced esthetician may use the word advanced.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "NAC 644A.870(2), PDF page 88",
+          "quote": "This subsection does not prohibit a licensed advanced esthetician from using the term “advanced”"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "34f395da88a78493b71e46fcbb81049c7c6fd46e68b57b157b70ff9a5d9788e4",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "644A.870(2) names expert, advanced and medical as deceptive ad terms, with an exception for advanced estheticians only. Experienced, professional and certified are not among the named terms.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVLAW-024": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "Reports to the Board are monthly.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "R021-26, Section 4, NAC 644A.325(4), PDF page 18",
+          "quote": "Submit monthly reports to the Board"
+        },
+        {
+          "claim": "The report covers attendance, training and test scores.",
+          "url": "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf",
+          "edition": "Nevada State Board of Cosmetology, Approved Regulation LCB File No. R021-26 (filed April 29, 2026), printed with the chapter it amends, NAC 644A (revised date 10-24)",
+          "locator": "R021-26, Section 4, NAC 644A.325(4), PDF page 18",
+          "quote": "apprentice’s record of attendance, the training he or she has received during the previous month and his or her scores on any tests administered during the previous month;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "591991f944ca05d56b19bfc3df13c8bc4d884b253eabdbbf14f84aca44a9f7f7",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "Subsection 4 of 644A.325 has the supervisor submit monthly reports on the previous month's attendance, training and scores. Weekly, quarterly and half-yearly intervals do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://c13d79bc-ed41-40cf-89ca-4d170ab6500e.filesusr.com/ugd/505bd6_7c488dbd37a04d0fa57e0b2582f93d5e.pdf": "778ddfeec5e8670251f5647c12b71b86121b163cd2a0a8efca8e40606155d6eb"
+      }
+    },
+    "NAILNV-NVLAW-025": {
+      "author": "builder-nailtech-nv",
+      "citations": [
+        {
+          "claim": "A salon may employ only one apprentice at a time.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/AB/AB246_EN.pdf",
+          "edition": "Nevada Assembly Bill No. 246, 78th Session (2015), as enrolled",
+          "locator": "NRS 644A.535(4), PDF page 22",
+          "quote": "4. Not more than one cosmetologist’s apprentice or apprentice of a single branch of cosmetology may be employed at any time at a licensed cosmetological establishment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "19e7a48fcc6139dd569eeebf24701f9dcd0138936642700ba72583ac9a57cea5",
+        "reviewer": "reader-nailtech-nv",
+        "reason": "NRS 644A.535(4) allows not more than one cosmetologist's or single-branch apprentice at any time at a licensed establishment, and the current section agrees. The other options would let a salon have more.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/78th2015/Bills/AB/AB246_EN.pdf": "0c28ca74d01cd4087a575bb6cae36a59ff1d1b49b87863761ecb403f02ac8624"
+      }
+    }
+  }
+}

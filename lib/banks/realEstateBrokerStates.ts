@@ -14,8 +14,6 @@ import "./states/realestatebroker-ky";
 import "./states/realestatebroker-md";
 import "./states/realestatebroker-mn";
 import "./states/realestatebroker-sc";
-import "./states/realestatebroker-or";
 import "./states/realestatebroker-al";
-import "./states/realestatebroker-ok";
 import "./states/realestatebroker-ar";
 import "./states/realestatebroker-ia";

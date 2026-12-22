@@ -10,12 +10,13 @@
 
 - `nailtech-pa` (block 35850) uses the [Pennsylvania outline](../nailtech-state-sources/pa.md). The Pennsylvania theory and procedural skills exam has 60 scored and 15 unscored items. Practice omits the 15 unscored items. General topic counts fit the published ranges. This written exam does not test physical performance. The scaled pass mark does not establish a raw passing percentage.
 
-## Maryland and Michigan theory exams
+## Maryland, Michigan and Colorado theory exams
 
-Both states use the PSI national outline: 60 scored plus 5 unscored questions in 90 minutes, no state law section. Each form follows the scored topic counts (safety 30, consultation and nail analysis 11, skin care 6, nail care 13), with four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/nailtech/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py nailtech`.
+All three states use the PSI national outline: 60 scored plus 5 unscored questions in 90 minutes, no state law section. Each form follows the scored topic counts (safety 30, consultation and nail analysis 11, skin care 6, nail care 13), with four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/nailtech/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py nailtech`.
 
 - `nailtech-md` (`/nail-technician/md/dashboard`, landing `/nail-technician-practice-test/maryland`): state `NAILTECH_MD`, block 16465450, prefix `NAILMD-`, pass at 75%. Follows the [PSI Maryland Nail Technician Test Taker Guide](../nailtech-state-sources/md.md) (v1.1, effective July 8, 2026). 18 questions map to the national bank and 42 were written for this form.
 - `nailtech-mi` (`/nail-technician/mi/dashboard`, landing `/nail-technician-practice-test/michigan`): state `NAILTECH_MI`, block 11013100, prefix `NAILMI-`, pass at 75% (45 of 60). Follows the [PSI Michigan Manicurist Test Taker Guide](../nailtech-state-sources/mi.md) (v1.2, effective May 20, 2026). 15 questions map to the national bank and 45 were written for this form, 24 of them on the Michigan Cosmetology General Rules and the Occupational Code.
+- `nailtech-co` (`/nail-technician/co/dashboard`, landing `/nail-technician-practice-test/colorado`): state `NAILTECH_CO`, block 14065500, prefix `NAILCO-`, pass at 70%. Follows the [PSI Colorado Nail Technician Test Taker Guide](../nailtech-state-sources/co.md) (v1.6, effective June 23, 2026). 27 questions map to the national bank and 33 were written for this form, 22 of them on 4 CCR 731-1.
 
 ## Ohio Manicure Theory exam
 

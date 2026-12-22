@@ -1,0 +1,2885 @@
+{
+  "bank": "data/esthetician-co-questions.json",
+  "sources": "tools/esthetician/states/esthetician-co/sources.md",
+  "items": {
+    "ESTHCO-INF-005": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Engineering and work practice controls come first; PPE is added where exposure remains.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(d)(2)(i)",
+          "quote": "Engineering and work practice controls shall be used to eliminate or minimize employee exposure. Where occupational exposure remains after institution of these controls, personal protective equipment shall also be used."
+        },
+        {
+          "claim": "Engineering controls include sharps disposal containers and safer sharps devices.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(b), definition of engineering controls",
+          "quote": "Engineering controls means controls (e.g., sharps disposal containers, selfsheathing needles, safer medical devices, such as sharps with engineered sharps injury protections and needleless systems) that isolate or remove the bloodborne pathogens hazard from the workplace."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7a2b37a157f4935bdbd610f02261da3bfa0e39afa61dfd030a1ff114c527d97a",
+        "reviewer": "reader-esthetician-co",
+        "reason": "1910.1030(d)(2)(i) orders engineering and work practice controls first and adds protective equipment only for exposure that remains, so gloves and gowns rank second; training and medical follow-up are separate paragraphs. Paragraph (b) names the sharps examples in the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHCO-INF-006": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Hepatitis B vaccination is made available within 10 working days of initial assignment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(f)(2)(i)",
+          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure"
+        },
+        {
+          "claim": "Employees who decline the vaccination sign a statement.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(f)(2)(iv)",
+          "quote": "employees who decline to accept hepatitis B vaccination offered by the employer sign the statement in appendix A"
+        },
+        {
+          "claim": "The vaccination is offered after the required training.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(f)(2)(i)",
+          "quote": "Hepatitis B vaccination shall be made available after the employee has received the training required"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7db194699272d6fe292bce054e9eaf39877fdf952dea9012f796b7ed55498b1a",
+        "reviewer": "reader-esthetician-co",
+        "reason": "(f)(2)(i) says within 10 working days of initial assignment, after the training, for employees with occupational exposure. The figures 3, 30 and 60 appear nowhere in the vaccination paragraph; (f)(2)(iv) supports the declination sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHCO-INF-010": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Autoclaves sterilize with moist heat, steam under pressure.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.2, Heat",
+          "quote": "Autoclaves rely on moist-heat sterilization. They are used to raise temperatures above the boiling point of water"
+        },
+        {
+          "claim": "Colorado's rules do not require sterilization.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(16)",
+          "quote": "For purposes of these rules, sterilization is not required."
+        },
+        {
+          "claim": "An autoclave works with steam under pressure.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.2, Heat",
+          "quote": "the air in the chamber of an autoclave is removed and replaced with increasing amounts of steam trapped within the enclosed chamber, resulting in increased interior pressure and temperatures above the boiling point of water."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "35022ee05104405c34c826c62d44b7edb290d2a9e52ae5f1ab899cf9ad2291f9",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Section 13.2 says autoclaves rely on moist-heat sterilization and describes steam filling the chamber. The same section treats flame and oven heat as dry heat, and UV and liquids are not how an autoclave works. Rule 1.7(A)(16) ends by saying sterilization is not required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms": "2f90790169b421d846e004734a02de64872540c09dbdd61bbb72765c70c3321b",
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-INF-011": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "A biofilm is a community of microbes on a surface held in a matrix they secrete.",
+          "url": "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 9.1, Biofilms",
+          "quote": "In nature, microorganisms grow mainly in biofilms, complex and dynamic ecosystems that form on a variety of environmental surfaces"
+        },
+        {
+          "claim": "The matrix is made of substances secreted by the organisms.",
+          "url": "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 9.1, Biofilm structure",
+          "quote": "The extracellular matrix consists of extracellular polymeric substances (EPS) secreted by the organisms in the biofilm."
+        },
+        {
+          "claim": "Microbes inside a biofilm are harder to kill.",
+          "url": "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 9.1, Biofilms and Human Health",
+          "quote": "Pathogens embedded within biofilms exhibit a higher resistance to antibiotics than their free-floating counterparts."
+        },
+        {
+          "claim": "A biofilm is a structured community of microbes.",
+          "url": "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 9.1, Biofilm structure",
+          "quote": "biofilms are not random collections of microorganisms; rather, they are highly structured communities"
+        },
+        {
+          "claim": "Biofilms form on device surfaces such as catheters.",
+          "url": "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 9.1, Biofilms and Human Health",
+          "quote": "Biofilms can also form on medical devices used in or on the body, causing infections in patients with in-dwelling catheters"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "61ef98a463b131bcb0c00aec5a408eb4b870b91c7888ee4cd020228caee466cd",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Section 9.1 describes a surface community in a hydrated gel matrix the cells secrete, which matches slimy and stuck to tubing. A fomite is the object, a mycelium is fungal threads and a spore coat belongs to one cell. The resistance sentence is in the health section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow": "05830768333884b21a28ba833c914538d406fd063b273a133b06bab6c62f23f2"
+      }
+    },
+    "ESTHCO-INF-012": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Incidence is the number or proportion of new cases in a period of time.",
+          "url": "https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.1, Analyzing Disease in a Population",
+          "quote": "incidence is the number or proportion of new cases in a period of time"
+        },
+        {
+          "claim": "Prevalence is the number or proportion with the illness at a point in time.",
+          "url": "https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.1, Analyzing Disease in a Population",
+          "quote": "Prevalence is the number, or proportion, of individuals with a particular illness in a given population at a point in time."
+        },
+        {
+          "claim": "Morbidity is the state of being diseased.",
+          "url": "https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.1, Analyzing Disease in a Population",
+          "quote": "The state of being diseased is called morbidity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ab9ba365136ce937a356bad0fe58915334a37fda6533f2e1547a3b9c62419903",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Section 16.1 defines incidence as new cases in a period and prevalence as all with the illness at a point in time, and gives morbidity as the state of being diseased. Mortality counts deaths, so only incidence fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists": "b4d93630a1354006445527e16b682e9b5fc38e269e97a8423b328e9455403d2f"
+      }
+    },
+    "ESTHCO-INF-013": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Methods that stop growth without killing take the suffix -static, and fungistatic treatments inhibit the growth of fungi.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.1, Measuring Microbial Control",
+          "quote": "bacteriostatic treatments inhibit the growth of bacteria, whereas fungistatic treatments inhibit the growth of fungi"
+        },
+        {
+          "claim": "Methods that kill take the suffix -cide, and fungicides kill fungi.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.1, Measuring Microbial Control",
+          "quote": "bactericides kill bacteria, viricides kill or inactivate viruses, and fungicides kill fungi"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4480f89f631da22a82b54f1deafaaef348b0f6f66e80c91b3406baa4a1d2773e",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Section 13.1 separates -cide, which kills, from -stat or -static, which stops growth, and applies fungistatic to inhibiting fungi. That rules out both killing options, and washing off is removal, not a static effect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth": "7bae05655f50ef55cf4d515cb9e4eafdfeb3028318acf16884aa87cff7eb2d50"
+      }
+    },
+    "ESTHCO-INF-014": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "SDS section 8 is exposure controls and personal protection; section 7 is handling and storage.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(vii) Section 7, Handling and storage; (viii) Section 8, Exposure controls/ personal protection;"
+        },
+        {
+          "claim": "Section 4 of a Safety Data Sheet is first-aid measures.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(iv) Section 4, First-aid measures;"
+        },
+        {
+          "claim": "Section 11 of a Safety Data Sheet is toxicological information.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(xi) Section 11, Toxicological information;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "62b11ddf9ef12586088bc8583f2e1f843cf33718449ecce9ea616c3751766829",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The heading list in 1910.1200(g)(2) gives section 8 as exposure controls and personal protection, 4 as first aid, 7 as handling and storage and 11 as toxicological information, so each wrong number is a different heading.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHCO-INF-015": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "The employer keeps SDSs accessible to workers.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(8)",
+          "quote": "The employer shall maintain in the workplace copies of the required safety data sheets for each hazardous chemical, and shall ensure that they are readily accessible during each work shift to employees when they are in their work area(s)."
+        },
+        {
+          "claim": "The Safety Data Sheet is provided with the initial shipment and with the first shipment after it is updated.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(6)(i)",
+          "quote": "are provided an appropriate safety data sheet with their initial shipment, and with the first shipment after a safety data sheet is updated"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d2517a1b3527d1b3c5a66b69474cc048dbc3a23eae2fbf5cd6d4a2dd6d941a6",
+        "reviewer": "reader-esthetician-co",
+        "reason": "(g)(6)(i) requires the sheet with the initial shipment and the first shipment after it is updated. No yearly, every-shipment or container-size trigger is in the paragraph. (g)(8) supports access during each shift.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHCO-INF-016": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "SDS section 7 is handling and storage; section 10 is stability and reactivity.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(vii) Section 7, Handling and storage; (viii) Section 8, Exposure controls/ personal protection; (ix) Section 9, Physical and chemical properties; (x) Section 10, Stability and reactivity;"
+        },
+        {
+          "claim": "Section 6 of a Safety Data Sheet is accidental release measures.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(vi) Section 6, Accidental release measures; (vii) Section 7, Handling and storage;"
+        },
+        {
+          "claim": "Section 6 holds the methods and materials for containment and cleaning up.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200, Appendix D, item 6",
+          "quote": "(b) Methods and materials for containment and cleaning up."
+        },
+        {
+          "claim": "Section 13 of a Safety Data Sheet is disposal considerations.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(xiii) Section 13, Disposal considerations;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ba5bbc4030e0c8436f5da01af8b575efe54c99f4e8cf1c478f1d05279921e60b",
+        "reviewer": "reader-esthetician-co",
+        "reason": "(g)(2) names section 6 accidental release measures and Appendix D item 6(b) puts containment and clean-up methods there. Section 4 is first aid, 8 is protective equipment and 13 is disposal afterwards, as the explanation says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHCO-INF-019": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Pediculosis is caused by the louse.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, parasitic diseases",
+          "quote": "This disease is caused by an animal parasite called the louse."
+        },
+        {
+          "claim": "Lice cause pediculosis and itch mites cause scabies.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit II, The Unseen World, list of parasites and diseases",
+          "quote": "Parasitic worms tapeworm, hookworm, trichinosis Lice pediculosis Itch -mites scabies"
+        },
+        {
+          "claim": "Ringworm is caused by fungi.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit II, The Unseen World, list of parasites and diseases",
+          "quote": "Fungi (plants) ringworm, athlete's foot"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "496d7a496416e91544e61d75218e012b55f9d45fdc78d05f09930d22818f6ce2",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The guide's scalp section says pediculosis is caused by the louse, and its Unit II list pairs lice with pediculosis and itch mites with scabies. Hookworm and ringworm fungi sit on other lines of that list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "ESTHCO-COSAFE-001": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Hand sanitizer of at least 70% alcohol may be used when hand cleaning is not practical or possible.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(C)(1)",
+          "quote": "When hand cleaning is not practical or possible, hand sanitizers (at least seventy percent (70%) alcohol) may be used."
+        },
+        {
+          "claim": "Hands are washed after the restroom or when visibly soiled; sanitizer does not do.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(C)(1)",
+          "quote": "However, hand cleaning is required following the use of the restroom or when hands are visibly soiled – hand sanitizer is not acceptable."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ef6c05fc478cb5dbd9d2cc476554ad376daa8a7c1e20caca28f727932f9463c",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(C)(1) sets at least seventy percent alcohol for the case where hand cleaning is not practical, so 60 and 62 fall short and 91 is above the minimum. The restroom and visibly soiled exceptions follow in the same paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-002": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Soiled linen containers are cleaned daily and disinfected weekly.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(2)",
+          "quote": "Containers used for soiled linens, must be cleaned daily and disinfected weekly with EPA registered disinfectant sprays or wipes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "988338f4421b27374e578015e06dd42919c0707c3bd3d0e954865acf785f868f",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(D)(2) says soiled linen containers are cleaned daily and disinfected weekly. Daily is the cleaning interval only, and neither per load nor monthly appears.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-003": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Containers for soiled linens must be covered and have vented sides.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(2)",
+          "quote": "Containers for soiled linens must be covered and have vented sides to reduce the growth of pathogens."
+        },
+        {
+          "claim": "Trash containers must have solid sides and a liner.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(1)",
+          "quote": "Trash containers must have solid sides and a liner must be used."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c81c3096252f0e0503b095075a140ceecb5f7226b48dafd16c1bd7616cef0150",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(D)(2) requires the soiled linen container to be covered with vented sides. Solid sides and a liner come from (D)(1) on trash, and the biohazard mark from (D)(4) on sharps.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-004": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "The container for temporary storage of used items is disinfected daily.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(6)(b)",
+          "quote": "The container used for temporary storage of used items must be disinfected daily"
+        },
+        {
+          "claim": "Weekly disinfection is the schedule for soiled linen containers.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(2)",
+          "quote": "Containers used for soiled linens, must be cleaned daily and disinfected weekly with EPA registered disinfectant sprays or wipes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0e2ae77f14288ed78b1238a1258db38270944f766200d9c0978fe0e30ca0397e",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Read in the rule PDF in force since 10/30/2025. Rule 1.7(D)(6) puts used implements in a closed, covered, marked container until cleaned, and its paragraph (b) says that temporary container must be disinfected daily. That excludes a weekly or monthly schedule, and no per-client step is stated for the container. The newly cited (D)(2) confirms the explanation: soiled linen containers are cleaned daily and disinfected weekly.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-005": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Disinfected electrical items are stored on a stand, hook or covered clean towel, and corded items may not go in a clean container.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(5)",
+          "quote": "Disinfected electrical items must be stored in a clean place such as a stand, hook, or on a clean towel covered by a clean paper or cloth towel. Electrical items with a cord may not be stored in a"
+        },
+        {
+          "claim": "A corded electrical item may not go in a clean container.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(5)",
+          "quote": "Electrical items with a cord may not be stored in a “clean” container."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "39b3987b51cbf06e64f953c1ba71e136af4e96198d7809b0579ced1a1464ce0b",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(D)(5) lists a stand, a hook or a towel under a towel as clean places for electrical items, then bars corded items from a clean container. Only the container option is therefore prohibited.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-006": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Sanitation means the same as cleaning.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(10)",
+          "quote": "Sanitation: for purposes of these rules, means the same as cleaning defined in Rule"
+        },
+        {
+          "claim": "Cleaning does not make multi-use items safe for use.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(1)",
+          "quote": "Cleaning does not make multi-use items safe for use."
+        },
+        {
+          "claim": "Cleaning is the removal of visible debris by washing.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(1)",
+          "quote": "Cleaning: the removal of all visible/surface debris, from all surfaces by washing with soap (or detergent) and water, detergent, or chemical cleaner"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3dbc49cdeb75fd747f363dd0a0b34dd89b4f8cf1ae2ec89c3bcad0ff7ac7af98",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(A)(10) equates sanitation with cleaning as defined in (A)(1). Disinfection and sterilization have their own definitions, and decontamination appears in (A)(1) only as a further step after cleaning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-007": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "A disinfectant might not kill bacterial spores.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(4)",
+          "quote": "destroys disease-causing pathogens or other harmful microorganisms but might not kill bacterial spores."
+        },
+        {
+          "claim": "The required disinfectant is bactericidal, viricidal and fungicidal.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(4)",
+          "quote": "this refers to an EPA registered bactericidal, viricidal and fungicidal disinfectant that is approved for use in hospital settings"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0904bf359b8ab1f44426d93ed091813e9e83fc78f1dcfc634d63666abab92cb7",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(A)(4) says the agent might not kill bacterial spores and that the required product is bactericidal, viricidal and fungicidal, which covers fungi, viruses and staph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-008": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "UV light boxes for disinfection are prohibited.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.8(A)(2)(d)",
+          "quote": "Ultra Violet (UV) light boxes for disinfection."
+        },
+        {
+          "claim": "A UV light box is not acceptable for disinfection.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(5)",
+          "quote": "light box is not acceptable for disinfection."
+        },
+        {
+          "claim": "The list is of things licensees are prohibited from using.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.8(A)(2)",
+          "quote": "Licensees are specifically prohibited from using the following:"
+        },
+        {
+          "claim": "Disinfection takes a chemical, on an item cleaned first.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(5)",
+          "quote": "Disinfection requires the use of a chemical intended to kill or denature a bacteria, virus or fungus. Items to be disinfected must be cleaned prior to disinfection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aab6af30a3f761bd9077964e534bc511b4e812bb31e277ecf41259717c001c08",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.8(A)(2)(d) lists UV light boxes for disinfection under what licensees are specifically prohibited from using, and 1.7(A)(5) repeats that they are not acceptable. Autoclaves, dry heat and ultrasonic units are not on that list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-009": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Single-use items may be given to the client for home use but not brought back.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(G)(4)",
+          "quote": "Single use items may be given to client for use at home, but may not be brought back for use in salon."
+        },
+        {
+          "claim": "Single-use items may not be stored for clients on the premises.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(G)(2)",
+          "quote": "Single-use items may not be stored for clients on the premises"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa736594293708686ab48e05876cb848f8c16d961307bdab8296eb0f52503b18",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(G)(4) lets the item go home with the client. (G)(2) and (G)(3) bar storing it on the premises and bringing it back, and the express permission in (G)(4) defeats the trash-only option.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-010": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Capes are washed or disinfected daily or when contaminated, soiled or exposed to direct skin.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(H)(3)",
+          "quote": "Capes shall be washed or disinfected daily or when they become contaminated or soiled or have been exposed to direct skin."
+        },
+        {
+          "claim": "Towels, cloths, sheets and robes are washed between clients.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(H)(2)",
+          "quote": "Towels, cloths, sheets or robes shall not be reused and must be washed between clients."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8541005f1f1847cc8d5382ffa6727415d22a85981daf5d6249dffb1a3c08bf20",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(H)(3) gives capes the daily wash or disinfect schedule, sooner on soiling or direct skin contact. (H)(2) has towels, sheets and robes washed between clients.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-011": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "A sanitizer kills 99.999% of the test bacteria in thirty seconds under the official test.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(11)",
+          "quote": "a sanitizer is a chemical that kills 99.999% of the specific test bacteria in thirty seconds under the conditions of the test."
+        },
+        {
+          "claim": "A sanitizer is used to clean.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(11)",
+          "quote": "A sanitizer is used to clean."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "927437aa20cf9cbeb2a22a0e87b93e476290158bf5e85b39334a90db2ffc3501",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(A)(11) describes the official test as a 99.999% kill in thirty seconds. No other time is in the definition, and its last sentence supports used to clean.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-012": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Bottles of poisonous or caustic substances are marked and stored in an area not open to the public.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(3)",
+          "quote": "All bottles containing poisonous or caustic substances (including cleaners and disinfectants) must be additionally and distinctly marked as such and stored in an area not open to the public."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2342c897a41a2a2d05372b57064a84f76b38e5e58ec518faec2272b3bcbcf67b",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(D)(3) requires poisonous or caustic bottles to be distinctly marked and kept in an area not open to the public. It says nothing of a locked metal cabinet, a height or a place beside the data sheets.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-013": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "A full sharps container is sent to a collection site.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(4)",
+          "quote": "Once the container is full, it must be sent to a collection site for proper disposal."
+        },
+        {
+          "claim": "Sharps go in a puncture resistant container marked with a biohazard symbol.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(4)",
+          "quote": "All lancets, razors, and other sharp objects must be disposed of in a puncture resistant container marked with a biohazard symbol."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5fb70275333bcebd3f2cd619923486840a5b898e32866b3d46512f85a6dae617",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(D)(4) says a full sharps container must be sent to a collection site for proper disposal, which excludes salon trash, emptying it out and a supplier return. The container description is in the same paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-014": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "A trash container stored in a cabinet or closed area needs no lid.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(1)",
+          "quote": "If the trash container is stored in a cabinet or closed area, a lid not is required."
+        },
+        {
+          "claim": "Trash containers must have solid sides and a liner.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(1)",
+          "quote": "Trash containers must have solid sides and a liner must be used."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "20eed2590b6bb164c09dbd4551812d53eac70f2cb039f49c3927d099d3ef969c",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(D)(1) waives the lid when the container is stored in a cabinet or closed area. Solid sides and a liner apply to every trash container, and the rule has no exception for frequent emptying or dry waste.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-015": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Wet towels are prepared fresh each day and unused steamed towels are removed, washed and dried at day's end.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(I)(3)",
+          "quote": "Wet towels must be prepared fresh each day. At the end of the day, unused steamed towels must be removed and washed and dried."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26d92c4738615e9e4565418368f32d3b3d2345670c7d57030206933e56e93b8c",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(I)(3) says wet towels must be prepared fresh each day with leftovers removed, washed and dried at day's end. That excludes two-day and weekly use, and no four-hour limit exists.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-016": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Standard precautions were previously referred to as universal precautions.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(14)",
+          "quote": "pathogens such as HIV, hepatitis C, and hepatitis B. Previously referred to as Universal precautions."
+        },
+        {
+          "claim": "Standard precautions are infection control practices against communicable disease.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(14)",
+          "quote": "Standard precautions: a set of infection control practices used to prevent the transmission of communicable diseases"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0a8c19fe93d5850daaae54a290fe1872fb35daf027b99dda1c8ea94d201eb1b6",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(A)(14) ends by saying standard precautions were previously referred to as universal precautions. The other three terms are not in the definition, and the stem asks for the name the rules give.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-017": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "A single-use item is intended for only one client service.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(13)",
+          "quote": "Single-Use Item: a piece of equipment, implement, or material constructed of paper, wood, or other porous material intended for only one client service."
+        },
+        {
+          "claim": "A single application item is intended for a single application.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(12)",
+          "quote": "wood, or other porous material that is intended for a single application."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4d67d2bc2d17b7a691de6b37de64398122fdd08800213f47886c09d1e52984c6",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(A)(13) uses only one client service for a single-use item, while (A)(12) uses a single application for the neighbouring term. (A)(7) makes multi-use items non-porous or launderable, and disposable implement is not a defined term.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-018": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Single-use items are stored in a container marked clean, new or ready for use, or in original packaging.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(G)(5)",
+          "quote": "use items must be stored in a clean, covered container marked"
+        },
+        {
+          "claim": "The three labels are disinfected, ready to use and clean.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(D)(5)",
+          "quote": "Disinfected items must be stored in a clean, covered container labeled “disinfected”, “ready to use”, OR “clean”."
+        },
+        {
+          "claim": "New is one of the labels for single-use items.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(G)(5)",
+          "quote": "must be stored in a clean, covered container marked “clean”, “new”, or “ready for use”"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fedbd0dec29bff5a0cbcb9c25f9616400d40473d0606333973caaebe9de74ea5",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(D)(5) gives disinfected, ready to use or clean for disinfected items. New appears only in (G)(5) for single-use items, and sterile and sanitized are in neither list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSAFE-019": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "The two signal words are danger, for more severe hazards, and warning, for less severe.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(c), Signal word",
+          "quote": "The signal words used in this section are ‘‘danger’’ and ‘‘warning.’’ ‘‘Danger’’ is used for the more severe hazards, while ‘‘warning’’ is used for the less severe."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f56dbaeb44913a5b30273fc52af5b90d1e749f32538092f404ea3d4f8efd25bf",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The signal word definition in 1910.1200(c) names two words only, danger for the more severe hazards and warning for the less severe, so caution and notice are not signal words under it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHCO-COSAFE-020": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Training records are maintained for 3 years from the date of the training.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(h)(2)(ii)",
+          "quote": "Training records shall be maintained for 3 years from the date on which the training occurred."
+        },
+        {
+          "claim": "Medical records are kept for at least the duration of employment plus 30 years.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(h)(1)(iv)",
+          "quote": "for at least the duration of employment plus 30 years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9654485399c714f00ed81357a7c249785148bedebb9c27532a0955ca073bd628",
+        "reviewer": "reader-esthetician-co",
+        "reason": "(h)(2)(ii) keeps training records 3 years from the training date. The thirty years comes from (h)(1)(iv) for medical records, employment plus 30 years, and 1 and 5 years are not in paragraph (h).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHCO-CON-001": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Type III burns moderately and tans gradually to light brown.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(i)(3)(ii)(A)",
+          "quote": "(3) Burns moderately; tans gradually (light brown) (normal)."
+        },
+        {
+          "claim": "Type II burns easily and tans minimally.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(i)(3)(ii)(A)",
+          "quote": "(2) Always burns easily; tans minimally (sensitive)."
+        },
+        {
+          "claim": "Type IV burns minimally and tans well.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(i)(3)(ii)(A)",
+          "quote": "(4) Burns minimally; always tans well (moderate brown) (normal)."
+        },
+        {
+          "claim": "The FDA also prints the same list with Roman numerals.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol5/pdf/CFR-2025-title21-vol5-part352.pdf",
+          "edition": "21 CFR part 352, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 352.72(a)(1), stayed part, cited for the numerals only",
+          "quote": "III—Burns moderately; tans gradually (light brown) (normal)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0d1e0d31e2c8a15b6174c306b3991224383d8904431ede602d437d6f1bb70def",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The list in 201.327(i)(3)(ii)(A) runs to six types and gives the stem's words to number 3; part 352 prints the same row as III. II always burns easily, IV burns minimally and V rarely burns, so no neighbour fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf": "2c087c5a208ff77fae259a4d0956df99a5af032d8765bb537ac7e594dc53e99b",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol5/pdf/CFR-2025-title21-vol5-part352.pdf": "9a940d1992dab3770fbeae6152cb231092f842330a403ad442a53dcbcd63e875"
+      }
+    },
+    "ESTHCO-SKN-002": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "The stratum spinosum looks spiny.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Spinosum",
+          "quote": "As the name suggests, the stratum spinosum is spiny in appearance due to the protruding cell processes that join the cells via a structure called a desmosome."
+        },
+        {
+          "claim": "Langerhans cells in this layer engulf bacteria.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Spinosum",
+          "quote": "Interspersed among the keratinocytes of this layer is a type of dendritic cell called the Langerhans cell, which functions as a macrophage by engulfing bacteria, foreign particles, and damaged cells that occur in this layer."
+        },
+        {
+          "claim": "The spinosum lies just above the basal layer.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, The Epidermis",
+          "quote": "From deep to superficial, these layers are the stratum basale, stratum spinosum, stratum granulosum, and stratum corneum."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ee0272eb5eb6a7dc3583d8e0540fda4bd01cc545a170d2d1a371b2d8fbc7b61",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Section 5.1 calls the stratum spinosum spiny and places Langerhans cells among its keratinocytes. The corneum, granulosum and basale are described without either feature, and the layer order supports sitting above the basal layer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "ESTHCO-SKN-003": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Cells of the granular layer make large amounts of keratin.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Granulosum",
+          "quote": "The cells (three to five layers deep) become flatter, their cell membranes thicken, and they generate large amounts of the proteins keratin, which is fibrous, and keratohyalin, which accumulates as lamellar granules within the cells"
+        },
+        {
+          "claim": "The cells die in this layer before forming the surface layers.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Granulosum",
+          "quote": "The nuclei and other cell organelles disintegrate as the cells die, leaving behind the keratin, keratohyalin, and cell membranes that will form the stratum lucidum, the stratum corneum,"
+        },
+        {
+          "claim": "Cells of the granular layer also hold lamellar bodies that contain lipids (glycolipids).",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Granulosum",
+          "quote": "they are different from the lamellar bodies, which contain glycolipids that are secreted to the cell surface and help to form a waterproof barrier"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9a19d8edc39e7299e6db7bccde74c43ac1fc3510d4281919eb13e68903a9dfab",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Section 5.1 has granular layer cells making large amounts of keratin while nuclei and organelles disintegrate as they die. The corneum is already dead, and the spinosum and germinativum, another name for basale, are living layers.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "ESTHCO-SKN-008": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Collagen gives structure and tensile strength; elastin gives elasticity.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Reticular Layer",
+          "quote": "Elastin fibers provide some elasticity to the skin, enabling movement. Collagen fibers provide structure and tensile strength,"
+        },
+        {
+          "claim": "The dermis is a mesh of elastin and collagen fibers.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Dermis",
+          "quote": "The dermis is made of two layers of connective tissue that compose an interconnected mesh of elastin and collagenous fibers, produced by fibroblasts"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "59aec5a30483fd62004a795010fc4892d344e8288c8fdbed901ba43a66b6d815",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The dermis passage says its elastin and collagen mesh is produced by fibroblasts. Keratinocytes make keratin, melanocytes make pigment and adipocytes store fat. The reticular layer text gives each fibre its role as stated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "ESTHCO-SKN-012": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Apocrine glands are found with hair follicles in the armpits and genital regions.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Sweat Glands",
+          "quote": "An apocrine sweat gland is usually associated with hair follicles in densely hairy areas, such as armpits and genital regions."
+        },
+        {
+          "claim": "Their ducts empty into the hair follicle.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Sweat Glands",
+          "quote": "Apocrine sweat glands are larger than eccrine sweat glands and lie deeper in the dermis, sometimes even reaching the hypodermis, with the duct normally emptying into the hair follicle."
+        },
+        {
+          "claim": "Bacteria break down apocrine sweat, causing odor; the release is hormone controlled.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Sweat Glands",
+          "quote": "In addition to water and salts, apocrine sweat includes organic compounds that make the sweat thicker and subject to bacterial decomposition and subsequent smell. The release of this sweat is under both nervous and hormonal control, and plays a role in the poorly understood human pheromone response."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c5c802da0ab22522ce9e480db5609ac416cc6296aee4058f11f8b27aec008cc",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Section 5.2 says the apocrine duct normally empties into the hair follicle, while eccrine glands are the watery sweat type. Sebaceous glands share the follicle but are oil glands, which the stem's sweat glands excludes. Decomposition by bacteria and smell are in the text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "ESTHCO-DIS-012": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Tinea corporis is ringworm of the body; capitis the scalp; pedis the feet.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.4, Table 21.3",
+          "quote": "Tinea corporis (ringworm) Body Tinea capitis (ringworm) Scalp Tinea pedis (athlete’s foot) Feet"
+        },
+        {
+          "claim": "Tinea cruris is on the groin and tinea barbae on the beard.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.4, Table 21.3",
+          "quote": "Tinea cruris (jock itch) Groin"
+        },
+        {
+          "claim": "Tinea barbae is the beard.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.4, Table 21.3",
+          "quote": "Tinea barbae (barber’s itch) Beard"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b0fb334fd284bfc136e0bf52353256034d8359c1a24e314ca052f9dd07ff5091",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Table 21.3 pairs tinea cruris with the groin, capitis with the scalp, barbae with the beard and pedis with the feet. No row puts cruris on the lower legs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin": "08ecd930226490575d4ab3967b3e409c5e1dfebed35306c5a3434f93b86f4819"
+      }
+    },
+    "ESTHCO-DIS-021": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Basal cell carcinoma is the most common cancer in the United States.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.4, Basal Cell Carcinoma",
+          "quote": "It is the most common of all cancers that occur in the United States and is frequently found on the head, neck, arms, and back,"
+        },
+        {
+          "claim": "Basal cell carcinoma rarely spreads.",
+          "url": "https://www.cancer.gov/types/skin/patient/skin-treatment-pdq",
+          "edition": "National Cancer Institute, Skin Cancer Treatment (PDQ), Patient Version, page read 2026-12-22",
+          "locator": "Stages of skin cancer",
+          "quote": "Basal cell carcinoma of the skin rarely spreads to other parts of the body."
+        },
+        {
+          "claim": "Melanoma is the most fatal skin cancer.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.4, Melanoma",
+          "quote": "It is the most fatal of all skin cancers, as it is highly metastatic and can be difficult to detect before it has spread to other organs."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef1f91eff4065490b7d5d40da3558a99354d15576ca26a4399ebe747055d858b",
+        "reviewer": "reader-esthetician-co",
+        "reason": "OpenStax and the cancer institute both call basal cell the most common, and the institute says it rarely spreads. OpenStax ranks squamous second and calls melanoma highly metastatic and the most fatal; Merkel cell is rare and aggressive.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system": "1441708314f1f89a26a0f5614a4930027dcbc3b293dd228c8fd1546bd9ed0e25",
+        "https://www.cancer.gov/types/skin/patient/skin-treatment-pdq": "e2f80fcb542acb49c99d2eaa2d56d38af76f580c71db156789126e79f22dd7f6"
+      }
+    },
+    "ESTHCO-DIS-022": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "NCI lists D for diameter, usually larger than 6 millimeters.",
+          "url": "https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq",
+          "edition": "National Cancer Institute, Melanoma Treatment (PDQ), Patient Version, page read 2026-12-22",
+          "locator": "Signs of melanoma",
+          "quote": "The acronym ABCDE can help you remember the signs of melanoma: Asymmetrical Border Color Diameter (melanoma is usually larger than 6 millimeters)"
+        },
+        {
+          "claim": "Most melanomas are wider than 6 millimeters, which is about 1/4 inch.",
+          "url": "https://www.cancer.gov/types/skin/moles-fact-sheet",
+          "edition": "National Cancer Institute, Common Moles, Dysplastic Nevi, and Risk of Melanoma, page read 2026-12-22",
+          "locator": "What does melanoma look like?",
+          "quote": "Melanomas can be tiny, but most are larger than 6 millimeters wide (about 1/4 inch wide)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "09aac31080c8e2871d0e5771c6fc9d08b6b71a807bcdbcb7673411ed1c380197",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The melanoma page's D reads usually larger than 6 millimeters, and the moles page gives the same width as about 1/4 inch. The figures 1, 3 and 12 are not the stated threshold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq": "780f1db765f38b4ab05e508c20bdd0293e11eea744a7d446b52926538f86d353",
+        "https://www.cancer.gov/types/skin/moles-fact-sheet": "e0f11b4459eaa6bb3052b12b26d7ae5773e107c455457fa92603c0448df3c1d6"
+      }
+    },
+    "ESTHCO-DIS-024": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "A fissure is a thin crack in the skin, as in chapped lips.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "a thin crack in the skin (as in chapped lips or hands)"
+        },
+        {
+          "claim": "Excoriation, listed among the common lesions, is a sore from scraping or scratching.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "a sore received from scraping or scratching one's self"
+        },
+        {
+          "claim": "An ulcer is an abnormal opening or break in the skin.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "any abnormal opening or break in the skin covering"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "601f293d31e995add15f1b15f67242f8b9960c47c8b337565c163a5de5bee4cf",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The guide's lesion list defines excoriation as a sore from scraping or scratching. In the same list a fissure is a thin crack, an ulcer is any abnormal break, usually with pus, and a crust is dried material, so only one matches the cause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "ESTHCO-COCONS-001": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Service may follow written authorization from a licensed physician, physician assistant or advanced practice nurse.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(E)(1)",
+          "quote": "A licensee may perform services after the client provides written authorization from a licensed physician, physician assistant, or advanced practice nurse."
+        },
+        {
+          "claim": "A contagious rash in the service area bars the service until authorization is given.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(E)(1)",
+          "quote": "must not perform a service on a client who has a communicable disease or a contagious condition involving visible swelling, eruption, redness, bruising, a rash or an open wound or sore in an area where"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "75d3edf20b6e4f36147e614d91c033ea273645492dc28c762e4b690cdc361e2a",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(E)(1) accepts written authorization from a licensed physician, physician assistant or advanced practice nurse. A plain registered nurse, a pharmacist and a chiropractor are not named there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COCONS-002": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "HSV (cold sores) predisposition is on the list of conditions the client must be told about.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(C)(4)(a)(2)",
+          "quote": "Has HSV (cold sores) predisposition;"
+        },
+        {
+          "claim": "The licensee must tell the client before the procedure.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(C)(4)",
+          "quote": "prior to providing any procedures related to cosmetic resurfacing and/or exfoliating, cosmetologists and estheticians must inform each client of at least the following:"
+        },
+        {
+          "claim": "The full list: physician care, HSV, pregnancy, past cosmetic reaction. Diabetes, blood pressure and asthma are not on it.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(C)(4)(a)",
+          "quote": "may increase the client’s susceptibility to adverse reactions as a result of the procedure when a client: (1) Is currently under physician care and treatment; (2) Has HSV (cold sores) predisposition; (3) Is currently pregnant; (4) Has a history of cosmetic related irritant/allergic reaction; (5) Increased frequency of sun exposure or tanning bed use;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "303b6384675e972b1118c80087d6d118b659fced0c2d5eabddd1636051be0805",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.9(C)(4)(a) lists HSV (cold sores) predisposition at item 2. All seven items were read, and diabetes, blood pressure and asthma are not among them; pregnancy, physician care and past reactions are.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COCONS-003": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "The skin inspection covers telangiectasias (broken capillaries).",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(C)(5)(c)",
+          "quote": "Telangiectasias (broken capillaries);"
+        },
+        {
+          "claim": "The licensee inspects the skin for the listed conditions first.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(C)(5)",
+          "quote": "Prior to providing a chemical and/or manual resurfacing exfoliation service, cosmetologist and estheticians must inspect the client’s skin for at least all of the following conditions:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a1c6206380e684ae423037f7b442933569317b861f34ca8f6e7b0f2c52c71c9",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.9(C)(5)(c) prints the meaning itself, telangiectasias (broken capillaries), in the pre-service skin inspection list. Pores, scars and pigment patches are different conditions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COCONS-004": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "A predisposition patch test is given 24 hours before the procedure for clients with a listed condition.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(D)(3)",
+          "quote": "a predisposition patch test must be administered to the client twenty-four hours prior to the initiation of chemical"
+        },
+        {
+          "claim": "Laser treatment within the previous 6 weeks is a listed condition.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(D)(2)(c)",
+          "quote": "The client has had a medium or deep chemical peel, laser treatment(s), IPL or"
+        },
+        {
+          "claim": "An adverse reaction to the patch test rules out the product or procedure.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(D)(3)",
+          "quote": "Any adverse reaction resulting from the predisposition patch test will prohibit the product or procedure to be used on that client."
+        },
+        {
+          "claim": "A laser treatment within 6 weeks is one of the listed conditions.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(D)(2)(c)",
+          "quote": "laser treatment(s), IPL or plastic/reconstructive surgery within the previous 6 weeks."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "25b484276671915bffdf840b6e389f4c1aa7cb92b15eb1f256a51c815597751a",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Laser within 6 weeks is a 1.9(D)(2)(c) condition. Written approval lifts the ban, but (D)(3) still requires a predisposition patch test twenty-four hours before. No shorter test, in-service spot or second approval is offered.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COCONS-005": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "The rules name tretinoin and isotretinoin as medications that raise susceptibility.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(C)(4)(a)(6)",
+          "quote": "Uses certain topical and/or oral medications such as tretinoin (a.k.a., Retin A, Renova), isotretinoin (a.k.a. Accutane); or,"
+        },
+        {
+          "claim": "The listed medications may raise the risk of an adverse reaction.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(C)(4)(a)",
+          "quote": "Receiving a chemical and/or manual resurfacing exfoliation procedure may increase the client’s susceptibility to adverse reactions as a result of the procedure when a client:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fbb5118ff70d559d3285afbb99f7b02b9d1f5941ec2daf63e3f38ee482fc4aec",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.9(C)(4)(a)(6) names tretinoin (Retin A, Renova) and isotretinoin (Accutane). None of the six other drugs in the options appears in the rule, and the stem asks for the pair the rules name.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-CHM-009": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "The CIR panel found glycolic and lactic acid safe in cosmetic products at 10 percent or less and a final pH of 3.5 or higher, when formulated to avoid increasing sun sensitivity or when directions for use include daily sun protection.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Supplementary information, quotation of the CIR Expert Panel conclusion",
+          "quote": "are safe for use in cosmetic products at concentrations ≤10 percent, at final formulation pH ≥3.5, when formulated to avoid increasing sun sensitivity or when directions for use include the daily use of sun protection"
+        },
+        {
+          "claim": "The 30 percent limit is for salon products applied by trained professionals and rinsed off.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Supplementary information, quotation of the CIR Expert Panel conclusion",
+          "quote": "These ingredients are safe for use in salon products at concentrations ≤30 percent, at final formulation pH ≥3.0, in products designed for brief, discontinuous use followed by thorough rinsing from the skin, when applied by trained professionals"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "88305f579974805e574cd034ec1a67cab8111d0de754818a53b85841a8314850",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Read in the 2005 notice, which quotes the 1998 panel report: glycolic and lactic acid are safe in cosmetic products at 10 percent or less at pH 3.5 or higher, so 2 is too low, and 20 exceeds it. The 30 percent limit belongs to brief, rinsed salon use by trained professionals at pH 3.0 or higher, which the stem sets aside. The explanation now gives both sun conditions as the panel does: made to avoid raising sun sensitivity, or directions for daily sun protection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf": "f47cd910dc3d0eb704bf409a4646bd6f17192e65dd69161171d92b7f32dbb134"
+      }
+    },
+    "ESTHCO-CHM-010": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Salicylic acid is commonly used in cosmetics and is frequently called a beta hydroxy acid.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2791365.1/PMC2791365.1.txt",
+          "edition": "Kornhauser A and others, The Effects of Topically Applied Glycolic Acid and Salicylic Acid on Ultraviolet Radiation-Induced Erythema, DNA Damage and Sunburn Cell Formation in Human Skin, J Dermatol Sci 2009;55(1):10-17, PMC2791365 version 1",
+          "locator": "Introduction",
+          "quote": "Currently, glycolic acid, lactic acid and salicylic acid (the latter is frequently called a βHA) are commonly used in cosmetics."
+        },
+        {
+          "claim": "Glycolic and lactic acids are alpha hydroxy acids.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf",
+          "edition": "FDA, notice of draft guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, December 2, 2002 (67 FR 71577)",
+          "locator": "Supplementary information, background",
+          "quote": "The predominant AHAs present in cosmetic products are glycolic acid and lactic acid."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a41f4fc52f9835231e35af7e9ee29aa1139d60327f6d684b553c82f155414b9",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The paper's introduction says salicylic acid is frequently called a beta hydroxy acid, and the FDA notice names glycolic and lactic as the predominant AHAs. Trichloroacetic acid has no hydroxy group beside its acid group, so it is neither class.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC2791365.1/PMC2791365.1.txt": "8cab890b329232e1feacc5f6b51dca187f94883c40a81fb31e93d5bef0d158c1",
+        "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf": "69d9b6b4789759379bc83539a3fc6475c7c54f5631825c1543b97c43e4bfac0b"
+      }
+    },
+    "ESTHCO-CHM-011": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "The final notice modified the drafted Sunburn Alert statement by adding words to it (wear protective clothing).",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Supplementary information, Section II, Comments on Draft Guidance",
+          "quote": "labeling statement that we recommended in our draft guidance to add the words"
+        },
+        {
+          "claim": "FDA advice on sun protection includes limiting sun exposure, protective clothing and sunscreen.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Supplementary information, Section II, Comments on Draft Guidance",
+          "quote": "would include limiting sun exposure, wearing protective clothing, and using sunscreens"
+        },
+        {
+          "claim": "FDA concluded that added sun sensitivity can last up to a week after use stops.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Supplementary information, Section II, Comments on Draft Guidance",
+          "quote": "may increase skin sensitivity to the sun while the products are used and for up to a week after use is stopped"
+        },
+        {
+          "claim": "The Sunburn Alert as drafted, the statement the final notice modified, covers the time of use and a week afterwards.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf",
+          "edition": "FDA, notice of draft guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, December 2, 2002 (67 FR 71577)",
+          "locator": "Supplementary information, Sunburn Alert statement",
+          "quote": "Use a sunscreen and limit sun exposure while using this product and for a week afterwards."
+        },
+        {
+          "claim": "Studies the FDA reviewed found that AHAs increase UV sensitivity during use.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf",
+          "edition": "FDA, notice of draft guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, December 2, 2002 (67 FR 71577)",
+          "locator": "Supplementary information, safety review",
+          "quote": "The studies demonstrated that topically applied AHAs increase skin sensitivity to UV radiation during application"
+        },
+        {
+          "claim": "The added sensitivity diminishes after a week without the product.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf",
+          "edition": "FDA, notice of draft guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, December 2, 2002 (67 FR 71577)",
+          "locator": "Supplementary information, safety review",
+          "quote": "this increased skin sensitivity to UV radiation diminishes after discontinuing application for a week"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "208f1812a207d4944e01af4fffe86c79b5826a4437ce48b96105f9823a6a7eba",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The 2002 notice prints the alert with limit sun exposure while using the product and for a week afterwards. The 2005 notice changed its wording only by adding protective clothing, and itself concludes sensitivity can last up to a week. A day, three days and a month match neither. The study finding is in the 2002 safety review.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf": "f47cd910dc3d0eb704bf409a4646bd6f17192e65dd69161171d92b7f32dbb134",
+        "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf": "69d9b6b4789759379bc83539a3fc6475c7c54f5631825c1543b97c43e4bfac0b"
+      }
+    },
+    "ESTHCO-ELE-006": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Blue LED light kills acne bacteria.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt",
+          "edition": "Cohen M and others, Home-based devices in dermatology: a systematic review of safety and efficacy, Arch Dermatol Res 2022;314(3):239-246, PMC8918178 version 1",
+          "locator": "Light emitting diode for acne vulgaris",
+          "quote": "Blue light (BL) light-emitting diodes (LEDs) activate endogenous porphyrins produced by C. acnes which induce free radical production resulting in bacterial cell death"
+        },
+        {
+          "claim": "Red light is anti-inflammatory.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt",
+          "edition": "Cohen M and others, Home-based devices in dermatology: a systematic review of safety and efficacy, Arch Dermatol Res 2022;314(3):239-246, PMC8918178 version 1",
+          "locator": "Light emitting diode for acne vulgaris",
+          "quote": "Red light (RL), in contrast, is believed to have an anti-inflammatory effect, attenuating cytokine release by macrophages"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00a3530f0d2ba825825ec93effe9f4acfc262b20e7d95da5b7e1b4e8c2975d3e",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The review says blue LEDs activate endogenous porphyrins made by C. acnes, producing free radicals that kill the cells. Lipases, fatty acids and endotoxins are not the light target, and red light is described as believed anti-inflammatory.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt": "65083b2655c38342881c6f78711c7f46befc143d0ab82f4c4c7c57f927880982"
+      }
+    },
+    "ESTHCO-FAC-021": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "SPF comes from a sunburn test and mainly shows UVB protection.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2011-06-17/pdf/2011-14766.pdf",
+          "edition": "FDA, final rule on labeling and effectiveness testing of over-the-counter sunscreens, Federal Register, June 17, 2011",
+          "locator": "Section I.A, Rulemaking History",
+          "quote": "The SPF test and corresponding labeling reflect the level of protection against sunburn, which is caused primarily by UVB radiation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "87618bb05893d07494dee99d3c649a76885e14c1cb15755b5a07d0ef991d7cd8",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The 2011 final rule says the SPF test reflects protection against sunburn, caused primarily by UVB, and treats UVA separately. Infrared and visible light are not what the sunburn test measures.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2011-06-17/pdf/2011-14766.pdf": "bfbb5de233231ae7fc2bf899377d469cd2c7f07d8f9ae1c238be0e43f4f73fd8"
+      }
+    },
+    "ESTHCO-FAC-024": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "A label may state 40 minutes of water resistance.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(a)(2)(i)",
+          "quote": "For products that provide 40 minutes of water resistance according to the test in paragraph (i)(7)(i) of this section. The labeling states ‘‘Water Resistant (40 minutes)’’."
+        },
+        {
+          "claim": "The other permitted statement is 80 minutes.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(a)(2)(ii)",
+          "quote": "For products that provide 80 minutes of water resistance according to the test in paragraph (i)(7)(ii) of this section."
+        },
+        {
+          "claim": "Water resistant means the sunscreen stays effective in the water for the stated time.",
+          "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels",
+          "edition": "American Academy of Dermatology, How to decode sunscreen labels, last updated 9/21/26, page read 2026-12-22",
+          "locator": "What is water-resistant sunscreen?",
+          "quote": "The sunscreen stays effective for 40 minutes in the water."
+        },
+        {
+          "claim": "No sunscreen is waterproof.",
+          "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels",
+          "edition": "American Academy of Dermatology, How to decode sunscreen labels, last updated 9/21/26, page read 2026-12-22",
+          "locator": "What is waterproof sunscreen?",
+          "quote": "There's actually no such thing as waterproof sunscreen."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0a54b7851886fbd7f0c6cde30e9805f27043aca54485066e1a083c03f92bd389",
+        "reviewer": "reader-esthetician-co",
+        "reason": "201.327(a)(2) allows two statements, Water Resistant (40 minutes) and (80 minutes). The 20 or 30 minute, 2 or 4 hour and open-ended options match neither, and the dermatology page says there is no waterproof sunscreen.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf": "2c087c5a208ff77fae259a4d0956df99a5af032d8765bb537ac7e594dc53e99b",
+        "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels": "815e8b8d15b49a6c0b9dd9bb92e08a31dc682083815c0b6581b3fefc48bbffcb"
+      }
+    },
+    "ESTHCO-COSKIN-001": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "A UVA/UVB SPF 15 or higher sunscreen is applied before the client is discharged.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(C)(6)",
+          "quote": "SPF) fifteen or higher sunscreen must be applied to the area of the skin where the client received the service."
+        },
+        {
+          "claim": "A UVA/UVB sunscreen goes on before the client is discharged.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(C)(6)",
+          "quote": "before the client is discharged, an Ultraviolet A/Ultraviolet B Sun Protection Factor (UVA/UVB SPF) fifteen or higher sunscreen must be applied"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f0709fe81fd1d960359d58c7edcffc816f3dd64a4eaa3eb376de8192c2cfeaf7",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.9(C)(6) requires UVA/UVB SPF fifteen or higher on the treated area before the client is discharged. SPF 8 is below it, and 30 and 50 are allowed but are not the lowest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSKIN-002": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Fourteen hours of coursework are required before manual resurfacing exfoliation.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(B)(2)(a)",
+          "quote": "must complete the fourteen hours of coursework in microdermabrasion or manual resurfacing exfoliation"
+        },
+        {
+          "claim": "Twenty-four hours of cosmeceutical coursework are required before chemical resurfacing exfoliation.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(A)(5)(a)",
+          "quote": "Completion of twenty-four hours of cosmeceutical coursework is required before a licensed cosmetologist or esthetician may perform chemical resurfacing exfoliation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37df3c2bab63fd1a1a2f34b3c269545ccc2b6d32c03376391d22e85b75ca736a",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.9(B)(2)(a) sets fourteen hours in microdermabrasion or manual resurfacing. Twenty-four belongs to chemical resurfacing in (A)(5)(a), 132 to permanent makeup in (E)(3)(a) and 8 to electric nail files.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSKIN-003": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "The procedure is prohibited without prior written medical approval.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(D)(2)",
+          "quote": "Unless the cosmetologist or esthetician has received prior written approval from a licensed physician, physician assistant or advanced practice nurse with knowledge of the client’s condition, chemical or manual resurfacing exfoliating procedures are prohibited if any of the following conditions exist:"
+        },
+        {
+          "claim": "The listed treatments, a medium or deep peel among them, count for 6 weeks.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(D)(2)(c)",
+          "quote": "The client has had a medium or deep chemical peel, laser treatment(s), IPL or plastic/reconstructive surgery within the previous 6 weeks."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6dbdb32e843c1fb8d3a3e05217d21af2708f175f793b27e512ecfc145d63912e",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.9(D)(2)(c) counts a medium or deep peel, laser, IPL or plastic surgery within the previous 6 weeks, absent prior written approval. The approvers in the explanation match (D)(2), and no 2-week, 4-week or 6-month window is given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSKIN-004": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Manual resurfacing uses devices listed as Class I or II medical devices.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(B)(1)(a)",
+          "quote": "by use of devices, tools, and machines listed as Class I or II medical devices"
+        },
+        {
+          "claim": "Devices listed as Class IIIb or higher are excluded.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(B)(1)(b)(2)",
+          "quote": "The use of any medical device listed as Class IIIb or higher;"
+        },
+        {
+          "claim": "Microdermabrasion equipment is one of the covered devices.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(B)(1)(a)",
+          "quote": "listed as Class I or II medical devices including, but not limited to, microdermabrasion equipment"
+        },
+        {
+          "claim": "Class IIIb and higher devices are outside the definition.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(B)(1)(b)",
+          "quote": "Manual Resurfacing Exfoliation does not include:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "694fbdd85e9ee28b296a87f40b5f10dd0ddfc1218ee15b7eeb7e1d30746f4b78",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.9(B)(1)(a) defines manual resurfacing by Class I or II medical devices, and (b)(2) excludes Class IIIb or higher. Class I only drops a covered class, and the other two options include excluded ones.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSKIN-005": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Removal, destruction, incision or piercing beyond the epidermis is an invasive procedure.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(D)(4)",
+          "quote": "which results in the removal, destruction, incision, or piercing of a client’s skin beyond the epidermis. Any such act shall be considered an invasive procedure."
+        },
+        {
+          "claim": "No licensee may do it.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(D)(4)",
+          "quote": "No licensee may use a product, device, machine or other technique or combination of the same, which results in the removal"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3a867ba4b32704e1c2cc910e7ac869f4fd1b14a8b1ba009b7bdfbcad341488cd",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.9(D)(4) draws the line at removal or piercing beyond the epidermis and calls any such act invasive. The corneum is inside the epidermis, and the dermal layers lie past the line.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSKIN-006": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Twenty-four hours of cosmeceutical coursework are required before chemical resurfacing exfoliation.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(A)(5)(a)",
+          "quote": "Completion of twenty-four hours of cosmeceutical coursework is required before a licensed cosmetologist or esthetician may perform chemical resurfacing exfoliation."
+        },
+        {
+          "claim": "Permanent makeup requires 132 contact hours of training.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.9(E)(3)(a)",
+          "quote": "Completion of 132 contact hours of training must be completed prior to a licensed cosmetologist or esthetician performing semi-permanent or permanent makeup."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9d7b45c866f82c6597059ce1bf1f5167b98f36a277ec4f584bce5403b5bfad2",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.9(A)(5)(a) requires twenty-four hours of cosmeceutical coursework before chemical resurfacing. Fourteen is the manual figure, 132 is permanent makeup, and 40 is not in Rule 1.9.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COSKIN-007": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Tapotement is also called percussion.",
+          "url": "https://dos.ny.gov/list-tasks-evaluated-esthetics",
+          "edition": "New York Department of State, Division of Licensing Services, Esthetics Practical Task List for Examination Procedures (10/27/25), page read 2026-12-22",
+          "locator": "Part III, Facial, massage tasks",
+          "quote": "Applicant correctly demonstrates tapotement/percussion movements on appropriate parts of neck and/or face."
+        },
+        {
+          "claim": "Effleurage, petrissage and friction are separate strokes.",
+          "url": "https://dos.ny.gov/list-tasks-evaluated-esthetics",
+          "edition": "New York Department of State, Division of Licensing Services, Esthetics Practical Task List for Examination Procedures (10/27/25), page read 2026-12-22",
+          "locator": "Part III, Facial, massage tasks",
+          "quote": "Applicant correctly demonstrates friction movements on appropriate parts of neck and/or face."
+        },
+        {
+          "claim": "Effleurage and petrissage are separate strokes.",
+          "url": "https://dos.ny.gov/list-tasks-evaluated-esthetics",
+          "edition": "New York Department of State, Division of Licensing Services, Esthetics Practical Task List for Examination Procedures (10/27/25), page read 2026-12-22",
+          "locator": "Part III, Facial, massage tasks",
+          "quote": "Applicant correctly demonstrates effleurage movements on appropriate parts of neck and/or face. Applicant correctly demonstrates petrissage movements on appropriate parts of neck and/or face."
+        },
+        {
+          "claim": "Tapotement is the tapping movement; the other strokes glide, knead or rub.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Section 2.6.1, Relaxation Massage",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "601aaa46c60266bf382c45ce82391a02414ba35f30c02a2a0336f1da474a40d8",
+        "reviewer": "reader-esthetician-co",
+        "reason": "New York's task list writes tapotement/percussion as one movement and lists effleurage, petrissage and friction as separate tasks. The massage paper describes tapotement as rhythmic tapping and the others as gliding, kneading and rubbing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/list-tasks-evaluated-esthetics": "43de068c0b59f79f73eb3990d01f9f6dbc186a13370f604b4ea494650c64a39d",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a"
+      }
+    },
+    "ESTHCO-MUP-006": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Pencil cosmetics are sharpened before each use.",
+          "url": "https://www.barbercosmo.ca.gov/laws_regs/article_12.pdf",
+          "edition": "California Board of Barbering and Cosmetology, 2026 Barbering and Cosmetology Act and Regulations Excerpts (16 CCR Division 9)",
+          "locator": "16 CCR 988(d)",
+          "quote": "Pencil cosmetics shall be sharpened before each use."
+        },
+        {
+          "claim": "Colorado requires makeup pencils that need a sharpener to be sharpened prior to each use.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(J)(2)",
+          "quote": "Makeup pencils that require a sharpener must be sharpened prior to each use."
+        },
+        {
+          "claim": "The sharpener is cleaned out and disinfected after each use.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(J)(3)",
+          "quote": "Pencil sharpeners must be cleaned out and properly disinfected after each use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "17ebf088d45da67cd8c28b969109460bade4a3433800671b4b9d4575e65472d6",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(J)(2) says such pencils must be sharpened prior to each use. After each use is the timing in (J)(3) for cleaning the sharpener, alcohol wiping is not mentioned, and the palette rule in (J)(1) covers eyeliner that needs no sharpener.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.barbercosmo.ca.gov/laws_regs/article_12.pdf": "3c40a736d7368d94e0e411562def3911806196d479a1b6f4ab0466e15f78df5a",
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COMAKE-001": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Makeup, including eyeliner not requiring a sharpener, is transferred to a palette with a disinfected or single-use spatula.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(J)(1)",
+          "quote": "not requiring a sharpener must be transferred to a palette with a disinfected (or singleuse) spatula for use with a single customer."
+        },
+        {
+          "claim": "The rule covers makeup in any form, eyeliner that needs no sharpener included.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(J)(1)",
+          "quote": "All makeup that comes in a cream, cake, powder, liquid or other form, including eyeliner not requiring a sharpener must be transferred to a palette"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "88a2492bf7d3f1f94bc2dbb7bac0ac4970746ebccd9a2e89f8ee6b85c786c811",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(J)(1) expressly includes eyeliner not requiring a sharpener and requires transfer to a palette with a disinfected or single-use spatula. The other three options all touch the stick itself to the client.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-HRL-011": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Silver nitrate is allowed in professional-use brow and lash color.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf",
+          "edition": "21 CFR 73.2550, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 73.2550(c)",
+          "quote": "The color additive silver nitrate may be safely used in externally applied professional-use only cosmetics intended to impart color to the eyebrows and eyelashes"
+        },
+        {
+          "claim": "It is limited to 4 percent by weight.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf",
+          "edition": "21 CFR 73.2550, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 73.2550(c)(1)",
+          "quote": "The amount of silver nitrate in the cosmetic product shall not be more than 4 percent by weight."
+        },
+        {
+          "claim": "The product must be thick.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf",
+          "edition": "21 CFR 73.2550, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 73.2550(c)(2)",
+          "quote": "The viscosity of the cosmetic formulation shall be not less than 120 Pascal-seconds"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "67c8df3df7d2e2ef85690b64fe31b6b2b2a8f70c8c02728749ddd49d650423e2",
+        "reviewer": "reader-esthetician-co",
+        "reason": "73.2550(c)(1) caps silver nitrate at 4 percent by weight in professional-use brow and lash color, so 10 and 20 exceed it and 1 is not the limit. The minimum viscosity in (c)(2) supports a thick product.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf": "8c600c2ed3bdb13cf5cf1486c887133961f46a7f90661eba85acccebd863aedd"
+      }
+    },
+    "ESTHCO-MUP-008": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Colorado's rules name the patch test a predisposition test and require it among the lash and brow tinting precautions.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.8(E)(3)",
+          "quote": "including but not limited to a predisposition test (also known as a “patch test”)"
+        },
+        {
+          "claim": "Safety Data Sheets are kept for substances used in permanent lash and brow tinting.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.8(E)(3)",
+          "quote": "Safety Data Sheets (SDS) must be kept for all substances used in the permanent tinting of eyebrows or eyelashes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dae19e828909ef4b16ed57817dfc302a13f047ac06428d957a25212e79961d26",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.8(E)(3) reads a predisposition test (also known as a patch test) for lash and brow tinting. Sensitization, tolerance and reaction test are not terms in the rule. The data sheet sentence covers permanent tinting, as stated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COLASH-001": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "The patch test is left 24 hours and then observed.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/eyelash_safetytips.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Eyelash Extensions Safety Tips, revised 04/25",
+          "locator": "Do not get eyelash extensions",
+          "quote": "apply a small amount of the adhesive to a part of your skin, wait 24 hours, and observe the area for allergic reaction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0617185405c9e75123ab55888fd6f6808c80ab6fcc22c4d445ed382c26657a1a",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The sheet, under when not to get extensions, describes applying a little adhesive, waiting 24 hours and observing for a reaction. The stem names the sheet, so the 72-hour medical reading is not a rival.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.barbercosmo.ca.gov/forms_pubs/eyelash_safetytips.pdf": "07ff1a609140294d0c524be016d3944add977b06422d78e14fa15ccd8fc3e56a"
+      }
+    },
+    "ESTHCO-COLASH-002": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Lash extensions are kept dry for 24 to 48 hours after application, because the adhesive may reactivate.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/eyelash_safetytips.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Eyelash Extensions Safety Tips, revised 04/25",
+          "locator": "After the service",
+          "quote": "Do not get your lashes wet for 24 to 48 hours after application. This includes avoiding workouts, steam rooms, or hot yoga. The adhesive may reactivate and cause the lashes to stick together."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "81f2374149e4c159248d649a76377e53cadf983627c64ac1fdd0c8c23d0df0a5",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The sheet's after-service list says not to get lashes wet for 24 to 48 hours because the adhesive may reactivate and stick lashes together. The two shorter ranges end too soon and 5 to 7 days is not its advice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.barbercosmo.ca.gov/forms_pubs/eyelash_safetytips.pdf": "07ff1a609140294d0c524be016d3944add977b06422d78e14fa15ccd8fc3e56a"
+      }
+    },
+    "ESTHCO-COLASH-003": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Silver nitrate products are not intended for persons under 16.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf",
+          "edition": "21 CFR 73.2550, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 73.2550(c)(3)",
+          "quote": "The cosmetic containing silver nitrate is not intended for use on persons under the age of 16."
+        },
+        {
+          "claim": "Application is not intended to exceed 1 minute.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf",
+          "edition": "21 CFR 73.2550, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 73.2550(c)(4)",
+          "quote": "Application of the cosmetic containing silver nitrate is not intended to exceed 1 minute"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "84fa265a6d22c92598560af51e4e2cafbc4fb0c56fb12da3e03dee62e165c552",
+        "reviewer": "reader-esthetician-co",
+        "reason": "73.2550(c)(3) says the product is not intended for persons under the age of 16, which excludes 12, 18 and 21. The 1 minute limit in the explanation is (c)(4).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf": "8c600c2ed3bdb13cf5cf1486c887133961f46a7f90661eba85acccebd863aedd"
+      }
+    },
+    "ESTHCO-HRL-002": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "The strip comes off against the hair growth.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Task: Remove Hair Using Wax Depilatory, performance guide",
+          "quote": "Pull waxing strip firmly and quickly off against the hair growth."
+        },
+        {
+          "claim": "Checking for missed hair and lotion come after the pressure.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Task: Remove Hair Using Wax Depilatory, performance guide",
+          "quote": "Apply pressure to previously waxed area. Inspect to insure all unwanted hair has been successfully removed. Apply lotion."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "77d41f49607a5f83bc8454d36b0a28d5685c78f9c64866db31681bbfd3b14abf",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The performance guide's step straight after pulling the strip is to apply pressure to the waxed area, followed by inspection and lotion. Powder, antiseptic and stretching are not the step given there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "ESTHCO-HRL-004": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Hair should be between 1/8 and 1/4 inch; too short and the wax cannot grip.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 5, Waxing, step 7",
+          "quote": "The hair should ideally be between 1/8-inch and 1/4-inch (3 mm and 6 mm) long. If the hair is too short, then the wax won't pull the hair out by the roots. If the hair is too long, significant discomfort might be experienced."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "724c852f3741508edee1ecbfa3c12321786f4d5a7e75668089ca695138edb89c",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Step 7 of the handbook gives 1/8 to 1/4 inch as ideal, and warns that shorter hair will not pull out by the root and longer hair hurts more. Under 1/16 is too short, and 3/4 and 1 inch are well over.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "ESTHCO-HRL-008": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Do not wax sunburned skin.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
+          "locator": "Do not wax",
+          "quote": "If you have been in direct sunlight for a long period of time or in a tanning bed within the last 24 hours or your skin is sunburned."
+        },
+        {
+          "claim": "Do not wax irritated skin or open wounds.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
+          "locator": "Do not wax",
+          "quote": "Irritated, inflamed, or open wounds"
+        },
+        {
+          "claim": "The sheet says not to wax anywhere waxed within the last 24 hours.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
+          "locator": "Do not wax",
+          "quote": "Anywhere that has been waxed within the last 24 hours."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3575e689f5915f929aa340f04611689ec5e53d620f7584c69668a2f604bd3980",
+        "reviewer": "reader-esthetician-co",
+        "reason": "I viewed the printed sheet: anywhere waxed within the last 24 hours is under DO NOT WAX, beside irritated, inflamed and sunburned skin. No 12, 48 or 72 hour interval is given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf": "64834b4b5baa5fea2f4521a7f75deac57896a4634f0855b01f56b42f17a16263"
+      }
+    },
+    "ESTHCO-CON-018": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Prescription and acne medications are a reason not to wax.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
+          "locator": "Do not wax",
+          "quote": "If you have taken or are using prescription medications, such as antibiotics, topical ointments or creams (e.g., Renova), and/or acne medication."
+        },
+        {
+          "claim": "Medications can leave skin thin enough to lift.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
+          "locator": "After the service",
+          "quote": "Some skin layers can thin and possibly lift off when waxed, especially if you recently received another service or use skin care products or medications described in this brochure."
+        },
+        {
+          "claim": "Blood thinners call for a doctor's advice first.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
+          "locator": "You may want to skip a waxing service",
+          "quote": "If you take blood thinners, or have diabetes or phlebitis."
+        },
+        {
+          "claim": "Pregnancy is on the may want to skip list, with a patch test suggested.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
+          "locator": "You may want to skip a waxing service",
+          "quote": "While you are pregnant or taking birth control, hormone replacement, or antibiotics medications."
+        },
+        {
+          "claim": "Rosacea is on the may want to skip list.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
+          "locator": "You may want to skip a waxing service",
+          "quote": "If you are a smoker or have rosacea."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "380e4a85a941c47c945204c419eb49900935f0039d546b4bb1346953a8041eb0",
+        "reviewer": "reader-esthetician-co",
+        "reason": "On the printed sheet the prescription and acne medication bullet is in the DO NOT WAX column, while pregnancy, rosacea and diabetes are in the YOU MAY WANT TO SKIP column. The thinning and lifting warning is in the after-service text and refers to the medications.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf": "64834b4b5baa5fea2f4521a7f75deac57896a4634f0855b01f56b42f17a16263"
+      }
+    },
+    "ESTHCO-COREMO-001": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Only when wax is removed into a single-use cup may the same applicator be used for the entire service.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(K)(2)(c)",
+          "quote": "Removal of wax needed for entire service into single use, disposable cup. ONLY in this circumstance may the same applicator be used for the entire service."
+        },
+        {
+          "claim": "A single-use spatula is disposed of after a single dip or wax application.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(K)(2)(a)",
+          "quote": "Single-use spatula disposed of after a single dip or wax application."
+        },
+        {
+          "claim": "A disinfected plastic spatula is changed for each dip.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(K)(2)(b)",
+          "quote": "Disinfected plastic spatulas – new spatula for each dip into pot."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3950f3fc74e9e0f25a29dffda78d18940eb13b5df964ca2146b297ee5bdb57c4",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(K)(2)(c) allows one applicator for the whole service ONLY when the wax was removed into a single-use disposable cup. (a) discards a single-use spatula after one dip, (b) needs a new plastic one per dip, and a covered pot gives no exemption.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COREMO-002": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Cleansing of the skin is not required for waxing services.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(C)(2)",
+          "quote": "Cleansing of the skin is not required for waxing services"
+        },
+        {
+          "claim": "Skin to be waxed is cleaned before service if necessary to reduce infection risk.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(K)(4)",
+          "quote": "skin to be waxed must be cleaned prior to service if necessary to reduce the risk of infection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "29bc50c9cda80204ea7a3cbcc7dabcf1e8b4d6beeb55277064a13d84653fc805",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(C)(2) requires cleansing skin before services and then says it is not required for waxing. Massage, makeup and tinting have no such exception, and (K)(4) supports the only if necessary sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COREMO-003": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Wax includes hard or soft wax and the sugaring wax method.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(A)(17)",
+          "quote": "Wax: includes hard or soft wax and includes the sugaring wax method."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "73ba28be5d110a253aef297d3df59c32dafcee785f0747d4d7f8a2f35137a11a",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(A)(17) defines wax to include hard or soft wax and the sugaring wax method. Threading, tweezing and depilatory cream are not in that definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COREMO-004": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "A pot with contaminated wax or visible debris is emptied, cleaned and disinfected, and only new wax is used.",
+          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
+          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
+          "locator": "4 CCR 731-1, Rule 1.7(K)(3)",
+          "quote": "If wax becomes contaminated or has visible debris, the pot must be emptied, cleaned and disinfected. No wax may be reused; only new wax may be used in the pot."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bf961f9b64580a386dc224bdfe48e34f80ae1012e230573ca180f584ffcb1f63",
+        "reviewer": "reader-esthetician-co",
+        "reason": "Rule 1.7(K)(3) says a pot with contaminated wax or visible debris must be emptied, cleaned and disinfected and that no wax may be reused. Skimming, heating or straining would all keep the old wax.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+      }
+    },
+    "ESTHCO-COREMO-005": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Smokers and clients with rosacea may want to skip a wax because dilated capillaries can be sensitive to it.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
+          "locator": "You may want to skip a waxing service",
+          "quote": "If you are a smoker or have rosacea. Dilated capillaries can be sensitive to the waxing process."
+        },
+        {
+          "claim": "Diabetes and phlebitis are medical conditions for which the sheet says to consult a doctor.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
+          "locator": "You may want to skip a waxing service",
+          "quote": "If you take blood thinners, or have diabetes or phlebitis. These are medical conditions. Please consult with your doctor before receiving a waxing procedure."
+        },
+        {
+          "claim": "Lupus is on the do not wax list.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
+          "locator": "Do not wax",
+          "quote": "If you have lupus or AIDS or you are in cancer therapy getting chemotherapy or radiation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b52cd49c422cb4466fa977526d65905527fc4c62a1624beb5ad06e817f0171b9",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The printed sheet puts smoker and rosacea in one bullet with the dilated capillaries reason. Diabetes and phlebitis share a separate consult-your-doctor bullet, and lupus is in the DO NOT WAX column.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf": "64834b4b5baa5fea2f4521a7f75deac57896a4634f0855b01f56b42f17a16263"
+      }
+    },
+    "ESTHCO-COREMO-006": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "The brow area is softened with a small amount of oil or cleansing cream before tweezing.",
+          "url": "https://dos.ny.gov/list-tasks-evaluated-esthetics",
+          "edition": "New York Department of State, Division of Licensing Services, Esthetics Practical Task List for Examination Procedures (10/27/25), page read 2026-12-22",
+          "locator": "Part II, Removal of Superfluous Hair, tweezing",
+          "quote": "The brow area is softened by applying a small amount of oil or cleansing cream prior to tweezing."
+        },
+        {
+          "claim": "Before the lip wax the area is cleansed with antiseptic or witch hazel and powdered.",
+          "url": "https://dos.ny.gov/list-tasks-evaluated-esthetics",
+          "edition": "New York Department of State, Division of Licensing Services, Esthetics Practical Task List for Examination Procedures (10/27/25), page read 2026-12-22",
+          "locator": "Part II, Removal of Superfluous Hair, waxing",
+          "quote": "the area is cleansed (using mild antiseptic or witch hazel) and powdered (with talcum powder, cornstarch, or any other appropriate powder) to remove all excess oil before waxing."
+        },
+        {
+          "claim": "Soothing lotion or cream follows the wax.",
+          "url": "https://dos.ny.gov/list-tasks-evaluated-esthetics",
+          "edition": "New York Department of State, Division of Licensing Services, Esthetics Practical Task List for Examination Procedures (10/27/25), page read 2026-12-22",
+          "locator": "Part II, Removal of Superfluous Hair, waxing",
+          "quote": "Soothing lotion/cream is applied to the upper lip where the waxing procedure was demonstrated."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0c40f4e758afc7078d5bb9347d25928dbb36ed8eea917ebadb6b72edcd74258",
+        "reviewer": "reader-esthetician-co",
+        "reason": "New York's Part II has the brow softened with oil or cleansing cream prior to tweezing, right after mapping. Antiseptic or witch hazel and powder prepare the lip wax, and soothing lotion is applied after it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/list-tasks-evaluated-esthetics": "43de068c0b59f79f73eb3990d01f9f6dbc186a13370f604b4ea494650c64a39d"
+      }
+    },
+    "ESTHCO-COREMO-007": {
+      "author": "builder-esthetician-co",
+      "citations": [
+        {
+          "claim": "Threading is not suitable for large areas.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23, page read 2026-12-22",
+          "locator": "Threading, fast facts",
+          "quote": "Threading is not suitable for large areas."
+        },
+        {
+          "claim": "Threading is an option for sensitive or acne-prone skin.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23, page read 2026-12-22",
+          "locator": "Threading, fast facts",
+          "quote": "It causes little irritation, so it’s an option for sensitive or acne-prone skin."
+        },
+        {
+          "claim": "Threading is an option for areas such as the eyebrows.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23, page read 2026-12-22",
+          "locator": "Threading, fast facts",
+          "quote": "it’s an option for areas, such as your eyebrows, where you want to keep some hair."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f0d9be3a88821d270bb5db4eff6f772a46587c7e39c463eeabf7e0038d79075c",
+        "reviewer": "reader-esthetician-co",
+        "reason": "The academy's threading facts say it is not suitable for large areas and call it an option for sensitive or acne-prone skin and for eyebrows, so the other three options are uses it supports.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair": "c0aaed0af4b29a67d34a503c90165efbd02bced1615be0dba2d9572b495ab6b7"
+      }
+    }
+  }
+}

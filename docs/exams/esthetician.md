@@ -10,12 +10,13 @@
 
 `esthetician-pa` uses the existing state picker, `ESTH_PA`, block 35800 and prefix `ESTHPA-`. The 85 questions follow the [Pennsylvania outline](../esthetician-state-sources/pa.md), with four training sets, three short tests and a full practice form. Use the 75 general questions to practice the published topic bands and 10 questions for Pennsylvania law. The 15 unscored questions are omitted. The scoring scale cannot be reproduced from a raw percentage. Rebuild with `python3 -I tools/statefamily/build.py esthetician`.
 
-## Maryland and Michigan theory exams
+## Maryland, Michigan and Colorado theory exams
 
-Both states use the PSI national outline: 75 scored plus 10 unscored questions in 90 minutes, no state law section. Each form follows the scored topic counts (safety 30, consultation and skin analysis 14, skin care 13, makeup 2, lashes 5, hair removal 11), with four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/esthetician/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py esthetician`.
+All three states use the PSI national outline: 75 scored plus 10 unscored questions in 90 minutes, no state law section. Each form follows the scored topic counts (safety 30, consultation and skin analysis 14, skin care 13, makeup 2, lashes 5, hair removal 11), with four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/esthetician/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py esthetician`.
 
 - `esthetician-md` (`/esthetician/md/dashboard`, landing `/esthetician-practice-test/maryland`): state `ESTH_MD`, block 11342900, prefix `ESTHMD-`, pass at 75%. Follows the [PSI Maryland Esthetician Test Taker Guide](../esthetician-state-sources/md.md) (v1.1, effective July 8, 2026). 31 questions map to the national bank and 44 were written for this form.
 - `esthetician-mi` (`/esthetician/mi/dashboard`, landing `/esthetician-practice-test/michigan`): state `ESTH_MI`, block 13652450, prefix `ESTHMI-`, pass at 56 of 75 (`passPct: 74`, which rounds up to 56). Follows the [PSI Michigan Esthetician Test Taker Guide](../esthetician-state-sources/mi.md) (v1.2, effective May 20, 2026). 29 questions map to the national bank and 46 were written for this form, 22 of them on the Michigan Cosmetology General Rules and MCL 339.1210.
+- `esthetician-co` (`/esthetician/co/dashboard`, landing `/esthetician-practice-test/colorado`): state `ESTH_CO`, block 18131050, prefix `ESTHCO-`, pass at 70%. Follows the [PSI Colorado Esthetician Test Taker Guide](../esthetician-state-sources/co.md) (v1.6, effective August 12, 2026). 31 questions map to the national bank and 44 were written for this form, 35 of them on 4 CCR 731-1.
 
 ## Ohio Esthetics Theory exam
 

@@ -20,11 +20,12 @@
 
 Sources checked for national questions that state forms reuse are in `tools/cosmetology/shared-sources.md`. The national list `tools/cosmetology/sources.md` covers the national bank only: changing it makes the national evidence reviews stale.
 
-## Michigan theory exams
+## Michigan and Colorado theory exams
 
 Both states use the PSI national outline: 100 scored plus 10 unscored questions in 120 minutes, no state law section. Each form follows the scored topic counts, with four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/cosmetology/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
 
 - `cosmetology-mi` (`/cosmetology/mi/dashboard`, landing `/cosmetology-practice-test/michigan`): state `COSMO_MI`, block 15668150, prefix `COSMOMI-`, pass at 70 of 100. Follows the [PSI Michigan Cosmetology Test Taker Guide](../cosmetology-state-sources/mi.md) (v1.2, effective May 20, 2026). 39 questions map to the national bank and 61 were written for this form.
+- `cosmetology-co` (`/cosmetology/co/dashboard`, landing `/cosmetology-practice-test/colorado`): state `COSMO_CO`, block 14244350, prefix `COSMOCO-`, pass at 70%. Follows the [PSI Colorado Cosmetology Test Taker Guide](../cosmetology-state-sources/co.md) (v1.6, effective June 23, 2026). 53 questions map to the national bank and 47 were written for this form, 19 of them on 4 CCR 731-1.
 
 ## Ohio Cosmetology Theory exam
 

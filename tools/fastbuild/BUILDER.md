@@ -69,8 +69,10 @@ state the whole fact, its condition and exception included. A quote about one of
 fact names (local, not global; two log types, not the third) supports that one only: narrow the
 fact to the quote (Dec 21 2026, fortianalyzer: 4 facts cut). The quote runs through the word that
 carries the answer and holds every detail the fact adds (how often, the second party, the format,
-what happens next); one that stops short gets the fact cut (Dec 22 2026: uscgab, dp700, awsdop,
-faaatp, 11 cuts). It becomes the evidence of every
+what happens next), each condition, each list item and each strength word ("main", "best",
+"cannot"). Check the fact against it clause by clause: a quote that stops short, or starts after
+the condition, gets the fact cut (Dec 22 2026: uscgab, dp700, awsdop, faaatp, faacfii, dp600,
+sc401, uscgoiler, 24 cuts). It becomes the evidence of every
 question on that fact. Check with `check_facts.py <dir> --evidence` and
 `python3 -I tools/fastbuild/review.py quotes tools/next100/<id>`, which opens each page. A page it
 cannot open cannot support a fact: find the rule on another official page.
@@ -93,9 +95,12 @@ what words mean. Mix the types.
    workplace policy", "call for help"), it tests nothing. Look for the number, the distance, the
    time, the order of steps, who does what, which rule fits which case. Cut most: arithmetic where
    the fact gives every number (test the rate, not 5% of 800); a meaning the name gives away
-   ("annual" inspection, double block and bleed, test-retest, batch cost), in a product exam also a
-   status, function, widget, column, menu, permission, view, metric, parameter or mode name that
-   says what it does (Dec 22 2026, dp700, awsdop: about 20 cuts), and "a built-in item
+   ("annual" inspection, double block and bleed, test-retest, batch cost, nonrising stem, parallel
+   flow, changeover point), in a product exam also a
+   status, function, widget, column, menu, permission, view, metric, parameter, mode, setting,
+   action, tool or extension name that says what it does, and the precedence anyone would guess
+   (custom over default, the stricter action wins) (Dec 22 2026, dp700, awsdop, dp600, sc401:
+   about 40 cuts), and "a built-in item
    cannot be edited or deleted, clone it", which goes on the sheet once, not once per feature
    (Dec 21 2026, fortianalyzer: 20 of 31 cuts); the only sensible
    order (order, goods, invoice); a fact that states its own reason, and a rule's purpose or what
@@ -107,19 +112,21 @@ what words mean. Mix the types.
    plainly unfit, and the cautious step itself (discard it, change it): test the limit that triggers it. In licence and
    civics exams, so do the considerate or humane act, an obvious ban and what any resident knows
    (parliament passes laws); test who yields, the distance, the exception (Dec 6 to 10 2026,
-   28 exams; last fltlsae, huhorgasz, huvadasz).
+   28 exams; last fltlsae, huhorgasz, huvadasz; Dec 22 2026: uscgoiler about 22 of 40 cuts, sc401
+   14 of 25, mostly chapter-summary lists, the cautious step and names).
 2. **The candidate uses it on the job or in the real exam.** Not a regulation, clause, part or
    unit number, a course code, an appendix letter, an accreditation date or a document's history,
    nor the exam's own admin: admission forms, certificates, appeals, the practical part's pass
-   rule (Dec 10 2026, cble, huhorgasz, huvadasz).
+   rule (Dec 10 2026, cble, huhorgasz, huvadasz), nor a topic `sources.md` lists as left out or
+   support and sizing trivia (sc401).
 3. **It is at the candidate's level, neither above nor below.** A course for workers tests what
    the worker does, not figures for planners, designers or approvers (notice periods,
    traffic-volume thresholds, approval lead times, equipment specs), nor for makers, installers,
    the employer or the insurer (proof tests, design dimensions, spacing and siting distances,
    labelling, records, notices, form filing, staffing thresholds), nor deadlines, limits and
    choices that bind an authority, warden, school, registrar, prescriber, doctor or court, nor another
-   role's duty (hunt organiser, reserve analyst, adjuster; air traffic control, the operator or the master in a pilot or seaman exam: faaatp, uscgab; in an analyst or user exam the
-   administrator's CLI, system settings, profiles and licences: fortianalyzer), nor rules for a class the licence does
+   role's duty (hunt organiser, reserve analyst, adjuster; air traffic control, the operator or the master in a pilot or seaman exam: faaatp, uscgab, faacfii (what a controller must issue or may not exceed); in an analyst or user exam the
+   administrator's CLI, tenant and system settings, profiles and licences: fortianalyzer, dp600), nor rules for a class the licence does
    not cover (Dec 7 to 10 2026, 17 exams; last flcam, huhorgasz, huvadasz, coa, cpo, cosmoinstructor).
    A professional or expert exam tests choices between workable designs under two or more
    constraints, not recall from the tier below (awssap, awsdop, faaatp); set its `caseShareMin` to 0.6 or more in
@@ -132,13 +139,14 @@ what words mean. Mix the types.
    ranking ('most often found', fltlsae) or claimed share or percentage, even from a review ("up to 80% of wear", "about half of
    patients").
 5. **It is stable and single-valued.** Facts that change (cloud limits, product defaults) are
-   checked against the current official page and dated. Facts that vary by maker, state or
+   checked against the current official page and dated. A feature with an announced retirement
+   date, and the migration steps away from it, stay off the sheet (Dec 22 2026, sc401: 5 cuts). Facts that vary by maker, state or
    source are left out or carry the source in the fact ("NHTSA: up to 5 minutes"); the tag field
    alone does not count. When two official sources disagree, leave it out, unless one is the
    manual the exam is set from: then fact and stem name that manual ("S-12 guide: ..."), also
    where a national code or agency may differ (NFPA 25, USDA).
    Never a universal rule: a maker's limit, one insurer's policy figure or class label (sgcomgi:
-   naming the insurer in the stem does not make it exam content), one manual's label, classification, rule of thumb or preferred technique (a knot, a riding or braking style: nobat, nomc), even with the manual named unless the exam is set from it (Dec 10 2026, cosmoinstructor: BLM, NHI, Idaho POST; coa), another service's practice, orders or gear (Dec 22 2026, uscgab: 9 Navy-manual facts cut from a Coast Guard exam), one contract's specification, or
+   naming the insurer in the stem does not make it exam content), one manual's label, classification, rule of thumb or preferred technique (a knot, a riding or braking style: nobat, nomc), even with the manual named unless the exam is set from it (Dec 10 2026, cosmoinstructor: BLM, NHI, Idaho POST; coa), another service's practice, orders or gear (Dec 22 2026, uscgab, uscgoiler: Navy-manual names, limits and intervals cut from Coast Guard exams), one contract's specification, or
    another country's glossary term or authority. A threshold, cut-off, age band or time range that
    standard texts give differently (cold shock, night vision, a historical period) fails unless the
    fact names its source (8 exams; last nobat, nosamfunn). A rule or figure from an edition over five years old is checked against
@@ -226,7 +234,8 @@ then three wrong options of the same shape and length.
 - **One reading per stem** (Dec 6 to 7 2026: accama, carssteam, sgcomgi, flpersonal): the stem
   names what it asks about, never "the two" things only the options name or an unclear "it". Give
   each quantity its own clause. Cut any qualifier that needs a second read. A case that needs more
-  than two condition sentences gets simpler facts, not a longer stem.
+  than two condition sentences gets simpler facts, not a longer stem. Options too: when two-part
+  options need a second read, move one part to the stem (Dec 22 2026: dp600, awsdop).
 - **The stem states every condition the key depends on** (Nov to Dec 2026 audit): the Act or
   standard, the jurisdiction, the version in force, the deciding detail of the case. A key that is right
   "usually" is a second defensible answer.
@@ -289,7 +298,10 @@ then three wrong options of the same shape and length.
   for domestic drivers; cam1 LIC-015 gave a new residents' rule to a visitor.
 - **Distractors are plausible errors**: the adjacent number, the other standard's rule, the right
   step at the wrong time, the rule for the neighbouring case; never another kind of goal or thing
-  than the key (Dec 22 2026: faaatp, dp700). No strawmen, no "All/None of the above", no "Both A and B".
+  than the key (Dec 22 2026: faaatp, dp700). Every option fits the stem's actor, product and
+  category: when only the key does (the one reporting body, the one service the stem names, the
+  one option that does the asked thing), the other three are dismissed unread (Dec 22 2026:
+  uscgab, awsdop, dp600, faacfii, sc401). No strawmen, no "All/None of the above", no "Both A and B".
 - **No answer patterns**: for "report / tell the supervisor / stop / call 911" type principles,
   make the safe move wrong in at least a third of items that offer it, and give a wrong option the
   same move with wrong timing, person or scope. Never reuse a key word for word in a category.
@@ -318,7 +330,9 @@ then three wrong options of the same shape and length.
     limit), build the options as a 2 by 2 grid of two independent elements, so each element value
     appears in exactly two options: A1 B1, A1 B2, A2 B1, A2 B2. Over the bank the key sits in
     each corner in turn, not always the narrowest or strictest, and in options that list items
-    every item appears in the same number of options (cfer);
+    every item appears in the same number of options (cfer). A grid works only when neither
+    element can be guessed alone: if common sense or the stem settles one half, or only the key
+    joins both stem conditions, choose other elements (Dec 22 2026: uscgab, sc401);
   - the key is the only plain option: every wrong option carries "only", "only if", "never", "no others"
     or another limit, or the key is the only lenient (or only strict) option among the four (Dec 12
     2026, calrbs MGT-001, MGT-024, LAW-028 and 8 more found by a bank-wide scan). Split such
@@ -327,9 +341,12 @@ then three wrong options of the same shape and length.
     clepalg NUM-002: the one non-repeating decimal among short rational ones). Give the key a
     wrong twin of the same length and look, such as a repeating decimal of the same digits, and
     show enough digits that the pattern of each option cannot be read two ways.
-  - the stem hands over the answer (Dec 22 2026: awsdop, faaatp, dp700): the key is the only
+  - the stem hands over the answer (Dec 22 2026: awsdop, faaatp, dp700, faacfii, dp600, uscgab,
+    sc401): the key is the only
     option using every number or name in the stem, the stem states the figure to compute from, the
-    stem term is the key in other words (endurance, minimum fuel flow), or plain logic settles it
+    stem term is the key in other words (endurance, minimum fuel flow), the term's own name
+    pictures the answer (fishhooks, topping lift, bake time, Keep duplicates, a hook name that
+    gives its place in the order): ask its limit, case or exception, not what it is or does; or plain logic settles it
     ("a role cannot grant above itself", "Viewer is read-only"). Give each stem value to two
     options, and ask the case that logic does not settle.
   Make at least two wrong options sound as reasonable: a wrong rule, the right move with the wrong condition or scope.
@@ -356,7 +373,10 @@ then three wrong options of the same shape and length.
 - **One `Q = [` list per q file** (Dec 15 2026, accalw): fixers left earlier copies of the list
   above the live one. Edit the list in place, never paste a new one above it.
 - **Fixes use the approved sheet**: a replaced item takes another approved fact, never one made up
-  at fix time.
+  at fix time. An item the novice or blind read flags in two rounds is not reworded a third time:
+  replace it with a question on another approved number, sequence or role fact of its category
+  (Dec 22 2026: uscgab, awsdop, dp600 and uscgoiler were each deferred with 2 to 4 items left
+  after 3 rounds).
 - **Stem and options match in kind**: a stem asking for a job gets jobs, not objects; "per session"
   stems do not get "a day" options.
 - **No option set shared between questions.**

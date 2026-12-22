@@ -459,6 +459,7 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
 - The Learn step sees at most 40 faults per exam, fact cuts first, so an exam with 40 or more cuts
   shows none of its question faults (sgsecurity on Dec 7 2026: three blind fix rounds, no reason
   given; nodrosje on Dec 8 2026: 36 cuts left room for four question faults). Pass a count of cuts per level test with a few examples, and every question fault.
+  Seen again on Dec 22 2026: uscgoiler showed its 40 fact cuts and none of its question faults.
 
 - Clinical exams: the subject reader now sees the passage behind every key (step 6b, Dec 21 2026).
   The fnp rebuild went further, with one reviewer per 50 questions who opened every cited source. Lower
@@ -476,6 +477,19 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   disagreement after three rewordings). After the last round, replace that item with a question
   on another approved fact in the same category, give the new item one options-only and blind
   re-read, and defer only if that fails too.
+  Seen again on Dec 22 2026, four times in one run: uscgab (2 novice giveaways left), dp600 (2
+  items), awsdop (4) and uscgoiler (4, one a disagreement) were deferred as finished banks of 200
+  after three fix rounds. The same step covers novice giveaways: after the last round each item
+  still listed, up to about 2% of the bank, is replaced with a question on another approved fact
+  of its category (a number, sequence or role), the new items get one options-only, novice and
+  blind re-read, and the exam defers only if one of them fails. All four resume at the reads
+  (`resume` and `factsReady`) with the items in their `DEFERRED.md`. `BUILDER.md` section 4 now
+  tells the fixer to replace, not reword, an item flagged in two rounds.
+- A blind agreement just under the floor defers at once with no list of the items (Dec 22 2026,
+  sc401: 0.895, one item under 0.90, after a fact gate that cut 25 facts). Its `DEFERRED.md` can
+  only say "run the blind read again". The workflow should write the disagreeing item ids and the
+  reader's picks into `DEFERRED.md`, and John decides whether a first read within two items of
+  the floor may go to the fix rounds (every disagreement is settled against sources there anyway).
 - The picks step should skip exams already recorded as retired. nbrctmc was dropped as retired on
   Dec 7 2026 and picked again on Dec 10 2026 (the NBRC replaces the TMC and CSE in January 2027);
   each time a research start was spent to find it out.
@@ -594,3 +608,4 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
 | 2026-12-21 | cfer (resume, one training-records fact added) | 0 | cfer (options-only: 8 confirmed surface cues after 3 rounds, over 3% of items) | The fact gate cut 4 of the added training-records facts (common sense, the manager's or vendor's duty, one restating F150); the topic kept 3 facts. In questions the key stood out by shape: the only option naming the manufacturer or deferring to a regulator, the only hedged, moderate, strict or thorough option, a yes or no verdict against unsafe options, a stem word or synonym echoed in the key. Second options-only deferral of the day; see Open changes. |
 | 2026-12-21 | cfer (second resume) | 0 | cfer (options-only: 7 surface-cue hits by the first reader after 3 rounds, over 3% of items; 26 confirmed giveaways left with the scouts' cues) | The same option shapes as the first resume, in all seven categories: the key as the only safe, thorough, most complete, most frequent or most inclusive option, the only one deferring to the manufacturer or an authority, the only hedged or two-part one, the odd one out by kind, the meeting point or narrowest corner of permuted options, a yes or no verdict, a stem word or day number echoed, and an everyday-sense purpose or consequence against contrived wrong options. Rewriting options on the same facts did not clear them; see Open changes for a rewrite pass before round 1 of a resume. |
 | 2026-12-22 | faaatp, dp700, uscgab, awsans, awsdop, gcpdevops | 2 (faaatp, dp700) | uscgab, awsdop (novice or blind read: no complete answers file, twice; both banks written), gcpdevops (bank checks: case stems 2% where topics.json wants 60%, because the check counts only stems that name a person), awsans (retired: last exam day 2026-12-31, no replacement) | No deferral came from a bank's content. Fact gate cuts, 18 to 28 per exam: names that give the answer away (permission, view, metric, parameter and mode names in dp700 and awsdop), quotes that stop before the fact's last detail (11 cuts in four exams), another party's duty (air traffic control, the operator, the maker, the master), the tier below, and in uscgab nine facts from a Navy manual the Coast Guard exam is not set from. In questions: a stem word echoed in the key, the key as the odd one out by kind or form, the only option using both stem numbers, items plain logic settles, and distractors from another category. faaatp and dp700: options-only 34% and 32%, blind 0.995 and 0.97, 3 fix rounds each, last re-read clean. See Open changes for the reader file, the case-share check and the retired list. |
+| 2026-12-22 | faacfii, uscgab, awsdop, dp600, sc401, uscgoiler (uscgab and awsdop resumed at the reads) | 1 (faacfii) | uscgab, awsdop, dp600, uscgoiler (novice or blind re-read: 2 to 4 items still flagged after 3 fix rounds, every other item clean), sc401 (blind agreement 0.895, under the 0.90 floor) | Four of five deferrals were finished banks with a handful of items a novice could still answer; no step replaces such items (Open changes). Fact gate cuts: names and settings that give the answer away again (dp600, sc401, uscgoiler, faacfii), about 22 of 40 uscgoiler cuts and 14 of 25 sc401 cuts common sense, quotes narrower than the fact in all four new exams (13 cuts), the controller's or administrator's duty, Navy-manual figures in a Coast Guard exam again, and in sc401 a retiring feature and a topic outside the outline. In questions: the stem or the term's name giving the key, the key as the only option fitting the stem's actor or product, a 2 by 2 grid where common sense settles one half, a stem word echoed in the key, two-part options needing a reread. faacfii: options-only 54%, blind 0.99, 16 novice giveaways on the first read, 2 fix rounds, subject reader 2 objections settled. |

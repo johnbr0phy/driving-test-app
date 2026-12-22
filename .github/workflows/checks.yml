@@ -20,7 +20,10 @@ concurrency:
 jobs:
   checks:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # The evidence step reloads every source changed since production, 17 minutes
+    # after a day without a release (Dec 22 2026). A timeout blocks the release,
+    # which makes the next run longer still, so leave plenty of room.
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/setup-evidence

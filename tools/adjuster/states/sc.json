@@ -46,7 +46,7 @@
       "optionD": "$30,000",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "A licensed person other than an insurer can be fined up to $5,000 for a willful violation and $2,500 otherwise. The $15,000 and $30,000 ceilings apply to insurers.",
+      "explanation": "An adjuster can be fined up to $5,000 for a willful violation and $2,500 otherwise. The $15,000 and $30,000 ceilings apply to insurers, pharmacy benefits managers and health maintenance organizations.",
       "sourceQuestionId": "ADJSC-LIC-003"
     }
   },
@@ -124,14 +124,14 @@
       "state": "SC",
       "questionId": "ADJSC-CLM-001",
       "category": "adjSCClaims",
-      "question": "After notice of a loss, how long does a South Carolina insurer have to supply its proof of loss forms?",
+      "question": "After notice of a homeowners loss, how long does a South Carolina insurer have to supply proof of loss forms?",
       "optionA": "15 days",
       "optionB": "30 days",
       "optionC": "60 days",
       "optionD": "20 days",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "If the forms are not furnished within 20 days of notice, written proof of the occurrence, character and extent of the loss is enough.",
+      "explanation": "The 20-day period applies to all types of insurance unless a law sets a shorter one. If the forms are late, the claimant complies by sending written proof of the occurrence, character and extent of the loss within the policy's time for filing proof.",
       "sourceQuestionId": "ADJSC-CLM-001"
     }
   },
@@ -950,7 +950,8 @@
       "state": "SC",
       "questionId": "ADJSC-AUT-014",
       "category": "adjPersonalAuto",
-      "sourceQuestionId": "ADJ-AUT-014"
+      "sourceQuestionId": "ADJ-AUT-014",
+      "question": "A covered car slides on ice and overturns without hitting another vehicle or object. Under Part D this is:"
     }
   },
   {
@@ -1009,7 +1010,8 @@
       "questionId": "ADJSC-CPR-022",
       "category": "adjCommProperty",
       "sourceQuestionId": "ADJ-CPR-022",
-      "explanation": "The special form excludes explosion of steam boilers, pipes, engines and turbines the insured owns or operates. It pays for a resulting fire and for explosion of gases in a furnace."
+      "explanation": "The special form excludes explosion of steam boilers, pipes, engines and turbines the insured owns or operates. It pays for a resulting fire and for explosion of gases in a furnace.",
+      "question": "A store owns all its equipment. Which loss does the commercial property special causes of loss form exclude?"
     }
   },
   {
@@ -1035,7 +1037,7 @@
       "state": "SC",
       "questionId": "ADJSC-CPR-042",
       "category": "adjCommProperty",
-      "question": "Police close a street after a covered fire next door. When does an undamaged shop's ISO civil authority business income coverage begin?",
+      "question": "Police bar access to an undamaged shop after a covered fire next door. When does its ISO civil authority business income coverage begin?",
       "optionA": "Immediately",
       "optionB": "After 24 hours",
       "optionC": "After seven days",
@@ -1292,14 +1294,14 @@
       "state": "SC",
       "questionId": "ADJSC-LIA-041",
       "category": "adjLiability",
-      "question": "A company acquires a subsidiary midterm. Before policy expiration, how long does the CGL automatically insure it?",
+      "question": "A company buys all of an uninsured corporation midterm. Before policy expiration, how long does the CGL automatically insure it?",
       "optionA": "30 days",
       "optionB": "45 days",
       "optionC": "180 days",
       "optionD": "90 days",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "A newly acquired organization is a named insured until the 90th day after acquisition or the end of the policy period, whichever is earlier.",
+      "explanation": "A newly acquired, majority-owned corporation with no other similar insurance is a named insured until the 90th day after acquisition or the end of the policy period, whichever is earlier.",
       "sourceQuestionId": "ADJSC-LIA-041"
     }
   },

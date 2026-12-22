@@ -76,14 +76,28 @@
           "quote": "be subject to an administrative penalty pursuant to Section 38-2-10"
         },
         {
-          "claim": "A licensed person other than an insurer is fined up to $2,500, or up to $5,000 if the violation is willful.",
+          "claim": "The lower ceilings cover licensed persons outside the three listed kinds of company.",
+          "url": "https://www.scstatehouse.gov/code/t38c002.php",
+          "edition": "South Carolina Code of Laws, section 38-2-10 as amended by 2019 Act No. 48, effective January 1, 2021",
+          "locator": "Section 38-2-10(A)(2)",
+          "quote": "If the violator is a person, other than an insurer, pharmacy benefits manager, or a health maintenance organization, licensed by the director or his designee in this State"
+        },
+        {
+          "claim": "An adjuster is fined up to $2,500, or up to $5,000 if the violation is willful.",
           "url": "https://www.scstatehouse.gov/code/t38c002.php",
           "edition": "South Carolina Code of Laws, section 38-2-10 as amended by 2019 Act No. 48, effective January 1, 2021",
           "locator": "Section 38-2-10(A)(2)",
           "quote": "shall fine the person in an amount not to exceed two thousand five hundred dollars, suspend or revoke the license of the person, or both. If the violation is wilful, the director or his designee shall fine the person in an amount not to exceed five thousand dollars"
         },
         {
-          "claim": "Insurers face up to $15,000, or $30,000 if willful.",
+          "claim": "The higher ceilings cover insurers, pharmacy benefits managers and health maintenance organizations.",
+          "url": "https://www.scstatehouse.gov/code/t38c002.php",
+          "edition": "South Carolina Code of Laws, section 38-2-10 as amended by 2019 Act No. 48, effective January 1, 2021",
+          "locator": "Section 38-2-10(A)(1)",
+          "quote": "If the violator is an insurer, pharmacy benefits manager, or a health maintenance organization licensed in this State"
+        },
+        {
+          "claim": "The higher ceilings are $15,000, or $30,000 if the violation is willful.",
           "url": "https://www.scstatehouse.gov/code/t38c002.php",
           "edition": "South Carolina Code of Laws, section 38-2-10 as amended by 2019 Act No. 48, effective January 1, 2021",
           "locator": "Section 38-2-10(A)(1)",
@@ -92,9 +106,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "059df31178a8f826003003eb07f203c1b490699bd4c6377ba444a7fd74e98d54",
+        "revision": "5571635fd0e940976e1f408d02520be4202a48d01efba6da009e63daf3474f70",
         "reviewer": "reader-adjuster-sc",
-        "reason": "38-91-120(G) points to 38-2-10, where item (A)(2) caps a wilful violation by a licensee who is not an insurer at $5,000. The $2,500 figure is for violations that are not wilful and the other two are insurer ceilings in (A)(1).",
+        "reason": "Section 38-91-120(G) and section 38-91-190 both send adjuster penalties to section 38-2-10, and chapter 91 sets no separate amount. Section 38-2-10(A) applies to each violation. Item (2), for licensed persons that are not insurers, pharmacy benefits managers or HMOs, caps the fine at $2,500, or $5,000 if the violation is wilful. So $2,500 is the ceiling for a violation that is not willful, and $15,000 and $30,000 are the item (1) ceilings for the three kinds of company. The code page shows the 2019 amendment effective 2021 as the latest. The blind reader's from-memory recall matches the statute, and all four figures in the explanation are in the quoted text.",
         "math": "none",
         "official": true,
         "question": true,
@@ -259,18 +273,25 @@
       "author": "builder-adjuster-sc",
       "citations": [
         {
-          "claim": "After twenty days without forms, written proof of the loss satisfies the policy.",
+          "claim": "After twenty days without forms, written proof of the loss sent within the policy's filing time satisfies the policy.",
           "url": "https://www.scstatehouse.gov/code/t38c059.php",
           "edition": "South Carolina Code of Laws, Title 38, Chapter 59, sections 38-59-10 to 38-59-40, last amended 1999 Act No. 55",
           "locator": "Section 38-59-10",
           "quote": "If the forms are not furnished within twenty days after the receipt of the notice, the claimant is considered to have complied with the requirements of the policy as to proof of loss upon submitting within the time fixed in the policy for filing proofs of loss written proof covering the occurrence, character, and extent of the loss for which claim is made."
+        },
+        {
+          "claim": "The twenty-day period covers every type of insurance, homeowners included, unless a law sets a shorter one.",
+          "url": "https://www.scstatehouse.gov/code/t38c059.php",
+          "edition": "South Carolina Code of Laws, Title 38, Chapter 59, sections 38-59-10 to 38-59-40, last amended 1999 Act No. 55",
+          "locator": "Section 38-59-10",
+          "quote": "The twenty-day period after notice of loss to furnish forms applies to all types of insurance unless a lesser time period is specifically provided by law."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "a1c2b1acfd1379fa0a39695b00cc65119c6a9a5fad3bda1a8f31811391741e7a",
+        "revision": "5aa041a5126f4e01c440df8ae82ea083ebb91b739a4491cd33936cff5b1eca1c",
         "reviewer": "reader-adjuster-sc",
-        "reason": "38-59-10 excuses the claimant from the insurer's forms when they are not furnished within twenty days after notice is received, for all types of insurance. None of the other periods occurs there.",
+        "reason": "Section 38-59-10 requires the insurer to furnish a proof of loss blank and, if it is not furnished within twenty days after receipt of notice, treats the claimant's own written proof as compliance. Its last sentence applies the twenty-day period to all types of insurance unless a law gives a lesser time, so homeowners is included. I searched chapter 59 and the property chapter, 75, and found no shorter period for homeowners proof forms, so 15 days fails, and 30 and 60 days exceed the statutory limit. The explanation's second sentence tracks the statute on occurrence, character and extent of loss and on the policy's own filing time.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2340,9 +2361,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "42f22902c8c3c6d6b217a140895272a49d117256a80444f75eaf38045c7a55b4",
+        "revision": "ce028d71e0eed699562985db0bd3258fa5aa604e6b3a9c64d821d16de6e39faa",
         "reviewer": "reader-adjuster-sc",
-        "reason": "Part D defines collision as upset of the covered auto or its impact with another vehicle or object. Rolling over is an upset, it is absent from the other-than-collision list, and harm to the car itself is not a liability loss.",
+        "reason": "Part D, Insuring Agreement B defines collision as the upset of the covered auto OR impact with another vehicle or object, so an overturn with no impact is still collision. The list of losses treated as other than collision that follows (fire, theft, hail, water, animals and so on) has no entry for ice on the road or rollover, which rules out A. Part D insures direct and accidental loss to the auto, so C has no exclusion to rest on, and D belongs to Part A, damage owed to others. The stem asks only for the Part D classification, so it does not depend on which coverages were bought. The explanation is the definition itself.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2502,9 +2523,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e3d3b3925d871cbf9b5c5b169bc21e904c0e917005c41ab693b832ee0b386a79",
+        "revision": "8572b79f16ae39a5bfe6a781a46c5ab39f5ebf283cb75b597815a928271f3afb",
         "reviewer": "reader-adjuster-sc",
-        "reason": "Exclusion B2e of the special form removes explosion of steam boilers but gives back furnace gas explosion, and B2a gives back fire from arcing. Lightning is natural, not artificially generated current, so it is not excluded.",
+        "reason": "CP 10 30, exclusion B.2.e removes explosion of steam boilers, pipes, engines and turbines owned, leased or operated by the insured, and the stem says the store owns its equipment. The same paragraph pays for explosion of gases within the furnace of a fired vessel, which rules out A. Exclusion B.2.a covers electric arcing but pays for a fire that arcing causes, which rules out C. That exclusion reaches only artificially generated current, so lightning stays covered under Section A as a risk of direct physical loss not excluded, and I found no exclusion naming lightning in the form; that rules out D. Both explanation sentences follow paragraph 2.e, including the resulting fire.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2564,6 +2585,13 @@
       "author": "builder-adjuster-sc",
       "citations": [
         {
+          "claim": "Coverage applies when civil authority prohibits access because of covered damage to other property.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300695.pdf",
+          "edition": "ISO Business Income (and Extra Expense) Coverage Form, CP 00 30 06 95",
+          "locator": "Additional Coverage 3b, Civil Authority, PDF page 2",
+          "quote": "caused by action of civil authority that prohibits access to the described premises due to direct physical loss of or damage to property, other than at the described premises, caused by or resulting from any Covered Cause of Loss"
+        },
+        {
           "claim": "Business income begins 72 hours after the action.",
           "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300695.pdf",
           "edition": "ISO Business Income (and Extra Expense) Coverage Form, CP 00 30 06 95",
@@ -2580,9 +2608,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fec4a12edb70d06136e5097866e323403caeab3e05a47a69c1f1d306a82c95f8",
+        "revision": "9eb5b141c3a44cc6c5ba1abdfdea4c617d3040048a180e25a4f9d8b57e1143e7",
         "reviewer": "reader-adjuster-sc",
-        "reason": "Additional Coverage 3b of CP 00 30 starts business income 72 hours after the civil authority action. Only extra expense starts immediately, and the stem asks about business income.",
+        "reason": "CP 00 30, Additional Coverage 3b applies when civil authority prohibits access because a covered cause of loss damaged property other than the insured premises, which matches an undamaged shop closed after a covered fire next door. It says Business Income coverage begins 72 hours after the action. 'Immediately' is the start of Extra Expense coverage, and the stem asks only about business income. Neither 24 hours nor seven days appears as a start time in the provision. The 06 95 edition is an older one, but I know of no change to the 72-hour start in later editions, and a next-door fire would also meet their distance condition. Both explanation sentences are quoted from 3b.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3239,6 +3267,13 @@
       "author": "builder-adjuster-sc",
       "citations": [
         {
+          "claim": "A newly acquired corporation is a named insured only if majority owned and without other similar insurance.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section II, item 4, PDF page 8",
+          "quote": "Any organization you newly acquire or form, other than a partnership, joint venture or limited liability company, and over which you maintain ownership or majority interest, will qualify as a Named Insured if there is no other similar insurance available to that organization."
+        },
+        {
           "claim": "Coverage lasts until the ninetieth day or the end of the policy period.",
           "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
           "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
@@ -3248,9 +3283,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d98810f86fc6b81566422d9657d6128c8ebf121758884133df7dd3769730966e",
+        "revision": "8f8c1f382e6c56cd0a436eb90a6d52ba1334f3a5a2b316781cd8d577c77bcfce",
         "reviewer": "reader-adjuster-sc",
-        "reason": "Section II item 4a insures a newly acquired organization until the 90th day or policy end, whichever is earlier. The stem asks about the time before expiration, so 90 days is the limit.",
+        "reason": "CG 00 01, Section II, item 4 makes a newly acquired organization that is majority owned, is not a partnership, joint venture or LLC, and has no other similar insurance a Named Insured. The stem meets each condition: a corporation, bought outright, uninsured. Item 4a ends that status at the 90th day or the end of the policy period, whichever is earlier, and the stem sets the second limit aside by asking about the time before expiration. The form gives no 30, 45 or 180 day period for acquired organizations. The 07 98 edition is an older one, but I know of no change to this 90-day rule in later editions. The explanation restates item 4 and 4a and adds nothing else.",
         "math": "none",
         "official": true,
         "question": true,

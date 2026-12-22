@@ -32,14 +32,14 @@
     },
     "ADJSC-LIC-003": {
       "mistakes": {
-        "0": "The learner recalls the ceiling for a violation that is not willful.",
-        "1": "The learner applies the ordinary insurer ceiling to an individual licensee.",
-        "3": "The learner applies the willful insurer ceiling to an individual licensee."
+        "0": "Believes the ordinary $2,500 ceiling also applies when the violation is willful, missing that willfulness doubles it.",
+        "1": "Believes an adjuster faces the same ceiling as an insurance company, using the insurer figure for a violation that is not willful.",
+        "3": "Believes the highest willful-violation ceiling in the statute applies to every licensee, when it is limited to insurers, pharmacy benefits managers and HMOs."
       },
       "defence": "",
       "revision": "9dcda907ad547a8fa2a0632012e23b6d1f16a8e0320ef3bfb652b83638e248a8",
       "novice": "knowledge",
-      "rule": "One has to know the South Carolina maximum fine for a willful adjuster violation.",
+      "rule": "Must know South Carolina's statutory cap on the administrative fine per willful violation for an adjuster. The four dollar amounts are all plausible, and neither picking the largest nor a middle value is justified by the wording.",
       "pick": 1,
       "why": "G"
     },
@@ -97,16 +97,16 @@
     },
     "ADJSC-CLM-001": {
       "mistakes": {
-        "0": "The learner recalls the shorter 15-day period used in many unfair claims rules.",
-        "1": "The learner uses a general 30-day claims deadline.",
-        "2": "The learner confuses the insurer's time to send forms with the insured's 60 days to return a proof of loss."
+        "0": "Believes the 15-day claim handling period used in many other states' claims rules governs proof of loss forms in South Carolina.",
+        "1": "Believes the insurer has a general one-month claim deadline to send the forms.",
+        "2": "Confuses the insurer's time to supply forms with the 60 days a homeowners policy commonly gives the insured to return a proof of loss."
       },
       "defence": "",
-      "revision": "9254dce77e30e58154bdcb5ddd8944d8da7304b7739c01587acb61eb632ab3e3",
+      "revision": "5f854e8f56c03a9d0e495a9fa7975c4276aad8776753d088ba416af2666d6907",
       "novice": "knowledge",
-      "rule": "One has to know South Carolina's 20-day deadline for furnishing proof of loss forms; 15 and 30 days look just as likely.",
-      "pick": 0,
-      "why": "S"
+      "rule": "Must know South Carolina's deadline for an insurer to furnish proof of loss forms after notice. 15, 20, 30 and 60 days are all typical claim deadlines and nothing in the stem favors one.",
+      "pick": 1,
+      "why": "G"
     },
     "ADJSC-CLM-002": {
       "mistakes": {
@@ -799,16 +799,16 @@
     },
     "ADJSC-AUT-014": {
       "mistakes": {
-        "0": "The learner believes collision needs a hit on another object, so an overturn is comprehensive.",
-        "2": "The learner believes a single-car accident without impact is uninsured.",
-        "3": "The learner confuses damage to the insured's own car with harm to others."
+        "0": "Believes collision needs an impact with another vehicle or object, so a rollover on ice must be other than collision.",
+        "2": "Believes a single-car accident caused by road conditions is the driver's own fault and so falls outside Part D.",
+        "3": "Believes any accident caused by the driver losing control is handled under liability, confusing damage to the insured's own car with damage owed to others."
       },
       "defence": "",
-      "revision": "03121c015b503342f77ac916fcd9efb17dd1b63ef70b7827580a9b6f01c86e88",
+      "revision": "0254b79c07db3232e48f0b800aaac00a9279b5b395d6941f3bf5e48384fc0fcc",
       "novice": "knowledge",
-      "rule": "One has to know upset or rollover counts as collision even with nothing hit.",
+      "rule": "Must know that Part D defines collision to include upset of the covered auto, even with no impact. The stem's 'without hitting another vehicle or object' pulls a beginner toward Other than collision.",
       "pick": 0,
-      "why": "K"
+      "why": "G"
     },
     "ADJSC-AUT-041": {
       "mistakes": {
@@ -851,14 +851,14 @@
     },
     "ADJSC-CPR-022": {
       "mistakes": {
-        "0": "The learner thinks every heating equipment explosion is excluded.",
-        "2": "The learner applies the electrical current exclusion to the fire that follows.",
-        "3": "The learner treats lightning as excluded electrical current."
+        "0": "Believes the boiler explosion exclusion takes in every explosion of heating equipment, missing that the form pays for explosion of gases inside a furnace.",
+        "2": "Believes the artificially generated current exclusion also removes a fire the arcing causes, missing the exception that pays for the fire.",
+        "3": "Believes lightning damage to electrical equipment falls under the electrical current exclusion, although that exclusion covers only artificially generated current."
       },
-      "defence": "All four involve explosion, fire or electricity, and only the exclusion and its exceptions separate them.",
-      "revision": "0d93a53d86f8f4c0d3e6a7631b3ff5868328b5c923d8a49b82fabbbe1c34130f",
+      "defence": "The options-only reader picked the key, but the two explosion options are equally specific and equally plausible exclusions, and arcing and lightning both resemble the electrical exclusion. Choosing the steam boiler requires knowing that the form excludes it and expressly pays for furnace gas explosion and for fire that follows arcing.",
+      "revision": "d4b5e6d4254d5b4d77c388f0189bae252af129bf43fde52e8afadc99277ea620",
       "novice": "knowledge",
-      "rule": "One has to know steam boiler explosion is excluded while furnace gas explosion is not.",
+      "rule": "Must know that the special form excludes steam boiler explosion but gives back explosion of furnace gases, lightning and fire from arcing. The two explosion options look alike, so only the exclusion wording separates them.",
       "pick": 1,
       "why": "S"
     },
@@ -877,16 +877,16 @@
     },
     "ADJSC-CPR-042": {
       "mistakes": {
-        "0": "The learner uses the start time for extra expense.",
-        "1": "The learner recalls the 24-hour option that has to be bought.",
-        "2": "The learner confuses the wait with the seven-day wage waiting period."
+        "0": "Believes business income coverage starts at once, confusing it with extra expense coverage, which does begin immediately after the action.",
+        "1": "Believes the waiting period is a single day, treating it like a one-day deductible.",
+        "2": "Believes the business must stay closed for a full week before lost income is insured, borrowing the waiting period familiar from disability benefits."
       },
       "defence": "",
-      "revision": "b67d6b6e3b718ab8c3b8e213e531d9d6381e29039d835e5b3a41c28028450877",
+      "revision": "70e0fd6d6162906edf23439c07ac124f88dd7747a1a3cf4003727600515d0070",
       "novice": "knowledge",
-      "rule": "One has to know the 72-hour wait for civil authority business income coverage.",
+      "rule": "Must know that ISO civil authority business income coverage starts 72 hours after the authority's action, while extra expense starts immediately. 24 hours, 72 hours, seven days and immediately are all believable waiting periods.",
       "pick": 0,
-      "why": "S"
+      "why": "G"
     },
     "ADJSC-CPR-043": {
       "mistakes": {
@@ -1098,16 +1098,16 @@
     },
     "ADJSC-LIA-041": {
       "mistakes": {
-        "0": "The learner uses the 30-day period for newly acquired property.",
-        "1": "The learner recalls a 45-day period from another condition.",
-        "2": "The learner assumes half a year is allowed."
+        "0": "Believes the CGL gives a new subsidiary only the 30-day grace period that other policies commonly give newly acquired property or vehicles.",
+        "1": "Believes the automatic period is a short reporting window of about six weeks in which the buyer must add the subsidiary.",
+        "2": "Believes the new subsidiary is covered for half a year, confusing the rule with a longer property or reporting period."
       },
-      "defence": "",
-      "revision": "36014cc41e886ab0cf14ac364169e4c2702f7691c9049b383af931b5eab5f748",
+      "defence": "The options-only reader tagged this pick as a guess. All four options are bare day counts in the same form and every one is a period used somewhere in insurance, so only knowing the newly acquired organization rule in Section II singles out 90 days.",
+      "revision": "38f81f3464242c072bd641ee13229540f52e44b34a6b51be380f185d5016867e",
       "novice": "knowledge",
-      "rule": "One has to know the 90-day automatic coverage for newly acquired organizations.",
-      "pick": 0,
-      "why": "S"
+      "rule": "Must know the CGL Who Is An Insured rule: a newly acquired organization is covered until the 90th day after acquisition or the end of the policy period, whichever is first. 30, 45 and 180 days are all plausible, and 30 days is a tempting borrowing from other policies.",
+      "pick": 3,
+      "why": "G"
     },
     "ADJSC-LIA-042": {
       "mistakes": {

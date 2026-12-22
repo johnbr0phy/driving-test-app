@@ -475,6 +475,7 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   Seen again on Dec 22 2026: uscgoiler showed its 40 fact cuts and none of its question faults.
   Seen a third time the same day: onmortgage showed 40 fact cuts and none of the question faults
   that deferred it at the options-only gate.
+  A fourth time: careco showed 40 fact cuts and none of the faults of its six fix rounds.
 
 - Clinical exams: the subject reader now sees the passage behind every key (step 6b, Dec 21 2026).
   The fnp rebuild went further, with one reviewer per 50 questions who opened every cited source. Lower
@@ -502,6 +503,17 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   tells the fixer to replace, not reword, an item flagged in two rounds.
   Dec 22 2026, third run: uscgab was finished this way. One item that rewording could not fix was
   replaced with another approved fact of its topic, the last re-read was clean, and it is ready.
+  The replace step is now in the workflow (`GATE.replaceMax`, `GATE.replaceRounds`). Two finished
+  banks still missed it by one question on Dec 22 2026, and both cases are for John:
+  - careco used all three replace rounds and was deferred on ONRE-REP-017 alone. The last blind
+    reader picked the key; it only noted that another option was "partly defensible". The saved RECO
+    Bulletin 3.2 passage states the key. `settle` counts such a flag like a disagreement, and after the
+    last round nobody checks it against the source. Missing step: when all that is left is a flag or
+    disagreement, a fresh reader compares the item with its passage, and the exam defers only if a
+    second option really holds.
+  - cfer had 5 questions left where the step takes at most 4, so none was replaced. Four of them were
+    harassment questions on facts from one EEOC page. The limit stays unless John changes it; the
+    next run replaces the five with questions from other facts, not more wording.
 - The fact gate should read only facts that are on the sheet (Dec 22 2026, uscgab resume). Two
   top-up facts, F191 and F192, were sent to the gate while `facts.py` ended at F190 and only
   `sources.md` described them: one gate read could judge nothing, another cut both (a quote
@@ -511,13 +523,24 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   sends is in FACTS, EVIDENCE and the topic map, and it should refuse an id that is already on the
   cut list. `BUILDER.md` section 2 now says both to the builder.
 - `BUILDER.md` is about 37 KB, twice the 19 KB the Learn step is told to keep it under (Dec 22
-  2026). Each run adds dated examples and none are removed. John decides: a pruning pass that
+  2026). Each run adds dated examples and none are removed; the last Dec 22 run cut as much as it
+  added, so the size stayed the same. John decides: a pruning pass that
   keeps each rule and its last two examples, or a higher limit.
 - A blind agreement just under the floor defers at once with no list of the items (Dec 22 2026,
   sc401: 0.895, one item under 0.90, after a fact gate that cut 25 facts). Its `DEFERRED.md` can
   only say "run the blind read again". The workflow should write the disagreeing item ids and the
   reader's picks into `DEFERRED.md`, and John decides whether a first read within two items of
   the floor may go to the fix rounds (every disagreement is settled against sources there anyway).
+  Seen again on Dec 22 2026: huvadasz, 0.885, 23 questions apart. The item ids are now in the
+  reason. The Learn step compared all 23 keys with their saved passages: 22 say what the passage
+  says, and one (HUVAD-GAZ-010) has a second figure in brackets in the source table that the fact
+  leaves out. Nearly all ask for one figure or date from Hungarian hunting law (season dates,
+  hours, metres, joules), and the reader marked 15 of its 23 misses low confidence and 6 medium. So here the floor
+  measured what the reader remembers of a national rule, not the bank. Missing step: under the
+  floor, a reader compares each disagreement with its passage before the exam is deferred; it defers
+  when keys are wrong or items have two answers, and goes on to the fix rounds when the source
+  confirms them. John decides, since this changes what the floor means. huvadasz needs that
+  decision, a new GAZ-010, and then the rest of its reads.
 - The picks step should skip exams already recorded as retired. nbrctmc was dropped as retired on
   Dec 7 2026 and picked again on Dec 10 2026 (the NBRC replaces the TMC and CSE in January 2027);
   each time a research start was spent to find it out.
@@ -661,3 +684,4 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
 | 2026-12-22 | uscgab (third run, resumed at the reads) | 1 (uscgab) | none | One exam, so no fault came up in two exams; every question fault was a shape the card already names. Fact top-up: F191 and F192 reached the gate before they were in `facts.py`, were cut, and their ids were reused (Open changes). In questions: the stem or order name restating the key ("Hold" and cannot slip, clockwise and right-laid), the key as the only option naming the stem's action, the largest figure as key, distractors that were opposites of the key or unrelated to the stem; one item could not be fixed by rewording and was replaced from another approved fact. The subject reader found 3 stems missing a deciding condition (International or Inland Rules, distance from land, build date) and one explanation claiming too much. Options-only 46%, blind 0.995 and 6 novice giveaways on the first read, 4 fix rounds, last re-read clean; evidence 200 of 200 verified, difficulty 200 of 200 recorded. |
 | 2026-12-22 | uscgoiler, uscgab, dp600, sc401 (three resumed at the reads), onmortgage, nzdg | 1 (uscgoiler) | uscgab (one question not replaced: its topic had no unused approved fact), dp600, sc401 (re-read of the changed items: no reader left an answers file, twice), onmortgage (options-only: 7 surface-cue hits after 3 rounds, 11 confirmed giveaways), nzdg (blocked: the Dangerous Goods Rule is only on nzta.govt.nz, which blocks automated reading) | Three of five deferrals were steps, not content: a re-read that never ran (dp600, sc401) and a replacement with no spare fact in its topic (uscgab); see Open changes. onmortgage: the fact gate cut 40 facts, 22 of them the compliant or sensible answer, then licence and employer admin, private lending outside the level 1 licence and facts restating another; its ethics, disclosure and fraud questions stayed guessable. Question faults in the four resumed banks were shapes the card already names: the stem or a term's name giving the key, the key as the only option with a qualifier, a source or the stem's subject, the most complete or extreme option, filler distractors, stems needing a second read. uscgoiler: options-only 56%, blind 1 and novice 11 giveaways on the first full read, 2 fix rounds, subject reader 4 objections settled, 200 of 200 verified. |
 | 2026-12-22 | onmortgage (resumed from its options-only deferral) | 1 (onmortgage) | none | One exam and no deferral, so no fault met the bar for a new rule, and the card already names nearly all of them. The main fault was again the key guessable without the knowledge: everyday-word definitions, the safest or most complete option, the term's plain meaning, the stem paraphrasing the key term, wrong options nobody would pick. Fixed by moving 31 questions, the 11 deferred ones included, to other approved facts and using the rule for the neighbouring case as wrong options. New here, one exam only: a stem whose listed steps gave away the next one. The subject reader raised 7 objections, all settled (a missing condition, a defensible wrong option, an explanation claiming too much, an outdated fact). Options-only 56%, blind 0.97 and 36 novice giveaways on the first full read, 3 fix rounds, last re-read clean; evidence 200 of 200 verified, difficulty 200 of 200 recorded. |
+| 2026-12-22 | cfer, careco, huvadasz (three earlier deferrals, retried) | 0 | cfer (5 novice giveaways left after 3 fix rounds, one over the replace limit; 4 are harassment questions), careco (one flagged question, ONRE-REP-017, after 3 fix and 3 replace rounds), huvadasz (blind agreement 0.885, under the 0.90 floor) | Main fault: facts and keys that common sense gives away. The fact gate cut at least 40 facts in careco, 36 of them the compliant, consenting or disclosing answer, and 32 in huvadasz, 17 of them common sense, then the hunt organiser's or an authority's duty, quotes narrower than the fact and figures only one text gives. In cfer questions: the key as the safest or most inclusive option, the stem or the term's name giving the key, wrong options nobody would pick. Two deferrals look like gate steps rather than bad banks: the saved passage confirms the careco key and 22 of the 23 huvadasz keys the reader missed (Open changes). |

@@ -72,7 +72,7 @@ carries the answer and holds every detail the fact adds (how often, the second p
 what happens next), each condition, each list item and each strength or order word ("main", "best",
 "cannot", "first": a sequence fact needs the step before or after in the quote). Check the fact against it clause by clause: a quote that stops short, or starts after
 the condition, gets the fact cut (Dec 22 2026: uscgab, dp700, awsdop, faaatp, faacfii, dp600,
-sc401, uscgoiler, 24 cuts). It becomes the evidence of every
+sc401, uscgoiler, huvadasz, 28 cuts). It becomes the evidence of every
 question on that fact. Check with `check_facts.py <dir> --evidence` and
 `python3 -I tools/fastbuild/review.py quotes tools/next100/<id>`, which opens each page. A page it
 cannot open cannot support a fact: find the rule on another official page.
@@ -112,8 +112,8 @@ what words mean. Mix the types.
    plainly unfit, and the cautious step itself (discard it, change it): test the limit that triggers it. In licence and
    civics exams, so do the considerate or humane act, an obvious ban and what any resident knows
    (parliament passes laws); test who yields, the distance, the exception (Dec 6 to 10 2026,
-   28 exams; last fltlsae, huhorgasz, huvadasz; Dec 22 2026: uscgoiler about 22 of 40 cuts, sc401
-   14 of 25, mostly chapter-summary lists, the cautious step and names).
+   28 exams; Dec 22 2026: uscgoiler 22 of 40 cuts, sc401 14 of 25, huvadasz 17 of 32, mostly
+   chapter-summary lists, the cautious step and names).
 2. **The candidate uses it on the job or in the real exam.** Not a regulation, clause, part or
    unit number, a course code, an appendix letter, an accreditation date or a document's history,
    nor the exam's own admin: admission forms, certificates, appeals, the practical part's pass
@@ -149,7 +149,7 @@ what words mean. Mix the types.
    naming the insurer in the stem does not make it exam content), one manual's label, classification, rule of thumb or preferred technique (a knot, a riding or braking style: nobat, nomc), even with the manual named unless the exam is set from it (Dec 10 2026, cosmoinstructor: BLM, NHI, Idaho POST; coa), another service's practice, orders or gear (Dec 22 2026, uscgab, uscgoiler: Navy-manual names, limits and intervals cut from Coast Guard exams), one contract's specification, or
    another country's glossary term or authority. A threshold, cut-off, age band or time range that
    standard texts give differently (cold shock, night vision, a historical period) fails unless the
-   fact names its source (8 exams; last nobat, nosamfunn). A rule or figure from an edition over five years old is checked against
+   fact names its source (9 exams; last huvadasz). A rule or figure from an edition over five years old is checked against
    the current page (coa: 1997 E/M history counts, replaced 2021). Could a candidate taught from another standard text dispute it?
 
 Then read the sheet once with each fact's subject covered: any fact you could guess goes. Run
@@ -173,9 +173,10 @@ gets another official source, never a silent drop; if none opens, return failed.
 
 **Soft subjects** (Dec 6 to 7 2026: cosmoinstructor, coa, nycfood, sgsecurity). Teaching,
 communication, history taking, patient instructions, hygiene, safety and guard duties, room or
-stock management, and the ethics, disclosure and fraud parts of a licence exam (Dec 22 2026,
-onmortgage: 22 of 40 cuts common sense, then deferred with 11 giveaways after 3 rounds; take
-who must give what to whom, by when and above which amount, never whether it is allowed) are
+stock management, and the ethics, conduct, harassment, consent, disclosure and fraud parts of a licence
+exam (Dec 22 2026: onmortgage; careco, 36 of 40 cuts common sense; cfer, deferred on 4 harassment
+items; take who must give what to whom, by when and above which amount, never whether it is
+allowed, whether consent is needed or what counts as misconduct) are
 mostly common sense or one manual's model. Draft these categories
 first, from the text the exam owner names. Use settled distinctions people mix up (reliability or validity) and case rules. If one cannot reach its count, return failed early; never
 fill it from a neighbouring trade.
@@ -213,9 +214,7 @@ guarantee a pass, never state a fee or figure not from the owner.
   ```
   When another exam comes first, leave that phrase out of the aliases. The exam code and the
   owner's name carry the exam's own searches.
-  Run every `searchCases` phrase the same way, and the catalog blurb too: its words also match.
-  (Dec 12 2026: "california teacher exam" opened cbest, the blurb word "life" put csetms in
-  "california life".) A search
+  Run every `searchCases` phrase the same way, and the catalog blurb too: its words also match. A search
   case names the exam (code, owner or full title), and a blurb avoids a bare word that a state
   exam uses (life, health, property, real estate) where another word says the same.
 
@@ -323,7 +322,7 @@ then three wrong options of the same shape and length.
     options and ask which instruction or figure. A yes or no verdict with unsafe wrong options,
     and a "why" or "what happens if" stem whose key is the everyday-sense purpose or result, are
     cued by nature: ask for the limit, time, step or who, from a number, sequence or role fact
-    (Dec 21 2026, cfer: deferred three times, 26 giveaways left after the third; onmortgage);
+    (Dec 21 2026, cfer, onmortgage);
   - the key is the odd one out by kind (the one person among organizations, the one routine
     item among big decisions, the one narrow source among broad ones, the one local body
     among outside ones or general item among specific ones (cfer), the one value in seconds), or by
@@ -350,7 +349,8 @@ then three wrong options of the same shape and length.
   - the stem hands over the answer (Dec 22 2026: awsdop, faaatp, dp700, faacfii, dp600, uscgab,
     sc401): the key is the only
     option using every number or name in the stem, the stem states the figure to compute from, the
-    stem term is the key in other words or by association (endurance, minimum fuel flow, the order
+    stem term is the key in other words ("one mildly rude remark", key "minor and isolated"; a NOT item
+    whose other three options are the everyday meaning of the term: cfer) or by association (endurance, minimum fuel flow, the order
     "Hold" for cannot slip, clockwise for right-laid), the term's own name
     pictures the answer (fishhooks, topping lift, bake time, Keep duplicates, a hook name that
     gives its place in the order): ask its limit, case or exception, not what it is or does; or plain logic settles it
@@ -358,17 +358,15 @@ then three wrong options of the same shape and length.
     options, and ask the case that logic does not settle.
   Make at least two wrong options sound as reasonable: a wrong rule, the right move with the wrong condition or scope.
 - **Exceptions and limits as the source scopes them** (Dec 12 2026): before an item rests on an
-  exception, read which paragraphs the exception names. caific RRS-007 keyed "discretionary
-  trading with dealer approval", but MFD Rules 2.3(c) excepts only 2.3(a), the power of attorney.
-  When two passages of one source state an edge differently (auhr: the load limit sign is "the
-  same as, or heavier than" in one paragraph and "more than" in the next), no item may hang on
-  that edge: use a figure clearly over or under it.
+  exception, read which paragraphs the exception names (caific RRS-007). When two passages of one
+  source state an edge differently (auhr: "the same as, or heavier than", then "more than"), or a
+  table gives a second figure in brackets (huvadasz GAZ-010: "4. (5.)"), no item may hang on that
+  edge: use a figure clearly over or under it.
 - **No repeated cue word across a pair of items on one fact** (Dec 12 2026, auhr VEH-007 and
   VEH-008): when the rule is "half", put it in no option, ask for the figure, and give every
   option the same shape (verdict, the figure, a limit).
-- **Check the rebuilt item after a replacement** (Dec 13 2026, fdnyf02 and faaamg).
-  Read the rebuilt stem, key, three wrong answers and explanation together beside the cited
-  passage. A line copied from another item can pair the right rule with the wrong question.
+- **Check the rebuilt item after a replacement** (Dec 13 2026, fdnyf02 and faaamg): read stem,
+  key, wrong answers and explanation together beside the cited passage.
   Keep at least two options in the same plausible group when the others would all be dismissed
   for the same reason, such as three immediate errors against one long-term policy.
 - **Check that a cited section is in force** (Dec 15 2026, accalw): ORG-031 was keyed on Companies
@@ -376,9 +374,11 @@ then three wrong options of the same shape and length.
   section's commencement note on the official text, not only its wording.
 - **Rule out the other option the rule also fits** (Dec 15 2026, accalw SAL-036): when a second
   option shares the keyed feature (EXW and FOB buyers both contract carriage), name the exception in
-  the stem or pick a feature only the key has.
+  the stem or pick a feature only the key has. A duty owed to one person but carried out through
+  another (disclosure to a buyer, sent to the buyer's agent) never has both as options (Dec 22 2026,
+  careco REP-017).
 - **One `Q = [` list per q file** (Dec 15 2026, accalw): fixers left earlier copies of the list
-  above the live one. Edit the list in place, never paste a new one above it.
+  above the live one. Edit the list in place.
 - **Fixes use the approved sheet**: a replaced item takes another approved fact, never one made up
   at fix time. An item the novice or blind read flags in two rounds is not reworded a third time:
   replace it with a question on an unused approved number, sequence or role fact of its category

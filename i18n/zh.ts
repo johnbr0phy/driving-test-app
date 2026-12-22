@@ -244,6 +244,23 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cferRules: "Rules, Regulations & Safety",
+    cferLife: "Life Sciences",
+    cferScopes: "Scopes & Accessories",
+    cferHandling: "Handling & Cleaning",
+    cferReprocess: "Reprocessing",
+    cferDocs: "Documentation",
+    cferEthics: "Ethics",
+    orecoRegistration: "Registration, Employment & Advertising",
+    orecoEthics: "Code of Ethics & Registrant Interests",
+    orecoRepresentation: "Clients & Representation",
+    orecoDisclosure: "Disclosure & Offers",
+    orecoAgreements: "Agreements & Remuneration",
+    orecoLand: "Land Titles, Ownership & Planning",
+    orecoCondo: "Condominiums",
+    orecoLeasing: "Residential Leasing",
+    orecoCommercial: "Commercial Leasing & Valuation",
+    orecoFinance: "Mortgages, FINTRAC & Closing Tax",
     praxis5165Number: "Number and Quantity",
     praxis5165Algebra: "Algebra",
     praxis5165Functions: "Functions",

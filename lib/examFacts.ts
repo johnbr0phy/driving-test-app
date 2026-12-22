@@ -45,6 +45,33 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cfer: {
+    answer:
+      "The CFER (Certified Flexible Endoscope Reprocessor) exam is the GI Scope certification of the Certification Board for Sterile Processing and Distribution (CBSPD). It is taken by computer at PSI test centers: 100 scored multiple-choice questions plus 20 unscored pretest questions in 2 hours, with a passing scaled score of 70.",
+    rows: [
+      { label: "Questions", value: "100 scored multiple choice, plus 20 unscored pretest" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "Scaled score of 70" },
+      { label: "Delivery", value: "Computer, at PSI test centers" },
+    ],
+    basedOn: "the CBSPD GI Scope Candidate Bulletin (2026 Version) and the CBSPD GI Scope exam page, checked December 2026",
+    source: { name: "CBSPD: GI Scope (C.F.E.R.) exam", url: "https://www.cbspd.net/gi-scope/" },
+  },
+  careco: {
+    answer:
+      "To register as a real estate salesperson in Ontario you first pass six RECO exams: four course exams and two simulation exams. Exam 1 has 75 multiple-choice questions in 2 hours, and Exams 2, 3 and 4 have 115 each in 3 hours. Results are pass or fail, and RECO does not publish the pass mark.",
+    rows: [
+      { label: "Exam 1", value: "75 multiple-choice questions, 2 hours" },
+      { label: "Exams 2, 3 and 4", value: "115 multiple-choice questions each, 3 hours each" },
+      { label: "Simulation exams", value: "50 and 46 case questions, 3 hours each" },
+      { label: "Result", value: "Pass or fail, no numeric score" },
+      { label: "Second attempt", value: "One can be bought; after a second failure you repeat the course" },
+      { label: "Deadline", value: "24 months to finish pre-registration, then one year to apply" },
+      { label: "Run by", value: "Meazure Learning for RECO" },
+    ],
+    basedOn: "the RECO Learner Exam Handbook, version 1.2 (December 2025), and RECO's Examinations and Becoming a real estate agent pages, checked December 2026",
+    source: { name: "RECO: Examinations", url: "https://www.reco.on.ca/learners/examinations" },
+  },
   praxis5165: {
     answer:
       "Praxis Mathematics (5165) tests the mathematics needed to teach at the secondary level. ETS allows 180 minutes for 66 questions. About a quarter apply mathematics to teaching tasks. Tigertest offers four shorter practice tests with single-answer questions.",

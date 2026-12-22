@@ -11569,6 +11569,20 @@
     --brand-gradient-to: 133 40% 96%;
   }
 
+  /* Ontario real estate salesperson theme: deep plum, apart from BC's sea green */
+  [data-theme="careco"] {
+    --brand: 300 55% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 300 40% 96%;
+    --brand-hover: 300 55% 5%;
+    --brand-dark: 300 55% 5%;
+    --brand-darker: 300 50% 4%;
+    --brand-muted: 300 30% 68%;
+    --brand-border: 300 30% 80%;
+    --brand-border-light: 300 25% 90%;
+    --brand-gradient-to: 290 40% 96%;
+  }
+
   /* SOA Exam P midnight blue */
   [data-theme="soap"] {
     --brand: 235 20% 10%;
@@ -11597,6 +11611,19 @@
     --brand-gradient-to: 80 40% 96%;
   }
 
+  /* CBSPD CFER theme: deep endoscopy blue ink */
+  [data-theme="cfer"] {
+    --brand: 201 85% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 201 40% 96%;
+    --brand-hover: 201 85% 5%;
+    --brand-dark: 201 85% 5%;
+    --brand-darker: 201 80% 4%;
+    --brand-muted: 201 30% 68%;
+    --brand-border: 201 30% 80%;
+    --brand-border-light: 201 25% 90%;
+    --brand-gradient-to: 191 40% 96%;
+  }
   /* Philippine CPALE, deep slate */
   [data-theme="phcpa"] {
     --brand: 175 4% 10%;
@@ -11700,6 +11727,29 @@
     --chart-5: 340 75% 55%;
   }
 
+  .dark [data-theme="cfer"] {
+    --brand: 201 85% 38.6%;
+    --brand-hover: 201 85% 30.6%;
+    --brand-light: 201 40% 13%;
+    --brand-gradient-to: 191 40% 11%;
+    --brand-border-light: 201 25% 24%;
+    --brand-border: 201 30% 34%;
+    --brand-muted: 201 30% 45%;
+    --brand-dark: 201 85% 65%;
+    --brand-darker: 201 80% 78%;
+  }
+
+  .dark [data-theme="careco"] {
+    --brand: 300 55% 48.5%;
+    --brand-hover: 300 55% 40.5%;
+    --brand-light: 300 40% 13%;
+    --brand-gradient-to: 290 40% 11%;
+    --brand-border-light: 300 25% 24%;
+    --brand-border: 300 30% 34%;
+    --brand-muted: 300 30% 45%;
+    --brand-dark: 300 55% 65%;
+    --brand-darker: 300 50% 78%;
+  }
   .dark [data-theme="praxis5165"] {
     --brand: 289 15% 49.2%;
     --brand-hover: 289 15% 41.2%;

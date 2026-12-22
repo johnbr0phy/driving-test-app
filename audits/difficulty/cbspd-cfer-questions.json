@@ -1,0 +1,2608 @@
+{
+  "author": "builder-cfer",
+  "novice": "novice-cfer",
+  "choices": "choices-cfer",
+  "reviewer": "reader-cfer",
+  "items": {
+    "CFER-RUL-001": {
+      "revision": "100728d0b5eb9c0e3ab7fef25cfcfdad22085bf1c38ca8e7246a298e9ea9fd1f",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA 10 working day requirement.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes the offer is due in the first working week on the job",
+        "2": "Borrows the 15 day figure the same standard uses for the written opinion after an evaluation",
+        "3": "Assumes a one month onboarding window applies to vaccination"
+      },
+      "defence": ""
+    },
+    "CFER-RUL-002": {
+      "revision": "bf8d1cd873070e6fc0048e2c90b4af244e144ad3902a48aa97bccb39f53dc56c",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA 10 working day clock runs from initial assignment.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Mixes up pre-exposure vaccination with the follow-up made available after an incident",
+        "2": "Treats the vaccine like an employment benefit that starts after probation",
+        "3": "Ties the vaccine to the yearly bloodborne refresher instead of the job start"
+      },
+      "defence": "The other three are all real workplace dates; one must know the vaccine is offered before any exposure and is timed from assignment."
+    },
+    "CFER-RUL-003": {
+      "revision": "2e51099f33ba77174a59af27c32fc71685e3d5f341d421ffe2c14eb05c5ca9ec",
+      "novice": "knowledge",
+      "rule": "Must know OSHA allows one-handed recapping only when a procedure requires it or no alternative is feasible; a beginner may believe recapping is always banned.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a nearby sharps container makes recapping safer and so allowed",
+        "1": "Thinks one-handed technique alone makes any recapping acceptable",
+        "3": "Remembers 'never recap' as absolute and misses the procedure exception"
+      },
+      "defence": ""
+    },
+    "CFER-RUL-004": {
+      "revision": "448136ecc8855075fe8edbd5b918d51f0e2aa6be06148cc8cd461c149bfe7d36",
+      "novice": "knowledge",
+      "rule": "Must know user facilities send deaths to FDA but send serious injuries to the manufacturer when known.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Reverses the two routes and sends injuries to FDA",
+        "1": "Assumes every serious device event is reported to FDA by the facility",
+        "2": "Thinks the manufacturer alone passes reports on to FDA"
+      },
+      "defence": ""
+    },
+    "CFER-RUL-005": {
+      "revision": "225277a77697b4bd5ef9f97d44b0de323072cbd9325d1458ed95b1da274540de",
+      "novice": "knowledge",
+      "rule": "Must know sterilization is a 6 log10 reduction rather than 12.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Gives the high-level disinfection figure for sterilization",
+        "2": "Guesses a value midway above high-level disinfection",
+        "3": "Overshoots, assuming sterilization needs an even greater margin"
+      },
+      "defence": "The learner must know which figure goes with sterilization, because 6 log10 is also a true figure in the same sentence for another process."
+    },
+    "CFER-RUL-006": {
+      "revision": "4598574512213da91e0b5db7ea78d6f226c648d73b3e8f2de62fe2e5892b1053",
+      "novice": "knowledge",
+      "rule": "Must know the label is fluorescent orange or orange-red, not solid red.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Recalls the high-visibility yellow-green of safety vests and signs",
+        "2": "Carries the red of biohazard bags over to the label itself",
+        "3": "Recalls the blue used for mandatory or information signs"
+      },
+      "defence": "Red is familiar from biohazard bags, so one must know the label itself is orange or orange-red and that red bags are the substitute for it."
+    },
+    "CFER-RUL-007": {
+      "revision": "214330285d6cb68ec1a1746613b7b2ef01e351db7063dad28ff0ab36356038a7",
+      "novice": "knowledge",
+      "rule": "Must know that OSHA treats both towelettes and antiseptic cleanser as interim only, so soap and water is still required after either; a beginner could think the cleanser is enough.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks hand cleanser fully replaces washing while a towelette does not",
+        "1": "Thinks wiping removes soil well enough but a rub does not",
+        "3": "Treats any antiseptic product as a full substitute for hand washing"
+      },
+      "defence": ""
+    },
+    "CFER-RUL-008": {
+      "revision": "7e6c4970a9f3f10474893d8c9f5636143a80bc16cd861ebbd0bf55a269219673",
+      "novice": "knowledge",
+      "rule": "Must know OSHA requires contaminated laundry to be bagged where used without sorting or rinsing.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks blood is rinsed out first so it does not set or leak",
+        "1": "Thinks linen is sorted by soil level before it goes in the bag",
+        "2": "Applies the instrument habit of disinfecting soil at the point of use"
+      },
+      "defence": "Rinsing or treating heavy blood first is a common household and unit habit; one must know the rule limits handling at the place of use."
+    },
+    "CFER-RUL-009": {
+      "revision": "c0c9d1aeaf449066c6cddcddc94228a5e48018b97b7dcf46e4df8156381b9115",
+      "novice": "knowledge",
+      "rule": "Must know OSHA bans sorting or rinsing laundry at the location of use.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks bagging and labeling belong only in the laundry or soiled utility room",
+        "2": "Thinks any rolling counts as the agitation the standard limits",
+        "3": "Thinks bags stay open until laundry staff have checked the contents"
+      },
+      "defence": "Folding a bloody gown also sounds like needless handling, so one must know which two actions the laundry paragraph names as banned at the place of use."
+    },
+    "CFER-RUL-010": {
+      "revision": "edbccdeef428eee3ec2f8db56cd60a7c1a0f329ce202cabc706c7dbf9488bc6b",
+      "novice": "knowledge",
+      "rule": "Must know masks can trap vapor and prolong exposure; fibers and fogging are plausible distractors.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks of the everyday nuisance of a tight mask fogging goggles",
+        "2": "Assumes the filter material reacts chemically with glutaraldehyde or OPA",
+        "3": "Carries over the lint concern that applies to drying cloths"
+      },
+      "defence": ""
+    },
+    "CFER-RUL-011": {
+      "revision": "7e4b53d298e9c5c9a3129b243c8071dac383b1646fbea383c7f7e8017730c97a",
+      "novice": "knowledge",
+      "rule": "Must know the HazCom pictogram is black on white with a red frame.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Recalls yellow and black physical warning signs",
+        "1": "Recalls red fire equipment signs with white symbols",
+        "3": "Recalls blue mandatory-action signs and adds the red frame"
+      },
+      "defence": "All four are color schemes seen on real safety signs, and two share a red frame, so the exact label scheme must be known."
+    },
+    "CFER-RUL-012": {
+      "revision": "d6e104896fa5302b1be4d8372f239df27538421ee6cfd922bd1b32bd750995eb",
+      "novice": "knowledge",
+      "rule": "Must know the C in TLV-C is a ceiling that no momentary peak may exceed, unlike a 15-minute or 8-hour average limit.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a ceiling is broken only by repeated peaks, as with limits on the number of excursions",
+        "1": "Applies the 15 minute averaging of a short-term exposure limit to a ceiling",
+        "2": "Compares the 8-hour average with the ceiling, which is the TLV-TWA test"
+      },
+      "defence": "Two yes and two no answers each carry a real exposure concept, so the learner needs the meaning of a ceiling versus an average or short-term limit."
+    },
+    "CFER-RUL-013": {
+      "revision": "7cf53a9799372568294ae04385e3af292f46f6a6bdb1f3a35f0e011ff10dc163",
+      "novice": "knowledge",
+      "rule": "Must know the ACGIH ceiling of 0.05 ppm.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Misremembers the ceiling as a lower two-hundredths figure used in other exposure guidance",
+        "2": "Recalls the older 0.2 ppm glutaraldehyde limit from before ACGIH lowered it",
+        "3": "Slips a decimal place and takes 0.50 for 0.05"
+      },
+      "defence": "The four figures are all believable vapor limits, so the learner must know the ACGIH glutaraldehyde ceiling itself."
+    },
+    "CFER-RUL-014": {
+      "revision": "9c407317e19467cf88c97004957208657a62b6d1eeeb25e54cef590b9ae06cb0",
+      "novice": "knowledge",
+      "rule": "Must know the exposure limit abbreviations: ceiling limit TLV-C is never to be exceeded.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Reads the 8-hour average as a cap that holds at every moment",
+        "2": "Confuses the 15 minute short-term limit with the ceiling",
+        "3": "Assumes the enforceable OSHA average is the never-exceed value"
+      },
+      "defence": "All four are genuine limit abbreviations, and the learner must decode that C stands for ceiling, which the options do not spell out."
+    },
+    "CFER-RUL-015": {
+      "revision": "4d60aa701b17b688bde6390c7ed7253402dfbd848085ab2a72cacad27ce0fbb7",
+      "novice": "knowledge",
+      "rule": "Must know the 10 second travel time.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes the station must be almost at arm length from the sink",
+        "1": "Guesses half a minute as a reasonable walking time",
+        "3": "Takes a one minute response time as good enough for an eye splash"
+      },
+      "defence": ""
+    },
+    "CFER-RUL-016": {
+      "revision": "7dc93240a0a38ded5f9938b4f2c845face10b089c768cd6ec8ac3fd5a24b716f",
+      "novice": "knowledge",
+      "rule": "Must know the pictogram frame is a diamond.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Pictures the symbol box as an upright square and forgets it is turned",
+        "1": "Recalls a yield-type triangular warning sign",
+        "2": "Recalls triangular electrical or general warning signs"
+      },
+      "defence": ""
+    },
+    "CFER-RUL-017": {
+      "revision": "f15dadff6182b991ac74d9adb5ebdde858a6a7fd7975c5bf2da52a40e3e2a3b8",
+      "novice": "knowledge",
+      "rule": "Must know nitrile and butyl rubber resist glutaraldehyde better than neoprene or latex.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Knows nitrile is right but thinks medical latex gloves are equally protective",
+        "2": "Thinks any thick rubber glove resists glutaraldehyde, including neoprene and latex",
+        "3": "Knows butyl is right but does not know neoprene absorbs and retains glutaraldehyde"
+      },
+      "defence": "Each material shows up in two options, so the learner has to know that both neoprene and latex are advised against for glutaraldehyde."
+    },
+    "CFER-RUL-018": {
+      "revision": "3c62e2b051d4a7951bec211e5f8daa4e579f7cca886e4252b141889a4468c9bf",
+      "novice": "knowledge",
+      "rule": "Must know the specific eye-rinse duration for OPA; all four times are plausible.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a quick five minute flush removes a non-caustic looking liquid",
+        "2": "Mixes the 10 second eyewash travel figure into the rinse time",
+        "3": "Assumes a chemical eye splash always needs a half hour flush"
+      },
+      "defence": ""
+    },
+    "CFER-RUL-019": {
+      "revision": "f168a22cc091f9e85a0822ffb9a829e7331a6a57469b48f3ca6f9aef4a6c5be0",
+      "novice": "knowledge",
+      "rule": "Must know the 10 work day MDR deadline.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Applies the one-day limit used for reporting some hospital deaths elsewhere",
+        "1": "Thinks an urgent event gets a few-day limit like other safety alerts",
+        "3": "Borrows a long breach-notification type deadline"
+      },
+      "defence": "Shorter limits look right for a death, so the 10 work day figure from the device rule itself has to be known."
+    },
+    "CFER-RUL-020": {
+      "revision": "b762782b0538ed33f6cda7d3a57860b16b2f97d337310c5b9a48ae65fde7b542",
+      "novice": "knowledge",
+      "rule": "Must know FDA clears high-level disinfectants, while EPA is a tempting rival.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses endoscope disinfectants with the EPA-registered products used on room surfaces",
+        "1": "Assumes the CDC approves products because it writes infection control guidance",
+        "2": "Links the chemical to NIOSH because it publishes exposure limits"
+      },
+      "defence": "All four are federal bodies tied to disinfectant use, so the learner must know the split between FDA clearance for devices and EPA registration for surfaces."
+    },
+    "CFER-RUL-021": {
+      "revision": "6407060b08c7d73f5be9fdb2031a0cf1411eda6ce9b4232e22fec9708e4990c8",
+      "novice": "knowledge",
+      "rule": "Must know serious injuries go to FDA only if the manufacturer is unknown.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks an overnight admission upgrades the report to FDA",
+        "2": "Thinks reuse concerns bring single-use devices under direct FDA reporting",
+        "3": "Mixes the definition of serious injury with who receives the report"
+      },
+      "defence": "Permanence and hospital care do bear on whether an injury is serious, so one must know the recipient depends only on whether the maker can be named."
+    },
+    "CFER-RUL-022": {
+      "revision": "3ee389066dfce50a7f82eae7e8ee7ecc11f3927f2bb3ff201c2757a820c30f99",
+      "novice": "knowledge",
+      "rule": "One has to know that a user facility sends device-related deaths to the manufacturer (when known) as well as to FDA, and serious injuries to the manufacturer too; a beginner could reasonably think deaths go only to FDA, or that only the death goes to the maker.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks only the gravest event is passed to the maker",
+        "2": "Thinks deaths go to FDA alone and injuries to the maker alone",
+        "3": "Thinks facilities report only to FDA, which tells the maker"
+      },
+      "defence": "Many learn 'death to FDA, injury to manufacturer' as a clean split; one must know that a death report goes to both recipients."
+    },
+    "CFER-RUL-023": {
+      "revision": "20a4cbc0bc700e5ce26a30e506cce04965e0ba461f9376e2148484ca904977bf",
+      "novice": "knowledge",
+      "rule": "One has to know that OSHA's unlabeled portable container exemption covers only immediate use by the worker who made the transfer; 'both' and 'neither' are otherwise believable.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Reverses the rule and thinks handing the bottle on is what earns the exemption",
+        "1": "Looks only at immediate use and forgets that the user must be the one who filled it",
+        "3": "Believes every secondary container needs a label with no exemption"
+      },
+      "defence": ""
+    },
+    "CFER-RUL-024": {
+      "revision": "6edad84f389cc2cec2e43a202cd8f75bc997ef6c9c693d6f9cb730e0d046e440",
+      "novice": "knowledge",
+      "rule": "Must know Spaulding classes: devices touching mucous membranes are semi-critical.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks entering the body at all makes a device critical, although that needs sterile tissue",
+        "1": "Treats the endoscope like equipment that touches only skin",
+        "2": "Mixes the Spaulding classes with levels of disinfection such as intermediate-level"
+      },
+      "defence": "The learner must know that mucous membrane contact sets the class, since critical and non-critical are both real Spaulding classes."
+    },
+    "CFER-RUL-025": {
+      "revision": "6e6e436a723e67ce1fa580dfccc78c860a90c09a6c048d0cccc64aac0a43aa17",
+      "novice": "knowledge",
+      "rule": "Must know the Spaulding level for mucous membranes.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Takes the preferred or critical-item process as the minimum",
+        "2": "Thinks killing TB and fungi is enough for mucous membranes",
+        "3": "Treats an internal device like a blood pressure cuff"
+      },
+      "defence": "Sterilization is also acceptable and sounds safest; one must know where the floor sits for semi-critical devices."
+    },
+    "CFER-RUL-026": {
+      "revision": "3ee2fb627fff0658cf53042605dd5330620e555f914fe7db9b42198e00e22752",
+      "novice": "knowledge",
+      "rule": "Must know items touching only intact skin are noncritical and need low-level disinfection.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Believes a non-critical item must always get a disinfectant and overlooks soap and water",
+        "2": "Puts the cuff a level higher because it is shared between patients",
+        "3": "Applies the endoscope requirement to every patient device"
+      },
+      "defence": ""
+    },
+    "CFER-RUL-027": {
+      "revision": "850293d0034bb2bee3becf34158b1bde8e4e7424c27ea901293e043a68cf8c5a",
+      "novice": "knowledge",
+      "rule": "Must know the spectrum of intermediate-level disinfection: it covers all fungi but not all viruses, spores or prions.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Overlooks that only most viruses are inactivated at this level",
+        "1": "Thinks killing TB means spores are killed too",
+        "3": "Assumes prions behave like ordinary microbes"
+      },
+      "defence": ""
+    },
+    "CFER-RUL-028": {
+      "revision": "a6d8d5a79d516ae4fe2aa77d328c9032e0aff830512069be204313ea96cf0305",
+      "novice": "knowledge",
+      "rule": "Must know the log10 figure assigned to high-level disinfection (6).",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Takes the three log kill asked of weaker antiseptic processes",
+        "1": "Confuses HLD with the four log figure quoted for hospital disinfectants",
+        "2": "Gives the sterilization figure for high-level disinfection"
+      },
+      "defence": "The learner has to separate the HLD figure from the sterilization figure, and the smaller reductions are used for other processes."
+    },
+    "CFER-LIF-001": {
+      "revision": "e8a27309a9bb07d6f4c23d2b3e7a43193ead63ad4e76bfda1bce6d65f4be3d9c",
+      "novice": "knowledge",
+      "rule": "One has to know that the ampulla of Vater sits upstream of the duodenal papilla and that the bile duct drains at the major, not the minor, papilla.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Reverses the order, taking the papilla as the duct junction rather than the opening",
+        "2": "Has the ampulla right but sends it to the minor papilla, which serves the accessory duct",
+        "3": "Reverses the order and also picks the papilla of the accessory pancreatic duct"
+      },
+      "defence": "Both the order and the choice of papilla vary across the options, so the learner needs the anatomy of the duct opening."
+    },
+    "CFER-LIF-002": {
+      "revision": "70117d0821f5638619fcd2e72606b89987d9f1914d0175ea0170025c5da73e2a",
+      "novice": "knowledge",
+      "rule": "Must know pituitary tissue transmits CJD.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Picks a familiar neck gland near lymphoid tissue",
+        "2": "Thinks of adrenal glands because they are tied to the nervous system",
+        "3": "Thinks of a salivary gland as a route for spread through the mouth"
+      },
+      "defence": ""
+    },
+    "CFER-LIF-003": {
+      "revision": "7824cc9dae5bf0c30393e47a1fc5dacabfccb6aa436d1c3b7e90d3f459488947",
+      "novice": "knowledge",
+      "rule": "Must know that Pseudomonas aeruginosa is a water-associated organism, unlike the other three named bacteria; the stem gives no wording that points to it.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Recalls S. aureus as the best known hospital-acquired organism and assumes it is the water one, though it spreads mainly from skin and hands.",
+        "1": "Links Legionella with pneumonia and so reaches for the common pneumonia bacterium, confusing the disease with the water reservoir.",
+        "3": "Groups Haemophilus with Legionella as respiratory gram-negative rods and overlooks that it lives in human airways, not plumbing."
+      },
+      "defence": "All four are real bacteria that infect patients and no option wording signals the key. The choice needs the microbiology fact that Pseudomonas aeruginosa, unlike the three human-carried species, persists in tap water and moist equipment."
+    },
+    "CFER-LIF-004": {
+      "revision": "39607e63b4a925ea39f01d50cef35628ef3ca6afce8e3a40823f4e27c4f6d371",
+      "novice": "knowledge",
+      "rule": "Must know biofilm matrix is polysaccharide; a basic microbiology fact a beginner to the subject may not have.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Pictures the slimy film as a fatty layer",
+        "1": "Thinks of a tough structural protein as the shield",
+        "2": "Confuses biofilm with mineral scale from hard water"
+      },
+      "defence": "The learner must know what the biofilm matrix is made of; lipid slime and mineral scale both sound like surface deposits."
+    },
+    "CFER-LIF-005": {
+      "revision": "850b5e70287c88c388f6b097f704aade455053d60db1d3efbd03ce080b3ebc27",
+      "novice": "knowledge",
+      "rule": "Must know classic CJD does not call for special endoscope processing after colonoscopy, against the instinct to destroy or intensify.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes prion resistance calls for a longer soak even though the colon is not infective tissue in classic CJD",
+        "2": "Assumes any prion disease requires sterilization of the endoscope",
+        "3": "Applies the caution for variant CJD or neurosurgical tools to classic CJD"
+      },
+      "defence": ""
+    },
+    "CFER-LIF-006": {
+      "revision": "75d5b7b9bd7a991b151a4ecb704d740e5556659e457d5a62439f2ad918555869",
+      "novice": "knowledge",
+      "rule": "Must know exogenous means from an outside source, versus endogenous.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Swaps the prefixes and takes 'endo' to mean endoscope",
+        "2": "Names the kind of organism or host and not the source",
+        "3": "Thinks a later onset after the procedure makes it latent"
+      },
+      "defence": ""
+    },
+    "CFER-LIF-007": {
+      "revision": "e2e4fd0142170e3a9e9ec82a87a9094d975bfe4ab20ffd7d65eafb6790c51c03",
+      "novice": "knowledge",
+      "rule": "Must know the suffix -otomy means cutting into, as opposed to -ectomy, cutting out.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Mixes up -otomy with -ectomy, which means removal",
+        "1": "Thinks of balloon dilation, another ERCP treatment of the sphincter",
+        "3": "Thinks of stent placement, often done in the same ERCP"
+      },
+      "defence": "All four are things done to tissue or ducts in endoscopy, so the learner must know the suffix -otomy."
+    },
+    "CFER-LIF-008": {
+      "revision": "9c439b586a5a2f3961048e76081e9c21637d84bec1d82cb151889cec11624e25",
+      "novice": "knowledge",
+      "rule": "Must know that intact mucous membranes resist spores; a test-wise reader would still need the semi-critical rationale.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks drying stops spores, though it targets growth of waterborne bacteria",
+        "1": "Believes alcohol is sporicidal when it is used only to aid drying",
+        "2": "Credits the immune system in blood instead of the barrier of the membranes"
+      },
+      "defence": "The learner must know spores survive alcohol and drying and that the accepted reason is the membrane barrier."
+    },
+    "CFER-LIF-009": {
+      "revision": "a54f9f76c2b434397b87147eb4e6dec292d020d2c7336f6dab749efb524273d8",
+      "novice": "knowledge",
+      "rule": "Must know the order duodenum, jejunum, ileum.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Forgets that the duodenum is the first region",
+        "2": "Swaps the order of jejunum and ileum",
+        "3": "Counts the first part of the large intestine as small intestine"
+      },
+      "defence": ""
+    },
+    "CFER-LIF-010": {
+      "revision": "a146c9f560c97138b982ffe2d4fd16aa09f37b99b98949ca6ddf96245c6562cd",
+      "novice": "knowledge",
+      "rule": "Must know the ducts join at the ampulla of Vater, as distinct from the sphincter of Oddi.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Takes the muscle that controls flow for the place the ducts meet",
+        "2": "Mixes up the duodenojejunal landmark with the duct junction",
+        "3": "Links the pancreas with its hormone-making cells"
+      },
+      "defence": ""
+    },
+    "CFER-LIF-011": {
+      "revision": "95ce50043186eb979a77070b81286d8da36957bab90bdb095336dafee6e63949",
+      "novice": "knowledge",
+      "rule": "Must know the sphincter of Oddi's location at the bile and pancreatic ducts.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses it with the pyloric sphincter",
+        "1": "Confuses it with the ileocecal valve",
+        "3": "Confuses it with the lower esophageal sphincter"
+      },
+      "defence": "Every option is the true job of some GI sphincter, so the name Oddi has to be matched with the biliary outlet."
+    },
+    "CFER-LIF-012": {
+      "revision": "b0ccdf3131153e9a0cc4e22370e83574fc50783ef26453eecddeb1fea08db5ef",
+      "novice": "knowledge",
+      "rule": "Must know the cecum is the first part of the large intestine.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Forgets the pouch below the ascending colon",
+        "1": "Confuses the S-shaped end part with the start",
+        "2": "Counts from the wrong end of the bowel"
+      },
+      "defence": "The ascending colon is the first named colon segment; one must know the ileum opens into a separate pouch before it."
+    },
+    "CFER-LIF-013": {
+      "revision": "57db92c88f2207b0c2758e7a08bd0061c0b9ca337fa239fdb0f63f7b6155544d",
+      "novice": "knowledge",
+      "rule": "Must know the anatomical term carina.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses the flap over the larynx with the lower airway split",
+        "2": "Confuses the cartilage ring below the larynx with the split",
+        "3": "Thinks bronchi begin where they enter the lung"
+      },
+      "defence": "All four are real airway landmarks; one must know which lies at the lower end of the trachea."
+    },
+    "CFER-LIF-014": {
+      "revision": "fbcb5d91a085e6fa8dd68af9f63e873aa7ba07d3cc838ee12b38c9bc5944a181",
+      "novice": "knowledge",
+      "rule": "Must know the root chol- means bile.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Hears chol- as col- and reads it as colon",
+        "2": "Links bile with the organ that makes it",
+        "3": "Takes the meaning from cholelithiasis, where lith- is the stone"
+      },
+      "defence": "chol- resembles col- and appears in words about stones and liver disease, so the word part itself has to be known."
+    },
+    "CFER-LIF-015": {
+      "revision": "a459d5c4148fa95b5226bcc8bc9a4670d8d3822fe18d77e9a421f75d900604c3",
+      "novice": "knowledge",
+      "rule": "Must know -ostomy means creating an opening, as against -otomy incision and -ectomy removal.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses -ostomy with -ectomy",
+        "1": "Confuses -ostomy with -otomy",
+        "3": "Confuses -ostomy with -oscopy"
+      },
+      "defence": ""
+    },
+    "CFER-LIF-016": {
+      "revision": "92c63acc59fb5ed4e81bb2ba423817792fd670fef2f49137a27e4262c77ba40e",
+      "novice": "knowledge",
+      "rule": "Must know the anatomical location of the pyloric sphincter.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the inlet of the stomach with its outlet",
+        "1": "Thinks the valve sits at the end of the duodenum",
+        "2": "Confuses it with the ileocecal valve"
+      },
+      "defence": ""
+    },
+    "CFER-SCO-001": {
+      "revision": "0879010926bcc951f2e136c3125c9bbce471ae999cb342ace191e40b2f699d6a",
+      "novice": "knowledge",
+      "rule": "Must know ERCP uses the side-viewing duodenoscope.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses ERCP with endoscopic ultrasound, the other pancreas and bile duct procedure",
+        "2": "Does not know ERCP goes through the upper tract",
+        "3": "Assumes any upper tract procedure uses the standard gastroscope"
+      },
+      "defence": "The options are four real GI endoscopes and the learner must know that ERCP is performed at the duodenum with a dedicated one."
+    },
+    "CFER-SCO-002": {
+      "revision": "d559f3254af936e65f287b409a0d28afc61ce021e66fc50f8a4caac6b3d5cd9d",
+      "novice": "knowledge",
+      "rule": "One has to know the narrow elevator wire channel is the one some automated reprocessors cannot disinfect effectively.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the rarely used water channel is the one machines miss",
+        "2": "Thinks narrow air and water lines are beyond the machine",
+        "3": "Thinks the echoendoscope balloon line is the named exception"
+      },
+      "defence": "The auxiliary and balloon channels are also narrow; one must know the wire lumen needs more pressure than some machines supply."
+    },
+    "CFER-SCO-003": {
+      "revision": "8c6360aab558a823644bcfa0918b330bf267f643cefb9405991a775cd03cd590",
+      "novice": "knowledge",
+      "rule": "Must know the fixed cap surrounds the elevator area of a duodenoscope and hampers cleaning it.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the cap blocks the brush at the suction opening",
+        "1": "Thinks the cap mainly shields the air/water nozzle",
+        "3": "Mixes up the distal cap with the biopsy port at the control head"
+      },
+      "defence": "The suction opening and nozzle are also at the tip, so one must know which part under a fixed cap has been the cleaning problem."
+    },
+    "CFER-SCO-004": {
+      "revision": "af744ee8387bf73952eab6e12bdc794c19c9a4fddf89d6a1f0515cc5ad88b77f",
+      "novice": "knowledge",
+      "rule": "Must know the elevator is cable actuated; a motor is plausible to a beginner.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the air channel drives the part at the tip",
+        "1": "Thinks the water channel drives the part at the tip",
+        "2": "Assumes a video endoscope moves parts electrically"
+      },
+      "defence": "Air, water and electronics all run through the endoscope, so one must know a wire from the control section works the elevator."
+    },
+    "CFER-SCO-005": {
+      "revision": "c0049a509937a6ffdba32c2b2e1e874437f19b67db58b2a276da304828acebb0",
+      "novice": "knowledge",
+      "rule": "Must know the end cap guards against tissue injury from the elevator area metal edges; other protective purposes are plausible.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Mistakes the cap for something that protects the lens view",
+        "2": "Thinks the cap guards the elevator cable from instruments",
+        "3": "Assumes a cap keeps debris out, when a fixed one in fact makes cleaning harder"
+      },
+      "defence": ""
+    },
+    "CFER-SCO-006": {
+      "revision": "3a0169f8ad74e954f504a02ecab1b2064cb8fc5ddcb63e5da1354422e00cdb60",
+      "novice": "knowledge",
+      "rule": "Must know echoendoscopes carry a balloon and its attachment groove is the area named; a beginner who does not know about the balloon cannot pick it.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Knows the bending section is delicate and assumes it is the named spot",
+        "2": "Thinks the light lens traps soil and is singled out",
+        "3": "Thinks the control knobs are the hard-to-clean part"
+      },
+      "defence": "The other areas exist on all endoscopes and also collect soil; one must know an echoendoscope carries a balloon with a groove that traps debris."
+    },
+    "CFER-SCO-007": {
+      "revision": "83b9f300eafc12485bcf62573a7a81ef26dbac5e37b34d8b302896d8e6f8f107",
+      "novice": "knowledge",
+      "rule": "Must know duodenoscopes are side-viewing.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes it views forward like a gastroscope or colonoscope",
+        "1": "Confuses it with the oblique forward view of many linear echoendoscopes",
+        "3": "Thinks it must look back toward the papilla from below"
+      },
+      "defence": "Each direction is a possible lens design, so the learner has to know the duodenoscope faces the papilla from the side."
+    },
+    "CFER-SCO-008": {
+      "revision": "46538060389c87590a065dc29fec045976ccaec8625dcbe936e8124340083050",
+      "novice": "knowledge",
+      "rule": "Must know the biopsy port cover is classed as a valve.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Counts the cap on the connector as a valve because it seals an opening",
+        "1": "Groups the removable tip cap with removable valves",
+        "2": "Thinks the water bottle cap is a valve because it controls air and water"
+      },
+      "defence": ""
+    },
+    "CFER-SCO-009": {
+      "revision": "a1e3ee228d932106614b82bec275f0b2d4adff15d02a030a1b65029d9b7b4b2e",
+      "novice": "knowledge",
+      "rule": "Must know the canister is changed at least daily, not per case.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Treats the two days as one period with a single change",
+        "2": "Assumes a change after every second case or one room's daily case count",
+        "3": "Assumes a change after each of the eight cases"
+      },
+      "defence": ""
+    },
+    "CFER-SCO-010": {
+      "revision": "b0d3ce9a32695ebddf38b828969be5504a1c106c646fa21046ec66ada5c5b763",
+      "novice": "knowledge",
+      "rule": "Must know video scopes need the protective video cap before immersion; a beginner could guess from electronics but storage tip protector and port cover use similar wording.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the port cover stays on for immersion, although it is removed and cleaned separately",
+        "2": "Thinks the valve seat must be sealed, although channels are meant to fill",
+        "3": "Confuses a storage or transport protector with the cap over the electrical connector"
+      },
+      "defence": ""
+    },
+    "CFER-SCO-011": {
+      "revision": "ec9a9175a55d8528c1d14ccbebd61efcaff86fdfa9635a3e26095c466771acb5",
+      "novice": "knowledge",
+      "rule": "Must know biopsy forceps are critical and need cleaning then sterilization.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Treats forceps as semi-critical like the endoscope",
+        "1": "Skips cleaning and stacks two microbicidal steps",
+        "3": "Thinks soaking replaces mechanical cleaning and HLD is enough"
+      },
+      "defence": ""
+    },
+    "CFER-SCO-012": {
+      "revision": "f0d1a55e990d6c227af9d1093c57387c09311a50a1c0c56ab2449c1ebdd61d0d",
+      "novice": "knowledge",
+      "rule": "Must know 24-hour-use devices are high-level disinfected between patients rather than reused as is.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Applies the rule for reusable devices to one with a 24-hour label",
+        "1": "Assumes at least a surface wipe is needed between patients",
+        "2": "Assumes a sterile rinse is a required compromise between patients"
+      },
+      "defence": ""
+    },
+    "CFER-SCO-013": {
+      "revision": "deaed5e3d7abe896e68880adfdddae82cb8f424c8e3d84b467fea1e0c72e12fe",
+      "novice": "knowledge",
+      "rule": "Must know single-use reprocessing is governed by FDA guidance; CDC and maker instructions are plausible.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks CDC sets the rules because it writes infection guidance",
+        "2": "Applies the general 'follow the maker's IFU' rule to single-use items",
+        "3": "Thinks an approved local policy is enough"
+      },
+      "defence": "Following the maker's instructions is right for almost everything else in reprocessing, so one must know this case has a regulatory test."
+    },
+    "CFER-SCO-014": {
+      "revision": "9d7aa895a09b44788f05eeb5ab68bc6e443041c69a5a1fa0e0c32ce98a3cd1e5",
+      "novice": "knowledge",
+      "rule": "Must know the water bottle feeds insufflation and lens washing, as opposed to the forward water jet.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the water bottle with the irrigation bottle that feeds the forward jet",
+        "2": "Assumes bottled water is there to rinse the suction line",
+        "3": "Assumes the bottle supplies fluid for cleaning channels"
+      },
+      "defence": "The learner must separate the water bottle from the irrigation bottle, whose forward jet role is also offered."
+    },
+    "CFER-SCO-015": {
+      "revision": "4e2a3f9d1e371ef7f8431749cfd32017b2b54fb02c61b0f801afdd6c3e6819c8",
+      "novice": "knowledge",
+      "rule": "Must know the forward water jet is fed by the irrigation bottle, not the lens-wash water bottle.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes one water bottle feeds every water function",
+        "1": "Confuses flushing in reprocessing with flushing during the procedure",
+        "3": "Reverses the flow, taking the fluid collector for the supply"
+      },
+      "defence": ""
+    },
+    "CFER-SCO-016": {
+      "revision": "540127f34c8622a146daa54e98e33e755147b46b2b53d3556c33be72c3614c48",
+      "novice": "knowledge",
+      "rule": "Must know the backflow-prevention valve is replaced or reprocessed per procedure even if tubing is daily.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes the valve follows the same daily schedule as the tubing",
+        "1": "Thinks a one-way valve stays clean enough for a week",
+        "2": "Thinks visible soil is the trigger for changing a valve"
+      },
+      "defence": "The stem's daily tubing makes the daily valve attractive; one must know the valve sits nearest the patient and takes the contamination."
+    },
+    "CFER-SCO-017": {
+      "revision": "dbf205038f1a1cd48886a5da452e39ee7c3b25a226c5436a0c2a1aaa5b4de339",
+      "novice": "knowledge",
+      "rule": "Must know the minimum change frequency for suction tubing and canisters.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Applies the per-procedure rule for the backflow valve",
+        "2": "Assumes the change is tied to staff handover",
+        "3": "Thinks a canister is changed only when it has filled over several days"
+      },
+      "defence": ""
+    },
+    "CFER-SCO-018": {
+      "revision": "8cc9cc23ace5e48350150e1510af0b0277a988012f05c98eeb7c5a825b50f98b",
+      "novice": "knowledge",
+      "rule": "Must know the water bottle interval is daily.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the per-patient rule for endoscopes to the bottle",
+        "2": "Ties the bottle to staff shifts",
+        "3": "Thinks sterile water inside keeps the bottle clean for a week"
+      },
+      "defence": "Per procedure is the rule for the endoscope and the backflow valve, so one must know the bottle runs on a daily cycle."
+    },
+    "CFER-SCO-019": {
+      "revision": "b0725bd792be451a655f568aafd1ab793905fb4635dee33a2fdb8ac6001303c9",
+      "novice": "knowledge",
+      "rule": "Must know sterile water is specified; saline, distilled and deionized are rivals a beginner must rule out.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Chooses saline as the usual sterile irrigation fluid, though the statement says water",
+        "1": "Thinks distilled water is equal to sterile water",
+        "3": "Thinks mineral-free water is enough to protect the channels"
+      },
+      "defence": "Every option is a purified or sterile clinical fluid, so the learner must know the bottle needs sterility and plain water."
+    },
+    "CFER-SCO-020": {
+      "revision": "8ccdcfa2efd65174f1906e1fc40e1d0a983b4a137364be2bcf3e6778140d3d23",
+      "novice": "knowledge",
+      "rule": "One has to know the duodenoscope elevator moves accessories passed through the channel, not the insertion tip or the optics.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the elevator with the bending section controls",
+        "1": "Thinks the elevator lifts the view toward the papilla",
+        "2": "Thinks the elevator aims the light at the papilla"
+      },
+      "defence": ""
+    },
+    "CFER-SCO-021": {
+      "revision": "72da87a585fb20ee13fe34ffd5a31666ea8955e11c757d6c623e1aa976bc9b41",
+      "novice": "knowledge",
+      "rule": "Must know a 24-hour label means multi-patient use within a day; single-patient use for a day is a real rival.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Reads the label as limiting the device to one patient for a day",
+        "2": "Accepts multi-patient use but thinks reprocessing is needed each time",
+        "3": "Reads 24 hours as a sterilization interval for a reusable device"
+      },
+      "defence": "The learner must know the label covers several patients without reprocessing, against the single-patient and reprocess-each-time readings."
+    },
+    "CFER-SCO-022": {
+      "revision": "a93f9e948793cb44a2ccdec8a4d24c90e2fff8eb88d4ce64253bfff2518eb2f2",
+      "novice": "knowledge",
+      "rule": "Must know the position is lowest concentration if needed, not a ban; a test-wise reader could favor the moderate option but the ban is a plausible belief.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes extra brushing removes the residue so the labeled strength is fine",
+        "2": "Thinks an alcohol flush dissolves the residue",
+        "3": "Has heard that manufacturers discourage it and takes that as a ban"
+      },
+      "defence": ""
+    },
+    "CFER-SCO-023": {
+      "revision": "b7b098de2d822e2bf329406abf211f679acf8d59e0555a1581719e2eef0d064f",
+      "novice": "knowledge",
+      "rule": "Must know simethicone residue shelters microbes and promotes biofilm; the combined rivals are plausible.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks of simethicone as a nutrient and channel plug",
+        "1": "Confuses it with chemicals such as aldehydes that fix protein",
+        "3": "Confuses residual rinse water, which dilutes disinfectant, with residual silicone"
+      },
+      "defence": "The learner must know the stated effect, since blocking air, fixing protein and dilution are real reprocessing problems with other causes."
+    },
+    "CFER-SCO-024": {
+      "revision": "7ca82cef270e14c40ef08b4a833a68ce1b5136cec57c77fb939cafb53b5a9f96",
+      "novice": "knowledge",
+      "rule": "Must know the guideline does not require valves to stay with the same endoscope; keeping them together is the tempting wrong answer.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Invents an exception because duodenoscopes get extra steps",
+        "1": "Thinks co-location helps outbreak tracing, which the guideline finds unproven",
+        "2": "Thinks parts of different models would otherwise be mixed"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-001": {
+      "revision": "59cddca5c571a9fbdd716d01dc3d5c3fe99e0c720ad8edd7abefd3b7216331d2",
+      "novice": "knowledge",
+      "rule": "Must know pre-cleaning is bedside and done before the scope is disconnected from power.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Has the room right but thinks the endoscope is unplugged first for safety",
+        "2": "Thinks all cleaning starts in the reprocessing room",
+        "3": "Confuses pre-cleaning with manual cleaning, which follows the leak test"
+      },
+      "defence": "Place and timing both vary, so the learner must know suction and power are still in use during pre-cleaning."
+    },
+    "CFER-HAN-002": {
+      "revision": "89cd6cdd47aa188fa367f845a8a97aef9eaaf10211b001782b6566643397b4f3",
+      "novice": "knowledge",
+      "rule": "One has to know that SGNA still requires manual cleaning and brushing even when the reprocessor's label says no manual cleaning is needed; the stem's wording pulls a beginner toward skipping both.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks machine flow replaces the channel brush but not washing",
+        "2": "Thinks the machine washes the outside so only the channels need hand work",
+        "3": "Takes the label at face value and skips both hand steps"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-003": {
+      "revision": "291f12e260b967ca8fdd458e1dd367fd55119a54647ee2158a3ec059b0266288",
+      "novice": "knowledge",
+      "rule": "Must know the trigger is removal of the insertion tube from the patient, as opposed to unplugging or the patient leaving.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks unplugging comes first, though the endoscope is still connected during pre-cleaning",
+        "1": "Thinks staff wait until the patient is taken out of the room",
+        "3": "Confuses pre-cleaning with the start of work in the reprocessing area"
+      },
+      "defence": "All four are real moments after a procedure and the learner must know which one triggers pre-cleaning."
+    },
+    "CFER-HAN-004": {
+      "revision": "00fc48957085aeac91e36e14da1b1c619e43e5e91fa63c88173f8b297728c8a4",
+      "novice": "knowledge",
+      "rule": "Must know air is suctioned after the detergent solution.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes a rinse must follow detergent, though rinsing comes after manual cleaning",
+        "1": "Moves the alcohol flush from final drying to the bedside",
+        "2": "Moves high-level disinfectant from a later step to pre-cleaning"
+      },
+      "defence": "The other three fluids are each used at a later reprocessing step, so the learner must know how the bedside step ends."
+    },
+    "CFER-HAN-005": {
+      "revision": "9b5d1ade069605e4c67d06ad7070fd4c87135e06aee485ea8c42408c93722e60",
+      "novice": "knowledge",
+      "rule": "Must know point-of-use precleaning includes suctioning detergent, while leak testing, brushing and soaking happen in the reprocessing room.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks brushing at the bedside is part of pre-cleaning",
+        "2": "Thinks the leak test is done before the endoscope is moved",
+        "3": "Thinks disinfection can start as soon as a basin is available"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-006": {
+      "revision": "b932c1121cc808a087e478d3cf2e30472d5096bcec0651f7ca728dc0677509e5",
+      "novice": "knowledge",
+      "rule": "Must know leak testing and brushing are not done in the procedure room.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Counts brushing as part of pre-cleaning",
+        "2": "Thinks a leak test is a harmless equipment check that can be done anywhere",
+        "3": "Puts saving time above the exposure risk to patients"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-007": {
+      "revision": "4e60e16b4255f3df71f6ed9045c559894155274423ed1c7889b95e9a49891694",
+      "novice": "knowledge",
+      "rule": "Must know the elevator is flushed and moved through positions at pre-cleaning rather than brushed there.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Brings brushing and soaking forward from manual cleaning",
+        "1": "Brings brushing forward and thinks the elevator should be fixed in place",
+        "3": "Treats the elevator like the outer surface, which is wiped"
+      },
+      "defence": "Every option pairs believable cleaning actions, so the learner must know the elevator is flushed and worked at the bedside."
+    },
+    "CFER-HAN-008": {
+      "revision": "2adb904cdda1d26ebeba4f1e102917a4aaa11bc8a59ff4b8bffe93f496fd584c",
+      "novice": "knowledge",
+      "rule": "Must know elevators are on duodenoscopes and echoendoscopes.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks routine forward-viewing endoscopes also have an elevator",
+        "1": "Picks flexible scopes from other specialties because they too have channels",
+        "2": "Assumes long or short bowel scopes need an elevator for tools"
+      },
+      "defence": "The learner must know which specialized endoscopes carry an elevator; the pairs contain no wording that shows it."
+    },
+    "CFER-HAN-009": {
+      "revision": "e510b1b627a7ed22bc5e5de48f4d7dff05a2349fcdf0806114d787b7d7636fc0",
+      "novice": "knowledge",
+      "rule": "Must know leak testing precedes manual cleaning.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks cleaning must start before anything else is checked",
+        "2": "Thinks a visual check comes before the endoscope is wetted",
+        "3": "Skips straight from bedside wiping to the disinfectant"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-010": {
+      "revision": "e5812bdf706d6529b7c5b3c35409ebdfe66c9b247954acdeed29ebd4bb42fb17",
+      "novice": "knowledge",
+      "rule": "Must know visual inspection sits between cleaning and HLD; leak testing and alcohol flush are positioned elsewhere.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the leak test is done after cleaning",
+        "2": "Moves the drying alcohol flush ahead of disinfection",
+        "3": "Jumps to the labeling done once the endoscope is ready"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-011": {
+      "revision": "edeb85d5065f4bd06645a1912da5201591d9f20670b706fbeb0cc9d3d05ebd73",
+      "novice": "knowledge",
+      "rule": "Must know detergent foam or cloudiness hides bubbles; \"makes foam that mimics a leak\" is a close rival.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Expects a false alarm from foam, when the danger given is a missed leak",
+        "1": "Thinks the soap film plugs the hole",
+        "3": "Thinks detergent affects the air pressure from the tester"
+      },
+      "defence": "Foam mimicking a leak and foam hiding one are close rivals, so the learner must know the risk is a missed leak."
+    },
+    "CFER-HAN-012": {
+      "revision": "1e9de108892eee8b09f3fd76029bc2f1ef8db177cfe53e05c28c104158a22459",
+      "novice": "knowledge",
+      "rule": "Must know the scope is pressurized before it goes under water, so fluid cannot enter through a leak.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the endoscope is put in first and then inflated",
+        "1": "Moves tip flexing, an underwater step, ahead of pressurizing",
+        "2": "Thinks pressure is applied to confirm a leak already seen"
+      },
+      "defence": "Before and after submerging are direct opposites, so the learner must know unpressurized immersion could let water in."
+    },
+    "CFER-HAN-013": {
+      "revision": "31eaf447cccf8203c3504eaa385a634d619a6139c6f0a456790fa693b2155b12",
+      "novice": "knowledge",
+      "rule": "Must know the distal end is flexed in all directions to expose leaks; holding still is a plausible rival.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks movement makes stray bubbles so the tip must be kept still",
+        "2": "Thinks coiling stresses the tube enough to show leaks",
+        "3": "Thinks the lens end should be kept dry"
+      },
+      "defence": "The learner must know that bending opens small leaks in the bending section, while keeping it still sounds like careful observation."
+    },
+    "CFER-HAN-014": {
+      "revision": "6209fabd4dba99501e558b05a64283cea4bac8916c60760e6cfa2d0726aa940d",
+      "novice": "knowledge",
+      "rule": "Must know valves come off before the leak test rather than at a later cleaning stage.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks valves are needed to hold pressure during the leak test",
+        "2": "Thinks valves stay on until the channels have been brushed",
+        "3": "Thinks valves come off only for the disinfectant soak"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-015": {
+      "revision": "f647aa6b0251af7a3a3945a6d5e24151f8b96a4ecb4f9fd2e63821dc250ac6e0",
+      "novice": "knowledge",
+      "rule": "Must know the order of shutdown: tester turned off first, before depressurizing and disconnecting.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Turns off the tester while the endoscope is under water, so pressure is lost there",
+        "1": "Thinks the tester comes off while the endoscope is in the basin",
+        "3": "Lets the pressure out under water instead of after removal"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-016": {
+      "revision": "7b3773bb8090d1dd3851add4a26bbec779886b6898ae8aa11e901573316a9620",
+      "novice": "knowledge",
+      "rule": "Must know the order at the end of the leak test, with disconnection last.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks pressure is released before the tester is unplugged",
+        "1": "Thinks the tester is left running until everything else is done",
+        "2": "Thinks the whole shutdown is done with the endoscope in the water"
+      },
+      "defence": "All four options are true shutdown steps, so the learner must know their order."
+    },
+    "CFER-HAN-017": {
+      "revision": "f491d72c3eee30375bb4f66165dce4b59950b87d3ecde936c22be516075f844c",
+      "novice": "knowledge",
+      "rule": "Must know a failed-leak scope is still reprocessed per maker before leaving use, not retested or pulled unprocessed.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks a leaking endoscope must not be processed at all",
+        "2": "Thinks reprocessing may cure the fault and a retest clears it",
+        "3": "Thinks a failed test is probably an error to be repeated"
+      },
+      "defence": "Stopping at once to protect the endoscope sounds right; one must know a contaminated endoscope is still reprocessed before it leaves."
+    },
+    "CFER-HAN-018": {
+      "revision": "a1cc7f8f080b66f05e4408ca54337d5b9d75c074a0b0ccebae823ddbe76c0e8d",
+      "novice": "knowledge",
+      "rule": "Must know which echoendoscope type (linear) has an elevator.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Knows echoendoscopes are named but picks the wrong scanning type",
+        "2": "Thinks a large working channel means an elevator",
+        "3": "Thinks a complex balloon endoscope has an elevator"
+      },
+      "defence": "Two options are echoendoscopes; one must know that the linear type passes needles and so has an elevator while the radial type mainly images."
+    },
+    "CFER-HAN-019": {
+      "revision": "cea74e6ab639a4b7eb759ff50d98f313946e3d64315c0c0c88e47caff80b6a33",
+      "novice": "knowledge",
+      "rule": "Must know the one-hour window for starting manual cleaning.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks soil dries so fast that a quarter hour is the limit",
+        "1": "Picks a cautious half hour in place of the stated hour",
+        "3": "Thinks two hours is allowed before delayed processing starts"
+      },
+      "defence": "Shorter limits sound safer and a longer one sounds workable, so the stated usual limit has to be known."
+    },
+    "CFER-HAN-020": {
+      "revision": "73d16b10d96adfe9241ab8098f4ceaabc938d4f37a4a2aec8bbbfdfc531155c7",
+      "novice": "knowledge",
+      "rule": "Must know the usual limit for starting manual cleaning is one hour, so 50 minutes is within it and 80 minutes is not; without the number, both or neither remain possible.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Reverses the comparison or miscounts the first wait",
+        "1": "Uses a 30 or 45 minute limit, so both look late",
+        "2": "Uses a 90 minute or longer limit, so neither looks late"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-021": {
+      "revision": "dee90118d9b05e3e8e9fa8062cdee546f2ca331b2e7de41fd3f8bc42e82a8832",
+      "novice": "knowledge",
+      "rule": "Must know manual cleaning removes the most microbial burden; high-level disinfection is the tempting wrong choice.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Credits the germicide, although debris left behind defeats it",
+        "2": "Overrates the bedside step because it comes first",
+        "3": "Thinks alcohol kills what remains, when it is used to aid drying"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-022": {
+      "revision": "1afc0a15e949d40e9a845af468035b6b58690eb5adc607c6e9c8c0dfa9375842",
+      "novice": "knowledge",
+      "rule": "Must know enzymatic detergent is discarded after each use; a beginner might guess but per shift is plausible.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks debris rinsed off the brush spoils the solution at once",
+        "2": "Thinks detergent that still looks clean can serve another endoscope",
+        "3": "Treats detergent like a reusable disinfectant with a longer life"
+      },
+      "defence": "Reusable disinfectants last for days, so longer use of detergent seems reasonable; one must know detergent has no kill and carries soil over."
+    },
+    "CFER-HAN-023": {
+      "revision": "ca18368b888b9d14e0ab8a83ba8ee260df7bb93178e9334fe007c1561614ca3d",
+      "novice": "knowledge",
+      "rule": "Must know whether a cooled enzymatic solution is discarded or may be rewarmed; rewarming and longer soak are plausible.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks rewarming restores it, although it changes the dilution",
+        "1": "Thinks more time makes up for cooler enzymes",
+        "3": "Thinks a stronger mix makes up for lower temperature"
+      },
+      "defence": "Each other option is a sensible-sounding fix for slow enzymes; one must know out-of-range solution is not corrected."
+    },
+    "CFER-HAN-024": {
+      "revision": "de32ae0a7465cee022152b000d69b0ff6af311f1cdd7f68aec8337b4a76b03b0",
+      "novice": "knowledge",
+      "rule": "Must know valve removal and pressurizing precede immersion while tip flexing is done under water.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Knows the valves come off first but flexes the tip in air instead of water",
+        "1": "Knows pressure comes first but flexes the tip in air instead of water",
+        "2": "Thinks bubbles can be looked for before the endoscope is under water"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-025": {
+      "revision": "7e5247aab80b2b35418585e14bf06187ceb1e4d05f71fd99bf08b5568ef2129a",
+      "novice": "knowledge",
+      "rule": "Must know brushing under the surface is to prevent splashing and aerosol; preventing soil drying or air locks also sounds reasonable.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks of filling channels with fluid during disinfection, where trapped air matters",
+        "2": "Moves the drying concern of delayed cleaning to this step",
+        "3": "Assumes the water supports the wire while it passes"
+      },
+      "defence": "Trapped air and drying soil are real reprocessing concerns, so the learner must know the reason given is exposure of the worker."
+    },
+    "CFER-HAN-026": {
+      "revision": "0ee1d2e04626b29f42215f106dee67c2775127f12eb89fcf3bbe6adcb38ffbaa",
+      "novice": "knowledge",
+      "rule": "Must know the brush is rinsed in the detergent solution rather than clean water.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a rinse always means plain water",
+        "2": "Thinks alcohol should disinfect the brush between passes",
+        "3": "Confuses rinsing between passes with disinfecting the brush between cases"
+      },
+      "defence": "Each fluid is used somewhere in reprocessing, so the learner must know the brush stays in the cleaning bath."
+    },
+    "CFER-HAN-027": {
+      "revision": "83cabf78024f9d291650bc688a949bfdf2a2f97ac3ef1edabc83c2ecc4d126cb",
+      "novice": "knowledge",
+      "rule": "Must know the brush is rinsed each time it emerges, before being drawn back through the channel.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Pulls the loaded brush back through the channel before rinsing it",
+        "1": "Thinks a single rinse at the end is enough",
+        "3": "Thinks the rinse only wets or cleans the brush before starting"
+      },
+      "defence": "The learner must know that debris is rinsed off at the far end; rinsing after withdrawal is a common habit."
+    },
+    "CFER-HAN-028": {
+      "revision": "b447e68a561b4409ad8943807855e645d3c981835d47588d460c658c6726cf8c",
+      "novice": "knowledge",
+      "rule": "Must know the endpoint for brushing is no visible debris on the brush; clear rinse water is a plausible rival.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the clear fluid sign from pre-cleaning suction as the end of brushing",
+        "1": "Judges by feel that an easy pass means a clean channel",
+        "2": "Thinks loss of foam shows that the detergent has finished working"
+      },
+      "defence": "All four are visible or felt stopping signs, so the learner must know the standard looks at the brush."
+    },
+    "CFER-HAN-029": {
+      "revision": "167ddebd1245447968a056f939c5f72c8b81d364e6b08ff5ced539100b9cfb9f",
+      "novice": "knowledge",
+      "rule": "Must know unused auxiliary channels are still fully cleaned (brushed where applicable and flushed); \"Flushed and air-purged\" is a plausible rival.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks an unused channel needs only a flush and air",
+        "2": "Thinks an unused channel can be sealed and only tested",
+        "3": "Treats the unused channel as clean apart from its opening"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-030": {
+      "revision": "d028256be326bba04cf16be79a96bb9ffe423f61439b5cfa7207d1bf9ad1d72a",
+      "novice": "knowledge",
+      "rule": "Must know reusable brushes are reprocessed between cases; end-of-day options are plausible to a beginner.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the rinse after each passage with full reprocessing",
+        "2": "Treats brushes as shift equipment shared across cases",
+        "3": "Assumes one end-of-day disinfection is enough"
+      },
+      "defence": "The learner must know the difference between rinsing at each pass and reprocessing for each case."
+    },
+    "CFER-HAN-031": {
+      "revision": "15c20e314cdd187de861866e60002d53226e15841c025a11a1d461e1bae30486",
+      "novice": "knowledge",
+      "rule": "Must know the area that moving the elevator exposes is the recess behind it; the wording of raising and lowering hints somewhat but several areas are plausible.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks moving the elevator cleans the wire's own channel",
+        "1": "Thinks the elevator covers the lens and must be moved aside",
+        "3": "Thinks the elevator blocks the suction opening"
+      },
+      "defence": "The wire channel is also a known duodenoscope problem; one must know which space opens and closes as the elevator moves."
+    },
+    "CFER-HAN-032": {
+      "revision": "e5373dd9123662b3cea29e567b08b5031ca56519bc86b75832020679b115e11d",
+      "novice": "knowledge",
+      "rule": "Must know brushes get cleaning then high-level disinfection rather than sterilization or low-level.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks brushes must be sterilized like reusable biopsy forceps",
+        "1": "Treats a brush as a tool that never touches the patient and needs little",
+        "2": "Thinks the rinse done between passes is all the brush needs"
+      },
+      "defence": "Three options pair cleaning with a real process level, so the learner must know the level set for brushes."
+    },
+    "CFER-HAN-033": {
+      "revision": "3ed3aa1b3ab08dfd2187f393a66566c745ce3d9e2cd141db70fd581980248190",
+      "novice": "knowledge",
+      "rule": "Must know enzymatic detergents are low-foaming; germicidal or alkaline are tempting to a beginner.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses cleaning with disinfecting and expects a detergent to kill microbes",
+        "2": "Thinks strong alkalinity is what breaks down soil",
+        "3": "Mixes detergent up with the alcohol used for drying"
+      },
+      "defence": "The learner must know that a detergent cleans without killing and needs little foam; the options are bare product traits."
+    },
+    "CFER-HAN-034": {
+      "revision": "cefe94c84f100ab99ca7e1fb8be0b95dcf270d8034423d06d597be1efe36dca2",
+      "novice": "knowledge",
+      "rule": "Must know the detergent is low-foaming; the pH choice between mildly alkaline and neutral still needs knowledge.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Has the foam right but thinks an alkaline product cleans better",
+        "2": "Has the pH right but thinks more foam means better cleaning",
+        "3": "Thinks foam and alkalinity both improve removal of soil"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-035": {
+      "revision": "396e197b477bbc30eb343ceab4e287d23d8df5ca47c905bf120049b2d7fdab2d",
+      "novice": "knowledge",
+      "rule": "Must know enzymes are optional in the standard.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks enzymes leave residue and are therefore banned",
+        "1": "Thinks protein soil means a protease is compulsory",
+        "3": "Reads the protease, amylase and lipase examples in the definition as a requirement"
+      },
+      "defence": "Two yes and two no choices are offered, so the learner must know that the standard permits either type."
+    },
+    "CFER-HAN-036": {
+      "revision": "616158145b6b23de3aab664c0fc043533f5bb38d50ce9186cd88c54c987c0a68",
+      "novice": "knowledge",
+      "rule": "Must know forced air removes rinse water before disinfection; alcohol flush is a strong rival.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Moves the alcohol flush forward from the final drying step",
+        "1": "Confuses hanging in storage with clearing the channels",
+        "2": "Thinks a brush can soak up or push out the water"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-037": {
+      "revision": "6b8337037e71160fca7a884cbee9c04bbc67794632cdbe8ded34704c7b6f41c9",
+      "novice": "knowledge",
+      "rule": "Must know the standard names a lint-free cloth for the exterior; wipe, gauze and filtered air all sound plausible.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the endoscope needs a sterile dressing material, though gauze sheds lint",
+        "2": "Thinks alcohol should be wiped on to speed drying at this point",
+        "3": "Applies the forced air used for the channels to the outside"
+      },
+      "defence": "Forced air is a true part of the same step for the channels, so the learner must know what is used outside."
+    },
+    "CFER-HAN-038": {
+      "revision": "2baa47652063856d91b27c6aa61eca513c18baf391de4c264dd7c2c33de38403",
+      "novice": "knowledge",
+      "rule": "Must know the reprocessing room needs filtered or sterile water rather than distilled or softened.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes mineral-free laboratory water is the purity the room needs",
+        "2": "Thinks hardness control for detergents is the stated water requirement",
+        "3": "Confuses warm water for mixing detergent with the water the room must have"
+      },
+      "defence": "Distilled or deionized water sounds just as pure, so the choice needs SGNA's actual wording that names filtered or sterile water."
+    },
+    "CFER-HAN-039": {
+      "revision": "621e3e7514d60e81f54518500e69c21ba977be734010aa2bb976fcebe3a2dcdd",
+      "novice": "knowledge",
+      "rule": "Must know the recommended aid is lighted magnification; borescope is a strong distractor.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes channel borescopes are already the routine inspection tool",
+        "1": "Mixes up ultraviolet marker checks of room cleaning with endoscope inspection",
+        "3": "Thinks glare from wet surfaces calls for a polarizing filter"
+      },
+      "defence": "Must know that the borescope, a real inspection tool, is not the one recommended for routine checks."
+    },
+    "CFER-HAN-040": {
+      "revision": "bbc8117250314b25db7e4c424d195f44a5b6da96e9731e15cb80fc2521bf2012",
+      "novice": "knowledge",
+      "rule": "Must know the guideline calls for lighted magnification for accessories as well as endoscopes.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Reverses the rule and thinks magnification is unnecessary or wrong for endoscopes",
+        "1": "Thinks magnification applies to endoscopes only, so room light is fine for a snare",
+        "2": "Thinks a borescope or other tool was needed for the endoscope as well"
+      },
+      "defence": ""
+    },
+    "CFER-HAN-041": {
+      "revision": "c4b5db767978555dcaf890212ea768358eb43892baeaef89139542170c066685",
+      "novice": "knowledge",
+      "rule": "Must know cleaning verification comes before high-level disinfection; a test-wise reader could infer it, since soil checks verify cleaning, but leak test timing must still be ruled out by process knowledge.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Treats the soil monitor as a check that disinfection worked",
+        "2": "Thinks it is a final release test once the channels are being dried",
+        "3": "Thinks soil is measured on arrival, before any cleaning has been done"
+      },
+      "defence": "The learner must know the monitor verifies manual cleaning, not disinfection; an end-of-process check is equally natural from the options."
+    },
+    "CFER-HAN-042": {
+      "revision": "648bd02f432fe0574cae24fcebd7fbede4c7aaa3dee55527369961bdd650f5d2",
+      "novice": "knowledge",
+      "rule": "Must know rapid cleaning monitors detect organic soil rather than live bacteria or detergent.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes the monitor is a culture that shows surviving organisms",
+        "2": "Mistakes the test for a check on detergent left by poor rinsing",
+        "3": "Mistakes the test for a moisture check on the channel"
+      },
+      "defence": "All four pair a finding with a sensible remedy, so the learner must know what the monitor measures."
+    },
+    "CFER-HAN-043": {
+      "revision": "9cfa1499966cbbe6e1b29bac8790fc17732c54708928e49431c2ffea2821b54a",
+      "novice": "knowledge",
+      "rule": "Must know the guideline gives no recommendation on routine borescope use; leak testers and brushes look essential, but a lighted magnifier and a borescope both look optional to a beginner.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a magnifier is optional because the naked eye seems enough",
+        "1": "Thinks leak testing is done only when damage is suspected",
+        "3": "Thinks machine flushing has replaced the brushing of channels"
+      },
+      "defence": "Must know the guideline position on each of four real tools used in reprocessing."
+    },
+    "CFER-HAN-044": {
+      "revision": "a6d54d87fe58607d0e4210b52f1048b9852ac4564584a0a221972447b5ebac20",
+      "novice": "knowledge",
+      "rule": "Must know the guideline makes no routine borescope recommendation; after manual cleaning is very plausible.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Reads the phrase any step as if use were advised at each of them",
+        "1": "Links the borescope with the visual inspection that follows manual cleaning",
+        "2": "Expects a final channel check for water before the endoscope is stored"
+      },
+      "defence": ""
+    },
+    "CFER-REP-001": {
+      "revision": "3b54fca362527961d6117b35bdc9abccc81eaa7da8474849d7e26c60e0e0bda6",
+      "novice": "knowledge",
+      "rule": "Must know MEC is defined against the product's label claim, not spore kill, a log reduction or the scope maker.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Applies the sterilant definition to a high-level disinfectant's MEC",
+        "2": "Uses the sterilization log reduction in place of the label claim",
+        "3": "Thinks the concentration floor comes from the endoscope's instructions"
+      },
+      "defence": "Requires the definition of MEC and the difference between disinfectant and sterilant kill levels; each option is a believable threshold."
+    },
+    "CFER-REP-002": {
+      "revision": "70ed001d09d43cb19a2f493fbd4d91a0a051740b2e3d4d6b47a725be0a64cde8",
+      "novice": "knowledge",
+      "rule": "Must know reuse life is defined as the maximum days a disinfectant might be effective; wording \"maximum\" leaves C against D.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses reuse life after activation with the shelf life of a sealed bottle",
+        "2": "Reads reuse life as a guaranteed minimum rather than an upper limit",
+        "3": "Confuses the life of the solution with how often its strength is tested"
+      },
+      "defence": "Unopened days is also a maximum about the product, so the learner must separate reuse life from shelf life."
+    },
+    "CFER-REP-003": {
+      "revision": "a912c1ecbbf7a8687401b06ee72b899d21d64b1f09174429d96de8c83a170374",
+      "novice": "knowledge",
+      "rule": "Must know high-level disinfection kills all mycobacteria but not necessarily all bacterial spores.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Describes a weaker disinfectant that misses mycobacteria and every spore",
+        "1": "Thinks mycobacteria are as resistant as spores to high-level disinfection",
+        "3": "Uses the sterilant definition, which includes every spore"
+      },
+      "defence": "The learner must place mycobacteria and spores separately on the resistance scale; the four pairs are laid out alike."
+    },
+    "CFER-REP-004": {
+      "revision": "f2851618df89db9c7a4d7ff7c05755586b7185ab4e13a288f32d30b18d844090",
+      "novice": "knowledge",
+      "rule": "Must know the reuse-life date fixed at activation ends use even if the MEC test passes; bottle expiry is a tempting alternative.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Believes a passing strip lets the solution be used until it fails",
+        "1": "Uses the unopened bottle's expiry instead of the in-use date",
+        "2": "Relies on appearance as the sign that the solution is spent"
+      },
+      "defence": "Needs the rule that passing MEC never extends reuse life; the strip and bottle dates are both real limits seen in practice."
+    },
+    "CFER-REP-005": {
+      "revision": "4f9a0d8ce3930c44fcea74dff8b0f20783fb516f5eaa213f0b6c562fc1aba6d2",
+      "novice": "knowledge",
+      "rule": "Must know topping off does not reset reuse life; it runs from first use of the original solution.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks adding fresh solution restarts the clock",
+        "2": "Thinks a passing strip starts a new reuse period",
+        "3": "Averages the age of old and new solution"
+      },
+      "defence": "Must know the topping-off rule; restarting on the date of the addition is a common belief."
+    },
+    "CFER-REP-006": {
+      "revision": "99d5e1cf25107c1f07617ca81b7f6c5cc18ad5adaafbba7defd02a4d93710fc5",
+      "novice": "knowledge",
+      "rule": "Must know the minimum MEC testing is at the start of each day of use.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the check records how much strength the day used up",
+        "2": "Assumes a weekly quality check is enough for a multi-day solution",
+        "3": "Thinks testing is counted by cycles instead of days"
+      },
+      "defence": "Must know both the daily interval and that the test precedes the day of use."
+    },
+    "CFER-REP-007": {
+      "revision": "b5f1d3955c1e4cbc6281a0d4037262f38bdfad37ada0e17eb06a38c442f2bb1b",
+      "novice": "knowledge",
+      "rule": "Must know sterilization is indicated when the scope may contaminate a sterile surgical field, not because of bleeding, immunity or hepatitis B.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Believes a known bloodborne infection calls for a higher process",
+        "1": "Treats possible bleeding of a mucous membrane as making the device critical",
+        "3": "Believes the next patient's immunity sets the level of processing"
+      },
+      "defence": ""
+    },
+    "CFER-REP-008": {
+      "revision": "f8996b15a80aceb9f5aaf19264c97d5d6ce6787a5030fb60d47acea6004d35a3",
+      "novice": "knowledge",
+      "rule": "Must know OPA needs no activation and stains; peracetic acid and hydrogen peroxide also need no activation in many products.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Recalls glutaraldehyde yellowing skin and forgets that it must be activated",
+        "1": "Knows peroxide needs no activation and assumes it bleaches or marks skin",
+        "2": "Assumes a strong oxidizing acid is the one that marks clothing"
+      },
+      "defence": ""
+    },
+    "CFER-REP-009": {
+      "revision": "0f3eec86593ffaec456880975cd99ee8222e181e687db14dbedb46861b174f04",
+      "novice": "knowledge",
+      "rule": "Must know dilution by rinse water is the named cause; evaporation and temperature are plausible, though dilution is familiar.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes an open basin loses active ingredient to the air",
+        "2": "Assumes light breaks down the chemical as it does some drugs",
+        "3": "Confuses temperature's effect on exposure time with loss of strength in reuse"
+      },
+      "defence": "Evaporation, light and temperature are all plausible chemical losses, so the learner must recall the wet-endoscope dilution cause."
+    },
+    "CFER-REP-010": {
+      "revision": "ceeb4ab05272cfd8e1ab78e27e26c3d8499f27e7429ec3c3e34f00b4d4ae9a60",
+      "novice": "knowledge",
+      "rule": "Must know glutaraldehyde solutions are acidic as supplied and turn alkaline when activated.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Reverses the direction, thinking acid makes the product active",
+        "2": "Knows the end state is alkaline but thinks the stock solution is neutral",
+        "3": "Thinks the stock is neutral and that activating adds acid"
+      },
+      "defence": "The learner must know both the starting pH and the direction of change; two options end alkaline."
+    },
+    "CFER-REP-011": {
+      "revision": "ebff3aca03dd745bb3dc66e194696d94a425a77df88ebc4fed01d7b8df57da2a",
+      "novice": "knowledge",
+      "rule": "Must know the accepted time and temperature for over 2% glutaraldehyde, 20 minutes at 20 C.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Remembers 20 degrees but gives a shorter soak like that of faster agents",
+        "1": "Remembers 20 minutes but thinks the bath must be at body temperature",
+        "3": "Assumes a colder bath is accepted if the soak is made longer"
+      },
+      "defence": "The exact pair must be recalled: another option shares the time and another shares the temperature."
+    },
+    "CFER-REP-012": {
+      "revision": "4d37a26bd21c7dc169cbf293bf7867042a7d6cf375810491ff82c2550a9fd2e8",
+      "novice": "knowledge",
+      "rule": "Must know which trait belongs to OPA (staining) as opposed to glutaraldehyde activation and tissue fixation.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Gives OPA the activation step that belongs to glutaraldehyde",
+        "1": "Gives OPA the protein fixing of the other aldehyde, glutaraldehyde",
+        "2": "Treats a high-level disinfectant as though it were a sterilant"
+      },
+      "defence": ""
+    },
+    "CFER-REP-013": {
+      "revision": "dc141de0415375c0b89dd0192b9ba998f8df89b7b16b7ffa49fc352877438f97",
+      "novice": "knowledge",
+      "rule": "Must know glutaraldehyde fixes proteins, which lets biofilm build.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks foam from the solution shields organisms in the channels",
+        "2": "Thinks chemical damage roughens the channel and gives biofilm a hold",
+        "3": "Links its strong vapor to loss of strength and so to biofilm growth"
+      },
+      "defence": "The learner must know aldehyde fixation is the stated link; roughened channels are an equally believable reason for biofilm."
+    },
+    "CFER-REP-014": {
+      "revision": "15b46d984c8947478acee71af9257a08f5ecdc50205f7ab5e9dd32f52c2b4259",
+      "novice": "knowledge",
+      "rule": "Must know high-level disinfection kills some but not all spores; a test-wise reader must know the definition to choose among these.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Equates high-level disinfection with sterilization",
+        "2": "Believes spores resist every disinfectant completely",
+        "3": "Confuses killing with a static effect on spores"
+      },
+      "defence": "None is a common belief about spores, so the definition of high-level disinfectant has to be known."
+    },
+    "CFER-REP-015": {
+      "revision": "9c3d25b06904a00d65d75b7bb6cead94c7c8e5566ef2cffc8c4041702abe33e9",
+      "novice": "knowledge",
+      "rule": "Must know time and temperature come from the FDA-cleared label rather than EPA or unit policy.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks each unit may set its own soak conditions",
+        "1": "Confuses the EPA role for surface disinfectants with FDA clearance",
+        "3": "Thinks the machine default overrides the product label"
+      },
+      "defence": "Must know that the label governs and that FDA, not EPA, clears these products."
+    },
+    "CFER-REP-016": {
+      "revision": "d2fde7a7490d9cb18c31b36050dcd4c199c59446411528eaf9fa5b3ca355060a",
+      "novice": "knowledge",
+      "rule": "Must know the endpoint is disinfectant exiting the opposite end; a test-wise reader may lean that way but the number-of-passes and bubble options need ruling out by procedure knowledge.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Borrows the bubble watching of the leak test as the sign air is gone",
+        "1": "Thinks a fixed number of flushes is what the standard asks for",
+        "2": "Takes back pressure on the syringe as proof the channel is full"
+      },
+      "defence": "Watching for bubbles also sounds like proof the air is out, so the stated visual endpoint has to be known."
+    },
+    "CFER-REP-017": {
+      "revision": "ed06c588f05d8e334a2bc282eb43a3da664362af91b8c7f4528baab9cfabf77a",
+      "novice": "knowledge",
+      "rule": "Must know that the governing limit for soak time is the manufacturer recommendation; facility policy and a standard maximum are rivals.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Assumes SGNA fixes one maximum soak for every product",
+        "2": "Thinks the MEC strip instructions also govern soaking time",
+        "3": "Thinks the soak limit is set locally by the facility"
+      },
+      "defence": "Learners must know whose limit applies; a facility policy or a standard's own cap are both credible authorities."
+    },
+    "CFER-REP-018": {
+      "revision": "ba079ef2d58c2f60ad9bc587ac2483290fc5f3c1e789459a929ac97431db8a8c",
+      "novice": "knowledge",
+      "rule": "Must know channels are air purged before the scope leaves the disinfectant; alcohol flush is a plausible rival that comes later.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Moves the alcohol flush from the drying step into the soak",
+        "2": "Thinks removable parts go back on as soon as soaking ends",
+        "3": "Pictures drying the outside before the endoscope has been rinsed"
+      },
+      "defence": "Alcohol flushing is a real channel step, so the learner needs the order of manual disinfection."
+    },
+    "CFER-REP-019": {
+      "revision": "4d3aeef33712dc0e5cf4bb57db6818a2f7f3e140e009f58643ecd5fda0b250ee",
+      "novice": "knowledge",
+      "rule": "Must know OPA does not fix blood or tissue, unlike aldehyde glutaraldehyde; alcohol is a known fixative too.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Mixes up the two aldehydes and credits glutaraldehyde with not fixing protein",
+        "1": "Does not know formaldehyde is itself a tissue fixative",
+        "3": "Assumes alcohol simply evaporates and leaves blood unaffected"
+      },
+      "defence": "Because OPA is an aldehyde like two of the distractors, the learner must know that it is the exception on fixing."
+    },
+    "CFER-REP-020": {
+      "revision": "742c834ce044a7872f378f0fdef3fd816e8f3e9fd85112a2bd9900244f64b0ed",
+      "novice": "knowledge",
+      "rule": "Must know the 7-day interval to compute June 11.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts five working days instead of seven days",
+        "1": "Applies a 10-day interval from memory",
+        "2": "Applies a 14-day interval, as for the reuse life of OPA"
+      },
+      "defence": ""
+    },
+    "CFER-REP-021": {
+      "revision": "ba07ae5528f28eff4fb2cad879b422fd2810a2e8c8ecd2ef303eae46d9c81993",
+      "novice": "knowledge",
+      "rule": "Must know a dedicated accessory space in the reprocessor is the condition; a mesh bag is a tempting alternative.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks more wash time makes up for crowding or poor contact",
+        "2": "Thinks containing the small parts is all that is required",
+        "3": "Thinks fitted valves are disinfected with the channels"
+      },
+      "defence": "A longer cycle or a mesh bag sounds workable, so the single stated exception has to be known."
+    },
+    "CFER-REP-022": {
+      "revision": "919ebcc4aa979cb06dac3254ecf66096b41cfd28b0ce0dbdd87fd646cb5dd3c1",
+      "novice": "knowledge",
+      "rule": "Must know an alcohol flush precedes the air purge after the final rinse.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks residue is cleared with another detergent flush at the end",
+        "2": "Thinks a purer second rinse replaces the missing step",
+        "3": "Thinks a further disinfectant flush is needed before drying"
+      },
+      "defence": "Sterile water is a believable last flush, so the learner must know alcohol is the drying aid."
+    },
+    "CFER-REP-023": {
+      "revision": "aa8350bee8786d4a8b023ab7f542850a5b2604fc99c82a16b2349b7f2213eedf",
+      "novice": "knowledge",
+      "rule": "Must know the alcohol flush is still done after a sterile water rinse.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks sterile water lets the flush be weaker",
+        "1": "Thinks the flush only counters tap water organisms, so air is enough",
+        "3": "Thinks another rinse can take the place of the alcohol"
+      },
+      "defence": "Skipping the flush is a reasonable inference from a sterile rinse, so the learner must know its purpose is drying."
+    },
+    "CFER-REP-024": {
+      "revision": "6534ab408356e34625127a2bb9d0a25cefca565d8a177b43783c5fc593d67eea",
+      "novice": "knowledge",
+      "rule": "Must know FDA's duodenoscope supplemental measures include culturing.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes the strongest hospital sterilization method suits a heat-sensitive endoscope",
+        "1": "Thinks a channel view was added as a safety measure for duodenoscopes",
+        "2": "Thinks a longer drying flush is one of the extra measures"
+      },
+      "defence": ""
+    },
+    "CFER-REP-025": {
+      "revision": "c0e538f1d1525394bb4730113b21e64d6903d2c6da18f5d12285f80d7eec6bb4",
+      "novice": "knowledge",
+      "rule": "Must know the standard says scopes must not touch the bottom; door and walls are plausible.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks damage from closing the door is the named hazard",
+        "2": "Reads hanging freely as a rule about the side walls",
+        "3": "Thinks airflow behind the endoscope is the named concern"
+      },
+      "defence": "Contact with any surface seems bad, so the learner must recall that the bottom is the one named."
+    },
+    "CFER-REP-026": {
+      "revision": "b5d2ef198f90c486fa4447015554ebd3b9f373f3b49dcc59e44265756079b8f1",
+      "novice": "knowledge",
+      "rule": "Must know which pair of manufacturers is named; endoscope maker is obvious but reprocessor, disinfectant and detergent makers all remain plausible.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks of chemical compatibility and leaves out the machine's maker",
+        "2": "Thinks only about the machine and its chemical, not the endoscope",
+        "3": "Thinks about cleaning chemistry rather than the automated cycle"
+      },
+      "defence": ""
+    },
+    "CFER-REP-027": {
+      "revision": "42138cf3d2e5b574804db20be30e6d3081a9a403b08148b6773e662d8aee5f5b",
+      "novice": "knowledge",
+      "rule": "Must know the storage time limit, or lack of one, in both the 2018 SGNA standard and the 2021 multisociety guideline.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Swaps the two documents and credits the multisociety text with the limit",
+        "1": "Assumes the two guidelines agree on seven days",
+        "3": "Remembers only that evidence on hang time is unsettled"
+      },
+      "defence": ""
+    },
+    "CFER-REP-028": {
+      "revision": "4144be1a9397eb56b7eb2df5b20a7c75842351442c2c2b29a376775ed39fcb7d",
+      "novice": "knowledge",
+      "rule": "Must know the permitted rinse waters are sterile or filtered; the other pairs are plausible.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Accepts softened water because it leaves no scale",
+        "1": "Thinks distilled water is equal to sterile water",
+        "2": "Focuses on minerals and overlooks microbes in the rinse"
+      },
+      "defence": "Must know both accepted waters; each wrong pair sounds pure."
+    },
+    "CFER-REP-029": {
+      "revision": "46f15213e46504b2235754530da4a34c11a9d22c55138add6e329d2c2007258e",
+      "novice": "knowledge",
+      "rule": "Must know FDA's supplemental measure is ethylene oxide; hydrogen peroxide gas is plausible.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Picks the common low-temperature hydrogen peroxide sterilizer",
+        "2": "Picks ozone because it is a sterilant gas used in hospitals",
+        "3": "Picks nitrogen dioxide as another low-temperature sterilant"
+      },
+      "defence": "Must know which of four real sterilant gases the measures name."
+    },
+    "CFER-REP-030": {
+      "revision": "f1a859ef3f50c1a2f30800d7368286d5c8f9305f535e25ae132b4d79f96a53ae",
+      "novice": "knowledge",
+      "rule": "Must know the 70 to 90 percent range; common rubbing alcohol strength helps but the higher range is a real rival.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes a weak solution is enough because the aim is only drying",
+        "2": "Recalls the general lower limit for alcohol as an antiseptic",
+        "3": "Assumes the purest alcohol would dry channels best"
+      },
+      "defence": "Near-pure alcohol would seem the best drying agent, so the stated range has to be recalled."
+    },
+    "CFER-REP-031": {
+      "revision": "b0afde80c7a86cf8d95d439f5985f676146c8712c5d0d3d39a3c7b8ed814f286",
+      "novice": "knowledge",
+      "rule": "Must know ethyl or isopropyl; familiarity with rubbing alcohols helps, but methyl or isopropyl remains plausible.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses methyl with ethyl alcohol and keeps isopropyl",
+        "1": "Knows ethyl but confuses butyl with isopropyl",
+        "3": "Does not know which alcohols are used in health care at all"
+      },
+      "defence": "Each correct alcohol also appears in a wrong pair, so both names have to be known."
+    },
+    "CFER-REP-032": {
+      "revision": "ec7c9d845cbdcb24952776bbe6a21829e94463ea23d793c99fbbb4985eb7adda",
+      "novice": "knowledge",
+      "rule": "One has to know the multisociety guideline's stance on manual versus automated high-level disinfection; a beginner could as easily favor the automated reprocessor or either choice with a condition.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a hand soak gives better control of every channel",
+        "1": "Extends the freedom given to units on storage time to this choice",
+        "2": "Thinks a passing strip makes both methods equal"
+      },
+      "defence": "Must know the recommendation; unit policy does decide other matters in the same guideline."
+    },
+    "CFER-REP-033": {
+      "revision": "5b4ccbb10687e2cc9eff8c795aca2f0b66d3baf4a1d55bfb1e8d5f8ac396960b",
+      "novice": "knowledge",
+      "rule": "Must know alcohol evaporates and becomes dilute; a beginner can drop \"too strong\" only by some chemistry, and the oxidation options still sound possible.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks water leaves first, so the alcohol left is stronger",
+        "2": "Thinks contact with air turns the alcohol to acid",
+        "3": "Thinks exposure to air makes the alcohol leave deposits"
+      },
+      "defence": "Two options start with evaporation, so the learner must know the alcohol leaves faster than the water."
+    },
+    "CFER-REP-034": {
+      "revision": "f8073e23721fe52e909eab72c91e85d12b3b66bdf1ac2473598075bd751e5896",
+      "novice": "knowledge",
+      "rule": "Must know the 10 minute drying minimum.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Remembers a short air purge at the end of a machine cycle",
+        "2": "Confuses drying time with the 20-minute soak",
+        "3": "Assumes a longer drying period is the stated minimum"
+      },
+      "defence": ""
+    },
+    "CFER-REP-035": {
+      "revision": "06a8f7d16f758e5ac9dc883903fb751ba0b5d240a5de42e340eef66b229da34b",
+      "novice": "knowledge",
+      "rule": "Must know the guideline prefers drying all channels simultaneously; the other orders are plausible to a novice, though 'all at once' is a somewhat tempting guess.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks full pressure in one channel at a time dries better",
+        "1": "Thinks the hardest channel should be given priority",
+        "3": "Thinks the widest and dirtiest channel must come first"
+      },
+      "defence": "Must know the stated ideal; one-by-one drying is what many workers do by hand."
+    },
+    "CFER-REP-036": {
+      "revision": "fd3d9346fd37193d9e0400bfd11b2c5f4e22f3afd9d853c37dcfd533ec2cd304",
+      "novice": "knowledge",
+      "rule": "Must know drying also needs filtered air flushed through channels; a beginner could favour it as the only one reaching inside, but fan or warming are plausible.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks warmth in the cabinet will evaporate the channel water",
+        "1": "Thinks enough hanging time lets gravity do the drying",
+        "2": "Thinks moving room air dries the inside of the channels"
+      },
+      "defence": "Must know that hanging alone fails; warmth, time and a fan are everyday drying methods."
+    },
+    "CFER-REP-037": {
+      "revision": "5007a1f5bbdacc7d9bf9307f1d6d11d4bc4b9c072eee6ab53add437b8b117893",
+      "novice": "knowledge",
+      "rule": "Must know scopes hang vertically without coils; a test-wise reader may suspect this but coiled and horizontal storage need ruling out.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks a loose coil is acceptable because only tight coils do damage",
+        "2": "Applies the horizontal option of drying cabinets to a conventional one",
+        "3": "Combines drying cabinet position with the coiling used in transport"
+      },
+      "defence": "Loose coiling is allowed in transport and horizontal storage in some cabinets, so the conventional rule must be known."
+    },
+    "CFER-REP-038": {
+      "revision": "49fc6c3646d609dbc27ce948106fc95ecda9daa6c7510306d4e44d0e1f669c69",
+      "novice": "knowledge",
+      "rule": "Must know the stated risk is trapped liquid rather than valve wear or trapped air.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Carries over the air pocket concern from the disinfectant soak",
+        "2": "Thinks the aim is to spare the rubber seals from pressure",
+        "3": "Thinks the aim is to keep the valve mechanism moving freely"
+      },
+      "defence": "Protecting seals or pistons is a sensible reason too, so the moisture rationale has to be known."
+    },
+    "CFER-REP-039": {
+      "revision": "cb81a9dfaf768318630429357ddccb837dab8524c225f020d38ced3b94f076e7",
+      "novice": "knowledge",
+      "rule": "Must know SGNA supports a 7-day storage interval.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes a few days is the limit because moisture lets organisms multiply",
+        "1": "Recalls the two-week figure used for disinfectant reuse life",
+        "3": "Assumes a monthly interval is enough for a dry endoscope"
+      },
+      "defence": "Four plain durations carry no clue, so the SGNA figure itself must be known."
+    },
+    "CFER-REP-040": {
+      "revision": "ba2af5ea9382bdb87fd7b0fec08d1ba90f86abd3b862c77fec2a7da6ab9274c8",
+      "novice": "knowledge",
+      "rule": "Must know the multisociety guideline sets no fixed maximum and leaves it to the unit.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks storage time is set by the endoscope instructions like other steps",
+        "1": "Attributes the SGNA 7-day interval to this guideline",
+        "2": "Attributes a two-week limit from other sources to this guideline"
+      },
+      "defence": "Must know that this guideline sets no figure, unlike other guidance."
+    },
+    "CFER-REP-041": {
+      "revision": "dbd8b458f9e404ec28c7b0280aeff186b81b06bcf37686ce8d392e7d034ab3a9",
+      "novice": "knowledge",
+      "rule": "Must know a wet stored scope is fully reprocessed rather than just redried; a test-wise reader may pick the most thorough option but redrying is a real belief.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks the drying aid alone puts right leftover moisture",
+        "2": "Thinks drying it now is enough, missing growth during storage",
+        "3": "Thinks rinsing away possible organisms makes it safe"
+      },
+      "defence": "Drying it again is the common-sense fix for a wet endoscope, so the reprocessing rule must be known."
+    },
+    "CFER-REP-042": {
+      "revision": "090a874a776ed580fb4558408caef0ef9bd1a596788cb49b230d477b382542b6",
+      "novice": "knowledge",
+      "rule": "Must know drying cabinets force air through channels so gravity is not needed; the tilted shelf and wicking tray options are plausible.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Still assumes channels must drain downhill and invents a tilt",
+        "2": "Thinks the tray material draws the moisture out",
+        "3": "Thinks lying flat is allowed only because storage is brief"
+      },
+      "defence": "A tilted shelf would also explain horizontal storage, so the learner must know the cabinet dries by other means than drainage."
+    },
+    "CFER-REP-043": {
+      "revision": "52c4acd6ffdce6aec521c4374af1f5136a113c9c411cb45f0af06af2fbfd3e5f",
+      "novice": "knowledge",
+      "rule": "Must know whether tip protectors are single-use or daily and whether they are discarded or reprocessed.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks one use means one use per reprocessing cycle",
+        "1": "Thinks protectors are changed daily whatever their use",
+        "3": "Thinks a daily turn through reprocessing keeps it in service"
+      },
+      "defence": "Reprocessing accessories between uses is normal in this work, so the single-use requirement has to be known."
+    },
+    "CFER-REP-044": {
+      "revision": "b587357557ebe182441c45299c93927c0f88337b2d2f196664bd62595bbfd967",
+      "novice": "knowledge",
+      "rule": "Must know a storage tip protector should allow aeration; a test-wise reader may suspect it from drying concerns but sealing and absorbing are tempting.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks keeping room air out keeps the tip clean",
+        "1": "Thinks moisture control means a pad that soaks it up",
+        "2": "Thinks gentle heat is used to finish drying the tip"
+      },
+      "defence": ""
+    },
+    "CFER-DOC-001": {
+      "revision": "f09559bbd2df518429a77ead40fcdc101a17c79050275a10ca897f4fef0f285e",
+      "novice": "knowledge",
+      "rule": "Must know the minimum recurring competency interval is annual.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Recalls a two-year renewal cycle from other hospital training",
+        "2": "Confuses it with a multi-year accreditation or record cycle",
+        "3": "Confuses it with a probation review"
+      },
+      "defence": "Must know the yearly minimum; other cycles are common in health care."
+    },
+    "CFER-DOC-002": {
+      "revision": "26c7854ea8ac844a944a67c124de9d22142406c04f409911db940c5d463f1de0",
+      "novice": "knowledge",
+      "rule": "Must know initial competency is evaluated at the start of employment rather than at 30 or 90 days.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks competency is proven during recruitment, before the job begins",
+        "2": "Thinks a month of orientation comes first",
+        "3": "Thinks the evaluation comes at the end of probation"
+      },
+      "defence": ""
+    },
+    "CFER-DOC-003": {
+      "revision": "fcf77e05cf0d71d861dd4ab6021112e8f5aae7977c6f918314b9c8b64f124e36",
+      "novice": "knowledge",
+      "rule": "Must know that infrequently used equipment calls for more frequent competency validation; intuition points to the daily scope.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks heavier use or a harder design calls for more checks",
+        "1": "Remembers annual competency for all and misses the exception",
+        "3": "Thinks competency is settled once at orientation"
+      },
+      "defence": ""
+    },
+    "CFER-DOC-004": {
+      "revision": "3f85348e13584bc5dc7c9a8b71b43457a07e80e6eec2c9337870aa4c492fb44e",
+      "novice": "knowledge",
+      "rule": "Must know infrequent use, not repair, cleaning difficulty or patient risk, is the reason given for more frequent competency checks of specialty scopes; the other reasons are plausible.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes complex design is the stated reason",
+        "1": "Assumes a history of repairs shows poor handling and triggers checks",
+        "2": "Assumes patient risk decides how often staff are checked"
+      },
+      "defence": ""
+    },
+    "CFER-DOC-005": {
+      "revision": "795ef062a5e135fe4443f8874e5978841c9debed313c5aedf7c2e65c01f9d9e2",
+      "novice": "knowledge",
+      "rule": "Must know training records are kept 3 years, not 30 as medical records.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses record keeping with the yearly training interval",
+        "2": "Confuses it with the five-year injury log rule",
+        "3": "Confuses it with medical records kept for employment plus 30 years"
+      },
+      "defence": "Must tell apart four periods that occur in OSHA rules."
+    },
+    "CFER-DOC-006": {
+      "revision": "efb7e7916f5dabb80c9eecc4348f3a99329d3c99e8db33def33721847e3d62ef",
+      "novice": "knowledge",
+      "rule": "Must know training records run from the training date whereas medical records run from employment end.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the period belongs to the personnel file from hiring",
+        "2": "Thinks a record lapses only when new training is due",
+        "3": "Borrows the medical record rule that runs beyond employment"
+      },
+      "defence": "Must know the starting date; medical records do run from the end of employment."
+    },
+    "CFER-DOC-007": {
+      "revision": "f0804ad378254fcb1b40a2b4232acc2ad78b27936477b8030dede99ad167481d",
+      "novice": "knowledge",
+      "rule": "Must know the per-procedure log names the person who cleaned and disinfected the endoscope; physician, nurse and releaser are all plausible log entries.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the reprocessing log with the procedure report",
+        "1": "Confuses the log with nursing notes",
+        "3": "Thinks a release signature is the required name"
+      },
+      "defence": "Must know whose name this log needs; other staff are recorded elsewhere."
+    },
+    "CFER-DOC-008": {
+      "revision": "82addcc7876df61840f203ca9e19bf4d2d2fc861184389b378edbad9dbd494c8",
+      "novice": "knowledge",
+      "rule": "Must know which start and end points SGNA uses to measure reprocessing delay (procedure end vs precleaning end, manual cleaning start vs leak test start); the four options cross the two plausibly and the stem names neither.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Has the right starting point but stops the clock at the leak test because it is the first step in the reprocessing room.",
+        "1": "Thinks the delay clock starts once bedside precleaning is finished, since precleaning keeps soil moist, instead of at procedure end.",
+        "2": "Treats the interval as the transport gap between bedside precleaning and the first reprocessing room step, the leak test."
+      },
+      "defence": ""
+    },
+    "CFER-DOC-009": {
+      "revision": "a6a89b91974853b6325e5d9f4116094d18abfe74f821d5f194de9c3c462a5f82",
+      "novice": "knowledge",
+      "rule": "Must know the delay is measured from procedure end to the start of manual cleaning rather than leak test or procedure start.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Counts from the leak test at 10:20 to manual cleaning",
+        "2": "Stops the clock at the leak test instead of manual cleaning",
+        "3": "Starts the clock at the beginning of the procedure at 9:40"
+      },
+      "defence": ""
+    },
+    "CFER-DOC-010": {
+      "revision": "fdbfebd2602db04ce4be5693aa31f230a7f365635179342e455f847d3db62ef9",
+      "novice": "knowledge",
+      "rule": "Must know the required identification system concerns scopes that are reprocessed and ready for use.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks of the tag put on damaged equipment",
+        "2": "Thinks endoscopes are singled out by patient risk, against the equal rigor rule",
+        "3": "Thinks the concern is ownership of loaned equipment"
+      },
+      "defence": ""
+    },
+    "CFER-DOC-011": {
+      "revision": "e5db5c8c2dcc3499aa1f9a275c2512d4b9e4190eeaf06e9327c993a2dc82081b",
+      "novice": "knowledge",
+      "rule": "Must know tagging is the example given; color hooks, barcodes and logs are equally plausible.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes the standard names the electronic tracking used at work",
+        "1": "Assumes a cabinet hook color code is the example given",
+        "3": "Thinks a record of cabinet access shows processing status"
+      },
+      "defence": "Barcodes and colored hooks could do the same job, so the learner must know which example the standard names."
+    },
+    "CFER-DOC-012": {
+      "revision": "88b307531a5e5a4c3938d88c31c877f14a2c2c54e268cfa9fdbac95fcc789265",
+      "novice": "knowledge",
+      "rule": "Must know the valve record includes high-level disinfection date rather than first use or inspection.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks service life from first use is what is tracked",
+        "1": "Thinks the damage check is the dated event",
+        "2": "Confuses the valve record with a replacement schedule"
+      },
+      "defence": ""
+    },
+    "CFER-DOC-013": {
+      "revision": "670616e473e0f064cae079139733353881cf177e9c2e607466dcd81e9a4b57dc",
+      "novice": "knowledge",
+      "rule": "Must know the AER record requirement is verification of cycle completion, not temperature, strength or count.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks the machine's record replaces the MEC test log",
+        "2": "Thinks rinse temperature is the parameter to be proved",
+        "3": "Confuses cycle verification with preventive maintenance records"
+      },
+      "defence": "The other options are also things a machine could log, so the learner must know the listed feature."
+    },
+    "CFER-DOC-014": {
+      "revision": "127c6898a37517d74a9c9413653a7960e174cf79face76a11f477ce132436240",
+      "novice": "knowledge",
+      "rule": "Must know the log uses medical record number; date of birth is equally plausible.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the birth date that serves as a second identifier at the bedside",
+        "2": "Thinks a contact number is needed to notify patients later",
+        "3": "Confuses the log with billing records"
+      },
+      "defence": "Must know the listed identifier; date of birth is an equally common one."
+    },
+    "CFER-DOC-015": {
+      "revision": "7a351df7f9df006fdcd216d6f29bde5c4f2330c4af784fe7d0903b204ff493e0",
+      "novice": "knowledge",
+      "rule": "Must know logs record loaner identifiers and use; vendor and return date is also plausible.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks of the delivery paperwork",
+        "1": "Thinks of the maintenance and culture file",
+        "3": "Thinks of the loan contract"
+      },
+      "defence": "Must know what the reprocessing log holds as opposed to other loan records."
+    },
+    "CFER-DOC-016": {
+      "revision": "f83ebe2e573f41a86609869f13c5d01d05dcfe4315defc55cdc4a9715aee5c1a",
+      "novice": "knowledge",
+      "rule": "Must know the record names the issuing company; 'loaner' makes the issuer a likely guess but the facility last using it is plausible.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks of liability for damage during the loan",
+        "1": "Thinks of the chain of custody in shipping",
+        "2": "Thinks of tracing earlier exposure at another facility"
+      },
+      "defence": "Must know the recorded party; the previous facility seems relevant to infection tracing."
+    },
+    "CFER-DOC-017": {
+      "revision": "59af1fa25458f949816ac6a45597cbfe080e3ea4ae995e9428ae2d6f66155b84",
+      "novice": "knowledge",
+      "rule": "Must know the guideline files AER repairs under quality assurance; preventive maintenance is a strong competing guess.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Links repairs with the maintenance schedule",
+        "2": "Links the reprocessor with infection control files",
+        "3": "Links faults with incident and liability files"
+      },
+      "defence": ""
+    },
+    "CFER-DOC-018": {
+      "revision": "41278612c8b9ec7a8cc238d40b89dd5343c784180f5e216db2a355fd6315fcac",
+      "novice": "knowledge",
+      "rule": "Must know the loaner record holds entry into service and return dates; other date pairs are conceivable.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Uses shipping dates in place of service dates",
+        "2": "Thinks of its maintenance and culture history",
+        "3": "Thinks of the administrative request"
+      },
+      "defence": "Must know which two dates bound the use on patients."
+    },
+    "CFER-DOC-019": {
+      "revision": "56544e7de0ab7921ad535235bff05b3ca5302fe20fd435e707f4fce9c21d9d52",
+      "novice": "knowledge",
+      "rule": "Must know the guideline defers to manufacturer instructions both times; mixed options are plausible.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Reverses the order of the two sets of directions",
+        "1": "Assumes the manufacturer governs reprocessing in every case",
+        "3": "Assumes the repair facility governs both ends of the repair"
+      },
+      "defence": ""
+    },
+    "CFER-DOC-020": {
+      "revision": "fe770d7c238ebf8545f0a87c29c7555577987cf337eebbc52e8e3578dd645d2d",
+      "novice": "knowledge",
+      "rule": "Must know the receipt steps are inspection, function test and reprocessing; quarantine and culture are plausible alternatives.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a holding period replaces reprocessing",
+        "1": "Thinks a culture is required on every arrival",
+        "2": "Combines the culture and quarantine approach used in surveillance programs"
+      },
+      "defence": "Must know the three actions; culture and quarantine are used in some programs."
+    },
+    "CFER-DOC-021": {
+      "revision": "08a02d85b878a95b3137d7e33c4396a5592606e3c88325af4e1ca3f5a6b4ec5d",
+      "novice": "knowledge",
+      "rule": "Must know which finding the guideline ties to manufacturer notification; culture, leak and function failures are all plausible.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks leftover soil is reported when it only leads to re-cleaning",
+        "2": "Thinks any leak is a matter for the manufacturer by this rule",
+        "3": "Thinks a fault goes to the maker, not the lender"
+      },
+      "defence": ""
+    },
+    "CFER-DOC-022": {
+      "revision": "37848a41e68d882f1b022a4861e5110656540f5f49fde5ef6c103ac8c8e09f12",
+      "novice": "knowledge",
+      "rule": "Must know which water bottle replacement interval the SGNA statement ties the date and time label to.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Turns the 24-hour use device definition into an SGNA rule for all bottles",
+        "2": "Thinks each unit chooses its own interval",
+        "3": "Applies the per-patient change of backflow parts to the bottle"
+      },
+      "defence": "A fixed 24-hour change is common practice, so the learner must know the statement defers to the manufacturer."
+    },
+    "CFER-DOC-023": {
+      "revision": "a735cd247ba944759659ebe6d0a0ac91fbc1f8155842d6a408cb1b2339ccd031",
+      "novice": "knowledge",
+      "rule": "Must know which check is listed for loaner endoscopes; visual inspection, borescope and electrical test are all plausible.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a culture is needed because other patients used it",
+        "1": "Thinks the channels must be viewed for hidden damage",
+        "3": "Thinks of the biomedical check for new electrical equipment"
+      },
+      "defence": "Must know the listed check; each other check has a sensible purpose for borrowed equipment."
+    },
+    "CFER-DOC-024": {
+      "revision": "95879ddf6f74842083b8860f71d057cafab60cc9d934722ce13ef45cae5ccd6c",
+      "novice": "knowledge",
+      "rule": "Must know the record verifies testing and replacement; the other pairs are plausible record items.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks chemical storage and labeling is the infection control record",
+        "1": "Thinks preparing the solution is what must be proved",
+        "2": "Thinks supply records are what the standard means"
+      },
+      "defence": ""
+    },
+    "CFER-ETH-001": {
+      "revision": "ae14a4ae80ca88916f1965872aa6bec02e0196e8445a808275dac646eb52a47e",
+      "novice": "knowledge",
+      "rule": "Must know FDA is the agency named for endoscopy-related infections; CMS is plausible.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Links EPA registration of disinfectants with this report",
+        "2": "Links OSHA with any infection in a workplace",
+        "3": "Links hospital oversight and payment with this report"
+      },
+      "defence": ""
+    },
+    "CFER-ETH-002": {
+      "revision": "4954022e2c0990f00d5fcbf65816408dbd61c75d4111244cd74aed768cea6ebe",
+      "novice": "knowledge",
+      "rule": "Must know the three makers named; detergent versus disinfectant requires the list.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Forgets the reprocessor maker and adds the detergent maker",
+        "2": "Replaces the disinfectant maker with the detergent maker",
+        "3": "Leaves out the endoscope maker"
+      },
+      "defence": "Must know which of four products is absent; detergent is also used on every endoscope."
+    },
+    "CFER-ETH-003": {
+      "revision": "ee646e468eb7bed774ef7312bd32a306c7bb5ced9bce970f3ebb63d890cc32e9",
+      "novice": "knowledge",
+      "rule": "Must know the third element is follow-up rather than treatment or compensation.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes exposed patients are treated at once, before any infection is shown",
+        "1": "Assumes exposure calls for isolation precautions",
+        "3": "Thinks of liability rather than patient monitoring"
+      },
+      "defence": "Treating exposed patients is a natural next step, so the standard's three duties must be known."
+    },
+    "CFER-ETH-004": {
+      "revision": "b6b58eb981fa0f081cac7ee0ecb22b63c16f4c2c704c6db3ffd843234d8547f9",
+      "novice": "knowledge",
+      "rule": "Must know all potentially affected patients (40) are notified, not all seen or only symptomatic; reading the stem term helps but 50 is a real rival.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Waits for a confirmed infection before telling patients",
+        "1": "Notifies only patients who show symptoms",
+        "2": "Notifies everyone seen that week, including those not affected"
+      },
+      "defence": ""
+    },
+    "CFER-ETH-005": {
+      "revision": "2ba35b2eef245416f53dd7082e747ffb66bedc32f8f8ed9723f7f6117a9979e7",
+      "novice": "knowledge",
+      "rule": "One has to know whether SGNA's 2018 statement limits endoscope repair to the maker, also allows independents working to the maker's specifications, or accepts any shop that tests before return. P and Q is a sensible guess, but P only is a credible strict rule, so common sense does not settle it.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Reads the rule as repair by the maker only, missing 'by or to'",
+        "2": "Accepts testing before return in place of the maker's specifications",
+        "3": "Thinks any professional repair shop is acceptable"
+      },
+      "defence": ""
+    },
+    "CFER-ETH-006": {
+      "revision": "962371a21b155335e8ddaaee0ea8cb858d8d218de5997b3d2d331dd9d3612f6a",
+      "novice": "knowledge",
+      "rule": "Must know the SGNA statement names FDA clearance, rather than accreditation or a service contract, as what a substandard repair can invalidate.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks an outside repair cancels the device's market clearance",
+        "2": "Thinks one poor repair ends the unit's accreditation",
+        "3": "Extends the effect to a contract on a different machine"
+      },
+      "defence": "Loss of FDA clearance is a believable result of a poor repair, so the statement's second named effect must be known."
+    },
+    "CFER-ETH-007": {
+      "revision": "a75a6b0594450008c9d1e13eb3936fe9c3b752559e2ecad8cd299e861747a7f6",
+      "novice": "knowledge",
+      "rule": "Must know SGNA says a missing manufacturer compatibility statement is enough to risk the warranty, without needing actual damage or a ban.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a warranty is lost only when harm results",
+        "1": "Thinks FDA clearance covers every device the product touches",
+        "3": "Reads the manufacturer's silence as permission"
+      },
+      "defence": "Requiring actual damage is the usual view of warranties, so the guideline's trigger must be known."
+    },
+    "CFER-ETH-008": {
+      "revision": "7d44276f33d8dd2ffd597f9489fedf0ae19ff47b9d95a3a66615d2060a976863",
+      "novice": "knowledge",
+      "rule": "One has to know whether the guideline treats a disinfectant the maker is silent about (Y) as a warranty risk too, or only the one listed as incompatible (X); FDA clearance of both does not settle it.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Treats silence about Y as acceptance by the manufacturer",
+        "1": "Focuses on the missing statement and overlooks that X is ruled out as well",
+        "2": "Thinks FDA clearance protects the warranty for both"
+      },
+      "defence": "Many would condemn only the product listed as incompatible, so the rule on missing statements must be known."
+    },
+    "CFER-ETH-009": {
+      "revision": "a2cb471ce80af00a3476e6d876b46c92addb65589ff015dea0d2be644a1701b6",
+      "novice": "knowledge",
+      "rule": "Must know SGNA's example frequency for rounds; monthly, quarterly and annual audits are all plausible schedules.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Assumes a high-risk area needs monthly rounds, mixing them up with frequent routine unit checks or monitoring.",
+        "2": "Borrows the quarterly rhythm of committee or quality reporting and applies it to the infection prevention rounds.",
+        "3": "Confuses the rounds with the roughly three-year cycle of outside accreditation surveys of the facility."
+      },
+      "defence": "Monthly, quarterly, annual and three-year cycles are all used in health care quality programs, so the options do not settle it. The learner must know the interval SGNA attaches to infection prevention rounds specifically."
+    },
+    "CFER-ETH-010": {
+      "revision": "2b02f810d24734c2d643d5dcf5a133e2ecabd73ca175b738eaa3ca2d4ecc8b96",
+      "novice": "knowledge",
+      "rule": "Must know the example interval SGNA gives for infection prevention rounds; quarterly, six-month, annual and two-year dates are all believable.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Believes the rounds are quarterly and adds three months to the March 1 date.",
+        "2": "Believes the rounds are due twice a year and adds six months to the March 1 date.",
+        "3": "Believes the rounds follow a two-year cycle and adds two years to the last date."
+      },
+      "defence": "The four dates correspond to three-month, six-month, one-year and two-year cycles, each a believable audit interval. The choice needs the knowledge that SGNA's example for these rounds is at least annually, then applying it to the last date."
+    },
+    "CFER-ETH-011": {
+      "revision": "aff1ef7fcd9ad86108a5dc7db8dd276e2a2cb5ff47784704e3fde1d43e2a0317",
+      "novice": "knowledge",
+      "rule": "Must know EEOC covers non-employees without requiring a supervisor to be told; 'Yes, once a supervisor is told' is a plausible rival.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses who can harass with when the employer gets notice",
+        "1": "Thinks workplace rules cover only people on the payroll",
+        "3": "Thinks harassment requires power over the victim"
+      },
+      "defence": "Must know that non-employees count; limiting the rule to employees is a common belief."
+    },
+    "CFER-ETH-012": {
+      "revision": "4336e75702610c9ae47cf8706c75e411a2d42bd87c86af303917995d3b0793f0",
+      "novice": "knowledge",
+      "rule": "Must know which staff group the nail advice names; all four groups are plausible.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the concern is contaminating a clean endoscope",
+        "1": "Thinks the concern is chemicals or torn gloves",
+        "2": "Extends the advice to all procedure staff whatever the patient's risk"
+      },
+      "defence": ""
+    },
+    "CFER-ETH-013": {
+      "revision": "b177d8c21ca7ce25c5cadf8033d0145ed7b56a221a08e9ac2392b6095b04050e",
+      "novice": "knowledge",
+      "rule": "Must know that under EEOC guidance a harassment victim need not be the person addressed (anyone affected counts, including bystanders of either sex) and need not lose pay or a job; a beginner could plausibly pick One for the targeted nurse or None for lack of economic harm.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a visitor cannot harass or that lost pay is needed",
+        "2": "Counts only the nurse who was the target",
+        "3": "Leaves out the male technician because he shares the sex of the visitor"
+      },
+      "defence": ""
+    },
+    "CFER-ETH-014": {
+      "revision": "5e9751653298b55edfb839b3d28effbc9a388352a26e614ae91510dfc17ede6d",
+      "novice": "knowledge",
+      "rule": "One has to know that petty annoyances and isolated, not extremely serious incidents fall short of unlawful harassment, while a harasser being a vendor and the lack of lost pay do not defeat a claim, so two reasons hold. A beginner cannot derive that count from the wording.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Accepts just one of the two severity reasons",
+        "2": "Also accepts that a vendor cannot harass, or that lost pay is needed",
+        "3": "Accepts every reason the manager gives"
+      },
+      "defence": "Must test each of four reasons against the guidance; the count cannot be read from the options."
+    },
+    "CFER-ETH-015": {
+      "revision": "d33dfeae071104d6d946885a6777e3ba91eb92816d889e978a22f957e200f228",
+      "novice": "knowledge",
+      "rule": "One has to know that keeping the job and losing no pay do not defeat a harassment claim, while petty slights generally do not rise to illegality, so only one reason holds.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks petty slights are also unlawful",
+        "1": "Accepts one of the two job-loss or pay reasons as well",
+        "3": "Accepts that no lost job or pay means no harassment"
+      },
+      "defence": "Must judge three separate reasons; the options are bare numbers."
+    },
+    "CFER-ETH-016": {
+      "revision": "5a1093b3dcb6b4a3a2ad5d7ee1fe8c13aba80488aab83ba50b26e374105b399a",
+      "novice": "knowledge",
+      "rule": "Must know unlawful harassment needs neither economic injury nor discharge.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a money loss is always needed",
+        "1": "Thinks only being fired makes it unlawful",
+        "2": "Thinks both losses together are needed"
+      },
+      "defence": "Must know that neither loss is needed; a layman often assumes real damage must be shown."
+    },
+    "CFER-ETH-017": {
+      "revision": "5230c71c4870470d90fc334038fdef3deac32322e4e08d13b21ff0e1219b525f",
+      "novice": "knowledge",
+      "rule": "One has to know that EEOC lets the harasser be a non-employee and a person with no authority over the victim (supervisor, co-worker or nonemployee); all four combinations are believable to a beginner.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Drops the authority condition but still limits harassers to staff",
+        "2": "Accepts outsiders but thinks power over the victim is needed",
+        "3": "Pictures only a boss harassing a subordinate"
+      },
+      "defence": ""
+    },
+    "CFER-ETH-018": {
+      "revision": "db2483fbb46daf85cb03c5be4c1a2e8da71e0adff5c7837964436d6fbd41efaf",
+      "novice": "knowledge",
+      "rule": "Must know the 1/4 inch nail length.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks nails must be cut almost flush with the fingertip",
+        "2": "Recalls a fraction of an inch but doubles the limit",
+        "3": "Thinks only plainly long nails are a concern"
+      },
+      "defence": ""
+    },
+    "CFER-ETH-019": {
+      "revision": "a034bd66017a382d81613d52fc05a8de62f37374d7cf430cc9d7a6c13d0f497d",
+      "novice": "knowledge",
+      "rule": "Must know phones get low-level disinfectant; a beginner could drop water and detergent but still has high versus low level.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the endoscope's level of disinfection to a phone",
+        "1": "Applies the endoscope cleaning agent to a phone",
+        "3": "Thinks wiping with pure water is the safe way for electronics"
+      },
+      "defence": ""
+    },
+    "CFER-ETH-020": {
+      "revision": "f807233ac5c533c2aed5408f17dc6a5a0693e8f53cd31621104c25cca673d67d",
+      "novice": "knowledge",
+      "rule": "Must know tablets are cleaned on entering and leaving the endoscopy setting rather than per patient or shift.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Ties cleaning to the work shift rather than to entering the area",
+        "1": "Treats the tablet like equipment cleaned between patients",
+        "2": "Links cleaning to hand hygiene around eating"
+      },
+      "defence": "Cleaning between patients is the usual pattern for shared items, so the entry and exit rule must be known."
+    }
+  }
+}

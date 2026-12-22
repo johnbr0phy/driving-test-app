@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  careco: { description: "Practice for the Ontario real estate salesperson course exams: TRESA, the Code of Ethics, offers, land titles, condos and leasing." },
   praxis5165: { description: "Practice all six Praxis Mathematics 5165 content areas with worked examples and classroom questions." },
   personallines: { description: "Homeowners, personal auto, dwelling, flood and umbrella questions for the personal lines producer exam." },
   praxis5205: { description: "Practice the five selected-response areas of Praxis Teaching Reading: Elementary (5205) with classroom examples and explanations." },

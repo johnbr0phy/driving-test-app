@@ -45,16 +45,16 @@
     },
     "NAILAR-LAW-004": {
       "mistakes": {
-        "0": "Assumes licenses follow a state fiscal year or run from the date of issue",
-        "1": "Knows the birthday choice but swaps the calendar year end for the fiscal year end",
-        "2": "Knows December 31 but believes the other choice counts two years from issue"
+        "0": "The learner believes Arkansas licenses follow a June 30 fiscal year or run two years from the day they were issued.",
+        "1": "The learner knows the birthday choice but believes the fixed date is the end of a June 30 fiscal year, not the calendar year.",
+        "2": "The learner knows the December 31 date but believes the other choice is the anniversary of issue, missing that it is tied to the owner's birthday and her individual license."
       },
       "defence": "",
-      "revision": "25995c50f1b59948078c391ea8a5b5094c7664e0f76ac3b2868cad9f5f72531d",
+      "revision": "2175c27bea283909105d8a33c87f706788055a49a27a431b6ee17ce4baf28781",
       "novice": "knowledge",
-      "rule": "Must know Arkansas two-year licenses expire December 31 or on the birthday.",
+      "rule": "One has to know that an Arkansas two-year establishment license expires on either June 30 or the holder's birthday; the options cross two calendar dates with two personal dates, so none stands out.",
       "pick": 1,
-      "why": "S"
+      "why": "G"
     },
     "NAILAR-LAW-005": {
       "mistakes": {
@@ -370,16 +370,16 @@
     },
     "NAILAR-INF-014": {
       "mistakes": {
-        "1": "Thinks the exemption lasts as long as the same person keeps the bottle",
-        "2": "Assumes a work week is allowed",
-        "3": "Turns the work shift into a full day"
+        "1": "The learner believes the exemption follows the contents, so one filling stays exempt until it is used up, however many days that takes.",
+        "2": "The learner believes a bottle kept by one person only needs a label at a weekly check or refill, as if the federal rule set a weekly labeling cycle.",
+        "3": "The learner believes immediate use means the same day counted as 24 hours, so the bottle could stay unlabeled overnight into the next shift."
       },
-      "defence": "",
-      "revision": "6f9b5c89c23969f95f571baa880de10b7eaeccaf1d129622cce37d140b196fcd",
+      "defence": "The novice reader rated it knowledge while naming the rule, and called 24 hours equally tempting; the options-only reader picked 24 hours. All four options are plausible time limits, so the answer depends on knowing that the federal definition of immediate use ends with the work shift.",
+      "revision": "279b5e60e9d6c366f1f9beeafbf133fed44c4ae290ebb9f8b5859ed4523843eb",
       "novice": "knowledge",
-      "rule": "Must know the immediate-use exemption is limited to the work shift.",
+      "rule": "One has to know the federal hazard communication exemption for portable containers: unlabeled only for immediate use by the person who filled it, within that work shift. 24 hours is an equally tempting guess.",
       "pick": 3,
-      "why": "G"
+      "why": "K"
     },
     "NAILAR-INF-015": {
       "mistakes": {
@@ -1462,15 +1462,15 @@
     },
     "NAILAR-ENH-018": {
       "mistakes": {
-        "1": "Thinks weight affects growth at the root",
-        "2": "Thinks the chemical eats away the tissue",
-        "3": "Believes overlays dry the nail, when they hold water in"
+        "1": "The learner believes the load of an extension acts on the matrix and slows growth, and that a slowly growing plate loses its hold on the bed.",
+        "2": "The learner believes the liquid monomer soaks through the plate and acts as a solvent on the living tissue under it.",
+        "3": "The learner believes a coating dries the nail bed as polish remover dries nails, when an acrylic overlay actually holds water in."
       },
-      "defence": "",
+      "defence": "The options-only reader picked the key on its comparative wording and the novice rated it knowledge. Wording alone does not settle it: weight, monomer damage and drying are all common beliefs about acrylics, and choosing between them needs the fact that the adhesive outholds the natural bond between plate and bed, so force lifts the plate instead of breaking the extension loose.",
       "revision": "3afac32a4f8adf355d60158c4cf49bbf42c27507cb18feedaccd9c06bd6d0fcb",
       "novice": "knowledge",
-      "rule": "Must know the explanation that the adhesive bond to the overlay is stronger than the plate's attachment to the bed; drying out or slowed growth also sound plausible.",
-      "pick": 1,
+      "rule": "One has to know that the enhancement adhesive can bond more strongly than the plate holds to the bed, so a knock or leverage pulls the plate off; the monomer, drying and weight explanations also sound plausible to a beginner.",
+      "pick": 0,
       "why": "S"
     },
     "NAILAR-ENH-019": {

@@ -1645,18 +1645,18 @@
           "quote": "Toluene is a common solvent in nail products."
         },
         {
-          "claim": "Toluene in nail polish has declined since California restricted it in the 1990s.",
+          "claim": "The use of toluene in nail polish has declined since the 1990s.",
           "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt",
           "edition": "Cole de Paula A and others, Nail Polishes: A Review on Composition, Presence of Toxic Components, and Inadequate Labeling, Dermatol Res Pract 2025;2025:6330337, PMC11991789 version 1",
           "locator": "Section 3.1.2.3, Toluene",
-          "quote": "its addition in nail polishes has also shown a decline since the 1990s, when the California Air Resources Board imposed restrictions on its use"
+          "quote": "its addition in nail polishes has also shown a decline since the 1990s"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "3f916b66cba631cc42cc5904a11ab712413513a212be46c627f99f5215b37cad",
+        "revision": "148eceb2ab5597490c6cc1602a7bffde0fbec2655e21874dbeed3794cc66f8b9",
         "reviewer": "reader-nailtech-va",
-        "reason": "Scott and others call toluene a common solvent in nail products and the other review's Table 1 lists it with solvents. Plasticizer, hardener and film former belong to phthalates, formaldehyde and polymers; the California decline is stated.",
+        "reason": "Section 2 of Scott 2025 says toluene is a common solvent in nail products, which is option D. The same section gives the plasticizer role to phthalates such as DBP and the nail hardening role to formaldehyde, and Cole de Paula 2025 gives film forming to nitrocellulose and related polymers, so A, B and C name other ingredients. Cole de Paula calls toluene a non-solvent for nitrocellulose in the text, a technical subclass of the polish's solvent portion, and its Table 1 lists toluene under Solvents, so this does not unseat D or support another option. Its section on toluene also states the decline in nail polish since the 1990s, which supports the second explanation sentence.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3653,25 +3653,18 @@
       "author": "builder-nailtech-va",
       "citations": [
         {
-          "claim": "MMA can be identified by its strong odor.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/pedicure.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Pedicure Safety Tips",
-          "locator": "While at the Salon",
-          "quote": "This ingredient can be identified by its strong odor."
-        },
-        {
-          "claim": "The ingredient is methyl methacrylate.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/pedicure.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Pedicure Safety Tips",
-          "locator": "While at the Salon",
-          "quote": "Do not allow any nail products that contain methyl methacrylate (MMA) to be used on you."
+          "claim": "Powder MMA polymers are considered safer than liquid MMA monomer because they will not penetrate the skin and do not pose the same risks.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Factsheet on Liquid Methyl Methacrylate (MMA) Monomer",
+          "quote": "Unlike liquid MMA monomer, powder MMA polymers are considered safer because they will not penetrate the skin and do not pose the same risks as liquid MMA."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "4bac160f88dc3dc9b35bbd78d7958439ace6a2b0ec25f7cefa1af1920bbf71b0",
+        "revision": "88e4f8dc90dcd698ad4b62368440eb479f55c5a6ffaab57088d9666bea2f6ee9",
         "reviewer": "reader-nailtech-va",
-        "reason": "The California Board sheet says methyl methacrylate can be identified by its strong odor. It offers no sign based on tint, texture or drying time.",
+        "reason": "Read the whole MMA factsheet in the EPA guide (EPA 744-F-07-001, revised March 2007). Its last bullet says powder MMA polymers are considered safer because they will not penetrate the skin and do not pose the same risks as liquid MMA, which is option B word for word and carries both explanation clauses. The guide gives no reason based on dust or on breakdown in water, so A and D fail, and C conflicts with its ingredients table, which lists throat irritation by inhalation for poly(ethyl/methyl methacrylate) powder. The stem ties the answer to the EPA guide, so the reason asked for is the guide's own.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3681,7 +3674,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.barbercosmo.ca.gov/forms_pubs/publications/pedicure.pdf": "20db4bda884bdfd384f56ae31d1968b91def2071ef8a41f7f4ca98a7da251b71"
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
       }
     },
     "NAILVA-ENH-013": {

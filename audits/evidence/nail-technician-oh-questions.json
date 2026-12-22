@@ -160,7 +160,7 @@
       "author": "builder-nailtech-oh",
       "citations": [
         {
-          "claim": "Disinfectant is prepared fresh at least daily, more often if diluted or soiled.",
+          "claim": "Disinfectant is prepared fresh at least daily, and more than once a day if it becomes diluted or soiled.",
           "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (A)(4)",
@@ -169,9 +169,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "52a1e5ac6826c5c277857477b0c519a49be70b3c1f6fc673c281b9a07f39346b",
+        "revision": "e55aa9f034cacdc969685423b4b4a55fbc66e74239f0742a444c6b89d9c7b735",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-03(A)(4) requires fresh disinfectant at least daily and more often only if diluted or soiled. The stem removes that condition, so before each patron is more than required and weekly or every other day is too seldom.",
+        "reason": "Rule 4713-15-03(A)(4), effective January 1, 2026, requires disinfectant to be prepared fresh at least daily, and more than once a day if it becomes diluted or soiled. The stem removes both of those triggers, so the daily minimum is what remains. Every other day and weekly fall short of that minimum. The paragraph sets no per-patron remake; paragraph (A)(1) ties disinfecting the implements, not remixing the solution, to a new patron. Both explanation sentences restate the quoted paragraph.",
         "math": "none",
         "official": true,
         "question": true,
@@ -287,7 +287,7 @@
       "author": "builder-nailtech-oh",
       "citations": [
         {
-          "claim": "Styptics are liquid or powder only, applied with a single-use item.",
+          "claim": "Styptics are liquid or powder only, applied with a single-use item, so a pencil is not an allowed form.",
           "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-07, effective February 16, 2018, page read 2026-12-22",
           "locator": "Rule text",
@@ -296,9 +296,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c6a146b952b998cfaed4c9952edacdf62e8bd2af620dfc9906b45482ab6689fe",
+        "revision": "01d82d20e5d67efde78633457eb92e747abc4f9fdcd16bbb1a00f973790909fb",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-07 limits styptics to liquid or powder form applied by a single-use item. Every other option includes a pencil or gel, neither of which is a listed form.",
+        "reason": "Rule 4713-15-07 on the Ohio code site (effective February 16, 2018, still the current text) says styptics 'shall be used only in liquid or powder form' and applied by a single-use, disposable item. That gives the pair liquid or powder. 'Only' excludes gel and pencil, and each other option contains at least one of them: liquid or pencil, powder or gel, pencil or gel. The explanation repeats the rule, and its statement that a pencil is not allowed follows because a solid stick is neither listed form.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3256,25 +3256,25 @@
       "author": "builder-nailtech-oh",
       "citations": [
         {
-          "claim": "The natural nail surface is roughened so acrylic sticks; this thins and weakens the nail.",
-          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
-          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
-          "locator": "Introduction",
-          "quote": "To get acrylic nails (a type of artificial nail) to stick, the surface of your natural nails must be filed until they feel rough. This thins your natural nails, making them weaker."
-        },
-        {
-          "claim": "Nails are only slightly roughened before artificial nails.",
+          "claim": "The manicure without polish comes first, then the natural nails are roughened, and choosing the nail size for each finger is the next step.",
           "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
           "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
-          "locator": "V-TECS 93, performance guide step 5",
-          "quote": "Slightly roughen nails with an emery board."
+          "locator": "V-TECS 93, performance guide steps 4 to 6",
+          "quote": "Give a regular manicure, excluding application of polish. 5. Slightly roughen nails with an emery board. 6. Select correct nail size to fit each finger."
+        },
+        {
+          "claim": "Trimming, filing and adhesive come after the size is chosen, in that order.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 93, performance guide steps 7 to 9",
+          "quote": "Using manicuring scissors, trim the nail at the cuticle to fit the shape of the natural nail. 8. File the artificial nail to remove any sharp edges. 9. Apply a small amount of adhesive on the edges of the client's nail."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "52f952e12ce8737ddc83a80517b22257131739d71f1e64595abf9dd1f569188f",
+        "revision": "ce415da4d6b3806bd157287c6a5895d2580e5e486c98a7eaf60a107fb260f07e",
         "reviewer": "reader-nailtech-oh",
-        "reason": "V-TECS 93 step 5 slightly roughens the nail, and the AAD says it must feel rough for acrylic to stick but that filing thins and weakens it. Shining or oiling is the opposite, and thinning is the harm to avoid.",
+        "reason": "I read the whole V-TECS 93 performance guide, 'Attach Artificial Nails', in ED264398. Step 5 is 'Slightly roughen nails with an emery board' and step 6 is 'Select correct nail size to fit each finger', with nothing between them, so choosing sizes is right. The adhesive the blind reader picked is step 9, after trimming at step 7 and filing at step 8; the manicure without polish is step 4, before the roughening. The stem names V-TECS, so another procedure's order does not compete. The explanation gives steps 4 to 9 in the source order.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3284,7 +3284,6 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80",
         "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
       }
     },

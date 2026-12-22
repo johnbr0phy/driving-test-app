@@ -270,14 +270,14 @@
       "author": "builder-nailtech-md",
       "citations": [
         {
-          "claim": "Workplace labels must be legible, in English and prominently displayed.",
+          "claim": "Workplace labels must be legible and in English, and displayed on the container or readily available in the work area.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
           "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
           "locator": "1910.1200(f)(10)",
-          "quote": "The employer shall ensure that workplace labels or other forms of warning are legible, in English, and prominently displayed on the container"
+          "quote": "The employer shall ensure that workplace labels or other forms of warning are legible, in English, and prominently displayed on the container, or readily available in the work area throughout each work shift."
         },
         {
-          "claim": "Other languages may be added as long as the information is in English as well.",
+          "claim": "An employer whose workers speak another language may add it to the label, so Spanish is optional, but the information must be in English as well, so Spanish alone is not enough.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
           "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
           "locator": "1910.1200(f)(10)",
@@ -286,9 +286,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3fc1b7453c049a19358ee7048b543bf87012a10a53772c526294f7edff25c813",
+        "revision": "a212fcc5cfa6007b7acbef854070ca643556d3e33e17852ce7a32c36c825a0f9",
         "reviewer": "reader-nailtech-md",
-        "reason": "1910.1200(f)(10) requires workplace labels to be legible, in English and prominently displayed. Other languages may be added only if English is there as well, which excludes the bilingual, worker and owner options. The current eCFR text (Dec 18, 2026) has the same wording as the cited edition.",
+        "reason": "Paragraph (f)(10) of 29 CFR 1910.1200 requires workplace labels to be legible and in English, and says employers with employees who speak other languages may add the information in their language as long as it is in English as well; a current copy, after the 2024 amendments, reads the same. 'May' makes Spanish optional, which rules out a duty to show both languages, and the English condition rules out Spanish alone and a free choice between the two. That all the workers read only Spanish does not change the label duty; the paragraph has no exception for it. The stem is limited to workplace labels, so the separate duty to train workers understandably does not compete. Both explanation sentences restate the two quoted sentences.",
         "math": "none",
         "official": true,
         "question": true,
@@ -755,18 +755,25 @@
       "author": "builder-nailtech-md",
       "citations": [
         {
-          "claim": "Hepatitis B vaccination is made available after training and within 10 working days of initial assignment, except for a worker already fully vaccinated, shown to be immune or unable to take the vaccine for medical reasons.",
+          "claim": "Hepatitis B vaccination is made available to employees who have occupational exposure, after training and within 10 working days of initial assignment, except for a worker already fully vaccinated, shown to be immune or unable to take the vaccine for medical reasons.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
           "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
           "locator": "1910.1030(f)(2)(i)",
           "quote": "vaccination shall be made available after the employee has received the training required in paragraph (g)(2)(vii)(I) and within 10 working days of initial assignment to all employees who have occupational exposure unless the employee has previously received the complete hepatitis B vaccination series, antibody testing has revealed that the employee is immune, or the vaccine is contraindicated for medical reasons."
+        },
+        {
+          "claim": "Occupational exposure includes reasonably anticipated contact with blood on the job.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
+          "locator": "1910.1030(b), Occupational Exposure",
+          "quote": "Occupational Exposure means reasonably anticipated skin, eye, mucous membrane, or parenteral contact with blood or other potentially infectious materials that may result from the performance of an employee’s duties."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "a9625f65965d80f4b90f2da512bea4796ff59e7614a68e73199f57da80f9537c",
+        "revision": "afb21cafde799d1a44fdec4cf386b062b8134a0af64808befbc47ca4c7cc934a",
         "reviewer": "reader-nailtech-md",
-        "reason": "1910.1030(f)(2)(i) makes the vaccination available after training and within 10 working days of initial assignment. The explanation lists the three exceptions correctly. The current eCFR text is the same, and 5, 30 and 90 days have no basis in it.",
+        "reason": "Paragraph (f)(2)(i) of 29 CFR 1910.1030 says vaccination shall be made available after the training and within 10 working days of initial assignment to all employees with occupational exposure; I compared a current copy of the section and the wording is unchanged. The stem asks for that stated limit, so 5 working days understates it and 30 or 90 working days would breach it. Paragraph (b) defines occupational exposure to include reasonably anticipated contact with blood. The three exceptions in the explanation (full series already received, immunity shown by antibody testing, medical contraindication) match the paragraph one for one. The period is quoted directly, so nothing is calculated.",
         "math": "none",
         "official": true,
         "question": true,
@@ -974,9 +981,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "95b4fefc0f2e20e4790ac874774027d71c863d1ffe30eeb69d3d37c2bdd86e96",
+        "revision": "dce038f699181531492fa262132927190e271a0b373d3533ce2e41a1eac5dcc8",
         "reviewer": "reader-nailtech-md",
-        "reason": "Opened both documents. The California textbook's hair smoothing passage, now correctly placed in Section 7, tells buyers to look for formaldehyde, formalin or methylene glycol on the ingredient list, and the Chemical Blowouts passage in Section 2 equates methylene glycol with formaldehyde and formalin. Propylene, ethylene and butylene glycol are different compounds and neither document names them as formaldehyde ingredients. The EPA table lists formalin as a nail hardener ingredient and its note defines formalin as formaldehyde in water, which supports the last sentence of the explanation.",
+        "reason": "Read both PDFs in context. The California course textbook tells readers of an ingredient list to look for formaldehyde, formalin and methylene glycol to find formaldehyde-related ingredients, and its chemical blowout section glosses methylene glycol as formaldehyde, formalin. That passage concerns hair smoothing products, which are salon products, and the stem says only 'can mean', so the scope holds. Neither document ties propylene, ethylene or butylene glycol to formaldehyde, and chemically they are ordinary diols (solvents and humectants), not a hydrate of formaldehyde, so no other option is defensible. The EPA guide's appendix lists formalin as a nail hardener ingredient and its table note describes formalin as an aqueous solution of formaldehyde, which carries the second explanation sentence.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1288,13 +1295,20 @@
           "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
           "locator": "Fingernail lifting up",
           "quote": "A dermatologist should examine any nail that’s lifting up."
+        },
+        {
+          "claim": "Paronychia is an infection around the nail, not a lifted nail plate.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Infection",
+          "quote": "Paronychia is an infection around the nailfold and cuticle."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "1055024820f6ea2ed879d2c8a033d72c2d92653a254921abb24a178f24d9da32",
+        "revision": "14b9447f5c2aa0e4f7a948ce969e883efe5ed7a69d7eb3283ee4535dc2da9595",
         "reviewer": "reader-nailtech-md",
-        "reason": "MedlinePlus labels splitting of the nail bed from the nail plate onycholysis. Onychomadesis is shedding from the matrix, onychogryphosis is thick curved overgrowth and onychorrhexis is lengthwise splitting. The AAD line on seeing a dermatologist for a lifting nail is verbatim.",
+        "reason": "The AAD page has a section titled 'Fingernail lifting up' with 'Medical name: Onycholysis', describing a nail no longer completely attached, and MedlinePlus defines onycholysis as splitting of the nail bed from the nail plate. Paronychia is excluded by MedlinePlus as an infection around the nailfold and cuticle. Onychogryphosis names a thickened, curved, claw-like nail and onychorrhexis a brittle nail with lengthwise splits, neither being separation from the bed, so onycholysis is the only right term. The advice that a dermatologist examine any nail that is lifting up is the AAD's own sentence in that section.",
         "math": "none",
         "official": true,
         "question": true,

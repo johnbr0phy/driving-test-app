@@ -8771,6 +8771,137 @@
       "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 75 questions",
       "note": "Alabama Esthetician, PSI National Esthetician Theory, Alabama Esthetician Test Taker Guide V1.1 effective 6/18/26, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 27 shared items and 48 separate items, 15 of them on Ala. Admin. Code 250-X-3-.02 or 250-X-7-.05. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "idBase": 10531000,
+      "examLabel": "Arkansas Aesthetician Written Exam",
+      "fullName": "Arkansas Aesthetician written exam",
+      "total": 115,
+      "general": 46,
+      "passPct": null,
+      "blueprint": {
+        "arEstLaw": 15,
+        "arEstInfection": 14,
+        "arEstScience": 41,
+        "arEstFacials": 27,
+        "arEstServices": 18
+      },
+      "vendor": "Prov",
+      "sourceLine": "Based on the Arkansas cosmetology law (Ark. Code Title 17, Chapter 26), the Rules for Cosmetology and Body Art in Arkansas (17 CAR Part 54) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Arkansas Department of Health, NIC or Prov.",
+      "trainingCovers": "Arkansas law, infection control, skin science, facials, makeup and hair removal",
+      "setNames": {
+        "1": "Arkansas State Law",
+        "2": "Scientific Concepts",
+        "3": "Facials & Skin Analysis",
+        "4": "Makeup & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "arEstLaw"
+        ],
+        "2": [
+          "arEstInfection",
+          "arEstScience"
+        ],
+        "3": [
+          "arEstFacials"
+        ],
+        "4": [
+          "arEstServices"
+        ]
+      },
+      "heroLead": "115 scored questions cover 100 national theory questions and 15 Arkansas law questions. The real exam adds 10 unscored pilot questions.",
+      "testsHeading": "Full practice exam with 115 questions",
+      "note": "Arkansas Esthetics and State Law written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026), section 5.4: 125 questions, 10 unscored pilot items, passing score 70. The bulletin states no time limit for this exam. Practice matches the 115 scored topic counts (Scientific Concepts 55, Skin Care and Services 45, State Law 15); each national area is split into two practice categories. 46 national items and 69 items written for this form. Written practice only.",
+      "passLine": "Practice shows raw scores. The real exam requires a passing score of 70.",
+      "categoryLabels": {
+        "arEstLaw": "Arkansas State Law",
+        "arEstInfection": "Infection Control & Safety",
+        "arEstScience": "Skin Science & Anatomy",
+        "arEstFacials": "Facials & Skin Analysis",
+        "arEstServices": "Makeup & Hair Removal"
+      }
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "idBase": 13988150,
+      "examLabel": "Nevada Esthetician Theory & Law Tests",
+      "fullName": "Nevada Esthetician theory and state law tests",
+      "total": 100,
+      "general": 18,
+      "passPct": 75,
+      "blueprint": {
+        "nvEstSafety": 24,
+        "nvEstScience": 12,
+        "nvEstFacials": 15,
+        "nvEstHairRemoval": 12,
+        "nvEstMakeup": 8,
+        "nvEstElectricity": 4,
+        "nvLaw": 25
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the February 2026 Nevada candidate handbook from Pearson VUE, NRS 644A and NAC 644A. Independent practice, unaffiliated with the board or Pearson VUE.",
+      "trainingCovers": "Nevada law, safety and sanitation, skin science, facials, electrotherapy, hair removal and makeup",
+      "setNames": {
+        "1": "Nevada State Law",
+        "2": "Safety & Sanitation",
+        "3": "Skin Science, Facials & Electrotherapy",
+        "4": "Hair Removal & Makeup"
+      },
+      "setCategories": {
+        "1": [
+          "nvLaw"
+        ],
+        "2": [
+          "nvEstSafety"
+        ],
+        "3": [
+          "nvEstScience",
+          "nvEstFacials",
+          "nvEstElectricity"
+        ],
+        "4": [
+          "nvEstHairRemoval",
+          "nvEstMakeup"
+        ]
+      },
+      "heroLead": "Practice the 75-question theory test and the 25-question Nevada law test. The real theory test allows 90 minutes and adds 10 unscored questions. The law test allows 30 minutes.",
+      "testsHeading": "Combined practice with 100 questions",
+      "passLine": "You need 75% on each test, theory and state law.",
+      "statePapers": [
+        {
+          "label": "Theory",
+          "minutes": 90,
+          "categories": [
+            "nvEstSafety",
+            "nvEstScience",
+            "nvEstFacials",
+            "nvEstHairRemoval",
+            "nvEstMakeup",
+            "nvEstElectricity"
+          ]
+        },
+        {
+          "label": "Nevada State Law",
+          "minutes": 30,
+          "categories": [
+            "nvLaw"
+          ]
+        }
+      ],
+      "note": "Nevada Esthetician, Pearson VUE candidate handbook stamped rev 02/2026: theory test of 75 scored items plus 10 pretest, 90 minutes, 75%; separate state law test of 25 scored items, 30 minutes, 75%. Nevada's own outline, not NIC. The outline gives ranges, and the counts are Tigertest's choice inside them. No outline is published for the law test. The practical exam is not modelled. 18 shared items and 82 separate items, 38 of them on Nevada law or Board regulations. Dashboard: four training sets (24, 31, 20 and 25 questions), three short tests and the full exam, eight steps.",
+      "categoryLabels": {
+        "nvEstSafety": "Rules, Regulations & Safety",
+        "nvEstScience": "Esthetic Science & Skin Analysis",
+        "nvEstFacials": "Facials",
+        "nvEstHairRemoval": "Hair Removal",
+        "nvEstMakeup": "Makeup",
+        "nvEstElectricity": "Electricity & Electrotherapy",
+        "nvLaw": "Nevada State Law"
+      }
     }
   ],
   "barber": [

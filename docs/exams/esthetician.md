@@ -41,3 +41,11 @@ All three states use the PSI national outline: 75 scored plus 10 unscored questi
 ## Alabama Esthetician theory exam
 
 - `esthetician-al` (`/esthetician/al/dashboard`, landing `/esthetician-practice-test/alabama`): state `ESTH_AL`, block 11721500, prefix `ESTHAL-`, pass at 70%. The PSI exam has 75 scored plus 10 unscored questions in 90 minutes. The practice exam follows the [test taker guide effective June 18, 2026](../esthetician-state-sources/al.md): safety and infection control 30, client consultation 14, skin care 13, makeup 2, lashes and brows 5, hair removal 11. The outline has no state law section, so Alabama's sanitation rules sit under safety. The practical test is omitted.
+
+## Arkansas aesthetician written exam
+
+- `esthetician-ar` (`/esthetician/ar/dashboard`, landing `/esthetician-practice-test/arkansas`): state `ESTH_AR`, block 10531000, prefix `ESTHAR-`. Follows the [Prov bulletin revised December 21, 2026](../esthetician-state-sources/ar.md): 115 scored questions, 15 of them on Arkansas law; the 10 pilot ones are omitted. The bulletin gives no time limit for this exam, so none is stated. The passing score of 70 has no published scale, so `passPct` is null and practice shows raw scores. Arkansas law is set 1. Four training sets, three short tests and the full exam (eight steps). The practical exam is not modelled.
+
+## Nevada esthetician theory and law tests
+
+- `esthetician-nv` (`/esthetician/nv/dashboard`, landing `/esthetician-practice-test/nevada`): state `ESTH_NV`, block 13988150, prefix `ESTHNV-`. Follows the [Pearson VUE handbook stamped February 2026](../esthetician-state-sources/nv.md): a 75-question theory test (90 minutes) and a separate 25-question state law test (30 minutes), 75% on each; the 10 unscored theory questions are omitted. Practice combines both into 100 questions and shows one score. The outline gives ranges, so the topic counts inside them are ours. Nevada law is set 1. Four training sets, three short tests and the full exam (eight steps). The practical exam is not modelled.

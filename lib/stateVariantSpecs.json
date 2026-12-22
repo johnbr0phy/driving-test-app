@@ -10427,6 +10427,95 @@
         "rebValue": "Valuation & Appraisal",
         "rebFinance": "Financing & Settlement"
       }
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "idBase": 12333300,
+      "examLabel": "New York Broker",
+      "fullName": "New York real estate broker exam",
+      "total": 100,
+      "general": 10,
+      "passPct": 70,
+      "passIsTarget": true,
+      "blueprint": {
+        "rebNYLicense": 10,
+        "rebNYOffice": 8,
+        "rebNYAdvertising": 5,
+        "rebAgency": 4,
+        "rebNYDisclosure": 5,
+        "rebNYContracts": 7,
+        "rebTitle": 5,
+        "rebNYCoops": 3,
+        "rebFinance": 8,
+        "rebValue": 8,
+        "rebMath": 4,
+        "rebNYTaxes": 6,
+        "rebNYFairHousing": 12,
+        "rebNYLeases": 5,
+        "rebNYLandUse": 3,
+        "rebProperty": 3,
+        "rebEnvironment": 4
+      },
+      "vendor": "New York Department of State",
+      "sourceLine": "Source-checked practice on the New York 152-hour broker curriculum and current license law. Not affiliated with the New York Department of State; confirm rules in official materials.",
+      "passLine": "New York reports only pass or fail and does not publish the pass mark. 70% is our practice target.",
+      "trainingCovers": "New York license law, brokerage offices, contracts, taxes and fair housing",
+      "setNames": {
+        "1": "New York License Law & Brokerage Office",
+        "2": "Agency, Disclosure, Contracts & Title",
+        "3": "Finance, Value, Math & Taxes",
+        "4": "Fair Housing, Leases, Land & Property"
+      },
+      "setCategories": {
+        "1": [
+          "rebNYLicense",
+          "rebNYOffice",
+          "rebNYAdvertising"
+        ],
+        "2": [
+          "rebAgency",
+          "rebNYDisclosure",
+          "rebNYContracts",
+          "rebTitle",
+          "rebNYCoops"
+        ],
+        "3": [
+          "rebFinance",
+          "rebValue",
+          "rebMath",
+          "rebNYTaxes"
+        ],
+        "4": [
+          "rebNYFairHousing",
+          "rebNYLeases",
+          "rebNYLandUse",
+          "rebProperty",
+          "rebEnvironment"
+        ]
+      },
+      "heroLead": "New York license law, office supervision, escrow, taxes and fair housing.",
+      "testsHeading": "Full-length practice exam · 100 questions weighted to the 152-hour curriculum",
+      "note": "New York publishes no question count, item weights or pass mark. 100 items and 70% are practice choices; topic counts follow the 77 salesperson and 75 broker course hours. Official time is 150 minutes. 10 adapted national items and 90 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck laws effective January 1, 2027.",
+      "categoryLabels": {
+        "rebNYLicense": "New York: Licensing and Discipline",
+        "rebNYOffice": "New York: Running a Brokerage Office",
+        "rebNYAdvertising": "New York: Advertising and Teams",
+        "rebAgency": "Contracts & Agency",
+        "rebNYDisclosure": "New York: Seller and Agent Disclosures",
+        "rebNYContracts": "New York: Listings, Compensation and Business Law",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebNYCoops": "New York: Co-ops and Condominiums",
+        "rebFinance": "Financing & Settlement",
+        "rebValue": "Valuation & Appraisal",
+        "rebMath": "Real Estate Calculations",
+        "rebNYTaxes": "New York: Taxes and Assessments",
+        "rebNYFairHousing": "New York: Fair Housing and Fair Lending",
+        "rebNYLeases": "New York: Leases and Property Management",
+        "rebNYLandUse": "New York: Construction and Land Use",
+        "rebProperty": "Real Property Characteristics",
+        "rebEnvironment": "Disclosures & Environmental Issues"
+      }
     }
   ]
 }

@@ -19,3 +19,4 @@ import "./states/cosmetology-al";
 import "./states/cosmetology-ks";
 import "./states/cosmetology-ar";
 import "./states/cosmetology-nv";
+import "./states/cosmetology-hi";

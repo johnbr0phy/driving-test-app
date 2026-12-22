@@ -7967,6 +7967,57 @@
         "vaEstFacials": "Skin Analysis, Facials and Equipment",
         "vaEstServices": "Makeup, Hair Removal and Other Services"
       }
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 12654750,
+      "examLabel": "New Jersey Skin Care Theory Exam",
+      "fullName": "New Jersey Skin Care Theory Examination",
+      "total": 105,
+      "general": 53,
+      "passPct": 75,
+      "blueprint": {
+        "njEstLaw": 5,
+        "njEstInfection": 14,
+        "njEstScience": 41,
+        "njEstFacials": 27,
+        "njEstServices": 18
+      },
+      "categoryLabels": {
+        "njEstLaw": "New Jersey State Law",
+        "njEstInfection": "Infection Control and Safety",
+        "njEstScience": "Skin Science",
+        "njEstFacials": "Facials and Skin Analysis",
+        "njEstServices": "Makeup and Hair Removal"
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Based on the New Jersey State Board of Cosmetology and Hairstyling rules (N.J.A.C. 13:28) and the New Jersey Skin Care Theory Examination bulletin effective December 1, 2026. Independent practice, unaffiliated with the Board, NIC or Prometric.",
+      "trainingCovers": "New Jersey law, infection control, skin science, facials, makeup and hair removal",
+      "setNames": {
+        "1": "New Jersey State Law",
+        "2": "Scientific Concepts",
+        "3": "Facials & Skin Analysis",
+        "4": "Makeup & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "njEstLaw"
+        ],
+        "2": [
+          "njEstInfection",
+          "njEstScience"
+        ],
+        "3": [
+          "njEstFacials"
+        ],
+        "4": [
+          "njEstServices"
+        ]
+      },
+      "heroLead": "105 scored questions cover scientific concepts, skin care services and New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 105 questions",
+      "note": "New Jersey Skin Care Theory Examination for the skin care specialist license, Candidate Information Bulletin effective December 1, 2026: 115 items, 10 unscored, 120 minutes. N.J.A.C. 13:28-1.2 sets 75 percent on the theory portion. Practice matches the 105 scored section counts (Scientific Concepts 55, Skin Care and Services 45, New Jersey State Law 5); the split inside the first two sections is ours, as the bulletin prints none. 53 national items and 52 items written for this form. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
     }
   ],
   "barber": [

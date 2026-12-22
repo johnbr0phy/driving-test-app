@@ -1,7 +1,7 @@
 // One bit of presentation state, independent of any earlier landing experiments.
 // The marker script runs while the static HTML is being parsed. Next.js client
 // navigation skips inline scripts, so applyLandingLayout also runs before paint.
-const ARM_KEY = "tigertest-question-dashboard-1";
+const ARM_KEY = "tigertest-question-dashboard-2";
 export const LAYOUT_SEEN = "tigertest-answer-first-1:seen";
 // Measure the actual heading, including the translated name and year.
 // The short name passed to the CTA can be just an exam code.
@@ -13,11 +13,14 @@ export const LANDING_ACTIVITY_DOC = "analytics/answerFirst1Activity";
 export const LAYOUT_WINDOW_MS = 24 * 60 * 60 * 1000;
 // Return visits by the day the browser was first enrolled (UTC), for impressions since Dec 18.
 export const LANDING_RETURNS_DOC = "analytics/answerFirst1Returns";
-// A fresh control and C start together. Keep old clients, checkouts and
-// outstanding return windows in their original A/B groups.
-export const DASHBOARD_LAYOUT_DOC = "analytics/questionDashboard1";
+// A (start2) against D, started together on Dec 22 2026. D is C with the
+// sign-up card back on the dashboard, as A always had it. Both runs are free of
+// the v2 goal question that only A used to meet. Browsers and open tabs from
+// the A/C run (start, c) and the A/B run keep their original docs and groups.
+export const DASHBOARD_LAYOUT_DOC = "analytics/questionDashboard2";
+export const AC_LAYOUT_DOC = "analytics/questionDashboard1";
 export const LAYOUT_SCREENS = ["mobile", "desktop"] as const;
-export type LayoutArm = "a" | "b" | "start" | "c";
+export type LayoutArm = "a" | "b" | "start" | "c" | "start2" | "d";
 export type LayoutScreen = (typeof LAYOUT_SCREENS)[number];
 export type LayoutGroup = `${LayoutArm}_${LayoutScreen}`;
 export type LayoutTotals = Record<"shown" | "card" | "answered" | "dashboard" | "signup" | "completed", number>;
@@ -86,8 +89,20 @@ export function isLayoutGroup(group: unknown): group is LayoutGroup {
     isDashboardGroup(group);
 }
 
-export function isDashboardGroup(group: unknown): group is LayoutGroup & `${"start" | "c"}_${LayoutScreen}` {
-  return group === "start_mobile" || group === "start_desktop" || group === "c_mobile" || group === "c_desktop";
+type DashboardGroup = `${"start" | "c" | "start2" | "d"}_${LayoutScreen}`;
+
+export function isDashboardGroup(group: unknown): group is DashboardGroup {
+  return typeof group === "string" && /^(start2?|c|d)_(mobile|desktop)$/.test(group);
+}
+
+/** The A/C and A/D runs count in their own docs, chosen by the enrolled group. */
+export function dashboardLayoutDoc(group: DashboardGroup) {
+  return /^(start2|d)_/.test(group) ? DASHBOARD_LAYOUT_DOC : AC_LAYOUT_DOC;
+}
+
+/** The landing design an arm shows: D uses the C page, both controls use A. */
+function armDesign(arm: string) {
+  return arm.startsWith("start") ? "a" : arm.startsWith("d") ? "c" : arm.charAt(0);
 }
 
 export const LANDING_LAYOUT_SCRIPT = `(function () {
@@ -97,23 +112,23 @@ export const LANDING_LAYOUT_SCRIPT = `(function () {
     var marker = document.currentScript;
     var heading = marker.parentElement && marker.parentElement.querySelector(":scope > h1");
     if (heading && heading.textContent.trim().length >= ${LONG_HEADING}) marker.dataset.longHeading = "";
-    if (preview === "a" || preview === "b" || preview === "c") {
-      marker.dataset.landingLayout = preview;
+    if (preview === "a" || preview === "b" || preview === "c" || preview === "d") {
+      marker.dataset.landingLayout = preview === "d" ? "c" : preview;
       return;
     }
     var seen = JSON.parse(localStorage.getItem("${LAYOUT_SEEN}") || "null");
     var arm = seen && typeof seen.group === "string" ? seen.group.split("_")[0] : localStorage.getItem("${ARM_KEY}");
-    if (arm !== "start" && arm !== "c" && arm !== "a" && arm !== "b") {
-      arm = Math.random() < 0.5 ? "start" : "c";
+    if (!/^(a|b|c|d|start2?)$/.test(arm)) {
+      arm = Math.random() < 0.5 ? "start2" : "d";
       localStorage.setItem("${ARM_KEY}", arm);
     }
-    marker.dataset.landingLayout = arm === "start" ? "a" : arm;
+    marker.dataset.landingLayout = arm.indexOf("start") === 0 ? "a" : arm === "d" ? "c" : arm;
   } catch (e) {}
 })();`;
 
 export function layoutPreview() {
   const preview = new URLSearchParams(location.search).get(PREVIEW_PARAM);
-  return preview === "a" || preview === "b" || preview === "c" ? preview : null;
+  return preview === "a" || preview === "b" || preview === "c" || preview === "d" ? preview : null;
 }
 
 // null keeps the fallback or forced preview out of the comparison.
@@ -124,19 +139,18 @@ export function applyLandingLayout(marker: HTMLScriptElement): LayoutArm | null 
     if (heading) marker.toggleAttribute("data-long-heading", (heading.textContent?.trim().length ?? 0) >= LONG_HEADING);
     const preview = layoutPreview();
     if (preview) {
-      marker.dataset.landingLayout = preview;
+      marker.dataset.landingLayout = armDesign(preview);
       return null;
     }
     const seen = JSON.parse(localStorage.getItem(LAYOUT_SEEN) || "null");
     if (isLayoutGroup(seen?.group)) {
-      const original = seen.group.split("_")[0];
-      marker.dataset.landingLayout = original === "start" ? "a" : original;
+      marker.dataset.landingLayout = armDesign(seen.group);
       return null;
     }
     const saved = localStorage.getItem(ARM_KEY);
-    const arm = saved === "start" || saved === "c" ? saved : Math.random() < 0.5 ? "start" : "c";
+    const arm = saved === "start2" || saved === "d" ? saved : Math.random() < 0.5 ? "start2" : "d";
     if (saved !== arm) localStorage.setItem(ARM_KEY, arm);
-    marker.dataset.landingLayout = arm === "start" ? "a" : arm;
+    marker.dataset.landingLayout = armDesign(arm);
     return arm;
   } catch {
     marker.dataset.landingLayout = "a";

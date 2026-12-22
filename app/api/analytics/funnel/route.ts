@@ -5,7 +5,7 @@ import { isInternalEmail } from '@/lib/internal';
 import { regionFromCountry } from '@/lib/region';
 import { isBotRequest } from '@/lib/botUserAgent';
 import { landingKey, normalizeLanding } from '@/lib/funnelLanding';
-import { DASHBOARD_LAYOUT_DOC, isDashboardGroup, isLayoutCohort, isLayoutGroup, LANDING_ACTIVITY_DOC, LANDING_LAYOUT_DOC, LANDING_RETURNS_DOC, LAYOUT_RETURNS } from '@/lib/landingLayoutTest';
+import { dashboardLayoutDoc, isDashboardGroup, isLayoutCohort, isLayoutGroup, LANDING_ACTIVITY_DOC, LANDING_LAYOUT_DOC, LANDING_RETURNS_DOC, LAYOUT_RETURNS } from '@/lib/landingLayoutTest';
 import { CONSENT_COOKIE } from '@/lib/privacyRegion';
 
 // Visitor funnel aggregate (see lib/funnel.ts). One counter per step, total
@@ -26,7 +26,7 @@ export async function POST(request: NextRequest) {
     if (step === 'layout_completed') {
       if (!isDashboardGroup(body.layout)) return NextResponse.json({ ok: false }, { status: 400 });
       if (request.cookies.get(CONSENT_COOKIE)?.value !== 'denied') {
-        await getAdminDb().doc(DASHBOARD_LAYOUT_DOC).set({
+        await getAdminDb().doc(dashboardLayoutDoc(body.layout)).set({
           groups: { [body.layout]: { completed: FieldValue.increment(1) } },
         }, { merge: true });
       }
@@ -74,7 +74,7 @@ export async function POST(request: NextRequest) {
           // For A/C the exposure, volume and return cohorts all start together.
           const days = layoutOnly && body.returns === true && isLayoutCohort(body.cohort, Date.now(), 1)
             ? { days: { [body.cohort]: { [body.layout]: { shown: inc } } } } : {};
-          await db.doc(DASHBOARD_LAYOUT_DOC).set({ ...original, ...days }, { merge: true });
+          await db.doc(dashboardLayoutDoc(body.layout)).set({ ...original, ...days }, { merge: true });
         } else if (layoutOnly && body.activity === true) {
           // Both denominators advance together. Old clients still contribute to the original one.
           const batch = db.batch();
@@ -175,7 +175,7 @@ async function trackReturn(request: NextRequest, body: Record<string, unknown>) 
   try {
     const counts: Record<string, FieldValue> = {};
     for (const w of back) counts[w.key] = FieldValue.increment(1);
-    const target = isDashboardGroup(body.layout) ? DASHBOARD_LAYOUT_DOC : LANDING_RETURNS_DOC;
+    const target = isDashboardGroup(body.layout) ? dashboardLayoutDoc(body.layout) : LANDING_RETURNS_DOC;
     await getAdminDb().doc(target).set({ days: { [body.cohort]: { [body.layout]: counts } } }, { merge: true });
   } catch (error) {
     console.error('Error tracking landing return:', error);

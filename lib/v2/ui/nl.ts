@@ -168,7 +168,6 @@ export const NL: V2UiTranslation = {
     complete: "voltooid",
 
     goalChangeTitle: "Wijzig je doel",
-    goalAskTitle: "Welke score wil je halen?",
     goalPickHint: "Kies een doel. Je plan is klaar zodra een volledige oefentoets dat doel haalt.",
     keepGoal: (goal: number) => `${goal} houden`,
 

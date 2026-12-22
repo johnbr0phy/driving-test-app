@@ -196,16 +196,20 @@ test('completion return links have focusable progress rows on the dashboard', ()
   }
 });
 
-test('non-fixed SAT and NCLEX dashboards keep their picker and saved editable targets', () => {
+test('non-fixed SAT and NCLEX dashboards start on the default goal and keep saved editable targets', () => {
   for (const [exam, savedGoal] of [[SAT, 1300], [NCLEX, 75]]) {
     state = emptyState();
     const fresh = dashboard(exam);
-    assert.match(fresh, /What score are you aiming for\?/);
-    for (const choice of exam.goalChoices) assert.ok(plainText(fresh).includes(exam.goalNotes[choice]));
+    // Nobody is asked for a goal up front: steps, the default goal and Change.
+    assert.doesNotMatch(fresh, /Change your goal|Pick a target/);
+    assert.match(plainText(fresh), new RegExp(`Goal ${exam.defaultGoal}`));
+    assert.match(plainText(fresh), /Change/);
+    assert.equal(cards[0].stamp.label, 'Start here');
+    assert.deepEqual(state.goals, {}, 'the default is never saved as a choice');
 
     state.goals[exam.id] = savedGoal;
     const returning = dashboard(exam);
-    assert.doesNotMatch(returning, /What score are you aiming for\?/);
+    assert.doesNotMatch(returning, /Change your goal|Pick a target/);
     assert.match(plainText(returning), new RegExp(`Goal ${savedGoal}`));
     assert.match(plainText(returning), /Change/);
     const routes = v2Routes(exam);

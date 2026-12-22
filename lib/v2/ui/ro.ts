@@ -174,7 +174,6 @@ export const RO: V2UiTranslation = {
     complete: "finalizat",
 
     goalChangeTitle: "Schimbă-ți obiectivul",
-    goalAskTitle: "Ce scor îți propui?",
     goalPickHint: "Alege o țintă. Planul tău se încheie când un test complet de exersare o atinge.",
     keepGoal: (goal: number) => `Păstrează ${goal}`,
 

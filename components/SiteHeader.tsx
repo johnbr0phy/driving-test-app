@@ -193,17 +193,6 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
           {label}
         </Link>
       );
-    } else if ((exam || examV2) && path.endsWith("/dashboard")) {
-      // Only C defers the save card. Use the dashboard's own progress decision.
-      signIn = (
-        <Link
-          href={`/login?redirect=${encodeURIComponent(path)}`}
-          prefetch={false}
-          className="hidden [body:has([data-first-answer-only])_&]:inline-flex items-center min-h-10 ml-1 px-2 text-sm font-medium text-gray-600 dark:text-gray-300 hover:underline"
-        >
-          {t("common.logIn")}
-        </Link>
-      );
     }
   }
 

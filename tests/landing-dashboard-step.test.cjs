@@ -47,3 +47,12 @@ test("the completed first card describes an answer without claiming it was corre
   assert.match(html, />done</i);
   assert.doesNotMatch(html, /passed|correct|premium|<button|<a /i);
 });
+
+test("the save card shows on a question-first arrival too, on both dashboards", () => {
+  const { readFileSync } = require("node:fs");
+  const { join } = require("node:path");
+  const read = (file) => readFileSync(join(__dirname, "..", file), "utf8");
+  assert.match(read("components/exam/ExamDashboard.tsx"), /\{isGuest && \(\s*<GuestSaveCard/);
+  assert.match(read("components/v2/DashboardV2.tsx"), /\{signedOut && \(\s*<GuestSaveCard/);
+  assert.doesNotMatch(read("components/SiteHeader.tsx"), /data-first-answer-only/);
+});

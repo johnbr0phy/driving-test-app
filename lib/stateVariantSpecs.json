@@ -11846,6 +11846,393 @@
         "rebSCActs": "South Carolina: Other Statutes",
         "rebSCClosing": "South Carolina: Closing Details"
       }
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "idBase": 17288100,
+      "examLabel": "Oregon Principal Broker",
+      "fullName": "Oregon principal broker exam",
+      "total": 125,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 6,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebORLicense": 7,
+        "rebORFunds": 5,
+        "rebORAgency": 5,
+        "rebORActivity": 8,
+        "rebORRecords": 4,
+        "rebORManagement": 6,
+        "rebORStatutes": 15
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Oregon principal broker outlines (bulletin updated Jan 2026) and current Oregon law. Not affiliated with the Oregon Real Estate Agency or PSI; confirm rules in official Agency materials.",
+      "passLine": "The real exam needs 60 of 80 national points and 38 of 50 Oregon answers, each section passed on its own.",
+      "trainingCovers": "Oregon law and national broker topics",
+      "setNames": {
+        "1": "Oregon License Law, Funds & Broker Activities",
+        "2": "Oregon Agency, Management & Statutes",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebORLicense",
+          "rebORFunds",
+          "rebORActivity",
+          "rebORRecords"
+        ],
+        "2": [
+          "rebORAgency",
+          "rebORManagement",
+          "rebORStatutes"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "75 national and 50 Oregon items, the question counts in the PSI bulletin (updated 1/1/2026). Principal broker is the license above the Oregon entry license, which is called broker. The national part is worth 80 points because some questions score up to two; that is not modelled. 16 adapted national items and 109 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebORLicense": "Oregon: License Law and Discipline",
+        "rebORFunds": "Oregon: Clients' Funds",
+        "rebORAgency": "Oregon: Agency Law",
+        "rebORActivity": "Oregon: Broker Activities",
+        "rebORRecords": "Oregon: Records",
+        "rebORManagement": "Oregon: Property Management",
+        "rebORStatutes": "Oregon: Real Estate Statutes"
+      }
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 19772700,
+      "examLabel": "Alabama Broker",
+      "fullName": "Alabama real estate broker exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 8,
+        "rebValue": 10,
+        "rebAgency": 15,
+        "rebPractice": 12,
+        "rebEnvironment": 9,
+        "rebFinance": 8,
+        "rebMath": 8,
+        "rebALLicense": 14,
+        "rebALTrust": 6,
+        "rebALRecad": 5,
+        "rebALDiscipline": 15
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Alabama broker outlines (Feb 2026) and current Alabama law. Not affiliated with the Alabama Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs a scaled score of 70, which is not a raw percentage.",
+      "trainingCovers": "Alabama law and national broker topics",
+      "setNames": {
+        "1": "Alabama Licensing & Trust Funds",
+        "2": "Alabama RECAD & Violations",
+        "3": "Property, Title, Value & Math",
+        "4": "Agency, Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebALLicense",
+          "rebALTrust"
+        ],
+        "2": [
+          "rebALRecad",
+          "rebALDiscipline"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "80 national and 40 Alabama items, the scored counts in the Pearson VUE Alabama outlines (02/2026; national broker outline effective Apr 1, 2025, Alabama outline effective Feb 1, 2026). 32 adapted national items and 88 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck before Act 2025-379 takes effect on Oct 1, 2028.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebALLicense": "Alabama: Licensing and Companies",
+        "rebALTrust": "Alabama: Recovery Fund, Closing Statements and Trust Funds",
+        "rebALRecad": "Alabama: RECAD",
+        "rebALDiscipline": "Alabama: Violations and Discipline"
+      }
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "idBase": 15121450,
+      "examLabel": "Oklahoma Broker",
+      "fullName": "Oklahoma real estate broker exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 8,
+        "rebValue": 10,
+        "rebAgency": 15,
+        "rebPractice": 12,
+        "rebEnvironment": 9,
+        "rebFinance": 8,
+        "rebMath": 8,
+        "rebOKLaw": 15,
+        "rebOKRelations": 8,
+        "rebOKManagement": 8,
+        "rebOKDisclosure": 5,
+        "rebOKTrust": 6,
+        "rebOKBroker": 8
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Oklahoma broker outlines (national June 2025, state Apr 2024) and Oklahoma law in effect since Nov 2026. Not affiliated with OREC or Pearson VUE; confirm rules in official OREC materials.",
+      "passLine": "The real exam needs a scaled score of 75% on each part, national and Oklahoma, each passed on its own.",
+      "trainingCovers": "Oklahoma law and national broker topics",
+      "setNames": {
+        "1": "Oklahoma License Law, Trust Funds & Broker Duties",
+        "2": "Oklahoma Relationships, Management & Disclosure",
+        "3": "Property, Title, Value & Math",
+        "4": "Agency, Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebOKLaw",
+          "rebOKTrust",
+          "rebOKBroker"
+        ],
+        "2": [
+          "rebOKRelations",
+          "rebOKManagement",
+          "rebOKDisclosure"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "80 national and 50 Oklahoma items, the scored counts in the Pearson VUE outlines (#093801, 03/2025; national broker outline effective June 1, 2025, Oklahoma outline effective Apr 2, 2024). 18 adapted national items and 112 new items. Law follows the OREC Code and Rules, 2026 edition, effective Nov 1, 2026. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebOKLaw": "Oklahoma: License Law and Rules",
+        "rebOKRelations": "Oklahoma: Broker Relationships",
+        "rebOKManagement": "Oklahoma: Property Management",
+        "rebOKDisclosure": "Oklahoma: Disclosures and Hazards",
+        "rebOKTrust": "Oklahoma: Trust Accounts",
+        "rebOKBroker": "Oklahoma: Broker Management"
+      }
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "idBase": 18582200,
+      "examLabel": "Arkansas Broker",
+      "fullName": "Arkansas real estate broker exam",
+      "total": 120,
+      "general": 0,
+      "passPct": 70,
+      "blueprint": {
+        "rebARCommission": 5,
+        "rebARLicense": 12,
+        "rebAROther": 7,
+        "rebARSupervise": 8,
+        "rebARTrust": 8,
+        "rebARBusiness": 6,
+        "rebARAgency": 10,
+        "rebAgency": 10,
+        "rebProperty": 6,
+        "rebTitle": 6,
+        "rebValue": 6,
+        "rebARManage": 12,
+        "rebPractice": 5,
+        "rebEnvironment": 4,
+        "rebFinance": 12,
+        "rebMath": 3
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Arkansas unified broker outline (effective Dec 2025) and current Arkansas law. Not affiliated with AREC or Pearson VUE; confirm rules in official AREC materials.",
+      "passLine": "The real exam needs a scaled score of 70, which is not a percentage of correct answers.",
+      "trainingCovers": "Arkansas license law, trust funds, agency, contracts and property management",
+      "heroLead": "Arkansas license law, supervision, trust funds, agency and property management.",
+      "testsHeading": "Full-length practice exam · 120 questions weighted to the Pearson VUE Arkansas broker outline",
+      "setNames": {
+        "1": "Arkansas License Law & Commission",
+        "2": "Arkansas Brokerage, Trust Funds & Agency",
+        "3": "Property, Value & Management",
+        "4": "Contracts, Federal Law, Finance & Math"
+      },
+      "setCategories": {
+        "1": [
+          "rebARCommission",
+          "rebARLicense",
+          "rebAROther"
+        ],
+        "2": [
+          "rebARSupervise",
+          "rebARTrust",
+          "rebARBusiness",
+          "rebARAgency"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebARManage"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance",
+          "rebMath"
+        ]
+      },
+      "note": "120 items at the ten area percentages of the Pearson VUE Arkansas Unified Real Estate Broker outline (#090402, 06/2026, effective Dec 1, 2025), rounded to whole questions. One exam, no separate national part, so general is 0. 16 adapted national items and 104 new items. Official minutes are not published for this exam. Rules are 17 CAR Part 220 as amended September 20, 2026. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebARCommission": "Arkansas: Commission and Recovery Fund",
+        "rebARLicense": "Arkansas: Licensing",
+        "rebAROther": "Arkansas: Time-Shares and Auctions",
+        "rebARSupervise": "Arkansas: Broker Supervision",
+        "rebARTrust": "Arkansas: Trust Funds and Records",
+        "rebARBusiness": "Arkansas: Advertising, Listings and Pay",
+        "rebARAgency": "Arkansas: Agency and Disclosure",
+        "rebAgency": "Contracts & Agency",
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebARManage": "Arkansas: Property Management",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations"
+      }
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "idBase": 13411850,
+      "examLabel": "Iowa Broker",
+      "fullName": "Iowa real estate broker exam",
+      "total": 115,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 9,
+        "rebTitle": 7,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebIALicense": 12,
+        "rebIATrust": 7,
+        "rebIAOffice": 8,
+        "rebIAAgency": 9,
+        "rebIADisclosure": 4
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Iowa broker outlines (bulletin effective Dec 2025) and current Iowa law. Not affiliated with the Iowa Real Estate Commission or PSI; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs 60 of 80 national points and 30 of 40 Iowa answers, each part passed on its own.",
+      "trainingCovers": "Iowa law and national broker topics",
+      "setNames": {
+        "1": "Iowa License Law & Trust Accounts",
+        "2": "Iowa Agency, Disclosure & Broker Duties",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebIALicense",
+          "rebIATrust"
+        ],
+        "2": [
+          "rebIAAgency",
+          "rebIAOffice",
+          "rebIADisclosure"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "75 national and 40 Iowa items, the question counts in the PSI bulletin (effective 12/8/2025). National percentages are applied to 75 questions. The national part is worth 80 points because some questions score up to two; that is not modelled. 10 adapted national items and 105 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebIALicense": "Iowa: Licensing and Discipline",
+        "rebIATrust": "Iowa: Trust Accounts and Property Management",
+        "rebIAOffice": "Iowa: Broker Responsibilities",
+        "rebIAAgency": "Iowa: Contracts and Agency",
+        "rebIADisclosure": "Iowa: Disclosures and Civil Rights"
+      }
     }
   ]
 }

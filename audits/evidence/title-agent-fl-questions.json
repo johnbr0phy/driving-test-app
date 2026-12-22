@@ -1,0 +1,2808 @@
+{
+  "bank": "data/title-agent-fl-questions.json",
+  "sources": "tools/titleagent/states/titleagent-fl/sources.md",
+  "items": {
+    "TIAFL-RULE-001": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The first $100,000 is charged at $5.75 per thousand.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003",
+          "edition": "Rule 69O-186.003, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(1)(a)1.a.",
+          "quote": "From $0 to $100,000 of liability written $5.75"
+        },
+        {
+          "claim": "The next band is charged at $5.00 per thousand.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003",
+          "edition": "Rule 69O-186.003, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(1)(a)1.a.",
+          "quote": "From $100,000 to $1 million, add $5.00"
+        },
+        {
+          "claim": "These bands are the original rates for owner's insurance.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003",
+          "edition": "Rule 69O-186.003, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(1)(a)1.a.",
+          "quote": "The Premium for the original owner's or for leasehold insurance shall be: Per Thousand"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100*5.75+200*5",
+          "result": "1,575",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100*5.75",
+          "result": "575",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "200*5",
+          "result": "1,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100*5.75+200*5",
+          "result": "1,575",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "97385bbe4e377c428681cd10889574e901747142893bf2ea19c656504319373d",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Rule (1)(a)1.a. sets the original owner's table: $5.75 per thousand on the first $100,000, then $5.00 up to $1 million. I recomputed 575 + 1,000 = 1,575. A flat 5.75 gives 1,725, a flat 5.00 gives 1,500, and 930 is 330 + 600 from the reissue table in (2)(a), which the words 'original rates' rule out.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003": "1537090d4047fcf08f7cb6d3f43f836f822bad2d5d51918a1f3a8f880c835a3b"
+      }
+    },
+    "TIAFL-RULE-002": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Retention is 30% from $100,000 to $1 million.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003",
+          "edition": "Rule 69O-186.003, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(1)(a)1.a.",
+          "quote": "From $100,000 to $1 million, add $5.00 30%"
+        },
+        {
+          "claim": "At least 30% must be retained on policies sold by agents.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003",
+          "edition": "Rule 69O-186.003, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(9)(a)",
+          "quote": "A title insurer shall receive and retain at least 30% of the risk premium for policies sold by agents"
+        },
+        {
+          "claim": "The 35% and 40% floors belong to larger layers.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003",
+          "edition": "Rule 69O-186.003, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(1)(a)1.a.",
+          "quote": "Over $1 million to and up to $5 million, add $2.50 35% Over $5 million and up to $10 million, add $2.25 40%"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c3aa328a43fadb8f23f5f687fc6b278bde12e1193129e4ea1ef2ea8378ca96e",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "The Minimum Insurer Retention column prints 30% beside both the $0 to $100,000 and the $100,000 to $1 million bands, and (9)(a) repeats 30% as the floor for policies sold by agents. A $500,000 policy never reaches the 35% band over $1 million or the 40% band over $5 million; 20% is below the floor.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003": "1537090d4047fcf08f7cb6d3f43f836f822bad2d5d51918a1f3a8f880c835a3b"
+      }
+    },
+    "TIAFL-RULE-003": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The portion not required to be retained may be rebated to the payer.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+          "edition": "2026 Florida Statutes, section 626.9541",
+          "locator": "626.9541(1)(h)3.b.",
+          "quote": "that portion of the premium that is not required to be retained by the insurer pursuant to s. 627.782(1), or any other agent charge or fee to the person responsible for paying the premium, charge, or fee"
+        },
+        {
+          "claim": "No part may be paid for a referral.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+          "edition": "2026 Florida Statutes, section 626.9541",
+          "locator": "626.9541(1)(h)3.c.",
+          "quote": "be paid directly or indirectly for the referral of title insurance business"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dce6d90acee2e1614ef699e740c2ee0353bc2ff7cff45db04761b3c74919b709",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "626.9541(1)(h)3.a. bans title rebates, then 3.b. carves out the premium not required to be retained by the insurer when it goes to the person paying the premium. That excludes the retained share even if the insurer agrees, there is no 10% cap in the text, and the carve-out defeats 'no part'. Sub-subparagraph c. supports the referral sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/626.9541": "2ab01602a5e8bf92ed1efbfd789e64fb220f43e45544a374ce77430d777c4f61"
+      }
+    },
+    "TIAFL-RULE-004": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "A title agency may give an advertising item worth up to $25.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+          "edition": "2026 Florida Statutes, section 626.9541",
+          "locator": "626.9541(1)(m)2.",
+          "quote": "from giving to insureds, prospective insureds, or others, for the purpose of advertising, any article of merchandise having a value of not more than $25"
+        },
+        {
+          "claim": "Other insurers have a $100 yearly limit.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+          "edition": "2026 Florida Statutes, section 626.9541",
+          "locator": "626.9541(1)(m)1.a.",
+          "quote": "or other items having a total value of $100 or less per insured or prospective insured in any calendar year"
+        },
+        {
+          "claim": "The $100 rule does not apply to title agencies.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+          "edition": "2026 Florida Statutes, section 626.9541",
+          "locator": "626.9541(1)(m)2.",
+          "quote": "A person or entity governed by this subparagraph is not subject to subparagraph 1."
+        },
+        {
+          "claim": "Logo items within the limit may go to a broker.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69B-186-010",
+          "edition": "Rule 69B-186.010, F.A.C., amended 5-13-18, Cornell LII copy read 2026-12-22",
+          "locator": "(5)(a)",
+          "quote": "Promotional items with a company logo of the title insurance agent or agency, with a value not to exceed the amount allowed by Section 626.9541(1)(m), F.S., per item"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb3b570802032fbaed6e5d74a16e679fb79dd5f827cf25cf5ca842583f0f5c2f",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "626.9541(1)(m)2. allows a title agent or agency to give insureds 'or others' an advertising article worth not more than $25 and says it is not subject to subparagraph 1, where the $100 yearly figure sits. Rule 69B-186.010(5)(a) ties logo items to that same limit per item, and its referrer definition includes brokers. $10 and $50 appear nowhere.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/626.9541": "2ab01602a5e8bf92ed1efbfd789e64fb220f43e45544a374ce77430d777c4f61",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69B-186-010": "5807888b1647508cefe8864c3d5ee32ed6110a047ad311e93ea76f1ff9192571"
+      }
+    },
+    "TIAFL-RULE-005": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Liability is three times the title charges.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap27-sec2608.pdf",
+          "edition": "12 U.S.C. 2608, 2024 edition",
+          "locator": "12 U.S.C. 2608(b)",
+          "quote": "shall be liable to the buyer in an amount equal to three times all charges made for such title insurance"
+        },
+        {
+          "claim": "A seller may not require the buyer to use a particular title company.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap27-sec2608.pdf",
+          "edition": "12 U.S.C. 2608, 2024 edition",
+          "locator": "12 U.S.C. 2608(a)",
+          "quote": "No seller of property that will be purchased with the assistance of a federally related mortgage loan shall require directly or indirectly, as a condition to selling the property, that title insurance covering the property be purchased by the buyer from any particular title company."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "17b356c21801f76ae0aebac2ebaeb9ee913c6ac42188d7b8cfd3efb738ba3c4b",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "12 U.S.C. 2608(a) bars a seller from conditioning the sale on a particular title company with a federally related loan, and (b) sets liability to the buyer at three times all title insurance charges. The section contains no double, flat or refund-only remedy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap27-sec2608.pdf": "54288cc86606f8ee6743c105e3f975b471136f56fa48b6375d96c0c41df5f8fe"
+      }
+    },
+    "TIAFL-RULE-006": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Affiliated business arrangement documents are kept for 5 years after execution, not 2, 3 or 7.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf",
+          "edition": "12 CFR 1024.15, January 1, 2026 edition",
+          "locator": "12 CFR 1024.15(d)",
+          "quote": "Any documents provided pursuant to this section shall be retained for 5 years after the date of execution."
+        },
+        {
+          "claim": "The disclosure is a document provided under this section and explains the ownership and financial interest.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf",
+          "edition": "12 CFR 1024.15, January 1, 2026 edition",
+          "locator": "12 CFR 1024.15(b)(1)",
+          "quote": "a written disclosure, in the format of the Affiliated Business Arrangement Disclosure Statement set forth in appendix D of this part, of the nature of the relationship (explaining the ownership and financial interest) between the provider of settlement services (or business incident thereto) and the person making the referral"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "58201dc64a134b84450f2af25469e8d284459350838517f229052b56561f0c97",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Read 12 CFR 1024.15 in the January 1, 2026 edition. Paragraph (d) requires any documents provided under the section to be retained for 5 years after the date of execution, and the affiliated business disclosure is the document provided under (b)(1). Execution is signing, matching the stem. No 2, 3 or 7 year retention period appears in the section, so those fail. The explanation's description of ownership and financial interest is the wording of (b)(1).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf": "bebd5840a43f60f893e386c2154f258e1c0c39d49ebdf593723df04ed0dbf702"
+      }
+    },
+    "TIAFL-RULE-007": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "An inaccurate APR is a trigger.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "1026.19(f)(2)(ii)(A)",
+          "quote": "The annual percentage rate disclosed under § 1026.38(o)(4) becomes inaccurate, as defined in § 1026.22."
+        },
+        {
+          "claim": "A changed loan product is a trigger.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "1026.19(f)(2)(ii)(B)",
+          "quote": "The loan product is changed, causing the information disclosed under"
+        },
+        {
+          "claim": "An added prepayment penalty is a trigger.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "1026.19(f)(2)(ii)(C)",
+          "quote": "A prepayment penalty is added, causing the statement regarding a prepayment penalty"
+        },
+        {
+          "claim": "Other corrections are due at or before consummation.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "1026.19(f)(2)(i)",
+          "quote": "so that the consumer receives the corrected disclosures at or before consummation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff9f82f9c4bcc33be96dbd5975a3a037f7037080ec4018da0d9645c40247e3d4",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "1026.19(f)(2)(ii) lists three triggers only: an inaccurate APR, a changed loan product and an added prepayment penalty. Recording fees, tax prorations and title charges are changes under (f)(2)(i), which only need corrected disclosures at or before consummation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf": "5269019d84cb7c806ba4ed5ba7771bdcedcefcdb3728caffd12416cd6976a15e"
+      }
+    },
+    "TIAFL-RULE-008": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The threshold is 500 individuals in the state.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/501.171",
+          "edition": "2026 Florida Statutes, section 501.171",
+          "locator": "501.171(3)(a)",
+          "quote": "notice to the department of any breach of security affecting 500 or more individuals in this state"
+        },
+        {
+          "claim": "The department is Legal Affairs.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/501.171",
+          "edition": "2026 Florida Statutes, section 501.171",
+          "locator": "501.171(1)(e)",
+          "quote": "“Department” means the Department of Legal Affairs."
+        },
+        {
+          "claim": "More than 1,000 notices trigger notice to credit reporting agencies.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/501.171",
+          "edition": "2026 Florida Statutes, section 501.171",
+          "locator": "501.171(5)",
+          "quote": "of more than 1,000 individuals at a single time, the covered entity shall also notify, without unreasonable delay, all consumer reporting agencies"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "656dcfdd3600398de5d21444e79f92860c9a6ba5b72e548e9b48f7335c5672d1",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "501.171(3)(a) requires notice to the department for a breach affecting 500 or more individuals in the state, and (1) defines the department as Legal Affairs. An agency is a covered entity as a commercial entity holding personal data. 1,000 belongs to the credit agency notice in (5); 100 and 250 are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/501.171": "eaddc0eecc49aa6aebe959d180ca69ac16e656d0473c5aa911c38cef398921b6"
+      }
+    },
+    "TIAFL-RULE-009": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The simultaneous mortgage policy minimum is $25.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003",
+          "edition": "Rule 69O-186.003, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(5)(a)",
+          "quote": "The rate for the mortgage policy or policies so simultaneously issued will be a minimum $25.00 for an amount of insurance not in excess of the owner's policy"
+        },
+        {
+          "claim": "The usual minimum is $100.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003",
+          "edition": "Rule 69O-186.003, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(1)(b)1.b.",
+          "quote": "The minimum premium for all conveyances except multiple conveyances shall be $100."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "86f9446d6f9922f2431bc91737562efd04f96e9d884ccfca8ad594c2f37458ab",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Rule (5)(a) gives a $25.00 minimum rate for a mortgage policy issued with an owner's policy on identical land, for insurance not above the owner's amount, which an equal policy meets. $60 is the multiple conveyance minimum, $100 the ordinary minimum and $200 the new home purchase minimum in (3)(c).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003": "1537090d4047fcf08f7cb6d3f43f836f822bad2d5d51918a1f3a8f880c835a3b"
+      }
+    },
+    "TIAFL-RULE-010": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The limit is less than 3 years.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003",
+          "edition": "Rule 69O-186.003, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(2)(b)2.",
+          "quote": "Policies issued with an effective date of less than 3 years after the effective date of the policy insuring the seller or mortgagor in the current transaction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "beb8273cec532623cba4f71ec3e3bab10d35cf2019ba427c6bb4ca600b1dd0ef",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Rule (2)(b)2. applies reissue rates when the new policy is effective less than 3 years after the policy insuring the seller. The unimproved land and refinance branches do not fit a home resale. Five and ten years appear only in the substitution loan table in (4), and seven is not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003": "1537090d4047fcf08f7cb6d3f43f836f822bad2d5d51918a1f3a8f880c835a3b"
+      }
+    },
+    "TIAFL-POL-001": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The period is 180 days, then the commitment terminates.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/alta-commitment-2021.pdf",
+          "edition": "2021 ALTA Commitment v. 01.00 (07-01-2021), Office of Insurance Regulation",
+          "locator": "Commitment to Issue Policy",
+          "quote": "have not been met within 180 days after the Commitment Date, this Commitment terminates and the Company’s liability and obligation end"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a34c24239ef8c7302c9106be54179995bb9a1aeca3689f35b340108e57ecbfe2",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "The Commitment to Issue Policy paragraph on the form filed with the Florida office says the commitment terminates if Part I Requirements are not met within 180 days after the Commitment Date. The number is printed, not blank, so 30, 90 and 365 days are wrong. The explanation's end of liability is in the same sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/alta-commitment-2021.pdf": "1be6c06e37a456f6132a62574152f01e0f80130773d4adfcc022d64f6f46520c"
+      }
+    },
+    "TIAFL-POL-002": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The Amount of Insurance rises by 15%.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf",
+          "edition": "2021 ALTA Owner's Policy v. 01.00 (07-01-2021) with Florida modifications, Office of Insurance Regulation",
+          "locator": "Condition 8.d.",
+          "quote": "the Amount of Insurance will be increased by 15%"
+        },
+        {
+          "claim": "The increase applies when the insurer fails to establish the Title.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf",
+          "edition": "2021 ALTA Owner's Policy v. 01.00 (07-01-2021) with Florida modifications, Office of Insurance Regulation",
+          "locator": "Condition 8.d.",
+          "quote": "If the Company pursues its rights under Condition 5.b. and is unsuccessful in establishing the Title, as insured"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e75258d14699f047a1cd6a08f99e52294e283abb81845403f1c260a06db09259",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Owner's policy Condition 8.d.i. raises the Amount of Insurance by 15% when the Company pursues its rights under 5.b. and fails to establish the Title. The stem describes that lost suit. The Florida-modified 2021 form has no 10%, 25% or 50% figure for this event.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf": "e5f097b4d69a4f8eb2c03b1782ba8cacae05b70fc585f39f4ca5e83c457ff788"
+      }
+    },
+    "TIAFL-POL-003": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Liability is limited to good faith reliance expense in the interval.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/alta-commitment-2021.pdf",
+          "edition": "2021 ALTA Commitment v. 01.00 (07-01-2021), Office of Insurance Regulation",
+          "locator": "Commitment Condition 5.a.",
+          "quote": "is limited to the Proposed Insured’s actual expense incurred in the interval between the Company’s delivery to the Proposed Insured of the Commitment and the delivery of the amended Commitment, resulting from the Proposed Insured’s good faith reliance to:"
+        },
+        {
+          "claim": "It is capped at the amount of insurance if that is less.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/alta-commitment-2021.pdf",
+          "edition": "2021 ALTA Commitment v. 01.00 (07-01-2021), Office of Insurance Regulation",
+          "locator": "Commitment Condition 5.d.",
+          "quote": "does not exceed the lesser of the Proposed Insured’s actual expense incurred in good faith"
+        },
+        {
+          "claim": "The condition applies to earlier recorded matters added by amendment.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/alta-commitment-2021.pdf",
+          "edition": "2021 ALTA Commitment v. 01.00 (07-01-2021), Office of Insurance Regulation",
+          "locator": "Commitment Condition 4",
+          "quote": "recorded in the Public Records prior to the Commitment Date, any liability of the Company is limited by Commitment Condition 5"
+        },
+        {
+          "claim": "A Proposed Insured who knew of the matter cannot recover.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/alta-commitment-2021.pdf",
+          "edition": "2021 ALTA Commitment v. 01.00 (07-01-2021), Office of Insurance Regulation",
+          "locator": "Commitment Condition 5.b.",
+          "quote": "had Knowledge of the matter and did not notify the Company about it in writing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "caec190e28b84273a52732014a06484a21e05b8dbe5898c18e4ac3a926c2c1f8",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Commitment Condition 4 sends an amendment adding an earlier recorded lien to Condition 5, where 5.a. allows only actual expense from good faith reliance before the amendment, and none if the Proposed Insured knew. The stem supplies lack of knowledge. The Proposed Amount is a cap in 5.d., not the measure, and neither a premium refund nor lost profit is allowed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/alta-commitment-2021.pdf": "1be6c06e37a456f6132a62574152f01e0f80130773d4adfcc022d64f6f46520c"
+      }
+    },
+    "TIAFL-POL-004": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Liability is the least of the listed amounts.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-loan-policy.pdf",
+          "edition": "2021 ALTA Loan Policy v. 01.00 (07-01-2021) with Florida modifications, Office of Insurance Regulation",
+          "locator": "Condition 8.a.",
+          "quote": "does not exceed the least of: i. the Amount of Insurance; ii. the Indebtedness; iii. the difference between the fair market value of the Title, as insured, and the fair market value of the Title subject to the matter insured against by this policy"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "95fb781e93669a6d926cbde9d5a6afd2acb632d138cfb43fc1768e08cdc1881c",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Loan policy Condition 8.a. takes the least of the Amount of Insurance ($200,000), the Indebtedness ($150,000) and the drop in the Title's fair market value ($170,000). The debt is smallest, so the limit is $150,000. The $20,000 difference is no measure in the policy, and the government agency item does not arise here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-loan-policy.pdf": "22133fad1fd7f1e00cd42e81cead483804ea64745b3fdd74a6c92cac61563167"
+      }
+    },
+    "TIAFL-POL-005": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The survey must be completed within 90 days before closing.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.7842",
+          "edition": "2026 Florida Statutes, section 627.7842",
+          "locator": "627.7842(1)(a)",
+          "quote": "has been completed on the property within 90 days before the date of closing, the title policy may only except from coverage the encroachments, overlays, boundary line disputes, and other matters which are actually shown on the survey"
+        },
+        {
+          "claim": "Known facts may be excepted if disclosed.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.7842",
+          "edition": "2026 Florida Statutes, section 627.7842",
+          "locator": "627.7842(2)",
+          "quote": "has knowledge of facts requiring the exceptions, notwithstanding the survey or affidavits, if the insurer, agent, or agency discloses such facts to the proposed insured"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0510e2d6149108621e19d157624294dce424a2823ca609e59b93fdebe4ca89e1",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "627.7842(1)(a) limits survey exceptions to matters actually shown when a certified survey was completed within 90 days before closing. No other survey age is given, so 30, 60 and 180 days fail. Subsection (2) supports the sentence on known facts that are disclosed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/627.7842": "790d44a53c063ad31fd41ea1420f2b16be3f81f281c9e95ce4f89f21cb299ea1"
+      }
+    },
+    "TIAFL-POL-006": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Disbursing funds triggers gap coverage.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.7841",
+          "edition": "2026 Florida Statutes, section 627.7841",
+          "locator": "627.7841",
+          "quote": "through its officers, employees, agents, or agencies disburses settlement or closing funds, the title insurer shall insure against the possible existence of adverse matters or defects in the title which are recorded during the period of time between the effective date of the commitment and the date of recording"
+        },
+        {
+          "claim": "Known matters are left out.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.7841",
+          "edition": "2026 Florida Statutes, section 627.7841",
+          "locator": "627.7841",
+          "quote": "except as to matters of which the insured has knowledge"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c3ed2b2e82bd4b0dd63b048f13cf7ff26a20ad59243fdf960b6057cddbee9827",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "627.7841 puts the duty on the title insurer when it, through its agents or agencies, disburses settlement or closing funds, and covers matters recorded between the commitment's effective date and recording. A survey, a seller's affidavit and a loan policy purchase are not triggers in the section. Matters known to the insured are excepted, as the stem's 'unknown' reflects.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/627.7841": "79b1fe413bebf3757fe62f747affe63a7e38d3519583a02c8789e858532b3419"
+      }
+    },
+    "TIAFL-POL-007": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Area shortages are excluded.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf",
+          "edition": "2021 ALTA Owner's Policy v. 01.00 (07-01-2021) with Florida modifications, Office of Insurance Regulation",
+          "locator": "Exclusion 7",
+          "quote": "Any discrepancy in the quantity of the area, square footage, or acreage of the Land or of any improvement to the Land"
+        },
+        {
+          "claim": "Covered Risks yield to the Exclusions as well as to Schedule B.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf",
+          "edition": "2021 ALTA Owner's Policy v. 01.00 (07-01-2021) with Florida modifications, Office of Insurance Regulation",
+          "locator": "Covered Risks, opening paragraph",
+          "quote": "SUBJECT TO THE EXCLUSIONS FROM COVERAGE, THE EXCEPTIONS FROM COVERAGE CONTAINED IN SCHEDULE B, AND THE CONDITIONS"
+        },
+        {
+          "claim": "Survey coverage is for encroachments, overlaps and similar matters.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf",
+          "edition": "2021 ALTA Owner's Policy v. 01.00 (07-01-2021) with Florida modifications, Office of Insurance Regulation",
+          "locator": "Covered Risk 2.c.",
+          "quote": "would have been disclosed by an accurate and complete land title survey of the Land"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "05a6c74d02bb3b01074f223be26237e75d4b0f9658602f50794ad33f5f41da3d",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Exclusion 7 of the 2021 owner's form removes any discrepancy in the area, square footage or acreage of the Land, with no survey condition. The Covered Risks open 'subject to the Exclusions', so the 2.c. survey language and a clean Schedule B cannot restore cover. That defeats both 'covered' options and the survey-dependent exclusion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf": "e5f097b4d69a4f8eb2c03b1782ba8cacae05b70fc585f39f4ca5e83c457ff788"
+      }
+    },
+    "TIAFL-POL-008": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Coverage continues for deed warranties.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf",
+          "edition": "2021 ALTA Owner's Policy v. 01.00 (07-01-2021) with Florida modifications, Office of Insurance Regulation",
+          "locator": "Condition 2.c.",
+          "quote": "has liability for warranties given by the Insured in any transfer or conveyance of the Insured’s Title"
+        },
+        {
+          "claim": "A buyer who is not the Insured is not covered.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf",
+          "edition": "2021 ALTA Owner's Policy v. 01.00 (07-01-2021) with Florida modifications, Office of Insurance Regulation",
+          "locator": "Condition 2",
+          "quote": "This policy does not continue in force or effect in favor of any person or entity that is not the Insured and acquires the Title"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d60eb8dbd8f2d34120593d8aa487f3ce32c1d0acd1c54dddb619bcb1894ec712",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Condition 2.c. continues the policy for an Insured who has liability for warranties given in a conveyance, which a warranty deed creates. The same condition says the policy does not run to a person who is not the Insured and acquires the Title. No 12-month tail exists, and termination on conveyance is subject to 2.c. A cash sale leaves no purchase money mortgage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf": "e5f097b4d69a4f8eb2c03b1782ba8cacae05b70fc585f39f4ca5e83c457ff788"
+      }
+    },
+    "TIAFL-POL-009": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Part I lists requirements.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/alta-commitment-2021.pdf",
+          "edition": "2021 ALTA Commitment v. 01.00 (07-01-2021), Office of Insurance Regulation",
+          "locator": "Schedule B, Part I",
+          "quote": "All of the following Requirements must be met:"
+        },
+        {
+          "claim": "Part II lists exceptions.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/alta-commitment-2021.pdf",
+          "edition": "2021 ALTA Commitment v. 01.00 (07-01-2021), Office of Insurance Regulation",
+          "locator": "Schedule B, Part II",
+          "quote": "will include the following Exceptions unless cleared to the satisfaction of the Company:"
+        },
+        {
+          "claim": "A lien payoff needs a recorded release.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf",
+          "edition": "7 CFR part 1927, January 1, 2026 edition",
+          "locator": "Section 1927.58(a)",
+          "quote": "Loan funds for the payment of a lien may be disbursed only upon the recording of a discharge, satisfaction, or release of prior lien interests"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "538562b54fdad8f2a38838de46277bd210abd20200c4c478664e5e29a5641ca3",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "The commitment form heads Schedule B, Part I 'Requirements' that must all be met before the policy issues, and Part II lists Exceptions the policy will carry. A mortgage that must be released is a Requirement. 7 CFR 1927.58(a) shows a lien payoff is tied to a recorded release. Schedule A carries parties, estate and amounts; the Conditions are general terms.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/alta-commitment-2021.pdf": "1be6c06e37a456f6132a62574152f01e0f80130773d4adfcc022d64f6f46520c",
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf": "a242648490c94aeb36d59177c50f33dc9635efc953a305e033b835536afb110d"
+      }
+    },
+    "TIAFL-POL-010": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Value is set at the date of discovery.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf",
+          "edition": "2021 ALTA Owner's Policy v. 01.00 (07-01-2021) with Florida modifications, Office of Insurance Regulation",
+          "locator": "Condition 8.b.",
+          "quote": "is calculated using the date the Insured discovers the defect, lien, encumbrance, adverse claim, or other matter insured against by this policy"
+        },
+        {
+          "claim": "The Date of Policy may be chosen for void title.",
+          "url": "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf",
+          "edition": "2021 ALTA Owner's Policy v. 01.00 (07-01-2021) with Florida modifications, Office of Insurance Regulation",
+          "locator": "Condition 8.c.",
+          "quote": "If, at the Date of Policy, the Title to all of the Land is void by reason of a matter insured against by this policy, then the Insured Claimant may, by written notice given to the Company, elect to use the Date of Policy"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3c1d86a0b6aaa04b2187a0724823de827a69acd3dfd534704df71b43d5cf4a74",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Condition 8.b. calculates fair market value using the date the Insured discovers the defect, which matches 'normally'. The Date of Policy is an election under 8.c. for wholly void title, and the date notice is received is an election under 8.d. after a failed action. Payment date is not used.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://floir.gov/docs-sf/property-casualty-libraries/title-insurance-2021-forms/2021-alta-owners-policy.pdf": "e5f097b4d69a4f8eb2c03b1782ba8cacae05b70fc585f39f4ca5e83c457ff788"
+      }
+    },
+    "TIAFL-SRC-001": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The root is the last transaction recorded at least 30 years before.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/712.01",
+          "edition": "2026 Florida Statutes, section 712.01",
+          "locator": "712.01(6)",
+          "quote": "which is the last title transaction to have been recorded at least 30 years before the time when marketability is being determined"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2027-30",
+          "result": "1997",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "08f7b6780af7b60df9a32f877d3fa60aac8a6d3667caf82a2c593d2935567acd",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "712.01(6) defines the root as the last title transaction recorded at least 30 years before marketability is determined. 2027 - 30 = 1997, so 1961 and 1988 qualify and 1988 is the last. The 2004 and 2016 deeds are 23 and 11 years old, too recent.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/712.01": "dbc976499addce4c6da3767d8f9384b5d12408b8228373baccb38a7a13a34a52"
+      }
+    },
+    "TIAFL-SRC-002": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Use of any part preserves the entire easement.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/712.03",
+          "edition": "2026 Florida Statutes, section 712.03",
+          "locator": "712.03(5)",
+          "quote": "so long as the same are used and the use of any part thereof shall except from the operation hereof the right to the entire use thereof"
+        },
+        {
+          "claim": "Public utility easements fall under the same use rule.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/712.03",
+          "edition": "2026 Florida Statutes, section 712.03",
+          "locator": "712.03(5)",
+          "quote": "including those of a public utility or of a governmental agency, so long as the same are used"
+        },
+        {
+          "claim": "Interests that rest on events before the root are otherwise extinguished.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/712.04",
+          "edition": "2026 Florida Statutes, section 712.04",
+          "locator": "712.04",
+          "quote": "the existence of which depends upon any act, title transaction, event, zoning requirement, building or development permit, or omission that occurred before the effective date of the root of title"
+        },
+        {
+          "claim": "A recording protects an interest only when it comes after the root of title.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/712.03",
+          "edition": "2026 Florida Statutes, section 712.03",
+          "locator": "712.03(4)",
+          "quote": "arising out of a title transaction which has been recorded subsequent to the effective date of the root of title"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "17521bf9bfce31d86ce9d15fec5a660e938fc091e7067348aca989f378f7a228",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "712.03(5) excepts easements, recorded or not and public utilities included, so long as they are used, and use of any part saves the entire use, so C is right. The stem now fixes a 1985 root, which is over 30 years old under 712.01(6). The 1950 recording is before it, so 712.03(4) does not help and 712.04 would extinguish the easement. Later records omit it, so 712.03(1) and (2) do not help either. A utility owner gets no pass without use, and landowner knowledge is not among the 712.03 exceptions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/712.03": "4eb1b321a016b479ff47139c011c0635c3a339a0195046392b6072ad4f057853",
+        "https://www.flsenate.gov/Laws/Statutes/2026/712.04": "953575c5f298f1cef0ccd2db219df39242e70584a4e32fceaa51d8c4add17535"
+      }
+    },
+    "TIAFL-SRC-003": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Liens for services, fines and penalties must be recorded; utility liens are excepted.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/695.01",
+          "edition": "2026 Florida Statutes, section 695.01",
+          "locator": "695.01(3)",
+          "quote": "for an improvement, service, fine, or penalty, other than a lien for taxes, non-ad valorem or special assessments, or utilities, is valid and effectual in law or equity against creditors or subsequent purchasers for a valuable consideration only if the lien is recorded"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d07b56e129fce8a091ba364d67027f0b390a5a20c9592096020c7621f306d4c4",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "695.01(3) says a governmental lien for an improvement, service, fine or penalty binds later purchasers only if recorded, other than a lien for taxes, assessments or utilities. Water service is a utility. A code fine is a fine, lot clearing is worded as a service and a late permit charge as a penalty, so those three need recording.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/695.01": "94a966e03b44d7b1a401a4ce7193c0cc4b5da0c43485e256ad915dd6e58dd2ad"
+      }
+    },
+    "TIAFL-SRC-004": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Retention is at least 7 years, in the files of the insurer or agent.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.7845",
+          "edition": "2026 Florida Statutes, section 627.7845",
+          "locator": "627.7845(2)",
+          "quote": "to be preserved and retained in its files or in the files of its title insurance agent or agency for at least 7 years after the title insurance commitment or title insurance policy was issued"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a312cfbf9a3c4165214cb936d88e67b761fc8eba539381f1c16009f1ccc4ee37",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "627.7845(2) requires evidence of the title search and insurability decision to be kept at least 7 years after the commitment or policy was issued, in the insurer's or its agent's files. The section gives no 3, 5 or 10 year period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/627.7845": "8a7ad9236f94bdaaac9a30eecb1ff8a2ae406bedfcb2de78f58dd12357b21f13"
+      }
+    },
+    "TIAFL-SRC-005": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "A section is about 640 acres.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf",
+          "edition": "43 U.S.C. 751, 2024 edition",
+          "locator": "43 U.S.C. 751, Third",
+          "quote": "The township shall be subdivided into sections, containing, as nearly as may be, six hundred and forty acres each"
+        },
+        {
+          "claim": "A quarter section is about 160 acres.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, QUARTER SECTION",
+          "quote": "One-fourth of a section, containing 160 acres more or less."
+        },
+        {
+          "claim": "A quarter-quarter section is about 40 acres.",
+          "url": "https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf",
+          "edition": "BLM Specifications for Descriptions of Land",
+          "locator": "Chapter I, legal subdivisions",
+          "quote": "the unit of administration is the quarter-quarter section of nominally 40 acres"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "640/4/4",
+          "result": "40",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "640/4",
+          "result": "160",
+          "unit": "acres",
+          "target": "explanation"
+        },
+        {
+          "expression": "640/4/4",
+          "result": "40",
+          "unit": "acres",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "b38d6d44bc47cc2562ab213e124d77ea879c46bb584987ea9c315d7d89d8ff5b",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "43 U.S.C. 751 makes a section about 640 acres. I computed 640/4 = 160 for the SE 1/4 and 160/4 = 40 for its NW 1/4, and the BLM specifications call the quarter-quarter nominally 40 acres. 20, 80 and 160 stop at the wrong number of divisions.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf": "13f12b38df1ade3ec1bdcb380908befb2ccb4c56076ba859f752bc0e3a78e98f",
+        "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf": "b602a6032c15a249ba51083b0b207c673a269afb082813e55655587628b24dea",
+        "https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf": "dc9549213e25200878fcd1d13ba283abebb1d026b060d85660900906f2263915"
+      }
+    },
+    "TIAFL-SRC-006": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Numbering starts in the northeast and alternates.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf",
+          "edition": "43 U.S.C. 751, 2024 edition",
+          "locator": "43 U.S.C. 751, Third",
+          "quote": "beginning with the number one in the northeast section and proceeding west and east alternately through the township with progressive numbers, until the thirty-six be completed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00d0f2841a3a590498cf78f8d44b9c07581a38f0af287af62a9a5ccbb19810b2",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "43 U.S.C. 751, Third, numbers sections 'beginning with the number one in the northeast section' and proceeding west and east alternately until 36. That fixes section 1 in the northeast corner; 6 falls in the northwest, 31 in the southwest and 36 in the southeast.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf": "13f12b38df1ade3ec1bdcb380908befb2ccb4c56076ba859f752bc0e3a78e98f"
+      }
+    },
+    "TIAFL-SRC-007": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "A lot is numbered and not an aliquot part.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, LOT",
+          "quote": "A subdivision of a section which is not described as an aliquot part of the section, but which is designated by number"
+        },
+        {
+          "claim": "Its acreage varies.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, LOT",
+          "quote": "A lot may be regular or irregular in shape and its acreage varies from that of regular subdivisions."
+        },
+        {
+          "claim": "Government lot is the common name.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, LOT",
+          "quote": "The term “Government Lot” is commonly used by persons outside the Bureau of Land Management in referring to such a subdivision of a section."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69747051fa2c630ddd8368554f9abfb695b9a3579b06c6847862ea1141b20320",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "The BLM glossary defines a lot as a section subdivision not described as an aliquot part but designated by number, and says 'Government Lot' is the common name. It also says acreage varies, which defeats 'exactly 40 acres'. The term says nothing on present ownership, and it treats private subdivision lots as a separate use.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf": "b602a6032c15a249ba51083b0b207c673a269afb082813e55655587628b24dea"
+      }
+    },
+    "TIAFL-SRC-008": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Townships are six miles square.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf",
+          "edition": "43 U.S.C. 751, 2024 edition",
+          "locator": "43 U.S.C. 751, First",
+          "quote": "so as to form townships of six miles square"
+        },
+        {
+          "claim": "A township has 36 sections of one square mile.",
+          "url": "https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf",
+          "edition": "BLM Specifications for Descriptions of Land",
+          "locator": "Rectangular survey system",
+          "quote": "Each township is subdivided into 36 “sections,” with each section being nominally 1 mile square, 640 acres"
+        },
+        {
+          "claim": "24 miles is the spacing of guide meridians.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, GUIDE MERIDIAN",
+          "quote": "usually at intervals of 24 miles east or west of the principal meridian"
+        },
+        {
+          "claim": "Standard parallels use the same spacing.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, STANDARD PARALLEL",
+          "quote": "usually at intervals of 24 miles north and south of the base line"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c013a37f4b8e4e837258bb2284e76a0ce2705badc0c4fd7be8ab07b11265d521",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "43 U.S.C. 751 forms townships of six miles square, and the BLM specifications divide each into 36 sections of nominally 1 mile square. One mile is a section, 36 is the section count, and 24 miles is the usual guide meridian interval in the BLM glossary, as the explanation says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf": "13f12b38df1ade3ec1bdcb380908befb2ccb4c56076ba859f752bc0e3a78e98f",
+        "https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf": "dc9549213e25200878fcd1d13ba283abebb1d026b060d85660900906f2263915",
+        "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf": "b602a6032c15a249ba51083b0b207c673a269afb082813e55655587628b24dea"
+      }
+    },
+    "TIAFL-EXAM-001": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Two subscribing witnesses are required.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/689.01",
+          "edition": "2026 Florida Statutes, section 689.01",
+          "locator": "689.01(1)",
+          "quote": "by instrument in writing, signed in the presence of two subscribing witnesses by the party creating, making, granting, conveying, transferring, or releasing such estate"
+        },
+        {
+          "claim": "Leases need none.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/689.01",
+          "edition": "2026 Florida Statutes, section 689.01",
+          "locator": "689.01(1)",
+          "quote": "no subscribing witnesses shall be required for a lease of real property"
+        },
+        {
+          "claim": "Corporations have other ways to execute a deed, so the question is limited to an individual grantor.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/689.01",
+          "edition": "2026 Florida Statutes, section 689.01",
+          "locator": "689.01(1)",
+          "quote": "Corporations may execute any and all conveyances in accordance with the provisions of this section or ss. 692.01 and 692.02."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "336b4bed9f4f8ebc6ff6499e58cfc0d31123c8d8f13c3e59908d5d4d3fd8fbd3",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Read 689.01 in full. Subsection (1) requires a freehold conveyance to be signed in the presence of two subscribing witnesses by the grantor. Subsection (2) lets witnesses attend by audio-video but keeps the number at two, so none, one and three are wrong. The separate corporate route through 692.01 is excluded because the stem says individual grantor. The lease sentence in the explanation is the proviso in the same subsection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/689.01": "c4d83c4a0561f82a1bf774e7659e371defd868c09ac2abe438dffc3db4a77332"
+      }
+    },
+    "TIAFL-EXAM-002": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The release is due within 60 days.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/701.04",
+          "edition": "2026 Florida Statutes, section 701.04",
+          "locator": "701.04(2)(a)",
+          "quote": "Within 60 days after the unpaid balance of a loan secured by a mortgage has been fully paid or paid pursuant to an estoppel letter under subsection (1), whichever is earlier"
+        },
+        {
+          "claim": "The lender signs the release and sends it for recording.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/701.04",
+          "edition": "2026 Florida Statutes, section 701.04",
+          "locator": "701.04(2)(a)",
+          "quote": "send it or cause it to be sent for recording in the official records of the proper county"
+        },
+        {
+          "claim": "Ten days is the estoppel letter limit.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/701.04",
+          "edition": "2026 Florida Statutes, section 701.04",
+          "locator": "701.04(1)(a)",
+          "quote": "Within 10 days after receipt of the written request of a mortgagor"
+        },
+        {
+          "claim": "The lender signs a release and has it acknowledged.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/701.04",
+          "edition": "2026 Florida Statutes, section 701.04",
+          "locator": "701.04(2)(a)",
+          "quote": "shall execute in writing an instrument acknowledging release of the mortgage; have the instrument acknowledged, or proven"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "581c8e245058be2f9988563a44749ddcc24ab38ccf20349c6cf1c6846f4cf3c4",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "701.04(2)(a) gives the mortgagee 60 days after full payment to sign the release, have it acknowledged and send it for recording. The stem names 701.04, so the 45-day cancellation term in 701.03 does not compete. Ten days is the estoppel letter limit in (1)(a); 30 and 90 are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/701.04": "8e7c1be9c5ea610782a912d667aed5630d0a7f7ee9db8b315acacf61146a4fa4"
+      }
+    },
+    "TIAFL-EXAM-003": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Filing ends the authority unless the document provides otherwise.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/709.2109",
+          "edition": "2026 Florida Statutes, section 709.2109",
+          "locator": "709.2109(2)(b)",
+          "quote": "An action is filed for the dissolution or annulment of the agent’s marriage to the principal or for their legal separation, unless the power of attorney otherwise provides"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f94c9b7a8fc354940b16b5d62885deb02ebc8488a263038f7cda8e94806ed3fe",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "709.2109(2)(b) ends the agent's authority when an action is filed to dissolve the marriage, unless the document provides otherwise, and the stem says it is silent. Filing by either spouse is enough. A final decree would come later, and separation in fact or the passing of a year is not on the list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/709.2109": "3a4b22d0b89ee848d0cb5d9bef1617b08a32f5779f46c09b07b59d8395b569e2"
+      }
+    },
+    "TIAFL-EXAM-004": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The city limit is one-half acre.",
+          "url": "https://www.flsenate.gov/Laws/Constitution",
+          "edition": "Constitution of the State of Florida, Florida Senate page read 2026-12-22",
+          "locator": "Article X, Section 4(a)(1)",
+          "quote": "if located within a municipality, to the extent of one-half acre of contiguous land"
+        },
+        {
+          "claim": "The limit outside a city is 160 acres.",
+          "url": "https://www.flsenate.gov/Laws/Constitution",
+          "edition": "Constitution of the State of Florida, Florida Senate page read 2026-12-22",
+          "locator": "Article X, Section 4(a)(1)",
+          "quote": "a homestead, if located outside a municipality, to the extent of one hundred sixty acres of contiguous land"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "113bc9c987d6790225f5629f7e2ece037635ed7b6a871c8aed3f66a135df1275",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Article X, section 4(a)(1) protects a homestead inside a municipality to the extent of one-half acre of contiguous land. The 160 acres in the same sentence applies outside a municipality. One acre and 10 acres are not in the provision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Constitution": "2e3b848dc03c91f04c644ab423e9cb76e91fc735f6984636e52358f56efba7dd"
+      }
+    },
+    "TIAFL-EXAM-005": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The election must be made within 6 months.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/732.401",
+          "edition": "2026 Florida Statutes, section 732.401",
+          "locator": "732.401(2)(b)",
+          "quote": "The election must be made within 6 months after the decedent’s death and during the surviving spouse’s lifetime"
+        },
+        {
+          "claim": "The spouse takes a life estate when there are descendants.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/732.401",
+          "edition": "2026 Florida Statutes, section 732.401",
+          "locator": "732.401(1)",
+          "quote": "if the decedent is survived by a spouse and one or more descendants, the surviving spouse shall take a life estate in the homestead"
+        },
+        {
+          "claim": "The spouse may elect one-half.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/732.401",
+          "edition": "2026 Florida Statutes, section 732.401",
+          "locator": "732.401(2)",
+          "quote": "the surviving spouse may elect to take an undivided one-half interest in the homestead as a tenant in common"
+        },
+        {
+          "claim": "The election cannot be undone.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/732.401",
+          "edition": "2026 Florida Statutes, section 732.401",
+          "locator": "732.401(2)(d)",
+          "quote": "Once made, the election is irrevocable"
+        },
+        {
+          "claim": "The election is recorded.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/732.401",
+          "edition": "2026 Florida Statutes, section 732.401",
+          "locator": "732.401(2)(e)",
+          "quote": "The election must be made by filing a notice of election containing the legal description of the homestead property for recording in the official record books"
+        },
+        {
+          "claim": "The life estate rule applies only when the homestead is not validly devised.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/732.401",
+          "edition": "2026 Florida Statutes, section 732.401",
+          "locator": "732.401(1)",
+          "quote": "If not devised as authorized by law and the constitution"
+        },
+        {
+          "claim": "The section does not reach homestead held by the entireties or with survivorship rights.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/732.401",
+          "edition": "2026 Florida Statutes, section 732.401",
+          "locator": "732.401(5)",
+          "quote": "This section does not apply to property that the decedent owned in tenancy by the entireties or in joint tenancy with rights of survivorship."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a0644c2d503e336e26d329f01302b927203055b4bc01ceaa5fbde7476d213067",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Read 732.401 in full. Subsection (2)(b) sets 6 months after the death and bars extension except under (c), which concerns an attorney in fact or guardian; the word herself in the stem removes that exception. So 3 months, 9 months and 2 years are all wrong. The explanation's conditions (no valid devise, spouse and descendants, not entireties or survivorship property), the half interest as tenant in common, the recording and the irrevocability are each in subsections (1), (2) and (5) as quoted.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/732.401": "8beadd4476e7b75e09f8a25a9ce1555f2e273b6dd76fe5e56850e83c1fa01aae"
+      }
+    },
+    "TIAFL-EXAM-006": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The bar falls 2 years after death, with or without letters.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/733.710",
+          "edition": "2026 Florida Statutes, section 733.710",
+          "locator": "733.710(1)",
+          "quote": "2 years after the death of a person, neither the decedent’s estate, the personal representative, if any, nor the beneficiaries shall be liable for any claim or cause of action against the decedent, whether or not letters of administration have been issued"
+        },
+        {
+          "claim": "Recorded mortgage liens are unaffected.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/733.710",
+          "edition": "2026 Florida Statutes, section 733.710",
+          "locator": "733.710(3)",
+          "quote": "This section shall not affect the lien of any duly recorded mortgage or security interest"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c1b14b955ece238247a5e2c3d7cd0055589616d1b4ebd124cc5045ed2c425af",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "733.710(1) ends liability for claims against the decedent 2 years after death whether or not letters were issued, which is the no-probate case. The filed-claim exception in (2) is excluded by 'unfiled' and the mortgage exception in (3) by 'unsecured'. A 3-month publication window cannot run with no probate, and 1 or 5 years is not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/733.710": "f27da645be6cd10227af86f35027ab2300760ed62e87c3cb71d8fabfff571815"
+      }
+    },
+    "TIAFL-EXAM-007": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "One general partner signs in the partnership name.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/689.045",
+          "edition": "2026 Florida Statutes, section 689.045",
+          "locator": "689.045(1)",
+          "quote": "must be executed in the partnership name by one of the general partners"
+        },
+        {
+          "claim": "The certificate may provide otherwise.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/689.045",
+          "edition": "2026 Florida Statutes, section 689.045",
+          "locator": "689.045(1)",
+          "quote": "Unless otherwise provided in the certificate of limited partnership"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1b3ada0056556c5162d1fceda79d6bd8a942ea04a194c3341cceaeba2344defb",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "689.045(1) requires the conveyance to be executed in the partnership name by one of the general partners unless the certificate provides otherwise, and the stem removes that exception. So all general partners or a majority are not needed, and a limited partner is not the signer named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/689.045": "dab5ba2342594ce1dcc8a7491fce3a2fe863959e2bbc4eee72d484a76f277c81"
+      }
+    },
+    "TIAFL-EXAM-008": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "These officers may sign under seal.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/692.01",
+          "edition": "2026 Florida Statutes, section 692.01",
+          "locator": "692.01",
+          "quote": "by instruments sealed with the common or corporate seal and signed in its name by its president or any vice president or chief executive officer"
+        },
+        {
+          "claim": "No resolution need be recorded.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/692.01",
+          "edition": "2026 Florida Statutes, section 692.01",
+          "locator": "692.01",
+          "quote": "No corporate resolution need be recorded to evidence the authority of the person executing the deed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f52158133e7377bdc419d8541348fe862a9afdb2b32e23bfc5dac45b14da781d",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "692.01 lets the president, any vice president or the chief executive officer sign under the corporate seal, and says no corporate resolution need be recorded to evidence authority. The stem meets both the seal and officer conditions. Shareholder consent and an incumbency certificate are not called for either.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/692.01": "364a9847bf3a7134d52e0d57a5d080d30bcabae8a2bbc675489fc1566f5eb235"
+      }
+    },
+    "TIAFL-EXAM-009": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The initial period is 10 years.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/55.10",
+          "edition": "2026 Florida Statutes, section 55.10",
+          "locator": "55.10(1)",
+          "quote": "If the certified copy is first recorded in accordance with this subsection on or after July 1, 1994, then the judgment, order, or decree shall be a lien in that county for an initial period of 10 years from the date of the recording."
+        },
+        {
+          "claim": "Rerecording extends it.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/55.10",
+          "edition": "2026 Florida Statutes, section 55.10",
+          "locator": "55.10(2)",
+          "quote": "may be extended for an additional period of 10 years, subject to the limitation in subsection (3), by rerecording a certified copy of the judgment"
+        },
+        {
+          "claim": "Twenty years from entry is the limit.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/55.081",
+          "edition": "2026 Florida Statutes, section 55.081",
+          "locator": "55.081",
+          "quote": "shall be a lien upon real or personal property within the state after the expiration of 20 years from the date of the entry"
+        },
+        {
+          "claim": "The judgment must carry the lienholder's address to become a lien.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/55.10",
+          "edition": "2026 Florida Statutes, section 55.10",
+          "locator": "55.10(1)",
+          "quote": "A judgment, order, or decree does not become a lien on real property unless the address of the person who has a lien as a result of such judgment, order, or decree is contained in the judgment, order, or decree"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1b488b0f19795b16f98b86a05036b664c45272a4a13dcd92bcce83d44c114a4e",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "55.10(1) gives a certified copy first recorded on or after July 1, 1994, a lien for an initial 10 years from recording. The stem supplies the certified copy and the creditor's address. 7 years covers 1987 to 1994 recordings, 20 years from entry is the 55.081 outer limit, and 5 years is not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/55.10": "8adb0dce1cb0e4955d6bd163a1c3753787957440e46e3089e547eb57e70577ff",
+        "https://www.flsenate.gov/Laws/Statutes/2026/55.081": "9fd8cb6e6fdc6896ebffaab9eb8f4185a0ebdf761183e470015b25d9f2b6c3ce"
+      }
+    },
+    "TIAFL-EXAM-010": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The claim is due within 90 days.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/713.08",
+          "edition": "2026 Florida Statutes, section 713.08",
+          "locator": "713.08(5)",
+          "quote": "not later than 90 days after the final furnishing of the labor or services or materials by the lienor"
+        },
+        {
+          "claim": "The recorded lien can last no longer than 1 year after the claim, or an amended claim with a later final furnishing date, is recorded, unless suit is filed within that time.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/713.22",
+          "edition": "2026 Florida Statutes, section 713.22",
+          "locator": "713.22(1)",
+          "quote": "A lien provided by this part does not continue for a longer period than 1 year after the claim of lien has been recorded or 1 year after the recording of an amended claim of lien that shows a later date of final furnishing of labor, services, or materials, unless within that time an action to enforce the lien is commenced in a court of competent jurisdiction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "02c69c9721c2939a3692a03f56b90b65d0b8f2276dafba48d167e5fed30f5a8f",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Read 713.08(5) and 713.22 in full. The claim of lien may be recorded no later than 90 days after the lienor's final furnishing, so 45 and 60 days are too short as the limit and 1 year is too long. The shorter alternative clock in 713.08(5) needs a contract terminated under 713.07(4), and here the roofer finished the job. The 1 year in 713.22(1) is how long a recorded lien lasts, not the time to record. The explanation tracks that sentence, including amended claims and the suit exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/713.08": "71dcc91de3600004b22e874d1360f884b6e7a6a7d646b777a576f1e31ae5a844",
+        "https://www.flsenate.gov/Laws/Statutes/2026/713.22": "e7deaaac77538851b5a415c1875148db3621f278a109a3594ff7070d6f96e2bf"
+      }
+    },
+    "TIAFL-EXAM-011": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Redemption ends at the later of the two times.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/45.0315",
+          "edition": "2026 Florida Statutes, section 45.0315",
+          "locator": "45.0315",
+          "quote": "At any time before the later of the filing of a certificate of sale by the clerk of the court or the time specified in the judgment, order, or decree of foreclosure"
+        },
+        {
+          "claim": "There is no later right.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/45.0315",
+          "edition": "2026 Florida Statutes, section 45.0315",
+          "locator": "45.0315",
+          "quote": "Otherwise, there is no right of redemption."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "496741b27fb458ac5c29cfba8d24d2405aa422262208aa4fdef05170d0634dc9",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "45.0315 allows redemption until the later of the filing of the certificate of sale or a time set in the judgment, and says there is otherwise no right. With no later time set, the certificate of sale controls. The judgment comes too early; the certificates of title and disbursements come after the sale certificate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/45.0315": "27767b389d298706c2027f0a920b4776190130f398dab321a16c52fb8da57ca4"
+      }
+    },
+    "TIAFL-EXAM-012": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "One limit is 12 months of assessments.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/718.116",
+          "edition": "2026 Florida Statutes, section 718.116",
+          "locator": "718.116(1)(b)1.a.",
+          "quote": "is limited to the lesser of: a. The unit’s unpaid common expenses and regular periodic assessments which accrued or came due during the 12 months immediately preceding the acquisition of title"
+        },
+        {
+          "claim": "The other limit is one percent of the original debt.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/718.116",
+          "edition": "2026 Florida Statutes, section 718.116",
+          "locator": "718.116(1)(b)1.b.",
+          "quote": "b. One percent of the original mortgage debt."
+        },
+        {
+          "claim": "The mortgagee must have joined the association.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/718.116",
+          "edition": "2026 Florida Statutes, section 718.116",
+          "locator": "718.116(1)(b)1.",
+          "quote": "apply only if the first mortgagee joined the association as a defendant in the foreclosure action"
+        },
+        {
+          "claim": "The limit covers a first mortgagee that takes title by foreclosure.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/718.116",
+          "edition": "2026 Florida Statutes, section 718.116",
+          "locator": "718.116(1)(b)1.",
+          "quote": "The liability of a first mortgagee or its successor or assignees who acquire title to a unit by foreclosure"
+        },
+        {
+          "claim": "The limit, not the full exemption for older loans, governs a first mortgage recorded on or after April 1, 1992.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/718.116",
+          "edition": "2026 Florida Statutes, section 718.116",
+          "locator": "718.116(1)(e)",
+          "quote": "if the first mortgage was recorded prior to April 1, 1992. If, however, the first mortgage was recorded on or after April 1, 1992, or on the date the mortgage was recorded, the declaration included language incorporating by reference future amendments to this chapter, the provisions of paragraph (b) shall apply"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200000*0.01",
+          "result": "2,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "200000*0.01",
+          "result": "2,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "475d6b528aa263e06a5d0ca341485fae1221cb4332cb68fb77ae8898fd01a2e7",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Read section 718.116 of the 2026 Florida Statutes in full on the Florida Senate site. Paragraph (1)(b)1 limits a first mortgagee taking title by foreclosure to the lesser of the unpaid assessments of the prior 12 months, here $3,600, or one percent of the original mortgage debt, here 0.01 x $200,000 = $2,000, provided it joined the association as a defendant, which the stem states. So $2,000 is owed. $3,600 is the larger of the two limits, $5,600 adds them although the statute says lesser, and $0 is the paragraph (1)(e) exemption, which covers only first mortgages recorded before April 1, 1992, not a 2022 one. The paragraph (1)(f) exception for an association lien recorded before the mortgage is not raised by the facts, which call the loan a first mortgage and mention no earlier lien. The explanation's date, lesser-of rule and one percent figure are each in the quoted passages.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/718.116": "e357bbe9cc4757b1b97998c12e1ee099f01d0c8d47e1ab6b5fceac54a815636c"
+      }
+    },
+    "TIAFL-EXAM-013": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The limit is 21 years from the deed.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/689.18",
+          "edition": "2026 Florida Statutes, section 689.18",
+          "locator": "689.18(4)",
+          "quote": "No reverter or forfeiture provision contained in any deed conveying real estate or any interest therein in the state, executed on and after July 1, 1951, shall be valid and binding more than 21 years from the date of such deed"
+        },
+        {
+          "claim": "Conveyances to governmental, educational, religious and charitable bodies are excepted.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/689.18",
+          "edition": "2026 Florida Statutes, section 689.18",
+          "locator": "689.18(5)",
+          "quote": "made to any governmental, educational, literary, scientific, religious, public utility, public transportation, charitable or nonprofit corporation or association are hereby excepted"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2010+21",
+          "result": "2031",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "b1b1ea40c7ca45168c0c57e7a11744b2c1a6ea9e1084f3d6be60259e32b3bb09",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "689.18(4) ends a reverter clause in a deed made on or after July 1, 1951, 21 years from the deed date: 2010 + 21 = 2031. A private deed between neighbors is outside the subsection (5) exceptions, so 'never' fails. 2020 and 2040 use 10 and 30 years, which the section does not.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/689.18": "15234e71091d95b702abef633a7107852b84383bbcd4551577f2f13e61d99aba"
+      }
+    },
+    "TIAFL-EXAM-014": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Seven years of continued possession is required.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/95.16",
+          "edition": "2026 Florida Statutes, section 95.16",
+          "locator": "95.16(1)",
+          "quote": "has for 7 years been in continued possession of the property included in the instrument, decree, or judgment, the property is held adversely"
+        },
+        {
+          "claim": "The instrument must be recorded.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/95.16",
+          "edition": "2026 Florida Statutes, section 95.16",
+          "locator": "95.16(1)",
+          "quote": "shall not be deemed adverse possession under color of title until the instrument upon which the claim of title is founded is recorded"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5a0a141a16aa86919254298fc63a4359d5d43264cd17dd643e5954e51ddde522",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "95.16(1) treats property as held adversely after 7 years of continued possession founded on a written instrument, and requires the instrument to be recorded for color of title. The recorded defective deed meets that. 4, 15 and 20 years are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/95.16": "4ba7e57d52fb4ea41d2bc1110b28437f788e184558a99e5c5078ceada43471ae"
+      }
+    },
+    "TIAFL-CLO-001": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The consumer must have it three business days before.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "1026.19(f)(1)(ii)(A)",
+          "quote": "the creditor shall ensure that the consumer receives the disclosures required under paragraph (f)(1)(i) of this section no later than three business days before consummation"
+        },
+        {
+          "claim": "The Loan Estimate wait is seven business days.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "1026.19(e)(1)(iii)(B)",
+          "quote": "shall deliver or place in the mail the disclosures required under paragraph (e)(1)(i) of this section not later than the seventh business day before consummation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2620d21cbc05a134d38463c40b0a593c09993decd190a2ce5af43bce636a2fdd",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "1026.19(f)(1)(ii)(A) requires the consumer to receive the Closing Disclosure no later than three business days before consummation, and the stem sets aside the emergency waiver. Seven business days is the Loan Estimate wait in (e)(1)(iii)(B). One business day matches only the inspection right, and ten is not a timing rule here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf": "5269019d84cb7c806ba4ed5ba7771bdcedcefcdb3728caffd12416cd6976a15e"
+      }
+    },
+    "TIAFL-CLO-002": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The seller disclosures are due by the day of consummation.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "12 CFR 1026.19(f)(4)(ii)",
+          "quote": "The settlement agent shall provide the disclosures required under paragraph (f)(4)(i) of this section no later than the day of consummation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9a0bd6931761fe296e3567dd8448bd794efe0929d13a6db6fefafbccf61a294d",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "1026.19(f)(4)(ii) lets the settlement agent provide the seller's disclosures no later than the day of consummation. The three-day rule in (f)(1)(ii)(A) speaks of the consumer, the 30-day term covers corrections for later events, and no one-day seller rule exists.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf": "5269019d84cb7c806ba4ed5ba7771bdcedcefcdb3728caffd12416cd6976a15e"
+      }
+    },
+    "TIAFL-CLO-003": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The owner premium is computed from the three figures.",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-37/",
+          "edition": "Official interpretation of 12 CFR 1026.37",
+          "locator": "Comment 37(g)(4)-2.ii.",
+          "quote": "The owner's title insurance premium is calculated by taking the full owner's title insurance premium, adding the simultaneous issuance premium for the lender's coverage, and then deducting the full premium for lender's coverage."
+        },
+        {
+          "claim": "The lender line uses the full rate.",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-37/",
+          "edition": "Official interpretation of 12 CFR 1026.37",
+          "locator": "Comment 37(g)(4)-2.i.",
+          "quote": "The title insurance premium for a lender's title policy is based on the full premium rate"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1575+25-1325",
+          "result": "275",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "1575+25-1325",
+          "result": "275",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "00f58ef92ad519377fa2c35f44fc67f36d7362f8486a2e96298b569b25c1ace6",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Comment 37(g)(4)-2.ii. takes the full owner's premium, adds the simultaneous issue premium and deducts the full loan premium. I computed 1,575 + 25 - 1,325 = 275. $1,575 skips the method, $1,600 skips the deduction and $250 skips the $25.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-37/": "60e8f19e86fe3ba48d10befe26d3a07cc3d4bfc10823d0d57713e19a07d36467"
+      }
+    },
+    "TIAFL-CLO-004": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The statute sets 15 percent of the amount realized.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap3-subchapA-sec1445.pdf",
+          "edition": "26 U.S.C. 1445, 2024 edition",
+          "locator": "26 U.S.C. 1445(a)",
+          "quote": "a tax equal to 15 percent of the amount realized on the disposition"
+        },
+        {
+          "claim": "The reduced rate stops at an amount realized of $1,000,000.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap3-subchapA-sec1445.pdf",
+          "edition": "26 U.S.C. 1445, 2024 edition",
+          "locator": "26 U.S.C. 1445(c)(4)(B)",
+          "quote": "with respect to which the amount realized for such property does not exceed $1,000,000"
+        },
+        {
+          "claim": "The reduced rate needs residence use by the buyer.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap3-subchapA-sec1445.pdf",
+          "edition": "26 U.S.C. 1445, 2024 edition",
+          "locator": "26 U.S.C. 1445(c)(4)(A)",
+          "quote": "of property which is acquired by the transferee for use by the transferee as a residence"
+        },
+        {
+          "claim": "The reduced rate is 10 percent.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap3-subchapA-sec1445.pdf",
+          "edition": "26 U.S.C. 1445, 2024 edition",
+          "locator": "26 U.S.C. 1445(c)(4)",
+          "quote": "subsection (a) shall be applied by substituting ‘‘10 percent’’ for ‘‘15 percent’’"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fee5f914225a157a46a422e29aac97c7c9d3031c9ade18b37c3061801eb099c6",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "26 U.S.C. 1445(a) sets 15 percent of the amount realized. The $1.5 million price removes both the 10 percent rate, which stops at $1,000,000 under (c)(4), and the $300,000 residence exemption in (b)(5), so the buyer's use no longer matters. 20% and 30% are not the rate for this disposition. The explanation states both reduced-rate conditions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap3-subchapA-sec1445.pdf": "2b05c0e7952165eed2fd22352646f207a540c953f59a41210dc2e1ef64b6132a"
+      }
+    },
+    "TIAFL-CLO-005": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The deed rate is 70 cents per $100.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/201.02",
+          "edition": "2026 Florida Statutes, section 201.02",
+          "locator": "201.02(1)(a)",
+          "quote": "on each $100 of the consideration therefor the tax shall be 70 cents"
+        },
+        {
+          "claim": "The mortgage rate is 35 cents per $100.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/201.08",
+          "edition": "2026 Florida Statutes, section 201.08",
+          "locator": "201.08(1)(b)",
+          "quote": "the tax shall be 35 cents on each $100 or fraction thereof of the indebtedness or obligation evidenced thereby"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "250000/100*0.70",
+          "result": "1,750",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "250000/100*0.70",
+          "result": "1,750",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "ea67d74eb0f8c20be8afbc5efe1564f4f5584a69b54b29d242f0b6e82e34682f",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "201.02(1)(a) taxes a deed at 70 cents on each $100 of consideration: 250,000/100 x 0.70 = 1,750. $875 is the 35-cent rate that 201.08(1)(b) sets for mortgages. Orange County is outside the one county with a 60-cent rate, so $1,500 fails, and $500 is the 2-mill mortgage tax.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/201.02": "f31a96847d9e31a2e6cb28f0c4d24f62c4fee5326de7d9d569e6e244d2454997",
+        "https://www.flsenate.gov/Laws/Statutes/2026/201.08": "9cf22ee7a9ee7a55b76498f6684f34c0aa02f3ed4aadb62d6b35151999c4227d"
+      }
+    },
+    "TIAFL-CLO-006": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The rate is 2 mills per dollar, once.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/199.133",
+          "edition": "2026 Florida Statutes, section 199.133",
+          "locator": "199.133(1)",
+          "quote": "A one-time nonrecurring tax of 2 mills is hereby imposed on each dollar of the just valuation of all notes, bonds, and other obligations for payment of money which are secured by mortgage"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200000*0.002",
+          "result": "400",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "1000*0.002",
+          "result": "2",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "200000*0.002",
+          "result": "400",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "c3965f385c436bffecf898421ab74d3dffe4719ec65f170e0b7674c1bb294ca1",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "199.133(1) imposes a one-time tax of 2 mills on each dollar secured by a mortgage on Florida land. 200,000 x 0.002 = 400, and 1,000 x 0.002 = 2 as explained. $200 is 1 mill, $700 is the 35-cent stamp tax and $1,400 the 70-cent deed rate.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/199.133": "6fa205c2ef6d57492f56bd7d9a13eb9471e44af150dbe3a139d299ec165ba6bc"
+      }
+    },
+    "TIAFL-CLO-007": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The monthly discounts are 4, 3, 2 and 1 percent.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/197.162",
+          "edition": "2026 Florida Statutes, section 197.162",
+          "locator": "197.162(1)",
+          "quote": "at the rate of 4 percent in the month of November or at any time within 30 days after the sending of the original tax notice; 3 percent in the following month of December; 2 percent in the following month of January; 1 percent in the following month of February"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6442eafdcd4cbdeffb0d7dcede076d54fc75ddb1724a2e68736a32dd5ae0b0ef",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "197.162(1) gives 4 percent in November or within 30 days after the notice is sent, then 3 percent in December. Thirty days from November 1 ends December 1, so a December 20 payment has lost 4 percent. January earns 2 percent and February 1 percent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/197.162": "48eb60b941eca1b9d23b2e3041312730e387519635cac4751335e71f89f104f4"
+      }
+    },
+    "TIAFL-CLO-008": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The letter is due within 10 days.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/701.04",
+          "edition": "2026 Florida Statutes, section 701.04",
+          "locator": "701.04(1)(a)",
+          "quote": "Within 10 days after receipt of the written request of a mortgagor, a record title owner of the property"
+        },
+        {
+          "claim": "It sets out the unpaid balance.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/701.04",
+          "edition": "2026 Florida Statutes, section 701.04",
+          "locator": "701.04(1)(a)",
+          "quote": "shall send or cause to be sent an estoppel letter setting forth the unpaid balance of the loan secured by the mortgage"
+        },
+        {
+          "claim": "Forty-five days is the cancellation limit.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/701.03",
+          "edition": "2026 Florida Statutes, section 701.03",
+          "locator": "701.03(1)",
+          "quote": "shall within 45 days after satisfaction of the mortgage thereafter cancel the mortgage"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cce55f9d5df7f0fc7af132dead74302819a15011d192ad0681f609de3fec3853",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "701.04(1)(a) requires the estoppel letter with the unpaid balance within 10 days after receipt of the written request, and a record title owner may ask. 45 days is the 701.03 cancellation term, as the explanation says. 3 and 30 days are not set for this letter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/701.04": "8e7c1be9c5ea610782a912d667aed5630d0a7f7ee9db8b315acacf61146a4fa4",
+        "https://www.flsenate.gov/Laws/Statutes/2026/701.03": "46ce062555cddfc7981ed55a165c7df978b72b183474021e1a87ec598c1f6b79"
+      }
+    },
+    "TIAFL-CLO-009": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The first page and later pages have these spaces.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/695.26",
+          "edition": "2026 Florida Statutes, section 695.26",
+          "locator": "695.26(1)(e)",
+          "quote": "A 3-inch by 3-inch space at the top right-hand corner on the first page and a 1-inch by 3-inch space at the top right-hand corner on each subsequent page are reserved for use by the clerk of the court"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "696b2901654426d970df1471994fc666aa5f05f45314bb4584446d4437a9e3e9",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "695.26(1)(e) reserves a 3-inch by 3-inch space at the top right corner of the first page and a 1-inch by 3-inch space on each later page. The stem asks about page one, so 1 by 3 is the later-page figure, and 2 by 4 and 4 by 4 are not in the statute.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/695.26": "547b879a2d09b37fc023eac6b9d32a4ac5053088d4da21b7037b1c32c1ad98ce"
+      }
+    },
+    "TIAFL-CLO-010": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Assessments are due at least every six months.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec314-4.pdf",
+          "edition": "16 CFR 314.4, January 1, 2026 edition",
+          "locator": "314.4(d)(2)(ii)",
+          "quote": "security vulnerabilities in your information systems based on the risk assessment, at least every six months"
+        },
+        {
+          "claim": "Penetration tests are annual.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec314-4.pdf",
+          "edition": "16 CFR 314.4, January 1, 2026 edition",
+          "locator": "314.4(d)(2)(i)",
+          "quote": "Annual penetration testing of your information systems determined each given year"
+        },
+        {
+          "claim": "The duty applies without continuous monitoring.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec314-4.pdf",
+          "edition": "16 CFR 314.4, January 1, 2026 edition",
+          "locator": "314.4(d)(2)",
+          "quote": "Absent effective continuous monitoring or other systems to detect, on an ongoing basis, changes in information systems that may create vulnerabilities, you shall conduct"
+        },
+        {
+          "claim": "Firms with fewer than 5,000 consumers are excused.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec314-6.pdf",
+          "edition": "16 CFR 314.6, January 1, 2026 edition",
+          "locator": "314.6",
+          "quote": "do not apply to financial institutions that maintain customer information concerning fewer than five thousand consumers"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1b38cce4b43efd0f22d7986ded9e4a56e678acd6049950202d9fc2b657d67c58",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "16 CFR 314.4(d)(2)(ii) requires vulnerability assessments at least every six months absent effective continuous monitoring; penetration testing in (i) is annual, which is where 12 months comes from. 8,000 files is above the 5,000-consumer exemption in 314.6. 3 and 24 months are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec314-4.pdf": "8d1165d5cfa8800352a7de2adcefa22d07c841d082c1a5e74ef686285b2ec887",
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec314-6.pdf": "7fcaab461c11762e1e7d53411ac58ad822f2f68980f5709eb4c81f165db342be"
+      }
+    },
+    "TIAFL-CLO-011": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The resale period is 7 days after signing and receipt of the documents, excluding weekends and holidays.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/718.503",
+          "edition": "2026 Florida Statutes, section 718.503",
+          "locator": "718.503(2)(d)2.",
+          "quote": "WITHIN 7 DAYS, EXCLUDING SATURDAYS, SUNDAYS, AND LEGAL HOLIDAYS, AFTER THE DATE OF EXECUTION OF THIS AGREEMENT BY THE BUYER AND RECEIPT BY BUYER OF A CURRENT COPY OF THE DECLARATION OF CONDOMINIUM"
+        },
+        {
+          "claim": "The nondeveloper rules, including the 7-day clause, apply to a sale by a unit owner who is not a developer.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/718.503",
+          "edition": "2026 Florida Statutes, section 718.503",
+          "locator": "718.503(2)(a)",
+          "quote": "Each unit owner who is not a developer as defined by this chapter must comply with this subsection before the sale of his or her unit."
+        },
+        {
+          "claim": "The 7-day clause belongs to resale contracts.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/718.503",
+          "edition": "2026 Florida Statutes, section 718.503",
+          "locator": "718.503(2)(d)",
+          "quote": "Each contract entered into after July 1, 1992, for the resale of a residential unit must contain in conspicuous type either:"
+        },
+        {
+          "claim": "The developer contract period is 15 days.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/718.503",
+          "edition": "2026 Florida Statutes, section 718.503",
+          "locator": "718.503(1)(a)1.",
+          "quote": "WITHIN 15 DAYS AFTER THE DATE OF EXECUTION OF THIS AGREEMENT BY THE BUYER, AND RECEIPT BY BUYER OF ALL OF THE ITEMS REQUIRED TO BE DELIVERED TO HIM OR HER BY THE DEVELOPER"
+        },
+        {
+          "claim": "The other clause, with no cancellation right, is for a buyer who had the documents more than 7 days before signing.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/718.503",
+          "edition": "2026 Florida Statutes, section 718.503",
+          "locator": "718.503(2)(d)1.",
+          "quote": "FREQUENTLY ASKED QUESTIONS AND ANSWERS DOCUMENT MORE THAN 7 DAYS, EXCLUDING SATURDAYS, SUNDAYS, AND LEGAL HOLIDAYS, BEFORE EXECUTION OF THIS CONTRACT"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "437aad5ca8f3997bca1fc5e803b2f764476901f230710bdea2ec3b77b9209a1e",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Read 718.503(1) and (2) in the 2026 text, which carries the 2025 and 2026 amendments. The resale clause in (2)(d)2 makes the contract voidable within 7 days, excluding Saturdays, Sundays and legal holidays, after execution and receipt of the documents. The older 3-day period no longer appears anywhere in the nondeveloper subsection. The 15 days is in the developer legend in (1)(a)1 and no 10-day buyer right appears. First receipt on the signing day rules out the no-cancellation clause in (2)(d)1, and both events on one day fix a single start date. Every explanation clause is quoted.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/718.503": "61881cba7c9e0f5ccfcb8c519bc05480b6dad901e153e11239b04ef818aee9d8"
+      }
+    },
+    "TIAFL-CLO-012": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "With none issued, insurers share by premium.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.792",
+          "edition": "2026 Florida Statutes, section 627.792",
+          "locator": "627.792",
+          "quote": "If no commitment or policy was issued, each title insurer represented by the agent or agency at the time of the illegal act shares in the liability in the same proportion that the premium remitted to it"
+        },
+        {
+          "claim": "The measure is the year before the theft.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.792",
+          "edition": "2026 Florida Statutes, section 627.792",
+          "locator": "627.792",
+          "quote": "during the 1-year period before the illegal act bears to the total premium remitted to all title insurers"
+        },
+        {
+          "claim": "An insurer whose commitment or policy was issued bears the loss.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.792",
+          "edition": "2026 Florida Statutes, section 627.792",
+          "locator": "627.792",
+          "quote": "any liability shall be borne by the title insurer upon which a title insurance commitment or policy was issued prior to the illegal act"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c17b94a8287a7f01c1a4a1583b4b48a0db1d7abe1d257d9cf68cc41891ac55d0",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "627.792 says that if no commitment or policy was issued, each insurer represented shares the loss in proportion to premium remitted to it in the 1-year period before the illegal act. That excludes equal shares, policy counts and surplus. The explanation's rule for an insurer whose commitment or policy was issued is the preceding sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/627.792": "930b68dc5f4d42b9c6c74fdd8f22c83c08a1c63b5c0498b6f8151603a7278b95"
+      }
+    },
+    "TIAFL-CLO-013": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The barred relatives are spouse, children and parents.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/117.107",
+          "edition": "2026 Florida Statutes, section 117.107",
+          "locator": "117.107(11)",
+          "quote": "is the spouse, son, daughter, mother, or father of the notary public"
+        },
+        {
+          "claim": "An employee may notarize for the employer.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/117.107",
+          "edition": "2026 Florida Statutes, section 117.107",
+          "locator": "117.107(12)",
+          "quote": "a notary public who is an employee may notarize a signature for his or her employer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f34ba431d7a1a21c7ef52ae150f333f566cc84b5e99d243e6a126e4ff0c98ee",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "117.107(11) bars notarizing for the notary's spouse, son, daughter, mother or father, whatever the notary's interest. A brother and a cousin are not listed, and (12) expressly allows an employee to notarize for an employer. The stem removes the financial interest bar.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/117.107": "063f6b69949190be7c2d5c2444759dde25ea4238f3287eb4fee5a09999757d87"
+      }
+    },
+    "TIAFL-CLO-014": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Clerical corrections are due within 60 days.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "1026.19(f)(2)(iv)",
+          "quote": "contain non-numeric clerical errors, provided the creditor delivers or places in the mail corrected disclosures no later than 60 days after consummation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eab3510604c563cbeace41d4d385cc783b9a392cdba52809832d183db0cd1894",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "1026.19(f)(2)(iv) treats non-numeric clerical errors as cured if corrected disclosures are delivered or mailed no later than 60 days after consummation; a misspelled name is such an error. The 30-day term in (iii) covers events that change an amount paid, and 3 business days is a pre-closing wait. Ten days is not used.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf": "5269019d84cb7c806ba4ed5ba7771bdcedcefcdb3728caffd12416cd6976a15e"
+      }
+    },
+    "TIAFL-CLO-015": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The cure comes five years after recording.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/95.231",
+          "edition": "2026 Florida Statutes, section 95.231",
+          "locator": "95.231(1)",
+          "quote": "Five years after the recording of an instrument required to be executed in accordance with s. 689.01"
+        },
+        {
+          "claim": "Missing witnesses are cured, absent fraud, adverse possession or litigation.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/95.231",
+          "edition": "2026 Florida Statutes, section 95.231",
+          "locator": "95.231(1)",
+          "quote": "as if there had been no lack of seal or seals, witness or witnesses, defect in, failure of, or absence of acknowledgment or relinquishment of dower, in the absence of fraud, adverse possession, or pending litigation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0a8f0c17bc2a2492cae17d117495f0f0252637a489d586f260bdda2aff8c0937",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "95.231(1) gives a recorded instrument required by 689.01 its purported effect 5 years after recording, as if there had been no lack of witnesses, absent fraud, adverse possession or pending litigation, all excluded in the stem. The 20-year bar in (2) is separate, and 2, 7 and 30 years are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/95.231": "367e3cd1952b99a3283dbe9f8bf2d109652eebb08bd45c04a4eb46ce2a3e2a7e"
+      }
+    },
+    "TIAFL-ESC-001": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The limit is $500 with a reasonable belief it will clear.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-008",
+          "edition": "Rule 69O-186.008, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(1)(g)",
+          "quote": "by a personal check in an amount not to exceed $500 when the title insurance agent or title insurer has a reasonable and prudent belief that the instrument will clear"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd2f7857c5fe43c4d4a93971f57ef7cac692d5ad9accfa9c39a674a1e962410c",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Rule 69O-186.008(1)(g) allows disbursement on an uncollected personal check not above $500 with a reasonable and prudent belief it will clear. The stem describes that case. $250, $1,000 and $2,500 are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-008": "b19cd4987e8406d6c3beef7f44c7a888befb6df7384f5cb6e0361edf211cf567"
+      }
+    },
+    "TIAFL-ESC-002": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Title insurers may audit the account.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8473",
+          "edition": "2026 Florida Statutes, section 626.8473",
+          "locator": "626.8473(8)",
+          "quote": "permit the account to be audited by its title insurers, unless maintaining funds in the separate account for a particular client would violate applicable rules of The Florida Bar"
+        },
+        {
+          "claim": "Closing funds go in a separate account.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8473",
+          "edition": "2026 Florida Statutes, section 626.8473",
+          "locator": "626.8473(8)",
+          "quote": "into a separate trust account that is maintained exclusively for funds received in connection with such transactions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6cec56a81082ef1246372ec02fda9ab9d4f57869f864cd92c1a22c7f85a34cf4",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "626.8473(8) makes an attorney acting as settlement agent keep a separate trust account and permit it to be audited by its title insurers. The Florida Bar appears only in the exception for its rules, and the Department and lender are not given an audit right in this subsection. The stem ties the answer to 626.8473.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/626.8473": "6851b743bb4aca8958ceb45c68838e9674e1d17a8c1e700ea77abd7060200e71"
+      }
+    },
+    "TIAFL-ESC-003": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The agent keeps a ledger card for each closing.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-009",
+          "edition": "Rule 69O-186.009, F.A.C., new 2-26-90, Cornell LII copy read 2026-12-22",
+          "locator": "(2)",
+          "quote": "shall maintain a separate ledger card for each real estate closing transaction for which funds are received in escrow"
+        },
+        {
+          "claim": "Ledger cards are kept three years.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-009",
+          "edition": "Rule 69O-186.009, F.A.C., new 2-26-90, Cornell LII copy read 2026-12-22",
+          "locator": "(2)",
+          "quote": "Such records shall be maintained by the title insurance agent for a period of three years."
+        },
+        {
+          "claim": "Reconciliation records are kept five years by the insurer.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-009",
+          "edition": "Rule 69O-186.009, F.A.C., new 2-26-90, Cornell LII copy read 2026-12-22",
+          "locator": "(1)",
+          "quote": "Such records shall be maintained by the title insurer for a period of five years."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50fff182bc33354431017e25b229c2190dc88182e90a42c7ba26d001fba45140",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Rule 69O-186.009(2) requires a separate ledger card for each closing and has the agent keep those records three years. The five years in (1) is the insurer's term for reconciliation records. One and seven years are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-009": "ff132bcb79508fe1e79f4de933ae4f4aadce696d613c37ba91eba94783e07d0a"
+      }
+    },
+    "TIAFL-ESC-004": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "This range is a second-degree felony.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8473",
+          "edition": "2026 Florida Statutes, section 626.8473",
+          "locator": "626.8473(7)(c)",
+          "quote": "are $20,000 or more, but less than $100,000, a felony of the second degree"
+        },
+        {
+          "claim": "The range below is a third-degree felony.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8473",
+          "edition": "2026 Florida Statutes, section 626.8473",
+          "locator": "626.8473(7)(b)",
+          "quote": "are more than $300, but less than $20,000, a felony of the third degree"
+        },
+        {
+          "claim": "The top range is a first-degree felony.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8473",
+          "edition": "2026 Florida Statutes, section 626.8473",
+          "locator": "626.8473(7)(d)",
+          "quote": "are $100,000 or more, a felony of the first degree"
+        },
+        {
+          "claim": "The crime covers an agency employee who takes escrow funds.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8473",
+          "edition": "2026 Florida Statutes, section 626.8473",
+          "locator": "626.8473(7)",
+          "quote": "A title insurance agency, or any officer, director, or employee thereof, or any person associated therewith as an independent contractor for bookkeeping or similar purposes, who converts or misappropriates funds received or held in escrow or in trust by such title insurance agency"
+        },
+        {
+          "claim": "The lowest range is a first-degree misdemeanor.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8473",
+          "edition": "2026 Florida Statutes, section 626.8473",
+          "locator": "626.8473(7)(a)",
+          "quote": "are $300 or less, a misdemeanor of the first degree"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f68a03ad1e50d449fe01035af76ec0971bf65b9a0bf683ca3c7a34ca1f3a6ef",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Read 626.8473(7) in full in the 2026 statutes. It reaches any agency employee, including a bookkeeper, who converts or misappropriates escrow funds, and grades by amount: $300 or less first-degree misdemeanor, over $300 and under $20,000 third-degree felony, $20,000 to under $100,000 second-degree felony, $100,000 or more first-degree felony. $25,000 sits only in band (c), so the other three grades fail on amount. The stem limits the question to this law, so general theft grading is not in play. All four bands in the explanation are quoted.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/626.8473": "6851b743bb4aca8958ceb45c68838e9674e1d17a8c1e700ea77abd7060200e71"
+      }
+    },
+    "TIAFL-ESC-005": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The deadline is disbursement.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69B-186-008",
+          "edition": "Rule 69B-186.008, F.A.C., effective 10-28-15, Cornell LII copy read 2026-12-22",
+          "locator": "(4)",
+          "quote": "must provide the parties to the transaction with the following information no later than the time such funds are disbursed"
+        },
+        {
+          "claim": "The agency name and license number are included.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69B-186-008",
+          "edition": "Rule 69B-186.008, F.A.C., effective 10-28-15, Cornell LII copy read 2026-12-22",
+          "locator": "(4)(a)",
+          "quote": "The name and license number of the title insurance agency issuing the title insurance policy and/or holding and disbursing the escrow funds."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18532c6ccc1e07c4a8f7e4979989d2f6eb979d9e89ad9c6d2e4439cd51ddb38e",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Rule 69B-186.008(4)(a) requires the agency's name and license number to reach the parties no later than the time the funds are disbursed. That is the deadline, so contract signing and three business days before closing set earlier limits the rule lacks, and 30 days after closing is too late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69B-186-008": "b7c6711083edb55b60b9e99720fac9e73f8612545800c1473c3bee33d12e817c"
+      }
+    },
+    "TIAFL-ESC-006": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "An authorized insurer's check may be relied on.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-008",
+          "edition": "Rule 69O-186.008, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(1)(f)",
+          "quote": "The deposit is made by a check issued by an insurance company authorized to do business in the State of Florida and the title insurance agent or title insurer has a reasonable and prudent belief that the instrument will clear"
+        },
+        {
+          "claim": "Any other deposit must be collected first.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-008",
+          "edition": "Rule 69O-186.008, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(1)",
+          "quote": "except as hereinafter provided, a title insurance agent or title insurer may not disburse funds unless the funds are collected funds"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0fb4f0359f4bd251f7a5a74ea79b8f69e782a8cf91bc72a842265a42bb1ef784",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Rule 69O-186.008(1)(f) permits reliance on a check from an insurance company authorized in Florida with a reasonable belief it will clear. The other listed accounts are lawyers, real estate and mortgage brokers, title agents, lenders and government. A securities broker, contractor or accountant is not there, and $40,000 is far above the $500 check limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-008": "b19cd4987e8406d6c3beef7f44c7a888befb6df7384f5cb6e0361edf211cf567"
+      }
+    },
+    "TIAFL-ESC-007": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Remittance is due at least monthly.",
+          "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003",
+          "edition": "Rule 69O-186.003, F.A.C., last amended 1-27-02, Cornell LII copy read 2026-12-22",
+          "locator": "(9)(c)",
+          "quote": "The required retention of funds must be remitted to the insurer by the agent at least monthly"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ad1328b79a1c645356e5a17075b00a9742a6cb73141879cfcead234255e7b4e3",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "Rule 69O-186.003(9)(c) requires the agent to remit the insurer's required retention at least monthly. Weekly is more often than the minimum asked for, and quarterly or yearly would break the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69O-186-003": "1537090d4047fcf08f7cb6d3f43f836f822bad2d5d51918a1f3a8f880c835a3b"
+      }
+    },
+    "TIAFL-LIC-001": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Military members, veterans and spouses are exempt from the course.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8417",
+          "edition": "2026 Florida Statutes, section 626.8417",
+          "locator": "626.8417(6)",
+          "quote": "Prelicensure coursework is not required for an applicant who is a member or veteran of the United States Armed Forces or the spouse of such a member or veteran."
+        },
+        {
+          "claim": "The course is 40 hours, 3 on ethics, within 4 years.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8417",
+          "edition": "2026 Florida Statutes, section 626.8417",
+          "locator": "626.8417(3)(a)",
+          "quote": "Within the 4 years immediately preceding the date of the application for license, the applicant must have completed a 40-hour course in title insurance, 3 hours of which are on the subject matter of ethics"
+        },
+        {
+          "claim": "Twelve months of supervised experience is the alternative.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8417",
+          "edition": "2026 Florida Statutes, section 626.8417",
+          "locator": "626.8417(3)(a)",
+          "quote": "must have had at least 12 months of experience in responsible title insurance duties, under the supervision of"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7b121ceec9a66f3b22f8564d2695b3fc35114765c6291f453d74778acb314f6",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "626.8417(3)(a) requires a 40-hour title course, 3 hours on ethics, within the 4 years before applying, or 12 months of supervised title experience. The stem removes the experience path and the military exemption in (6). 20, 60 and 200 hours are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/626.8417": "12711c7da59550cfb01cc01f6843c6a2f265e674532ccbc7d23e978df4c13503"
+      }
+    },
+    "TIAFL-LIC-002": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Title agents need 10 hours every 2 years.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.2815",
+          "edition": "2026 Florida Statutes, section 626.2815",
+          "locator": "626.2815(3)(i)",
+          "quote": "any person who holds a license as a title insurance agent must complete a minimum of 10 hours of continuing education credit every 2 years"
+        },
+        {
+          "claim": "Three hours cover ethics, rules or compliance.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.2815",
+          "edition": "2026 Florida Statutes, section 626.2815",
+          "locator": "626.2815(3)(i)",
+          "quote": "which must include at least 3 hours of continuing education on the subject matter of ethics, rules, or compliance"
+        },
+        {
+          "claim": "The update course is for other licensees.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.2815",
+          "edition": "2026 Florida Statutes, section 626.2815",
+          "locator": "626.2815(3)",
+          "quote": "Each licensee except a title insurance agent must complete a 4-hour update course every 2 years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ef863f30f1afce0c4a6cded2d0762fb025947032c89683ea9583a02ca344059",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "626.2815(3)(i) sets a minimum of 10 hours every 2 years for a title insurance agent, at least 3 on ethics, rules or compliance. Subsection (3) excepts title agents from the 4-hour update course, and (3)(a), which excepts (i), gives other licensees 20 elective hours, so 4, 20 and 24 belong to them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/626.2815": "d2d4ef7b302e2ebae9e9cef5f53bd2a6256a0cd9ef1949d6e29d8a8f13f2793d"
+      }
+    },
+    "TIAFL-LIC-003": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "Notice is due in writing within 30 days.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.551",
+          "edition": "2026 Florida Statutes, section 626.551",
+          "locator": "626.551",
+          "quote": "A licensee must notify the department, in writing, within 30 days after a change of name, residence address, principal business street address, mailing address, contact telephone numbers, including a business telephone number, or e-mail address."
+        },
+        {
+          "claim": "A first offense is fined up to $250.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.551",
+          "edition": "2026 Florida Statutes, section 626.551",
+          "locator": "626.551",
+          "quote": "shall result in a fine not to exceed $250 for the first offense"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e141e79ccee325c3aeb2acdfc42ee49829dc1e98c64009487b06c85c66ca51cb",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "626.551 requires written notice to the department within 30 days after a change of residence address, among others. 10, 60 and 90 days are not in the section. The $250 maximum for a first offense is stated in the same section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/626.551": "b04f0223fb8f3d7a9ac0a07a87da17c8bda77824f7554aabde7cc913a455268d"
+      }
+    },
+    "TIAFL-LIC-004": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The surety bond minimum is $35,000.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8419",
+          "edition": "2026 Florida Statutes, section 626.8419",
+          "locator": "626.8419(1)(c)",
+          "quote": "must have obtained a surety bond in an amount of at least $35,000 made payable to the title insurer or title insurers appointing the agency"
+        },
+        {
+          "claim": "The fidelity bond minimum is $50,000.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8419",
+          "edition": "2026 Florida Statutes, section 626.8419",
+          "locator": "626.8419(1)(a)",
+          "quote": "has obtained a fidelity bond in an amount of at least $50,000"
+        },
+        {
+          "claim": "Errors and omissions coverage is at least $250,000 per claim.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8419",
+          "edition": "2026 Florida Statutes, section 626.8419",
+          "locator": "626.8419(1)(b)",
+          "quote": "The amount of the coverage must be at least $250,000 per claim"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "85904d5f8ef36a1549127d3949b3fc0eb13d0c1f86d457a39308e697a76b5a4f",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "626.8419(1)(c) requires a surety bond of at least $35,000 payable to the appointing insurers. $50,000 is the fidelity bond in (a) and $250,000 the errors and omissions minimum per claim in (b); $100,000 is not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/626.8419": "08c78c6ef4ef32c324e0d656b9540c2f781e7d26d5ebc2fa3423ebbeadaed607"
+      }
+    },
+    "TIAFL-LIC-005": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "The insurer files a renewal request every 24 months.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.843",
+          "edition": "2026 Florida Statutes, section 626.843",
+          "locator": "626.843(1)",
+          "quote": "subject to a renewed request filed by the insurer every 24 months after the original issue dates of the appointments"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "01dc6aedfdef8038daa969efe414f55391a9624cc2759cbcecc6946985c7bce1",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "626.843(1) continues an appointment subject to a renewal request filed by the insurer every 24 months after the original issue date. 12, 36 and 48 months conflict with that single interval.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/626.843": "771acb8626c81ecdd1bdc16380a8954f73976608adc4c705710747b4fa9c712a"
+      }
+    },
+    "TIAFL-LIC-006": {
+      "author": "builder-titleagent-fl",
+      "citations": [
+        {
+          "claim": "A suspension may not exceed 2 years.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8443",
+          "edition": "2026 Florida Statutes, section 626.8443",
+          "locator": "626.8443(1)",
+          "quote": "specify the period during which the suspension is to be in effect, but such period may not exceed 2 years"
+        },
+        {
+          "claim": "Reinstatement needs a request.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8443",
+          "edition": "2026 Florida Statutes, section 626.8443",
+          "locator": "626.8443(1)",
+          "quote": "that has been suspended may not be reinstated except upon request for such reinstatement"
+        },
+        {
+          "claim": "It is refused if the cause persists.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.8443",
+          "edition": "2026 Florida Statutes, section 626.8443",
+          "locator": "626.8443(1)",
+          "quote": "still exist or are likely to recur"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ce1a0abf43e4e4b72aa8adddccc7bbbfd3d6976fedfe091b3a141b972082f176",
+        "reviewer": "reader-titleagent-fl",
+        "reason": "626.8443(1) says the suspension period may not exceed 2 years, and it covers a title insurance agent's license. 6 months and 1 year are below the ceiling and 5 years is above it. Reinstatement on request, refused if the cause persists or is likely to recur, is in the same subsection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/626.8443": "d6773e1bc39d792c9697b2848ea04b2fb927386c5299f2e9fe8ec05ff725ba91"
+      }
+    }
+  }
+}

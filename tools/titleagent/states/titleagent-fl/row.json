@@ -1,0 +1,57 @@
+{
+  "code": "FL",
+  "name": "Florida",
+  "examLabel": "Florida Title Agent",
+  "fullName": "Florida title insurance agent exam",
+  "total": 70,
+  "general": 9,
+  "passPct": 70,
+  "blueprint": {
+    "flTitleRules": 10,
+    "flTitlePolicy": 10,
+    "flTitleSearch": 8,
+    "flTitleExam": 14,
+    "flTitleClosing": 15,
+    "flTitleEscrow": 7,
+    "flTitleLicense": 6
+  },
+  "vendor": "Pearson VUE",
+  "sourceLine": "Based on the Florida title insurance outline effective January 1, 2027, current Florida law and the 2021 ALTA forms filed in Florida. Independent practice, not affiliated with Pearson VUE, ALTA or the Florida Department of Financial Services.",
+  "passLine": "The real exam needs 70% of the 70 scored questions.",
+  "trainingCovers": "Florida title rules, licensing, policies, title examination, closing and escrow",
+  "setNames": {
+    "1": "Florida Rules & Licensing",
+    "2": "Policies, Commitments & Searches",
+    "3": "Florida Title Examination",
+    "4": "Closing & Escrow"
+  },
+  "setCategories": {
+    "1": [
+      "flTitleRules",
+      "flTitleLicense"
+    ],
+    "2": [
+      "flTitlePolicy",
+      "flTitleSearch"
+    ],
+    "3": [
+      "flTitleExam"
+    ],
+    "4": [
+      "flTitleClosing",
+      "flTitleEscrow"
+    ]
+  },
+  "heroLead": "Florida title rules, policies, searches, closing and escrow.",
+  "testsHeading": "Full-length practice exam · 70 questions weighted to the 2027 outline",
+  "note": "70 items on the seven area percentages of the Florida title outline (Pearson VUE #121003, effective January 1, 2027), largest remainder. 70 scored plus 5 pretest questions, 90 minutes, 70% to pass; the practice leaves the pretest items out. 9 adapted national items and 61 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+  "categoryLabels": {
+    "flTitleRules": "Rules, Regulations & Statutes",
+    "flTitlePolicy": "Policies & Commitments",
+    "flTitleSearch": "Florida: Title Searches",
+    "flTitleExam": "Florida: Examination of Title",
+    "flTitleClosing": "Florida: Closing Procedures",
+    "flTitleEscrow": "Florida: Escrow Handling",
+    "flTitleLicense": "Florida: Agent & Agency Licensing"
+  }
+}

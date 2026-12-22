@@ -11583,19 +11583,6 @@
     --brand-gradient-to: 290 40% 96%;
   }
 
-  /* Hungarian state hunting exam (vadászvizsga) theme: dark loden green */
-  [data-theme="huvadasz"] {
-    --brand: 90 10% 16%;
-    --brand-foreground: 0 0% 100%;
-    --brand-light: 90 40% 96%;
-    --brand-hover: 90 10% 12%;
-    --brand-dark: 90 10% 10%;
-    --brand-darker: 90 5% 7%;
-    --brand-muted: 90 30% 68%;
-    --brand-border: 90 30% 80%;
-    --brand-border-light: 90 25% 90%;
-    --brand-gradient-to: 80 40% 96%;
-  }
   /* SOA Exam P midnight blue */
   [data-theme="soap"] {
     --brand: 235 20% 10%;
@@ -11750,18 +11737,6 @@
     --brand-muted: 201 30% 45%;
     --brand-dark: 201 85% 65%;
     --brand-darker: 201 80% 78%;
-  }
-
-  .dark [data-theme="huvadasz"] {
-    --brand: 90 10% 43%;
-    --brand-hover: 90 10% 35%;
-    --brand-light: 90 40% 13%;
-    --brand-gradient-to: 80 40% 11%;
-    --brand-border-light: 90 25% 24%;
-    --brand-border: 90 30% 34%;
-    --brand-muted: 90 30% 45%;
-    --brand-dark: 90 10% 65%;
-    --brand-darker: 90 5% 78%;
   }
 
   .dark [data-theme="careco"] {

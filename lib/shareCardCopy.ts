@@ -1,5 +1,4 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
-  huvadasz: { title: "Hungarian State Hunting Exam", description: "Practise hunting law and seasons, weapons, hunting safety, species and game handling in Hungarian for the written vadászvizsga." },
   careco: { description: "Practice for the Ontario real estate salesperson course exams: TRESA, the Code of Ethics, offers, land titles, condos and leasing." },
   praxis5165: { description: "Practice all six Praxis Mathematics 5165 content areas with worked examples and classroom questions." },
   personallines: { description: "Homeowners, personal auto, dwelling, flood and umbrella questions for the personal lines producer exam." },

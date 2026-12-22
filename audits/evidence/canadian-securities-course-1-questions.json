@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e28292c03fe2f9f2d166b2f586c18638e1a16d9ba9bfa68491f43934e8c92ab5",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "Qtrade’s sample table assigns 50% margin to ordinary exchange-listed equities at $2 and above. The 70% figure is a loan value on the approved list. Neither 20% nor 40% is the stated margin.",
+        "revision": "3fccb14a34259f0d6cde01f203a14152122f76faa6822c4b7175a6c1ce320bab",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "Qtrade's own page 9 table gives a $2.00+ exchange-listed share without the CIRO-approved listing 50% margin and a 50% loan. The reduced row is 30% margin with a 70% loan, so 70% is a loan figure, and 40% and 20% appear in no row.",
         "math": "none",
         "official": true,
         "question": true,
@@ -25,7 +25,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.qtrade.ca/content/dam/investor/pdfs/en/2200575E_Guide%20to%20Margin%20Trading_AODA.pdf": "19867b750258f6617e77266a63e58a668538e41e04ea49df096befe782246c02"
       }
@@ -72,9 +72,9 @@
         }
       ],
       "review": {
-        "revision": "436e09aae016ca06e6b76a6f5c3f87b74225287684c9f319395912a9b8d983f3",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "Qtrade describes depositing cash to restore required margin. The 1,000 shares at $15 support a $7,500 loan at 50%, leaving $2,500 to pay down. Current equity, maximum loan and original debt are not the cash shortfall.",
+        "revision": "d7b285d19481fcff8ac8bce5934bf385c25b0b09c4a340ed9bd0ad0282b0b50a",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "Page 7 of the Qtrade guide says a margin shortfall is met by depositing cash or securities. The stem supplies the 50% limit, so $15,000 supports $7,500 of the $10,000 loan and the gap is $2,500. $7,500 is the limit itself, $5,000 is half the loan and $10,000 repays it all.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -82,7 +82,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.qtrade.ca/content/dam/investor/pdfs/en/2200575E_Guide%20to%20Margin%20Trading_AODA.pdf": "19867b750258f6617e77266a63e58a668538e41e04ea49df096befe782246c02"
       }
@@ -113,9 +113,9 @@
         }
       ],
       "review": {
-        "revision": "96ff263cfbf365dbd70157a8c0ee620f894a03a704a35c99dd7f11ca87cc5ed7",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "NI 41-101 caps the option at the lesser of the over-allocation and 15%. Allocating 112% leaves 12% above base, so 10% understates capacity and 15% or 20% exceeds it.",
+        "revision": "17e318aeb7eea5e19de5da16fb8d3433ad7e4e05fd58fc035a17a8c74203481c",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "The section 1.1 definition limits the option to the lesser of the over-allocation position and 15% of the base. Selling 112% leaves a 12% position, which is the lower figure. 15% would apply only to a larger position, 20% breaks the cap and 10% is below the maximum.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -123,7 +123,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://free.bcpublications.ca/civix/document/id/complete/statreg/59_2008": "2fcd4d2f7f9ba4c2c27f98cb8a6fa1060720d9c3b4189300010f6a963f9ddac1"
       }
@@ -141,9 +141,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1f82d35fccd4ed2f4c33c61191267da75db608bf691eccc8566357c61200ef99",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "Two completed years above $200,000 with a reasonable expectation for the current year meet paragraph (k). A single year is insufficient, a third completed year unnecessary and $300,000 concerns combined spousal income.",
+        "revision": "f11a1357153157932236e71e2d746bd8a18ce6210d38a376e9734b2d5cee31b1",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "Paragraph (k) asks for more than $200,000 alone in each of the two latest calendar years plus an expectation of exceeding that level this year. $250,000 throughout meets it. The $300,000 figure is for income combined with a spouse, no third completed year is required and one year alone is not enough.",
         "math": "none",
         "official": true,
         "question": true,
@@ -151,7 +151,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://free.bcpublications.ca/civix/document/id/complete/statreg/227_2009": "56d006cdec8c10b07251edc4eda23ba8e1c606f3903d41ff05b51e7c10733351"
       }
@@ -169,9 +169,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2e7bceb57a896c462a2412e71047d4e0033ec5c606f221ee6bc30ffbc3a0cc65",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "Paragraph (l) states at least $5 million of net assets. Each smaller figure falls below that minimum, including the distinct $1 million financial assets figure.",
+        "revision": "fef8b5dad00421116c04989843035ab0757c11a8c49a9b346514ff97c9113b63",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "Paragraph (l) sets net assets of at least $5,000,000, alone or with a spouse, so exactly $5 million counts. The $1 million figure in the neighbouring paragraph (j) measures financial assets, a different test, and neither $500,000 nor $150,000 is a net asset threshold there.",
         "math": "none",
         "official": true,
         "question": true,
@@ -179,7 +179,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://free.bcpublications.ca/civix/document/id/complete/statreg/227_2009": "56d006cdec8c10b07251edc4eda23ba8e1c606f3903d41ff05b51e7c10733351"
       }
@@ -197,9 +197,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "42a8ddd85799522999b0c1768ca59f2532a0e6ed3f307846a75fe2c1e9d4d810",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "Subsection 8.2(1) gives 90 days after the receipt for the final prospectus absent amendment. The preliminary receipt, 60 days and a full year do not match this rule.",
+        "revision": "840bda9db297fc31f9e8f2180035480de4dfc2556489676832e9b2bb131b415a",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "Section 8.2(1) ends a best efforts distribution within 90 days after the final prospectus receipt when no amendment is filed, which the stem states. The clock does not run from the preliminary receipt, the period is not 60 days, and even with amendments 8.2(3) caps it at 180 days, not a year.",
         "math": "none",
         "official": true,
         "question": true,
@@ -207,27 +207,27 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://free.bcpublications.ca/civix/document/id/complete/statreg/59_2008": "2fcd4d2f7f9ba4c2c27f98cb8a6fa1060720d9c3b4189300010f6a963f9ddac1"
       }
     },
     "CACSC1-COR-006": {
-      "author": "writer-1",
+      "author": "citation-refresh-20261222",
       "citations": [
         {
-          "url": "https://standards.aasb.gov.au/aasb-101-dec-2022",
-          "edition": "AASB 101, December 2022, incorporating IAS 1",
-          "locator": "Paragraph 112(a), Structure of notes",
-          "quote": "The notes shall: (a) present information about the basis of preparation of the financial statements and the specific accounting policies used",
+          "url": "https://www.legislation.gov.au/F2015L01626/2022-12-31/2022-12-31/text/original/epub/OEBPS/document_1/document_1.html",
+          "edition": "AASB 101 Presentation of Financial Statements, compilation 31 December 2022, incorporating IAS 1",
+          "locator": "Paragraph 112(a), Notes, Structure",
+          "quote": "The notes shall: (a) present information about the basis of preparation of the financial statements and the specific accounting policies used in accordance with paragraphs 117–124;",
           "claim": "The notes describe the basis of preparation and the accounting policies used to prepare the statements."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "02e4dd1e65ce3aa3256ff1933344e76f101bb9324077387a1b7fd4943883ec1b",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "Paragraph 112(a) of AASB 101 incorporating IAS 1 places the preparation basis and accounting policies in the notes. The balance, equity and cash flow statements do not serve that explanatory purpose.",
+        "revision": "dc42752387dccc730461fc0fadcf8dab457479e02f7a1367e870fe28eddd2a72",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "Paragraph 112(a) requires the notes to present the basis of preparation and the specific accounting policies, and 10(e) defines notes as including accounting policy information. The standard states that it incorporates IAS 1, and this is the latest compilation in force. NI 52-107 requires IFRS compliance from Canadian issuers, so the rule carries over. The three primary statements present amounts and cross-refer to the notes.",
         "math": "none",
         "official": true,
         "question": true,
@@ -235,9 +235,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
-        "https://standards.aasb.gov.au/aasb-101-dec-2022": "3270365cb0448b5023ffab014a3d8da7b016bf8fb069f54b79fdfb7bf5bd5c8c"
+        "https://www.legislation.gov.au/F2015L01626/2022-12-31/2022-12-31/text/original/epub/OEBPS/document_1/document_1.html": "2d29eb7bfde4f23fc735021be8d5d91efb91a432ec9d4776f35c7338e84630e2"
       }
     },
     "CACSC1-DER-010": {
@@ -253,9 +253,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "49a468f5610009aea33755bd89846afe2aa53c39032e9d87de4cbfbddcb1a597",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The Montréal Exchange defines covered call writing as selling calls on securities already held to generate income. Ownership rules out uncovered writing, and the investor neither writes a put nor buys a spread.",
+        "revision": "64b8b5b566d2f5699f969cb29c0b41e84cb27715c34db73941e3294ec003afff",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "Page 29 describes writing calls on securities the investor already owns as covered writing that brings additional income. Owning the shares rules out an uncovered call, a covered put involves puts, and a call spread needs a purchased call that the stem does not mention.",
         "math": "none",
         "official": true,
         "question": true,
@@ -263,7 +263,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.m-x.ca/f_publications_en/en.guide.options.pdf": "e3b3db6ee7403b92f0cdb4c92805e946edc338b72c1416c1e9b57000f0a70aac"
       }
@@ -288,9 +288,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "82a724685bd72aaad266467e79f5de4745e120b29f6c87fe1d5cac319e3d8a53",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The Exchange manual treats buying puts on retained shares as protective insurance. This is a long put alone, with neither a call nor the written put needed for a spread.",
+        "revision": "bb811d42e3fd18b9450b89fb535cfe62366a2fdd2c500683e7004bc4bcb465d8",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "Page 32 titles buying puts on stock already held as insurance 'protective puts' and says they give downside protection while retaining most upside. A short put is sold, a protective call hedges a short position, and a bear put spread also sells a second put.",
         "math": "none",
         "official": true,
         "question": true,
@@ -298,7 +298,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.m-x.ca/f_publications_en/en.guide.options.pdf": "e3b3db6ee7403b92f0cdb4c92805e946edc338b72c1416c1e9b57000f0a70aac"
       }
@@ -316,9 +316,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d3d0fe88ab625cda2c06a5fed13ed28cef78007fe4a117f93937104f47bf70d6",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The Exchange expressly lists risk-free interest rates as time-value inputs. The broker lending rate, issuer borrowing cost and investor’s tax rate do not appear in its list.",
+        "revision": "55603af6e5379f01f3b3aa3700907804ab077b5721d11b50b8a1713fa546b59d",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "Page 7 lists volatility, days to expiry, dividends, risk-free interest rates, and supply and demand as the factors in time value, matching the explanation item by item. Margin lending, issuer borrowing and personal tax rates are absent from that list.",
         "math": "none",
         "official": true,
         "question": true,
@@ -326,7 +326,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.m-x.ca/f_publications_en/en.guide.options.pdf": "e3b3db6ee7403b92f0cdb4c92805e946edc338b72c1416c1e9b57000f0a70aac"
       }
@@ -344,9 +344,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c28fef01345dfe2f61cfee4a286a4df31ab6eeaa6674d7f1f677385037025699",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The Bank of Canada speech hosted by the BIS links a credible target to stable medium- and long-term expectations. It does not entail fixed exchange or interest rates or an immediate reversal of a price shock.",
+        "revision": "bc8d6fe0de83e3d4b4275ab12c896f965ed6cacf706eb5a732089144eb9f00e4",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "The Bank of Canada speech contrasts short-term expectations, which move with oil prices, with medium- and long-term ones, which should not fluctuate much if the target is credible. It names households and businesses among the agents tracked. It promises no fixed exchange rate, frozen policy rate or immediate price reversal.",
         "math": "none",
         "official": true,
         "question": true,
@@ -354,7 +354,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.bis.org/speeches/20150220-inflation-expectations-and-monetary-policy.pdf": "04a34a545b406ee18d81f582007b4d27876613bcef717572b54aee2c75a92f3c"
       }
@@ -372,9 +372,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5d4a44dcfb3854acf413b0859fc18dccd6e5d0f3740c8ad5477c66d51a6e74c5",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "TSX calls the Composite its broadest index and primary gauge of Canadian TSX companies. The Venture market, small issuers and the financial sector narrow the universe.",
+        "revision": "db7b76461722992c6d3b36a67a14f06d3c096ef07d4024164cc82c2d6dde6ab0",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "The exchange operator calls the Composite its headline and broadest index and the primary gauge for Canadian-based TSX-listed companies, with about 95% coverage. The Venture index covers another exchange, and SmallCap and Capped Financials each cover only a size or sector slice.",
         "math": "none",
         "official": true,
         "question": true,
@@ -382,7 +382,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.tsx.com/en/listings/tsx-and-tsxv-issuer-resources/tsx-issuer-resources/sp-tsx-index-eligibility": "6940655df565ffbb50a7ec78882ee1940dc846848fe3063a8e6d1a72daa206c7"
       }
@@ -400,9 +400,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d87173d7ce34dc1c06e8006cc335045d47dd89688ee741582e4f639b59ea06b8",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "NI 45-106F5 warns of resale restrictions that can impede converting an investment to cash. Rate, credit and dividend differences affect income or value without establishing a resale restriction.",
+        "revision": "d0f65dbad3e4454fe26ae7692ffcb1780d5f5850ef6ebceae2b904d7c2c58459",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "Form 45-106F5 warns of restrictions on reselling exempt market securities, and the same form says the buyer may never be able to sell them. That is the liquidity concern. Variable interest, rating-linked payments and dividend cuts affect income, not the ability to sell.",
         "math": "none",
         "official": true,
         "question": true,
@@ -410,7 +410,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://free.bcpublications.ca/civix/document/id/complete/statreg/227_2009": "56d006cdec8c10b07251edc4eda23ba8e1c606f3903d41ff05b51e7c10733351"
       }
@@ -428,9 +428,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8b6893328552c84965acef0360873e78853e4204f2207b11c22876f4cb2bf3fd",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "NI 45-106 subsection 2.5(1)(b) includes a director’s grandchild. Niece, aunt and cousin are each absent from the kinship list.",
+        "revision": "16df8f563422c51baaa59b43fcc4d036d985d37a0d029b1bbe58688c74e1da32",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "Section 2.5(1)(b) lists spouse, parent, grandparent, brother, sister, child or grandchild of a director, so a granddaughter buying as principal qualifies. Nieces, aunts and cousins are missing from (b) and (c) and would need another ground such as close friendship. BC is not subject to the Saskatchewan or Ontario variations.",
         "math": "none",
         "official": true,
         "question": true,
@@ -438,7 +438,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://free.bcpublications.ca/civix/document/id/complete/statreg/227_2009": "56d006cdec8c10b07251edc4eda23ba8e1c606f3903d41ff05b51e7c10733351"
       }
@@ -456,9 +456,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "65058881ad580109200310f016b2c9ddb7cf25a7e444f4cce3997b5552184b49",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The IOPS paper identifies pension funds as institutional investors. In the stated transactions the dealer and adviser serve a client, while the employee invests in a personal account.",
+        "revision": "28ad0b21e0d8698c29817f6875bfa32641119fcb9a09e94177ff8c8466a9f51c",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "The pension supervisors' paper calls pension funds major institutional investors that invest assets for beneficiaries, which matches the fund buying for its own portfolio. The dealer only places the client's trade, the adviser only recommends, and the employee buys for a personal account.",
         "math": "none",
         "official": true,
         "question": true,
@@ -466,7 +466,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.oecd.org/content/dam/iops/en/working-papers/WP-30-Macro-Micro-Dimensions-Supervision-LPFs.pdf": "0d7df30e1c54ac3ba9cb4398bb23939c3eae1c4bb1c42cb39a8d9b6d228643cd"
       }
@@ -484,9 +484,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "dce440158de95f418ca478b9ee4655f75326cca93e87ef4d1bb2e12f3ac952af",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The Montréal Exchange’s circular expressly records AMF recognition as exchange and SRO. The three other equity marketplaces lack the stated Montréal derivatives exchange role.",
+        "revision": "680accfe53d93e4b4c0f64835963901483d0580f0aa45fd98ed0314875b7dfd4",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "The 2022 circular states that the AMF recognizes the exchange as an exchange and a self-regulatory organization, and the Regulatory Division's current site repeats this under the Recognition Order. The other three options are equity marketplaces, not the derivatives marketplace the stem describes.",
         "math": "none",
         "official": true,
         "question": true,
@@ -494,7 +494,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.m-x.ca/f_circulaires_en/058-22_en.pdf": "ac399da80c08d152672af686c216411d53b96147362961811fc863e9bda65649"
       }
@@ -512,9 +512,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "69b3d3048f5d20c885e075919116c69e44ec4b446d2682499003c7239c8f1e7c",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "CDIC includes the example GIC among insured deposits. The coverage table places mutual funds, bonds and stocks, including preferred shares, outside that protection.",
+        "revision": "f722737c65042cfe78cfc7cec4a78b73d4bcce92c39ec947b2d99ea6ea7d08fc",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "The CDIC brochure lists GICs as covered and counts Jane's member-bank GIC toward the insured total. Its not-covered list names mutual funds and stocks and bonds, which removes the money market fund, the corporate bond and the preferred share.",
         "math": "none",
         "official": true,
         "question": true,
@@ -522,7 +522,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.cdic.ca/wp-content/uploads/cdic-abbreviated-brochure-en.pdf": "b7e3181807d8436a832708684e44781a9afc91b121685ea035c6b8d3905933dc"
       }
@@ -540,9 +540,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b93c59fd02cbb270b26409a0150cce2ebfee46f9c14bdd303ffaece55521d064",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "TD describes automatic reinvestment in additional shares of the same stock without commission. Charging standard commission or redirecting the dividend to either fund contradicts that definition.",
+        "revision": "aa083a77bdc0e132b6481a2b102a05c128d9563a4cc89ba45733e96dca2a4328",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "TD defines the DRIP as using cash dividends to buy additional shares of the same stock, automatically and commission-free, and its Direct Investing section confirms automatic reinvestment. That excludes a standard commission and excludes switching the cash into a money market or index fund.",
         "math": "none",
         "official": true,
         "question": true,
@@ -550,7 +550,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.td.com/ca/en/investing/direct-investing/learn-to-invest/drip-investing": "84995549b93eab44e0d9e83fce2f231a6a4341acdf743685967fd1cbb666b27d"
       }
@@ -568,9 +568,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7a1b487c50f9698f90a03706ef684777d6900abe15c862d968635117445b59a4",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "Section 131(1)(b)(iii) identifies directors in office on filing. Purchase, discovery and commencement of litigation do not determine the covered directors.",
+        "revision": "97776792b16d3107821295d52ff0fef0cff10ba042473a53968c4be340e0b173",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "Section 131(1)(b)(iii) gives the action against every director of the issuer at the time the prospectus was filed. Purchase, discovery and lawsuit dates do not define that class. Subparagraphs (i), (ii), (iv) and (v) cover issuers, underwriters, consenting experts and signatories, supporting the remark on other parties.",
         "math": "none",
         "official": true,
         "question": true,
@@ -578,7 +578,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96418_01": "9f564bd838b56b4313ccb9e12c31152a8d923b98cf8bdbc7f0ab7b7a72993787"
       }
@@ -596,9 +596,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0a40442eec4fd7ef0ef61bd36470f75b9ad81677287aeaeaa3b23f21adaf517f",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The TMX guide positions TSXV for emerging issuers and TSX for those with a track record. The reversed pairing and both domestic versus foreign divisions depart from that distinction.",
+        "revision": "2c02e49b35587ca95dfe5719ae352601d12d23e867d4c6fd44d213587758132a",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "The TMX listing guide describes TSXV as the venture market for emerging, early stage growth companies and TSX as right for companies with a solid track record of management and operation. Option A reverses these roles, and the split is not between domestic and foreign issuers.",
         "math": "none",
         "official": true,
         "question": true,
@@ -606,7 +606,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.tsx.com/ebooks/en/technical-guide-to-listing/files/assets/common/downloads/Technical%20Guide%20to%20Listing.pdf": "e35b8f94ad31cdd4bb54ba23eb8e9078800f2196c4fd8a064a2d5506a99152d6"
       }

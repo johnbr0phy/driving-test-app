@@ -257,14 +257,14 @@ source recorded above already says; no key changed its fact.
 
 Rechecked the following items against the primary sources listed below.
 
-https://www.singaporelawwatch.sg/Headlines/ch-08-the-law-of-contract
+https://www.elitigation.sg/gd/s/2009_SGCA_3
 
 https://littdb.sfo2.cdn.digitaloceanspaces.com/litt/SG/SSOStatutes/acts/IA1966.html
 
 - GIA Premium Payment Framework, September 2016, read 2026-12-21. https://mail.gia.org.sg/images/resources/For-Agents/Agents_PremiumPaymentFramework.pdf
   SGBCP-DOC-015
 
-- Singapore Law Watch, The Law of Contract, read 2026-12-21. https://www.singaporelawwatch.sg/Headlines/ch-08-the-law-of-contract
+- Gay Choon Ing v Loh Sze Ti Terence Peter [2009] SGCA 3, Court of Appeal of Singapore, read 2026-12-22. https://www.elitigation.sg/gd/s/2009_SGCA_3
   SGBCP-LAW-008
 
 - General Insurance Agents’ Registration Regulations 2025, read 2026-12-21. https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025.pdf

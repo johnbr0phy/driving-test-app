@@ -105,20 +105,15 @@ Rechecked the following items against the primary sources listed below.
 
 https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1
 
-https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-II/Regel-17/Regel-17-node
+https://www.gesetze-im-internet.de/seestro_1972/KVR.pdf
 
-https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-II/Regel-18/Regel-18-node
-
-https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Anlage-I-node
+https://www.gesetze-im-internet.de/seeschstro_1971/SeeSchStrO.pdf
 
 - ELWIS, BinSchStrO, Erster und Dritter Teil und Anlagen, read 2026-12-21. https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1
   DESBF-BVR-028, DESBF-BVR-031, DESBF-BVR-041, DESBF-BZE-042, DESBF-BAS-023, DESBF-BVR-032, DESBF-BZE-002
 
-- ELWIS, Kollisionsverhütungsregeln, read 2026-12-21. https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-II/Regel-17/Regel-17-node
-  DESBF-SVR-014
+- Kollisionsverhütungsregeln (KVR), Bundesministerium der Justiz, konsolidierte PDF-Fassung, Stand 16. März 2023, read 2026-12-22. https://www.gesetze-im-internet.de/seestro_1972/KVR.pdf
+  DESBF-SVR-014, DESBF-SVR-018
 
-- ELWIS, Kollisionsverhütungsregeln, read 2026-12-21. https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-II/Regel-18/Regel-18-node
-  DESBF-SVR-018
-
-- ELWIS, Seeschifffahrtsstraßen-Ordnung, read 2026-12-21. https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Anlage-I-node
+- Seeschifffahrtsstraßen-Ordnung, Bundesministerium der Justiz, konsolidierte PDF-Fassung, read 2026-12-22. https://www.gesetze-im-internet.de/seeschstro_1971/SeeSchStrO.pdf
   DESBF-SVR-028

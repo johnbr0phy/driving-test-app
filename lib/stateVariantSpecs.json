@@ -10458,6 +10458,159 @@
         }
       ],
       "note": "Nevada Nail Technologist, Pearson VUE handbook 202900 rev 02/2026: theory (NV-NT) 50 scored plus 10 unscored in 1 hour 30 minutes, and state law (NV-LAW) 25 scored in 30 minutes. 75% to pass each. Practice combines both, with theory counts chosen inside the outline ranges, and omits pretest items and the practical exam. 6 shared items and 69 items written for this form, 42 of the 75 on Nevada law or regulations. Dashboard: five training sets (18, 9, 16, 7 and 25 questions), three short tests and the full exam, nine steps."
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 15030850,
+      "examLabel": "Alabama Manicurist Theory",
+      "fullName": "Alabama manicurist theory exam",
+      "total": 60,
+      "general": 16,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 11,
+        "psiSkin": 6,
+        "psiNails": 13
+      },
+      "categoryLabels": {
+        "psiSafety": "Safety and Infection Control",
+        "psiConsult": "Client Consultation and Analysis",
+        "psiSkin": "Skin Care",
+        "psiNails": "Nail Care"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the May 2026 PSI Alabama Manicurist test taker guide and the Alabama Board of Cosmetology and Barbering health and safety rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client consultation, skin care and nail services",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Nail Analysis",
+        "3": "Skin Care",
+        "4": "Nail Care"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin"
+        ],
+        "4": [
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Alabama Manicurist, PSI National Manicurist / Nail Technician Theory, Alabama Manicurist test taker guide V1.0 effective 5/1/26, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts (PSI percentages of 60 rounded: 30, 11, 6, 13) and omits unscored items and the practical test. 16 shared items and 44 items written for this form, 16 of them on Ala. Admin. Code 250-X-3-.02 or Code of Alabama 34-7B-1. Dashboard: four training sets (30, 11, 6 and 13 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "idBase": 11265350,
+      "examLabel": "Indiana Nail Technician Written Exam",
+      "fullName": "Indiana Nail Technician (Manicurist) written exam",
+      "total": 60,
+      "general": 7,
+      "passPct": 75,
+      "blueprint": {
+        "inNailLaw": 10,
+        "inNailSafety": 18,
+        "inNailAnalysis": 8,
+        "inNailServices": 17,
+        "inNailEnhance": 7
+      },
+      "categoryLabels": {
+        "inNailLaw": "Indiana License Law",
+        "inNailSafety": "Rules, Regulations & Safety",
+        "inNailAnalysis": "Nail Structure & Analysis",
+        "inNailServices": "Professional Services",
+        "inNailEnhance": "Nail Enhancements"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Indiana Candidate Information Bulletin (effective May 27, 2025), the 2026 Indiana Code and the manicurist sanitation rules in force since July 22, 2026. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "Indiana law, safety and sanitation, nail structure, manicures, pedicures, massage and nail enhancements",
+      "setNames": {
+        "1": "Indiana License Law",
+        "2": "Safety & Sanitation",
+        "3": "Manicures, Pedicures & Massage",
+        "4": "Nail Analysis & Enhancements"
+      },
+      "setCategories": {
+        "1": [
+          "inNailLaw"
+        ],
+        "2": [
+          "inNailSafety"
+        ],
+        "3": [
+          "inNailServices"
+        ],
+        "4": [
+          "inNailAnalysis",
+          "inNailEnhance"
+        ]
+      },
+      "heroLead": "Study by topic or take a 60-question practice exam: 50 general questions and 10 Indiana law questions. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Indiana Nail Technician (Manicurist), PSI Candidate Information Bulletin, effective May 27, 2025: 50 general and 10 state scored items plus 10 experimental, 90 minutes, 75% to pass. Weights 35, 17, 33 and 15 percent on the 50 general items give 17.5, 8.5, 16.5 and 7.5, rounded to 18, 8, 17 and 7. The 10 state items keep their own category. 7 adapted national items and 53 new items. Recheck before release: on July 20, 2026 the board discussed replacing the Indiana cosmetology and barber exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "idBase": 16728500,
+      "examLabel": "Kansas Manicurist Written Theory",
+      "fullName": "Kansas manicurist written theory exam",
+      "total": 100,
+      "general": 7,
+      "passPct": 75,
+      "blueprint": {
+        "ksNailLaw": 25,
+        "ksNailSafety": 40,
+        "ksNailTools": 6,
+        "ksNailChemistry": 6,
+        "ksNailAnatomy": 2,
+        "ksNailServices": 21
+      },
+      "categoryLabels": {
+        "ksNailLaw": "Kansas Laws and Regulations",
+        "ksNailSafety": "Safety and Infection Control",
+        "ksNailTools": "Implements, Tools and Equipment",
+        "ksNailChemistry": "Product Knowledge and Chemistry",
+        "ksNailAnatomy": "Anatomy and Physiology",
+        "ksNailServices": "Nail Care and Services"
+      },
+      "vendor": "National Testing Network",
+      "sourceLine": "Based on Kansas statutes K.S.A. 65-1901 to 65-1912, K.A.R. 69 and 28-24, and the National Testing Network Kansas Manicurist bulletin of September 2025. Independent practice, unaffiliated with the Kansas Board of Cosmetology or National Testing Network.",
+      "trainingCovers": "Kansas law, safety and infection control, tools, chemistry, anatomy and nail services",
+      "setNames": {
+        "1": "Kansas State Law",
+        "2": "Safety & Infection Control",
+        "3": "Tools, Chemistry & Anatomy",
+        "4": "Nail Care & Services"
+      },
+      "setCategories": {
+        "1": [
+          "ksNailLaw"
+        ],
+        "2": [
+          "ksNailSafety"
+        ],
+        "3": [
+          "ksNailTools",
+          "ksNailChemistry",
+          "ksNailAnatomy"
+        ],
+        "4": [
+          "ksNailServices"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam with 25 Kansas law questions. The real written theory exam allows 2 hours.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Kansas Written Theory Exam: Manicure, National Testing Network Candidate Information Bulletin, revision September 2025: 100 questions, no unscored items mentioned, 2 hours, 75 to pass. Practice matches the bulletin's percentages (law 25, safety 40, tools 6, chemistry 6, anatomy 2, services 21). 7 adapted national items and 93 items written for this form. The separate Written Practical Exam (125 questions) is not modelled. Dashboard: four training sets (25, 40, 14 and 21 questions), three short tests and the full exam, eight steps."
     }
   ],
   "realestatebroker": [

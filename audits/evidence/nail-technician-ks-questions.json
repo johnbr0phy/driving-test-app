@@ -1,0 +1,3456 @@
+{
+  "bank": "data/nail-technician-ks-questions.json",
+  "sources": "tools/nailtech/states/nailtech-ks/sources.md",
+  "items": {
+    "NAILKS-LAW-001": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "A manicurist applicant needs at least 350 clock hours in a licensed school.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1912(b)(3)",
+          "quote": "An applicant for examination and licensure as a manicurist shall be required to have practiced as an apprentice in a licensed school of cosmetology or nail technology for not less than 350 clock hours"
+        },
+        {
+          "claim": "An esthetician applicant needs at least 1,000.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1912(b)(2)(B)",
+          "quote": "esthetician shall be required to have practiced as an apprentice in a licensed school for not less than 1,000 clock hours"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69a54d600c2a3319f67dd16656ed4f52bee432d0dca170312b82fffaef1798aa",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1912(b)(3) sets 350 clock hours for a manicurist. The same subsection gives 500 to electrologists and 1,000 to estheticians, and 650 was the esthetician figure before July 2009. The revisor's current text has the same manicurist figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-002": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Manicuring students need 70 hours first.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-4-9(b)",
+          "quote": "A manicuring student shall not work on the public until the student has completed 70 hours of training"
+        },
+        {
+          "claim": "Esthetics students need 130 hours.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-4-9(c)",
+          "quote": "An esthetics student shall not work on the public until the student has completed 130 hours of training"
+        },
+        {
+          "claim": "Cosmetology students need 320 hours.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-4-9(a)",
+          "quote": "A cosmetology student shall not work on the public until the student has completed 320 hours of training"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8ad2270c25be9f182c65af2bfc74d402a79ce051b9b4c9806fad2ee7fdba45fb",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 69-4-9(b) bars a manicuring student from the public before 70 hours. The neighboring paragraphs assign 320 to cosmetology, 130 to esthetics and 100 to electrology, so each other option belongs to another course.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-003": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "A manicurist license lasts two years from the end of the issue month.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-11-2",
+          "quote": "manicurist license shall expire two years from the last day of the month in which the license was issued"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3c4221cf2883acf788bae16837fc61a27a5f5b55f5a3c997ad9fda993015ed4c",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 69-11-2 runs two years from the last day of the issue month. June 12, 2026 gives June 30, 2026 as the start and June 30, 2028 as the end, so the anniversary dates and the one-year date fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-004": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "A salon license lasts one year from the end of the issue month.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904a(c)",
+          "quote": "The license shall expire one year from the last day of the month of its issuance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69975c03ea77ecec04cd8f4f56a5b5106c6f5a57378bbc243c602fe1dc5e20ee",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1904a(c) runs one year from the last day of the month of issuance. September 8, 2026 therefore ends on September 30, 2027. The September 8 dates ignore the month-end rule and the 2028 dates double the term. The current statute reads the same.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-005": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "After more than six months, reinstatement needs a penalty fee of $100.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(b)(2)",
+          "quote": "has been expired for more than six months may obtain reinstatement of such license upon application to the board"
+        },
+        {
+          "claim": "The penalty is $100.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(b)(2)",
+          "quote": "nonrefundable renewal penalty fee of $100"
+        },
+        {
+          "claim": "Within six months the renewal and delinquent fees apply.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(b)(1)",
+          "quote": "payment of the applicable nonrefundable renewal fee and delinquent fee prescribed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "04f7a9eab969fae4cae904cf12fa4d6951f5cc5d64b475dad2860c35c87f63b5",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1904(b)(2) adds the $100 penalty only when the license has been expired more than six months, and (b)(1) covers renewal inside six months without it. Thirty days, 60 days and one year match no practitioner threshold in that section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-006": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "A salon license may be renewed within 60 days of expiry.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904a(c)",
+          "quote": "within 60 days after the date of expiration of the last license upon payment of the annual renewal fee plus the delinquent renewal fee"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7855d23398c85728eb84b8614c69adaae7463c33d7521d6eafed247b026b53cf",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1904a(c) allows renewal of a salon license within 60 days after expiry on the renewal fee plus the delinquent fee. Six months is the personal license period in 65-1904(b)(1), and 30 or 90 days is not the salon limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-007": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Renewal needs a completed written renewal examination.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(a)",
+          "quote": "the filing of a successfully completed written renewal examination prescribed by the board"
+        },
+        {
+          "claim": "Manicuring instructors complete 20 clock hours of continuing education.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1903(d)",
+          "quote": "has completed 20 clock hours of continuing education, approved by the board, in the practice of manicuring"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4dc523327cbcb66868831ce9c9fcce6ed711a29dc374b7f4044086f5df157a49",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1904(a) lists a renewal application, the fee and a successfully completed written renewal examination. Insurance and an employer statement are not in it, and the 20 education hours in 65-1903(d) bind manicuring instructors only.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-008": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "At least 51% of weekly hours must be in a salon or the licensee's own home.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904a(b)",
+          "quote": "residence for at least 51% of the total hours per week employed"
+        },
+        {
+          "claim": "Health care facilities and homebound clients are outside the limit.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904a(b)",
+          "quote": "Excluding services provided by a licensed cosmetologist, manicurist, esthetician or electrologist in a health care facility, hospital or nursing home"
+        },
+        {
+          "claim": "The salon or the licensee's own home counts toward the 51%.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904a(b)",
+          "quote": "shall be employed in a salon or clinic or in the licensed cosmetologist's, manicurist's, esthetician's or electrologist's private home or residence for at least 51% of the total hours per week employed"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40*51/100",
+          "result": "20.4",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "40-40*51/100",
+          "result": "19.6",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "aeb56845dc963a20c79beb6456fdc4e55272a3920038d9067b224f936c770db2",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1904a(b) needs at least 51% of weekly hours in a salon or the licensee's own home, outside health facilities and homebound care, which the word healthy removes. I recomputed 40 x 0.51 = 20.4 and 40 - 20.4 = 19.6, so just under 20 is the only fit.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-009": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Off-site services are limited to the residence or office of the person served.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904a(b)",
+          "quote": "shall be provided only in the residence or office of the person receiving services"
+        },
+        {
+          "claim": "The licensee attests to this by affidavit.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904a(b)",
+          "quote": "shall attest by affidavit that such cosmetology, manicuring"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f7372294b0a0bfd8ca1fff0b20041a94d9193a548fd8bf172a8a1d474a877eee",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The affidavit in K.S.A. 65-1904a(b) limits off-site services to the residence or office of the person receiving them. Home only is too narrow, any place is too wide and a hotel room is neither listed place. The salon job satisfies the 51% premise.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-010": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The limit is $1,000 for each reason.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1908(d)",
+          "quote": "assess a fine not in excess of $1,000 against a licensee for each of the reasons"
+        },
+        {
+          "claim": "Practicing without a license carries up to $1,500.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1902(d)",
+          "quote": "may assess such individual a fine of not to exceed $1,500"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "614c8307ebacbc8d834988ba16c4019defce8df0cfd49d77aabffb47804ec92a",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1908(d) caps the fine at $1,000 for each listed reason against a licensee. The $1,500 cap in 65-1902(d) is for unlicensed practice, $100 is a reinstatement penalty, and $500 is no statutory cap here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-011": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The most recent inspection report is displayed with the license and the standards.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1906(b)",
+          "quote": "shall display the license and most recent inspection report and the sanitation standards"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "754fe09c84491b245e50b8f3d86ecdbb8045150005cde89a470c41c1b8921071",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1906(b) names three posted items: the license, the most recent inspection report and the sanitation standards. The stem gives two, so the report completes the list. A log, insurance and prices are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-012": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "A violation is a class C misdemeanor.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1902(e)",
+          "quote": "A violation of subsection (a) of this section is a class C misdemeanor"
+        },
+        {
+          "claim": "Nail technology needs a valid license.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1902(a)(1)",
+          "quote": "Engage in practice of cosmetology, esthetics, nail technology or electrology unless the person holds a valid license"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8534182f610d198812d852ab636f57109ba280fb56c02d46c61e60d085610e00",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1902(a)(1) forbids nail technology without a license and (e) classes a violation of (a) as a class C misdemeanor. That names the class exactly, so A, B and a civil label are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-013": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The fee table has a delinquent manicurist renewal fee.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-11-1, fee table, row label",
+          "quote": "Delinquent manicurist renewal fee"
+        },
+        {
+          "claim": "The delinquent manicurist renewal fee is $25: the figure ending that row, printed just before the next row.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-11-1, fee table, figure of the delinquent manicurist row, followed by the next row label",
+          "quote": "25.00 Esthetician examination fee"
+        },
+        {
+          "claim": "The manicurist renewal fee is $50: the figure ending that row, printed just before the delinquent row.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-11-1, fee table, figure of the manicurist license renewal row, followed by the next row label",
+          "quote": "50.00 Delinquent manicurist renewal fee"
+        },
+        {
+          "claim": "The fee table has a delinquent salon fee.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-11-1, fee table, row label",
+          "quote": "Delinquent salon or clinic renewal fee"
+        },
+        {
+          "claim": "The delinquent salon fee is $30: the figure ending that row, printed just before the next row.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-11-1, fee table, figure of the delinquent salon row, followed by the next row label",
+          "quote": "30.00 Reciprocity application fee"
+        },
+        {
+          "claim": "The board charges a late practitioner $50 plus a $25 late fee.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "Current Board Fees, opening page",
+          "quote": "Late Practitioner Renewal ($50 + $25 late fee)"
+        },
+        {
+          "claim": "The board charges a late salon $50 plus a $30 late fee.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "Current Board Fees, opening page",
+          "quote": "Late Salon or Clinic Renewal ($50 + $30 late fee)"
+        },
+        {
+          "claim": "The $100 penalty applies after more than six months.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(b)(2)",
+          "quote": "nonrefundable renewal penalty fee of $100"
+        },
+        {
+          "claim": "The $100 penalty applies only after more than six months.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(b)(2)",
+          "quote": "has been expired for more than six months may obtain reinstatement of such license upon application to the board"
+        },
+        {
+          "claim": "An earlier late renewal takes the renewal fee plus the delinquent fee.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(b)(1)",
+          "quote": "payment of the applicable nonrefundable renewal fee and delinquent fee prescribed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6f2254c509f81ba5b58a9e7a8fbc4a3b388275e674ff26611553dbe73d6de4a9",
+        "reviewer": "reader2-nailtech-ks",
+        "reason": "Read in context in the board's own law book, which its website still posts. K.A.R. 69-11-1 (fees that 'shall be charged', last amended January 6, 2017) prints the rows in order: manicurist license renewal 50.00, delinquent manicurist renewal 25.00, esthetician examination 75.00. So 25.00 ends the delinquent manicurist row and 50.00 ends the manicurist renewal row. The Current Board Fees page agrees: late practitioner renewal $50 + $25 late fee, as does the board's practitioner renewal form ($50, then $75 after expiration, then $125 after six months). The separate list in K.S.A. 65-1904(d) sets statutory limits (renewal 60, delinquent 25), so it does not change the key. Two months is inside the six month window of 65-1904(b)(1), which charges the renewal fee and the delinquent fee, giving A. $30 is the delinquent salon or clinic row (30.00, printed before the reciprocity row), $50 is the renewal fee itself, and $100 is the penalty of 65-1904(b)(2) for a license expired more than six months, so B, C and D fail. Each explanation figure is a printed fee and nothing is computed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-014": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The license is surrendered within 10 days of closing.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-6-7",
+          "quote": "surrender the establishment license within 10 days of closing"
+        },
+        {
+          "claim": "The holder notifies the board in writing.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-6-7",
+          "quote": "the holder of the establishment license shall notify the board in writing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e0896a94d1b35e4781b410031fe39ce6f25a5140c92da273782d624fb72ed64b",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 69-6-7 requires written notice and surrender of the license within 10 days of permanent closing. Fifteen days is the ownership change limit in 69-6-2, and 30 and 60 days do not appear in the closing rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-015": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "A sale is reported in writing within 15 days.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-6-2",
+          "quote": "shall notify the board, in writing, within 15 days of a sale or other change of ownership"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dbf7696d0659295881d8469a1d33daa41ff0210f3f41d66ce01b7994793eb013",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 69-6-2, as amended November 12, 2021, requires written notice within 15 days of a sale or other change of ownership. Ten days is the closing rule, and nothing allows 45 days or waiting for renewal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-016": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Routine inspections happen at least once every two years.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-13-2(a)",
+          "quote": "to determine compliance with the act and all sanitary rules and regulations, at least once every two years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ea0ea98fd3bab89515d131e067e2c223bf63ca10df1e6af77e26cd7826746cd3",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 69-13-2(a) subjects each establishment to routine inspection at least once every two years, which makes two years the longest routine gap. Shorter gaps are allowed but are not the limit, and three years would break it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-017": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The set hours are 8:00 a.m. to 6:00 p.m.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-13-2(c)",
+          "quote": "Inspections shall be made between the hours of 8:00 a.m. and 6:00 p.m., or anytime the instruction or practice of cosmetology, manicuring, or electrology is being conducted, unless otherwise agreed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "43a50c82a1934c3b9981718523941bd868bf1f91ee72d147fa1db3884f595407",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 69-13-2(c) sets 8:00 a.m. to 6:00 p.m., or any time services are being given. The stem removes the second case by saying no one is working, and the other options cut the window at one or both ends.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-018": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The application is due not more than 15 days after enrollment.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1912(a)",
+          "quote": "submitted to the board not more than 15 days after the person's enrollment in the school"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69b6001b92cc1cea780fffe092553de2eb41fefac8d3bf8025b0e933b2a2faf3",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1912(a) has the apprentice application submitted not more than 15 days after enrollment. Five days is stricter than the statute, and 30 and 45 days would be late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-019": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The apprentice may not charge; the school may.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1912(c)",
+          "quote": "No apprentice shall make any charge for the apprentice's services, but a licensed school of cosmetology, electrology or nail technology"
+        },
+        {
+          "claim": "The school may charge for the apprentice's services.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1912(c)",
+          "quote": "in which an apprentice of electrology practices may charge for services of the apprentice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c589cebd9c4e71c143806ce778ec0f5dfcfdb4a498f1f97e56e0d57cf1222c2f",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1912(c) bars any charge by the apprentice and says a licensed school of nail technology may charge for the apprentice's services. That rules out the apprentice alone, both, and neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-020": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "One year of practice goes with 300 hours.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1903(d)(2)",
+          "quote": "have practiced as a manicurist or cosmetologist for one year prior to licensure and successfully completed 300 hours of instructor training"
+        },
+        {
+          "claim": "Otherwise 450 hours are needed.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1903(d)(2)",
+          "quote": "successfully completed 450 hours of instructor training; (3) pass a manicuring instructor exam"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f3fb1fdf983c63c06d28ac0b5dc61ce2c0d57571dabf8dd95ee1a64d4b51baa1",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1903(d)(2)(A) pairs one year of practice with 300 instructor hours, and (B) is the 450-hour route without it. The 350 hours are the basic manicurist course and 100 hours only part of instructor-in-training work.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-021": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The work covers arms, hands or ankles and feet.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1901, definition of manicurist",
+          "quote": "cleansing, stimulating or performing similar work on the arms, hands or ankles and feet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "463114318a6840860b6d61c7d2fe184bd6efe0ad43d5f63bd8ae2b1580319ff1",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1901(f)(2) covers similar work on the arms, hands or ankles and feet. The ankle is the highest leg point named, so the arches stop short and mid-calf and knees go beyond it. The current revisor text is the same.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-022": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The act does not apply to licensed barbers.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1902(b)(1)",
+          "quote": "The provisions of this act shall not apply to: (1) Any person licensed as a barber or apprentice barber"
+        },
+        {
+          "claim": "Esthetics and electrology need a board license.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1902(a)(1)",
+          "quote": "Engage in practice of cosmetology, esthetics, nail technology or electrology unless the person holds a valid license"
+        },
+        {
+          "claim": "Tattooing needs a board license.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1902(a)(2)",
+          "quote": "engage in the practice of tattooing, cosmetic tattooing or body piercing unless the person holds a valid license"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "39627621f7e4d330657cdb03c5dcada12b7989ec15e40d80a05e4ad24ffa5349",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1902(b)(1) takes a licensed barber out of the act. Subsection (a)(1) requires a board license for esthetics and electrology and (a)(2) for tattooing within the same act, so those three holders are inside it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-023": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Ten years licensed and age 60 or more, not regularly practicing.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(f)",
+          "quote": "at least 10 years and is 60 years or more of age and not regularly engaged in cosmetology practice in Kansas"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cf98617720ce0541590fab5f54844392f53996f97adaad38a36dc13d660f935e",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1904(f) requires a license held at least 10 years and an age of 60 or more, with no regular practice in Kansas. Each other pair changes the age to 65, the years to 20, or both. The current text agrees.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-024": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "An applicant by examination is at least 17.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1905(b)(1)",
+          "quote": "Each applicant for licensure by examination shall: (1) Be at least 17 years of age"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3f3f36980142c75dd5346486e4677ce80f0ed1c8b2520581df464ecab7a70bc7",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1905(b)(1) says each applicant for licensure by examination shall be at least 17. Sixteen is too young, and 18 and 21 are above the stated minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-LAW-025": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Ten to 90 days in jail, a fine of $10 to $100, or both.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1909(b)",
+          "quote": "punishable by a fine of not less than $10 nor more than $100, or by imprisonment in the county jail for not less than 10 days nor more than 90 days, or by both such fine and imprisonment"
+        },
+        {
+          "claim": "No one may allow unlicensed work.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1909(a)(1)",
+          "quote": "Employ an individual or allow any individual to engage in any activity for which a license is required"
+        },
+        {
+          "claim": "Allowing unlicensed work is a misdemeanor.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1909(b)",
+          "quote": "Violation of subsection (a) is a misdemeanor punishable by a fine"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cbaed5f7541025d4a40de53c7af59156669d2503ce22e11db29f76c01412fdfd",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.S.A. 65-1909(a)(1) forbids allowing unlicensed work and (b) sets jail of 10 to 90 days, a fine of $10 to $100, or both. Ninety days is the stated ceiling, so 30 days, six months and one year do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "NAILKS-SAFE-001": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Clean and cover, then disinfect, then double-bag.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-3(d)(3)-(5)",
+          "quote": "cover the wound with a sterile bandage to prevent further blood exposure; (4) clean and disinfect all equipment, instruments, and surfaces that came in contact with blood; and (5) double-bag all contaminated items"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8959100cb432e042acceed1b3d8233bad7e61a4352947baea712dfbcd86ac64e",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-3(d) puts step 4, clean and disinfect everything the blood contacted, right after step 3, clean and cover the wound. Gloves are step 2, double-bagging is step 5 and no board log appears.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-002": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Contaminated items are double-bagged for a closed receptacle.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-3(d)(5)",
+          "quote": "double-bag all contaminated items, including gloves, and dispose of the contaminated items in a closed waste receptacle"
+        },
+        {
+          "claim": "Sharp items go in a sharps container.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-8(b)",
+          "quote": "All razors and other sharp items shall be disposed of in a sharps container following the service"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "af82b06e293e11ef7c2481e909ba5fcfa36599ea64866799b2588d2d4799208a",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-3(d)(5) double-bags contaminated items and puts them in a closed waste receptacle. One bag misses the first part, and 28-24-8(b) keeps the sharps container for razors and other sharp items, not cotton.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-003": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The water tank holds at least 20 gallons and the holding tanks at least as much.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-13(g)(3)(B)",
+          "quote": "The water tank shall have a capacity of at least 20 gallons, and the holding tanks shall have at least the same capacity"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b0a49416cc1c21118cace6e11ee77a3a216f2a72d15e84c38e16852a8c194fe4",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-13(g)(3)(B) gives the mobile establishment water tank a capacity of at least 20 gallons, with holding tanks at least equal. Five and 10 gallons fall below it and 40 is not the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-004": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Daily, or more often if cloudy or dirty.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(b)",
+          "quote": "shall be changed daily or more often if the disinfectant or bleach solution becomes visibly cloudy or dirty"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "160cd8b35a9a5348a691ec99f8c24632f91a13b0ae65ceed58a101ced8b7ba85",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-10(b) changes disinfectant and bleach solution daily, or more often once cloudy or dirty. A clear soak therefore falls under the daily rule. Every client is not required and longer gaps break the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-005": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Total immersion for 10 minutes, then a rinse.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(a)(3)(A)(ii)",
+          "quote": "totally immerse the instrument or equipment in bleach solution for 10 minutes and then rinse the instrument or equipment with potable water"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "999f2839a7156e70530fd1799f9e8868667cc353e756e65d1e4e89cabede2960",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-10(a)(3)(A)(ii) requires total immersion in bleach solution for 10 minutes and then a potable water rinse. Nippers are not shears or makeup brushes, so this method governs and the other times do not.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-006": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "A rinse follows the soak.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(a)(3)(A)(i)",
+          "quote": "Totally immerse the instrument or equipment in a disinfectant and disinfect according to the manufacturer's instructions and then rinse the instrument or equipment with potable water"
+        },
+        {
+          "claim": "Cleaning and a rinse come before disinfection.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(a)(1)-(3)",
+          "quote": "(1) Clean each nonelectrical instrument or nonelectrical piece of equipment; (2) rinse the instrument or equipment with potable water; and (3) use one of the following disinfection methods"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2339045c041a85f59c2fd67afe3356d5f52f163f0f8cf2faec5b2dca330147d0",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-10(a)(3)(A)(i) follows the immersion with a rinse in potable water. Cleaning with detergent is step 1 and comes earlier, while alcohol and towel drying are not listed next.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-007": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Used instruments wait in a labeled, covered container.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(d)",
+          "quote": "shall be placed in a labeled, covered container until the instrument or piece of equipment is cleaned and disinfected"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4b9e075957f102bdaaf502c7596d9f5de5fd6ade341bb7115ea187042d6ac05a",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-10(d) places each used nonelectrical instrument in a labeled, covered container until it is cleaned and disinfected. An open tray is uncovered, the solution is for already cleaned tools, and no pouch is named for soiled tools.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-008": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Porous items that cannot be disinfected are single-use, whatever the maker says.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-1(r)",
+          "quote": "means that the item is porous and cannot be disinfected, regardless of manufacturer designation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a714dd4d8944e0f5e97ae7990856a03f38b821d29565300dad6cec7d3380d542",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-1(r) defines single-use as porous and unable to be disinfected, regardless of manufacturer designation. That expressly defeats the disposable label, and neither abrasiveness nor broken skin is in the definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-009": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Neck and nail dusters may not be used.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-14(a)(2)",
+          "quote": "(2) using neck dusters and nail dusters"
+        },
+        {
+          "claim": "The list is of prohibited things.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-14(a)",
+          "quote": "The following shall be prohibited in each establishment or school"
+        },
+        {
+          "claim": "Electric files are allowed, with rules for the bits.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-11(d)",
+          "quote": "clean and disinfect each metal bit and mandrel for an electric file after each use"
+        },
+        {
+          "claim": "Roll-on wax cartridges are single-use.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-7(c)",
+          "quote": "Each roll-on wax cartridge shall be considered a single-use item"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e431ad42513d153daeb696c7cd21836118eb24de7ba4a8bedca5fcb508fd86a3",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-14(a)(2) prohibits using nail dusters. Electric file bits have a cleaning rule in 28-24-11(d) and roll-on cartridges a disposal rule in 28-24-7(c), so both are allowed, and nippers are not on the list of prohibitions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-010": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Possessing MMA monomer is prohibited.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-14(a)(7)",
+          "quote": "(7) possessing methyl methacrylate monomer (MMA)"
+        },
+        {
+          "claim": "It applies to each establishment or school.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-14(a)",
+          "quote": "The following shall be prohibited in each establishment or school"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e73f7187c10d218b064732f2850d767bfb4bde9fe3733bb175b447d47592bc94",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-14(a)(7) lists possessing methyl methacrylate monomer among the prohibitions for every establishment or school. Possession alone is the breach, so storage, a permit or ventilation gives no exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-011": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "A disinfectant acts on bacteria, viruses and fungi.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-1(g)",
+          "quote": "an EPA-registered disinfecting solution that is bactericidal, virucidal, and fungicidal"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "718d0252d5d602d59aa00b66ae8f54dcaf4b50394550d43a588d09659aadfca0",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-1(g) requires a bactericidal, virucidal and fungicidal solution. Those words cover bacteria, viruses and fungi, and sporicidal is absent, so spores are the only listed form missing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-012": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The contact part is saturated.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-11(a)(2)",
+          "quote": "completely saturate the portion of the electrical instrument that came in contact with the consumer with a bleach solution or with a disinfectant"
+        },
+        {
+          "claim": "Debris comes off first.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-11(a)(1)",
+          "quote": "Remove all debris from the electrical instrument"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ba57e8df60fb041820b0761acf5f8a7bc2aa68c1aee607dde320431d869217d",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-11(a)(2) saturates the part of the electrical instrument that touched the consumer with bleach solution or disinfectant after debris is removed. Whole immersion, an alcohol wipe and an ultraviolet cabinet are not that method.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-013": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Only steam autoclave or dry heat counts, and ultraviolet light does not.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-1(s)",
+          "quote": "by use of a steam autoclave sterilizer or dry-heat sterilizer. The use of ultraviolet light shall not be an acceptable form of sterilization"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c3d62793ecad3ec1d1725bd9e84705f7d9630c821baa9ed4c4bcdf9fa6e775a1",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-1(s) defines sterilization by steam autoclave or dry-heat sterilizer and rejects ultraviolet light. Glass bead and chemical vapor units are not in the two named types, leaving dry heat.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-014": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Stop safely, inform, then disinfect tools, work areas and waiting areas.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-3(b)(1)-(3)",
+          "quote": "(1) Stop services immediately in a safe manner; (2) inform the consumer why the service was stopped; and (3) clean and disinfect all affected tools, work areas, and waiting areas"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5430a583e868c21f83f5c9dee1034619a6f5cf767020a0bcbf6954e1473863e7",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-3(b)(3) names affected tools, work areas and waiting areas after a service is stopped for fungus. The stem supplies two of these. Restroom, towel warmer and dispensary are not named in that step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-015": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The SDS and the labeled container are kept available.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(c)(1)-(2)",
+          "quote": "(1) The SDS; and (2) the manufacturer-labeled container with sufficient disinfectant or bleach solution to ensure safe services"
+        },
+        {
+          "claim": "They are available at all times.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(c)",
+          "quote": "the following shall be available at all times in the establishment or school"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7cb96a24a2e474991d6c66f953090b14600b4a835fa8bf9306f650fbcb3ec5b3",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-10(c) keeps two things available at all times: the SDS and the manufacturer-labeled container with enough disinfectant. Test strips, a change log and a receipt are not in the paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-016": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Dry heat takes 60 minutes at 340 or 120 minutes at 320 degrees.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-12(d)(2)",
+          "quote": "sterilized for either 60 minutes at 340 degrees Fahrenheit or 120 minutes at 320 degrees Fahrenheit"
+        },
+        {
+          "claim": "Steam takes 15 to 20 minutes at 250 degrees.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-12(d)(1)",
+          "quote": "sterilized for 15 to 20 minutes at 250 degrees Fahrenheit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "122cb25e19a00850aa43525195dc2ac3944aec157624064e2c9de8959fc90bde",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-12(d)(2) gives 60 minutes at 340 degrees or 120 minutes at 320. The 120 option belongs to the lower temperature and 20 minutes to steam at 250. The explanation correctly says the rule is written for electrolysis instruments.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-017": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Towel warmers are disinfected daily.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-11(c)",
+          "quote": "Each towel warmer shall be disinfected daily according to the manufacturer's instructions"
+        },
+        {
+          "claim": "Leftover towels are removed daily and laundered before reuse.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-11(c)",
+          "quote": "all towels remaining in a towel warmer shall be removed. The towels shall not be reused until properly laundered"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aef8e5fed50c25c4e36f83825cb722449339c2b038c9ef652380a093feee8d94",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-11(c) disinfects each towel warmer daily under the maker's instructions and removes leftover towels at day end for laundering. After-client, weekly and monthly intervals conflict with that word.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-SAFE-018": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Services stay in the nonliving cells of the stratum corneum.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-1(l)",
+          "quote": "confined to the nonliving cells of the epidermis found in the stratum corneum layer of the skin"
+        },
+        {
+          "claim": "Living cells may not be altered, cut or damaged.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-1(l)",
+          "quote": "shall not alter, cut, or damage any living cells"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb55932b03d52eefd21d134ad3b0dadc6560f1a10268eaffa965067308628a1b",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-1(l) confines noninvasive services to nonliving cells in the stratum corneum and forbids cutting or damaging living cells. The granulosum, lucidum and basale are not the layer named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-INF-002": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Cocci are round; in chains they are streptococci, in clusters staphylococci, in pairs diplococci.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Bacteriology unit, three general forms of bacteria",
+          "quote": "Cocci are always round-shaped, bacilli are rod- or stick-shaped, and spirilla are corkscrew -shaped. When cocci are in a chain-like arrangement they are called streptococci, when in a group or cluster they are called staphylococci and when in pairs they are called diplococci."
+        },
+        {
+          "claim": "Round bacteria in pairs are diplococci, in chains streptococci, in clusters staphylococci. Cocci that divide in two planes and stay in groups of four (a square) are tetrads.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7148907.1/PMC7148907.1.txt",
+          "edition": "Abu Shmeis RM, Water Chemistry and Microbiology, Comprehensive Analytical Chemistry 2018;81:1-56, PMC7148907 version 1",
+          "locator": "Passage on bacterial shapes, after Fig. 8",
+          "quote": "Cocci that remain in pairs after dividing are called diplococci; those that divide and remain attached in chainlike patterns are called streptococci. Those that divide in two planes and remain in groups of four are known as tetrads."
+        },
+        {
+          "claim": "Rods can also form chains, so the stem says round.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7148907.1/PMC7148907.1.txt",
+          "edition": "Abu Shmeis RM, Water Chemistry and Microbiology, Comprehensive Analytical Chemistry 2018;81:1-56, PMC7148907 version 1",
+          "locator": "Passage on bacterial shapes, after Fig. 8",
+          "quote": "Diplobacilli appear in pairs after division, and streptobacilli occur in chains."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c44cbb1132871e0658f7a137b5ec326ae3efe52d44371bd2b0cd0aaaa78163b6",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The new stem says round, which removes rods in chains (streptobacilli, noted in the second source). Both sources name cocci in chains streptococci, pairs diplococci and clusters staphylococci, and the review names groups of four from two-plane division tetrads.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7148907.1/PMC7148907.1.txt": "e6b328f2fc258cdcf643f5f93bc68b0ac81508492fc1342d517ffb2da4eb62af"
+      }
+    },
+    "NAILKS-SAFE-019": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The three shapes of bacteria.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit II, The Unseen World, Bacteria",
+          "quote": "Cocci are always round-shaped, bacilli are rod- or stick-shaped, and spirilla are corkscrew"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fbf90b9e44b2b531cc191e6dec74933d5c47a5dff7c8789ef229d38b40aec198",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The cosmetology science unit states that bacilli are rod- or stick-shaped, cocci round and spirilla corkscrew-shaped. Comma-shaped describes vibrios, so only rod-shaped fits the term.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "NAILKS-SAFE-020": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Saprophytes feed on dead tissue, parasites on living tissue.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit II, The Unseen World, fungi",
+          "quote": "Anything that gets its food from living tissue is called a parasite"
+        },
+        {
+          "claim": "Saprophytes feed on dead tissue.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit II, The Unseen World, fungi",
+          "quote": "Anything that gets its food from dead tissue is called a saprophyte"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa5e35740c8ceb02fa7fb0051a90ce98fc8727ef5f662e6d0c415e6586e25a26",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The unit defines a saprophyte as anything that gets its food from dead tissue and a parasite as one that feeds on living tissue. Pathogen describes causing disease and vector describes carrying it, not feeding.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "NAILKS-SAFE-021": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Endospores survive typical disinfection.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.1, Disinfection paragraph",
+          "quote": "endospores tend to survive even when all vegetative cells have been killed"
+        },
+        {
+          "claim": "Sterilization removes or kills endospores too.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.1, Sterilization",
+          "quote": "the complete removal or killing of all vegetative cells, endospores, and viruses"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a2182b12af24efc7d34a0475a0854d7774d99e000507ba3daeb65cd159c392f4",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "OpenStax 13.1 says endospores tend to survive typical disinfection even when all vegetative cells are killed, and that sterilization removes endospores too. Yeasts and enveloped viruses are not the surviving form it names.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth": "7bae05655f50ef55cf4d515cb9e4eafdfeb3028318acf16884aa87cff7eb2d50"
+      }
+    },
+    "NAILKS-SAFE-022": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Active immunity uses the body's own defenses.",
+          "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 18.5, Classifications of Adaptive Immunity",
+          "quote": "own adaptive immune defenses, whereas passive immunity refers to the transfer of adaptive immune defenses"
+        },
+        {
+          "claim": "Vaccination rests on artificial active immunity.",
+          "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 18.5, Classifications of Adaptive Immunity",
+          "quote": "Artificial active immunity is the foundation for vaccination"
+        },
+        {
+          "claim": "It works through deliberate exposure.",
+          "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 18.5, Classifications of Adaptive Immunity",
+          "quote": "through the deliberate exposure of an individual to weakened or inactivated pathogens, or preparations consisting of key pathogen antigens"
+        },
+        {
+          "claim": "Hepatitis B vaccine is one of those listed.",
+          "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 18.5, Table 18.3",
+          "quote": "Anthrax, hepatitis B, influenza, meningitis"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6064de89f89473521d2c6837bdae739a456cb198285c6c2613c9098c40e24d16",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "OpenStax 18.5 calls artificial active immunity the foundation for vaccination, and its table lists hepatitis B among subunit vaccines. Passive forms transfer ready-made antibodies and natural active follows infection. The passive hepatitis B product it mentions is not a vaccine.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/18-5-vaccines": "b674c4037948c77100d25f10c5af18c4eb7698f97fa12cbdc97ee230fb37c45d"
+      }
+    },
+    "NAILKS-SAFE-023": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Tineas are caused by fungal molds.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.4, Tineas",
+          "quote": "cutaneous mycoses called tineas are caused by dermatophytes, fungal molds"
+        },
+        {
+          "claim": "Most tineas are called ringworm.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.4, Tineas",
+          "quote": "Tineas on most areas of the body are generally called ringworm"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "394b291681d574c73e77d0088982a2663ca4d5dd8e21534c06ee599845371d81",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "OpenStax 21.4 says tineas are caused by dermatophytes, which are fungal molds, and that tineas on most of the body are called ringworm. A worm, mite or bacterium is therefore not the cause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin": "08ecd930226490575d4ab3967b3e409c5e1dfebed35306c5a3434f93b86f4819"
+      }
+    },
+    "NAILKS-SAFE-024": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "It stays infectious on surfaces for at least 7 days.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt",
+          "edition": "Prevention of Hepatitis B Virus Infection in the United States, MMWR Recommendations and Reports 2018;67(1), PMC5837403 version 1",
+          "locator": "Background, passage on transmission of HBV",
+          "quote": "remains infectious on environmental surfaces for at least 7 days"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bb64fc53efcaf9a31d0b84aa169c2c5efe11c15007fe3ae83c5484764472c1b4",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The 2018 hepatitis B recommendations state that the virus remains infectious on environmental surfaces for at least 7 days. Two and 24 hours understate that documented minimum, and 30 days is more than the passage supports.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt": "9fcf15f24fee59639d8d905f8e18c9ec30d759954fe83003fa859e55fc9dcce4"
+      }
+    },
+    "NAILKS-SAFE-025": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Within 10 working days of initial assignment, after training.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(f)(2)(i)",
+          "quote": "vaccination shall be made available after the employee has received the training required in paragraph (g)(2)(vii)(I) and within 10 working days of initial assignment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ecb8a4f3620f25e379d9d6147eeeecd1901ab71e8380c6ba69f12e9e9836d36d",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "29 CFR 1910.1030(f)(2)(i) makes the vaccine available after training and within 10 working days of initial assignment to workers with occupational exposure. The other periods are not in the paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "NAILKS-DIS-011": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Warts are caused by a virus.",
+          "url": "https://medlineplus.gov/ency/article/000885.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Warts",
+          "locator": "Definition",
+          "quote": "They are caused by a virus called human papillomavirus (HPV)."
+        },
+        {
+          "claim": "Plantar warts are found on the soles of the feet.",
+          "url": "https://medlineplus.gov/ency/article/000885.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Warts",
+          "locator": "Symptoms",
+          "quote": "Plantar warts found on the soles of the feet."
+        },
+        {
+          "claim": "Athlete's foot and onychomycosis are fungal tineas.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.4, Tineas",
+          "quote": "cutaneous mycoses called tineas are caused by dermatophytes, fungal molds"
+        },
+        {
+          "claim": "Athlete's foot is tinea pedis.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.4, Figure 21.29 caption",
+          "quote": "Tinea pedis (athlete’s foot) occurs on the feet"
+        },
+        {
+          "claim": "Onychomycosis is a fungal nail disease.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Onychomycosis",
+          "quote": "Onychomycosis is most commonly caused by dermatophytes"
+        },
+        {
+          "claim": "Impetigo is bacterial.",
+          "url": "https://openstax.org/books/microbiology/pages/21-2-bacterial-infections-of-the-skin-and-eyes",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.2, Impetigo",
+          "quote": "Impetigo can be caused by S. aureus alone, by Streptococcus pyogenes alone"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9a062ef40018fd02c7d513defa9c9b7c8ace70f4789d771e4c7560a50c7f9ef2",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "MedlinePlus attributes warts to human papillomavirus and places plantar warts on the soles. OpenStax lists athlete's foot and onychomycosis as fungal tineas and says impetigo comes from Staphylococcus or Streptococcus, so none of them is viral.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/000885.htm": "f65c3a1a78118a0b6910576d3fad6dca4d45092678d3494fc1a53eadee22bc5a",
+        "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin": "08ecd930226490575d4ab3967b3e409c5e1dfebed35306c5a3434f93b86f4819",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9",
+        "https://openstax.org/books/microbiology/pages/21-2-bacterial-infections-of-the-skin-and-eyes": "8b7cf1c3db62b5ffa704bf0f7f13de5be32156eb317eaf6e6347349d53b3c378"
+      }
+    },
+    "NAILKS-SAFE-026": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "A mite causes scabies.",
+          "url": "https://medlineplus.gov/ency/article/000830.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Scabies",
+          "locator": "Scabies, opening paragraph",
+          "quote": "Scabies is an easily-spread skin disease caused by a very small mite"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f7bb898b616a7f8af2d091217cec5c3e1792ee8ea408321eb00dde0dab1c8b1",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "MedlinePlus opens by saying scabies is an easily spread skin disease caused by a very small mite, and describes the mites burrowing. A louse, tick or flea is a different parasite.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/000830.htm": "fddc2ca34cd263e566c1201d44b82fbc68bbbd534f2567cd1807274c6435b49b"
+      }
+    },
+    "NAILKS-SAFE-027": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Fomites are contaminated inanimate objects.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.3, Contact Transmission",
+          "quote": "Indirect contact transmission involves inanimate objects called fomites that become contaminated by pathogens"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b11fec804c6b2b1b42dee249f0a42cc7d5a75f56ba5608769b57943cabcb702b",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "OpenStax 16.3 defines fomites as inanimate objects contaminated by pathogens that pass them on by indirect contact. A nipper is inanimate. The passage treats the reservoir as the origin, and vectors and carriers are living.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission": "ce769f34b304978f9cc70f7661127d2103cad3da2cb2cd7835025ca1e76ae5bf"
+      }
+    },
+    "NAILKS-SAFE-028": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Green nail syndrome is a greenish discoloration of the nail.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Green nail",
+          "quote": "Green nail syndrome (GNS) is a term used to describe a greenish discoloration of the nail"
+        },
+        {
+          "claim": "Pseudomonas aeruginosa causes it with a blue-green pigment.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Green nail",
+          "quote": "is known to cause GNS by the production of the blue-green pigment pyocyanin"
+        },
+        {
+          "claim": "Pseudomonas aeruginosa is a bacterium.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Green nail",
+          "quote": "Pseudomonas aeruginosa is a gram-negative coccobacillus that is the most common cause of bacterial infections of the nail"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "65ff971f4c7f2a710af97d675d74ea3357fc2a6841db934637541469f4736136",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The nail review names Pseudomonas aeruginosa, a gram-negative coccobacillus, as the maker of the blue-green pigment in green nail syndrome. That is a bacterium, so virus, mold and yeast are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILKS-SAFE-029": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Quats are quaternary ammonium salts used as disinfectants.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Surfactants",
+          "quote": "an important class of disinfectants and antiseptics called the quaternary ammonium salts (quats)"
+        },
+        {
+          "claim": "Benzalkonium chloride is a quat.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Surfactants",
+          "quote": "Benzalkonium chlorides, along with the quat cetylpyrimidine chloride"
+        },
+        {
+          "claim": "Sodium hypochlorite is a chlorine disinfectant.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Halogens",
+          "quote": "Hypochlorite salts, including sodium and calcium hypochlorites, are used to disinfect"
+        },
+        {
+          "claim": "Hydrogen peroxide is a peroxygen.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Peroxygens",
+          "quote": "The most widely used peroxygen is hydrogen peroxide"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1c643108dbfdd1ec4d6547d0bee3f460a2704cd0024f8dcc4a95a35fdb8228df",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "OpenStax 13.3 places benzalkonium chlorides among the quaternary ammonium salts. The same section puts sodium hypochlorite with the halogens, hydrogen peroxide with the peroxygens and isopropyl with the alcohols.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "NAILKS-SAFE-030": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "About 70% works better than 100%.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Alcohols",
+          "quote": "Alcohols are typically used at concentrations of about 70% aqueous solution and, in fact, work better in aqueous solutions than 100% alcohol solutions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef14bb257f5bef105c0b7379dc38d93b0a1a4ee767876bf297a1e745498ab4d7",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "OpenStax 13.3 says alcohols are typically used at about 70% in water and work better than at 100%, because full strength coagulates surface protein too fast. Thirty and 50 percent are not the typical strength stated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "NAILKS-SAFE-031": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Section 6 is accidental release measures.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)(vi)",
+          "quote": "(vi) Section 6, Accidental release measures"
+        },
+        {
+          "claim": "It gives methods for containment and cleaning up.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200, Appendix D, Table D.1",
+          "quote": "(b) Methods and materials for containment and cleaning up"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d39e68b598be874d4168af1ed363a5b1fa74e3fc34828f105f4222980a760350",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "29 CFR 1910.1200(g)(2)(vi) names Section 6 accidental release measures and Appendix D puts methods for containment and cleaning up there. Section 4 is first aid, 8 exposure controls and 10 stability and reactivity.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILKS-SAFE-032": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Section 9 is physical and chemical properties.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)(ix)",
+          "quote": "(ix) Section 9, Physical and chemical properties"
+        },
+        {
+          "claim": "Flash point is listed there.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200, Appendix D, Table D.1",
+          "quote": "(f) Initial boiling point and boiling range; (g) Flash point"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e53c54184d95f6956153f3db6640508dee6741372c52001dddb1185b52dca8c2",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "Appendix D of 29 CFR 1910.1200 lists flash point among the items of physical and chemical properties, Section 9. Fire-fighting covers media and hazards, and hazard identification and storage do not list the value.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILKS-SAFE-033": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Danger is more severe, warning is less severe.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(c), Signal word",
+          "quote": "is used for the more severe hazards, while ‘‘warning’’ is used for the less severe"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b89de7ea5f7e40aa501e9a9098cb582e03b2912c7473782e3583c9ddaf191356",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "29 CFR 1910.1200(c) allows two signal words, danger for the more severe hazards and warning for the less severe. Caution and notice are not signal words under this standard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILKS-SAFE-034": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Immediate use means the same person and the same shift.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(c), Immediate use",
+          "quote": "used only by the person who transfers it from a labeled container and only within the work shift in which it is transferred"
+        },
+        {
+          "claim": "Containers for immediate use need no label.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(f)(8)",
+          "quote": "The employer is not required to label portable containers into which hazardous chemicals are transferred from labeled containers, and which are intended only for the immediate use of the employee who performs the transfer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8cee3cec44528864f4b5aa84fc5415933eabb2d2a9c531a3dbe6947cd70386a8",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "29 CFR 1910.1200(f)(8) exempts a container for immediate use, which paragraph (c) limits to the person who poured it and to the same work shift. An empty bottle, 24 hours and one client are not the limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILKS-SAFE-035": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Disinfectants are pesticides.",
+          "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+          "edition": "US EPA, Selected EPA-Registered Disinfectants, page read 2026-12-22",
+          "locator": "What is a Disinfectant Product?",
+          "quote": "Disinfectants are pesticides and can be harmful"
+        },
+        {
+          "claim": "EPA registers them and approves labels.",
+          "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+          "edition": "US EPA, Selected EPA-Registered Disinfectants, page read 2026-12-22",
+          "locator": "What is a Disinfectant Product Label?",
+          "quote": "EPA regulates and registers antimicrobial pesticides and approves the label language"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0647cf250d1d873e731fe14683b763b1288eb79c21a0e962ae0fdb4ea1901a2f",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "EPA's page says disinfectants are pesticides and that EPA registers antimicrobial pesticides and approves their labels. It does not register them as cleaners, industrial chemicals or hazardous substances.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants": "4af878ac5c8b8bfbe06e989c378ccf0d1e84883f0a5a983add183aa025bc2ac5"
+      }
+    },
+    "NAILKS-SAFE-036": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Class B is flammable or combustible liquids.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.155(c)(9)",
+          "quote": "Class B fire means a fire involving flammable or combustible liquids"
+        },
+        {
+          "claim": "Class C is energized electrical equipment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.155(c)(10)",
+          "quote": "Class C fire means a fire involving energized electrical equipment"
+        },
+        {
+          "claim": "Class A is ordinary combustibles.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.155(c)(8)",
+          "quote": "Class A fire means a fire involving ordinary combustible materials"
+        },
+        {
+          "claim": "Class D is combustible metals.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.155(c)(11)",
+          "quote": "Class D fire means a fire involving combustible metals"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "628cb8d7e917b2b53b0041e919838f829ad8ab5e791abe2c10ff050466a15737",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "29 CFR 1910.155(c)(9) defines Class B as fires of flammable or combustible liquids, which covers burning polish remover. Class A is ordinary combustibles, C energized electrical equipment and D combustible metals.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf": "cc4d5eadc2d745bfecfc3e6500b68a808a63a67d15fdd94d094cbe8f8c17c80c"
+      }
+    },
+    "NAILKS-SAFE-037": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Flush for 15 minutes.",
+          "url": "https://medlineplus.gov/ency/article/000054.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Eye emergencies",
+          "locator": "Eye emergencies, Chemical in the eye",
+          "quote": "allow running water from the faucet to flush the eye for 15 minutes"
+        },
+        {
+          "claim": "Get medical help right away.",
+          "url": "https://medlineplus.gov/ency/article/000054.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Eye emergencies",
+          "locator": "Eye emergencies, Chemical in the eye",
+          "quote": "Seek medical help right away"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4b90bfd7ff3ff26fc551028520da4bbdae2f5cb1355c4e8ccbc97b4710994040",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "MedlinePlus, under chemical in the eye, has running tap water flush the eye for 15 minutes and says to seek medical help right away. The stem asks for its figure, so 1, 5 and 45 minutes are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/000054.htm": "bc0c530a3e8b6a82111c13d65e4c68243c842aa1016fbe9f7dbc3e86dbfde483"
+      }
+    },
+    "NAILKS-SAFE-038": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The exclamation mark is the pictogram for skin sensitization, and the health hazard pictogram for respiratory sensitization.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200, Appendix C, C.2.1.4",
+          "quote": "If the health hazard pictogram is included for respiratory sensitization, the exclamation mark pictogram shall not appear where it is used for skin sensitization"
+        },
+        {
+          "claim": "Skin sensitization is an allergic response of the skin.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200, Appendix A, A.4.1.1",
+          "quote": "Skin sensitizer means a chemical that will lead to an allergic response following skin contact"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "705f5690d684f33eda150a23f134b209e3211b606b7cb44b234c0ad6f275c1dd",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "Appendix C, C.2.1.4 shows the exclamation mark is the pictogram used for skin sensitization and the health hazard symbol that for respiratory sensitization. With no other hazard listed, corrosion and the skull do not apply.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILKS-TOOL-001": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Coarse side shortens; fine side shapes and bevels.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Manicure and Pedicure Equipment and Materials, emery board, page 98",
+          "quote": "a coarse side for shortening nails and a fine side, which is used for shaping and bevelling"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ea36af1745fe572ee14041eb2c9723b4ef817786d7c942612678c6dff3a09926",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The handbook's tool list gives the emery board a coarse side for shortening and a fine side for shaping and beveling. Buffing belongs to the buffer and polish removal is no use listed for the board.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILKS-TOO-004": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Cuticle nippers remove hangnails and dead skin.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Manicure and Pedicure Equipment and Materials, cuticle nipper",
+          "quote": "Used to remove hangnails and dead skin around the cuticle"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "176e31df4eb3725269afc5e1ed6aadd25b8b9abf1abf92125e40498b42e4879e",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The handbook says a cuticle nipper removes hangnails and dead skin around the cuticle. It gives the knife to excess cuticle on the plate, the hoof stick to easing back cuticle and scissors to cutting nails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILKS-TOOL-002": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The solution circulates for 10 minutes, then the spa is drained and rinsed.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-9(a)(5)(A)",
+          "quote": "through the pedicure equipment for 10 minutes and then drain and rinse the pedicure equipment with potable water; or (B)"
+        },
+        {
+          "claim": "The step is for pedicures done without a liner.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-9(a)(5)",
+          "quote": "if a pedicure liner was not used during the pedicure service, perform one of the following"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "416aa4197c891fe37e402f92c240eb61900203516bc8c656a1216a81174ade16",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-9(a)(5)(A) circulates bleach solution or disinfectant for 10 minutes in circulating equipment used without a liner, then drains and rinses. The stem states both conditions, and the other times are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-TOOL-003": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Shears may be disinfected with a spray.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(a)(3)(B)",
+          "quote": "for shears, use a concentrate, spray, wipe, or foam disinfectant"
+        },
+        {
+          "claim": "Other nonelectrical instruments are totally immersed.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities (K.A.R. 28-24), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(a)(3)(A)",
+          "quote": "For instruments and equipment other than shears and makeup brushes, perform one of the following: (i) Totally immerse the instrument"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1d8598b0b813e09b512784a160182596150b98643821e9c2e4a35a2adb163684",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "K.A.R. 28-24-10(a)(3)(B) lets shears be disinfected with a concentrate, spray, wipe or foam. Paragraph (A) requires total immersion of instruments other than shears and makeup brushes, which covers nippers, pushers and tweezers.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "NAILKS-TOOL-004": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "UV lamps use UV-A to harden the product.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Nail cosmetics and skin cancer",
+          "quote": "use UV-A to photocure, harden, and dry the nail cosmetics"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c7d23a4832bfc4bf434e31cd7873db466c281cbf01580108ce5f71509b4fbafd",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The nail review states that nail UV lamps use UV-A to photocure, harden and dry the product. UV-B and UV-C are other ultraviolet bands and infrared is heat, so none is the band named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILKS-TOOL-005": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "A hoof stick has a rubber end for the cuticle.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Manicure and Pedicure Equipment and Materials, hoof stick, page 99",
+          "quote": "may be wooden, with a rubber end to ease back the cuticle"
+        },
+        {
+          "claim": "An orange stick is tipped with cotton wool to ease back the cuticle.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Manicure and Pedicure Equipment and Materials, orange stick, page 98",
+          "quote": "when tipped with cotton wool, can be used to clean under the free edge, remove excess enamel and ease back the cuticle"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4e2fbf2d89921a587f2642371803b4242dcdac645cab46e550ad8f0979c7b004",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The handbook describes the hoof stick as having a rubber end to ease back the cuticle. Its orange stick is tipped with cotton wool for that job, and the knife is a blade, so neither has the rubber end. A metal pusher is metal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILKS-CHEM-001": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "pH 4 is ten times more acidic than pH 5.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-4-inorganic-compounds-essential-to-human-functioning",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 2.4, The Concept of pH",
+          "quote": "a solution with a pH of 4 is ten times more acidic than a solution with a pH of 5"
+        },
+        {
+          "claim": "The scale is a base-10 logarithm.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-4-inorganic-compounds-essential-to-human-functioning",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 2.4, The Concept of pH",
+          "quote": "base-10 logarithm of the hydrogen ion (H+) concentration of the solution"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "97dc54594f6776a2c49fe3f8c16ac6f0f361f3a5375b0f29fdb7d6a46639679f",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "OpenStax Anatomy 2.4 states that a pH 4 solution is ten times more acidic than pH 5, since the scale is a base-10 logarithm. Two and 5 are not the step and 100 would be two steps.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-4-inorganic-compounds-essential-to-human-functioning": "16a7b614cd3e817f3678ac3b5b9bc632f43ec60977cb7c5a2a54ae3fcd9601a0"
+      }
+    },
+    "NAILKS-CHM-019": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Traces of water on a surface start cyanoacrylate polymerization.",
+          "url": "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers",
+          "edition": "OpenStax, Organic Chemistry (2023)",
+          "locator": "Section 31.1, anionic polymerization and super glue",
+          "quote": "Trace amounts of water or bases on the surface of an object are sufficient to initiate polymerization of the cyanoacrylate and bind articles together."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0ff442c384c9b254cd2144befe3989b991c996b2a630ac17d1083b25b441899c",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "OpenStax Organic Chemistry 31.1 says trace water or bases on a surface are enough to start cyanoacrylate polymerizing. It describes the glue as pure monomer, so solvent loss does not apply, and oxygen and light are not the trigger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers": "68457af8a3fdf774db72d30a438c4a9409d434f9183c9e0e97044846d011620e"
+      }
+    },
+    "NAILKS-CHEM-002": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "It is the most used primary film former.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt",
+          "edition": "Cole de Paula A and others, Nail Polishes: A Review on Composition, Presence of Toxic Components, and Inadequate Labeling, Dermatol Res Pract 2025;2025:6330337, PMC11991789 version 1",
+          "locator": "Section 3.1.1, Nitrocellulose (NC)",
+          "quote": "it is still the most used primary film-forming polymer in nail polish formulations"
+        },
+        {
+          "claim": "Plasticizers, solvents, pigments and suspending agents are separate components, so the other jobs are not nitrocellulose's.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt",
+          "edition": "Cole de Paula A and others, Nail Polishes: A Review on Composition, Presence of Toxic Components, and Inadequate Labeling, Dermatol Res Pract 2025;2025:6330337, PMC11991789 version 1",
+          "locator": "Section 3.1, Nail Polish Composition",
+          "quote": "Nail polishes are basically made up of film-forming polymers (∼15%), thermoplastic resins (∼7%), plasticizers (∼7%), solvents (∼70%), pigments (< 1), and suspending agents (∼1%)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f205be03d221d739d622d45f269edce0d4dc4679768e616aee3d3f9474e65c9f",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The polish review calls nitrocellulose the most used primary film-forming polymer. Its composition list gives solvents, plasticizers and suspending agents as separate parts, which take the three other jobs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt": "ebe698807d2ced631935c26e7d41a4304683ced20207a53f34472df71b73f6b0"
+      }
+    },
+    "NAILKS-CHEM-003": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "It is used as a primer.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-06-18/pdf/99-15580.pdf",
+          "edition": "Consumer Product Safety Commission, final rule, Household Products Containing Methacrylic Acid, 64 FR 32799, June 18, 1999 (GPO)",
+          "locator": "Background, 2. Methacrylic Acid",
+          "quote": "is used as a primer before applying artificial fingernails"
+        },
+        {
+          "claim": "Primers help overlays adhere.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-06-18/pdf/99-15580.pdf",
+          "edition": "Consumer Product Safety Commission, final rule, Household Products Containing Methacrylic Acid, 64 FR 32799, June 18, 1999 (GPO)",
+          "locator": "Background, 2. Methacrylic Acid",
+          "quote": "Nail primers help acrylic overlays adhere to the nail surface"
+        },
+        {
+          "claim": "Overexposure may burn eyes and skin.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Appendix, ingredients table, Methacrylic acid",
+          "quote": "Overexposure may cause irritation to eyes, skin, nose, mouth, and throat, burning of eyes and skin, shortness of breath"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c425abbfde6cc0561a5c88f18f7ce1e5e45a9c56005236420abfd8a7b481a9f8",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The 1999 federal rule says methacrylic acid is used as a primer before artificial nails and helps overlays adhere, and EPA lists burning of eyes and skin. It names no powder, tip adhesive or remover use of the acid.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-1999-06-18/pdf/99-15580.pdf": "554d3d971fa571fe84a4fa61b5f20db772266b26344f7aa79fe079921a50c9d0",
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILKS-CHEM-004": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "It is a powder additive for artificial nails.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Appendix, ingredients table, Benzoyl Peroxide",
+          "quote": "Benzoyl Peroxide Powder additive for"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac8300e92edcb9af71ca752632fe03d41d3707e2ba05b19b762553d7ebf4c8f1",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "EPA's ingredient table lists benzoyl peroxide as a powder additive for artificial nails. The table gives acetone to polish and glue removers and formalin to nail hardener, so the peroxide row matches only the powder.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILKS-CHEM-005": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "DMPT accelerates polymerization of liquid monomers.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025;64(8):1382-1387, PMC12256712 version 1",
+          "locator": "Section 2, Composition of Nail Polish",
+          "quote": "is used to accelerate the polymerization of liquid monomers"
+        },
+        {
+          "claim": "DMPT is found in the acrylic liquid.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025;64(8):1382-1387, PMC12256712 version 1",
+          "locator": "Section 2, Composition of Nail Polish",
+          "quote": "(DMPT) is another common ingredient in nail products, most commonly in the acrylic liquid monomer component of artificial nail products"
+        },
+        {
+          "claim": "DMPT is dimethyl-p-toluidine.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025;64(8):1382-1387, PMC12256712 version 1",
+          "locator": "Section 2, Composition of Nail Polish",
+          "quote": "N,N‐Dimethyl‐p‐toluidine (DMPT) is another common"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "82ce0832d808c15db559096b2323a4b2dc4707dd09d628fc04f65a7979931038",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The nail product review says DMPT is found in the acrylic liquid monomer and is used to accelerate polymerization of liquid monomers. Slower evaporation, flexibility and yellowing are not roles it gives.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt": "51861dea4e0f4744250b1469588d3b0a09149fe388adb48c387aaf6ea6d57c23"
+      }
+    },
+    "NAILKS-STR-002": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The edge of the matrix shows as the white crescent called the lunula.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Structure, Nail Root",
+          "quote": "The edge of the germinal matrix is seen as a white, crescent shaped structure called the lunula."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0dae04ed0707fe9a9c02ea1f8075410b72d69890a44a9e4433aca549c863a5ef",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The handbook says the edge of the germinal matrix is seen as the white crescent called the lunula. The bed begins at that edge, the eponychium is the cuticle and the hyponychium lies under the free edge.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILKS-ANAT-001": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Onychauxis is an overgrowth.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VI, The Nail, Disorders of the Nail",
+          "quote": "OnychauxiS (on-i-KAWK-sis) is an overgrowth of the nail"
+        },
+        {
+          "claim": "Onychophagy is nail biting.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VI, The Nail, Disorders of the Nail",
+          "quote": "Onychophagy (on-i-KOF-uh-ji) is the technical name for nail biting"
+        },
+        {
+          "claim": "Onychorrhexis is split or brittle nails.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VI, The Nail, Disorders of the Nail",
+          "quote": "Onychorrhexis (on-i-kuh-REX-is) refers to split or brittle nails"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "24783e9e92e57b0565911e01acdff0acfc82a20cac91794cafb146a88ad6f8f6",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The textbook unit defines onychauxis as an overgrowth of the nail, onychophagy as nail biting and onychorrhexis as split or brittle nails. It gives white spots to leukonychia, so each other term has its own meaning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "NAILKS-SVC-001": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Filing goes from the corners to the center.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, evaluation question 3",
+          "quote": "Why should filing be done from corners to the center of the nail?"
+        },
+        {
+          "claim": "This avoids splitting.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, evaluation answer 3",
+          "quote": "Filing with the growth of the nails avoids splitting"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fafe646adc35a51f919b4e6196d442be40223930cf123d02a697933852a5a12f",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The V-TECS guide files from the corners to the center and says filing with the growth of the nails avoids splitting. Center to corner reverses it, and sawing or filing toward the cuticle is not that direction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "NAILKS-SVC-002": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Massage follows buffing.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, performance guide steps 11 to 13",
+          "quote": "Apply buffing cream and buff nails. Remove excess cream with water or polish remover. Give hand/finger massage using massage cream"
+        },
+        {
+          "claim": "Cream is wiped off, then base coat is applied.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, performance guide steps 14 to 16",
+          "quote": "Wipe cream off nails. Repeat Steps 7-15 for left hand. Apply basecoat starting with thumb"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00b58a340e51cf67edfe6ac4535ef2eb927c9432b6b032263ecef92755c949b6",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The V-TECS manicure guide lists buffing, removal of the buffing cream, hand and finger massage, wiping cream off the nails, then base coat. The soak and cuticle work come earlier and color later, so only one slot fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "NAILKS-SVC-003": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The tilted file goes underneath the corners.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Shapes, The Squoval, How to File, page 110",
+          "quote": "Once the side walls are straight, tilt the file underneath the corners"
+        },
+        {
+          "claim": "This wears the corners off slowly.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Shapes, The Squoval, How to File, page 110",
+          "quote": "This will slowly wear the corners off"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2c6e6582f81e2be76b7424abd834c26dd462d59df9a679543cdaa9b0f57cd086",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The handbook's squoval steps first make straight side walls, then tilt the file underneath the corners to wear them off slowly. It warns against taking from the side walls, and does not start on top or at mid-tip.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILKS-SVC-004": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Beveling after filing seals the free edge.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 6, page 104",
+          "quote": "Bevelling must be done after that. This seals the free edge layers. This helps in preventing water loss and damage"
+        },
+        {
+          "claim": "Filing is the step before.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 5, page 104",
+          "quote": "File the nails using an emery board"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "27c5c33be2e3982c4bc5b4fa9c366097b52cb9be1e6cbdbc08cec5c656719b24",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The handbook's manicure step 6 puts beveling right after filing and says it seals the free edge layers and helps prevent water loss. Cuticle cream is step 7, and it gives the sealing role to neither buffing nor base coat.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILKS-SVC-005": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "A damp plate is not scratched; a flat knife avoids cutting.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 12, page 106",
+          "quote": "be damp so that the nail plate is not scratched. The knife should also be kept flat to avoid cutting the cuticle"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8f8abffcd0afdab5fe0670380b09ed506e022bea70089aa3a2b7b72b5ba82f85",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "Step 12 of the handbook keeps the plate damp so it is not scratched, and the knife flat to avoid cutting the cuticle. A dry plate loses that protection, and oil or buffing is not what the step asks for.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILKS-SVC-006": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "No shaving for at least 24 hours before.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Tip on shaving the lower legs",
+          "quote": "not shaving your lower legs for at least 24 hours before you get a pedicure. If you nick yourself while shaving, a pedicure could put you at risk for an infection"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "706691b0dd0e7aa698cf649ccf0e1d6d6f9489acc52e7cf6cf467a927e46594b",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The academy's page advises no shaving of the lower legs for at least 24 hours before a pedicure, since a nick could let in infection. The stem asks for its figure, so 2 hours, 3 days and 1 week do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety": "56a76e269fd5a74fd767089f73eb04f4c396c7efadb4f306f81385ed9eea9dd2"
+      }
+    },
+    "NAILKS-SVC-007": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Lotion goes on dry skin but not between the toes.",
+          "url": "https://medlineplus.gov/ency/patientinstructions/000081.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus, Diabetes: taking care of your feet",
+          "locator": "Daily foot care",
+          "quote": "on dry skin. Do not put lotion, oil, or cream between your toes unless instructed to do so by your provider"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9664c0db41ee6365745b8e4f498c7c8b60621e127f3bc55178f2e0a4c965be02",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "MedlinePlus allows lotion or oil on dry skin but not between the toes unless the provider instructs it. Soles, heels and ankles are not restricted there, so between the toes is the only match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/patientinstructions/000081.htm": "dc1224758df4554a7ef8e709718f9af05418513af3f9d5155207ac7b3cd9e572"
+      }
+    },
+    "NAILKS-SVC-008": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Wax after the soak; nothing that may damage skin comes first.",
+          "url": "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons",
+          "edition": "US EPA, Recommended Cleaning and Disinfection Procedures for Foot Spa Basins in Salons, page read 2026-12-22",
+          "locator": "Customer Precautions, Protecting the Client",
+          "quote": "Complete pedicure or wax after the foot bath soak: Any procedure that risks damage to a client's skin should not be done before soaking feet in the foot spa basin"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c32023faf2a3c42c628b7403599d498dabfe77a5b96d8ca4f3f26b37ac4e5201",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "EPA's foot spa page says to complete a pedicure or wax after the foot bath soak, because procedures that risk skin damage should not come before it. Before, during and the day before all fail that order.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons": "286136432daca171ac8066740757c01bfa767a4f0aa98a401e894f9271677ae2"
+      }
+    },
+    "NAILKS-SVC-009": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "A thin film shows the wax is getting cool enough.",
+          "url": "https://www.cigna.com/knowledge-center/hw/paraffin-wax-for-arthritis-zt1153",
+          "edition": "Cigna Healthcare knowledge center (Healthwise), Paraffin Wax for Arthritis, current as of July 24, 2025",
+          "locator": "Overview, wax temperature",
+          "quote": "Allow the wax to cool until it has a thin film on the top. This will mean it is getting cool enough to put your hand or foot in"
+        },
+        {
+          "claim": "The thermometer reads about 125 °F at the start.",
+          "url": "https://www.cigna.com/knowledge-center/hw/paraffin-wax-for-arthritis-zt1153",
+          "edition": "Cigna Healthcare knowledge center (Healthwise), Paraffin Wax for Arthritis, current as of July 24, 2025",
+          "locator": "Overview, wax temperature",
+          "quote": "The thermometer should read about 125 °F (51.7 °C) when you begin your treatment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2d905b82f0d60bba3e1e043ab649fb414e727254d09ab69cf25c15027ccc65f0",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The paraffin guide says a thin film on top means the wax is getting cool enough, and then to check for about 125 degrees F. Steam, floating oil and clear wax are not signs it gives.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.cigna.com/knowledge-center/hw/paraffin-wax-for-arthritis-zt1153": "1ce66ad4ae85126c5b2e6f16cb02f7f57320a8de79dafc6659c2d43afc1429a9"
+      }
+    },
+    "NAILKS-SVC-010": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Each dip stops just below the last line, to keep wax from getting under.",
+          "url": "https://www.cigna.com/knowledge-center/hw/paraffin-wax-for-arthritis-zt1153",
+          "edition": "Cigna Healthcare knowledge center (Healthwise), Paraffin Wax for Arthritis, current as of July 24, 2025",
+          "locator": "Overview, dipping steps",
+          "quote": "Each time you dip in, stop just below the previous line of wax on your skin. This will keep warm wax from getting in under the wax that is already on your skin"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8ca83a41ade5b3928c717a3c981a298ad5366fe8c84726fa2e3e33bf5d464474",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The paraffin guide says to stop each dip just below the previous wax line so warm wax does not get under it. Reaching the line, passing it or going an inch beyond would all lose that margin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.cigna.com/knowledge-center/hw/paraffin-wax-for-arthritis-zt1153": "1ce66ad4ae85126c5b2e6f16cb02f7f57320a8de79dafc6659c2d43afc1429a9"
+      }
+    },
+    "NAILKS-SVC-011": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The massage movements are defined.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Introduction, massage techniques",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a678d94a6d4fb1f370219b2efc6d6431904c146f92d51e97efdec07b53a1596e",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The massage study defines petrissage as kneading and squeezing. It gives long gliding strokes to effleurage, rhythmic tapping to tapotement and deep circular rubbing to friction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a"
+      }
+    },
+    "NAILKS-MAN-012": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Friction is deep, circular rubbing.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Introduction, Swedish massage techniques",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        },
+        {
+          "claim": "Circular thumb frictions are used in the hand massage.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, steps 15 and 16",
+          "quote": "Apply circular friction techniques over the back of the hand."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f00a56965ebf7f40e86685ddd6218ca2ddb08fa9fe16ad173a13bbf71c6c4e0f",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The massage study defines friction as deep, circular rubbing, and the handbook applies circular friction over the back of the hand. Petrissage kneads and squeezes, effleurage glides and vibration shakes, so the described circles fit friction only.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a",
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILKS-SVC-012": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Effleurage runs up to the elbow.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 14, page 106",
+          "quote": "Massage the hand with light effleurage movements to begin with. Support the hand and massage right up to the elbow"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3c2297ddd9037a6d9fe2318583f5d61e2c47343db655f7c98ac8c9d1456d278c",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "Step 14 of the handbook begins with light effleurage, supports the hand and massages right up to the elbow. The wrist and mid-forearm stop short of that and the shoulder goes past it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILKS-SVC-013": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Beau's lines are transverse ridges from matrix trauma, which repeated cuticle pushing causes.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Nail plate",
+          "quote": "Beau’s lines appear as transverse ridges as a result of trauma to the nail matrix, which occurs when the cuticle is repeatedly pushed back"
+        },
+        {
+          "claim": "They run across the nail.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Identification of Nail Conditions, Beaus Lines",
+          "quote": "Ridges across the nail caused by"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9a35145e179157f54f1c7fbc7af946b7ba24c822fbc9b053341f4b5f9034b5f4",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The nail review describes Beau's lines as transverse ridges from matrix trauma such as repeated cuticle pushing, and the handbook calls them ridges across the nail. Lengthwise ridges, white bands and dark streaks are different signs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9",
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILKS-SVC-014": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The ends are folded under with an orangewood stick.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 91, performance guide step 7",
+          "quote": "Fold ends of tissue under nail with an orangewood stick"
+        },
+        {
+          "claim": "The rubber pusher smooths wrinkles afterward.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 91, performance guide step 8",
+          "quote": "Smooth wrinkles or bubbles from nail edge with rubber cuticle pusher"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee7ec513b3a022a562337fd26cd2ac17907b1319c77288191c148c991f76ce6d",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The V-TECS nail repair guide folds the tissue ends under with an orangewood stick in step 7 and smooths wrinkles with a rubber cuticle pusher in step 8. Metal pushers and tweezers are not used for the fold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "NAILKS-SVC-015": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "It comes off after about 15 minutes.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/gel-manicures",
+          "edition": "American Academy of Dermatology, Gel manicures: Tips for healthy nails",
+          "locator": "Tips on removing gel polish",
+          "quote": "After about 15 minutes, the nail polish should come right off"
+        },
+        {
+          "claim": "Acetone-soaked cotton is wrapped in foil.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/gel-manicures",
+          "edition": "American Academy of Dermatology, Gel manicures: Tips for healthy nails",
+          "locator": "Tips on removing gel polish",
+          "quote": "by wrapping small pieces of aluminum foil around your fingertips"
+        },
+        {
+          "claim": "The cotton is soaked in acetone.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/gel-manicures",
+          "edition": "American Academy of Dermatology, Gel manicures: Tips for healthy nails",
+          "locator": "Tips on removing gel polish",
+          "quote": "Soak the cotton balls in acetone and apply them to you"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d01b411ee71c0e8fc2a26c1efdd76a6bfc8d80c480a49530e3a6d647aa71a531",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The academy's gel manicure page wraps acetone-soaked cotton in foil and says the polish should come right off after about 15 minutes. Three, 45 and 60 minutes do not match its figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/gel-manicures": "fc5766c83699edabe48d72b3b89fdaeabb99c4b02647f523e11c02e18acd2d3f"
+      }
+    },
+    "NAILKS-SVC-016": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "LED gives less UV and cures faster.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
+          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
+          "locator": "Tip on LED curing lights",
+          "quote": "LED emits lower levels of UV radiation than a UV curing light. An LED light also cures more quickly"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cc524b9847e4f654e76476cf6c26b16b4518434986345c4a6f240d9dca78cc5e",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The academy's page says an LED lamp emits lower levels of UV than a UV curing light and also cures more quickly. Both halves are stated, so each other pairing has at least one half wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80"
+      }
+    },
+    "NAILKS-SVC-017": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Acrylic hardens by spontaneous polymerization.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Sculptured nails",
+          "quote": "Acrylic nails are made by the spontaneous polymerization of acrylate or methacrylate"
+        },
+        {
+          "claim": "UV light is not required.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Sculptured nails",
+          "quote": "do not require the use of UV light"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "86abaecd38258bddf62d93eb1d20d7ca5240503112736bbad5a8db142108c597",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The nail review says acrylic nails form by spontaneous polymerization of monomers and do not require UV light. Solvent evaporation describes polish, and moisture sets cyanoacrylate, not liquid and powder.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILKS-SVC-018": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Onycholysis is separation of the plate from the bed.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Onycholysis",
+          "quote": "Onycholysis is separation of the nail plate from the nail bed"
+        },
+        {
+          "claim": "Trapped water makes separation more likely.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Onycholysis",
+          "quote": "Acrylic nails also reduce evaporation of water from the nail, which causes the nail and nail bed to be excessively hydrated and makes the nail bed more likely to separate from the nail plate"
+        },
+        {
+          "claim": "Fungi cause onychomycosis.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Onychomycosis",
+          "quote": "Onychomycosis is most commonly caused by dermatophytes"
+        },
+        {
+          "claim": "Paronychia is inflammation of the nail folds, not separation of the plate.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Paronychia",
+          "quote": "Paronychia is the inflammation of the nail fold(s)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2500c4e9acdcb4ac42fc49450ab0c3ed80b068e0d78de7f5f5742e9978abf3ff",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The nail review defines onycholysis as separation of the plate from the bed and says trapped water under acrylic makes it more likely. It gives onychomycosis to fungi and paronychia to the nail folds. Onychophagy is nail biting.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILKS-SVC-019": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "The adhesive bond is stronger than the natural bond.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Onycholysis",
+          "quote": "predisposed to onycholysis because the adhesive that bonds the extension to the nail is stronger than the natural bond of the nail"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c27a90952e71e65df2468acfeafbd5562c473744f631d58d7819af1650445353",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The nail review says acrylic wearers are predisposed because the adhesive bond is stronger than the natural bond of the nail. It also names levering and trapped water, but none of the other three options, so the key stands alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILKS-CON-011": {
+      "author": "builder-nailtech-ks",
+      "citations": [
+        {
+          "claim": "Artificial nails need touch-ups every 2 to 3 weeks as the nail grows.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
+          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
+          "locator": "Introduction",
+          "quote": "you’ll need touch-ups every 2 to 3 weeks to fill in the gaps that appear as your nails grow"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33121c799726cf5984f605eee536ea1d4f3dcc5ff1006a1c49094207962a05a0",
+        "reviewer": "reader-nailtech-ks",
+        "reason": "The academy's page says artificial nails need touch-ups every 2 to 3 weeks to fill the gaps that appear as nails grow. Days are too soon, and five weeks or months is longer than the interval stated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80"
+      }
+    }
+  }
+}

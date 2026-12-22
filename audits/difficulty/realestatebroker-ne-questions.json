@@ -305,15 +305,15 @@
     },
     "REBRNE-CON-012": {
       "mistakes": {
-        "0": "The learner adds the deposit but forgets to take off the uncleared checks.",
-        "1": "The learner reverses the signs, adding the checks and subtracting the deposit.",
-        "3": "The learner takes off the checks but forgets the deposit in transit."
+        "0": "The learner adds the deposit in transit but thinks uncleared checks do not count until the bank pays them.",
+        "1": "The learner reverses the adjustments, subtracting the deposit in transit and adding back the uncleared checks.",
+        "3": "The learner subtracts the uncleared checks but thinks a deposit does not count until the bank posts it."
       },
-      "defence": "",
-      "revision": "9af1719d79023c42dfe6e85d75c10fb5942a5c5565ca0e1e354f7630b96821fa",
+      "defence": "The options-only pick was a guess. Each figure comes from the same statement balance with a different treatment of the two items, so the solver must know which way each one adjusts it.",
+      "revision": "62db26508e9dcd18616ab8fb21357cd25e7de860c726baeadbd36518020caecf",
       "novice": "knowledge",
-      "rule": "Must know to subtract outstanding checks and add the unposted deposit: 31,450-6,200+2,500 = 27,750.",
-      "pick": 3,
+      "rule": "Must know to add the deposit in transit and subtract uncleared checks from the bank balance (31,450 + 2,500 - 6,200) and that ledgers should equal that figure.",
+      "pick": 2,
       "why": "G"
     },
     "REBRNE-CON-013": {
@@ -409,16 +409,16 @@
     },
     "REBRNE-AGY-002": {
       "mistakes": {
-        "0": "The learner thinks two clients in one firm make everyone there a dual agent.",
-        "1": "The learner thinks each appointed agent takes on the other's client through the firm.",
-        "3": "The learner applies the common rule elsewhere that the broker over both agents is a dual agent."
+        "0": "The learner thinks having both parties as clients of one firm makes every licensee involved a dual agent.",
+        "1": "The learner thinks agents of the same firm on opposite sides each owe duties to both parties.",
+        "3": "The learner thinks supervising agents on both sides makes the designated broker a dual agent, as it does in some other states."
       },
-      "defence": "",
+      "defence": "The options-only pick was a guess. The stem's question of who is now a dual agent suggests that someone is, so choosing none requires knowing that Nebraska appointments alone do not create dual agency.",
       "revision": "d6a3d502cf1c1ea3e6d43fcfa6aa85e9b273de9d7cffc3aff2699a8bff1c68a5",
       "novice": "knowledge",
-      "rule": "Must know only the designated broker is a dual agent when separate agents are appointed.",
-      "pick": 3,
-      "why": "K"
+      "rule": "Must know that in Nebraska appointing separate agents makes neither the appointed agents nor the designated broker a dual agent; a beginner would likely pick the broker or everyone.",
+      "pick": 0,
+      "why": "G"
     },
     "REBRNE-AGY-003": {
       "mistakes": {
@@ -903,16 +903,16 @@
     },
     "REBRNE-VALUE-006": {
       "mistakes": {
-        "0": "The learner ignores the demolition cost altogether.",
-        "2": "The learner gets the net figure right but does not compare it with the present use.",
-        "3": "The learner adds the demolition cost to the new value instead of subtracting it."
+        "0": "The learner thinks the land is appraised as it stands, with the old house and its current use fixing its value.",
+        "2": "The learner knows the house is ignored but thinks the land is still tied to the use being made of it today.",
+        "3": "The learner knows highest and best use applies but thinks the land value must reflect the house standing on it."
       },
-      "defence": "",
-      "revision": "81ba1798655d9c5100a93792ca240e1bdf205ed40256f2809c61cf3c179bdd47",
+      "defence": "The options cross vacant or improved with present or best use evenly, so none stands out by form, and the stem's old house points toward the improved options. The solver must know both parts of the cost approach's land step.",
+      "revision": "100ab8908048c5fe3d5d3c1880d725f4dda65bd2c8197390ba155cc6acc03c82",
       "novice": "knowledge",
-      "rule": "Must subtract demolition from the new use value (390,000) and compare with 420,000; simple arithmetic but the netting has to be done.",
-      "pick": 2,
-      "why": "G"
+      "rule": "Must know that the cost approach values land as though vacant at its highest and best use, despite the existing house; the options cross both choices evenly.",
+      "pick": 1,
+      "why": "S"
     },
     "REBRNE-VALUE-041": {
       "mistakes": {
@@ -994,14 +994,14 @@
     },
     "REBRNE-VALUE-046": {
       "mistakes": {
-        "0": "The learner adds both adjustments without asking which property is better.",
-        "2": "The learner subtracts both adjustments.",
-        "3": "The learner reverses the signs, adding for the bath and subtracting for the garage."
+        "0": "The learner thinks any feature difference is added, so the comparable's extra bath raises its price along with the missing garage.",
+        "2": "The learner thinks any feature difference is a deduction, so the missing garage is subtracted along with the extra bath.",
+        "3": "The learner adjusts toward the comparable instead of the subject, adding for the bath it has and subtracting for the garage it lacks."
       },
-      "defence": "The options are the four possible sign combinations, so none looks odd. The adjustment always being made to the comparable has to be known.",
-      "revision": "a151abb919d2690c194c4e2d9ee6d7b984960d890861d70162b8328a42e49559",
+      "defence": "The four prices are the four sign combinations of the same two adjustments, so the options alone favour none; the solver must know which way each adjustment runs.",
+      "revision": "a98becbfafa57aeb9f3929b8d23078dacc497bdfdfc320955f460371300abdb6",
       "novice": "knowledge",
-      "rule": "Must know to adjust the comparable down for its extra bath and up for its missing garage: 289,000.",
+      "rule": "Must know to subtract for the comparable's superior bath and add for the garage it lacks (284,000 - 9,000 + 14,000); the other figures match reversed or one-sided adjustments.",
       "pick": 1,
       "why": "G"
     },
@@ -1254,16 +1254,16 @@
     },
     "REBRNE-PRACT-044": {
       "mistakes": {
-        "0": "The learner thinks an owner who finds the buyer splits the fee with the broker.",
-        "2": "The learner thinks the broker is only repaid his outlay when he did not find the buyer.",
-        "3": "The learner applies the exclusive agency rule, under which an owner's own sale is free."
+        "0": "The learner thinks the fee is always split between a listing side and a selling side, so the owner keeps the selling half when she finds the buyer.",
+        "2": "The learner thinks a broker who did not produce the buyer is limited to repayment of marketing expenses.",
+        "3": "The learner confuses this listing with an exclusive agency, where an owner who finds her own buyer owes no commission."
       },
-      "defence": "No commission, or only costs, looks fair when the owner did the work. The difference between an exclusive right to sell and an exclusive agency decides it.",
-      "revision": "9a90dc034e607cda7eb78839633bbf8f079801576e34a1d3972958c8303ee1e7",
+      "defence": "The options-only pick was a guess. No commission is the correct result under an exclusive agency or open listing, so the solver must know what the exclusive right to sell gives the broker.",
+      "revision": "3e9e75340f87cb0de2048ccd9d3b09b30515c1b4893194a275d8665d4159532a",
       "novice": "knowledge",
-      "rule": "Must know an exclusive right-to-sell pays the broker even if the owner finds the buyer.",
+      "rule": "Must know that an exclusive right-to-sell listing earns the broker the full commission even when the owner finds the buyer; a beginner could just as easily think the owner's own sale owes nothing or only costs.",
       "pick": 1,
-      "why": "S"
+      "why": "G"
     },
     "REBRNE-PRACT-045": {
       "mistakes": {
@@ -1280,16 +1280,16 @@
     },
     "REBRNE-PRACT-005": {
       "mistakes": {
-        "1": "The learner uses the thirty-day termination notice for other lease breaches.",
-        "2": "The learner uses the fourteen-day cure period for other lease breaches.",
-        "3": "The learner recalls the shorter three-day pay or quit notice."
+        "1": "The learner applies the 30-day termination date that the statute sets for other lease breaches to unpaid rent.",
+        "2": "The learner applies the 14-day period for remedying other lease breaches to unpaid rent.",
+        "3": "The learner thinks Nebraska uses the three-day pay or quit notice known from other states."
       },
-      "defence": "Three, fourteen and thirty days are all lease notice periods and two of them sit in the same Nebraska section. Seven calendar days for rent has to be known.",
-      "revision": "956d6a498f4ccbed8a25c3bc337dd8520c64f4f31dd7a452b20f14a8e116900e",
+      "defence": "The options-only reader answered from prior knowledge of the rule. All four are real landlord notice periods, so the solver must know which one Nebraska sets for unpaid rent.",
+      "revision": "270c084cad955a7e703e695e081181d1f0c0e1073b72afcb4d1181c586c9861f",
       "novice": "knowledge",
-      "rule": "Must know Nebraska's notice period for unpaid rent; all day counts are plausible.",
-      "pick": 0,
-      "why": "G"
+      "rule": "Must know Nebraska's unpaid rent notice period is 7 calendar days; 3, 14 and 30 days are all believable notice periods.",
+      "pick": 2,
+      "why": "K"
     },
     "REBRNE-PRACT-046": {
       "mistakes": {
@@ -1319,14 +1319,14 @@
     },
     "REBRNE-PRACT-048": {
       "mistakes": {
-        "0": "The learner confuses a structural modification with a rule accommodation the landlord must provide.",
-        "2": "The learner thinks the cost of access is shared by law.",
-        "3": "The learner thinks the agency that enforces the act funds access work."
+        "0": "The learner thinks fair housing law makes the landlord fund physical changes, confusing the duty to permit a modification with a duty to pay for it.",
+        "2": "The learner thinks a reasonable modification means the two sides share its cost.",
+        "3": "The learner thinks the state agency that enforces the act also funds the changes it protects."
       },
       "defence": "",
-      "revision": "7052668cd7325ef6ae14e2db617f3b02c4ca97dfa5e058cdbddf93d98d160bbd",
+      "revision": "b547f1f0575ecb731725f3d56b4c7fbf541d495c8a92e30302177662b9f11bf1",
       "novice": "knowledge",
-      "rule": "Must know the tenant pays for reasonable modifications.",
+      "rule": "Must know the tenant pays for a reasonable modification in private housing; a beginner could easily expect the landlord to pay, and the 1970 date offers no clue.",
       "pick": 0,
       "why": "S"
     },
@@ -1384,16 +1384,16 @@
     },
     "REBRNE-ENV-041": {
       "mistakes": {
-        "1": "The learner thinks only a tank of half that size escapes the rules.",
-        "2": "The learner thinks farm use alone exempts tanks of several thousand gallons.",
-        "3": "The learner rounds the limit up to a typical farm tank size."
+        "1": "The learner thinks the farm exclusion stops at a common small farm tank size, half the actual limit.",
+        "2": "The learner thinks farm use alone keeps even a large bulk fuel tank outside the federal definition.",
+        "3": "The learner knows small farm tanks are excluded but believes the cutoff is a round 2,000 gallons."
       },
-      "defence": "1,100 gallons stands among round tank sizes and nothing in the list explains it. The federal definition's exclusion must be known.",
-      "revision": "63f06fa757f3cc98f957723ebc347d18904552a83468ce4412b7bc8cc6e0e958",
+      "defence": "The options-only pick was a guess. All four are plausible tank sizes, and nothing in the wording gives the federal cutoff, so the solver must know the figure.",
+      "revision": "8f62704daa40b3f178ec228915fa89f7f205b649bfd53c1d269d6ea6e52e87cf",
       "novice": "knowledge",
-      "rule": "Must know the 1,100-gallon farm tank exclusion.",
+      "rule": "Must know the federal UST exclusion limit for farm noncommercial motor fuel tanks is 1,100 gallons; all four sizes look plausible.",
       "pick": 0,
-      "why": "K"
+      "why": "G"
     },
     "REBRNE-ENV-042": {
       "mistakes": {

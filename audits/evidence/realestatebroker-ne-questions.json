@@ -857,9 +857,9 @@
         }
       ],
       "review": {
-        "revision": "b5940e763a8e453597801bea99b007c09907896ccf3d2ff8ad9880e14a9c41b5",
+        "revision": "51a836ea0a4e9cc2ff0873b86a1e856169be23d758d8a1976e883eb759b0e910",
         "reviewer": "reader-realestatebroker-ne",
-        "reason": "The reference chapter reconciles the bank statement balance, adjusted for outstanding checks and deposits in transit, with the separate beneficiary records. I recomputed 31,450 + 2,500 - 6,200 = 27,750. The other totals omit an adjustment or reverse both.",
+        "reason": "The trust funds chapter adjusts the statement balance for outstanding checks and deposits in transit, and its sample reconciliation adds the deposits and subtracts the checks. It also says the account record should equal the total of the separate records. 31,450 + 2,500 - 6,200 = 27,750, which I recomputed. $33,950 leaves out the checks, $25,250 leaves out the deposit and $35,150 reverses both signs. This is ordinary bank reconciliation, and I found nothing in the Nebraska trust account manual text that treats these items differently.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1130,9 +1130,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3f78e69d1c6f5677975293d1292f9586a1b31a0015e2db4fd32ffd36084ffb10",
+        "revision": "d77540a3fd8aad232b3c98b6f135ccebc37ccbd6a26dc8992ef40ece7013485a",
         "reviewer": "reader-realestatebroker-ne",
-        "reason": "Section 76-2427 says the designated broker is not a dual agent solely because of appointments, and keeps dual agency for a licensee who personally represents both sides. Each appointee here has one client, so none of the three qualifies.",
+        "reason": "Section 76-2427 says a designated broker is not a dual agent solely because of making an appointment, and that a licensee who personally represents both seller and buyer is one. Each appointed agent here has a single client, to the exclusion of other licensees, so neither meets that test, and the stem gives the broker no role beyond appointing. Every option naming the broker or the agents therefore fails, and both explanation sentences follow the statute.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2417,34 +2417,26 @@
       "author": "builder-realestatebroker-ne",
       "citations": [
         {
-          "claim": "The highest and best use is the most productive of the feasible uses.",
+          "claim": "The cost approach values land as though vacant and available for its highest and best use, whatever stands on it now.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
-          "locator": "Highest and best use",
-          "quote": "The appraiser applies four accepted tests in arriving at the highest and best use for a property. The use must be (1) Legally permissible; (2) Physically possible; (3) Economically feasible; and (4) The most productive use."
+          "locator": "Cost approach, steps",
+          "quote": "Estimate the value of the land as though vacant and available for development to its highest and best use."
         },
         {
-          "claim": "Demolition and removal costs count among development costs.",
+          "claim": "The depreciated value of the improvements is added to the land value.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
-          "locator": "Cost approach, indirect expenses",
-          "quote": "Indirect expenses such as legal, title, appraisal and feasibility study fees, licenses, permits, ad valorem taxes during construction, demolition and removal costs"
+          "locator": "Cost approach, steps",
+          "quote": "Add the estimated present depreciated value for the improvements to the value of the land."
         }
       ],
-      "calculations": [
-        {
-          "expression": "500000-110000",
-          "result": "390,000",
-          "unit": "$",
-          "target": "explanation",
-          "format": "grouped-en"
-        }
-      ],
+      "calculations": [],
       "review": {
-        "revision": "b693d35d70713d3125eddd683f022f1106837cd65dade77fc3df009f407a0b86",
+        "revision": "f31ab62bb65ad706ce5d6e7ddcd883964649a812f8ac055c4f13b370780d424b",
         "reviewer": "reader-realestatebroker-ne",
-        "reason": "The appraisal chapter makes highest and best use the most productive feasible use and lists demolition among development costs. 500,000 - 110,000 = 390,000, below 420,000, so the present use wins. $500,000 ignores the cost and $610,000 adds it.",
-        "math": "checked",
+        "reason": "Step 1 of the cost approach procedure values the land as though vacant and available for its highest and best use, and step 5 adds the depreciated improvements, matching both explanation sentences. The two 'as improved' options contradict 'as though vacant', and the present-use option contradicts 'highest and best use'. The old house in the stem does not change the land step.",
+        "math": "none",
         "official": true,
         "question": true,
         "answer": true,
@@ -2715,9 +2707,9 @@
         }
       ],
       "review": {
-        "revision": "667d65888db1b5707d8f577673df0b6b7d94fb596cd9b09fa2071287f071d23a",
+        "revision": "add683d80bde7bd497467569f59d0565d2bb368064475831194fa8bf906a9224",
         "reviewer": "reader-realestatebroker-ne",
-        "reason": "The adjustment note says subtract when the comparable is superior and add when inferior. 284,000 - 9,000 + 14,000 = 289,000. The other figures are the three wrong sign combinations.",
+        "reason": "The sales comparison chapter's note says to subtract where the comparable is superior and add where it is inferior, and its worked grid does the same. The comparable's extra bath makes it superior by $9,000 and its missing garage inferior by $14,000, so 284,000 - 9,000 + 14,000 = 289,000, which I recomputed. $307,000 adds both, $261,000 subtracts both and $279,000 reverses both signs. The rule is general appraisal practice, so the general guide applies to this national topic.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -3375,9 +3367,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "67b8f3858b63e99ed9fd6b8d7f6f1b32c10b26e68d9dfd5f96d285b0c35debec",
+        "revision": "fa1847eb115a301190765a9e21d00c9546cedeccf52d0ce5f952e0bf3c11af27",
         "reviewer": "reader-realestatebroker-ne",
-        "reason": "The agency chapter says an exclusive right to sell entitles the broker to a commission on a sale in the listing period regardless of who procures the buyer. An owner's free sale belongs to an exclusive agency, and no half fee or costs-only rule is stated.",
+        "reason": "The Exclusive Right to Sell section gives the broker a commission if the property sells in the listing period whoever procures the buyer, and adds that the owner gives up the right to defeat the claim by selling it herself. That leaves no basis for half or for costs only. No commission is the outcome under the exclusive agency and open listings described just before it, and the stem names the other type. Nothing here turns on one state's law.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3427,13 +3419,20 @@
           "edition": "Neb. Rev. Stat. § 76-1431, Nebraska Legislature statute page, read 2026-12-22",
           "locator": "Subsection (2)",
           "quote": "If rent is unpaid when due and the tenant fails to pay rent within seven calendar days after written notice by the landlord of nonpayment and his or her intention to terminate the rental agreement if the rent is not paid within that period of time, the landlord may terminate the rental agreement."
+        },
+        {
+          "claim": "The section belongs to the residential landlord and tenant act",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=76-1431",
+          "edition": "Neb. Rev. Stat. § 76-1431, Nebraska Legislature statute page, read 2026-12-22",
+          "locator": "Subsection (3)",
+          "quote": "Except as provided in the Uniform Residential Landlord and Tenant Act, the landlord may recover damages and obtain injunctive relief for any noncompliance by the tenant with the rental agreement"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "83e4654014cb005a2ea9efa0377bbe90ca31c4cd25779bbcf8cdcd1162ad4285",
+        "revision": "d4e4622a5879d2a5b7c58bb888fc027052ab7c0b150062f71d125a1468b163f8",
         "reviewer": "reader-realestatebroker-ne",
-        "reason": "Section 76-1431(2) lets the landlord terminate when rent stays unpaid seven calendar days after written notice of nonpayment and intent. The 14 and 30 days in (1) are for other breaches and three days is not in the section.",
+        "reason": "Section 76-1431(2) lets the landlord terminate when rent stays unpaid for seven calendar days after written notice of nonpayment and of the intention to terminate, which supports both explanation sentences. The 14 and 30 day periods in subsection (1) are for other lease breaches, and subsection (4) uses five days for criminal or dangerous activity; three days appears in none of these. The stem is limited to an apartment and unpaid rent and gives no fact, such as a federally backed property, that would bring in another period.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3533,13 +3532,20 @@
           "edition": "Neb. Rev. Stat. § 20-319, Nebraska Legislature statute page, read 2026-12-22",
           "locator": "Subsection (2)(a)",
           "quote": "A refusal to permit, at the expense of the person with a disability, reasonable modifications of existing premises occupied or to be occupied by the person"
+        },
+        {
+          "claim": "The wide-door building duty covers only multifamily dwellings first occupied after September 1, 1991",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=20-319",
+          "edition": "Neb. Rev. Stat. § 20-319, Nebraska Legislature statute page, read 2026-12-22",
+          "locator": "Subsection (2)(c)",
+          "quote": "In connection with the design and construction of covered multifamily dwellings for first occupancy after September 1, 1991"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "ff9698d2d6f9e2bb2b1c57c62b86c83a2e7dc2bae03c6a64820329ef2e6e9efc",
+        "revision": "e52ffc455cf6be09aa28bc76360042241e1dc24c57100d3d4403f89db95c47fc",
         "reviewer": "reader-realestatebroker-ne",
-        "reason": "Section 20-319(2)(a) forbids refusing reasonable modifications made at the expense of the person with a disability. Widening a door is a change to the premises, so the tenant pays; the text gives no share to the landlord or the commission.",
+        "reason": "Section 20-319(2)(a) makes it discrimination to refuse reasonable modifications 'at the expense of the person with a disability', and a wider door is a change to existing premises, so the renter pays. The wide-door construction duty in (2)(c) reaches only buildings of four or more units first occupied after September 1, 1991, so a 1970 duplex is outside it and the landlord does not pay. Nothing in the section splits the cost or puts it on the commission, which only enforces the act. The home-owner exception in 20-322 would not shift the cost either.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3720,9 +3726,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2ddec759a01d80f4384979b2d5b88a7358c67a735321ac4a87bfd0d76598442b",
+        "revision": "1f6b5984e979f309596eb352692a7a4a20ffe51c8365ed122e273e66c3c0f444",
         "reviewer": "reader-realestatebroker-ne",
-        "reason": "40 CFR 280.12 leaves out of the tank definition a farm or residential tank of 1,100 gallons or less storing motor fuel for noncommercial purposes. 550 is not the ceiling, and 2,000 and 5,000 would be regulated.",
+        "reason": "Exclusion (1) in the 40 CFR 280.12 definition of underground storage tank covers a farm or residential tank of 1,100 gallons or less storing motor fuel for noncommercial purposes. The stem asks for the largest size, so 550 gallons is under the limit but is not the limit, while 2,000 and 5,000 gallons exceed it. The explanation restates the exclusion with all its conditions.",
         "math": "none",
         "official": true,
         "question": true,

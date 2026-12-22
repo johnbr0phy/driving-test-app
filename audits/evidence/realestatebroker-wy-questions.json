@@ -1,0 +1,2831 @@
+{
+  "bank": "data/realestatebroker-wy-questions.json",
+  "sources": "tools/realestatebroker/states/realestatebroker-wy/sources.md",
+  "items": {
+    "REBRWY-PROP-051": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Written disclosure of a severed wind estate is due on land outside cities and towns.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-151(e)",
+          "quote": "every seller of land not within the corporate boundaries of any city or town shall disclose in writing to any prospective buyer whether fee ownership of the wind estate has in any way been severed"
+        },
+        {
+          "claim": "The buyer may waive it.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-151(b)",
+          "quote": "A buyer may waive disclosure of the information required under subsections (a) and (e) of this section."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PROP-052": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Five successive years of nonuse is treated as abandonment.",
+          "url": "https://wyoleg.gov/statutes/compress/title41.pdf",
+          "edition": "Wyoming Statutes, title 41, Water, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 41-3-401(a)",
+          "quote": "during any five (5) successive years, he is considered as having abandoned the water right"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PROP-053": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Things attached to land and sold to be severed are goods.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Personal property, crops",
+          "quote": "things attached to or forming part of the land which are agreed to be severed before sale or under a contract of sale, are treated as goods"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PROP-011": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Ranges run east or west of a principal meridian and townships north or south of a base line.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Description by Township and Section",
+          "quote": "In land descriptions, we move “townships” (north or south) from a principal base line and “ranges” (east or west) from a principal meridian"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PROP-054": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A quarter-quarter section is 40 acres.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Land measurements",
+          "quote": "a quarter of a quarter-section (the smallest squares in the township plat) is 40 acres"
+        },
+        {
+          "claim": "An acre is 43,560 square feet.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Land measurements",
+          "quote": "an acre is 43,560 square feet"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "sqrt(40*43560)",
+          "places": 0,
+          "result": "1,320",
+          "unit": "feet",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "sqrt(40*43560)",
+          "places": 0,
+          "result": "1,320",
+          "unit": "feet",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-PROP-018": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A utility easement with no related dominant tenement is an easement in gross.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Easements in Gross",
+          "quote": "Public utilities frequently enjoy easements to erect poles and string wires over private lands, yet own no related dominant tenement. Such easements are technically known as easements in gross, and are personal rights attached to the person of the easement holder and not attached to any specific land/property"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PROP-024": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "An easement ends when it and the servient tenement merge in the same person.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Termination of Easements",
+          "quote": "Easements may be extinguished or terminated in several ways, including express release, legal proceedings, nonuse of a prescriptive easement for five years, abandonment, merger of the servient tenement and the easement in the same person"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PROP-055": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The rule covers an easement that does not describe its location.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-141(c)",
+          "quote": "an easement or agreement which does not specifically describe the location of the easement"
+        },
+        {
+          "claim": "An easement without a described location lasts one year unless the description is recorded.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-141(c)",
+          "quote": "shall be valid for a period of one (1) year from the date of execution of the easement or agreement. If the specific description is not recorded within one (1) year then the easement or agreement shall be of no further force and effect."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PROP-056": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A title insurance company may record the removal for the owner.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-154(a)",
+          "quote": "or any attorney, title insurance company or title insurance agent authorized to do business in this state and acting on behalf of a person with an ownership interest in real property in this state, may record a new instrument to remove any restrictive covenant"
+        },
+        {
+          "claim": "The covenant may be one that breaks the state fair housing law.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-154(a)(ii)",
+          "quote": "Is in violation of the acts prohibited by W.S. 40-26-103 through 40-26-109."
+        },
+        {
+          "claim": "Denying a home because of race breaks the state fair housing law.",
+          "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+          "edition": "Wyoming Statutes, title 40, Trade and Commerce, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 40-26-103(a)",
+          "quote": "in any other manner make unavailable or deny a dwelling to an individual because of race"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PROP-057": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The permit runs with the land.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref18.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 18, Planning, Zoning, and Redevelopment, as posted 2026-12-22",
+          "locator": "Conditional use permits",
+          "quote": "A conditional use permit is said to run with the land in that its provisions usually apply despite a change in ownership of the project site."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TITLE-051": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The mortgage must be perfected before work starts.",
+          "url": "https://wyoleg.gov/statutes/compress/title29.pdf",
+          "edition": "Wyoming Statutes, title 29, Liens, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 29-1-402(c)",
+          "quote": "Any lien, security interest or mortgage which has been perfected upon real or personal property or upon a leasehold interest prior to the commencement of any construction work or repair of the premises or property"
+        },
+        {
+          "claim": "Such a mortgage has priority.",
+          "url": "https://wyoleg.gov/statutes/compress/title29.pdf",
+          "edition": "Wyoming Statutes, title 29, Liens, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 29-1-402(c)",
+          "quote": "or substantively amended on or after July 1, 2001, shall have priority."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TITLE-052": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The limit is ten years.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-3-103",
+          "quote": "An action for the recovery of the title or possession of lands, tenements or hereditaments can only be brought within ten (10) years after the cause of such action accrues."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TITLE-053": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Contractors have 150 days and others 120 days.",
+          "url": "https://wyoleg.gov/statutes/compress/title29.pdf",
+          "edition": "Wyoming Statutes, title 29, Liens, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 29-2-106(a)",
+          "quote": "any contractor asserting a lien under this chapter shall file his lien statement within one hundred fifty (150) days and every other person asserting a lien under this chapter shall file within one hundred twenty (120) days"
+        },
+        {
+          "claim": "A subcontractor's period runs from its last day of work.",
+          "url": "https://wyoleg.gov/statutes/compress/title29.pdf",
+          "edition": "Wyoming Statutes, title 29, Liens, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 29-2-106(a)(ii)",
+          "quote": "With respect to a subcontractor, after the last day he performed work"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TITLE-054": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The surviving joint tenant prevails over the grantee.",
+          "url": "https://wyoleg.gov/statutes/compress/title02.pdf",
+          "edition": "Wyoming Statutes, title 2, Wills, Decedents' Estates and Probate Code, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 2-18-103(d)",
+          "quote": "An estate in joint tenancy with right of survivorship is not affected by the execution of a transfer on death deed that is executed by fewer than all of the owners of the real property, and the rights of a surviving joint tenant with right of survivorship prevail over a grantee beneficiary named in a transfer on death deed."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TITLE-055": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Each exemption is up to $100,000.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-20-101",
+          "quote": "Every resident of the state is entitled to a homestead not exceeding one hundred thousand dollars ($100,000.00) in value, exempt from execution and attachment arising from any debt"
+        },
+        {
+          "claim": "Each joint owner has an exemption.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-20-102(b)",
+          "quote": "When two (2) or more persons jointly own and occupy the same residence, each shall be entitled to the homestead exemption."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*100000",
+          "result": "200,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "2*100000",
+          "result": "200,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-TITLE-056": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A quitclaim passes existing rights only, not after-acquired title.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-2-105",
+          "quote": "of all the then existing legal or equitable rights of the grantor in the premises therein described, but shall not extend to after acquired title unless words are added expressing such intention"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TITLE-004": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Each cotenant has a right to possession and none can claim a specific portion alone.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Tenancy in common",
+          "quote": "This means each owner has a right to possession and none can exclude the others nor claim any specific portion for him or herself alone."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TITLE-016": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Only a later good-faith buyer who records first defeats an unrecorded deed.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-120",
+          "quote": "which shall not be recorded as required by law, shall be void, as against any subsequent purchaser or purchasers in good faith and for a valuable consideration of the same real estate or any portion thereof, whose conveyance shall be first duly recorded."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-VALUE-006": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The highest and best use is the most productive of the feasible uses.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Highest and best use",
+          "quote": "The appraiser applies four accepted tests in arriving at the highest and best use for a property. The use must be (1) Legally permissible; (2) Physically possible; (3) Economically feasible; and (4) The most productive use."
+        },
+        {
+          "claim": "Demolition and removal costs count among development costs.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Cost approach, indirect expenses",
+          "quote": "Indirect expenses such as legal, title, appraisal and feasibility study fees, licenses, permits, ad valorem taxes during construction, demolition and removal costs"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "500000-110000",
+          "result": "390,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-VALUE-007": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Subtract the adjustment when the comparable is superior.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Sales comparison example, note",
+          "quote": "Subtract the adjustment if the comparable is superior to the subject property."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "410000-15000",
+          "result": "395,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "410000-15000",
+          "result": "395,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-VALUE-009": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The multiplier is price divided by monthly rent.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Gross Rent Multiplier",
+          "quote": "The Gross Rent Multiplier is found by dividing the sales price of an income property by its monthly rent."
+        },
+        {
+          "claim": "The appraised property's market rent is used.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Steps In Using the Gross Rent Multiplier",
+          "quote": "Determine the market rent of the property being appraised by comparison with similar"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1800*150",
+          "result": "270,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1800*150",
+          "result": "270,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-VALUE-015": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A defect is incurable when correction costs more than the market will pay.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Functional obsolescence",
+          "quote": "Incurable functional obsolescence occurs when it would cost more to correct a deficiency than the market is willing to pay"
+        },
+        {
+          "claim": "A poor room arrangement is functional obsolescence.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Methods of estimating depreciation, observed condition",
+          "quote": "Measuring functional obsolescence which cannot economically be cured (e.g., poor room arrangements and outdated construction materials)"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-VALUE-051": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A 50-year life means 2 percent a year.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Straight line or age-life method",
+          "quote": "an improvement with an estimated total life of 50 years would be said to depreciate at an equal rate of 2 percent per year"
+        },
+        {
+          "claim": "Effective age is used.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Straight line or age-life method",
+          "quote": "The effective age of the building is generally used instead of the actual age."
+        },
+        {
+          "claim": "Land value is added to the depreciated improvements.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Cost approach, step 5",
+          "quote": "Add the estimated present depreciated value for the improvements to the value of the land."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "350000*(1-10/50)+80000",
+          "result": "360,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "10/50*100",
+          "result": "20",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "350000*(1-10/50)",
+          "result": "280,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "280000+80000",
+          "result": "360,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-VALUE-052": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Commercial transactions of $500,000 or less are exempt.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec34-43.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 34.43(a)(13)",
+          "quote": "The transaction is a commercial real estate transaction that has a transaction value of $500,000 or less"
+        },
+        {
+          "claim": "The residential figure is $400,000.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec34-43.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 34.43(a)(1)",
+          "quote": "The transaction is a residential real estate transaction that has a transaction value of $400,000 or less"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-VALUE-053": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Financing terms are adjusted first.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Sales comparison approach, sequence",
+          "quote": "The suggested order for making unit and element comparisons is in this sequence: 1. finance terms 2. time (market conditions) 3. sale conditions 4. location 5. physical characteristics"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-VALUE-054": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Property outside the two special classes is at 9.5 percent.",
+          "url": "https://wyoleg.gov/statutes/compress/title39.pdf",
+          "edition": "Wyoming Statutes, title 39, Taxation and Revenue, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 39-11-101(a)(xvii)(C)",
+          "quote": "All other property, real and personal, including property valued and assessed under W.S. 39-13-102(m)(vi) and (ix), nine and one-half percent (9.5%)."
+        },
+        {
+          "claim": "Minerals are at 100 percent.",
+          "url": "https://wyoleg.gov/statutes/compress/title39.pdf",
+          "edition": "Wyoming Statutes, title 39, Taxation and Revenue, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 39-11-101(a)(xvii)(A)",
+          "quote": "Gross product of minerals and mine products, one hundred percent (100%);"
+        },
+        {
+          "claim": "Industrial property is at 11.5 percent.",
+          "url": "https://wyoleg.gov/statutes/compress/title39.pdf",
+          "edition": "Wyoming Statutes, title 39, Taxation and Revenue, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 39-11-101(a)(xvii)(B)",
+          "quote": "Property used for industrial purposes, eleven and one-half percent (11.5%);"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-VALUE-055": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Plottage is the added value of combined parcels.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Plottage or assemblage",
+          "quote": "Plottage or assemblage. An added increment of value when several parcels of land are combined under one ownership to produce greater utility"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-VALUE-056": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The rate is interest plus recapture.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Finding the Building Capitalization Rate",
+          "quote": "The overall cap rate is the sum of the interest rate (return on) and recapture rate (return of)"
+        },
+        {
+          "claim": "The worked example starts from remaining economic life.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Finding the Building Capitalization Rate",
+          "quote": "Remaining economic life is 25 years."
+        },
+        {
+          "claim": "Recapture is 100 percent divided by the remaining life.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Finding the Building Capitalization Rate",
+          "quote": "Recapture rate is 4% (100% ÷ 25)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6+100/40",
+          "result": "8.5",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "100/40",
+          "result": "2.5",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "6+100/40",
+          "result": "8.5",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWY-AGENCY-007": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Reliable information of a sale revokes the offer.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Communication of Notice of Revocation",
+          "quote": "the person to whom the offer is made later acquires reliable information that the property has been sold to another party. This, too, constitutes a revocation."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-008": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A stated period alone does not bind the offeror.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Communication of Notice of Revocation",
+          "quote": "It is effective even if the offeror said the offer would be kept open for a stated period of time which has not yet elapsed."
+        },
+        {
+          "claim": "Payment creates a binding option.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Communication of Notice of Revocation",
+          "quote": "If the offeree pays to keep the offer open for a prescribed period of time, an option is created, and the offeror must abide by its terms."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-010": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "An assignor stays secondarily liable unless released.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Assignable contract",
+          "quote": "Even if the assignee assumes the obligation, the assignor still remains secondarily liable as a surety or guarantor, unless the obligee releases the assignor."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-016": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The principal can end the authority at any time.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "When Principal May Revoke Agency",
+          "quote": "the principal has an absolute power under the law to revoke the agency at any time unless the agency is coupled with an interest."
+        },
+        {
+          "claim": "Revoking without good cause may be a breach.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "When Principal May Revoke Agency",
+          "quote": "the principal does not necessarily have the right to do so and may be liable for breach of contract by revoking the agency without good cause."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-031": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A co-owner broker appointed manager holds an agency coupled with an interest, which limits revocation.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "When Principal May Revoke Agency",
+          "quote": "the principal has an absolute power under the law to revoke the agency at any time unless the agency is coupled with an interest. For example, when the principal owns a real property with the agent who is a real estate broker, and the two principals appoint the broker as the property manager, the purpose and scope of the agency is coupled with the broker's interest as a joint owner of the property."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-036": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Fraud in the execution makes the contract void.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Constructive fraud",
+          "quote": "if the fraud goes to the inception or execution of the agreement so that the promisor is deceived as to the nature of his or her act and actually does not know what is being signed, and does not intend to enter into a contract at all, it is void."
+        },
+        {
+          "claim": "Fraud in the inducement makes it voidable.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Constructive fraud",
+          "quote": "if the promisor knows what he or she is signing and the consent is induced by fraud, the contract is voidable by the promisor"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-051": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Written contracts have ten years.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-3-105(a)(i)",
+          "quote": "Within ten (10) years, an action upon a specialty or any contract, agreement or promise in writing;"
+        },
+        {
+          "claim": "The next group has eight years.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-3-105(a)(ii)",
+          "quote": "Within eight (8) years, an action:"
+        },
+        {
+          "claim": "Unwritten contracts are in the eight-year group.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-3-105(a)(ii)(A)",
+          "quote": "Upon a contract not in writing, either express or implied;"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-052": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Notice must be recorded within ten days.",
+          "url": "https://wyoleg.gov/statutes/compress/title18.pdf",
+          "edition": "Wyoming Statutes, title 18, Counties, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 18-5-317",
+          "quote": "notice of the contract for deed shall be recorded with the county clerk within ten (10) days after the contract was executed"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-053": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Acceptance is effective on mailing.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Acceptance",
+          "quote": "A contract is made when the acceptance is mailed or put in the course of transmission by a prescribed or reasonable mode"
+        },
+        {
+          "claim": "Revocation must come before acceptance.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Communication of Notice of Revocation",
+          "quote": "This can be done anytime before the other party has communicated acceptance."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-054": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Subagency needs the seller's written agreement with the seller's agent.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-302(c)",
+          "quote": "only pursuant to a written agreement between the seller and the seller's agent authorizing an offer of subagency to other responsible brokers"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-055": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The seller's liability needs approval, direction or ratification.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-302(m)",
+          "quote": "No seller or buyer shall be vicariously liable for an agent's acts or omissions that have not been approved, directed or ratified by the seller or buyer."
+        },
+        {
+          "claim": "The responsible broker is not shielded.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-302(n)",
+          "quote": "or to shield the responsible broker from vicarious liability"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-056": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "She need not seek more offers.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-303(a)(iii)(A)",
+          "quote": "the licensee shall not be obligated to seek additional offers to purchase the property while the property is subject to a contract for sale"
+        },
+        {
+          "claim": "Offers must still be presented.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-303(a)(iii)(B)",
+          "quote": "To present all offers to and from the seller in a timely manner regardless of whether the property is subject to a contract for sale"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-057": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The intermediary must disclose the buyer's inability to perform.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-305(b)(ii)(J)",
+          "quote": "Disclosing to any prospective seller all adverse material facts actually known by the intermediary, including but not limited to adverse material facts pertaining to the buyer's financial ability to perform the terms of the transaction"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-058": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Outside evidence cannot add to a complete written contract.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Parol evidence rule",
+          "quote": "The parol evidence rule prohibits the introduction of any extrinsic evidence (oral or written) to vary or add to the terms of an integrated written instrument, such as a deed, contract, will, etc."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-AGENCY-059": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Section 7003(b) lists exceptions.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap96-subchapI-sec7003.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 7003(b)",
+          "quote": "The provisions of section 7001 of this title shall not apply to"
+        },
+        {
+          "claim": "Eviction notices for a rented primary residence are excepted.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap96-subchapI-sec7003.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 7003(b)(2)(B)",
+          "quote": "default, acceleration, repossession, foreclosure, or eviction, or the right to cure, under a credit agreement secured by, or a rental agreement for, a primary residence of an individual"
+        },
+        {
+          "claim": "Covered transactions include sales, leases and transfers of real property.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap96-subchapI-sec7006.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 7006(13)(B)",
+          "quote": "the sale, lease, exchange, or other disposition of any interest in real property"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PRACT-011": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A negative beneficiary balance does not offset what is owed to the others.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
+          "locator": "Trust Fund Liability",
+          "quote": "Note that beneficiary accounts with negative balances are not deducted from other accounts when calculating the aggregate trust fund liability."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8000-7700",
+          "result": "300",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "8000-7700",
+          "result": "300",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWY-PRACT-012": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The bank balance is adjusted for outstanding checks before comparison.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
+          "locator": "Reconciling the Bank Account Record With the Bank Statement",
+          "quote": "bank statement balance as adjusted for outstanding checks, deposits in transit"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "19800-1200",
+          "result": "18,600",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "19800-1200",
+          "result": "18,600",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-PRACT-051": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The registry copy may be at most 31 days old.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-4.pdf",
+          "edition": "Code of Federal Regulations, title 16, January 1, 2026 edition",
+          "locator": "16 CFR 310.4(b)(3)(iv)",
+          "quote": "obtained from the Commission no more than thirty-one (31) days prior to the date any call is made, and maintains records documenting this process"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PRACT-052": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The owner may sell on her own without a commission.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Exclusive Agency",
+          "quote": "under an exclusive agency agreement, the owner retains the right to sell, encumber or rent/lease the property on his or her own and, in that event, the owner can terminate the agency agreement and defeat the broker's claim to a commission"
+        },
+        {
+          "claim": "Only one broker is hired.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Exclusive Agency",
+          "quote": "An exclusive agency is an agreement by which the owner agrees to employ a particular real estate broker and no other"
+        },
+        {
+          "claim": "An exclusive right to sell pays the broker in every case.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Exclusive Right to Sell",
+          "quote": "the broker is entitled to a commission provided only that the property is sold, rented or leased, or encumbered during the listing period, regardless of who procures the buyer"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PRACT-053": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Only the seller is bound.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Consideration in the listing context",
+          "quote": "For example, in the case of an open listing, the intended seller agrees to pay compensation to the real estate broker if the broker procures a buyer, but there is no obligation on the part of the broker to do so."
+        },
+        {
+          "claim": "A one-sided promise is unilateral.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Consideration in the listing context",
+          "quote": "A unilateral agreement is one in which one party makes a promise to induce some act or performance by the other party"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PRACT-005": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Advance rent is income when received.",
+          "url": "https://www.irs.gov/pub/irs-prior/p527--2025.pdf",
+          "edition": "IRS Publication 527, Residential Rental Property, for 2025 returns",
+          "locator": "Advance rent",
+          "quote": "Include advance rent in your rental income in the year you receive it regardless of the period covered or the method of accounting you use."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PRACT-054": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The test is 80 percent of the units.",
+          "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+          "edition": "Wyoming Statutes, title 40, Trade and Commerce, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 40-26-112(a)(i)",
+          "quote": "That at least eighty percent (80%) of the units are occupied by at least one (1) individual fifty-five (55) years of age or older per unit"
+        },
+        {
+          "claim": "Qualifying housing is outside the familial status rules.",
+          "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+          "edition": "Wyoming Statutes, title 40, Trade and Commerce, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 40-26-112(a)",
+          "quote": "The provisions of this chapter relating to familial status and age do not apply to housing that"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PRACT-055": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The owner may have no more than three houses.",
+          "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+          "edition": "Wyoming Statutes, title 40, Trade and Commerce, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 40-26-110(a)",
+          "quote": "the sale or rental of a single family house sold or rented by the owner if the owner does not own more than three (3) single family houses at any one (1) time"
+        },
+        {
+          "claim": "The sale must be made without a broker.",
+          "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+          "edition": "Wyoming Statutes, title 40, Trade and Commerce, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 40-26-110(a)",
+          "quote": "the house must be sold or rented without the use of the sales or rental facilities or services of a licensed real estate broker"
+        },
+        {
+          "claim": "It must be made without discriminatory advertising.",
+          "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+          "edition": "Wyoming Statutes, title 40, Trade and Commerce, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 40-26-110(a)",
+          "quote": "or the publication, posting or mailing of a notice, statement or advertisement prohibited by W.S. 40-26-104"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PRACT-056": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Liability does not depend on knowledge.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol1/pdf/CFR-2025-title24-vol1-sec100-7.pdf",
+          "edition": "Code of Federal Regulations, title 24, April 1, 2025 edition",
+          "locator": "24 CFR 100.7(b)",
+          "quote": "A person is vicariously liable for a discriminatory housing practice by the person’s agent or employee, regardless of whether the person knew or should have known of the conduct"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PRACT-057": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Wyoming's cutoff is 8 p.m.",
+          "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+          "edition": "Wyoming Statutes, title 40, Trade and Commerce, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 40-12-302(d)",
+          "quote": "No telephone solicitor shall initiate any unsolicited telephonic sales call to a consumer before the hour of 8 a.m. or after 8 p.m. local time at the consumer's location."
+        },
+        {
+          "claim": "Only callers under 225 calls a year are left out.",
+          "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+          "edition": "Wyoming Statutes, title 40, Trade and Commerce, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 40-12-301(a)(xii)(D)",
+          "quote": "By a telephone solicitor or merchant making less than two hundred twenty-five (225) unsolicited calls per year."
+        },
+        {
+          "claim": "The federal rule ends at 9 p.m.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-4.pdf",
+          "edition": "Code of Federal Regulations, title 16, January 1, 2026 edition",
+          "locator": "16 CFR 310.4(c)",
+          "quote": "at any time other than between 8:00 a.m. and 9:00 p.m. local time at the called person’s location"
+        },
+        {
+          "claim": "Real property and services for personal or household purposes count as consumer goods or services.",
+          "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+          "edition": "Wyoming Statutes, title 40, Trade and Commerce, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 40-12-301(a)(iii)",
+          "quote": "means any real property or any tangible or intangible personal property or any services which are marketed and intended to be used for personal, family or household purposes"
+        },
+        {
+          "claim": "The law covers calls made to solicit such a sale.",
+          "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+          "edition": "Wyoming Statutes, title 40, Trade and Commerce, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 40-12-301(a)(ix)",
+          "quote": "for the purpose of soliciting a sale of any consumer goods or services"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PRACT-058": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Cash over $10,000 held for another must be reported.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol15/pdf/CFR-2025-title26-vol15-sec1-6050I-1.pdf",
+          "edition": "Code of Federal Regulations, title 26, April 1, 2025 edition",
+          "locator": "26 CFR 1.6050I-1(a)(2)",
+          "quote": "Cash in excess of $10,000 received by a person for the account of another must be reported under this section."
+        },
+        {
+          "claim": "The report is due by the 15th day.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol15/pdf/CFR-2025-title26-vol15-sec1-6050I-1.pdf",
+          "edition": "Code of Federal Regulations, title 26, April 1, 2025 edition",
+          "locator": "26 CFR 1.6050I-1(e)(1)",
+          "quote": "by the 15th day after the date the cash is received"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-PRACT-059": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The maximum term is ten years.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap1-sec1.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 1",
+          "quote": "shall be punished by fine not exceeding $100,000,000 if a corporation, or, if any other person, $1,000,000, or by imprisonment not exceeding 10 years, or by both said punishments"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ENV-051": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The house must be closed 12 hours beforehand.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/hmbuygud.pdf",
+          "edition": "EPA, Home Buyer's and Seller's Guide to Radon, as posted 2026-12-22",
+          "locator": "Radon testing checklist",
+          "quote": "Close your windows and outside doors at least 12 hours before beginning the test"
+        },
+        {
+          "claim": "The step is for tests of less than four days.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/hmbuygud.pdf",
+          "edition": "EPA, Home Buyer's and Seller's Guide to Radon, as posted 2026-12-22",
+          "locator": "Radon testing checklist",
+          "quote": "If you are taking a short-term test lasting less than four days"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ENV-052": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The threshold is about ten square feet.",
+          "url": "https://www.epa.gov/sites/default/files/2016-10/documents/moldguide12.pdf",
+          "edition": "EPA, A Brief Guide to Mold, Moisture, and Your Home, as posted 2026-12-22",
+          "locator": "Who should do the cleanup",
+          "quote": "If the moldy area is less than about 10 square feet (less than roughly a 3 ft. by 3 ft. patch), in most cases, you can handle the job yourself"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ENV-053": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Interviews must be within 180 days.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol30/pdf/CFR-2025-title40-vol30-sec312-20.pdf",
+          "edition": "Code of Federal Regulations, title 40, July 1, 2025 edition",
+          "locator": "40 CFR 312.20(b)",
+          "quote": "the following components of the all appropriate inquiries must be conducted or updated within 180 days of and prior to the date of acquisition of the subject property: (1) Interviews with past and present owners, operators, and occupants"
+        },
+        {
+          "claim": "The visual inspection is on the same list.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol30/pdf/CFR-2025-title40-vol30-sec312-20.pdf",
+          "edition": "Code of Federal Regulations, title 40, July 1, 2025 edition",
+          "locator": "40 CFR 312.20(b)(4)",
+          "quote": "Visual inspections of the facility and of adjoining properties"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ENV-019": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Zone D is an area of undetermined but possible flood hazards.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/pdf/CFR-2025-title44-vol1-sec64-3.pdf",
+          "edition": "44 CFR 64.3, 2025 edition",
+          "locator": "Zone symbol table",
+          "quote": "Area of undetermined but possible, flood hazards"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ENV-054": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Farm tanks of 1,100 gallons or less are excluded.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol29/pdf/CFR-2025-title40-vol29-sec280-12.pdf",
+          "edition": "Code of Federal Regulations, title 40, July 1, 2025 edition",
+          "locator": "40 CFR 280.12, underground storage tank",
+          "quote": "This term does not include any: (1) Farm or residential tank of 1,100 gallons or less capacity used for storing motor fuel for noncommercial purposes"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ENV-006": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The seller keeps the record at least 3 years from completion of the sale.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-113.pdf",
+          "edition": "40 CFR 745.113, July 1, 2025 edition",
+          "locator": "Paragraph (c)(1)",
+          "quote": "The seller, and any agent, shall retain a copy of the completed attachment required under paragraph (a) of this section for no less than 3 years from the completion date of the sale."
+        },
+        {
+          "claim": "The lessor keeps it 3 years from the start of the lease.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-113.pdf",
+          "edition": "40 CFR 745.113, July 1, 2025 edition",
+          "locator": "Paragraph (c)(1)",
+          "quote": "no less than 3 years from the commencement of the leasing period."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ENV-055": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Short leases that cannot be renewed are exempt.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-101.pdf",
+          "edition": "Code of Federal Regulations, title 40, July 1, 2025 edition",
+          "locator": "40 CFR 745.101(c)",
+          "quote": "Short-term leases of 100 days or less, where no lease renewal or extension can occur."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ENV-056": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The transfer stands.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-151(c)",
+          "quote": "No transfer subject to this section shall be invalidated solely because of the failure to comply with the provisions of subsection (a) of this section."
+        },
+        {
+          "claim": "The seller owes actual damages.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-151(c)",
+          "quote": "any person who willfully or negligently violates or fails to perform the duties prescribed by subsection (a) of this section shall be liable in the amount of actual damages suffered by the buyer"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ENV-057": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The agent may not repeat a material misstatement she knows or should know is false.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-303(c)",
+          "quote": "shall not perpetuate a material misrepresentation of the seller which the licensee knows or should know is false"
+        },
+        {
+          "claim": "The agent need not verify the seller's statements.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-303(d)",
+          "quote": "owes no duty to independently verify the accuracy or completeness of any statement made by the seller or any independent inspector"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-FIN-051": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The rate is index plus margin, subject to caps.",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/",
+          "edition": "Consumer Financial Protection Bureau web page, read 2026-12-22",
+          "locator": "Answer",
+          "quote": "Index + Margin = Your Interest Rate (subject to any rate caps)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4+2",
+          "result": "6",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "4.5+2.5",
+          "result": "7",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "4+2",
+          "result": "6",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWY-FIN-052": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The right covers credit secured by the principal dwelling.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-23.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1026.23(a)(1)",
+          "quote": "In a credit transaction in which a security interest is or will be retained or acquired in a consumer’s principal dwelling, each consumer whose ownership interest is or will be subject to the security interest shall have the right to rescind the transaction"
+        },
+        {
+          "claim": "Residential mortgage transactions are left out.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-23.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1026.23(f)(1)",
+          "quote": "The right to rescind does not apply to the following: (1) A residential mortgage transaction."
+        },
+        {
+          "claim": "A residential mortgage transaction finances the purchase of the dwelling.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-2.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1026.2(a)(24)",
+          "quote": "to finance the acquisition or initial construction of that dwelling"
+        },
+        {
+          "claim": "The right lasts three business days.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-23.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1026.23(a)(3)(i)",
+          "quote": "The consumer may exercise the right to rescind until midnight of the third business day following consummation"
+        },
+        {
+          "claim": "The refinancing exemption is for the same creditor, so a new lender does not qualify.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-23.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1026.23(f)(2)",
+          "quote": "A refinancing or consolidation by the same creditor of an extension of credit already secured by the consumer’s principal dwelling."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-FIN-053": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The termination date is set at 78 percent.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4901.pdf",
+          "edition": "United States Code, title 12, 2024 edition",
+          "locator": "12 U.S.C. 4901(18)",
+          "quote": "is first scheduled to reach 78 percent of the original value of the property securing the loan"
+        },
+        {
+          "claim": "The borrower must be current.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4902.pdf",
+          "edition": "United States Code, title 12, 2024 edition",
+          "locator": "12 U.S.C. 4902(b)(1)",
+          "quote": "on the termination date if, on that date, the mortgagor is current on the payments required by the terms of the residential mortgage transaction"
+        },
+        {
+          "claim": "The cancellation date is set at 80 percent.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4901.pdf",
+          "edition": "United States Code, title 12, 2024 edition",
+          "locator": "12 U.S.C. 4901(2)",
+          "quote": "is first scheduled to reach 80 percent of the original value of the property securing the loan"
+        },
+        {
+          "claim": "Cancellation needs a written request.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4902.pdf",
+          "edition": "United States Code, title 12, 2024 edition",
+          "locator": "12 U.S.C. 4902(a)(1)",
+          "quote": "submits a request in writing to the servicer that cancellation be initiated"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-FIN-054": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The two limits are 29 and 41 percent.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol15/pdf/CFR-2026-title7-vol15-sec3555-151.pdf",
+          "edition": "Code of Federal Regulations, title 7, January 1, 2026 edition",
+          "locator": "7 CFR 3555.151(h)(1)(i)",
+          "quote": "does not exceed 29 percent of the applicant’s repayment income and the monthly amount of PITI plus recurring monthly debts (total debt) does not exceed 41 percent of the applicant’s repayment income"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-FIN-014": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A new prepayment penalty, a changed product or an inaccurate APR restarts the waiting period.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "Paragraph (f)(2)(ii)",
+          "quote": "(A) The annual percentage rate disclosed under § 1026.38(o)(4) becomes inaccurate, as defined in § 1026.22. (B) The loan product is changed, causing the information disclosed under § 1026.38(a)(5)(iii) to become inaccurate. (C) A prepayment penalty is added"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-FIN-055": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A seller may not require a particular title company.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap27-sec2608.pdf",
+          "edition": "United States Code, title 12, 2024 edition",
+          "locator": "12 U.S.C. 2608(a)",
+          "quote": "shall require directly or indirectly, as a condition to selling the property, that title insurance covering the property be purchased by the buyer from any particular title company"
+        },
+        {
+          "claim": "The seller owes three times the charges.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap27-sec2608.pdf",
+          "edition": "United States Code, title 12, 2024 edition",
+          "locator": "12 U.S.C. 2608(b)",
+          "quote": "shall be liable to the buyer in an amount equal to three times all charges made for such title insurance"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3*1200",
+          "result": "3,600",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3*1200",
+          "result": "3,600",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-FIN-056": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The grantor pays the whole year.",
+          "url": "https://wyoleg.gov/statutes/compress/title39.pdf",
+          "edition": "Wyoming Statutes, title 39, Taxation and Revenue, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 39-13-107(b)(i)(E)",
+          "quote": "As between the grantor and grantee of any property where there is no express agreement in writing as to which party shall pay the taxes that may be assessed on the property, if the property is conveyed on or after January 1, the grantor shall pay the taxes for that year."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-FIN-057": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The clerk may not record it.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-142(b)",
+          "quote": "No instrument evidencing a transfer of real property may be accepted for recording until the completed sworn statement is received by the county clerk."
+        },
+        {
+          "claim": "It is valid between the parties.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-142(b)",
+          "quote": "The validity or effectiveness of an instrument as between the parties is not affected by the failure to comply with subsection (a) of this section."
+        },
+        {
+          "claim": "The statement is under oath by the buyer.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-142(a)",
+          "quote": "the instrument shall be accompanied by a statement under oath by the grantee or his agent"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-MATH-051": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "An acre is 43,560 square feet.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Land measurements",
+          "quote": "an acre is 43,560 square feet"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "165*396/43560*80000",
+          "result": "120,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "165*396",
+          "result": "65,340",
+          "unit": "square feet",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "65340/43560",
+          "result": "1.5",
+          "unit": "acres",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.5*80000",
+          "result": "120,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-MATH-052": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A home's taxable value is 9.5 percent of fair market value.",
+          "url": "https://wyoleg.gov/statutes/compress/title39.pdf",
+          "edition": "Wyoming Statutes, title 39, Taxation and Revenue, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 39-11-101(a)(xvii)(C)",
+          "quote": "All other property, real and personal, including property valued and assessed under W.S. 39-13-102(m)(vi) and (ix), nine and one-half percent (9.5%)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "500000*0.095*70/1000",
+          "result": "3,325",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*0.095",
+          "result": "47,500",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "47500*70/1000",
+          "result": "3,325",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-MATH-053": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Vacancy is deducted first.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Determining Net Annual Income",
+          "quote": "Deduct from potential gross income an annual allowance for vacancy factor and rent collection loss."
+        },
+        {
+          "claim": "Operating expenses are deducted next.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Determining Net Annual Income",
+          "quote": "Deduct from effective gross income the estimated probable future annual expenses of operation"
+        },
+        {
+          "claim": "Mortgage payments are disregarded.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Income approach, expenses",
+          "quote": "such as principal and interest payments on mortgages and depreciation allowance for income tax purposes, must be disregarded by the appraiser as not being allowable expense items."
+        },
+        {
+          "claim": "The rate relates net income to price.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "The overall rate formula",
+          "quote": "The preferred method of Overall Rate derivation is from an analysis of comparable sales and their relationship between net income and sales price."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(160000*0.95-56000)/1200000*100",
+          "result": "8",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "160000*0.95",
+          "result": "152,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "152000-56000",
+          "result": "96,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "96000/1200000*100",
+          "result": "8",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWY-MATH-054": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Commission is a percentage of the price.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Compensation",
+          "quote": "the compensation of the broker is negotiated at a certain percentage of the purchase price obtained by the owner"
+        },
+        {
+          "claim": "Brokers may split the compensation.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-308(a)",
+          "quote": "or by the sharing or splitting of compensation between responsible brokers"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "480000*0.06/2*0.3",
+          "result": "4,320",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "480000*0.06",
+          "result": "28,800",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "28800/2",
+          "result": "14,400",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "14400*0.3",
+          "result": "4,320",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-MATH-055": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A point is one percent of the loan.",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/",
+          "edition": "Consumer Financial Protection Bureau web page, read 2026-12-22",
+          "locator": "How points work",
+          "quote": "One point equals one percent of the loan amount."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300000*0.02/125",
+          "result": "48",
+          "unit": "months",
+          "target": "answer"
+        },
+        {
+          "expression": "300000*0.02",
+          "result": "6,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "6000/125",
+          "result": "48",
+          "unit": "months",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWY-MATH-056": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The buyer reimburses the seller for prepaid assessments.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1026.38(j)(1)",
+          "quote": "The prorated amount of any prepaid assessments due from the consumer to reimburse the seller at the real estate closing"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1825*120/365",
+          "result": "600",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "1825*120/365",
+          "result": "600",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWY-MATH-057": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Land is not depreciable.",
+          "url": "https://www.irs.gov/pub/irs-prior/p527--2025.pdf",
+          "edition": "IRS Publication 527, Residential Rental Property, for 2025 returns",
+          "locator": "What Rental Property Can't Be Depreciated",
+          "quote": "You can’t depreciate the cost of land because land generally doesn’t wear out, become obsolete, or get used up."
+        },
+        {
+          "claim": "The recovery period is 27.5 years.",
+          "url": "https://www.irs.gov/pub/irs-prior/p527--2025.pdf",
+          "edition": "IRS Publication 527, Residential Rental Property, for 2025 returns",
+          "locator": "Depreciation deduction example",
+          "quote": "This means using the straight line method over a recovery period of 27.5 years."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(420000-90000)/27.5",
+          "result": "12,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "420000-90000",
+          "result": "330,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "330000/27.5",
+          "result": "12,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-PRACT-032": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Fees are usually a percentage of gross rents collected.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref22.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 22, Property Management, as posted 2026-12-22",
+          "locator": "Earnings",
+          "quote": "Property managers usually base their fees on a percentage of the gross rents collected."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(24-2-1)*900*0.08",
+          "result": "1,512",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "24-2-1",
+          "result": "21",
+          "unit": "units",
+          "target": "explanation"
+        },
+        {
+          "expression": "21*900",
+          "result": "18,900",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "18900*0.08",
+          "result": "1,512",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-POW-001": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The limit is $2,500 for each offense.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-111(a)",
+          "quote": "impose an administrative fine not to exceed two thousand five hundred dollars ($2,500.00) for each separate offense"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*2500",
+          "result": "5,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "2*2500",
+          "result": "5,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-POW-002": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The licensee has 20 days.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 8, section 5",
+          "quote": "The notice shall give the licensee an opportunity to show compliance with all lawful requirements for retention of the license within twenty (20) days of the mailing of the notice."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-POW-003": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The penalty is one to three times the fee.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-114(b)",
+          "quote": "be liable to a penalty of not less than the amount of the sum of money so received and not more than three (3) times the sum so received"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3*4000",
+          "result": "12,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3*4000",
+          "result": "12,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-LIC-001": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The degree is an alternative for associate brokers.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-106(n)(ii)",
+          "quote": "Have first served actively for two (2) of the four (4) years immediately preceding the application as a salesperson or shall furnish to the commission proof indicating that the applicant holds a degree in real estate from an accredited university or college"
+        },
+        {
+          "claim": "Responsible brokers need the experience.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-106(c)(ii)",
+          "quote": "Have first served actively for two (2) of the four (4) years immediately preceding the application as a real estate salesperson or associate broker; and"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-LIC-002": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The course may be no more than two years old.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 1, section 3(c)(iv)",
+          "quote": "Submit proof of completion of a Commission approved broker management course taken no more than two (2) years prior to the application."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-LIC-003": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Responsible brokers need 53 hours.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 4, section 1(c)",
+          "quote": "must show proof of completion of fifty-three (53) hours of continuing education"
+        },
+        {
+          "claim": "Associate brokers and salespersons need 45 hours.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 4, section 1(d)",
+          "quote": "must show proof of completion of forty-five (45) hours of continuing education"
+        },
+        {
+          "claim": "The hours are for each three-year period.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 4, section 1(c) and (d)",
+          "quote": "All education hours for an active license must be completed during the three (3) previous years."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-LIC-004": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Late renewal runs through March 1.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 4, section 1(f)",
+          "quote": "may submit a renewal application to the Commission from January 1 through March 1 of the following year"
+        },
+        {
+          "claim": "An added fee is charged.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 4, section 1(f)",
+          "quote": "the Commission shall charge the licensee an additional fee for processing"
+        },
+        {
+          "claim": "After March 1 the license is canceled.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 4, section 1(g)",
+          "quote": "Any license not renewed by March 1 of the year following the third year of issuance shall be canceled."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-LIC-005": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The hold lasts 30 days, then the license is inactive.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 1, section 5(c)",
+          "quote": "(30) days on a hold for transfer basis until proper request for reissue has been made, after which time the license will automatically become inactive"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-001": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The nickname must be on the license.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-119(j)",
+          "quote": "The use of a nickname is permitted if the nickname is reflected on the license."
+        },
+        {
+          "claim": "The last name must be included.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-119(j)",
+          "quote": "If a licensee uses his individual name in advertising, the first and last name shall be included."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-002": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "One licensee is enough.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 6, section 4(a)(i)",
+          "quote": "A group or team consists of one or more real estate licensees conducting real estate activity representing the same real estate company"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-003": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A transaction manager must be appointed.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-302(j)",
+          "quote": "If the responsible broker is representing a buyer or a seller in an in-house transaction, the responsible broker shall immediately appoint a transaction manager unless the other licensee is an associate broker."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-004": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The duties are those of an intermediary.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-102(b)(lx)",
+          "quote": "The transaction manager shall not be involved in the transaction and shall have the duties of an intermediary while supervising the transaction"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-005": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Salary may come from the licensee.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 6, section 3(d)",
+          "quote": "A licensee may pay their personal assistant a salary directly."
+        },
+        {
+          "claim": "A percentage comes from the responsible broker.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 6, section 3(d)",
+          "quote": "The Responsible Broker shall pay a licensed personal assistant if that personal assistant is to receive a percentage of any compensation."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-006": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Status at the time of the work decides.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 6, section 3(b)",
+          "quote": "A Responsible Broker may compensate a licensed, unlicensed or inactive person for real estate activity performed if the person was actively licensed and under the Responsible Broker’s supervision at the time the real estate activity was performed."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-007": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The LLC must be owned only by his licensees.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 6, section 3(e)",
+          "quote": "payment of earned real estate compensation to a corporation or LLC which is solely owned by a licensee or licensees working under the Responsible Broker shall not be considered a violation"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-008": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The first fee is the ceiling.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-308(h)",
+          "quote": "shall provide that the party agreeing to the new relationship shall not be liable for any compensation greater than the compensation the party would have been liable to pay under the initial agreement"
+        },
+        {
+          "claim": "A higher fee is void.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-308(h)",
+          "quote": "Any contract provision in violation of this subsection is void and unenforceable."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-009": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The minimum is 12 point.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-309",
+          "quote": "Any disclosure under W.S. 33-28-306 shall be in a font size of 12 point or greater."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-010": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "No confidentiality is owed to a customer.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-302(p)",
+          "quote": "A licensee shall not owe any duty of confidentiality to a customer."
+        },
+        {
+          "claim": "Skill and care is owed to a customer.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-310(a)(i)",
+          "quote": "A licensee working with a buyer or seller who is a customer shall owe the following duties and obligations to the buyer or seller: (i) To exercise reasonable skill and care"
+        },
+        {
+          "claim": "Accounting is owed.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-310(a)(i)(C)",
+          "quote": "Accounting in a timely manner for all money and property received by the licensee;"
+        },
+        {
+          "claim": "Known adverse facts must be disclosed.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-310(a)(i)(F)",
+          "quote": "Disclosing to all prospective buyers any adverse material facts actually known by the licensee"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-011": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The aggregate minimum is $500,000.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 7, section 4(b)",
+          "quote": "An annual aggregate limit of not less than five hundred thousand dollars per"
+        },
+        {
+          "claim": "The minimum for each claim is $100,000.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 7, section 4(a)",
+          "quote": "Not less than one hundred thousand dollars single-limit liability coverage for each licensee per occurrence or claim made"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-012": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The licensee signs a statement of the date.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 3, section 1(b)(xvii)",
+          "quote": "refuse to execute a written rejection, the licensee shall, by a written, signed statement, verify the date of offeree’s oral notification to the licensee of rejection of such offer"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-013": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The seller's broker deposits it.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-122(g)",
+          "quote": "the responsible broker shall deliver the contract and the cash or check to the responsible broker working with the seller who shall deposit the cash or check in his trust account"
+        },
+        {
+          "claim": "The parties may agree otherwise.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-122(g)",
+          "quote": "Unless otherwise agreed by all parties to the contract, in a cooperative transaction"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-014": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "An all-customer sale is a ground for discipline.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 6, section 1(a)(xxi)",
+          "quote": "wherein all parties to the transaction are customers and no written agency or intermediary relationship is established"
+        },
+        {
+          "claim": "Agent for one and customer for the other is allowed.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-302(k)",
+          "quote": "A licensee may work as an agent for the seller treating the buyer as a customer or as an agent for the buyer treating the seller as a customer"
+        },
+        {
+          "claim": "An intermediary may work with both.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-302(k)",
+          "quote": "A licensee may be designated to work as an intermediary for both the seller and the buyer in the same transaction"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-015": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Subagents are barred, cooperation is not.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-305(g)",
+          "quote": "An intermediary may cooperate with other responsible brokers but shall not engage any subagents."
+        },
+        {
+          "claim": "The law lists what an intermediary may do.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-305(f)",
+          "quote": "An intermediary may do the following without breaching any obligation or responsibility:"
+        },
+        {
+          "claim": "Listing competing properties is allowed.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-305(f)(ii)",
+          "quote": "List competing properties for sale or lease; and"
+        },
+        {
+          "claim": "Showing the same property to others is allowed.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-305(f)(iii)",
+          "quote": "Show properties in which the buyer is interested to other prospective buyers."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-ACT-016": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Vacant land is under 140 acres.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-151(d)(iii)",
+          "quote": "Less than one hundred forty (140) acres."
+        },
+        {
+          "claim": "Vacant land has no habitable dwelling.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-151(d)(i)",
+          "quote": "With no habitable dwelling;"
+        },
+        {
+          "claim": "Vacant land lies outside platted subdivisions, cities and towns.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-151(d)(ii)",
+          "quote": "Not within the boundaries of a platted subdivision, or city or town;"
+        },
+        {
+          "claim": "Sellers of vacant land owe the statement.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-1-151(a)",
+          "quote": "every seller of vacant land shall provide to any prospective buyer a property disclosure statement"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TOP-001": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The account pays unpaid actual damages.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-202(a)",
+          "quote": "directing payment out of the real estate recovery account in the amount of actual damages included in the judgment and unpaid"
+        },
+        {
+          "claim": "The cap is $10,000.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-202(a)",
+          "quote": "but for not more than ten thousand dollars ($10,000.00)"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TOP-002": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Interest is 18 percent a year.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-204",
+          "quote": "until he has repaid in full the amount paid from the real estate recovery account with interest thereon of eighteen percent (18%) per annum"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TOP-003": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The notice goes on every opinion, printed or electronic.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-125(b)",
+          "quote": "Every printed or electronic broker's price opinion prepared as provided in subsection (a) of this section shall include the statement: \"This is an opinion of price and is not a certified appraisal of the market value of the property."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TOP-004": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A quarter section is 160 acres.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Section and township measurements",
+          "quote": "a quarter-section is 160 acres"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "160/4+160/2",
+          "result": "120",
+          "unit": "acres",
+          "target": "answer"
+        },
+        {
+          "expression": "160/4",
+          "result": "40",
+          "unit": "acres",
+          "target": "explanation"
+        },
+        {
+          "expression": "160/2",
+          "result": "80",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "40+80",
+          "result": "120",
+          "unit": "acres",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWY-TOP-005": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A township is six miles on each side.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Section and township measurements",
+          "quote": "a township is a square, six miles on each side"
+        },
+        {
+          "claim": "Townships are counted from the base line.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Description by Township and Section",
+          "quote": "In land descriptions, we move “townships” (north or south) from a principal base line"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5*6",
+          "result": "30",
+          "unit": "miles",
+          "target": "answer"
+        },
+        {
+          "expression": "5*6",
+          "result": "30",
+          "unit": "miles",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWY-TOP-006": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The refund is due within ten days.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-21-1208(b)",
+          "quote": "money held and separately identified as a utilities deposit shall be refunded by the owner to the renter within ten (10) days of a satisfactory showing that all utility charges incurred by the renter have been paid"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TOP-007": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The renter has seven days.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-21-1210(a)(i)",
+          "quote": "stating that the property shall be disposed of after seven (7) days from the date of service of the notice if the renter or his agent does not, within the seven (7) day period, take possession of the property or notify the owner in writing of the renter's intent to take possession of the property"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TOP-008": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Holding over with rent accepted is a tenancy by sufferance.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-2-128",
+          "quote": "Such holding over by the tenant and acceptance of rent by the landlord shall constitute only a tenancy by sufferance"
+        },
+        {
+          "claim": "There is no implied renewal.",
+          "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "edition": "Wyoming Statutes, title 34, Property, Conveyances and Security Transactions, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 34-2-128",
+          "quote": "there shall be no implied renewal of the same"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TOP-009": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Lienholders have 30 more days.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-18-104(a)",
+          "quote": "or person holding a lien on the real estate sold is entitled to redeem the same on or before the thirtieth day after the expiration of the applicable redemption period"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-TOP-010": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Interest is 10 percent a year from the sale.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-18-103(a)",
+          "quote": "together with interest at the rate of ten percent (10%) per annum from the date of sale plus the amount of any assessments or taxes"
+        },
+        {
+          "claim": "The price paid or bid is repaid.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-18-103(a)",
+          "quote": "the amount of the purchase price or the amount given or bid if purchased by the execution creditor or by the mortgagee under a mortgage"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200000+200000*0.1*3/12",
+          "result": "205,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "200000*0.1*3/12",
+          "result": "5,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWY-TOP-011": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A promise to pay another's debt must be written.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-23-105(a)(ii)",
+          "quote": "Every special promise to answer for the debt, default or miscarriage of another person;"
+        },
+        {
+          "claim": "Listed agreements are void unless written.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-23-105(a)",
+          "quote": "every agreement shall be void unless such agreement, or some note or memorandum thereof be in writing"
+        },
+        {
+          "claim": "Leases need a writing only when longer than a year.",
+          "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "edition": "Wyoming Statutes, title 1, Code of Civil Procedure, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 1-23-105(a)(v)",
+          "quote": "Every agreement or contract for the sale of real estate, or the lease thereof, for more than one (1) year;"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-001": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The limit is three.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-109(a)",
+          "quote": "Each resident responsible broker shall lawfully establish at least one (1) but no more than three (3) real estate companies or sole proprietorships within Wyoming"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-002": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Sole proprietorships need no company license.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-109(a)",
+          "quote": "A resident responsible broker operating as a sole proprietorship shall not be required to acquire an additional company license."
+        },
+        {
+          "claim": "Each branch office has a license.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-109(b)",
+          "quote": "A company license shall be issued to the responsible broker for each branch office the responsible broker maintains."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-003": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "A plan of supervision is required.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-109(b)",
+          "quote": "in addition to the branch office application, submit a plan of supervision for the branch office for approval by the commission"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-004": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The responsible broker supervises each branch.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-109(b)",
+          "quote": "Every branch office shall be under the direction and supervision of the responsible broker."
+        },
+        {
+          "claim": "Associate brokers do not supervise.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-102(b)(iv)",
+          "quote": "is licensed by the commission under a responsible broker and does not have supervisory responsibilities"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-005": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The application comes before the move.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-109(a)",
+          "quote": "the responsible broker shall apply to the commission before the removal designating the new location of an office and paying the required fee, whereupon the commission shall issue a license for the new location"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-006": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The definition lists who may be a funds holder.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-102(b)(xxi)",
+          "quote": "\"Funds holder\" means a title company, closing agent or attorney licensed in this state who holds items of value in trust for the parties to a real estate transaction"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-007": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Interest is shared in proportion to the deposit.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-122(c)",
+          "quote": "each person entitled to receive any portion of the deposit shall also be paid a portion of the interest in the same proportion as the funds withdrawn and paid out to each person bears to the total deposit"
+        },
+        {
+          "claim": "The rule applies without a written agreement.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-122(c)",
+          "quote": "In the absence of a written agreement among all persons having an interest in the deposit"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200*3000/10000",
+          "result": "60",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "3000/10000*100",
+          "result": "30",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "200*0.3",
+          "result": "60",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWY-OFF-008": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The accounting is due within 20 days.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 5, section 1(k)",
+          "quote": "A full and itemized accounting shall be furnished the principal within twenty (20) days of any withdrawal of such principal’s funds"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-009": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Accounts are separated by purpose.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 5, section 1(e)",
+          "quote": "shall be deposited according to the purpose of the transaction in separate types of escrow accounts"
+        },
+        {
+          "claim": "Sales, management and security deposits are kept apart.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 5, section 1(e)",
+          "quote": "sales escrow deposits separated from property management deposits separated form security deposits"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-010": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "No activity means no reconciliation.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 5, section 1(e)(vii)(C)",
+          "quote": "The Responsible Broker is not required to reconcile any trust or escrow account when no banking activity has occurred."
+        },
+        {
+          "claim": "Reconciliation is otherwise monthly.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 5, section 1(e)(vii)(C)",
+          "quote": "The Responsible Broker shall reconcile trust or escrow account journals and ledger liabilities monthly."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-011": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The broker must be able to withdraw alone.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 5, section 1(e)(ii)",
+          "quote": "The Responsible Broker shall be able to withdraw money from a trust or escrow account without the benefit of a cosigner."
+        },
+        {
+          "claim": "Licensed and unlicensed people may also sign.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 5, section 1(e)(ii)",
+          "quote": "Other authorized signatures of licensed or unlicensed people may also appear on the account."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-012": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Licensees are not paid from the trust account.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 5, section 1(e)(iv)",
+          "quote": "Monies earned by licensees affiliated with a Responsible Broker may not be paid directly from the Responsible Broker’s trust or escrow account."
+        },
+        {
+          "claim": "The broker withdraws what is due promptly.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 5, section 1(e)(iv)",
+          "quote": "Money held in a trust or escrow account which is due and payable to the Responsible Broker shall be withdrawn promptly."
+        },
+        {
+          "claim": "A salesperson may be paid only by her broker.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-111(a)(xvii)",
+          "quote": "Accepting compensation by an associate broker or salesperson from anyone other than his responsible broker;"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-013": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The limit is 90 calendar days.",
+          "url": "https://drive.usercontent.google.com/download?id=1IsanbJqI7qHgNrIbJXa2VAWoA08od3m0&export=download",
+          "edition": "Wyoming Real Estate Commission Rules, all chapters, linked as the current rules on the Commission website and read 2026-12-22",
+          "locator": "Chapter 1, section 7(a)",
+          "quote": "shall authorize temporary licenses for no more than ninety (90) calendar days"
+        },
+        {
+          "claim": "The license is only for finishing her affairs.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-121",
+          "quote": "to continue to transact business for the sole purpose of completing the affairs of the deceased responsible broker"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-014": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "The two years run from the last participation.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-123",
+          "quote": "The records shall be maintained not less than two (2) years from the latest date on which the real estate company participated in the transaction."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWY-OFF-015": {
+      "author": "builder-realestatebroker-wy",
+      "citations": [
+        {
+          "claim": "Disclosure is due in every transaction.",
+          "url": "https://wyoleg.gov/statutes/compress/title33.pdf",
+          "edition": "Wyoming Statutes, title 33, Professions and Occupations, official text as posted by the Wyoming Legislature and read 2026-12-22",
+          "locator": "W.S. 33-28-302(j)",
+          "quote": "The responsible broker shall disclose in every real estate transaction to all parties involved the names of all real estate companies the responsible broker supervises."
+        }
+      ],
+      "calculations": []
+    }
+  }
+}

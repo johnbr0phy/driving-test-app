@@ -1,0 +1,73 @@
+{
+ "code": "WY",
+ "name": "Wyoming",
+ "examLabel": "Wyoming Broker",
+ "fullName": "Wyoming real estate broker exam",
+ "total": 130,
+ "general": 80,
+ "passPct": 75,
+ "blueprint": {
+  "rebProperty": 10,
+  "rebTitle": 8,
+  "rebValue": 10,
+  "rebAgency": 15,
+  "rebPractice": 12,
+  "rebEnvironment": 9,
+  "rebFinance": 8,
+  "rebMath": 8,
+  "rebWYPowers": 3,
+  "rebWYLicense": 5,
+  "rebWYConduct": 16,
+  "rebWYTopics": 11,
+  "rebWYOffice": 15
+ },
+ "vendor": "Pearson VUE",
+ "sourceLine": "Source-checked practice on the Pearson VUE Wyoming broker outlines (handbook dated Dec 2026) and current Wyoming law. Not affiliated with the Wyoming Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+ "passLine": "The real exam needs a scaled score of 75 on each part, national and Wyoming. If you fail one part you retake only that one, within six months.",
+ "trainingCovers": "Wyoming law and national broker topics",
+ "setNames": {
+  "1": "Wyoming License Law & Brokerage Office",
+  "2": "Wyoming Rules for Licensees & State Topics",
+  "3": "Property, Title, Value, Finance & Math",
+  "4": "Contracts, Agency, Practice & Disclosures"
+ },
+ "setCategories": {
+  "1": [
+   "rebWYPowers",
+   "rebWYLicense",
+   "rebWYOffice"
+  ],
+  "2": [
+   "rebWYConduct",
+   "rebWYTopics"
+  ],
+  "3": [
+   "rebProperty",
+   "rebTitle",
+   "rebValue",
+   "rebFinance",
+   "rebMath"
+  ],
+  "4": [
+   "rebAgency",
+   "rebPractice",
+   "rebEnvironment"
+  ]
+ },
+ "note": "80 national and 50 Wyoming items. National topic counts are printed in the outline effective 4/1/2025. The Wyoming outline effective 1/1/2021 prints ranges; the split inside them is ours. The pass mark is a scaled 75 on each part; 75% is used here. The broker exam is the associate broker exam, which responsible brokers must also meet. 15 adapted national items and 115 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+ "categoryLabels": {
+  "rebProperty": "Real Property Characteristics",
+  "rebTitle": "Ownership, Title & Conveyance",
+  "rebValue": "Valuation & Appraisal",
+  "rebAgency": "Contracts & Agency",
+  "rebPractice": "Real Estate Practice",
+  "rebEnvironment": "Disclosures & Environmental Issues",
+  "rebFinance": "Financing & Settlement",
+  "rebMath": "Real Estate Calculations",
+  "rebWYPowers": "Wyoming: Commission Powers and Penalties",
+  "rebWYLicense": "Wyoming: Licensing",
+  "rebWYConduct": "Wyoming: Rules for Licensees",
+  "rebWYTopics": "Wyoming: Recovery Fund, Leases and Foreclosure",
+  "rebWYOffice": "Wyoming: Running a Brokerage Office"
+ }
+}

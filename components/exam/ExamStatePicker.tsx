@@ -36,10 +36,12 @@ const OTHER_LABEL = "Other states";
 
 /** What the hero line says for Other states, where the family has a truer line than "not covered yet". */
 const OTHER_NOTE: Record<string, string> = {
+  adjuster: "General all-lines topics only. Texas and Florida have their own adjuster tests.",
   cosmetology: "National NIC theory practice. Check which exam your state uses.",
   esthetician: "National NIC theory practice. Check which exam your state uses.",
   barber: "National NIC theory practice. Check which exam your state uses.",
   nailtech: "National NIC theory practice. Check which exam your state uses.",
+  contractorlaw: "National topics only. Check your own board's license and lien rules too.",
   notary: "Your state has no notary exam. These general questions cover notary basics.",
 };
 

@@ -32,16 +32,16 @@
     },
     "ESTHMN-MNSAF-002": {
       "mistakes": {
-        "0": "Takes the common 30 day onboarding period as the limit",
-        "1": "Confuses the pre-exposure vaccine offer with quick action after an exposure",
-        "2": "Thinks the offer can wait for a 90 day probation period"
+        "0": "The learner believes the employer has the usual one-month new-hire period to offer the vaccine, as with many employment benefits and forms.",
+        "1": "The learner confuses the pre-exposure vaccine offer with the urgent treatment given after an exposure incident, and believes it must happen within a day.",
+        "2": "The learner believes the vaccine can wait until a typical 90-day probation period ends, or mixes it up with the 90 days a blood sample is kept after an exposure incident."
       },
-      "defence": "All four are normal workplace deadlines, so only knowledge of the bloodborne pathogens rule picks ten working days.",
-      "revision": "2a54d4e288fbd3e68726b83136424ac8dde2bf4aad54efae043988f1dda38c41",
+      "defence": "",
+      "revision": "29309df34874fded5ffef34757de60cbdd09bbfaebcd2e1b5bd8e2c6e8e64003",
       "novice": "knowledge",
-      "rule": "Must know OSHA's 10 working day deadline for offering the vaccine.",
-      "pick": 3,
-      "why": "G"
+      "rule": "Must know the OSHA bloodborne pathogens deadline of 10 working days from initial assignment; 24 hours and 30 calendar days are equally believable guesses, and the 'working days' wording alone does not single out the answer.",
+      "pick": 0,
+      "why": "S"
     },
     "ESTHMN-MNSAF-003": {
       "mistakes": {
@@ -214,14 +214,14 @@
     },
     "ESTHMN-MNSAF-012": {
       "mistakes": {
-        "0": "Uses vector for anything that carries germs",
-        "1": "Thinks any place germs sit is a reservoir",
-        "3": "Thinks any object that carries germs is a vehicle"
+        "0": "The learner believes a vector is anything that carries germs between people, not knowing that the term is kept for a living animal such as a fly or tick.",
+        "1": "The learner believes any surface with germs on it is a reservoir, not knowing that a reservoir is where a pathogen normally resides and persists.",
+        "3": "The learner confuses the contaminated object with the germ it holds, and believes pathogen names whatever makes a person sick."
       },
-      "defence": "All four are real transmission terms used loosely as synonyms, so the definitions are needed.",
-      "revision": "d5c4d5d6c0600e2b8e7fc34a985eed0b955d6b67b345a5a0a313606b1258c899",
+      "defence": "The options-only reader picked this one but tagged it a guess. Vector, reservoir, fomite and pathogen are all real infection control terms of similar length, and the doorknob in the stem only settles it for someone who knows that a contaminated nonliving object is called a fomite.",
+      "revision": "6e82e5721010311e0bd428a61f1be0426b3170b63435803e9c6772eadfb80b29",
       "novice": "knowledge",
-      "rule": "One has to know the term fomite for a contaminated inanimate object, as distinct from vector, vehicle and reservoir.",
+      "rule": "Must know that a fomite is a contaminated inanimate object, as opposed to a vector (a living carrier) or a reservoir (where germs live and multiply); only 'pathogen' can be ruled out from everyday sense.",
       "pick": 2,
       "why": "G"
     },
@@ -1917,14 +1917,14 @@
     },
     "ESTHMN-MNPHR-004": {
       "mistakes": {
-        "0": "Confuses seconds with minutes",
-        "2": "Thinks the wax must cool under the strip",
-        "3": "Thinks the wax must harden like hard wax"
+        "0": "The learner believes the wax must cool and set fully under the cloth, as a face mask does, before it will grip the hair.",
+        "2": "The learner believes the strip needs a short rest so the wax can bond with the cloth, not knowing that soft wax grips almost at once.",
+        "3": "The learner believes that leaving the strip on for about a minute gives a stronger hold and removes more hair."
       },
       "defence": "",
       "revision": "4feeb8d131f6c6222887810833ee809027bbc999cf3b4a5033b82d09cf536bcd",
       "novice": "knowledge",
-      "rule": "Must know the strip is pulled after only a few seconds rather than 15 to 20 or 45 to 60 seconds.",
+      "rule": "Must know the AAD advice of 2 to 3 seconds; 15 to 20 and 45 to 60 seconds sound just as plausible or more so to a beginner, and no wording or value order points to the shortest.",
       "pick": 2,
       "why": "K"
     },

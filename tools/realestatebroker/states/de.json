@@ -1,0 +1,2192 @@
+[
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PROP-041",
+      "category": "rebProperty",
+      "question": "A house tenant bolts up a decorative mirror that comes off without damage. May she take it on leaving?",
+      "optionA": "Yes, though it is no trade fixture",
+      "optionB": "No, only trade fixtures may go",
+      "optionC": "No, bolting made it the landlord's",
+      "optionD": "Yes, if she pays the landlord for it",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The tenant's right covers things attached for ornament or domestic use as well as for trade. Removing them must not damage the premises.",
+      "sourceQuestionId": "REBRDE-PROP-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PROP-042",
+      "category": "rebProperty",
+      "question": "Which of these is real property?",
+      "optionA": "A mortgage note secured by a house",
+      "optionB": "A driveway easement over a neighbor's lot",
+      "optionC": "A one-year lease of a house",
+      "optionD": "A seller's right to sue for an unpaid price",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Rights of way used with land are real property. Notes and rights to sue for money are personal property, and a lease is treated as personal property too.",
+      "sourceQuestionId": "REBRDE-PROP-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PROP-043",
+      "category": "rebProperty",
+      "question": "A tenant farmer's corn is still growing in the field. How is the crop itself classed?",
+      "optionA": "As real property",
+      "optionB": "As a fixture",
+      "optionC": "As goods",
+      "optionD": "As an appurtenance",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A tenant's crops are treated as goods.",
+      "sourceQuestionId": "REBRDE-PROP-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PROP-048",
+      "category": "rebProperty",
+      "question": "Buyer and seller both live in Delaware, but the land they are trading is not there. Whose law mainly governs the transfer?",
+      "optionA": "Delaware, where both parties live",
+      "optionB": "The state where they sign",
+      "optionC": "Federal law, as two states are involved",
+      "optionD": "The state where the land lies",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "For the most part, title to real property passes under the laws of the state where the property is located.",
+      "sourceQuestionId": "REBRDE-PROP-048"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PROP-044",
+      "category": "rebProperty",
+      "question": "In a standard 36-section township, which section lies directly north of Section 24?",
+      "optionA": "Section 18",
+      "optionB": "Section 25",
+      "optionC": "Section 13",
+      "optionD": "Section 23",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Numbering starts in the northeast corner and turns back at the end of each row of six. Row three runs west from 13 to 18 and row four runs east from 19 to 24, so 13 sits above 24.",
+      "sourceQuestionId": "REBRDE-PROP-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PROP-045",
+      "category": "rebProperty",
+      "question": "A developer divides half of a section into quarter-quarter sections. How many tracts result?",
+      "optionA": "4",
+      "optionB": "8",
+      "optionC": "16",
+      "optionD": "32",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A half-section is 320 acres and a quarter of a quarter-section is 40 acres. That makes 8 tracts.",
+      "sourceQuestionId": "REBRDE-PROP-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PROP-046",
+      "category": "rebProperty",
+      "question": "A tract lies in Range 5 East. What is its shortest possible distance from the principal meridian?",
+      "optionA": "5 miles",
+      "optionB": "30 miles",
+      "optionC": "24 miles",
+      "optionD": "20 miles",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Range lines are six miles apart. Range 5 East starts after four full ranges, which is 24 miles from the meridian.",
+      "sourceQuestionId": "REBRDE-PROP-046"
+    }
+  },
+  {
+    "nationalId": "REBR-PROP-024",
+    "overrides": {
+      "state": "DE",
+      "questionId": "REBRDE-PROP-024",
+      "category": "rebProperty",
+      "sourceQuestionId": "REBR-PROP-024",
+      "question": "Parcel A has an easement across Parcel B. A's owner then buys B. What happens to the easement?",
+      "explanation": "Merger ends an easement when the same person comes to own both the easement and the land it burdens.",
+      "optionA": "It becomes personal to the owner",
+      "optionB": "It stays attached to Parcel A",
+      "optionC": "It becomes a license",
+      "optionD": "It ends by merger"
+    }
+  },
+  {
+    "nationalId": "REBR-PROP-020",
+    "overrides": {
+      "state": "DE",
+      "questionId": "REBRDE-PROP-020",
+      "category": "rebProperty",
+      "sourceQuestionId": "REBR-PROP-020",
+      "question": "A Delaware lot carries four unpaid liens. Which one ranks first?",
+      "explanation": "Delaware puts a city's curbing assessment ahead of all other liens on the lot, even older ones. Federal law also lets such an assessment outrank a federal tax lien.",
+      "optionA": "Mortgage recorded in 2019",
+      "optionB": "Court judgment entered in 2020",
+      "optionC": "Federal tax lien filed in 2022",
+      "optionD": "City curb assessment levied in 2026"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PROP-047",
+      "category": "rebProperty",
+      "question": "An oddly shaped lot cannot meet a side-yard setback. What does a zoning variance give its owner?",
+      "optionA": "Wider building rights than nearby lots",
+      "optionB": "A change to a less strict zone",
+      "optionC": "Permission for a use the zone bans",
+      "optionD": "The same building rights as nearby lots",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A variance waives a zoning standard so the owner has the same, but not additional, development privileges as neighboring parcels in the zone.",
+      "sourceQuestionId": "REBRDE-PROP-047"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TITLE-001",
+      "category": "rebTitle",
+      "question": "Why was a life estate classed as a freehold when a 99-year lease was not?",
+      "optionA": "Its length is not fixed",
+      "optionB": "It usually lasts longer",
+      "optionC": "Its holder can sell it",
+      "optionD": "Its holder owes no rent",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A freehold lasts for an indefinite time. A life estate has no set number of months or years, while even a very long lease does.",
+      "sourceQuestionId": "REBRDE-TITLE-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TITLE-041",
+      "category": "rebTitle",
+      "question": "A corporation and Ms. Lee buy land together. Which form of ownership can they not use?",
+      "optionA": "Joint tenancy with survivorship",
+      "optionB": "Tenancy in common",
+      "optionC": "A partnership that they form",
+      "optionD": "A limited liability company",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A corporation has perpetual existence, so it may not take title in joint tenancy with right of survivorship.",
+      "sourceQuestionId": "REBRDE-TITLE-041"
+    }
+  },
+  {
+    "nationalId": "REBR-TITLE-004",
+    "overrides": {
+      "state": "DE",
+      "questionId": "REBRDE-TITLE-004",
+      "category": "rebTitle",
+      "sourceQuestionId": "REBR-TITLE-004",
+      "question": "A 40% tenant in common fences off 40% of the land. What may the other co-owner do?",
+      "explanation": "Each co-owner has a right to possession. None can exclude the others or claim a specific part alone.",
+      "optionA": "Use only the other 60%",
+      "optionB": "Collect rent for it, but not use it",
+      "optionC": "Use it once a court divides the land",
+      "optionD": "Use the fenced part as well"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TITLE-042",
+      "category": "rebTitle",
+      "question": "A tenant with three years left on a lease lets a café take the space for two. What is this?",
+      "optionA": "Assignment",
+      "optionB": "Sublease",
+      "optionC": "Novation",
+      "optionD": "License",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A sublease transfers the space for less than the entire remaining term. An assignment transfers the tenant's entire remaining interest.",
+      "sourceQuestionId": "REBRDE-TITLE-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TITLE-017",
+      "category": "rebTitle",
+      "question": "A seller deeds a fee simple in land he acquires only later. Who usually holds title then?",
+      "optionA": "His buyer, by operation of law",
+      "optionB": "The seller, until he signs a new deed",
+      "optionC": "The seller, as his deed was void",
+      "optionD": "His buyer, once she pays him again",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Title a grantor acquires after deeding the land in fee simple is called after-acquired title. It usually passes to the grantee by operation of law.",
+      "sourceQuestionId": "REBRDE-TITLE-017"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TITLE-043",
+      "category": "rebTitle",
+      "question": "Which loss does a standard owner's title insurance policy cover?",
+      "optionA": "A sewer easement not in the records",
+      "optionB": "A defect the buyer knew of and hid",
+      "optionC": "A forged deed among the past transfers",
+      "optionD": "The claim of an unrecorded occupant",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The standard policy covers hidden risks such as forgery. It does not cover unrecorded easements, claims of people in possession that the records do not show, or defects the holder knew of and did not disclose.",
+      "sourceQuestionId": "REBRDE-TITLE-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TITLE-044",
+      "category": "rebTitle",
+      "question": "Which problem with a deed keeps title from passing to the buyer?",
+      "optionA": "It was never recorded",
+      "optionB": "It has no date",
+      "optionC": "It does not state the price",
+      "optionD": "It was never delivered",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A deed has no effect unless delivered. Recording does not affect its validity, a date is not necessary, and the price need not be mentioned.",
+      "sourceQuestionId": "REBRDE-TITLE-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TITLE-045",
+      "category": "rebTitle",
+      "question": "A dropped lawsuit over a house still shows in the land records. What does the old notice create?",
+      "optionA": "A cloud on the title",
+      "optionB": "A general lien",
+      "optionC": "A gap in the chain of title",
+      "optionD": "An encumbrance by grant",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A cloud is an outstanding claim that would impair title if it were valid. A notice of action that stays on the record after dismissal is an example.",
+      "sourceQuestionId": "REBRDE-TITLE-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-VALUE-041",
+      "category": "rebValue",
+      "question": "Which kind of depreciation do appraisers treat as almost always incurable?",
+      "optionA": "Functional obsolescence",
+      "optionB": "External obsolescence",
+      "optionC": "Physical deterioration",
+      "optionD": "Deferred maintenance",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "External obsolescence comes from factors outside the property and is almost always incurable. Physical deterioration and functional obsolescence may be curable or incurable.",
+      "sourceQuestionId": "REBRDE-VALUE-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-VALUE-042",
+      "category": "rebValue",
+      "question": "Which principle of value is the basis for the income approach?",
+      "optionA": "Substitution",
+      "optionB": "Contribution",
+      "optionC": "Anticipation",
+      "optionD": "Conformity",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Under anticipation, value comes from the future benefits a property is expected to give. This is the basis for the income approach.",
+      "sourceQuestionId": "REBRDE-VALUE-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-VALUE-043",
+      "category": "rebValue",
+      "question": "Which of these is one of the four essential elements of value?",
+      "optionA": "Location",
+      "optionB": "Cost",
+      "optionC": "Condition",
+      "optionD": "Transferability",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The four elements are utility, scarcity, demand and transferability. All four must be present for a property to have value.",
+      "sourceQuestionId": "REBRDE-VALUE-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-VALUE-021",
+      "category": "rebValue",
+      "question": "A buyer pays for an appraisal her bank ordered, then asks the appraiser for a copy. What should he do?",
+      "optionA": "Refuse, unless the bank authorizes it",
+      "optionB": "Send it, since she paid for it",
+      "optionC": "Send it, once her loan closes",
+      "optionD": "Give her the value, but not the report",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The client is the party who engaged the appraiser, here the bank. Results may go only to the client and to persons the client authorizes.",
+      "sourceQuestionId": "REBRDE-VALUE-021"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-VALUE-023",
+      "category": "rebValue",
+      "question": "From what value must every federally related transaction use a state certified appraiser, not just a licensed one?",
+      "optionA": "$400,000",
+      "optionB": "$500,000",
+      "optionC": "$1,000,000",
+      "optionD": "$2,000,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Federal law requires a state certified appraiser for all federally related transactions of $1,000,000 or more.",
+      "sourceQuestionId": "REBRDE-VALUE-023"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-VALUE-044",
+      "category": "rebValue",
+      "question": "Up to what transaction value is a national bank's home loan exempt from the federal appraisal rule by value alone?",
+      "optionA": "$400,000",
+      "optionB": "$250,000",
+      "optionC": "$500,000",
+      "optionD": "$1,000,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A residential transaction valued at $400,000 or less is exempt from the rule requiring a licensed or certified appraiser. The $500,000 limit is for commercial real estate.",
+      "sourceQuestionId": "REBRDE-VALUE-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-VALUE-045",
+      "category": "rebValue",
+      "question": "A house sold for $380,000. Its building costs $300,000 new, less $60,000 depreciation. What land value does abstraction give?",
+      "optionA": "$80,000",
+      "optionB": "$140,000",
+      "optionC": "$320,000",
+      "optionD": "$240,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Abstraction subtracts the depreciated cost of the building from the sale price. The building is worth $240,000, which leaves $140,000 for the land.",
+      "sourceQuestionId": "REBRDE-VALUE-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-VALUE-046",
+      "category": "rebValue",
+      "question": "A $90,000 home theater adds only $20,000 to a house's value. How is the lost $70,000 classed?",
+      "optionA": "External obsolescence",
+      "optionB": "Physical deterioration",
+      "optionC": "Functional obsolescence",
+      "optionD": "Book depreciation",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An improvement that costs more than the market will pay for it is a superadequacy. Superadequacies are a form of functional obsolescence.",
+      "sourceQuestionId": "REBRDE-VALUE-046"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-VALUE-009",
+      "category": "rebValue",
+      "question": "Two $100,000 lots are worth $250,000 once joined under one owner. What is the added $50,000 called?",
+      "optionA": "Plottage",
+      "optionB": "Contribution",
+      "optionC": "Unearned increment",
+      "optionD": "Progression",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Plottage, or assemblage, is value added when parcels combined under one ownership become more useful than they were apart.",
+      "sourceQuestionId": "REBRDE-VALUE-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-VALUE-047",
+      "category": "rebValue",
+      "question": "A comparable sold for $300,000 six months ago. Prices rose 1% of that monthly, and only it has a $15,000 pool. What is its adjusted price?",
+      "optionA": "$333,000",
+      "optionB": "$318,000",
+      "optionC": "$285,000",
+      "optionD": "$303,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Add $18,000 for six months of rising prices. Subtract $15,000 because the comparable is superior to the subject.",
+      "sourceQuestionId": "REBRDE-VALUE-047"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-041",
+      "category": "rebAgency",
+      "question": "A contract has two separate objects, one lawful and one illegal. What is its usual effect?",
+      "optionA": "The lawful part stands",
+      "optionB": "The whole contract is void",
+      "optionC": "The whole contract is voidable",
+      "optionD": "The whole contract is valid",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "When a contract has several distinct objects, it is normally valid as to the lawful ones. A contract with a single unlawful object is void.",
+      "sourceQuestionId": "REBRDE-AGENCY-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-043",
+      "category": "rebAgency",
+      "question": "A broker finds an owner a tenant, unaware he had offered any broker $500 for one. Is it owed?",
+      "optionA": "Yes, as she did the act asked",
+      "optionB": "No, as she did not know of the offer",
+      "optionC": "Yes, once the tenant moves in",
+      "optionD": "No, as she never promised to look",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "An offer must be known before it can be accepted. Doing the act asked for, without knowing of the offer, makes no contract.",
+      "sourceQuestionId": "REBRDE-AGENCY-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-042",
+      "category": "rebAgency",
+      "question": "Tricked but not careless, an owner signs a sale contract he takes for a tax form. What is the contract?",
+      "optionA": "Voidable",
+      "optionB": "Unenforceable",
+      "optionC": "Void",
+      "optionD": "Valid",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The owner did not know what he was signing and did not intend to make a contract, so it is void. If he had known but had been misled about the deal, it would be voidable.",
+      "sourceQuestionId": "REBRDE-AGENCY-042"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-005",
+    "overrides": {
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-005",
+      "category": "rebAgency",
+      "sourceQuestionId": "REBR-AGENCY-005",
+      "question": "A contract lets the buyer cancel at any time without notice or cost. What is wrong with her promise?",
+      "explanation": "If a party can cancel or withdraw at pleasure, without reasonable notice, the offer is illusory.",
+      "optionA": "It is illusory",
+      "optionB": "It is conditional",
+      "optionC": "It is nominal",
+      "optionD": "It is executed"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-008",
+    "overrides": {
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-008",
+      "category": "rebAgency",
+      "sourceQuestionId": "REBR-AGENCY-008",
+      "question": "An unpaid promise keeps an offer open for five days. The owner withdraws it on day two. What results?",
+      "explanation": "An offer can be revoked at any time before acceptance is communicated, even if a longer period was promised. Payment to keep it open would create an option.",
+      "optionA": "It stays open until day five",
+      "optionB": "It becomes an option",
+      "optionC": "It becomes a counteroffer",
+      "optionD": "It ends on notice to the buyer"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-044",
+      "category": "rebAgency",
+      "question": "A 60-day option on an $800,000 farm is sold for one dollar. How does the tiny price affect it?",
+      "optionA": "It makes the option void",
+      "optionB": "It lets the owner withdraw early",
+      "optionC": "It leaves the option unenforceable",
+      "optionD": "It is enough to make it binding",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Consideration need not be adequate for a contract to be enforceable. An option may be given for one dollar.",
+      "sourceQuestionId": "REBRDE-AGENCY-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-045",
+      "category": "rebAgency",
+      "question": "A complete written contract omits a tractor the seller promised aloud before signing. How do courts treat that promise?",
+      "optionA": "It cannot add to the contract",
+      "optionB": "It binds him as a side contract",
+      "optionC": "It makes the contract void",
+      "optionD": "It counts if a witness heard it",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The parol evidence rule bars earlier spoken terms from adding to a writing meant to be the complete and final agreement.",
+      "sourceQuestionId": "REBRDE-AGENCY-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-046",
+      "category": "rebAgency",
+      "question": "A seller with an open offer to Ann sells to Bo. Unaware, Ann accepts in time. What results?",
+      "optionA": "No contract, as the sale ended the offer",
+      "optionB": "A binding contract with Ann",
+      "optionC": "A backup contract behind Bo's",
+      "optionD": "A contract only if Bo backs out",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A revocation works only when it is communicated, or when the buyer reliably learns of the sale. Ann had not learned of it, so she could still accept.",
+      "sourceQuestionId": "REBRDE-AGENCY-046"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-007",
+      "category": "rebAgency",
+      "question": "A buyer asks about an earlier closing, hears nothing, then accepts the offer in time. Is there a contract?",
+      "optionA": "No, her question was a counteroffer",
+      "optionB": "Yes, with the earlier closing",
+      "optionC": "Yes, on the offer's own terms",
+      "optionD": "No, silence withdrew the offer",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A question or a suggestion for different terms does not end an offer. It was still open, so her acceptance made a contract on its terms.",
+      "sourceQuestionId": "REBRDE-AGENCY-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-010",
+      "category": "rebAgency",
+      "question": "A buyer assigns her purchase contract to an investor. What ends her own liability to the seller?",
+      "optionA": "The investor's promise to perform",
+      "optionB": "A release from the seller",
+      "optionC": "Written notice to the seller",
+      "optionD": "Recording of the assignment",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Even if the assignee assumes the duties, the assignor stays secondarily liable, like a guarantor, unless the other party releases her.",
+      "sourceQuestionId": "REBRDE-AGENCY-010"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-020",
+    "overrides": {
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-020",
+      "category": "rebAgency",
+      "sourceQuestionId": "REBR-AGENCY-020",
+      "question": "A manager rents an owner's apartments and orders repairs month after month. What kind of agent is this?",
+      "explanation": "A general agent is authorized to conduct a series of transactions with continuity of service. A special agent's work has no such continuity.",
+      "optionA": "Special agent",
+      "optionB": "Universal agent",
+      "optionC": "Subagent",
+      "optionD": "General agent"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-028",
+      "category": "rebAgency",
+      "question": "A seller pays the broker working with the buyer. What does the payment alone make that broker?",
+      "optionA": "The seller's agent",
+      "optionB": "A dual agent",
+      "optionC": "The seller's subagent",
+      "optionD": "No one's agent",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Who pays the broker does not by itself decide whom the broker represents. A payment from the seller therefore proves no agency for the seller.",
+      "sourceQuestionId": "REBRDE-AGENCY-028"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-031",
+      "category": "rebAgency",
+      "question": "Does a broker's right to earn a commission make her agency irrevocable, as one coupled with an interest?",
+      "optionA": "Yes, for the full listing term",
+      "optionB": "Yes, once she has shown the property",
+      "optionC": "No, it is no interest in the property",
+      "optionD": "No, unless the listing is recorded",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An agency coupled with an interest needs an interest in the property itself, such as part ownership. The right to earn a commission is not enough.",
+      "sourceQuestionId": "REBRDE-AGENCY-031"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-048",
+      "category": "rebAgency",
+      "question": "An owner dies two months into a six-month exclusive listing. Is the listing still in force?",
+      "optionA": "Yes, for the full six months",
+      "optionB": "Yes, if the broker tells the heirs",
+      "optionC": "No, her death ended it",
+      "optionD": "No, unless the broker had a buyer",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The principal's death ends an ordinary agency, even one given for a set period. The broker's right to earn a commission is not an interest that prevents this.",
+      "sourceQuestionId": "REBRDE-AGENCY-048"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-AGENCY-049",
+      "category": "rebAgency",
+      "question": "A full-price offer arrives while the owner is away. May the broker with an exclusive right-to-sell listing accept it?",
+      "optionA": "No, unless the offer is all cash",
+      "optionB": "Yes, as it meets the listing's terms",
+      "optionC": "Yes, if she tells the owner within a day",
+      "optionD": "No, she may only seek offers",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The listing gives the broker the right to solicit offers and to earn a commission. It does not give the broker any power to sell the property.",
+      "sourceQuestionId": "REBRDE-AGENCY-049"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PRACT-041",
+      "category": "rebPractice",
+      "question": "Which fact keeps a licensed agent from being a statutory nonemployee for federal tax?",
+      "optionA": "Her agreement is only oral",
+      "optionB": "She must attend sales meetings",
+      "optionC": "She works at the broker's office",
+      "optionD": "She sells for just one brokerage",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The services must be performed under a written contract saying she will not be treated as an employee for federal tax. Her pay must also depend on sales or output, not hours.",
+      "sourceQuestionId": "REBRDE-PRACT-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PRACT-010",
+      "category": "rebPractice",
+      "question": "A trust account holds $50,000. Owners' positive balances total $50,400, and one owner is overdrawn $400. What results?",
+      "optionA": "No discrepancy",
+      "optionB": "A $400 shortage",
+      "optionC": "A $400 overage",
+      "optionD": "An $800 shortage",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The account must equal the total of the positive balances, $50,400. An overdrawn balance is not subtracted, so the account is $400 short.",
+      "sourceQuestionId": "REBRDE-PRACT-010"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PRACT-043",
+      "category": "rebPractice",
+      "question": "A broker refers buyers to a title company she co-owns. How long must she keep the RESPA disclosures?",
+      "optionA": "3 years",
+      "optionB": "5 years",
+      "optionC": "1 year",
+      "optionD": "10 years",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Someone who refers settlement business to a company she partly owns must give a written disclosure. RESPA's rules require it to be kept for 5 years after it is executed.",
+      "sourceQuestionId": "REBRDE-PRACT-043"
+    }
+  },
+  {
+    "nationalId": "REBR-PRACT-001",
+    "overrides": {
+      "state": "DE",
+      "questionId": "REBRDE-PRACT-001",
+      "category": "rebPractice",
+      "sourceQuestionId": "REBR-PRACT-001",
+      "question": "An owner will hire only one broker but owe nothing if she finds the buyer herself. Which listing fits?",
+      "explanation": "In an exclusive agency the owner employs one broker and no other. She keeps the right to sell on her own and defeat the broker's claim to a commission.",
+      "optionA": "Exclusive agency",
+      "optionB": "Exclusive right to sell",
+      "optionC": "Open",
+      "optionD": "Net"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PRACT-044",
+      "category": "rebPractice",
+      "question": "A listing with a protection clause expires. What must its broker usually do to keep the clause's benefit?",
+      "optionA": "Record the old listing with the county",
+      "optionB": "Go on advertising the property",
+      "optionC": "Give the owner a list of her prospects",
+      "optionD": "Get the owner to sign an extension",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Such a clause ordinarily requires the broker to give the owner a list of the buyers she negotiated with. It is due within a set number of days after the listing expires.",
+      "sourceQuestionId": "REBRDE-PRACT-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PRACT-005",
+      "category": "rebPractice",
+      "question": "On which figure do property managers usually base a percentage fee?",
+      "optionA": "Gross rent collected",
+      "optionB": "Gross potential rent",
+      "optionC": "Net operating income",
+      "optionD": "Value of the building",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Managers usually charge a percentage of the gross rents collected. A flat monthly amount, or a mix of the two, is also used.",
+      "sourceQuestionId": "REBRDE-PRACT-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PRACT-023",
+      "category": "rebPractice",
+      "question": "In appraising an apartment building, which cost counts as a fixed expense?",
+      "optionA": "Management fee",
+      "optionB": "Staff payroll",
+      "optionC": "Operating permits",
+      "optionD": "Grounds maintenance",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Property taxes, insurance, licenses and permits are fixed, as they have little to do with occupancy. Management fees, payroll and grounds maintenance are variable.",
+      "sourceQuestionId": "REBRDE-PRACT-023"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PRACT-046",
+      "category": "rebPractice",
+      "question": "A disabled tenant agrees to undo her alterations on leaving. How may the landlord secure the cost?",
+      "optionA": "A larger security deposit",
+      "optionB": "A nonrefundable alteration fee",
+      "optionC": "A higher monthly rent",
+      "optionD": "Payments into an interest-bearing escrow",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The landlord may not increase a customary security deposit for a person with a disability. Where necessary, the landlord may negotiate payments into an interest-bearing escrow account, up to the cost of the restorations.",
+      "sourceQuestionId": "REBRDE-PRACT-046"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PRACT-047",
+      "category": "rebPractice",
+      "question": "A new three-unit building has an elevator. Which units must meet the Fair Housing Act's accessible design rules?",
+      "optionA": "None of them",
+      "optionB": "All three",
+      "optionC": "Only those on the ground floor",
+      "optionD": "At least one",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The design rules cover only buildings of four or more units. There they reach every unit if the building has an elevator, and otherwise the ground-floor units.",
+      "sourceQuestionId": "REBRDE-PRACT-047"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PRACT-048",
+      "category": "rebPractice",
+      "question": "A brokerage's old office has a step at its door. When does the ADA require the step's removal?",
+      "optionA": "When the office is next remodeled",
+      "optionB": "When it can be done without much expense",
+      "optionC": "When a visitor files a complaint",
+      "optionD": "When the lease on the office renews",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A public accommodation must remove architectural barriers in existing facilities where that is readily achievable. This means without much difficulty or expense.",
+      "sourceQuestionId": "REBRDE-PRACT-048"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PRACT-049",
+      "category": "rebPractice",
+      "question": "Under the FTC's Telemarketing Sales Rule, how long after a purchase may a brokerage call a buyer on the do-not-call registry who never objected?",
+      "optionA": "90 days",
+      "optionB": "180 days",
+      "optionC": "540 days",
+      "optionD": "365 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The FTC's rule, which covers campaigns with more than one interstate call, makes room for an established business relationship. A purchase creates one for 540 days, and an inquiry creates one for only 90 days. The exception ends if she asks the firm itself to stop calling.",
+      "sourceQuestionId": "REBRDE-PRACT-049"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-PRACT-050",
+      "category": "rebPractice",
+      "question": "Two brokerages divide a county between them but set fees separately. How does federal antitrust law treat this?",
+      "optionA": "As legal, since fees stay independent",
+      "optionB": "As legal, if other firms compete there",
+      "optionC": "As illegal only if their fees rise",
+      "optionD": "As illegal, whatever they charge",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Dividing territories is market division, a form of collusion. Like price fixing, it can be prosecuted as a crime.",
+      "sourceQuestionId": "REBRDE-PRACT-050"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-ENV-014",
+      "category": "rebEnvironment",
+      "question": "EPA cannot recover $500,000 of cleanup costs. The work added $300,000 to a bona fide purchaser's land. What is its windfall lien?",
+      "optionA": "$200,000",
+      "optionB": "$300,000",
+      "optionC": "$500,000",
+      "optionD": "$800,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The lien is the lesser of the unrecovered cleanup costs and the rise in market value from the cleanup. Here the rise, $300,000, is the smaller figure.",
+      "sourceQuestionId": "REBRDE-ENV-014"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-ENV-017",
+      "category": "rebEnvironment",
+      "question": "Which tie to a site's polluter costs its buyer federal purchaser protection from cleanup liability?",
+      "optionA": "Being the polluter's sister",
+      "optionB": "Having rented land from the polluter",
+      "optionC": "Having sold supplies to the polluter",
+      "optionD": "Buying the site from the polluter",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A family tie to someone liable for the site, direct or indirect, defeats the protection. Ties created by the deed, a tenancy or a sale of goods do not.",
+      "sourceQuestionId": "REBRDE-ENV-017"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-ENV-009",
+      "category": "rebEnvironment",
+      "question": "A two-day radon test is planned. How long beforehand must the house's windows be kept closed?",
+      "optionA": "12 hours",
+      "optionB": "4 hours",
+      "optionC": "24 hours",
+      "optionD": "48 hours",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "For a test of two to four days, EPA calls for closed-house conditions from at least 12 hours before it starts until it ends.",
+      "sourceQuestionId": "REBRDE-ENV-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-ENV-043",
+      "category": "rebEnvironment",
+      "question": "How much interior paint per room may a paid contractor disturb in a 1965 rental as exempt minor maintenance?",
+      "optionA": "Up to 6 square feet",
+      "optionB": "Up to 2 square feet",
+      "optionC": "Up to 20 square feet",
+      "optionD": "Up to 100 square feet",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "EPA's renovation rule treats 6 square feet or less of painted surface per room as minor repair and maintenance indoors. The outdoor limit is 20 square feet.",
+      "sourceQuestionId": "REBRDE-ENV-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-ENV-044",
+      "category": "rebEnvironment",
+      "question": "A flood-zone house, without its land, is worth $300,000. From what cost is a renovation a substantial improvement under federal flood rules?",
+      "optionA": "$75,000",
+      "optionB": "$150,000",
+      "optionC": "$225,000",
+      "optionD": "$300,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "An improvement is substantial when its cost equals or exceeds 50 percent of the structure's market value before the work. Half of $300,000 is $150,000.",
+      "sourceQuestionId": "REBRDE-ENV-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-ENV-045",
+      "category": "rebEnvironment",
+      "question": "A developer must fill a wetland that the Clean Water Act covers. Who issues the permit?",
+      "optionA": "Environmental Protection Agency",
+      "optionB": "Fish and Wildlife Service",
+      "optionC": "Army Corps of Engineers",
+      "optionD": "Federal Emergency Management Agency",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Permits for dredged or fill material are issued by the Secretary of the Army, acting through the Chief of Engineers.",
+      "sourceQuestionId": "REBRDE-ENV-045"
+    }
+  },
+  {
+    "nationalId": "REBR-ENV-015",
+    "overrides": {
+      "state": "DE",
+      "questionId": "REBRDE-ENV-015",
+      "category": "rebEnvironment",
+      "sourceQuestionId": "REBR-ENV-015",
+      "question": "Under federal rules, how old may an environmental site inquiry's visual inspection be when the buyer takes title?",
+      "explanation": "The visual inspection must be done or updated within 180 days before the purchase. The inquiry as a whole must be done within one year before it.",
+      "optionA": "Up to 90 days",
+      "optionB": "Up to 1 year",
+      "optionC": "Up to 180 days",
+      "optionD": "Up to 2 years"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-ENV-046",
+      "category": "rebEnvironment",
+      "question": "For at least how long after a sale must the seller's broker keep the signed lead paint disclosure?",
+      "optionA": "1 year",
+      "optionB": "5 years",
+      "optionC": "7 years",
+      "optionD": "3 years",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The seller and any agent must keep a copy of the completed disclosure attachment for at least 3 years after the sale is completed.",
+      "sourceQuestionId": "REBRDE-ENV-046"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-ENV-047",
+      "category": "rebEnvironment",
+      "question": "A bank lends $420,000 on a one-family house in a special flood hazard area. What is the least flood coverage it must require?",
+      "optionA": "$250,000",
+      "optionB": "$420,000",
+      "optionC": "$210,000",
+      "optionD": "$500,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The bank must require the lesser of the loan balance and the federal program's coverage limit. That limit is $250,000 for a single-family building.",
+      "sourceQuestionId": "REBRDE-ENV-047"
+    }
+  },
+  {
+    "nationalId": "REBR-FIN-002",
+    "overrides": {
+      "state": "DE",
+      "questionId": "REBRDE-FIN-002",
+      "category": "rebFinance",
+      "sourceQuestionId": "REBR-FIN-002",
+      "question": "A builder's one loan covers 20 lots and frees each lot as it sells. What kind of mortgage is this?",
+      "explanation": "A blanket mortgage covers more than one parcel. Its release clause frees a parcel when a stated part of the loan is repaid.",
+      "optionA": "Package mortgage",
+      "optionB": "Blanket mortgage",
+      "optionC": "Wraparound mortgage",
+      "optionD": "Open-end mortgage"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-FIN-041",
+      "category": "rebFinance",
+      "question": "A seller keeps his old loan and takes back a larger note that includes its balance. What financing is this?",
+      "optionA": "Blanket mortgage",
+      "optionB": "Wraparound mortgage",
+      "optionC": "Open-end mortgage",
+      "optionD": "Subject-to purchase",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The new loan's principal includes the unpaid balance of the existing loan. It wraps around that loan and is in effect junior to it.",
+      "sourceQuestionId": "REBRDE-FIN-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-FIN-042",
+      "category": "rebFinance",
+      "question": "A home with an FHA-insured loan is appraised at $300,000. What is the buyer's minimum cash investment by statute?",
+      "optionA": "$9,000",
+      "optionB": "$15,000",
+      "optionC": "$10,500",
+      "optionD": "$30,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The buyer must pay at least 3.5 percent of the appraised value. That is $10,500 here.",
+      "sourceQuestionId": "REBRDE-FIN-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-FIN-043",
+      "category": "rebFinance",
+      "question": "A home's original value was $250,000. At what balance may a borrower who pays on time first request cancellation of PMI?",
+      "optionA": "$195,000",
+      "optionB": "$225,000",
+      "optionC": "$187,500",
+      "optionD": "$200,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The owner may ask in writing once the balance reaches 80 percent of the original value. That is $200,000.",
+      "sourceQuestionId": "REBRDE-FIN-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-FIN-044",
+      "category": "rebFinance",
+      "question": "A seller makes a buyer with a federally related loan use one title insurer, at $1,500. What does the seller owe?",
+      "optionA": "$4,500",
+      "optionB": "$1,500",
+      "optionC": "$3,000",
+      "optionD": "$10,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A seller may not make title insurance from a particular company a condition of the sale. The seller is liable for three times the charges, which is $4,500.",
+      "sourceQuestionId": "REBRDE-FIN-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-FIN-045",
+      "category": "rebFinance",
+      "question": "Which phrase in a brokerage's home loan ad forces the ad to state further credit terms?",
+      "optionA": "4.5% annual percentage rate",
+      "optionB": "30 years to repay",
+      "optionC": "Payments to fit your budget",
+      "optionD": "Low down payment",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The repayment period is a triggering term. So are the number or amount of payments, the down payment figure and any finance charge. The annual percentage rate alone is not.",
+      "sourceQuestionId": "REBRDE-FIN-045"
+    }
+  },
+  {
+    "nationalId": "REBR-FIN-014",
+    "overrides": {
+      "state": "DE",
+      "questionId": "REBRDE-FIN-014",
+      "category": "rebFinance",
+      "sourceQuestionId": "REBR-FIN-014",
+      "question": "With the APR still accurate, which change after the Closing Disclosure starts a new three-business-day wait?",
+      "explanation": "A new waiting period starts if a prepayment penalty is added, the loan product changes or the annual percentage rate becomes inaccurate.",
+      "optionA": "A $2,000 rise in the cash to close",
+      "optionB": "An added prepayment penalty",
+      "optionC": "A seller credit cut in half",
+      "optionD": "A title fee above its estimate"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-FIN-046",
+      "category": "rebFinance",
+      "question": "A current borrower's escrow account shows a $140 surplus at its yearly review. What must the servicer do?",
+      "optionA": "Refund it within 90 days",
+      "optionB": "Credit it to next year's payments",
+      "optionC": "Refund it within 30 days",
+      "optionD": "Hold it as an added cushion",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A surplus of $50 or more must be refunded within 30 days of the analysis. A smaller one may be credited to the next year's payments.",
+      "sourceQuestionId": "REBRDE-FIN-046"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-MATH-041",
+      "category": "rebMath",
+      "question": "A rectangular 2.5-acre lot is 242 feet wide. How deep is it?",
+      "optionA": "180 feet",
+      "optionB": "1,125 feet",
+      "optionC": "900 feet",
+      "optionD": "450 feet",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "An acre is 43,560 square feet, so the lot has 108,900. Dividing by the 242-foot width gives 450 feet.",
+      "sourceQuestionId": "REBRDE-MATH-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-MATH-042",
+      "category": "rebMath",
+      "question": "A fourplex rents at $1,500 a unit monthly, with 5% vacancy and $24,400 in yearly expenses. What value does an 8% cap rate give?",
+      "optionA": "$550,000",
+      "optionB": "$595,000",
+      "optionC": "$855,000",
+      "optionD": "$900,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Yearly rent is $72,000, or $68,400 after vacancy. Less expenses, net income is $44,000. Dividing by 8% gives $550,000.",
+      "sourceQuestionId": "REBRDE-MATH-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-MATH-043",
+      "category": "rebMath",
+      "question": "A $420,000 home is assessed at 60% of value and taxed at $1.85 per $100. What is the yearly tax?",
+      "optionA": "$7,770",
+      "optionB": "$4,662",
+      "optionC": "$3,108",
+      "optionD": "$2,520",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The assessed value is $252,000. Property tax is levied on value, so $1.85 for each $100 of it comes to $4,662.",
+      "sourceQuestionId": "REBRDE-MATH-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-MATH-044",
+      "category": "rebMath",
+      "question": "A $460,000 sale pays 6%. The listing brokerage gets 55% of it, and its agent gets 70% of that. What does the brokerage keep?",
+      "optionA": "$10,626",
+      "optionB": "$15,180",
+      "optionC": "$4,554",
+      "optionD": "$8,280",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The commission is $27,600, and the listing brokerage's part is $15,180. It pays its agent $10,626, which leaves $4,554.",
+      "sourceQuestionId": "REBRDE-MATH-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-MATH-045",
+      "category": "rebMath",
+      "question": "A $219,000 loan at 6% closes September 20. What is prepaid interest for September 20 through 30, using a 365-day year?",
+      "optionA": "$360",
+      "optionB": "$1,095",
+      "optionC": "$432",
+      "optionD": "$396",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Yearly interest is $13,140, or $36 a day. September 20 through 30 is 11 days, so the buyer prepays $396.",
+      "sourceQuestionId": "REBRDE-MATH-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-MATH-046",
+      "category": "rebMath",
+      "question": "A rental sells September 10, the buyer's day. September's $1,800 rent was paid on the 1st. What adjustment is due?",
+      "optionA": "Seller pays buyer $1,260",
+      "optionB": "Seller pays buyer $540",
+      "optionC": "Buyer pays seller $1,260",
+      "optionD": "Buyer pays seller $540",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "September has 30 days, so rent is $60 a day. The buyer owns the building for 21 of them, September 10 through 30, and is owed $1,260.",
+      "sourceQuestionId": "REBRDE-MATH-046"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-MATH-047",
+      "category": "rebMath",
+      "question": "An apartment building costs $687,500, including $137,500 for land. What is a full year's straight-line tax depreciation?",
+      "optionA": "$25,000",
+      "optionB": "$20,000",
+      "optionC": "$5,000",
+      "optionD": "$27,500",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Land is not depreciated, which leaves $550,000. Residential rental property is depreciated over 27.5 years, or $20,000 a year.",
+      "sourceQuestionId": "REBRDE-MATH-047"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-MATH-048",
+      "category": "rebMath",
+      "question": "A manager gets 7% of collected rent. Two of 24 units, at $1,250 monthly, stay empty all year. What is the yearly fee?",
+      "optionA": "$25,200",
+      "optionB": "$1,925",
+      "optionC": "$23,100",
+      "optionD": "$2,100",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rent is collected on 22 units, which is $330,000 a year. Seven percent of that is $23,100.",
+      "sourceQuestionId": "REBRDE-MATH-048"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-COM-001",
+      "category": "rebDECommission",
+      "question": "Six of the nine Delaware Real Estate Commission members attend a hearing. How many votes does discipline take?",
+      "optionA": "Three",
+      "optionB": "Four",
+      "optionC": "Six",
+      "optionD": "Five",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A majority of members is a quorum, so six can meet. No licensee may be disciplined without the affirmative vote of at least 5 members.",
+      "sourceQuestionId": "REBRDE-COM-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-COM-002",
+      "category": "rebDECommission",
+      "question": "What is the most the Delaware Real Estate Commission can charge a licensee as a penalty for one violation?",
+      "optionA": "$5,000",
+      "optionB": "$1,000",
+      "optionC": "$2,500",
+      "optionD": "$10,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The Commission may impose a monetary penalty of up to $5,000 for each violation. The $10,000 maximum is a court fine for repeat unlicensed practice.",
+      "sourceQuestionId": "REBRDE-COM-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-COM-003",
+      "category": "rebDECommission",
+      "question": "How much notice must a Delaware broker get before her license is temporarily suspended pending a hearing?",
+      "optionA": "5 calendar days",
+      "optionB": "24 hours",
+      "optionC": "15 days",
+      "optionD": "72 hours",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The licensee must get at least 24 hours' written or oral notice, so that a written response can be filed. The Commission must then receive any request for an expedited hearing within 5 calendar days after she is notified of the suspension.",
+      "sourceQuestionId": "REBRDE-COM-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-COM-004",
+      "category": "rebDECommission",
+      "question": "A broker's fraud in one Delaware sale costs three buyers $40,000 each. What is the Guaranty Fund's maximum total payment?",
+      "optionA": "$40,000",
+      "optionB": "$120,000",
+      "optionC": "$50,000",
+      "optionD": "$150,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The fund pays at most $50,000 for any one transaction or claim. The number of people harmed does not raise the limit.",
+      "sourceQuestionId": "REBRDE-COM-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-LIC-001",
+      "category": "rebDELicense",
+      "question": "Over the past 5 years, a licensed Delaware associate broker applicant closed 22 sales, 10 leases and 8 management deals. How many count toward the required 30?",
+      "optionA": "22",
+      "optionB": "30",
+      "optionC": "40",
+      "optionD": "32",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Sales and leases completed while licensed in the 5 years before applying count, which makes 32. Property management transactions are not eligible.",
+      "sourceQuestionId": "REBRDE-LIC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-LIC-002",
+      "category": "rebDELicense",
+      "question": "A Delaware license expired eight months ago. Besides late fees, what does reinstatement take?",
+      "optionA": "State law course and state exam",
+      "optionB": "Seven continuing education modules",
+      "optionC": "Full pre-licensing course and both exams",
+      "optionD": "State exam alone",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "After six months but before two years, the licensee pays late fees, completes the Delaware law course and passes the state portion of the exam. Before six months, the seven modules are enough.",
+      "sourceQuestionId": "REBRDE-LIC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-LIC-003",
+      "category": "rebDELicense",
+      "question": "A Delaware agent misses the April 30 renewal date. How long is late renewal open, and may she practice meanwhile?",
+      "optionA": "30 days, while practicing",
+      "optionB": "30 days, without practicing",
+      "optionC": "90 days, without practicing",
+      "optionD": "90 days, while practicing",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Late renewal is open for up to thirty days with a late fee. A licensee may not practice after the license has expired.",
+      "sourceQuestionId": "REBRDE-LIC-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-001",
+      "category": "rebDEConduct",
+      "question": "A Delaware broker advertises that she will buy any home she cannot sell. How soon after expiration must she settle?",
+      "optionA": "30 days",
+      "optionB": "90 days",
+      "optionC": "60 days",
+      "optionD": "120 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The broker has no more than sixty days after the listing or its extension expires. The price she will pay must be disclosed in the original listing agreement.",
+      "sourceQuestionId": "REBRDE-CON-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-002",
+      "category": "rebDEConduct",
+      "question": "What must a Delaware agent's internet ad for a listing include that a newspaper ad need not?",
+      "optionA": "Registered name of the brokerage",
+      "optionB": "Registered phone number of the brokerage",
+      "optionC": "Whether each phone number is office or cell",
+      "optionD": "City and state of the broker's main office",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Every ad for a listing needs the brokerage's name, its phone number and a label for each number. An internet ad must also give the city and state of the broker's main office.",
+      "sourceQuestionId": "REBRDE-CON-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-003",
+      "category": "rebDEConduct",
+      "question": "A Delaware listing agent plans to give the buyer a $1,000 rebate from her commission. What must she do?",
+      "optionA": "Tell her seller in writing",
+      "optionB": "Refuse, as rebates are banned",
+      "optionC": "Get the Commission's approval",
+      "optionD": "Nothing, if it is from her own share",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A licensee may give a buyer or seller a rebate directly. She must tell her own client in writing, in good time, about any rebate to the other party.",
+      "sourceQuestionId": "REBRDE-CON-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-004",
+      "category": "rebDEConduct",
+      "question": "When may a Delaware brokerage pay an agent's commissions to an LLC the agent created?",
+      "optionA": "If the LLC holds an agent's license",
+      "optionB": "If the LLC does no brokerage business",
+      "optionC": "If the client agrees in writing",
+      "optionD": "Never, as only she can be paid",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A brokerage may pay an entity the licensee created to receive compensation. One that does not engage in brokerage needs no approval from the Commission.",
+      "sourceQuestionId": "REBRDE-CON-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-005",
+      "category": "rebDEConduct",
+      "question": "A Delaware listing agreement covers only a sale. Continuous talks with the buyer end in a lease. Is the broker still owed compensation?",
+      "optionA": "Yes, if she drafts the lease",
+      "optionB": "No, unless the listing mentions a lease",
+      "optionC": "Yes, the listing carries over",
+      "optionD": "No, unless the buyer agrees in writing",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "If a sale turns into a lease through continuous negotiations, the broker is still entitled to compensation. A lease that later becomes a sale pays the broker only if an agreement or the lease provided for it.",
+      "sourceQuestionId": "REBRDE-CON-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-006",
+      "category": "rebDEConduct",
+      "question": "A Delaware home under contract stays on the market. When and how must the listing broker tell someone who asks?",
+      "optionA": "In writing, before an offer is made",
+      "optionB": "Orally, at the first inquiry",
+      "optionC": "Orally, before an offer is made",
+      "optionD": "In writing, at the first inquiry",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The listing broker must disclose the existing agreement in writing to anyone who inquires about the property. This is done when the initial inquiry is made.",
+      "sourceQuestionId": "REBRDE-CON-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-007",
+      "category": "rebDEConduct",
+      "question": "A new Delaware house gets its certificate of occupancy before any sale agreement. Which seller's form must the agent obtain?",
+      "optionA": "Standard condition report",
+      "optionB": "Updated new construction report",
+      "optionC": "Exempt property certification",
+      "optionD": "Builder's warranty statement",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The new construction report is for homes without a certificate of occupancy. If the certificate comes before an agreement of sale, the agent must get the standard report.",
+      "sourceQuestionId": "REBRDE-CON-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-008",
+      "category": "rebDEConduct",
+      "question": "Which Delaware home transfer still calls for the seller's written disclosure of known defects?",
+      "optionA": "Executor's sale from an estate",
+      "optionB": "Lease with an option to buy",
+      "optionC": "Sale by one co-owner to another",
+      "optionD": "Deed to a lender instead of foreclosure",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The disclosure law applies to a lease with an option to purchase. Transfers by a fiduciary of an estate, between co-owners and by deed in lieu of foreclosure are exempt.",
+      "sourceQuestionId": "REBRDE-CON-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-009",
+      "category": "rebDEConduct",
+      "question": "A Delaware agent knows of a house's past suicide and a registered sex offender nearby. A buyer asks in writing about both. Which must she disclose?",
+      "optionA": "Both",
+      "optionB": "Neither",
+      "optionC": "The suicide only",
+      "optionD": "The sex offender only",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Asked in writing about a suicide at the property, a licensee must answer truthfully. In a sale of a home of one to four units, facts about a registered sex offender in the community stay confidential without consent. She refers the buyer to the Delaware State Police for those.",
+      "sourceQuestionId": "REBRDE-CON-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-010",
+      "category": "rebDEConduct",
+      "question": "For at least how long must a Delaware broker keep records of the money received in a sale?",
+      "optionA": "2 years",
+      "optionB": "5 years",
+      "optionC": "7 years",
+      "optionD": "3 years",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Records of all money received or escrowed are kept for at least 3 years. They show its source, the dates, the depository and where the money finally went.",
+      "sourceQuestionId": "REBRDE-CON-010"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-011",
+      "category": "rebDEConduct",
+      "question": "A Delaware statutory agent, an independent contractor, misstates a lot's size. Neither seller nor broker knew. Who else is liable?",
+      "optionA": "The broker only",
+      "optionB": "The seller only",
+      "optionC": "Both the broker and the seller",
+      "optionD": "Neither the broker nor the seller",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The employing broker is vicariously liable even if the agent is an independent contractor. A client is not liable for the agent's misrepresentation without actual knowledge of it.",
+      "sourceQuestionId": "REBRDE-CON-011"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-012",
+      "category": "rebDEConduct",
+      "question": "A Delaware contract is silent on notice. A seller notifies only the buyer's designated agent. Who else counts as notified?",
+      "optionA": "The buyer's broker",
+      "optionB": "The buyer",
+      "optionC": "The buyer and her broker",
+      "optionD": "No one else",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Notice to a designated agent is also notice to that agent's client. It is not notice to the broker or the rest of the brokerage.",
+      "sourceQuestionId": "REBRDE-CON-012"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-013",
+      "category": "rebDEConduct",
+      "question": "What must a Delaware broker's policy be before her brokerage acts as common law agent in a house sale?",
+      "optionA": "To represent sellers and never buyers",
+      "optionB": "To let clients waive confidentiality",
+      "optionC": "Never to act as a dual agent",
+      "optionD": "To carry extra liability insurance",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "For a home of one to four units, the relationship must be in writing. The broker's policy must be to represent only one side and never both.",
+      "sourceQuestionId": "REBRDE-CON-013"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-014",
+      "category": "rebDEConduct",
+      "question": "Up to what length is a nonrenewable lease of a Delaware house exempt from the Consumer Information Statement?",
+      "optionA": "30 days",
+      "optionB": "90 days",
+      "optionC": "180 days",
+      "optionD": "120 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Nonrenewable leases of 120 days or less are exempt from the statement. The confidentiality duties still apply to them.",
+      "sourceQuestionId": "REBRDE-CON-014"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-015",
+      "category": "rebDEConduct",
+      "question": "A Delaware licensee is notified of a report of impairment. How soon must voluntary treatment's first screening take place?",
+      "optionA": "Within 30 days",
+      "optionB": "Within 7 days",
+      "optionC": "Within 60 days",
+      "optionD": "Within 90 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The initial evaluation and screen must happen within 30 days after the professional is notified. Seven days is the time the chairperson has to contact the person.",
+      "sourceQuestionId": "REBRDE-CON-015"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-016",
+      "category": "rebDEConduct",
+      "question": "An agent moves to another Delaware broker. How soon must the old broker file the signed transfer form?",
+      "optionA": "Within 24 hours",
+      "optionB": "Within 5 business days",
+      "optionC": "Within 10 business days",
+      "optionD": "Within 30 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The releasing broker files the form within 5 business days of getting the signatures of the agent and the new sponsoring broker.",
+      "sourceQuestionId": "REBRDE-CON-016"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-CON-017",
+      "category": "rebDEConduct",
+      "question": "No brokerage has advertised the units in a Delaware building. Which task may the property manager's unlicensed employee perform?",
+      "optionA": "Approve an applicant who meets set standards",
+      "optionB": "Explain a lease clause to an applicant",
+      "optionC": "Show an apartment to an applicant",
+      "optionD": "Cut the rent to win over an applicant",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An exempt employee may show residential rental units to prospective tenants. If a brokerage has advertised the unit, only a brokerage employee or a licensee may show it. The exempt employee may not approve applications, interpret a lease or change the set rent.",
+      "sourceQuestionId": "REBRDE-CON-017"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-001",
+      "category": "rebDETopics",
+      "question": "Under Delaware's Unit Property Act, a treasurer's statement to a condo buyer omitted $900 in assessments the former owner cannot pay. Who can be billed instead?",
+      "optionA": "The buyer alone",
+      "optionB": "The treasurer alone",
+      "optionC": "Every unit owner except the buyer",
+      "optionD": "Every unit owner, buyer included",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A buyer who gets the treasurer's written statement is not liable for more than it shows. But what cannot be promptly collected from the former owner may be reassessed as a common expense to all unit owners, and she is now one of them.",
+      "sourceQuestionId": "REBRDE-TOP-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-002",
+      "category": "rebDETopics",
+      "question": "Up to what size is a Delaware condominium that cannot expand exempt from most of the Common Interest Ownership Act?",
+      "optionA": "Up to 20",
+      "optionB": "Up to 4",
+      "optionC": "Up to 10",
+      "optionD": "Up to 50",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A condominium with no more than 20 units and no right to expand past 20 is subject to only two sections. Its declaration may still adopt the whole act.",
+      "sourceQuestionId": "REBRDE-TOP-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-003",
+      "category": "rebDETopics",
+      "question": "A Delaware landlord ends a month-to-month tenancy by notice given March 10. When does the 60-day period begin?",
+      "optionA": "March 10",
+      "optionB": "April 1",
+      "optionC": "March 11",
+      "optionD": "April 10",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Either side must give at least 60 days' written notice. The period begins on the first day of the month after the actual notice.",
+      "sourceQuestionId": "REBRDE-TOP-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-004",
+      "category": "rebDETopics",
+      "question": "A Delaware apartment rents for $1,800 a month. What is the highest application fee allowed?",
+      "optionA": "$50",
+      "optionB": "$90",
+      "optionC": "$180",
+      "optionD": "$360",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The limit is the greater of 10 percent of the monthly rent or $50. Ten percent of $1,800 is $180.",
+      "sourceQuestionId": "REBRDE-TOP-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-005",
+      "category": "rebDETopics",
+      "question": "A Delaware house sells for $500,000 where the county levies the full 1½% transfer tax. What state tax does the seller pay?",
+      "optionA": "$7,500",
+      "optionB": "$10,000",
+      "optionC": "$12,500",
+      "optionD": "$6,250",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The state rate drops from 3% to 2½% where the local government levies the full 1½%. The $12,500 state tax is split equally, so the seller pays $6,250.",
+      "sourceQuestionId": "REBRDE-TOP-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-006",
+      "category": "rebDETopics",
+      "question": "A Delaware deed says only that the owner does \"grant and convey\" the land. Which warranty results?",
+      "optionA": "Special warranty",
+      "optionB": "General warranty",
+      "optionC": "Warranty of habitability",
+      "optionD": "No warranty",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Unless limited, the words \"grant and convey\" operate as a special warranty. It covers claims of the grantor, the grantor's heirs and people claiming under them.",
+      "sourceQuestionId": "REBRDE-TOP-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-007",
+      "category": "rebDETopics",
+      "question": "Delaware's fair housing agency notifies a brokerage of a complaint. How long does the brokerage have to answer?",
+      "optionA": "10 days",
+      "optionB": "20 days",
+      "optionC": "30 days",
+      "optionD": "100 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The respondent may answer within 20 days after getting notice from the state's Division. The Division has 100 days from the filing of the complaint to finish its investigation, unless that is impracticable.",
+      "sourceQuestionId": "REBRDE-TOP-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-008",
+      "category": "rebDETopics",
+      "question": "A Delaware apartment lease ends with no damage or unpaid rent. How soon must the landlord return the deposit?",
+      "optionA": "Within 10 days",
+      "optionB": "Within 14 days",
+      "optionC": "Within 20 days",
+      "optionD": "Within 45 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The landlord must return what is owed of the deposit within 20 days after a residential rental agreement ends. Commercial leases are outside this rule.",
+      "sourceQuestionId": "REBRDE-TOP-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-009",
+      "category": "rebDETopics",
+      "question": "Delaware removes four of a broker's signs from a road's clear zone. What fines and fees get them back?",
+      "optionA": "$60",
+      "optionB": "$100",
+      "optionC": "$115",
+      "optionD": "$160",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Each sign brings a $25 civil fine and a $15 recovery fee. Four signs at $40 each come to $160.",
+      "sourceQuestionId": "REBRDE-TOP-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-010",
+      "category": "rebDETopics",
+      "question": "To outrank a Delaware buyer's old judgments, how soon after the deed must the seller's purchase money mortgage be recorded?",
+      "optionA": "Within 10 days",
+      "optionB": "Within 3 days",
+      "optionC": "Within 30 days",
+      "optionD": "Within 90 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A purchase money mortgage has priority over the buyer's earlier judgments if it is recorded within 10 days after the deed is recorded.",
+      "sourceQuestionId": "REBRDE-TOP-010"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-011",
+      "category": "rebDETopics",
+      "question": "Delaware farmland owes county tax, a tax ditch levy, a mortgage and a judgment. Which claim ranks second?",
+      "optionA": "Mortgage",
+      "optionB": "Tax ditch levy",
+      "optionC": "Judgment",
+      "optionD": "County tax",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Tax ditch taxes are a first and paramount lien on the land. Only the lien for state and county taxes comes ahead of them.",
+      "sourceQuestionId": "REBRDE-TOP-011"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-012",
+      "category": "rebDETopics",
+      "question": "A Delaware homeowners' association signs to buy its manufactured home community. How soon must ownership change, if no days are added?",
+      "optionA": "Within 30 days",
+      "optionB": "Within 60 days",
+      "optionC": "Within 90 days",
+      "optionD": "Within 120 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Once both parties sign the contract of sale, the change of ownership must be completed within 90 days. The parties may agree to extend that time in a writing both sign, and either may add unused days from the earlier 30-day periods by timely written notice.",
+      "sourceQuestionId": "REBRDE-TOP-012"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-013",
+      "category": "rebDETopics",
+      "question": "An emailed acceptance reaches a Delaware seller's chosen inbox Friday. She opens it Monday. When was it received?",
+      "optionA": "Monday, on being opened",
+      "optionB": "Friday, on leaving the buyer's outbox",
+      "optionC": "Monday, as the next business day",
+      "optionD": "Friday, on reaching the inbox",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "An electronic record is received when it enters the system the recipient designated, in a form that system can process. This is so even if no one is aware of it.",
+      "sourceQuestionId": "REBRDE-TOP-013"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-014",
+      "category": "rebDETopics",
+      "question": "A nonresident sells a Delaware rental house. When must the estimated income tax form for the sale be filed?",
+      "optionA": "With the deed, before it is recorded",
+      "optionB": "Within 30 days after settlement",
+      "optionC": "With her next yearly state return",
+      "optionD": "On the next quarterly tax date",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The form and any tax due go to the Recorder with the deed before the deed may be recorded. The payment is withheld from the net proceeds of the sale.",
+      "sourceQuestionId": "REBRDE-TOP-014"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-015",
+      "category": "rebDETopics",
+      "question": "Delaware's home inspection law covers residential buildings of up to how many units?",
+      "optionA": "2",
+      "optionB": "4",
+      "optionC": "6",
+      "optionD": "10",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The law defines a home inspection as a visual analysis of a residential building of 4 units or fewer, given as a written professional opinion.",
+      "sourceQuestionId": "REBRDE-TOP-015"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-TOP-016",
+      "category": "rebDETopics",
+      "question": "A home wind turbine has a 60-foot tower and 12-foot blades. What setback may a Delaware homeowners' association require at most?",
+      "optionA": "60 feet",
+      "optionB": "84 feet",
+      "optionC": "72 feet",
+      "optionD": "144 feet",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The rule may be no stricter than 1.0 times the turbine height. Height is the tower plus the length of one blade, or 72 feet.",
+      "sourceQuestionId": "REBRDE-TOP-016"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-BRK-001",
+      "category": "rebDEBroker",
+      "question": "A Delaware sale agreement is fully signed Friday at noon. It sets no deposit date, and no holiday is near. When is the deposit due at the latest?",
+      "optionA": "Noon on Monday",
+      "optionB": "Noon on Tuesday",
+      "optionC": "Noon on the next Friday",
+      "optionD": "Noon on Wednesday",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The broker has 72 hours from the last signature, not counting weekends and federal holidays. Skipping Saturday and Sunday brings the deadline to Wednesday at noon.",
+      "sourceQuestionId": "REBRDE-BRK-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-BRK-002",
+      "category": "rebDEBroker",
+      "question": "The Commission examines a Delaware broker's escrow records. Which figure must they clearly show at all times?",
+      "optionA": "The broker's own money in the account",
+      "optionB": "The interest owed to each client",
+      "optionC": "The commission due on each deposit",
+      "optionD": "The highest balance held that year",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The records must clearly show the amount of the broker's personal funds in escrow at all times. They are kept for at least 3 years.",
+      "sourceQuestionId": "REBRDE-BRK-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-BRK-003",
+      "category": "rebDEBroker",
+      "question": "What is the youngest age at which a person can hold a Delaware broker's license?",
+      "optionA": "18",
+      "optionB": "23",
+      "optionC": "21",
+      "optionD": "25",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A broker must meet the associate broker requirements, which include being at least 23. Eighteen is the minimum age for a salesperson.",
+      "sourceQuestionId": "REBRDE-BRK-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-BRK-004",
+      "category": "rebDEBroker",
+      "question": "At least how many continuous years of real estate services experience must a Delaware branch office's on-site supervisor have?",
+      "optionA": "2 years",
+      "optionB": "3 years",
+      "optionC": "5 years",
+      "optionD": "10 years",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The supervisor may be any licensee with at least 5 years of continuous real estate services experience.",
+      "sourceQuestionId": "REBRDE-BRK-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-BRK-005",
+      "category": "rebDEBroker",
+      "question": "A foreclosure consultant lends money to a Delaware homeowner. What is the highest yearly interest allowed?",
+      "optionA": "5%",
+      "optionB": "12%",
+      "optionC": "18%",
+      "optionD": "8%",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A foreclosure consultant may not take interest or other compensation above 8% a year on a loan to the homeowner. A fee for the consulting is not due until every promised service is done.",
+      "sourceQuestionId": "REBRDE-BRK-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-BRK-006",
+      "category": "rebDEBroker",
+      "question": "What must be paid in full before Delaware's Division of Motor Vehicles transfers a mobile home's title?",
+      "optionA": "County taxes on it",
+      "optionB": "Lot rent owed to the park",
+      "optionC": "Realty transfer tax on it",
+      "optionD": "State sales tax on it",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The title of a mobile home may not be transferred until all county taxes levied where it is located have been paid in full.",
+      "sourceQuestionId": "REBRDE-BRK-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-BRK-007",
+      "category": "rebDEBroker",
+      "question": "A new Delaware home costs $480,000. From what cost must unfinished work at settlement be escrowed?",
+      "optionA": "$2,400",
+      "optionB": "$4,800",
+      "optionC": "$9,600",
+      "optionD": "$24,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Escrow is required when unfinished work costs 1 percent or more of the contract price. One percent of $480,000 is $4,800.",
+      "sourceQuestionId": "REBRDE-BRK-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-BRK-008",
+      "category": "rebDEBroker",
+      "question": "A Delaware broker is unpaid for selling an office building. Who may file her commercial broker's lien?",
+      "optionA": "The broker herself",
+      "optionB": "The title company",
+      "optionC": "A Delaware attorney",
+      "optionD": "The listing agent",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Only an attorney in good standing with the Delaware bar may file the affidavit and notice of a broker's lien.",
+      "sourceQuestionId": "REBRDE-BRK-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-BRK-009",
+      "category": "rebDEBroker",
+      "question": "A buyer defaults on a Delaware conditional sales agreement. How long after written notice may he redeem the house by full payment?",
+      "optionA": "30 days",
+      "optionB": "60 days",
+      "optionC": "90 days",
+      "optionD": "120 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The agreement must let the buyer redeem by paying the full remaining amount within 120 days of written notice. If he does not, it converts to a landlord and tenant agreement.",
+      "sourceQuestionId": "REBRDE-BRK-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "DE",
+      "questionId": "REBRDE-BRK-010",
+      "category": "rebDEBroker",
+      "question": "A Delaware broker will charge for loan modification help. How long before signing must the homeowner get the contract?",
+      "optionA": "24 hours",
+      "optionB": "3 days",
+      "optionC": "5 days",
+      "optionD": "10 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The homeowner must have the unchanged contract to review for at least 24 hours before signing it. The exemption for real estate licensees covers negotiating with the lender on a home listed by the broker or her brokerage, and only if no additional fee is charged.",
+      "sourceQuestionId": "REBRDE-BRK-010"
+    }
+  }
+]

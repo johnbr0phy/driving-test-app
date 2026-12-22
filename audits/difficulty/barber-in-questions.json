@@ -45,14 +45,14 @@
     },
     "BARBERIN-LAW-004": {
       "mistakes": {
-        "0": "Uses the minimum education figure from the out-of-state applicant rule",
-        "2": "Assumes barbering needs somewhat fewer hours than a full cosmetology course",
-        "3": "Carries over a higher requirement used in some other states"
+        "0": "The reader believes Indiana uses the 1,000-hour barber program found in some other states, or misapplies the 1,000-hour floor that Indiana uses only when crediting practice by barbers licensed in another jurisdiction.",
+        "2": "The reader believes Indiana sets a barber program length between the 1,000-hour and 1,500-hour programs, not knowing that the statute requires at least 1,500 hours.",
+        "3": "The reader assumes that Indiana barber school takes about as long as a full year of full-time work, 2,000 hours, and so overstates the statutory minimum."
       },
-      "defence": "All four are hour totals used for barber or beauty programs somewhere. Only the Indiana statute picks 1,500.",
+      "defence": "All four options are round hour totals in the same form and each is a believable length for a state barber program, and the stem gives no hint of the size. Choosing 1,500 reliably requires knowing Indiana's own minimum in IC 25-8-12.1-3(2)(A); the options-only pick had no cue that could be confirmed.",
       "revision": "c651244273c781f22d237847e7e4c54456e9828fad61081ff2173fbd878ae17c",
       "novice": "knowledge",
-      "rule": "Must know Indiana's school training hours.",
+      "rule": "One has to know Indiana's minimum barber school hours: all four round totals (1,000, 1,250, 1,500, 2,000) are believable state requirements, and the stem and order of values give no clue which one Indiana uses.",
       "pick": 1,
       "why": "S"
     },
@@ -474,14 +474,14 @@
     },
     "BARBERIN-SAF-027": {
       "mistakes": {
-        "0": "Assumes it must be offered in the first working week",
-        "1": "Assumes a month for new-hire paperwork",
-        "2": "Thinks it can wait for the end of a probation period"
+        "0": "The reader believes the vaccine must be offered within the first working week on the job, treating the start of work as the deadline and not knowing the rule allows 10 working days.",
+        "1": "The reader assumes the vaccine follows a common one-month onboarding window, like other new-hire paperwork, and so allows three times the period in the bloodborne pathogens rule.",
+        "2": "The reader confuses the vaccine deadline with a typical 90-day probation period and believes the employer can wait until the new employee is confirmed in the job."
       },
-      "defence": "All four are plausible new-hire deadlines, and a guesser cannot derive the federal number.",
-      "revision": "e798c7e5aa48a97aa743357a66a01129d5ae5f8512e688b8132109fd568b11ff",
+      "defence": "All four options are working-day periods with the same wording and each is a believable compliance window, so neither the stem nor the form points to 10. Choosing it reliably requires knowing the hepatitis B deadline in 29 CFR 1910.1030(f)(2)(i); the options-only pick had no cue that could be confirmed.",
+      "revision": "93b136d2e2ef01abf7b5e7bd0175f2c34018e0e86cd187fad1c9195154b8ad86",
       "novice": "knowledge",
-      "rule": "Must know the 10 working day vaccine deadline.",
+      "rule": "One has to know the bloodborne pathogens deadline for offering the hepatitis B vaccine after initial assignment (10 working days): 5, 10, 30 and 90 working days all sound like plausible compliance windows.",
       "pick": 3,
       "why": "S"
     },

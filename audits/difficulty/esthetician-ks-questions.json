@@ -1,0 +1,1308 @@
+{
+  "author": "builder-esthetician-ks",
+  "novice": "esth-ks-novice-reader",
+  "choices": "esth-ks-choices-reader",
+  "reviewer": "reader-esthetician-ks",
+  "items": {
+    "ESTHKS-LAW-001": {
+      "mistakes": {
+        "1": "Takes the manicurist's total, thinking a skin-only license is as short as a nail license.",
+        "2": "Takes the cosmetologist's total, assuming every beauty license needs the same training.",
+        "3": "Remembers the esthetician minimum that applied before July 2009."
+      },
+      "defence": "All four are real training totals in the same statute, so only knowing which one goes with a current esthetics applicant settles it.",
+      "revision": "6461ac819976bd71c48f78ccea526201e4716ac5ce9bddcc9998cfaefaf74d35",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas esthetics clock hour requirement.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKS-LAW-002": {
+      "mistakes": {
+        "0": "Takes the manicuring student's threshold for the esthetics one.",
+        "1": "Takes the cosmetology student's threshold, assuming all students wait the same time.",
+        "3": "Takes the electrology student's threshold, or rounds to a tidy hundred."
+      },
+      "defence": "Every figure is a real threshold in the same rule, one for each course, so nothing in the options points to esthetics.",
+      "revision": "6ddf0279bb0bb0eacd764b9856b675ae7638d915aa036b974633cbf8181cfa53",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas training hour threshold for public work.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKS-LAW-003": {
+      "mistakes": {
+        "0": "Counts two years but from the exact issue day rather than the month end.",
+        "2": "Uses the month end but applies the clinic license's one-year term.",
+        "3": "Assumes a plain one-year license that ends on its anniversary."
+      },
+      "defence": "The dates cross two terms with two end points, so both the two-year term and the month-end rule must be known.",
+      "revision": "d659ab9e4bb81769f1d0d1c80da6ea50ed9787896ca4c488cba9f2e0e446acc8",
+      "novice": "knowledge",
+      "rule": "Must know Kansas license terms and end-of-month expiry to pick among four dates.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-LAW-004": {
+      "mistakes": {
+        "0": "Carries the esthetics instructor's 20-hour continuing education duty over to a practitioner.",
+        "1": "Thinks the board checks that a licensee is still working through an employer's statement.",
+        "2": "Mixes up the practitioner's renewal with the inspection report a clinic displays."
+      },
+      "defence": "Continuing education is what most licensing systems ask for, so a guesser is drawn away from the exam unless the Kansas statute is known.",
+      "revision": "7d52f1820c9b304255de4a3e592a17d794386ca8e3ad19242f042d4c3ecef4a7",
+      "novice": "knowledge",
+      "rule": "Must know Kansas asks for a written renewal exam; continuing education proof is the natural lure.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHKS-LAW-005": {
+      "mistakes": {
+        "1": "Uses the clinic license's 60-day late renewal window.",
+        "2": "Uses the school license's 30-day late renewal window.",
+        "3": "Assumes the harsher penalty starts only after a full year of lapse."
+      },
+      "defence": "Each period is a real or natural licensing deadline, so the six-month line for practitioners has to be known.",
+      "revision": "fd8e15a6dfab9690db0c60977ec3ec7882decd8128cef0977e8ad4717bd10f26",
+      "novice": "knowledge",
+      "rule": "Must know when the Kansas reinstatement penalty attaches.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-LAW-006": {
+      "mistakes": {
+        "0": "Takes the esthetics school's late window for the clinic's.",
+        "1": "Assumes a standard three-month grace period.",
+        "3": "Takes the esthetician's own six-month late window for the clinic's."
+      },
+      "defence": "Kansas sets a different late window for a school, a clinic and a practitioner, so the pairing itself is what is tested.",
+      "revision": "1a8a91eea762cedc410ba9602da3a47b39ab95a058efe2f71b551036e0b61b51",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas late renewal window.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKS-LAW-007": {
+      "mistakes": {
+        "0": "Knows the one-year term but counts from the issue day.",
+        "1": "Applies the practitioner's two-year term and counts from the issue day.",
+        "2": "Uses the month end but gives the clinic the practitioner's two-year term."
+      },
+      "defence": "The four dates are balanced over two terms and two end points, so a right guess without the clinic's one-year rule is chance.",
+      "revision": "110f61dda0d3b2cf9e7691989793d8bcef8b8d7943808b305212b404e3f6baa7",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas clinic license term and month-end expiry.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKS-LAW-008": {
+      "mistakes": {
+        "0": "Borrows the common age-55 threshold for senior discounts and plans.",
+        "2": "Assumes senior status follows the traditional retirement age of 65.",
+        "3": "Assumes it follows the earliest Social Security retirement age."
+      },
+      "defence": "Each age is a familiar senior threshold elsewhere, so the Kansas figure cannot be reasoned out.",
+      "revision": "75b9e8c301d7ffc6d0dc24b20bcac3a061f9219222f96d5632575d269962c9ea",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas senior status age.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-LAW-009": {
+      "mistakes": {
+        "1": "Assumes a small first-offense fine rather than the statutory ceiling.",
+        "2": "Takes the cap for disciplining a licensee for the cap on an unlicensed person.",
+        "3": "Assumes unlicensed practice draws a heavy penalty in the thousands."
+      },
+      "defence": "The licensee cap of $1,000 sits beside the answer, so a learner must separate the two fining sections.",
+      "revision": "7a11365d2b64f2c07d24eee8d0b0af0de34696923c8f2ce0e8e4bbfda8b9b007",
+      "novice": "knowledge",
+      "rule": "Must know the statutory fine cap among four similar dollar amounts.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHKS-LAW-010": {
+      "mistakes": {
+        "0": "Assumes the age at which many can start beauty school is enough for the license.",
+        "2": "Assumes a professional license needs the age of 21.",
+        "3": "Assumes adulthood is the minimum for any license."
+      },
+      "defence": "Most people expect 18, so the answer runs against general intuition.",
+      "revision": "cf2a9b7babd40599fcb5209176c0132dd6d051dbc1d78389e11ee72e5fed0420",
+      "novice": "knowledge",
+      "rule": "Must know Kansas sets 17; a beginner would likely guess 18.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKS-LAW-011": {
+      "mistakes": {
+        "0": "Thinks the off-site rule exists only for home visits and overlooks the client's workplace.",
+        "1": "Counts a hotel room as the client's temporary residence.",
+        "3": "Thinks a personal license lets her work anywhere once the client agrees."
+      },
+      "defence": "The narrower and wider options are all sensible policies, so the statute's pair of places has to be known.",
+      "revision": "f6cf97fd8bae8c9c55d6609aaf49b11fbacacfafa17a1a62fa5fa43dd6919a8e",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas off-site location limit; 'home only', 'home or office' and 'home or hotel room' are all plausible restrictions.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHKS-LAW-012": {
+      "mistakes": {
+        "0": "Confuses a move with a change of ownership, which calls for written notice.",
+        "1": "Thinks a paid-up license follows the business for the rest of its term.",
+        "2": "Thinks a fresh inspection is enough to shift an existing license."
+      },
+      "defence": "Transfer with notice or inspection is how many permits work, so the learner must know this one is tied to the premises.",
+      "revision": "4c36c725b98752300b159390f3ff62c735719bdb399c4b9eca6acd9db1aaed45",
+      "novice": "knowledge",
+      "rule": "One has to know that a Kansas clinic license is tied to the licensed address and does not transfer on a move; transfer-after-inspection and transfer-with-notice are equally plausible to a novice.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKS-LAW-013": {
+      "mistakes": {
+        "0": "Assumes a standard one-month notice period.",
+        "2": "Assumes the license must go back within a working week.",
+        "3": "Assumes a long wind-down period after a business closes."
+      },
+      "defence": "Four plain deadlines in the same unit give no clue to the figure.",
+      "revision": "85569f908c753c112aff78893ae30fb3b12bedde4f1f145f4243e3573986f635",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas surrender deadline.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHKS-LAW-014": {
+      "mistakes": {
+        "0": "Assumes the usual one-month notice period.",
+        "1": "Confuses it with the clinic's 60-day late renewal window.",
+        "3": "Takes the deadline for surrendering a license after closing."
+      },
+      "defence": "The closing deadline of 10 days sits beside the answer, so the learner must keep the two events apart.",
+      "revision": "4b56c595a81ec0aae2ba52b74730c268ab25d68e11ec8684927b16fb0c819b09",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas notice period for a sale.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKS-LAW-015": {
+      "mistakes": {
+        "1": "Assumes twice-yearly visits like those in some food businesses.",
+        "2": "Links the inspection to the clinic's yearly license renewal.",
+        "3": "Mistakes the three years the sterilizer test log is kept for the inspection cycle."
+      },
+      "defence": "The yearly clinic license pulls toward one year, so the two-year cycle has to be known.",
+      "revision": "495b60f095b66d44f7805e45e5e2dc37e902520073214d49c6703c8190189dbf",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas routine inspection interval; one, two, three years and six months are all believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKS-LAW-016": {
+      "mistakes": {
+        "0": "Assumes ordinary nine-to-five office hours.",
+        "1": "Has the right start but ends with a government office day.",
+        "2": "Has the right end but starts at a usual shop opening time."
+      },
+      "defence": "The options pair two starts with two ends, so both limits must be known.",
+      "revision": "d1c04e56f34d101130caab7bb8be9d5fdab29b0883606c96560105b833456665",
+      "novice": "knowledge",
+      "rule": "Must know the exact Kansas inspection hours; the four ranges are near twins.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKS-LAW-017": {
+      "mistakes": {
+        "0": "Takes the routine two-year inspection cycle for the look-back period.",
+        "1": "Thinks a new owner is watched for only a half-year probation.",
+        "3": "Thinks of a 90-day opening check on a new business."
+      },
+      "defence": "Two years appears in the same rule for routine visits, so the learner has to separate the two periods.",
+      "revision": "fc9ae8250213649470a96d55f454001dedba66841130c707bedaedb77df6e7c9",
+      "novice": "knowledge",
+      "rule": "Must know the period after an ownership change during which extra inspections can occur; all four durations are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKS-LAW-018": {
+      "mistakes": {
+        "1": "Assumes a one-month administrative deadline.",
+        "2": "Assumes it is due within the first week of classes.",
+        "3": "Assumes the school can file it after a trial period of several weeks."
+      },
+      "defence": "Nothing in four plain day counts points to the statutory one.",
+      "revision": "1cdb116934bf4e61e4ac14d743cd317632e21200b49c7b2d69bf412a65aaa95a",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas apprentice application deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-LAW-019": {
+      "mistakes": {
+        "0": "Takes the esthetician's own course length for the instructor course.",
+        "2": "Takes the longer route meant for a person without the year of practice.",
+        "3": "Assumes a year of work leaves only a short teaching course."
+      },
+      "defence": "Both 300 and 450 are real routes, so the learner must know which one the year of practice opens.",
+      "revision": "c63e9e00873f838faeebc78c227c8ba2215d2a8b1ff8d92b2b20b854154945cc",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas instructor hours for a one-year practitioner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-LAW-020": {
+      "mistakes": {
+        "0": "Assumes the board that licenses clinics also writes the sanitation standards.",
+        "1": "Treats sanitation as a workplace safety matter for a labor agency.",
+        "2": "Thinks the agency that registers disinfectants also sets the salon standards."
+      },
+      "defence": "The licensing board is the natural guess, so a learner has to know the split between the two state bodies.",
+      "revision": "cc5aff0f62f58856b64648cb47f3f7fff5cf7d5c054a0d496550e88571b3b641",
+      "novice": "knowledge",
+      "rule": "Must know the statute gives sanitation standards to the secretary of health and environment; a beginner would pick the Board of Cosmetology.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-LAW-021": {
+      "mistakes": {
+        "0": "Assumes the usual one-year ceiling for a serious misdemeanor.",
+        "2": "Assumes a one-month term like that for the lowest class of misdemeanor.",
+        "3": "Takes the minimum term in the statute for the maximum."
+      },
+      "defence": "The statute's own minimum is among the options, so the learner must know the range and which end is asked.",
+      "revision": "4db784f0a11f7a8c95fd02455a87d070779242f93925d58bc2808a1ba12c98e4",
+      "novice": "knowledge",
+      "rule": "Must know the statute's maximum jail term.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKS-LAW-022": {
+      "mistakes": {
+        "1": "Thinks the exception is kept for people late in a long career, so sets the minimum well above the statute.",
+        "2": "Thinks experience replaces schooling here after five years, as many job postings allow.",
+        "3": "Thinks about three two-year license terms are enough experience to stand in for the diploma."
+      },
+      "defence": "The figures are plain year counts and all could be a fair minimum, so only the statute for people licensed elsewhere settles it.",
+      "revision": "ce9de7e46c38cec3ee42b94d2812ba11b6b96d1344012124064de8c28f77d1ab",
+      "novice": "knowledge",
+      "rule": "One has to know the Kansas figure for years of out-of-state licensure that substitutes for the diploma; 5, 7, 10 and 15 are all plausible and neither the stem nor the order of values points to one.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKS-LAW-023": {
+      "mistakes": {
+        "0": "Assumes part-time study may stretch to three years as in college programs.",
+        "1": "Gives a part-time student a single year, as if attending near full time.",
+        "3": "Assumes part-time simply doubles a one-year course."
+      },
+      "defence": "Four round periods look equally natural for part-time study, so the statutory limit must be known.",
+      "revision": "336da9c1331b2d6399fc0e8dbfefbe13658dc27c8fba4b8048c814c7c0800327",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas part-time completion limit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKS-LAW-024": {
+      "mistakes": {
+        "0": "Overstates the rule, thinking the home must be sealed off while clients are present.",
+        "1": "Confuses the partition door with a one-way security or exit door.",
+        "2": "Thinks keeping clients out is done by a notice rather than by keeping the door shut."
+      },
+      "defence": "A lock or a sign is a sensible safeguard too, so the learner must know what the partition rule itself asks.",
+      "revision": "e4ef712383a3fac4721d8303c18fc904dae6490ac48f975680beeaac253e816b",
+      "novice": "knowledge",
+      "rule": "Must know the rule's wording; staff-only sign, closed and locked are all reasonable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKS-LAW-025": {
+      "mistakes": {
+        "0": "Confuses the notice with the 60-day window for a clinic's late renewal.",
+        "2": "Confuses it with the 10 days for surrendering a closed clinic's license.",
+        "3": "Assumes a three-month advance reminder."
+      },
+      "defence": "Each period is used elsewhere in licensing, so the notice period cannot be reasoned from the options.",
+      "revision": "1688dcef0494d72a3c2a1fa412765f552b338d0f3c2cd7ab769b33bafa6a264a",
+      "novice": "knowledge",
+      "rule": "Must know the notice period for license expiry; 30, 60 and 90 days are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKS-SAFE-001": {
+      "mistakes": {
+        "0": "Thinks any disposable glove qualifies, including thin food-service gloves.",
+        "1": "Knows nitrile is approved but overlooks that the glove must be single-use.",
+        "2": "Knows latex is approved but thinks washing makes a glove fit for reuse."
+      },
+      "defence": "Material and single use are both tested, and vinyl is often thought the weaker material, so the list of three has to be known.",
+      "revision": "566e3e112d2d173342feedfba0beb436445e942f94ea6725e091bcf38b483b5b",
+      "novice": "knowledge",
+      "rule": "Must know Kansas's definition: whether protective gloves are single-use or reusable and which materials count (nitrile, vinyl, polyethylene, latex).",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-002": {
+      "mistakes": {
+        "1": "Thinks one tied bag is enough for a small blood-stained item.",
+        "2": "Thinks anything with blood on it belongs in the sharps container.",
+        "3": "Knows the double bag but sends a soft item to the sharps container."
+      },
+      "defence": "The options cross bagging with container, so both halves of the blood exposure rule are needed.",
+      "revision": "30071c68fdb8fd0930559a5e5ba6aa2e46f9535836f0de4a1f849cbf3ea74939",
+      "novice": "knowledge",
+      "rule": "Sharps container is easy to reject for cotton, but single versus double bagging needs the Kansas rule.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-003": {
+      "mistakes": {
+        "0": "Thinks fungus on used towels makes the warmer the next risk.",
+        "1": "Thinks of the surface each client touches at check-in, not the area the rule names.",
+        "3": "Thinks of the restroom as the part of a clinic that most needs disinfecting."
+      },
+      "defence": "Any of the four could be cleaned sensibly, so the third place named in the rule has to be known.",
+      "revision": "ca1af71712a837590d97ddf29b4e78fcf1f9b57b1c8111f2bf3e4cb5e37509e6",
+      "novice": "knowledge",
+      "rule": "Must know which extra area the Kansas rule names after ringworm; the towel warmer is a tempting guess but nothing settles it.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-004": {
+      "mistakes": {
+        "0": "Confuses the solution with the tools, which are disinfected after every client.",
+        "1": "Thinks a clear solution can be stretched to a second day.",
+        "2": "Thinks the solution lasts a week if it does not look dirty."
+      },
+      "defence": "The stem's clear solution invites waiting longer, so the learner must know that the daily limit runs regardless.",
+      "revision": "ca39f8edfe4c37b29a9c51b304539088a276280e6542c2ac6b3815cab2593e34",
+      "novice": "knowledge",
+      "rule": "Must know Kansas requires daily changes rather than after each client or every other day.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-005": {
+      "mistakes": {
+        "1": "Takes a quick dip to be enough because bleach acts fast.",
+        "2": "Halves the time, thinking of a short sanitizer soak.",
+        "3": "Assumes longer is required for full disinfection, as with a sterilizing soak."
+      },
+      "defence": "Disinfectant labels vary in contact time, so the rule's bleach figure must be known.",
+      "revision": "ec40121793acd3570fdac1536df5e31a5102ceabc14001202e1733c1245fc38f",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas bleach immersion time.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-006": {
+      "mistakes": {
+        "0": "Thinks alcohol on every surface is the way to treat a tool that cannot get wet.",
+        "1": "Applies the total immersion rule for nonelectrical tools to an electrical one.",
+        "3": "Thinks a light spray is enough and that contact time does not matter for electrical parts."
+      },
+      "defence": "The learner must know that electrical tools have their own method, between full immersion and a quick mist.",
+      "revision": "c3384f5c5f49b01715c0649bc3aab45850dd7dcb3d397c00c9e2ff37a659bf62",
+      "novice": "knowledge",
+      "rule": "Immersing an electric brush is easy to reject, but saturating the contact part versus an alcohol wipe or mist requires the Kansas wording.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-007": {
+      "mistakes": {
+        "0": "Thinks the disinfectant should be left to dry on the tool.",
+        "2": "Reverses the order, putting the cleaning step after disinfection.",
+        "3": "Thinks alcohol is needed as a final germ-killing step."
+      },
+      "defence": "Air-drying and an alcohol wipe are common habits, so the required next step has to be known.",
+      "revision": "53b2381a885ecd16c75b0e6b7ffeeb6f19d0e43bd8e317eb66928c4defaa8e41",
+      "novice": "knowledge",
+      "rule": "Must know Kansas requires a potable water rinse rather than air-drying, which is just as plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-008": {
+      "mistakes": {
+        "1": "Takes the wrapping used for sterilizing for the holding place of soiled tools.",
+        "2": "Thinks used tools may wait in the open if kept off the bare counter.",
+        "3": "Thinks a tool can go straight into disinfectant before cleaning."
+      },
+      "defence": "Dropping tools into the soak is a common habit, so the separate holding container must be known.",
+      "revision": "dda98b98d0493ffa5ab4e06fd5719e077337310cb91d1e03e2e352344f1e8168",
+      "novice": "knowledge",
+      "rule": "Must know Kansas wants a labeled covered container rather than the soak or a pouch.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-009": {
+      "mistakes": {
+        "0": "Applies the after-each-service rule for tools to the warmer.",
+        "1": "Confuses it with the monthly spore test of a sterilizer.",
+        "2": "Thinks a warmer holds only clean towels and needs a weekly wipe."
+      },
+      "defence": "The rules use after-each-service, daily and monthly for different equipment, so the pairing must be known.",
+      "revision": "b905dac1b873cf65cbae5f502ce250a725229e1e1a5bf7ddb5c08c86011e6d28",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas towel warmer disinfection interval.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKS-SAFE-010": {
+      "mistakes": {
+        "0": "Thinks bulk packaging marks a throwaway product.",
+        "1": "Thinks contact with a client by itself makes any item disposable.",
+        "3": "Trusts the manufacturer's label, which the definition expressly sets aside."
+      },
+      "defence": "The word disposable on a label is the obvious pick, and the definition overrides it.",
+      "revision": "a1cad887c0938ba0c8f062296b22679ccd4dbc7a37021966cd9551952f96dff0",
+      "novice": "knowledge",
+      "rule": "Must know Kansas's definition turns on porosity; touching the face or a disposable label are tempting.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-011": {
+      "mistakes": {
+        "0": "Takes the ten-minute chemical soak as a guide to the steam cycle.",
+        "2": "Thinks extra minutes are built in for wrapped tools.",
+        "3": "Thinks steam takes about as long as the 60-minute dry-heat cycle."
+      },
+      "defence": "Four parallel ranges look alike, and only the steam rule separates them.",
+      "revision": "9f80d0f8722833d52924b8babf8fccefdd5e876d24c4f1b8bb84506b94da7944",
+      "novice": "knowledge",
+      "rule": "Must know the minute range in Kansas's autoclave rule; four parallel ranges, and general autoclave lore (15 to 20 or 25 to 30) does not settle which the rule uses.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKS-SAFE-012": {
+      "mistakes": {
+        "1": "Thinks the hotter dry-heat cycle can be halved again.",
+        "2": "Uses the top of the steam autoclave range.",
+        "3": "Pairs the time for 320 degrees with the hotter setting."
+      },
+      "defence": "The rule holds two dry-heat pairs and a steam time, so the match of time to temperature must be known.",
+      "revision": "964a88a8ded606ff36822e688bb334ccc8ff64838635959e0cd05e9268e4ad8b",
+      "novice": "knowledge",
+      "rule": "Must know the dry-heat holding time at 340 F in the Kansas rule.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKS-SAFE-013": {
+      "mistakes": {
+        "0": "Thinks steam means the ordinary boiling point of water.",
+        "2": "Takes the lower dry-heat temperature.",
+        "3": "Takes the higher dry-heat temperature."
+      },
+      "defence": "Both dry-heat settings are among the options, so steam must be told apart from dry heat.",
+      "revision": "201dcce3415c7f3ff881dd4bfc015e511839cbc3f99bed9cbd2b45cf16debfa5",
+      "novice": "knowledge",
+      "rule": "Must know the autoclave temperature in the Kansas rule; 250 F competes with dry-heat figures.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-014": {
+      "mistakes": {
+        "0": "Thinks a yearly service check covers the spore test.",
+        "1": "Thinks a twice-yearly check is enough for a small clinic.",
+        "2": "Takes the weekly testing habit of medical offices for the state minimum."
+      },
+      "defence": "Weekly testing is well known from health care, so the Kansas minimum has to be known.",
+      "revision": "e96d1eb75a81bda67e582e4a8528cfcca88ee9ac9c28dc77251accb63f60b18a",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas minimum spore-test frequency; weekly and monthly are both believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-SAFE-015": {
+      "mistakes": {
+        "0": "Thinks fungi are too hardy to be part of the definition.",
+        "1": "Thinks a disinfectant is tested on bacteria and fungi but not viruses.",
+        "3": "Misreads the negative stem and picks the best-known claim."
+      },
+      "defence": "Four parallel words give no cue; the learner must know which three the definition names.",
+      "revision": "4551467a9033f4ac65cc22a40d6e836e4039158841bad2360fb234062ff96c0a",
+      "novice": "knowledge",
+      "rule": "Must know disinfectants do not claim to kill spores, unlike sterilization.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKS-SAFE-016": {
+      "mistakes": {
+        "0": "Thinks proof of purchase is needed to show the product is genuine.",
+        "1": "Thinks the clinic must be able to test the strength of its solution.",
+        "2": "Confuses it with the log kept for sterilizer spore tests."
+      },
+      "defence": "A change log or test strips would be good practice, so the actual list has to be known.",
+      "revision": "35d9c04e6efb704f0826b97a73367072c55903c5d6df042eb287db20a643670e",
+      "novice": "knowledge",
+      "rule": "Must know the rule names the manufacturer-labeled container; test strips and a change log are just as plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-017": {
+      "mistakes": {
+        "1": "Thinks the bleach soak for other tools is also the cleaning bath here.",
+        "2": "Thinks alcohol is the usual way to prepare a needle.",
+        "3": "Skips the cleaning step, treating disinfection as the preparation for sterilizing."
+      },
+      "defence": "The learner must know that the bath is for cleaning, so an enzyme detergent rather than a germ killer goes in.",
+      "revision": "84cfbd9488894760e5baa200ba9100f7da002e8698198b9f3533103138cbd2c3",
+      "novice": "knowledge",
+      "rule": "Must know the ultrasonic step is cleaning with enzyme detergent rather than disinfectant.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKS-SAFE-018": {
+      "mistakes": {
+        "0": "Thinks only recent tests matter once a new one passes.",
+        "1": "Ties the log to the clinic's one-year license.",
+        "3": "Assumes a business record period of five years."
+      },
+      "defence": "Each period is a common record rule, so the Kansas one cannot be inferred.",
+      "revision": "9d4032fb40d3ab316822d0211ac783d9d54aeda2f3a7bfb7f63568e316b0e32d",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas retention period for spore test logs.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-SAFE-019": {
+      "mistakes": {
+        "0": "Confuses pairs with chains.",
+        "2": "Mixes up the two best-known cocci, giving the cluster-former the chain.",
+        "3": "Pictures the twisted corkscrew cell as a linked chain."
+      },
+      "defence": "The names do not say chain to a beginner, and each other term has its own arrangement or shape.",
+      "revision": "3b7c597063349e1c6d642c60e27bb75601d9215d0a5979ec3676538312ff77a0",
+      "novice": "knowledge",
+      "rule": "Must know streptococci form chains, unlike staphylococci clusters.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-020": {
+      "mistakes": {
+        "1": "Thinks the infected follicle is the deep form rather than the start of the process.",
+        "2": "Links staph with impetigo and takes its crusts for depth.",
+        "3": "Takes any pus-filled lesion for an abscess."
+      },
+      "defence": "Three of the terms are staph conditions, so the learner must know their order of depth.",
+      "revision": "1c6e9c29ece780c24409582729e00f9a59b1dd011d17daabf35bec1cbedab3ae",
+      "novice": "knowledge",
+      "rule": "Must know a carbuncle is the deeper, larger staph abscess.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKS-SAFE-021": {
+      "mistakes": {
+        "0": "Thinks the envelope is armor that shields a virus from disinfectant.",
+        "1": "Thinks active, growing cells are the hardest to kill.",
+        "3": "Thinks mold's hardiness on damp surfaces means its filaments resist disinfectant."
+      },
+      "defence": "The learner must know which form is dormant and resistant; the word envelope tempts the other way.",
+      "revision": "78c2df0349c7e1b9a2171b4996c05784e2c3abd17eafc597de009e41225e79b6",
+      "novice": "knowledge",
+      "rule": "Must know endospores resist disinfection.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKS-SAFE-022": {
+      "mistakes": {
+        "0": "Thinks protection from a shot is received ready-made, like antibodies from a mother.",
+        "2": "Knows the body makes its own antibodies but forgets that a vaccine is not a natural infection.",
+        "3": "Knows it is artificial but confuses a vaccine with a dose of ready-made antibodies."
+      },
+      "defence": "The options cross natural with artificial and active with passive, so both distinctions must be known.",
+      "revision": "6a1bd32b05f1855c1e59367338ac970c035043882a33ce56ef3864a7a049688a",
+      "novice": "knowledge",
+      "rule": "Must know vaccination is classed as artificial active immunity.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKS-SAFE-023": {
+      "mistakes": {
+        "0": "Takes ringworm for a virus because it passes by contact.",
+        "1": "Thinks a boil is a viral eruption like a cold sore.",
+        "2": "Thinks crusty childhood sores are viral, like chickenpox."
+      },
+      "defence": "The clinical name verruca hides the everyday word wart, so the term and its cause must both be known.",
+      "revision": "93d4ccc8f81c403fea5b225489b156215845ae7f68395e06f64629defa7449e7",
+      "novice": "knowledge",
+      "rule": "Must know verruca is a viral wart, unlike tinea, impetigo and furuncle.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKS-SAFE-024": {
+      "mistakes": {
+        "0": "Thinks the virus dies within a day once blood dries.",
+        "2": "Overstates it, treating the virus as if it lasted like a spore.",
+        "3": "Takes a shorter survival time quoted for less hardy viruses."
+      },
+      "defence": "Four plain day counts give no hint, and most people guess too short.",
+      "revision": "99eb73730738adcc073922d8a231296e11bb138bd7ff6966cd25958b96c9d34a",
+      "novice": "knowledge",
+      "rule": "Must know hepatitis B survives at least 7 days on surfaces.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKS-SAFE-025": {
+      "mistakes": {
+        "0": "Confuses the offer with the urgent follow-up owed after an exposure.",
+        "1": "Assumes a one-month new-hire window.",
+        "2": "Assumes the offer can wait for the end of a probation period."
+      },
+      "defence": "All four are ordinary workplace deadlines in one unit, so only the OSHA figure settles it.",
+      "revision": "dfc897cdca4f31beac78473316d57f67bd31b00acd257fe93b5bddecf2a4051b",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's 10 working day window for offering the vaccine.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKS-SAFE-026": {
+      "mistakes": {
+        "0": "Links the record to the yearly retraining and thinks the old one can then go.",
+        "1": "Takes the five years of the injury log for the training record.",
+        "3": "Takes the medical record period of employment plus 30 years."
+      },
+      "defence": "The 30-year medical period is a strong lure, so the two kinds of record must be told apart.",
+      "revision": "0c68bf0112f61b644d7e2e3a0b5bbece10d9424d9dcb90e6482319d513db8605",
+      "novice": "knowledge",
+      "rule": "Must know training records are kept 3 years, not the 30 used for medical records.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-INF-016": {
+      "mistakes": {
+        "1": "Thinks a spill is a handling matter and picks the handling and storage section.",
+        "2": "Thinks of first aid as the place for anything that goes wrong.",
+        "3": "Thinks of the gloves and goggles needed to clean the spill."
+      },
+      "defence": "Bare section numbers carry no cue, so the order of the sheet must be known.",
+      "revision": "e3199a5a61bdd35c18a92b6f7c447977dfd7314689f62eb4fc4144ca84997bc5",
+      "novice": "knowledge",
+      "rule": "Must know SDS numbering, where Section 6 is accidental release measures.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-SAFE-027": {
+      "mistakes": {
+        "0": "Reverses the two words, giving the stronger one to the milder hazard.",
+        "1": "Takes the word used on general information signs for a chemical signal word.",
+        "2": "Thinks of the mildest word on pesticide labels and safety signs."
+      },
+      "defence": "Caution sounds milder than Warning, so a learner must know OSHA's chemical rule uses only two words.",
+      "revision": "42a68575b6ee44263233a7a02631c40b68076b0f8a4397e59a5bf1588d786e26",
+      "novice": "knowledge",
+      "rule": "Must know OSHA uses only Danger and Warning; Caution is a strong lure.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHKS-INF-017": {
+      "mistakes": {
+        "0": "Takes a weekly discard habit for mixed solutions as the label rule.",
+        "1": "Thinks a day's grace applies, as with solutions remade every day.",
+        "3": "Thinks being the only user is enough for as long as the product lasts."
+      },
+      "defence": "Twenty-four hours or until empty sounds just as fair, so the work-shift limit must be known.",
+      "revision": "8efa180ac656f9d132a1d197f9a08325f0c2032584af74bdd842756330169770",
+      "novice": "knowledge",
+      "rule": "Must know that OSHA's portable-container exemption covers immediate use within the work shift; 24 hours and until empty sound just as fair.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHKS-INF-019": {
+      "mistakes": {
+        "0": "Knows a parasite is involved but picks lice, which do not tunnel.",
+        "2": "Takes the raised curved edge of ringworm for a tunnel.",
+        "3": "Links any catching rash with impetigo, whose sign is crusting."
+      },
+      "defence": "The learner must tie the sign to the mite, with another parasite as the closest lure.",
+      "revision": "f3938457f657b7e78336c087786f13c2c129d761cc4bac0845a1f4b5d376e385",
+      "novice": "knowledge",
+      "rule": "Must know the scabies mite makes burrows.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-028": {
+      "mistakes": {
+        "1": "Thinks whatever holds germs for a while is their reservoir.",
+        "2": "Uses the everyday sense of carry, though a carrier is a person.",
+        "3": "Thinks vector means anything that moves germs from one host to another."
+      },
+      "defence": "The stem's word carries points to carrier, so the technical term must be known.",
+      "revision": "ccfed522261551c32f90e1e983c98b5dd7cd2c13c60fd86baf9e9f853d827922",
+      "novice": "knowledge",
+      "rule": "Must know the term fomite as distinct from vector, carrier and reservoir.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-029": {
+      "mistakes": {
+        "0": "Knows germs are moved from place to place but takes a person for an animal vector.",
+        "1": "Thinks active describes someone who is actively spreading germs.",
+        "2": "Thinks not infected means the same as having no symptoms."
+      },
+      "defence": "Lack of symptoms and lack of infection are easily confused, and that distinction decides the item.",
+      "revision": "b764c6396c1f896a3f5159a47b2d314c76e86665879d0410477e5da6df725b9a",
+      "novice": "knowledge",
+      "rule": "Must know the carrier terms, separating passive from asymptomatic and active carriers.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-030": {
+      "mistakes": {
+        "1": "Confuses bleach with ammonia or ammonium-based cleaners.",
+        "2": "Knows peroxide bleaches hair and takes it for laundry bleach.",
+        "3": "Mixes up the two sodium names and picks lye."
+      },
+      "defence": "Peroxide and another sodium compound are close lures, so the chemical name must be known.",
+      "revision": "e26003777271ce5881a18580037f1f95549a878c5dd6bf5128ede807c2f0627e",
+      "novice": "knowledge",
+      "rule": "Must know bleach is sodium hypochlorite.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKS-INF-009": {
+      "mistakes": {
+        "0": "Confuses alcohol with alkaline cleaners.",
+        "2": "Thinks evaporating alcohol smothers the germs.",
+        "3": "Gives alcohol the action of bleach and peroxide."
+      },
+      "defence": "Each option is the real or supposed action of some disinfectant, so the match to alcohol must be known.",
+      "revision": "6b94e3a0cde3a666b088c8aa8958595ad1ece08d0c99a489c3b65f0dcb1cfc58",
+      "novice": "knowledge",
+      "rule": "Must know that alcohol acts by denaturing proteins; oxidation and pH are believable mechanisms for other disinfectants.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHKS-INF-013": {
+      "mistakes": {
+        "0": "Links the letter C with chemicals or combustible liquid.",
+        "1": "Links A with alcohol, or takes it for any ordinary fire.",
+        "3": "Thinks D stands for the most dangerous fuels."
+      },
+      "defence": "Letters alone invite matching A to alcohol or C to chemical, so the class must be known.",
+      "revision": "5229c27f18dfff988e38d305bfd99ce69c2ecdca5f6376c74210a12cfe03ca36",
+      "novice": "knowledge",
+      "rule": "Must know fire classes: flammable liquids are Class B.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKS-SAFE-031": {
+      "mistakes": {
+        "1": "Thinks flushing can stop once the stinging eases.",
+        "2": "Thinks a quick rinse removes the chemical.",
+        "3": "Thinks prolonged washing must come before any other help."
+      },
+      "defence": "Beginners tend to guess too short, and the numbers give no cue.",
+      "revision": "56c7fd3d650c46756544ecb5a411635b53cc5800f25f2d552288b18b7d4132d1",
+      "novice": "knowledge",
+      "rule": "Must know the 15 minute minimum flush time over 5 or 45.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-SAFE-032": {
+      "mistakes": {
+        "0": "Goes by the shelf they are sold on rather than the germ-killing claim.",
+        "1": "Thinks the agency's waste rules are how it deals with strong chemicals.",
+        "2": "Thinks of the liquid's chemistry instead of its purpose of killing microbes."
+      },
+      "defence": "Few people link germs with pests, so household cleaners is the natural wrong guess.",
+      "revision": "34507bd9b660455db2acba89b7d8e877e476ec535ef0ffe3b720be6afc58816e",
+      "novice": "knowledge",
+      "rule": "Must know EPA registers disinfectants as pesticides.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKS-INF-005": {
+      "mistakes": {
+        "0": "Thinks any physical item that blocks blood is an engineering control.",
+        "1": "Thinks a required hygiene step counts as an engineering control.",
+        "3": "Thinks any preventive measure in the standard falls in this class."
+      },
+      "defence": "All four are real parts of the standard, so the learner must sort them by type of control.",
+      "revision": "80a1c4c9d9b8c48c8efa75a013d87c0eaa51ec66ef0d66430d118dbbf1a53d86",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's control categories to separate a sharps container from PPE, vaccination and work practices.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKS-SAFE-033": {
+      "mistakes": {
+        "0": "Thinks of yellow caution signs or yellow isolation bags.",
+        "2": "Thinks of blue mandatory-action signs.",
+        "3": "Thinks of the green used for first aid and safety equipment."
+      },
+      "defence": "Yellow is the common warning color, so the OSHA color must be known.",
+      "revision": "b97058d1a4d17275311e85b98cdb4f1c3c01a452c8718f6d4dd03cbac0972d35",
+      "novice": "knowledge",
+      "rule": "Must know OSHA specifies fluorescent orange (or orange-red) for biohazard labels.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-SAFE-034": {
+      "mistakes": {
+        "0": "Takes cruris for athlete's foot, the best-known tinea.",
+        "1": "Confuses cruris with tinea barbae.",
+        "3": "Confuses cruris with tinea capitis."
+      },
+      "defence": "The Latin word does not reveal the site, and each other site is a real tinea.",
+      "revision": "e244ba133c49c9540e3050ec61656b0c479c163618dabf359fcbbcb96507abeb",
+      "novice": "knowledge",
+      "rule": "Must know cruris refers to the groin.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKS-TOOL-001": {
+      "mistakes": {
+        "0": "Thinks foam cannot be used on bristles.",
+        "1": "Thinks a spray would not reach into a brush, so it is only for metal.",
+        "2": "Thinks concentrate is for soaking metal tools only."
+      },
+      "defence": "All four forms are on the shears list, so the learner must know which one the brush list drops.",
+      "revision": "5646c91a9371939475793b634130198a7c9bf29719adde541d06ae48ac422d7a",
+      "novice": "knowledge",
+      "rule": "Must know which disinfectant forms the rule lists for shears versus brushes; a guess that brushes cannot be wiped favours Wipe, but that is a weak hunch that does not rule out Spray or Foam.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHKS-TOOL-002": {
+      "mistakes": {
+        "0": "Knows roll-on wax raises a hygiene concern and takes the single-use rule for a ban.",
+        "2": "Knows ultraviolet light does not count as sterilization and takes that for a ban.",
+        "3": "Thinks warm moist towels breed germs, so the warmer must be banned."
+      },
+      "defence": "Each option raises a real hygiene worry, so the prohibited list has to be known.",
+      "revision": "645662eb8136315f52866bb33b8a591ad0bf6614b9463aed8126682b659e45d9",
+      "novice": "knowledge",
+      "rule": "Must know Kansas bans neck dusters.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKS-TOOL-003": {
+      "mistakes": {
+        "1": "Groups all facial machines with the high-frequency electrode.",
+        "2": "Confuses the muscle-stimulating current with the galvanic one.",
+        "3": "Thinks a device plugged into the wall gives the wall's alternating current."
+      },
+      "defence": "All four are salon currents, so the learner must know which one is one-way.",
+      "revision": "b963a70719f1b1411bc4a953e46b08be90a5a804a4230bac4f447abbdde0ac47",
+      "novice": "knowledge",
+      "rule": "Must know that galvanic devices use direct current; faradic and high-frequency are other named facial currents.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKS-TOOL-004": {
+      "mistakes": {
+        "0": "Knows zinc oxide as a skin-care powder and assumes it is the abrasive.",
+        "1": "Knows Epsom salt crystals from soaks and scrubs.",
+        "3": "Knows titanium dioxide as a mineral in sunscreen and makeup."
+      },
+      "defence": "Three of the options are metal oxides used on skin, so the abrasive must be known by name.",
+      "revision": "0247796d91084cb4f43975b07402e79e348ddaf9c0acb162c134bec8302c01f2",
+      "novice": "knowledge",
+      "rule": "Must know aluminum oxide is the usual microdermabrasion abrasive.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKS-TOOL-005": {
+      "mistakes": {
+        "0": "Thinks steam is unsafe after a few minutes.",
+        "1": "Thinks longer steaming cleans pores more deeply.",
+        "2": "Confuses the steaming limit with the limit for a facial mask."
+      },
+      "defence": "Beginners expect longer steaming to work better, and the mask limit of 20 is a close lure.",
+      "revision": "326373554f9530d403ea0758ff12a33a46d44b31aa424d78390e355984b774c1",
+      "novice": "knowledge",
+      "rule": "Must know the steaming limit, chiefly between 10 and 20 minutes.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-ELE-006": {
+      "mistakes": {
+        "1": "Thinks a warm yellow light dries out blemishes.",
+        "2": "Takes the anti-inflammatory color for the one that kills bacteria.",
+        "3": "Links green with calming and clearing the skin."
+      },
+      "defence": "Red light is also used for acne, so the learner must separate its effect from that of blue.",
+      "revision": "f963a22c36ed318a383a0494452eda33d24fae59ca80e28047d7db6f2de0e679",
+      "novice": "knowledge",
+      "rule": "Must know blue LED targets acne bacteria rather than red or another color.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-CHEM-001": {
+      "mistakes": {
+        "0": "Multiplies the three steps by ten instead of multiplying ten by itself.",
+        "2": "Thinks the scale is linear and just subtracts the numbers.",
+        "3": "Knows the scale is tenfold but counts only two steps."
+      },
+      "defence": "The distractors are the usual slips with the scale, so the logarithmic rule must be known and applied.",
+      "revision": "abe2166dbf2d3db4229384a63c6b1664ea89353fa25a8ff7284d0b85c251375e",
+      "novice": "knowledge",
+      "rule": "Must know pH is logarithmic, so three units is 1,000 times.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-CHEM-002": {
+      "mistakes": {
+        "0": "Thinks sealing the surface is the same as drawing water in.",
+        "1": "Thinks the smooth feel of silicone means it hydrates.",
+        "3": "Knows lanolin suits dry skin and assumes it draws water."
+      },
+      "defence": "All four are moisturizer ingredients, so the humectant must be told apart from the occlusives.",
+      "revision": "a09eefaa3e5da453917f78e28070c8e5247e003f22aa1033c5623d93602f0db3",
+      "novice": "knowledge",
+      "rule": "Must know sorbitol is a humectant while the others are occlusives or emollients.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHKS-CHEM-003": {
+      "mistakes": {
+        "0": "Gives clay the job of a humectant such as glycerin.",
+        "2": "Takes the cool feel of a clay mask for a soothing action.",
+        "3": "Confuses a clay mask with an exfoliating or enzyme mask."
+      },
+      "defence": "Each option is what some mask ingredient does, so kaolin must be known as an absorbent clay.",
+      "revision": "fbcc7cd3ffdff0957a00bbe75ebc69efdbfed11ebe7dd4f7dd6d796143b8986f",
+      "novice": "knowledge",
+      "rule": "Must know kaolin is an oil-absorbing clay.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-CHEM-004": {
+      "mistakes": {
+        "1": "Thinks a mid-range SPF gives mid-range protection.",
+        "2": "Thinks SPF 15 is about half as strong as SPF 30, so it filters half.",
+        "3": "Thinks any broad sunscreen blocks nearly everything."
+      },
+      "defence": "Most people expect SPF to be proportional, so 93% has to be known.",
+      "revision": "64f82dabb1a944ddd1e8ff39682ae971ad2aeca96fe75e3fb508458fec066f73",
+      "novice": "knowledge",
+      "rule": "Must know SPF 15 filters about 93 percent of UVB.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKS-CHEM-005": {
+      "mistakes": {
+        "0": "Thinks a heavy wood oil that stays on the skin is the one that reacts with sun.",
+        "1": "Thinks the strong tingle of eucalyptus means it makes skin burn in the sun.",
+        "2": "Knows lavender can cause sensitivity and takes that for a sun reaction."
+      },
+      "defence": "All four are common spa oils, and most beginners see citrus as fresh and harmless.",
+      "revision": "a4ac47e0d0ca3d590eb7a52e5bec8e00c2625e9702d95ea2e100386bea78fbdd",
+      "novice": "knowledge",
+      "rule": "Must know citrus peel oils carry the phototoxic compounds.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKS-CHEM-006": {
+      "mistakes": {
+        "0": "Knows lactic acid as a gentle acid and takes gentle for small.",
+        "2": "Reverses the fact that mandelic acid penetrates slowly because its molecule is large.",
+        "3": "Confuses the fruit acid from apples with the one from sugarcane."
+      },
+      "defence": "All four are real alpha hydroxy acids, and molecule size cannot be read from the names.",
+      "revision": "cea23298d9989cac04c710e8a6d2a51bc2c2f1639fd3ed17a73ba2279b543de0",
+      "novice": "knowledge",
+      "rule": "Must know that glycolic acid has the smallest molecule among AHAs.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKS-SKN-017": {
+      "mistakes": {
+        "0": "Thinks color cells sit at the surface where a tan is seen.",
+        "1": "Confuses melanin granules with the granules that name the stratum granulosum.",
+        "2": "Thinks the clear layer must control color."
+      },
+      "defence": "All four are epidermal layers, so the location of the cell must be known.",
+      "revision": "7408236c95616ae8fd5b0655f61c55a38b214f6c83a9147c60658ed93a4b4680",
+      "novice": "knowledge",
+      "rule": "Must know melanocytes sit in the stratum basale.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKS-DIS-024": {
+      "mistakes": {
+        "1": "Thinks of the scab that forms later rather than the scratched sore.",
+        "2": "Thinks any break in the skin is a fissure.",
+        "3": "Thinks any open sore is an ulcer, whatever caused it."
+      },
+      "defence": "The cause, scratching, decides the term, and that link is not visible in the word.",
+      "revision": "aa1611d4425c4dcadaa9fec0417fb4acf48ae40c2da8a477e13073c3380b118d",
+      "novice": "knowledge",
+      "rule": "Must know excoriation means a scratch-made sore, as opposed to ulcer, crust or fissure.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-CON-001": {
+      "mistakes": {
+        "0": "Thinks the type that tans a little is the one that tans gradually.",
+        "1": "Counts from the darker end and picks the type that tans well.",
+        "3": "Thinks the scale starts with average skin."
+      },
+      "defence": "Four Roman numerals carry no cue, so the scale has to be known.",
+      "revision": "51257ff74a7d5b6482defe5b706d2aecb95583453cb9dbc0cb3911a18ecf6621",
+      "novice": "knowledge",
+      "rule": "Must know the Fitzpatrick type descriptions to pick III over II or IV.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHKS-SERV-001": {
+      "mistakes": {
+        "1": "Thinks the scale runs from most to least wrinkled.",
+        "2": "Thinks the first type is the first with any lines, though it has none.",
+        "3": "Confuses wrinkles at rest with wrinkles in motion."
+      },
+      "defence": "Roman numerals give no cue, and the learner must know where the line between motion and rest falls.",
+      "revision": "ff17b159be8d10fbb9dd79af4160e41edbb09f34ee7a886720fddc23c8aae9f2",
+      "novice": "knowledge",
+      "rule": "Must know the Glogau scale, where type II is wrinkles in motion.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKS-SERV-002": {
+      "mistakes": {
+        "0": "Expects oil in the follicle to look yellow.",
+        "2": "Thinks of the bright white glow of dead cells or lost pigment.",
+        "3": "Takes the green glow of Pseudomonas for that of acne bacteria."
+      },
+      "defence": "Each color is one a learner may see under the lamp, so the match to acne bacteria must be known.",
+      "revision": "514b912d7a7ae8bf1264e8aa12eb375ca08af2c49a8c8428983c0d1f953a4003",
+      "novice": "knowledge",
+      "rule": "Must know acne bacteria fluoresce orange-red under a Wood's lamp.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHKS-SERV-003": {
+      "mistakes": {
+        "0": "Thinks the risk ends when dryness fades after a couple of weeks.",
+        "1": "Thinks one season off the medicine is enough.",
+        "2": "Thinks one skin renewal cycle or so clears the risk."
+      },
+      "defence": "Guessers tend to go short because most drugs clear quickly, so the 6-month window must be known.",
+      "revision": "2ef852b8632e7430e3df272686bac693560de77ad77426978f454e0cd1b3a7d6",
+      "novice": "knowledge",
+      "rule": "Must know the six month isotretinoin window among four believable spans.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHKS-SERV-004": {
+      "mistakes": {
+        "0": "Thinks a brisk tapping stroke wakes the skin and finishes the massage.",
+        "1": "Thinks kneading is the main stroke and so frames the routine.",
+        "3": "Thinks rubbing to warm the skin comes first and last."
+      },
+      "defence": "The French terms reveal nothing to a beginner, so the stroke and its place must be known.",
+      "revision": "69a2f171f9d092f82c5e3174756e107721d959600b0c91fa542571a53c271c01",
+      "novice": "knowledge",
+      "rule": "Must know effleurage is the opening and closing stroke.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKS-ANA-020": {
+      "mistakes": {
+        "0": "Assumes movement should start where the muscle starts.",
+        "1": "Thinks of spreading cream outward from the center.",
+        "3": "Confuses the direction rule with cross-fiber friction used in body massage."
+      },
+      "defence": "Origin to insertion reads more naturally, so the right direction must be learned.",
+      "revision": "884c9fef6c6aba21eab817542fe320afe48d55ca83836dd11b1510a4e9da0d60",
+      "novice": "knowledge",
+      "rule": "Must know massage runs from insertion to origin; a beginner would likely choose origin to insertion.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKS-SERV-005": {
+      "mistakes": {
+        "1": "Thinks the chin is stroked down along the jaw toward the neck.",
+        "2": "Thinks cheek strokes follow the drainage of fluid downward.",
+        "3": "Thinks forehead strokes run down toward the brows."
+      },
+      "defence": "Facial strokes are taught as upward, so the one exception has to be known.",
+      "revision": "6f187d0bd02e56cd3de6e128195381151fb52e5c94d63b2836c66f9b3837e98c",
+      "novice": "knowledge",
+      "rule": "Must know the nose is the exception where strokes go downward.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHKS-SERV-006": {
+      "mistakes": {
+        "0": "Thinks the massage fills most of an hour-long facial.",
+        "1": "Confuses it with the 3 to 5 minutes the cleansing cream is left on.",
+        "2": "Takes the length of the whole service for the massage step."
+      },
+      "defence": "The short range belongs to another step and the long one to the whole service, so the step's time must be known.",
+      "revision": "73718c1f93f8cb214776a1138ea29cd07734ea1e66b024a09df5500bca2350af",
+      "novice": "knowledge",
+      "rule": "Must know the usual massage duration; 3 to 5 and 15 to 20 minutes both seem possible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKS-SERV-007": {
+      "mistakes": {
+        "0": "Thinks the skin must be cleansed again with cream right after extractions.",
+        "2": "Skips the astringent and goes straight to the massage step.",
+        "3": "Thinks a mask is used at once to calm the extracted skin."
+      },
+      "defence": "Going straight to a calming mask seems sensible, so the taught order must be known.",
+      "revision": "656e996dc4f5aac1c484ee243485f26f7d0ff5952dafd2096919c549e7159d73",
+      "novice": "knowledge",
+      "rule": "Must know the basic facial order to choose astringent over mask or massage cream after extractions.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHKS-ELE-003": {
+      "mistakes": {
+        "0": "Confuses the electrode reaction with the acid made by working muscle.",
+        "2": "Reverses the poles and picks the product of the positive electrode.",
+        "3": "Knows the product is alkaline but picks an ammonia compound."
+      },
+      "defence": "Both real products are offered, so the learner must know which pole gives the alkaline one.",
+      "revision": "d5d534b2c5a772e16effafff39c53bf362a26dfe68a64af619acc0db7a618f05",
+      "novice": "knowledge",
+      "rule": "Must know the chemistry at the negative pole (alkaline, sodium hydroxide) as opposed to hydrochloric acid at the positive pole.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKS-HRL-002": {
+      "mistakes": {
+        "1": "Knows the direction but thinks lifting straight up is cleaner.",
+        "2": "Reverses the direction and lifts straight up.",
+        "3": "Knows to keep the strip low but pulls the way the wax was spread."
+      },
+      "defence": "Direction and angle are both tested, and the wax is spread with growth, which misleads on the pull.",
+      "revision": "bb1019423b939d0738aca35e79c000ab867a3c72b43f25f9d207b3ac34f1f3dd",
+      "novice": "knowledge",
+      "rule": "Must know soft wax is removed against growth and nearly parallel to skin, not at 90 degrees.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-SERV-008": {
+      "mistakes": {
+        "0": "Thinks the wax needs a slow count to grip the hair.",
+        "1": "Thinks the wax must cool and set under the cloth first.",
+        "2": "Confuses a cloth strip with a depilatory cream that needs minutes to work."
+      },
+      "defence": "Most people expect the wax to need time to set, so the very short figure must be known.",
+      "revision": "a109eff8adb761ea65f3c689e5bc73bce9e15ad520889395bfbb66b27ce4f89a",
+      "novice": "knowledge",
+      "rule": "Must know the Academy's 2 to 3 seconds; a beginner would expect longer.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHKS-HRL-005": {
+      "mistakes": {
+        "0": "Thinks the cream must cut the protein chain itself.",
+        "1": "Knows depilatories are alkaline and thinks the pH change on salt bonds does the work.",
+        "3": "Thinks the bonds broken by water when hair is wet are the ones that dissolve it."
+      },
+      "defence": "All four bonds exist in hair, so the strong sulfur link must be known as the target.",
+      "revision": "bb92ab8d414eaf2ec536a5eb54165704372704c625c337ff74872b99e6ae3a6b",
+      "novice": "knowledge",
+      "rule": "Must know hair's strength comes from disulfide bonds that depilatories break.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKS-SERV-009": {
+      "mistakes": {
+        "1": "Thinks a wiped nonporous surface is as good as a fresh covering.",
+        "2": "Thinks a waterproof pad protects the table and so satisfies the rule.",
+        "3": "Thinks plastic is the best barrier against germs."
+      },
+      "defence": "The nonporous choices look more hygienic, so the list in the rule must be known.",
+      "revision": "732ceba6ceb66d2587d6dd5a65aaaad1b63509761cf2ccbf283c17de5b43f4ff",
+      "novice": "knowledge",
+      "rule": "Must know which covering the Kansas rule names; paper, plastic and vinyl are all believable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHKS-SERV-010": {
+      "mistakes": {
+        "0": "Takes the white film for acid salt drying on the surface, as with some other peels.",
+        "1": "Thinks the peel has bleached out the pigment.",
+        "2": "Compares it to the white look of skin soaked in water."
+      },
+      "defence": "Crystals left as acid dries are a believable cause, so the protein reaction must be known.",
+      "revision": "bce847aad27a12b1187640196b7dfe40a599cdfd96901de940484379f2c8cc34",
+      "novice": "knowledge",
+      "rule": "Must know TCA frosting is protein coagulation.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-SERV-011": {
+      "mistakes": {
+        "0": "Takes the 10-minute steaming limit for the mask limit.",
+        "2": "Thinks a mask must dry fully and that takes half an hour.",
+        "3": "Thinks leaving it on longer gives more benefit."
+      },
+      "defence": "All four are plausible waiting times, so the general limit must be known.",
+      "revision": "3fd0c2d8396173521e4704288217da4133d3ec024494f5758813fa7e402758fb",
+      "novice": "knowledge",
+      "rule": "Must know the usual maximum mask time; 10, 20 and 30 minutes are all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKS-SERV-012": {
+      "mistakes": {
+        "0": "Thinks a service is lawful until it reaches the dermis and draws blood.",
+        "1": "Thinks the whole epidermis may be removed as long as the dermis is left alone.",
+        "3": "Thinks one living layer below the surface may still be removed."
+      },
+      "defence": "All four are real skin layers, so the learner must know that the legal line is the dead surface layer, not a deeper one.",
+      "revision": "5a28de651fd8f28ae71a38f3379cd7aa468add91c72ee17a3eda1d35f6ab8615",
+      "novice": "knowledge",
+      "rule": "Must know that the Kansas limit for skin removal stops at a particular layer and which one. All four options are real skin layers, the stem does not repeat any of them, and a beginner cannot order their depth or guess where the legal line falls (stratum corneum, stratum granulosum, stratum basale or papillary dermis).",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-SERV-013": {
+      "mistakes": {
+        "0": "Uses shade for any dulled color, though it means black added.",
+        "1": "Confuses a mixed color with the color under the skin.",
+        "2": "Confuses adding gray with adding white."
+      },
+      "defence": "Shade, tint and tone are used loosely in everyday speech, so the exact terms must be known.",
+      "revision": "86ff382883e9965ffbac3dd37d2f60522dfe042ef7558f13c6f6402bab01e3f4",
+      "novice": "knowledge",
+      "rule": "Must know the color-theory terms: gray gives a tone, white a tint, black a shade.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKS-SERV-014": {
+      "mistakes": {
+        "0": "Thinks matching the eye color strengthens it.",
+        "1": "Thinks a cool, bright metallic makes blue stand out most.",
+        "3": "Thinks a rich jewel color next to blue gives the contrast."
+      },
+      "defence": "Matching blue with blue-green is the common guess, so the complementary rule must be known.",
+      "revision": "942136b8447ca406505a49d3c2eb5d4a02e1ec5338f5cc05450ddebbe0eb7db9",
+      "novice": "knowledge",
+      "rule": "Must know that a complementary copper tone intensifies blue; a beginner might pick turquoise.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKS-SERV-015": {
+      "mistakes": {
+        "1": "Remembers the numbers but takes days for weeks.",
+        "2": "Thinks skipping one night's application is enough.",
+        "3": "Applies the isotretinoin waiting time to a retinol cream."
+      },
+      "defence": "The 6-month wait for isotretinoin and the weeks option are close lures, so the unit must be known.",
+      "revision": "c35d8684174e204333f3ae3a4ae32a53ea1275091086d667925dd7866ba996d9",
+      "novice": "knowledge",
+      "rule": "Must know the AAD interval for stopping retinol before waxing; 2 to 5 days and 2 to 5 weeks both sound reasonable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKS-SERV-016": {
+      "mistakes": {
+        "0": "Thinks a cartridge may be kept if only one client ever uses it.",
+        "2": "Thinks fresh hot wax makes the cartridge safe again.",
+        "3": "Thinks the head can be treated like a metal tool."
+      },
+      "defence": "Keeping it for the same client or cleaning the head seems reasonable, so the single-use rule must be known.",
+      "revision": "721bf1fb32ed94d7dd8b3dc9cba34daed3cd3507fdc25d5a2116f2334fc93729",
+      "novice": "knowledge",
+      "rule": "Must know whether Kansas discards the cartridge or allows the roller head to be disinfected.",
+      "pick": 3,
+      "why": "S"
+    }
+  }
+}

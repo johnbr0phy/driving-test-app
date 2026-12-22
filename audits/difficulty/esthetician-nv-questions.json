@@ -1,0 +1,1308 @@
+{
+  "author": "builder-esthetician-nv",
+  "novice": "esth-nv-novice-reader",
+  "choices": "esth-nv-choices-reader",
+  "reviewer": "reader-esthetician-nv",
+  "items": {
+    "ESTHNV-NVSAF-001": {
+      "mistakes": {
+        "0": "Thinks bleach is a laundry product that salon rules keep off tools.",
+        "1": "Thinks quats are mild cleaners, too weak to count as a disinfectant.",
+        "2": "Thinks phenolics are barred because they are harsh and can damage rubber and plastic."
+      },
+      "defence": "",
+      "revision": "6bc65fdef4fdae49e5bdf104936d05f53958ee2267f44f9610db2ae8c10bdd8f",
+      "novice": "knowledge",
+      "rule": "Must know Nevada excludes alcohol from the allowed soaking disinfectants; bleach is an equally tempting exclusion.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNV-NVSAF-002": {
+      "mistakes": {
+        "0": "Reads 'daily' as a full 24 hours from mixing.",
+        "1": "Thinks the look of the liquid, not the clock, decides when it is spent.",
+        "2": "Carries over the long reuse life printed on some immersion disinfectants."
+      },
+      "defence": "'Daily' could mean 24 hours or the same day, and all four are practices salons use; only the rule's 'end of the day' wording settles it.",
+      "revision": "04a556baf7529ba3e7024a805e902ee854b6902ce97d024b44b169013b842b9d",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's disinfectant replacement interval; end of day and 24 hours are both plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHNV-NVSAF-003": {
+      "mistakes": {
+        "0": "Applies the monthly spore-test interval used in other states.",
+        "1": "Applies the weekly spore-test interval used in dental and medical offices.",
+        "2": "Assumes the temperature strip run with each load is what the rule demands."
+      },
+      "defence": "",
+      "revision": "70dc181cf3e5371f66f845e694322d2fb07d075f72fed073b7689c20f56fcfc3",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's required sterilizer temperature check interval.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHNV-NVSAF-004": {
+      "mistakes": {
+        "0": "Reasons that because solution is made daily, the label must show the date.",
+        "1": "Expects an expiry date as on a retail product.",
+        "3": "Thinks the EPA registration number must be copied from the original bottle."
+      },
+      "defence": "",
+      "revision": "a79778580386c18a28542c5475e8d34ce92fb4e18b2eb6ba7198a2b148e0cce7",
+      "novice": "knowledge",
+      "rule": "Must know the Nevada label rule; dilution, mixing date and expiration date all sound like reasonable label items.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVSAF-005": {
+      "mistakes": {
+        "0": "Treats mumps like a short fever illness that passes in a few days.",
+        "1": "Uses the 5-day isolation advice in current public health guidance.",
+        "2": "Confuses the isolation time with the upper end of an exposure or incubation period."
+      },
+      "defence": "",
+      "revision": "df4d09755dd1c08dc41f4e048d53f1fc07b1861ce8bafed10dace901be3c5b9b",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's exclusion period for mumps (9 days after gland swelling); 3, 5 and 21 are all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNV-NVSAF-006": {
+      "mistakes": {
+        "0": "Thinks antibiotics need three days before a skin infection stops spreading.",
+        "1": "Thinks the exclusion lasts for a one-week course of treatment.",
+        "3": "Thinks the full 10-day antibiotic course must be finished first."
+      },
+      "defence": "The four times all match real treatment milestones, so the 24-hour figure must be known.",
+      "revision": "2bae60e8ccce23447b10fb9bc5a5f947156cc7450713dd8af7ce64f92024e0fb",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's interval after impetigo treatment; 24 hours is a common medical guess but 72 hours and longer remain plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVSAF-007": {
+      "mistakes": {
+        "1": "Thinks she must wait out the week in which nits could hatch.",
+        "2": "Thinks the follow-up treatment has to be done before she counts as clear.",
+        "3": "Applies the doctor's approval that the rule requires for pink eye."
+      },
+      "defence": "",
+      "revision": "f17c96f5bbd1b76dc12da85ee21e68138271713f5d998515a3c77fb8e13d55b8",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's return-to-work condition for head lice; doctor clearance and morning after treatment are both plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHNV-NVSAF-008": {
+      "mistakes": {
+        "1": "Thinks scabies is left out because it is a mite and not a germ.",
+        "2": "Thinks impetigo is a minor skin complaint the rule ignores.",
+        "3": "Thinks a common seasonal illness such as flu is not covered by a salon rule."
+      },
+      "defence": "Hepatitis B sounds like the most serious infection here, so leaving it out runs against instinct.",
+      "revision": "00dcf402b9fbb7df7864deddf1bfbaadb072899fb9eac492f31a96579645935d",
+      "novice": "knowledge",
+      "rule": "Must know Nevada excludes blood-borne hepatitis B from the communicable list; a beginner could reason it is not casually spread but must know the rule's scope, and influenza competes.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNV-NVSAF-009": {
+      "mistakes": {
+        "0": "Thinks the labeled sharps box takes every hazardous item.",
+        "1": "Uses the sealable bag that the rule sets for items with blood or body fluid.",
+        "2": "Thinks a covered waste bin is enough for chemical waste as well."
+      },
+      "defence": "",
+      "revision": "932b80ced83a4a61fca3abe85ded3ef3282119364c06bac521514e104e566851",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's rule that chemical waste goes in a fire-retardant container.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHNV-NVSAF-010": {
+      "mistakes": {
+        "0": "Thinks slight dampness is fine because the hot wash has already done the cleaning.",
+        "1": "Thinks a full machine cycle including cool-down is the standard.",
+        "3": "Thinks time on a line for a day equals proper drying."
+      },
+      "defence": "",
+      "revision": "010dfd7ac744d31225de70df559358baf68fef94b76e87bb9fde4676fa6afe9e",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's wording that towels are dried until hot to the touch; other dryness standards are plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHNV-NVSAF-011": {
+      "mistakes": {
+        "0": "Thinks Class D is the class for dangerous chemicals.",
+        "2": "Links Class C with 'chemical' or 'combustible' when it is electrical.",
+        "3": "Thinks Class A covers any ordinary fire that starts on salon supplies."
+      },
+      "defence": "",
+      "revision": "d9f5a192e6e339a33bb1ab2c481aff903190c42555de9ece264944b812ee947e",
+      "novice": "knowledge",
+      "rule": "Must know flammable liquids are Class B.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNV-NVSAF-012": {
+      "mistakes": {
+        "1": "Mixes up pairs of cocci with clumps of them.",
+        "2": "Swaps the strep chain and the staph cluster.",
+        "3": "Knows spirilla as a bacterial form but not that they are spiral, not round."
+      },
+      "defence": "Three options are round bacteria, so the reader must know which arrangement each prefix names.",
+      "revision": "c9f23fddc454591de124a7c8af0ad3565d770a3a9f9bba68676717692bae7fdd",
+      "novice": "knowledge",
+      "rule": "Must know the prefix staphylo means grapelike clusters as against strepto chains and diplo pairs.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNV-NVSAF-013": {
+      "mistakes": {
+        "0": "Thinks a few days is enough for any irritation to show.",
+        "1": "Uses the 24 to 48 hour patch test done before tints and peels.",
+        "2": "Confuses testing for a reaction with the weeks a product needs to show results."
+      },
+      "defence": "",
+      "revision": "1035fa95a93d043a1221db7dcf0978b837727afdf41d2e2baa24e0ea8274ec3a",
+      "novice": "knowledge",
+      "rule": "Must know AAD's test-spot duration of 7 to 10 days; 24 to 48 hours is the lay assumption.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNV-NVSAF-014": {
+      "mistakes": {
+        "0": "Thinks carmine is barred because it comes from insects or is a bright red.",
+        "1": "Thinks iron oxides are unsafe near the eye because they are metal compounds.",
+        "3": "Thinks mica flakes are barred because they could scratch the eye."
+      },
+      "defence": "",
+      "revision": "9b4626e75216014043bb286d79d3edc354bdf00481cb406a8c420853abfa4e5f",
+      "novice": "knowledge",
+      "rule": "Must know which color additive is barred from the eye area; henna's eyebrow ban competes with carmine and mica.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHNV-INF-005": {
+      "mistakes": {
+        "1": "Thinks any physical barrier, gloves included, is an engineering control.",
+        "2": "Confuses a work practice with an engineering control.",
+        "3": "Thinks every OSHA protective measure belongs to one control category."
+      },
+      "defence": "",
+      "revision": "5d62e4d6e9d31a22420c78a1533cbf8cb2ba24881a6986bbf8a2806b775c2a5f",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's sense of engineering control (a device that isolates the hazard) as against PPE, vaccination and work practice; 'sharps container' is a fair guess but the term itself is the test.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHNV-INF-006": {
+      "mistakes": {
+        "0": "Assumes a one-week turnaround for medical paperwork.",
+        "1": "Applies the common 30-day limit for giving out records.",
+        "2": "Thinks the urgency of post-exposure care sets the paperwork deadline too."
+      },
+      "defence": "",
+      "revision": "27ac4568e0008a407e938db95e1d4ca8b492b5a1ecde2d5934fe50a665ef5476",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA bloodborne pathogens deadline of 15 days for the written opinion.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVSAF-015": {
+      "mistakes": {
+        "0": "Groups quats with phenolics because both are common salon disinfectants.",
+        "1": "Thinks quats are related to formaldehyde or glutaraldehyde.",
+        "2": "Thinks quats contain chlorine like bleach, perhaps from names such as benzalkonium chloride."
+      },
+      "defence": "The three wrong families are all real disinfectant groups, so the chemistry of quats must be known.",
+      "revision": "b6754836226901489a532c74f81d7f5e8ce66b350eb3b064234bd2ef095cda63",
+      "novice": "knowledge",
+      "rule": "Must know quaternary ammonium compounds are cationic surfactants.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-INF-013": {
+      "mistakes": {
+        "0": "Thinks disinfection is the term for bringing a surface to a safe level.",
+        "2": "Thinks a surface is safe only when every microbe is gone.",
+        "3": "Thinks antisepsis applies to surfaces as well as to skin."
+      },
+      "defence": "",
+      "revision": "be7c76169dbf18fa94e9f86835d0a3393f95fa5ac9e68b55c65760a6da096965",
+      "novice": "knowledge",
+      "rule": "Must know the definitions separating sanitization from disinfection, sterilization and antisepsis.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHNV-NVSAF-016": {
+      "mistakes": {
+        "0": "Recalls 'Caution' from pesticide labels, where it marks low toxicity.",
+        "2": "Knows Danger is a signal word but reverses the two levels.",
+        "3": "Recalls 'Notice' from workplace safety signs."
+      },
+      "defence": "",
+      "revision": "63f765abeb5599858e2bc0ce89c6b8447a0af65ce27a60f91de2619480a79721",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's two words are Danger and Warning; a beginner would likely be torn between Warning and Caution.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVSAF-017": {
+      "mistakes": {
+        "1": "Thinks a spill is found under the hazards section near the front.",
+        "2": "Thinks emergency steps for a spill sit with first aid.",
+        "3": "Thinks the protective gear section holds the cleanup steps."
+      },
+      "defence": "",
+      "revision": "391dd34d5e586f6574e3201febb2243394c818e95a739afdeebd77ffdcb4bf5d",
+      "novice": "knowledge",
+      "rule": "Must know SDS section numbering; Section 6 is accidental release.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVSAF-018": {
+      "mistakes": {
+        "0": "Thinks viruses die within minutes once blood dries.",
+        "1": "Thinks hepatitis B lasts only a few hours outside the body.",
+        "3": "Thinks a surface is safe again by the next day."
+      },
+      "defence": "",
+      "revision": "192532639a436e97f2b0794c35e0fd9977cb438fdb3ad6a2393051831bf703e1",
+      "novice": "knowledge",
+      "rule": "Must know HBV survives at least 7 days; picking the longest is a hunch only.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-NVSAF-019": {
+      "mistakes": {
+        "0": "Thinks immunity the body makes itself must be called natural.",
+        "1": "Thinks a vaccine injects ready-made antibodies, as immune globulin does.",
+        "3": "Mixes up the vaccine with antibodies passed from mother to baby."
+      },
+      "defence": "The options cross two pairs of terms evenly, so both the source and the type of immunity must be known.",
+      "revision": "91f41c20f89fbcab7ba1c8d2f7965d579b2b4a44a99b6cdc6084cd6d78ca6a2a",
+      "novice": "knowledge",
+      "rule": "Must know the natural/artificial and active/passive distinctions; 'artificial' follows from vaccine but active versus passive needs the concept.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNV-INF-009": {
+      "mistakes": {
+        "1": "Gives alcohol the oxidizing action of iodine, chlorine and peroxides.",
+        "2": "Thinks a film of alcohol smothers microbes.",
+        "3": "Gives alcohol the action of a strongly alkaline cleaner."
+      },
+      "defence": "Oxidation and pH change are real ways to kill microbes, so the reader must know which one belongs to alcohol.",
+      "revision": "4a7d805993b169e57d7b74fe6db3a84a8f77893e4bf4c459dace75d52b24e817",
+      "novice": "knowledge",
+      "rule": "Must know alcohol's mechanism is protein denaturation; oxidation and pH are credible mechanisms.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNV-NVSAF-020": {
+      "mistakes": {
+        "1": "Gives the breaker the job of a ground fault interrupter.",
+        "2": "Thinks a breaker trips when the supply voltage drops.",
+        "3": "Thinks a breaker drains static charge the way a ground wire might."
+      },
+      "defence": "Shock protection is the popular belief about breakers, so the reader must separate a breaker from a ground fault interrupter.",
+      "revision": "b4a90e0165ffeae2aedef6ab9b7d17b7f86f052a7db360f1464b26c5f2a49192",
+      "novice": "knowledge",
+      "rule": "Must know a breaker trips on overload heating, not shock protection (GFCI); shock to the user is a strong distractor.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNV-SKN-002": {
+      "mistakes": {
+        "0": "Thinks defense cells sit at the outer surface where germs arrive.",
+        "2": "Thinks the grains of the granular layer are immune cells.",
+        "3": "Places Langerhans cells with the melanocytes and Merkel cells of the basal layer."
+      },
+      "defence": "",
+      "revision": "1d81271451488a2486e013074ed48ebaf9b45d219cef92934e50f1c5ae026a28",
+      "novice": "knowledge",
+      "rule": "Must know Langerhans cells sit in the stratum spinosum; all four epidermal layers are believable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-NVSCI-001": {
+      "mistakes": {
+        "0": "Swaps the light touch receptor with the deep pressure one.",
+        "2": "Knows Merkel cells sense pressure or vibration but not that it is low frequency.",
+        "3": "Knows Ruffini corpuscles lie deep and assumes they sense pressure, not stretch."
+      },
+      "defence": "",
+      "revision": "6182d4356076b1c6f5701f334da03befd48f5dcbf5c0b8cce612447fed2cb82a",
+      "novice": "knowledge",
+      "rule": "Must know that Pacinian corpuscles sense deep pressure and high-frequency vibration, unlike Ruffini, Meissner and Merkel.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNV-SKN-006": {
+      "mistakes": {
+        "0": "Thinks the deepest layer must hold the strongest fibers.",
+        "1": "Confuses the base of the epidermis with the supporting tissue under it.",
+        "3": "Swaps the two layers of the dermis."
+      },
+      "defence": "Two dermal layers are offered side by side, so knowing that collagen is in the dermis is not enough.",
+      "revision": "1d16f93d40c0b6a9ad3ef353bf1a63b7496f68c9f1e6ded612dc6b1fa53ba553",
+      "novice": "knowledge",
+      "rule": "Must know dense collagen bundles are in the reticular dermis.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNV-SKN-003": {
+      "mistakes": {
+        "0": "Thinks cells start to die as soon as they leave the basal layer.",
+        "1": "Mixes up where cells are already dead with where they begin to die.",
+        "2": "Thinks keratin filling happens where the cells are first formed."
+      },
+      "defence": "",
+      "revision": "341588487702d13bedce1f9c6532602d7f6c8e38560c73af979856d99f1b622c",
+      "novice": "knowledge",
+      "rule": "Must know the granular layer is where keratinization and cell death begin; corneum is a strong rival.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNV-SKN-012": {
+      "mistakes": {
+        "0": "Swaps the two kinds of sweat gland.",
+        "2": "Thinks of oil glands, which also open into follicles but do not make sweat.",
+        "3": "Links puberty hormones with the glands that release them."
+      },
+      "defence": "",
+      "revision": "2aa63d690aeea65dbe1b0d9e4ae8a8eb7a39ab664a70326339ae7e2a6bf6093e",
+      "novice": "knowledge",
+      "rule": "Must know apocrine versus eccrine glands.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNV-NVSCI-002": {
+      "mistakes": {
+        "0": "Mixes up lack of sweat with lack of oil.",
+        "1": "Recognizes the fat root in steatoma but not that it is a cyst.",
+        "2": "Thinks flaky, scaly skin means seborrhea, which is excess oil."
+      },
+      "defence": "All four terms sound alike and concern skin glands, so the prefix and root have to be known.",
+      "revision": "0f9b8e691e9bbb000aae8623fb255cb40c0de3ecce75543930617bc4f5c23363",
+      "novice": "knowledge",
+      "rule": "Must know the term asteatosis; seborrhea (excess oil) and anhidrosis (no sweat) need the word roots.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-NVSCI-003": {
+      "mistakes": {
+        "0": "Underrates the scale and takes type III as the usual good tanner.",
+        "2": "Thinks deep tanning means the darkest type, which never burns.",
+        "3": "Takes 'burns minimally, tans well' as the same as rarely burning."
+      },
+      "defence": "",
+      "revision": "82cac609ceef03ebbb7e2bb0c2d9df3d95847708547ff8cc6f574bf7a18e9c92",
+      "novice": "knowledge",
+      "rule": "Must know the Fitzpatrick type descriptions; III, IV and V are close.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNV-NVSCI-004": {
+      "mistakes": {
+        "1": "Thinks any small raised bump is a papule, whatever its duration.",
+        "2": "Thinks swelling means pus is present.",
+        "3": "Mixes up the swelling of a hive with a fluid-filled blister."
+      },
+      "defence": "",
+      "revision": "99db727306b0da504d35bfee61b387e95f61183e93967f2ef8176775d32f1a45",
+      "novice": "knowledge",
+      "rule": "Must know the term wheal versus vesicle, papule and pustule.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVSCI-005": {
+      "mistakes": {
+        "0": "Knows vitiligo is a patchy color disorder but not that the patches are pale.",
+        "1": "Mixes up a thick, hard patch with a colored one.",
+        "2": "Thinks a brown birthmark is the general name for brown patches."
+      },
+      "defence": "Each option names a visible patch or spot, so the specific term must be known.",
+      "revision": "0eef0f9c517fe519e1191b40357b0fd2d2042efc2788216fb4606382b97f672a",
+      "novice": "knowledge",
+      "rule": "Must know the term chloasma against nevus, keratoma and vitiligo.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-DIS-007": {
+      "mistakes": {
+        "1": "Confuses a callus with a cyst because the names end alike.",
+        "2": "Thinks any blocked oil gland is a comedone.",
+        "3": "Thinks a raised lump is a wart."
+      },
+      "defence": "",
+      "revision": "c5426deed9866641e4252287c85df1eab417f4b1980962d1666eeacc9eef7dcc",
+      "novice": "knowledge",
+      "rule": "Must know the term steatoma; the stea(t)- root for fat is itself technical knowledge.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHNV-DIS-024": {
+      "mistakes": {
+        "0": "Thinks a scratch line is a fissure.",
+        "2": "Calls any open sore an ulcer.",
+        "3": "Mixes up the scab that forms later with the sore itself."
+      },
+      "defence": "All four are skin lesions that can follow damage, so the cause attached to each term must be known.",
+      "revision": "217ed71d495638e2c1f4d11941b5bc4990c58aefe09fcba3480320134f218da1",
+      "novice": "knowledge",
+      "rule": "Must know the term excoriation; though it resembles 'scrape', a beginner is unlikely to know the word securely against ulcer, crust and fissure.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHNV-NVSCI-006": {
+      "mistakes": {
+        "0": "Reverses the two patterns and thinks a clear outline means deep pigment.",
+        "1": "Thinks melasma pigment lies in the fat layer because it is stubborn to treat.",
+        "3": "Thinks the pigment comes from the hair follicle."
+      },
+      "defence": "",
+      "revision": "5c57ce5b482b7b49f67f74436370b1c26455bb47ab97febf3e9b28d00d624652",
+      "novice": "knowledge",
+      "rule": "Must know Wood's lamp accentuates epidermal pigment, giving a sharp border.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNV-NVFAC-001": {
+      "mistakes": {
+        "0": "Thinks the limit is all the dead or dying cells, including the granular layer.",
+        "1": "Thinks the whole epidermis may be removed.",
+        "2": "Confuses the limit with the medium-depth peels an advanced license may cover."
+      },
+      "defence": "",
+      "revision": "cd9ffb70809ea818c8d0afb838aec70f985d2319ea76de67341a86396c2ccd09",
+      "novice": "knowledge",
+      "rule": "Must know estheticians are limited to the stratum corneum; a beginner could guess the outermost layer only by knowing which name is outermost.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHNV-NVFAC-002": {
+      "mistakes": {
+        "0": "Thinks pulling off a mask lifts out oil as clay does.",
+        "1": "Thinks peeling the mask away clears pores and blemishes.",
+        "3": "Thinks a gentle gel mask is meant for skin with no needs."
+      },
+      "defence": "Peel-off masks are widely sold for oil and blackheads, so everyday knowledge points away from the answer.",
+      "revision": "dc720b7a1f98fabbe5a0d640b4ede419004d99357cbfe64a50cca9bc92a00ea0",
+      "novice": "knowledge",
+      "rule": "Must know the textbook indication of gel, plastic and paraffin peel-off masks for mature dry skin; drugstore peel-off masks would even steer a beginner to oily skin.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVFAC-003": {
+      "mistakes": {
+        "0": "Thinks an acne peel must contain benzoyl peroxide.",
+        "2": "Expects the best-known peel acid to be in the blend.",
+        "3": "Mixes up Jessner's with the deep phenol peel."
+      },
+      "defence": "",
+      "revision": "924a4d1ab90f5aad756ff4fbe434ba06dee25b6c13ba0adc44734321d738df7d",
+      "novice": "knowledge",
+      "rule": "One has to know that Jessner's solution is salicylic acid, lactic acid and resorcinol; the stem gives no cue, and glycolic acid (a fellow peel acid) or phenol (a peel agent) are plausible guesses.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVFAC-004": {
+      "mistakes": {
+        "1": "Thinks kneading is the basic movement that frames a massage.",
+        "2": "Thinks brisk tapping is used to finish a massage.",
+        "3": "Thinks rubbing is used first to warm the tissue and last to finish."
+      },
+      "defence": "All four are standard massage movements, so their order in a routine must be known.",
+      "revision": "d775cde236057b5f6b890b2fa84eb2542cc17e982644f3d7051f99ab94027663",
+      "novice": "knowledge",
+      "rule": "Must know effleurage is the stroking movement that begins and ends a massage.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNV-NVFAC-005": {
+      "mistakes": {
+        "0": "Thinks lactic acid is smallest because it is known as mild.",
+        "1": "Reverses the fact that mandelic acid is a large molecule.",
+        "2": "Thinks malic acid is a small, simple fruit acid."
+      },
+      "defence": "Every option is a real alpha hydroxy acid, so relative size must be known.",
+      "revision": "8f6da19b484a5d87df7d914653d9da826c49af5dd7d10121558721a58b4e6c7d",
+      "novice": "knowledge",
+      "rule": "One has to know that glycolic acid, with a two-carbon chain, is the smallest alpha hydroxy acid; the stem gives no paraphrase or clue and all four options are real peel acids.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-NVFAC-006": {
+      "mistakes": {
+        "0": "Thinks a brush will spread or inflame blackheads.",
+        "1": "Thinks brushing darkens pigmented patches.",
+        "3": "Thinks brushing makes oily skin produce more oil."
+      },
+      "defence": "All four are named skin conditions, so the reader must know which one marks sensitive skin.",
+      "revision": "1dab0cd1b1da8b2ace88205fd832cebfa8fb880cbc075d65836efb36f914c705",
+      "novice": "knowledge",
+      "rule": "Must know rosacea contraindicates brush cleansing; sensitivity of rosacea is widely heard but still the tested fact against other conditions.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVFAC-007": {
+      "mistakes": {
+        "0": "Thinks chin strokes follow the jaw down toward the neck.",
+        "2": "Thinks eye strokes run down toward the cheek to drain puffiness.",
+        "3": "Thinks forehead strokes run down from the hairline."
+      },
+      "defence": "",
+      "revision": "a671ef1fe7b0ed7b8ee1aa0ba29e98797ea0f9b0e9f3d14a1f0d8d0daf0eb3aa",
+      "novice": "knowledge",
+      "rule": "Must know the massage or facial-manipulation direction rule that the nose is stroked downward; all four face areas are plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNV-NVFAC-008": {
+      "mistakes": {
+        "1": "Thinks any firm finger pressure on tissue is friction.",
+        "2": "Thinks working tissue between the fingers is a vibration movement.",
+        "3": "Mixes up the two French terms."
+      },
+      "defence": "",
+      "revision": "940a55e0fcd4bb56357fe07ccdfab525d07a2403d8e420f531fb7851fdaafe2a",
+      "novice": "knowledge",
+      "rule": "Must know the term petrissage for kneading.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNV-NVFAC-009": {
+      "mistakes": {
+        "0": "Thinks panthenol coats the skin because it feels smooth.",
+        "1": "Thinks thick, sticky glycerin forms a seal.",
+        "2": "Knows urea as a treatment for very dry skin and assumes it seals."
+      },
+      "defence": "",
+      "revision": "086fee01300c568f0d86b1a00c94a1a68730a72a68b3abd01b6ab4c956039afd",
+      "novice": "knowledge",
+      "rule": "Must know lanolin is an occlusive while glycerin, urea and panthenol are humectants.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHNV-NVFAC-010": {
+      "mistakes": {
+        "0": "Uses the short pause advised for creams such as tretinoin.",
+        "1": "Uses the one-month period linked with isotretinoin and pregnancy or blood donation.",
+        "3": "Thinks the drug's effect on healing is over in about three months."
+      },
+      "defence": "",
+      "revision": "1dad7890a7f91f4f9ec4ee07cdefb53f7c9565a2623da3a44444c55ff7ab37ea",
+      "novice": "knowledge",
+      "rule": "Must know the isotretinoin waiting window for microdermabrasion; longest value is a hunch only.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVFAC-011": {
+      "mistakes": {
+        "0": "Thinks glycolic acid is an approved acne drug because it is in many acne products.",
+        "2": "Groups lactic acid with salicylic acid as acne acids.",
+        "3": "Mixes up a treatment for acne marks with one for acne."
+      },
+      "defence": "",
+      "revision": "911335b4f156c9be69f6d7abb3bb7f2f3c3aa2736e0df80ac62e3361e3c304fd",
+      "novice": "knowledge",
+      "rule": "Must know that sulfur is on the OTC acne monograph while glycolic acid, lactic acid and hydroquinone are not.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHNV-ANA-013": {
+      "mistakes": {
+        "0": "Knows the risorius is beside the mouth and assumes it presses the cheek.",
+        "2": "Mixes up lifting the cheek in a smile with compressing it.",
+        "3": "Thinks the broad neck and jaw muscle presses the cheeks."
+      },
+      "defence": "",
+      "revision": "676d76a49dfb3e097a7b620387599220ac7662802d861dffabdc1cf2b15618ee",
+      "novice": "knowledge",
+      "rule": "Must know the buccinator is the cheek compressor; the others move the mouth or neck.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNV-ANA-015": {
+      "mistakes": {
+        "1": "Thinks the large trigeminal nerve moves the whole face.",
+        "2": "Mixes up the vagus with the facial nerve.",
+        "3": "Knows the accessory nerve is purely motor and assigns it to the face."
+      },
+      "defence": "",
+      "revision": "5bbb0f6626a7ee714872f4234bebc18f2df9a4499709c6ea7267fb303c87193e",
+      "novice": "knowledge",
+      "rule": "Must know the seventh (facial) nerve controls expression; the fifth is a strong rival.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-NVFAC-012": {
+      "mistakes": {
+        "1": "Reverses the rule and works toward the movable end.",
+        "2": "Thinks strokes gather at the thick middle of the muscle.",
+        "3": "Thinks strokes should end where the muscle joins its tendon."
+      },
+      "defence": "Origin and insertion are an even pair of anatomy terms, so the direction must have been learned.",
+      "revision": "7c1096e01bd0fb891dbd0e3be99391240c8d1704b1550529c05f9c2fa67b7d46",
+      "novice": "knowledge",
+      "rule": "Must know the convention of massaging from insertion toward origin.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNV-CHM-011": {
+      "mistakes": {
+        "0": "Thinks sensitivity ends as soon as the product is washed off.",
+        "2": "Uses the few days of care given after a single peel.",
+        "3": "Uses the length of a skin renewal cycle."
+      },
+      "defence": "All four periods are plausible aftercare times, so the FDA wording must be known.",
+      "revision": "761cde24a0a880c2eb2c22e63483328d87393fa89b659998745936673e7c9e30",
+      "novice": "knowledge",
+      "rule": "Must know the FDA alert specifies a week after use.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVHAI-001": {
+      "mistakes": {
+        "1": "Thinks redness should be gone the same day.",
+        "2": "Thinks redness lasting into the next day is already abnormal.",
+        "3": "Thinks a week of redness is normal healing."
+      },
+      "defence": "",
+      "revision": "b5eb948604b194505ad9d21c922fbd8b70fe6450e590d52949e862851bf2e8e9",
+      "novice": "knowledge",
+      "rule": "Must know the AAD threshold of 2 days of redness; 1 day or 1 week are equally believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVHAI-002": {
+      "mistakes": {
+        "0": "Thinks the outside is part of a weekly deep clean.",
+        "1": "Thinks the pot is cleaned only when the wax is changed.",
+        "2": "Applies the between-client rule for tools and surfaces to the pot."
+      },
+      "defence": "",
+      "revision": "039ca2c4be5801c14cc584e75522403ad0b0f908c9fe4c3ff348d21ff68ef281",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's required interval for cleaning the wax pot exterior; after every client, daily and weekly are all plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHNV-HAI-001": {
+      "mistakes": {
+        "0": "Thinks the resting phase is a short pause.",
+        "1": "Thinks shedding is a quick stage of a couple of weeks.",
+        "3": "Mixes up the growth phase with the short transition."
+      },
+      "defence": "The four names are the stages of one cycle, so their lengths must be known.",
+      "revision": "8dadb6f6449ea4809a83ba14fb52c2b151364a7b04f61a20a16c534e6bae6dd7",
+      "novice": "knowledge",
+      "rule": "Must know catagen is the short transition phase among the named hair growth phases.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNV-HAI-002": {
+      "mistakes": {
+        "1": "Recognizes canities as a hair term but not that it means gray hair.",
+        "2": "Mixes up a term for hair loss with one for extra hair.",
+        "3": "Uses hirsutism for any excess hair, whatever the pattern."
+      },
+      "defence": "",
+      "revision": "af2a181b51aa715b246c9652a582f44e6310e8e3504167fb31747db450f8bcba",
+      "novice": "knowledge",
+      "rule": "Must know hypertrichosis versus hirsutism; the stem excludes male pattern and androgens, which only helps someone who knows hirsutism is the androgen one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVHAI-003": {
+      "mistakes": {
+        "0": "Thinks the skin needs a few weeks to recover from retinol.",
+        "1": "Applies a full skin renewal cycle before waxing.",
+        "3": "Thinks skipping it the night before is enough."
+      },
+      "defence": "",
+      "revision": "ac02728ee7f5642f82d7635c4d797288bf968bfcef83dce45e62ee36486e9af7",
+      "novice": "knowledge",
+      "rule": "Must know the AAD retinol interval before waxing; four time ranges are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-NVHAI-004": {
+      "mistakes": {
+        "0": "Reverses both directions.",
+        "2": "Thinks spreading against growth coats the hair better before the pull.",
+        "3": "Thinks pulling with growth is gentler and still removes the hair."
+      },
+      "defence": "",
+      "revision": "cc5df405fbc180320357316a7f6d713be0f6036d1ab3cc77b7dcce8d592a04e0",
+      "novice": "knowledge",
+      "rule": "Must know soft wax goes on with growth and comes off against it.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHNV-NVHAI-005": {
+      "mistakes": {
+        "0": "Uses the setting time of a mask or hard wax.",
+        "1": "Thinks the wax needs a slow count to grip the cloth.",
+        "3": "Thinks the wax must cool for nearly a minute before the pull."
+      },
+      "defence": "",
+      "revision": "5be6f88f1ac11f9a92ea620caf67a192165b2b95ef5d0bde1103b99ff05ed622",
+      "novice": "knowledge",
+      "rule": "Must know AAD's wait before pulling the strip; 2 to 3 seconds and 15 to 20 seconds are both believable.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHNV-HRL-004": {
+      "mistakes": {
+        "0": "Gives the shortest usable length as the longest.",
+        "1": "Thinks up to an inch can still be waxed without trimming.",
+        "3": "Uses the half-inch upper limit taught in some courses."
+      },
+      "defence": "",
+      "revision": "5525f6509861ec344e48feb868db3dfdf0752c096ab6de82b13cd55f9261c4a4",
+      "novice": "knowledge",
+      "rule": "Must know AAD's maximum hair length before waxing.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNV-HRL-002": {
+      "mistakes": {
+        "0": "Thinks powder is applied after the strip, when it belongs before the wax.",
+        "1": "Thinks the open follicles must be disinfected at once.",
+        "3": "Repeats the step of holding skin taut, which goes with the pull."
+      },
+      "defence": "",
+      "revision": "c35a4d27d038ef9c30408bcd60039f695466e0f709fd78b43a9024671ca3014f",
+      "novice": "knowledge",
+      "rule": "Must know that immediate hand pressure soothes the waxed area; powder and antiseptic are plausible aftercare.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHNV-NVHAI-006": {
+      "mistakes": {
+        "0": "Thinks 'soft' means gentle on sensitive skin.",
+        "1": "Thinks no heat makes cold strips the mildest choice.",
+        "2": "Thinks a small roller is made for small areas."
+      },
+      "defence": "'Soft' and 'cold' both sound gentler than 'hard', so ordinary sense points away from the answer.",
+      "revision": "b274d8daae7a7db8d776f8512a0883cd5be189afb217f993abbc9af7c7bb93ac",
+      "novice": "knowledge",
+      "rule": "Must know that hard wax is gentler and preferred for small sensitive areas compared with soft, roll-on or cold strips.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHNV-NVHAI-007": {
+      "mistakes": {
+        "0": "Thinks waxing is suitable because it is done by professionals.",
+        "2": "Thinks a cream is gentler than pulling hair.",
+        "3": "Thinks shaving is mildest because it leaves the root alone."
+      },
+      "defence": "",
+      "revision": "a5af7f0b955b1fe20e326613d861878e3abe294c6c38c7c41880de34be525b71",
+      "novice": "knowledge",
+      "rule": "Must know which method AAD names for sensitive or acne-prone skin.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVHAI-008": {
+      "mistakes": {
+        "1": "Thinks shaving nicks are the risk while on an antibiotic.",
+        "2": "Thinks all hair services should wait while a client is on medication.",
+        "3": "Thinks threading pulls hair out like wax and carries the same warning."
+      },
+      "defence": "",
+      "revision": "39299cb6a46b83852d67d0adc88f9058a279c2e47279c22234db9107d4ef8a49",
+      "novice": "knowledge",
+      "rule": "Must know antibiotics can make skin prone to lifting under wax; a beginner could guess waxing as the harshest, but threading and shaving also remain open without that fact.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVMAK-001": {
+      "mistakes": {
+        "1": "Thinks porous sponges are banned even when used once.",
+        "2": "Thinks natural hair cannot be disinfected and so is banned.",
+        "3": "Thinks a tool that touches the lashes is banned as an eye hazard."
+      },
+      "defence": "",
+      "revision": "783f54fa2965af669b02b9ed73bad5ef657deab81d5fe6b8950f7ab09e02b64b",
+      "novice": "knowledge",
+      "rule": "Must know which tool Nevada bans; natural-hair brushes, puffs and sponges could each be banned on hygiene grounds.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHNV-NVMAK-002": {
+      "mistakes": {
+        "0": "Mixes up adding white with adding gray.",
+        "1": "Confuses the skin's undertone with a color mixing term.",
+        "2": "Uses 'shade' for any dulled color."
+      },
+      "defence": "",
+      "revision": "1516aaa5c5f3716b800c361463f895424622eff37d9876dacaf2aca1373fe37a",
+      "novice": "knowledge",
+      "rule": "Must know tone (gray added) versus tint (white) and shade (black).",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNV-NVMAK-003": {
+      "mistakes": {
+        "0": "Thinks colors that go well together are called complementary.",
+        "1": "Thinks closely related colors count as one color.",
+        "3": "Sees 'three colors' and picks the term with tri in it."
+      },
+      "defence": "",
+      "revision": "c950ebe830ee15757e80a0dcbfba093ae26b285fdf2738e6663146146ad17373",
+      "novice": "knowledge",
+      "rule": "Must know the name analogous for adjacent colors.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNV-NVMAK-004": {
+      "mistakes": {
+        "0": "Thinks glue dries by contact with air itself.",
+        "2": "Mixes it up with gel products that cure under a lamp.",
+        "3": "Thinks body heat sets the adhesive."
+      },
+      "defence": "Air, light and heat all set other beauty products, so the chemistry of this adhesive must be known.",
+      "revision": "9d4d4e7ada96765258af813b67fe2a35f7f8149a875cafdb4c57a9b7308f83c9",
+      "novice": "knowledge",
+      "rule": "Must know cyanoacrylate cures with moisture; air and light are common assumptions.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVMAK-005": {
+      "mistakes": {
+        "1": "Uses the correction for close-set eyes.",
+        "2": "Thinks shadow below the eye balances the spacing.",
+        "3": "Thinks outer color narrows the gap, when it widens it."
+      },
+      "defence": "",
+      "revision": "da39f2953e3414e12c87c3b664e8d61011c5635472dc133cfca634edeb684d61",
+      "novice": "knowledge",
+      "rule": "Must know the corrective rule for wide-set eyes (bring shadow inward toward the nose); it can be reasoned only from that principle, and two options point outward.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVMAK-006": {
+      "mistakes": {
+        "0": "Thinks hue means how strong a color looks.",
+        "1": "Mixes up lightness with intensity.",
+        "2": "Uses 'shade' for any variation of a color."
+      },
+      "defence": "",
+      "revision": "cb6d86e13ea4d22ee9beabfd5bcd10ad0487c284ae6d70876bffa57b68dfe2be",
+      "novice": "knowledge",
+      "rule": "Must know that chroma, not hue, value or shade, names purity or intensity of a color.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNV-NVMAK-007": {
+      "mistakes": {
+        "0": "Uses a common processing time for ordinary lash tint.",
+        "1": "Thinks a short tint runs about three minutes.",
+        "3": "Uses the longer time given for henna or vegetable tints."
+      },
+      "defence": "",
+      "revision": "f6b55344b00a53fe62ff89965d256e0f3097392d09bda73e6a446369f271e938",
+      "novice": "knowledge",
+      "rule": "Must know the federal one-minute limit for silver nitrate tint; the shortest value is a tempting guess but not certain.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHNV-NVMAK-008": {
+      "mistakes": {
+        "0": "Uses the order for powder blush.",
+        "2": "Thinks cream color belongs under the base like a primer.",
+        "3": "Thinks blush is a finishing touch once the look is set."
+      },
+      "defence": "",
+      "revision": "0c50976bf09e844c69acef26c185d5d9e4417009cb7a9f626eeb9ce462bf2027",
+      "novice": "knowledge",
+      "rule": "Must know cream products go on before powder; this rests on the layering rule that cream over powder cakes, which is the knowledge tested.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVELE-001": {
+      "mistakes": {
+        "1": "Swaps the reactions at the two electrodes.",
+        "2": "Thinks of the acid in skin or tired muscle and links it to the current.",
+        "3": "Knows the reaction is alkaline but names the alkali from hair color or perms."
+      },
+      "defence": "Two acids and two alkalis are offered, so both the polarity and the actual compound must be known.",
+      "revision": "9228e9a7d95414ff3681d8fc1f1fbaba3e8e0bc7d9157bb6d06c97f42e1302f7",
+      "novice": "knowledge",
+      "rule": "Must know the negative pole produces sodium hydroxide (alkaline) in galvanic treatment.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNV-NVELE-002": {
+      "mistakes": {
+        "0": "Thinks alcohol should clean the skin before the treatment.",
+        "1": "Thinks the current is used to drive the lotion in.",
+        "2": "Thinks the electrode needs a liquid under it to glide or conduct."
+      },
+      "defence": "",
+      "revision": "2f478b16ef3dcc3d748375f95eda51d5e8cadd37105955baa2738f28113ae532",
+      "novice": "knowledge",
+      "rule": "Must know alcohol is applied only after high frequency because of fire risk from sparks; a test-wise reader still needs to know the current sparks.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHNV-ELE-006": {
+      "mistakes": {
+        "0": "Knows red light is used in acne care but gives it the germ-killing role.",
+        "2": "Thinks amber, used for redness and tone, treats acne.",
+        "3": "Thinks heat from infrared kills the bacteria."
+      },
+      "defence": "Red light is also used on acne, so the reader must know which color kills and which calms.",
+      "revision": "ed8e8aed5e182d323171cf2ee31e300991e6a47fadd9d7bad60e7caf0a830f3a",
+      "novice": "knowledge",
+      "rule": "Must know blue LED targets acne bacteria; widely advertised, but a non-student would still be torn with red.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHNV-NVELE-003": {
+      "mistakes": {
+        "0": "Mixes up the two galvanic treatments.",
+        "2": "Links any galvanic probe with permanent hair removal.",
+        "3": "Knows it as a way to push products in but not that it uses sound."
+      },
+      "defence": "",
+      "revision": "ab47c50bc047f4a75dd43286243f5571aefd5f9986454533d29ca90ee99fc714",
+      "novice": "knowledge",
+      "rule": "Must know iontophoresis versus desincrustation and phonophoresis; the ion root helps only someone who knows it.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNV-NVLAW-001": {
+      "mistakes": {
+        "0": "Uses the school hours for an advanced esthetician.",
+        "1": "Uses the apprentice hours in place of the school hours.",
+        "3": "Uses the cosmetologist hours."
+      },
+      "defence": "Every wrong figure is a real Nevada training total for another license or route.",
+      "revision": "c3fccfb2b885c30207a4237591c6244c4ccfaa5b768fd1bdbc12b99958595adf",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's school hour requirement.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-002": {
+      "mistakes": {
+        "0": "Gives the school hours for the apprentice route.",
+        "1": "Uses the hair designer's apprentice total.",
+        "2": "Uses the cosmetologist's apprentice total."
+      },
+      "defence": "",
+      "revision": "d0c04e7ad90c79998a8c5ff9322447b72355ccc67af92ee03bf7778cbcd24fe1",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's apprenticeship hour requirement.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-003": {
+      "mistakes": {
+        "0": "Uses the nail technologist's apprentice figure.",
+        "1": "Uses the electrologist's apprentice figure.",
+        "3": "Uses the cosmetologist's apprentice figure."
+      },
+      "defence": "",
+      "revision": "0bec103167a8fe0892a662620224e3f83315035fc6a947b311ac1de68f0df112",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's technical training hours before an apprentice serves the public.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-004": {
+      "mistakes": {
+        "0": "Uses the 1-year requirement that was replaced in 2023.",
+        "2": "Assumes the common two-year experience rule of other states.",
+        "3": "Mixes up years of practice with the 10th grade schooling rule."
+      },
+      "defence": "",
+      "revision": "9c31723851500637d510aa0ca3cb583bfa8f5c5eb6008ddfc578141e7cfb83f6",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's specific minimum years of out-of-state practice; the four durations are all plausible and neither order nor wording singles one out.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-005": {
+      "mistakes": {
+        "1": "Uses the hours for infection control or for law.",
+        "2": "Uses the hours for hair removal, makeup or facial machines.",
+        "3": "Uses the figure from before the 2026 change."
+      },
+      "defence": "All four numbers appear in the same training list, so the subject must be matched to its hours.",
+      "revision": "aa793af55a64d1e44c622d8d1937c95c11d6fda2adc8cb7482426edf5b0df42c",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's apprentice minimum facial hours.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-006": {
+      "mistakes": {
+        "0": "Thinks a single year of practice is enough to train others.",
+        "1": "Thinks supervising calls for a long five-year record.",
+        "2": "Thinks one two-year license period is enough."
+      },
+      "defence": "",
+      "revision": "00439e5408b551933c9e39f548dfb046ace12ef8b87b5f2fa422c9fba268d87b",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's years licensed needed to supervise an apprentice.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-007": {
+      "mistakes": {
+        "0": "Thinks trainees are held to a shortened day.",
+        "1": "Assumes the ordinary 8-hour workday from the 40-hour week.",
+        "3": "Thinks a long salon shift is allowed."
+      },
+      "defence": "",
+      "revision": "a568556af61749791599d71d8e1990ecb5b5e511d79591026bdc3604cf967b88",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's apprentice daily hour cap; 8 is a guess but 10 and 12 are possible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-008": {
+      "mistakes": {
+        "0": "Thinks a moderate commute is enough to qualify.",
+        "2": "Thinks the limit is about an hour's drive in traffic.",
+        "3": "Thinks only very remote residents qualify."
+      },
+      "defence": "Four round distances give no cue, so the statutory figure must be known.",
+      "revision": "7a19518aa4f1287d5fddee240dbe855287935e22240e3df8f0583028e99625b3",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's distance threshold for apprenticeship.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-009": {
+      "mistakes": {
+        "1": "Thinks one hour a year adds up to 2 for a two-year license.",
+        "2": "Doubles the hours, as if 4 were due for each year or for a four-year license.",
+        "3": "Assumes the general continuing education load of other states."
+      },
+      "defence": "",
+      "revision": "6cbb8613c26f4b4afe9e297a2eebb542252339f0c50d2f99b4880dbd004b63e3",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's continuing infection control hours.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-010": {
+      "mistakes": {
+        "0": "Thinks the monthly charge is only a token fee.",
+        "1": "Uses the penalty for a school of cosmetology.",
+        "2": "Confuses the late penalty with the sanitation fine or the full renewal fee."
+      },
+      "defence": "",
+      "revision": "2b16d6c8c29da3a4631c539718a54d1dc0dce4b37796a19e67e266a2fc379c0c",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's monthly late renewal penalty amount.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-011": {
+      "mistakes": {
+        "0": "Uses the 1-year point at which fees and paperwork are due.",
+        "1": "Thinks missing one two-year license period brings the exam back.",
+        "3": "Thinks an exam is needed only after a decade away."
+      },
+      "defence": "",
+      "revision": "3e9a50fdb10b3d5ba08a63a2c59b09e1c88f69b31160a9846d7f7da7e189fc06",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's retirement period after which re-examination is required.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-012": {
+      "mistakes": {
+        "0": "Assumes a short 10-day notice rule from other states.",
+        "2": "Thinks two months are allowed for address updates.",
+        "3": "Uses the 90-day period tied to a salon's unpaid renewal."
+      },
+      "defence": "All four are common legal notice periods, so the Nevada one must be known.",
+      "revision": "d6387b4bf92399c5faa3cfbf83a30ad3636d03a53731c0e3697936ad000e57db",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's notice period for a change of workplace; 10 and 30 days are both common.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-013": {
+      "mistakes": {
+        "1": "Thinks all licenses end with the calendar year.",
+        "2": "Thinks the term runs from the day the exam was passed.",
+        "3": "Uses the end-of-birth-month rule of other states."
+      },
+      "defence": "",
+      "revision": "5853637d9877573a43145b114570ebdf34acacbcf6769b7b86cbebedc67bb366",
+      "novice": "knowledge",
+      "rule": "Must know Nevada ties expiry to the birthday; birthday, end of birth month and December 31 are all usual license schemes.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-014": {
+      "mistakes": {
+        "0": "Uses the 8th grade minimum found in some states.",
+        "1": "Uses the 9th grade minimum found in some states.",
+        "2": "Thinks a high school diploma is needed."
+      },
+      "defence": "Each grade is a real minimum somewhere, so Nevada's own rule must be known.",
+      "revision": "e727ad5586e68732c6c6c648fe0b5f883d821f265644512646a5e7dbf4759423",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's minimum grade for the esthetician exam; a beginner would likely guess 12th.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-015": {
+      "mistakes": {
+        "0": "Uses the first fine for practicing with an expired license.",
+        "1": "Uses the $500 first fine for working outside a licensed salon.",
+        "3": "Uses the third-offense amount."
+      },
+      "defence": "The wrong amounts all come from the same fine schedule, so the offense must be matched to its row.",
+      "revision": "b801e111bde7786d320c4659501f2ca6eda04d8ba41c8a0e873dce6a3752646a",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's first-offense fine for unlicensed practice.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-016": {
+      "mistakes": {
+        "0": "Thinks a minor lapse brings only a token fine.",
+        "2": "Thinks health violations cost more than the flat amount.",
+        "3": "Uses the fine for unlicensed practice or a prohibited product."
+      },
+      "defence": "",
+      "revision": "71d5c2c29451f2603436073e0cfdf6d9048ebb1806e055d55981ff9800ebeb69",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's fine schedule amount for an uncovered wax pot.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-017": {
+      "mistakes": {
+        "1": "Uses the 30-day limit for reporting an address change.",
+        "2": "Assumes a two-month grace period.",
+        "3": "Assumes a half-year grace period."
+      },
+      "defence": "",
+      "revision": "07ca7f9074a9eb02ab6f203c3a1d0329587aeca97e1e88d382a3665f6425f800",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's deadline for closing an unrenewed salon; four day counts all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-018": {
+      "mistakes": {
+        "0": "Thinks the restroom must be almost next to the salon.",
+        "1": "Uses the limit from before the April 2026 change.",
+        "2": "Thinks any restroom in the same shopping center will do."
+      },
+      "defence": "",
+      "revision": "10f304c77c45f2b8b7f0f4c932e5c2ff1ea01497be3a30934daabe977809d57e",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's maximum distance to an outside restroom.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-019": {
+      "mistakes": {
+        "0": "Thinks lash application needs a full esthetics license.",
+        "1": "Thinks braiding needs separate registration and so is excluded.",
+        "3": "Thinks any nail service needs a nail technologist license."
+      },
+      "defence": "",
+      "revision": "16febd9ce98d2de57419d815a2ff13e856401e26dedf1d9e01b6d427f0d82256",
+      "novice": "knowledge",
+      "rule": "Must know which services a Nevada limited license excludes.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-020": {
+      "mistakes": {
+        "0": "Thinks a claim about experience is barred because it cannot be checked.",
+        "2": "Thinks 'professional' suggests a medical profession.",
+        "3": "Thinks 'certified' is barred because the State issues licenses, not certificates."
+      },
+      "defence": "",
+      "revision": "7c7dad178895d3d2a6e133b83610ed98a4917877009f058c67c60874e584f590",
+      "novice": "knowledge",
+      "rule": "Must know which word Nevada names as deceptive; Expert, Certified, Professional and Experienced all sound like possible puffery.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHNV-NVLAW-021": {
+      "mistakes": {
+        "1": "Thinks of vacuum suction or steam used to clear pores.",
+        "2": "Gives the manual technique taught in class instead of the legal wording.",
+        "3": "Confuses extraction with chemical exfoliation."
+      },
+      "defence": "",
+      "revision": "159e680cd1850aafdb8c753ee3766cefe29fa26b39900ae5df1698157d1459c9",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's statutory definition of extraction; fingers, suction and lancets are all extraction methods.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHNV-NVLAW-022": {
+      "mistakes": {
+        "0": "Thinks the blade makes dermaplaning an advanced service.",
+        "1": "Thinks a machine that abrades skin needs the advanced license.",
+        "2": "Thinks piercing with a lancet is beyond an esthetician."
+      },
+      "defence": "",
+      "revision": "c5c4dd42ac29e26750648df5210b1194244b448bbd4a17361e557420faad68a2",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's advanced esthetician scope; microneedling is a tempting most-invasive guess but lancet extraction rivals it.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHNV-NVLAW-023": {
+      "mistakes": {
+        "0": "Assumes a quarter of the course is theory first.",
+        "1": "Thinks students must be halfway through.",
+        "3": "Thinks clients are only for students near the end."
+      },
+      "defence": "",
+      "revision": "cc741223a796077b1bff09b823ed6adb1e98060a602f1e4ef6afebe16704dcde",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's share of course hours before public work.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-024": {
+      "mistakes": {
+        "0": "Thinks a banned device must be out by the next day whatever its size.",
+        "2": "Thinks a week is allowed to arrange a mover.",
+        "3": "Uses the 30-day notice period from the address rule."
+      },
+      "defence": "",
+      "revision": "3abfa9975e8b46d61e73eeaf0448b224a51cc7afa647f686b41dae990d1f15e8",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's removal deadline for an oversized banned device.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNV-NVLAW-025": {
+      "mistakes": {
+        "1": "Uses the height of a standard room wall.",
+        "2": "Thinks a commercial partition must be 10 feet.",
+        "3": "Thinks a separate business must be fully walled off to the ceiling."
+      },
+      "defence": "Taller walls sound more like real separation, so the low statutory minimum must be known.",
+      "revision": "d848e3099161b7154aa6f99630bb0f84cf39629b67788b87bab5a71e30aab955",
+      "novice": "knowledge",
+      "rule": "Must know the Nevada wall-height rule for separating a tattoo artist's room; 'full ceiling height' is tempting for a locked, walled room, but 6, 8 and 10 feet are also plausible.",
+      "pick": 0,
+      "why": "G"
+    }
+  }
+}

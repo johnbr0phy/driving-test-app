@@ -1,0 +1,1308 @@
+{
+  "author": "builder-cosmetology-hi",
+  "novice": "novice-cosmetology-hi",
+  "choices": "options-cosmetology-hi",
+  "reviewer": "reader-cosmetology-hi",
+  "items": {
+    "COSMOHI-HISAFE-001": {
+      "mistakes": {
+        "0": "The learner assumes sanitation law requires staff and clients to have separate toilets, as some large workplaces do.",
+        "1": "The learner thinks privacy and signs are what the law regulates, so a lock and notice must be the standard.",
+        "3": "The learner merges the sink requirement with the toilet room and assumes both must be next to the stations."
+      },
+      "defence": "The learner must know the wording of the Hawaii definition. A separate toilet, a lock or a nearby sink are all ordinary rules elsewhere and sound just as official.",
+      "revision": "334ea07d91652901ef8d78e5e55ec69e446a5924d73ac2da82cdaee72d50bf73",
+      "novice": "knowledge",
+      "rule": "Must know the wording of Hawaii's definition (ventilated with doors); the other room descriptions are all reasonable.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOHI-HISAFE-002": {
+      "mistakes": {
+        "1": "The learner recalls the narrower home-service idea for people who are unable to travel and thinks it limits hotel visits.",
+        "2": "The learner thinks the work must always happen inside licensed premises, so the hotel itself needs a shop license.",
+        "3": "The learner treats outside service as a hardship exception for places without a shop."
+      },
+      "defence": "",
+      "revision": "dbe557474d363997df36e8dec31323e45228dd94db63f2df7b4e7099845dadcd",
+      "novice": "knowledge",
+      "rule": "Must know the Hawaii statute's condition; disabled client, request and shop license are all plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOHI-HISAFE-003": {
+      "mistakes": {
+        "0": "The learner confuses qualifying the shop for its license category with being answerable for who works there.",
+        "2": "The learner assumes the most senior licensee automatically supervises everyone else's license.",
+        "3": "The learner thinks the person who controls the premises must police the businesses in it."
+      },
+      "defence": "The qualifying operator is a real role in the same statute, so only someone who knows how the law splits the duties can choose the owner with confidence.",
+      "revision": "013b8fbc743525f64f1a8042084dad0e16e724aea5ff7aff018a25ac292f50c5",
+      "novice": "knowledge",
+      "rule": "Must know Hawaii puts the duty on the qualifying operator; shop owner is the intuitive wrong pick.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOHI-HISAFE-004": {
+      "mistakes": {
+        "0": "The learner thinks a short probation after licensing is enough to start training others.",
+        "1": "The learner overestimates the figure by assuming a trainer needs experience about as long as an apprenticeship.",
+        "2": "The learner confuses a shop trainer with a school instructor and expects a long experience requirement."
+      },
+      "defence": "",
+      "revision": "57e4d9e4120d3e01bac7bd59b60ea66c4f0a536a0ed58b04e3ab87ea3224ee64",
+      "novice": "knowledge",
+      "rule": "Must know Hawaii's experience requirement; four durations with no clue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-HISAFE-005": {
+      "mistakes": {
+        "1": "The learner thinks the tag tracks progress because apprenticeship is measured in hours.",
+        "2": "The learner assumes a tag works like a posted license and must carry the permit number.",
+        "3": "The learner knows apprentices must be supervised and thinks the supervisor must be named on the tag."
+      },
+      "defence": "",
+      "revision": "d4af87cd4969f178ba400575b0ce1113eb8288528e255883256657731e758764",
+      "novice": "knowledge",
+      "rule": "Must know Hawaii's name tag rule (category of study); supervisor, permit number and hours are plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOHI-HISAFE-006": {
+      "mistakes": {
+        "0": "The learner treats any blood-stained cotton as laundry, forgetting that a disposable pad is thrown away.",
+        "1": "The learner believes only wet or dripping blood needs special handling, so dried blood is ordinary trash.",
+        "2": "The learner mixes up biological contamination with hazardous chemical waste."
+      },
+      "defence": "The learner must know the release-on-handling test in the OSHA definition. Ordinary trash and laundry are how most people would class a dried cotton pad.",
+      "revision": "f4e91c34e23be02337ede615238418255d22d96184e997a02d3009ee224c0f21",
+      "novice": "knowledge",
+      "rule": "Must know OSHA counts items caked with dried blood that can flake off as regulated waste; a beginner could also pick laundry-free trash or hazardous waste.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOHI-INF-023": {
+      "mistakes": {
+        "0": "The learner thinks a worker may not touch a client until the vaccine has been offered.",
+        "1": "The learner takes the familiar 30-day new-hire benefit period for the OSHA deadline.",
+        "3": "The learner confuses the pre-exposure vaccine offer with the follow-up owed after an exposure incident."
+      },
+      "defence": "The learner must know the 10-working-day limit. First shift and first exposure both sound sensible, and 30 days is a familiar new-hire period.",
+      "revision": "2f22b136292a78979fdda7d6f74b9c156d734573660d3e654abf07f2ada2a771",
+      "novice": "knowledge",
+      "rule": "One has to know OSHA's 10-working-day window from initial assignment; neither the order of the values nor the stem points to it over 30 days or the first shift.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOHI-HISAFE-007": {
+      "mistakes": {
+        "0": "The learner thinks a glove with no visible hole can always be cleaned, even a single-use one.",
+        "2": "The learner applies the no-damage condition to every glove and misses the single-use ban.",
+        "3": "The learner overextends the single-use rule to heavy utility gloves."
+      },
+      "defence": "",
+      "revision": "6f6375c5c11a8815c48765bd19be14bf78737d4b85e34bc6e0151c439e43cfad",
+      "novice": "knowledge",
+      "rule": "Must know utility gloves may be reused if intact and disposables may not; general sense that disposable means single use helps but still leaves three options.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOHI-HISAFE-008": {
+      "mistakes": {
+        "0": "The learner believes thick gloves make it safe to pick up the pieces by hand.",
+        "1": "The learner thinks enough layers of paper are a barrier against sharp glass.",
+        "3": "The learner puts killing the germs first and overlooks the cut risk of wiping up glass."
+      },
+      "defence": "Heavy utility gloves look like proper protection, so the learner must know that OSHA bars picking glass up by hand and requires mechanical means.",
+      "revision": "49b8b9e2fc70052b98ffb0de8f931d07122f7a2b8db309aa4cc43ee130f3319a",
+      "novice": "knowledge",
+      "rule": "Broken contaminated glass picked up by brush and dustpan is the only option that keeps hands off; gloves remain tempting, so one needs the mechanical-means rule.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-HISAFE-009": {
+      "mistakes": {
+        "0": "The learner believes an antiseptic towelette fully replaces washing with soap and water.",
+        "1": "The learner thinks the towelette protects well enough to put off the wash until work is over.",
+        "2": "The learner expects OSHA to set a fixed time limit instead of the as-soon-as-feasible standard."
+      },
+      "defence": "The learner must know that a towelette only delays the wash and that OSHA sets no fixed time. A one-hour limit or no wash at all are common beliefs.",
+      "revision": "43bfdd158f30a31dc3cb8a45d2bfe22caee0da467eb84805a8576b4a8cadae68",
+      "novice": "knowledge",
+      "rule": "'As soon as feasible' is the standard cautious phrasing, but one hour and end of shift compete; needs the OSHA wording.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOHI-HISAFE-010": {
+      "mistakes": {
+        "1": "The learner applies the household habit of rinsing blood out before it sets.",
+        "2": "The learner thinks laundry should be separated at the point of use as in normal washing.",
+        "3": "The learner thinks blood must be disinfected on the spot before the towel can be moved."
+      },
+      "defence": "Rinsing blood out is the normal household habit, so the learner must know that OSHA bars rinsing at the place of use.",
+      "revision": "22b94ecba598354de99182e0ff3025c2697b6f81969715a05613d20b2c14a9c5",
+      "novice": "knowledge",
+      "rule": "Must know contaminated laundry is bagged at the point of use without sorting or rinsing; soaking or rinsing first sound reasonable to a beginner.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOHI-INF-026": {
+      "mistakes": {
+        "0": "The learner thinks the hazard section also holds the full protective equipment and ventilation details.",
+        "2": "The learner confuses protection before exposure with first-aid steps after exposure.",
+        "3": "The learner thinks gloves and airflow are part of the handling and storage section."
+      },
+      "defence": "",
+      "revision": "5e868aae0b3d28833aa09eb496f46a5080f3a97ed1f584d77b0dff21709d2a27",
+      "novice": "knowledge",
+      "rule": "Must know SDS section 8 is exposure controls and personal protection.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOHI-HISAFE-011": {
+      "mistakes": {
+        "0": "The learner recalls caution from older labels and floor signs and thinks it is still an OSHA label signal word.",
+        "2": "The learner takes notice, a word used on general safety signs, for a chemical label signal word.",
+        "3": "The learner reverses the ranking and thinks warning outranks danger."
+      },
+      "defence": "",
+      "revision": "fb6a98fb3143cc2d9347cce5d7d374e9c9d961776c71a1d657d8d8c9bf175e5b",
+      "novice": "knowledge",
+      "rule": "Must know the two GHS words are Danger and Warning; Caution and Notice are tempting from other signage.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-INF-033": {
+      "mistakes": {
+        "1": "The learner remembers that only the person who poured it may use it but forgets the same-shift limit.",
+        "2": "The learner remembers the shift limit but thinks anyone on the shift may use the bottle.",
+        "3": "The learner thinks a short period of shared use in one workplace counts as immediate use."
+      },
+      "defence": "The four choices cross two limits, who and how long. The learner must know that both the same person and the same shift are required.",
+      "revision": "e08d8611857c814c98ba67240c4a03b0a116638e504b748086a2e8f49d82a4db",
+      "novice": "knowledge",
+      "rule": "Must know the immediate-use exemption: same person, same shift. The narrowest option is guessable but 'this week' versus 'this shift' and who uses it still need the rule, though strict-option guessing helps.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-HISAFE-012": {
+      "mistakes": {
+        "0": "The learner picks a hot-day room temperature and thinks aerosols are unsafe in ordinary summer heat.",
+        "1": "The learner guesses a figure near the top of outdoor heat instead of the labeled limit.",
+        "3": "The learner confuses the storage limit with a hot-water or dryer temperature."
+      },
+      "defence": "",
+      "revision": "d2794afb36b30695a6269217c0124e15e8e37c8b70dbef67f5fb017b4556ce4d",
+      "novice": "knowledge",
+      "rule": "Must know the 120 °F label figure; it is a familiar number from aerosol cans, but 105 and 140 remain plausible without having noted it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOHI-INF-002": {
+      "mistakes": {
+        "0": "The learner thinks fungi are the hardest microbes to kill because fungal infections are slow to treat.",
+        "1": "The learner thinks a viral envelope is a protective shell when it makes the virus easier to inactivate.",
+        "2": "The learner thinks actively growing bacteria are the tough form and does not know that the spore is."
+      },
+      "defence": "The learner must know that spores outlast disinfection. Yeast and enveloped viruses are both widely thought to be hard to kill.",
+      "revision": "b46bfbb52b01dade539a03558a608ea7c9228387c2ad98c147c8e810a9300c76",
+      "novice": "knowledge",
+      "rule": "Must know endospores are the hardest form to kill; it is basic but still microbiology knowledge.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOHI-INF-030": {
+      "mistakes": {
+        "0": "The learner believes changed tape proves the load is sterile.",
+        "1": "The learner thinks the tape measures how long the heat was held.",
+        "2": "The learner confuses autoclave tape with a biological spore test."
+      },
+      "defence": "Most people read changed tape as proof of sterility, so the learner must know that the tape shows temperature and not time or spore death.",
+      "revision": "eea213ae9f8b9fa1a489c9b0564e95658ecb7520b4814747209dd54b88d7a429",
+      "novice": "knowledge",
+      "rule": "One has to know tape shows only that temperature was reached, not duration or sterility. 'Spores killed' and 'load sterile' can be dropped as twins, but time versus temperature still needs the fact, though 'temperature' is the slightly more intuitive guess.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOHI-HISAFE-013": {
+      "mistakes": {
+        "0": "The learner thinks fast drying is what makes a disinfectant work, when contact time matters.",
+        "2": "The learner believes 70 percent alcohol is strong enough to destroy spores.",
+        "3": "The learner reverses the effect and credits fast surface coagulation to the weaker solution."
+      },
+      "defence": "The learner must know the protein coagulation effect. The spore and faster-hardening choices describe the same subject with the facts reversed.",
+      "revision": "e234eff5f7a55b1922144a267dd4c88977e29803e7b53528704da097956d93e5",
+      "novice": "knowledge",
+      "rule": "Must know water lets alcohol penetrate and slows protein coagulation; 'dries sooner' and 'hardens protein faster' are tempting.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOHI-INF-001": {
+      "mistakes": {
+        "1": "The learner confuses plain soap with an antibacterial product that acts on bacteria only.",
+        "2": "The learner thinks soap leaves a residue that keeps germs from growing.",
+        "3": "The learner believes scrubbing time turns soap into a germ killer."
+      },
+      "defence": "",
+      "revision": "3c30957eb13321180fec4fa4aafd3825d62ecf99bce28b6f238bebeaf0844532",
+      "novice": "knowledge",
+      "rule": "Must know plain soap removes rather than kills microbes.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOHI-INF-022": {
+      "mistakes": {
+        "0": "The learner mixes up the two cocci and assigns the cluster shape to the chain-forming one.",
+        "1": "The learner remembers Pseudomonas from nail infections and assumes it has the well-known cluster shape.",
+        "3": "The learner links Propionibacterium with acne bumps and assumes the germ itself is bunched."
+      },
+      "defence": "The learner must link the grape-cluster shape with the right genus. Streptococcus is an equally familiar coccus that forms chains.",
+      "revision": "652cebb805cd735b34aa90398fd481f6d51592f113a0641fc5272f3e9f717ed0",
+      "novice": "knowledge",
+      "rule": "Must know Staphylococcus is the grape-cluster form and Streptococcus the chain form.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOHI-INF-018": {
+      "mistakes": {
+        "0": "The learner confuses unguium with capitis, the scalp form.",
+        "2": "The learner knows toenail fungus and athlete's foot occur together and gives unguium to the feet.",
+        "3": "The learner mixes up unguium and barbae because both are unfamiliar Latin names."
+      },
+      "defence": "",
+      "revision": "42771ef3cadfac6aadb7a5408ee6f7b9f37bf8b70d14519b8aaed550c045222f",
+      "novice": "knowledge",
+      "rule": "Must know 'unguium' means nails; tinea pedis, barbae and capitis names are the alternatives.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOHI-INF-035": {
+      "mistakes": {
+        "1": "The learner takes vector to mean anything that carries germs, not an animal.",
+        "2": "The learner thinks any spread that involves liquid is droplet transmission.",
+        "3": "The learner treats the running water as a contaminated object like a towel."
+      },
+      "defence": "",
+      "revision": "10245d872e55d9e2384b51774a9e1e6724966055b74cda158f9c09c598188968",
+      "novice": "knowledge",
+      "rule": "Must know that contaminated water is 'vehicle' transmission, as distinct from fomite, vector and droplet.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOHI-HISAFE-014": {
+      "mistakes": {
+        "0": "The learner thinks anyone who actively moves germs is an active carrier.",
+        "1": "The learner thinks a person holding germs on the hands is a reservoir in which the germ lives.",
+        "2": "The learner takes biological vector to include a person who moves germs by touch."
+      },
+      "defence": "",
+      "revision": "22c2cd27f3520314a29d34a6f8f97ec52be6e6685ea464d8031a9390761bc481",
+      "novice": "knowledge",
+      "rule": "Must tell passive carrier from active carrier and vector; 'never becomes infected' points to passive only if one knows the term's definition.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-HISAFE-015": {
+      "mistakes": {
+        "0": "The learner swaps the charges and groups quats with laundry-type detergents.",
+        "1": "The learner confuses quats with formaldehyde-type disinfectants once used in salons.",
+        "3": "The learner groups quats with chlorine and iodine because all are common disinfectants."
+      },
+      "defence": "",
+      "revision": "4615781048cc8bb0090c4d453c084a1dc2fefadf949a78bfea47d3c0130e0b7d",
+      "novice": "knowledge",
+      "rule": "Must know quats are cationic detergents.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOHI-INF-007": {
+      "mistakes": {
+        "1": "The learner recalls a quick wipe-down contact time and applies it to a foot spa.",
+        "2": "The learner thinks a circulating basin needs double the usual contact time.",
+        "3": "The learner confuses surface disinfection with a long soak of implements."
+      },
+      "defence": "",
+      "revision": "37bf5e612971211eacbb90e165568c5814deffcdf01aaffeaf5a6daf127e0449",
+      "novice": "knowledge",
+      "rule": "Must know EPA's 10-minute default; it is the familiar disinfectant contact time but other values are plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOHI-HISAFE-016": {
+      "mistakes": {
+        "0": "The learner thinks standard medical latex gloves block solvents.",
+        "1": "The learner thinks vinyl, being plastic, is a safe barrier to nail chemicals.",
+        "3": "The learner thinks breathable cotton is best for skin health and ignores that it soaks up liquid."
+      },
+      "defence": "Latex and vinyl are common salon and medical gloves, so the learner must know that nail product ingredients pass through both.",
+      "revision": "e72de61a7b52ce33d4953e543fbb56ed1a486b3df662bc987583af02d02c8a29",
+      "novice": "knowledge",
+      "rule": "Nitrile is a common guess for chemicals, but choosing it over vinyl and latex still needs the glove-resistance fact.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOHI-HISAFE-017": {
+      "mistakes": {
+        "0": "The learner thinks fire equipment is checked as often as weekly cleaning tasks.",
+        "1": "The learner thinks the visual check is a quarterly safety review.",
+        "2": "The learner confuses the annual maintenance check with the visual inspection."
+      },
+      "defence": "All four intervals are ordinary inspection schedules, and yearly is a real extinguisher interval for a different check that the learner must tell apart.",
+      "revision": "a076cc03c0d49abcb4e9cfa6bf1b0a85e1bd9c55698fa6272761b7b6a0db94be",
+      "novice": "knowledge",
+      "rule": "Must know OSHA requires a monthly visual check of portable extinguishers, separate from the annual maintenance check; 'Every year' is tempting and the order of the intervals does not single out monthly over weekly or quarterly.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOHI-HISAFE-018": {
+      "mistakes": {
+        "0": "The learner thinks solvent waste is safe once it has dried in the open.",
+        "2": "The learner thinks washing the product out makes the cotton ordinary trash.",
+        "3": "The learner thinks a bag liner alone is enough to contain the vapor."
+      },
+      "defence": "",
+      "revision": "d152fbfb8a5f633cdebc2e7e1be33a8333c2cf6d79c6ff560695617483bd1876",
+      "novice": "knowledge",
+      "rule": "Sealing in a container before trashing is the most cautious option and the only one that contains the vapors; loose, rinsed and air-dried all release chemicals, so a beginner could reason it out.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOHI-HISAFE-019": {
+      "mistakes": {
+        "0": "The learner thinks cords fall under a weekly housekeeping check.",
+        "2": "The learner carries the monthly fire extinguisher interval over to electrical cords.",
+        "3": "The learner thinks a cord only needs a look once something has gone wrong and been fixed."
+      },
+      "defence": "",
+      "revision": "39cee5655b73ba545573a10a98475fff1ad07f2ec9917774f0b371e38aad0f6e",
+      "novice": "knowledge",
+      "rule": "'Before use on any shift' is the most frequent interval, which a test-wise guess favors, but weekly or after repair are plausible; needs the OSHA rule.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOHI-HISAFE-020": {
+      "mistakes": {
+        "0": "The learner thinks any small fire at a work table is the ordinary Class A kind.",
+        "1": "The learner links C with chemical and picks it for a chemical fire.",
+        "3": "The learner thinks D stands for dangerous chemicals, when it covers metals."
+      },
+      "defence": "",
+      "revision": "d7a3ceb3c57619abd4808e3ab58d42113770e707ee4b8fb4bede8dc19717f3e8",
+      "novice": "knowledge",
+      "rule": "Must know Class B is flammable liquids.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-ANA-002": {
+      "mistakes": {
+        "1": "The learner thinks the thick outer layer produces the skin cells because it is the part people see.",
+        "2": "The learner knows some division and many layers of cells are linked to the spinosum and takes it for the source.",
+        "3": "The learner confuses making keratin granules in the granulosum with making new cells."
+      },
+      "defence": "",
+      "revision": "4b214dae9cb196b37a0d1b1f1b89deb188800e4a05f77f71fe611e0a0a9b8cd4",
+      "novice": "knowledge",
+      "rule": "Must know stratum basale is the dividing layer; the word basal helps but still a term to know.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOHI-HICONS-001": {
+      "mistakes": {
+        "0": "The learner knows the corneum is thickest on palms and soles and thinks it exists only there.",
+        "1": "The learner does not know the spinosum is present in all skin and picks an unfamiliar name.",
+        "2": "The learner knows the granulosum lies next to the clear layer and mixes the two up."
+      },
+      "defence": "",
+      "revision": "3f197a14e25d0dd1866242f2575e821a53ebf663035fa4d7053913400de6567e",
+      "novice": "knowledge",
+      "rule": "Must know stratum lucidum is the extra layer of thick skin.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-HICONS-002": {
+      "mistakes": {
+        "0": "The learner confuses the short transition phase with the long growing phase.",
+        "1": "The learner thinks the resting phase is longest because the hair just sits in the follicle.",
+        "2": "The learner thinks constant daily shedding means the shedding phase lasts for years."
+      },
+      "defence": "",
+      "revision": "658ed47a54c35a4e6fd17badcae6dc843c6bb127764946ed6723b6289288a405",
+      "novice": "knowledge",
+      "rule": "Must know anagen is the long growth phase.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOHI-ANA-007": {
+      "mistakes": {
+        "1": "The learner thinks fine hair lacks the cortex, when the cortex forms the bulk of it.",
+        "2": "The learner thinks damaged or porous hair shows that some hair grows without a cuticle.",
+        "3": "The learner thinks keratin is a separate coat on the hair that treatments add to hair without it."
+      },
+      "defence": "",
+      "revision": "7a3503e40e1ac8ce1b6d88c02909b2b87e64ec2d22093423b93dbc1224726b75",
+      "novice": "knowledge",
+      "rule": "Must know the medulla is often absent in fine hair.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOHI-ANA-013": {
+      "mistakes": {
+        "0": "The learner thinks the nail grows up from the pink bed under it.",
+        "1": "The learner sees the nail emerge at the cuticle and thinks the cuticle makes it.",
+        "3": "The learner thinks growth happens at the tip because that is where length shows."
+      },
+      "defence": "",
+      "revision": "1de91ac2f99519c8922584a8f0c4b51b81375bf425736c4b41f72d0e6a537120",
+      "novice": "knowledge",
+      "rule": "Must know the matrix is the growth zone; nail bed is a strong distractor.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOHI-HICONS-003": {
+      "mistakes": {
+        "0": "The learner swaps the two similar prefixes and gives the cuticle's name to the skin under the tip.",
+        "2": "The learner thinks the pale curve at the tip, not the one at the base, is the lunula.",
+        "3": "The learner thinks nail fold means any skin that touches the nail, including under the tip."
+      },
+      "defence": "",
+      "revision": "d787571f68d1b20ad324144138fc14516532c1b8559e377dcfbf4053afe70af6",
+      "novice": "knowledge",
+      "rule": "Must know hyponychium versus eponychium.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOHI-ANA-004": {
+      "mistakes": {
+        "1": "The learner thinks the gland that makes most sweat must also make the odor.",
+        "2": "The learner thinks skin oil is a kind of sweat and is what turns smelly.",
+        "3": "The learner confuses endocrine with eccrine because the names look alike."
+      },
+      "defence": "",
+      "revision": "5afd6b97f8699bdfaf59739ff0745634c3830a62a5fa3f481e0bbc768f33e4e7",
+      "novice": "knowledge",
+      "rule": "Must know odor comes from apocrine rather than eccrine glands.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOHI-CON-013": {
+      "mistakes": {
+        "0": "The learner thinks a smooth healthy cuticle means normal absorption, which is a different porosity.",
+        "1": "The learner mixes up low porosity with overporous hair that loses liquid.",
+        "3": "The learner thinks tight scales trap water inside and make the strand swell."
+      },
+      "defence": "The learner must connect cuticle position with porosity. The other choices describe normal and overporous hair, which are real conditions.",
+      "revision": "1b8033106cfdf9e9cd488a2a94b8e2c0f0e51a5ef9fe115f1e944050d186eda7",
+      "novice": "knowledge",
+      "rule": "A tightly closed cuticle keeping water out follows from the stem's 'flat and tight', but the low-porosity concept is still needed to rule out 'absorbs and holds'.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOHI-HICONS-004": {
+      "mistakes": {
+        "0": "The learner knows ringworm is round and overlooks that it leaves scale and broken hairs.",
+        "1": "The learner thinks a scaly scalp condition can leave a clean smooth bald patch.",
+        "2": "The learner thinks any smooth hair loss in a client comes from tight styling."
+      },
+      "defence": "",
+      "revision": "c0e434d59b36433ce4374cd1e4218f59d645544ea8a7294db519830f380fb429",
+      "novice": "knowledge",
+      "rule": "Must know smooth, round, scale-free patches indicate alopecia areata.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOHI-HICONS-005": {
+      "mistakes": {
+        "0": "The learner notices the bald areas and misses that alopecia areata is smooth with no scale.",
+        "2": "The learner takes the black specks for lice or their eggs.",
+        "3": "The learner sees scaling and stops there, missing the hair loss and black dots."
+      },
+      "defence": "",
+      "revision": "8d23e25f2f4c3fb8296372e2e7e59ac8f38d06b014ac656577d1c996a33af880",
+      "novice": "knowledge",
+      "rule": "Must know black dots with scaling indicate tinea capitis; head lice is tempting.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOHI-HICONS-006": {
+      "mistakes": {
+        "0": "The learner treats every scaly scalp as contagious like ringworm.",
+        "1": "The learner mistakes psoriasis plaques for a fungal ringworm patch.",
+        "3": "The learner confuses the crusts of impetigo with the scales of psoriasis."
+      },
+      "defence": "",
+      "revision": "0f9856cbbbacfc4cf4ddf22fc6ba35a8f296f789a4f08a1a9c5627a766292da1",
+      "novice": "knowledge",
+      "rule": "Must know silvery scales mean psoriasis, which is not contagious.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOHI-HICONS-007": {
+      "mistakes": {
+        "0": "The learner assumes any blister near the mouth is a cold sore.",
+        "2": "The learner links facial redness with rosacea and overlooks the honey-colored crust.",
+        "3": "The learner knows eczema itches and can weep and misses the honey-colored sign."
+      },
+      "defence": "",
+      "revision": "92bd661672248ec4b792ab9ac4ef8133133d787b364c692b3fd1b4538876f2a6",
+      "novice": "knowledge",
+      "rule": "Must know honey-colored crusts mark impetigo; cold sores are a tempting pick.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-HICONS-008": {
+      "mistakes": {
+        "1": "The learner thinks a lifted nail is always fungal and uses the name of the infection.",
+        "2": "The learner thinks the splitting term means the nail splitting away from the bed.",
+        "3": "The learner confuses infection of the skin around the nail with loosening of the plate."
+      },
+      "defence": "",
+      "revision": "27329607483fcf23b8a8e7de77304c5262d9dc8736d4951e34a1262fa4abbc59",
+      "novice": "knowledge",
+      "rule": "Must know the term onycholysis among similar onycho words.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOHI-HICONS-009": {
+      "mistakes": {
+        "0": "The learner thinks lines on a nail after illness are splinter hemorrhages, which are red streaks.",
+        "1": "The learner knows pits are dents and does not separate small dents from full-width grooves.",
+        "2": "The learner thinks white marks and grooves share one name because both follow nail injury."
+      },
+      "defence": "The four choices are all true nail signs, so the learner must know which name belongs to a groove across the nail.",
+      "revision": "2903780cbab9f5cff1a99026142a402070ab4e4e6913b2eb25891579926a00d3",
+      "novice": "knowledge",
+      "rule": "Must know the term Beau lines.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOHI-HICONS-010": {
+      "mistakes": {
+        "1": "The learner thinks staph causes every bacterial nail problem because it is the common skin germ.",
+        "2": "The learner believes green nails are a fungus or mold, the older salon explanation.",
+        "3": "The learner knows yeast infects damp loose nails and gives it the green color too."
+      },
+      "defence": "",
+      "revision": "e2fe8ee994e4f60890a0c8e7b03c67098381d28c8246c8e6979a7b4f1b34bbfe",
+      "novice": "knowledge",
+      "rule": "Must know Pseudomonas causes green nails.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOHI-SKN-020": {
+      "mistakes": {
+        "0": "The learner believes every nail change shows a lack of calcium.",
+        "1": "The learner recalls zinc from white spots on nails and applies it to spoon nails.",
+        "3": "The learner knows biotin is sold for weak nails and thinks lack of it changes nail shape."
+      },
+      "defence": "",
+      "revision": "2d2e92566d4fc2b01345507b7613676b7435b10bc932bd45742b225bb65e022e",
+      "novice": "knowledge",
+      "rule": "Must know that spoon-shaped nails (koilonychia) are linked to iron deficiency; calcium, biotin and zinc all sound like nail nutrients.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOHI-HICONS-011": {
+      "mistakes": {
+        "0": "The learner confuses a delayed skin allergy with hives that appear at once.",
+        "2": "The learner thinks a rash the same day, a few hours later, is the usual allergy timing.",
+        "3": "The learner confuses the time needed to become sensitized with the time to react."
+      },
+      "defence": "",
+      "revision": "fedf5e94fc4bd6e773ae504edef7d6a2481bd13f7bf2afd2fef2a8b70e644638",
+      "novice": "knowledge",
+      "rule": "Must know allergic contact dermatitis is delayed about 24 to 48 hours.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOHI-HICONS-012": {
+      "mistakes": {
+        "0": "The learner sees the bumps and names acne, missing the flushing and vessels.",
+        "1": "The learner thinks red sores on the face are the contagious infection.",
+        "2": "The learner puts facial redness down to a product reaction."
+      },
+      "defence": "",
+      "revision": "abfa67bde32911606ed61db7366323aeb957ff2745bb25cccd3ccd6ff8d022a8",
+      "novice": "knowledge",
+      "rule": "Must know flushing plus spider vessels indicates rosacea; acne is a distractor, though rosacea's redness is widely known.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-SKN-003": {
+      "mistakes": {
+        "0": "The learner thinks the virus hides where the sore returns, in the glands of the lip.",
+        "2": "The learner thinks viruses wait in the lymph nodes because those swell during infection.",
+        "3": "The learner thinks the virus stays dormant in the lip surface itself."
+      },
+      "defence": "",
+      "revision": "f06d6e25da7374ba5c8fd312d504220562fb2feda93c0692c89b64c63a9a0f2f",
+      "novice": "knowledge",
+      "rule": "Must know herpes simplex lies dormant in a nerve ganglion; lymph nodes and skin are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-HISTYLE-001": {
+      "mistakes": {
+        "1": "The learner thinks hair loss is the first sign and pictures the round patches of alopecia areata.",
+        "2": "The learner takes the late scarring stage for the first sign.",
+        "3": "The learner confuses styling damage with an oily dandruff condition."
+      },
+      "defence": "",
+      "revision": "9ec3eb81c82735a1f5d20276843ed35771ee1dd07bffd387a68c7603fb6053c9",
+      "novice": "knowledge",
+      "rule": "Must know early traction shows as redness around follicles; it is the mildest sign, which helps, but greasy scales and spots are possible guesses.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOHI-HISTYLE-002": {
+      "mistakes": {
+        "0": "The learner carries the bond broken in perming over to an ordinary wet set.",
+        "1": "The learner knows peptide bonds hold the protein chain and thinks water opens them.",
+        "3": "The learner thinks lanthionine, a relaxer product, is formed by drying."
+      },
+      "defence": "",
+      "revision": "b699b4e564820d7e452a8cb0f09136f3b9c21533e1da33190eaf28023f8e178d",
+      "novice": "knowledge",
+      "rule": "Must know water breaks hydrogen bonds; disulfide is the tempting alternative.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOHI-HICUT-001": {
+      "mistakes": {
+        "0": "The learner thinks the check should copy the partings used so the guide stays the same.",
+        "1": "The learner thinks a halfway angle shows errors in both directions.",
+        "2": "The learner confuses a cutting technique for rounded shapes with the check."
+      },
+      "defence": "",
+      "revision": "e3231d12ee5646f93046a4c90c2752a559fbd09ab60196622daa6bf52620e518",
+      "novice": "knowledge",
+      "rule": "Must know a cut is cross-checked with the opposite partings (horizontal); 'vertical' is the tempting echo.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOHI-HICUT-002": {
+      "mistakes": {
+        "0": "The learner links a round shape with coils, when round shafts go with straighter hair.",
+        "1": "The learner thinks an angular shaft is what makes hair bend sharply.",
+        "3": "The learner thinks the curve of the coil shows in the shape of the cut end."
+      },
+      "defence": "The shape cannot be reasoned from the look of the hair. The learner must know the elliptical section and that a round section goes with straighter hair.",
+      "revision": "4d91939a9834b01f8995579f2bb77f174916a309ffbbdc2e1b7e103eec9167a2",
+      "novice": "knowledge",
+      "rule": "Must know coily hair is elliptical or flat in cross-section.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-INF-015": {
+      "mistakes": {
+        "1": "The learner thinks red containers are only for throwing sharps away, so tools may not go in one.",
+        "2": "The learner thinks OSHA sets a same-day deadline for cleaning tools.",
+        "3": "The learner thinks liquid in the container is itself the banned hazard."
+      },
+      "defence": "",
+      "revision": "0e8068a14405e7089471dd15f0cd30c63ba5588bfaef30780d26b29233398145",
+      "novice": "knowledge",
+      "rule": "Must know the rule bars reaching by hand into containers of reusable contaminated sharps; other options also sound like violations.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOHI-HICOLOR-001": {
+      "mistakes": {
+        "0": "The learner thinks brow hair counts as head hair and is covered.",
+        "1": "The learner thinks a gradual metallic color is mild enough for lashes.",
+        "2": "The learner thinks a men's gradual color product may be used on facial hair too."
+      },
+      "defence": "",
+      "revision": "45f190125f70f946e12ecd148320624714052cd9db18f517a5a09319f2e5d899",
+      "novice": "knowledge",
+      "rule": "Must know bismuth citrate is approved for scalp hair only; eye-area exclusion narrows it, but beard versus scalp still needs the rule.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-COL-012": {
+      "mistakes": {
+        "0": "The learner thinks the developer in demi-permanent color is enough to lighten.",
+        "2": "The learner thinks a lighter semi-permanent shade can show over darker hair.",
+        "3": "The learner thinks a light rinse can make natural hair a shade lighter."
+      },
+      "defence": "",
+      "revision": "d4aa30a0e911eb95f236b1dd45eecf0f58ecf76266004e3769d73d2c41bb5d3e",
+      "novice": "knowledge",
+      "rule": "Must know that lifting natural color without bleach needs permanent color; demi-permanent is a tempting wrong pick.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOHI-HICOLOR-002": {
+      "mistakes": {
+        "1": "The learner knows resorcinol is in permanent color and takes this coupler for the alkali.",
+        "2": "The learner thinks the developer opens the cuticle by raising the pH.",
+        "3": "The learner confuses the primary dye intermediate with the alkalizer."
+      },
+      "defence": "",
+      "revision": "c14b81e9926b965141ef26fbae5bd9b868bb83531c5fa0b3820037cdd2fd0d35",
+      "novice": "knowledge",
+      "rule": "Must know ethanolamine is the ammonia substitute; the name hints at amine but PPD and resorcinol also sound chemical.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOHI-CHM-005": {
+      "mistakes": {
+        "0": "The learner thinks standing dye loses color, when its molecules join and grow.",
+        "1": "The learner thinks the mix becomes harsher as it stands because ammonia builds up.",
+        "3": "The learner thinks the only change is the peroxide losing its oxygen to the air."
+      },
+      "defence": "The learner must know that oxidized dye molecules join and grow. Losing color, stronger ammonia and spent peroxide are all common salon explanations.",
+      "revision": "a12699301c7c958cafe75561d2efe333b93f00332c7c6e5e716026a48a54fcb3",
+      "novice": "knowledge",
+      "rule": "Must know oxidation starts on mixing and dye molecules enlarge until they cannot enter the hair; 'break apart and lose color' is an equally believable guess.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-HICOLOR-003": {
+      "mistakes": {
+        "0": "The learner gives the scalp the porosity reason that belongs to the ends.",
+        "1": "The learner thinks natural oil slows the lightener, which would argue for starting there.",
+        "2": "The learner thinks the newest hair is the most resistant to lightener."
+      },
+      "defence": "",
+      "revision": "4b4b9b2c974dd6a00f72da4f33efbe66f4d3fd639c65b4e9db32749321f7d973",
+      "novice": "knowledge",
+      "rule": "Must know body heat from the scalp speeds lightener near the roots; porosity, oil and resistant growth all sound plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOHI-HICOLOR-004": {
+      "mistakes": {
+        "0": "The learner thinks all color that uses developer also contains ammonia.",
+        "2": "The learner confuses the booster in bleach powder with an ingredient of color.",
+        "3": "The learner thinks lasting color depends on metals, as progressive dyes do."
+      },
+      "defence": "",
+      "revision": "a42d6e4355f6c8671c25be2d69fb7dd908a4c9490b82d57feb7bf3ea40c7cbf5",
+      "novice": "knowledge",
+      "rule": "One has to know that demi-permanent color uses peroxide but typically no ammonia; a beginner could easily pick ammonia.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-HICOLOR-005": {
+      "mistakes": {
+        "0": "The learner thinks thio is needed because metallic dye reacts badly with perms.",
+        "1": "The learner thinks an acid rinse is what dissolves or reveals metal.",
+        "2": "The learner confuses the metal test with a relaxer strand test."
+      },
+      "defence": "The learner must know the metallic salts test itself. Thio and relaxer are both chemicals that stylists worry about with metallic dye.",
+      "revision": "67ecab4b2ca2ba8cc419c73100e8a2a3e1aa99a570783a3f6f86b93cad145216",
+      "novice": "knowledge",
+      "rule": "Must know the metallic salts test uses peroxide and ammonia.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOHI-HICOLOR-006": {
+      "mistakes": {
+        "0": "The learner thinks a conditioning cream base makes that lightener the gentlest.",
+        "1": "The learner thinks dry powder is weak until something strong is added.",
+        "3": "The learner thinks a thick paste stays on the surface and so acts gently."
+      },
+      "defence": "",
+      "revision": "766165f2f4fb1ccd722e8cb707804ebdeba7fe5a22e9ba5a59c80a0ca8933633",
+      "novice": "knowledge",
+      "rule": "Must know the lightener forms: oil is the mildest. Cream sounds just as gentle as oil, so wording alone does not settle it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOHI-HICOLOR-007": {
+      "mistakes": {
+        "0": "The learner thinks an allergy to one salon chemical extends to perm solution.",
+        "2": "The learner confuses alkaline irritation from a relaxer with a dye allergy.",
+        "3": "The learner thinks the tattoo allergy is to a protein or plant extract found in conditioners."
+      },
+      "defence": "",
+      "revision": "2056cb8a855cb4d89630f0fbd398a2c2df47b940f68b4c7e018dbf80ceedfae2",
+      "novice": "knowledge",
+      "rule": "Must know black henna contains PPD, also in permanent haircolor.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-HICOLOR-008": {
+      "mistakes": {
+        "1": "The learner swaps the figure for 3 percent peroxide with the one for 6 percent.",
+        "2": "The learner confuses 6 percent with 9 percent, the strength of the next developer up.",
+        "3": "The learner thinks 6 percent is the strongest salon developer and gives it the highest volume."
+      },
+      "defence": "",
+      "revision": "0591bb4c10b8856bf6b7ac98365df099741cc7339248c9d4079685fbc4e71442",
+      "novice": "knowledge",
+      "rule": "Must know volume is about 3.3 times the percent (6 percent = 20 volume).",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOHI-TEX-003": {
+      "mistakes": {
+        "0": "The learner confuses the neutralizer's oxidation with the waving lotion's reduction.",
+        "1": "The learner thinks sulfur bonds are broken by adding more sulfur.",
+        "3": "The learner confuses thio perms with hydroxide relaxers."
+      },
+      "defence": "",
+      "revision": "dc10d9919bdf044e593217cbff4aecd4fcf8aa7e6e54ad39081de325083433af",
+      "novice": "knowledge",
+      "rule": "Must know thio is a reducing agent that adds hydrogen; sulfur and hydroxide are tempting.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOHI-TEX-016": {
+      "mistakes": {
+        "0": "The learner thinks every chemical that breaks disulfide bonds leaves lanthionine.",
+        "2": "The learner thinks the cross-link made by smoothing treatments is lanthionine.",
+        "3": "The learner thinks the neutralizer creates the permanent links in relaxed hair."
+      },
+      "defence": "",
+      "revision": "caba6c13fb2c4fb08d40290da69a38f4f47748b9d7831541aa748c1ff353860e",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide relaxers cause lanthionization.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-HITEX-001": {
+      "mistakes": {
+        "0": "The learner thinks relaxed hair can never receive hydroxide again, even on new growth.",
+        "1": "The learner thinks any color with peroxide is barred after a relaxer.",
+        "2": "The learner thinks a coating conditioner reacts with relaxer left in the hair."
+      },
+      "defence": "",
+      "revision": "927186f4b588ccb6d81aefc4b74a205dce203d9426585a0a14b3bf2a1476c9fc",
+      "novice": "knowledge",
+      "rule": "Must know thio cannot go over hydroxide-relaxed hair; hydroxide retouch is a normal service.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-HITEX-002": {
+      "mistakes": {
+        "1": "The learner thinks every metal hydroxide relaxer is called lye.",
+        "2": "The learner thinks any hydroxide is lye and misses that guanidine is sold as no-lye.",
+        "3": "The learner thinks lye is a general word for any strong straightener, including thio."
+      },
+      "defence": "Three choices are real relaxer chemicals ending in hydroxide, so the learner must know that lye means only the sodium one.",
+      "revision": "2b4c4fc2578157d5b0c92edad9810a48deb846c6f1bd13741042a8e88cd885ce",
+      "novice": "knowledge",
+      "rule": "Lye as sodium hydroxide is fairly common general knowledge, but it is still a fact one has to know and three other hydroxide or thio names compete.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOHI-TEX-020": {
+      "mistakes": {
+        "0": "The learner thinks permanent straightening always means a lye relaxer.",
+        "1": "The learner thinks a gentler no-lye relaxer is what is paired with the iron.",
+        "3": "The learner confuses the Japanese method with the Brazilian one that also uses an iron."
+      },
+      "defence": "The Brazilian method also uses a hot iron, so the learner must know which chemical belongs to the Japanese process.",
+      "revision": "17aeeb43c61839f114e404a43fe6340fe74d73d84f22a299450c58b208215546",
+      "novice": "knowledge",
+      "rule": "Must know thermal reconditioning uses a thio reducer.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-HITEX-003": {
+      "mistakes": {
+        "0": "The learner thinks rods come out once the lotion is rinsed, before the curl is fixed.",
+        "2": "The learner thinks neutralizer goes straight over the lotion to stop it.",
+        "3": "The learner thinks neutralizer is a final treatment on loose hair and skips the first rinse."
+      },
+      "defence": "",
+      "revision": "c38795eb4913b1618c14dc6482cf0f5f448b2cf6f52221351942e242733e70ea",
+      "novice": "knowledge",
+      "rule": "Must know neutralizer goes on after rinsing with rods still in; rods-in is intuitive but rinse order needs the procedure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-HITEX-004": {
+      "mistakes": {
+        "1": "The learner thinks the curl is already set after the rinse and unwinds too early.",
+        "2": "The learner thinks hair needs conditioning straight after the lotion, before it is fixed.",
+        "3": "The learner thinks hair must be fully dry before neutralizer and uses heat."
+      },
+      "defence": "",
+      "revision": "52b18110b4f7130ded5f7c9e220ee3cf13f58a3da256573bcfe68beea8022823",
+      "novice": "knowledge",
+      "rule": "Must know to blot before neutralizing; a beginner might reason that water dilutes neutralizer, but unwinding or conditioner are possible guesses.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOHI-HITEX-005": {
+      "mistakes": {
+        "0": "The learner thinks the relaxer weakens the root in the scalp itself.",
+        "1": "The learner thinks relaxed hair is evenly weak and breaks at its middle.",
+        "2": "The learner thinks the oldest and driest ends always break first."
+      },
+      "defence": "",
+      "revision": "cacfcb1391afb23cdcdf640064e9ba518fbfa774efbaa346d1a235a6564f76d7",
+      "novice": "knowledge",
+      "rule": "The stem says overlap damages hair, and the overlap zone is where new growth meets relaxed hair, but a beginner must understand retouch geometry to see that; scalp or ends are possible guesses.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOHI-HITEX-006": {
+      "mistakes": {
+        "0": "The learner links guanidine with straightening and thinks it is the source of the fumes.",
+        "2": "The learner thinks any ingredient named alcohol gives off harmful vapor when heated.",
+        "3": "The learner thinks the smell of thio under heat is formaldehyde."
+      },
+      "defence": "",
+      "revision": "53e146550d0e767f7169b2d6120417e292aa93d6e86c571b722d780173daa94c",
+      "novice": "knowledge",
+      "rule": "Must know methylene glycol is formaldehyde in water; the methyl root helps only with chemistry background.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-HITEX-007": {
+      "mistakes": {
+        "0": "The learner thinks every lasting straightening method breaks disulfide bonds.",
+        "1": "The learner takes the relaxer reaction for the smoothing treatment reaction.",
+        "3": "The learner thinks smoothness comes from removing the cuticle scales."
+      },
+      "defence": "",
+      "revision": "8bf45a06c82e108a298d1c92c83d612355a30fe78887ed172c1cb31c94da778f",
+      "novice": "knowledge",
+      "rule": "Must know formaldehyde cross-links keratin; breaking disulfide bonds is the tempting wrong pick.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOHI-HITEX-008": {
+      "mistakes": {
+        "1": "The learner knows alkali swells hair but thinks the swelling presses the scales shut.",
+        "2": "The learner thinks scales lift because the strand under them shrinks.",
+        "3": "The learner gives an alkali the effect of an acid rinse."
+      },
+      "defence": "",
+      "revision": "ada489d2365373d39576ca17bd59844477e7178f4c1232e34be2e4af79fe18c6",
+      "novice": "knowledge",
+      "rule": "Must know high pH swells hair and opens the cuticle; the pairing is internally consistent (swell and open), which narrows to two coherent options but not to one.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOHI-HITEX-009": {
+      "mistakes": {
+        "0": "The learner thinks permanent oxidative color is what rules out a perm.",
+        "1": "The learner thinks a coating inside the hair blocks waving lotion.",
+        "2": "The learner thinks any leftover color on the hair reacts with waving lotion."
+      },
+      "defence": "",
+      "revision": "16e7fd0889092c772d762eecdc32905da2cf2183e439914bb16210bb3cc5933f",
+      "novice": "knowledge",
+      "rule": "Must know metallic dyes react with perm solution.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOHI-HISKIN-001": {
+      "mistakes": {
+        "1": "The learner thinks abrasive mitts are beyond an esthetician's scope.",
+        "2": "The learner thinks brushes are too harsh or unsanitary to be allowed on the body.",
+        "3": "The learner thinks wrapping the whole body is a massage or medical service."
+      },
+      "defence": "",
+      "revision": "de8678b261682023f8547f8a613db33b276100593bbf72143d59ea1435fbaed6",
+      "novice": "knowledge",
+      "rule": "Must know the esthetician definition excludes direct hand contact for full-body exfoliation; odd but not inferable.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOHI-HISKIN-002": {
+      "mistakes": {
+        "0": "The learner thinks softening the skin and drawing in water are the same action.",
+        "1": "The learner confuses sealing water in with attracting it.",
+        "3": "The learner thinks an ingredient that mixes oil and water also holds water in skin."
+      },
+      "defence": "Three choices are real moisturizer or cream ingredient types, and the learner must separate attracting water from sealing it in or softening.",
+      "revision": "d67b761bc23de4aa086ea238009be957ea87e9a1e4cf9f89da10f6eb23db43e0",
+      "novice": "knowledge",
+      "rule": "Must know the term humectant versus emollient and occlusive.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOHI-ANA-005": {
+      "mistakes": {
+        "0": "The learner believes the dark color is dirt that better washing would remove.",
+        "2": "The learner thinks a dark spot in a pore is old blood from irritation.",
+        "3": "The learner thinks skin pigment gathers in the pore and colors it."
+      },
+      "defence": "Trapped dirt is the popular belief, so the learner must know that oxidation of sebum makes the color.",
+      "revision": "b69b2ead9a0af749dc5b84d205fb49d0d34091e52151c1a5a2738c78481297d8",
+      "novice": "knowledge",
+      "rule": "Must know the color comes from oxidized sebum; trapped dirt is the common misconception a beginner would pick.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOHI-HISKIN-003": {
+      "mistakes": {
+        "0": "The learner thinks a diagnostic lamp works by heat like an infrared lamp.",
+        "1": "The learner sees the violet-blue glow and thinks the lamp gives blue light.",
+        "2": "The learner confuses the lamp with red LED skin care devices."
+      },
+      "defence": "The lamp looks violet-blue in use, so the learner must know that its working light is ultraviolet and not blue visible light.",
+      "revision": "3e37c18c4a86b78aff2670bd72fffccc419634fe9f7888bf04d53cdf2b92f1d5",
+      "novice": "knowledge",
+      "rule": "Needs to know that a Wood's lamp is an ultraviolet (black light) lamp; the stem gives no clue and red, blue and infrared are all plausible lamp colors used in salons.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOHI-HILASH-001": {
+      "mistakes": {
+        "0": "The learner thinks barbers work only on hair and beards and so must be left out.",
+        "1": "The learner thinks estheticians handle skin only and not lashes.",
+        "2": "The learner thinks the broadest license was left out because the ruling was about skin care."
+      },
+      "defence": "",
+      "revision": "5eda90289b1fff744d1e5d138b19d09d9959807903abb2270d52a0cc6b879b8c",
+      "novice": "knowledge",
+      "rule": "Must know which of the four license types the 2021 board opinion left out; all four sound plausible for lashes.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-HILASH-002": {
+      "mistakes": {
+        "0": "The learner thinks a short processing time of a few minutes is allowed near the eye.",
+        "2": "The learner applies the usual timing of a brow or lash dye to silver nitrate.",
+        "3": "The learner applies a hair tint processing time to the brow area."
+      },
+      "defence": "",
+      "revision": "e9f16034051be944eb27286e2af1de5e53ed041c1e095e586297202393acc14e",
+      "novice": "knowledge",
+      "rule": "Must know the federal position on silver nitrate tints (a trick premise or a specific minute limit); the number cannot be derived from the values.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-HILASH-003": {
+      "mistakes": {
+        "0": "The learner confuses the henna rule with the under-16 limit for silver nitrate.",
+        "1": "The learner thinks only lashes are too close to the eye to tint.",
+        "3": "The learner thinks a patch test makes any natural dye acceptable for brows."
+      },
+      "defence": "Henna is thought of as natural and safe, and brow henna is widely offered, so the learner must know that the federal listing has no brow use.",
+      "revision": "bd99675a733910224659453d46e0aee096ff4e11590011d6e094bec3c4b35c9b",
+      "novice": "knowledge",
+      "rule": "Must know that federal color rules do not permit henna for brow tinting; the patch test, lashes-only and age options all sound plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOHI-HILASH-004": {
+      "mistakes": {
+        "1": "The learner thinks lash glue is the same acrylic monomer used for nails.",
+        "2": "The learner thinks a quick-drying film former like that in polish holds the lashes.",
+        "3": "The learner thinks a mild water-based glue is used because it is near the eye."
+      },
+      "defence": "",
+      "revision": "edafc89b7a85617c94729d323ebd3450953416cc0251487b0f84f1d08d840579",
+      "novice": "knowledge",
+      "rule": "Must know lash glue is cyanoacrylate.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-HIREMO-001": {
+      "mistakes": {
+        "0": "The learner thinks the electrolysis license covers every way of removing hair.",
+        "1": "The learner thinks a hairdresser license covers all work on hair, including its removal.",
+        "3": "The learner thinks waxing hands or legs falls within a nail license."
+      },
+      "defence": "Electrologist and hairdresser both sound tied to hair removal, so the learner must know which licenses the Hawaii guide names for waxing.",
+      "revision": "93f14ea6ec05ebbecd20c52d115125c38cf20c57f1cecadcff08f184cc59258c",
+      "novice": "knowledge",
+      "rule": "Must know the guide names electrologists; esthetician is the intuitive wrong pick.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-SKN-004": {
+      "mistakes": {
+        "0": "The learner applies the short pause used for a surface exfoliant to an oral drug.",
+        "1": "The learner thinks one skin renewal cycle is enough for recovery.",
+        "2": "The learner thinks the effect wears off in a season because the dry skin improves by then."
+      },
+      "defence": "",
+      "revision": "ba1a0938308efaf79cbd1270be802cc37f65fe8db4a4e5afcf1751bf63d84baf",
+      "novice": "knowledge",
+      "rule": "Must know the usual 6-month wait after isotretinoin; the longest value is a cautious guess but 3 months is also plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOHI-HIREMO-002": {
+      "mistakes": {
+        "1": "The learner reverses both steps and thinks wax must be pushed under the hair.",
+        "2": "The learner thinks pulling with the growth is gentler, as it is with tweezers.",
+        "3": "The learner thinks both steps go against the growth to lift the hair."
+      },
+      "defence": "",
+      "revision": "bb4d242aca3297c0001cd4e4f58b6538f497d4e4676064cf15f94f85c9d67923",
+      "novice": "knowledge",
+      "rule": "Must know apply with growth and pull against; a beginner could pick other direction pairs.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOHI-HIREMO-003": {
+      "mistakes": {
+        "0": "The learner thinks lotion is the fastest way to soothe the skin and skips the pressure.",
+        "2": "The learner puts the quality check ahead of the client's comfort.",
+        "3": "The learner thinks missed hairs should be removed while the skin is still warm."
+      },
+      "defence": "All four are real aftercare actions, so the learner must know that pressure comes before the check and the lotion.",
+      "revision": "769acea9f1485c742d2ec9037c0867dda03998b2efab7e72b54db022dc1faba6",
+      "novice": "knowledge",
+      "rule": "A beginner may guess pressing on the skin, but tweezing, checking and lotion are all reasonable first moves; needs the wax-removal routine.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOHI-SKN-012": {
+      "mistakes": {
+        "1": "The learner thinks the weak bonds broken by water are what dissolve hair.",
+        "2": "The learner thinks the cream loosens the root as waxing does.",
+        "3": "The learner thinks the cream works below the skin by starving the hair."
+      },
+      "defence": "The learner must know the chemistry. Hydrogen bonds are also hair bonds, and loosening the root is how other removal methods work.",
+      "revision": "49ace61a3de78f692c2557283088e7bab5aac3f9cc0b6e3b5cebce6127a1c32d",
+      "novice": "knowledge",
+      "rule": "Must know depilatories dissolve hair by breaking disulfide bonds, not hydrogen bonds, and do not act on the papilla or blood supply.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOHI-SKN-009": {
+      "mistakes": {
+        "0": "The learner thinks the current in electrolysis only treats the surface of the skin.",
+        "1": "The learner thinks tweezing breaks the hair at skin level.",
+        "3": "The learner thinks wax only strips hair at the surface because it is spread on the skin."
+      },
+      "defence": "",
+      "revision": "f8a771c970a88934ca0f51bbd8b37f0589b7f58e7598625e187cf0af27c9ae5d",
+      "novice": "knowledge",
+      "rule": "Must know depilatories dissolve hair at the surface; electrolysis, tweezing and waxing act at the root, which a beginner knows for tweezing and waxing but must still separate from electrolysis. Common knowledge makes this fairly easy.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOHI-HIREMO-004": {
+      "mistakes": {
+        "0": "The learner carries the wax strip direction over to tweezing.",
+        "2": "The learner thinks a straight upward pull is the shortest and least painful.",
+        "3": "The learner thinks pulling across the growth loosens the hair more easily."
+      },
+      "defence": "Waxing uses the opposite direction, so the learner must know that tweezing follows the growth.",
+      "revision": "e71926208bedcb801c06da9ff0bc61ea8dfd6bbe33cb7c97b5383ec5aad3efd6",
+      "novice": "knowledge",
+      "rule": "One has to know that tweezing pulls in the direction of growth; a beginner could as easily choose 'against', by analogy with waxing or shaving.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOHI-HIREMO-005": {
+      "mistakes": {
+        "0": "The learner thinks bumps in hair areas are usually ringworm-type fungus.",
+        "1": "The learner thinks clusters of small bumps point to herpes.",
+        "2": "The learner thinks warm moist skin after hair removal mainly grows yeast."
+      },
+      "defence": "",
+      "revision": "ab2db7404199ecd565251c7897bf942bc8d467d2bbce057cdbb6af49fcfc61ae",
+      "novice": "knowledge",
+      "rule": "Must know folliculitis is usually staphylococcal; 'staph' is fairly familiar as a skin germ but yeast and fungi are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-HINAIL-001": {
+      "mistakes": {
+        "0": "The learner thinks a neck massage during a manicure is part of nail service.",
+        "2": "The learner thinks the arm massage may continue up to the shoulders.",
+        "3": "The learner confuses nail scope with the wider cosmetology scope that includes the scalp."
+      },
+      "defence": "",
+      "revision": "a668c902044443b380857d8b8b1bd5d1ea986fc82c22c594f27d53be303c4081",
+      "novice": "knowledge",
+      "rule": "Must know the nail technician scope; legs (lower leg in a pedicure) is guessable by salon experience but shoulders and neck remain plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOHI-HINAIL-002": {
+      "mistakes": {
+        "0": "The learner confuses EMA, the usual replacement monomer, with MMA.",
+        "1": "The learner thinks the fast-bonding tip glue is the ingredient the board opposed.",
+        "2": "The learner thinks the flammable film former in polish drew the objection."
+      },
+      "defence": "",
+      "revision": "17f1c2dd506c5025a263dd31abb56718906abf30814b1ffa5fe0533a5ffff029",
+      "novice": "knowledge",
+      "rule": "Must know the board's opinion was on methyl methacrylate; MMA's bad reputation is salon knowledge, not general knowledge.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-NAL-019": {
+      "mistakes": {
+        "1": "The learner thinks only cool water is safe for a person with diabetes.",
+        "2": "The learner thinks ordinary bath temperature is safe for feet that may lack feeling.",
+        "3": "The learner thinks a hot soak is needed to soften skin and help circulation."
+      },
+      "defence": "",
+      "revision": "814e7e2ed185f6e311663c9de75b98e218203bc4868085f33668f00f1ac55491",
+      "novice": "knowledge",
+      "rule": "Must know NIDDK's 90 to 95 °F figure; middle values would be the guess.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOHI-NAL-010": {
+      "mistakes": {
+        "0": "The learner thinks the basin is only emptied at the end of the day.",
+        "1": "The learner thinks soap washing is a nightly deep clean and not a step for each client.",
+        "3": "The learner thinks disinfection is saved for closing and a rinse is enough between clients."
+      },
+      "defence": "",
+      "revision": "da89ae997ebb3b8f4992193a2dd898c8d065435177bf92ccf2dde3b0cd917184",
+      "novice": "knowledge",
+      "rule": "Must know the nightly step is removing the screen to clear debris versus what is already done after each client; all options sound like cleaning steps.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOHI-HINAIL-003": {
+      "mistakes": {
+        "0": "The learner confuses acrylic with gel, which is cured by the lamp.",
+        "1": "The learner thinks acrylic dries like polish as its liquid evaporates.",
+        "2": "The learner thinks the lamp works by drying out the liquid with heat."
+      },
+      "defence": "",
+      "revision": "85218ceb0446784270e1093c3beabadb844e21b4ccbf71820ff4614e36af40d6",
+      "novice": "knowledge",
+      "rule": "Must know traditional acrylic (liquid and powder) cures by polymerization in air without a UV lamp, unlike gel.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOHI-HINAIL-004": {
+      "mistakes": {
+        "0": "The learner thinks the solvent that lets polish dry hard also hardens the nail.",
+        "2": "The learner knows this plasticizer prevents chipping and thinks it works by hardening.",
+        "3": "The learner thinks the additive that replaced older plasticizers strengthens the nail."
+      },
+      "defence": "",
+      "revision": "8261c4fc9cda0b483143db94b7e4d729cfd9843f9266b34679adfa882a1cc325",
+      "novice": "knowledge",
+      "rule": "Must know formaldehyde is the keratin-bonding hardener; it is the one known as a hardening agent but toluene and phthalates sound equally chemical.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOHI-HINAIL-005": {
+      "mistakes": {
+        "1": "The learner gives the slower toenail rate to fingernails.",
+        "2": "The learner overestimates growth because nails seem to need trimming often.",
+        "3": "The learner confuses nail growth with hair growth, which is around a centimeter a month."
+      },
+      "defence": "The learner must know the rate. One millimeter is the true toenail figure and ten is close to monthly hair growth.",
+      "revision": "2f959256d1f817ecad3ad6784f3f2b101ed9e5d5fce170660ec481030c900fe5",
+      "novice": "knowledge",
+      "rule": "Must know about 3 mm a month; values give no clue beyond a middle-range guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOHI-HINAIL-006": {
+      "mistakes": {
+        "0": "The learner knows filing is one-way but reverses the direction.",
+        "1": "The learner thinks one long stroke across the tip gives the smoothest edge.",
+        "3": "The learner thinks sawing back and forth is harmless because it is faster."
+      },
+      "defence": "",
+      "revision": "da48c0dcf23beda332d3df8c4a81af533b3354c003c86bf2f206c4efc4057a2c",
+      "novice": "knowledge",
+      "rule": "Must know to file from each corner toward the center.",
+      "pick": 3,
+      "why": "S"
+    }
+  }
+}

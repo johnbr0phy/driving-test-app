@@ -76,6 +76,8 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
  */
 const BORROWED_SETS: Record<string, (typeof TIGER_EXAM_IDS)[number]> = {
   praxis5165: "praxis",
+  mpje: "ptcb",
+  personallines: "pnc",
   phcpa: "cpafar",
   praxis5205: "praxis",
   soap: "cpafar",

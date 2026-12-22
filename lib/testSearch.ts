@@ -1,6 +1,6 @@
 import { SEARCH_LEADS, TEST_CATALOG, TestCatalogEntry, haystack, searchAliases } from "./testCatalog";
 import { EXAM_VARIANTS } from "./exams";
-import { STATE_FAMILY_REGISTRY } from "./stateFamilies";
+import { STATE_FAMILY_REGISTRY, stateFamilyEntry, type StateFamilyEntry } from "./stateFamilies";
 import { regionOfTest, Region, TestRegion } from "./region";
 import { states } from "@/data/states";
 import { HSPT_SCHOOLS } from "./hsptSchools";
@@ -297,16 +297,30 @@ function correctDrivingTypos(terms: string[]): string | null {
 
 // Families sold by state (lib/stateFamilies.ts). Each test's state versions live
 // outside the catalog (EXAM_VARIANTS), so a search has to name them to reach them.
-const STATE_FAMILIES: { id: string; pattern: RegExp }[] = STATE_FAMILY_REGISTRY.map((f) => ({ id: f.id, pattern: f.searchPattern }));
+const STATE_FAMILIES: { id: string; pattern: RegExp; standalone: string[] }[] = STATE_FAMILY_REGISTRY.map((f: StateFamilyEntry) => ({
+  id: f.id,
+  pattern: f.searchPattern,
+  standalone: Object.keys(f.standaloneStates ?? {}),
+}));
 const INSURANCE_FAMILIES = new Set(["insurance", "pnc"]);
 
 /** Which state-sold families the query is about, however long the sentence around it. */
 function familiesIn(q: string): TestCatalogEntry[] {
   // Texas Personal Lines is a separate license listed directly in the catalog.
   if (/\bpersonal lines?\b/.test(q) && /\b(texas|tx)\b/.test(q)) return [];
+  // "georgia insurance adjuster" is the adjuster exam, never the agent ones; a public adjuster has a test of its own.
+  if (/\badjust[eo]rs?\b/.test(q)) return /\bpublic\b/.test(q) ? [] : TEST_CATALOG.filter((t) => t.id === "adjuster");
+  // "ohio title insurance" is the title agent exam, never the life and health or property and casualty ones.
+  if (/\btitle (?:insurance|agents?|producers?|examiners?)\b/.test(q)) return TEST_CATALOG.filter((t) => t.id === "titleagent");
   // "insurance" alone means both lines; "life" or "home" picks one.
   const line = /\b(life|health)\b/.test(q) ? "insurance" : /\b(property|casualty|p ?& ?c|auto|home)\b/.test(q) ? "pnc" : null;
-  return STATE_FAMILIES.filter((f) => f.pattern.test(q) && (!line || f.id === line || !INSURANCE_FAMILIES.has(f.id)))
+  // A state whose exam is its own catalog test (California contractors: the CSLB
+  // Law and Business exam) is left to the ordinary search, which finds that test.
+  const standalone = (f: (typeof STATE_FAMILIES)[number]) => {
+    const state = f.standalone.length > 0 ? familyState(q, new RegExp(f.pattern.source, "g")) : null;
+    return state !== null && f.standalone.includes(state.code);
+  };
+  return STATE_FAMILIES.filter((f) => f.pattern.test(q) && !standalone(f) && (!line || f.id === line || !INSURANCE_FAMILIES.has(f.id)))
     .map((f) => TEST_CATALOG.find((t) => t.id === f.id))
     .filter((t): t is TestCatalogEntry => Boolean(t));
 }
@@ -338,6 +352,8 @@ function familySearch(q: string, families: TestCatalogEntry[]): SearchResult | n
   const pattern = new RegExp(STATE_FAMILIES.filter((f) => families.some((t) => t.id === f.id)).map((f) => f.pattern.source).join("|"), "g");
   const state = familyState(q, pattern);
   if (!state) return null;
+  // "texas adjuster" is a test of its own in the catalog, which the ordinary search finds.
+  if (families.some((t) => stateFamilyEntry(t.id)?.standaloneStates?.[state.code])) return null;
   const hits: SearchHit[] = families.flatMap((test) => {
     const version = EXAM_VARIANTS.find((v) => v.variantOf === test.id && v.jurisdiction?.code === state.code);
     return version

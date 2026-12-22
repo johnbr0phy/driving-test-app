@@ -1,0 +1,1633 @@
+{
+  "author": "hi-bank-author",
+  "novice": "hi-novice-reader",
+  "choices": "hi-options-reader",
+  "reviewer": "hi-subject-reviewer",
+  "items": {
+    "REBRHI-PROP-018": {
+      "mistakes": {
+        "0": "Thinks any right in land that belongs to someone other than the owner is a future estate such as a remainder.",
+        "2": "Reads severalty as holding a right separately from the land instead of sole ownership of it.",
+        "3": "Thinks every easement is appurtenant, missing that appurtenance needs a benefited parcel."
+      },
+      "defence": "",
+      "revision": "e246db40cd5d2bb87cf3f47e0e68fa67aa7f9fec90e2bc71260dad5477397948",
+      "novice": "knowledge",
+      "rule": "Know the term easement in gross means a right with no benefited parcel.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRHI-PROP-024": {
+      "mistakes": {
+        "0": "Thinks an easement that loses its separate benefited owner becomes a personal right of the holder.",
+        "1": "Thinks an easement recorded against land stays in force whoever owns both parcels.",
+        "2": "Thinks an owner's right to cross his own land is reduced to a revocable permission."
+      },
+      "defence": "",
+      "revision": "43066e238f38a3d21f8093060a4d2c7a6a82c08954f9dcfdff2820d8706ebbed",
+      "novice": "knowledge",
+      "rule": "Know the merger doctrine ends an easement when one person owns both parcels.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-TITLE-001": {
+      "mistakes": {
+        "1": "Thinks a devisee steps into the deceased joint tenant's place in the joint tenancy.",
+        "2": "Thinks a will severs the joint tenancy at death and passes the share as a tenancy in common.",
+        "3": "Thinks the deceased's debts follow her share into the survivor's hands."
+      },
+      "defence": "",
+      "revision": "82e42d47ed86b135c56de91d72c21ce63706aad259665c2eae2f2712dfcd7236",
+      "novice": "knowledge",
+      "rule": "Must know survivorship defeats the will and that the unsecured debt does not follow the land.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRHI-TITLE-004": {
+      "mistakes": {
+        "0": "Thinks a 40 percent share gives sole use of 40 percent of the ground, leaving 60 percent for the others.",
+        "1": "Swaps the shares and gives the others the fenced owner's percentage.",
+        "2": "Thinks cotenants must stay off the land until a court partitions it."
+      },
+      "defence": "",
+      "revision": "260910317b3a77bab44dddc25a5b7b33d64b3ee0c8292cabdebbf94a454a64cb",
+      "novice": "knowledge",
+      "rule": "Know unity of possession lets co-tenants use all of the land whatever their shares.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRHI-PROP-041": {
+      "mistakes": {
+        "1": "Finds the length of one side and forgets that a fence goes around all four.",
+        "2": "Uses the half-mile side of a quarter section and gives that single side as the answer.",
+        "3": "Finds the perimeter of a quarter section, missing that it was quartered again."
+      },
+      "defence": "",
+      "revision": "17de1010047e58d91617efbf54daa589bee90bd195d5a7385e161c2b7aa323c5",
+      "novice": "knowledge",
+      "rule": "Know a section is 640 acres and one mile square, so a quarter of a quarter is 1,320 feet a side, 5,280 around.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRHI-PROP-042": {
+      "mistakes": {
+        "0": "Works out the depth for 2 acres, rounding the 1.5 acres up.",
+        "2": "Uses the area of one acre and leaves out the extra half acre.",
+        "3": "Divides the area by half the width, or doubles the depth, and so gets twice the true figure."
+      },
+      "defence": "The four depths carry no clue on their own. Reaching 363 feet needs the 43,560 square feet in an acre and then a division by the width.",
+      "revision": "6f9ae6d831d9984333f03810e69a65874ae359405a3e1828d1e778ea72c9e6aa",
+      "novice": "knowledge",
+      "rule": "Must know an acre is 43,560 sq ft, then 1.5 x 43,560 / 180 = 363; the option values give no order shortcut.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-TITLE-041": {
+      "mistakes": {
+        "1": "Thinks the buyer at the sale takes over Ann's place in the joint tenancy.",
+        "2": "Confuses the entirety form, which only married or similar couples hold, with any two-person co-ownership.",
+        "3": "Thinks losing a share to a court sale works like a death and triggers survivorship."
+      },
+      "defence": "All four options are real forms of holding, so the pick needs the rule that a forced sale severs the joint tenancy. A guesser with that rule in hand was using knowledge.",
+      "revision": "edff1f214a7f2f6962ad5cd5126953a600b16060ddba6474dcf0419e368a76d1",
+      "novice": "knowledge",
+      "rule": "Know a transfer of one joint tenant's share, even by court sale, severs into tenancy in common.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRHI-PROP-043": {
+      "mistakes": {
+        "0": "Applies a ten-year limitation period to nonuse as if silence ended the right.",
+        "1": "Applies the five-year nonuse rule for prescriptive easements to one created by deed.",
+        "2": "Thinks long nonuse turns an easement into a permission the owner can withdraw."
+      },
+      "defence": "",
+      "revision": "cae9df74ac9d3337845fd28c32fcc7910bb15af6513789f16227dd12010434d8",
+      "novice": "knowledge",
+      "rule": "Know a deeded easement is not lost by nonuse alone.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRHI-PROP-020": {
+      "mistakes": {
+        "0": "Thinks a special assessment is charged on value the way ordinary property tax is.",
+        "1": "Thinks the last sale price fixes the owner's share of the cost.",
+        "2": "Thinks the charge follows ability to pay, as an income tax does."
+      },
+      "defence": "Assessed value is how ordinary property tax is shared, so it is just as believable as benefit. The pick needs the special assessment rule.",
+      "revision": "96e6676f39068753e3db9177753d4ee32c4f77a74bdc6915eb152cc32cde5073",
+      "novice": "knowledge",
+      "rule": "Must know improvement district assessments are apportioned by special benefit to each lot; assessed value is an equally plausible pick for a novice.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRHI-PROP-044": {
+      "mistakes": {
+        "1": "Thinks breaking any promise in a deed gives the grantor the land back.",
+        "2": "Confuses a covenant with a determinable limit that ends the estate by itself.",
+        "3": "Thinks a court can order title forfeited for breach of a covenant as it can for a condition subsequent."
+      },
+      "defence": "",
+      "revision": "21680c419ceb0bcbc2079ed5ea1591b72ec5c338279728bb245defb9b0c6466f",
+      "novice": "knowledge",
+      "rule": "Know a covenant breach gives damages or injunction, while forfeiture belongs to conditions.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRHI-PROP-045": {
+      "mistakes": {
+        "1": "Guesses a half-year window, treating the missing report as a short consumer return period.",
+        "2": "Mixes this right with the three-year outer limit for rescinding a loan under Truth in Lending.",
+        "3": "Uses the seven-day cooling-off right that applies when the report was properly given."
+      },
+      "defence": "",
+      "revision": "0d17094f802d1d323f7edbb2adfd69a324a94214af62530a6de4eaac602b859d",
+      "novice": "knowledge",
+      "rule": "Know the Interstate Land Sales revocation period when no property report is given.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-PROP-046": {
+      "mistakes": {
+        "0": "Thinks any use that is not automatic needs the zone itself changed.",
+        "1": "Thinks a variance is the general way to get approval, though it relieves size and setback rules.",
+        "2": "Thinks nonconforming use status can be granted to a new use that does not fit."
+      },
+      "defence": "",
+      "revision": "898e33e6367f269cd87f5c86f8f1e8b2452dfb893f7c7341f31de8868b6dafd6",
+      "novice": "knowledge",
+      "rule": "Know a use allowed only with approval is a conditional use, not a variance or rezoning.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRHI-VALUE-006": {
+      "mistakes": {
+        "0": "Uses the actual age of 40 years over the 60-year life.",
+        "2": "Uses the 20 years left after actual age as the depreciated share.",
+        "3": "Gives the depreciated value of the house instead of the depreciation."
+      },
+      "defence": "",
+      "revision": "5ba2a7535ef32750ab962ade02289920f4ff57aa8c3cdc27bd0791b5796cd636",
+      "novice": "knowledge",
+      "rule": "Must know age-life uses effective age over total life (15/60 of $360,000), not actual age.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-VALUE-009": {
+      "mistakes": {
+        "1": "Thinks the appraiser compares what is seen on inspection day.",
+        "2": "Thinks the comparable should be measured against what is planned for the subject.",
+        "3": "Thinks a renovated comparable is treated as if it were new."
+      },
+      "defence": "Inspection-date condition sounds just as sensible because the appraiser is told to inspect. Rejecting it takes the rule that a price reflects the property as it stood when it sold.",
+      "revision": "522048dba210edb7bf1388dc7262bc2469c06beff3247762fa8bd6b585267720",
+      "novice": "knowledge",
+      "rule": "Know comparables are adjusted from their condition at the time of their sale.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRHI-VALUE-015": {
+      "mistakes": {
+        "0": "Thinks any defect that can be physically corrected is curable, whatever it costs.",
+        "1": "Classes a poor layout as wear in the structure.",
+        "3": "Thinks a loss of market appeal comes from outside the property."
+      },
+      "defence": "The options cross two choices, curable or incurable and three causes of loss. The guesser had a one in four pick; settling it needs the cost against value test and the meaning of functional.",
+      "revision": "8fa3b4d75c4fe2fb8e9973bdf02a46f70a25833e8e937d3e0ad9027bb7b161aa",
+      "novice": "knowledge",
+      "rule": "Know that a layout flaw is functional obsolescence and is incurable when cost exceeds added value.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-VALUE-041": {
+      "mistakes": {
+        "1": "Capitalizes the whole income at the land rate of 8 percent.",
+        "2": "Capitalizes the whole income at the building rate without taking out the land's share.",
+        "3": "Charges the land at 12 percent instead of 8 percent before capitalizing the rest."
+      },
+      "defence": "",
+      "revision": "b30cc0f5056e05fa333e22754423f36e86559a2b58cd48902c9cb47a88c5c075",
+      "novice": "knowledge",
+      "rule": "Must apply land residual the other way: subtract 32,000 land return and capitalize 60,000 at 12 percent.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-VALUE-042": {
+      "mistakes": {
+        "0": "Adds the 20 years to the 7 percent as if the life were a rate.",
+        "2": "Stops at the recapture rate and leaves out the return investors want.",
+        "3": "Uses only the return on the money and ignores recapture of the building."
+      },
+      "defence": "Four bare percentages give nothing away. Reaching 12 percent takes the rule that recapture is 100 percent over remaining life and is added to the return.",
+      "revision": "d098c152162928dc8ba112ab9b58870b05c2895ec86f65ffcd996bdc9cf2df8e",
+      "novice": "knowledge",
+      "rule": "Know to add 100/20 = 5 percent recapture to the 7 percent return.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-VALUE-043": {
+      "mistakes": {
+        "2": "Remembers the older residential threshold that applied before it was raised to $400,000.",
+        "0": "Applies the commercial real estate threshold to a home loan.",
+        "3": "Confuses the exception with the $1,000,000 figure used for certain business loans and for requiring a certified appraiser."
+      },
+      "defence": "",
+      "revision": "fdf9dc5daa1c0dff86e82b2244333300843703e46abd9b7f96c362ec881f4956",
+      "novice": "knowledge",
+      "rule": "Must know the federal residential appraisal exemption threshold; all four dollar values are plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRHI-FIN-014": {
+      "mistakes": {
+        "0": "Uses the three-day rule that belongs to the Closing Disclosure.",
+        "2": "Uses the seven-day rule that belongs to the first Loan Estimate.",
+        "3": "Thinks a revised figure may arrive right up to the day before closing."
+      },
+      "defence": "",
+      "revision": "89df8c0f25314f42be803d9fc760344fc758a89babd4486de98853dc3cca6cf0",
+      "novice": "knowledge",
+      "rule": "Must know the revised Loan Estimate cutoff is 4 business days, not the 3-day figure known for the Closing Disclosure.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRHI-FIN-041": {
+      "mistakes": {
+        "0": "Confuses this with the right to inspect the Closing Disclosure one business day before closing.",
+        "1": "Thinks a round ten business days of review is required.",
+        "3": "Uses the three-day figure from the application clock or the Closing Disclosure."
+      },
+      "defence": "",
+      "revision": "0ce0ee4839978f9332255c4f704e5962788c388e7957af29285bca63a7dea9ca",
+      "novice": "knowledge",
+      "rule": "Know the Loan Estimate must be mailed at least seven business days before closing.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-FIN-042": {
+      "mistakes": {
+        "0": "Thinks any loan secured by the principal residence can be rescinded, missing the exemption for first construction.",
+        "2": "Thinks the three-day right protects home buyers on their purchase mortgage, which is exempt.",
+        "3": "Thinks the right follows every home equity loan, whether or not the borrower lives in the house."
+      },
+      "defence": "The options mix two houses with three loan purposes, so a shared phrase alone does not settle it. The reader must know that purchase and first construction loans are exempt and that the dwelling must be the borrower's principal one.",
+      "revision": "5b55802541ddda76cea62caa7a683b213d6be4d98a2243196d604b5bdada0712",
+      "novice": "knowledge",
+      "rule": "Must know rescission covers non-purchase liens on the principal dwelling: purchase and initial construction loans are exempt, and a rental is not a principal residence. Picking C from the shared option features still leaves the purchase and construction loans to rule out by knowledge.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRHI-FIN-043": {
+      "mistakes": {
+        "0": "Thinks the appraisal may be handed over with the closing papers, which needs a waiver.",
+        "1": "Confuses the copy with the one-day right to inspect the Closing Disclosure.",
+        "3": "Uses the seven-business-day rule for the first Loan Estimate."
+      },
+      "defence": "Closing day, one, three and seven days are all real mortgage deadlines. Nothing in the options shows which one belongs to the appraisal copy.",
+      "revision": "f6edb30cbb1cc30ea99501eb846e6134d7e2d02995838628f91918f2e0bcc455",
+      "novice": "knowledge",
+      "rule": "Know the appraisal copy deadline of three business days before closing.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-FIN-044": {
+      "mistakes": {
+        "0": "Thinks of an older style 5 percent penalty that the rule no longer allows.",
+        "1": "Matches the third year to 3 percent, as in a step-down schedule.",
+        "2": "Uses the 2 percent limit that covers only the first two years."
+      },
+      "defence": "The options are an even run of percentages with the same wording. Picking 1 percent needs the two-tier cap, since a common step-down pattern would suggest another figure.",
+      "revision": "eefe5dcace0e0db58eec3c8db2048afe3473077fa5b29836ac76b93bc8227cc9",
+      "novice": "knowledge",
+      "rule": "Know the Regulation Z step-down of prepayment penalty caps by year.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-FIN-045": {
+      "mistakes": {
+        "0": "Thinks any relative who moves in is protected, though a living transfer covers only a spouse or children.",
+        "1": "Thinks a lease never sets off the clause because title does not move.",
+        "2": "Looks only at the short lease term and misses the option to buy."
+      },
+      "defence": "",
+      "revision": "b444358cbb8bd40a844236a55e7556959f395b9a7154739a53ca99b7e853847b",
+      "novice": "knowledge",
+      "rule": "Know the Garn-St. Germain exemptions: transfer to a child who occupies, not a sibling or an option lease.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRHI-FIN-046": {
+      "mistakes": {
+        "1": "Thinks a smaller $25 amount already forces a refund.",
+        "2": "Thinks the servicer may keep crediting until the surplus reaches $100.",
+        "3": "Uses the one-month measure that the rule applies to shortages and deficiencies."
+      },
+      "defence": "",
+      "revision": "ac000c400caf60492523744ad75e70605daf8b2538c313e196554fbc07c0af51",
+      "novice": "knowledge",
+      "rule": "Know the 50 dollar escrow surplus refund threshold.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-AGENCY-007": {
+      "mistakes": {
+        "0": "Thinks the last written terms bind both sides at once.",
+        "1": "Thinks a small change is ignored and the original terms stand.",
+        "3": "Thinks a counteroffer leaves the first offer waiting to be accepted."
+      },
+      "defence": "Two options say contract and two say no contract, so sense alone leaves the choice between an open and a dead offer. That needs the rule that a counteroffer cancels the offer.",
+      "revision": "bb7ffcff342f042024589df80ce905d95906e635a1ee04e6d1367febc8f56538",
+      "novice": "knowledge",
+      "rule": "Must know that a changed term is a counteroffer that ends the original offer, not merely leaves it open.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRHI-AGENCY-008": {
+      "mistakes": {
+        "0": "Thinks a promise to hold an offer open binds without payment.",
+        "1": "Thinks stating a period is enough to create an option.",
+        "2": "Confuses withdrawing an offer with proposing new terms."
+      },
+      "defence": "",
+      "revision": "e427aa1adc66620afd7aa7e23bc08221c9b8e6a87a34716e303b0d966907d122",
+      "novice": "knowledge",
+      "rule": "Know an unpaid promise to hold open is revocable once notice reaches the offeree.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRHI-AGENCY-041": {
+      "mistakes": {
+        "0": "Thinks an offer that outlives its maker works as an option for the other side.",
+        "1": "Thinks a contract forms and the heirs merely get a way out.",
+        "3": "Confuses death after a contract, which binds the estate, with death before acceptance."
+      },
+      "defence": "Binding the estate is the well-known rule once a contract exists, so it reads as the expert answer. Choosing no contract needs the rule that death ends an unaccepted offer even without notice.",
+      "revision": "a510cf0133210bbd34417906c237f7efc29b25a564f3958b1569926b382cdd1b",
+      "novice": "knowledge",
+      "rule": "Know an offeror's death ends the offer even if the offeree is unaware.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRHI-AGENCY-042": {
+      "mistakes": {
+        "1": "Thinks telling the seller about the assignment is enough to end the first buyer's duty.",
+        "2": "Confuses an assignment with a novation, which replaces the first buyer.",
+        "3": "Thinks the first buyer's risk is capped at the deposit after assigning."
+      },
+      "defence": "Notice, assumption and a deposit cap are all natural stopping points for liability. Picking the guarantor answer takes the rule that only a release frees the assignor.",
+      "revision": "7b34a4e9e77c7dcda3c7f7de8b9d7b6ab846fb26c4862af79e816e59c0af0bc6",
+      "novice": "knowledge",
+      "rule": "Must know that an assignor stays secondarily liable after the assignee assumes; 'only Kai is liable' is a natural guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-AGENCY-043": {
+      "mistakes": {
+        "0": "Treats a withdrawal message as a new offer from the buyer.",
+        "2": "Thinks acceptance counts only when the letter is delivered.",
+        "3": "Thinks a withdrawal works if it arrives before the letter does."
+      },
+      "defence": "",
+      "revision": "ffd065da6f7bd2cd69d17536b56a4b6c05c841db24318a2c5e0124b5f5804ecc",
+      "novice": "knowledge",
+      "rule": "Know the mailbox rule: an authorized mailed acceptance forms the contract when sent.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRHI-AGENCY-044": {
+      "mistakes": {
+        "0": "Thinks fraud always leaves no contract at all.",
+        "1": "Thinks a voidable contract can be ended by either side.",
+        "2": "Thinks the victim must keep the contract and only claim money."
+      },
+      "defence": "Void from the start sounds right for fraud, and a damages claim is also a real remedy. The pick rests on knowing the difference between void and voidable and who holds the choice.",
+      "revision": "33ca4cf760416352fe339d2f1bddc792717dcde0eedaeb7ca33f8c76f3f55c46",
+      "novice": "knowledge",
+      "rule": "Must know void versus voidable and that only the defrauded party may avoid the contract.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRHI-AGENCY-045": {
+      "mistakes": {
+        "1": "Thinks a notice that affects contract rights must be on paper.",
+        "2": "Thinks ending a broker's employment needs a paper notice under federal law.",
+        "3": "Thinks land sale documents are outside the electronic signature law."
+      },
+      "defence": "",
+      "revision": "a780869a5996b1b7e70c93389c0f8ebdaeb91e67be60f040c4d30151cd0886a5",
+      "novice": "knowledge",
+      "rule": "Know E-SIGN's exclusion for default or eviction notices on a primary residence.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRHI-AGENCY-046": {
+      "mistakes": {
+        "1": "Applies the notice needed to rescind a voidable contract.",
+        "2": "Thinks both parties must agree before a void contract can be ignored.",
+        "3": "Thinks only a judge can declare that a contract has no effect."
+      },
+      "defence": "",
+      "revision": "f6ea8ffb9b8835f311de9265204ec2262eee6e586d5056ce816f860a3f29e14b",
+      "novice": "knowledge",
+      "rule": "Know a void contract has no legal effect, so nothing is needed to rescind it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-AGENCY-047": {
+      "mistakes": {
+        "0": "Thinks bilateral means that both the owner and the buyer sign.",
+        "1": "Mixes up the exclusive agency listing, where the owner may sell, with this one.",
+        "2": "Thinks bilateral refers to being paid by both sides."
+      },
+      "defence": "",
+      "revision": "8ea94b13af8bd78d8e6e9260a135d28a8c05bf16ef22d965a574119d906fa7ef",
+      "novice": "knowledge",
+      "rule": "Know bilateral means exchanged promises, here the broker's promise of effort.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRHI-AGENCY-048": {
+      "mistakes": {
+        "0": "Thinks putting a new occupant in place replaces the old tenant under the lease.",
+        "2": "Thinks moving the whole space makes it an assignment, whatever the term.",
+        "3": "Thinks a tenant who leaves the space gives up the lease."
+      },
+      "defence": "",
+      "revision": "0cc0f198fc15900a02f563c9389aeae585aca51c2ec9753cbe2cfb2582d754e8",
+      "novice": "knowledge",
+      "rule": "Know a transfer of less than the remaining term is a sublease even if it covers the whole space.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRHI-AGENCY-049": {
+      "mistakes": {
+        "0": "Thinks the person in possession is also liable to the landlord, as an assignee would be.",
+        "1": "Thinks permission to sublet moves the rent duty to the subtenant.",
+        "3": "Thinks the landlord must evict before claiming rent from the first tenant."
+      },
+      "defence": "",
+      "revision": "216a098e97cdabc3d648d44374d7cc4b36b339eb09589923ea88cc206b1ea8af",
+      "novice": "knowledge",
+      "rule": "Must know a subtenant has no privity with the landlord, so only the original tenant owes the rent; 'either one' is tempting.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRHI-AGENCY-050": {
+      "mistakes": {
+        "0": "Thinks an option turns into a sale by itself when time runs out.",
+        "1": "Thinks payment for the option is already the purchase contract.",
+        "3": "Thinks recording is what makes the right binding."
+      },
+      "defence": "",
+      "revision": "c8b752619188916f19051cbf64d813ed98cc6e06d7cc42f1127cbe467a1d25ad",
+      "novice": "knowledge",
+      "rule": "Know exercising an option turns it into a bilateral contract of sale.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRHI-AGENCY-051": {
+      "mistakes": {
+        "0": "Thinks option money counts only when a neutral holder has it.",
+        "2": "Thinks a small payment buys only a shorter option period.",
+        "3": "Thinks a court weighs whether the price of the option is fair."
+      },
+      "defence": "One dollar for valuable land looks too little, so the plain-sense answer is that the fee must match the value. Choosing yes takes the rule that consideration need not be adequate.",
+      "revision": "4ec82a4a59ea5f9f023c65b2660c1338861d34e5979e82c8bf6c01045d490905",
+      "novice": "knowledge",
+      "rule": "Know nominal consideration is enough to support an option.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRHI-AGENCY-060": {
+      "mistakes": {
+        "0": "Thinks a contract becomes unilateral when only one side still has to act.",
+        "2": "Thinks payment in full completes the contract, or reads executed as signed.",
+        "3": "Thinks a late deed makes the contract one the buyer may cancel at will."
+      },
+      "defence": "Executed is also everyday language for a signed contract, and unilateral fits a case where one side is done. The pick needs the legal meaning of executory.",
+      "revision": "5cc228a57ad750d8309768464eb431635b1767afcec3b52a267d8e31292fdfe0",
+      "novice": "knowledge",
+      "rule": "Must know a contract stays executory until both sides perform; 'executed' is tempting.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-AGENCY-016": {
+      "mistakes": {
+        "0": "Thinks a fixed listing term binds the estate until it runs out.",
+        "1": "Thinks an executor takes over the seller's agency along with the property.",
+        "2": "Thinks the right to earn a commission is an interest that makes the agency irrevocable."
+      },
+      "defence": "Continuing to the end of the term and passing to the executor are how most contracts work after a death. The pick needs the special rule that agency ends with the principal.",
+      "revision": "15e5b6469714cd40f18e8ed92849ebd0c0afb7d2539b699ea757059e862565d9",
+      "novice": "knowledge",
+      "rule": "Know the principal's death ends an ordinary agency by operation of law.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRHI-AGENCY-031": {
+      "mistakes": {
+        "0": "Thinks a broad continuing agency is harder to revoke.",
+        "1": "Thinks an agent hired for one job cannot be dismissed before it is done.",
+        "3": "Thinks later approval of an agent's act makes the agency permanent."
+      },
+      "defence": "",
+      "revision": "d89726aad98c97cfd7bf51dbddc37317ba89e0f2c1640489236fa0f03754fbd0",
+      "novice": "knowledge",
+      "rule": "Know a co-owner-manager holds an agency coupled with an interest, which limits revocation.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRHI-AGENCY-023": {
+      "mistakes": {
+        "0": "Thinks the owner's words to the contractor are the same as authority given to the manager.",
+        "1": "Thinks the owner has already approved the order by what was said earlier.",
+        "3": "Thinks authority to run the building includes going over the private cap."
+      },
+      "defence": "All four options are real kinds of authority in the same form. The pick needs the point that apparent authority looks at what the outsider was told.",
+      "revision": "2a3968d0061131d458bf9101dbe7d85074c6d44f8c1caf74fd90935528a217f1",
+      "novice": "knowledge",
+      "rule": "Know a privately capped but outwardly announced power is apparent authority for third parties.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRHI-AGENCY-052": {
+      "mistakes": {
+        "1": "Thinks a contract stands unless someone shows a loss.",
+        "2": "Thinks only the buyer is protected because the broker first worked for the seller.",
+        "3": "Thinks only the seller, who hired and paid the broker, can complain."
+      },
+      "defence": "",
+      "revision": "d6f8dc8f204597556ae76dea874e8fa3bc96d8136aa0e2d7ef49f7b908791d59",
+      "novice": "knowledge",
+      "rule": "Know undisclosed dual agency lets either principal rescind without showing loss.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-AGENCY-053": {
+      "mistakes": {
+        "0": "Thinks a commission is earned only at closing, even when the owner's own refusal stops the sale.",
+        "1": "Thinks a listing binds the owner to sell to any buyer who meets its terms, when it only binds her to pay the broker.",
+        "2": "Thinks an owner who backs out before a sale contract need only repay the broker's expenses."
+      },
+      "defence": "Seen alone, each option is a possible result of a failed sale, and the options-only pick was tagged as a guess. The reader must know that finding a ready, willing and able buyer on the listed terms earns the commission.",
+      "revision": "38d0c670cbfafba81c1109bae401340a6d7bd2665c60f0604df479247abf767f",
+      "novice": "knowledge",
+      "rule": "Must know the broker earns the commission on producing a ready, willing and able buyer on the listing terms even if the owner refuses to sell; 'nothing, no sale closed' is a believable trap.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-AGENCY-054": {
+      "mistakes": {
+        "0": "Thinks the broker must at least be paid back for marketing.",
+        "1": "Confuses this with an exclusive right to sell, where the broker is paid whoever finds the buyer.",
+        "2": "Thinks the commission is split when the owner does the work."
+      },
+      "defence": "",
+      "revision": "35e8a96170e7efcb614bd712a62c1d12e50c85716a56bec619a9d1a7b75bbd45",
+      "novice": "knowledge",
+      "rule": "Must know exclusive agency (no commission on owner's own sale) as opposed to exclusive right to sell (full commission).",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRHI-AGENCY-055": {
+      "mistakes": {
+        "0": "Thinks any conduct showing approval is enough, as it is for ordinary goods.",
+        "1": "Thinks failing to object binds the owner to a land sale.",
+        "3": "Thinks an oral approval to the agent cures the missing authority."
+      },
+      "defence": "Approval by conduct or by word of mouth is how ratification usually works. The pick needs the equal form rule for land.",
+      "revision": "93e42d61f3761bf190d9fd24849ebe689ff976f8dd49c530524dfd34fe214435",
+      "novice": "knowledge",
+      "rule": "Know the equal dignity rule requiring written ratification of a land sale.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRHI-AGENCY-056": {
+      "mistakes": {
+        "0": "Thinks a helper represents everyone above him in the chain.",
+        "1": "Thinks a second broker always works for the buyer.",
+        "2": "Thinks every cooperating broker is automatically the owner's subagent."
+      },
+      "defence": "",
+      "revision": "59c51e01cc1e85e2a2a82b2d6f4215a2e0dbfeaaa4560336adc953950b36e898",
+      "novice": "knowledge",
+      "rule": "Know that a subagent appointed without owner consent represents only the appointing broker.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-AGENCY-057": {
+      "mistakes": {
+        "0": "Thinks a loss caused by a broker is shared between the two sides.",
+        "2": "Thinks the money is at the buyer's risk only after escrow opens.",
+        "3": "Thinks the seller answers for everything the listing broker does."
+      },
+      "defence": "",
+      "revision": "e6da0ec5acbce2cbaff24aaee88e288e944caea004ec3cebf74106fa8757aa0d",
+      "novice": "knowledge",
+      "rule": "Know money taken without authority is held as the buyer's agent, so the loss is the buyer's and not the seller's.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRHI-AGENCY-058": {
+      "mistakes": {
+        "0": "Thinks a listing with a term runs its full time even after a sale.",
+        "2": "Thinks an agency can end only when the principal says so.",
+        "3": "Thinks the sale counts only when title passes and is recorded."
+      },
+      "defence": "",
+      "revision": "30ac8501ccc796c647cc0a1c9a25d43dfe091d9ddca8b1fc6dbab1d60957f5d5",
+      "novice": "knowledge",
+      "rule": "One must know that in an open listing a sale by any one broker terminates the other listings automatically, without notice. Common sense (the house is sold) removes B and weakens C, but choosing between ending with no notice (A) and ending only once the owner gives notice (D) takes that rule.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRHI-ENV-006": {
+      "mistakes": {
+        "0": "Thinks a short one-year file is enough after closing.",
+        "2": "Uses a five-year record rule from another federal program.",
+        "3": "Uses the seven years often advised for tax records."
+      },
+      "defence": "Four bare periods of years give no clue. Only the retention rule itself separates them.",
+      "revision": "44b7e8b47e4033de4c4b52b50c9b8ac568a2c2e895562522a782412338956760",
+      "novice": "knowledge",
+      "rule": "Know the three-year lead record retention period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-ENV-019": {
+      "mistakes": {
+        "0": "Confuses Zone D with the coastal V zones.",
+        "1": "Confuses Zone D with Zone B or shaded X, the moderate hazard area.",
+        "3": "Thinks a later letter means a safer zone that has been studied."
+      },
+      "defence": "",
+      "revision": "109b201b7f8898443994fc221594eaa187f89221ef07fa514f77b48996d298b4",
+      "novice": "knowledge",
+      "rule": "Know Zone D means undetermined flood risk.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRHI-ENV-041": {
+      "mistakes": {
+        "1": "Thinks as-is wording removes the seller's disclosure duties.",
+        "2": "Thinks the rule protects only buyers who will live in the house.",
+        "3": "Thinks the duty comes from using an agent and not from selling the house."
+      },
+      "defence": "As-is sales and sales without a broker look like natural exemptions. The pick needs the short list of exceptions in the rule.",
+      "revision": "48a54058d7ab48d36b9f58cbbc28a0660db448317f7af5f72709f4e5a526611d",
+      "novice": "knowledge",
+      "rule": "Know foreclosure sales are exempt from federal lead disclosure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-ENV-042": {
+      "mistakes": {
+        "0": "Thinks a tank counts only when at least half of it is buried.",
+        "1": "Thinks a quarter of the volume is the cut-off.",
+        "2": "Reverses the test and thinks 90 percent must be buried."
+      },
+      "defence": "",
+      "revision": "fb25bfce041cc1ab6886e4c6200d6787a4ed0d11a1ae3aa20e0e2bb969e27c80",
+      "novice": "knowledge",
+      "rule": "Must know the federal underground storage tank threshold of 10 percent of volume below ground; 25, 50 and 90 percent are equally believable to a beginner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-ENV-043": {
+      "mistakes": {
+        "1": "Thinks one third of the value is the line.",
+        "2": "Uses the 80 percent insurance-to-value figure from flood and home coverage as the improvement test.",
+        "3": "Thinks a quarter of the value is the line."
+      },
+      "defence": "The four costs are plain fractions of the value, from a quarter to 80 percent. Only the 50 percent test in the federal definition finds $150,000 as the lowest.",
+      "revision": "e6b20332a887d1f3a6edfe5e8bffd637de74160bda7ebd36ccbffd27522d3fdb",
+      "novice": "knowledge",
+      "rule": "Must know the federal substantial improvement threshold is 50 percent of the structure's market value, giving 150,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-PRACT-023": {
+      "mistakes": {
+        "0": "Leaves out the roof reserve because no cash has been spent.",
+        "1": "Deducts the mortgage interest and leaves out the reserve.",
+        "3": "Deducts the mortgage interest along with the expenses and reserve."
+      },
+      "defence": "Each option is a different mix of the same deductions. Getting $55,000 takes both rules, that reserves count and that debt payments do not.",
+      "revision": "f65dc25073db0750d610577f1e2db50a150fb4eef0a5f7c2d8e55d53b349c931",
+      "novice": "knowledge",
+      "rule": "Must know that net operating income deducts operating expenses and the replacement reserve but not mortgage interest; each other figure follows from a plausible wrong set of deductions.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-PRACT-041": {
+      "mistakes": {
+        "0": "Subtracts the deposit in transit as well as the checks.",
+        "2": "Adds the outstanding checks and subtracts the deposit.",
+        "3": "Takes off the checks but forgets the deposit in transit."
+      },
+      "defence": "The four figures come from the four ways to sign two adjustments. The right one depends on knowing which way each item moves the bank balance.",
+      "revision": "1fccaf35fb25cb95e41f2ae91b22c8f4c0ed55da7647d1376ba8761488130d33",
+      "novice": "knowledge",
+      "rule": "Must reconcile: statement plus deposit in transit minus outstanding checks.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-PRACT-042": {
+      "mistakes": {
+        "0": "Uses a 10 percent limit.",
+        "1": "Thinks up to half the cost of the alteration may be required.",
+        "3": "Uses a 5 percent limit."
+      },
+      "defence": "All four are round shares of $200,000. Only the 20 percent limit in the rule leads to $40,000.",
+      "revision": "2c83998e10f7fa4144bc22b4f97861e3aabb498640bf5db6528aca8b0670f7de",
+      "novice": "knowledge",
+      "rule": "Must know the ADA 20 percent disproportionality cap for path of travel costs.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-PRACT-043": {
+      "mistakes": {
+        "1": "Thinks structural work must be reversed while small fixtures such as grab bars may stay.",
+        "2": "Thinks a tenant must always return the unit to its original condition, whatever the change.",
+        "3": "Thinks fair housing law bars a landlord from asking for any restoration of a disability modification."
+      },
+      "defence": "",
+      "revision": "f95d3da3851f13c84fc7586ffd2ab3ec2ee14459a5667a47462efe2b902225f5",
+      "novice": "knowledge",
+      "rule": "Must know that interior modifications may have to be restored only where they affect the next tenant's use: grab bars removed, widened doorway left in place.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRHI-TITLE-042": {
+      "mistakes": {
+        "0": "Thinks later title still passes and only the warranties are missing.",
+        "2": "Applies the after-acquired title rule of a grant or warranty deed.",
+        "3": "Thinks a buyer who paid automatically gets security over the lot."
+      },
+      "defence": "Two options have the title pass once the owner buys, which feels fair. Choosing nothing takes the rule that a quitclaim does not carry later title.",
+      "revision": "d2e6a09ddbddfb4943d329bbba79e4616a44a34fca528921a24e4e7a7d352b88",
+      "novice": "knowledge",
+      "rule": "Know a quitclaim does not pass after-acquired title.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRHI-TITLE-043": {
+      "mistakes": {
+        "1": "Uses the general 15 percent rate and misses the buyer's residence rule.",
+        "2": "Uses the 7.25 percent state withholding rate for the federal tax.",
+        "3": "Uses the 30 percent rate for other payments to foreign persons."
+      },
+      "defence": "",
+      "revision": "2cc6cf0b15856e73678b24d8c40b5edcc97ec9c3ec9948b791407971f71b763f",
+      "novice": "knowledge",
+      "rule": "Know the FIRPTA rate tier for a buyer-occupied home between 300,000 and 1,000,000.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-TITLE-044": {
+      "mistakes": {
+        "0": "Thinks title insurance covers every defect in title.",
+        "1": "Thinks the insurer must pay once the claim is proved in court.",
+        "2": "Thinks the owner's innocence is what decides coverage."
+      },
+      "defence": "Three options have the insurer pay, which is what a policy seems to be for. The pick needs the off-record exception in a standard policy.",
+      "revision": "ab0140d676378c01f2bce5093afd0690c33ceae12252fbdfbc4c1c4dcbb32abe",
+      "novice": "knowledge",
+      "rule": "Know a standard owner's policy excludes unrecorded easements.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-TITLE-045": {
+      "mistakes": {
+        "0": "Thinks handing over a signed deed is delivery whatever the parties intend.",
+        "1": "Thinks recording completes a deed that was not effective before.",
+        "3": "Thinks holding a deed until someone dies gives an estate measured by that life."
+      },
+      "defence": "",
+      "revision": "ddba8000a58c1f3b1db48b1aba217816d879425f3bfb7c30484852fcd6c99453",
+      "novice": "knowledge",
+      "rule": "Know a deed meant to take effect only at death is not delivered.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRHI-PRACT-044": {
+      "mistakes": {
+        "0": "Thinks paying one's own costs is what the tax code tests.",
+        "2": "Thinks an independent agent must work for several firms.",
+        "3": "Uses the common law factor of supplying one's own workplace."
+      },
+      "defence": "",
+      "revision": "4bb9b14ba85a0bf4f9426c313644bf906f7667e0ef91e966f3da25a4c77aba8e",
+      "novice": "knowledge",
+      "rule": "Know the third statutory nonemployee test: a written contract stating the agent is not an employee for tax purposes.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-PRACT-045": {
+      "mistakes": {
+        "0": "Uses the maximum for a corporation.",
+        "1": "Uses the older $350,000 limit for individuals that was later raised.",
+        "2": "Thinks the individual limit is a much smaller six-figure sum."
+      },
+      "defence": "",
+      "revision": "4c3f22e7792fefd99fcf79e3df4582d2693f29ae1e8b506f914ca0e90f318e30",
+      "novice": "knowledge",
+      "rule": "Know the Sherman Act individual fine maximum, as against the corporate figure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-PRACT-046": {
+      "mistakes": {
+        "1": "Thinks six months is the length of the business relationship.",
+        "2": "Uses the three-month period tied to a mere inquiry.",
+        "3": "Thinks a past client may be called for one year."
+      },
+      "defence": "",
+      "revision": "8b3ab4b28179048d65b7ee53db0ec8881cf50bd0992a230cb240dc54ea88dabb",
+      "novice": "knowledge",
+      "rule": "Know the 18-month established business relationship period in days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-PRACT-047": {
+      "mistakes": {
+        "0": "Uses the one-year limit for a complaint to HUD.",
+        "1": "Thinks a general three-year limit for civil claims applies.",
+        "3": "Uses the 180-day limit from employment discrimination law."
+      },
+      "defence": "",
+      "revision": "9c11177a742c181183c097859f3f1c120e4b39555aaffb9a0ce4f64b53674d5f",
+      "novice": "knowledge",
+      "rule": "Know the two-year court deadline, distinct from the one-year HUD complaint.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-PRACT-048": {
+      "mistakes": {
+        "0": "Thinks the age test is applied to the owners.",
+        "1": "Uses the one person per unit part of the 55 and over rule.",
+        "2": "Uses the 80 percent part of the 55 and over rule."
+      },
+      "defence": "",
+      "revision": "4c4fb6a51c6981e390e39aaf785ed917f5886c65bb67bd17f1934143e06afaff",
+      "novice": "knowledge",
+      "rule": "Know the 62-and-over exemption needs every resident, unlike the 80 percent rule for 55-plus.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRHI-PRACT-049": {
+      "mistakes": {
+        "0": "Thinks harm to local prices must be shown.",
+        "2": "Thinks only licensed agents can commit blockbusting.",
+        "3": "Thinks the warning is unlawful only if someone sells because of it."
+      },
+      "defence": "An actual sale and a license look like natural elements of a real estate offence. The pick needs the for-profit element in the Act.",
+      "revision": "33105fe147a121ce8eb63e2a9edeb2eda2d0d4bab245aa40a258d67e15e3a4d2",
+      "novice": "knowledge",
+      "rule": "Know the federal blockbusting provision requires that the conduct be for profit.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRHI-PRACT-050": {
+      "mistakes": {
+        "1": "Thinks a rebate is a price cut and not a referral fee.",
+        "2": "Thinks a small gift is not a thing of value.",
+        "3": "Thinks a fixed amount unrelated to the loan is allowed."
+      },
+      "defence": "A person who has never met RESPA has no reason to treat another brokerage differently from the inspector or title agent. The pick needs the cooperative brokerage exception.",
+      "revision": "c1e3be3e8f440042e6eb33357bfa0eb947869dbf20a1b7ef5a76f420f254444b",
+      "novice": "knowledge",
+      "rule": "Know RESPA permits referral fee splits between real estate brokerages but not payments to other settlement providers.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRHI-PRACT-051": {
+      "mistakes": {
+        "0": "Thinks the exemption is only for the seller's own residence.",
+        "1": "Thinks a sale within the family is treated as preferential and loses the exemption.",
+        "3": "Thinks an above-market price is evidence that removes the exemption."
+      },
+      "defence": "",
+      "revision": "ea0fa80da40088f7943abb6183a22006e865b8831f451d378a0f0574b7601dda",
+      "novice": "knowledge",
+      "rule": "Know that the single-family-owner exemption is lost when a broker is used; the others do not remove it.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRHI-PRACT-052": {
+      "mistakes": {
+        "0": "Uses the separate one-property exception for individuals and estates.",
+        "1": "Thinks a small seller stays exempt up to ten sales.",
+        "3": "Uses a five-loan figure from another lending threshold."
+      },
+      "defence": "",
+      "revision": "47515dbaf675f9ba37d1da0d212ee5e54ab3146e44cfd47259dc4cb3c135a167",
+      "novice": "knowledge",
+      "rule": "Know the three-property seller financing exclusion.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-MATH-015": {
+      "mistakes": {
+        "0": "Finds the right amount but treats unpaid taxes as if the seller had prepaid them.",
+        "1": "Uses the other 225 days of the year.",
+        "3": "Uses the wrong 225 days and also reverses debit and credit."
+      },
+      "defence": "",
+      "revision": "912bc200663426f55c69f916cb61b9747eaedc8ecce49f0e2c92f8c80cea63a3",
+      "novice": "knowledge",
+      "rule": "Must prorate 3,600 over 135 of 360 days and know unpaid seller taxes are a seller debit and buyer credit.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-MATH-041": {
+      "mistakes": {
+        "0": "Takes 30 percent of the full commission without splitting it between firms.",
+        "2": "Gives the agent's 70 percent instead of what the firm keeps.",
+        "3": "Stops at the firm's half and does not pay the agent."
+      },
+      "defence": "Each figure is a real stage of the same split. Reaching $4,800 needs the order of the two splits and the question of who keeps which part.",
+      "revision": "05a98507dd0c1fbb14905409d5c31c50dc8d1612e9f38740a110f8000d745c38",
+      "novice": "knowledge",
+      "rule": "Must work the split: half of 5% of 640,000 is 16,000 and the firm keeps the remaining 30 percent, with 16,000 and 11,200 as traps.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-MATH-042": {
+      "mistakes": {
+        "1": "Charges the points on the price instead of the loan.",
+        "2": "Leaves the points out.",
+        "3": "Forgets to credit the deposit."
+      },
+      "defence": "",
+      "revision": "fd6c81188640a7821ecc2d62705dfef333ec745244d51eb9d3de688058ecf87f",
+      "novice": "knowledge",
+      "rule": "Must figure points on the 400,000 loan and add the down payment less the deposit.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-MATH-043": {
+      "mistakes": {
+        "0": "Thinks a rate that rises by a third cuts the value by a third.",
+        "1": "Gives the new value instead of the loss.",
+        "2": "Divides the income by the 2 point change in the rate."
+      },
+      "defence": "",
+      "revision": "8e7f71d098eeae2c34e7653c678b36cdbab263a83fe575a470b3366d61c59744",
+      "novice": "knowledge",
+      "rule": "Must know value = net income / cap rate and subtract 96,000/0.08 from 96,000/0.06 to get 400,000.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-FACT-001": {
+      "mistakes": {
+        "0": "Uses the 25 cent rate for buyers who cannot claim the homeowner's exemption.",
+        "1": "Uses the 30 cent rate of the next price band.",
+        "3": "Uses the 10 cent rate for homes under $600,000."
+      },
+      "defence": "Each option is the price times a rate that is really in the statute. The pick needs both the band and the schedule for an eligible buyer.",
+      "revision": "d862eb240447e915f623a0f6a22333830a781578c5c2c16c82f4b4c4a11d1243",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii conveyance tax rate tier for an owner-occupant at 900,000.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-FACT-002": {
+      "mistakes": {
+        "1": "Thinks a tax on a purchase falls on the buyer and is due with a monthly return.",
+        "2": "Knows the 90 days but puts the tax on the buyer, as for a sale by the government.",
+        "3": "Knows the seller pays but uses the 20-day period of other Hawaii tax filings."
+      },
+      "defence": "",
+      "revision": "e00c3bc2117734bfc443351ee33c53ab7909df1ff9c7357d555a58c84f3cacf2",
+      "novice": "knowledge",
+      "rule": "Know who pays Hawaii conveyance tax and the filing deadline after the transaction.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-FACT-003": {
+      "mistakes": {
+        "0": "Uses the federal $1,000,000 ceiling for the reduced residence rate.",
+        "1": "Uses the $250,000 federal gain exclusion for a single owner.",
+        "2": "Uses the $500,000 federal gain exclusion for a couple."
+      },
+      "defence": "",
+      "revision": "b12bd3c2fdf39f62a3f91bb7dbd7d514022eeeb8bcbe8ceee33423371e93376b",
+      "novice": "knowledge",
+      "rule": "Know the amount-realized ceiling for the HARPTA principal residence affidavit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-FACT-004": {
+      "mistakes": {
+        "3": "Thinks the buyer gets one week to back out after signing for the lease documents.",
+        "1": "Assumes a half-month review period for lease documents, longer than the statute gives.",
+        "2": "Thinks a long-term ground lease comes with a full month in which the buyer may cancel."
+      },
+      "defence": "All four periods are ordinary review periods and none stands out, and the options-only pick was tagged as a guess. The answer needs the leasehold residential lot disclosure law.",
+      "revision": "b38714ec1a1fa55b84b9a84f16c6a18301089775f7915f87e9d6eb4ae3ec3b30",
+      "novice": "knowledge",
+      "rule": "Must know the statutory cancellation period after acknowledging receipt of the lease documents; all four day counts are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-FACT-005": {
+      "mistakes": {
+        "0": "Thinks a late discovery sets a one-day clock.",
+        "1": "Thinks the duty runs until the deed is actually recorded.",
+        "3": "Uses the ten-day period and misses the cap before recording."
+      },
+      "defence": "",
+      "revision": "751fef088ff71f49e2559efdd2332d85fd786b594c7a0212d730d4d8d48aa382",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii deadline for an amended disclosure found just before recording.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRHI-FACT-006": {
+      "mistakes": {
+        "0": "Thinks the seller must pay for a survey to settle the line.",
+        "2": "Thinks a consumer law always settles doubt for the buyer.",
+        "3": "Thinks the cautious rule is to treat the home as in the hazard zone."
+      },
+      "defence": "",
+      "revision": "8f9b8cce77ee9b185c59d1056f27bfe6dffa310841c69cd5e0168ae13e8a74fc",
+      "novice": "knowledge",
+      "rule": "Know Hawaii's rule for resolving an unclear flood-map location in the disclosure statute.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRHI-FACT-007": {
+      "mistakes": {
+        "0": "Uses the 120-day federal wait before a servicer may start foreclosure.",
+        "1": "Thinks one missed monthly payment is enough.",
+        "2": "Uses the 90-day test for taxes and association fees."
+      },
+      "defence": "Four even month counts give no clue, and 90 days is also in the definition. The pick needs to match 60 days to the loan payment.",
+      "revision": "38fc86c4db0c617d454c64e382be67b64a2e389e0331ab3bc19ef49656ce0213",
+      "novice": "knowledge",
+      "rule": "Know the delinquency period in Hawaii's distressed property definition.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-OWN-001": {
+      "mistakes": {
+        "1": "Thinks a beneficiary only has a right to occupy, as a tenant does.",
+        "2": "Thinks the beneficiary holds a claim secured on land owned by the trustee.",
+        "3": "Uses the usual rule elsewhere that a land trust interest is personal property."
+      },
+      "defence": "",
+      "revision": "222a4344663a4dfde128c49e664a99c661df4a6497714b6f8a9c9c3cccfaf6d3",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii land trust default classification of an unlabeled beneficial interest.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRHI-OWN-002": {
+      "mistakes": {
+        "0": "Thinks money is fine if it is safe in escrow and refundable.",
+        "1": "Thinks a contract is allowed if the buyer can still cancel.",
+        "3": "Thinks a token reservation fee is too small to count."
+      },
+      "defence": "",
+      "revision": "34a2783b3d064b9682dafde97511f4dc4e78b7a82f5cb1067acc1c1fca717a9a",
+      "novice": "knowledge",
+      "rule": "Know what Hawaii allows before an effective condo public report: a nonbinding preregistration.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRHI-OWN-003": {
+      "mistakes": {
+        "0": "Uses the ten-day period for leasehold house lots.",
+        "2": "Uses the thirty-day period for a new condominium contract.",
+        "3": "Uses the three-day federal cooling-off period."
+      },
+      "defence": "",
+      "revision": "e9275b084194dadf1c017e5561bcd90835b47859d2b40c26642203d10c997951",
+      "novice": "knowledge",
+      "rule": "Must know Hawaii's time share cancellation period in calendar days.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-PM-001": {
+      "mistakes": {
+        "0": "Thinks two months' rent plus one month for the pet is allowed.",
+        "1": "Thinks the pet amount is limited to half a month's rent.",
+        "2": "Thinks the one-month cap includes any pet deposit."
+      },
+      "defence": "",
+      "revision": "7a3c9f797431b8fc79979396f947edff48439cfacc74679699495593a730380e",
+      "novice": "knowledge",
+      "rule": "Know Hawaii allows one month's security deposit plus an extra month for a pet.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-PM-002": {
+      "mistakes": {
+        "0": "Adds the notice days and mediation days and arrives at about two weeks.",
+        "1": "Uses the 45-day notice for ending a month-to-month tenancy.",
+        "3": "Uses the five business days of the rule in force before February 2026."
+      },
+      "defence": "",
+      "revision": "63427b4a67a1767afac9811f80fd12352b0e8cc65e9a0e3925906aae284f5a4c",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii nonpayment notice period and whether it counts business or calendar days.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-PM-003": {
+      "mistakes": {
+        "1": "Gives the statutory minimum though the formula gives more.",
+        "2": "Gives the statutory maximum as if it were a flat bond.",
+        "3": "Uses $1,000 for each unit."
+      },
+      "defence": "",
+      "revision": "32a44a1bd2641f10f8834e5e59a6230f718a142888a77c57d04d052b64a05428",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii managing agent fidelity bond formula per unit and its floor or cap.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-PM-004": {
+      "mistakes": {
+        "0": "Uses the 20-day due date of a monthly tax return.",
+        "1": "Uses the 90-day period for paying conveyance tax.",
+        "2": "Thinks the filing follows a ten-day notice period."
+      },
+      "defence": "Each option is a plain count of days that some Hawaii filing uses. The pick needs the rent collector rule itself.",
+      "revision": "e3061afd03f3549926d3988d0991c501b34fcc90f70eb42d7b1f948700cc44b7",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii filing deadline for the rent collection agreement page.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRHI-PM-005": {
+      "mistakes": {
+        "0": "Applies the 0.875 factor to the $12,000 received instead of the $10,000 paid.",
+        "1": "Deducts the whole rent paid and taxes only the profit.",
+        "3": "Thinks a sublessor is taxed on all the rent received, with no deduction for the rent paid."
+      },
+      "defence": "Taxing all the rent or only the $2,000 profit are both more natural than $3,250. The pick needs the 0.875 deduction for written subleases.",
+      "revision": "9df29e148f4a8fe461cef728e49d8b571790f455d47398799ec57195f7095b67",
+      "novice": "knowledge",
+      "rule": "Must know Hawaii's general excise tax sublease deduction (87.5 percent of rent paid), so 12,000 - 8,750 = 3,250; a novice would pick 2,000 or 12,000.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-LAND-001": {
+      "mistakes": {
+        "3": "Thinks the state commission decides every district boundary change, missing that ordinary farmland under 15 acres goes to the county.",
+        "0": "Thinks changing a state land use district needs the approval of the state's chief executive.",
+        "2": "Thinks the department that manages state-owned land also decides boundary changes for private farmland."
+      },
+      "defence": "",
+      "revision": "5de187504c74957fde9cabb9ef19c70407030ff3dcce05b0a007fcf391690f6c",
+      "novice": "knowledge",
+      "rule": "Must know Hawaii district boundary changes for farmland areas of this size (15 acres or less goes to the county, with exceptions for certain important agricultural or conservation land) are decided by the county, not the Land Use Commission.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRHI-LAND-002": {
+      "mistakes": {
+        "1": "Thinks a round 100-foot buffer is the state minimum.",
+        "2": "Uses the 20-foot minimum that state law allowed before it was raised.",
+        "3": "Uses a deeper setback of the kind some counties adopt."
+      },
+      "defence": "Four round distances with no other wording. The pick needs the current statutory minimum.",
+      "revision": "60c9f6a86cc8fcfa6e842e214b7a0876f620404238cae8d7869352e97d9497f5",
+      "novice": "knowledge",
+      "rule": "Know Hawaii's statewide minimum shoreline setback.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-LAND-003": {
+      "mistakes": {
+        "0": "Thinks the shoreline limit is a third of the general one.",
+        "1": "Uses the $750,000 limit for parcels away from the shoreline.",
+        "2": "Thinks a larger project with little effect still counts as minor."
+      },
+      "defence": "Two of the figures are in the same definition, so a guess is not safe. The pick needs to know which one goes with a shoreline parcel.",
+      "revision": "f299b2ab408b7cb82e60f9e270ae3c4a378681de1cf1278af478cb93343e749c",
+      "novice": "knowledge",
+      "rule": "Know the valuation ceiling for a Hawaii special management area minor permit.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRHI-TTL-001": {
+      "mistakes": {
+        "0": "Thinks the limit was set at ten acres.",
+        "1": "Thinks only a house lot of about an acre can be claimed.",
+        "3": "Uses the fifteen-acre figure from land use district changes."
+      },
+      "defence": "",
+      "revision": "d91702fbc076ee61652fb48dc5e9239df88583ef40dfcab6d9a7020a438f0fe4",
+      "novice": "knowledge",
+      "rule": "Know Hawaii's acreage cap on adverse possession claims.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-TTL-002": {
+      "mistakes": {
+        "0": "Thinks a tenant in possession is protected whatever the term.",
+        "2": "Thinks any signed lease binds a later buyer.",
+        "3": "Looks only at the short term and misses the need for occupancy."
+      },
+      "defence": "",
+      "revision": "a60231da4b91e68b4a2a35638ddedb4e509c7137656d2b37d1a25a1ed47057ff",
+      "novice": "knowledge",
+      "rule": "Know the Land Court exception covers only leases of a year or less with the tenant in occupancy.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-TTL-003": {
+      "mistakes": {
+        "1": "Uses a two-week period like the one for a public notice of sale.",
+        "2": "Thinks three months is the minimum time to cure.",
+        "3": "Thinks the usual thirty-day breach letter period applies."
+      },
+      "defence": "",
+      "revision": "3fe923f9120866f803eb13a16eecaef23a77dfa628dc4d0ea305bbb16662b528",
+      "novice": "knowledge",
+      "rule": "Know the minimum cure period after a Hawaii power of sale default notice.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-TTL-004": {
+      "mistakes": {
+        "0": "Thinks two weeks are allowed for filing a court order.",
+        "1": "Uses the three months for bringing a suit to enforce the lien.",
+        "2": "Uses the 45 days for applying for the lien after completion."
+      },
+      "defence": "",
+      "revision": "c2e2f073438773ce7c7ea49ce89f28796464ac68f29a2171f6daab91815bbade",
+      "novice": "knowledge",
+      "rule": "Know the Land Court filing deadline for a mechanic's lien order.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-TTL-005": {
+      "mistakes": {
+        "0": "Thinks rent on a house lot can be reset like a commercial lease every five years.",
+        "1": "Thinks the rent must hold for a full thirty-year mortgage term.",
+        "3": "Thinks ten years is the usual reset period."
+      },
+      "defence": "",
+      "revision": "e7af8d6ad1eb28f324435aaafd5d782fb521f6d02fc69deb6876984ba2fafddd",
+      "novice": "knowledge",
+      "rule": "Know the statutory minimum interval between Hawaii residential lot rent renegotiations.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRHI-TTL-006": {
+      "mistakes": {
+        "0": "Thinks a lease with no fixed term is the weakest against a buyer.",
+        "2": "Reads the one-year line as covering a lease of exactly one year.",
+        "3": "Thinks a sale ends every existing lease."
+      },
+      "defence": "",
+      "revision": "4ad0c89159b15d124b5608556e03ed9050558a6f96cf48157997c991d0dd207e",
+      "novice": "knowledge",
+      "rule": "Know which Hawaii leases must be recorded to bind a buyer (the term-length threshold).",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRHI-CON-001": {
+      "mistakes": {
+        "0": "Thinks a court splits the fee when the agreement was only oral.",
+        "1": "Thinks finding a buyer is enough to earn the fee without a writing.",
+        "3": "Thinks the broker can at least claim expenses under the oral deal."
+      },
+      "defence": "",
+      "revision": "970e115d10dc29086f9af8873454fe305375bd213ad4e7b5a76cf357b75fd6e8",
+      "novice": "knowledge",
+      "rule": "Know Hawaii's statute of frauds bars recovery on an oral broker agreement.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-CON-002": {
+      "mistakes": {
+        "0": "Thinks the broker who brought the offer records what happened to it.",
+        "2": "Thinks the neutral party keeps the record of offers.",
+        "3": "Thinks the person who made the offer marks it as refused."
+      },
+      "defence": "",
+      "revision": "bc81503fa70d47e1a5e3f12893c7659209ebff1c07368bab2b940ab6513c1914",
+      "novice": "knowledge",
+      "rule": "Know which party the Hawaii rule makes record a rejection the seller will not write.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRHI-CON-003": {
+      "mistakes": {
+        "1": "Thinks giving up the last contingency gives up every way out.",
+        "2": "Thinks taking possession is acceptance of the home as it is.",
+        "3": "Thinks the sale is final when the deed is signed."
+      },
+      "defence": "",
+      "revision": "f00adeb494262862956672cdeed976820d8746c7fd709b388e0a4cc49b2914dd",
+      "novice": "knowledge",
+      "rule": "Know which event cuts off statutory rescission in Hawaii (recording versus signing or keys).",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRHI-CON-004": {
+      "mistakes": {
+        "0": "Uses six years, the general limit for contract claims.",
+        "1": "Uses the two-year limit for suing under the disclosure law.",
+        "3": "Thinks one year after the sale is long enough."
+      },
+      "defence": "",
+      "revision": "f6b9e4eaa14a4d162c91bf6bab50c2814c54ec11e65740ef7f276822c94bd558",
+      "novice": "knowledge",
+      "rule": "Know the retention period for the disclosure statement receipt.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-CON-005": {
+      "mistakes": {
+        "0": "Thinks the statement goes stale after one quarter.",
+        "2": "Thinks a statement is good for a year, like many reports.",
+        "3": "Thinks the seller must sign within the month before the contract."
+      },
+      "defence": "",
+      "revision": "b8c35055170939da253e669d113dc4cdfc6ccfa706169cf6c51f90ee6df71bc0",
+      "novice": "knowledge",
+      "rule": "Know the maximum age of a Hawaii disclosure statement at acceptance.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-CON-006": {
+      "mistakes": {
+        "0": "Thinks a full year is used so that every season counts.",
+        "1": "Mixes this up with the six-month life of the disclosure statement.",
+        "2": "Thinks the latest monthly bill is enough."
+      },
+      "defence": "A full year sounds like the fair measure and one bill the simplest. Picking three months needs the statute.",
+      "revision": "922fb8e6fbfe34d7caea71a19e6e0adb3ae14fd346afd460208f17482a60fba8",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii electricity-cost disclosure period for a seller; all four month counts are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRHI-CON-007": {
+      "mistakes": {
+        "0": "Thinks the seller keeps part of the deposit when a buyer backs out.",
+        "1": "Adds the damages that follow only when the seller fails to disclose.",
+        "2": "Thinks the seller may take costs out of the refund."
+      },
+      "defence": "",
+      "revision": "341a8eb9270ee02e2b7196d5d4c03aacd3a0b8a7f3ca994a0914056bfd247d62",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii rescission remedy is return of all deposits without damages.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRHI-LOAN-001": {
+      "mistakes": {
+        "0": "Thinks signing the note keeps the borrower liable for any shortfall.",
+        "2": "Thinks a low sale price is what gives a right to the shortfall.",
+        "3": "Thinks the bar is only a time limit on suing."
+      },
+      "defence": "",
+      "revision": "8bf16b5290c6efff249404e8ddc8fff41e2e92aca46333915c553721b6af6e72",
+      "novice": "knowledge",
+      "rule": "Must know Hawaii's limit on deficiency claims after a power of sale foreclosure of an owner-occupied home.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRHI-LOAN-002": {
+      "mistakes": {
+        "0": "Uses the title theory, where the lender holds legal title until payment.",
+        "2": "Thinks the lender is given a possessory right for the loan term.",
+        "3": "Thinks lender and owner share title in proportion to the debt."
+      },
+      "defence": "Title in the lender is the rule in some places and fits the saying that the bank owns the house. The pick needs the Hawaii lien rule.",
+      "revision": "3e6fa28dfb2e0a6e5f3c295b1358271610a1ef560b06d97365a4f845425f98bd",
+      "novice": "knowledge",
+      "rule": "Know Hawaii treats a mortgage as a lien with title staying in the owner.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRHI-ESC-001": {
+      "mistakes": {
+        "1": "Thinks interest on money held for both sides is shared.",
+        "2": "Thinks the holder keeps the interest as part of its fee.",
+        "3": "Thinks the interest follows the price to the seller."
+      },
+      "defence": "The deposit is on its way to the seller and held by the escrow company, so each of the four has some claim. The pick needs the statutory default.",
+      "revision": "818baab98746ec7368cd99e5f2567332577f405e37c04d3ac76980ac39a22167",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii default owner of escrow interest absent instructions.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRHI-ESC-002": {
+      "mistakes": {
+        "0": "Thinks a Hawaii brokerage must keep client money in Hawaii.",
+        "2": "Thinks the money must stay near the buyer who paid it.",
+        "3": "Thinks federal insurance is the only requirement."
+      },
+      "defence": "The brokerage is licensed in Hawaii, so a Hawaii escrow is the natural guess. The pick needs the rule that the property's state governs.",
+      "revision": "df9d5f1b2e2bed13753bebcbf6be97bd41e3e32434e2c5f6436d877ed73ecb6d",
+      "novice": "knowledge",
+      "rule": "Know where Hawaii requires the neutral escrow for mainland land sales.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRHI-ESC-003": {
+      "mistakes": {
+        "1": "Thinks the escrow officer controls the deposit from the start.",
+        "2": "Thinks holding a check is a banking matter.",
+        "3": "Uses the rule for the time before acceptance, when the buyer directs it."
+      },
+      "defence": "It is the buyer's check, so the buyer is the natural answer and is right before acceptance. The pick needs the change of control at acceptance.",
+      "revision": "7ee92de20267b91d75a8398b52025bc78181a597a103b3de13e07d61ca26cdf6",
+      "novice": "knowledge",
+      "rule": "Know whose written direction permits holding the buyer's check after acceptance; buyer and seller are both plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-ESC-004": {
+      "mistakes": {
+        "0": "Uses the 15 percent federal rate for foreign sellers.",
+        "1": "Uses the 4.5 percent combined general excise tax rate.",
+        "3": "Uses the 10 percent reduced federal rate."
+      },
+      "defence": "Each figure is the price times a real withholding or tax rate. The pick needs the 7.25 percent state rate.",
+      "revision": "1855d19b97e7377f5906437c7a7dfdd9a5395111bd88bd8fe71ae268d57be1f3",
+      "novice": "knowledge",
+      "rule": "Know the current HARPTA withholding rate and apply it to the amount realized.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-COND-001": {
+      "mistakes": {
+        "2": "Thinks the ten-day limit for reporting changes to the commission also sets the absence that needs a temporary principal broker.",
+        "1": "Thinks a firm may run for two months without its principal broker before the commission has to be told.",
+        "0": "Thinks only an absence of a full quarter counts as long enough to need a temporary principal broker."
+      },
+      "defence": "",
+      "revision": "5de444ac630d90e7c003b0e4c851d255b24bb8e2a2d9459e72bc8a6f203ff98c",
+      "novice": "knowledge",
+      "rule": "Must know the Hawaii length of absence that triggers naming a temporary principal broker; all four day thresholds are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-COND-002": {
+      "mistakes": {
+        "0": "Adds the possible six-month extension to the first six months.",
+        "2": "Thinks the arrangement lasts one quarter.",
+        "3": "Uses the thirty-day absence that triggers the notice."
+      },
+      "defence": "",
+      "revision": "571fdde2bb646cbcaa6a19b4559eef271eca803ebde1b4b23560f9eacaff730e",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii temporary principal broker time limit.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-COND-003": {
+      "mistakes": {
+        "1": "Thinks an applicant's written request must be met within a working week, which is stricter than the rule.",
+        "3": "Assumes a two-week turnaround for paperwork instead of the period the commission's rule sets.",
+        "0": "Carries over the 30-day period from the rule on a principal broker's absence to the experience statement."
+      },
+      "defence": "Four plain day counts give no clue to the period, and the options-only pick was tagged as a guess. The right one has to be known from the commission's rule on experience statements.",
+      "revision": "a2a391f5c7dd78368fa80a6e00002677ccce9a7e072be6adb036037043c43ac5",
+      "novice": "knowledge",
+      "rule": "Must know the Hawaii deadline for a principal broker to give a requested experience statement; 5, 10, 14 and 30 days are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRHI-COND-004": {
+      "mistakes": {
+        "0": "Thinks delegating the money also hands over the responsibility.",
+        "1": "Thinks the bank answers for money lost from an account it holds.",
+        "3": "Thinks the head of the firm alone answers for all client money."
+      },
+      "defence": "",
+      "revision": "435665d64ff6e93b6d09138aa697df84089f3229af48ba12842e20560b9a9589",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii rule that both principal broker and broker-in-charge answer for delegated trust funds.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRHI-COND-005": {
+      "mistakes": {
+        "0": "Thinks every separate business address needs registration.",
+        "1": "Thinks a second office under the firm's name is what sets off registration.",
+        "2": "Thinks appointing a broker-in-charge takes the place of registration."
+      },
+      "defence": "",
+      "revision": "a5ab3ec939d648c08de08526fd459f782f92d14fe90da74608498bd3930bf925",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii rule on when an additional office needs branch registration (another island or same island).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRHI-COND-006": {
+      "mistakes": {
+        "0": "Thinks the commission must approve pay after a change of firm.",
+        "1": "Thinks a disputed or late commission must sit in escrow.",
+        "2": "Uses the general rule that pay for another firm's licensee goes through that firm."
+      },
+      "defence": "",
+      "revision": "59718c43b01928d91da2ff1e945620f113debc2d4342efab8581a2989a07c3e0",
+      "novice": "knowledge",
+      "rule": "Know whether a former Hawaii firm may pay an earned commission straight to the departed salesperson or must go through the new firm.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-COND-007": {
+      "mistakes": {
+        "1": "Thinks a deposit check must be banked at once whatever the buyer says.",
+        "2": "Thinks no broker money may ever be in the client account.",
+        "3": "Thinks earning interest on client money mixes it with the broker's."
+      },
+      "defence": "",
+      "revision": "8ba313d095db321fcca76162b58f260ee25fd70ec137134fff49253bb8f7f682",
+      "novice": "knowledge",
+      "rule": "Know commingling includes leaving earned fees mixed with client money, while a minimum opening balance is allowed.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRHI-COND-008": {
+      "mistakes": {
+        "0": "Applies the general ban on paying people without a Hawaii license and misses the exception.",
+        "1": "Thinks a split across state lines needs the regulator's consent.",
+        "3": "Confuses license reciprocity with the rule on sharing commissions."
+      },
+      "defence": "Commission approval and reciprocity are both ordinary conditions for dealings across state lines. The pick needs the statutory exception, which turns on where the negotiating is done.",
+      "revision": "680c1be2e962526b59ae8acbe5b351521c30e1c9eeab55e7b267263db88d90ef",
+      "novice": "knowledge",
+      "rule": "One has to know that Hawaii lets its broker share a referral fee with an out-of-state broker only if that broker conducts no negotiations in Hawaii. 'Also gets a Hawaii license' clashes with 'licensed only in another state', but a reciprocity agreement and Commission approval of the split remain believable to a beginner.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRHI-COND-009": {
+      "mistakes": {
+        "0": "Thinks a license number is what ties an ad to the firm.",
+        "2": "Thinks a mailing address for the firm is enough.",
+        "3": "Thinks the public only needs a way to phone the agent."
+      },
+      "defence": "A license number is required in many ads elsewhere, so it looks right. The pick needs the rule on unregistered addresses.",
+      "revision": "c519fc8266439ca3273680074d0a0b10c20bde767e98652e647aa6bb2eb53b93",
+      "novice": "knowledge",
+      "rule": "Know which office address Hawaii requires in an ad that shows an unregistered home office.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRHI-COND-010": {
+      "mistakes": {
+        "1": "Thinks $25,000 is the total for one licensee.",
+        "2": "Thinks the fund pays all three losses in full.",
+        "3": "Applies the $25,000 limit three times and misses the licensee cap."
+      },
+      "defence": "",
+      "revision": "48bbdb73702f334cbb685381d83f2c03a91c2f44f58d4768acd6f33e4ae04a11",
+      "novice": "knowledge",
+      "rule": "Know the Hawaii recovery fund per-transaction and per-licensee limits.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRHI-COND-011": {
+      "mistakes": {
+        "0": "Thinks missing education is punished by suspension.",
+        "2": "Thinks there is a grace period to finish the courses.",
+        "3": "Uses the result of not paying or not applying to renew."
+      },
+      "defence": "",
+      "revision": "e12ece3c29f279330cc2fbd70f9c8c593fbc9e30ba256eedb98b421fabcfae65",
+      "novice": "knowledge",
+      "rule": "Know Hawaii's consequence for unfinished continuing education on a timely renewal (inactive status).",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRHI-COND-012": {
+      "mistakes": {
+        "1": "Uses the federal exemption for owner-occupied buildings of up to four units.",
+        "2": "Thinks any building where the owner lives is exempt.",
+        "3": "Thinks the limit is two units besides the owner's own."
+      },
+      "defence": "The well-known federal exemption reaches four units, which pulls toward B or D. The pick needs the narrower Hawaii limit.",
+      "revision": "0901e5a8e92c357794c5a133896dfa56e8647df63b10dd1f9660a8140488a923",
+      "novice": "knowledge",
+      "rule": "Know Hawaii's small owner-occupied building exemption stops at two units, unlike the federal four.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRHI-COND-013": {
+      "mistakes": {
+        "0": "Uses the point set for the disclosure made to the buyer.",
+        "1": "Thinks the disclosure is due before the agent enters the home.",
+        "2": "Uses the point set for the disclosure made to the seller."
+      },
+      "defence": "All four are early steps in a sale and sound equally careful. The pick needs the rule's own trigger, the start of negotiations.",
+      "revision": "875bdeb7cfccda7f1a8a7071355ca2610eca2ed2928590072f3054490cc9061a",
+      "novice": "knowledge",
+      "rule": "Must know the Hawaii deadline for a buyer's agent to disclose to the listing firm; all four milestones are plausible.",
+      "pick": 3,
+      "why": "S"
+    }
+  }
+}

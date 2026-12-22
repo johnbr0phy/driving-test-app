@@ -1,0 +1,1113 @@
+{
+  "author": "builder-esthetician-in",
+  "novice": "novice-esthetician-in",
+  "choices": "choices-esthetician-in",
+  "reviewer": "reader-esthetician-in",
+  "items": {
+    "ESTHIN-LAW-001": {
+      "mistakes": {
+        "1": "Reads the 0.3 millimeter minimum in the definition as the maximum.",
+        "2": "Assumes estheticians are held to a cautious round figure of one millimeter.",
+        "3": "Remembers the digit 3 from the 0.3 millimeter floor and takes it as whole millimeters."
+      },
+      "defence": "",
+      "revision": "f57aa2887a780322dc14b9bd9765e653711c6bf48789f9b7ce47e6ea0802f246",
+      "novice": "knowledge",
+      "rule": "Must know the depth limit in Indiana's microneedling definition.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-LAW-002": {
+      "mistakes": {
+        "0": "Thinks a provisional license is only a short bridge while papers are processed.",
+        "2": "Assumes a provisional license is always issued for a single year.",
+        "3": "Applies the regular four-year license term to the provisional license."
+      },
+      "defence": "The regular four-year term and ordinary one-year permits are both natural guesses, so the two-year cap itself has to be known.",
+      "revision": "519c09abebd331d3a8ef01476dfb573a2a10d6e3483a1f5773b3d953b310f4de",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's maximum term for the initial provisional license.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-LAW-003": {
+      "mistakes": {
+        "0": "Confuses the esthetician threshold with the 200 hours the same section uses for electrologists.",
+        "1": "Confuses the esthetician threshold with the 300 hours the same section uses for manicurists.",
+        "3": "Confuses the esthetician threshold with the 700 hours the same section uses for beauty culture instructors."
+      },
+      "defence": "",
+      "revision": "a427c6ef9d55776b32ab326505eb90d5fb2f940faf65a734939178de85a64914",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's minimum training hours before practice experience can count.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-LAW-004": {
+      "mistakes": {
+        "0": "Assumes professional licenses are renewed yearly like many business permits.",
+        "1": "Expects the two-year cycle that is common for occupational licenses.",
+        "2": "Confuses the renewal cycle with the three-year window for reinstating an expired license."
+      },
+      "defence": "",
+      "revision": "4209de82654dd236e87225187175164909eed10528a05b1e484848de53994787",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's license renewal cycle of 4 years.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-LAW-005": {
+      "mistakes": {
+        "1": "Thinks waxing is a simple home service that falls outside licensing.",
+        "2": "Thinks plucking with a hand tool is too minor to count as licensed hair removal.",
+        "3": "Thinks a cream anyone can buy in a store may also be applied to clients for pay without a license."
+      },
+      "defence": "All four remove hair without a machine, so only knowledge of the statutory list separates threading from the licensed methods.",
+      "revision": "41e5b73835171730cec17e4cd5b3fd271f793551e22b121872f41d9f6a8c10c5",
+      "novice": "knowledge",
+      "rule": "One has to know that Indiana exempts threading from beauty licensing; tweezing looks just as mild and non-chemical, so it cannot be ruled out by sense alone.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHIN-LAW-006": {
+      "mistakes": {
+        "0": "Assumes the state must approve the training before any client is treated.",
+        "2": "Thinks the training proof is part of the renewal paperwork like continuing education.",
+        "3": "Transfers the 30-day deadline for a change of address to training records."
+      },
+      "defence": "",
+      "revision": "9b965d86eac7b7c4edeb8635df52b8b9f067e87a9d5c743aca400ff5dd912ece",
+      "novice": "knowledge",
+      "rule": "Must know when the Indiana rule calls for the training proof; before the first treatment, at renewal and on request are all reasonable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHIN-LAW-007": {
+      "mistakes": {
+        "0": "Thinks a separately rented room is a separate salon that needs its own license.",
+        "1": "Thinks the tenant must be added to the owner's salon license.",
+        "3": "Assumes Indiana issues a booth rental license as some other places do."
+      },
+      "defence": "",
+      "revision": "21a32aea6a9235e7fbe11d5c4d7aae104fa02ed089e5abcb13123186635839c2",
+      "novice": "knowledge",
+      "rule": "The stem rules out 'none', but choosing between a booth renter's license and her own salon license requires knowing that Indiana has a room renter get her own salon license; the renting wording pulls a guesser toward the booth renter option.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHIN-LAW-008": {
+      "mistakes": {
+        "0": "Knows it is an infraction but assumes unlicensed work draws the most serious class.",
+        "1": "Knows the class letter C but thinks unlicensed practice is a crime.",
+        "2": "Thinks unlicensed practice is treated as a serious misdemeanor."
+      },
+      "defence": "",
+      "revision": "f26fe7216d5ea0db99d99c4a9cfaf81e80b7ca0e9ef32a0fac6f8be4d0b9ae8b",
+      "novice": "knowledge",
+      "rule": "Must know the offense class Indiana assigns to unlicensed practice.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHIN-LAW-009": {
+      "mistakes": {
+        "1": "Assumes a notice to a state board is due almost at once.",
+        "2": "Thinks the board gives the same two months that some agencies allow for routine paperwork.",
+        "3": "Confuses the address notice with the three months a temporary salon license can last."
+      },
+      "defence": "",
+      "revision": "2aed4ebad96c2310dae803465f2f836039c0f271e82a6d76df5b87ff0e8d8875",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's deadline for reporting an address change.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHIN-LAW-010": {
+      "mistakes": {
+        "0": "Thinks the only general schooling needed is finishing elementary and middle school.",
+        "2": "Assumes a high school diploma is required as for most licensed work.",
+        "3": "Assumes a skin care license rests on college science courses."
+      },
+      "defence": "A high school diploma is the everyday expectation for a license, so the lower tenth grade rule has to be learned.",
+      "revision": "7f7bbd7feec586c9cc40197215406161a868679f83fcb6d5fab3890e7632c327",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's schooling minimum for the license.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHIN-SAF-001": {
+      "mistakes": {
+        "0": "Applies the chemical choice allowed for other instruments to tweezers.",
+        "1": "Thinks an ultraviolet storage cabinet sterilizes metal tools.",
+        "3": "Thinks a strong soak and ultraviolet light can replace heat sterilizing."
+      },
+      "defence": "",
+      "revision": "3c77f6b0968a46ad936c60e4eaef86a20f5f64314c41369d5af7b98e0b6dd207",
+      "novice": "knowledge",
+      "rule": "Must know the specific sterilization methods Indiana's rule names for tweezers.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHIN-SAF-002": {
+      "mistakes": {
+        "0": "Thinks half alcohol is strong enough to clean hands.",
+        "1": "Uses the 60 percent figure from general public hand hygiene advice.",
+        "2": "Thinks only nearly pure alcohol is accepted."
+      },
+      "defence": "The well known general advice is 60 percent, so a reader without the Indiana rule is pulled to that lower figure.",
+      "revision": "0ef61395e5a222ba8c1e5fa12c622bfd529de8cf2a9a3262fe35075398e9f95e",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's minimum alcohol content for hand sanitizer.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHIN-SAF-003": {
+      "mistakes": {
+        "1": "Thinks a second germ killer is needed after the disinfectant.",
+        "2": "Remembers that a rinse is required but not that it must be warm.",
+        "3": "Thinks disinfectant should be left to dry on the bowl as with some hard surfaces."
+      },
+      "defence": "",
+      "revision": "6424cb5bca389b000d97fdd2f24b73ac6c37d51a266cad16bc8fbc52b2b0120a",
+      "novice": "knowledge",
+      "rule": "Must know what Indiana requires between disinfecting a bowl and using it on a customer.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHIN-SAF-004": {
+      "mistakes": {
+        "0": "Thinks an extractor touches only surface skin and so needs no sterilizing.",
+        "2": "Thinks tweezers grip hair and not skin, so a soak is enough.",
+        "3": "Does not realize the rule lists forceps with tweezers and extractors."
+      },
+      "defence": "",
+      "revision": "1bb205d65d1169010c0a2abb711e30db9116759a130c9c333d0017e813e7ac7c",
+      "novice": "knowledge",
+      "rule": "Must know which implements Indiana lets be disinfected without sterilization; tweezers and forceps look like a matching pair, but choosing between brow scissors and the comedone extractor still needs the rule about which tools may contact broken skin or blood.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHIN-SAF-005": {
+      "mistakes": {
+        "0": "Thinks a privacy partition of about head height is enough.",
+        "1": "Assumes the walls must reach an ordinary eight-foot ceiling.",
+        "3": "Thinks the room must be sealed off to a high commercial ceiling."
+      },
+      "defence": "",
+      "revision": "d9b71f65b1efedf42ae264af7637141363ca961bca8564b34f990499e3cc44db",
+      "novice": "knowledge",
+      "rule": "Must know the Indiana minimum wall height for an esthetics room in a combined salon.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHIN-SAF-006": {
+      "mistakes": {
+        "0": "Thinks the easier path closes after a single year.",
+        "1": "Confuses the window with the two-year cap on provisional licenses.",
+        "2": "Thinks the easier path stays open a year past the four-year license term."
+      },
+      "defence": "",
+      "revision": "fced10d7e3dfccadd0915abd1b44a21beff3e94456c72125d4acbe4d8e21ecd8",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's reinstatement window after expiry.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-SAF-007": {
+      "mistakes": {
+        "1": "Thinks the wash step must kill germs, when disinfection does that afterwards.",
+        "2": "Carries over the cleaner used on surgical instruments in clinics.",
+        "3": "Mixes up instrument washing with choosing a gentle cleanser for skin."
+      },
+      "defence": "Each choice is a real type of cleaner, so the reader has to know which one the rule names.",
+      "revision": "edf85ec5d96097f841bbba5e1c70a966b411196c1cc21713dde308ffbdf8a06c",
+      "novice": "knowledge",
+      "rule": "Must know which detergent type Indiana's rule names for washing facial instruments before sterilization; enzymatic, low residue, antibacterial and neutral pH all sound reasonable for instrument cleaning, and nothing in the stem points to one.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHIN-SAF-008": {
+      "mistakes": {
+        "0": "Thinks the usual minimum working age is also the licensing age.",
+        "2": "Assumes a professional license requires legal adulthood.",
+        "3": "Confuses the license age with age limits for restricted trades."
+      },
+      "defence": "",
+      "revision": "7c90b7332d1133aa2d5621dbd321d53cf78d099ec18e79482e7d4b27afac9bad",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's minimum licensing age; 16, 17 and 18 are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHIN-SAF-009": {
+      "mistakes": {
+        "0": "Thinks a lift only reshapes natural lashes and so escapes regulation.",
+        "1": "Thinks tinting is only applying color like makeup and is exempt.",
+        "3": "Thinks brow lamination is too new to be in the law."
+      },
+      "defence": "",
+      "revision": "c2f3dfdaa6df0ee61c16b0795938f6b7f6efa162f3bf0b0a7e1ff072e8b0f0f5",
+      "novice": "knowledge",
+      "rule": "Must know which lash or brow service Indiana law exempts.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHIN-SAF-010": {
+      "mistakes": {
+        "0": "Thinks the first-aid section covers every kind of emergency, spills included.",
+        "1": "Looks for the spill steps in the section on protective equipment.",
+        "2": "Thinks a spill is waste and so belongs under disposal."
+      },
+      "defence": "",
+      "revision": "05ecbfdf299d3827082b664a67d1668bcda1161b03d2706bdb0f55b44f55a534",
+      "novice": "knowledge",
+      "rule": "Must know SDS Section 6 covers accidental release measures.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHIN-SAF-011": {
+      "mistakes": {
+        "1": "Thinks notice is a graded chemical hazard word because it appears on safety signs.",
+        "2": "Transfers the caution word from pesticide labels and safety signs to this rule.",
+        "3": "Does not know that danger is the word for the more severe hazards."
+      },
+      "defence": "Caution sounds milder than warning in ordinary speech, so the reader must know which words the rule actually uses.",
+      "revision": "fdcb340ef4840b09713b15f9e1bdec9efaf197fb3fa168e2874516881023839f",
+      "novice": "knowledge",
+      "rule": "Must know the federal hazard communication rule has Danger for severe and Warning for less severe hazards; Caution sounds just as mild to an outsider.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHIN-SAF-012": {
+      "mistakes": {
+        "0": "Sees the flame and overlooks the circle that changes the meaning.",
+        "2": "Takes the flame and circle for a bomb with a lit fuse.",
+        "3": "Takes the circle for a surface that is being eaten away."
+      },
+      "defence": "The flame points an untrained reader to flammable, so the meaning of the added circle has to be learned.",
+      "revision": "783b31024d0ec10d86c2dde747fba5485b40cf2116d0da7edebdbd5f5576312a",
+      "novice": "knowledge",
+      "rule": "Must know the flame over circle pictogram means oxidizer.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHIN-SAF-013": {
+      "mistakes": {
+        "0": "Thinks the allowance runs for a full day from the time of filling.",
+        "1": "Thinks a weekly bottle change is the limit.",
+        "3": "Thinks sole use of the bottle removes the time limit."
+      },
+      "defence": "",
+      "revision": "d24664ad4a95ff93bf6ba4ddd0734cf2739a542b2e2e85ac49323f0df7dbb72e",
+      "novice": "knowledge",
+      "rule": "Must know the federal immediate-use exemption covers only that work shift.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHIN-SAF-014": {
+      "mistakes": {
+        "0": "Is off by a factor of ten on the harmless shock level.",
+        "1": "Remembers the number 5 but uses amps in place of milliamps.",
+        "2": "Confuses it with the breaker that protects the wiring from overload."
+      },
+      "defence": "Twenty amps is familiar from household breakers and 5 amps carries the right digit, so both the size and the unit must be known.",
+      "revision": "33fda82e4eee7a20044b5c4c2490b4ada014bbe562b6ff017dcf08ea7b384b96",
+      "novice": "knowledge",
+      "rule": "Must know ground fault interrupters trip at about 5 milliamps, not 50 milliamps or amp-level current.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHIN-SAF-015": {
+      "mistakes": {
+        "1": "Thinks actively growing bacteria are the hardest to kill.",
+        "2": "Thinks fungal cells resist disinfectants more than spores do.",
+        "3": "Thinks an envelope protects a virus from disinfectant."
+      },
+      "defence": "",
+      "revision": "f85125e17cbaa30143ce1ad1e6c826f60191f0cf2c7c5c43505d63a175598b12",
+      "novice": "knowledge",
+      "rule": "Must know bacterial endospores survive disinfection.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHIN-SAF-016": {
+      "mistakes": {
+        "0": "Groups every salon disinfectant with the phenol products.",
+        "2": "Thinks quats kill by releasing chlorine as bleach does.",
+        "3": "Confuses quats with glutaraldehyde and similar liquid sterilants."
+      },
+      "defence": "All four are real disinfectant families, so the name quat gives no clue to someone who has not learned its chemistry.",
+      "revision": "ac0b616b9333d68edb4a9c1d7cd24b25849f9c1099757ff312633f474e56340f",
+      "novice": "knowledge",
+      "rule": "Must know quaternary ammonium compounds are surfactants.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHIN-SAF-017": {
+      "mistakes": {
+        "0": "Thinks steam in an autoclave is no hotter than boiling water.",
+        "1": "Confuses the autoclave with a dry heat sterilizer.",
+        "3": "Confuses it with the higher setting of a dry heat oven."
+      },
+      "defence": "The other values are real boiling and dry heat temperatures, so the reader must match the figure to pressurized steam.",
+      "revision": "481eb3cfd4813505064eb96ca233861a92246af3b8235815869ab70884b590b9",
+      "novice": "knowledge",
+      "rule": "Must know steam autoclaves run at about 121 C, not the dry heat temperatures.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHIN-SAF-018": {
+      "mistakes": {
+        "0": "Thinks any ordinary fire in a room is Class A.",
+        "1": "Associates a treatment room fire with its electrical machines.",
+        "2": "Associates the letter D with dangerous chemicals."
+      },
+      "defence": "",
+      "revision": "95fd8c5503ded1c8834613520c2eaf13db646f69a649f1d59f1308f91bd5fa6f",
+      "novice": "knowledge",
+      "rule": "Must know flammable liquids such as alcohol are Class B fires.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHIN-SAF-019": {
+      "mistakes": {
+        "1": "Thinks the virus dies as soon as blood dries.",
+        "2": "Thinks the virus lasts only until the next day.",
+        "3": "Exaggerates survival to the length of an incubation period."
+      },
+      "defence": "",
+      "revision": "7bb55ba9c3fca5e56eed0836b7b56aef2aa6a88d88f8653e6788a80e3fc124d0",
+      "novice": "knowledge",
+      "rule": "Must know hepatitis B survives at least 7 days on surfaces.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHIN-SAF-020": {
+      "mistakes": {
+        "0": "Thinks active describes anyone who can pass on germs.",
+        "2": "Thinks having no symptoms is the same as having no infection.",
+        "3": "Thinks a worker exposed day after day is a chronic carrier."
+      },
+      "defence": "",
+      "revision": "0f83e7f1c55d1e43a76336e81c2fc04a32589fa6b1931ac35cc4b73e2b49f7a0",
+      "novice": "knowledge",
+      "rule": "Must know a person who carries germs without being infected is a passive carrier, not an asymptomatic one.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHIN-SAF-021": {
+      "mistakes": {
+        "0": "Applies the 24 to 48 hour patch test used before a single service.",
+        "1": "Thinks a few days are enough for a delayed allergy to show.",
+        "3": "Confuses the test period with the time a product needs to show results."
+      },
+      "defence": "The usual salon patch test lasts a day or two, so that figure pulls a reader who does not know the longer trial advised for a new cream.",
+      "revision": "8e45fcbaa154b5e8ab91760ebfbeb2a4b6f56bc12aec7678c41717baaf51a41a",
+      "novice": "knowledge",
+      "rule": "Must know the dermatologists' 7 to 10 day figure; the familiar 24 to 48 hour patch test pulls a novice toward 1 to 2 days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHIN-SAF-022": {
+      "mistakes": {
+        "0": "Confuses the watching period with the time the cream stays on.",
+        "1": "Thinks any reaction to a depilatory would show the same day.",
+        "2": "Applies the week-long trial of a new skin cream to a depilatory."
+      },
+      "defence": "",
+      "revision": "bb0794b1ada7582a0094c8e3a36d46c5a18005df51ff5a9ccefa86749ff1c18f",
+      "novice": "knowledge",
+      "rule": "Must know the depilatory patch test is watched for 24 hours.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHIN-SAF-023": {
+      "mistakes": {
+        "1": "Knows chamomile is a plant allergen and assumes it is the one shared by wax and bandages.",
+        "2": "Thinks petroleum wax is used to coat bandage adhesive.",
+        "3": "Thinks a natural bee product must be the common allergen."
+      },
+      "defence": "",
+      "revision": "a4ab03dbedfb4ae990ea28e574eba0d4569349f74cfc58934b86f26cc3e9da5c",
+      "novice": "knowledge",
+      "rule": "Must know that rosin (colophony) is a sensitizer used in both bandage adhesives and wax; beeswax and paraffin look wax-related and chamomile is a familiar plant allergen.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHIN-SAF-024": {
+      "mistakes": {
+        "0": "Thinks cans must be kept near room temperature.",
+        "2": "Thinks the limit is about body temperature.",
+        "3": "Thinks a metal can tolerates heat close to that of very hot water."
+      },
+      "defence": "",
+      "revision": "8e3bea9dfd75d0da28d5b40b0c188e742ea05a3cb1c69d05c1fdaf086423fcbd",
+      "novice": "knowledge",
+      "rule": "Must know the federal aerosol warning temperature of 120 F.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHIN-SAF-025": {
+      "mistakes": {
+        "0": "Uses the yellow of general caution signs.",
+        "1": "Confuses the label with the red bag that may be used in its place.",
+        "3": "Thinks of the green used for first-aid and safety signs."
+      },
+      "defence": "Red bags are the familiar sign of medical waste, so the label color has to be known apart from the bag color.",
+      "revision": "3e7431192d343048ca7b0b309514e8871b356e8a81443f8b6c5c9a22578ba32e",
+      "novice": "knowledge",
+      "rule": "Must know federal biohazard labels are fluorescent orange; the everyday guess of red is wrong.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHIN-SAF-026": {
+      "mistakes": {
+        "0": "Thinks the washing step belongs before gloving and that gloves then keep hands clean.",
+        "1": "Thinks one wash at the start of work meets the rule.",
+        "2": "Thinks the rule is written to protect the tools and not the worker."
+      },
+      "defence": "Washing before gloving and before clean tools are both good practice, so the reader must know which moment the federal rule names.",
+      "revision": "9e3028221bf382391cb2f7c413d08f72a5ddcb31108e83a3661dfa956ff30bd9",
+      "novice": "knowledge",
+      "rule": "Must know the federal rule requires handwashing right after glove removal.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHIN-SKN-002": {
+      "mistakes": {
+        "1": "Thinks defenders against bacteria must sit at the outer surface.",
+        "2": "Thinks the clear layer is where special cells are found.",
+        "3": "Associates the granules of the granulosum with immune cells."
+      },
+      "defence": "",
+      "revision": "7697555525cca4f4fb221ccc8c6bcac2d119b006cfe764506efaf2a854de7372",
+      "novice": "knowledge",
+      "rule": "Must know Langerhans cells sit in the stratum spinosum.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHIN-SCI-001": {
+      "mistakes": {
+        "0": "Thinks the growing layer is present only where skin wears heavily.",
+        "2": "Thinks the spiny layer is what makes palms thick.",
+        "3": "Thinks the granular layer is missing from delicate facial skin."
+      },
+      "defence": "",
+      "revision": "0050c9a7958f3238b667ceb5af50504254ceae1b2c753d55e75ba492b4a96f06",
+      "novice": "knowledge",
+      "rule": "Must know the stratum lucidum is found in thick skin only.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHIN-SKN-006": {
+      "mistakes": {
+        "0": "Knows collagen is in the dermis but picks its upper loose layer.",
+        "1": "Thinks the deepest tissue holds the skin's strength.",
+        "3": "Thinks the base of the epidermis is the supporting layer."
+      },
+      "defence": "Papillary and subcutaneous are neighbors that also contain collagen, so the reader needs to know which layer is dense.",
+      "revision": "8301c9f0611ffe27930755130d46bda1f85cf52f3fbd56ff8881331c07ace5a4",
+      "novice": "knowledge",
+      "rule": "Must know dense collagen bundles are in the reticular layer of the dermis.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHIN-SKN-012": {
+      "mistakes": {
+        "0": "Thinks all sweat comes from the common eccrine glands.",
+        "1": "Knows oil glands open into follicles and overlooks that the stem says sweat.",
+        "2": "Links body odor with hormones and so with endocrine glands."
+      },
+      "defence": "",
+      "revision": "061b8c0219be085f654ca2f351e8a3d19c155fbb18385bd2a416d7cc013045e3",
+      "novice": "knowledge",
+      "rule": "Must know apocrine glands open into follicles and make the thick sweat.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHIN-SCI-002": {
+      "mistakes": {
+        "1": "Thinks any skin that burns before tanning is type II.",
+        "2": "Thinks a brown tan means type IV and overlooks the moderate burn.",
+        "3": "Thinks tanning to brown points to the darker types."
+      },
+      "defence": "The neighbors II and IV differ only by how easily skin burns, so the scale's wording has to be known.",
+      "revision": "cb274afae1b9576c4a26730c6af7f7933c054ebed5588c1d7f916ad8ccc75c2a",
+      "novice": "knowledge",
+      "rule": "Must know the Fitzpatrick descriptions; moderate burn with gradual light brown tan is Type III.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHIN-SCI-003": {
+      "mistakes": {
+        "0": "Thinks any raised itchy spot is a small blister.",
+        "2": "Thinks swelling means the lesion holds pus.",
+        "3": "Knows a papule is raised but overlooks how quickly this lesion fades."
+      },
+      "defence": "",
+      "revision": "e748054b62a58d0601bf80d6d096e1976baa54dda7b529b0b0262fe147481745",
+      "novice": "knowledge",
+      "rule": "Must know a short-lived itchy swelling is a wheal.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHIN-SCI-004": {
+      "mistakes": {
+        "0": "Confuses the acne glow with that of Pseudomonas.",
+        "1": "Confuses it with the bright glow of skin that has lost pigment.",
+        "3": "Confuses it with the yellowish glow seen in a yeast infection."
+      },
+      "defence": "",
+      "revision": "79e534e58c369905e99a3969bbfdeeb6d68371b3705ce851e9f7824ce56b6d40",
+      "novice": "knowledge",
+      "rule": "Must know that acne bacteria porphyrins fluoresce orange-red under a Wood's lamp; all four options are plausible lamp colours and the stem gives no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-SCI-005": {
+      "mistakes": {
+        "0": "Thinks the drug's effect on skin ends within days of the last dose.",
+        "1": "Thinks a little over one skin renewal cycle is enough.",
+        "2": "Thinks the drug weakens skin for years."
+      },
+      "defence": "",
+      "revision": "071d033f98ce42bcc5b93df7281117f2df3b0006f7ea54f76d975a4955f45781",
+      "novice": "knowledge",
+      "rule": "Must know the American Academy of Dermatology interval after isotretinoin; 6 weeks, 6 months and 2 years are all possible to a novice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-SCI-006": {
+      "mistakes": {
+        "1": "Knows melanocytes share the basal layer with Merkel cells and mixes up which one is the sensor.",
+        "2": "Thinks cells that react to germs are also the ones that sense contact.",
+        "3": "Thinks the most common cells at the skin surface must be the ones that feel touch."
+      },
+      "defence": "All four are real epidermal cells and no name hints at its job, so the function of each has to be learned.",
+      "revision": "43a8d6f9f609c2c7107d80949212ff524b2eb2f079063e90c1cc88d6da04e465",
+      "novice": "knowledge",
+      "rule": "One has to know that Merkel cells are the epidermal touch receptors; no option name hints at touch.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-SCI-007": {
+      "mistakes": {
+        "0": "Knows ringworm spreads by contact and takes it for a bacterial infection.",
+        "2": "Thinks the scabies rash comes from bacteria and not a mite.",
+        "3": "Thinks crusted sores at the mouth are bacterial."
+      },
+      "defence": "",
+      "revision": "2e26de39383f5a63e0a23d7e1463f2f175674b1b09723a95573db3cab4625aff",
+      "novice": "knowledge",
+      "rule": "Must know impetigo is bacterial while cold sores are viral, scabies a mite and ringworm a fungus.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHIN-SCI-008": {
+      "mistakes": {
+        "0": "Thinks purple or red marks on skin are always purpura.",
+        "1": "Thinks visible vessels are a kind of bruise.",
+        "3": "Thinks any redness on the cheeks is erythema."
+      },
+      "defence": "",
+      "revision": "077ef91236a9458e8a909df890836b0ae30ddc7783b561b61b86d284f3403770",
+      "novice": "knowledge",
+      "rule": "Must know visible dilated vessels are telangiectasia, as distinct from erythema (diffuse redness).",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHIN-FAC-001": {
+      "mistakes": {
+        "0": "Reverses the rule because origin sounds like the starting point.",
+        "1": "Thinks stretching from the belly of the muscle is the standard stroke.",
+        "2": "Confuses the general direction with cross-fiber friction."
+      },
+      "defence": "",
+      "revision": "26997272af58ba12425c2485b722071816adec0630233b5fc5c7116df478e4a7",
+      "novice": "knowledge",
+      "rule": "Must know facial massage runs from insertion to origin.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHIN-FAC-002": {
+      "mistakes": {
+        "1": "Mixes up the two French terms and gives kneading to the gliding stroke.",
+        "2": "Thinks the percussion movement is the one that works deep tissue.",
+        "3": "Thinks any firm pressure on tissue is friction."
+      },
+      "defence": "",
+      "revision": "b8a9274f0289acdd68a8249c93e9e3bd39351091ecc4ac78a91f4b30acec526e",
+      "novice": "knowledge",
+      "rule": "Must know the massage term petrissage means kneading.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-FAC-003": {
+      "mistakes": {
+        "0": "Thinks chin strokes drain down toward the neck.",
+        "2": "Thinks cheeks are stroked down toward the jaw.",
+        "3": "Thinks forehead strokes run down toward the brows."
+      },
+      "defence": "",
+      "revision": "3dd98bb1e4a4906144c5405b5d5fe678944d3623aa69c1ced9a5cd2a08b93dbb",
+      "novice": "knowledge",
+      "rule": "Must know massage strokes go downward on the nose.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHIN-FAC-004": {
+      "mistakes": {
+        "0": "Thinks even a few minutes of steam harms facial skin.",
+        "1": "Thinks steam needs about as long as a mask to open the follicles.",
+        "3": "Thinks longer steaming always gives deeper cleansing."
+      },
+      "defence": "",
+      "revision": "0cfd3a3cd972ee559c42932c2b06a24d09760ff7811ace5f9d847332914f6ec9",
+      "novice": "knowledge",
+      "rule": "Must know the steaming limit is 10 minutes; 20 and 3 are not ruled out by common sense.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHIN-FAC-005": {
+      "mistakes": {
+        "0": "Knows lactic acid is a small acid but not that glycolic acid is smaller.",
+        "1": "Thinks a fruit acid from apples must be the simplest one.",
+        "2": "Confuses the slow, gentle action of mandelic acid with small size."
+      },
+      "defence": "All four are true alpha hydroxy acids and no name shows size, so the reader has to know the group.",
+      "revision": "e284979b8c575760559cdf62c7c1046f9c4697651267a623a80bfd4a783a4ac7",
+      "novice": "knowledge",
+      "rule": "Must know glycolic acid has the smallest molecule of the alpha hydroxy acids; nothing in the stem or names shows size.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHIN-FAC-006": {
+      "mistakes": {
+        "1": "Thinks kneading is the basic movement around which a massage is built.",
+        "2": "Thinks a brisk movement is used to wake the skin at the start and finish.",
+        "3": "Thinks a trembling movement is the calming way to open and close."
+      },
+      "defence": "The movement names are technical terms and the stem does not describe the stroke, so the routine has to be known.",
+      "revision": "ba715c061a7e2220080ddba2ae6da35756b217f98957dddb6ff29bb1361eafb0",
+      "novice": "knowledge",
+      "rule": "One has to know that effleurage, the gliding stroke, opens and closes a massage; the four French or technical terms give a beginner no clue from the stem.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHIN-FAC-007": {
+      "mistakes": {
+        "0": "Confuses drawing water into skin with drawing oil out.",
+        "2": "Thinks a firming protein tightens pores and so dries up oil.",
+        "3": "Confuses a soothing ingredient with an absorbent one."
+      },
+      "defence": "Every option is a common mask ingredient, so the reader needs to know which of them is a clay.",
+      "revision": "18142dae38bf7a1bc2c4009762e638f4f9f78e82969f0587f97da057018ae20f",
+      "novice": "knowledge",
+      "rule": "Must know kaolin is an oil-absorbing clay.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHIN-FAC-008": {
+      "mistakes": {
+        "0": "Knows urea treats dry skin but not that it works by binding water.",
+        "1": "Thinks a syrupy sugar alcohol coats and seals the skin.",
+        "3": "Thinks the slippery feel of glycerin means it forms a barrier."
+      },
+      "defence": "",
+      "revision": "3b5da8971cd20eef89b7087d2e29006c308490efc8aaebc5ea66d6b5eaaadc62",
+      "novice": "knowledge",
+      "rule": "Must know lanolin is an occlusive while sorbitol, glycerin and urea draw or hold water.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHIN-FAC-009": {
+      "mistakes": {
+        "0": "Confuses a white sunscreen pigment with abrasive crystals.",
+        "1": "Confuses the zinc oxide of soothing creams with the crystals.",
+        "2": "Thinks sand-like silica is used as in industrial blasting."
+      },
+      "defence": "",
+      "revision": "9a3d5042a91373acedaff93dd87b12a32bf6b884fd58aee711d4fe6f628b9b8e",
+      "novice": "knowledge",
+      "rule": "Must know microdermabrasion crystals are usually aluminum oxide.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHIN-FAC-010": {
+      "mistakes": {
+        "1": "Thinks the white film is acid left on the surface.",
+        "2": "Thinks the acid bleaches the pigment at once.",
+        "3": "Thinks the skin turns pale because blood leaves it."
+      },
+      "defence": "Dried residue and blanching are both everyday reasons for white skin, so the protein effect of the acid has to be known.",
+      "revision": "a2f3dac715d9cc73822e30204a6ae49b0f6d0575138e8a995fbb22888ee056b0",
+      "novice": "knowledge",
+      "rule": "Must know TCA frost is coagulated protein.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHIN-FAC-011": {
+      "mistakes": {
+        "0": "Thinks the effect ends when the lotion is washed off.",
+        "2": "Thinks the effect lasts a full skin renewal cycle.",
+        "3": "Confuses a mild lotion with the long recovery from a deep peel."
+      },
+      "defence": "The four periods all sound possible for sun-sensitive skin, so the stated week after stopping has to be known.",
+      "revision": "e079c3937c8a7fb52a23319cbd7acba6e15048645605f9d97f1f9f2f8309c7ba",
+      "novice": "knowledge",
+      "rule": "Must know the sun sensitivity after stopping AHAs lasts up to a week.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-FAC-012": {
+      "mistakes": {
+        "0": "Knows lavender can irritate some people and assumes light is the trigger.",
+        "1": "Thinks a strong cooling oil must react with sunlight.",
+        "3": "Confuses the contact allergy of tea tree oil with a light reaction."
+      },
+      "defence": "",
+      "revision": "dce114a10907c4fe9d21728ae513ad88ac2aece2d05bbc621bddef270ded89da",
+      "novice": "knowledge",
+      "rule": "Must know bergamot oil is phototoxic.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHIN-FAC-013": {
+      "mistakes": {
+        "0": "Reverses the two steps and uses the positive electrode first.",
+        "1": "Thinks both poles must be on the face to complete the circuit.",
+        "2": "Thinks the pole is chosen by skin type and not by the purpose of the step."
+      },
+      "defence": "Without the rule that like charges repel, positive and negative are equally likely and skin type sounds professional.",
+      "revision": "46f0666bbf4f67e36734233c10b294abbda7e385ce830c94a969821aaa8e1622",
+      "novice": "knowledge",
+      "rule": "Must know desincrustation uses the negative electrode on the face.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHIN-ANA-013": {
+      "mistakes": {
+        "1": "Knows the zygomaticus crosses the cheek but not that it lifts the mouth in a smile.",
+        "2": "Thinks the broad neck muscle tightens the lower face for blowing.",
+        "3": "Confuses the ring muscle of the eye with the one around the mouth."
+      },
+      "defence": "",
+      "revision": "2397f2b7936a611212f42606afcdbe8594bf9933baa33ee864592dac8701e3ce",
+      "novice": "knowledge",
+      "rule": "Must know the buccinator is the muscle that compresses the cheek.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHIN-FAC-014": {
+      "mistakes": {
+        "0": "Confuses resorcinol with the related deep peeling agent phenol.",
+        "2": "Thinks a second alpha hydroxy acid completes the blend.",
+        "3": "Confuses the formula with the acid peel that is sometimes applied after it."
+      },
+      "defence": "",
+      "revision": "e3e0209d5c548c3cf37fc4fd9ff44aee43109d77271185c9403de45418bc72ad",
+      "novice": "knowledge",
+      "rule": "Must know Jessner's solution contains resorcinol.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHIN-HRL-002": {
+      "mistakes": {
+        "0": "Reverses both directions.",
+        "1": "Thinks the pull follows the growth as in tweezing.",
+        "3": "Thinks spreading against the growth lifts the hair into the wax."
+      },
+      "defence": "Two directions have to be right together, and tweezing with the growth makes the pull with it look sensible.",
+      "revision": "a0fbdced36044a578f58b6b8a693b38489a932585525b28b51306e23037e537f",
+      "novice": "knowledge",
+      "rule": "Must know soft wax goes on with hair growth and is pulled against it.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHIN-HRL-004": {
+      "mistakes": {
+        "0": "Thinks stubble just above the skin is long enough to grip.",
+        "1": "Thinks longer hair gives the wax more to hold.",
+        "2": "Thinks hair should be left untrimmed for the best grip."
+      },
+      "defence": "",
+      "revision": "d27cfba4364cf6ccf5c05f8fe25dc654eda333a92170c49f1f2f5da36189a79a",
+      "novice": "knowledge",
+      "rule": "Must know hair should be about 1/4 inch for waxing.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHIN-HRM-001": {
+      "mistakes": {
+        "1": "Thinks leaving the cream off overnight is enough.",
+        "2": "Thinks a mild cream needs weeks to leave the skin.",
+        "3": "Applies the long waiting time of a drug taken by mouth to a cream."
+      },
+      "defence": "",
+      "revision": "69a0ec23d21d4fcfa9ed85e99721b269a30cba933477a8767c131a0346df9565",
+      "novice": "knowledge",
+      "rule": "Must know how many days retinol is stopped before facial waxing.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHIN-HRM-002": {
+      "mistakes": {
+        "0": "Thinks any daily medicine makes waxing unsafe.",
+        "2": "Thinks an allergy medicine marks skin that will react to wax.",
+        "3": "Thinks hormones in the pill make skin tear under wax."
+      },
+      "defence": "",
+      "revision": "6bc6bf5d7d0c6e732d11204070859671d55484e006df833637629c68d9b68714",
+      "novice": "knowledge",
+      "rule": "Must know certain antibiotics make skin sensitive enough to rule out waxing.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHIN-HRM-003": {
+      "mistakes": {
+        "0": "Knows hard wax is for sensitive areas but thinks every wax needs a strip.",
+        "1": "Confuses which of the two waxes hardens enough to lift by itself.",
+        "3": "Thinks the wax used on arms and legs is the first choice everywhere."
+      },
+      "defence": "The two waxes and the two removal methods give four believable pairs, so the reader must know both which wax suits small areas and that it lifts off by itself.",
+      "revision": "41114233f1d508cfb20a22d2b05b6dc03120e566e213fd66cb707a7c33e8608a",
+      "novice": "knowledge",
+      "rule": "Must know that hard wax is the usual choice for small sensitive areas and that it sets and is pulled off without a strip; the options form a full 2x2 grid, so nothing in the stem or layout gives it away.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHIN-HRM-004": {
+      "mistakes": {
+        "0": "Thinks a slow pull hurts less.",
+        "1": "Applies the strip wax pull to tweezing.",
+        "2": "Thinks a slow pull against the growth frees the root."
+      },
+      "defence": "Wax strips are pulled against the growth, so the reader must know that tweezing goes the other way.",
+      "revision": "fdd3b3b84e7148cbc67ef216136f47a52970c32906be2ac5a47b636706ae5ff1",
+      "novice": "knowledge",
+      "rule": "Must know tweezing pulls quickly in the direction of growth.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHIN-HRM-005": {
+      "mistakes": {
+        "1": "Thinks a hair goes straight from growing to resting.",
+        "2": "Thinks the hair falls out as soon as growth stops.",
+        "3": "Confuses the name of the growth phase with the one after it."
+      },
+      "defence": "",
+      "revision": "09f1ca7c0c65391284dd872d37697916d21f7d42bac93d4476440e1f97df8c70",
+      "novice": "knowledge",
+      "rule": "Must know the hair cycle order: anagen, then catagen.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-HRM-006": {
+      "mistakes": {
+        "0": "Confuses the depilatory with water and heat, which loosen hydrogen bonds.",
+        "2": "Thinks dissolving hair means cutting the protein chain itself.",
+        "3": "Thinks the high pH only separates the salt bonds."
+      },
+      "defence": "All four bonds are present in hair, so the reader has to match the chemical to the one it breaks.",
+      "revision": "29c8455c877e4df4264ed78c0e928d61971bcf574a820dbad607140dc2dec7ec",
+      "novice": "knowledge",
+      "rule": "Must know depilatories break disulfide bonds.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHIN-HRM-007": {
+      "mistakes": {
+        "0": "Thinks the greasy jelly makes wax stick better.",
+        "1": "Thinks a coat of jelly holds the heat in the wax.",
+        "3": "Confuses the job of the jelly with that of the eye pads."
+      },
+      "defence": "Protecting the eyes is a sensible reason near the brow, so the reader must know that the jelly acts on the hair.",
+      "revision": "6da8c5826a5b633dbaa39a2ae8c5ab3cf77b7444f7e5433586c7ab301c20e597",
+      "novice": "knowledge",
+      "rule": "Must know petroleum jelly is a barrier that keeps wax off hairs meant to stay.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHIN-HRM-008": {
+      "mistakes": {
+        "0": "Thinks the wax needs a slow count to grip.",
+        "1": "Thinks strip wax must set as hard wax does.",
+        "2": "Thinks the wax must cool completely under the cloth."
+      },
+      "defence": "",
+      "revision": "c3d35a537099cf0c94f0684ef31daa23d518cfe5b0b3f534b09b0fb8da8d09b9",
+      "novice": "knowledge",
+      "rule": "Must know the AAD's waiting time for the cloth strip before pulling: the four ranges span seconds to minutes, all sound like possible waits, and nothing in the stem or the order of values points to one (a beginner would likely lean to a middle range).",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHIN-HAI-002": {
+      "mistakes": {
+        "1": "Thinks any excess hair is hypertrichosis whatever its pattern.",
+        "2": "Thinks the term for hair loss covers every hair disorder.",
+        "3": "Does not know that canities means gray hair."
+      },
+      "defence": "",
+      "revision": "4f4c356da8c4004741573e6dec4d2af1c5ca31d35e24cdc4ef70d3242ee5a83d",
+      "novice": "knowledge",
+      "rule": "Must know the term hirsutism and tell it from hypertrichosis.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHIN-MUP-001": {
+      "mistakes": {
+        "0": "Thinks any lightened or softened color is a tint.",
+        "2": "Thinks gray darkens a color in the same way as black.",
+        "3": "Thinks hue means a modified color and not the pure one."
+      },
+      "defence": "",
+      "revision": "8b80835bff5bca9191b2c02df044457e3ce1666fc945e86f300b841f9fd4e2cd",
+      "novice": "knowledge",
+      "rule": "Must know adding gray makes a tone, versus tint (white) and shade (black).",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHIN-MUP-002": {
+      "mistakes": {
+        "0": "Thinks mascara spoils within weeks.",
+        "1": "Confuses it with the longer life of other face products.",
+        "3": "Thinks mascara lasts a year like powder."
+      },
+      "defence": "",
+      "revision": "5ddb02e47db3165846891962a006a3a29643c5492cb93730c10d9917567551c6",
+      "novice": "knowledge",
+      "rule": "Must know the mascara replacement interval is 3 months.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-MUP-003": {
+      "mistakes": {
+        "0": "Sees three colors and picks the term that contains three.",
+        "1": "Thinks colors that go well together are called complementary.",
+        "2": "Thinks closely related colors count as one color."
+      },
+      "defence": "",
+      "revision": "7bb30bfa1f392b4645d63fe28007f697f43517f63d1664d2989758b5e7879929",
+      "novice": "knowledge",
+      "rule": "Must know the term analogous for adjacent wheel colors; 'Triadic' lures on the count of three.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-MUP-004": {
+      "mistakes": {
+        "1": "Applies the order for powder blush to a cream.",
+        "2": "Thinks a cream must go under foundation as a primer does.",
+        "3": "Thinks blush is a final touch after the look is set."
+      },
+      "defence": "Powder blush does go on after powder, so the reader must know that the cream form changes the order.",
+      "revision": "ba2453226a1b9e9ab98cac89ab7953f2f9994ac8b6349d98da03d8695ae821c7",
+      "novice": "knowledge",
+      "rule": "Must know cream products go over the base and before powder.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHIN-MUP-005": {
+      "mistakes": {
+        "0": "Thinks work moves outward from the nose.",
+        "2": "Confuses it with centering a strip lash first.",
+        "3": "Thinks the longest natural lash is the guide point."
+      },
+      "defence": "",
+      "revision": "cadd36859feca030c1d942defb1bf52fad029cf543e5d61ed5d16788fb357de2",
+      "novice": "knowledge",
+      "rule": "Must know where the lash application starts on the lid.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHIN-MUP-006": {
+      "mistakes": {
+        "0": "Thinks the adhesive dries by contact with air.",
+        "1": "Confuses it with gels that cure under a lamp.",
+        "3": "Thinks warming is what hardens the glue."
+      },
+      "defence": "",
+      "revision": "595a15a7bd04f926c6772054d0d5f97e2193711028296435072a85b6812efe0c",
+      "novice": "knowledge",
+      "rule": "Must know cyanoacrylate cures with moisture.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHIN-MUP-007": {
+      "mistakes": {
+        "0": "Thinks a few minutes are needed for color to take.",
+        "1": "Applies the time of other lash tints to silver nitrate.",
+        "2": "Applies a hair color processing time to lashes."
+      },
+      "defence": "",
+      "revision": "1efcbb9103b8af764ed042a895120811a879197199ebd8b4a07769afc347a3a2",
+      "novice": "knowledge",
+      "rule": "The federal time limit for silver nitrate lash color must be known; the four short times are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHIN-MUP-008": {
+      "mistakes": {
+        "1": "Confuses redness with the bluish under-eye circles that peach corrects.",
+        "2": "Confuses redness with the yellow or sallow tone that lavender corrects.",
+        "3": "Thinks a warm color close to red hides it by blending in, when orange is used against blue tones."
+      },
+      "defence": "All four are real corrector colors and the stem gives only the problem, so the reader must know that green sits opposite red on the color wheel.",
+      "revision": "ec4b46757de979aa63ab6705ad1c189b1ec9fba905ff91a84af8eaf09c876909",
+      "novice": "knowledge",
+      "rule": "Must know that green is the complement of red and so neutralizes redness; the stem gives no clue and lavender, peach and orange are all real corrector shades used for other problems.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHIN-ELE-001": {
+      "mistakes": {
+        "0": "Thinks a machine plugged into the wall must send out alternating current.",
+        "2": "Confuses the galvanic machine with the high-frequency machine.",
+        "3": "Confuses two current names that both come from early scientists."
+      },
+      "defence": "All four are currents used or named in salon electricity, so the reader has to match the machine to its current.",
+      "revision": "6a6c038a974ffb24d4a7c14bdf0bdad9e4b8cc7d5d8f018dfe9bd7a80ec113ca",
+      "novice": "knowledge",
+      "rule": "Must know galvanic current is direct current.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHIN-ELE-002": {
+      "mistakes": {
+        "0": "Reverses the two poles.",
+        "1": "Links acid on the skin with the acid from exercised muscle.",
+        "3": "Knows an alkali forms in the treatment but not which one or where."
+      },
+      "defence": "Sodium hydroxide forms at the other pole of the same treatment, so the reader must know which pole gives acid.",
+      "revision": "2b78f21c95d78cf93504b81c205d096fa1f3827d9eec9f48416e9fb9d1f6ffcd",
+      "novice": "knowledge",
+      "rule": "Must know the chemistry of galvanic current: the positive pole produces an acid, specifically hydrochloric acid from the chloride in tissue salts, while sodium hydroxide forms at the negative pole. All four options are plausible chemicals and three of them sound possible as products.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHIN-ELE-003": {
+      "mistakes": {
+        "0": "Thinks the lotion helps the current pass into the skin.",
+        "1": "Thinks the current drives the lotion in while it is applied.",
+        "2": "Thinks the lotion prepares the skin first and soothes it later."
+      },
+      "defence": "Many treatments apply the product before the current to drive it in, so the exception for alcohol has to be known.",
+      "revision": "cba8470cc9d51c24a3684d297101c617ab06fc1af9404822959e2074fba5625a",
+      "novice": "knowledge",
+      "rule": "Must know an alcohol lotion is applied only after high-frequency current because sparking can ignite it.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHIN-ELE-004": {
+      "mistakes": {
+        "1": "Knows acne bacteria use lipases and thinks light switches them on.",
+        "2": "Thinks light acts on a bacterial poison.",
+        "3": "Confuses the products of broken-down sebum with the light target."
+      },
+      "defence": "",
+      "revision": "540de6dda793ec6213ba8878aad634c776399e0395ec0e05188ad71a08de213c",
+      "novice": "knowledge",
+      "rule": "Must know blue light excites porphyrins made by acne bacteria.",
+      "pick": 1,
+      "why": "K"
+    }
+  }
+}

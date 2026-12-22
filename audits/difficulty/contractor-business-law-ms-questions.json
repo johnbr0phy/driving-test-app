@@ -1,0 +1,658 @@
+{
+  "author": "ms-bank-author",
+  "novice": "ms-novice-reader",
+  "choices": "ms-options-reader",
+  "reviewer": "ms-subject-reviewer",
+  "items": {
+    "CBLMS-MSLIC-001": {
+      "mistakes": {
+        "1": "The candidate thinks permission is needed from the fifth firm, reading the cap one too high.",
+        "2": "The candidate borrows the five-employee threshold from workers' compensation as the firm limit.",
+        "3": "The candidate believes the limit is only a loose ceiling meant to stop people renting out a license to many firms."
+      },
+      "defence": "",
+      "revision": "8f85c2cf89e8c134752ebde83f8e29a0d0fbc0d40b6b837522235df0d9cddd1f",
+      "novice": "knowledge",
+      "rule": "Must know the limit on firms per qualifying party; four small numbers with no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-002": {
+      "mistakes": {
+        "1": "The candidate assumes small remodeling jobs stay unlicensed up to half of the builder figure.",
+        "2": "The candidate applies the residential builder threshold for new homes to remodeling.",
+        "3": "The candidate confuses the remodeling threshold with the $75,000 figure used for public bidding and contractor's tax."
+      },
+      "defence": "",
+      "revision": "0bd992c2c19c4ba029d6dedb741fc7bab66218a59c6ddf0d5d957aa1eec2fa9f",
+      "novice": "knowledge",
+      "rule": "Must know the remodeling license dollar threshold; four round amounts with no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-003": {
+      "mistakes": {
+        "0": "The candidate takes the 30-day window for the board's expiration notice as the late renewal window.",
+        "1": "The candidate assumes a late renewal grace period is two months.",
+        "2": "The candidate assumes a lapsed license can be revived only during the next calendar quarter."
+      },
+      "defence": "",
+      "revision": "e4f5f48f041b28c32dd06cc07c31e40250248cc30ff67879b15a7b15e1935ca0",
+      "novice": "knowledge",
+      "rule": "Must know the late-renewal window for an expired residential license.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-004": {
+      "mistakes": {
+        "1": "The candidate uses the 5 percent rate known from bid security and retainage as the penalty cap.",
+        "2": "The candidate thinks the 10 percent late renewal penalty also sets the civil penalty.",
+        "3": "The candidate believes unlicensed contracting must carry a penalty big enough to wipe out the job's profit."
+      },
+      "defence": "",
+      "revision": "a963aaddc749899609a492dce4b6404a8faeeef279c98a2c5466626c17882319",
+      "novice": "knowledge",
+      "rule": "Must know the board's penalty cap as a percent of the contract; 3, 5, 10 and 15 percent give no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-005": {
+      "mistakes": {
+        "1": "The candidate applies the three-floor limit from the residential builder definition to a commercial building.",
+        "2": "The candidate thinks a single-story building is exempt whatever its floor area.",
+        "3": "The candidate checks the two-story limit and does not know that there is also a 7,500 square foot limit."
+      },
+      "defence": "",
+      "revision": "fec459a7d7c091165825a3dcbcb2c9432b94175fdc5ecb7b1250410336109ba2",
+      "novice": "knowledge",
+      "rule": "Must know the residential builder's commercial size and story limits; option logic only narrows to two (7,000 two-story or 9,000 one-story).",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLMS-MSLIEN-001": {
+      "mistakes": {
+        "1": "The candidate assumes the filing period is four months, as in some other lien laws.",
+        "2": "The candidate confuses the filing deadline with the 180 days for bringing the payment action after filing.",
+        "3": "The candidate applies the one-year limit for suing on a payment bond to the lien filing."
+      },
+      "defence": "",
+      "revision": "5829ee8ee2295c72b7b0f3b38e3b70367e99f5d3cb22d5c4d83cfd1b5f8401b5",
+      "novice": "knowledge",
+      "rule": "Must know the Mississippi lien claim filing period; 90, 120, 180 days and one year all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-MSEST-001": {
+      "mistakes": {
+        "0": "The candidate uses the five working days that apply after a late addendum.",
+        "1": "The candidate applies the general seven working day minimum and misses the exception for larger construction.",
+        "2": "The candidate thinks the two weekly notices mean bids wait two more working weeks."
+      },
+      "defence": "",
+      "revision": "451c1fc729a74e4bc54919239a4ff990dfa85d60642bd0b6db6050e483e16bea",
+      "novice": "knowledge",
+      "rule": "Must know the minimum working days between last publication and bid opening.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSEST-002": {
+      "mistakes": {
+        "0": "The candidate takes the two working day trigger for the length of the postponement.",
+        "1": "The candidate thinks bidders need only three working days to price a change.",
+        "3": "The candidate assumes a late change calls for a fresh two-week bidding period."
+      },
+      "defence": "",
+      "revision": "2514c66893de35e59ecf66251d1c9e69cde0e59a75b82a376b6e411bc01e32c7",
+      "novice": "knowledge",
+      "rule": "Must know the minimum gap between a late addendum and the new bid opening.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSEST-003": {
+      "mistakes": {
+        "0": "The candidate uses the $10,000 remodeling and contractor's tax figure for the envelope rule.",
+        "1": "The candidate assumes the number is needed from the $25,000 level at which many public contracts need bonds.",
+        "3": "The candidate uses the $75,000 construction bidding threshold for the envelope rule."
+      },
+      "defence": "",
+      "revision": "9a3a1552a2cb59cc26f9bcace9acbcdbd851b804a067456010f49fd6b3e4826c",
+      "novice": "knowledge",
+      "rule": "Must know the bid amount that triggers the certificate number on the envelope.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSEST-004": {
+      "mistakes": {
+        "1": "The candidate thinks the statute allows the same margin as a typical estimating contingency of 15 percent.",
+        "2": "The candidate believes a bid may be negotiated until it is a fifth over the budget.",
+        "3": "The candidate believes negotiation is open until a bid is a quarter over the budget."
+      },
+      "defence": "",
+      "revision": "675c958d6e3d708918a94e415fa5228fe09055612123572154cffac5dc0deee3",
+      "novice": "knowledge",
+      "rule": "Must know the percentage over funds that permits negotiating with the low bidder.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-MSEST-005": {
+      "mistakes": {
+        "1": "The candidate assumes a 10 percent bid bond, as many private owners ask.",
+        "2": "The candidate thinks the owner wants 15 percent of the base bid as security.",
+        "3": "The candidate applies the 20 percent federal bid guarantee to a state job."
+      },
+      "defence": "",
+      "revision": "804dab9365604473a2e5a8fd38a4687fa191bea35bf278edd54f778d9d4e3328",
+      "novice": "knowledge",
+      "rule": "Must know the bid bond percentage (5%) used by the Bureau of Building; each option is a different round percent.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSEST-006": {
+      "mistakes": {
+        "1": "The candidate thinks the owner needs to know which lien rights an outside contractor brings with it.",
+        "2": "The candidate thinks an outside contractor must prove the wage rates that apply in its home state.",
+        "3": "The candidate believes bid security must be given on the form used in the contractor's home state."
+      },
+      "defence": "",
+      "revision": "f21288ca7b46521904657fca3628bcbf6ac33a59c3100674ba0af0a0d780f4cd",
+      "novice": "knowledge",
+      "rule": "Must know Mississippi's reciprocal preference rule requires the home state's preference law; the stem's 'if it has one' does not single it out for someone who has never heard of that rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-MSEST-007": {
+      "mistakes": {
+        "0": "The candidate treats margin as markup and adds 40 percent of cost to cost.",
+        "1": "The candidate treats the 40 as $40,000 of profit and adds it to the cost.",
+        "3": "The candidate divides cost by the 40 percent margin instead of by the 60 percent cost share."
+      },
+      "defence": "",
+      "revision": "ce7b13bb7e770a96cd2a6dead3304732ff899ae0c952a39d6b14253c265f329b",
+      "novice": "knowledge",
+      "rule": "Must know margin is on price: 90,000/0.6, not a 40% markup giving 126,000.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-FIN-005": {
+      "mistakes": {
+        "1": "The candidate computes the current ratio by leaving inventory in.",
+        "2": "The candidate removes receivables instead of inventory.",
+        "3": "The candidate counts only cash, which is the cash ratio."
+      },
+      "defence": "",
+      "revision": "a8b2d0ac024e8d2721ae02dc3c36d8ebb906d33bbb24cd39f04f0567bb62e52d",
+      "novice": "knowledge",
+      "rule": "Has to know the quick ratio counts cash and receivables but not inventory, divided by current liabilities ($150,000 / $100,000 = 1.5).",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-FIN-009": {
+      "mistakes": {
+        "1": "The candidate depreciates the full cost and ignores the salvage value.",
+        "2": "The candidate reports accumulated depreciation instead of book value.",
+        "3": "The candidate gives the depreciable base of cost less salvage as the book value."
+      },
+      "defence": "",
+      "revision": "9df555d3198d11b48a00ebb40aa1ab35bd28274feda391f1313fdee3a681f02f",
+      "novice": "knowledge",
+      "rule": "Must compute (90,000-10,000)/8 per year and subtract three years from cost; $30,000 and $56,250 catch wrong methods.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-FIN-013": {
+      "mistakes": {
+        "0": "The candidate divides fixed costs by the 70 percent variable cost share.",
+        "1": "The candidate adds 30 percent to the fixed costs.",
+        "2": "The candidate rounds 30 percent to a third and triples the fixed costs."
+      },
+      "defence": "",
+      "revision": "a63e9aa08c41b7318fa598d17eed9344f3e96994950cd1044e1af94a05ca526d",
+      "novice": "knowledge",
+      "rule": "Must know break-even revenue is fixed costs divided by contribution margin ratio; 234,000 and 257,143 catch other operations.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-FIN-014": {
+      "mistakes": {
+        "0": "The candidate turns the ratio over and divides equity by liabilities.",
+        "1": "The candidate computes debt to total assets instead of debt to equity.",
+        "3": "The candidate divides total assets by equity, which is the equity multiplier."
+      },
+      "defence": "",
+      "revision": "2d2e904d6881ef21b2d5d983be3c2d92955b123d1c5d8e100d88bf80af821890",
+      "novice": "knowledge",
+      "rule": "Must know debt-to-equity is liabilities over equity; 1.25 and 0.44 are inverted or debt-to-assets traps.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-FIN-015": {
+      "mistakes": {
+        "0": "The candidate thinks revenue earned equals the cost spent to date.",
+        "1": "The candidate gives the profit earned so far, 25 percent of the $100,000 expected profit, instead of revenue.",
+        "2": "The candidate multiplies cost to date by the 80 percent ratio of total cost to price."
+      },
+      "defence": "",
+      "revision": "35f6b6cb662c79d3192ca16cec05727569d7c3f1b08f012f80794ed0ba4fb4c1",
+      "novice": "knowledge",
+      "rule": "Must know percentage of completion: 100/400 of the $500,000 contract.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-MSTAX-001": {
+      "mistakes": {
+        "0": "The candidate uses the special 1.5 percent rate for manufacturing machinery on an ordinary building.",
+        "2": "The candidate mixes up the tax rate with the 5 percent retainage on construction contracts.",
+        "3": "The candidate applies the general 7 percent retail sales tax rate to the contract."
+      },
+      "defence": "",
+      "revision": "7ca3e31d8ab6090510383290f484d30c51ff7e411c9a68ea43a8540b40ee3f0e",
+      "novice": "knowledge",
+      "rule": "Must know the 3.5% contractor's tax rate; 7% sales tax is a lure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSTAX-002": {
+      "mistakes": {
+        "0": "The candidate confuses the amount at which the tax begins to apply with the prepayment threshold.",
+        "1": "The candidate uses the $25,000 level linked with bonds on public work for the tax bond.",
+        "2": "The candidate uses the $50,000 certificate of responsibility threshold for the tax rule."
+      },
+      "defence": "",
+      "revision": "baed09661bcc87e3073a83e673803d92650b627926648548254996be0d7b4099",
+      "novice": "knowledge",
+      "rule": "Must know the contract price that triggers prepayment or bond for contractor's tax.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSTAX-003": {
+      "mistakes": {
+        "0": "The candidate applies the 1.5 percent machinery rate to the whole contract.",
+        "1": "The candidate believes manufacturing machinery is fully exempt and taxes only the rest.",
+        "2": "The candidate applies 3.5 percent to the whole contract and misses the lower machinery rate."
+      },
+      "defence": "",
+      "revision": "a604ac25c03eb7cb57c196b132e37654d98ac187f05782c998b2337db1ddb74d",
+      "novice": "knowledge",
+      "rule": "Has to know Mississippi's 3.5% contractor's tax rate and that manufacturing machinery sold to the manufacturer is taken out of the taxable contract price ($600,000 x 3.5% = $21,000); the stem gives neither.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLMS-MSTAX-004": {
+      "mistakes": {
+        "0": "The candidate uses the federal unemployment wage base, which was also the state's base until 2010.",
+        "1": "The candidate thinks the state sets its base slightly above the federal $7,000.",
+        "2": "The candidate thinks the state base is a round $10,000."
+      },
+      "defence": "",
+      "revision": "22efe93efab4f864dcb9e8758df7e426fb7be72cc153382b21386771fa7dc6cb",
+      "novice": "knowledge",
+      "rule": "Must know Mississippi's unemployment taxable wage base; $7,000 is the federal figure lure and the others are believable.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLMS-TAX-005": {
+      "mistakes": {
+        "0": "The candidate thinks the deposit is due on the day the quarter ends.",
+        "1": "The candidate uses the 15th of the next month, the rule for monthly payroll tax depositors.",
+        "3": "The candidate thinks FUTA tax is paid once a year with Form 940."
+      },
+      "defence": "",
+      "revision": "f2c3276f873337d4c87de607bc59b59ff0f14ba61675405ea3ff677f8c07bcc1",
+      "novice": "knowledge",
+      "rule": "Must know FUTA deposits are due the last day of the month after the quarter; June 30 and July 15 are plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLMS-MSLAB-001": {
+      "mistakes": {
+        "0": "The candidate thinks a first violation can bring only a short suspension of half a year.",
+        "1": "The candidate confuses the contract bar with the one-year loss of a business license.",
+        "2": "The candidate thinks the bar runs for two years."
+      },
+      "defence": "",
+      "revision": "8c841f18dac48d3fc6b5a36eefbe05c4b0ac28e2c97051fc447f93b8f2749b65",
+      "novice": "knowledge",
+      "rule": "Must know the debarment ceiling in Mississippi's E-Verify statute; 6 months, 1, 2 and 3 years all look like usable penalty limits.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-LAB-007": {
+      "mistakes": {
+        "0": "The candidate uses the five-foot depth at which trenches need a protective system.",
+        "1": "The candidate uses the six-foot fall protection height as a trench depth.",
+        "2": "The candidate thinks minors are kept out only of trenches deeper than a typical eight-foot shoring panel."
+      },
+      "defence": "",
+      "revision": "1a3ed8ba8a89c4cbd2a6bdc86353ce03207b6774186432bdbb189c1b4a5aac46",
+      "novice": "knowledge",
+      "rule": "Must know the youth trenching limit of 4 feet; the familiar 5-foot protective-system depth pulls a beginner away.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLMS-LAB-009": {
+      "mistakes": {
+        "0": "The candidate applies the usual three business day limit and misses the exception for shorter jobs.",
+        "2": "The candidate thinks a short job can be documented when it is finished.",
+        "3": "The candidate thinks the form is payroll paperwork due before wages are paid."
+      },
+      "defence": "",
+      "revision": "c6ea0bc906f319a0e490ae7ce2489958392c1fe02c95d98268dfb3894575a7e9",
+      "novice": "knowledge",
+      "rule": "Must know that for jobs under three days the I-9 is completed at hire; the usual three-business-day rule lures the beginner.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-LAB-014": {
+      "mistakes": {
+        "0": "The candidate repeats the 50-employee number as the distance.",
+        "2": "The candidate thinks the FMLA radius is a round 100 miles.",
+        "3": "The candidate thinks only employees within an ordinary commuting distance count."
+      },
+      "defence": "",
+      "revision": "96ed0b88dcc2814742f2cc58cb11b2ed7944e8a3770dd69d491e3f773df7c294",
+      "novice": "knowledge",
+      "rule": "Must know the FMLA 75-mile rule.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLMS-LAB-017": {
+      "mistakes": {
+        "0": "The candidate applies the three-year rule for payroll records to the time cards.",
+        "2": "The candidate thinks time cards can go once the year's payroll is closed.",
+        "3": "The candidate applies the five-year period for injury records to time cards."
+      },
+      "defence": "",
+      "revision": "1ce0fc66e061a1204c9fe86dd134515f491a2e9d14c8ac033a1a0fd88b8e4d92",
+      "novice": "knowledge",
+      "rule": "Must know time cards are kept two years, unlike the three years for payroll records.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-MSPRJ-001": {
+      "mistakes": {
+        "1": "The candidate thinks retainage only drops by one point at half completion.",
+        "2": "The candidate thinks the 5 percent rate stays the same until the job ends.",
+        "3": "The candidate assumes the traditional 10 percent retainage applies to public work."
+      },
+      "defence": "",
+      "revision": "71dd7b91ad1cd65b78363b20380d3bf05eef6112d59f50fc0f08b071fb1b4094",
+      "novice": "knowledge",
+      "rule": "Must know retainage drops to 2.5% at half completion on public work; 4, 5 and 10 are credible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSPRJ-002": {
+      "mistakes": {
+        "0": "The candidate assumes the common 30-day invoice term also applies to retainage.",
+        "1": "The candidate uses the 45-day period for payments on public contracts.",
+        "3": "The candidate thinks the owner may hold retainage until the 90-day lien filing period ends."
+      },
+      "defence": "",
+      "revision": "c38e4d1684c4e58f5871a1b2d4ce00d96b42035d0c22775ea06d6592c11aca79",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for releasing retainage on private work; 30 to 90 days are all believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-MSPRJ-003": {
+      "mistakes": {
+        "0": "The candidate thinks a public owner has only ten days after the due date before interest starts.",
+        "1": "The candidate takes the 15 working days in which the Bureau tries to process payments as the grace period before interest.",
+        "2": "The candidate assumes the usual 30-day invoice term is also the grace period before interest on public work."
+      },
+      "defence": "",
+      "revision": "2f3948644ab34725d2c00fafe53013bc37e94a5cabe4182c03cc1788223cce4c",
+      "novice": "knowledge",
+      "rule": "One has to know the Mississippi public contract rule for when a late progress payment starts bearing interest; 10, 15, 30 and 45 days are all plausible periods and neither the stem nor the order of values points to one.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLMS-PRJ-003": {
+      "mistakes": {
+        "1": "The candidate follows path A-B-E because B is the longest single task and misses the longer path.",
+        "2": "The candidate adds up all task durations as if none ran in parallel.",
+        "3": "The candidate stops at D and leaves out the final task E."
+      },
+      "defence": "",
+      "revision": "a024c20db454d084ce8785470a120d4132c5d6b104245c9ac87214a118ec5333",
+      "novice": "knowledge",
+      "rule": "Must trace both paths and take the longer before adding E.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-PRJ-004": {
+      "mistakes": {
+        "0": "The candidate gives W's own duration as its float.",
+        "1": "The candidate gives the length of the parallel task Y as W's float.",
+        "2": "The candidate thinks a task that leads directly to Z must be critical."
+      },
+      "defence": "",
+      "revision": "63049968404d9c3ea86d59df13f787d94ae8a2b8645d920660bfb029173c184d",
+      "novice": "knowledge",
+      "rule": "Must know float: compare the parallel paths, 7 days against 3, to get 4.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLMS-MSCON-001": {
+      "mistakes": {
+        "0": "The candidate thinks finished work earns the contract price even without a license.",
+        "2": "The candidate thinks the builder may recover the benefit given to the owner as unjust enrichment.",
+        "3": "The candidate thinks lack of a license forfeits every claim, as some licensing laws provide."
+      },
+      "defence": "",
+      "revision": "8d37e5a93a0b53909ef3c729f7967626f09795cb7f859f3a2cfc2e4a9ebf3f5d",
+      "novice": "knowledge",
+      "rule": "Must know the consequence of building without a license in Mississippi; partial recovery of costs or value is as believable as recovering nothing.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLMS-MSCON-002": {
+      "mistakes": {
+        "0": "The candidate applies the reduced public retainage rate after half completion to a private job.",
+        "2": "The candidate thinks the traditional 10 percent retainage is still allowed on private work.",
+        "3": "The candidate thinks private owners are free to agree on retainage well above public rates."
+      },
+      "defence": "",
+      "revision": "5e3f16ba7614e8b6ed51f9f6e6ef3626a55042abf6ab150cf5f604041bff6beb",
+      "novice": "knowledge",
+      "rule": "Must know Mississippi's private retainage cap; the common 10% figure lures a beginner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSCON-003": {
+      "mistakes": {
+        "0": "The candidate applies the one-year general warranty to structural defects.",
+        "1": "The candidate thinks the two-year systems coverage of common private warranty plans is the structural term.",
+        "3": "The candidate thinks the ten-year structural term of common private warranty plans is the state rule."
+      },
+      "defence": "",
+      "revision": "400664b7ba896b780ddf8aa7e628f6193872879a4481b1cba21ee173042a305b",
+      "novice": "knowledge",
+      "rule": "Must know the warranty term for major structural defects under the new home warranty act; one, two, six and ten years all resemble warranty tiers.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSCON-004": {
+      "mistakes": {
+        "0": "The candidate thinks the warranty runs from the date the contract is signed.",
+        "2": "The candidate uses the completion date, which starts the six-year structural warranty.",
+        "3": "The candidate thinks the warranty can begin only when the buyer receives title."
+      },
+      "defence": "",
+      "revision": "1cceb577be2dcd6e70228dbcf83ada9135bb7e376d3af40dbe9eee1eebbfe6ff",
+      "novice": "knowledge",
+      "rule": "Has to know the Mississippi home warranty starts at the earlier of first occupancy or conveyance by deed (May 1); completion date April 10 and deed date June 15 are equally plausible to a beginner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-CON-004": {
+      "mistakes": {
+        "0": "The candidate thinks almost any sale over $100 must be in writing.",
+        "1": "The candidate halves the real figure and thinks the rule starts at $250.",
+        "2": "The candidate thinks the writing rule is reserved for sales of $1,000 or more."
+      },
+      "defence": "",
+      "revision": "fd01fc981001483cba072ad81172c7c255e8e4027c95a0fc9625e7f154548d4b",
+      "novice": "knowledge",
+      "rule": "Must know the UCC statute of frauds figure of $500.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLMS-CON-022": {
+      "mistakes": {
+        "0": "The candidate thinks assigning a contract also releases the party who assigns it.",
+        "1": "The candidate thinks changing a party means that the contract is cancelled.",
+        "3": "The candidate thinks everyone's approval of the change is what the law calls ratification."
+      },
+      "defence": "",
+      "revision": "cb9bc83a01f642f2c31bb99982296a162f277c47ee0b0c081695bb7f6a788851",
+      "novice": "knowledge",
+      "rule": "Must know the term novation as against assignment, rescission and ratification.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSORG-001": {
+      "mistakes": {
+        "1": "The candidate thinks a name is held for only two months while the formation papers are prepared.",
+        "2": "The candidate remembers the 120-day name reservation of older corporate name rules and applies it to an LLC today.",
+        "3": "The candidate thinks a name reservation runs on the same yearly cycle as the LLC annual report."
+      },
+      "defence": "",
+      "revision": "17fed3b36ede08c1094414f88f8d31860596692db8dece4b96b37b36c20eefbc",
+      "novice": "knowledge",
+      "rule": "Must know Mississippi statutory length of an initial LLC name reservation; 60, 120, 180 days and one year are all plausible periods and the stem gives no cue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-ORG-007": {
+      "mistakes": {
+        "0": "The candidate thinks limited liability makes the company a corporation for tax.",
+        "1": "The candidate thinks pass-through treatment means S corporation status without an election.",
+        "2": "The candidate applies the default for an LLC with two or more members."
+      },
+      "defence": "",
+      "revision": "26a01fa07fdb345770e476f11c88d2dd94bb1ca7425ad673a2b4c65260d3cda1",
+      "novice": "knowledge",
+      "rule": "Must know the default classification of a single-member LLC is disregarded entity.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLMS-MSRSK-001": {
+      "mistakes": {
+        "0": "The candidate thinks any employer with even one worker must insure.",
+        "1": "The candidate thinks coverage starts as soon as there is more than one worker.",
+        "2": "The candidate uses the three-employee threshold found in some other laws."
+      },
+      "defence": "",
+      "revision": "024c6360fefbe3b34c59720c1e00ceff1179442a1cd6b479e93637bc2fbe3ae1",
+      "novice": "knowledge",
+      "rule": "Must know Mississippi's five-employee workers' compensation threshold; 1, 2 and 3 are believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-MSRSK-002": {
+      "mistakes": {
+        "0": "The candidate gives the waiting period itself as the number of paid days.",
+        "2": "The candidate subtracts a three-day waiting period instead of five days.",
+        "3": "The candidate thinks the waiting period is paid back on any disability, not only one of 14 days or more."
+      },
+      "defence": "",
+      "revision": "6181c7c5072938e3337e5d6157a036541c00ffc49a9904bb6423157f1733f8d8",
+      "novice": "knowledge",
+      "rule": "Must know the waiting period and when it is paid back; 5, 7, 9 and 12 each follow from a different rule.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSRSK-003": {
+      "mistakes": {
+        "0": "The candidate confuses the 90-day notice or waiting period with the deadline for suit.",
+        "1": "The candidate uses the 180 days for a lien payment action as the bond deadline.",
+        "3": "The candidate applies the general three-year limit for contract claims to the bond."
+      },
+      "defence": "",
+      "revision": "de96bc2f6b2f87969b8c91b5abb7fd7971b15a0fb5f2195cc99806345e41788f",
+      "novice": "knowledge",
+      "rule": "Must know the limitation period for suit on a private-job payment bond; 90 days, six months, one and three years all look like deadlines.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-RSK-002": {
+      "mistakes": {
+        "0": "The candidate thinks the owner is the principal because the project belongs to it.",
+        "1": "The candidate thinks the protected owner is the surety, mixing up who gives and who receives the guarantee.",
+        "2": "The candidate treats a bond as an insurance policy and calls the protected party the insured."
+      },
+      "defence": "",
+      "revision": "7d4baf0a680857db42661d4f80bfa160ca1df84f12ca542b63a06929b06fd1d5",
+      "novice": "knowledge",
+      "rule": "Must know the surety terms: the protected party is the obligee; 'Insured' and 'Principal' attract a beginner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-MSSAF-001": {
+      "mistakes": {
+        "0": "The candidate thinks a call the day before digging is enough.",
+        "1": "The candidate uses the two working day notice common in other one-call laws.",
+        "3": "The candidate thinks a full working week of notice is required."
+      },
+      "defence": "",
+      "revision": "9cb1baab42e2fc86fdcdcd6d661ab92d86ab25e4479fd77af9783484766d9556",
+      "novice": "knowledge",
+      "rule": "Must know the Mississippi 811 advance notice period in working days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSSAF-002": {
+      "mistakes": {
+        "0": "The candidate uses the 18 inches alone and ignores the marked diameter.",
+        "2": "The candidate uses a fixed 24-inch zone, as some other digging laws do.",
+        "3": "The candidate adds the full diameter of the pipe instead of half."
+      },
+      "defence": "",
+      "revision": "6acc7bfe4a053462c12b741ef6c014690ac64ac632afe70496a60a67c7e49fd3",
+      "novice": "knowledge",
+      "rule": "Must know Mississippi's tolerance-zone width and that half the pipe diameter is added to it; 18, 22, 24 and 26 all come from plausible sums.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-SAF-003": {
+      "mistakes": {
+        "0": "The candidate confuses log entry with the 24-hour report of an inpatient hospitalization.",
+        "2": "The candidate thinks the log is updated once a month.",
+        "3": "The candidate thinks cases are entered when the annual summary is prepared."
+      },
+      "defence": "",
+      "revision": "54596a736b55116c0a0d1496150687de305cbd4332a7d5378f3e2140442ca6e7",
+      "novice": "knowledge",
+      "rule": "Must know the seven-calendar-day OSHA 300 entry rule; 24 hours is a lure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-SAF-018": {
+      "mistakes": {
+        "0": "The candidate thinks the notice is valid for only one month.",
+        "2": "The candidate confuses the outer limit with the seven-day lead required when the pamphlet is mailed.",
+        "3": "The candidate thinks the pamphlet may be given up to three months ahead."
+      },
+      "defence": "",
+      "revision": "cd41d92ea94e10fd7838428b37f149b8b55dc1badcf042e8d89cc4521bec67af",
+      "novice": "knowledge",
+      "rule": "Must know the pamphlet may be delivered at most 60 days before renovation; 7, 30 and 90 are equally reasonable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-SAF-020": {
+      "mistakes": {
+        "0": "The candidate thinks any site of half an acre needs its own permit.",
+        "1": "The candidate uses the original five-acre threshold for large construction activity.",
+        "3": "The candidate thinks only large developments of ten acres or more need a stormwater permit."
+      },
+      "defence": "",
+      "revision": "16044e02965bb904945ac8c9933b4e87400a21a2f912fea9abc4b1dd6d5fba52",
+      "novice": "knowledge",
+      "rule": "Must know the one-acre NPDES construction threshold; the four acreages give no cue.",
+      "pick": 2,
+      "why": "K"
+    }
+  }
+}

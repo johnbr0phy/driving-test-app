@@ -1,0 +1,1568 @@
+{
+  "author": "builder-realestatebroker-ct",
+  "novice": "novice-realestatebroker-ct",
+  "choices": "choices-realestatebroker-ct",
+  "reviewer": "reader-realestatebroker-ct",
+  "items": {
+    "REBRCT-PROP-011": {
+      "mistakes": {
+        "0": "The learner mixes up the two reference lines and counts ranges from the line that numbers townships north and south.",
+        "1": "The learner assumes ranges are measured from the horizontal township lines that cross them.",
+        "3": "The learner thinks the count starts from the nearest section line because sections are numbered inside each township."
+      },
+      "defence": "All four are real survey lines, and the base line is an equal partner of the meridian. Only knowing which axis runs north and south ties east or west counting to the meridian.",
+      "revision": "c5a55d965a2b0fbac42c12e12933ea766dea6cdc576ca42c1d7281a2bbd620b0",
+      "novice": "knowledge",
+      "rule": "Must know ranges are numbered from the principal meridian.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRCT-PROP-041": {
+      "mistakes": {
+        "0": "The learner halves the forty-acre piece twice by treating W 1/2 as another quarter.",
+        "2": "The learner stops at the quarter of a quarter and forgets to take the west half.",
+        "3": "The learner uses only one of the two NE 1/4 calls and halves a 160-acre quarter section."
+      },
+      "defence": "",
+      "revision": "80227f66ba061a664f759183be3839f5317a0ea520faaafe68ffd06e909f334e",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres and apply the fractions.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRCT-TITLE-041": {
+      "mistakes": {
+        "1": "The learner applies the general survivorship rule that a dead joint tenant's interest and its liens vanish.",
+        "2": "The learner believes a mortgage signed by one co-owner attaches to the entire property once the survivor takes it all.",
+        "3": "The learner thinks the lender loses its security when the borrower dies and must claim against the estate."
+      },
+      "defence": "",
+      "revision": "d980d1c1026277baae5b0056fd6212c4fa73c1a332de12ec263469a9928a0369",
+      "novice": "knowledge",
+      "rule": "Must know how Connecticut treats one joint tenant's mortgage when that tenant dies.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRCT-PROP-024": {
+      "mistakes": {
+        "0": "The learner confuses losing the separate benefited parcel with the easement becoming a personal right.",
+        "1": "The learner applies the rule that an appurtenant easement runs with the land on every sale, even to the benefited owner.",
+        "3": "The learner thinks a right over land one now owns shrinks to a permission that can be withdrawn."
+      },
+      "defence": "",
+      "revision": "4ad21c123866bf9d22f84cc92cb054791c830ce7d6281fa4cd2a1638756b9009",
+      "novice": "knowledge",
+      "rule": "One has to know that an easement ends by merger when one owner holds both lots; 'stays as before' remains believable without it.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRCT-PROP-042": {
+      "mistakes": {
+        "0": "The learner takes the thirty days for serving the owner as the deadline for lodging the certificate.",
+        "1": "The learner borrows the sixty-day notice period familiar from other lien laws.",
+        "3": "The learner confuses lodging the certificate with the longer one-year time to foreclose on the lien."
+      },
+      "defence": "",
+      "revision": "e4b3cb12bb8ab8424eb0e620642b5f19cb43a009edb457e59ebdf83e816e9519",
+      "novice": "knowledge",
+      "rule": "Must know the Connecticut mechanic's lien filing period.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRCT-PROP-043": {
+      "mistakes": {
+        "1": "The learner ranks liens by recording date, so the June mortgage beats the July certificate.",
+        "2": "The learner thinks claims that arise in the same construction period are paid pro rata.",
+        "3": "The learner applies a notice test under which the lender loses only if it knew of the work."
+      },
+      "defence": "First to record wins is the usual priority rule and points to the mortgage. The key goes against it and needs the relation-back rule to the start of work.",
+      "revision": "f3964abf6b4092b0f5c962ed283af15c7631332e336bd205fb322d2d96dc9b84",
+      "novice": "knowledge",
+      "rule": "Must know a mechanic's lien relates back to the start of work.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRCT-TITLE-004": {
+      "mistakes": {
+        "0": "The learner reads the ownership percentage as a right to that percentage of the ground.",
+        "2": "The learner believes the majority owner controls which part a minority owner may use.",
+        "3": "The learner believes co-owners must all agree before any one of them may use the land."
+      },
+      "defence": "The figures in the stem pull a beginner toward 30% of the farm. Unity of possession, regardless of share size, has to be known to choose all of it.",
+      "revision": "036fb05056558eb6e3b56d86d45db8ffab3e987c3701dc12ab33b4be12fe2e9a",
+      "novice": "knowledge",
+      "rule": "Must know unity of possession: any tenant in common may use the whole.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRCT-TITLE-042": {
+      "mistakes": {
+        "0": "The learner confuses a cooperative with a condominium, where each owner has a deed to a unit.",
+        "1": "The learner thinks shared ownership of the building means the residents are co-tenants on the deed.",
+        "2": "The learner thinks the lender on the blanket mortgage keeps title until the loan is paid."
+      },
+      "defence": "Each choice names a possible title holder and the condominium answer is the common belief. The learner must know what separates a cooperative from a condominium.",
+      "revision": "960f3f647ef50ef388f3a3974fcd35b2bc244e40d8e6f7d29e314a7c967a70ac",
+      "novice": "knowledge",
+      "rule": "Must know a cooperative association holds title and residents hold shares.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRCT-PROP-044": {
+      "mistakes": {
+        "0": "The learner treats loss of a nonconforming use like a public hearing decided by neighbors' opposition.",
+        "2": "The learner thinks the use stays lawful until the zoning map itself is redrawn.",
+        "3": "The learner thinks the town must first give the owner notice and a chance to reopen."
+      },
+      "defence": "Vacancy for a fixed period ends such uses in many places, so the listed procedures all look possible. The intent element comes from the Connecticut statute.",
+      "revision": "014941603967e89cbccf11860dbffdc87a9ca5b837c2e969724f448c9ff61ae3",
+      "novice": "knowledge",
+      "rule": "Must know ending a nonconforming use requires intent to abandon, not just nonuse.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRCT-PROP-045": {
+      "mistakes": {
+        "0": "The learner believes a new deed resets the lot to the ordinary zoning rules.",
+        "1": "The learner treats the variance as a personal privilege of the person who applied for it.",
+        "2": "The learner thinks a variance works like a license that needs agency consent to transfer."
+      },
+      "defence": "A permit granted to an applicant is easily taken as personal, and board approval of a successor sounds prudent. Knowing that variances attach to land is needed.",
+      "revision": "2505ed2b8892bbaf84d5523637186dd00dec346d0576f2e7d5e9ff64cd90d4c1",
+      "novice": "knowledge",
+      "rule": "Must know a variance runs with the land.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRCT-PROP-020": {
+      "mistakes": {
+        "1": "The learner uses the five-year period that applied before the statute was shortened.",
+        "2": "The learner borrows a ten-year period from general limitation rules for land disputes.",
+        "3": "The learner borrows the fifteen-year period for adverse possession or prescriptive easements."
+      },
+      "defence": "",
+      "revision": "b94a52fd3bb42282f287a275e28471f047ca33cfe8edaa41d7f874a8f63dd731",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut's enforcement time limit for setback violations; three, five, ten and fifteen years are all plausible and nothing in the stem points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-PROP-046": {
+      "mistakes": {
+        "0": "The learner confuses this remedy with the seven-day right to cancel that exists even when a report was given.",
+        "1": "The learner assumes the revocation period is one year, like many consumer claims.",
+        "2": "The learner confuses revocation with the three-year period for bringing suits under the same act."
+      },
+      "defence": "",
+      "revision": "3d73a79b1b7c4e69b562cc2d24bef5d9ca12c1729494b67bbc9a3de1310f3df9",
+      "novice": "knowledge",
+      "rule": "Must know the two-year revocation right under the Interstate Land Sales Act.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-VALUE-019": {
+      "mistakes": {
+        "0": "The learner slips a decimal and treats the 1.5 point rise as a 15% fall in value.",
+        "1": "The learner takes the rate's 25% rise and applies it as a 25% fall in the old value.",
+        "3": "The learner computes the value at the new rate and gives it as the loss."
+      },
+      "defence": "The amounts are all in a believable range and each follows from a different percentage slip. Two capitalizations and a subtraction are needed to reach the loss.",
+      "revision": "0b971e424e47e6b7b75668ae0c8c02313bf2c3eb8d485d7750b85f2067838fd1",
+      "novice": "knowledge",
+      "rule": "Must know value equals NOI divided by cap rate.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-VALUE-041": {
+      "mistakes": {
+        "0": "The learner does not know the fee must be credited and charges the full commission.",
+        "1": "The learner takes the $300 off the sale price before applying the 5% rate.",
+        "2": "The learner adds the fee on top of the commission although it was already paid."
+      },
+      "defence": "",
+      "revision": "8f08ae0ea071913e763dcdcc6cdc4252f9d6ab4ce42b0c8e3e8e71b59b5d26f8",
+      "novice": "knowledge",
+      "rule": "Must know the Connecticut rule that the market analysis fee is credited against the commission.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-VALUE-042": {
+      "mistakes": {
+        "0": "The learner depreciates the land together with the building.",
+        "1": "The learner stops at the depreciated building and leaves out the land.",
+        "3": "The learner adds the land to the new cost and forgets the depreciation."
+      },
+      "defence": "Every amount comes from the same inputs with one step wrong, so size gives nothing away. The learner must know that land is added and is not depreciated.",
+      "revision": "33c19d68b1aad96d2398ffba3e543468c7e5fc52fb65263eb3072695691ca1f1",
+      "novice": "knowledge",
+      "rule": "Must know to depreciate only the building and then add land value.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-VALUE-006": {
+      "mistakes": {
+        "0": "The learner computes the net value after clearing and assumes redevelopment must be the best use.",
+        "2": "The learner uses the cleared value without subtracting the demolition cost.",
+        "3": "The learner adds the clearing cost to the cleared value instead of subtracting it."
+      },
+      "defence": "",
+      "revision": "19ed66827610acc205b29387eca6d90a883693498c396ab1aeb5294994b52e7d",
+      "novice": "knowledge",
+      "rule": "Must compare value as used with cleared value net of clearing cost (highest and best use).",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-VALUE-020": {
+      "mistakes": {
+        "0": "The learner thinks the fifteen years are how long the renovated house still has to serve.",
+        "2": "The learner takes any age given to a house as its actual age and overlooks the stated forty years.",
+        "3": "The learner thinks an age matched to similar houses measures how long such houses last in all."
+      },
+      "defence": "All four are real appraisal terms for ages and lives, and chronological age is the everyday meaning of a house's age. The learner must know that condition compared with competing houses sets effective age.",
+      "revision": "c78587408e1af0db88f6422e15d5703c3d6d4b5bddd2f42e2b719350678f267d",
+      "novice": "knowledge",
+      "rule": "One has to know the term effective age as distinct from chronological age and economic life; the stem does not echo the wording.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-VALUE-009": {
+      "mistakes": {
+        "0": "The learner thinks the appraiser compares what can be seen on inspection day.",
+        "1": "The learner thinks a change between sale and inspection is handled by averaging the two conditions.",
+        "2": "The learner confuses a comparable's sale condition with an as-completed value used for proposed work."
+      },
+      "defence": "The stem names June and the appraiser sees the new kitchen, so the June condition is tempting. The learner must know that a comparable is judged as it stood when its price was paid.",
+      "revision": "5e857ea26fce688979f50f391f3ee76e3fa310d3d862e996ab67f065a24ae33d",
+      "novice": "knowledge",
+      "rule": "One has to know a comparable is judged as it was when it sold, since that is what its price paid for; 'In June' keeps the June condition tempting for a beginner.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRCT-FIN-041": {
+      "mistakes": {
+        "0": "The learner confuses the Loan Estimate with the Closing Disclosure and its three-day rule.",
+        "1": "The learner assumes one business week is the waiting period.",
+        "2": "The learner confuses it with the ten business days for which estimated terms stay open."
+      },
+      "defence": "",
+      "revision": "0cfdc6859db8692c7d4a00a525945387fa05762f7ead3dc2f72349062c42cc49",
+      "novice": "knowledge",
+      "rule": "Must know the seven business day Loan Estimate timing for mailing.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-FIN-042": {
+      "mistakes": {
+        "1": "The learner thinks the remedy is only a refund of the charge.",
+        "2": "The learner thinks the penalty is double rather than three times the charge.",
+        "3": "The learner confuses the criminal fine cap with the civil liability to the buyer."
+      },
+      "defence": "The amounts are all credible and $10,000 is a real figure in the same section. Only the treble measure of liability selects $2,700.",
+      "revision": "de0b2410daded07818280a4cec6939c72a042189206333a05d5b063c94a271c9",
+      "novice": "knowledge",
+      "rule": "Must know RESPA damages are three times the charge.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-FIN-043": {
+      "mistakes": {
+        "1": "The learner uses 78%, the point of automatic termination, instead of the borrower's request.",
+        "2": "The learner assumes a quarter of the value must be paid off before insurance can go.",
+        "3": "The learner assumes a 10% equity stake is enough to ask."
+      },
+      "defence": "Each figure is a round loan-to-value share, including the real 78% automatic trigger. Knowing which share allows a request is needed.",
+      "revision": "17f5f403bbec43dfd79ebb77a1fc9cb1983f0fe375d304f9aa057d767f697849",
+      "novice": "knowledge",
+      "rule": "Must know cancellation may be requested at 80% of original value.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-FIN-044": {
+      "mistakes": {
+        "0": "The learner thinks a private seller may not lock a rate for so long.",
+        "2": "The learner thinks any adjustable rate defeats the exemption, even one fixed for five years.",
+        "3": "The learner thinks tying the rate to a public index makes the seller a lender."
+      },
+      "defence": "",
+      "revision": "d7053ac7c76a545651ae9747abc4bee30e9cd0a5d1df2de937d70137285cf8ed",
+      "novice": "knowledge",
+      "rule": "Must know the seller-financer exemption forbids a balloon payment.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRCT-FIN-045": {
+      "mistakes": {
+        "0": "The learner takes the fifteen-day minimum before the hearing as the filing deadline.",
+        "1": "The learner borrows the ninety-day period used for mechanic's liens.",
+        "3": "The learner assumes a creditor has a full year to pursue the shortfall."
+      },
+      "defence": "Four ordinary periods are offered and fifteen days is a real number in the same statute. The Connecticut deadline must be known.",
+      "revision": "d90db415a7eb5682ef82d31d23cd0c2afe06397e09ddb1187528d1951efafedc",
+      "novice": "knowledge",
+      "rule": "Must know the Connecticut deficiency judgment motion period after strict foreclosure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-FIN-046": {
+      "mistakes": {
+        "1": "The learner thinks the cooling-off right protects home buyers on their purchase loan.",
+        "2": "The learner thinks any loan on a house the borrower owns can be rescinded.",
+        "3": "The learner thinks every refinance of a home reopens the right to rescind."
+      },
+      "defence": "",
+      "revision": "2d57536280addc5a726127f1ce831b489d64e6d3445084c81ef6efeabbbc4664",
+      "novice": "knowledge",
+      "rule": "Must know which loans carry TILA rescission and which are excluded.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRCT-FIN-019": {
+      "mistakes": {
+        "0": "The learner adds the margin to the index at closing instead of the current index.",
+        "2": "The learner adds the half-point index rise to the current index and leaves out the margin.",
+        "3": "The learner adds the margin and then the half-point index rise a second time."
+      },
+      "defence": "All four rates are close and each results from a specific mix of the figures. The rule that only the index moves is needed to reach 6.25%.",
+      "revision": "c85542b6a9a4e8595a192ea4113a2632538616c6e30bfcf92bc8616d7962a9fd",
+      "novice": "knowledge",
+      "rule": "Must know the new rate is current index plus margin.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-AGENCY-041": {
+      "mistakes": {
+        "0": "The learner thinks paying money always makes an oral land agreement binding.",
+        "1": "The learner confuses the two-witness rule for deeds with proof of an oral lease.",
+        "3": "The learner treats an application signed by the tenant as the written lease."
+      },
+      "defence": "A paid deposit is the popular belief about what binds a lease. The occupancy condition in the Connecticut statute must be known.",
+      "revision": "fc2fc7b92e5f44dfb0c43e1030a2e74195fe037ce88048e62802268306509216",
+      "novice": "knowledge",
+      "rule": "Must know part performance (taking possession) removes the writing requirement.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRCT-AGENCY-042": {
+      "mistakes": {
+        "0": "The reader applies Connecticut's limit for unperformed oral contracts to a signed written one.",
+        "1": "The reader applies the four-year limit for sales of goods to a sale of land.",
+        "3": "The reader thinks contracts about land get a longer period than ordinary written contracts."
+      },
+      "defence": "",
+      "revision": "f10126c5b4f56884259bcb2590be8a690d8596f5ba60feedc3548358c3885459",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut's limitation period for suit on a written contract; all four year counts are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-AGENCY-006": {
+      "mistakes": {
+        "0": "The learner thinks an offer stays open to its stated deadline whatever the seller replies.",
+        "1": "The learner thinks written notice lets the seller fall back on the first price.",
+        "2": "The learner thinks the fate of the deposit controls whether the offer survives."
+      },
+      "defence": "",
+      "revision": "ede28a3e83d6414ad50a6f47589bed4e5c01b719d19ea338033d22b01fff3ffe",
+      "novice": "knowledge",
+      "rule": "Must know a changed term is a counteroffer that ends the original offer.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRCT-AGENCY-008": {
+      "mistakes": {
+        "0": "The learner thinks a promise to hold an offer open binds the person who made it.",
+        "1": "The learner thinks a promise to hold an offer open is an option even with no payment.",
+        "2": "The learner thinks an offer can be withdrawn only by agreement, like ending a contract."
+      },
+      "defence": "Fairness suggests that a promise to keep an offer open should bind. The need for consideration has to be known to accept withdrawal on day two.",
+      "revision": "31d17f1fdd0afff999655c6bcdcc23f5864b636d83e6ac95aeefecab7cdeee9a",
+      "novice": "knowledge",
+      "rule": "Must know an unpaid promise to hold an offer open is not binding.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRCT-AGENCY-010": {
+      "mistakes": {
+        "1": "The learner overlooks the release and treats any change of buyer as an assignment.",
+        "2": "The learner sees only the ending of the first buyer's duty and not the replacement contract.",
+        "3": "The learner confuses replacing a party with stepping into a creditor's rights after paying a debt."
+      },
+      "defence": "All four are legal terms for changes in parties or duties, and assignment is the familiar one. The release is the detail that needs the doctrine.",
+      "revision": "42e809df9a9cbd95fe14845cff2621991f12df6d65b42692feb8adbc77d53749",
+      "novice": "knowledge",
+      "rule": "Must know the term novation as distinct from assignment, rescission and subrogation.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-AGENCY-004": {
+      "mistakes": {
+        "0": "The learner thinks fraud always makes a contract void from the beginning.",
+        "1": "The learner thinks the party who committed the fraud may also cancel.",
+        "3": "The learner confuses a voidable contract with one that no court will enforce."
+      },
+      "defence": "",
+      "revision": "16b14fbde3b4df1060f12ebee0c7134622cfeeeb702169d49ae5aa255cd1bf0a",
+      "novice": "knowledge",
+      "rule": "Must know fraud makes the contract voidable by the deceived party only.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-AGENCY-043": {
+      "mistakes": {
+        "0": "The learner reads the insurance exception as covering property insurance as well.",
+        "1": "The learner thinks every adverse letter from a mortgage lender is excepted.",
+        "2": "The learner confuses a scheduled final payment with acceleration after a default."
+      },
+      "defence": "All four are serious lender or insurer notices. The insurance choice sits next to a real exception, so the statutory list has to be known.",
+      "revision": "288d18ccb233e3a7ce628eb98e1fda4a610d53c0a2c0537dada2f727807256bd",
+      "novice": "knowledge",
+      "rule": "Must know E-SIGN's carve-outs include right-to-cure and default notices on a primary residence; homeowner's insurance cancellation and balloon or modification notices sound equally serious.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRCT-AGENCY-044": {
+      "mistakes": {
+        "0": "The learner thinks acceptance counts only when the letter reaches the person who made the offer.",
+        "2": "The learner thinks a withdrawal wins if it arrives before the acceptance letter does.",
+        "3": "The learner thinks a written offer can be withdrawn only in writing."
+      },
+      "defence": "Common sense says the first message received wins, which leads to no contract. The mailbox rule is needed to date the contract to Monday.",
+      "revision": "68034f0d43439210f0f7f8cb17c8c448051460f0ffad51f7ed077a6a652a879d",
+      "novice": "knowledge",
+      "rule": "One has to know the mailbox rule: an authorized mailed acceptance forms the contract when sent, before the later phone withdrawal.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-AGENCY-045": {
+      "mistakes": {
+        "1": "The learner thinks an offer lives on until the other side learns of the death.",
+        "2": "The learner confuses an unaccepted offer with a completed contract that binds an estate.",
+        "3": "The learner thinks heirs can keep the offer alive once they are informed."
+      },
+      "defence": "Protection for an innocent seller who did not know seems fair and is tempting. The rule that death alone ends an offer must be known.",
+      "revision": "9aba5539c5fdf7350e70af540b7ad4ba7b8b39b92d9115b324394c4b53eec446",
+      "novice": "knowledge",
+      "rule": "Must know the offeror's death ends an offer even if the offeree is unaware.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRCT-AGENCY-046": {
+      "mistakes": {
+        "0": "The learner takes executed in its everyday sense of signed.",
+        "2": "The learner thinks only the seller has a duty until closing.",
+        "3": "The learner thinks either side can back out freely until closing."
+      },
+      "defence": "Signed documents are called executed in everyday office speech, so A is a strong trap. The performance meaning of the pair must be known.",
+      "revision": "d771acc07a8fe1aea851a886a97f3874860bf73fb43ec7c844a250a678bd7d5c",
+      "novice": "knowledge",
+      "rule": "Must know the term executory.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRCT-AGENCY-047": {
+      "mistakes": {
+        "1": "The learner thinks the amount can be left to the lender because the price is stated.",
+        "2": "The learner thinks the repayment term is a detail between buyer and lender only.",
+        "3": "The learner thinks the closing date makes a separate commitment deadline unnecessary."
+      },
+      "defence": "",
+      "revision": "e8d53a247f758f51afa9af27fa16387ef668598c93b77f459257d9b8aa6c55d0",
+      "novice": "knowledge",
+      "rule": "Must know the statutory contents of a Connecticut mortgage contingency clause.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRCT-AGENCY-048": {
+      "mistakes": {
+        "0": "The reader believes a lease is a personal agreement that dies with the landlord, as an agency or a license would.",
+        "1": "The reader knows leases over one year must be recorded but thinks an unrecorded one is void against everyone, heirs included.",
+        "2": "The reader thinks an unrecorded long lease is cut down to the one-year term that needs no recording, even against the landlord's heirs."
+      },
+      "defence": "The options show that recording and heirs matter but not which way the rule runs: B states a real recording rule just as firmly, and only someone who knows section 47-19 excepts heirs can reject it.",
+      "revision": "a06fd2605f377549233e284954f92b6238419dba845f022c121bf178221e3d9f",
+      "novice": "knowledge",
+      "rule": "Must know that an unrecorded lease over one year still binds the lessor and heirs, with recording protecting only against third parties.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRCT-AGENCY-049": {
+      "mistakes": {
+        "0": "The learner thinks an oral promise is barred because land contracts must be in writing.",
+        "2": "The learner thinks the promise fails because it was made too long before the contract.",
+        "3": "The learner thinks the oral promise fails because it did not match the written offer."
+      },
+      "defence": "",
+      "revision": "0b71142c7a2e6707ac69f82a31e416737cf79d060feec1e8d12f73e5a35954d7",
+      "novice": "knowledge",
+      "rule": "Must know the name of the parol evidence rule.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRCT-AGENCY-050": {
+      "mistakes": {
+        "0": "The reader looks only at the ten-month term and misses that a renewal option alone brings the lease under the recording rule.",
+        "1": "The reader thinks a buyer always inherits existing tenants, whether or not the lease was recorded or known.",
+        "3": "The reader reaches the right result from a wrong threshold, thinking the line is six months when it is one year."
+      },
+      "defence": "",
+      "revision": "59b4ed887d6b339fedebc86e907e7af034e069d057c20316eae920a67cf7a75e",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut's lease recording threshold (over one year) and how it treats a ten-month lease with a renewal option; both yes and no have credible reasons.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRCT-AGENCY-016": {
+      "mistakes": {
+        "0": "The learner thinks a listing runs its full written term like an ordinary contract.",
+        "1": "The learner thinks the executor steps into the listing as the new principal.",
+        "3": "The learner thinks the estate must send a cancellation before authority stops."
+      },
+      "defence": "A fixed six-month term suggests that the listing keeps running, and an executor taking over is believable. Termination by operation of law must be known.",
+      "revision": "0ad49db898f245aefa2208930f00b724ada9d13b316cbf5be4b7039c80d984bb",
+      "novice": "knowledge",
+      "rule": "One has to know a listing is a personal agency that ends on the principal's death; passing to the executor or running out the term both sound plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRCT-AGENCY-021": {
+      "mistakes": {
+        "0": "The learner confuses holding money in the wrong account with spending it.",
+        "2": "The learner thinks any use of the firm's account must be a hidden gain to the broker.",
+        "3": "The learner thinks no harm means no violation."
+      },
+      "defence": "Conversion is the usual confusion and the no-harm choice is what a beginner expects. The deposit itself as the violation has to be known.",
+      "revision": "c6f8f79109c92ffc5e9d65212c88fd4b4cfbbb176e943e9981b81749df492eae",
+      "novice": "knowledge",
+      "rule": "Must know commingling versus conversion.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRCT-AGENCY-023": {
+      "mistakes": {
+        "1": "The learner thinks the owner's statement gave actual permission even above the cap.",
+        "2": "The learner thinks the owner's silence after the order counts as approval.",
+        "3": "The learner thinks a private limit binds outsiders who were not told of it."
+      },
+      "defence": "The private cap makes no authority above $500 look right, and express authority also fits part of the facts. The viewpoint of the third party is what must be known.",
+      "revision": "c9a4c6bd459b44e1e3b7942f79214e10681d11ab06af29299ee6af160d8b0396",
+      "novice": "knowledge",
+      "rule": "Must know apparent authority versus private limits on actual authority.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRCT-AGENCY-028": {
+      "mistakes": {
+        "0": "The learner thinks living apart is enough to end a spouse's authority.",
+        "2": "The learner thinks the marriage is final only after the appeal period and authority lasts until then.",
+        "3": "The learner thinks authority lasts until the court dissolves the marriage."
+      },
+      "defence": "",
+      "revision": "0269449d7c413736850908a9d677f120e203d2a1c812fd89765deee0137a7d66",
+      "novice": "knowledge",
+      "rule": "Needs to know that under Connecticut's Uniform Power of Attorney Act a spouse agent's authority ends when the divorce action is filed, unless the document says otherwise. The intuitive beginner pick is the judge granting it, and no stem wording or option pattern points to filing.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRCT-AGENCY-031": {
+      "mistakes": {
+        "1": "The learner thinks the word irrevocable in a contract takes away the principal's power to revoke.",
+        "2": "The learner thinks a fixed term removes the power to revoke, not just the right to do so without damages.",
+        "3": "The learner thinks money an agent has spent gives the agent an interest in the property itself."
+      },
+      "defence": "The contract that calls itself irrevocable is the natural pick, and a long term or money already spent also sounds binding. The learner must know that only an interest in the property removes the power to revoke.",
+      "revision": "897855c871c8b08140c7ae795d45faee34383049e13e99c42ef403e0af214ca4",
+      "novice": "knowledge",
+      "rule": "One has to know an agency coupled with an interest cannot be revoked; a contract merely labelled irrevocable is an equally tempting pick.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRCT-AGENCY-025": {
+      "mistakes": {
+        "0": "The learner thinks ratification relates back even after the buyer has left.",
+        "1": "The learner thinks the only question is whether the approval was in writing.",
+        "3": "The learner thinks an unauthorized act can never be adopted later."
+      },
+      "defence": "",
+      "revision": "84ea68bc6330ca93d490a627a4684c0c052e7461982eb4714c7e897ae0fe3c8a",
+      "novice": "knowledge",
+      "rule": "Must know a third party's withdrawal before ratification defeats it, despite the relation-back rule that makes C tempting.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-AGENCY-051": {
+      "mistakes": {
+        "1": "The learner assumes a six-month grace period after the closing date.",
+        "2": "The learner applies the eighteen-month limit meant for contracts with no closing date.",
+        "3": "The learner confuses the interest in land with the six years to sue on a written contract."
+      },
+      "defence": "The dates match six months, a year, eighteen months and six years, of which two are real Connecticut periods for other cases. The correct rule for a dated contract must be known.",
+      "revision": "d6f16877d317eb7e3a00e5fd5c4b5d1fdf52b0c80b84d3cbb65833599724c6f5",
+      "novice": "knowledge",
+      "rule": "Must know the statutory period after the contract closing date at which the buyer's recorded interest expires.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-AGENCY-052": {
+      "mistakes": {
+        "0": "The learner thinks the commission is split when the owner does the work.",
+        "1": "The learner thinks the broker only recovers costs when it did not find the buyer.",
+        "2": "The learner confuses this listing with an exclusive agency, where an owner's own sale is free."
+      },
+      "defence": "",
+      "revision": "6f266c6547512b6ca3d71289be689102eeed7bfd10dd93da93ef892d67d2157d",
+      "novice": "knowledge",
+      "rule": "Must know exclusive right-to-sell pays commission even on the owner's own sale.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-AGENCY-053": {
+      "mistakes": {
+        "0": "The learner confuses an open listing with an exclusive right to sell.",
+        "2": "The learner thinks an open listing lets the owner sell to anyone free of commission, even the broker's prospect.",
+        "3": "The learner thinks a broker must write the contract to earn the fee."
+      },
+      "defence": "",
+      "revision": "2a49fe60ec23c31f2a9d01aa4657a454cbb7d044ae80f46a5f7b9b14a0e79a09",
+      "novice": "knowledge",
+      "rule": "One has to know that an open-listing broker who is the procuring cause earns the fee even if the owner closes directly; 'open listing lets the owner sell' is a strong trap.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRCT-AGENCY-054": {
+      "mistakes": {
+        "0": "The reader confuses when a commission is usually paid, at closing, with when it is earned.",
+        "1": "The reader thinks a buyer is not able to purchase, and so nothing is earned, until a lender commits.",
+        "2": "The reader thinks a signed sale contract is always needed, even when the buyer meets the terms the seller already set in the listing."
+      },
+      "defence": "The options are four ordinary milestones of a sale, and everyday experience points to closing; picking the earliest one takes knowledge of the ready, willing and able rule.",
+      "revision": "db40e99ae53fcc53c04855ea044613a3229dcfa4f1857e2b69cebc2f3d5f0f4a",
+      "novice": "knowledge",
+      "rule": "Must know the default rule that commission is earned on producing a ready, willing and able buyer; closing and acceptance are tempting alternatives.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRCT-ENV-003": {
+      "mistakes": {
+        "0": "The learner confuses it with three-day cancellation rights.",
+        "1": "The learner assumes one week, the usual home inspection period.",
+        "2": "The learner assumes a month, like a loan contingency."
+      },
+      "defence": "",
+      "revision": "cebf046d652dd91b4e17fda53fe77eee669e356ead1e83801ff5ace7f459aa52",
+      "novice": "knowledge",
+      "rule": "Must know the federal default lead inspection period for pre-1978 homes is 10 days.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-ENV-008": {
+      "mistakes": {
+        "1": "The learner takes the average indoor level, a little above 1, as the action level.",
+        "2": "The learner thinks a two-digit reading is needed before action.",
+        "3": "The learner thinks action is needed only at a very high level that calls for urgent work."
+      },
+      "defence": "The four levels are evenly believable and no wording favors one. The federal action level is a memorized figure.",
+      "revision": "5245e10b7b1c64cca56fa9ed9030c482f79545dfd891402554319e2c65548493",
+      "novice": "knowledge",
+      "rule": "Must know the EPA radon action level of 4 pCi/L.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-ENV-014": {
+      "mistakes": {
+        "0": "The learner thinks an innocent landowner is anyone who did not cause the pollution.",
+        "1": "The learner thinks the neighbor protection covers any buyer who did not pollute.",
+        "3": "The learner thinks knowledge before purchase bars every defense."
+      },
+      "defence": "Knowledge seems to defeat all protection, and innocent landowner sounds right for someone who did not pollute. Which defense tolerates knowledge has to be known.",
+      "revision": "5ca66a797650f96e96f807c584cf4513a2b607a93570f6046f6c6943e38ae474",
+      "novice": "knowledge",
+      "rule": "Must know which CERCLA defence allows knowledge of contamination.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRCT-ENV-041": {
+      "mistakes": {
+        "0": "The learner thinks the moderate hazard letter marks the high risk area.",
+        "1": "The learner reads the letters as rising in danger from A to C.",
+        "3": "The learner thinks D stands for the most dangerous zone when it means undetermined."
+      },
+      "defence": "The letters carry no hint about risk and D for danger is a natural guess. The federal zone codes must be known.",
+      "revision": "32ba0bc6ee3e94a7ae58a010ffe4bbf2a01b37052eff6e107e01277f844602fe",
+      "novice": "knowledge",
+      "rule": "Must know zones starting with A are special flood hazard areas.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRCT-ENV-042": {
+      "mistakes": {
+        "0": "The learner assumes one year is enough because the deal is finished.",
+        "2": "The learner confuses it with the five-year retention rule for settlement disclosures.",
+        "3": "The learner applies the broker's seven-year state record rule to the federal form."
+      },
+      "defence": "The five and seven-year choices are real retention periods for other real estate records. The federal lead rule's own period must be known.",
+      "revision": "5cbee1791e6eae76daf459ef352d03407147b5eb7f9791e2a737bb88dd5f543a",
+      "novice": "knowledge",
+      "rule": "Must know the federal lead paint disclosure retention period; all year counts are plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-PRACT-032": {
+      "mistakes": {
+        "0": "The learner thinks senior tenants may be asked for only half a month.",
+        "1": "The learner assumes a one and a half month limit.",
+        "2": "The learner applies the two-month limit and overlooks the tenant's age."
+      },
+      "defence": "Two months is the general limit and the best known figure. The special limit from age 62 must be known to use the age in the stem.",
+      "revision": "68093130d447ab0a77be4d4f871cdeb8a96a13152e9a2e39064be03663dc704b",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut limits the deposit to one month for tenants 62 or older, versus two months otherwise.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRCT-PRACT-012": {
+      "mistakes": {
+        "0": "The learner subtracts the deposit in transit as well as the checks.",
+        "2": "The learner thinks the bank statement is always the right book balance.",
+        "3": "The learner adds the checks and subtracts the deposit, reversing both adjustments."
+      },
+      "defence": "Each figure results from a different sign error with the same three numbers. The direction of both adjustments must be understood.",
+      "revision": "ffcb102614ebe9955dcceee5412618afeef9e6b1c0d39d83ddbfa1ab05785734",
+      "novice": "knowledge",
+      "rule": "Must know reconciliation: subtract outstanding checks and add deposits in transit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-PRACT-041": {
+      "mistakes": {
+        "1": "The reader thinks structural changes must be undone while useful fixtures may be left for the next tenant.",
+        "2": "The reader takes the duty to restore the premises literally and thinks it covers every change, even harmless ones hidden in the wall.",
+        "3": "The reader thinks fair housing law protects a disability modification permanently, so no restoration can be asked for."
+      },
+      "defence": "",
+      "revision": "537c0c995c8907e1b136a70019dfd63b776393e703b77af931ecf6f58aecf86b",
+      "novice": "knowledge",
+      "rule": "Must know the fair housing restoration rule that visible grab bars can be required out while wall reinforcement may stay; all four combinations are plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRCT-PRACT-005": {
+      "mistakes": {
+        "0": "The learner assumes a week's notice, as in some other landlord laws.",
+        "2": "The learner confuses the notice to quit with a longer cure period for lease violations.",
+        "3": "The learner assumes a full month's notice, as for ending a monthly tenancy or under federal programs."
+      },
+      "defence": "Three days seems harshly short, so longer notices attract a beginner. The Connecticut statute has to be known.",
+      "revision": "5c7367fcd478efc6b102fdc7c67cc217ce80f1c314bed6cbbb0eb50f589a0dc1",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut's minimum notice-to-quit period; four bare day counts give no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-TITLE-043": {
+      "mistakes": {
+        "1": "The learner thinks living in the house replaces recording against everyone.",
+        "2": "The learner thinks later buyers are bound because the deed came first and only lenders are protected.",
+        "3": "The learner thinks a deed has no effect at all until it is recorded."
+      },
+      "defence": "Nobody until it is recorded is the common belief about deeds. The learner must know that recording affects third persons and not the grantor.",
+      "revision": "e64d5c0caff1a387ab5dcc7d632ef542e21b21f9fb62ea5f768c9d66ec646cc9",
+      "novice": "knowledge",
+      "rule": "Must know an unrecorded deed still binds the grantor and heirs.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRCT-TITLE-044": {
+      "mistakes": {
+        "0": "The learner applies the 10% rate for residences priced above the exemption limit.",
+        "1": "The learner applies the general 15% rate without checking the residence exception.",
+        "3": "The learner thinks a home buyer's reduced rate is 5%."
+      },
+      "defence": "",
+      "revision": "68bef5b1c07760ce86efd790cfccffb36552b4c6535b04fe7452f87fdb71f846",
+      "novice": "knowledge",
+      "rule": "Must know the FIRPTA residence exemption up to $300,000.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRCT-TITLE-019": {
+      "mistakes": {
+        "1": "The learner thinks partition is how a court splits disputed money.",
+        "2": "The learner thinks clearing competing claims to money is the same as clearing title.",
+        "3": "The learner thinks the holder can force the parties to complete the sale."
+      },
+      "defence": "All four are real property lawsuits and two of them suggest dividing or clearing claims. The function of interpleader must be known.",
+      "revision": "e68e897cbc2de232b7a1bcdf45d6c407985eb53b240cb6ccc48c58e2d4349d51",
+      "novice": "knowledge",
+      "rule": "Must know the name of the interpleader action.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRCT-TITLE-045": {
+      "mistakes": {
+        "0": "The reader thinks a paid-off lender has only the short turnaround typical of a payoff paperwork request.",
+        "1": "The reader assumes the common one-month deadline, which was Connecticut's own rule before it was lengthened.",
+        "3": "The reader assumes lenders get a full quarter to process a release before damages start."
+      },
+      "defence": "",
+      "revision": "c00364635d35df44427dbea8129b386d559b31081150668e374bb74d052fa8f6",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut's statutory deadline for delivering a mortgage release; the four day counts are equally believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-PRACT-042": {
+      "mistakes": {
+        "0": "The learner borrows the 180-day period from job discrimination complaints.",
+        "1": "The learner assumes a short ninety-day complaint window.",
+        "2": "The learner confuses it with longer limits for civil suits."
+      },
+      "defence": "One hundred eighty days is a real deadline in other discrimination law and a natural pick. The housing act's own year must be known.",
+      "revision": "7e2eca9bd2aaf2d28dde381d863f8cdf5058240e555fc665274f946bae4416c9",
+      "novice": "knowledge",
+      "rule": "Must know the one-year HUD complaint limit, as opposed to the two-year court limit and 180 days.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRCT-PRACT-043": {
+      "mistakes": {
+        "0": "The learner applies the narrower Connecticut two-family exemption to the federal act.",
+        "1": "The learner counts only the three rented units and leaves out the owner's own.",
+        "2": "The learner thinks small apartment houses up to six units are exempt."
+      },
+      "defence": "Two units is the correct figure under Connecticut law, so it is a strong trap. The learner must keep the federal and state limits apart.",
+      "revision": "8b97b13534f7d3cb8892962ef036dac27b66c5436b9f02ef05bc7855bfcfc339",
+      "novice": "knowledge",
+      "rule": "Must know the federal owner-occupied exemption stops at four units.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRCT-PRACT-044": {
+      "mistakes": {
+        "0": "The learner uses the maximum for individuals instead of corporations.",
+        "2": "The learner uses the corporate maximum that applied before it was raised.",
+        "3": "The learner thinks the corporate limit is half its actual amount."
+      },
+      "defence": "",
+      "revision": "10ebe262e43f4cc82ad30caf3cfa1cd27577e14846c92fa48ef6156edce6a658",
+      "novice": "knowledge",
+      "rule": "Must know the Sherman Act corporate maximum fine.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-PRACT-045": {
+      "mistakes": {
+        "1": "The reader uses the period that follows an inquiry or application instead of the one that follows a sale.",
+        "2": "The reader assumes a past client relationship lapses after about half a year.",
+        "3": "The reader assumes the relationship lasts a round two years after the deal."
+      },
+      "defence": "",
+      "revision": "2da84c868ad12c8671538951710c8283088f8cb974aa0e4e44185b6ea107f56f",
+      "novice": "knowledge",
+      "rule": "Must know the Telemarketing Sales Rule's 18-month established business relationship period for a sale, expressed here as days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-PRACT-046": {
+      "mistakes": {
+        "0": "The learner thinks electronic requests must be honored within a day.",
+        "1": "The learner assumes the three-business-day period used in lending rules.",
+        "2": "The learner confuses it with the thirty days an opt-out link must keep working."
+      },
+      "defence": "",
+      "revision": "bb74843de0d980d8fd9062a62236deac2b190d7db3a451a937bd322cbfc654f4",
+      "novice": "knowledge",
+      "rule": "Must know the CAN-SPAM opt-out deadline of 10 business days.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRCT-PRACT-047": {
+      "mistakes": {
+        "1": "The learner thinks licensed agents must be employees because a broker supervises them.",
+        "2": "The learner thinks the wording of the contract alone decides tax status.",
+        "3": "The learner thinks half the pay from commission is enough to pass the test."
+      },
+      "defence": "The contract choice reflects the common belief that a signed statement settles status. The substantially all test on output-based pay must be known.",
+      "revision": "d9d39775d439610f885b7942c272ad6398ae6852db80e1c52ec9d0f4dd82f9e0",
+      "novice": "knowledge",
+      "rule": "One has to know the statutory nonemployee test requires substantially all pay to be tied to sales or output; the contract wording and part-commission options can otherwise attract.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRCT-PRACT-021": {
+      "mistakes": {
+        "0": "The learner thinks an agreement is lawful if each firm can still set a higher price.",
+        "1": "The learner thinks telling clients cures the agreement.",
+        "3": "The learner thinks price fixing is illegal only when prices actually rise."
+      },
+      "defence": "The stem supplies a reason why it seems harmless, and D sounds like a careful legal test. The rule that a floor alone is price fixing must be known.",
+      "revision": "389f07f5bd8f1ac682e5e7e7b5b5605c16e804bdd3d8f424b70cc6e82d0db1e9",
+      "novice": "knowledge",
+      "rule": "Must know that agreeing a price floor between competitors is itself illegal price fixing.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRCT-PRACT-048": {
+      "mistakes": {
+        "0": "The learner thinks a three-quarters majority is enough.",
+        "1": "The learner applies the 80% test for housing for persons 55 or older.",
+        "3": "The learner thinks a tenth of residents may be younger, such as spouses."
+      },
+      "defence": "",
+      "revision": "ee3152872b91a584c48250816a77acad9a10c050e9b5e0ef38430901ddd35ffc",
+      "novice": "knowledge",
+      "rule": "Must know the 62-or-older exemption requires all residents, unlike the 80% rule for 55-plus.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-PRACT-049": {
+      "mistakes": {
+        "0": "The learner assumes a short two-year period.",
+        "2": "The learner confuses it with the three-year period for lead paint disclosures.",
+        "3": "The learner assumes ownership records must be kept a decade."
+      },
+      "defence": "",
+      "revision": "066b7a092b83e781bc6bc21e83ad5a5614890041ec4342221c1e217141ec288b",
+      "novice": "knowledge",
+      "rule": "Must know the five-year retention rule for affiliated business disclosures.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-MATH-041": {
+      "mistakes": {
+        "0": "The learner adds the debts, costs and net but leaves out the commission.",
+        "2": "The learner adds 5% to the required total instead of dividing by 95%.",
+        "3": "The learner divides only the debt and costs by 95% and then adds the $64,000 net, so no commission is charged on that part."
+      },
+      "defence": "",
+      "revision": "638f9cdc9dfa371ea13d80f8736ba076f3b605b9d9fff3d5c15c65c4fbf1157f",
+      "novice": "knowledge",
+      "rule": "One has to divide debt, costs and net by 0.95; adding 5% on top gives the tempting $299,250, and the round $300,000 is not enough of a cue next to $285,000.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-MATH-042": {
+      "mistakes": {
+        "0": "The learner applies the lower rate to the whole price.",
+        "1": "The learner applies the higher rate to the whole price once it passes $800,000.",
+        "2": "The learner averages the two rates to 1% and applies that to the whole price."
+      },
+      "defence": "",
+      "revision": "fd068f0e3bc039558b7eebf3ec1425111ba4e91cb6aa17246a1925ae936e5603",
+      "novice": "knowledge",
+      "rule": "Must know the Connecticut tiered state conveyance tax rates and breakpoint and compute them.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRCT-MATH-012": {
+      "mistakes": {
+        "0": "The learner charges the points on the purchase price.",
+        "1": "The learner charges the points on the down payment.",
+        "3": "The learner charges one point instead of one and a half."
+      },
+      "defence": "Every amount comes from a different base or number of points. The base for points must be known before the right figure can be found.",
+      "revision": "34053eaa095fc8a628682ed60151290bd1d3b9d68262e2ffe649a3663f739182",
+      "novice": "knowledge",
+      "rule": "Must know a point is 1% of the loan amount, not of the price.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-MATH-015": {
+      "mistakes": {
+        "0": "The learner gets the seller's share right but thinks unpaid taxes are paid to the seller.",
+        "2": "The learner charges the seller for the buyer's 260 days.",
+        "3": "The learner uses the buyer's days and treats the taxes as prepaid by the seller."
+      },
+      "defence": "The choices pair two amounts with both sides of the ledger, so form gives no clue. The learner must work out the days and know that unpaid taxes are a debit to the seller.",
+      "revision": "ebcaf21fb02333d1f7c9dd5a9c4fcac5ecff96a026e9fbfc677386381655fa92",
+      "novice": "knowledge",
+      "rule": "Must know taxes paid in arrears are a debit to the seller for the days owned.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-LIC-001": {
+      "mistakes": {
+        "0": "The reader underestimates the minimum by treating the three years as light part-time work.",
+        "1": "The reader equates the requirement with one full-time work year of about 2,000 hours.",
+        "3": "The reader assumes 1,000 hours for each of the three years."
+      },
+      "defence": "",
+      "revision": "8fe315e5924e2cf7e6fc574e51e19dd6cc0ebe0f9e988a948c2f40dde84f9fab",
+      "novice": "knowledge",
+      "rule": "Must know the hour minimum Connecticut attaches to the three years of broker qualifying experience.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-LIC-002": {
+      "mistakes": {
+        "0": "The learner confuses the waiver with the four closed deals every applicant needs.",
+        "2": "The learner assumes about two deals a year are enough.",
+        "3": "The learner thinks only a very high volume producer gets the waiver."
+      },
+      "defence": "",
+      "revision": "fec633de3c3f591b0aead478ff080b05e45e0f9ffe7fd0b91528dd9e59ff6b07",
+      "novice": "knowledge",
+      "rule": "Must know the transaction count that waives the elective courses.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-LIC-003": {
+      "mistakes": {
+        "1": "The learner thinks half of the company is enough.",
+        "2": "The learner thinks a 60% share is needed.",
+        "3": "The learner thinks a three-quarters share is needed."
+      },
+      "defence": "Five percent, to reach half, is the instinctive answer and the numbers are otherwise neutral. The 51% figure has to be known.",
+      "revision": "275456a2385d4faa4255b94b3beffe3cfa97518dd23cf422388a2f95320b56ed",
+      "novice": "knowledge",
+      "rule": "Must know the ownership share brokers must hold in a licensed LLC.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-LIC-004": {
+      "mistakes": {
+        "0": "The learner thinks a change in the responsible broker must be reported within a week.",
+        "1": "The learner assumes a two-week reporting period.",
+        "2": "The learner confuses it with the ninety days for certifying an applicant's hours."
+      },
+      "defence": "Any of these periods could suit a change report and none is marked by wording. The statutory thirty days must be known.",
+      "revision": "34cdc7a45627e4c91a679dbf86a2236b5cdfeb46f8ab50addd1921d7b484fc09",
+      "novice": "knowledge",
+      "rule": "Must know the notice period for a new designated broker.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRCT-LIC-005": {
+      "mistakes": {
+        "1": "The learner thinks group is a neutral word for several licensees.",
+        "2": "The learner thinks realty only describes the kind of work.",
+        "3": "The learner thinks associates only describes colleagues who work together."
+      },
+      "defence": "",
+      "revision": "616a75587b6d4d08b4dd946caf49d329cbe6c1ebe8171050e6b10fa171d1d1d1",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut's permitted naming word for licensee teams.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRCT-LIC-006": {
+      "mistakes": {
+        "0": "The learner thinks only one of the injured buyers can be paid.",
+        "2": "The learner thinks the fund repays the whole loss.",
+        "3": "The learner applies the cap to each buyer instead of to the transaction."
+      },
+      "defence": "The tempting choice multiplies the cap by the three buyers, and full repayment also seems fair. The per-transaction cap must be known.",
+      "revision": "28e8bf624637d31e4314096ad1d26e337aa2cebc29c00e471b5cd5ac9c2148df",
+      "novice": "knowledge",
+      "rule": "Must know the Guaranty Fund cap per transaction.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-LIC-007": {
+      "mistakes": {
+        "0": "The learner overlooks the fifty-unit minimum.",
+        "1": "The learner thinks the size of the complex also allows commercial leasing.",
+        "3": "The learner thinks the exemption covers independent contractors who serve several owners."
+      },
+      "defence": "",
+      "revision": "6f88ce7e75787540585abbaf1582e1081bed0f76ab43dfd3d582c811c00b1050",
+      "novice": "knowledge",
+      "rule": "Must know the leasing agent licence exemption's unit threshold and residential limit.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRCT-CON-001": {
+      "mistakes": {
+        "0": "The learner counts the ten days from the day she left instead of the return of the records.",
+        "1": "The learner assumes a thirty-day period from her departure.",
+        "2": "The learner uses the forty-five day limit though the other date is earlier."
+      },
+      "defence": "",
+      "revision": "bd219589ef47ee01dfe66cb6a15f1370ff6dc6ff34c7c52a9f77fd885c4885ec",
+      "novice": "knowledge",
+      "rule": "Must know the accounting deadline and whether it runs from departure or record return.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-CON-002": {
+      "mistakes": {
+        "1": "The learner applies the ten-day limit although no records were returned.",
+        "2": "The learner assumes an ordinary one-month deadline.",
+        "3": "The learner thinks the broker may wait for the records before accounting."
+      },
+      "defence": "",
+      "revision": "b3bb458212256cbbc15fb883324668562f5cbfc7b8acbf1159014bf8feecb9f7",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for the broker's written accounting and whether unreturned records delay it.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-CON-003": {
+      "mistakes": {
+        "0": "The learner thinks the deposit is due the next banking day.",
+        "1": "The learner counts three calendar days including the weekend.",
+        "3": "The learner thinks the broker has a full week."
+      },
+      "defence": "",
+      "revision": "2be1eedbc442b561efe194481e972f0b9494f0a521d7eee2e86639f0c5adc8ee",
+      "novice": "knowledge",
+      "rule": "Must know the number of banking days allowed to deposit escrow money and count over the weekend.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-CON-004": {
+      "mistakes": {
+        "0": "The learner thinks an earned commission can be taken from the deposit.",
+        "1": "The learner thinks a forfeited deposit is split equally with the seller.",
+        "3": "The learner thinks the broker keeps what is left after $15,000 goes to the seller."
+      },
+      "defence": "",
+      "revision": "fb6be1ca676ebc7b4c7f872708007a36aa786c3acd467fa08f57671f1353a59d",
+      "novice": "knowledge",
+      "rule": "Must know whether a Connecticut broker has any claim to a forfeited deposit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-CON-005": {
+      "mistakes": {
+        "0": "The learner thinks a fact called nonmaterial never needs any response.",
+        "1": "The learner thinks the agent must override the owner and disclose the event.",
+        "2": "The learner thinks one request does not trigger a duty."
+      },
+      "defence": "",
+      "revision": "54b8a6cb9ef25819110c7af4adac1022e73dd7900c79428fa552b131f7d93e55",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut's psychologically-affected-property rule: the refusal is reported to the buyer in writing.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRCT-CON-006": {
+      "mistakes": {
+        "0": "The learner thinks online ads must be corrected within a day.",
+        "1": "The learner assumes a five-day correction period.",
+        "2": "The learner assumes a ten-day correction period."
+      },
+      "defence": "The stem gives no hint on time and all four periods are ordinary compliance limits. The regulation's seventy-two hours must be known.",
+      "revision": "43f6e5976524d7bc8bcbe1f6628dd3f25bad3cd605e5131585cad157a646257a",
+      "novice": "knowledge",
+      "rule": "Must know the Connecticut deadline to update another firm's listing ad.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRCT-CON-007": {
+      "mistakes": {
+        "0": "The learner thinks every ad must show a license number.",
+        "2": "The learner thinks the firm's street address must be in every ad, however short.",
+        "3": "The learner thinks a listing ad must identify the MLS entry."
+      },
+      "defence": "",
+      "revision": "2024f7854bdebf6e22a96c45e8e400882c5edf4ca023a626d3e7578de096eaaa",
+      "novice": "knowledge",
+      "rule": "Must know which extra item Connecticut requires in a text advertisement; license number, website link and supervisor address all sound plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRCT-CON-008": {
+      "mistakes": {
+        "1": "The learner thinks the person who did the work should be paid directly.",
+        "2": "The learner thinks the broker may choose between the firm and its associate.",
+        "3": "The learner thinks paying through the buyer avoids the rule."
+      },
+      "defence": "Paying the associate who found the buyer is a natural belief, and C is a cautious option for the unsure. That compensation flows only between brokers must be known.",
+      "revision": "a16d05bcdd4679a595370e82bcef1801f5579b6d710721e91ea05cb0a81fddbc",
+      "novice": "knowledge",
+      "rule": "Must know the listing broker pays only the cooperating broker, not that broker's associate.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRCT-CON-009": {
+      "mistakes": {
+        "0": "The learner confuses this notice with the early agency disclosure.",
+        "1": "The learner thinks the notice can follow once the fees are actually paid.",
+        "2": "The learner thinks notice is tied to the handling of the deposit."
+      },
+      "defence": "Early disclosure is stressed throughout agency law, so before the first showing is attractive. The regulation's actual deadline must be known.",
+      "revision": "5f0245734bd1a09a70578230c11acf686c8a4a6eb397d636f56f9576360217c3",
+      "novice": "knowledge",
+      "rule": "Must know the statutory time for disclosing pay from both sides.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRCT-CON-010": {
+      "mistakes": {
+        "0": "The learner assumes a fine in the hundreds up to a thousand dollars.",
+        "2": "The learner assumes half of the real maximum.",
+        "3": "The learner thinks professional fines run to ten thousand dollars."
+      },
+      "defence": "",
+      "revision": "2364285177e7c6abfe075c6d4c6c8a7622e19020f47c4f33665fbfb740fb7090",
+      "novice": "knowledge",
+      "rule": "Must know the Commission's per-violation fine ceiling; bare amounts give no cue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-CON-011": {
+      "mistakes": {
+        "0": "The learner thinks a written agreement makes a net listing lawful.",
+        "1": "The learner thinks the ban protects only home sellers.",
+        "3": "The learner thinks sharing the excess with the owner cures the problem."
+      },
+      "defence": "",
+      "revision": "4fbc761b65c704d7644d06a6b032d930797f5e7b86b00c1b0f902b5632f9c128",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut bars net listings, so a set fee has to be agreed.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRCT-CON-012": {
+      "mistakes": {
+        "1": "The learner thinks passing price terms between parties is clerical work.",
+        "2": "The learner thinks signing checks is routine bookkeeping.",
+        "3": "The learner thinks opening a bank account is an office errand."
+      },
+      "defence": "",
+      "revision": "ed6c7cc1a757775165abd314b960c211d57a69f17b9dd67fbf5bbb0762447b5b",
+      "novice": "knowledge",
+      "rule": "Must know which clerical acts the statute allows an unlicensed employee; opening an escrow account is not obviously one.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRCT-AGY-001": {
+      "mistakes": {
+        "0": "The learner thinks the buyer's licensee supplies the seller's condition report at the start.",
+        "2": "The learner thinks consent to dual agency must be signed before it even arises.",
+        "3": "The learner confuses the lender's cost estimate with a licensee's duty."
+      },
+      "defence": "",
+      "revision": "d9361e99f007007a71fd7f84df64f982c0c3e92d1f996d58f1b77ce0b1359132",
+      "novice": "knowledge",
+      "rule": "Must know which disclosure Connecticut requires with agency choices at the first personal meeting.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-AGY-002": {
+      "mistakes": {
+        "1": "The learner thinks the disclosure is made between the two agents.",
+        "2": "The learner overlooks the limit to parties with no licensee.",
+        "3": "The learner thinks anyone who walks in may demand it."
+      },
+      "defence": "Any party in the deal looks like the safe and complete answer. The limit to unrepresented parties must be known.",
+      "revision": "361e983cb0654a0b360f8dfe02ff2ad65d4f92569cbed8cd433ca6a116a7d2b4",
+      "novice": "knowledge",
+      "rule": "Must know who may demand the written statement of representation.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRCT-AGY-003": {
+      "mistakes": {
+        "1": "The learner thinks the presumption can be rebutted by a later objection.",
+        "2": "The learner thinks consent lets the broker share each side's confidential limits.",
+        "3": "The learner confuses a dual agent with a neutral person who represents nobody."
+      },
+      "defence": "",
+      "revision": "77aab7211f56ab0c405144dd1412a2a4bab8bf28dd683c7db6f4845ed87fe52b",
+      "novice": "knowledge",
+      "rule": "Must know the statutory effect of the signed dual agency form.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRCT-AGY-004": {
+      "mistakes": {
+        "0": "The learner thinks a licensee may use private facts to get paid.",
+        "1": "The learner thinks confidentiality ends when the sale closes.",
+        "3": "The learner thinks helping a later client is a permitted use."
+      },
+      "defence": "",
+      "revision": "f563dc99f459dbfd2a47c805a7f5120894d24b25f58c4e16caffd8ade4f0a0e9",
+      "novice": "knowledge",
+      "rule": "A beginner can drop the two uses that help other clients, but must know that confidentiality yields to the agent defending a negligence claim and not to collecting an unpaid commission.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-AGY-005": {
+      "mistakes": {
+        "0": "The learner thinks the broker always keeps the main responsibility.",
+        "1": "The learner thinks designation shares the duty equally with the broker.",
+        "3": "The learner thinks both designees owe duties to both clients."
+      },
+      "defence": "Brokers are normally responsible for every client, which makes A and B attractive. The statutory effect of designation must be known.",
+      "revision": "4e4176b6cad5676209094ed221adfe590324aa9cfdf2cf33509dccff5a60b439",
+      "novice": "knowledge",
+      "rule": "Must know whether the designated agent or the broker bears primary responsibility.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-AGY-006": {
+      "mistakes": {
+        "0": "The learner relies on the former rule that allowed subagency with written consent.",
+        "2": "The learner thinks an MLS listing offers subagency to its members.",
+        "3": "The learner thinks a subagent is allowed when the buyer has nobody."
+      },
+      "defence": "",
+      "revision": "9e14a83bde9fe58bb1308bf31e3ec95c564846a4a48351479004097977c07661",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut bars subagency; written consent is a plausible alternative.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRCT-AGY-007": {
+      "mistakes": {
+        "0": "The learner thinks disclosure of agency choices already creates protection.",
+        "2": "The learner thinks the warning covers only the first meeting.",
+        "3": "The learner thinks presenting an offer makes the licensee an agent."
+      },
+      "defence": "The stem does not mention representation, and the other events are real steps in the same statute. What creates the duty of confidence must be known.",
+      "revision": "bedc61200d1e6f956812bf0efe731974c6462c4a6e22af78a0adec6bf8823e07",
+      "novice": "knowledge",
+      "rule": "Must know which event ends the Connecticut confidentiality warning; disclosure, first meeting, written offer and signed agreement are all reasonable cutoffs.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRCT-AGY-008": {
+      "mistakes": {
+        "0": "The learner thinks a notary's seal replaces witnesses.",
+        "2": "The learner thinks one witness is enough, as for many forms.",
+        "3": "The learner thinks a power to deal in land needs an extra witness."
+      },
+      "defence": "Notarization alone is the usual expectation for a power of attorney. The link to the conveyance formalities must be known.",
+      "revision": "f224de08b1f68765f4ff14304c8fde0f734a34cd1d35077c5a6863586dcbe316",
+      "novice": "knowledge",
+      "rule": "Must know the witness requirement for a Connecticut power of attorney used to convey or list real property.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-AGY-009": {
+      "mistakes": {
+        "1": "The learner thinks four units is already commercial property.",
+        "2": "The learner thinks a condominium is treated as a commercial form of ownership.",
+        "3": "The learner thinks vacant land is always commercial."
+      },
+      "defence": "A larger building looks more commercial, but the four-family house and the vacant lot are real traps. The Connecticut dividing line must be known.",
+      "revision": "0dbd1a4fb7da8ab71e115cbe233eb4a4b3bef0ad2ebbf22b7d95cf7690ef8b46",
+      "novice": "knowledge",
+      "rule": "Must know which property types allow a letter in place of a listing agreement.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRCT-AGY-010": {
+      "mistakes": {
+        "0": "The learner thinks an exclusive listing bars contact in every case.",
+        "1": "The learner thinks contact must go through a lawyer.",
+        "2": "The learner thinks an absent agent leaves the listing open to others."
+      },
+      "defence": "",
+      "revision": "b5b347fcc704f5650042842608ee9378d642b3a2218e1cab6db0da3f9020ad60",
+      "novice": "knowledge",
+      "rule": "Must know the Connecticut exception allowing direct contact when the listing agent is unreachable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRCT-LAW-001": {
+      "mistakes": {
+        "0": "The learner applies a ten-year period used in general textbooks.",
+        "1": "The learner applies the old twenty-year common law period.",
+        "2": "The learner applies a twenty-one year period from another tradition."
+      },
+      "defence": "The dates stand for ten, fifteen, twenty and twenty-one years, all real prescriptive periods. The Connecticut one must be known.",
+      "revision": "098ee86656d07d5283fb49a45fc9809101f1b031d9a9791fa8554dd3082ddc37",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut's 15-year prescriptive period.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRCT-LAW-002": {
+      "mistakes": {
+        "1": "The learner applies the tax rate to the full market value.",
+        "2": "The learner uses an assessment ratio of 80%.",
+        "3": "The learner uses 30% of value, the part that is not assessed."
+      },
+      "defence": "Full value times the rate is the natural calculation and is offered. The 70% ratio is not in the stem and must be known.",
+      "revision": "80ea0f690332f61c2a793a1e29a467c3307b1f2ff157e90a139c086014a64f17",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut assesses at 70% of value before applying the mill rate.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-LAW-003": {
+      "mistakes": {
+        "0": "The learner assumes a smaller token amount.",
+        "1": "The learner assumes the credit is a rounder thousand dollars.",
+        "3": "The learner thinks the credit is meant to cover typical repair costs."
+      },
+      "defence": "The amounts are ordinary round figures and nothing favors one. The statutory credit must be known.",
+      "revision": "85051281ecabb5bad07d96ea9dd6c5ac10c78f04eea0d523a2308d09158167fd",
+      "novice": "knowledge",
+      "rule": "Must know the statutory credit Connecticut sets for a missing condition report; all four dollar figures are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-LAW-004": {
+      "mistakes": {
+        "0": "The learner multiplies $5 by fifteen days and ignores the $50 cap.",
+        "1": "The learner uses 5% of the rent though the other limit is lower.",
+        "2": "The learner adds the two limits together instead of taking the lesser."
+      },
+      "defence": "",
+      "revision": "11e3f1604823318d968d09abff973b1e97ec076252c20f2a6ff2381b8c302234",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut's residential late fee cap (lesser of per-day, flat and percentage limits).",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-LAW-005": {
+      "mistakes": {
+        "0": "The learner confuses it with the three-business-day loan rescission.",
+        "1": "The learner confuses a resale with the fifteen-day right for a new unit's public offering statement.",
+        "2": "The learner assumes a month to review association papers."
+      },
+      "defence": "",
+      "revision": "4f023d8873b64e61693e6494dc660cdf2ab7c97713de80f812b7451dc9e8eb13",
+      "novice": "knowledge",
+      "rule": "Must know the Connecticut condo resale cancellation period.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRCT-LAW-006": {
+      "mistakes": {
+        "0": "The learner thinks one owner unit and two rentals are exempt.",
+        "2": "The learner applies the federal four-family exemption to the state law.",
+        "3": "The learner thinks small apartment houses are exempt when the owner lives there."
+      },
+      "defence": "",
+      "revision": "7e94ebcb5d54ca994ff1610161035b00e232a1a10750a0731d4e5d9fcfb0921d",
+      "novice": "knowledge",
+      "rule": "Must know which owner-occupied building size Connecticut exempts entirely.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRCT-LAW-007": {
+      "mistakes": {
+        "1": "The learner thinks both sides must sign because both rely on the interpreter.",
+        "2": "The learner confuses the form with a deed that needs a witness.",
+        "3": "The learner thinks the supervising broker must approve every form."
+      },
+      "defence": "",
+      "revision": "1adbdc7c854db1464b2a7caad5ab5fbad6e3051fdffefdc488ef6dfa18d9f2e2",
+      "novice": "knowledge",
+      "rule": "Must know who signs Connecticut's interpreter form; several signer pairs are plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRCT-LAW-008": {
+      "mistakes": {
+        "0": "The learner thinks a defective electronic record is void for both sides.",
+        "1": "The learner thinks opening the message is acceptance of its form.",
+        "2": "The learner thinks one stored copy is enough for the law."
+      },
+      "defence": "Two choices deny enforcement and two uphold it, so the form does not decide. The one-sided effect in the statute must be known.",
+      "revision": "0a30dd739893ab7f59f62b6f412c30af47ee1d1f22d1aedcb4757797819b05c8",
+      "novice": "knowledge",
+      "rule": "Must know Connecticut UETA: a record the recipient cannot print or store is unenforceable against the recipient.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRCT-BRK-001": {
+      "mistakes": {
+        "0": "The learner counts from the end of the listing.",
+        "2": "The learner counts from the closing although escrow was still held.",
+        "3": "The learner uses a five-year period from the right event."
+      },
+      "defence": "Three dates follow the same seven years from different events and one uses another period. Both the period and the latest-event rule must be known.",
+      "revision": "c54077a4267e68d379ff7c231c6ed94fae337f287f2153a34107683304d3fafb",
+      "novice": "knowledge",
+      "rule": "Must know the record retention length and which event starts it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-BRK-002": {
+      "mistakes": {
+        "1": "The learner thinks federal insurance is the only requirement.",
+        "2": "The learner thinks the account must be close to the office for inspection.",
+        "3": "The learner thinks the regulator chooses the escrow bank."
+      },
+      "defence": "Federal insurance is the feature most people connect with a safe account. The in-state business test must be known.",
+      "revision": "ebcd083b9ba7f5fe6d13fc24763b16f7c07d6e008901f85013c7d95e04051d69",
+      "novice": "knowledge",
+      "rule": "Must know which banks Connecticut allows for broker escrow accounts.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRCT-BRK-003": {
+      "mistakes": {
+        "0": "The learner applies the shorter limit that follows an owner's demand.",
+        "1": "The learner applies the six-month limit for claims based on an option to purchase.",
+        "3": "The learner thinks the lien lasts two years."
+      },
+      "defence": "Forty-five days and six months are real limits in the same section for other cases. The general limit must be known.",
+      "revision": "7154d4201171a0b38ad56f1b9ab3467240c7925fe00f3691b0dfed54e32bf942",
+      "novice": "knowledge",
+      "rule": "Must know the deadline to foreclose a Connecticut broker's lien on a home-sale commission.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-BRK-004": {
+      "mistakes": {
+        "1": "The learner thinks the clock starts when the lease is signed.",
+        "2": "The learner thinks the clock starts when the tenant moves in.",
+        "3": "The learner thinks the clock starts when the commission becomes payable."
+      },
+      "defence": "",
+      "revision": "00084499102fd8d40144e733c1a6f65e520887420efb257220f4ce550919e19c",
+      "novice": "knowledge",
+      "rule": "Must know which lease event starts the 60-day notice clock.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-BRK-005": {
+      "mistakes": {
+        "0": "The reader thinks only Connecticut licensees may advertise Connecticut property, missing that the ad need only name the local broker.",
+        "1": "The reader applies the general ban on paying unlicensed people and misses that the written agreement may set her compensation.",
+        "2": "The reader assumes negotiating, as the core licensed act, must be left to the Connecticut broker, though the statute opens licensed acts to her."
+      },
+      "defence": "",
+      "revision": "64ad3e225b16887f69cb8cd15eb4fd4d7dd7258e9484d28d4a974959bb2ac9ae",
+      "novice": "knowledge",
+      "rule": "Must know which act Connecticut bars an out-of-state broker from in a commercial co-brokerage; visiting, sharing commission, negotiating and advertising all sound like plausible limits.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-BRK-006": {
+      "mistakes": {
+        "0": "The learner thinks a simple form must be certified in two weeks.",
+        "1": "The learner confuses it with the thirty-day report of a new designated broker.",
+        "3": "The learner confuses it with the 180-day term of a custodial broker."
+      },
+      "defence": "",
+      "revision": "2bddcf419c338a8fa75f13cc4c2b03e8e1167002fd1d27cd0686e412e13bd578",
+      "novice": "knowledge",
+      "rule": "Must know the number of days Connecticut gives a supervising broker to certify experience.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRCT-BRK-007": {
+      "mistakes": {
+        "0": "The learner thinks the lender pays the finder of the loan.",
+        "1": "The learner thinks the fee can be rolled into the loan at closing.",
+        "3": "The learner thinks the fee is taken with the sales commission from the seller."
+      },
+      "defence": "Paying out of the closing or by the lender is how many mortgage fees work. The Connecticut rule on direct payment must be known.",
+      "revision": "591d81977f19a0926cc5fb122e4fc242b2b4928a4b98f9def6f42f610c93eaf0",
+      "novice": "knowledge",
+      "rule": "Must know how Connecticut requires a broker's mortgage fee to be paid.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRCT-BRK-008": {
+      "mistakes": {
+        "0": "The learner assumes two months is enough to wind up a business.",
+        "2": "The learner confuses it with the ninety days for certifying work hours.",
+        "3": "The learner assumes a full year, as for settling an estate."
+      },
+      "defence": "",
+      "revision": "8565bce290f9d0c534cd6c139b1bc3e41628326e3f1404e86dc5fa554dbdb140",
+      "novice": "knowledge",
+      "rule": "Must know how long a custodial broker may serve.",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

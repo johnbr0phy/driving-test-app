@@ -671,32 +671,18 @@
       "author": "builder-nailtech-co",
       "citations": [
         {
-          "claim": "For purposes of the Colorado rules, sterilization is not required.",
+          "claim": "Possession or storage of a prohibited device, substance or product is considered prima facie evidence of use; the rule names use itself, not intent to use, and does not mention sale.",
           "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
           "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
-          "locator": "4 CCR 731-1, Rule 1.7(A)(16)",
-          "quote": "For purposes of these rules, sterilization is not required."
-        },
-        {
-          "claim": "Disinfected items are stored in a clean, covered, labeled container.",
-          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
-          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
-          "locator": "4 CCR 731-1, Rule 1.7(D)(5)",
-          "quote": "Disinfected items must be stored in a clean, covered container labeled “disinfected”, “ready to use”, OR “clean”."
-        },
-        {
-          "claim": "Multi-use items must be cleaned and disinfected before use on another client.",
-          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
-          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
-          "locator": "4 CCR 731-1, Rule 1.7(A)(7)",
-          "quote": "items that are intended to be used on multiple clients after proper cleaning and disinfection has occurred."
+          "locator": "4 CCR 731-1, Rule 1.8(A)(3)",
+          "quote": "Possession or storage of devices, substances, and products that are prohibited and described in Rule 1.8 will be considered prima facie evidence of use."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "2fa21c91f71bd0c32f4801b841bccaaa70b3201bb2472591d23f2f5227c0bfad",
+        "revision": "dec3f7dc62735ca2fdf15bf2aa009cd15852244c918def0baffbb722ea76c157",
         "reviewer": "reader-nailtech-co",
-        "reason": "Rule 1.7(A)(16) states that sterilization is not required for purposes of these rules. Cleaning and disinfection between clients are required by (A)(7) and (B), and covered labeled storage by (D)(5).",
+        "reason": "Read Rule 1.8(A) in the Colorado rules PDF. Item 3 says possession or storage of prohibited devices, substances and products 'will be considered prima facie evidence of use', so storing one counts as using it. The rule presumes the act of use, which rules out 'Intending to use it', and it never mentions sale or intent to sell; a search of the whole rule set finds selling only in the exam-cheating rule. The two parallel sentences in the place of business rule also say 'use'. The explanation repeats only this.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1205,11 +1191,11 @@
       "author": "builder-nailtech-co",
       "citations": [
         {
-          "claim": "Beau lines are depressions across the nail.",
+          "claim": "Beau's lines are depressions across the nail that can occur after illness or injury to the nail.",
           "url": "https://medlineplus.gov/ency/article/003247.htm",
           "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
           "locator": "Considerations",
-          "quote": "Beau lines (also called Beau's lines) are depressions across the fingernail."
+          "quote": "Beau lines (also called Beau's lines) are depressions across the fingernail. These lines can occur after illness, injury to the nail, eczema around the nail, during chemotherapy for cancer, or when you do not get enough nutrition."
         },
         {
           "claim": "Severe illness causes the horizontal depressions called Beau lines.",
@@ -1226,25 +1212,39 @@
           "quote": "One condition, Beau's lines, is characterised by indentations across the nail bed, is a sign of disrupted growth due to illness."
         },
         {
-          "claim": "Deep grooves across the nail mean that nail growth slowed or stopped for a while.",
+          "claim": "Deep grooves across the width of the nail mean that nail growth slowed or stopped for a while.",
           "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
           "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
           "locator": "Deep grooves",
-          "quote": "it means that something slowed (or stopped) your nails from growing for a while."
+          "quote": "If you see deep grooves that run the width of your nail like the ones shown in this picture, it means that something slowed (or stopped) your nails from growing for a while."
         },
         {
-          "claim": "The nail grows from the matrix.",
-          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
-          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
-          "locator": "Section 5.2, Nails",
-          "quote": "has a matrix of proliferating cells from the stratum basale that enables the nail to grow continuously."
+          "claim": "Lines that run the length of a nail are common and usually harmless, so they are not Beau's lines.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Deep grooves",
+          "quote": "Lines that run the length of a nail are common and usually nothing to worry about."
+        },
+        {
+          "claim": "White streaks on the nail are leukonychia, not Beau's lines.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Leukonychia is white streaks or spots on the nails often due to medicines or disease."
+        },
+        {
+          "claim": "A dark streak down the length of the nail can be a sign of melanoma, not Beau's lines.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Infection and Diseases",
+          "quote": "Subungual melanoma is a potentially deadly cancer that will normally appear as a dark streak down the length of the nail."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d1e4ee13a9d1e9d451f1fabdc37a09739565c130639ce86e3de14b9cb8d690de",
+        "revision": "e38234f5a94204f24c99669d617fcd3d8f9e6dd33bbe4dbb17382f79117d379e",
         "reviewer": "reader-nailtech-co",
-        "reason": "MedlinePlus and AAD give Beau lines for grooves across the nail after severe illness, when growth slowed. Onychorrhexis splits lengthwise, koilonychia is a spoon shape and pterygium is tissue attached to the plate. OpenStax places growth in the matrix, supporting the explanation.",
+        "reason": "MedlinePlus describes Beau lines as depressions across the fingernail and calls them horizontal, and AAD heads its Beau lines entry with deep grooves running the width of the nail, so side to side grooves is the only match. Lengthwise lines are described by AAD as common and usually nothing to worry about, white streaks are leukonychia on MedlinePlus, and a dark lengthwise streak is its sign of subungual melanoma. Illness, injury and slowed or stopped growth in the explanation are each in the quoted MedlinePlus and AAD text.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1256,8 +1256,7 @@
       "documents": {
         "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74",
         "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d",
-        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94",
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94"
       }
     },
     "NAILCO-DIS-002": {
@@ -2312,25 +2311,18 @@
       "author": "builder-nailtech-co",
       "citations": [
         {
-          "claim": "Hand sanitizer must be available at all nail stations for client use prior to a service.",
+          "claim": "Liquid soap and disposable or separate hand towels must be provided for both licensees and clients; the rule names no antibacterial, medicated or fragrance-free product.",
           "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
           "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
           "locator": "4 CCR 731-1, Rule 1.7(C)(1)",
-          "quote": "Hand sanitizer must be made available at all nail stations for client use prior to a service."
-        },
-        {
-          "claim": "Licensees clean their hands with running water and soap before any service.",
-          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
-          "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
-          "locator": "Rule 1.7(C)(1)",
-          "quote": "Hands with running water and soap and dried with a disposable or unused cloth towel prior to any service to the public."
+          "quote": "Liquid soap and disposable or separate hand towels must be provided for both licensees and clients;"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "934ac0a496e90922a321bd988b6a8a424d46fb47e64105847f99a41ef0b8c450",
+        "revision": "b9a34c8b64093708e273c2d7e1a068004baea012e3b791bdb69feb8eca2d5e64",
         "reviewer": "reader-nailtech-co",
-        "reason": "Rule 1.7(C)(1) says hand sanitizer must be available at all nail stations for client use before a service. It does not require brushes, gloves or antiseptic spray for clients there, and it has the licensee wash with soap and running water.",
+        "reason": "Read Rule 1.7(C)(1), the hand washing item, in full. Its last sentence requires 'liquid soap and disposable or separate hand towels' for both licensees and clients, which gives the key directly. The words antibacterial, medicated and fragrance do not appear as a soap requirement anywhere in the document, so those three options have no support, and the explanation's statement that the rule does not ask for them is correct. No other rule sets a different soap.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2347,25 +2339,39 @@
       "author": "builder-nailtech-co",
       "citations": [
         {
-          "claim": "MMA liquid monomer is specifically prohibited.",
+          "claim": "The rules specifically prohibit the liquid monomer they label MMA.",
           "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
           "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
           "locator": "4 CCR 731-1, Rule 1.8(A)(2)(a)",
           "quote": "Licensees are specifically prohibited from using the following: a. Methylmalonic acid or Methacrylate Liquid Monomers, (MMA);"
         },
         {
-          "claim": "Artificial nail services may use acrylics mixed from polymer powder and liquid monomer such as ethyl methacrylate.",
+          "claim": "Artificial nail services may use acrylics mixed from polymer powder and liquid monomer, with ethyl methacrylate as the rule's example.",
           "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
           "edition": "Colorado Office of Barber and Cosmetology Licensure, Rules and Regulations, 4 CCR 731-1, version in force with amendments effective 10/30/2025, PDF read 2026-12-22",
           "locator": "4 CCR 731-1, Rule 1.9(F)(1)(c)",
           "quote": "polymethyl methacrylate acrylics (a mixture of polymer powder and liquid monomer, e.g. ethyl methacrylate)"
+        },
+        {
+          "claim": "MMA is the abbreviation for methyl methacrylate, a liquid monomer used in artificial nail products.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, Factsheet on Liquid Methyl Methacrylate (MMA) Monomer, page v",
+          "quote": "FACTSHEET ON LIQUID METHYL METHACRYLATE (MMA) MONOMER • Liquid MMA monomer was a commonly used ingredient in artificial nail products for many years."
+        },
+        {
+          "claim": "Ethyl methacrylate has its own entry in the ingredients table, separate from methyl methacrylate.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, ingredients table, Ethyl methacrylate",
+          "quote": "Ethyl methacrylate Artificial nailsA,E,F,G Overexposure may cause irritation to eyes, skin, and respiratory track, and skin sensitization"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "0e1689d442284f5fdd1c0a7d3f3db51f401f5939ad9e741f0e9d2cc8836508c5",
+        "revision": "9d1d822a2ea4376bf4cf5d59487b136d1d83a76c9509ec64953381c1ded82e25",
         "reviewer": "reader-nailtech-co",
-        "reason": "Rule 1.8(A)(2)(a) prohibits methacrylate liquid monomers and labels them MMA. Rule 1.9(F)(1)(c) describes ethyl methacrylate monomer and polymer powder as part of permitted artificial nail services, and cyanoacrylate is not on the prohibited list.",
+        "reason": "Rule 1.8(A)(2)(a) specifically prohibits 'Methylmalonic acid or Methacrylate Liquid Monomers, (MMA)'. The chemical wording is clumsy, but MMA is the one label it gives, and the EPA guide confirms MMA means methyl methacrylate. EMA is not caught by a broad reading of methacrylate, because Rule 1.9(F)(1)(c) gives ethyl methacrylate as the example liquid in permitted artificial nail services. The same passage lists polymer powder as part of that mixture, and cyanoacrylate adhesive is not named anywhere in the rules. The explanation tracks these passages, and the EPA table lists the two monomers separately.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2375,7 +2381,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684",
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
       }
     },
     "NAILCO-CONAIL-004": {

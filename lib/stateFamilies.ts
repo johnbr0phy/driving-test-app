@@ -29,9 +29,37 @@ export interface StateFamilyEntry {
   terms: { exam: string; title: string; licence: string };
   /** Search words that mean this family. */
   searchPattern: RegExp;
+  /**
+   * States whose own exam is a standalone test, not a row here: state code -> its ExamId.
+   * Search and the duplicate check send that state there instead of to this family.
+   */
+  standaloneStates?: Record<string, string>;
 }
 
 export const STATE_FAMILY_REGISTRY = [
+  {
+    // "public adjuster" is its own exam (publicadjuster). An adjuster search that says
+    // "insurance" or "property and casualty" means this exam, not the agent ones (lib/testSearch.ts).
+    id: "adjuster",
+    stateOnly: false,
+    bankStem: "adjuster",
+    bankModule: "adjusterStates",
+    bankLabel: "claims adjuster",
+    terms: { exam: "claims adjuster exam", title: "Claims Adjuster Practice Exam", licence: "adjuster license" },
+    searchPattern: /(?<!\bpublic )(?<!\bpublic insurance )(?:\b(?:claims?|insurance|independent|company|staff|all[ -]lines?|property|casualty|and) )*\badjust[eo]rs?\b/,
+    standaloneStates: { TX: "txadjuster", FL: "fladjuster" },
+  },
+  {
+    // "florida title insurance" is this exam, never the life and health or property and casualty
+    // ones, although it says "insurance" (lib/testSearch.ts).
+    id: "titleagent",
+    stateOnly: false,
+    bankStem: "title-agent",
+    bankModule: "titleAgentStates",
+    bankLabel: "title insurance agent",
+    terms: { exam: "title insurance agent exam", title: "Title Insurance Agent Practice Exam", licence: "title insurance agent license" },
+    searchPattern: /\btitle (?:insurance\b(?: (?:agents?|producers?))?|(?:agents?|producers?|examiners?)\b)/,
+  },
   {
     // "florida real estate broker" is this exam, so the real estate pattern leaves it out.
     id: "realestatebroker",
@@ -132,6 +160,27 @@ export const STATE_FAMILY_REGISTRY = [
     bankLabel: "manicurist",
     terms: { exam: "manicurist exam", title: "Manicurist Practice Test", licence: "manicurist license" },
     searchPattern: /\bnail ?tech(?:nician|nology)?s?\b|\bmanicurists?\b|\bnails\b/,
+  },
+  {
+    // Trade contractor searches ("roofing contractor", "electrical contractor license") keep their own exams.
+    id: "contractorlaw",
+    stateOnly: false,
+    bankStem: "contractor-business-law",
+    bankModule: "contractorLawStates",
+    bankLabel: "contractor business and law",
+    terms: { exam: "contractor business and law exam", title: "Contractor Business and Law Practice Test", licence: "contractor license" },
+    searchPattern: /(?<!\b(?:roof\w*|electric\w*|plumb\w*|hvac|mechanical|landscap\w*|pool|solar|paint\w*|drywall|concrete|masonry) )\bcontractor'?s?'? (?:business|licen[cs]es?|licensing|law|exam)\b(?: (?:and|&) (?:law|finance|management))?|\bbusiness (?:and|&) law\b/,
+    standaloneStates: { CA: "cslblaw" },
+  },
+  {
+    // California calls its commercial licence the Qualified Applicator License.
+    id: "pesticide",
+    stateOnly: false,
+    bankStem: "pesticide-applicator",
+    bankModule: "pesticideStates",
+    bankLabel: "pesticide applicator",
+    terms: { exam: "pesticide applicator exam", title: "Pesticide Applicator Practice Test", licence: "pesticide applicator license" },
+    searchPattern: /\bpesticides?(?: (?:applicators?|core))?\b|\b(?:commercial|qualified) applicators?\b/,
   },
 ] as const satisfies readonly StateFamilyEntry[];
 

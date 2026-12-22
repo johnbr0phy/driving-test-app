@@ -396,16 +396,16 @@
     },
     "ESTHNJ-DIS-020": {
       "mistakes": {
-        "0": "Thinks a rough wart is the same as a callus",
-        "1": "Confuses a sebaceous cyst with thickened skin",
-        "3": "Confuses a mole or birthmark with thickening"
+        "0": "The learner thinks a rough, hard wart and a callus are the same growth, missing that a verruca is caused by a virus and not by rubbing.",
+        "1": "The learner takes any firm lump in the skin to be a steatoma, not knowing that it is a cyst filled with sebaceous matter.",
+        "3": "The learner thinks nevus is the general word for any raised or thickened skin mark, when it names a birthmark or mole."
       },
-      "defence": "The options are trade terms and the root must be recognized.",
+      "defence": "",
       "revision": "6404cafe9e60426a132ea73d17401305827e5d15b550febadcdf25db89899fd5",
       "novice": "knowledge",
-      "rule": "Must know keratoma among nevus, steatoma and verruca.",
-      "pick": 1,
-      "why": "K"
+      "rule": "Must know that keratoma is the term for a callus, as against nevus (mole), steatoma (sebaceous cyst) and verruca (wart). The stem does not repeat the root; linking kerat- to hardened skin takes knowing what keratin and the root mean.",
+      "pick": 0,
+      "why": "G"
     },
     "ESTHNJ-DIS-003": {
       "mistakes": {
@@ -487,14 +487,14 @@
     },
     "ESTHNJ-DIS-022": {
       "mistakes": {
-        "0": "Thinks any visible spot is over the limit",
-        "2": "Halves the published size",
-        "3": "Thinks only a large mole counts"
+        "0": "The learner thinks melanoma is flagged as soon as a spot is visible, so any mole wider than a pen dot meets the D sign.",
+        "2": "The learner knows the D cutoff is a few millimeters but does not know ordinary moles often reach that size, so sets the limit too low.",
+        "3": "The learner thinks D is about unusually large moles only, and does not connect the cutoff with the width of a pencil eraser."
       },
-      "defence": "Bare sizes give no clue.",
+      "defence": "",
       "revision": "9fa3ab0396fdd06e4133b3873ba1f90a48cd2e2e948af9ee7592458470915d66",
       "novice": "knowledge",
-      "rule": "Must know the 6 mm diameter threshold.",
+      "rule": "Must know the diameter threshold for D is about 6 mm (pencil eraser). The values 1, 3, 6 and 12 mm give no order or stem cue that settles it.",
       "pick": 2,
       "why": "G"
     },
@@ -1124,16 +1124,16 @@
     },
     "ESTHNJ-NJFAC-005": {
       "mistakes": {
-        "0": "Confuses it with the pause for retinoid creams",
-        "1": "Confuses it with a one month washout",
-        "2": "Thinks half the period is enough"
+        "0": "The learner applies the short pause used for topical exfoliating products to isotretinoin, an oral medicine with a much longer warning.",
+        "1": "The learner assumes the skin is back to normal one skin-renewal cycle after the last dose, so older use no longer matters.",
+        "2": "The learner knows the wait after isotretinoin is measured in months but thinks the scarring risk has passed after about three of them."
       },
-      "defence": "The cream pause is days, so the oral drug figure must be known.",
-      "revision": "de680e1c6ad344225a2a760ea9a02c014b3834b06555ff80bf0315e29c8f5988",
+      "defence": "",
+      "revision": "cc901c7cc7fd36bcb2555b8db7351768c8756e81d4d8cf50f0321829fdc2da4c",
       "novice": "knowledge",
-      "rule": "Must know the isotretinoin waiting period; all four intervals are plausible.",
-      "pick": 0,
-      "why": "K"
+      "rule": "Must know the isotretinoin look-back window before microdermabrasion is 6 months. All four durations are plausible; picking the longest as the most cautious is only a guess, since shorter waits are just as believable for a skin treatment.",
+      "pick": 2,
+      "why": "G"
     },
     "ESTHNJ-NJSVC-009": {
       "mistakes": {

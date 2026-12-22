@@ -466,14 +466,21 @@
           "url": "https://www.dre.ca.gov/files/pdf/relaw/regs.pdf",
           "edition": "Regulations of the Real Estate Commissioner, 2026 edition, read 2026-12-22",
           "locator": "Title 10, California Code of Regulations, section 2835(b)",
-          "quote": "The deposit into a trust account maintained in compliance with subdivision (d) of funds belonging in part to the broker’s principal and in part to the broker when it is not reasonably practicable to separate such funds, provided the part of the funds belonging to the broker is disbursed not later than twenty-five days after their deposit"
+          "quote": "The deposit into a trust account maintained in compliance with subdivision (d) of funds belonging in part to the broker’s principal and in part to the broker when it is not reasonably practicable to separate such funds, provided the part of the funds belonging to the broker is disbursed not later than twenty-five days after their deposit and there is no dispute between the broker and the broker’s principal as to the broker’s portion of the funds."
+        },
+        {
+          "claim": "A disputed fee stays in the account until the dispute is settled.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/regs.pdf",
+          "edition": "Regulations of the Real Estate Commissioner, 2026 edition, read 2026-12-22",
+          "locator": "Title 10, California Code of Regulations, section 2835(b), disputed funds",
+          "quote": "When the right of a broker to receive a portion of trust funds is disputed by the broker’s principal, the disputed portion shall not be withdrawn until the dispute is finally settled."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "6ba6a840eb0f9c9d7263a24b3b43a5c1fff5c1ceb9f2cd3bff3c24fa56bd7106",
+        "revision": "19fc0ac38d155da46fea5d140c362cc6b40d5b88fc6850debd7ed0bc66e99e47",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "Regulation 2835(b) has the broker's part of mixed funds disbursed not later than twenty-five days after deposit, which fits a fee inside deposited rent. 3, 10 and 60 days are not the limit.",
+        "reason": "10 CCR 2835(b) allows mixed funds that cannot practicably be separated if the broker's part is disbursed not later than twenty-five days after deposit and is not disputed. The stem gives both conditions. Three business days is the separate deposit rule in 2832, the regulation has no 10-day limit, and 60 days would be past the exception. The disputed fee sentence follows the final sentence of (b).",
         "math": "none",
         "official": true,
         "question": true,
@@ -596,14 +603,14 @@
       "author": "builder-realestatebroker-ca",
       "citations": [
         {
-          "claim": "The rule covers a broker who acts as escrow holder in the broker's own transaction.",
+          "claim": "The rule covers a broker not licensed under the Escrow Law who acts as escrow holder in the broker's own transaction.",
           "url": "https://www.dre.ca.gov/files/pdf/relaw/regs.pdf",
           "edition": "Regulations of the Real Estate Commissioner, 2026 edition, read 2026-12-22",
           "locator": "Title 10, California Code of Regulations, section 2832(e)",
-          "quote": "when acting in the capacity of an escrow holder in a real estate purchase and sale, exchange or loan transaction in which the broker is performing acts for which a real estate license is required shall place"
+          "quote": "a real estate broker who is not licensed under the Escrow Law (Section 17000, et seq., of the Financial Code) when acting in the capacity of an escrow holder in a real estate purchase and sale, exchange or loan transaction in which the broker is performing acts for which a real estate license is required shall place"
         },
         {
-          "claim": "A broker acting as escrow holder in a sale must place the funds not later than the next business day after receiving them.",
+          "claim": "A broker who is not licensed under the Escrow Law and acts as escrow holder in a sale must place the funds not later than the next business day after receiving them.",
           "url": "https://www.dre.ca.gov/files/pdf/relaw/regs.pdf",
           "edition": "Regulations of the Real Estate Commissioner, 2026 edition, read 2026-12-22",
           "locator": "Title 10, California Code of Regulations, section 2832(e)",
@@ -612,9 +619,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "087b34749ca283c20338512315739ed5962835dbaa249bec994792cf424dd803",
+        "revision": "3fae5861562bab4c937e79ffbcc1720ee8e88a9a7e591d9882c6fbbfb6b6806c",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "2832(e) covers a broker acting as escrow holder in a sale and sets the next business day after receipt. Three business days is the ordinary rule in (a); the others are later still.",
+        "reason": "10 CCR 2832(e) applies notwithstanding (a) and (d) to a broker not licensed under the Escrow Law who acts as escrow holder in the broker's own transaction, and requires placement not later than the next business day after receipt. The stem states each of those facts. So the general three-business-day rule in (a) is displaced and is not a second answer, even though the blind reader found it tempting. Five business days and waiting until closing both exceed the limit.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1058,33 +1065,47 @@
       "author": "builder-realestatebroker-ca",
       "citations": [
         {
-          "claim": "The bank balance is adjusted for outstanding checks before comparison.",
+          "claim": "The bank balance is adjusted for outstanding checks, deposits in transit and other items not yet on the statement, then compared with the books.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
           "locator": "Reconciling the Bank Account Record With the Bank Statement",
-          "quote": "bank statement balance as adjusted for outstanding checks, deposits in transit"
+          "quote": "If the balance on the bank account record agrees with the bank statement balance as adjusted for outstanding checks, deposits in transit, and other transactions not yet included in the bank statement, there is more assurance that the balance on the bank account record is correct."
+        },
+        {
+          "claim": "A transaction missing from the books is a difference to correct in the records.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
+          "locator": "Suggestions for Reconciling Records, item 5",
+          "quote": "Locate any difference between the three sets of accounting records. A difference can be caused by: not recording a transaction"
+        },
+        {
+          "claim": "Differences are settled by correcting the records.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
+          "locator": "Reconciling the Bank Account Record With the Separate Beneficiary or Transaction Records",
+          "quote": "Any difference should be located and the records corrected to reflect the correct bank and liabilities balances."
         }
       ],
       "calculations": [
         {
-          "expression": "19800-1200",
-          "result": "18,600",
+          "expression": "19800-1200+700",
+          "result": "19,300",
           "unit": "$",
           "target": "answer",
           "format": "grouped-en"
         },
         {
-          "expression": "19800-1200",
-          "result": "18,600",
+          "expression": "19800-1200+700",
+          "result": "19,300",
           "unit": "$",
           "target": "explanation",
           "format": "grouped-en"
         }
       ],
       "review": {
-        "revision": "421096200f5a8d15422c5f906b8ec4aae2c3b7ffbbed873d6c42ef8cff4a4a79",
+        "revision": "18d8bfc6d79f995cfd3566a7671d3e8a2394816914010fa1dd31ad4e1546ecdb",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "Chapter 21 compares the books with the bank balance adjusted for outstanding checks. The recorded but uncleared payment comes off: 19,800 - 1,200 = 18,600. Adding it, ignoring it or quoting it alone is wrong.",
+        "reason": "DRE Reference Book chapter 21 adjusts the bank statement balance for outstanding checks, deposits in transit and other transactions not yet on the statement. I recomputed $19,800 - $1,200 + $700 = $19,300. The stem says the fee is already in the statement balance, so deducting it again for $19,200 is wrong. $20,300 reverses both adjustments and $18,600 leaves out the deposit. The passages on unrecorded transactions and correcting records support the fee sentence.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1134,13 +1155,20 @@
           "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
           "locator": "Civil Code section 2079.3",
           "quote": "if the property comprises a unit in a planned development as defined in Section 11003 of the Business and Professions Code, a condominium as defined in Section 783, or a stock cooperative as defined in Section 11003.2 of the Business and Professions Code, does not include an inspection of more than the unit offered for sale, if the seller or the broker complies with the provisions of Sections 4525 to 4580, inclusive."
+        },
+        {
+          "claim": "Those sections cover giving the buyer the association's documents.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
+          "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
+          "locator": "Civil Code section 4525(a)",
+          "quote": "The owner of a separate interest shall provide the following documents to a prospective purchaser of the separate interest"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "91d9b57d1e032b63211063784460b65d9a57d4ea6cb60336de6c2e15d078a35b",
+        "revision": "3aacfd1189366d43a8fc172326b9ff6357e085f94468c767a63c0eebbbe003dc",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "2079.3 limits a condominium inspection to the unit offered for sale, and the explanation now carries the 4525 to 4580 condition. Roof, building and common areas lie outside the unit.",
+        "reason": "Civil Code 2079.3 says the inspection of a condominium does not include more than the unit offered for sale if the seller or broker complies with sections 4525 to 4580. The stem meets that condition because the seller gave all required association documents. The roof, the common areas and the whole building are each more than the unit, so the other options fail. Section 4525(a) supports what the cited sections cover.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1485,13 +1513,27 @@
           "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
           "locator": "Civil Code section 1946.1(c)",
           "quote": "shall give notice at least 30 days prior to the proposed date of termination if a tenant or resident has resided in the dwelling or occupied the property for less than one year."
+        },
+        {
+          "claim": "A 30-day notice is also enough in certain sales.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
+          "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
+          "locator": "Civil Code section 1946.1(d), opening words",
+          "quote": "an owner of a residential dwelling giving notice pursuant to this section shall give notice at least 30 days prior to the proposed date of termination if all of the following apply: (1) The dwelling or unit is alienable separate from the title to any other dwelling unit. (2) The owner has contracted to sell the dwelling or unit to a bona fide purchaser for value, and has established an escrow"
+        },
+        {
+          "claim": "The sale exception needs a buyer who will move in.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
+          "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
+          "locator": "Civil Code section 1946.1(d)(6)",
+          "quote": "The purchaser in good faith intends to reside in the property for at least one full year after the termination of the tenancy."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "ad9a31b011c9ddbf2c8b8b5c6d29ef801985a72e6875ae600ed9cd47cc28dc48",
+        "revision": "19987108c3e7a4ee5569a0930dea4888b6adff7450ee226d1874f75933950b8c",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "1946.1(b) sets at least 60 days and (c) allows 30 only for under one year of residence. After two years 60 is the rule; the narrow sale exception in (d) needs facts the stem does not give.",
+        "reason": "Civil Code 1946.1(b) sets at least 60 days for an owner ending a periodic residential tenancy. The two exceptions I read in full, (c) under one year of residence and (d) a contracted sale to a buyer moving in, are closed by the stem's two years and home not being sold, so 30 days fails. The section gives no 45-day period and does not require 90. Both explanation exceptions are quoted.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1513,13 +1555,20 @@
           "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
           "locator": "Civil Code section 1946.2(a)",
           "quote": "after a tenant has continuously and lawfully occupied a residential real property for 12 months, the owner of the residential real property shall not terminate a tenancy without just cause, which shall be stated in the written notice to terminate tenancy."
+        },
+        {
+          "claim": "A different test applies if another adult is added to the lease before a tenant reaches 24 months.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
+          "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
+          "locator": "Civil Code section 1946.2(a), added adult tenants",
+          "quote": "If any additional adult tenants are added to the lease before an existing tenant has continuously and lawfully occupied the residential real property for 24 months, then this subdivision shall only apply if either of the following are satisfied"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "caaa3d6384d86c86038e6a26b54dbc8fd72160b56c2c6075c59851b9cf775ef2",
+        "revision": "45e70eea5dea9478d5947aa0f3633c350b835d25d4caf501a0aa1d2df0d7b0ac",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "1946.2(a) starts just cause protection after 12 months of continuous lawful occupancy. 24 months only concerns adults added later, and 6 and 18 are not in the rule.",
+        "reason": "Civil Code 1946.2(a) requires just cause after a tenant has continuously and lawfully occupied the property for 12 months. The 24-month language only concerns leases to which an adult tenant was added, and the stem rules that out, so 24 months fails. The subdivision has no 6-month or 18-month test. The stem calls the home covered, which settles the exemptions, and both explanation sentences are quoted.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2302,18 +2351,18 @@
       "author": "builder-realestatebroker-ca",
       "citations": [
         {
-          "claim": "Traditional MLS rules made the cooperating broker a subagent of the seller; newer rules offer compensation only.",
+          "claim": "Traditional MLS rules made the cooperating broker a subagent of the seller.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
           "locator": "Listing and cooperating brokers",
-          "quote": "under traditional M.L.S. rules, the cooperating broker is appointed as a subagent of the principal (i.e., the seller). As a result of such appointment, the subagent may generally seek compensation from the principal. The more recent M.L.S. rules result in a unilateral offer of payment of compensation and not of subagency."
+          "quote": "under traditional M.L.S. rules, the cooperating broker is appointed as a subagent of the principal (i.e., the seller)."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "656de7813642467d4159a2956c603613ecb3cf3ae19c3641be25e5e9ce373cb6",
+        "revision": "45fdf4d2ce63b7cea59cf962a8b1684dba0b665f352eb438bc0fc1d6e432efac",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "Chapter 10 says that under traditional MLS rules the cooperating broker was a subagent of the seller. Buyer agency, dual agency and nonagency are not the role it describes.",
+        "reason": "DRE Reference Book chapter 10, in its discussion of listing and cooperating brokers, says that under traditional M.L.S. rules the cooperating broker is appointed as a subagent of the principal, i.e. the seller. That is the key and the whole explanation. The next lines contrast newer M.L.S. rules, which offer compensation and not subagency, so the stem's word traditional is what fixes the answer. Buyer-only agency needs a written split of the agency roles according to the same chapter, dual agency would need the broker to represent the buyer as well, and a nonagent facilitator contradicts an appointment as subagent.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2540,25 +2589,46 @@
       "author": "builder-realestatebroker-ca",
       "citations": [
         {
-          "claim": "Who pays does not by itself decide the agency. A buyer's agent may be paid in full by the seller and still act only for the buyer.",
+          "claim": "An agent under a buyer representation agreement is the buyer's agent, not the seller's, even if the seller pays the whole fee.",
           "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
           "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
           "locator": "Civil Code section 2079.16",
-          "quote": "In these situations, the agent is not the Seller’s agent, even if by agreement the agent may receive compensation for services rendered, either in full or in part from the Seller"
+          "quote": "This includes a Buyer’s agent under a buyer-broker representation agreement with the Buyer. In these situations, the agent is not the Seller’s agent, even if by agreement the agent may receive compensation for services rendered, either in full or in part from the Seller"
         },
         {
-          "claim": "Who pays does not by itself decide the agency. A buyer's agent may be paid in full by the seller and still act only for the buyer.",
+          "claim": "A buyer's agent owes utmost care and loyalty to the buyer.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
+          "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
+          "locator": "Civil Code section 2079.16, Buyer's agent",
+          "quote": "An agent acting only for a Buyer has the following affirmative obligations: To the Buyer: A fiduciary duty of utmost care, integrity, honesty, and loyalty in dealings with the Buyer."
+        },
+        {
+          "claim": "A buyer's agent owes both the buyer and the seller reasonable skill and care, and honest and fair dealing.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
+          "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
+          "locator": "Civil Code section 2079.16, Buyer's agent",
+          "quote": "loyalty in dealings with the Buyer. To the Buyer and the Seller: (a) Diligent exercise of reasonable skill and care in performance of the agent’s duties. (b) A duty of honest and fair dealing and good faith."
+        },
+        {
+          "claim": "Who pays does not by itself decide the agency.",
           "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
           "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
           "locator": "Civil Code section 2079.19",
           "quote": "The payment of compensation or the obligation to pay compensation to an agent by the seller or buyer is not necessarily determinative of a particular agency relationship"
+        },
+        {
+          "claim": "Representing both sides takes the knowledge and consent of both.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
+          "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
+          "locator": "Civil Code section 2079.16, Agent representing both seller and buyer",
+          "quote": "can legally be the agent of both the Seller and the Buyer in a transaction, but only with the knowledge and consent of both the Seller and the Buyer."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "2f78ecc1e789a2e77a9e822c4876733dcab30e33c41c6b54689307a6c67440d5",
+        "revision": "0918d676fd6e6f924fb2991bcfbde3683cd3e28e3abe8fc70ad6070c029006cb",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "2079.16 says a buyer's agent is not the seller's agent even if the seller pays in full, and 2079.19 says payment is not decisive. The signed agreement is with the buyer only.",
+        "reason": "The Civil Code 2079.16 form says an agent under a buyer representation agreement is not the seller's agent even if paid in full by the seller, and owes the buyer and the seller reasonable skill and care plus honest and fair dealing. Utmost care and loyalty is listed only to the buyer, so that option and shared loyalty fail, since the stem gives no agreement with or consent by the seller to dual agency. The express duties to both parties exclude none. Section 2079.19 and the dual agency passage support the rest.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2886,9 +2956,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c38920983f3995ef337737a3ae6550c8bd2026fa83309ea77be09d2f340d35af",
+        "revision": "8db8bd53a80657dada5c6e532149da6c4f07c806009857d72081d58cef402296",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "Chapter 6 lets an offeror revoke before acceptance is communicated despite a promised open period, unless the offeree paid. No consideration was given, so there was no five-day hold, option or counteroffer.",
+        "reason": "DRE Reference Book chapter 6 says notice of revocation can be given any time before acceptance is communicated and is effective even though a stated open period has not run. Only payment by the offeree creates an option. The stem has no consideration, no acceptance and a notice given to the offeree, so the revocation works. That excludes an offer still open and an option contract. A counteroffer comes from an offeree's qualified acceptance, which did not happen.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2905,11 +2975,11 @@
       "author": "builder-realestatebroker-ca",
       "citations": [
         {
-          "claim": "Treble damages for a bad-faith refusal to release escrowed funds are at least $100 and not more than $1,000. They are separate from the deposit itself.",
+          "claim": "Failing to sign the release of escrowed funds within 30 days after a written demand brings treble damages of at least $100 and not more than $1,000, separate from the deposit itself.",
           "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
           "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
           "locator": "Civil Code section 1057.3(b)",
-          "quote": "shall be liable to the person making the deposit for all of the following: (1) The amount of the funds deposited in escrow not held in good faith to resolve a good faith dispute. (2) Damages of treble the amount of the funds deposited in escrow not held to resolve a good faith dispute, but liability under this paragraph shall not be less than one hundred dollars ($100) or more than one thousand dollars ($1,000)."
+          "quote": "Any buyer or seller who fails to execute any document required by the escrow holder to release funds on deposit in an escrow account as provided in subdivision (a) within 30 days following a written demand for the return of funds deposited in escrow by the other party shall be liable to the person making the deposit for all of the following: (1) The amount of the funds deposited in escrow not held in good faith to resolve a good faith dispute. (2) Damages of treble the amount of the funds deposited in escrow not held to resolve a good faith dispute, but liability under this paragraph shall not be less than one hundred dollars ($100) or more than one thousand dollars ($1,000)."
         },
         {
           "claim": "The rule covers property of one to four units, one of which the buyer is to occupy.",
@@ -2917,13 +2987,20 @@
           "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
           "locator": "Civil Code section 1057.3(f)(3)",
           "quote": "means real property containing one to four residential units at least one of which at the time the escrow is created is to be occupied by the buyer."
+        },
+        {
+          "claim": "The damages need bad faith: none are owed when the funds are held over a good faith dispute.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
+          "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
+          "locator": "Civil Code section 1057.3(c)",
+          "quote": "A party who is denied the return of the funds deposited in escrow is entitled to damages under this section only upon proving that there was no good faith dispute as to the right to the funds on deposit."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "ae33fc6be80ba4f238dcf61cded0c5a365908ee1e06c852169d7b6b9dc343017",
+        "revision": "534cd8217f6cb235dffb5aacf161f8c104cf73864b2b5d320c3e80ef7560adb3",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "1057.3(b)(2) trebles the amount but limits those damages to between $100 and $1,000, and the stem's buyer meets the occupancy test in (f)(3). $60,000 ignores the cap, $100 is the floor and $20,000 is the deposit.",
+        "reason": "Civil Code 1057.3(b)(2) fixes the treble damages at no less than $100 and no more than $1,000. The stem supplies a written demand more than 30 days old, bad faith and a buyer who will occupy the home, matching (b), (c) and (f)(3). The $20,000 is the separate deposit liability in (b)(1), $100 is the floor and $60,000 ignores the ceiling. The key is the statutory maximum itself, so nothing needs computing.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3254,13 +3331,27 @@
           "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
           "locator": "Void contracts",
           "quote": "It lacks legal effect (e.g., an agreement to commit a crime; or, in California, an attempt by a minor under 18 to make a contract relating to real property)"
+        },
+        {
+          "claim": "The rule covers a minor who is not emancipated.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Parties Capable of Contracting, Minors",
+          "quote": "An unemancipated minor (hereafter “minor”) cannot give a delegation of power, make a contract relating to real property or any interest therein"
+        },
+        {
+          "claim": "An emancipated minor can enter a binding contract to sell real property.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Emancipation of Minors Law",
+          "quote": "emancipated minors have certain powers to deal with real property and are considered as being over the age of majority for certain purposes, including the following: entering into a binding contract to buy, sell, lease, encumber, exchange, or transfer any interest in real or personal property"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "a90c90db557d00f9f2575a1686e4c1925a1680f9f9ccfaa48ecdccb479aa7fe4",
+        "revision": "13c776bd3af372339e917d3fa142cfc74a52f6bb6a8302d15ce10b78aa04d834",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "Chapter 6 says a contract about real property by a minor under 18 in this state lacks legal effect, so it is void. Voidable is its rule for other minors' contracts; consent or reaching 18 does not revive a nullity.",
+        "reason": "DRE Reference Book chapter 6 lists a California minor's attempt to make a real property contract as an example of a void agreement that lacks legal effect, and its Minors passage says an unemancipated minor cannot make such a contract. The same section defines voidable and unenforceable as different categories, so those options fail. It requires a court-appointed guardian and court approval, so a parent's later consent does not cure it. The emancipated minor sentence is quoted.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3478,13 +3569,20 @@
           "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
           "locator": "Civil Code section 5605(b)",
           "quote": "the board may not impose a regular assessment that is more than 20 percent greater than the regular assessment for the association’s preceding fiscal year"
+        },
+        {
+          "claim": "Increases needed for an emergency are not subject to the 20 percent limit.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
+          "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
+          "locator": "Civil Code section 5610",
+          "quote": "Section 5605 does not limit assessment increases necessary for emergency situations."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "64d78531e0be927a41b3c687a85f27d591d0f8afc073d23de08a81c7f4f207f6",
+        "revision": "5562262264d419821d6e1e7d66b9e550e455c2e625748fedf032eb4de1099056",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "5605(b) stops a regular assessment more than 20 percent above last year's without a member vote. 5 percent is the special assessment limit; the 10 percent in (c) reaches only deed-restricted affordable units.",
+        "reason": "Civil Code 5605(b) bars a regular assessment more than 20 percent above the preceding fiscal year's without approval by a majority of a quorum of members. The 5 percent in the same sentence is for special assessments, and the figure of up to 10 percent in 5605(c) is only for deed-restricted affordable units in newer associations, so neither answers a question about regular assessments generally. Nothing supports 25. Section 5610 supports the emergency sentence.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3534,6 +3632,13 @@
           "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
           "locator": "Civil Code section 5605(b)",
           "quote": "the board may not impose a regular assessment that is more than 20 percent greater than the regular assessment for the association’s preceding fiscal year or impose special assessments which in the aggregate exceed 5 percent of the budgeted gross expenses of the association for that fiscal year without the approval of a majority of a quorum of members, pursuant to Section 4070, at a member meeting or election."
+        },
+        {
+          "claim": "The 5 percent limit applies outside an emergency.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
+          "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
+          "locator": "Civil Code section 5610",
+          "quote": "Section 5605 does not limit assessment increases necessary for emergency situations."
         }
       ],
       "calculations": [
@@ -3553,9 +3658,9 @@
         }
       ],
       "review": {
-        "revision": "d12dbc383ec6cce7fc5e73621684f6892baf65f60c64db1983d4dbba4debd9ff",
+        "revision": "598614f992d3b9fa422b12b2781ce9de566a2b268cd81aa896b21f0d08ed7235",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "5605(b) caps special assessments at 5 percent of budgeted gross expenses in aggregate: 480,000 x 0.05 = 24,000. The others are 2, 10 and 20 percent.",
+        "reason": "Civil Code 5605(b) requires member approval for special assessments that in the aggregate exceed 5 percent of budgeted gross expenses for the fiscal year. I recomputed 5 percent of $480,000 as $24,000. $96,000 is 20 percent, which is the regular assessment test, and $48,000 and $9,600 are 10 and 2 percent, which the section does not use here. The stem excludes the emergency exception in 5610.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -4305,13 +4410,20 @@
           "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
           "locator": "Joint tenancy",
           "quote": "if any one of the four unities — time, title, interest or possession — is lacking, a tenancy in common, not a joint tenancy, exists."
+        },
+        {
+          "claim": "A California statute lets some transfers, such as from a sole owner to himself or herself and others, create a joint tenancy.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Creating A Joint Tenancy",
+          "quote": "However, by statute a joint tenancy may be created: 1. By transfer from a sole owner to himself or herself and others as joint tenants."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "e6ef4553a2f544ff4d040b404223a2fbd01f5ebf5a0a77197288e28d08adc5d6",
+        "revision": "ccac4ae3c86dc1e0e764e1df626a4a8936d2925099cec068d7493ffa5ff74592",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "Chapter 5 says that if any of the four unities is lacking a tenancy in common exists. Partnership and community property need other facts, and severalty means one owner.",
+        "reason": "DRE Reference Book chapter 5 states the common law rule that if any one of time, title, interest or possession is lacking, a tenancy in common and not a joint tenancy exists. The stem asks for the common law result, so the statutory ways of creating a joint tenancy do not disturb it. The rule names one result, which excludes partnership, community property and severalty. The statutory transfer from a sole owner is quoted.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4826,11 +4938,25 @@
           "quote": "The abstraction method is used to obtain land value where there are no vacant land sales."
         },
         {
-          "claim": "The depreciated value of the improvements is taken from the sale price.",
+          "claim": "Depreciated improvements are cost new less depreciation.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
           "locator": "Abstraction",
-          "quote": "Price of sale property ......................................................... $83,000 Less depreciated value of improvements: Cost new ................................. $61,000 Less accrued depreciation ...... $20.000 Depreciated value .............................................................. $41,000 Indicated land value"
+          "quote": "An amount is deducted from cost new for depreciation."
+        },
+        {
+          "claim": "Taking the depreciated improvements from the sale price leaves the land value.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Abstraction",
+          "quote": "The depreciated cost of the improvements is deducted from the selling price of the property."
+        },
+        {
+          "claim": "What is left after that deduction is the indicated land value.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Abstraction",
+          "quote": "The difference represents an approximation of land value."
         }
       ],
       "calculations": [
@@ -4857,9 +4983,9 @@
         }
       ],
       "review": {
-        "revision": "d3bcec5c3b787d95adfdd59c72a30549d94885b5ba1fc6c8efac60c721fe2026",
+        "revision": "80eeb60c49945cfc65e0213c725820bff5823f403aab7865a86108b2ec6a96fc",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "Chapter 15 abstraction: 420,000 - 90,000 = 330,000 depreciated improvements, and 640,000 - 330,000 = 310,000. The others skip the depreciation, skip the cost or deduct both.",
+        "reason": "Reference Book chapter 15, Abstraction, steps b to e: estimate cost new, deduct depreciation, deduct the depreciated cost from the selling price, and the difference approximates land value. Its own example ($83,000 less $61,000 minus $20,000) runs the same way. Reworked by hand: 420,000 - 90,000 = 330,000 and 640,000 - 330,000 = 310,000. The other figures are 640,000 - 90,000 = 550,000, 640,000 - 420,000 = 220,000 and 220,000 - 90,000 = 130,000, and each skips or reverses one of the listed steps.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -5900,7 +6026,7 @@
           "quote": "A charge that may be imposed for late payment of an installment due on a loan secured by a mortgage or a deed of trust on real property containing only a single-family, owner-occupied dwelling, shall not exceed either (1) the equivalent of 6 percent of the installment due that is applicable to payment of principal and interest on the loan, or (2) five dollars ($5), whichever is greater."
         },
         {
-          "claim": "The 6 percent limit does not apply to loans made or negotiated by a real estate broker under the broker loan law.",
+          "claim": "The 6 percent limit does not apply to broker loans covered by the Real Property Loan Law (Article 7).",
           "url": "https://www.dre.ca.gov/files/pdf/relaw/excerpts.pdf",
           "edition": "California Department of Real Estate, Excerpts from California codes, 2026 edition, read 2026-12-22",
           "locator": "Civil Code section 2954.4(e)",
@@ -5922,9 +6048,9 @@
         }
       ],
       "review": {
-        "revision": "7593da315f4f119ba58a0911b80a81605c0a9d7eeb82707ffbbd2ded1beef9eb",
+        "revision": "f25413efa7f18534340b6bf68af93b9a69c33f16bee64fb1809c9b7f77841979",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "2954.4(a) gives the greater of 6 percent of principal and interest or $5: 2,500 x 0.06 = 150. The stem now says a bank with no broker, so (e) and the 10 percent broker rule in 10242.5 do not apply, and $250 is no longer defensible.",
+        "reason": "Civil Code 2954.4(a) limits the charge on a single-family, owner-occupied dwelling to the greater of 6 percent of principal and interest or $5. I recomputed 6 percent of $2,500 as $150, which is above $5. The exclusions in (e) list credit unions, industrial loan companies, finance lenders and Article 7 broker loans, not banks, and the stem excludes a broker. So the 10 percent cap giving $250 does not apply, $375 is over the limit and $125 is allowed but not the highest. DRE Reference Book chapter 12 confirms that Article 7 is called the Real Property Loan Law.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -5941,25 +6067,46 @@
       "author": "builder-realestatebroker-ca",
       "citations": [
         {
-          "claim": "When the recorded loan papers show the maturity date, foreclosure may start within 10 years of it. The 60-year period applies when they do not.",
+          "claim": "The lien lasts 10 years after a maturity date shown in the recorded document.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref12.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 12, Real Estate Finance, as posted 2026-12-22",
-          "locator": "Statute of limitations",
-          "quote": "If the final maturity date or the last date fixed for the payment of the debt/loan or performance of the obligations is ascertainable from the recorded evidence of indebtedness, an action for foreclosure may be commenced within 10 years from that date"
+          "locator": "Statute of Limitations",
+          "quote": "the lien of a deed of trust or mortgage shall expire 10 years after the final maturity date or the last date fixed for payment of the debt/loan, if the date can be ascertained from the recorded document."
         },
         {
-          "claim": "When the recorded loan papers show the maturity date, foreclosure may start within 10 years of it. The 60-year period applies when they do not.",
+          "claim": "The power of sale goes on after the time to sue on the note has run, so it lasts as long as the lien.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref12.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 12, Real Estate Finance, as posted 2026-12-22",
-          "locator": "Statute of limitations",
-          "quote": "If the recorded evidence of indebtedness does not fix the maturity date or the last date for the payment of the debt/loan or performance of the obligations, then an action to foreclose may commence within 60 years after the recording of the security device/instrument"
+          "locator": "Statute of Limitations",
+          "quote": "Even though the statute of limitations bars an action on the promissory note, the power of sale continues and may be exercised, whether the security instrument is a deed of trust or mortgage."
+        },
+        {
+          "claim": "The period is 60 years from recording when the maturity date cannot be found in the recorded document.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref12.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 12, Real Estate Finance, as posted 2026-12-22",
+          "locator": "Statute of Limitations",
+          "quote": "then the deed of trust or mortgage shall expire 60 years after the date the security instrument was originally recorded."
+        },
+        {
+          "claim": "A timely recorded notice can extend either period.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref12.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 12, Real Estate Finance, as posted 2026-12-22",
+          "locator": "Statute of Limitations",
+          "quote": "if a “notice of intent to preserve interest” is recorded prior to the expiration of the lien (whether a deed of trust or mortgage) under either of the above scenarios, then the enforceability of the security instrument shall be extended"
+        },
+        {
+          "claim": "A judicial foreclosure must be filed within four years after maturity.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref12.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 12, Real Estate Finance, as posted 2026-12-22",
+          "locator": "Statute of Limitations",
+          "quote": "Judicial foreclosure actions must be filed within four years after maturity of the obligation or any installment payment."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "bd996ce7bfbc35f5c68df5f5272c7a18adf1b914240b2154bc19074796eb847e",
+        "revision": "2f2fc5afc679d30600e66b5aeb153087bd8e243c807173a9dd8a13d8f639f1d9",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "Chapter 12 gives 10 years from a maturity date shown in the recorded papers, as here. Sixty years applies when none is shown; 4 and 20 are not the period for this lien.",
+        "reason": "DRE Reference Book chapter 12, Statute of Limitations, says the lien expires 10 years after a final maturity date that can be ascertained from the recorded document, and that the power of sale continues after an action on the note is barred. The stem says the date is shown and no extension notice is recorded, so 60 years and an extension are excluded. Four years is the limit for a judicial foreclosure, and 20 years appears nowhere in the rule. Every explanation sentence is quoted.",
         "math": "none",
         "official": true,
         "question": true,
@@ -6100,6 +6247,27 @@
           "edition": "California Department of Real Estate, Real Estate Law, 2026 edition, read 2026-12-22",
           "locator": "Business and Professions Code section 10242(a)",
           "quote": "The maximum amount of all costs and expenses referred to in subdivision (a) of Section 10241, exclusive of actual title charges and recording fees, shall not exceed 5 percent of the principal amount of the loan or three hundred ninety dollars ($390), whichever is greater but in no event to exceed seven hundred dollars ($700)"
+        },
+        {
+          "claim": "The capped costs include appraisal, escrow and credit fees.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/relaw.pdf",
+          "edition": "California Department of Real Estate, Real Estate Law, 2026 edition, read 2026-12-22",
+          "locator": "Business and Professions Code section 10241(a)",
+          "quote": "(1) Appraisal fees. (2) Escrow fees. (3) Title charges. (4) Notary fees. (5) Recording fees. (6) Credit investigation fees."
+        },
+        {
+          "claim": "The broker's commission and points are listed separately from those costs.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/relaw.pdf",
+          "edition": "California Department of Real Estate, Real Estate Law, 2026 edition, read 2026-12-22",
+          "locator": "Business and Professions Code section 10241(b)",
+          "quote": "The total of the brokerage or commissions contracted for, or to be received by, the real estate broker for services performed as an agent in negotiating, procuring, or arranging the loan or the total of loan origination fees, points, bonuses, and other charges"
+        },
+        {
+          "claim": "The broker's commission and points have a separate limit.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/relaw.pdf",
+          "edition": "California Department of Real Estate, Real Estate Law, 2026 edition, read 2026-12-22",
+          "locator": "Business and Professions Code section 10242(b)",
+          "quote": "The maximum amount of the charges referred to in subdivision (b) of Section 10241 shall not exceed the following amounts"
         }
       ],
       "calculations": [
@@ -6111,9 +6279,9 @@
         }
       ],
       "review": {
-        "revision": "2c2ccb7cdb358fae8e5335f9ef865c1c37e71f9ca985f5fd3263cdec0bb50b25",
+        "revision": "4ea01ae82e5121d91018b61b4c08ad624b934ffb891649bf8add1e2a290086af",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "10242(a) allows the greater of 5 percent or $390 but never over $700. 5 percent of 15,000 is 750, so 700 governs; 390 is the floor and 1,500 is 10 percent.",
+        "reason": "B&P 10242(a) caps the 10241(a) costs, excluding title charges and recording fees, at the greater of 5 percent or $390 but in no event over $700. I recomputed 5 percent of $15,000 as $750, which exceeds $390 and then the $700 ceiling, so $700 is the cap. $390 is only the lower alternative, $750 ignores the ceiling and $1,500 is 10 percent. The stem says the loan is covered, consistent with a junior loan under $20,000 in 10245. Section 10242(b) sets the separate commission limit.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -6264,11 +6432,25 @@
       "author": "builder-realestatebroker-ca",
       "citations": [
         {
-          "claim": "For a single-family home the owner does not occupy, the note plus senior liens normally cannot pass 75% of value: $375,000 less $250,000 is $125,000.",
+          "claim": "The note plus senior liens normally cannot pass a set percentage of the current market value.",
           "url": "https://www.dre.ca.gov/files/pdf/relaw/relaw.pdf",
           "edition": "California Department of Real Estate, Real Estate Law, 2026 edition, read 2026-12-22",
           "locator": "Business and Professions Code section 10232.3(a)(1)",
-          "quote": "the aggregate principal amount of the note or interest sold, together with the unpaid principal amount of any encumbrances upon the real property senior thereto, shall not exceed the following percentages of the current market value of each parcel of the real property, as determined in writing by the broker or appraiser pursuant to Section 10232.6, plus the amount for which the payment of principal and interest in excess of the percentage of current market value is insured for the benefit of the holders of the note or interest by an insurer admitted to do business in this state by the Insurance Commissioner: (A) Single-family residence, occupied………………………….80% owner (B) Single-family residence, not occupied………………………….75%"
+          "quote": "Except as provided in paragraph (2), the aggregate principal amount of the note or interest sold, together with the unpaid principal amount of any encumbrances upon the real property senior thereto, shall not exceed the following percentages of the current market value of each parcel of the real property, as determined in writing by the broker or appraiser pursuant to Section 10232.6, plus the amount for which the payment of principal and interest in excess of the percentage of current market value is insured for the benefit of the holders of the note or interest by an insurer admitted to do business in this state by the Insurance Commissioner"
+        },
+        {
+          "claim": "Category (B) is a single-family home the owner does not occupy.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/relaw.pdf",
+          "edition": "California Department of Real Estate, Real Estate Law, 2026 edition, read 2026-12-22",
+          "locator": "Business and Professions Code section 10232.3(a)(1)(B)",
+          "quote": "(B) Single-family residence, not occupied"
+        },
+        {
+          "claim": "The figure printed for category (B), just before category (C), is 75% of value: $375,000 less the $250,000 first loan is $125,000.",
+          "url": "https://www.dre.ca.gov/files/pdf/relaw/relaw.pdf",
+          "edition": "California Department of Real Estate, Real Estate Law, 2026 edition, read 2026-12-22",
+          "locator": "Business and Professions Code section 10232.3(a)(1)(B)",
+          "quote": "75% owner (C) Commercial properties"
         }
       ],
       "calculations": [
@@ -6295,9 +6477,9 @@
         }
       ],
       "review": {
-        "revision": "9d9974271d94cea5b79070f1b309b9debe5278d79948efc51b1e3f89502bf923",
+        "revision": "bba7c7f075189034b76067bf637cfa006e090e08efff627f758eba4e830ff636",
         "reviewer": "reader-realestatebroker-ca",
-        "reason": "10232.3(a)(1)(B) sets 75 percent for a single-family home not owner occupied: 375,000 - 250,000 = 125,000. 80 percent is for owner occupied, 65 for other income property, and 375,000 ignores the first loan. Normally covers paragraph (2).",
+        "reason": "Section 10232.3(a)(1) in the 2026 Real Estate Law caps the note sold plus unpaid senior encumbrances at a percentage of current market value. The page layout, read in columns, gives (A) owner occupied 80%, (B) not owner occupied 75%, (C) other income property 65%; the word owner in the third quote is the wrapped end of line (B). A rented single-family home is (B), and (C) expressly leaves out property described in (B). 500,000 x 0.75 = 375,000, less 250,000 = 125,000. $150,000 is the 80% figure, reachable for this home only through the written exception in (a)(2), which the word normally sets aside; $75,000 is the 65% figure; $375,000 ignores the senior loan.",
         "math": "checked",
         "official": true,
         "question": true,

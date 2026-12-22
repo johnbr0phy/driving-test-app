@@ -81,6 +81,8 @@ for (const c of STATE_OF_NATIONAL) {
 const STATE_OF_FAMILY = [
   { name: "Arizona cosmetology written exam", search: [], family: "cosmetology", state: "Arizona" },
   { name: "New York security guard exam", search: ["new york security guard test"], family: "security", state: "New York" },
+  { name: "Wyoming adjuster license exam", search: ["wyoming insurance adjuster"], family: "adjuster", state: "Wyoming" },
+  { name: "Wyoming title insurance agent exam", search: ["wyoming title agent"], family: "titleagent", state: "Wyoming" },
 ];
 
 for (const c of STATE_OF_FAMILY) {
@@ -96,7 +98,25 @@ for (const c of STATE_OF_FAMILY) {
   });
 }
 
+test("Texas and Florida adjuster exams point to the tests they already have", () => {
+  for (const [state, own] of [["Texas", "txadjuster"], ["Florida", "fladjuster"]]) {
+    const r = checkDuplicate({ id: "candidate", name: `${state} claims adjuster license exam`, region: "US" });
+    assert.equal(r.buildable, false);
+    assert.ok(r.reasons.some((x) => x.includes(own)), r.reasons.join("; "));
+    assert.ok(!r.reasons.some((x) => x.includes("add " + state + " as a row")), r.reasons.join("; "));
+  }
+});
+
 test("a national exam with no state name is not flagged as a state version", () => {
   const r = checkDuplicate({ id: "candidate", name: "AWS Certified Welding Inspector exam", region: "US", search: ["cwi practice test"] });
   assert.ok(!r.reasons.some((x) => x.includes("no state family yet")), r.reasons.join("; "));
+});
+
+test("a California contractor business and law exam is the CSLB test, never a row of the contractor family", () => {
+  const ca = checkDuplicate({ id: "contractorlaw-ca", name: "California Contractor Business and Law exam", search: ["california contractor law and business"] });
+  assert.notEqual(ca.verdict, "clear");
+  assert.ok(ca.reasons.some((r) => r.includes("cslblaw")), ca.reasons.join("; "));
+  assert.ok(!ca.reasons.some((r) => r.includes("add California as a row")), ca.reasons.join("; "));
+  const hi = checkDuplicate({ id: "hicontractor", name: "Hawaii Contractor Business and Law exam", search: [] });
+  assert.ok(hi.reasons.some((r) => r.includes("add Hawaii as a row")), hi.reasons.join("; "));
 });

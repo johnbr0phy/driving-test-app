@@ -1,0 +1,3493 @@
+{
+  "bank": "data/esthetician-ks-questions.json",
+  "sources": "tools/esthetician/states/esthetician-ks/sources.md",
+  "items": {
+    "ESTHKS-LAW-001": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "An esthetician applicant needs at least 1,000 clock hours.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1912(b)(2)(B)",
+          "quote": "esthetician shall be required to have practiced as an apprentice in a licensed school for not less than 1,000 clock hours"
+        },
+        {
+          "claim": "A cosmetologist applicant needs at least 1,500.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1912(b)(1)",
+          "quote": "for examination and licensure as a cosmetologist shall be required to have practiced as an apprentice in a licensed school for not less than 1,500 clock hours"
+        },
+        {
+          "claim": "A manicurist applicant needs at least 350.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1912(b)(3)",
+          "quote": "technology for not less than 350 clock hours"
+        },
+        {
+          "claim": "The esthetician minimum was 650 hours before July 1, 2009.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1912(b)(2)(A)",
+          "quote": "Before July 1, 2009, an applicant for examination and licensure as an esthetician shall be required to have practiced as an apprentice in a licensed school for not less than 650 clock hours"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "42fe108a6da437c7f195719ab93b0f63f5c0c79a605b0df9ce0d2ba20f28df86",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1912(b)(2)(B) requires at least 1,000 clock hours from July 1, 2009, and the Revisor's page carries the same words today. 350 is (b)(3) manicuring, 1,500 is (b)(1) cosmetology and 650 is the esthetics figure that ended in 2009, so \"new applicant\" leaves one total.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-002": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Esthetics students need 130 hours.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-4-9(c)",
+          "quote": "An esthetics student shall not work on the public until the student has completed 130 hours of training"
+        },
+        {
+          "claim": "Manicuring students need 70.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-4-9(b)",
+          "quote": "A manicuring student shall not work on the public until the student has completed 70 hours of training"
+        },
+        {
+          "claim": "Electrology students need 100.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-4-9(d)",
+          "quote": "An electrology student shall not work on the public until the student has completed 100 hours of training"
+        },
+        {
+          "claim": "Cosmetology students need 320.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-4-9(a)",
+          "quote": "student shall not work on the public until the student has completed 320 hours of training"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0de96618dcabb4b741f3313b3046898c4697c2d3ae32405fd757a049c85a1310",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "69-4-9 gives one line to each course and line (c) puts esthetics at 130 hours before work on the public. The other three numbers are lines (a), (b) and (d) for cosmetology, manicuring and electrology.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-003": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Licenses expire two years from the last day of the issue month.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-11-2",
+          "quote": "shall expire two years from the last day of the month in which the license was issued"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2026+2",
+          "result": "2028",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ec5af6a717024c35e0e7f6a73c33cbab1a432e6d07c1dc38e2c4a427955a7f59",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "69-11-2 runs an esthetician license two years from the last day of the issuing month. Issue in May 2026 moves to May 31, 2026, and two years on is May 31, 2028. The other dates drop the month end, the second year or both.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-004": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Renewal includes a completed written renewal exam.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(a)",
+          "quote": "payment of the nonrefundable license renewal fee established under this section and the filing of a successfully completed written renewal examination"
+        },
+        {
+          "claim": "Instructor renewal takes 20 hours of continuing education.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1903(f)",
+          "quote": "has completed 20 clock hours of continuing education, approved by the board, in the practice of esthetics and teaching skills and methods"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "822729ce86763a2e7aebde6a7f20186121f1023bfae565e35bf95064b6b20fee",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1904(a) makes renewal turn on the application, the fee and a successfully completed written renewal examination, and the board's present renewal form prints that exam. Twenty hours of continuing education sits in 65-1903(f) for instructors. No employer statement or inspection report is asked for.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-005": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Reinstatement applies after more than six months.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(b)(2)",
+          "quote": "has been expired for more than six months may obtain reinstatement of such license upon application to the board"
+        },
+        {
+          "claim": "A $100 penalty is added to the delinquent renewal fee.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(b)(2)",
+          "quote": "payment of the applicable nonrefundable delinquent renewal fee and a nonrefundable renewal penalty fee of $100"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8d3bc75c8800f1136bd0868d23a6340ac0cd3701409d8261f51a1acb5d987bd",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1904(b)(2) attaches the $100 penalty to a practitioner license expired more than six months, on top of the delinquent renewal fee, while (b)(1) covers the first six months with no penalty. The board's renewal form also moves to its highest charge after six months. 30 days, 60 days and a year are not the line.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-006": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "A clinic license may be renewed within 60 days with a late fee.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904a(c)",
+          "quote": "Any license may be renewed by the applicant within 60 days after the date of expiration of the last license upon payment of the annual renewal fee plus the delinquent renewal fee"
+        },
+        {
+          "claim": "A practitioner license may be renewed within six months.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(b)(1)",
+          "quote": "may be renewed by the applicant within six months after the date of expiration"
+        },
+        {
+          "claim": "An esthetics school license may be renewed within 30 days.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1903(e)(1)(E)",
+          "quote": "Any license may be renewed by the applicant within 30 days after the date of expiration of the last license"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2bbcf5cb19b28d17032f853a0383569e698d5aad1c9b5a0c5c301310f6f591cd",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1904a(c), unchanged in this respect by the 2023 amendment, lets a salon or clinic license be renewed within 60 days after expiry. 30 days belongs to schools in 65-1903(e) and six months to practitioners in 65-1904(b)(1). 90 days appears nowhere.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-007": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "A clinic license lasts one year from the last day of the issue month.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904a(c)",
+          "quote": "The license shall expire one year from the last day of the month of its issuance."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2026+1",
+          "result": "2027",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "53fcdbb30948caf5b65e5c1ce4aff599ea80c00d5077484e142a292090c0e949",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The current 65-1904a(c) still ends a clinic license one year from the last day of the month of issuance. June 10, 2026 rolls to June 30, 2026, then to June 30, 2027. The rest use the issue day or a two-year term.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-008": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Senior status takes age 60, 10 years licensed and no regular practice.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(f)",
+          "quote": "Any person who has a held a license issued by the board for at least 10 years and is 60 years or more of age and not regularly engaged in cosmetology practice in Kansas shall be entitled to a senior status license"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c08b7f1accf3d4bb71bdf4bc090231e6e90991f2b5b7bfb673e38d67596d3e5b",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1904(f) entitles a holder of at least 10 years who is 60 or more and not regularly practicing to senior status, and the board's application form asks the same. Since 60 is the floor, 55 is too young and 62 and 65 are not the youngest age.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-009": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The fine for violating the licensing section is at most $1,500.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1902(d)",
+          "quote": "may assess such individual a fine of not to exceed $1,500"
+        },
+        {
+          "claim": "That section bars unlicensed esthetics practice.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1902(a)(1)",
+          "quote": "Engage in practice of cosmetology, esthetics, nail technology or electrology unless the person holds a valid license"
+        },
+        {
+          "claim": "A licensee's fine is at most $1,000 per ground.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1908(d)",
+          "quote": "the board shall have the authority to assess a fine not in excess of $1,000 against a licensee for each of the reasons"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "51a1d5ebba78f6c92fa53568b93bc5e077da881a3062277ebde98f050c943b26",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1902(d) caps the board's fine on a person who violated subsection (a), which includes practicing esthetics unlicensed, at $1,500. The $1,000 cap in 65-1908(d) is for licensees. $500 and $5,000 are in neither section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-010": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The minimum age is 17.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1905(b)(1)",
+          "quote": "Be at least 17 years of age"
+        },
+        {
+          "claim": "The rule covers applicants for licensure by examination.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1905(b)",
+          "quote": "Each applicant for licensure by examination shall:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f72b80e322b4ac32429f9a6fb1766f78b24621361638143b24ff4874f8caf024",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1905(b)(1), read on the Revisor's current page, says at least 17 for licensure by examination. That excludes 16 as too low and 18 and 21 as higher than the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-011": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Off-site services are given only in the client's residence or office.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904a(b)",
+          "quote": "shall be provided only in the residence or office of the person receiving services"
+        },
+        {
+          "claim": "The esthetician attests to this by affidavit.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904a(b)",
+          "quote": "shall attest by affidavit that such cosmetology, manicuring, esthetics or electrology services"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6abcd06938557fe49fbe48c74a0480bcd24feae148db4be01b48b5f9b6da2887",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1904a(b) lets services be given away from the clinic only on an affidavit that they are in the residence or office of the client. \"Healthy\" removes the separate health facility and home care exception. The hotel, home-only and anywhere choices do not match the clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-012": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "An establishment license is valid only for the premises named in it.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-6-2",
+          "quote": "Each establishment license shall be valid only for the premises named in the license."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "01ff5ae900c913beda753c943dc0a18e41600b6903c82b9da17b5dddca2c3322",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "69-6-2 confines an establishment license to the premises named in it, so at a new address it covers nothing. Notice in the same rule concerns a sale, not a move, and nothing there lets inspection or the unexpired term carry the license over.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-013": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The license is surrendered within 10 days of closing.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-6-7",
+          "quote": "the holder of the establishment license shall notify the board in writing, and surrender the establishment license within 10 days of closing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37c771cf7909e69bdd5ab543f61115b1c9c1e670315e8304d0f842c47ecbf539",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "69-6-7 deals with permanent closing and fixes surrender of the license within 10 days of it. The 5, 30 and 45 day options have no footing in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-014": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Written notice of a sale is due within 15 days.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-6-2",
+          "quote": "Each licensee shall notify the board, in writing, within 15 days of a sale or other change of ownership of the establishment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4a8aff4eb1feca557e69c4fda088ed85311517f89c7049f7e21c0abc9c066d73",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "69-6-2, amended November 2021, calls for written notice within 15 days of a sale or other ownership change. 10 days is the closing rule in 69-6-7, and 30 and 60 days are not the notice period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-015": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Routine inspections come at least once every two years.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-13-2(a)",
+          "quote": "Each establishment shall be subject to routine inspections, by the board or designated agents or employees of the board, to determine compliance with the act and all sanitary rules and regulations, at least once every two years."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "acccad4ab5e6b97687135fd287e64c434e9cb4a95b6e9bed01e8be344c59ed83",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "69-13-2(a) subjects each establishment to routine inspection at least once every two years, so two years is the longest lawful gap. A board leaflet speaks of yearly visits, but that is practice within the limit and does not shorten it. Three years would breach the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-016": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Inspections run between 8:00 a.m. and 6:00 p.m.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-13-2(c)",
+          "quote": "Inspections shall be made between the hours of 8:00 a.m. and 6:00 p.m."
+        },
+        {
+          "claim": "Other hours are possible when all agree.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-13-2(c)",
+          "quote": "unless otherwise agreed by all interested persons or entities"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ddbf26dee47294f099fa89f3c41300470f1fe00046d099b97baf062f1a2c7bb4",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "69-13-2(c) sets 8:00 a.m. to 6:00 p.m. or any time practice is being conducted. The stem removes the second limb by saying no services are under way, so only the pair of 8:00 and 6:00 remains.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-017": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "An establishment may face additional inspections in listed cases.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-13-2(b)",
+          "quote": "An establishment may be subject to additional inspections if the establishment:"
+        },
+        {
+          "claim": "The cases are a past violation, a change of ownership in the previous year and a late renewal.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.A.R. 69-13-2(b)(1)-(3)",
+          "quote": "(1) Had a violation in a previous inspection; (2) changed ownership in the previous year; or (3) did not timely renew the license."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e501619240a2f05209d426787b6f298a19e82f4a25f2ab93df298e87799feac",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "69-13-2(b)(2) allows additional inspections where ownership changed in the previous year, which gives a one-year reach. Two years is the routine cycle in (a). Six months and 90 days are not used. The explanation's other two triggers are items (1) and (3).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-018": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The application is due within 15 days of enrollment.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1912(a)",
+          "quote": "shall be submitted to the board not more than 15 days after the person's enrollment in the school"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6b0ba907a36f53c5a280f88be719b51831ac8a700596262ef2532b965b486ef5",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1912(a) has the apprentice application submitted not more than 15 days after enrollment. A 30 or 45 day filing would be late and five days is stricter than the statute.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-019": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "One year of practice goes with 300 hours of training.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1903(f)(2)",
+          "quote": "have practiced as an esthetician or cosmetologist for one year prior to licensure and successfully completed 300 hours of instructor training"
+        },
+        {
+          "claim": "The other route is 450 hours of training.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1903(f)(2)",
+          "quote": "or (B) have successfully completed 450 hours of instructor training"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "24c716c949b7cd5a314f40a69aa52646eeddf17bc1c8aa0cf4c0ae5e984781cf",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1903(f)(2) pairs one year of practice with 300 hours in limb (A) and gives 450 hours as limb (B). The stem states the year of practice, so 300 is what is required. 1,000 is the esthetics course and 100 is not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-020": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The secretary of health and environment prescribes the standards.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1906(b)",
+          "quote": "the sanitation standards prescribed by the secretary of health and environment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "22855f620f6f0aca9c02f342189ba77e011dbf05e8d853ba7a3d767c869716e6",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1906(b) has the clinic display the sanitation standards prescribed by the secretary of health and environment. The board enforces but is not named as the prescriber, and neither the labor department nor the EPA appears in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-021": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Allowing unlicensed practice is prohibited.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1909(a)(1)",
+          "quote": "Employ an individual or allow any individual to engage in any activity for which a license is required"
+        },
+        {
+          "claim": "The penalty is $10 to $100, 10 to 90 days in jail, or both.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1909(b)",
+          "quote": "is a misdemeanor punishable by a fine of not less than $10 nor more than $100, or by imprisonment in the county jail for not less than 10 days nor more than 90 days, or by both such fine and imprisonment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eca176e528c89a60f57cec166d55095a16b9904c9b8894ca300403f6b61e0ed9",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1909(a)(1) covers allowing an unlicensed individual to do licensed work, and (b) sets jail from 10 to 90 days. 90 is therefore the longest, 10 is the minimum, and 30 days and one year are not the ceiling. The fine range is stated correctly.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-022": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "At least ten years of licensure stands in for age 17 and a high school education, so ten is the minimum.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904b(a)(1)",
+          "quote": "The person is not less than 17 years of age and a graduate of an accredited high school, or equivalent thereof, or the person has held a current license in another state or jurisdiction in the area of practice in which the person seeks a license for not less than 10 years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5b12d3c62e8632097e9d1063086b0c328d162d1e3b3c18ace1e3cc77330865a7",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1904b(a)(1) accepts a current out-of-state license held not less than 10 years in place of 17 plus high school. The stem now asks for the minimum number, so 15 exceeds it, and 5 and 7 fall short.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-023": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Part-time students finish within 18 months of enrollment.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1903(a)(2)(F)(6)(ii)",
+          "quote": "Instruction of a part-time student shall be completed by the student within 18 months after the student's enrollment in the school"
+        },
+        {
+          "claim": "The part-time rule sits in the part on esthetics courses taught at cosmetology schools.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1903(a)(2)(F)(1)",
+          "quote": "Each licensed school of cosmetology may provide instruction and practice in the profession of esthetics."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5a05ca573577541a29fd01d6c7448bf9a9b63254c8b17962b4ba5c3a1f0ac0a0",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The esthetics course part of 65-1903, paragraph (F)(6)(ii), ends a part-time student's instruction within 18 months of enrollment. The stem names a cosmetology school, which is the school that part governs. 12, 24 and 36 months do not appear there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-LAW-024": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The door stays closed except for entering and leaving.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-13(b)(1)",
+          "quote": "The partition may contain a door if it remains closed, except for entering and leaving."
+        },
+        {
+          "claim": "A solid partition separates the living area from the licensed area.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-13(b)(1)",
+          "quote": "a solid partition shall separate the portion of the premises used for residential purposes from the licensed area"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1c80845133ab564bb1056b8abaacbb5c1aba1dcb5fbfc5360c633c88018dbbd9",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-13(b)(1) allows a door in the partition if it remains closed except for entering and leaving. It asks for no lock, one-way opening or sign, so those three add duties the text lacks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-LAW-025": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Notice is due at least 30 days before expiration.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf",
+          "edition": "Kansas Board of Cosmetology, Cosmetology, Nail Technology, Esthetics, Electrology: Statutes, Rules and Regulations (as of November 12, 2021; PDF modified October 10, 2025), PDF read 2026-12-22",
+          "locator": "K.S.A. 65-1904(a)",
+          "quote": "At least 30 days prior to the expiration of a license, the board shall provide to the licensee notice of the date of expiration of the license."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1fe524ec9b180d182f98c3ea1952f0fc3e1ceef554d3230ac19759cd49f78b63",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "65-1904(a) directs the board to give notice at least 30 days before expiration. Ten days would be too late, and 60 and 90 days are longer than the least the statute demands.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/COS-PRO/law-book.pdf": "302e6f0d8e3da5eca06e6abd5e7b0c445d19bb55890dd5f797229c7ff39a3c69"
+      }
+    },
+    "ESTHKS-SAFE-001": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Protective gloves are single-use and made of nitrile, vinyl or latex.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-1(o)",
+          "quote": "means single-use gloves made of nitrile, vinyl or latex"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f9ddf170c768aa485295dc5c75323621dde0962a0eed7f6b7b12798c114c29a0",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-1(o) limits protective gloves to single-use ones of nitrile, vinyl or latex. Vinyl single-use fits. Polyethylene is not a listed material and both reusable choices fail the single-use condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-002": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Contaminated items are double-bagged and go in a closed receptacle.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-3(d)(5)",
+          "quote": "double-bag all contaminated items, including gloves, and dispose of the contaminated items in a closed waste receptacle"
+        },
+        {
+          "claim": "Sharp items go in a sharps container.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-8(b)",
+          "quote": "All razors and other sharp items shall be disposed of in a sharps container following the service"
+        },
+        {
+          "claim": "The double-bagging step applies when a blood exposure occurs.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-3(d)",
+          "quote": "If a blood exposure occurs, the practitioner shall perform all of the following procedures"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "51bbac6c0ae6d5c4c85d3fea8d00bb4bb535d517d36b190fd8059d7ead4446c4",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-3(d)(5) sends contaminated items from a blood exposure, double-bagged, to a closed waste receptacle. 28-24-8(b) reserves the sharps container for razors and sharp items, which a cotton pad is not, and a single bag fails the double-bag duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-003": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Affected tools, work areas and waiting areas are disinfected.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-3(b)(3)",
+          "quote": "clean and disinfect all affected tools, work areas, and waiting areas"
+        },
+        {
+          "claim": "The service is stopped first.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-3(b)(1)",
+          "quote": "Stop services immediately in a safe manner"
+        },
+        {
+          "claim": "The rule applies when ringworm is found after a service has started.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-3(b)",
+          "quote": "If a service has been started and a practitioner discovers that a consumer has pediculosis, open sores, inflamed tissue suggesting a communicable disease or condition, fungus, lice, including head, body, or pubic, or ringworm, the practitioner shall perform the following:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4bffc419184dfca01ca5463c328f222c9989a3c3fdcd4d2f72487d65245ceed3",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-3(b) names ringworm as a stop condition and (b)(3) lists affected tools, work areas and waiting areas. With the first two given in the stem, the waiting area is the one left. Restroom, reception desk and towel warmer are not named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-004": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Disinfectant is changed daily, sooner if cloudy or dirty.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(b)",
+          "quote": "shall be changed daily or more often if the disinfectant or bleach solution becomes visibly cloudy or dirty"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4776b9811e6154d5ab6b04ef4576a798f26ead3f9aa8bb66fa5a624ee98c8ab5",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-10(b) requires a change daily, sooner only if cloudy or dirty. The stem's clear soak therefore leaves the daily duty. Weekly and alternate days are too slow, and a change after each client is not demanded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-005": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Bleach immersion lasts 10 minutes, then a rinse.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(a)(3)(A)(ii)",
+          "quote": "totally immerse the instrument or equipment in bleach solution for 10 minutes and then rinse the instrument or equipment with potable water"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d0299cb6565b70915635192c1e39cabfbf10b4bcc42819d9aa3e7835a29f1a92",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-10(a)(3)(A)(ii) gives total immersion in bleach solution for 10 minutes for instruments other than shears and brushes, which includes tweezers. 2, 5 and 30 minutes conflict with the figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-006": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Debris is removed, then the part that touched the client is saturated with disinfectant or bleach solution.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-11(a)(1)-(2)",
+          "quote": "(1) Remove all debris from the electrical instrument; and (2) completely saturate the portion of the electrical instrument that came in contact with the consumer with a bleach solution or with a disinfectant used according to the manufacturer's instructions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21dbf193e351ac541e524c768a56f73feee0ede103703da8a9908da72f681718",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-11(a) treats electrical instruments by removing debris and completely saturating the portion that touched the client with bleach solution or disinfectant. Full immersion is the nonelectrical method in 28-24-10, and an alcohol wipe or quick mist is not saturation with a listed agent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-007": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The soak is followed by a rinse with potable water.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(a)(3)(A)(i)",
+          "quote": "Totally immerse the instrument or equipment in a disinfectant and disinfect according to the manufacturer's instructions and then rinse the instrument or equipment with potable water"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b075d310b082b0de62ce8bfadc9e38cabfa60c96ce161ed413b52ae3567ed782",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-10(a)(3)(A)(i) follows immersion in disinfectant with a rinse in potable water. Washing with detergent comes before disinfection in (a)(1), and the rule mentions neither an air-dry period nor alcohol as the next step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-008": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Used tools wait in a labeled, covered container.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(d)",
+          "quote": "soiled in any manner shall be placed in a labeled, covered container until the instrument or piece of equipment is cleaned and disinfected"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21e20a1e172a602ee3a39f067ea0ab3233bd5a164d1922b4300f5ecbbd311b95",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-10(d) puts each used nonelectrical instrument in a labeled, covered container until cleaned and disinfected. A pouch is for sterilizing electrolysis tools, an open towel is uncovered, and the soak comes only after cleaning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-009": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Towel warmers are disinfected daily.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-11(c)",
+          "quote": "Each towel warmer shall be disinfected daily according to the manufacturer's instructions."
+        },
+        {
+          "claim": "Remaining towels are removed at the end of each day.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-11(c)",
+          "quote": "At the end of each day, all towels remaining in a towel warmer shall be removed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cffc29e50a069b7f5ccaf089eb9224915890852a21692bbc9cb91be18912e216",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-11(c) has each towel warmer disinfected daily and emptied at day's end, as the explanation says. After-each-client is for the instruments in (a), and weekly or monthly would miss the daily duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-010": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Single-use means porous and not able to be disinfected, regardless of the maker's label.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-1(r)",
+          "quote": "means that the item is porous and cannot be disinfected, regardless of manufacturer designation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7846659ba82308eb1853adfd859321007780282a9a22a5d6b5c0eac97d0f8062",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-1(r) defines single-use as porous and incapable of disinfection regardless of manufacturer designation. That wording itself rules out the label, and packaging or skin contact is not part of the definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-011": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "A steam autoclave cycle is 15 to 20 minutes at 15 to 20 psi.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-12(d)(1)",
+          "quote": "shall be sterilized for 15 to 20 minutes at 250 degrees Fahrenheit, and the pressure shall consist of 15 to 20 pounds per square inch (psi)"
+        },
+        {
+          "claim": "Dry heat takes 60 or 120 minutes.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-12(d)(2)",
+          "quote": "shall be sterilized for either 60 minutes at 340 degrees Fahrenheit or 120 minutes at 320 degrees Fahrenheit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e6250c5da5525613536d6be872ecb1455fabd3a99a61b1b749de936e450bb14a",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-12(d)(1) sets 15 to 20 minutes for the steam autoclave, with 250 degrees and 15 to 20 psi. 5 to 10 and 25 to 30 are outside it, and 50 to 60 resembles the dry-heat hour in (d)(2).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-012": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Dry heat takes 60 minutes at 340 °F or 120 minutes at 320 °F.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-12(d)(2)",
+          "quote": "shall be sterilized for either 60 minutes at 340 degrees Fahrenheit or 120 minutes at 320 degrees Fahrenheit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "87c6bf9ee6a51ead94ea39fe6e9b66002210ae057ea697b757ee0fe667411569",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-12(d)(2) ties 60 minutes to 340 degrees and 120 minutes to 320 degrees. The stem gives 340, so 60 is fixed, 120 is the cooler setting, 20 is steam and 30 is not used.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-013": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Steam runs 15 to 20 minutes at 250 °F.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-12(d)(1)",
+          "quote": "shall be sterilized for 15 to 20 minutes at 250 degrees Fahrenheit"
+        },
+        {
+          "claim": "Dry heat runs at 340 or 320 °F.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-12(d)(2)",
+          "quote": "60 minutes at 340 degrees Fahrenheit or 120 minutes at 320 degrees Fahrenheit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8809ffa04f4b86c4cf1d71e640a7199173423890648ba1a8dfdcdb3a89c76d2d",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-12(d)(1) fixes the steam cycle at 250 degrees Fahrenheit. 320 and 340 are the dry-heat settings in (d)(2), and 212 is only the boiling point of water.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-014": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Spore testing is at least monthly.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-12(e)",
+          "quote": "using commercially prepared spores at least monthly to ensure that all microorganisms have been destroyed and sterilization has been achieved"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "01014575ff5edbd63b19a3efc9bf970402d55daf8deac9e8cd0530685e5f6aa4",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-12(e) requires testing with commercially prepared spores at least monthly. Weekly testing goes beyond that minimum, while six-monthly and yearly testing fall short.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-015": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The definition names bactericidal, virucidal and fungicidal.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-1(g)",
+          "quote": "means an EPA-registered disinfecting solution that is bactericidal, virucidal, and fungicidal"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f6876801af3876f32353afb818bdbd5cb979ec748aa200596374270cbb74f9cf",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-1(g) lists bactericidal, virucidal and fungicidal for an EPA-registered solution. The negative stem asks for the one absent, and sporicidal is the only option not in that list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-016": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The SDS and the manufacturer-labeled container must be available.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(c)(1)-(2)",
+          "quote": "(1) The SDS; and (2) the manufacturer-labeled container with sufficient disinfectant or bleach solution to ensure safe services"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "792968e76d4a7faa40e077ee6b5e627acfae03dc40c0d3a526d351580695b302",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-10(c) names two things to keep available for the disinfectant, the SDS and the manufacturer-labeled container with enough solution. The stem gives the first. Receipts, test strips and change logs are not in the paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-017": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The ultrasonic unit holds potable water and an enzyme detergent.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-12(a)",
+          "quote": "that contains potable water and an enzyme detergent after each use and before sterilization"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7088db44e0a20dd16d4002d507100f21ad9fa0fb86833603a5de06f0006e9dd7",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-12(a) describes the ultrasonic unit as holding potable water and an enzyme detergent before sterilization. Bleach, alcohol and a registered disinfectant are not named for that bath.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-018": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The test log is kept at least three years.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-12(e)(1)",
+          "quote": "shall maintain a log at the establishment with the date and results of each monthly test for at least three years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "57a477f457d59de0320cdda8ad51a216aefc5ae9ff9aef761cbfaf3a7199be98",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-12(e)(1) keeps the log of monthly test dates and results for at least three years. Six months and one year are too short, and five years is more than the least period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SAFE-019": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Chains are streptococci, clusters are staphylococci and pairs are diplococci.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit II, bacteria, shapes and arrangements",
+          "quote": "When cocci are in a chain-like arrangement they are called streptococci, when in a group or cluster they are called staphylococci and when in pairs they are called diplococci."
+        },
+        {
+          "claim": "Cocci are round and spirilla are corkscrew-shaped.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit II, bacteria, shapes and arrangements",
+          "quote": "Cocci are always round-shaped, bacilli are rod- or stick-shaped, and spirilla are corkscrew -shaped."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "76f6a7e0ea20fbdec7c0162cf2c0c0a1fc36839226eb0127994f66310bd989ed",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The teaching text states that cocci in a chain are streptococci, clusters staphylococci and pairs diplococci, and that spirilla are corkscrew-shaped. This is ordinary bacteriology that has not changed since its date, and only one option forms chains.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "ESTHKS-SAFE-020": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Staph skin infections may start as folliculitis and lead to furuncles, or to deeper abscesses called carbuncles.",
+          "url": "https://openstax.org/books/microbiology/pages/21-2-bacterial-infections-of-the-skin-and-eyes",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.2, Superficial Staphylococcal Infections",
+          "quote": "may initially manifest as folliculitis, but can lead to furuncles or deeper abscesses called carbuncles"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "980b481a24b5048bd0af26a24f4ee790b737df0ea6147ab5364c5b8873f5f0b1",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 21.2 runs folliculitis, then furuncles, then deeper abscesses called carbuncles, and the figure note calls a carbuncle typically deeper than a furuncle. Folliculitis is the earlier stage, impetigo is superficial and a pustule is not a deeper abscess.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/21-2-bacterial-infections-of-the-skin-and-eyes": "8b7cf1c3db62b5ffa704bf0f7f13de5be32156eb317eaf6e6347349d53b3c378"
+      }
+    },
+    "ESTHKS-SAFE-021": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Endospores tend to survive typical disinfection.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "13.1, Disinfection paragraph",
+          "quote": "Typical disinfection does not lead to sterilization because endospores tend to survive even when all vegetative cells have been killed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a5460b112d8be47f5500ee166ea09c7b9e8662def0bc229bc5e521feb2428a9e",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 13.1 says endospores tend to survive typical disinfection even when all vegetative cells are killed. That sentence excludes vegetative bacteria directly, and enveloped viruses and mold filaments lack the dormant resistance described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth": "7bae05655f50ef55cf4d515cb9e4eafdfeb3028318acf16884aa87cff7eb2d50"
+      }
+    },
+    "ESTHKS-SAFE-022": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Vaccination gives artificial active immunity.",
+          "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 18.5, Classifications of Adaptive Immunity",
+          "quote": "Artificial active immunity is the foundation for vaccination."
+        },
+        {
+          "claim": "Natural active immunity follows natural exposure.",
+          "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 18.5, Classifications of Adaptive Immunity",
+          "quote": "Natural active immunity is adaptive immunity that develops after natural exposure to a pathogen"
+        },
+        {
+          "claim": "Natural passive immunity passes from mother to child.",
+          "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 18.5, Classifications of Adaptive Immunity",
+          "quote": "Natural passive immunity involves the natural passage of antibodies from a female to a child before and after birth."
+        },
+        {
+          "claim": "Artificial passive immunity is a transfer of donor antibodies.",
+          "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 18.5, Classifications of Adaptive Immunity",
+          "quote": "Artificial passive immunity refers to the transfer of antibodies produced by a donor (human or animal) to another individual."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9add912bc99af9b1a12fc48b5a41528f5061e06de54fcc87a1670453bfb8ac30",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 18.5 calls artificial active immunity the foundation of vaccination. It defines the other three as arising from infection, from mother to child and from donor antibodies, none of which is a vaccine. Hepatitis B vaccine is a vaccine, so the general rule applies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/18-5-vaccines": "b674c4037948c77100d25f10c5af18c4eb7698f97fa12cbdc97ee230fb37c45d"
+      }
+    },
+    "ESTHKS-SAFE-023": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Warts are caused by human papillomavirus.",
+          "url": "https://openstax.org/books/microbiology/pages/21-3-viral-infections-of-the-skin-and-eyes",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.3, Papillomas",
+          "quote": "Papillomas (warts) are the expression of common skin infections by human papillomavirus (HPV)"
+        },
+        {
+          "claim": "Verruca is the medical name for a wart, a sign of HPV infection.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9825897.1/PMC9825897.1.txt",
+          "edition": "Zhu P and others, Clinical guideline for the diagnosis and treatment of cutaneous warts (2022), J Evid Based Med 2022, PMC9825897 version 1",
+          "locator": "Introduction",
+          "quote": "Cutaneous HPV infection commonly manifests as warts including flat warts (verruca plana, on hands and face), common warts (verruca vulgaris)"
+        },
+        {
+          "claim": "Impetigo is caused by staph or strep bacteria.",
+          "url": "https://openstax.org/books/microbiology/pages/21-2-bacterial-infections-of-the-skin-and-eyes",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.2, Impetigo",
+          "quote": "Impetigo can be caused by S. aureus alone, by Streptococcus pyogenes alone, or by coinfection of S. aureus and S. pyogenes."
+        },
+        {
+          "claim": "Tinea is caused by fungi.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.4, Tineas",
+          "quote": "A group of cutaneous mycoses called tineas are caused by dermatophytes, fungal molds"
+        },
+        {
+          "claim": "Furuncles are often caused by Staphylococcus bacteria.",
+          "url": "https://openstax.org/books/microbiology/pages/21-2-bacterial-infections-of-the-skin-and-eyes",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.2, Figure 21.10",
+          "quote": "Furuncles (boils) and carbuncles are infections of the skin often caused by Staphylococcus bacteria."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1ab5ad4425f276fe0f453a985dc8329edba9423a2902d4044772aa6eb305fae6",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The wart guideline uses verruca for warts and names HPV as the cause, matching section 21.3. Impetigo is attributed to S. aureus or S. pyogenes, furuncles often to staph and tinea to dermatophyte molds, so just one option is viral.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/21-3-viral-infections-of-the-skin-and-eyes": "21612226659a1b3908cf8c70afb02e2d7d53ad636ad3b84e834ad19cce81612b",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC9825897.1/PMC9825897.1.txt": "33164b2edf7d9cc7446dbae4cd7facb1d3ac5232e6323360fc5ef80146f1cbce",
+        "https://openstax.org/books/microbiology/pages/21-2-bacterial-infections-of-the-skin-and-eyes": "8b7cf1c3db62b5ffa704bf0f7f13de5be32156eb317eaf6e6347349d53b3c378",
+        "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin": "08ecd930226490575d4ab3967b3e409c5e1dfebed35306c5a3434f93b86f4819"
+      }
+    },
+    "ESTHKS-SAFE-024": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Hepatitis B virus stays infectious on surfaces for at least 7 days.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt",
+          "edition": "CDC, Prevention of Hepatitis B Virus Infection in the United States, MMWR Recommendations and Reports 2018;67(1), PMC5837403 version 1",
+          "locator": "Background, transmission",
+          "quote": "remains infectious on environmental surfaces for at least 7 days"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "032a57d836cdf5469d78999de3bf53067b0bedfafb71799b6b3d36cad234068e",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The hepatitis B recommendations state that the virus stays infectious on environmental surfaces for at least 7 days. A facial bed is such a surface. 1 and 3 days understate the figure and 30 days is not claimed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt": "9fcf15f24fee59639d8d905f8e18c9ec30d759954fe83003fa859e55fc9dcce4"
+      }
+    },
+    "ESTHKS-SAFE-025": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Hepatitis B vaccination is made available within 10 working days of initial assignment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(f)(2)(i)",
+          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure"
+        },
+        {
+          "claim": "The vaccination is offered after the required training.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(f)(2)(i)",
+          "quote": "Hepatitis B vaccination shall be made available after the employee has received the training required"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e55cc3f3e321ce91598d052b78845cd5aa6b0699a3639d191aeb69dc2cdbe9c7",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "1910.1030(f)(2)(i) requires the offer after training and within 10 working days of initial assignment to exposed employees. The listed 3, 30 and 60 are not in the paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHKS-SAFE-026": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Training records are maintained for 3 years from the date of the training.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(h)(2)(ii)",
+          "quote": "Training records shall be maintained for 3 years from the date on which the training occurred."
+        },
+        {
+          "claim": "Medical records are kept for at least the duration of employment plus 30 years.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(h)(1)(iv)",
+          "quote": "for at least the duration of employment plus 30 years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fabca75691fd921c97f8276950f4883ed3bcd5559e89a587156135328fbd288c",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "1910.1030(h)(2)(ii) keeps training records 3 years from the training date. The 30-year figure is for medical records under (h)(1)(iv), on top of employment, as the explanation says. 1 and 5 years have no basis there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHKS-INF-016": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Section 6 is accidental release measures. Section 4 is first aid, section 7 handling and storage and section 8 exposure controls.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(iv) Section 4, First-aid measures; (v) Section 5, Fire-fighting measures; (vi) Section 6, Accidental release measures; (vii) Section 7, Handling and storage; (viii) Section 8, Exposure controls/ personal protection;"
+        },
+        {
+          "claim": "Section 6 holds the methods and materials for containment and cleaning up.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200, Appendix D, item 6",
+          "quote": "(b) Methods and materials for containment and cleaning up."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1fb6a25daaaa73398407b36c3ea6da6c07449cf59867d1b21fbc6acf279ce551",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "1910.1200(g)(2) labels section 6 accidental release measures, and Appendix D item 6(b) puts containment and cleaning up there. Section 4 is first aid, 7 handling and storage and 8 exposure controls, all shown in the same quoted list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHKS-SAFE-027": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Danger marks the more severe hazards and warning the less severe.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(c), definition of signal word",
+          "quote": "The signal words used in this section are ‘‘danger’’ and ‘‘warning.’’ ‘‘Danger’’ is used for the more severe hazards, while ‘‘warning’’ is used for the less severe."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b20d652c39d95fe0f81c56ae4bec1a0e3cc95aec4d4031e0c6d2066b72f3674a",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The signal word definition in 1910.1200(c) recognizes two words and assigns warning to the less severe hazards. Danger is for the more severe, and caution and notice are not signal words under this section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHKS-INF-017": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "A portable container needs no label when it is only for the immediate use of the employee who made the transfer.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(f)(8)",
+          "quote": "The employer is not required to label portable containers into which hazardous chemicals are transferred from labeled containers, and which are intended only for the immediate use of the employee who performs the transfer."
+        },
+        {
+          "claim": "Immediate use is use by the person who transferred it, within the same work shift.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(c), definition of immediate use",
+          "quote": "Immediate use means that the hazardous chemical will be under the control of and used only by the person who transfers it from a labeled container and only within the work shift in which it is transferred."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "053835b9d00d6eb99520403246d5f67cf3db2c535b97dd51ca1f3913d47918a0",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "1910.1200(f)(8) exempts a portable container meant for the immediate use of the person who filled it, and (c) limits immediate use to the work shift of the transfer. The exemption so ends with the shift, not after a day, a week or the last drop.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHKS-INF-019": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Burrows are the hallmark sign of scabies, which is why they point to scabies and not to the other conditions listed.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11589009.1/PMC11589009.1.txt",
+          "edition": "Clinical practice guidelines for the diagnosis and treatment of scabies, Int J Dermatol 2024, PMC11589009 version 1",
+          "locator": "Abstract",
+          "quote": "The presence of burrows containing adult female mites, their eggs, and excreta is the diagnostic hallmark of scabies."
+        },
+        {
+          "claim": "Scabies is caused by a mite and is highly contagious.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11589009.1/PMC11589009.1.txt",
+          "edition": "Clinical practice guidelines for the diagnosis and treatment of scabies, Int J Dermatol 2024, PMC11589009 version 1",
+          "locator": "Abstract",
+          "quote": "caused by the Sarcoptes scabiei var hominis mite burrowing into the skin, is a highly contagious disease"
+        },
+        {
+          "claim": "The diagnosis is made on the skin, from burrows and typical lesions.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12132924.1/PMC12132924.1.txt",
+          "edition": "Thomas C and others, Scabies, Bed Bug, and Body Lice Infestations: A Narrative Review, JAMA 2024, PMC12132924 version 1",
+          "locator": "Assessment and Diagnosis",
+          "quote": "A clinical diagnosis can be made if burrows, typical lesions affecting genitalia in men, or typical lesions in a typical distribution and 2 historical features are present."
+        },
+        {
+          "claim": "The mite is microscopic.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10909795.1/PMC10909795.1.txt",
+          "edition": "Sharaf MS, Scabies: Immunopathogenesis and pathological changes, Parasitol Res 2024, PMC10909795 version 1",
+          "locator": "Background",
+          "quote": "Scabies is a skin disease caused by a microscopic burrowing mite called Sarcoptes scabiei"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b40685be20112c608c1088c5ad712cfed93203e5d3cf1afe502df7d51b63cae",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The 2024 guideline names burrows holding mites and eggs as the diagnostic hallmark of scabies and calls it highly contagious. The JAMA review confirms diagnosis from burrows and typical lesions and links scabies with rash. Lice, ringworm and impetigo do not tunnel in the skin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11589009.1/PMC11589009.1.txt": "89775bccfae15f6cf94eb2e4607da3377f7347ada7f2310376e799124af79591",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12132924.1/PMC12132924.1.txt": "43bafc6cd596327c74dc9cdd25a4dc9b01f4dbfed96dd1cfcfd60a58150aa209",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC10909795.1/PMC10909795.1.txt": "398d00ad99461687f322ee9cbd41aed781d143081e0f8f99e397be7cc6bdcddb"
+      }
+    },
+    "ESTHKS-SAFE-028": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Nonliving items such as towels that harbor microbes and aid transmission are fomites.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.1, introduction",
+          "quote": "Inanimate items, such as doorknobs, toys, or towels, which may harbor microbes and aid in disease transmission, are called fomites."
+        },
+        {
+          "claim": "A vector is an animal, typically an arthropod.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.3, Vector Transmission",
+          "quote": "Diseases can also be transmitted by a mechanical or biological vector, an animal (typically an arthropod) that carries the disease from one host to another."
+        },
+        {
+          "claim": "A carrier is an individual.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.3, Reservoirs and Carriers",
+          "quote": "An individual capable of transmitting a pathogen without displaying symptoms is referred to as a carrier."
+        },
+        {
+          "claim": "A reservoir is where a pathogen normally resides, not an item that passes it on.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.3, Reservoirs and Carriers",
+          "quote": "For pathogens to persist over long periods of time they require reservoirs where they normally reside."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b64cef3c7e875dde5ff23accc71be788cd0525c3200add34e784b3746c22f7d2",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 13.1 uses towels as an example of inanimate items called fomites. Section 16.3 makes a vector an animal, a carrier an individual and a reservoir the place where a pathogen normally resides, so a used towel passing microbes between clients is none of those.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth": "7bae05655f50ef55cf4d515cb9e4eafdfeb3028318acf16884aa87cff7eb2d50",
+        "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission": "ce769f34b304978f9cc70f7661127d2103cad3da2cb2cd7835025ca1e76ae5bf"
+      }
+    },
+    "ESTHKS-SAFE-029": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "A passive carrier is contaminated and can pass the pathogen on without being infected.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.3, Reservoirs and Carriers",
+          "quote": "A passive carrier is contaminated with the pathogen and can mechanically transmit it to another host; however, a passive carrier is not infected."
+        },
+        {
+          "claim": "An active carrier is infected.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.3, Reservoirs and Carriers",
+          "quote": "an active carrier is an infected individual who can transmit the disease to others"
+        },
+        {
+          "claim": "An asymptomatic carrier is infected.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.3, Reservoirs and Carriers",
+          "quote": "Active carriers who do not present signs or symptoms of disease despite infection are called asymptomatic carriers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "25e321aaa4d9f5e07a4f517a31eb8d403418fc9a66af4cd6c51d79070c8f1043",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 16.3 defines a passive carrier as contaminated, able to transmit mechanically and not infected, with unwashed hands as its example. Active and asymptomatic carriers are infected, and a biological vector is an animal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission": "ce769f34b304978f9cc70f7661127d2103cad3da2cb2cd7835025ca1e76ae5bf"
+      }
+    },
+    "ESTHKS-SAFE-030": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Household bleach is sodium hypochlorite.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Halogens",
+          "quote": "Sodium hypochlorite is the chemical component of common household bleach, and it is also used for a wide variety of disinfecting purposes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a1bc561fc91e924b9ad11e861a4d308595cb6136334b138a8a62c8a5e49502cf",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 13.3 identifies sodium hypochlorite as the chemical component of common household bleach. Sodium hydroxide is lye, and ammonium chloride and hydrogen peroxide are other compounds. The disinfecting remark is in the same sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "ESTHKS-INF-009": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Alcohols kill by denaturing proteins and disrupting membranes.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Alcohols",
+          "quote": "They work by rapidly denaturing proteins, which inhibits cell metabolism, and by disrupting membranes, which leads to cell lysis."
+        },
+        {
+          "claim": "Alcohol is used at about 70% and works better in water than at 100%.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Alcohols",
+          "quote": "Alcohols are typically used at concentrations of about 70% aqueous solution and, in fact, work better in aqueous solutions than 100% alcohol solutions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8106783610fba9ca1dbce3203d9d1f153685ee97e21bd7883ca43b4fa0337626",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 13.3 says alcohols rapidly denature proteins and disrupt membranes, and work better near 70 percent than at 100. The passage gives no role to raised pH, loss of oxygen or oxidation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "ESTHKS-INF-013": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Class B fires involve flammable or combustible liquids.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.155(c)(9)",
+          "quote": "Class B fire means a fire involving flammable or combustible liquids"
+        },
+        {
+          "claim": "Class A is paper, wood or cloth.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.155(c)(8)",
+          "quote": "Class A fire means a fire involving ordinary combustible materials such as paper, wood, cloth"
+        },
+        {
+          "claim": "Class C is energized electrical equipment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.155(c)(10)",
+          "quote": "Class C fire means a fire involving energized electrical equipment"
+        },
+        {
+          "claim": "Class D is combustible metal.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.155(c)(11)",
+          "quote": "Class D fire means a fire involving combustible metals"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e1eb2355e773fda823c883a90a0799091814208d4b8c54183966bb735e0fac33",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "1910.155(c)(9) places flammable or combustible liquids in Class B, and spilled alcohol is such a liquid. The cart does not change that, since the stem says the alcohol burns. Classes A, C and D are defined for ordinary solids, energized equipment and metals.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf": "cc4d5eadc2d745bfecfc3e6500b68a808a63a67d15fdd94d094cbe8f8c17c80c"
+      }
+    },
+    "ESTHKS-SAFE-031": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Flush the eye with clean water or saline for at least 15 minutes.",
+          "url": "https://medlineplus.gov/ency/article/000054.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus, Eye emergencies, page read 2026-12-22",
+          "locator": "Chemical in the eye, first aid",
+          "quote": "Keep flushing the eye with clean water or saline solution for at least 15 minutes"
+        },
+        {
+          "claim": "Get medical help right away.",
+          "url": "https://medlineplus.gov/ency/article/000054.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus, Eye emergencies, page read 2026-12-22",
+          "locator": "Chemical in the eye, first aid",
+          "quote": "Seek medical help right away"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "83c45d90eab253dce913daaf5f2fb28c0787357043b3cfc765f59e371141d32a",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The MedlinePlus eye emergencies page says to keep flushing with water or saline for at least 15 minutes and to seek help right away. The stem asks for that page's minimum, so 2 and 5 are too short and 45 is not the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/000054.htm": "bc0c530a3e8b6a82111c13d65e4c68243c842aa1016fbe9f7dbc3e86dbfde483"
+      }
+    },
+    "ESTHKS-SAFE-032": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Disinfectants are pesticides.",
+          "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+          "edition": "US EPA, Selected EPA-Registered Disinfectants, page read 2026-12-22",
+          "locator": "What is a Disinfectant Product?",
+          "quote": "Disinfectants are pesticides and can be harmful"
+        },
+        {
+          "claim": "EPA registers them and approves labels.",
+          "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+          "edition": "US EPA, Selected EPA-Registered Disinfectants, page read 2026-12-22",
+          "locator": "What is a Disinfectant Product Label?",
+          "quote": "EPA regulates and registers antimicrobial pesticides and approves the label language"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0d42d245bfb6c96f07ec2da699b172a6778d3ae3afd1c1d723782310f0552886",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The EPA page says disinfectants are pesticides and that the agency registers antimicrobial pesticides and approves their labels. It does not register them as cleaners, solvents or wastes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants": "4af878ac5c8b8bfbe06e989c378ccf0d1e84883f0a5a983add183aa025bc2ac5"
+      }
+    },
+    "ESTHKS-INF-005": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Sharps disposal containers are named as an engineering control.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(b), definition of engineering controls",
+          "quote": "Engineering controls means controls (e.g., sharps disposal containers, selfsheathing needles, safer medical devices, such as sharps with engineered sharps injury protections and needleless systems) that isolate or remove the bloodborne pathogens hazard from the workplace."
+        },
+        {
+          "claim": "Handwashing changes how a task is done, which is a work practice control, not an engineering control.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(b), definition of work practice controls",
+          "quote": "Work Practice Controls means controls that reduce the likelihood of exposure by altering the manner in which a task is performed"
+        },
+        {
+          "claim": "Gloves are worn by the employee, so they are personal protective equipment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(b), definition of personal protective equipment",
+          "quote": "Personal Protective Equipment is specialized clothing or equipment worn by an employee for protection against a hazard."
+        },
+        {
+          "claim": "Handwashing is not on the list of controls that isolate or remove the hazard. The rule treats it as a separate duty to provide facilities.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(d)(2)(iii)",
+          "quote": "Employers shall provide handwashing facilities which are readily accessible to employees."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ae92d09e89209722b6972d9ccd946fe817f8496a38aaea3c3c71e5be5d244a6",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "1910.1030(b) gives sharps disposal containers as its first example of an engineering control. Gloves fall under protective equipment, handwashing is a separate duty in (d)(2) and vaccination is in (f), so none isolates or removes the hazard in the defined sense.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHKS-SAFE-033": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Biohazard labels are fluorescent orange or orange-red.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(g)(1)(i)(C)",
+          "quote": "These labels shall be fluorescent orange or orange-red or predominantly so, with lettering and symbols in a contrasting color."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8c2f729d94a7a28fe59f1c40b56d488c62643bcd116bdeae401205c8db75ddeb",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "1910.1030(g)(1)(i)(C) prescribes fluorescent orange or orange-red with contrasting lettering. Red bags may replace labels, but yellow, blue and green are never allowed as the label color.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHKS-SAFE-034": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Tinea cruris is a tinea of the groin.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.4, Table 21.3",
+          "quote": "Tinea cruris (jock itch) Groin"
+        },
+        {
+          "claim": "Tinea capitis is on the scalp.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.4, Table 21.3",
+          "quote": "Tinea capitis (ringworm) Scalp"
+        },
+        {
+          "claim": "Tinea pedis is on the feet and tinea barbae in the beard.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.4, Table 21.3",
+          "quote": "Tinea pedis (athlete’s foot) Feet Tinea barbae (barber’s itch) Beard"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1619135594586f31de10330f4457eb68cbcb1ff246d30ab51ffc0c182ad8ff9a",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Table 21.3 sets tinea cruris, jock itch, against the groin. It gives feet to pedis, beard to barbae and scalp to capitis, which accounts for each other option and for the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin": "08ecd930226490575d4ab3967b3e409c5e1dfebed35306c5a3434f93b86f4819"
+      }
+    },
+    "ESTHKS-TOOL-001": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Shears: concentrate, spray, wipe or foam.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(a)(3)(B)",
+          "quote": "for shears, use a concentrate, spray, wipe, or foam disinfectant according to the manufacturer's instructions"
+        },
+        {
+          "claim": "Makeup brushes: concentrate, spray or foam.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-10(a)(3)(C)",
+          "quote": "for makeup brushes, use a concentrate, spray, or foam disinfectant according to the manufacturer's instructions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3a5438420f36f1fbc81eef7ff17e36bdc19bb2e6a59f3569a3ebda82979ed94",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-10(a)(3)(B) lists concentrate, spray, wipe and foam for shears, and (C) lists concentrate, spray and foam for makeup brushes. Comparing the two leaves wipe as the only form missing from the brushes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-TOOL-002": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Neck dusters may not be used.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-14(a)(2)",
+          "quote": "using neck dusters and nail dusters"
+        },
+        {
+          "claim": "The list applies to every establishment.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-14(a)",
+          "quote": "The following shall be prohibited in each establishment or school"
+        },
+        {
+          "claim": "Roll-on cartridges are single-use items.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-7(c)",
+          "quote": "Each roll-on wax cartridge shall be considered a single-use item"
+        },
+        {
+          "claim": "Towel warmers are disinfected daily.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-11(c)",
+          "quote": "Each towel warmer shall be disinfected daily"
+        },
+        {
+          "claim": "The full list of prohibited items does not name an ultraviolet cabinet, a towel warmer or a roll-on cartridge.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-14(a)(1)-(8)",
+          "quote": "(1) Smoking or preparing food in the service area; (2) using neck dusters and nail dusters; (3) possessing any animal. This prohibition shall not apply to any assistance dog, as defined in KS.A. 39-1113 and amendments thereto; (4) using razor-type devices to remove calluses or skin blemishes; (5) using invasive skin-removal techniques, products, and practices that remove viable cells that are deeper than the stratum corneum; (6) placing waste in open waste receptacles; (7) possessing methyl methacrylate monomer (MMA); and (8) using any product banned or restricted by the board for use in cosmetology, nail technology, esthetics, or electrology"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d9f22db1a5f8b23d9c39f44f947c86a4cbd23ea4c930db497d176742c0d431f7",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-14(a)(2) prohibits neck dusters. The whole list of eight was read and names no ultraviolet cabinet, towel warmer or roll-on wax. 28-24-7(c) and 28-24-11(c) regulate the last two, and ultraviolet light is only refused as sterilization.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-TOOL-003": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "A galvanic device emits direct current.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 2, Session 2, Galvanic electro-facial skin treatment",
+          "quote": "A sophisticated galvanic device is required which emits Direct Current (DC) to bring some chemical changes in the skin."
+        },
+        {
+          "claim": "Faradic and high-frequency currents are alternating currents, not direct current.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Alternating Current in Massage",
+          "quote": "There are two types of alternating currents used in salons. 1. \"Faradic\" current. This weak A-C current is believed to improve muscle tone and increase the activity of the sweat glands."
+        },
+        {
+          "claim": "High-frequency current is alternating current stepped up in frequency.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Alternating Current in Massage",
+          "quote": "This is weak 60-cycle current stepped up by a machine to much higher frequency."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "398252888ec231fbeeed4e2de4e103c192047d2bd5419f10c52e524bda90a703",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The handbook says a galvanic device emits direct current to bring about chemical change in the skin. The cosmetology text lists faradic and high-frequency as the two alternating types used in salons, so the other three options are all alternating.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf": "fa2773be092433c0e86d304cb8ec21409654ab62796bd25b1b7af96f3c36a11d",
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "ESTHKS-TOOL-004": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Crystal systems most commonly use aluminum oxide, sodium bicarbonate or ceramic crystals.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13184425.1/PMC13184425.1.txt",
+          "edition": "Springer A and others, Mechanically Induced Skin Renewal, J Cosmet Dermatol 2026, PMC13184425 version 1",
+          "locator": "Section 3.1.2, Microdermabrasion",
+          "quote": "which most commonly use aluminum oxide, sodium bicarbonate, or ceramic crystals"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "42f9829a501b0e0d9f699ab3365494eb1e6ff9f96556c99e472c4879e6921d6a",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The 2026 review says crystal systems most commonly use aluminum oxide, sodium bicarbonate or ceramic crystals. Only the first of those is offered, and zinc oxide, titanium dioxide and magnesium sulfate are not named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13184425.1/PMC13184425.1.txt": "a302bfb15a03cd2f4022b376c91739c7edf1803d653263769a7fd4a6e312c53f"
+      }
+    },
+    "ESTHKS-TOOL-005": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Facial steaming should not be done for more than 10 minutes.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 2, Session 1, steaming, step 4",
+          "quote": "It is to be ensured that steaming should not be done for more than 10 minutes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "306dcdd66fac2c1395e4b704d1c2922910e72479ef6aa94fcee4d09103e32c39",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Step 4 of the handbook's facial steaming method says steaming should not be done for more than 10 minutes. 20 and 30 exceed that limit and 3 is not the longest allowed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf": "fa2773be092433c0e86d304cb8ec21409654ab62796bd25b1b7af96f3c36a11d"
+      }
+    },
+    "ESTHKS-ELE-006": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Blue LED light kills acne bacteria.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt",
+          "edition": "Cohen M and others, Home-based devices in dermatology: a systematic review of safety and efficacy, Arch Dermatol Res 2022;314(3):239-246, PMC8918178 version 1",
+          "locator": "Light emitting diode for acne vulgaris",
+          "quote": "Blue light (BL) light-emitting diodes (LEDs) activate endogenous porphyrins produced by C. acnes which induce free radical production resulting in bacterial cell death"
+        },
+        {
+          "claim": "Red light is anti-inflammatory.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt",
+          "edition": "Cohen M and others, Home-based devices in dermatology: a systematic review of safety and efficacy, Arch Dermatol Res 2022;314(3):239-246, PMC8918178 version 1",
+          "locator": "Light emitting diode for acne vulgaris",
+          "quote": "Red light (RL), in contrast, is believed to have an anti-inflammatory effect, attenuating cytokine release by macrophages"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4340d812864e737f303b1b5c00b2a12ba111d52e64defe0528f7ac38c9a43404",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The device review says blue light activates porphyrins from C. acnes and causes bacterial cell death, and that red light is believed to be anti-inflammatory. Amber and green are given no such action.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt": "65083b2655c38342881c6f78711c7f46befc143d0ab82f4c4c7c57f927880982"
+      }
+    },
+    "ESTHKS-CHEM-001": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Each step on the pH scale is a tenfold change in hydrogen ion concentration.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-4-inorganic-compounds-essential-to-human-functioning",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 2.4, The Concept of pH",
+          "quote": "a pH 4 solution has an H+ concentration that is ten times greater than that of a pH 5 solution"
+        },
+        {
+          "claim": "Below 7, the lower number is the more acidic solution.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-4-inorganic-compounds-essential-to-human-functioning",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 2.4, The Concept of pH",
+          "quote": "The lower the number below 7, the more acidic the solution"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10*10*10",
+          "result": "1,000",
+          "format": "grouped-en",
+          "unit": "times",
+          "target": "answer"
+        },
+        {
+          "expression": "6-3",
+          "result": "three",
+          "format": "cardinal-en",
+          "unit": "steps",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0ef854a262b1de2b457bdd4f6929cf86dfb103e52d07edec3248deb2273d3395",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 2.4 makes each whole pH step a tenfold change in hydrogen ions. From 6 to 3 is three steps, 10 x 10 x 10 = 1,000. 30 adds the tens, 3 subtracts the values and 100 covers only two steps.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-4-inorganic-compounds-essential-to-human-functioning": "16a7b614cd3e817f3678ac3b5b9bc632f43ec60977cb7c5a2a54ae3fcd9601a0"
+      }
+    },
+    "ESTHKS-CHEM-002": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Sorbitol is a humectant.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8703425.1/PMC8703425.1.txt",
+          "edition": "Barnes TM and others, Vehicles for Drug Delivery and Cosmetic Moisturizers: Review and Comparison, Pharmaceutics 2021;13(12):2012, PMC8703425",
+          "locator": "Table 2, Common moisturizers and their effects on the skin",
+          "quote": "Humectants Glycerin, gelatin, propylene glycol, butylene glycol, panthenol, sorbitol, urea"
+        },
+        {
+          "claim": "Humectants attract and hold water in the skin.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8703425.1/PMC8703425.1.txt",
+          "edition": "Barnes TM and others, Vehicles for Drug Delivery and Cosmetic Moisturizers: Review and Comparison, Pharmaceutics 2021;13(12):2012, PMC8703425",
+          "locator": "Table 2, Common moisturizers and their effects on the skin",
+          "quote": "attract and hold water in the skin"
+        },
+        {
+          "claim": "Petrolatum, dimethicone and lanolin are occlusives.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8703425.1/PMC8703425.1.txt",
+          "edition": "Barnes TM and others, Vehicles for Drug Delivery and Cosmetic Moisturizers: Review and Comparison, Pharmaceutics 2021;13(12):2012, PMC8703425",
+          "locator": "Table 2, Common moisturizers and their effects on the skin",
+          "quote": "Occludents White soft paraffin/petrolatum, beeswax, mineral oil, dimethicone, lanolin"
+        },
+        {
+          "claim": "Occlusives form a layer that blocks water loss.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8703425.1/PMC8703425.1.txt",
+          "edition": "Barnes TM and others, Vehicles for Drug Delivery and Cosmetic Moisturizers: Review and Comparison, Pharmaceutics 2021;13(12):2012, PMC8703425",
+          "locator": "Table 2, Common moisturizers and their effects on the skin",
+          "quote": "form an inert layer on the skin and physically block transepidermal water loss (TEWL)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aa34044794760d2d3912e47b1f2eaeb462dff7a5f2bc12da549d8421d059b899",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Table 2 lists sorbitol among humectants, which attract and hold water. It places petrolatum, dimethicone and lanolin among occludents, which form a layer blocking water loss, so those three work the other way.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC8703425.1/PMC8703425.1.txt": "9d66f9db3801480120928e169eae3b99b631b1ab6a6ab4fb253bd788d6765f93"
+      }
+    },
+    "ESTHKS-CHEM-003": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Kaolin is one of the most common clays in clay masks.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11854522.1/PMC11854522.1.txt",
+          "edition": "Chuesomboon P and others, Potential of Encapsulated Bovine Colostrum in Powder-Based Formulations for Facial Clay, Peel-Off Gel, and Sleeping Gel Masks, Gels 2025;11(2):111, PMC11854522 version 1",
+          "locator": "Section 2.5.1, Blank Powder for Conventional Facial Clay Masks",
+          "quote": "Talc and kaolin are among the most commonly used clay minerals in cosmetic products, especially in clay masks"
+        },
+        {
+          "claim": "It works as an absorbent that takes excess oil and impurities off the skin.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11854522.1/PMC11854522.1.txt",
+          "edition": "Chuesomboon P and others, Potential of Encapsulated Bovine Colostrum in Powder-Based Formulations for Facial Clay, Peel-Off Gel, and Sleeping Gel Masks, Gels 2025;11(2):111, PMC11854522 version 1",
+          "locator": "Section 2.5.1, Blank Powder for Conventional Facial Clay Masks",
+          "quote": "which functioned as absorbents to remove excess oil and impurities from the skin"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a4b714b0547449da7485e64d17484ddb546cb19b2ef05c290911632cc7ba2e55",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 2.5.1 says the talc and kaolin of a clay mask act as absorbents that remove excess oil and impurities. Holding water, soothing and loosening cells are not the function it gives to this clay.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11854522.1/PMC11854522.1.txt": "b5e3ad884ddec49807aa34fe24c8d5b85f750a9a8ff27d1920389bc61203eebc"
+      }
+    },
+    "ESTHKS-CHEM-004": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "SPF 15 filters out 93% of UVB rays.",
+          "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels",
+          "edition": "American Academy of Dermatology, How to decode sunscreen labels, page read 2026-12-22",
+          "locator": "What does the SPF number on sunscreen mean?",
+          "quote": "SPF 15 filters out 93% of the sun's UVB rays."
+        },
+        {
+          "claim": "SPF 30 filters out 97% of UVB rays.",
+          "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels",
+          "edition": "American Academy of Dermatology, How to decode sunscreen labels, page read 2026-12-22",
+          "locator": "What does the SPF number on sunscreen mean?",
+          "quote": "SPF 30 filters out 97% of the sun's UVB rays."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "06ca095f569475630eae57dcbb0e018aac8e9cf487579bf6efcd00fd2b9eedfe",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The dermatology academy's label page states that SPF 15 filters 93 percent of UVB and SPF 30 filters 97. 50 and 75 are far too low, and 99 is above even the SPF 30 figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels": "815e8b8d15b49a6c0b9dd9bb92e08a31dc682083815c0b6581b3fefc48bbffcb"
+      }
+    },
+    "ESTHKS-CHEM-005": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The phototoxins are found mainly in expressed citrus peel oils.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7865210.1/PMC7865210.1.txt",
+          "edition": "Sharmeen Jugreet and others, Essential Oils as Natural Sources of Fragrance Compounds for Cosmetics and Cosmeceuticals, Molecules 2021;26(3):666, PMC7865210 version 1",
+          "locator": "Section 7, Safety of Essential Oils",
+          "quote": "furanocoumarins are phototoxins that can be found mainly in expressed citrus peel oils"
+        },
+        {
+          "claim": "The reaction in UVA light runs from pigmentation and blistering to burns.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7865210.1/PMC7865210.1.txt",
+          "edition": "Sharmeen Jugreet and others, Essential Oils as Natural Sources of Fragrance Compounds for Cosmetics and Cosmeceuticals, Molecules 2021;26(3):666, PMC7865210 version 1",
+          "locator": "Section 7, Safety of Essential Oils",
+          "quote": "is exposed to UVA light can vary from pigmentation, blistering to severe full-thickness burns"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ece0206e7673a95201c775c276a91bcfbb6b91642cf620c4290475f15f4043a0",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 7 of the review says furanocoumarins, which are phototoxins, are found mainly in expressed citrus peel oils, and that UVA exposure can bring blistering to burns. The few other plants it names are not among the options.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7865210.1/PMC7865210.1.txt": "68dccdf1a9d9b198853b52909c9bdc4995e02a93b0d4d81ee38780522fd8fa44"
+      }
+    },
+    "ESTHKS-CHEM-006": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Glycolic acid is the simplest alpha hydroxy acid and has the smallest molecular weight and size.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10608815.1/PMC10608815.1.txt",
+          "edition": "Măgerușan Ș and others, A Comprehensive Bibliographic Review Concerning the Efficacy of Organic Acids for Chemical Peels Treating Acne Vulgaris, Molecules 2023, PMC10608815 version 1",
+          "locator": "Section 4.2.1, Glycolic Acid",
+          "quote": "is the simplest AHA with the smallest molecular weight and size"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4238506c99e448061285f600a41dc411be8f58dcf106f1f1c666f71e56ddd047",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 4.2.1 calls glycolic acid the simplest AHA with the smallest molecular weight and size. Lactic, malic and mandelic acids have longer or ringed structures and are therefore larger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC10608815.1/PMC10608815.1.txt": "05246f970720a230876d211dfebe53c6f479f3baeba9db1ba8c105ae046d0680"
+      }
+    },
+    "ESTHKS-SKN-017": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Melanocytes produce melanin.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Basale",
+          "quote": "The second is a melanocyte, a cell that produces the pigment melanin."
+        },
+        {
+          "claim": "Melanocytes sit in the basal layer and pass melanin to keratinocytes.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Pigmentation",
+          "quote": "Recall that melanin is produced by cells called melanocytes, which are found scattered throughout the stratum basale of the epidermis. The melanin is transferred into the keratinocytes via a cellular vesicle called a melanosome"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd238133fc5971095f5e7a611e30d623dd1daa1d5024150d6758b58793ad4f39",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 5.1 finds melanocytes scattered through the stratum basale and passing melanin to keratinocytes in melanosomes. The corneum, granulosum and lucidum are higher layers that the text does not give as their site.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "ESTHKS-DIS-024": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "An excoriation is a sore received from scraping or scratching.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "a sore received from scraping or scratching one's self"
+        },
+        {
+          "claim": "A fissure is a thin crack in the skin.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "a thin crack in the skin (as in chapped lips or hands)"
+        },
+        {
+          "claim": "A crust is a mixture of pus and skin material (the scan runs the term and its definition together).",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "Crusta mixture of pus and skin material"
+        },
+        {
+          "claim": "An ulcer is any abnormal opening or break in the skin covering, usually with pus, and is not defined by scratching.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "abnormal opening or break in the skin covering:Pus is usually present."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2c722668abf4c3a710adebcdc59ae0509bda9ffa921fdd795e81cdf85ac278d2",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The lesion list defines excoriation as a sore received from scraping or scratching oneself, which is the stem's event. A fissure is a crack, a crust is dried pus and skin material, and an ulcer is a general break usually with pus, so none matches the scratching cause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "ESTHKS-CON-001": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Type III burns moderately and tans gradually.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7379718.1/PMC7379718.1.txt",
+          "edition": "Snatchfold J, Cutaneous acceptability of a moisturizing cream in subjects with sensitive skin, J Cosmet Dermatol 2019;18(1):226-229, PMC7379718 version 1",
+          "locator": "Table 1, Skin phototype classification",
+          "quote": "III Burns moderately, tans gradually"
+        },
+        {
+          "claim": "Type II always burns and tans minimally.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7379718.1/PMC7379718.1.txt",
+          "edition": "Snatchfold J, Cutaneous acceptability of a moisturizing cream in subjects with sensitive skin, J Cosmet Dermatol 2019;18(1):226-229, PMC7379718 version 1",
+          "locator": "Table 1, Skin phototype classification",
+          "quote": "II Always burns, tans minimally"
+        },
+        {
+          "claim": "Type IV burns minimally and tans well.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7379718.1/PMC7379718.1.txt",
+          "edition": "Snatchfold J, Cutaneous acceptability of a moisturizing cream in subjects with sensitive skin, J Cosmet Dermatol 2019;18(1):226-229, PMC7379718 version 1",
+          "locator": "Table 1, Skin phototype classification",
+          "quote": "IV Burns minimally, tans well"
+        },
+        {
+          "claim": "Type I always burns and never tans.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7379718.1/PMC7379718.1.txt",
+          "edition": "Snatchfold J, Cutaneous acceptability of a moisturizing cream in subjects with sensitive skin, J Cosmet Dermatol 2019;18(1):226-229, PMC7379718 version 1",
+          "locator": "Table 1, Skin phototype classification",
+          "quote": "I Always burns, never tans"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9243380735c9df7edcd3bdc3204995cc4aa325d97fa6b5d08c006fcacf1244a4",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Table 1 gives type III as burns moderately, tans gradually. Types I and II always burn and type IV burns minimally and tans well, so the two-part description fits only one row.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7379718.1/PMC7379718.1.txt": "ed3935f4a44ea23579cbc8398b64cb66eae4005a496c4af3f3a03654bdca6566"
+      }
+    },
+    "ESTHKS-SERV-001": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Glogau type II is moderate with wrinkles in motion.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5331278.1/PMC5331278.1.txt",
+          "edition": "Faghihi G and others, The Effectiveness of a 5% Retinoic Acid Peel Combined with Microdermabrasion for Facial Photoaging, Dermatol Res Pract, PMC5331278 version 1",
+          "locator": "Table 1, Glogau classification",
+          "quote": "II Moderate 35–50 Wrinkles in motion"
+        },
+        {
+          "claim": "Glogau type III is advanced with wrinkles at rest.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5331278.1/PMC5331278.1.txt",
+          "edition": "Faghihi G and others, The Effectiveness of a 5% Retinoic Acid Peel Combined with Microdermabrasion for Facial Photoaging, Dermatol Res Pract, PMC5331278 version 1",
+          "locator": "Table 1, Glogau classification",
+          "quote": "III Advanced 50–65 Wrinkles at rest"
+        },
+        {
+          "claim": "Glogau type I is mild with no wrinkles.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5331278.1/PMC5331278.1.txt",
+          "edition": "Faghihi G and others, The Effectiveness of a 5% Retinoic Acid Peel Combined with Microdermabrasion for Facial Photoaging, Dermatol Res Pract, PMC5331278 version 1",
+          "locator": "Table 1, Glogau classification",
+          "quote": "I Mild 28–35 No wrinkles"
+        },
+        {
+          "claim": "Glogau type IV is severe, for ages 60 to 75, and is the stage beyond wrinkles at rest.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5331278.1/PMC5331278.1.txt",
+          "edition": "Faghihi G and others, The Effectiveness of a 5% Retinoic Acid Peel Combined with Microdermabrasion for Facial Photoaging, Dermatol Res Pract, PMC5331278 version 1",
+          "locator": "Table 1, Glogau classification",
+          "quote": "IV Severe 60–75 Only wrinkles"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac90b341b214d1d107463c94dfa72e9a1dc337af06ee8e396b66fc62948b6d97",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The Glogau table gives group II wrinkles in motion and group III wrinkles at rest. Group I has no wrinkles and group IV only wrinkles, so motion without rest is met only by type II.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC5331278.1/PMC5331278.1.txt": "95cf6e5ccc9d0105504df9e7e9ba938015e51031af22b0e4e8a5801f218d4c11"
+      }
+    },
+    "ESTHKS-SERV-002": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Cutibacterium acnes in the follicles glows orange-red.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12158097.1/PMC12158097.1.txt",
+          "edition": "Kwaśny M and others, Application of Wood's Lamp in Dermatological and Dental Photodiagnostics, Sensors (Basel) 2025;25(11):3253, PMC12158097 version 1",
+          "locator": "Section 2.2, Wood's Lamp in the Diagnosis of Skin Infections",
+          "quote": "Cutibacterium acnes emits orange-red fluorescence"
+        },
+        {
+          "claim": "A Wood's lamp gives ultraviolet light.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12158097.1/PMC12158097.1.txt",
+          "edition": "Kwaśny M and others, Application of Wood's Lamp in Dermatological and Dental Photodiagnostics, Sensors (Basel) 2025;25(11):3253, PMC12158097 version 1",
+          "locator": "Section 1, Introduction",
+          "quote": "allowed ultraviolet light (UVA) to pass through, with a peak emission at a wavelength of 365 nm"
+        },
+        {
+          "claim": "Pseudomonas, a bacterium, glows green under a Wood's lamp.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12158097.1/PMC12158097.1.txt",
+          "edition": "Kwaśny M and others, Application of Wood's Lamp in Dermatological and Dental Photodiagnostics, Sensors (Basel) 2025;25(11):3253, PMC12158097 version 1",
+          "locator": "Section 2.2, Wood's Lamp in the Diagnosis of Skin Infections",
+          "quote": "Pseudomonas secretes fluorescein, a phosphor that glows green under a Wood’s lamp."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "74d3ece1323e409bffdf2569cb9b46ff7f3e8f390c63d29477dc9e5fc03de546",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 2.2 reports orange-red fluorescence from Cutibacterium acnes in the follicles. Green belongs to Pseudomonas in the same section, and blue-white and pale yellow are not given for acne bacteria. The ultraviolet source is described in the introduction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12158097.1/PMC12158097.1.txt": "280e6df3ac3983be7450a7eaa153d9f603e7383a9e2e57f259b1a70a6f9289de"
+      }
+    },
+    "ESTHKS-SERV-003": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Isotretinoin within the past 6 months raises the risk of scarring from microdermabrasion.",
+          "url": "https://www.aad.org/public/cosmetic/age-spots-marks/microdermabrasion-faqs",
+          "edition": "American Academy of Dermatology, Microdermabrasion: FAQs, page read 2026-12-22",
+          "locator": "Warning",
+          "quote": "If you have taken this medicine within the past 6 months, you have a higher risk for complications, including scarring."
+        },
+        {
+          "claim": "The medicine in the warning is isotretinoin.",
+          "url": "https://www.aad.org/public/cosmetic/age-spots-marks/microdermabrasion-faqs",
+          "edition": "American Academy of Dermatology, Microdermabrasion: FAQs, page read 2026-12-22",
+          "locator": "Warning",
+          "quote": "Are taking (or have taken) the acne medicine, isotretinoin, which is prescribed to treat severe acne."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eacbb5307e019dc9a8aba4d8964adb675da18120e178800a2affba3b93380606",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The academy's microdermabrasion page warns of higher risk, including scarring, if isotretinoin was taken in the past 6 months. The shorter windows of 2 weeks, 6 weeks and 3 months understate that warning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/cosmetic/age-spots-marks/microdermabrasion-faqs": "ce40b5480d1c2cdfd5102cddfeea0986fb5ad74b4155c309f4161c244a9fac9c"
+      }
+    },
+    "ESTHKS-SERV-004": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Effleurage is a smooth stroking movement that starts and ends the massage routine.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Unit 2, Massage Movements",
+          "quote": "Effleurage massage is a smoothing stroking movement, which starts and ends the massage routine."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0e9961d0cdef7c55688ab9600c068148f067fdd607e5275ad0a23d31107fc5a8",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The Class XI handbook describes effleurage as a smooth stroking movement that starts and ends the massage routine. It describes petrissage as kneading and tapotement as stimulating beats, with no such opening and closing role for them or for friction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf": "b1b8482cce9e286de93f2dacbe93c166b30b3615ed768c927e6da073571467ff"
+      }
+    },
+    "ESTHKS-ANA-020": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Massage from the insertion of a muscle toward its origin.",
+          "url": "https://files.eric.ed.gov/fulltext/ED112217.pdf",
+          "edition": "Pace F, Barbering: A Teacher's Guide, New Jersey Department of Education and Rutgers (April 1975), ERIC ED112217",
+          "locator": "Student Information Sheet E, Massage, item 6",
+          "quote": "Massage in the correct direction of movement, from the insertion of a muscle toward its origin."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f3a4251826b61abf66c8d5b08e0f3d7b2aa904cb4b18baa558c03966e6bd0835",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Item 6 of the massage sheet gives the direction as from the insertion of a muscle toward its origin. That is the exact reverse of origin to insertion, and it excludes working from the middle or across the fibers.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED112217.pdf": "336fdd49896f5590384fe03ad3c84abb12dcbc4eea07ddb10e615f18e7c2f348"
+      }
+    },
+    "ESTHKS-SERV-005": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Use downward motions on the nose. Lift the chin up, work outward on the cheeks and mouth, and rotate upward at the forehead.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Performance Objective V-TECS 85, Give Facials",
+          "quote": "Lift chin up. b. Use outward motions on the cheeks and mouth; downward motions on the nose area. c. Rotate pressure upward at the forehead and inward at the eyes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8bb86c8d52f259a555c2db92b3c8ba9e185dc947f652ff94810dfae56357ec3f",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The facial procedure uses downward motions on the nose area and outward motions on the cheeks. It lifts the chin up and rotates pressure upward at the forehead, so the nose alone is worked downward.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "ESTHKS-SERV-006": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Emollient cream is applied and the face is massaged for 15 to 20 minutes.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Performance Objective V-TECS 85, Give Facials",
+          "quote": "Apply emollient cream and massage facial skin for 15 to 20 minutes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d7d84e578c1fd8bd945e2d1221f8d9e965c7cf2f0ffd3057a99a6d434a33ca2d",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The performance guide applies emollient cream and massages the face for 15 to 20 minutes. Its 3 to 5 minutes is the time cleansing cream is left on, and the two longer ranges are not in the procedure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "ESTHKS-SERV-007": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Astringent follows extractions, and the massage cream comes next.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Performance Objective V-TECS 85, Give Facials",
+          "quote": "Extract milia (whiteheads) manually or with machine. Apply astringent. Apply emollient cream and massage facial skin"
+        },
+        {
+          "claim": "The mask is applied after the massage cream has been removed.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Performance Objective V-TECS 85, checklist",
+          "quote": "Remove emollient cream Apply astringent lotion Apply facial mask"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1946d5f392f2cdf475b8b5566ed38e925dff23e438212d499f26f5ec18547172",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The guide and its checklist both run extract milia, apply astringent, then emollient cream and massage, with the mask later. Cleansing cream comes before the extractions, so only astringent directly follows them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "ESTHKS-ELE-003": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Direct (galvanic) current forms sodium hydroxide at the cathode and hydrochloric acid at the anode.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8588136.1/PMC8588136.1.txt",
+          "edition": "Cheah YJ and others, Wound Healing with Electrical Stimulation Technologies: A Review, Polymers (Basel) 2021;13(21):3790, PMC8588136 version 1",
+          "locator": "Section 3.1, Direct Current (DC)",
+          "quote": "a constant application of cathode and anode whereby sodium and chloride ions are attracted, respectively, forming basic sodium hydroxide and acidic hydrochloric acid"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8a66707d380901de3f7d91bfceed9d33bfae65737cb84682909d191f349a8f1",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The review says the cathode draws sodium ions and forms basic sodium hydroxide, while the anode draws chloride and forms hydrochloric acid. The cathode is the negative electrode here, so the acid is the opposite pole and lactic acid and ammonium hydroxide do not arise.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC8588136.1/PMC8588136.1.txt": "81ad2cbec74abda6c814c55792f840364998033777b61fa0a830940ad8df82d0"
+      }
+    },
+    "ESTHKS-HRL-002": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The strip is pulled off against the direction of hair growth.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 4, Session 1, Waxing Procedure, step 9",
+          "quote": "Hold the skin taut by pulling at it from a point underneath the edge of the fabric strip and pull the strip off against the direction of hair growth. Do this very quickly."
+        },
+        {
+          "claim": "It is pulled at a shallow angle, not at 90 degrees.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 4, Session 1, Waxing Procedure, step 9",
+          "quote": "Do not pull it off at a 90° angle, but at a shallower angle."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d87c7de775889b25cdb15ddd300938237e42ae7e66ffa9600fd38e69f06ae1e6",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Step 9 pulls the strip against the direction of hair growth, very quickly, and says not at 90 degrees but at a shallower angle. Only one option has both the direction and the angle right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "ESTHKS-SERV-008": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The cloth strip stays on for two to three seconds.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Apply the cloth strip",
+          "quote": "place the cloth strip over the wax and press down firmly. Leave the cloth on for two to three seconds."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5f03737c2d0457ce9f2b1a66579a72b4ab2c7b694893ebad787cd5df775d2be5",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The academy's waxing page says to leave the cloth on for two to three seconds after pressing it down. 10 to 15 seconds, 30 to 60 seconds and 2 to 3 minutes all contradict that sentence, and the stem names the page's author.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax": "e3bcf41a5f78e752ea48c6d4f5d02cfcb8e97cd02d2b1d8545ed69e2746ae300"
+      }
+    },
+    "ESTHKS-HRL-005": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Chemical depilatories dissolve hair by breaking its disulfide bonds.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13615992.1/PMC13615992.1.txt",
+          "edition": "Yesiladali M and others, Where are we in the diagnosis and treatment of hirsutism? A narrative review, Rev Endocr Metab Disord 2026;27(5):1041-1057, PMC13615992 version 1",
+          "locator": "Mechanical hair removal, Temporary Methods",
+          "quote": "Chemical depilatories dissolve hair by breaking disulfide bonds"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "17ab541ab42dd96af2fddf8eac9816da17a005dc8a157f6faa13af7bd3891b79",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The hirsutism review says chemical depilatories dissolve hair by breaking disulfide bonds. It does not credit peptide, salt or hydrogen bonds with that effect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13615992.1/PMC13615992.1.txt": "22f4547fd20d8096f7b3a16ba0396c9086abc7d8981d7b322d76daf2f935b126"
+      }
+    },
+    "ESTHKS-SERV-009": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "The table is covered with exam paper, paper towels or linen before each client.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-5(b)",
+          "quote": "Each treatment table shall be covered with a clean sheet of examination paper, paper towels, or linen before providing services to each consumer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e481d95b4f497f62087aca7e82780ac0ae4eba9207dbe38f7efb7a4c155ccfcd",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-5(b) covers each treatment table with a clean sheet of examination paper, paper towels or linen before each client. Vinyl, rubber and plastic are not in that closed list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SERV-010": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Frosting is whitening from protein coagulation, and it fades in 20 to 30 minutes.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10608815.1/PMC10608815.1.txt",
+          "edition": "Măgerușan Ș and others, A Comprehensive Bibliographic Review Concerning the Efficacy of Organic Acids for Chemical Peels Treating Acne Vulgaris, Molecules 2023, PMC10608815 version 1",
+          "locator": "Section 4.1, Trichloroacetic acid",
+          "quote": "frosting (skin whitening due to protein coagulation) can occur; frosting disappears in 20–30 min and is replaced by erythema"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8eef945126a99078d82a89fcfcdcb7d49b8c8b4f2995f46acf78522254936f1",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Section 4.1 explains TCA frosting as whitening from protein coagulation that fades in 20 to 30 minutes and gives way to erythema. That sentence rules out acid crystals, lost pigment and water as the cause, and supports the explanation's timing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC10608815.1/PMC10608815.1.txt": "05246f970720a230876d211dfebe53c6f479f3baeba9db1ba8c105ae046d0680"
+      }
+    },
+    "ESTHKS-SERV-011": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Masks should not stay on for more than 20 minutes.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 2, Usage of masks",
+          "quote": "Masks shouldn’t be applied for more than 20 min."
+        },
+        {
+          "claim": "Follow the time in the product instructions.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 2, Usage of masks",
+          "quote": "Time the mask according to the product's instructions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f978f9fe7eb4563838b6e9287fa720de103372c3381a7a2f601df9cd7602a06",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The handbook's general mask advice says not more than 20 minutes and to time by the product's instructions. 30 and 45 exceed the limit and 10 is not the longest. \"Generally\" in the stem sets aside special overnight products.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "ESTHKS-SERV-012": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Removing viable cells deeper than the stratum corneum is prohibited, so the stratum corneum is the deepest layer a skin-removal service may take cells from.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-14(a)(5)",
+          "quote": "using invasive skin-removal techniques, products, and practices that remove viable cells that are deeper than the stratum corneum"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00524fa118de9994cf17ace5866bd95909647f35fb9f2401d6e83d4eea09a974",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-14(a)(5) prohibits removing viable cells deeper than the stratum corneum, and 28-24-1(l) confines noninvasive work to nonliving cells there. The new stem asks for the deepest layer allowed, so the granulosum, basale and papillary dermis are now plainly out.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    },
+    "ESTHKS-SERV-013": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "A tone is a hue mixed with gray.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 4, Terms",
+          "quote": "is the combination of any hue with the addition of pure grey"
+        },
+        {
+          "claim": "White makes a tint.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 4, Terms",
+          "quote": "The tint is defined as the mixture of a colour with white."
+        },
+        {
+          "claim": "Black makes a deeper shade.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 4, Terms",
+          "quote": "Shade is the mixture of a colour which reduces lightness. To obtain a deeper, richer red black is added to the bright red."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a7a0ab43cea2f684250106b3076a97100afceac80bbb42e1983e2707f9528a7a",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The handbook's color terms define tone as a hue with pure gray added, tint as color mixed with white and shade as darkened with black. Undertone is not a mixture with gray.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf": "fa2773be092433c0e86d304cb8ec21409654ab62796bd25b1b7af96f3c36a11d"
+      }
+    },
+    "ESTHKS-SERV-014": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Orange is the complementary color for blue.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Complementary Colours for Different Eye Colours, Blue Eyes, page 95",
+          "quote": "Orange is the complementary colour for blue."
+        },
+        {
+          "claim": "Copper is an orange-brown choice for blue eyes.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Complementary Colours for Different Eye Colours, Blue Eyes, page 95",
+          "quote": "Orange-Brown like: Peach and Copper"
+        },
+        {
+          "claim": "Wearing the complementary orange makes blue eyes look bluer.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Complementary Colours for Different Eye Colours, Blue Eyes, page 95",
+          "quote": "Since orange is a mixture of yellow and red applying it will make your eye appear more blue"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "30924e8e0948900c876c9ef11812fce056415d9dc9e9e5232d04134440caa4e6",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "Page 95 names orange as the complement of blue, says it makes the eye appear more blue and lists copper among the orange-browns. Turquoise, emerald and silver are not orange and are not in its blue-eye choices.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf": "b1b8482cce9e286de93f2dacbe93c166b30b3615ed768c927e6da073571467ff"
+      }
+    },
+    "ESTHKS-SERV-015": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "Retinoids are stopped two to five days before a facial wax.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Avoid retinoid creams before waxing",
+          "quote": "Avoid using over-the-counter skin care products containing retinol and prescription retinoids two to five days prior to waxing your face to avoid removing skin along with your hair."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "103b045a2989fbdc79564fa80c420393c9320f090198beeead16134a1679388b",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "The academy's waxing page says to avoid retinol and prescription retinoids two to five days before waxing the face so skin is not removed. 12 to 24 hours is too short, and the week and month options are not its advice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax": "e3bcf41a5f78e752ea48c6d4f5d02cfcb8e97cd02d2b1d8545ed69e2746ae300"
+      }
+    },
+    "ESTHKS-SERV-016": {
+      "author": "builder-esthetician-ks",
+      "citations": [
+        {
+          "claim": "A roll-on cartridge is single-use and is discarded after the service.",
+          "url": "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf",
+          "edition": "Kansas Board of Cosmetology, Infection Control Regulations for Practitioners and Facilities, K.A.R. 28-24 (PDF dated April 29, 2020), PDF read 2026-12-22",
+          "locator": "K.A.R. 28-24-7(c)",
+          "quote": "Each roll-on wax cartridge shall be considered a single-use item and shall be disposed of in a covered waste receptacle after the service."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0c974f4601aa9979d4c7200a753d0f5d61f3ac44b3e63d59d53000177bf0a4ee",
+        "reviewer": "reader-esthetician-ks",
+        "reason": "28-24-7(c) treats each roll-on wax cartridge as a single-use item to be thrown into a covered waste receptacle after the service. That excludes labeling it for reuse, refilling it or disinfecting its head.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.kansas.gov/kboc/public-documents/docs/infection-control-regulations.pdf": "5cb73dedf43fe076a20592577e3aea6a6b1aa8278f1d307fb2b4d53df0452226"
+      }
+    }
+  }
+}

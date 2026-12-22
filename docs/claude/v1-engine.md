@@ -27,3 +27,7 @@ To add an exam: add an `ExamConfig` to `lib/exams.ts`, a bank module `lib/banks/
 **Raw-score practice (Nov 2026).** An exam whose owner publishes no numeric passing threshold sets `passPct: null`. Its finished practice attempts complete dashboard test steps even at zero correct. Results and history show raw correct/total and percentages, without a pass line, pass/fail claim or readiness meter. Classes use neutral score colors and missed-topic feedback; exit analytics do not classify these attempts as passed. Numeric thresholds retain the existing integer ceiling rule. This changes presentation and completion only, not stored scores or history.
 
 The test page uses the store's synced answers while its question array is still the one on screen. This includes answers merged from another tab for that same attempt. If a load replaces the test, the page keeps its own answers. See the account sync section in `store.md`.
+
+### Interactive languages on one landing page
+
+Use `practiceTranslations` for interactive localization that shares a landing URL (NYC Food Protection). `examPracticeLanguages` combines those choices with the base and translated landing languages. The server applies the same ID filter to every language. A supported `?lang=` on the shared practice URL sets the exam preference. For these exams a learner can also switch mid-test. `translateAttempt` uses the saved option order without modifying the stored question array, scoring, or timer. Previously saved rows without a trustworthy permutation retain their original text.

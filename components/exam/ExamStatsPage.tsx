@@ -56,7 +56,7 @@ export function ExamStatsPage({ exam }: { exam: ExamConfig }) {
 
 function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
   const price = usePremiumPrice();
-  const { exam, routes, lang } = useLocalizedExam(source);
+  const { exam, routes, lang, interfaceLang } = useLocalizedExam(source);
   const router = useRouter();
   const pathname = usePathname();
   const hydrated = useHydration();
@@ -202,7 +202,7 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
             feature="full_stats"
             onUpgrade={upgrade.handleUpgrade}
             prepareApplePay={upgrade.prepareApplePay}
-            benefits={examPaywallCopy(lang).stats(bank.length, exam.shortName)}
+            benefits={examPaywallCopy(interfaceLang).stats(bank.length, exam.shortName)}
             isGuest={guest}
             onSignUp={() => router.push(signupDestination)}
             hideSocialProof

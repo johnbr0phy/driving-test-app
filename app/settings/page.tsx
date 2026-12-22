@@ -257,7 +257,7 @@ export default function SettingsPage() {
             </CardTitle>
           </CardHeader>
           <CardContent>
-            <LanguageSwitcher />
+            <LanguageSwitcher menuId="settings-language-menu" />
             <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">{t("languageChoice.languageNote")}</p>
           </CardContent>
         </Card>

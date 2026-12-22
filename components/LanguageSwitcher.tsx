@@ -9,7 +9,7 @@ import { useTranslation } from "@/contexts/LanguageContext";
 import { footerLabels } from "@/i18n/footerLabels";
 import { isLanguage, LANGUAGES, TEST_LANGUAGES, type Language, type TestLanguage } from "@/i18n";
 
-type LanguageSwitcherProps = { className?: string } & (
+type LanguageSwitcherProps = { className?: string; menuId?: string } & (
   | { languages?: Language[]; current?: never; hrefs?: never; onSelect?: never }
   | {
       languages: TestLanguage[];
@@ -27,6 +27,10 @@ type LanguageSwitcherProps = { className?: string } & (
  * The site picker updates the interface preference. Exam landings provide
  * crawlable links and an exam-specific selection handler, including when
  * the choice is only available for tests.
+ *
+ * The menu has a fixed id (`menuId`, one per place on a page). Radix makes one with
+ * useId, which can differ between the server and a browser that is still loading the
+ * page's scripts, and then the button points at a menu id that does not exist.
  */
 export function LanguageSwitcher({
   onSelect,
@@ -34,6 +38,7 @@ export function LanguageSwitcher({
   current: currentOverride,
   hrefs,
   className = "",
+  menuId = "language-menu",
 }: LanguageSwitcherProps) {
   const { language, setLanguage } = useTranslation();
   const [open, setOpen] = useState(false);
@@ -102,6 +107,7 @@ export function LanguageSwitcher({
   return (
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger
+        aria-controls={menuId}
         aria-label={footerLabels[language].language(current.label, current.englishName)}
         className={`flex items-center gap-1.5 rounded-full bg-gray-100 dark:bg-gray-800 px-2.5 py-1.5 text-sm text-gray-700 dark:text-gray-200 transition-colors hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-1 ${className}`}
       >
@@ -120,6 +126,7 @@ export function LanguageSwitcher({
         // No portal and always mounted (hidden while closed), so the links are
         // in the server-rendered HTML. Same look as PopoverContent.
         <PopoverPrimitive.Content
+          id={menuId}
           forceMount
           align="end"
           sideOffset={4}
@@ -128,7 +135,7 @@ export function LanguageSwitcher({
           {list}
         </PopoverPrimitive.Content>
       ) : (
-        <PopoverContent align="end" className="w-44 p-1">
+        <PopoverContent id={menuId} align="end" className="w-44 p-1">
           {list}
         </PopoverContent>
       )}

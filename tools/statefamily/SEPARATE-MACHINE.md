@@ -17,6 +17,11 @@ touches the same shared files.
    - `row.json` has a label for every blueprint category, and set 1 is the state's own law
    - no question names another state, and each has a `sourceQuestionId`
    - at least 3 questions are adapted from the national set (one for each short test)
+   Then run the saved workflow `state-second-read` with the same `family`, `folder`, `stem`, `prefix`,
+   `examName`, `repo` and `scratch`, and `states: [{code: "md", name: "Maryland"}]`. A fresh reader
+   checks every question again for a condition missing from the stem, a second right answer or an
+   explanation broader than its source. On Dec 22 2026 it found 3 to 8 real faults in every broker
+   bank the first read had passed.
 4. Commit only that state's files: the bank in `data/`, both `audits/` records,
    `tools/<folder>/states/<st>.json`, `tools/<folder>/states/<family>-<st>/` and
    `docs/<family>-state-sources/<st>.md`. Push after each finished state, so nothing is lost if the

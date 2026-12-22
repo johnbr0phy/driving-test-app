@@ -5,3 +5,5 @@
 import "./states/realestatebroker-fl";
 import "./states/realestatebroker-tx";
 import "./states/realestatebroker-ca";
+import "./states/realestatebroker-ny";
+import "./states/realestatebroker-va";

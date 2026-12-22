@@ -1,0 +1,1633 @@
+{
+  "author": "builder-realestatebroker-va",
+  "novice": "novice-reader-realestatebroker-va",
+  "choices": "choices-reader-realestatebroker-va",
+  "reviewer": "reader-realestatebroker-va",
+  "items": {
+    "REBRVA-PROP-010": {
+      "mistakes": {
+        "0": "Halves the fraction once too often, giving a quarter-quarter",
+        "2": "Finds the southeast quarter and forgets to take its north half",
+        "3": "Halves the section instead of the quarter"
+      },
+      "defence": "The section, quarter and half must be worked out from 640 acres.",
+      "revision": "b8ebc4f83aff13f7f63014898622b069d59584e3775cc90fbd82e4d3dd9fd226",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres and halve and quarter it to 80.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRVA-PROP-017": {
+      "mistakes": {
+        "1": "Swaps the labels, thinking the parcel that uses the right serves",
+        "2": "Thinks a right granted by deed is a kind of lease interest",
+        "3": "Confuses an easement with a lien held for a debt"
+      },
+      "defence": "Dominant and servient are easily reversed; the label depends on knowing that the benefited land is dominant.",
+      "revision": "3cbec858fbb18b886d986ece7d92a8e9a0e971138c5c963c11f3fa286bbaea83",
+      "novice": "knowledge",
+      "rule": "Must know dominant versus servient tenement.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRVA-PROP-018": {
+      "mistakes": {
+        "0": "Believes an easement must be restated in every deed or it dies",
+        "2": "Treats the easement as personal to the owner who first got it",
+        "3": "Thinks the burdened owner must renew consent for each new owner"
+      },
+      "defence": "That an omitted easement is lost is a common belief; the appurtenant rule must be known.",
+      "revision": "873a5c9875b52a3cf5abc3edc17851686f84514c5b4aee8e065d34c11865ac5e",
+      "novice": "knowledge",
+      "rule": "Must know an appurtenant easement passes with the dominant parcel even when the deed is silent.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRVA-PROP-024": {
+      "mistakes": {
+        "0": "Applies the nonuse rule for prescriptive easements to one made by grant",
+        "1": "Thinks a neglected easement shrinks to a bare permission",
+        "2": "Thinks a recorded right goes dormant and needs a fresh recording"
+      },
+      "defence": "Loss by long nonuse is a common belief and true of prescriptive easements.",
+      "revision": "9aa9853ef8d6b741a88c8ef7f41938264da941c3c1478ac8b6d16f4f3cc4842b",
+      "novice": "knowledge",
+      "rule": "Must know an easement granted by deed is not lost by nonuse alone.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRVA-PROP-041": {
+      "mistakes": {
+        "0": "Thinks trade fixtures may be torn out and damage only paid for later",
+        "1": "Thinks the right to remove lasts past the end of the tenancy",
+        "2": "Applies the general fixture rule and forgets the trade fixture exception"
+      },
+      "defence": "Three options turn on when removal is allowed and one on whether; the time limit and the no-damage condition must both be known.",
+      "revision": "801ed329e455ae24ebb91a26065c9d37cf62a8443f51e5fae6c2dc038a609131",
+      "novice": "knowledge",
+      "rule": "Must know trade fixtures must be removed during the lease term and damage matters.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-PROP-042": {
+      "mistakes": {
+        "0": "Thinks the permit is personal to the owner who applied",
+        "1": "Assumes a sale needs a new permit in the new name",
+        "3": "Confuses a permitted special use with a grandfathered one"
+      },
+      "defence": "Expiry at sale and reissue are common beliefs; that the permit runs with the land must be known.",
+      "revision": "d3d022aa5d76e2300f2234e072191181ce46798b06ed58530250c512dbefaf3e",
+      "novice": "knowledge",
+      "rule": "Must know a conditional use permit runs with the land; a beginner may guess this but reissue in the buyer's name is just as plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-PROP-043": {
+      "mistakes": {
+        "0": "Thinks a use permit can relax a dimensional standard",
+        "1": "Thinks a lot that cannot comply is automatically grandfathered",
+        "2": "Thinks the whole zone must change to solve a hardship on one lot"
+      },
+      "defence": "A use permit and a variance are often confused; the reader must know which relaxes dimensions.",
+      "revision": "c8837f497cf6e17fe3ff797c9c196917bda23d681b7da8b487d2f8f86719ee68",
+      "novice": "knowledge",
+      "rule": "Must know a variance relieves a lot's physical hardship, as opposed to rezoning, nonconforming use or a conditional use permit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-PROP-044": {
+      "mistakes": {
+        "0": "Carries over the three-day rescission period for some home loans",
+        "1": "Remembers ten days from a state land sale or timeshare rule",
+        "3": "Doubles the period, recalling a two-week cooling-off"
+      },
+      "defence": "All four are common cooling-off lengths; seven days comes only from the Act.",
+      "revision": "244ca46635bdfc64e1f558825f54ebc18d2e6cfe3728ebe0c645f0ac3c410123",
+      "novice": "knowledge",
+      "rule": "Must know the seven-day revocation period under the Interstate Land Sales Act.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-PROP-045": {
+      "mistakes": {
+        "0": "Remembers a lower lot count, near the full exemption for small subdivisions",
+        "2": "Remembers the exemption as larger than it is",
+        "3": "Remembers the exemption as twice what it is"
+      },
+      "defence": "All four are round lot counts; one hundred comes only from the statute.",
+      "revision": "2235c13df76ca393b1ee479424a9491a1f8d0178fa1c318123e7a5ed17eac4b0",
+      "novice": "knowledge",
+      "rule": "Must know the lot threshold for the registration exemption.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRVA-TITLE-004": {
+      "mistakes": {
+        "0": "Subtracts the fenced part as if a 40% share were 40% of the land",
+        "1": "Confuses the share of the fencing owner with what is left to the others",
+        "2": "Thinks one cotenant can shut the others out until a court divides the land"
+      },
+      "defence": "The percentages tempt a subtraction; unity of possession must be known.",
+      "revision": "f8f57c62f44d6716531e974e707e0e855104ce842ab78d1f514695ea9f96d2d2",
+      "novice": "knowledge",
+      "rule": "Must know unity of possession lets every cotenant use the whole; 60% is the natural trap.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-TITLE-006": {
+      "mistakes": {
+        "0": "Thinks any lease counted in weeks is a week-to-week tenancy",
+        "2": "Thinks a short lease can be ended at any moment",
+        "3": "Confuses the planned end of the term with staying on after it"
+      },
+      "defence": "The word years misleads for a ten-week lease; the fixed-term definition must be known.",
+      "revision": "a9ec577e6a1d2a56b15960e25197d2deddc4cc7be0f0825f1c003315e4a74697",
+      "novice": "knowledge",
+      "rule": "Must know a fixed term of any length is an estate for years; the name suggests otherwise.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-TITLE-041": {
+      "mistakes": {
+        "0": "Thinks the buyer steps into the joint tenancy",
+        "1": "Thinks one sale severs the joint tenancy for everyone",
+        "2": "Confuses two remaining joint owners with the form for spouses"
+      },
+      "defence": "Whether a sale severs the tenancy for all or only for the seller must be known.",
+      "revision": "7480de432075e54e7064203998f686282543477c818cc58a1500f77b319006f1",
+      "novice": "knowledge",
+      "rule": "Must know a sale by one joint tenant severs only that share, leaving the others as joint tenants.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-TITLE-042": {
+      "mistakes": {
+        "1": "Uses the older or reduced 10% rate",
+        "2": "Uses a 20% capital gains rate",
+        "3": "Uses a 30% rate for other payments to foreigners"
+      },
+      "defence": "Each figure is a real tax percentage of the price; only the statute gives 15 percent.",
+      "revision": "1bef6de999c99fb0a83f354a81e961a006615f28e010418035f25c9e75df4172",
+      "novice": "knowledge",
+      "rule": "Must know the FIRPTA 15 percent rate.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-TITLE-043": {
+      "mistakes": {
+        "0": "Thinks a visible occupant tells the buyer everything",
+        "1": "Applies the majority rule that possession is constructive notice",
+        "2": "Thinks possession at least reveals a lease"
+      },
+      "defence": "Most people, and the rule in many places, expect possession to give notice; the statute says the reverse.",
+      "revision": "040b655b582c7feb98b90e8a4ee12c59d1f0f748904ed511a13813ebb457f069",
+      "novice": "knowledge",
+      "rule": "Must know possession gives constructive notice, and distinguish it from actual notice.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRVA-TITLE-044": {
+      "mistakes": {
+        "1": "Thinks a standard policy covers every hidden claim",
+        "2": "Thinks insurance pays even for a defect the owner hid",
+        "3": "Rightly adds forgery but thinks unrecorded easements come with it"
+      },
+      "defence": "Unrecorded easements look like the hidden risk a policy exists for; the standard form's limits must be known.",
+      "revision": "2de0d7900ff836a4aa44c2a68fa3f79495d133c9b339cf56283ab03a622beed6",
+      "novice": "knowledge",
+      "rule": "Must know the standard owner's policy covers forgery but not unrecorded easements or known defects.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRVA-TITLE-045": {
+      "mistakes": {
+        "0": "Thinks the last document signed always wins, so a later will undoes the recorded deed",
+        "2": "Thinks two valid gifts of the same home are split between the takers",
+        "3": "Thinks conflicting papers cancel each other and the home passes through probate"
+      },
+      "defence": "The later will is the natural winner; the reader must know that a will cannot revoke a recorded transfer on death deed.",
+      "revision": "03ab6b959ba4c2c718105e163d7c6ca5b4852e48625662cb5900fe9a2d5ecd7c",
+      "novice": "knowledge",
+      "rule": "Must know that a recorded transfer on death deed cannot be revoked by a later will; the usual latest-document-wins instinct points to Ben.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRVA-VALUE-003": {
+      "mistakes": {
+        "0": "Thinks value is fixed when the price is agreed",
+        "1": "Takes the date on the report as the date of value",
+        "3": "Thinks value is set as of closing"
+      },
+      "defence": "Each date matters in a sale; the convention that inspection sets the effective date must be known.",
+      "revision": "386ecce89ea2957115c5d9cb64a6ec2dabae07546d8de9127dd17613edf3aedb",
+      "novice": "knowledge",
+      "rule": "Must know the effective date of value is normally the inspection date, not contract, report or closing date.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRVA-VALUE-015": {
+      "mistakes": {
+        "0": "Thinks anything that can be rebuilt is curable, whatever the cost",
+        "1": "Takes a bad layout for wear and tear",
+        "3": "Thinks incurable always means a cause outside the property"
+      },
+      "defence": "Obsolescence type and the cost against value test must both be applied.",
+      "revision": "07bdc5e42ba0733c435e4f5cc6b325e6689514b4753ddcc531bfd7b9183ae6cf",
+      "novice": "knowledge",
+      "rule": "Must know a layout problem is functional obsolescence and that cost above value added makes it incurable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-VALUE-017": {
+      "mistakes": {
+        "1": "Leaves out replacement reserves as if they were not an expense",
+        "2": "Deducts the mortgage payment as an operating cost",
+        "3": "Deducts everything, including debt service and tax depreciation"
+      },
+      "defence": "Each option comes from a different idea of allowed expenses; reserves in and debt service out must be known.",
+      "revision": "fd3c34adbe5a20ff6922ad98f61681830edd8048711a6f140f76ecd942df632d",
+      "novice": "knowledge",
+      "rule": "Must know NOI deducts operating costs and reserves but not debt service or depreciation.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRVA-VALUE-021": {
+      "mistakes": {
+        "1": "Thinks whoever pays is the client",
+        "2": "Thinks the owner of the appraised home is the client",
+        "3": "Thinks the broker working on the sale is the client"
+      },
+      "defence": "The buyer pays, which draws most guessers; the engagement test must be known.",
+      "revision": "f272e7cd933ddab498bdbf21458e69bd3d3c76f7ad083c8ca240077a988c22ee",
+      "novice": "knowledge",
+      "rule": "Must know the client is the party ordering the appraisal, not the payer; a beginner tends to pick the buyer.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRVA-VALUE-041": {
+      "mistakes": {
+        "0": "Divides effective age by remaining life",
+        "1": "Uses the actual age of 30 over 60",
+        "2": "Gives the share of life remaining"
+      },
+      "defence": "The options come from four real divisions; the reader must know to use effective age over total life.",
+      "revision": "ca27faabe10cb2b2b32f25a9d6c15c5a6282af175a61818d51b7261796417eed",
+      "novice": "knowledge",
+      "rule": "Must know age-life depreciation is effective age over total economic life, 18/(18+42), not actual age.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRVA-VALUE-042": {
+      "mistakes": {
+        "1": "Adds for the better comparable and subtracts for the worse one",
+        "2": "Subtracts both features",
+        "3": "Adds both features"
+      },
+      "defence": "The direction of each adjustment must be known; every sign pattern is offered.",
+      "revision": "eab839e57d5fed54f2ecf311585d693f57376fb51fe448f008f408f4e3ff5bca",
+      "novice": "knowledge",
+      "rule": "Must know comparables are adjusted toward the subject: subtract the pool, add the deck.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-FIN-002": {
+      "mistakes": {
+        "0": "Applies points to the price",
+        "2": "Charges one point instead of two",
+        "3": "Applies points to the down payment"
+      },
+      "defence": "The base (loan, price or down payment) and the meaning of a point must be known.",
+      "revision": "e06c8ac76965068032014c7bae5565f83178224c235d1e496e62614e6fadbedf",
+      "novice": "knowledge",
+      "rule": "Must know a point is 1% of the loan (240,000), not of the price (6,000 trap).",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-FIN-014": {
+      "mistakes": {
+        "0": "Thinks any fee increase restarts the clock",
+        "2": "Thinks a worse deal for the buyer from the seller restarts it",
+        "3": "Thinks more cash due at the table restarts it"
+      },
+      "defence": "All four are changes that worsen or alter closing costs; only the rule's short list separates them.",
+      "revision": "7b5d01f50ae673144ed6cd6260e3484591c3cca98a686416e1a7e8b83898171f",
+      "novice": "knowledge",
+      "rule": "Must know the three triggers for a new review period (APR, product, prepayment penalty).",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRVA-FIN-019": {
+      "mistakes": {
+        "0": "Thinks the published index is the fixed part",
+        "1": "Thinks the rate after adjustment then stays put",
+        "3": "Mixes up an adjustable loan with a level payment loan"
+      },
+      "defence": "Index and margin must be told apart; both sound like fixed parts.",
+      "revision": "31d54034dddab40703aafe41563fa2940f50fd89688953bd8c53ebfae9e7416b",
+      "novice": "knowledge",
+      "rule": "Must know an ARM rate is index plus margin and that the margin is fixed.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRVA-FIN-041": {
+      "mistakes": {
+        "0": "Remembers one month as the cap",
+        "1": "Remembers a quarter of a year as the cap",
+        "3": "Remembers half a year as the cap"
+      },
+      "defence": "The four lengths are all believable; the two-month cap comes from the regulation.",
+      "revision": "88c6ddf5122b87aa9926caddfc062157a82d2a8d0a266967dd643aedd8c386f6",
+      "novice": "knowledge",
+      "rule": "Must know the RESPA cushion limit in months of escrow payments; one, two, three and six are all plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRVA-FIN-042": {
+      "mistakes": {
+        "0": "Borrows the three business day rule of the Loan Estimate",
+        "1": "Thinks all settlement disclosures travel together",
+        "2": "Thinks it is enough that the buyer knows before signing"
+      },
+      "defence": "The usual three-day and closing deadlines compete; the time of referral is particular to this disclosure.",
+      "revision": "e4a9447f6d175f7ac8e0012a73212bab24dc6ea4d5f7fcc859e11024a454d537",
+      "novice": "knowledge",
+      "rule": "Must know the affiliated business disclosure is due by the time of referral.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRVA-FIN-043": {
+      "mistakes": {
+        "1": "Uses the 80% level at which a borrower may ask to cancel",
+        "2": "Uses 75%, a common loan-to-value limit",
+        "3": "Uses 90%, thinking 10% equity is enough"
+      },
+      "defence": "The 80 percent request level competes with the 78 percent automatic level.",
+      "revision": "61059b88a088cd4a88078ef5c1692a52d608fa611e68b116c2c44c5ab6b8be64",
+      "novice": "knowledge",
+      "rule": "Must know automatic PMI termination at 78 percent of original value.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRVA-FIN-044": {
+      "mistakes": {
+        "0": "Borrows the three business day rule of the Loan Estimate",
+        "1": "Thinks the lender has two business weeks",
+        "2": "Remembers a longer consumer credit period"
+      },
+      "defence": "Three business days is familiar from other mortgage rules; 30 days is specific to Regulation B.",
+      "revision": "9191966f1b39bb2d7b9650069dafad40809377eb0f7f01265907f701ff5dce30",
+      "novice": "knowledge",
+      "rule": "Must know the Regulation B 30-day notification period.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-AGENCY-005": {
+      "mistakes": {
+        "1": "Takes a free right to quit for a contract condition",
+        "2": "Thinks a promise that binds one side is simply unilateral",
+        "3": "Thinks the problem is only that it has not been performed"
+      },
+      "defence": "All four are real contract labels; the meaning of illusory must be known.",
+      "revision": "c02d81f125763fb13e76ec02c45e782c225d83b1f613a267ff4e198a21b098b7",
+      "novice": "knowledge",
+      "rule": "Must know the term illusory promise.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-AGENCY-008": {
+      "mistakes": {
+        "0": "Thinks a promise to hold an offer open binds without payment",
+        "1": "Forgets that an option needs consideration",
+        "2": "Thinks a withdrawal acts as a counteroffer"
+      },
+      "defence": "Many believe a promise to hold an offer open binds; the payment needed for an option must be known.",
+      "revision": "d08c157344a6c572dc083996846472b80a59ddd61474fe7a5a47b59214ac36db",
+      "novice": "knowledge",
+      "rule": "Must know an option needs consideration, so the offer is revocable and ends when notice of revocation arrives.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-AGENCY-010": {
+      "mistakes": {
+        "0": "Thinks an assumption by the assignee frees the assignor",
+        "2": "Thinks telling the seller is the same as being released",
+        "3": "Thinks liability stops at the date of assignment"
+      },
+      "defence": "Assumption by the assignee is widely thought to free the first buyer; suretyship is the taught rule.",
+      "revision": "4a4827a654caa7a3c88f5eb3a163934348dd028a97e3f5b9c168722cc288f206",
+      "novice": "knowledge",
+      "rule": "Must know an assignor without release stays secondarily liable; 'still liable as surety' stands out somewhat but other options are plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRVA-AGENCY-011": {
+      "mistakes": {
+        "0": "Thinks the first offer survives a counteroffer",
+        "1": "Thinks the last price named is binding though it was refused",
+        "3": "Thinks a deposit is what creates a contract"
+      },
+      "defence": "Sellers often believe a refused counteroffer revives the first offer; the rule on counteroffers must be known.",
+      "revision": "e93172e60551aa7a3b501f21525bcb6ba656eea66b0f88789e94f7d348687e95",
+      "novice": "knowledge",
+      "rule": "Must know a counteroffer terminates the original offer so the seller cannot later accept it.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRVA-AGENCY-018": {
+      "mistakes": {
+        "0": "Thinks a contract that cannot be enforced never existed",
+        "2": "Thinks one party may now choose to cancel it",
+        "3": "Thinks lapse of time completes the contract"
+      },
+      "defence": "Void is the everyday word for a contract that no longer works; the unenforceable class must be known.",
+      "revision": "7c7769a32e21524928663e288eccb298d1fe30fdc6253f935999dc3021599dbc",
+      "novice": "knowledge",
+      "rule": "Must know a time-barred contract is unenforceable rather than void or voidable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-AGENCY-024": {
+      "mistakes": {
+        "0": "Thinks an offeror may define silence as acceptance",
+        "1": "Thinks not answering changes the terms",
+        "2": "Thinks the offer stays reserved for the buyer"
+      },
+      "defence": "The offer itself declares silence acceptance, which draws a guesser; the general rule must be known.",
+      "revision": "0c357baa81bd0d68768ab005f443407b3f4153c3b31b5a659fff526cc5ebf298",
+      "novice": "knowledge",
+      "rule": "Must know silence is not acceptance even if the offeror says so.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRVA-AGENCY-041": {
+      "mistakes": {
+        "0": "Thinks mail takes effect a day after posting",
+        "2": "Applies the receipt rule of a revocation to an acceptance",
+        "3": "Thinks the seller must read the acceptance"
+      },
+      "defence": "Receipt is the everyday expectation; the mailing rule must be known.",
+      "revision": "73bfeea3f980cbaa9b32caae15a3728e192c5adef428a35fab2c750c2191f4cf",
+      "novice": "knowledge",
+      "rule": "Must know the mailbox rule; acceptance is effective on dispatch.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRVA-AGENCY-042": {
+      "mistakes": {
+        "0": "Thinks only leases of a few months may be oral",
+        "1": "Remembers the three-year limit used in some statutes of frauds",
+        "3": "Remembers the five-year point at which a deed is needed"
+      },
+      "defence": "The options are real cut-offs in leasing law; the one-year line must be known.",
+      "revision": "94f820d7784c50911ba3008a93e2c43d322f48559fbb432ce3a63882601418d4",
+      "novice": "knowledge",
+      "rule": "Must know the one-year limit for unwritten leases; three and five years are believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-AGENCY-043": {
+      "mistakes": {
+        "0": "Thinks a written text is enough without a signature",
+        "2": "Thinks the parties may prove the sale itself orally",
+        "3": "Rightly drops the consideration but thinks a signature is optional too"
+      },
+      "defence": "The combined option tempts anyone who knows half the rule; the signature duty must also be known.",
+      "revision": "2c89040e0226ee6493ddca2660df75da24ede476def631837851497ffd97a63a",
+      "novice": "knowledge",
+      "rule": "Must know the statute of frauds does not require the consideration to be stated.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRVA-AGENCY-044": {
+      "mistakes": {
+        "1": "Uses a two-year limit for injury claims",
+        "2": "Uses the three-year limit for unwritten contracts",
+        "3": "Uses a longer limit that applies to other instruments"
+      },
+      "defence": "Three years is the period for unwritten contracts; the signed-writing period must be known.",
+      "revision": "1cd721bde7ff06d9f7d0d4d34d427b142d841298d94682e57fe49f1c6a66e098",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia limitation period for written contracts.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRVA-AGENCY-045": {
+      "mistakes": {
+        "0": "Thinks the question changed the price",
+        "2": "Treats any mention of another price as a counteroffer",
+        "3": "Thinks the seller had to wait for a reply"
+      },
+      "defence": "It mirrors the counteroffer case, so the reader must tell an inquiry from a counteroffer.",
+      "revision": "d93f396a416f9947590f8d472933b959d6228fc3843a52d6979b3a9fb0f77d26",
+      "novice": "knowledge",
+      "rule": "Must know an inquiry is not a counteroffer, so signing accepts the $300,000 offer; a careful reader could reason it but needs that rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRVA-AGENCY-046": {
+      "mistakes": {
+        "1": "Thinks passing a contract to a new buyer always frees the old one",
+        "2": "Confuses a new party with correcting a mistake in the writing",
+        "3": "Thinks releasing a party only cancels the deal"
+      },
+      "defence": "Assignment also brings in a new buyer; the release is what marks a novation.",
+      "revision": "3af54fcef68c40139e44840b5a9dade52af1d1a23c244270c94f73b0b293782d",
+      "novice": "knowledge",
+      "rule": "Must know the term novation (release plus substitution) as distinct from assignment, which is the tempting everyday choice.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRVA-AGENCY-047": {
+      "mistakes": {
+        "0": "Thinks fraud always makes a contract void",
+        "2": "Reverses voidable, thinking it is dead until approved",
+        "3": "Thinks a signature ends all defenses"
+      },
+      "defence": "Void and voidable must be told apart, and fraud in the inducement placed under voidable.",
+      "revision": "d78d18b7dd433326b38a65d3f97f26c31d890dfa7b1fa4d34f250df5f86d52f3",
+      "novice": "knowledge",
+      "rule": "Must know that fraud makes a contract voidable (binding until rescinded), not void from the start.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRVA-AGENCY-048": {
+      "mistakes": {
+        "1": "Thinks every listing trades promises on both sides",
+        "2": "Thinks signing the listing completes it",
+        "3": "Thinks an informal nonexclusive listing is not an express contract"
+      },
+      "defence": "Most listings are bilateral; the reader must know that an open listing binds only the owner.",
+      "revision": "a62907a630c86c7a2567151763bb01fbe1808d3b476742827a0c82d2195b8cb2",
+      "novice": "knowledge",
+      "rule": "Must know an open listing is unilateral.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRVA-AGENCY-020": {
+      "mistakes": {
+        "0": "Thinks a manager for one property has a single task",
+        "1": "Takes stated authority for authority by appearance",
+        "2": "Thinks a manager works under another agent"
+      },
+      "defence": "Special agent is the usual label in real estate; continuity of service must be recognized.",
+      "revision": "cd610b8218ada09298ad5d25337356cd3b1a93fe4a0caa42bc9ea4ddc04922ae",
+      "novice": "knowledge",
+      "rule": "Must know general versus special agent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRVA-AGENCY-023": {
+      "mistakes": {
+        "0": "Thinks the spoken grant to the manager covers any amount",
+        "1": "Thinks the owner approves by having to pay",
+        "3": "Thinks authority passed to the contractor or was handed down"
+      },
+      "defence": "The three other kinds of authority are real; the reader must see that the outsider never heard the limit.",
+      "revision": "1cb6f4fb26133476f22d4a0cb8b2f20007cef166c0922d4ae2a1d6d1704e6a7a",
+      "novice": "knowledge",
+      "rule": "Must know apparent authority covers what a third party reasonably believes despite a secret cap, as opposed to express authority.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRVA-AGENCY-025": {
+      "mistakes": {
+        "1": "Thinks approval works only from the day it is given",
+        "2": "Thinks it needs notice to the other party",
+        "3": "Thinks it starts with the first performance under the lease"
+      },
+      "defence": "Approval on May 10 suggests May 10; the relation back of ratification must be known.",
+      "revision": "a1234601e2e0a5bb33a861ac9b7d6e716169112b053f1e54f2416d98b5be62bd",
+      "novice": "knowledge",
+      "rule": "Must know that ratification relates back to the date of the original act (May 1); everyday intuition favors the May 10 approval date.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRVA-AGENCY-030": {
+      "mistakes": {
+        "0": "Confuses when commission is paid with when it is earned",
+        "2": "Thinks the buyer must have loan approval first",
+        "3": "Thinks the transfer of title earns the fee"
+      },
+      "defence": "Closing is when brokers are paid, so it draws beginners; the earning rule must be known.",
+      "revision": "cae7c2932a32ebde79a9370b69bebe1c60e37245025715ba765bd274ae1fd611",
+      "novice": "knowledge",
+      "rule": "Must know the default rule that the commission is earned on producing a ready, willing and able buyer; a beginner would lean to closing or deed recording.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRVA-AGENCY-031": {
+      "mistakes": {
+        "0": "Thinks a fixed listing term makes the agency irrevocable",
+        "1": "Thinks a hoped-for commission is an interest in the property",
+        "3": "Thinks money spent on advertising buys an interest"
+      },
+      "defence": "Time left, commission and expenses are the interests brokers claim; only a property interest counts.",
+      "revision": "0a467f63cbeb81cc5b2a338c137f882fbb00f13f737b464ca1136ebd65c85d57",
+      "novice": "knowledge",
+      "rule": "Must know agency coupled with an interest: an ownership stake makes it irrevocable, while a commission expectancy (C) or ad spending (D) does not.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-AGENCY-049": {
+      "mistakes": {
+        "0": "Applies the common law rule that an agent's knowledge is the principal's knowledge",
+        "1": "Thinks a firm is charged with what its salesperson knows but the client is not",
+        "2": "Thinks knowledge passes up the whole chain, to client and employing broker alike"
+      },
+      "defence": "Common law imputation points to the seller, the broker or both; only the statute's actual-knowledge rule gives neither.",
+      "revision": "1babcc7bb0fd4be3d3c66e6659eb7f48ad990fbce58fbe3e344b209ed35d1317",
+      "novice": "knowledge",
+      "rule": "Must know that Virginia does not impute a licensee's actual knowledge to the client or broker; general agency intuition pushes a beginner toward Both the seller and the broker.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRVA-AGENCY-050": {
+      "mistakes": {
+        "1": "Thinks each broker must be told before a listing ends",
+        "2": "Thinks a stated date controls even after the home is sold",
+        "3": "Thinks listings run until title passes"
+      },
+      "defence": "Written notice sounds proper; the automatic end of the other open listings must be known.",
+      "revision": "fbb3e9a63fc04eb01d98cfb3c372f1fb3ef9d7026e3787470bcf613d2b2d351a",
+      "novice": "knowledge",
+      "rule": "Must know open listings terminate automatically on one broker's sale; a test-wise reader may lean to 'automatically' but written notice and expiry dates are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-AGENCY-051": {
+      "mistakes": {
+        "0": "Confuses exclusive agency with exclusive right to sell",
+        "1": "Thinks the broker shares the fee when the owner sells",
+        "3": "Thinks the broker is paid in full less savings"
+      },
+      "defence": "The answer turns on exclusive agency against exclusive right to sell, where a full commission would be due.",
+      "revision": "62fac5ca2a87aba8ed2bbab11fead4473401bd657f59740f325b4427ce2e2bd2",
+      "novice": "knowledge",
+      "rule": "Must know an exclusive agency listing owes nothing when the owner finds the buyer herself, unlike exclusive right to sell.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-AGENCY-052": {
+      "mistakes": {
+        "1": "Thinks an agent works only for whoever appointed him",
+        "2": "Assumes any second broker is the buyer broker",
+        "3": "Thinks helping close a sale means serving both sides"
+      },
+      "defence": "The listing broker made the appointment, so B draws beginners; subagency must be known.",
+      "revision": "72f5f15fbcecc8bcc838b44130c0995eaa51f6026d35ad5fb9670ea13eda43ec",
+      "novice": "knowledge",
+      "rule": "One has to know that a broker appointed with the listing's authority is a subagent who represents the principal, here the seller. 'The listing broker only' is a tempting choice for a beginner because that broker made the appointment.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRVA-AGENCY-053": {
+      "mistakes": {
+        "0": "Applies strict liability of an employer to the engaged broker",
+        "1": "Thinks sharing the fee means sharing the blame",
+        "3": "Thinks the listing broker can never answer for another broker"
+      },
+      "defence": "The knowledge and correction test is one of four believable liability rules and is set by statute.",
+      "revision": "5d885c8b1717712788e5f5dc80ff95a5fba55badb14dba01b5466424ade09a2e",
+      "novice": "knowledge",
+      "rule": "The 'knew or should have known and did not correct' option is the fairest-sounding middle ground, but the beginner still needs the rule to reject liability tied to commission sharing or automatic liability.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-PRACT-012": {
+      "mistakes": {
+        "0": "Adds the outstanding payment back instead of deducting it",
+        "1": "Thinks the bank figure is always right",
+        "2": "Reports the difference instead of the balance"
+      },
+      "defence": "The reader must know that a payment outstanding is deducted from the bank side.",
+      "revision": "72c2c2624664de49698b0836c07fab016e46197c226c12b472102f68249a4c2b",
+      "novice": "knowledge",
+      "rule": "Must know the recorded outstanding payment is subtracted from the bank balance to reconcile (18,600).",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-PRACT-023": {
+      "mistakes": {
+        "0": "Thinks a contracted monthly service is a fixed expense",
+        "1": "Thinks a management fee is owed whatever the occupancy",
+        "3": "Thinks routine upkeep never changes"
+      },
+      "defence": "Contract services and fees look fixed to a beginner; the test is dependence on occupancy.",
+      "revision": "2b19ace3d302fc800f15da89f3962d25cad102ccbfb9dd525ff7658664092a06",
+      "novice": "knowledge",
+      "rule": "Must know appraisers class licenses and permits as fixed expenses and the others as variable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-PRACT-032": {
+      "mistakes": {
+        "0": "Uses scheduled rent and ignores what was not collected",
+        "1": "Uses net income after expenses",
+        "2": "Deducts expenses from scheduled rent and forgets vacancy"
+      },
+      "defence": "The base of the fee must be known; each option uses a different one.",
+      "revision": "0bcecd8b3d0b56cca2b88069b108c652b1b377995a9f41566228e56115a0178b",
+      "novice": "knowledge",
+      "rule": "Must know the management fee is on collected rent (90,000), not scheduled rent or NOI.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRVA-PRACT-041": {
+      "mistakes": {
+        "1": "Lets the overdrawn ledger reduce what the others are owed",
+        "2": "Adds the deficit as a further debt",
+        "3": "Counts only the largest ledger"
+      },
+      "defence": "Netting the overdrawn ledger is ordinary arithmetic; the trust rule forbids it.",
+      "revision": "13057ece09ada8afa92cd686caf105dfe18643181a64bf32eae20c6fd38edd9f",
+      "novice": "knowledge",
+      "rule": "Must know a negative owner ledger is not netted against others (liability 8,500).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-PRACT-042": {
+      "mistakes": {
+        "0": "Uses the knowledge test of direct liability",
+        "1": "Thinks liability follows the commission",
+        "2": "Thinks a violation is personal to the salesperson"
+      },
+      "defence": "The knowledge test is a believable rule and is the direct liability test; vicarious liability must be known.",
+      "revision": "11ffd4b075532060b4f95bda2ef4309d15d2db3c021aaa252c93f82fd7ee9971",
+      "novice": "knowledge",
+      "rule": "Must know federal fair housing imposes vicarious liability even without knowledge.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRVA-PRACT-043": {
+      "mistakes": {
+        "1": "Uses the 30-day period for updating a call list or acting on an opt-out",
+        "2": "Remembers six months",
+        "3": "Uses the period that follows a purchase"
+      },
+      "defence": "Both 90 and 540 days are in the rule; the reader must match 90 to an inquiry.",
+      "revision": "bca99f0d8ab1ee3fe9420e4b94ba13809e6dfbc5c750e56d23b95e62bbc4d60e",
+      "novice": "knowledge",
+      "rule": "Must know the 90-day inquiry exception.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRVA-PRACT-044": {
+      "mistakes": {
+        "0": "Thinks where the agent works decides the status",
+        "1": "Thinks experience as a licensee decides it",
+        "2": "Thinks an agent with several firms is independent by law"
+      },
+      "defence": "Office, experience and number of firms sound like tests of independence; only the tax statute points to output-based pay.",
+      "revision": "39436d34ceafe10a300f00d36965b294ccb9e8e105a42d0c39d673054ecd2b2f",
+      "novice": "knowledge",
+      "rule": "Must know the IRS statutory nonemployee test ties pay to sales output rather than hours; a beginner could also pick work for several brokerages as independence.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRVA-PRACT-045": {
+      "mistakes": {
+        "0": "Thinks it is a misdemeanor",
+        "1": "Remembers the shorter term of other business crimes",
+        "3": "Remembers the longer term of mail or wire fraud"
+      },
+      "defence": "All four are believable felony terms; ten years is statutory.",
+      "revision": "e666d5fbffd5d07256cc594e07628c8de2eba831495f5fe2a6efaf7ec5632b94",
+      "novice": "knowledge",
+      "rule": "Must know the Sherman Act maximum prison term.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-PRACT-046": {
+      "mistakes": {
+        "0": "Thinks reporting starts at exactly $10,000",
+        "2": "Thinks any large payment that is not a loan is cash",
+        "3": "Counts a personal check together with the bills"
+      },
+      "defence": "The reader must know that the threshold is above $10,000, that payments add up and that personal checks do not count.",
+      "revision": "afdaf9126d756abe147ed2ac2e850d319c58f99adfbc88e77b29f64ea8019112",
+      "novice": "knowledge",
+      "rule": "Must know the cash reporting threshold is over $10,000, related payments aggregate and personal checks do not count.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-PRACT-047": {
+      "mistakes": {
+        "1": "Thinks a bare half is enough",
+        "2": "Believes only 10% of the occupied units may lack a resident 55 or older, when the law leaves room for 20%, and so takes 90% of 150.",
+        "3": "Uses the every-resident rule of 62-and-over housing"
+      },
+      "defence": "All four are possible shares of 150; the 80 percent rule must be known and applied.",
+      "revision": "687fdc4ef89be1d3f0403206ffec3d72d40f7d35545dbf07a9f914b35517bce2",
+      "novice": "knowledge",
+      "rule": "Must know the 80 percent occupancy threshold.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRVA-PRACT-048": {
+      "mistakes": {
+        "0": "Thinks the duty starts with a complaint",
+        "2": "Thinks old buildings are exempt until altered",
+        "3": "Thinks there is a one-year grace period"
+      },
+      "defence": "Alteration, request and grace period are widely believed triggers; the statutory standard must be known.",
+      "revision": "35ece787dcd7c59aae2e2d489c0043c123febbb62254c35b9cd0987d4564ea06",
+      "novice": "knowledge",
+      "rule": "Must know the ADA readily achievable standard; the term is recognizable but other triggers are plausible to a beginner.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRVA-PRACT-049": {
+      "mistakes": {
+        "0": "Thinks only the home the owner lives in is covered",
+        "1": "Thinks a second home is the limit",
+        "2": "Mixes in the four-unit limit for owner-occupied buildings"
+      },
+      "defence": "The four counts are close; three comes only from the statute.",
+      "revision": "0085f24d65938cd42b150f2c130ba4157040f86ac21058ac82d870c41b753f0e",
+      "novice": "knowledge",
+      "rule": "Must know the single-family owner exemption stops above three houses; the numbers one to four give no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-PRACT-050": {
+      "mistakes": {
+        "0": "Thinks stating the APR triggers more terms, though it is the required term",
+        "2": "Thinks a vague claim about payments states an amount",
+        "3": "Thinks naming a type of financing is a trigger"
+      },
+      "defence": "An APR looks like the most technical claim, yet it is not a trigger; the list must be known.",
+      "revision": "8a72f8a18673f24aee6077c41cdad5e22bdde5fb7f89196eef53ef6b7e991ae0",
+      "novice": "knowledge",
+      "rule": "Must know Regulation Z trigger terms (down payment percentage) and that APR and general phrases are not triggers.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRVA-ENV-006": {
+      "mistakes": {
+        "0": "Uses one year as a general paperwork rule",
+        "2": "Uses a five-year period from other federal records",
+        "3": "Uses the seven-year period kept for tax papers"
+      },
+      "defence": "All four are common record periods; only the lead rule gives three years.",
+      "revision": "26592926a56bca8bba3dd953a826e99f29856ecb87baabeaca0dc0797705d687",
+      "novice": "knowledge",
+      "rule": "Must know the three-year lead disclosure retention period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-ENV-015": {
+      "mistakes": {
+        "0": "Reverses the periods, or thinks the oldest item is always the stale one",
+        "1": "Applies the 180-day limit to every part of the inquiry",
+        "3": "Applies the one-year limit to every part of the inquiry"
+      },
+      "defence": "Two different periods must be matched to two parts of the inquiry.",
+      "revision": "c55d335c6f21561ac896d88331802319c612c5860965d0531dd1964338b6614f",
+      "novice": "knowledge",
+      "rule": "Must know the 180-day and one-year shelf lives of Phase I components.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-ENV-019": {
+      "mistakes": {
+        "0": "Thinks D ranks the worst danger, confusing it with the V zones",
+        "1": "Confuses D with the shaded X or B zone",
+        "3": "Reads D as the lowest letter grade of risk"
+      },
+      "defence": "A letter gives no clue; D invites reading it as worst or least risk.",
+      "revision": "2212461957034dc1447fdf0680f5af1c01e8555ef39caf4e6e8b797dc4ae0a3f",
+      "novice": "knowledge",
+      "rule": "Must know Zone D means undetermined hazard.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRVA-ENV-041": {
+      "mistakes": {
+        "0": "Counts the days and overlooks the renewal option",
+        "1": "Overlooks the 100-day limit",
+        "3": "Thinks a month-to-month lease counts as short-term"
+      },
+      "defence": "Both the 100-day limit and the no-renewal condition must be known.",
+      "revision": "257541154ee682bb23db0c8fe3bbbba935eb0e8d39576aacd004beb67b49b953",
+      "novice": "knowledge",
+      "rule": "Must know the short-term lease exemption is 100 days or less with no renewal; a beginner could reason to 90 days no renewal but must know six months is not exempt, and month to month is not.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-ENV-042": {
+      "mistakes": {
+        "0": "Thinks a quarter must be underground",
+        "2": "Thinks at least half must be underground",
+        "3": "Remembers 5% instead of 10%"
+      },
+      "defence": "The four volumes are all round shares of the tank; the 10% share comes only from the federal definition.",
+      "revision": "7a114975fe811b79e4db7536ee23d6acb2494ee6e987382348266a471065cabc",
+      "novice": "knowledge",
+      "rule": "Must know the federal UST definition counts a tank system with at least 10 percent of its combined volume, piping included, underground (100 of about 1,000 gallons); nothing in the stem or options gives the 10 percent threshold.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-MATH-041": {
+      "mistakes": {
+        "1": "Adds 4% of the net instead of dividing by 96%",
+        "2": "Takes 4% off the net",
+        "3": "Adds a flat $4,000, reading 4% as four thousand"
+      },
+      "defence": "Adding 4 percent to the net is the natural mistake and gives a close figure.",
+      "revision": "ba70a3f881a245edfb5a8bfc3a7e3663f1c804ffe168bcf25501eab5c25e9bfb",
+      "novice": "knowledge",
+      "rule": "Must know to divide by 0.96 rather than add 4 percent.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRVA-MATH-042": {
+      "mistakes": {
+        "0": "Taxes the full price and ignores the assumed loan",
+        "2": "Uses 50 cents per $1,000",
+        "3": "Uses $1 per $500"
+      },
+      "defence": "The assumed loan must be left out before the rate is applied.",
+      "revision": "ff50e8e100152c0873ca2967e648979611fccc62ebab82162f1b104eca6e0b44",
+      "novice": "knowledge",
+      "rule": "Must know whether the assumed loan is excluded from the grantor tax base, then compute ($420 versus $300).",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-MATH-043": {
+      "mistakes": {
+        "1": "Gives the seller part for 219 days",
+        "2": "Counts four whole months for the buyer",
+        "3": "Counts five whole months for the buyer"
+      },
+      "defence": "The buyer share must be computed from the days left; every option is a possible sum.",
+      "revision": "109237ba7819995573fc9a44451ef2bc01bd1ab1bc4c2e114b985c944d1bddbf",
+      "novice": "knowledge",
+      "rule": "Must compute the buyer's share as the unused 146 days (4380 x 146/365 = 1752); requires knowing proration direction.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRVA-MATH-044": {
+      "mistakes": {
+        "0": "Applies the 60% to the whole commission",
+        "1": "Gives the 40% that stays with the firm",
+        "3": "Stops at the half kept by the firm"
+      },
+      "defence": "Two splits must be applied in order; each option is the result of missing or swapping one.",
+      "revision": "102ffd597cdbefc21575c5d5ab34463b7129193066185e953b26cb2bfe2e6f32",
+      "novice": "knowledge",
+      "rule": "Computation needs understanding of the split: half of 5 percent of 450,000 is 11,250, 60 percent is 6,750.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-LIC-001": {
+      "mistakes": {
+        "0": "Shortens both periods by a year",
+        "1": "Remembers two years of experience instead of three",
+        "2": "Remembers four years out of five"
+      },
+      "defence": "The four pairs of months are all believable; the figures come from the regulation.",
+      "revision": "3bb83cab2d5715e0ec40af4790278026c23c15b65a2687b9655ec17ead503daa",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia active experience requirement for broker applicants.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-LIC-002": {
+      "mistakes": {
+        "0": "Thinks any real estate license will do for an officer",
+        "2": "Confuses the license of a team or entity with that of an officer",
+        "3": "Thinks a principal broker covers all officers"
+      },
+      "defence": "A principal broker seems enough; the rule on active officers must be known.",
+      "revision": "87a7b0ac575eeb4382972a8854e7c534efddfc30c6d16a8ec7ed5ad022f76004",
+      "novice": "knowledge",
+      "rule": "Must know the license an active officer must hold for a corporate firm license.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-LIC-003": {
+      "mistakes": {
+        "0": "Thinks a team is a firm of its own",
+        "1": "Thinks a team is a branch of the firm",
+        "3": "Thinks the team leader needs a broker upgrade"
+      },
+      "defence": "A team looks like a small firm; the entity license is particular to the statute.",
+      "revision": "db385a0fc8d87d405384b83acb6c6ab201da3271870a4a0c91e9496d733f9ae7",
+      "novice": "knowledge",
+      "rule": "Must know the license a Virginia team needs before operating.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRVA-LIC-004": {
+      "mistakes": {
+        "0": "Thinks escrow accounts are only for licensed firms",
+        "1": "Thinks a sole proprietor must work alone",
+        "2": "Thinks management needs a separate license"
+      },
+      "defence": "Escrow and hiring look more restricted than a name; only the statute points to the name.",
+      "revision": "b0fa8c78614bbbde31978ee464e3376d64a03431fb2a17c904f80d2e17847a0e",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia limit on an unlicensed-firm sole proprietor broker (no salespersons or licensees).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-LIC-005": {
+      "mistakes": {
+        "1": "Thinks a distant branch needs monthly reports",
+        "2": "Thinks one yearly statement is enough",
+        "3": "Thinks it is folded into license renewal"
+      },
+      "defence": "All four are normal reporting intervals; quarterly is statutory.",
+      "revision": "7deabc17974ad8892aace359072eb4c0089df9d6159746f9f87bb7454afb2a57",
+      "novice": "knowledge",
+      "rule": "Must know how often a distant supervising broker certifies compliance.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRVA-LIC-006": {
+      "mistakes": {
+        "0": "Remembers a two-month wind-up",
+        "1": "Remembers a three-month wind-up",
+        "2": "Thinks the successor has a year, as for an estate"
+      },
+      "defence": "All four are normal wind-up periods; 180 days is statutory.",
+      "revision": "0be1c654863b25b5a48371f38a913c9765ac1bbcf80cb830f50906a5ad844bb0",
+      "novice": "knowledge",
+      "rule": "Must know the wind-up period for a deceased sole broker.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-LIC-007": {
+      "mistakes": {
+        "0": "Thinks the audit follows renewal",
+        "2": "Mixes in the 30-day period for reporting a violation",
+        "3": "Thinks the audit runs by calendar year"
+      },
+      "defence": "The options differ in before, after and length; only the regulation settles them.",
+      "revision": "859cfe22220ef2d1aa9a2c4eb2cf283ee9eafd3a6dbc6e4c50b527ca77e1faf2",
+      "novice": "knowledge",
+      "rule": "Must know the timing window of the Virginia compliance audit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-LIC-008": {
+      "mistakes": {
+        "0": "Mixes in the 10-day period for producing records",
+        "1": "Uses the 90 days allowed for the correction plan",
+        "3": "Thinks reporting at renewal is enough"
+      },
+      "defence": "Ten, 30 and 90 days all appear in Board rules; the reader must place 30 on the notice.",
+      "revision": "9c2996f9ab7316a05db0b439d9d2f7dc2120a7fd200d7ffde3ac3b833a1ba54f",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia self-audit reporting deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-LIC-009": {
+      "mistakes": {
+        "0": "Thinks a records request must be met within a week",
+        "1": "Uses the 21 days for other Board inquiries",
+        "2": "Uses a month as the usual reply period"
+      },
+      "defence": "Two Board deadlines, 10 and 21 days, must be told apart.",
+      "revision": "3acc7e3039ed24e612db72ad9270be87e530ce12b29fad24d32e863e7fb6ebd9",
+      "novice": "knowledge",
+      "rule": "Must know the number of days to produce records to the Board.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-LIC-010": {
+      "mistakes": {
+        "0": "Counts from the start of the brokerage agreement",
+        "1": "Thinks the file ends when the deposit is paid out",
+        "3": "Counts from the planned closing though it never happened"
+      },
+      "defence": "Four dates in the life of a file are offered; the regulation names ratification for a failed sale.",
+      "revision": "2cd1762ae85d0a15d6c189f91030a2deca6e8633d33cbfa60b9eb723238131ed",
+      "novice": "knowledge",
+      "rule": "Must know which date starts the three-year retention for an unclosed transaction.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-LIC-011": {
+      "mistakes": {
+        "0": "Expects every judgment to be paid in full",
+        "2": "Applies the cap for one claimant to all of them",
+        "3": "Applies the cap for several transactions in one license period"
+      },
+      "defence": "Three statutory caps compete and must be matched to one transaction with several claimants.",
+      "revision": "df39dcfc9d4b1908e9bda39f68e5c00dea2b6c5327aa56df0d5e149dc6c74ba6",
+      "novice": "knowledge",
+      "rule": "Must know the per-transaction cap of the Virginia recovery fund.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRVA-LIC-012": {
+      "mistakes": {
+        "0": "Thinks pay always comes from the current broker",
+        "1": "Thinks any broker she has worked for may pay",
+        "3": "Thinks the settlement agent may pay an agent directly"
+      },
+      "defence": "Many would expect the current broker to pay; the rule looks to when the activity was performed.",
+      "revision": "0b0c9d89c454d254b0d3343c03d53b92a3395cb2e1bfb76b418ddc03381011bd",
+      "novice": "knowledge",
+      "rule": "Must know commissions for a sale made at Firm A are paid through Firm A's broker; 'Firm A's broker' is a sensible guess but settlement agent and new broker are credible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRVA-LIC-013": {
+      "mistakes": {
+        "0": "Uses the two hours set for agency or fair housing",
+        "2": "Uses the three hours set for ethics",
+        "3": "Uses the total hours of a salesperson"
+      },
+      "defence": "Two, three and 16 hours are all real course figures in the same regulation.",
+      "revision": "ff07397dd93608d3d80e6f9b8e4d8258bcfd054db16b5be6c2e9ce14b54fc889",
+      "novice": "knowledge",
+      "rule": "Must know the management hours in broker continuing education.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-ESC-001": {
+      "mistakes": {
+        "0": "Uses the start date for a deposit the firm itself holds",
+        "1": "Thinks the clock starts before there is a contract",
+        "3": "Thinks deposits may wait for the loan"
+      },
+      "defence": "Ratification is the start date for deposits the firm holds; the reader must know the split.",
+      "revision": "3bab648adeabaa66dd985720f00f153d58d1f5ce287b2be744087c3747c78ea3",
+      "novice": "knowledge",
+      "rule": "Must know whether the five banking days run from ratification or receipt for a title company holding the deposit.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-ESC-002": {
+      "mistakes": {
+        "0": "Uses the receipt rule for rent and security deposits",
+        "1": "Thinks the clock starts with the lease",
+        "2": "Thinks the clock starts with occupancy"
+      },
+      "defence": "Receipt starts the clock for other tenant money; approval is particular to application deposits.",
+      "revision": "181adfb754fa5a10b71ac34ddb52938b1444193b27f031197b14821ccb2cd3c0",
+      "novice": "knowledge",
+      "rule": "Must know whether the five banking days run from receipt or from approval of the application.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRVA-ESC-003": {
+      "mistakes": {
+        "0": "Thinks earned money must leave each month",
+        "2": "Remembers a quarterly sweep",
+        "3": "Thinks a yearly sweep is enough"
+      },
+      "defence": "All four are normal sweep intervals; six months is set by the regulation.",
+      "revision": "9b1a80ce79287fa39761e560fa32b1472fe5c14bfee7316a9194cd8d77dcf6e1",
+      "novice": "knowledge",
+      "rule": "Must know the required withdrawal frequency for earned commissions.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRVA-ESC-004": {
+      "mistakes": {
+        "0": "Borrows the five banking day deposit period",
+        "1": "Remembers ten days as the protest period",
+        "3": "Remembers a full month as the protest period"
+      },
+      "defence": "All four are normal notice periods; 15 calendar days is statutory.",
+      "revision": "231e85fd376d00ca377544e0e5b35ceb2914e0babc81396e321b8abe4588fdaf",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia protest period for released earnest money.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-ESC-005": {
+      "mistakes": {
+        "0": "Applies the five-day cash deposit rule to a note",
+        "2": "Thinks a note need not be accounted for because it is not money",
+        "3": "Thinks an unusual deposit needs Board permission"
+      },
+      "defence": "Conversion to cash or Board approval sounds reasonable; the duty to state it in the agreement is regulatory.",
+      "revision": "395080ce963dab6aab1c7089bf15a2d23ffc4e8f4b1cb0daeeeb3c0da03694e9",
+      "novice": "knowledge",
+      "rule": "Must know a note taken as deposit must be disclosed in the agreement; 'state its acceptance in the agreement' is a sensible guess but other handling steps are plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-ESC-006": {
+      "mistakes": {
+        "1": "Thinks foreclosure ends every agreement on the property",
+        "2": "Thinks the new owner is bound for the full term",
+        "3": "Mixes in the 90-day notice to a tenant"
+      },
+      "defence": "Ending with the sale is the common expectation; conversion to month to month is statutory.",
+      "revision": "6239ad6f59e403cf0737c3385adf318e1bc6ed95e115899344b478a75160920a",
+      "novice": "knowledge",
+      "rule": "Must know what Virginia law does to a management agreement after foreclosure.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRVA-ESC-007": {
+      "mistakes": {
+        "0": "Thinks deposits cannot move without tenant consent",
+        "1": "Thinks the Board approves transfers",
+        "2": "Thinks the manager must hold deposits to the end of the lease"
+      },
+      "defence": "Consent of tenants sounds safer; only the statute shows that notice is enough.",
+      "revision": "7c42e82a27ae411344893d5858c25e2a4cc4a2ebdcdd06500c4e6e2d801ab54a",
+      "novice": "knowledge",
+      "rule": "Must know Virginia requires written notice to tenants rather than consent or Board approval; 'give each tenant notice' is a fair guess but consent is equally plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRVA-DSC-001": {
+      "mistakes": {
+        "0": "Uses the usual three-day period and misses the noise zone exception",
+        "2": "Uses the period for a mailed statement",
+        "3": "Thinks a late disclosure keeps the contract open to the end"
+      },
+      "defence": "The usual termination periods are offered as options; the noise zone exception must be known.",
+      "revision": "8ab4f7afebc41ae8d0133413f16ab1ae00094b18fb92a0ea7e168b24fb054f73",
+      "novice": "knowledge",
+      "rule": "Must know noise-zone disclosure rights apply only at 65 decibels or above; 'below 65' is a hint but the number must be known.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRVA-DSC-002": {
+      "mistakes": {
+        "1": "Uses the period for personal or electronic delivery",
+        "2": "Counts the hand delivery period from receipt",
+        "3": "Has five days right but starts it at receipt"
+      },
+      "defence": "Both the number of days and the starting event change with the way of delivery.",
+      "revision": "c94db8ddb7a647af8bb34b6078d0dcca597706a57edd5baf966a1c239b27a6c0",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia termination window and whether it runs from postmark or receipt for mailed disclosures.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-DSC-003": {
+      "mistakes": {
+        "0": "Thinks the permit lapses within half a year",
+        "1": "Thinks permits last one year",
+        "2": "Adds the 18-month extension though building has not started"
+      },
+      "defence": "36 months tempts anyone who recalls the extension; the base period must be known.",
+      "revision": "5c286a1b7db32910fba48281ddc9b4babd53cddc98e2b87a81e5e3f79a102891",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia septic permit validity period.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-DSC-004": {
+      "mistakes": {
+        "1": "Remembers one week",
+        "2": "Remembers ten days",
+        "3": "Remembers a month"
+      },
+      "defence": "All four are normal response times; 14 days is statutory.",
+      "revision": "12eef897253f84501dfac0d601064653eff374f7dd249e21da39b9a83cd0a047",
+      "novice": "knowledge",
+      "rule": "Must know the number of days after which a resale certificate is deemed unavailable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-DSC-005": {
+      "mistakes": {
+        "0": "Thinks the first certificate starts the clock",
+        "1": "Uses the rule for certificates delivered before ratification",
+        "2": "Thinks the buyer may pick the clock"
+      },
+      "defence": "First, last and chosen date are all workable rules; the statute picks the last.",
+      "revision": "e79344f65bc64128cf278913a2c8c4475257a642aeee842e8977e036274882c8",
+      "novice": "knowledge",
+      "rule": "Must know which certificate date starts the cancellation period with two associations; the later date is a tempting guess but not certain.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-DSC-006": {
+      "mistakes": {
+        "0": "Thinks as-is language removes the statutory disclosure",
+        "2": "Thinks the Act applies only where an agent is used",
+        "3": "Thinks the duty comes from the lender"
+      },
+      "defence": "As-is and by-owner sales are widely believed exempt; the exemption list must be known.",
+      "revision": "876c2122f28f1cb1bee76206f596384ecf7f61bfaffd9ceb8a6c5102c1efdd1f",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia disclosure act exemptions; 'as is' and no-agent sales are tempting lures against the executor sale.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRVA-DSC-007": {
+      "mistakes": {
+        "0": "Thinks an owner must report registered offenders nearby",
+        "1": "Thinks a death in the home must be reported",
+        "2": "Thinks an owner must report plans for the next lot"
+      },
+      "defence": "The other three are facts sellers often think they must disclose; the statute must be known to rule them out.",
+      "revision": "0f8d417a9e3b66460adfe8112d8f4fac7f3a84292b6eefaaaa14ccf93353af28",
+      "novice": "knowledge",
+      "rule": "Must know which facts the Virginia buyer-beware exemption still requires disclosing (noticed building code enforcement).",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRVA-AGY-001": {
+      "mistakes": {
+        "1": "Applies the usual care standard to unpaid help",
+        "2": "Thinks helping the other side makes the agent answerable for everything",
+        "3": "Thinks unpaid help is completely immune"
+      },
+      "defence": "A guesser may sense a middle answer, but only the statute separates gross from ordinary negligence for unpaid help.",
+      "revision": "0f271afe32372b04c076bf5496e4c97639645781d4700ef49a74f7f1257ceb8c",
+      "novice": "knowledge",
+      "rule": "Must know that in Virginia a licensee helping an unrepresented party without added compensation is liable only for gross negligence or willful misconduct; 'without extra pay' hints at a lower standard, but a beginner still cannot reliably choose between ordinary and gross negligence or no liability.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRVA-AGY-002": {
+      "mistakes": {
+        "0": "Uses the misrepresentation test for negligence",
+        "1": "Thinks only serious fault passes to the client",
+        "2": "Applies the common law rule that a principal answers for the agent"
+      },
+      "defence": "The common law and the misrepresentation test both point elsewhere; the statute's flat rule must be known.",
+      "revision": "bc82dd6c024550e67c8c1d2cff68939abe9acb3e1fee1a506f7e939334cc1cbc",
+      "novice": "knowledge",
+      "rule": "Must know Virginia limits client liability to what the client knew or should have known; the middle option is tempting but not certain without the statute.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRVA-AGY-003": {
+      "mistakes": {
+        "0": "Thinks the two agents may compare notes because they share a firm",
+        "1": "Thinks information is open within the firm",
+        "3": "Overlooks the exception for the supervising broker"
+      },
+      "defence": "No one at the firm sounds safest; the exception for the broker must be known.",
+      "revision": "8b2c7621a1adb82ae17dcfd2c81a676b03964ae2f4a1f37d6d7fdff52de3d1c8",
+      "novice": "knowledge",
+      "rule": "Must know a designated agent may share confidential information with the supervising broker; other choices such as no one remain plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRVA-AGY-004": {
+      "mistakes": {
+        "0": "Thinks the client who agreed must be dropped",
+        "1": "Thinks a refusal lets the licensee choose",
+        "2": "Thinks a licensee is bound to both clients to the end"
+      },
+      "defence": "The answer depends on the statutory right to withdraw from the refusing client and keep the other.",
+      "revision": "fb18358088c079e3df45e2a1fa4ade60a0879699dccc6da570408a902ee1dfb2",
+      "novice": "knowledge",
+      "rule": "Must know which client(s) the Virginia statute lets the licensee withdraw from without liability when one refuses dual agency.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-AGY-005": {
+      "mistakes": {
+        "0": "Thinks any lease under six months is exempt",
+        "1": "Thinks any lease under a year is exempt",
+        "3": "Thinks an online application replaces the disclosure"
+      },
+      "defence": "All are short leases or modern forms; the two-month line must be known.",
+      "revision": "c38933a8e2bd056d55f9218eac8cb89a3f765bb411e1f9b76257732b70483e1c",
+      "novice": "knowledge",
+      "rule": "Must know the lease length under which Virginia waives written agency disclosure; picking the shortest is a tempting guess but the cutoff is not given.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRVA-AGY-006": {
+      "mistakes": {
+        "0": "Thinks an open agreement lasts a month",
+        "1": "Remembers the usual six-month listing",
+        "2": "Thinks the law supplies a one-year term"
+      },
+      "defence": "All four are usual listing lengths; the 90-day default is statutory.",
+      "revision": "c80639f8eaf34a815b45eeb521741e9018d45fb6d47013f53339bca6d0370dc8",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's default term for a brokerage agreement with no end date is 90 days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-AGY-007": {
+      "mistakes": {
+        "0": "Thinks only a licensee may touch escrow money",
+        "1": "Thinks listing entry is brokerage work",
+        "3": "Thinks signing for a rental always needs a license"
+      },
+      "defence": "Escrow and signing leases look more serious than answering questions; the regulation's two lists must be known.",
+      "revision": "e5e0b96723a353f5b3d652d8179af701b0a8c8ab26da75fed54b5a1714d30f91",
+      "novice": "knowledge",
+      "rule": "Must know which brokerage tasks unlicensed assistants may do; answering title and financing questions is the licensed-only one, not evident without the rule, though depositing escrow funds competes.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRVA-AGY-008": {
+      "mistakes": {
+        "0": "Thinks agents of one firm are always dual agents",
+        "2": "Thinks the agent who joins second becomes dual",
+        "3": "Thinks designation removes dual agency from the firm"
+      },
+      "defence": "A beginner would expect no dual agent once agents are separated; the statute still makes the supervisor one.",
+      "revision": "01342bd8a055a140c47337d8c78e3045adc0174eef95cac95c39c02175937489",
+      "novice": "knowledge",
+      "rule": "Must know that with designated agents under Virginia law the supervising broker is the dual agent; 'both designated agents' and 'no one' are plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-AGY-009": {
+      "mistakes": {
+        "1": "Thinks the one who pays is the client",
+        "2": "Thinks taking the fee makes the buyer a client by itself",
+        "3": "Thinks payment by one for the other binds both"
+      },
+      "defence": "Many believe the payer is the client; the statute says otherwise.",
+      "revision": "af57391023295db32924f4f708ac9e00de8e1af0c42f30ffde389f9598c27b74",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's rule on whether a seller's payment to the buyer's broker creates a brokerage relationship; intuition suggests the payer or both.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRVA-AGY-010": {
+      "mistakes": {
+        "0": "Thinks the head of the firm must be named",
+        "1": "Thinks the holder of the deposit must be named",
+        "3": "Thinks a complaint contact at the Board must be named"
+      },
+      "defence": "The principal broker is the natural guess; the statute names the supervising broker.",
+      "revision": "c815dd4ec86b9ab787f4c4a232da1ca9f97a768f215d5d947101fd948e3b0962",
+      "novice": "knowledge",
+      "rule": "Must know which person's contact information Virginia requires in brokerage agreements (supervising broker versus principal broker).",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRVA-AGY-011": {
+      "mistakes": {
+        "1": "Thinks the client must acknowledge whoever pays",
+        "2": "Thinks the lender approves all closing charges",
+        "3": "Thinks the payer of the fee to the agent is the one meant"
+      },
+      "defence": "Any party to the closing could plausibly sign; the rule turns on who pays.",
+      "revision": "c276b43d954e070bd049b3f9b4f37e8a42ad64425a803871cb0dbf9fa0ac2b08",
+      "novice": "knowledge",
+      "rule": "Must know which party's written acknowledgment Virginia requires for a warranty fee; 'Buyer's' is attractive because the buyer pays, so the beginner has a reasonable guess but must confirm the rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRVA-AGY-012": {
+      "mistakes": {
+        "0": "Thinks there is a grace period to find a broker",
+        "1": "Thinks discipline of the broker spreads to the staff",
+        "3": "Thinks licenses attach to a branch"
+      },
+      "defence": "Automatic revocation and a grace period are both believable; the return of licenses is set by regulation.",
+      "revision": "e3ea641c294361aefe6eff6443ff39741ee6266004852cf90de2d5f2511b4654",
+      "novice": "knowledge",
+      "rule": "Must know salespersons' licenses are returned to the Board until reissued under another broker.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-FAIR-001": {
+      "mistakes": {
+        "1": "Remembers a duplex limit",
+        "2": "Uses the three-house limit of the by-owner exemption",
+        "3": "Thinks small landlord means up to ten"
+      },
+      "defence": "The three-house exemption competes; four units is specific to source of funds.",
+      "revision": "11de5a1c5396239edbe4a933ecdd1e5b6fd6e6a1cf14dfcdee3b00e136484cb1",
+      "novice": "knowledge",
+      "rule": "Must know the unit count of the Virginia voucher exemption.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRVA-FAIR-002": {
+      "mistakes": {
+        "0": "Remembers a ten-day wait",
+        "2": "Remembers a one-month wait",
+        "3": "Remembers a longer agency review"
+      },
+      "defence": "All four are normal waiting times; 15 days is statutory.",
+      "revision": "b2c25ec2a9b3d7a120c431cd9e27d8deea78a9d585036d39a89a7c04da39513e",
+      "novice": "knowledge",
+      "rule": "Must know the waiting period for voucher outside approval.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRVA-FAIR-003": {
+      "mistakes": {
+        "0": "Thinks the animal is a pet for the deposit but its owner is excused from damage",
+        "1": "Treats an assistance animal as a pet",
+        "3": "Thinks an accommodation removes responsibility for damage"
+      },
+      "defence": "Neither charge sounds most protective; the damage rule must be known.",
+      "revision": "681dd5e887df242941ac2606945bede26587749eff9023caaf20f2d515c15b6c",
+      "novice": "knowledge",
+      "rule": "Must know whether an assistance animal can be charged damage costs even though deposits and fees are barred; beginner may well pick neither.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-FAIR-004": {
+      "mistakes": {
+        "1": "Thinks the owner only gets the money back",
+        "2": "Thinks the penalty is double",
+        "3": "Applies triple the fee and misses the $500 minimum"
+      },
+      "defence": "The triple figure is worked out easily but the 500 minimum must be known.",
+      "revision": "461f5c94d9e9b8a1d3a7da94bf4f81b81a021229fa2789cb7f7510252de47dbe",
+      "novice": "knowledge",
+      "rule": "Must know the multiplier for charging to remove a void covenant.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRVA-FAIR-005": {
+      "mistakes": {
+        "0": "Thinks a finding leads straight to a hearing",
+        "1": "Thinks the Board suspends first and hears later",
+        "2": "Thinks housing cases must go to court first"
+      },
+      "defence": "A hearing is a believable first step after a finding; the statute puts conciliation before it.",
+      "revision": "93e7bb5b8b6be8d9dfabd7e5d1723e57e238ba9fc5dc3be43b6dfc639ff9361d",
+      "novice": "knowledge",
+      "rule": "Must know conciliation comes first; 'what must it try first' hints toward conciliation but a hearing is plausible to a beginner.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRVA-FAIR-006": {
+      "mistakes": {
+        "0": "Counts residents who are not related as several families",
+        "2": "Thinks resident staff make it an institution",
+        "3": "Thinks paid staff make it a business"
+      },
+      "defence": "A staffed home looks institutional; the statute overrides that for covenants.",
+      "revision": "e1f4323871ac6c89ba96cd48f4144d872b36a80c0226a7555b4d30db76c46f4b",
+      "novice": "knowledge",
+      "rule": "Must know Virginia treats such group homes as single-family residential use; a test-wise reader may lean that way but the others are plausible to a novice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-ACT-001": {
+      "mistakes": {
+        "1": "Counts five days from the contract date",
+        "2": "Uses the three-day period for a resale certificate",
+        "3": "Uses a ten-day period"
+      },
+      "defence": "Both the later-of start and the five-day length must be known.",
+      "revision": "7da2f62c5effdcb406af85b205912a36f60ed0bb4c629c57f5cab759d3505d5e",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia new condominium cancellation period and that it runs from the later of signing and receipt of the statement.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRVA-ACT-002": {
+      "mistakes": {
+        "0": "Takes 10% of the full monthly rent and misses the lesser-of rule",
+        "1": "Applies a customary 5% late fee to the full rent",
+        "3": "Uses the right base, the balance owed, but a 5% rate"
+      },
+      "defence": "The options cross 5% and 10% with the rent and the balance; only the statute gives both the rate and the base.",
+      "revision": "22f3bcbe57a1e40a45a73bf954c1133fea53c4cabc44fb8666a6d434d156470f",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's late-fee cap (lesser of 10% of periodic rent or 10% of the remaining balance, so $30 here); $150 is an equally tempting 10% of rent and the other figures cannot be excluded without the rule.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRVA-ACT-003": {
+      "mistakes": {
+        "1": "Remembers a flat $1 million",
+        "2": "Thinks half the balances must be covered",
+        "3": "Thinks the full balances must be covered with no ceiling"
+      },
+      "defence": "The full balance looks natural; the 2 million ceiling must be known.",
+      "revision": "d5584c13adea1a1bcf839610da829b7351da97fd7d6e40ce1e8508d9ae25fe57",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia coverage formula (lesser of $2 million or highest funds held).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRVA-ACT-004": {
+      "mistakes": {
+        "0": "Mixes in the short wait for marking",
+        "1": "Remembers two working weeks",
+        "2": "Remembers 30 days"
+      },
+      "defence": "All four are round working-day periods; 15 is statutory.",
+      "revision": "d67e213baf1a1f72907d59036017541b630a8ade92f182ba80af8013a79991b6",
+      "novice": "knowledge",
+      "rule": "Must know the validity period of a Virginia locate request.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRVA-ACT-005": {
+      "mistakes": {
+        "1": "Applies the cap for a single offense",
+        "2": "Charges all 120 days",
+        "3": "Thinks charges stop after 60 days"
+      },
+      "defence": "The 90-day stop must be known; each option is a possible product.",
+      "revision": "86a6e72e3460f733d992260b9ffcb98b76d5dfcb283fc67990c7c54a930ff705",
+      "novice": "knowledge",
+      "rule": "Must know the cap (90 days, $900) on continuing violation charges.",
+      "pick": 3,
+      "why": "G"
+    }
+  }
+}

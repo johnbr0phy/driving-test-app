@@ -1,0 +1,983 @@
+{
+  "author": "builder-nailtech-nv",
+  "novice": "novice-nailtech-nv",
+  "choices": "choices-nailtech-nv",
+  "reviewer": "reader-nailtech-nv",
+  "items": {
+    "NAILNV-NVSAF-001": {
+      "mistakes": {
+        "1": "Thinks storage belongs with the exposure controls and protective equipment section",
+        "2": "Expects storage advice beside the ingredient list that makes the product hazardous",
+        "3": "Thinks of storage as a fire matter and picks the fire-fighting section"
+      },
+      "defence": "The options are bare section numbers; only knowing the fixed 16-section order picks 7.",
+      "revision": "ecb630157aeb858de98b7ad868214bf5bfcc0068686ba75d9d1bddfc1b75f8ba",
+      "novice": "knowledge",
+      "rule": "Must know SDS section numbering (Section 7 is handling and storage).",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILNV-NVSAF-002": {
+      "mistakes": {
+        "0": "Thinks any mask over nose and mouth filters everything in salon air",
+        "1": "Confuses a surgical mask with a dust mask, which does stop particulates",
+        "3": "Thinks a medical mask is made to keep chemical fumes out"
+      },
+      "defence": "The four options are the full grid of dust and vapor; nothing but the EPA statement separates them.",
+      "revision": "f747ae283bbdd3d0f9c269a0319204991190609fa9b0c13e7097a17539cb9376",
+      "novice": "knowledge",
+      "rule": "Must know a surgical mask stops dust but not vapors.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILNV-NVSAF-003": {
+      "mistakes": {
+        "0": "Assumes the person who mixed it must sign, as on a cleaning log",
+        "2": "Carries the EPA registration that the product must have over to the mixed solution's label",
+        "3": "Reasons that a solution made daily must show when it was mixed"
+      },
+      "defence": "All four are details a careful salon could write down; only the Nevada rule makes one of them mandatory.",
+      "revision": "b1242f01bd0d8105ee41c279b9aff14d3d3f5b83e820e146b98d31e48724f94e",
+      "novice": "knowledge",
+      "rule": "Must know the required label content; mixing time, dilution, EPA number and initials are all plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILNV-NVSAF-004": {
+      "mistakes": {
+        "0": "Reads made daily as a full 24 hours from mixing",
+        "1": "Thinks a solution stays good as long as it looks clear",
+        "2": "Relies on test strips to extend the life of a solution past the legal limit"
+      },
+      "defence": "Clarity, strips and 24 hours are all believable limits; the state's end-of-day wording must be known.",
+      "revision": "fdf98c6c434b5387eb3cb992f879cfb0f453f1b4d451939ca45ab16da21f03c8",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's replacement rule for a clean disinfectant solution; test strip, 24 hours and end of day are all believable limits and the stem does not point to one.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILNV-NVSAF-005": {
+      "mistakes": {
+        "0": "Treats chemical waste like blood or infectious waste",
+        "1": "Thinks fumes should be let out, when the rule wants the waste closed in",
+        "2": "Mixes up the sharps container rule with chemical waste"
+      },
+      "defence": "Each option is a real safety container for some kind of waste; the reader must match chemical waste to fire risk under the rule.",
+      "revision": "4d35ff0612be2e2ba6187c3d2a4a89cee0d34121649a204bb5b82eee3ac54716",
+      "novice": "knowledge",
+      "rule": "Must know chemical waste goes in a fire-retardant container.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILNV-NVSAF-006": {
+      "mistakes": {
+        "0": "Skips to storage as though washing had finished the job",
+        "2": "Leaves out the drying step, not knowing water dilutes the disinfectant",
+        "3": "Counts alcohol as the disinfecting step, though the rule calls for a disinfectant other than alcohol"
+      },
+      "defence": "Going straight to the disinfectant looks right; only the listed drying step corrects it.",
+      "revision": "5a8fdeb8b79feaef183a613a4f3b1c5a2ff6b7fb333c20c511cb2343cd5b2b5b",
+      "novice": "knowledge",
+      "rule": "Must know disinfectant immersion follows washing; 'Immerse them in disinfectant' is the usual clean-then-disinfect step and drying first is the competing choice required by the rule.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILNV-NVSAF-007": {
+      "mistakes": {
+        "0": "Starts the wash step at once and overlooks where a soiled tool must be put",
+        "1": "Thinks a clean towel is enough to set a dropped tool aside",
+        "3": "Thinks the disinfectant jar alone puts a dropped tool right, without washing it"
+      },
+      "defence": "Washing or disinfecting first seems just as clean; the soiled-only container is a specific step in the rule.",
+      "revision": "763d839a3e1161857fb3e7d03fb9767b5fdf27013b728ad55ccba96ede886642",
+      "novice": "knowledge",
+      "rule": "Must know dropped tools go to a soiled-items container before cleaning; disinfectant jar and running water are plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILNV-NVSAF-008": {
+      "mistakes": {
+        "1": "Thinks a hanging cord is what the rule forbids",
+        "2": "Thinks electric tools must be kept apart from each other",
+        "3": "Thinks a towel cannot count as clean storage"
+      },
+      "defence": "A cabinet of clean tools sounds the safest place, so the answer runs against common sense unless the rule is known.",
+      "revision": "fbcc9d77acb9e25c302047956861b0251a95499553dc267770c86217e32b63a1",
+      "novice": "knowledge",
+      "rule": "Must know the storage rule for corded electric files; the stem's 'with a cord' points weakly at the hanging-cord option but the other storage choices remain plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILNV-NVSAF-009": {
+      "mistakes": {
+        "0": "Takes any skin damage symbol as the one for skin allergy, though it marks burns",
+        "1": "Thinks a serious reaction needs the poison symbol, which is for acute toxicity",
+        "2": "Thinks all sensitizers share the symbol that is used for airway sensitizers"
+      },
+      "defence": "The health hazard symbol sounds like the natural home for an allergy; the split between skin and airway sensitizers has to be learned.",
+      "revision": "3a5b2a166aa9aca14db32ca8b4994367a4f37965bf922cb96781c4a33b61ba62",
+      "novice": "knowledge",
+      "rule": "Must know that skin sensitizers carry the exclamation mark while respiratory sensitizers carry the health hazard symbol; a beginner could easily pick health hazard or corrosion.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILNV-NVSAF-010": {
+      "mistakes": {
+        "0": "Thinks disinfecting makes a reusable item acceptable",
+        "1": "Follows ordinary washing habits and misses the single-use requirement",
+        "3": "Thinks clean laundry meets the rule because towels are used elsewhere in the service"
+      },
+      "defence": "Clean or disinfected reusable items look acceptable; the reader has to know the rule turns on single use.",
+      "revision": "6bb89551778f6b598cb1ca12ddd9df265e15e10aa3025385ebe376b110eda569",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's permitted lotion removal item; towel, washcloth, gauze and sponge all plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILNV-NVSAF-011": {
+      "mistakes": {
+        "1": "Skips cleaning and goes to the circulating disinfectant step",
+        "2": "Thinks drying the basin prepares it, when it has not been cleaned",
+        "3": "Thinks a disinfectant spray replaces washing the surfaces"
+      },
+      "defence": "Two options jump to disinfectant, which is the step people remember; only the order in the rule puts soap first.",
+      "revision": "6f34ee8e57c7a39d86d42f56e4147658b6b9ad2b3c3a2a807ae325bdc665eb3b",
+      "novice": "knowledge",
+      "rule": "Must know the clean-then-disinfect order; a beginner with the general rule that cleaning precedes disinfection could pick soap or detergent, but spray, dry and refill-with-disinfectant remain tempting.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILNV-NVSAF-012": {
+      "mistakes": {
+        "0": "Mixes the after-each-client cleaning with the deeper nightly one",
+        "2": "Treats jet removal as machine maintenance done monthly",
+        "3": "Carries over the idea of a weekly deep clean used for spas"
+      },
+      "defence": "All four are normal cleaning intervals; the nightly duty for removable parts is a point of the regulation.",
+      "revision": "70b546a1f1674004dab8aa569a81b63fd632731e359cf55e1688692733465d0b",
+      "novice": "knowledge",
+      "rule": "Must know the inlet jet scrubbing frequency.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILNV-NVSAF-013": {
+      "mistakes": {
+        "1": "Thinks the jets are cleared of water by running them empty",
+        "2": "Thinks any way of drying the basin meets the rule",
+        "3": "Thinks the spa is left filled and ready for the morning"
+      },
+      "defence": "Towel drying gives the same dry basin, so the reader must know that air drying is what the rule names.",
+      "revision": "618eea5dea564ebe49b326e0bac9030b5e4dfc5d0c0a3c4c9ac59e93e7bb4fe0",
+      "novice": "knowledge",
+      "rule": "Must know the nightly foot spa procedure ends with air drying; towel drying is plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILNV-NVSAF-014": {
+      "mistakes": {
+        "0": "Applies the physician's approval rule used for pink eye and tuberculosis",
+        "2": "Applies the head lice rule, the other parasite in the list",
+        "3": "Applies the impetigo rule of 24 hours of treatment"
+      },
+      "defence": "Every option is a true return rule in the same section for some condition; only knowing which goes with scabies helps.",
+      "revision": "0dcf56e8a7d015ecfe1b79b9bf1dce32018bd15f9f9cd0d845e2f43e6cae0f12",
+      "novice": "knowledge",
+      "rule": "Must know the return condition for scabies; 'physician clears her' is a tempting strict guess alongside the others.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILNV-NVSAF-015": {
+      "mistakes": {
+        "0": "Exaggerates the figure because hepatitis B is known to be hardy",
+        "1": "Thinks the virus dies within hours once blood is dry",
+        "2": "Thinks one night on a dry surface is enough to make blood harmless"
+      },
+      "defence": "Nothing in the stem hints at a length; the published 7 day figure has to be known.",
+      "revision": "160e607b6246cc59e099f1a2520e75784676c4f64542609e706ecf8e443c42dc",
+      "novice": "knowledge",
+      "rule": "Must know HBV survives at least 7 days in dried blood; 30 days is also plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILNV-NVSAF-016": {
+      "mistakes": {
+        "0": "Thinks sanitizer is a substitute for the technologist's own hand washing",
+        "1": "Thinks of the sanitizer dispenser at a shop entrance, put out for every visitor",
+        "3": "Thinks someone in training needs sanitizer because she is not yet held to the licensee's hand washing rule"
+      },
+      "defence": "Technologists are the people expected to clean their hands and public dispensers serve everyone; only the rule's wording settles that it is for the client.",
+      "revision": "f006c99ac1fca0e096253cae67f38bff9dcc8953aabe353b53001a9e5fc07d53",
+      "novice": "knowledge",
+      "rule": "One has to know whom the Nevada station sanitizer rule names; client, nail technologist, apprentice and any visitor are all plausible users.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILNV-NVSAF-017": {
+      "mistakes": {
+        "0": "Thinks the Board wants a way to contact the client",
+        "1": "Thinks a product record is required, as in a client service record",
+        "3": "Treats the book as a sales record"
+      },
+      "defence": "All four are ordinary booking details; the one the state insists on is found only in the regulation.",
+      "revision": "e18da5f4694514205ebf58548af35dcb80ac19c3750d9073e3a8c4a28fa065c0",
+      "novice": "knowledge",
+      "rule": "Must know what the limited-license appointment book records; service address is a tempting guess for off-site work but phone number is equally plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILNV-NVSAF-018": {
+      "mistakes": {
+        "1": "Thinks a nick closes within the same day",
+        "2": "Thinks skin needs a full week to recover from shaving",
+        "3": "Thinks a couple of hours is enough for razor irritation to fade"
+      },
+      "defence": "The options are plain time spans and the stem gives no scale; the Academy's figure decides.",
+      "revision": "7bf28a4257671e037dcba1a1cbb6310afde043902d5c968effc8f6a6ec4dbace",
+      "novice": "knowledge",
+      "rule": "Must know the AAD waiting period after shaving (24 hours).",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILNV-STR-002": {
+      "mistakes": {
+        "0": "Confuses the two ends of the nail, since this one is under the free edge",
+        "2": "Thinks the crescent is just a paler patch of nail bed",
+        "3": "Thinks the crescent belongs to the cuticle fold that borders it"
+      },
+      "defence": "The pale half moon looks like part of the bed or cuticle; its link to the matrix is anatomy that has to be learned.",
+      "revision": "3544ae5cc93df32dcbd22171b752da474c6af985086d14a356c1b2f2376ed850",
+      "novice": "knowledge",
+      "rule": "Must know the lunula is the visible matrix.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILNV-NVSTR-002": {
+      "mistakes": {
+        "0": "Swaps the two similar words and names the cuticle end",
+        "1": "Knows the word as a visible part of the nail but not that it is at the base",
+        "2": "Thinks the skin fold around the nail runs under the tip as well"
+      },
+      "defence": "Four Greek or Latin part names with no clue in the stem; the reader needs the vocabulary.",
+      "revision": "ce388b011fa964452575b9766dc3c9700544e42997e209ef81fbb26979665482",
+      "novice": "knowledge",
+      "rule": "Must know the term hyponychium versus eponychium, lateral fold and lunula.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILNV-NVSTR-003": {
+      "mistakes": {
+        "0": "Gives the fingernail rate",
+        "2": "Overestimates because clipped toenails seem to come back quickly",
+        "3": "Thinks toenails outgrow fingernails because they are larger"
+      },
+      "defence": "The options are four small lengths; the slower toenail rate must be known.",
+      "revision": "e2ed098162afd845d4abe6dd862885ed9201dd9b052f1f83e2f48dcf1e0c3f7e",
+      "novice": "knowledge",
+      "rule": "Must know toenail growth rate (about 1 mm a month); smallest value is a lean only.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILNV-DIS-012": {
+      "mistakes": {
+        "0": "Knows thyroid disease affects nails but it causes brittle or lifting nails",
+        "1": "Mixes up pits with the splinter marks linked to heart valve infection",
+        "2": "Mixes up pits with the spoon shape linked to iron deficiency"
+      },
+      "defence": "Each option is a disease that does show in the nails; matching pits to the right one takes training.",
+      "revision": "b6d998a802daad8acdb62ec01164b897fa3a81a5ff9f3053f9567e4130ac8a0f",
+      "novice": "knowledge",
+      "rule": "Must know that nail pitting is linked to psoriasis; all four are real medical conditions.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILNV-NVSTR-005": {
+      "mistakes": {
+        "1": "Thinks of iron deficiency, which is tied to thin, inward-curving nails",
+        "2": "Connects yellow nails with jaundice, though liver disease is tied to white nails",
+        "3": "Mixes this up with the half pink, half white nails of kidney disease"
+      },
+      "defence": "Liver disease is the reflex answer to anything yellow; the lung link is learned.",
+      "revision": "55e818c19707fc40ac12b200d8f3a7a950e5f7768b17a35a9ef4c54b17168762",
+      "novice": "knowledge",
+      "rule": "Must know yellow thick slow-growing nails point to lung disease; liver disease is a tempting jaundice guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILNV-NVSTR-006": {
+      "mistakes": {
+        "0": "Knows biting damages the tips and takes that name for the split",
+        "1": "Thinks crumbling from a fungus is the same as clean layers",
+        "3": "Mixes splitting of the plate with lifting of the plate from the bed"
+      },
+      "defence": "All four words start alike and only word knowledge tells them apart.",
+      "revision": "8ef96ffbebe2019da4f303747ca88485c8c39df6ccca410abac07997c87cf662",
+      "novice": "knowledge",
+      "rule": "Must know the term onychoschizia among similar onycho- words.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILNV-NVSTR-007": {
+      "mistakes": {
+        "0": "Thinks lengthwise ridges and splitting are a disease that stops service",
+        "2": "Thinks grooves from an old illness mean the nail is infected now",
+        "3": "Thinks white spots are a fungus"
+      },
+      "defence": "The names give nothing away to an untrained reader, who must know which is an infection and that infection bars service.",
+      "revision": "66ef16f782c4c5f5a0c4ba804373a31d566b5f9cdc57b805c374b03e88113e71",
+      "novice": "knowledge",
+      "rule": "Must know which term names an infection (paronychia) versus noninfectious nail changes.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILNV-NVSTR-008": {
+      "mistakes": {
+        "1": "Applies the pink eye and tuberculosis rule",
+        "2": "Applies the scabies rule to a skin infection",
+        "3": "Applies the chicken pox rule because impetigo also crusts"
+      },
+      "defence": "Impetigo is known for its crusts, which pulls toward the wrong rule; the 24 hour cut-off must be learned.",
+      "revision": "8b1215a52cd39d55d8de9a5b484baa6fb2d637bf5a22d1098246059239e7121b",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's definition of when impetigo stops being contagious; crusted sores, completed treatment, physician clearance and 24 hours of treatment are each believable, even if a school-exclusion rule tempts one of them.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILNV-NVSTR-009": {
+      "mistakes": {
+        "0": "Uses a fixed number of days as schools often do for rashes",
+        "1": "Applies the fever rule that goes with colds and influenza",
+        "2": "Applies the physician's approval rule for pink eye"
+      },
+      "defence": "Day counts and fever rules are common for childhood illnesses; the reader must know the lesion test.",
+      "revision": "d80a86d73f31e0fa52eaa5cfccf6e1c1185c8d68069c73b701e58f83d48c89e7",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's end point for chicken pox contagion; crusted lesions, 5 days and physician clearance all plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILNV-NVSVC-001": {
+      "mistakes": {
+        "0": "Thinks of any arm nerve without knowing this one is at the shoulder",
+        "1": "Picks the nerve on the thumb side because symptoms are in the thumb",
+        "3": "Confuses it with the nerve compressed at the elbow and little finger side"
+      },
+      "defence": "All four are real arm nerves, and the stem gives only the place, so anatomy is needed.",
+      "revision": "1187575e4d2a0aca8bc882ede40a4a3fb95e2075021c3948d8657640e7283bd0",
+      "novice": "knowledge",
+      "rule": "Must know carpal tunnel involves the median nerve.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILNV-NVSVC-002": {
+      "mistakes": {
+        "0": "Picks the other large leg nerve, which runs down the front of the thigh",
+        "1": "Confuses arm and leg nerve names",
+        "3": "Pairs the fibular nerve with the radial by analogy between leg and forearm bones"
+      },
+      "defence": "The stem gives one half of the pair; the other half is a named fact of leg anatomy.",
+      "revision": "a275a52f3c2832e8646c4c2ac3c6f871070d93bc9ef0ed48b1a77096bd633673",
+      "novice": "knowledge",
+      "rule": "Must know the sciatic nerve contains tibial and fibular parts; femoral is a plausible leg-nerve distractor, ulnar and radial are arm nerves.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILNV-NVSVC-003": {
+      "mistakes": {
+        "0": "Knows it lies near the gastrocnemius but not that it is a thin strip",
+        "1": "Places the front shin muscle in the calf",
+        "2": "Places the outer leg muscle in the calf"
+      },
+      "defence": "Every option is a lower leg muscle; position and shape together must be known.",
+      "revision": "9af4963f778abf4c500577b55e766c434a612452db01dbb0c1927f9e5d6beabc",
+      "novice": "knowledge",
+      "rule": "Must know the soleus lies under the gastrocnemius.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILNV-STR-014": {
+      "mistakes": {
+        "0": "Thinks of the muscles that bend the fingers",
+        "2": "Swaps the look-alike words",
+        "3": "Thinks straightening the fingers is the same as spreading them"
+      },
+      "defence": "Abductor and adductor differ by one letter; the reader must know which way each moves the fingers.",
+      "revision": "239fb9327d67d47df926402dddcd636c9991c745ef5e057f2ac7200d4bc15c62",
+      "novice": "knowledge",
+      "rule": "Must know abductors spread the fingers and adductors close them; the two names are easy to swap.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILNV-NVSVC-005": {
+      "mistakes": {
+        "1": "Knows it touches the talus but places it on the heel",
+        "2": "Knows it meets the heel bone but it lies in front, not on top",
+        "3": "Places a midfoot bone at the ankle"
+      },
+      "defence": "All four are tarsal bones, so only the arrangement of the foot settles it.",
+      "revision": "b880396e9daeacc53368edff02e109eade2e40ebf4fbb35440da91f0a293dcbd",
+      "novice": "knowledge",
+      "rule": "Must know the talus sits on the calcaneus.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILNV-STR-010": {
+      "mistakes": {
+        "0": "Mixes up the foot and hand versions of the word",
+        "1": "Thinks the wrist bones extend through the palm",
+        "3": "Thinks the finger bones start in the palm"
+      },
+      "defence": "Metacarpal, metatarsal and carpal sound alike; the exact term has to be known.",
+      "revision": "aeaaac39ca32b4da8029d9e294d39e456b4513e3d674f57dea194a3579834782",
+      "novice": "knowledge",
+      "rule": "Must know metacarpals are the palm, versus carpals, phalanges and metatarsals.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILNV-NVSVC-007": {
+      "mistakes": {
+        "0": "Swaps the first two movement names, though this one glides",
+        "1": "Mixes up two French names and gives the one for rhythmic tapping",
+        "2": "Thinks deep rubbing in circles is kneading"
+      },
+      "defence": "French technical names with no hint in the stem; the vocabulary has to be known.",
+      "revision": "533dc9e2280e1412374132fbd1627917298e31b36d0c0bdc438c64e1bf6d7d7b",
+      "novice": "knowledge",
+      "rule": "Must know the term petrissage for kneading among massage movement names.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILNV-NVSVC-008": {
+      "mistakes": {
+        "1": "Thinks lotion follows water at once, though the massage comes later",
+        "2": "Skips cuticle work and goes to polishing",
+        "3": "Thinks buffing comes before the cuticles are pushed back"
+      },
+      "defence": "All four products are used in the same manicure; the order must be known.",
+      "revision": "62622eb8a6efc8e68d149a15605cca463ebce90b43ed8bd698f4a9cfcc91140b",
+      "novice": "knowledge",
+      "rule": "Must know manicure step order: cuticle remover follows the soak; lotion is a tempting alternative.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILNV-NVSVC-009": {
+      "mistakes": {
+        "0": "Thinks the half-way shape between square and oval is the starting point",
+        "2": "Thinks round is reached from the shape that looks most like it",
+        "3": "Thinks the sides are tapered in first and the tip blunted after"
+      },
+      "defence": "An oval looks closer to round, so the square start is not something a reader would guess from appearance.",
+      "revision": "c0b1e19513fc8b1e362d28d7f5ab62e3510d3e2a9128e2722ec262db3b2dcf90",
+      "novice": "knowledge",
+      "rule": "Must know a round shape starts from square filing.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILNV-NVSVC-010": {
+      "mistakes": {
+        "0": "Repeats the angle used for straight side walls",
+        "1": "Thinks corners are softened from above, which thins the plate",
+        "3": "Thinks the free edge is what still needs filing, which keeps it square"
+      },
+      "defence": "Four workable file angles are offered; only the shaping method picks the one under the corners.",
+      "revision": "ea54a74660f6d69a810a5be186151ae956dda6394d8b1029a0d5ebe75f5fd174",
+      "novice": "knowledge",
+      "rule": "Must know the squoval filing sequence; 'corners' or 'free edge' positions are all plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILNV-NVSVC-011": {
+      "mistakes": {
+        "0": "Confuses the buffer with an emery board",
+        "2": "Thinks of the felt pads used to polish other hard surfaces",
+        "3": "Thinks of the lambswool pads used on polishing machines"
+      },
+      "defence": "All are soft or abrasive coverings that could polish; the traditional material is a named fact.",
+      "revision": "e3391d4745c38462b665dc3d5684467cfae0c6b27a18f24ea131f5cff3dc9c2e",
+      "novice": "knowledge",
+      "rule": "Must know a traditional buffer is covered with chamois.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILNV-NVSVC-012": {
+      "mistakes": {
+        "1": "Thinks oil is the lubricant for the blade",
+        "2": "Thinks a dry nail gives better control of the blade",
+        "3": "Thinks a smooth buffed surface lets the blade glide"
+      },
+      "defence": "Dry and oiled both sound reasonable for a blade; the damp plate is taught technique.",
+      "revision": "d00bac36b6446f4507ca2bec561192ee68ac6a1b6e6f207dd6540a5e5a5da55d",
+      "novice": "knowledge",
+      "rule": "Must know the plate should be damp when using a cuticle knife.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILNV-NVSVC-013": {
+      "mistakes": {
+        "0": "Thinks greasy nails are soft nails",
+        "1": "Thinks minerals control nail texture and gets the direction wrong",
+        "2": "Knows nails are made of keratin and assumes too much of it upsets them"
+      },
+      "defence": "People expect peeling nails to be dry, so the answer runs against the usual belief.",
+      "revision": "7ab7cabc564d050bd3efa4a55f7a2505cd1eb52e930f6a59df9d3cd457a9b50f",
+      "novice": "knowledge",
+      "rule": "Must know soft splitting nails relate to excess moisture.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILNV-NVSVC-014": {
+      "mistakes": {
+        "0": "Confuses beveling with shaping the corners",
+        "2": "Confuses beveling with roughing the plate surface",
+        "3": "Confuses beveling with buffing out ridges"
+      },
+      "defence": "All four are real reasons for using a file or buffer; the purpose of beveling must be known.",
+      "revision": "17b8d5c244cd368126bb58eb0cf369a440d61228b00888b1a79f699cd0f3b9bd",
+      "novice": "knowledge",
+      "rule": "Must know what bevelling the free edge does after shaping; sealing the layers, rounding corners and helping polish are all plausible to a beginner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILNV-NVSVC-015": {
+      "mistakes": {
+        "0": "Treats soaked cotton like used linens",
+        "1": "Thinks solvent should evaporate before the cotton is thrown away",
+        "2": "Knows the lidded can but misses that soaked waste is sealed first"
+      },
+      "defence": "The covered trash can is a true part of the same checklist, so the reader needs the order.",
+      "revision": "a40ca1a58368dd7ca745efb09a4a21e703857498abb0173977f7c21334425811",
+      "novice": "knowledge",
+      "rule": "Must know the EPA guide's first step for soaked cotton; sealed container and covered can are both plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILNV-NVSVC-016": {
+      "mistakes": {
+        "0": "Takes a drying solvent for a caustic",
+        "1": "Thinks strong fumes mean a product is caustic",
+        "3": "Mixes up the oil and the remover, both used on the cuticle"
+      },
+      "defence": "Acetone remover is the product people think of as harsh; which one is caustic is product knowledge.",
+      "revision": "435edb71b6eeec6fa81c5d0aba5fae54ee7c8ce621d248b1d9a0a47dc4233cf1",
+      "novice": "knowledge",
+      "rule": "Must know cuticle remover is the caustic alkaline product; polish remover is a tempting distractor.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILNV-NVENH-001": {
+      "mistakes": {
+        "1": "Knows a methacrylate is banned but not which one",
+        "2": "Confuses the ingredient known for gel allergies with the banned liquid",
+        "3": "Swaps the common permitted acrylic liquid with the banned one"
+      },
+      "defence": "Four near-identical chemical names, all used in acrylic chemistry; the reader must know which one the rule names.",
+      "revision": "efb45d929592c3642e12046f7209cffa1a01e95f27ca0b5628b7e4659607df48",
+      "novice": "knowledge",
+      "rule": "Must know MMA is the banned monomer; a well-known fact but still the thing tested.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILNV-CHM-019": {
+      "mistakes": {
+        "0": "Thinks the skin's or nail's own oil reacts with the glue",
+        "1": "Thinks solvent left from prep sets the glue, though it dissolves it",
+        "3": "Thinks dust gives the glue something to harden on"
+      },
+      "defence": "Glue is thought to set by drying, so moisture as the trigger is a chemistry fact, not a guess.",
+      "revision": "78f22efba91128ab71784bfd132a043adea90fd5a7f140caac345720a545c465",
+      "novice": "knowledge",
+      "rule": "Must know cyanoacrylate cures on contact with moisture.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILNV-NVENH-003": {
+      "mistakes": {
+        "0": "Thinks LED light contains no UV at all",
+        "2": "Thinks less UV must mean a longer cure",
+        "3": "Thinks a faster cure must need more UV"
+      },
+      "defence": "The common belief that LED means no UV leads to a wrong option; both halves must be known.",
+      "revision": "43bfbe2c48a1d0cc3b9d6629c3a3203192d5ca01cfa2188c8b28072228117e4c",
+      "novice": "knowledge",
+      "rule": "Must know LED lamps emit less UV and cure faster; two options share 'Less UV' and two 'faster', so it still needs the facts.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILNV-NVENH-004": {
+      "mistakes": {
+        "0": "Thinks a coat of polish base can seal the skin",
+        "1": "Thinks the oil used after removal is also the barrier before it",
+        "2": "Thinks an ordinary moisturizer blocks acetone"
+      },
+      "defence": "Oil and lotion are also used on that skin; the named barrier has to be known.",
+      "revision": "eda8ecdfd7f70d942fdfc869ea37e16ef60b2854c6ea6b677621156c0be4f1cb",
+      "novice": "knowledge",
+      "rule": "Must know the AAD advice of petroleum jelly; cuticle oil and lotion are plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILNV-CON-011": {
+      "mistakes": {
+        "1": "Remembers 2 to 3 but with the wrong unit",
+        "2": "Thinks fills can wait as long as a full set change",
+        "3": "Thinks acrylics need upkeep as often as plain polish"
+      },
+      "defence": "All four are regular appointment intervals; the figure is a service fact.",
+      "revision": "764419956107262cd36b8471fae26b5fa2ca40109c68b9d6bd185c8b7d4e52b0",
+      "novice": "knowledge",
+      "rule": "Must know the fill interval of 2 to 3 weeks; 5 to 6 weeks is also plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILNV-NVENH-006": {
+      "mistakes": {
+        "0": "Thinks acrylic dries the way ordinary polish does, by losing solvent",
+        "2": "Confuses acrylic with cyanoacrylate nail glue, which moisture sets",
+        "3": "Carries the lamp step of a gel service over to acrylic"
+      },
+      "defence": "All four are ways a salon product can set; only knowing that acrylic self-cures separates them.",
+      "revision": "5e4ed5d9738b6e9e0ed35bcf5f19ae13b2409973f641371f45609c8362acbe39",
+      "novice": "knowledge",
+      "rule": "Must know that monomer and powder (acrylic) cures by polymerization at room conditions with no UV lamp; the A/B pair narrows to polymerization, but salon UV lamps make A tempting and evaporation is plausible for a liquid.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILNV-NVENH-007": {
+      "mistakes": {
+        "0": "Thinks oil keeps the rubber from sticking and forgets it ruins the bond",
+        "1": "Puts the tissue's liquid on the tool as well",
+        "2": "Thinks water lets the pusher slide"
+      },
+      "defence": "The mending liquid is the obvious wetting agent; that remover goes on the pusher is a technique detail.",
+      "revision": "d2169b07ac1cfbf7f7e443081bd8b9bdd06ab8a6e07e7983b4dda008b5575f9a",
+      "novice": "knowledge",
+      "rule": "Must know the tissue repair procedure (polish remover on the pusher); mending liquid and oil are plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILNV-NVLAW-001": {
+      "mistakes": {
+        "0": "Picks a common cosmetology school total",
+        "1": "Thinks an apprenticeship is as long as those for full cosmetology",
+        "3": "Gives the school route hours"
+      },
+      "defence": "The options are plausible training totals, and the school figure is one of them.",
+      "revision": "f3269b98658df63bee0b8cf4a5b1bd85b617f47d30de6cc5da15d501763aa077",
+      "novice": "knowledge",
+      "rule": "Must know the apprentice hour requirement; the four hour totals give no order clue.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-002": {
+      "mistakes": {
+        "1": "Assumes the nail course is as long as longer specialist courses",
+        "2": "Gives the apprentice route hours",
+        "3": "Uses the shorter nail course length found elsewhere"
+      },
+      "defence": "Nail hours vary widely between programs, so the Nevada figure must be known.",
+      "revision": "590edb7cc7f18ba48d3b4f1c4f77f22a1a5b31e22acc334a193d0a15c40ed2a5",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's school hour requirement.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-003": {
+      "mistakes": {
+        "0": "Gives the cosmetologist's or hair designer's apprentice figure",
+        "2": "Gives the esthetician's apprentice figure",
+        "3": "Gives the electrologist's apprentice figure"
+      },
+      "defence": "Every wrong figure is the true threshold for another apprentice in the same sentence.",
+      "revision": "3eb53b6522ea05b96281cdc69b9e6d119e3f5d1e24b25b40fa1ccdb78fe35402",
+      "novice": "knowledge",
+      "rule": "Must know the required technical training hours before an apprentice serves the public.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-004": {
+      "mistakes": {
+        "0": "Thinks a third of the training goes to theory and law",
+        "1": "Confuses the nail share with the 600 hour school course",
+        "2": "Overestimates the infection control and law share"
+      },
+      "defence": "The split of the 1,200 hours is not deducible from the stem; the new figure must be known.",
+      "revision": "9e96a1a466688e28c25844960a96cd35e2b8b708e629401024423fa39e55e101",
+      "novice": "knowledge",
+      "rule": "Must know the split of apprentice hours.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-005": {
+      "mistakes": {
+        "1": "Assumes a certificate runs for a year",
+        "2": "Uses the two-year license term",
+        "3": "Thinks 1,200 hours of training sets a half-year limit"
+      },
+      "defence": "A year is the natural assumption, so 10 months has to be learned.",
+      "revision": "31ae4e37cb66c226a9d2d7a0bc05d9b4c45d21293417d58b093f99fd8718dc81",
+      "novice": "knowledge",
+      "rule": "Must know the apprentice certificate term.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-006": {
+      "mistakes": {
+        "0": "Thinks one year of practice is enough to teach",
+        "1": "Ties it to one two-year license term",
+        "3": "Thinks teaching needs senior-level experience"
+      },
+      "defence": "The options are ordinary experience periods; the regulation sets one.",
+      "revision": "87ec82aed662d8e897afe071aecd2ad06f09b28405bcdbe696d7e0af983c35d0",
+      "novice": "knowledge",
+      "rule": "Must know the years of licensure needed to train an apprentice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-007": {
+      "mistakes": {
+        "0": "Divides the 40 hour week by five days",
+        "1": "Thinks trainees get a shorter day than employees",
+        "3": "Thinks a long salon day is allowed as long as the weekly cap holds"
+      },
+      "defence": "An 8 hour day fits 40 hours over 5 days, so the higher daily cap surprises anyone reasoning from the week.",
+      "revision": "cedb76d124ca6860c290a252dced4f2ec41f2ab37cb68613d0e617a46608842f",
+      "novice": "knowledge",
+      "rule": "Must know the maximum apprentice training day.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-008": {
+      "mistakes": {
+        "1": "Thinks any beauty license can supervise any service",
+        "2": "Thinks owning the salon gives the right to supervise",
+        "3": "Thinks a hair designer has a cosmetologist's full scope"
+      },
+      "defence": "Each option is a person with some standing in salons; the rule on branches is needed.",
+      "revision": "2c8e215ba1c9d76b8129023f0b2f3e82d720304d0d9ebc20cebe146d01564e53",
+      "novice": "knowledge",
+      "rule": "Must know which other license may supervise a nail-only salon; cosmetologist is a sensible lean because it covers nails, but hair designer, esthetician and owner require the scope rule to exclude.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILNV-NVLAW-009": {
+      "mistakes": {
+        "0": "Thinks an arm massage may go above the elbow",
+        "1": "Thinks a manicure massage may run up to the shoulder",
+        "2": "Thinks a pedicure massage may go above the knee"
+      },
+      "defence": "The options are all neighbouring limb areas; the legal limit at forearm and lower leg must be known.",
+      "revision": "0e15622dbbe4e2515e12acc9db966ae22a59488e4029e99d78fd76f8579b19ff",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's scope limits on massage (lower legs); a beginner could guess from pedicures covering the lower leg, but upper arms is also plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILNV-NVLAW-010": {
+      "mistakes": {
+        "0": "Thinks the seats are shared nearly evenly between hair and nails",
+        "2": "Gives the number of cosmetologists",
+        "3": "Thinks every specialty has two seats"
+      },
+      "defence": "Small numbers with no clue in the stem; board composition is a law fact.",
+      "revision": "5063968eee85327d19d84e75b0c5dc7c0406cb887fb3c5d907c9c9f42110267f",
+      "novice": "knowledge",
+      "rule": "Must know the Board's composition.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-011": {
+      "mistakes": {
+        "0": "Mixes it up with the 90 day limit for a salon's late renewal",
+        "2": "Thinks there are two months to report a job change",
+        "3": "Thinks a job change must be reported almost at once"
+      },
+      "defence": "The options are the usual notice periods; the state's must be known.",
+      "revision": "a7e4a54e636eace375f8ba00394c0e80006ba7488710e0d151357483797f8fc7",
+      "novice": "knowledge",
+      "rule": "Must know the change-of-employment notice period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-012": {
+      "mistakes": {
+        "0": "Thinks of a token late charge",
+        "1": "Takes the common $100 fine for the monthly penalty",
+        "3": "Gives the penalty for a school of cosmetology"
+      },
+      "defence": "Four believable amounts, one of them the school's penalty in the same sentence.",
+      "revision": "a1d18c5aff97bc4e176f222aceed6d28555ac59fe5cdc6d02950c85483aa46b2",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's monthly late-renewal penalty; $5, $20, $50 and $100 are all plausible fees.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-013": {
+      "mistakes": {
+        "0": "Expects a full day of continuing education",
+        "1": "Thinks a short refresher is enough",
+        "2": "Expects the larger continuing education totals of other professions"
+      },
+      "defence": "The options are normal class lengths and the stem gives no scale.",
+      "revision": "4b53c804e9599e7469fa9ab87e70a637834a7793d3a89bba3e5c048076ba5d15",
+      "novice": "knowledge",
+      "rule": "Must know the infection control hours required for renewal.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-014": {
+      "mistakes": {
+        "1": "Confuses the point where fees and forms are needed with the exam rule",
+        "2": "Ties the exam to missing one two-year license term",
+        "3": "Thinks skills are trusted for a decade"
+      },
+      "defence": "The 1 year figure in the same section is a real rule for a lesser step, so the two must be told apart.",
+      "revision": "760f8b6b630ddf5ba416a83c68b199950825460e20a7d98cc0241ee978983228",
+      "novice": "knowledge",
+      "rule": "Must know the retirement period that triggers re-examination; 1, 2, 4 and 10 years all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-015": {
+      "mistakes": {
+        "1": "Thinks licenses follow a fiscal year",
+        "2": "Thinks the term runs from the issue date",
+        "3": "Thinks licenses follow the calendar year"
+      },
+      "defence": "Issue date and year end are the normal license rules; the birthday rule must be known.",
+      "revision": "c5d90fabdb8f8941895bb80630d163575d4a96174dbc11cac69ec21293d46ade",
+      "novice": "knowledge",
+      "rule": "Must know the license expiry rule (birthday); Dec 31 and June end are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-016": {
+      "mistakes": {
+        "0": "Gives the third offense fine",
+        "1": "Gives the second offense fine",
+        "2": "Thinks a display fault draws only a token fine"
+      },
+      "defence": "Two wrong amounts are the second and third offense fines for the same violation.",
+      "revision": "516a930df2f60e099052bf7d8e5615686abd6478b4cb9f940f97ddacc91e51e0",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's first-offense fine amount.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-017": {
+      "mistakes": {
+        "0": "Uses the 30 day rule for a change of workplace",
+        "1": "Mixes the notice period up with the 10 day cap on each short working period under the same license",
+        "3": "Thinks a day's notice is enough for an event booking"
+      },
+      "defence": "All four are normal advance notice periods; the figure is in the statute only.",
+      "revision": "94a53970fc3d0ac4867683670769e1a76677acbf67f9dfd40d24a1b4a54d34e4",
+      "novice": "knowledge",
+      "rule": "Must know the notice period for limited-license work.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-018": {
+      "mistakes": {
+        "0": "Thinks tips count as simple add-ons like false eyelashes, which are listed",
+        "2": "Thinks gel is just another kind of polish work",
+        "3": "Thinks foot care needs no salon because no polish or chemicals are involved"
+      },
+      "defence": "All four are ordinary nail services; the closed list decides which may travel.",
+      "revision": "c81dfdb33995b9bcb4db0fbe3d1fdd69886f0343e0a66191c6285da2635e292e",
+      "novice": "knowledge",
+      "rule": "Must know which service is allowed off-premises; a polish change is the mildest service, which gives a lean, but it rests on knowing the limited license is restricted to polishing.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILNV-NVLAW-019": {
+      "mistakes": {
+        "0": "Thinks the sign is about hygiene, the subject of most salon rules",
+        "2": "Thinks the state makes salons show proof of insurance",
+        "3": "Thinks a general risk warning is required, as for medical procedures"
+      },
+      "defence": "The other three are reassuring or cautionary signs people expect; the required message must be known.",
+      "revision": "81c326aa0f4cb431bd9bdc61267d726672cba69bf8d6842691737d11d2cd58dd",
+      "novice": "knowledge",
+      "rule": "Must know the required salon sign says it is not a medical facility.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILNV-NVLAW-020": {
+      "mistakes": {
+        "1": "Confuses an ad with a complaint notice",
+        "2": "Thinks price disclosure is required",
+        "3": "Thinks the ad must identify the person behind the salon"
+      },
+      "defence": "Each option is something ads or notices often carry; only the statute makes one mandatory.",
+      "revision": "bd942a2cc3ea413b38dab5e247257b738a1a9f2fdc063d2ca60e9f0317cb6c5c",
+      "novice": "knowledge",
+      "rule": "Must know what a salon ad must list; license number is a reasonable lean but owner name, phone and prices remain possible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILNV-NVLAW-021": {
+      "mistakes": {
+        "0": "Thinks of two missed monthly bills",
+        "1": "Uses the 30 day rule for a change of address",
+        "2": "Thinks closure takes half a year of nonpayment"
+      },
+      "defence": "All four are normal grace periods; the statutory one must be known.",
+      "revision": "51fe689cd1304fff108d5ddaab36ce0ad5843bd780475351834b30181f75f7b9",
+      "novice": "knowledge",
+      "rule": "Must know the grace period before an expired Nevada salon license forces immediate closure; 30, 60, 90 days and 6 months are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-022": {
+      "mistakes": {
+        "0": "Thinks a banned device gets one day at most",
+        "1": "Thinks three days are allowed for a removal crew",
+        "3": "Thinks a week is allowed as for ordinary repairs"
+      },
+      "defence": "The options are common compliance deadlines; the split between fixed and small devices must be known.",
+      "revision": "97a9aa96656f1fb71116aebc1ca13ad47e2c0c8e1993c01b5d588801c7b24ba2",
+      "novice": "knowledge",
+      "rule": "Must know Nevada's deadline for removing an uninstalled banned device; 24, 48, 72 hours and 7 days are all reasonable, and picking the strictest is only a guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-023": {
+      "mistakes": {
+        "1": "Confuses it with the banned word expert",
+        "2": "Thinks professional implies a higher license",
+        "3": "Thinks certified is barred because the state issues a license"
+      },
+      "defence": "All four are puffery found in salon ads; only the regulation's own list separates them.",
+      "revision": "e1efa0d7acc5dc0e67bdf0ce12ce5fb4850d5bfa38a01acd412fc23e78bb08a7",
+      "novice": "knowledge",
+      "rule": "Must know which advertising word Nevada bars (Certified); a guess among four ordinary words, though Certified is only a mild lean.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-024": {
+      "mistakes": {
+        "0": "Thinks of one mid-term progress report",
+        "2": "Thinks reports follow the weekly hour limit",
+        "3": "Thinks of quarterly business reports"
+      },
+      "defence": "Four regular intervals and no clue in the stem; the monthly duty is in the regulation.",
+      "revision": "839571c30c58968bbbdb3e8feb69449bb79baaf3de1c8dbaaf1b01201aa67bb4",
+      "novice": "knowledge",
+      "rule": "Must know the apprentice report interval; weekly to semiannual are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILNV-NVLAW-025": {
+      "mistakes": {
+        "0": "Thinks space sets the limit",
+        "1": "Thinks a cosmetology and a nail apprentice may be employed together",
+        "3": "Confuses the one apprentice per supervisor rule with the salon limit"
+      },
+      "defence": "The limit of one trainee per supervisor makes the per-licensee option attractive; the stricter salon limit must be known.",
+      "revision": "411be136d34014cdc31784382b19dcf019c52be764bbcf71b7f41895f420645e",
+      "novice": "knowledge",
+      "rule": "Must know the apprentice limit per salon.",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

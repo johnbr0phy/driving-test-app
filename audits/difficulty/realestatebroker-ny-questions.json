@@ -1,0 +1,1308 @@
+{
+  "author": "builder-realestatebroker-ny",
+  "novice": "novice-realestatebroker-ny",
+  "choices": "choices-realestatebroker-ny",
+  "reviewer": "reader-realestatebroker-ny",
+  "items": {
+    "REBRNY-LIC-001": {
+      "mistakes": {
+        "1": "Thinks supervised salesperson time in the office counts toward managing it",
+        "2": "Remembers a shorter one-of-two recency test",
+        "3": "Mixes up the ratio with a three-in-five-year test"
+      },
+      "defence": "",
+      "revision": "a5c6c503d1fd0733ccc85e249ce47f8426176f547a9507e7af973d7282336151",
+      "novice": "knowledge",
+      "rule": "Must know the office manager experience requirement for an associate broker (years out of how many).",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRNY-LIC-002": {
+      "mistakes": {
+        "1": "Assumes unlicensed experience needs a much longer five-year record",
+        "2": "Applies the two years meant for licensed salespersons",
+        "3": "Thinks any single year in the business is enough"
+      },
+      "defence": "",
+      "revision": "542feef33c53b2ac410092281965cdc8a5eccdffcb66e0f124000304db0fce6e",
+      "novice": "knowledge",
+      "rule": "Must know the equivalent experience requirement in years.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRNY-LIC-003": {
+      "mistakes": {
+        "0": "Believes the two-year requirement is 4,000 points",
+        "1": "Believes the two-year requirement is 4,500 points",
+        "2": "Believes the two-year requirement is 5,000 points, near the longer unlicensed route"
+      },
+      "defence": "",
+      "revision": "60d8a32575dab27f07f2d5f73bf5473b5ba8bd4938ee2cd03e4e57b11e8662bd",
+      "novice": "knowledge",
+      "rule": "Must know the New York broker experience minimum is 3,500 points before subtracting 3,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRNY-LIC-004": {
+      "mistakes": {
+        "1": "Assumes a five-year shelf life common to course certificates",
+        "2": "Uses the two-year license term as the course's life",
+        "3": "Confuses it with the four-year window used for office managers"
+      },
+      "defence": "Every option is an ordinary shelf life, and eight is no more natural than five; only section 441 fixes the figure.",
+      "revision": "cea53b6a2a8e03eae16403ba0f90b26820878fe8866002b59cfaf2a1f8bdc332",
+      "novice": "knowledge",
+      "rule": "Must know the eight year recency limit.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRNY-LIC-005": {
+      "mistakes": {
+        "0": "Thinks an officer can work under the president as a salesperson",
+        "1": "Thinks the corporate license covers every officer",
+        "2": "Confuses a second officer with a second office location"
+      },
+      "defence": "",
+      "revision": "10e84aa9ee5fea5eccf9c081762b4f85f0747d024c91c4108653726a2aaf64b1",
+      "novice": "knowledge",
+      "rule": "Must know officers other than the licensed representative need their own additional broker license.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRNY-LIC-006": {
+      "mistakes": {
+        "0": "Thinks a small voting stake is allowed",
+        "2": "Thinks stock ownership is unregulated for salespersons",
+        "3": "Thinks only a controlling stake is barred"
+      },
+      "defence": "Small or minority stakes are commonly allowed in other businesses; only 175.22 sets the figure at none.",
+      "revision": "835afe98be7823da8eae2bbd2ed60cdbc9b654613c611a295e238ec9b3b9f8ad",
+      "novice": "knowledge",
+      "rule": "One has to know that a New York salesperson may not hold any voting stock in the licensed brokerage corporation.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRNY-LIC-007": {
+      "mistakes": {
+        "1": "Thinks a dead broker's license lapses after a short fixed 60 days",
+        "2": "Halves both statutory periods to 60 days",
+        "3": "Knows the 120 days but not the good-cause extension"
+      },
+      "defence": "",
+      "revision": "ac2b2ef77b3aa2013a67370baa1c49bf177ec4c07159f88cc2f6b7431af4f7dd",
+      "novice": "knowledge",
+      "rule": "Must know the 120 day period and extension rule.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRNY-LIC-008": {
+      "mistakes": {
+        "0": "Thinks another supervisor in the office keeps licenses alive",
+        "2": "Thinks a salesperson's license is independent until renewal",
+        "3": "Confuses the linked suspension with a revocation"
+      },
+      "defence": "The other choices are workable outcomes; only section 441-d says the suspension passes through and ends on a change of broker.",
+      "revision": "c51a8a070f0418faa5daa6c252bdc6c7bb5633a08adc4db87cb4f5594b536c7a",
+      "novice": "knowledge",
+      "rule": "Must know associated salespersons' licenses are suspended until they move to another broker or the suspension ends.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRNY-LIC-009": {
+      "mistakes": {
+        "0": "Assumes revocation carries a long five-year bar",
+        "1": "Uses the two-year license term as the bar",
+        "2": "Thinks a half-year penalty period applies"
+      },
+      "defence": "All four are common waiting periods; the one-year bar comes only from section 441-c(4).",
+      "revision": "0a0f0d64a783433958d3ff9b0e5ea2f6fadd4b4eb8850d4c80cb9dcb3c40b68f",
+      "novice": "knowledge",
+      "rule": "Must know the one year wait after revocation.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRNY-LIC-010": {
+      "mistakes": {
+        "1": "Thinks process is lodged with the county that records deeds",
+        "2": "Thinks a local sponsoring broker must accept papers",
+        "3": "Picks the state's lawyer instead of the licensing officer"
+      },
+      "defence": "",
+      "revision": "5e9ebae58781510485efeb10aab89cba5340be3d18bf2535c3dada8f366ce7e3",
+      "novice": "knowledge",
+      "rule": "Must know the Secretary of State is the appointed agent for service; a beginner might lean to it but the others are plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRNY-OFF-001": {
+      "mistakes": {
+        "0": "Treats escrow interest as repayment of listing expenses",
+        "1": "Overlooks that the commission must already be earned",
+        "2": "Thinks account upkeep may be charged to the interest"
+      },
+      "defence": "The three alternatives are normal business costs that consent might seem to cover; only 175.1 limits the use to earned commission.",
+      "revision": "691e29ff4d72d3476eb8103ab4833a3e176644f51c51626c7b4e05c2673a94eb",
+      "novice": "knowledge",
+      "rule": "Must know consented escrow interest may go only to commission earned, or similar; a beginner could weigh account service charges as equally plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRNY-OFF-002": {
+      "mistakes": {
+        "0": "Thinks disclosure of the members to the department is enough",
+        "1": "Thinks a license held under another broker qualifies",
+        "3": "Thinks a family tie to a licensee qualifies"
+      },
+      "defence": "Two options concern licensed members, and choosing between any broker and the same broker needs the wording of section 442(1).",
+      "revision": "1cff3f87ab7a645e5eeff6f59631902455a1c7de4dd09b73d7a83401b18cbc28",
+      "novice": "knowledge",
+      "rule": "Must know LLC commission payment requires every member to be licensed under that broker.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRNY-OFF-003": {
+      "mistakes": {
+        "0": "Assumes a supervision lapse always brings a corrective suspension",
+        "2": "Carries over the salesperson rule that a broker's suspension spreads",
+        "3": "Thinks the customer's loss makes the broker answerable"
+      },
+      "defence": "",
+      "revision": "91bcc5caaa69fb2f3e6e87dfecbc9377649a22c69368097ea4d336003c668086",
+      "novice": "knowledge",
+      "rule": "Must know a broker is not disciplined for a salesperson's violation without actual knowledge or retained benefit; a fairness guess points to A but supervision options are plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRNY-OFF-004": {
+      "mistakes": {
+        "1": "Thinks a cooperative sale is shares and not covered",
+        "2": "Thinks an investor buyer takes a dwelling outside the rule",
+        "3": "Thinks a sale without a profit needs no record"
+      },
+      "defence": "",
+      "revision": "1ffc2abe53b69175374403123a11237dc0ff0473c6634384ceb7d81f5fc3690a",
+      "novice": "knowledge",
+      "rule": "Must know the records rule's definition of covered property (one to four family, condo, co-op, residential lots) to see which is excluded.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRNY-OFF-005": {
+      "mistakes": {
+        "0": "Treats unlicensed staff as a paperwork lapse",
+        "1": "Overstates the crime as a felony",
+        "3": "Thinks license law carries only civil penalties"
+      },
+      "defence": "",
+      "revision": "59fe1462d032dc3a4f4a3702599e09360be1b176695b85d5e11c529d4c913c2b",
+      "novice": "knowledge",
+      "rule": "Must know violating the license law is a misdemeanor.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRNY-OFF-006": {
+      "mistakes": {
+        "0": "Thinks advance notice replaces approval",
+        "2": "Treats the move as a detail to update at renewal",
+        "3": "Thinks notice after the move is enough"
+      },
+      "defence": "",
+      "revision": "f2a7bdc3474d101c77c7aab2312c7e8a84ffaa3b03e83c2c8f10c248fdcbe192",
+      "novice": "knowledge",
+      "rule": "Must know whether relocation needs prior approval, or notice before or after the move.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-OFF-007": {
+      "mistakes": {
+        "1": "Assumes the usual 40-hour full-time year",
+        "2": "Thinks a slightly shorter 30-hour week qualifies",
+        "3": "Thinks half-time work for the right number of weeks counts"
+      },
+      "defence": "",
+      "revision": "def3afdf6ddd6d157d172aa06154182a135ead4a775c9075cf9690cca7db0b7d",
+      "novice": "knowledge",
+      "rule": "Must know the 35 hours for 50 weeks standard; several schedules are plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRNY-OFF-008": {
+      "mistakes": {
+        "0": "Thinks listings follow the salesperson to the new firm",
+        "1": "Thinks self-gathered information belongs to the salesperson",
+        "2": "Thinks the owners control the information"
+      },
+      "defence": "Most people expect self-gathered work to stay with its author; only 175.14 gives it to the former broker.",
+      "revision": "dac7ab39ce1037f3d622f01a343b6710d4df51afae8185cc4448300bba601a3f",
+      "novice": "knowledge",
+      "rule": "Must know New York's rule that listing information belongs to the former broker; a beginner could pick keeping or returning it.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRNY-ADV-001": {
+      "mistakes": {
+        "1": "Thinks any linking word before the brokerage name will do",
+        "2": "Thinks group is an accepted substitute for team",
+        "3": "Thinks associates is an accepted substitute for team"
+      },
+      "defence": "All four names sound like real teams; one must know both the required word team and the at/of link.",
+      "revision": "6e372a33894b86f9ec8ac72194dc1710af0923687acf0e5647142eb3836e18c4",
+      "novice": "knowledge",
+      "rule": "Must know New York's permitted team wording: the word Team and the required connector before the brokerage name.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRNY-ADV-002": {
+      "mistakes": {
+        "0": "Thinks the license number is mandatory on cards",
+        "2": "Applies the either-or rule of ordinary ads to cards",
+        "3": "Thinks direct personal contact details are what the rule wants"
+      },
+      "defence": "",
+      "revision": "8d5b5ba5f685a12286d221440d81233dfd5fb09cfcc94a15c07d0d4eadcb1aa1",
+      "novice": "knowledge",
+      "rule": "Must know the card requires business address and license-related contact rules; or versus and combinations are all plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRNY-ADV-003": {
+      "mistakes": {
+        "0": "Confuses it with a cooperating-broker label",
+        "1": "Uses a social media label for paid content",
+        "2": "Uses the usual search-site label for paid placement"
+      },
+      "defence": "Sponsored and promoted are the labels seen online every day; only the regulation makes advertisement the minimum word.",
+      "revision": "aaae58a9e941c8f452819e5f684128d3c66aaef9d4f8eaaf9c43f9343a49d30f",
+      "novice": "knowledge",
+      "rule": "Must know the required label after the advertising broker's name; 'Sponsored' versus 'Advertisement' or 'Promoted' is a specific rule.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRNY-ADV-004": {
+      "mistakes": {
+        "1": "Thinks every business e-mail is a separate full ad",
+        "2": "Thinks only property promotion triggers the rule",
+        "3": "Thinks the rule starts once a client relationship exists"
+      },
+      "defence": "",
+      "revision": "cb55936971d2923589bb6de709179259b835934aac9616a9eecf37433914aa1d",
+      "novice": "knowledge",
+      "rule": "Must know which e-mails the advertising rule covers.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRNY-ADV-005": {
+      "mistakes": {
+        "0": "Applies the business-card rule requiring both to an ordinary ad",
+        "1": "Thinks online contact details are now mandatory",
+        "3": "Thinks the agent must be directly reachable"
+      },
+      "defence": "",
+      "revision": "287cca3d67af9732383b56fc3f51ec1696e157da3f98188110275aba5e6532fb",
+      "novice": "knowledge",
+      "rule": "One has to know New York's ad rule on which brokerage contact details are required, and whether a telephone number already satisfies it so that no address or other detail is needed.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRNY-AGY-001": {
+      "mistakes": {
+        "0": "Thinks an outside broker's agent answers alone",
+        "2": "Applies the subagency rule where the seller is also liable",
+        "3": "Reverses who directs the broker's agent"
+      },
+      "defence": "All four pairings are possible allocations; subagency would give another answer, so the statutory broker's agent definition is needed.",
+      "revision": "7e3d69fe47d34354c2d0b2aca179c85f2a44ab50ce14b4ccd4e8064737fe945d",
+      "novice": "knowledge",
+      "rule": "Must know the vicarious liability rule for broker's agents.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRNY-AGY-002": {
+      "mistakes": {
+        "0": "Thinks sharing one broker ends all confidentiality",
+        "1": "Thinks the agent stops owing reasonable care",
+        "3": "Thinks handling of money is no longer owed"
+      },
+      "defence": "The options are four true fiduciary duties; knowing which one the statutory form gives up requires the form.",
+      "revision": "365981cf7e6e26f6aec551a00eb7a19447aa5dab0a421d025c35563ce3085d32",
+      "novice": "knowledge",
+      "rule": "Must know designated agents cannot give undivided loyalty; care, accounting and confidentiality continue, which needs the agency rule.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-AGENCY-031": {
+      "mistakes": {
+        "0": "Thinks a refusal must be reported to the state",
+        "1": "Thinks the broker's signature replaces the oath",
+        "3": "Thinks proof of mailing replaces the declaration"
+      },
+      "defence": "Each option is a believable record of refusal; the oath requirement is found only in section 443(3).",
+      "revision": "bfff98013901cb0ee6db29eae29f2da1c350f3d4ece7d56c0e501eb02ed580b5",
+      "novice": "knowledge",
+      "rule": "Must know New York requires a written declaration under oath of the refusal.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-AGENCY-025": {
+      "mistakes": {
+        "1": "Applies the timing owed to the agent's own buyer",
+        "2": "Thinks the duty starts with a written offer",
+        "3": "Thinks disclosure is a contract-signing document"
+      },
+      "defence": "Each option is a real transaction milestone, and one is the right timing for the buyer; the statute separates the two.",
+      "revision": "f0f3877bbc7d612da602f86a8ff7c1efe851c0a8cff3326779adbd16d6ac3425",
+      "novice": "knowledge",
+      "rule": "One has to know that a buyer's agent owes the seller the disclosure form at first substantive contact, not at the written offer or contract signing; only the buyer agency agreement option looks out of place for a seller.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRNY-DIS-001": {
+      "mistakes": {
+        "0": "Thinks disclosure any time before closing is enough",
+        "1": "Confuses the duty to the buyer with the listing stage",
+        "3": "Thinks a period after contract is allowed"
+      },
+      "defence": "",
+      "revision": "782e65b00138b267b2a3382b14ea9bf639829b4b2aa6b260d3a29a537e56726d",
+      "novice": "knowledge",
+      "rule": "Must know the no-electricity notice must precede acceptance of a purchase offer; before listing or before deed are alternatives needing the rule, though 'before accepting an offer' is a moderately natural guess.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRNY-DIS-002": {
+      "mistakes": {
+        "0": "Thinks a defective deed is downgraded to a contract",
+        "2": "Thinks the notice is a condition of recording",
+        "3": "Thinks recording is delayed while the defect is cured"
+      },
+      "defence": "",
+      "revision": "7306f5b8a7f0dd8ed32217cd9ea0040bbfd3307b82bab56cdee9827e7366b197",
+      "novice": "knowledge",
+      "rule": "Must know failure to give the agricultural district notice does not bar recording.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRNY-DIS-003": {
+      "mistakes": {
+        "1": "Thinks the duty survives closing for a month",
+        "2": "Thinks signing the contract freezes the statement",
+        "3": "Remembers title transfer but not the earlier-occupancy rule"
+      },
+      "defence": "",
+      "revision": "f10f4cf9f9f87d103165fffc61119cd2667e015e0abac017849a05d9d484bd98",
+      "novice": "knowledge",
+      "rule": "Must know the duty to revise ends at title transfer or occupancy, whichever is earlier; 'title passes' is tempting and wrong.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRNY-DIS-004": {
+      "mistakes": {
+        "0": "Thinks an as-is clause removes the statutory duty",
+        "1": "Thinks an absent owner has nothing to disclose",
+        "2": "Thinks vacancy is treated like never inhabited"
+      },
+      "defence": "As-is and vacant houses are tempting exemptions; one must know the section 463 list to see only new uninhabited homes are there.",
+      "revision": "a1bee64043fe98c54b682dd7c446518f0ca3a38d688c3a8e4420ff5953842ebe",
+      "novice": "knowledge",
+      "rule": "Must know new never-occupied construction is exempt while as-is sales are not.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRNY-DIS-005": {
+      "mistakes": {
+        "0": "Thinks the lender's counsel handles buyer disclosures",
+        "1": "Knows the agent but uses the closing as the deadline",
+        "3": "Thinks the seller's lawyer carries the duty"
+      },
+      "defence": "",
+      "revision": "b80aebc140c7ed8a7c6a66c74eda7630836888386c2c5490912263e8f5620c5a",
+      "novice": "knowledge",
+      "rule": "Must know the seller's agent must inform the buyer before the contract is signed.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRNY-CON-001": {
+      "mistakes": {
+        "1": "Thinks being licensed when suing is what counts",
+        "2": "Thinks the license is tested when the listing starts",
+        "3": "Ties the claim to recording rather than when it arose"
+      },
+      "defence": "Each date is a plausible test of licensing; the statute picks when the cause of action arose.",
+      "revision": "b1710a67d1e007399258699fae4d1a75430f07181e54bc46f769f3958af5dd2d",
+      "novice": "knowledge",
+      "rule": "Must know the license must be held when the cause of action arose.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRNY-CON-002": {
+      "mistakes": {
+        "0": "Swaps the seller and buyer referral cutoffs",
+        "2": "Thinks a signed listing cuts off every referral fee",
+        "3": "Thinks no cutoff applies until an offer is accepted"
+      },
+      "defence": "The listing and the offer are both natural cutoffs; only section 442-l matches each one to seller or buyer referrals.",
+      "revision": "a46aab3b7f778bbe3a8c1458b733a69662dfcf8354e2bb8653ddd49f4b8ac31b",
+      "novice": "knowledge",
+      "rule": "Need to know whether the New York limit on new referral fees without reasonable cause, once a listing is signed and no offer is accepted, covers the seller side, the buyer side or both. Neither can be dropped since the stem presumes a bar, but the listing cue pulls toward Seller only and nothing in the wording settles it among the other three.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-CON-003": {
+      "mistakes": {
+        "1": "Uses a tenfold multiple",
+        "2": "Assumes ordinary double damages",
+        "3": "Assumes treble damages as in many consumer laws"
+      },
+      "defence": "Double and treble damages are more familiar; the fourfold ceiling comes only from section 442-e(3).",
+      "revision": "b757b392142e715dc3e110ff2c0170b38aef7cbee94141f30e800d6c8742ea75",
+      "novice": "knowledge",
+      "rule": "Must know the penalty is up to four times the amount received.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRNY-CON-004": {
+      "mistakes": {
+        "0": "Applies the exclusive right to sell explanation",
+        "1": "Thinks the finder alone earns the commission",
+        "2": "Thinks a split agreement must exist before anything is owed"
+      },
+      "defence": "A layperson expects one commission to one broker; the answer depends on the wording of the required explanation.",
+      "revision": "4fe836c319dfab71ae0bf0d18a2315e228a5b60c7fa560c4547d5c8d08de138e",
+      "novice": "knowledge",
+      "rule": "Must know New York's exclusive agency explanation says both the selling and listing brokers are owed.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRNY-CON-005": {
+      "mistakes": {
+        "0": "Confuses it with delayed-marketing listing choices",
+        "2": "Thinks owners must be given a say in which brokers show",
+        "3": "Thinks owners must be offered control of the split"
+      },
+      "defence": "All four are things an owner might want to control; only the regulation shows that offer submission is the required option.",
+      "revision": "a0bd8d324e13a3ba17f8191760cfac02ce6d37f30c49e17f2ae5516302825fab",
+      "novice": "knowledge",
+      "rule": "Must know the mandated MLS listing option on who presents negotiated offers.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRNY-CON-006": {
+      "mistakes": {
+        "1": "Remembers the older quarterly 90-day refresh",
+        "2": "Thinks a two-month refresh is allowed",
+        "3": "Thinks lists must be refreshed every two weeks"
+      },
+      "defence": "",
+      "revision": "130573e7ccf5c066e22bf51e2982ffb529b3050148ef4592cd1738313ebf74f3",
+      "novice": "knowledge",
+      "rule": "Must know the registry copy may be at most 31 days old; 14, 60 and 90 are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-CON-007": {
+      "mistakes": {
+        "0": "Confuses when the stay begins with when the lender learns of it",
+        "1": "Thinks a stay needs a judge's order like an injunction",
+        "2": "Thinks a trustee must first take charge"
+      },
+      "defence": "Stays elsewhere need an order or notice; knowing that this one arises from the petition is bankruptcy law.",
+      "revision": "2ed3bdae1496dc4dab4da8dd09f25bcc01c0a39dc3e9374840835b32c3dac3a2",
+      "novice": "knowledge",
+      "rule": "Must know the stay is automatic on filing of the petition.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRNY-TTL-001": {
+      "mistakes": {
+        "1": "Confuses loss to nature with property passing to the state",
+        "2": "Confuses loss of land with a structure crossing a line",
+        "3": "Confuses sudden loss with gradual addition by water"
+      },
+      "defence": "",
+      "revision": "153e8621da99fd653652708df53afec6f7c8009600e43cd92298a88cbac09123",
+      "novice": "knowledge",
+      "rule": "Must know avulsion is sudden change, accretion gradual.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRNY-TTL-002": {
+      "mistakes": {
+        "0": "Confuses it with a lien for unpaid work",
+        "1": "Reverses vendor and vendee, giving the seller's lien",
+        "2": "Thinks the buyer must first win a judgment"
+      },
+      "defence": "Vendor's and vendee's liens differ by one term; the holder of each must be known.",
+      "revision": "5bdea25f60056b3a6029d12c6fd23d08e1c34526193bff637040705e43298131",
+      "novice": "knowledge",
+      "rule": "Must know vendee means buyer; vendor's lien is the plausible confusion.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRNY-TITLE-004": {
+      "mistakes": {
+        "0": "Thinks an occupying cotenant pays the other for half the use",
+        "1": "Treats the occupier as an ordinary tenant of both owners",
+        "2": "Thinks a demand alone creates a rent debt"
+      },
+      "defence": "Fairness suggests half the rent; only the unity of possession rule gives no rent.",
+      "revision": "9a1895f3adb48cc020731bfd75fa19f635a93a0c93baeda3827e92c8fc6ba331",
+      "novice": "knowledge",
+      "rule": "Must know a cotenant in possession owes no rent absent ouster or agreement.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRNY-TITLE-006": {
+      "mistakes": {
+        "0": "Thinks a lease of months must be a month-to-month tenancy",
+        "2": "Thinks a term under a year cannot be for years",
+        "3": "Confuses a fixed ending with holding over"
+      },
+      "defence": "",
+      "revision": "2d80751fa9998d0a9e4054634a97cf1a95751ee4983b60d0b35906e2ee79f531",
+      "novice": "knowledge",
+      "rule": "Must know a fixed-end lease is an estate for years even when shorter than a year.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRNY-TITLE-019": {
+      "mistakes": {
+        "0": "Confuses a dispute over money with one over title",
+        "1": "Confuses dividing funds with dividing co-owned land",
+        "3": "Thinks the holder can enforce the parties' contract"
+      },
+      "defence": "All four are real property actions; the learner must know which one a neutral stakeholder uses.",
+      "revision": "82b3d578b8d52a6cd4d4ad699794515f003363da254807c85b3200bdfa3ea4e6",
+      "novice": "knowledge",
+      "rule": "Must know interpleader is the stakeholder's action; other actions are real property suits a beginner cannot rule out without knowing them.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRNY-COP-001": {
+      "mistakes": {
+        "0": "Assumes a two-thirds supermajority of units",
+        "1": "Remembers the 35 percent used in older eviction plans",
+        "2": "Applies the general rule for later noneviction plans"
+      },
+      "defence": "51 percent is the rule most learners remember; the 15 percent exception for small owner-occupied buildings must be known.",
+      "revision": "07a4612beab381ff610ce1c194d2da61c0019411b2783e8249387b49322feb20",
+      "novice": "knowledge",
+      "rule": "Must know the New York City noneviction-plan sales threshold and how it applies to a five-unit building with a sponsor-occupied unit; 15, 35, 51 and 67 percent all look plausible and order gives no clue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-COP-002": {
+      "mistakes": {
+        "0": "Overstates the matching period as a year",
+        "2": "Confuses the time to answer one notice with the whole period",
+        "3": "Thinks the first 90 days simply repeats"
+      },
+      "defence": "All four periods are believable and the stem's 90 days and the separate 15-day reply time both tempt; only the conversion rule gives six months.",
+      "revision": "6378fc97d831521096d5e0b948ebb85fba522fc3d349529f6e1b50fb4903bf86",
+      "novice": "knowledge",
+      "rule": "Must know the length of the post-exclusive-period right to match an outsider's contract in a post-June 15, 2019 NYC noneviction plan; all four durations are plausible (90 days echoes the stem, 15 days sounds like a matching window) and nothing in the stem points to one.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRNY-COP-003": {
+      "mistakes": {
+        "0": "Thinks renting from a condominium owner loses the warranty",
+        "1": "Thinks a subtenant has no protection",
+        "3": "Thinks a shareholder is an owner without a lease"
+      },
+      "defence": "",
+      "revision": "62228ab57b8d106dea2b7dd27d554a09c974ed83d118c82887b904ee438c1ffe",
+      "novice": "knowledge",
+      "rule": "Must know the warranty of habitability covers tenants including co-op shareholders but not condo owners; a condo owner has no landlord, which a beginner would need to understand.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRNY-FIN-001": {
+      "mistakes": {
+        "0": "Confuses a loan promise with a balance statement",
+        "2": "Confuses the lender's statement with the borrower's",
+        "3": "Confuses proof of payoff with a current balance"
+      },
+      "defence": "",
+      "revision": "74959fca290fb263824cdfaa757cf15f3a0fb4723283c2e53292fd330b9816f1",
+      "novice": "knowledge",
+      "rule": "Must know a mortgage reduction certificate is the borrower's signed balance statement while an estoppel certificate is the lender's; 'balance' hints at 'reduction' but estoppel is a strong rival.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRNY-FIN-005": {
+      "mistakes": {
+        "1": "Overstates the waiting period as ten days",
+        "2": "Uses the deadline that runs from the application",
+        "3": "Uses the Closing Disclosure count in calendar days"
+      },
+      "defence": "Three business days is the better-known figure; one must separate the application deadline from the consummation wait.",
+      "revision": "d71827dad8909d03cfc4ac898ea4a620b162f7ff988a28f9b51cdf0f8a64e163",
+      "novice": "knowledge",
+      "rule": "Must know the seven business day wait after the Loan Estimate, not the three day Closing Disclosure rule.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRNY-FIN-003": {
+      "mistakes": {
+        "0": "Thinks a flat amount cannot be a kickback",
+        "1": "Thinks rent is allowed however it is set",
+        "3": "Thinks a volume bonus is ordinary marketing pay"
+      },
+      "defence": "",
+      "revision": "8404e50bd16d8faba2a17202c51474b41e52a711c81640c0dfce42445380f317",
+      "novice": "knowledge",
+      "rule": "Must know RESPA allows only returns on ownership interest, not volume-tied or per-referral payments.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRNY-FIN-004": {
+      "mistakes": {
+        "1": "Thinks all government charges share one tolerance",
+        "2": "Thinks interest estimates have a 10 percent limit",
+        "3": "Thinks the lender's own fee may drift up to 10 percent"
+      },
+      "defence": "",
+      "revision": "161da680779a447201503c0c487cd91596436fcabc553c3ede687c4cc032820a",
+      "novice": "knowledge",
+      "rule": "Must know recording fees sit in the 10% tolerance group, unlike origination, transfer tax and prepaid interest.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRNY-FIN-002": {
+      "mistakes": {
+        "0": "Confuses many parcels with real and personal property together",
+        "2": "Confuses one loan on many lots with one loan around another",
+        "3": "Confuses lot releases with readvancing principal"
+      },
+      "defence": "",
+      "revision": "4502e66af0623659c2bc7360344a5b34d9cd35ca46fe930c71f618aa6331bd06",
+      "novice": "knowledge",
+      "rule": "Must know a blanket mortgage with release clauses covers many lots; other mortgage names are plausible to a beginner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-FIN-014": {
+      "mistakes": {
+        "0": "Thinks a higher recording fee restarts the wait",
+        "2": "Thinks any change in negotiated credits restarts the wait",
+        "3": "Thinks a higher amount due always restarts the wait"
+      },
+      "defence": "Bigger cash figures look more serious to a layperson; the three triggers are a closed list in the rule.",
+      "revision": "a924ae39431b754ff6943e4a227e0b3577a095b86be1bc7be041f6cf395ba303",
+      "novice": "knowledge",
+      "rule": "Must know the three triggers (APR, loan product, prepayment penalty) for a new waiting period.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRNY-FIN-019": {
+      "mistakes": {
+        "0": "Finds the indexed rate but ignores the cap",
+        "1": "Adds the cap to the index and forgets the margin",
+        "3": "Adds the margin to the current rate"
+      },
+      "defence": "Every wrong rate comes from a real step in the method; the cap must be applied to the current rate.",
+      "revision": "bede9f1df77ea02b7f9dcde07f726c39cfdf63bd9d957971fe4a52b99afab269",
+      "novice": "knowledge",
+      "rule": "Must know the new rate is index plus margin limited by the adjustment cap.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-FIN-020": {
+      "mistakes": {
+        "0": "Allows only one month of payments",
+        "1": "Allows a three-month reserve",
+        "2": "Treats half a year's bills as the cushion"
+      },
+      "defence": "One, two, three and six months are all natural reserves; the one-sixth limit is regulatory knowledge.",
+      "revision": "79629b14fb93a10edac165a02ed5e8b0005d0a98271ea0692453d296273a6143",
+      "novice": "knowledge",
+      "rule": "Must know the cushion cap is one sixth of annual disbursements.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRNY-VAL-001": {
+      "mistakes": {
+        "0": "Uses the actual age of 40 years",
+        "2": "Uses the 10 years left after the actual age",
+        "3": "Reports remaining life instead of depreciation"
+      },
+      "defence": "The options come from the stem's own figures; one must know that effective age governs.",
+      "revision": "9eaf6caa92cf18e2324c5c66fc0c57c18f7664689fff84c6fad498b474abeedc",
+      "novice": "knowledge",
+      "rule": "Must know depreciation is effective age over total life, ignoring actual age of 40.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRNY-VAL-002": {
+      "mistakes": {
+        "0": "Deducts mortgage payments to reach cash flow",
+        "1": "Deducts mortgage payments and ignores vacancy",
+        "2": "Deducts expenses but forgets vacancy"
+      },
+      "defence": "Each wrong figure is a correct subtraction of the wrong items; one must know debt service is left out.",
+      "revision": "cc6fdc2b08adbbb4a1b6729eea05bcb09df1133f7ae228afe440627a92300eb0",
+      "novice": "knowledge",
+      "rule": "Must know NOI excludes mortgage payments and subtracts vacancy and operating expenses.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRNY-VAL-003": {
+      "mistakes": {
+        "0": "Divides by 60 percent, misplacing the decimal of the rate",
+        "1": "Multiplies the saving by 6 instead of dividing by 6 percent",
+        "3": "Multiplies the saving by 60, misplacing the rate"
+      },
+      "defence": "",
+      "revision": "0dfe7a79e876d3acc5ce7a234b1be308b023e3eb4e5050299d4e0421ee9339f4",
+      "novice": "knowledge",
+      "rule": "One has to know to divide the income gain by the capitalization rate (9,000 / 0.06) and not multiply it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRNY-VALUE-001": {
+      "mistakes": {
+        "1": "Thinks buyers' attitudes are an outside influence",
+        "2": "Thinks any lost value is wear and tear",
+        "3": "Mixes up progression, where better neighbors raise a value, with the loss from overbuilding"
+      },
+      "defence": "",
+      "revision": "4b3161925ac72d1fbd466e39cdf04f94478b147b7a51f6b48b9183755d42cbd8",
+      "novice": "knowledge",
+      "rule": "One has to know that an over-improvement (superadequacy) whose cost the market does not repay is classed as functional obsolescence, not external obsolescence, physical deterioration or progression.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRNY-VALUE-003": {
+      "mistakes": {
+        "0": "Thinks value is fixed when the price is agreed",
+        "1": "Confuses the report date with the effective date",
+        "3": "Thinks value is stated as of the closing"
+      },
+      "defence": "",
+      "revision": "d97c2c1d3075e365e0d0a6ef85062e99eb8ecceab1cbbf9fb049051190314bec",
+      "novice": "knowledge",
+      "rule": "Must know the effective date is usually the inspection date; a beginner could be drawn to the contract date.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRNY-VALUE-015": {
+      "mistakes": {
+        "0": "Depreciates the land together with the building",
+        "1": "Leaves out the land value",
+        "3": "Depreciates only the land"
+      },
+      "defence": "Each wrong total applies the 20 percent to the wrong base; one must know land is not depreciated.",
+      "revision": "536b9d8316991645b32d30f1293fe0dc8f7a16616831e726bc605781d1c356bd",
+      "novice": "knowledge",
+      "rule": "Must know to depreciate only the replacement cost and then add land.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-VALUE-019": {
+      "mistakes": {
+        "0": "Reads a higher rate as a higher value",
+        "1": "Thinks value depends on income alone",
+        "3": "Thinks financing rather than the rate sets value"
+      },
+      "defence": "",
+      "revision": "dac331f1c14e2184139efc89afc72a609cd5e8b1392c3f1fe148f828c9aa7cb5",
+      "novice": "knowledge",
+      "rule": "Must know value equals income divided by the cap rate, so a higher rate lowers value.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRNY-VALUE-020": {
+      "mistakes": {
+        "0": "Uses the rent actually collected at the time of sale",
+        "1": "Uses the subject's rent for the comparable's multiplier",
+        "2": "Splits the difference between the two rents"
+      },
+      "defence": "Actual rent is the obvious choice since the sale really happened with it; the appraisal rule says otherwise.",
+      "revision": "eba019c782e2e4932ab07b9be083a497aea43952ccad0e29c0b4f302a2a74b78",
+      "novice": "knowledge",
+      "rule": "Must know whether a comparable's rent multiplier uses its market rent or its actual contract rent.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRNY-MTH-001": {
+      "mistakes": {
+        "0": "Leaves out principal, as in taxable income",
+        "2": "Deducts interest and depreciation, giving taxable income",
+        "3": "Deducts every item including depreciation"
+      },
+      "defence": "",
+      "revision": "9f6fb2a636a5887c5eaae3e7e814518dc98c7f7561fe15b6e84c2bb5ab217f6d",
+      "novice": "knowledge",
+      "rule": "Must know before-tax cash flow is NOI less interest and principal, ignoring depreciation.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-MTH-002": {
+      "mistakes": {
+        "1": "Forgets to add the reserves back",
+        "2": "Deducts principal and wrongly adds the reserves back",
+        "3": "Deducts the reserves a second time"
+      },
+      "defence": "",
+      "revision": "561924f810a1dfb94a4a6828f45d7934bdc25dca94fb790f17f4a6a8b8ba45af",
+      "novice": "knowledge",
+      "rule": "Must know taxable income deducts interest and depreciation but not principal, and reserves are added back.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRNY-MTH-003": {
+      "mistakes": {
+        "0": "Reports only the surplus over debt service, $30,000 of $120,000",
+        "1": "Divides yearly income by one month's payment",
+        "2": "Inverts the ratio, dividing debt by income"
+      },
+      "defence": "Only a learner who knows the ratio puts income over a full year of debt service avoids the inverted and monthly versions.",
+      "revision": "be686ff877923e8ee61b461df5bb966df6c6fd1eea37e44f71176a85e7cf6292",
+      "novice": "knowledge",
+      "rule": "One has to know DSCR is net operating income over annual debt service (150,000 / 120,000), with the monthly payments annualized.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRNY-MTH-004": {
+      "mistakes": {
+        "0": "Uses the 39-year nonresidential life",
+        "1": "Depreciates the land as well",
+        "3": "Uses 39 years and also depreciates the land"
+      },
+      "defence": "Each option is a clean calculation; the residential life and the land exclusion must both be known.",
+      "revision": "60b3388334c88ba2e2d7825ddca0fbc0674b5e51c0bcb48b5c318da30e942837",
+      "novice": "knowledge",
+      "rule": "Must know land is not depreciable and residential property uses 27.5 years.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRNY-TAX-001": {
+      "mistakes": {
+        "0": "Raises the assessed total by 60 percent",
+        "1": "Multiplies by the rate instead of dividing",
+        "2": "Divides by 40 percent, the shortfall from full value"
+      },
+      "defence": "Every figure is a neat use of 90 and 60; the direction of the equalization formula must be known.",
+      "revision": "7c11db4f9f6c77f202964c553470550092a30d38fe6b62069b81f75aa110be27",
+      "novice": "knowledge",
+      "rule": "Must know full value equals assessed value divided by the equalization rate as a percent.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRNY-TAX-002": {
+      "mistakes": {
+        "1": "Charges the tax on the whole price",
+        "2": "Tests the threshold on the residence alone",
+        "3": "Charges the tax on the store's share"
+      },
+      "defence": "",
+      "revision": "3452ac7cc067d8e74b2b47cdbc7c8731190ed652d0161666d62aa0e5df73b1ad",
+      "novice": "knowledge",
+      "rule": "Must know the mansion tax applies only to the residential portion's consideration and only at $1 million or more.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-TAX-003": {
+      "mistakes": {
+        "0": "Taxes the mortgage and not the cash",
+        "2": "Taxes the full $400,000 price",
+        "3": "Subtracts the cash from the mortgage and taxes the difference"
+      },
+      "defence": "",
+      "revision": "c7f09d225167fe1c8fc863631216dc315fa44b91c20d65bcd4c1575a21f7d405",
+      "novice": "knowledge",
+      "rule": "Must know the assumed mortgage is excluded from basic transfer tax consideration or included (here the taxable figure), then compute; each option matches a plausible base.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRNY-TAX-004": {
+      "mistakes": {
+        "0": "Thinks the tax waits for the annual return",
+        "1": "Borrows the 15-day filing period used for transfer tax",
+        "2": "Treats it as an ordinary quarterly estimate"
+      },
+      "defence": "Tax due with a return or a quarter is the normal expectation; tying payment to recording is specific to this form.",
+      "revision": "e1fffe83c7a4f4f8e8b30d71894c79a83222c9c23003d9cac058fe8150ad783a",
+      "novice": "knowledge",
+      "rule": "Must know estimated tax is paid at or before recording the deed.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRNY-TAX-005": {
+      "mistakes": {
+        "0": "Adds only 5 percent for combat service",
+        "1": "Stops at the basic wartime exemption",
+        "3": "Counts only the combat addition"
+      },
+      "defence": "",
+      "revision": "f1e56672e31b72f93c1144cac32741a18de390958027fff9520a68feb9b48a7d",
+      "novice": "knowledge",
+      "rule": "Must know the alternative veterans exemption percentages (15% wartime plus 10% combat zone).",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRNY-TAX-006": {
+      "mistakes": {
+        "0": "Overlooks the income phase-out",
+        "2": "Thinks the allowance ends entirely above $100,000",
+        "3": "Reports the reduction instead of what is left"
+      },
+      "defence": "$25,000 and $15,000 both appear in the working; the phase-out rule is needed to land on $10,000.",
+      "revision": "2a161300540f6fe545cbef4de5486fed7c1853a4b6d5c441929858ac59d69062",
+      "novice": "knowledge",
+      "rule": "Must know the $25,000 passive loss allowance phases out by half of AGI over $100,000.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRNY-FAI-001": {
+      "mistakes": {
+        "1": "Uses the 180 days known from employment complaints",
+        "2": "Uses the longer state complaint period",
+        "3": "Uses the limit for a private lawsuit"
+      },
+      "defence": "",
+      "revision": "9ebc3fa7e059f9b2544c23a2df09276e53fb51707c8db7b7b2ebc1ec41dde50f",
+      "novice": "knowledge",
+      "rule": "Must know the one year HUD filing limit versus two years for a lawsuit.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-FAI-002": {
+      "mistakes": {
+        "0": "Thinks a single investor-owned unit is too small to cover",
+        "1": "Thinks any single house is exempt",
+        "2": "Thinks owner occupancy exempts a building of any size"
+      },
+      "defence": "Two options have an owner living there; the size limit in the state exception decides between them.",
+      "revision": "c4fa13a2df6f71c7b1f38669852c9cfdbee4a33fc043f0da758686ef28ad3e79",
+      "novice": "knowledge",
+      "rule": "Must know which owner-occupied size is exempt from source of income protection (six units or more threshold details).",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRNY-FAI-003": {
+      "mistakes": {
+        "0": "Confuses marital with familial status",
+        "1": "Thinks disability was added only by the state",
+        "3": "Thinks national origin is only a state class"
+      },
+      "defence": "Familial and marital status sound alike; only a comparison of the two statutes separates them.",
+      "revision": "09fa52e8ea086045521403684faeefd73612ef334d4b500eaeb14f77ab7a6b02",
+      "novice": "knowledge",
+      "rule": "Must know federal law lists familial status but not marital status.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRNY-FAI-004": {
+      "mistakes": {
+        "0": "Applies the hardcopy acknowledgment rule to e-mail",
+        "1": "Knows the copy but not the retention period",
+        "2": "Mixes the hardcopy rule with a one-year period"
+      },
+      "defence": "Both the document and the period vary across the options; the rule for electronic delivery fixes each.",
+      "revision": "f660d445c4bd2c75c1224040c43e916da89ad42c073ee79dbb10caa20e6195f0",
+      "novice": "knowledge",
+      "rule": "Must know e-mail delivery requires keeping a copy for three years rather than a signed acknowledgment or one year.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRNY-FAI-005": {
+      "mistakes": {
+        "0": "Thinks the notice is a response to a complaint",
+        "1": "Thinks rentals trigger the fair housing notice",
+        "3": "Thinks only branch openings trigger display"
+      },
+      "defence": "Handling rentals or opening a branch are equally natural triggers; only 175.29(b) ties it to window postings.",
+      "revision": "2f5d0e28afce8df569960ce43573faba57b2cfe272c0a2b43d22c0505fe680b9",
+      "novice": "knowledge",
+      "rule": "Must know the window posting requirement is triggered by posting listings there; a beginner would not be certain among the triggers.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-FAI-006": {
+      "mistakes": {
+        "0": "Thinks a court finding makes revocation automatic",
+        "1": "Thinks a court's finding is inadmissible in licensing",
+        "2": "Thinks a first offense cannot be used"
+      },
+      "defence": "A conclusive finding sounds as likely as a presumptive one; the regulation settles the evidentiary weight.",
+      "revision": "2931eb6dec58b7cbec19c52c281f74af28d996087a952417c8dc767e0bb07d2c",
+      "novice": "knowledge",
+      "rule": "Must know a court discrimination finding is presumptive evidence of untrustworthiness.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRNY-FAI-007": {
+      "mistakes": {
+        "1": "Thinks a past listing bars new contact",
+        "2": "Thinks long ownership gives protection",
+        "3": "Thinks the zone itself bans contact with every owner"
+      },
+      "defence": "The zone's name suggests all owners are off limits; the statute limits it to those on the filed list.",
+      "revision": "84cd721b1d911c76a7f69c0db813b08dbd765043695dac65d9303bf0e3d2f0fa",
+      "novice": "knowledge",
+      "rule": "Must know the cease and desist list covers only owners who filed to be on it versus all in zone; the list option is guessable but the cease and desist versus nonsolicitation difference needs knowledge.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRNY-FAI-008": {
+      "mistakes": {
+        "0": "Thinks existing relationships are exempt",
+        "2": "Thinks untargeted flyers are not solicitation",
+        "3": "Thinks mail not addressed by name is allowed"
+      },
+      "defence": "",
+      "revision": "aa5693164775d97e658fb1bce09319a4fb593679cb204641b066c4b01bbf7420",
+      "novice": "knowledge",
+      "rule": "Must know a nonsolicitation order permits general advertising such as a citywide newspaper ad; a beginner may guess it as least targeted, but the rule decides among flyers and ads.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRNY-FAI-009": {
+      "mistakes": {
+        "0": "Thinks seller financing makes it a commercial sale",
+        "1": "Thinks a low price shows discrimination",
+        "3": "Thinks any professional help ends the exemption"
+      },
+      "defence": "An attorney and a broker are both professionals; the proviso treats them in opposite ways.",
+      "revision": "e0016204d5f7b10d28ba6a755a01a8ad0df31cd040a73c385c8f5c9b52a3d8ea",
+      "novice": "knowledge",
+      "rule": "Must know using a broker voids the single-family exemption; a beginner may guess it since it is the usual condition, but it is a real fact to recall.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRNY-FAI-010": {
+      "mistakes": {
+        "1": "Uses a simple majority or half of the units",
+        "2": "Uses 90 percent",
+        "3": "Applies the all-residents rule of 62-and-over housing"
+      },
+      "defence": "",
+      "revision": "7adc5b4e571a03cc2e60db937e567d79a71aac9f96c814e45c0327fe6e8f8edc",
+      "novice": "knowledge",
+      "rule": "Must know the 80 percent occupancy threshold.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-FAI-011": {
+      "mistakes": {
+        "0": "Confuses it with the 60 days to request reasons",
+        "1": "Confuses it with the Loan Estimate deadline",
+        "2": "Confuses it with the counteroffer period"
+      },
+      "defence": "Three days, 60 days and 90 days all exist in lending rules; the learner must match 30 to a completed application.",
+      "revision": "2e23ef68fe1aef2346d0bbe360371802ab773a61d6c04bcb391b58ddfd700f07",
+      "novice": "knowledge",
+      "rule": "Must know the 30 day notification rule for completed applications.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRNY-FAI-012": {
+      "mistakes": {
+        "0": "Applies the knowledge test used for third-party conduct",
+        "2": "Confuses vicarious liability with negligent supervision",
+        "3": "Thinks the broker must gain from the violation"
+      },
+      "defence": "",
+      "revision": "358dcb852cfa17e6d2cd5640154b34bf39d3dcf7b6cb3803a964a5ff35906416",
+      "novice": "knowledge",
+      "rule": "Must know vicarious liability needs only the agency relationship, not fault, profit or notice.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRNY-LEA-001": {
+      "mistakes": {
+        "1": "Reports the landlord's share",
+        "2": "Forgets the administrative charge",
+        "3": "Splits the interest evenly"
+      },
+      "defence": "",
+      "revision": "bc908cdfbdcf8133c23ab5731159a0b1c1af6be1c97e1146b0b3b89faf8259a5",
+      "novice": "knowledge",
+      "rule": "Must know the landlord keeps 1% of the deposit as an administrative fee, so tenant gets 3% minus 1%.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRNY-LEA-002": {
+      "mistakes": {
+        "0": "Assumes a 10 percent fee is allowed",
+        "1": "Assumes a 1 percent fee",
+        "3": "Takes 5 percent and ignores the $50 cap"
+      },
+      "defence": "The $90 answer uses the real percentage; one must know the lesser-of rule and its $50 cap.",
+      "revision": "44c91de554c60dc409382b5cbb12889b3e88e3b207de28bc1800475f3aaf985d",
+      "novice": "knowledge",
+      "rule": "Must know the cap is the lesser of $50 or 5 percent.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRNY-LEA-003": {
+      "mistakes": {
+        "1": "Overstates the longest notice period",
+        "2": "Uses the notice for a stay under one year",
+        "3": "Uses the notice for one to two years"
+      },
+      "defence": "30, 60 and 90 days are all real tiers of this rule; one must know that two or more years in place brings the longest.",
+      "revision": "eba09ef365fe13e6b4100c83b5b1e34f3361451149164ffe0ec62277097cf4c9",
+      "novice": "knowledge",
+      "rule": "One has to know New York's tiered nonrenewal notice: 90 days for occupancy of more than two years.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRNY-LEA-004": {
+      "mistakes": {
+        "0": "Thinks refusal of a sublet opens the right to assign",
+        "1": "Thinks a penalty of triple rent applies",
+        "3": "Thinks rent may be withheld as leverage"
+      },
+      "defence": "Self-help sounds improper to most people; only the sublet rule makes going ahead the lawful step.",
+      "revision": "3b4528cfed3994b6a484156275264d9448d71d9905f1235b2772e47419aa65f0",
+      "novice": "knowledge",
+      "rule": "Must know an unreasonable sublet refusal lets the tenant sublet anyway.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRNY-LEA-005": {
+      "mistakes": {
+        "0": "Assumes a generous two-month handover",
+        "2": "Assumes a common 30-day period",
+        "3": "Uses the period for returning a deposit at move-out"
+      },
+      "defence": "",
+      "revision": "f58bcb29bb146cce7af5629830efe6e787002aaf5f4f739f4b17252d9ec7d6f3",
+      "novice": "knowledge",
+      "rule": "Must know the five day turnover deadline for security deposits.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRNY-LND-001": {
+      "mistakes": {
+        "0": "Thinks interpretation is delegated by the locality",
+        "1": "Thinks the harder use variance needs a local grant",
+        "2": "Thinks area variances are only a local power"
+      },
+      "defence": "",
+      "revision": "7d1c7c9ded66d456c5bc258cc2ef7ae18947b3d1fdc1d47f38398deeaa07d894",
+      "novice": "knowledge",
+      "rule": "Must know special use permits are a delegated power, while variances and interpretation are inherent ZBA powers.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRNY-LND-002": {
+      "mistakes": {
+        "1": "Swaps the use and area variance tests",
+        "2": "Applies the use variance bar to every variance",
+        "3": "Thinks self-created hardship is only a factor for both"
+      },
+      "defence": "",
+      "revision": "e1067ef2db5d4c57c00eb0c9ac983661795fc3eea295e07f990ce2aaab3bb8bf",
+      "novice": "knowledge",
+      "rule": "Must know that in New York a self-created hardship by itself defeats a use variance but is only one balancing factor for an area variance; nothing in the stem points to that.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRNY-LND-003": {
+      "mistakes": {
+        "0": "Assumes two calendar weeks",
+        "2": "Assumes ten business days",
+        "3": "Borrows the three-business-day period common in lending"
+      },
+      "defence": "Three, five and ten business days are all usual professional deadlines; section 444-g fixes five.",
+      "revision": "211ae116e50fe1f9e5451b86103ad970b58b3fa0dc11616a656649a6ebb5b093",
+      "novice": "knowledge",
+      "rule": "Must know the five business day deadline for the inspection report.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRNY-PROP-024": {
+      "mistakes": {
+        "0": "Applies the remedy for breach of a covenant",
+        "1": "Thinks lost value becomes a lien",
+        "2": "Thinks the grantor may claim the wrongful gains"
+      },
+      "defence": "",
+      "revision": "495418661772f97671d17b64af3fcdb58cd96e669c251782d031266d3c010581",
+      "novice": "knowledge",
+      "rule": "One has to know that breaching a condition subsequent lets the grantor retake title, whereas breaching a covenant gives damages; the stem names the contrast but does not say which remedy goes with which.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRNY-PROP-011": {
+      "mistakes": {
+        "0": "Takes a quarter of the quarter",
+        "1": "Stops at the quarter-section",
+        "3": "Takes half of the whole section"
+      },
+      "defence": "",
+      "revision": "d6fb5276ce8ecd5ef992a80a1f4a1bf0bb04ef3c10cb64f790cd4a40746e4515",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres, then take a quarter and halve it to 80.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRNY-PROP-018": {
+      "mistakes": {
+        "0": "Confuses a right of use with a future estate",
+        "2": "Confuses a sole holder with sole ownership",
+        "3": "Thinks every easement benefits a parcel"
+      },
+      "defence": "Appurtenant and in gross are both easements; the missing benefited parcel only helps someone who knows the terms.",
+      "revision": "8c614064175eac81d29f25407752f4aa2c186a07286e592c06274fdb89597de7",
+      "novice": "knowledge",
+      "rule": "Must know an easement without a benefited parcel is in gross; appurtenant is the rival.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRNY-ENV-015": {
+      "mistakes": {
+        "0": "Applies the one-year limit for the whole inquiry",
+        "1": "Assumes a quarterly 90-day life",
+        "3": "Assumes a month-old inspection is the limit"
+      },
+      "defence": "",
+      "revision": "1ac5993fb5fc53822667683f182693bf7e109c39a5d489ec273867f1ab53c862",
+      "novice": "knowledge",
+      "rule": "Must know the site visit must be within 180 days; other periods are plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRNY-ENV-006": {
+      "mistakes": {
+        "0": "Thinks one year of records is enough",
+        "2": "Assumes a five-year federal retention period",
+        "3": "Uses the seven years often advised for tax records"
+      },
+      "defence": "One, five and seven years are all familiar retention periods; the lead rule's three years must be known.",
+      "revision": "5597f23db0a3b3e8fb26f4c6d4b7403daf686c3fa369d0cb2c347d12c234601c",
+      "novice": "knowledge",
+      "rule": "Must know the three year retention period.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRNY-ENV-014": {
+      "mistakes": {
+        "0": "Overlooks that this defense needs no reason to know",
+        "2": "Thinks a neighbor-type protection covers the contaminated parcel",
+        "3": "Confuses an acquiring investor with a lender holding a lien"
+      },
+      "defence": "All four are real liability protections; knowing which survives knowledge of contamination is the tested point.",
+      "revision": "07a835bc35b5b98955209c7362b614d29017d1bf8ba590c8abce923f1f074154",
+      "novice": "knowledge",
+      "rule": "Must know only the bona fide prospective purchaser defense survives knowledge; 'prospective purchaser' is a hint but innocent landowner is a rival.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRNY-ENV-024": {
+      "mistakes": {
+        "0": "Leaves the connected piping out",
+        "1": "Measures the contents instead of the capacity",
+        "2": "Confuses size with activity"
+      },
+      "defence": "",
+      "revision": "c6bf7794495d18d74d961a599f18ee330ce0b55fbe98df187385106801fb851d",
+      "novice": "knowledge",
+      "rule": "Must know the underground storage tank definition includes connected underground piping.",
+      "pick": 0,
+      "why": "G"
+    }
+  }
+}

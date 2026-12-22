@@ -8051,6 +8051,101 @@
         "arSkin": "Skin Care & Services",
         "arNails": "Nail Care & Services"
       }
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "idBase": 10946650,
+      "examLabel": "Nevada Cosmetologist Theory & Law Tests",
+      "fullName": "Nevada Cosmetologist theory and state law tests",
+      "total": 125,
+      "general": 7,
+      "passPct": 75,
+      "blueprint": {
+        "nvSafety": 28,
+        "nvTrichology": 5,
+        "nvShampoo": 4,
+        "nvStyling": 5,
+        "nvCutting": 9,
+        "nvColor": 14,
+        "nvWaving": 12,
+        "nvRelaxing": 12,
+        "nvSkin": 5,
+        "nvNails": 6,
+        "nvLaw": 25
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the February 2026 Nevada candidate handbook from Pearson VUE, NRS 644A and NAC 644A. Independent practice, unaffiliated with the board or Pearson VUE.",
+      "trainingCovers": "Nevada law, safety and sanitation, hair structure, scalp care, cutting and styling, haircolor, perms and relaxers, skin and nails",
+      "setNames": {
+        "1": "Nevada State Law",
+        "2": "Safety & Sanitation",
+        "3": "Hair, Scalp, Cutting & Color",
+        "4": "Perms, Relaxers, Skin & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "nvLaw"
+        ],
+        "2": [
+          "nvSafety"
+        ],
+        "3": [
+          "nvTrichology",
+          "nvShampoo",
+          "nvStyling",
+          "nvCutting",
+          "nvColor"
+        ],
+        "4": [
+          "nvWaving",
+          "nvRelaxing",
+          "nvSkin",
+          "nvNails"
+        ]
+      },
+      "heroLead": "Practice the 100-question theory test and the 25-question Nevada law test. The real theory test allows 2 hours and adds 20 unscored questions. The law test allows 30 minutes.",
+      "testsHeading": "Combined practice with 125 questions",
+      "passLine": "You need 75% on each test, theory and state law.",
+      "statePapers": [
+        {
+          "label": "Theory",
+          "minutes": 120,
+          "categories": [
+            "nvSafety",
+            "nvTrichology",
+            "nvShampoo",
+            "nvStyling",
+            "nvCutting",
+            "nvColor",
+            "nvWaving",
+            "nvRelaxing",
+            "nvSkin",
+            "nvNails"
+          ]
+        },
+        {
+          "label": "Nevada State Law",
+          "minutes": 30,
+          "categories": [
+            "nvLaw"
+          ]
+        }
+      ],
+      "note": "Nevada Cosmetologist, Pearson VUE candidate handbook stamped rev 02/2026: theory test of 100 scored items plus 20 pretest, 2 hours, 75%; separate state law test of 25 scored items, 30 minutes, 75%. Nevada's own outline, not NIC. The outline gives ranges, and the counts are Tigertest's choice inside them. No outline is published for the law test. The practical exam is not modelled. 7 adapted national items and 118 new items. Category labels needed: nvSafety Rules, Regulations & Safety, nvTrichology Trichology, nvShampoo Shampoo & Scalp Analysis, nvStyling Styling, nvCutting Haircutting, nvColor Haircolor & Lightening, nvWaving Permanent Waving, nvRelaxing Chemical Straightening & Relaxing, nvSkin Esthetics, nvNails Nails, nvLaw Nevada State Law. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "categoryLabels": {
+        "nvSafety": "Rules, Regulations & Safety",
+        "nvTrichology": "Trichology",
+        "nvShampoo": "Shampoo & Scalp Analysis",
+        "nvStyling": "Styling",
+        "nvCutting": "Haircutting",
+        "nvColor": "Haircolor & Lightening",
+        "nvWaving": "Permanent Waving",
+        "nvRelaxing": "Chemical Straightening & Relaxing",
+        "nvSkin": "Esthetics",
+        "nvNails": "Nails",
+        "nvLaw": "Nevada State Law"
+      }
     }
   ],
   "esthetician": [
@@ -8676,6 +8771,191 @@
       "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 75 questions",
       "note": "Alabama Esthetician, PSI National Esthetician Theory, Alabama Esthetician Test Taker Guide V1.1 effective 6/18/26, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 27 shared items and 48 separate items, 15 of them on Ala. Admin. Code 250-X-3-.02 or 250-X-7-.05. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "idBase": 10531000,
+      "examLabel": "Arkansas Aesthetician Written Exam",
+      "fullName": "Arkansas Aesthetician written exam",
+      "total": 115,
+      "general": 46,
+      "passPct": null,
+      "blueprint": {
+        "arEstLaw": 15,
+        "arEstInfection": 14,
+        "arEstScience": 41,
+        "arEstFacials": 27,
+        "arEstServices": 18
+      },
+      "vendor": "Prov",
+      "sourceLine": "Based on the Arkansas cosmetology law (Ark. Code Title 17, Chapter 26), the Rules for Cosmetology and Body Art in Arkansas (17 CAR Part 54) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Arkansas Department of Health, NIC or Prov.",
+      "trainingCovers": "Arkansas law, infection control, skin science, facials, makeup and hair removal",
+      "setNames": {
+        "1": "Arkansas State Law",
+        "2": "Scientific Concepts",
+        "3": "Facials & Skin Analysis",
+        "4": "Makeup & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "arEstLaw"
+        ],
+        "2": [
+          "arEstInfection",
+          "arEstScience"
+        ],
+        "3": [
+          "arEstFacials"
+        ],
+        "4": [
+          "arEstServices"
+        ]
+      },
+      "heroLead": "115 scored questions cover 100 national theory questions and 15 Arkansas law questions. The real exam adds 10 unscored pilot questions.",
+      "testsHeading": "Full practice exam with 115 questions",
+      "note": "Arkansas Esthetics and State Law written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026), section 5.4: 125 questions, 10 unscored pilot items, passing score 70. The bulletin states no time limit for this exam. Practice matches the 115 scored topic counts (Scientific Concepts 55, Skin Care and Services 45, State Law 15); each national area is split into two practice categories. 46 national items and 69 items written for this form. Written practice only.",
+      "passLine": "Practice shows raw scores. The real exam requires a passing score of 70.",
+      "categoryLabels": {
+        "arEstLaw": "Arkansas State Law",
+        "arEstInfection": "Infection Control & Safety",
+        "arEstScience": "Skin Science & Anatomy",
+        "arEstFacials": "Facials & Skin Analysis",
+        "arEstServices": "Makeup & Hair Removal"
+      }
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "idBase": 13988150,
+      "examLabel": "Nevada Esthetician Theory & Law Tests",
+      "fullName": "Nevada Esthetician theory and state law tests",
+      "total": 100,
+      "general": 18,
+      "passPct": 75,
+      "blueprint": {
+        "nvEstSafety": 24,
+        "nvEstScience": 12,
+        "nvEstFacials": 15,
+        "nvEstHairRemoval": 12,
+        "nvEstMakeup": 8,
+        "nvEstElectricity": 4,
+        "nvLaw": 25
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the February 2026 Nevada candidate handbook from Pearson VUE, NRS 644A and NAC 644A. Independent practice, unaffiliated with the board or Pearson VUE.",
+      "trainingCovers": "Nevada law, safety and sanitation, skin science, facials, electrotherapy, hair removal and makeup",
+      "setNames": {
+        "1": "Nevada State Law",
+        "2": "Safety & Sanitation",
+        "3": "Skin Science, Facials & Electrotherapy",
+        "4": "Hair Removal & Makeup"
+      },
+      "setCategories": {
+        "1": [
+          "nvLaw"
+        ],
+        "2": [
+          "nvEstSafety"
+        ],
+        "3": [
+          "nvEstScience",
+          "nvEstFacials",
+          "nvEstElectricity"
+        ],
+        "4": [
+          "nvEstHairRemoval",
+          "nvEstMakeup"
+        ]
+      },
+      "heroLead": "Practice the 75-question theory test and the 25-question Nevada law test. The real theory test allows 90 minutes and adds 10 unscored questions. The law test allows 30 minutes.",
+      "testsHeading": "Combined practice with 100 questions",
+      "passLine": "You need 75% on each test, theory and state law.",
+      "statePapers": [
+        {
+          "label": "Theory",
+          "minutes": 90,
+          "categories": [
+            "nvEstSafety",
+            "nvEstScience",
+            "nvEstFacials",
+            "nvEstHairRemoval",
+            "nvEstMakeup",
+            "nvEstElectricity"
+          ]
+        },
+        {
+          "label": "Nevada State Law",
+          "minutes": 30,
+          "categories": [
+            "nvLaw"
+          ]
+        }
+      ],
+      "note": "Nevada Esthetician, Pearson VUE candidate handbook stamped rev 02/2026: theory test of 75 scored items plus 10 pretest, 90 minutes, 75%; separate state law test of 25 scored items, 30 minutes, 75%. Nevada's own outline, not NIC. The outline gives ranges, and the counts are Tigertest's choice inside them. No outline is published for the law test. The practical exam is not modelled. 18 shared items and 82 separate items, 38 of them on Nevada law or Board regulations. Dashboard: four training sets (24, 31, 20 and 25 questions), three short tests and the full exam, eight steps.",
+      "categoryLabels": {
+        "nvEstSafety": "Rules, Regulations & Safety",
+        "nvEstScience": "Esthetic Science & Skin Analysis",
+        "nvEstFacials": "Facials",
+        "nvEstHairRemoval": "Hair Removal",
+        "nvEstMakeup": "Makeup",
+        "nvEstElectricity": "Electricity & Electrotherapy",
+        "nvLaw": "Nevada State Law"
+      }
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "idBase": 19746450,
+      "examLabel": "Kansas Esthetician Theory",
+      "fullName": "Kansas esthetics written theory exam",
+      "total": 100,
+      "general": 12,
+      "passPct": 75,
+      "blueprint": {
+        "ksEstLaw": 25,
+        "ksEstSafety": 40,
+        "ksEstTools": 6,
+        "ksEstChemistry": 6,
+        "ksEstAnatomy": 2,
+        "ksEstServices": 21
+      },
+      "vendor": "National Testing Network",
+      "sourceLine": "Based on the July 2026 Kansas esthetics bulletin from National Testing Network, Kansas statutes and rules, and open federal and textbook sources. Independent practice, unaffiliated with National Testing Network or the Kansas Board of Cosmetology.",
+      "trainingCovers": "Kansas law, safety and infection control, tools, chemistry, anatomy and skin care services",
+      "setNames": {
+        "1": "Kansas Law",
+        "2": "Safety & Infection Control",
+        "3": "Tools, Chemistry & Anatomy",
+        "4": "Skin Care & Services"
+      },
+      "setCategories": {
+        "1": [
+          "ksEstLaw"
+        ],
+        "2": [
+          "ksEstSafety"
+        ],
+        "3": [
+          "ksEstTools",
+          "ksEstChemistry",
+          "ksEstAnatomy"
+        ],
+        "4": [
+          "ksEstServices"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real written theory exam has 100 questions and allows 2 hours.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Kansas Esthetics Written Theory, National Testing Network bulletin revised July 2026: 100 questions in 2 hours, pass at 75%, 25% on Kansas law. Kansas's own outline, not NIC. Practice matches the outline percentages. The separate Written Practical exam (125 questions) is not modelled. 12 shared items and 88 separate items, 48 of them on Kansas statutes or rules. Dashboard: four training sets (25, 40, 14 and 21 questions), three short tests and the full exam, eight steps.",
+      "categoryLabels": {
+        "ksEstLaw": "Kansas Laws & Regulations",
+        "ksEstSafety": "Safety, Sanitation & Infection Control",
+        "ksEstTools": "Implements, Tools & Equipment",
+        "ksEstChemistry": "Product Knowledge & Chemistry",
+        "ksEstAnatomy": "Anatomy & Physiology",
+        "ksEstServices": "Skin Care & Services"
+      }
     }
   ],
   "barber": [
@@ -9977,6 +10257,141 @@
         }
       ],
       "passLine": "Each of the three exams requires 75%."
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "idBase": 11745150,
+      "examLabel": "Arkansas Nail Technician Written Exam",
+      "fullName": "Arkansas Nail Technology written exam",
+      "total": 115,
+      "general": 10,
+      "passPct": null,
+      "blueprint": {
+        "arNailLaw": 15,
+        "arNailInfection": 15,
+        "arNailAnatomy": 15,
+        "arNailChemistry": 10,
+        "arNailClientCare": 9,
+        "arNailTools": 13,
+        "arNailManiPedi": 18,
+        "arNailEnhance": 20
+      },
+      "categoryLabels": {
+        "arNailLaw": "Arkansas State Law",
+        "arNailInfection": "Infection Control and Safety",
+        "arNailAnatomy": "Anatomy and Physiology",
+        "arNailChemistry": "Chemistry of Nail Products",
+        "arNailClientCare": "Pre-Service and Post-Service",
+        "arNailTools": "Nail Service Tools",
+        "arNailManiPedi": "Manicure and Pedicure Services",
+        "arNailEnhance": "Nail Enhancements"
+      },
+      "vendor": "Prov",
+      "sourceLine": "Based on the Arkansas cosmetology law (Ark. Code Title 17, Chapter 26), the Rules for Cosmetology and Body Art in Arkansas and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Arkansas Department of Health, NIC or Prov.",
+      "trainingCovers": "Arkansas law, scientific concepts, tools, manicures, pedicures and enhancements",
+      "setNames": {
+        "1": "Arkansas State Law",
+        "2": "Scientific Concepts",
+        "3": "Client Care, Tools & Manicures",
+        "4": "Nail Enhancements"
+      },
+      "setCategories": {
+        "1": [
+          "arNailLaw"
+        ],
+        "2": [
+          "arNailInfection",
+          "arNailAnatomy",
+          "arNailChemistry"
+        ],
+        "3": [
+          "arNailClientCare",
+          "arNailTools",
+          "arNailManiPedi"
+        ],
+        "4": [
+          "arNailEnhance"
+        ]
+      },
+      "heroLead": "115 scored questions cover 100 national theory questions and 15 Arkansas law questions. The real exam adds 10 unscored pilot questions.",
+      "testsHeading": "Full practice exam with 115 questions",
+      "note": "Arkansas Nail Technology 2025 written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 125 questions, 10 unscored pilot items. The bulletin states no time limit or passing score for this exam. Practice matches the 115 scored topic counts (Scientific Concepts 40, Nail Technology Procedures 60, State Law 15), split by the NIC nail technology outline. 10 adapted national items and 105 items written for this form. Written practice only.",
+      "passLine": "Practice shows raw scores. Arkansas rules require a grade of 70 on the written examination."
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "idBase": 10391600,
+      "examLabel": "Nevada Nail Technologist Theory and Law",
+      "fullName": "Nevada nail technologist theory and state law tests",
+      "total": 75,
+      "general": 6,
+      "passPct": 75,
+      "blueprint": {
+        "nvNailSafety": 18,
+        "nvNailStructure": 9,
+        "nvNailServices": 16,
+        "nvNailEnhance": 7,
+        "nvLaw": 25
+      },
+      "categoryLabels": {
+        "nvNailSafety": "Rules, Regulations and Safety",
+        "nvNailStructure": "Nail Structure and Analysis",
+        "nvNailServices": "Manicures and Pedicures",
+        "nvNailEnhance": "Nail Enhancements",
+        "nvLaw": "Nevada State Law"
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the February 2026 Pearson VUE Nevada candidate handbook, Nevada law (NRS 644A) and the Nevada State Board of Cosmetology regulations (NAC 644A). Independent practice, unaffiliated with Pearson VUE or the Board.",
+      "trainingCovers": "safety, nail structure, manicures, pedicures, enhancements and Nevada law",
+      "setNames": {
+        "1": "Rules, Regulations & Safety",
+        "2": "Nail Structure & Analysis",
+        "3": "Manicures & Pedicures",
+        "4": "Nail Enhancements",
+        "5": "Nevada State Law"
+      },
+      "setCategories": {
+        "1": [
+          "nvNailSafety"
+        ],
+        "2": [
+          "nvNailStructure"
+        ],
+        "3": [
+          "nvNailServices"
+        ],
+        "4": [
+          "nvNailEnhance"
+        ],
+        "5": [
+          "nvLaw"
+        ]
+      },
+      "heroLead": "Practice the 50-question theory test and the 25-question Nevada law test. The real theory test allows 90 minutes and adds 10 unscored questions. The law test allows 30 minutes.",
+      "testsHeading": "Combined practice with 75 questions",
+      "passLine": "You need 75% on each test, theory and state law.",
+      "statePapers": [
+        {
+          "label": "Theory",
+          "minutes": 90,
+          "categories": [
+            "nvNailSafety",
+            "nvNailStructure",
+            "nvNailServices",
+            "nvNailEnhance"
+          ]
+        },
+        {
+          "label": "Nevada State Law",
+          "minutes": 30,
+          "categories": [
+            "nvLaw"
+          ]
+        }
+      ],
+      "note": "Nevada Nail Technologist, Pearson VUE handbook 202900 rev 02/2026: theory (NV-NT) 50 scored plus 10 unscored in 1 hour 30 minutes, and state law (NV-LAW) 25 scored in 30 minutes. 75% to pass each. Practice combines both, with theory counts chosen inside the outline ranges, and omits pretest items and the practical exam. 6 shared items and 69 items written for this form, 42 of the 75 on Nevada law or regulations. Dashboard: five training sets (18, 9, 16, 7 and 25 questions), three short tests and the full exam, nine steps."
     }
   ],
   "realestatebroker": [
@@ -10200,6 +10615,172 @@
         "rebTitle": "Ownership, Title & Conveyance",
         "rebValue": "Valuation & Appraisal",
         "rebFinance": "Financing & Settlement"
+      }
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "idBase": 12333300,
+      "examLabel": "New York Broker",
+      "fullName": "New York real estate broker exam",
+      "total": 100,
+      "general": 10,
+      "passPct": 70,
+      "passIsTarget": true,
+      "blueprint": {
+        "rebNYLicense": 10,
+        "rebNYOffice": 8,
+        "rebNYAdvertising": 5,
+        "rebAgency": 4,
+        "rebNYDisclosure": 5,
+        "rebNYContracts": 7,
+        "rebTitle": 5,
+        "rebNYCoops": 3,
+        "rebFinance": 8,
+        "rebValue": 8,
+        "rebMath": 4,
+        "rebNYTaxes": 6,
+        "rebNYFairHousing": 12,
+        "rebNYLeases": 5,
+        "rebNYLandUse": 3,
+        "rebProperty": 3,
+        "rebEnvironment": 4
+      },
+      "vendor": "New York Department of State",
+      "sourceLine": "Source-checked practice on the New York 152-hour broker curriculum and current license law. Not affiliated with the New York Department of State; confirm rules in official materials.",
+      "passLine": "New York reports only pass or fail and does not publish the pass mark. 70% is our practice target.",
+      "trainingCovers": "New York license law, brokerage offices, contracts, taxes and fair housing",
+      "setNames": {
+        "1": "New York License Law & Brokerage Office",
+        "2": "Agency, Disclosure, Contracts & Title",
+        "3": "Finance, Value, Math & Taxes",
+        "4": "Fair Housing, Leases, Land & Property"
+      },
+      "setCategories": {
+        "1": [
+          "rebNYLicense",
+          "rebNYOffice",
+          "rebNYAdvertising"
+        ],
+        "2": [
+          "rebAgency",
+          "rebNYDisclosure",
+          "rebNYContracts",
+          "rebTitle",
+          "rebNYCoops"
+        ],
+        "3": [
+          "rebFinance",
+          "rebValue",
+          "rebMath",
+          "rebNYTaxes"
+        ],
+        "4": [
+          "rebNYFairHousing",
+          "rebNYLeases",
+          "rebNYLandUse",
+          "rebProperty",
+          "rebEnvironment"
+        ]
+      },
+      "heroLead": "New York license law, office supervision, escrow, taxes and fair housing.",
+      "testsHeading": "Full-length practice exam · 100 questions weighted to the 152-hour curriculum",
+      "note": "New York publishes no question count, item weights or pass mark. 100 items and 70% are practice choices; topic counts follow the 77 salesperson and 75 broker course hours. Official time is 150 minutes. 10 adapted national items and 90 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck laws effective January 1, 2027.",
+      "categoryLabels": {
+        "rebNYLicense": "New York: Licensing and Discipline",
+        "rebNYOffice": "New York: Running a Brokerage Office",
+        "rebNYAdvertising": "New York: Advertising and Teams",
+        "rebAgency": "Contracts & Agency",
+        "rebNYDisclosure": "New York: Seller and Agent Disclosures",
+        "rebNYContracts": "New York: Listings, Compensation and Business Law",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebNYCoops": "New York: Co-ops and Condominiums",
+        "rebFinance": "Financing & Settlement",
+        "rebValue": "Valuation & Appraisal",
+        "rebMath": "Real Estate Calculations",
+        "rebNYTaxes": "New York: Taxes and Assessments",
+        "rebNYFairHousing": "New York: Fair Housing and Fair Lending",
+        "rebNYLeases": "New York: Leases and Property Management",
+        "rebNYLandUse": "New York: Construction and Land Use",
+        "rebProperty": "Real Property Characteristics",
+        "rebEnvironment": "Disclosures & Environmental Issues"
+      }
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 10440500,
+      "examLabel": "Virginia Broker",
+      "fullName": "Virginia real estate broker exam",
+      "total": 125,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 9,
+        "rebTitle": 7,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebVALicense": 13,
+        "rebVAEscrow": 7,
+        "rebVADisclosure": 7,
+        "rebVAAgency": 12,
+        "rebVAFair": 6,
+        "rebVAActs": 5
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Virginia broker outlines (bulletin revised Feb 2026) and current Virginia law. Not affiliated with the Virginia Real Estate Board or PSI; confirm rules in official Board materials.",
+      "passLine": "The real exam needs 60 of 80 national points and 38 of 50 Virginia answers, each part passed on its own.",
+      "trainingCovers": "Virginia law and national broker topics",
+      "setNames": {
+        "1": "Virginia License Law & Escrow",
+        "2": "Virginia Agency, Disclosure & Fair Housing",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebVALicense",
+          "rebVAEscrow"
+        ],
+        "2": [
+          "rebVAAgency",
+          "rebVADisclosure",
+          "rebVAFair",
+          "rebVAActs"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "75 national and 50 Virginia items, the question counts in the PSI bulletin (revised 2/18/2026). The national part is worth 80 points because some questions score up to two; that is not modelled. 22 adapted national items and 103 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebVALicense": "Virginia: Licensing and Supervision",
+        "rebVAEscrow": "Virginia: Escrow Accounts",
+        "rebVADisclosure": "Virginia: Disclosures and Advertising",
+        "rebVAAgency": "Virginia: Agency",
+        "rebVAFair": "Virginia: Fair Housing",
+        "rebVAActs": "Virginia: Specific Acts"
       }
     }
   ]

@@ -13,3 +13,5 @@ import "./states/nailtech-va";
 import "./states/nailtech-nj";
 import "./states/nailtech-ky";
 import "./states/nailtech-mn";
+import "./states/nailtech-ar";
+import "./states/nailtech-nv";

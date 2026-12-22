@@ -344,14 +344,14 @@
     },
     "REBRCT-AGENCY-042": {
       "mistakes": {
-        "0": "The learner uses the shorter period for oral contracts.",
-        "1": "The learner uses the four-year period for sales of goods.",
-        "3": "The learner assumes written land contracts get a longer ten-year period."
+        "0": "The reader applies Connecticut's limit for unperformed oral contracts to a signed written one.",
+        "1": "The reader applies the four-year limit for sales of goods to a sale of land.",
+        "3": "The reader thinks contracts about land get a longer period than ordinary written contracts."
       },
       "defence": "",
-      "revision": "174a67268b297e4ba6dc1d4748814a33b707dddd2dd94d46b7e3d9490e023188",
+      "revision": "f10126c5b4f56884259bcb2590be8a690d8596f5ba60feedc3548358c3885459",
       "novice": "knowledge",
-      "rule": "Must know Connecticut's six-year limit for written contracts.",
+      "rule": "Must know Connecticut's limitation period for suit on a written contract; all four year counts are plausible.",
       "pick": 0,
       "why": "G"
     },
@@ -474,16 +474,16 @@
     },
     "REBRCT-AGENCY-048": {
       "mistakes": {
-        "0": "The learner applies the rule that death ends an agency to a lease.",
-        "1": "The learner thinks an unrecorded lease over one year binds nobody, not just outsiders.",
-        "2": "The learner thinks an unrecorded long lease is good for the one year that needs no recording."
+        "0": "The reader believes a lease is a personal agreement that dies with the landlord, as an agency or a license would.",
+        "1": "The reader knows leases over one year must be recorded but thinks an unrecorded one is void against everyone, heirs included.",
+        "2": "The reader thinks an unrecorded long lease is cut down to the one-year term that needs no recording, even against the landlord's heirs."
       },
-      "defence": "",
+      "defence": "The options show that recording and heirs matter but not which way the rule runs: B states a real recording rule just as firmly, and only someone who knows section 47-19 excepts heirs can reject it.",
       "revision": "a06fd2605f377549233e284954f92b6238419dba845f022c121bf178221e3d9f",
       "novice": "knowledge",
-      "rule": "One has to know that in Connecticut recording of a lease over one year protects against third parties only, while heirs stay bound.",
-      "pick": 1,
-      "why": "S"
+      "rule": "Must know that an unrecorded lease over one year still binds the lessor and heirs, with recording protecting only against third parties.",
+      "pick": 3,
+      "why": "K"
     },
     "REBRCT-AGENCY-049": {
       "mistakes": {
@@ -500,16 +500,16 @@
     },
     "REBRCT-AGENCY-050": {
       "mistakes": {
-        "0": "The learner looks only at the ten-month length and misses that a renewal option triggers recording.",
-        "1": "The learner looks only at the ten-month length and misses that a purchase option triggers recording.",
-        "3": "The learner thinks recording matters only for options or for leases of several years."
+        "0": "The reader looks only at the ten-month term and misses that a renewal option alone brings the lease under the recording rule.",
+        "1": "The reader thinks a buyer always inherits existing tenants, whether or not the lease was recorded or known.",
+        "3": "The reader reaches the right result from a wrong threshold, thinking the line is six months when it is one year."
       },
       "defence": "",
-      "revision": "695d39763efc3d6654598cffb0b75f7c8fbffc91e6ef920f7ef88bf8e970add6",
+      "revision": "59b4ed887d6b339fedebc86e907e7af034e069d057c20316eae920a67cf7a75e",
       "novice": "knowledge",
-      "rule": "Must know which leases need recording to bind a purchaser (term over one year or renewal or purchase options).",
-      "pick": 1,
-      "why": "S"
+      "rule": "Must know Connecticut's lease recording threshold (over one year) and how it treats a ten-month lease with a renewal option; both yes and no have credible reasons.",
+      "pick": 0,
+      "why": "K"
     },
     "REBRCT-AGENCY-016": {
       "mistakes": {
@@ -630,16 +630,16 @@
     },
     "REBRCT-AGENCY-054": {
       "mistakes": {
-        "0": "The learner thinks a commission is never earned until closing.",
-        "1": "The learner thinks a refused sale limits the broker to its costs.",
-        "2": "The learner thinks the loss is shared when a seller changes her mind."
+        "0": "The reader confuses when a commission is usually paid, at closing, with when it is earned.",
+        "1": "The reader thinks a buyer is not able to purchase, and so nothing is earned, until a lender commits.",
+        "2": "The reader thinks a signed sale contract is always needed, even when the buyer meets the terms the seller already set in the listing."
       },
-      "defence": "Most beginners believe that no closing means no fee. The ready, willing and able rule has to be known to choose the full commission.",
-      "revision": "9742c174b652ba1d7d7b9130d95a473b01e5e55fe70825d94f5b61a33fdf6a58",
+      "defence": "The options are four ordinary milestones of a sale, and everyday experience points to closing; picking the earliest one takes knowledge of the ready, willing and able rule.",
+      "revision": "db40e99ae53fcc53c04855ea044613a3229dcfa4f1857e2b69cebc2f3d5f0f4a",
       "novice": "knowledge",
-      "rule": "Must know commission is earned on producing a ready, willing and able buyer.",
+      "rule": "Must know the default rule that commission is earned on producing a ready, willing and able buyer; closing and acceptance are tempting alternatives.",
       "pick": 3,
-      "why": "G"
+      "why": "K"
     },
     "REBRCT-ENV-003": {
       "mistakes": {
@@ -734,16 +734,16 @@
     },
     "REBRCT-PRACT-041": {
       "mistakes": {
-        "1": "The learner thinks hidden changes to the structure are what the landlord may undo.",
-        "2": "The learner thinks the tenant must restore every change she made.",
-        "3": "The learner thinks fair housing law protects all modifications from removal."
+        "1": "The reader thinks structural changes must be undone while useful fixtures may be left for the next tenant.",
+        "2": "The reader takes the duty to restore the premises literally and thinks it covers every change, even harmless ones hidden in the wall.",
+        "3": "The reader thinks fair housing law protects a disability modification permanently, so no restoration can be asked for."
       },
       "defence": "",
       "revision": "537c0c995c8907e1b136a70019dfd63b776393e703b77af931ecf6f58aecf86b",
       "novice": "knowledge",
-      "rule": "Must know which accessibility changes a landlord may require restored: grab bars yes, in-wall reinforcement no.",
-      "pick": 2,
-      "why": "S"
+      "rule": "Must know the fair housing restoration rule that visible grab bars can be required out while wall reinforcement may stay; all four combinations are plausible.",
+      "pick": 1,
+      "why": "K"
     },
     "REBRCT-PRACT-005": {
       "mistakes": {
@@ -799,14 +799,14 @@
     },
     "REBRCT-TITLE-045": {
       "mistakes": {
-        "0": "The learner thinks a paid loan must be released almost at once.",
-        "1": "The learner assumes the common thirty-day period.",
-        "3": "The learner assumes the lender has a full quarter to process the release."
+        "0": "The reader thinks a paid-off lender has only the short turnaround typical of a payoff paperwork request.",
+        "1": "The reader assumes the common one-month deadline, which was Connecticut's own rule before it was lengthened.",
+        "3": "The reader assumes lenders get a full quarter to process a release before damages start."
       },
       "defence": "",
       "revision": "c00364635d35df44427dbea8129b386d559b31081150668e374bb74d052fa8f6",
       "novice": "knowledge",
-      "rule": "Must know the Connecticut release delivery deadline.",
+      "rule": "Must know Connecticut's statutory deadline for delivering a mortgage release; the four day counts are equally believable.",
       "pick": 1,
       "why": "G"
     },
@@ -851,14 +851,14 @@
     },
     "REBRCT-PRACT-045": {
       "mistakes": {
-        "1": "The learner uses the ninety-day period that follows a mere inquiry.",
-        "2": "The learner assumes a six-month limit.",
-        "3": "The learner assumes a two-year limit after a purchase."
+        "1": "The reader uses the period that follows an inquiry or application instead of the one that follows a sale.",
+        "2": "The reader assumes a past client relationship lapses after about half a year.",
+        "3": "The reader assumes the relationship lasts a round two years after the deal."
       },
       "defence": "",
-      "revision": "940604dc4414ea9bb2f6374a1b6ba5b85458b445d5b851b5882e312add811af5",
+      "revision": "2da84c868ad12c8671538951710c8283088f8cb974aa0e4e44185b6ea107f56f",
       "novice": "knowledge",
-      "rule": "Must know the established business relationship window for Do Not Call.",
+      "rule": "Must know the Telemarketing Sales Rule's 18-month established business relationship period for a sale, expressed here as days.",
       "pick": 2,
       "why": "G"
     },
@@ -981,14 +981,14 @@
     },
     "REBRCT-LIC-001": {
       "mistakes": {
-        "0": "The learner assumes a rounder and lower total of a thousand hours.",
-        "1": "The learner assumes one full-time work year of about two thousand hours.",
-        "3": "The learner assumes about a thousand hours for each of the three years."
+        "0": "The reader underestimates the minimum by treating the three years as light part-time work.",
+        "1": "The reader equates the requirement with one full-time work year of about 2,000 hours.",
+        "3": "The reader assumes 1,000 hours for each of the three years."
       },
       "defence": "",
-      "revision": "93b56fa82982f4a670283ac4cc2bf30a264b24aaf18d7d008094f1f788d5e94e",
+      "revision": "8fe315e5924e2cf7e6fc574e51e19dd6cc0ebe0f9e988a948c2f40dde84f9fab",
       "novice": "knowledge",
-      "rule": "Must know the required hours of broker experience.",
+      "rule": "Must know the hour minimum Connecticut attaches to the three years of broker qualifying experience.",
       "pick": 1,
       "why": "G"
     },
@@ -1514,16 +1514,16 @@
     },
     "REBRCT-BRK-005": {
       "mistakes": {
-        "0": "The learner thinks advertising in the state requires a state license.",
-        "1": "The learner thinks an unlicensed person can never share the commission.",
-        "2": "The learner thinks negotiating is the act most reserved to local licensees."
+        "0": "The reader thinks only Connecticut licensees may advertise Connecticut property, missing that the ad need only name the local broker.",
+        "1": "The reader applies the general ban on paying unlicensed people and misses that the written agreement may set her compensation.",
+        "2": "The reader assumes negotiating, as the core licensed act, must be left to the Connecticut broker, though the statute opens licensed acts to her."
       },
-      "defence": "Showing property seems less serious than negotiating or being paid, so a beginner picks those. The odd site visit limit must be known.",
-      "revision": "433711e9906c42bce51aaed658828418ba51566089fdae4ef0bb681ccd832d65",
+      "defence": "",
+      "revision": "64ad3e225b16887f69cb8cd15eb4fd4d7dd7258e9484d28d4a974959bb2ac9ae",
       "novice": "knowledge",
-      "rule": "Must know the limits on an out-of-state broker under a cooperation agreement.",
-      "pick": 3,
-      "why": "S"
+      "rule": "Must know which act Connecticut bars an out-of-state broker from in a commercial co-brokerage; visiting, sharing commission, negotiating and advertising all sound like plausible limits.",
+      "pick": 1,
+      "why": "G"
     },
     "REBRCT-BRK-006": {
       "mistakes": {

@@ -958,25 +958,39 @@
       "author": "builder-realestatebroker-ct",
       "citations": [
         {
-          "claim": "Six years for a written contract.",
+          "claim": "Six years for a written contract, here one to buy a home.",
           "url": "https://prdext3.cga.ct.gov/2025/pub/chap_926.htm",
           "edition": "General Statutes of Connecticut, revised to January 1, 2025",
           "locator": "Section 52-576(a)",
           "quote": "on any contract in writing, shall be brought but within six years after the right of action accrues"
         },
         {
-          "claim": "Three years for an oral contract.",
+          "claim": "The six-year rule leaves out only judgments and contracts under article 2 of title 42a (sales of goods). A contract to buy a home is neither.",
+          "url": "https://prdext3.cga.ct.gov/2025/pub/chap_926.htm",
+          "edition": "General Statutes of Connecticut, revised to January 1, 2025",
+          "locator": "Section 52-576(c)",
+          "quote": "The provisions of this section shall not apply to actions upon judgments of any court of the United States or of any court of any state within the United States, or to any cause of action governed by article 2 of title 42a."
+        },
+        {
+          "claim": "Three years for an oral contract not yet performed.",
           "url": "https://prdext3.cga.ct.gov/2025/pub/chap_926.htm",
           "edition": "General Statutes of Connecticut, revised to January 1, 2025",
           "locator": "Section 52-581(a)",
           "quote": "No action founded upon any express contract or agreement which is not reduced to writing, or of which some note or memorandum is not made in writing and signed by the party to be charged therewith or his agent, shall be brought but within three years"
+        },
+        {
+          "claim": "The three-year limit covers only oral contracts still to be performed.",
+          "url": "https://prdext3.cga.ct.gov/2025/pub/chap_926.htm",
+          "edition": "General Statutes of Connecticut, revised to January 1, 2025",
+          "locator": "Annotations to section 52-581, 76 CA 599",
+          "quote": "Section's 3-year statute of limitations applies only to executory contracts and, therefore, did not apply to executed oral contract; 6-year statute of limitations in Sec. 52-576 applied."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "a76cbd8af3715cd574cc0b42567675c02d774bda8687bf49c26ae90e7eb1ff55",
+        "revision": "bb8920425c68e42d7ced4d789dac13722fd577734be8085426d4e7dafb4a9686",
         "reviewer": "reader-realestatebroker-ct",
-        "reason": "Section 52-576(a) gives six years on a contract in writing, and the stem says it is signed. Three years in section 52-581 is for unwritten contracts. Land is not covered by the sales of goods article, so four years fails, and ten is not provided.",
+        "reason": "Section 52-576(a) gives six years after the right of action accrues on any contract in writing, and a signed home purchase contract is one, so C is right. Three years (A) is section 52-581, limited to agreements not in writing; the goods exclusion in 52-576(c) keeps the article 2 period (B) away from land; no ten-year period (D) applies. The annotations to 52-581 confine it to executory contracts and send an oral contract one side has fully performed to six years, which supports the explanation's last sentence. The 2026 Supplement does not carry either section.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1315,14 +1329,28 @@
           "url": "https://prdext3.cga.ct.gov/2025/pub/chap_821.htm",
           "edition": "General Statutes of Connecticut, revised to January 1, 2025",
           "locator": "Section 47-19",
-          "quote": "No lease of any building, land or tenement, for life or for any term exceeding one year or which provides for the renewal thereof or an option to purchase such building, land or tenement, shall be effectual against any persons other than the lessor and lessee and their respective heirs, successors, administrators and executors, unless it is in writing, executed, attested, acknowledged and recorded in the same manner as a deed of land"
+          "quote": "No lease of any building, land or tenement, for life or for any term exceeding one year or which provides for the renewal thereof or an option to purchase such building, land or tenement, shall be effectual against any persons other than the lessor and lessee and their respective heirs, successors, administrators and executors, unless it is in writing, executed, attested, acknowledged and recorded in the same manner as a deed of land, provided a notice of lease in writing, executed, attested, acknowledged and recorded in the same manner as a deed of land and containing (1) the names and addresses"
+        },
+        {
+          "claim": "A recorded notice of lease with the listed contents is enough.",
+          "url": "https://prdext3.cga.ct.gov/2025/pub/chap_821.htm",
+          "edition": "General Statutes of Connecticut, revised to January 1, 2025",
+          "locator": "Section 47-19, end of the proviso",
+          "quote": "a reference to a place where the lease is to be on file shall be sufficient"
+        },
+        {
+          "claim": "An outsider with notice of an unrecorded lease can be bound by it.",
+          "url": "https://prdext3.cga.ct.gov/2025/pub/chap_821.htm",
+          "edition": "General Statutes of Connecticut, revised to January 1, 2025",
+          "locator": "Annotations to section 47-19, 167 C. 294",
+          "quote": "Plaintiff had notice of defendant's prior unrecorded lease, hence restrictive covenant in plaintiff's subsequent lease is not enforceable against defendant; an unrecorded lease is not void but voidable by persons protected under statute. 167 C. 294."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d7b004c50524111488100bbdcf2485328d61308bf2f4f6294468dd390dbe63ed",
+        "revision": "4fc1a31062c54a1fd8645b9a678620eed8f8ce7adc0efe7e540d2d18ad1d884e",
         "reviewer": "reader-realestatebroker-ct",
-        "reason": "Section 47-19 limits an unrecorded lease over one year only against persons other than the lessor, lessee and their heirs. The heirs are therefore bound for the signed two-year term. Death, lack of recording or a one-year cut does not release them.",
+        "reason": "Section 47-19 makes an unrecorded lease over one year ineffective only against persons other than the lessor, the lessee and their respective heirs, so the dead landlord's heirs fall inside the carve-out and D follows. Death ending the lease (A) has no footing in the section, the over-one-year recording rule (B) is the one heirs are excepted from, and the old 'good for 1 year' annotation (21 C. 168) concerns third parties, not heirs (C). The explanation's 'outsiders unaware of it' matches 167 C. 294, and the notice of lease alternative is the proviso. The section is not in the 2026 Supplement.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1374,18 +1402,32 @@
       "author": "builder-realestatebroker-ct",
       "citations": [
         {
-          "claim": "Which leases must be recorded to bind others.",
+          "claim": "A lease with a renewal option, whatever its length, or one over one year must be recorded to bind an outside buyer. The line is one year, not six months.",
           "url": "https://prdext3.cga.ct.gov/2025/pub/chap_821.htm",
           "edition": "General Statutes of Connecticut, revised to January 1, 2025",
           "locator": "Section 47-19",
-          "quote": "for any term exceeding one year or which provides for the renewal thereof or an option to purchase such building, land or tenement, shall be effectual against any persons other than the lessor and lessee and their respective heirs, successors, administrators and executors, unless it is in writing, executed, attested, acknowledged and recorded in the same manner as a deed of land, provided a notice of lease in writing"
+          "quote": "No lease of any building, land or tenement, for life or for any term exceeding one year or which provides for the renewal thereof or an option to purchase such building, land or tenement, shall be effectual against any persons other than the lessor and lessee and their respective heirs, successors, administrators and executors, unless it is in writing, executed, attested, acknowledged and recorded in the same manner as a deed of land, provided a notice of lease in writing, executed, attested, acknowledged and recorded in the same manner as a deed of land and containing (1) the names and addresses"
+        },
+        {
+          "claim": "A recorded notice of lease with the listed contents is enough.",
+          "url": "https://prdext3.cga.ct.gov/2025/pub/chap_821.htm",
+          "edition": "General Statutes of Connecticut, revised to January 1, 2025",
+          "locator": "Section 47-19, end of the proviso",
+          "quote": "a reference to a place where the lease is to be on file shall be sufficient"
+        },
+        {
+          "claim": "The recording rule protects outsiders such as a buyer without notice; an outsider with notice can be bound by an unrecorded lease.",
+          "url": "https://prdext3.cga.ct.gov/2025/pub/chap_821.htm",
+          "edition": "General Statutes of Connecticut, revised to January 1, 2025",
+          "locator": "Annotations to section 47-19, 167 C. 294",
+          "quote": "Plaintiff had notice of defendant's prior unrecorded lease, hence restrictive covenant in plaintiff's subsequent lease is not enforceable against defendant; an unrecorded lease is not void but voidable by persons protected under statute. 167 C. 294."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "0508f7a1b7b0012796ec67d096c7487c8cd3f4576ba316032cc44bc53d577c46",
+        "revision": "e0795fe5a49f000e7159a2d2715e34bd63e28c82664356525a383155dce3ec0a",
         "reviewer": "reader-realestatebroker-ct",
-        "reason": "Section 47-19 requires recording for a lease over one year or with a renewal or purchase option. Ten months with neither falls outside it and may bind the buyer. A and B carry a listed option and D is longer than a year.",
+        "reason": "Section 47-19 covers a lease over one year or one 'which provides for the renewal thereof', so the option brings this ten-month lease under the recording rule and it is not effectual against a buyer without notice: C. A ignores the renewal limb, B contradicts the statute's protection of persons other than the parties and heirs, and D invents a six-month line where the statute says one year. 'Fully' in the stem covers any argument that the buyer must honor part of the term. The notice of lease and purchase option clauses are in the section, and 167 C. 294 supports the 'without notice' condition.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1675,18 +1717,32 @@
       "author": "builder-realestatebroker-ct",
       "citations": [
         {
-          "claim": "A broker who finds a ready, willing and able buyer has earned the commission though the seller refuses to sell.",
+          "claim": "The commission is earned when the buyer is found, even if the seller then refuses to sell.",
           "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s37-02-brokers-contracts-proof-of-tit.html",
           "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
           "locator": "Section 34.2, Brokers, Contracts, Proof of Title, and Closing",
-          "quote": "The usual rule is that when a broker finds a buyer who is “ready, willing, and able” to purchase or lease the property, she has earned her commission."
+          "quote": "Suppose the broker finds a buyer, but the seller refuses at that point to sell. May the seller simply change his mind and avoid having to pay the broker’s commission? The usual rule is that when a broker finds a buyer who is “ready, willing, and able” to purchase or lease the property, she has earned her commission."
+        },
+        {
+          "claim": "Connecticut rule: the commission is earned when the buyer is ready, willing and able on terms the seller prescribed or accepted.",
+          "url": "https://prdext3.cga.ct.gov/2025/pub/chap_392.htm",
+          "edition": "General Statutes of Connecticut, revised to January 1, 2025",
+          "locator": "Annotations to chapter 392, 150 C. 59",
+          "quote": "A broker earns his commission in a real estate transaction when he procures a customer who is ready, willing and able to purchase upon terms prescribed or accepted by the seller; when the agency is not an exclusive one, the broker's efforts must be the predominating producing cause of the sale. 150 C. 59."
+        },
+        {
+          "claim": "A listing clause can change the usual rule and make the commission depend on the sale being completed.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s37-02-brokers-contracts-proof-of-tit.html",
+          "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
+          "locator": "Section 34.2, Brokers, Contracts, Proof of Title, and Closing",
+          "quote": "clause in the listing agreement (entitling the broker to payment only if the sale is actually consummated)"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "71c8d9f4716fd59c012178e1480deec0d6379d8a25a380bf999614c1aa9c3202",
+        "revision": "81833cbcd5b7b3a75c8eb882e96b405708576231296d8f3a94fd5942f214b84b",
         "reviewer": "reader-realestatebroker-ct",
-        "reason": "The textbook says a broker who finds a ready, willing and able buyer has earned the commission, in answer to a seller who then refuses to sell. The buyer met every listing term, so closing is not needed and no reduced sum is supported.",
+        "reason": "The chapter 392 annotation to 150 C. 59 says the broker earns the commission on procuring a ready, willing and able customer on terms prescribed or accepted by the seller. The stem gives a buyer on the listing's own terms, so the terms are already prescribed and no acceptance is needed, which removes C. The textbook passage says it is earned although the seller then refuses to sell, which removes closing (A), and in context adds that failed financing does not defeat it, which removes B. 'Normally' leaves room for the no deal, no commission clause that the explanation mentions.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1696,7 +1752,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s37-02-brokers-contracts-proof-of-tit.html": "ff370646300a6e7e9e193dab582c69a093c15340cd6d29d7bf4d8f5f8898f7a7"
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s37-02-brokers-contracts-proof-of-tit.html": "ff370646300a6e7e9e193dab582c69a093c15340cd6d29d7bf4d8f5f8898f7a7",
+        "https://prdext3.cga.ct.gov/2025/pub/chap_392.htm": "36fed0b3a243cf8068bd19bd202bbe0f427a14fa1f4c0c0dc653b82d850967cd"
       }
     },
     "REBRCT-ENV-003": {
@@ -1956,6 +2013,13 @@
           "quote": "It would be reasonable for the landlord to require the tenant to remove the grab bars at the end of the tenancy."
         },
         {
+          "claim": "Repair of the wall may be required.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol1/pdf/CFR-2025-title24-vol1-sec100-203.pdf",
+          "edition": "24 CFR 100.203, April 1, 2025 edition",
+          "locator": "24 CFR 100.203(c), Example (1)",
+          "quote": "The landlord may also reasonably require that the wall to which the grab bars are to be attached be repaired and restored to its original condition, reasonable wear and tear excepted."
+        },
+        {
           "claim": "Removing the reinforcement may not.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol1/pdf/CFR-2025-title24-vol1-sec100-203.pdf",
           "edition": "24 CFR 100.203, April 1, 2025 edition",
@@ -1965,9 +2029,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4de431789e11640cce2f5441d882b6f656b78165c98cc463c29b105d6bb52852",
+        "revision": "b5b125330dbcbbbc5de273baa1acd5ee9e195aa105a77aa6d8a87800ff2e5d71",
         "reviewer": "reader-realestatebroker-ct",
-        "reason": "Example (1) in 24 CFR 100.203(c) finds removal of the grab bars reasonable and removal of the blocking unreasonable. That splits the two items exactly as A does and rules out reinforcement only, both and neither.",
+        "reason": "Example (1) of 24 CFR 100.203(c) is these facts: requiring removal of the grab bars is reasonable, requiring removal of the blocking is unreasonable. That gives A and rules out B and C, which include the reinforcement, and D, which spares the bars. Wall repair is stated in the same example, and the sentence on blocking goes on to say it will not interfere with the landlord's or the next tenant's use, which is the explanation's 'does not affect later use'.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2103,18 +2167,18 @@
           "quote": "shall execute and deliver a release within sixty days from the date a written request for a release of such encumbrance"
         },
         {
-          "claim": "Weekly damages after 60 days.",
+          "claim": "Weekly damages after 60 days, their cap and the actual loss alternative.",
           "url": "https://prdext3.cga.ct.gov/2025/pub/chap_846.htm",
           "edition": "General Statutes of Connecticut, revised to January 1, 2025",
           "locator": "Section 49-8(c)",
-          "quote": "at the rate of two hundred dollars for each week after the expiration of such sixty days"
+          "quote": "at the rate of two hundred dollars for each week after the expiration of such sixty days up to a maximum of five thousand dollars or in an amount equal to the loss sustained by such aggrieved person as a result of the failure of the mortgagee or plaintiff or the plaintiff's attorney to execute and deliver a release, whichever is greater"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "b643bed8d70a10e3f3b714a3b9e347a17cf40abf09b66e5daf489abd7ebeb560",
+        "revision": "faa3ded0af8bd597ec983c55861a9c821d0b47a0432596bb1350b26a85e78e8e",
         "reviewer": "reader-realestatebroker-ct",
-        "reason": "Section 49-8(c) requires a release within sixty days of the written request and sets $200 a week afterwards. Ten, thirty and ninety days are not in that subsection, and the section is not among those changed in the 2026 supplement.",
+        "reason": "Section 49-8(c) requires the mortgagee to execute and deliver a release within sixty days from the date of a written request, which is C. The 10, 30 and 90 day figures are not in the subsection; its history note shows 30 days was replaced by 60 in 1995. The $200 a week, the $5,000 maximum and the greater actual loss are in the next sentence. Section 49-8 is not in the 2026 Supplement, and the 2026 change I found concerns section 49-8a.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2231,9 +2295,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3981bc93c05a2c5e3f95a33bbb224e572d536deeca21fa9bd5a50816a456ede3",
+        "revision": "ff84712b57474f0e302e21c963fd41088ab6e63ffcaf7de3b1fc989c3c865efd",
         "reviewer": "reader-realestatebroker-ct",
-        "reason": "16 CFR 310.2(q)(1) gives 540 days after a transaction and 310.4 allows calls within that relationship absent a request to stop. Ninety days is the inquiry period in (q)(2). Neither 180 nor 730 days appears in the definition.",
+        "reason": "16 CFR 310.2(q)(1) bases an established business relationship on a purchase or transaction within the 540 days before the call, and 310.4(b)(1)(iii)(B)(2) lifts the registry bar for such a relationship, so A is right. The 90 days in (q)(2) is for an inquiry or application, not a sale, and neither 180 nor 730 days appears in the definition. The stem names the federal Telemarketing Sales Rule, so another regime's wording cannot compete. The same exception ends once the person has said not to call, as the explanation says.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2617,13 +2681,20 @@
           "edition": "General Statutes of Connecticut, revised to January 1, 2025",
           "locator": "Section 20-314(d)(1)(A)(i)",
           "quote": "for a minimum period of three years immediately preceding the date the applicant filed such applicant's application, during which period such salesperson engaged in the real estate business for at least one thousand five hundred hours"
+        },
+        {
+          "claim": "Equivalent experience or education is the alternative route.",
+          "url": "https://prdext3.cga.ct.gov/2025/pub/chap_392.htm",
+          "edition": "General Statutes of Connecticut, revised to January 1, 2025",
+          "locator": "Section 20-314(d)(1)(B)",
+          "quote": "or (B) has equivalent experience or education as determined by the commission or commissioner"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "36d87db3c327230c9fcb137abfae0453561b5fa566ac4ac64502c1ac6d19c153",
+        "revision": "046f3b8182547c741e0a1fb9c91376524e86943003cd2ce65e44d2deb84785d9",
         "reviewer": "reader-realestatebroker-ct",
-        "reason": "Section 20-314(d)(1)(A)(i) requires three years immediately before filing with at least one thousand five hundred hours in the business. The 2026 act changes the job title there, not the hours. The other totals are not in the section.",
+        "reason": "Section 20-314(d)(1)(A)(i) requires three years of supervised licensed work immediately before the application, during which the applicant engaged in the business for at least one thousand five hundred hours, so C is the minimum. 1,000 falls short, and 2,000 and 3,000 exceed what the section demands. The stem's 'standard supervised experience' excludes the equivalent experience route in (d)(1)(B), which the explanation states correctly. The section is not in the 2026 Supplement and Public Act 26-23 keeps the 1,500 hours.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3951,18 +4022,18 @@
           "quote": "includes the terms of cooperation and any compensation to be paid by the licensed broker"
         },
         {
-          "claim": "Advertising is allowed with the licensed broker's name.",
+          "claim": "Advertising is allowed, with the licensed Connecticut broker named in it.",
           "url": "https://prdext3.cga.ct.gov/2025/pub/chap_392.htm",
           "edition": "General Statutes of Connecticut, revised to January 1, 2025",
           "locator": "Section 20-325l(d)",
-          "quote": "shall include in any advertising material the name of the licensed broker with whom the out-of-state broker has a written agreement"
+          "quote": "Each out-of-state broker or out-of-state salesperson that advertises for sale commercial real estate pursuant to this section shall include in any advertising material the name of the licensed broker with whom the out-of-state broker has a written agreement"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "13958e20b7a5b0fa67dd03c8d2963520afe4ebfd7ba1db0bd775822b28c43214",
+        "revision": "8dd32267ec9d5ef6d069d2baba24ccc4dddaa5a579c53bd7c2566b5e288781b2",
         "reviewer": "reader-realestatebroker-ct",
-        "reason": "Section 20-325l lets a cooperating out-of-state broker do licensed acts, share pay and advertise with the local broker's name, but not accompany a prospective buyer at the site. An office sale is commercial, so only D remains barred.",
+        "reason": "Section 20-325l(d) says nothing in the section permits an out-of-state broker to accompany a prospective buyer at the site of commercial real estate, so D is barred. Subsection (a) lets her perform acts that require a license, and section 20-311 defines engaging in the real estate business to include negotiating for another for a fee, so C is allowed: the blind reader's pick is contrary to the statute. Subsection (a)(2) provides for compensation from the licensed broker (B) and (d) regulates her advertising by requiring the local broker's name (A). The ban has no accompanied or consent exception, so 'never' is fair, and Public Act 26-23 section 14 keeps it from January 1, 2027.",
         "math": "none",
         "official": true,
         "question": true,

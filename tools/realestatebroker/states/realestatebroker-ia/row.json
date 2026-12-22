@@ -1,0 +1,73 @@
+{
+  "code": "IA",
+  "name": "Iowa",
+  "examLabel": "Iowa Broker",
+  "fullName": "Iowa real estate broker exam",
+  "total": 115,
+  "general": 75,
+  "passPct": 75,
+  "blueprint": {
+    "rebProperty": 9,
+    "rebTitle": 7,
+    "rebValue": 6,
+    "rebAgency": 24,
+    "rebPractice": 13,
+    "rebEnvironment": 5,
+    "rebFinance": 7,
+    "rebMath": 4,
+    "rebIALicense": 12,
+    "rebIATrust": 7,
+    "rebIAOffice": 8,
+    "rebIAAgency": 9,
+    "rebIADisclosure": 4
+  },
+  "vendor": "PSI",
+  "sourceLine": "Source-checked practice on the PSI Iowa broker outlines (bulletin effective Dec 2025) and current Iowa law. Not affiliated with the Iowa Real Estate Commission or PSI; confirm rules in official Commission materials.",
+  "passLine": "The real exam needs 60 of 80 national points and 30 of 40 Iowa answers, each part passed on its own.",
+  "trainingCovers": "Iowa law and national broker topics",
+  "setNames": {
+    "1": "Iowa License Law & Trust Accounts",
+    "2": "Iowa Agency, Disclosure & Broker Duties",
+    "3": "Property, Title, Value, Finance & Math",
+    "4": "Contracts, Agency, Practice & Disclosures"
+  },
+  "setCategories": {
+    "1": [
+      "rebIALicense",
+      "rebIATrust"
+    ],
+    "2": [
+      "rebIAAgency",
+      "rebIAOffice",
+      "rebIADisclosure"
+    ],
+    "3": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebFinance",
+      "rebMath"
+    ],
+    "4": [
+      "rebAgency",
+      "rebPractice",
+      "rebEnvironment"
+    ]
+  },
+  "note": "75 national and 40 Iowa items, the question counts in the PSI bulletin (effective 12/8/2025). National percentages are applied to 75 questions. The national part is worth 80 points because some questions score up to two; that is not modelled. 10 adapted national items and 105 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebIALicense": "Iowa: Licensing and Discipline",
+    "rebIATrust": "Iowa: Trust Accounts and Property Management",
+    "rebIAOffice": "Iowa: Broker Responsibilities",
+    "rebIAAgency": "Iowa: Contracts and Agency",
+    "rebIADisclosure": "Iowa: Disclosures and Civil Rights"
+  }
+}

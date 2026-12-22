@@ -1,0 +1,1503 @@
+{
+  "author": "iowa-bank-author",
+  "novice": "iowa-novice-reader",
+  "choices": "iowa-options-reader",
+  "reviewer": "iowa-subject-reviewer",
+  "items": {
+    "REBRIA-PROP-041": {
+      "mistakes": {
+        "0": "The learner halves twice and prices a quarter of a quarter section, 40 acres.",
+        "2": "The learner prices the whole southeast quarter, 160 acres, and overlooks the words north half.",
+        "3": "The learner thinks a quarter section has 40 acres and takes half of that, 20 acres."
+      },
+      "defence": "Every price is a round multiple of 20 acres at $9,000, so only knowing that a quarter section is 160 acres and halving it once picks out $720,000.",
+      "revision": "a5b941ff44e195bbb1ef792f52148f71db80cdf8e5c9b26d6cfde3d9181dee50",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres and halve the quarter to 80 acres.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-PROP-018": {
+      "mistakes": {
+        "0": "The learner believes every easement must benefit a neighboring parcel and calls the line appurtenant.",
+        "2": "The learner thinks a company that owns no land can only hold revocable permission to be there.",
+        "3": "The learner reads necessity as the public's need for power rather than access to a landlocked parcel."
+      },
+      "defence": "All four are real rights to use land, and the choice turns on knowing that a right with no benefited parcel is in gross.",
+      "revision": "942e98549685f090141111cf240d7349e278f0ee65127a6cb0c2c6617b6657e8",
+      "novice": "knowledge",
+      "rule": "Must know the easement in gross versus appurtenant distinction.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-PROP-024": {
+      "mistakes": {
+        "0": "The learner believes an appurtenant easement runs with the land no matter who owns both parcels.",
+        "1": "The learner thinks a right to use one's own land shrinks to permission instead of ending.",
+        "2": "The learner believes the easement is only dormant and revives by itself when B is sold again."
+      },
+      "defence": "",
+      "revision": "efc3632b39408f3a18a4b6255ce635ad16b336e26efdc0e9add3494add5e3e2f",
+      "novice": "knowledge",
+      "rule": "Must know that unity of ownership ends an easement by merger.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRIA-PROP-042": {
+      "mistakes": {
+        "0": "The learner believes any recorded mortgage outranks the association, whether first or second.",
+        "1": "The learner applies first in time, first in right to the judgment and misses the statutory priority.",
+        "3": "The learner remembers that mechanics' liens get special priority and extends it over assessments."
+      },
+      "defence": "Each option is a lien that outranks others somewhere, so the reader has to know that this statute spares only the first mortgage and taxes.",
+      "revision": "b103f9ef51fb02eba133e02a12ede938cde3cf190d75ad5397bf306784364806",
+      "novice": "knowledge",
+      "rule": "Must know which liens the Iowa condominium statute ranks ahead of the association's.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-PROP-043": {
+      "mistakes": {
+        "0": "The learner takes the 30-day period used in other notices as the lien deadline.",
+        "1": "The learner recalls the 60-day period found in other lien laws and applies it here.",
+        "3": "The learner thinks half a year is allowed, as with some recording periods."
+      },
+      "defence": "The four periods are all common legal deadlines, and nothing in the stem points to 90 days without knowing the lien law.",
+      "revision": "006f87c80605d45f776cab9fb3a900bfc1d3eb4d2d99146560779c1a44669b26",
+      "novice": "knowledge",
+      "rule": "Must recall the mechanic's lien posting window for priority.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-TITLE-041": {
+      "mistakes": {
+        "1": "The learner applies the general default for two or more grantees and misses the married-couple rule.",
+        "2": "The learner believes a married couple automatically takes by the entirety, as in some places.",
+        "3": "The learner assumes that property bought during marriage is community property everywhere."
+      },
+      "defence": "Every option is a real form of co-ownership linked with couples, so the reader needs the presumption that applies in Iowa.",
+      "revision": "c811db51addacd52c1c13e193471e2f55e48c5f5ad437a856065c6cc77066f68",
+      "novice": "knowledge",
+      "rule": "Must know Iowa's default for a married couple's deed, joint tenancy versus tenancy in common.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRIA-TITLE-042": {
+      "mistakes": {
+        "0": "The learner applies the common law rule that a lease dies with the life tenant.",
+        "1": "The learner recalls the old right to gather a growing crop and treats harvest as the end.",
+        "2": "The learner supposes the tenant gets a fixed notice period after the death."
+      },
+      "defence": "",
+      "revision": "6253825dbae7e59675cd692992512ab80d95fe98de67e41fade49edaf583a00c",
+      "novice": "knowledge",
+      "rule": "Must know how a farm lease made by a life tenant ends after her death in Iowa.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-TITLE-001": {
+      "mistakes": {
+        "0": "The learner gives the limit for a lot inside a city plat.",
+        "2": "The learner thinks a homestead reaches half a quarter section.",
+        "3": "The learner confuses the homestead limit with the 160 acres of a federal homestead grant."
+      },
+      "defence": "Half an acre is the true limit for the opposite case and 160 acres is a famous homestead figure, so the reader must know which figure governs rural land.",
+      "revision": "634182f4b0a894837e4e89bc9e44cd2e587a6c3710faaa872508056a7c186e1c",
+      "novice": "knowledge",
+      "rule": "Must know the Iowa rural homestead acreage limit; 40, 80 and 160 are all standard land units.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-PROP-044": {
+      "mistakes": {
+        "1": "The learner thinks land near a city loses the farm exemption under the county ordinance.",
+        "2": "The learner believes the exemption is limited to small buildings.",
+        "3": "The learner supposes that keeping animals makes a barn a regulated use and not farming."
+      },
+      "defence": "Size, livestock and city proximity are all things zoning often addresses, so only knowledge of the floodplain exception settles it.",
+      "revision": "2af1a6a0c078031898dad604864cfca64cd65dc19ddd1b5677a4dfcd151f8549",
+      "novice": "knowledge",
+      "rule": "Must know the agricultural zoning exemption does not cover floodplain structures.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRIA-PROP-045": {
+      "mistakes": {
+        "0": "The learner applies the unnecessary hardship standard that still governs use variances.",
+        "1": "The learner believes adjoining owners hold a veto over a setback variance.",
+        "3": "The learner thinks showing an economic gain is enough to justify relief."
+      },
+      "defence": "The strongest wrong choice is the long-standing hardship test, so the reader has to know that the 2025 law changed the test for setbacks.",
+      "revision": "3808694bfdaa2738c1344563467373f8e034bbd3350172e25ff79c031e9e9356",
+      "novice": "knowledge",
+      "rule": "Must know the 2025 Iowa variance standard is practical difficulties rather than the traditional no-reasonable-use test.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-PROP-046": {
+      "mistakes": {
+        "0": "The learner believes recording makes every covenant bind later owners.",
+        "2": "The learner mixes in the 21-year limit on enforcing use restrictions.",
+        "3": "The learner thinks notice in the later owner's own deed makes the fee enforceable."
+      },
+      "defence": "",
+      "revision": "448a47d0fafdd011307186fec078f1ae3d2abfdfe5ea14bc9204124aafcb54bc",
+      "novice": "knowledge",
+      "rule": "Must know Iowa's treatment of recorded resale transfer-fee covenants; a beginner would likely think recording makes it binding.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-PROP-047": {
+      "mistakes": {
+        "0": "The learner applies the ten-year limit for actions on written contracts.",
+        "1": "The learner rounds the period to 20 years.",
+        "2": "The learner uses a 40-year title search period in place of the 21-year limit."
+      },
+      "defence": "",
+      "revision": "0d7c4d493e21272e3826e9e7bb37f0827077aaf8a97d4f2f764a4bfe29988ca0",
+      "novice": "knowledge",
+      "rule": "Must know the 21-year limit on use restrictions and add it to 2010.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-VALUE-006": {
+      "mistakes": {
+        "0": "The learner deducts the mortgage payments as well and capitalizes $48,000.",
+        "1": "The learner deducts only the mortgage payments and capitalizes $78,000.",
+        "2": "The learner capitalizes effective gross income without deducting any expenses."
+      },
+      "defence": "Each wrong value follows from a tidy calculation on the same figures, so the reader needs to know that debt payments are left out and operating expenses are not.",
+      "revision": "e2a91787fbce6fdd8485882e6fe382a9b9c04033f0b8a666ee789331df375d33",
+      "novice": "knowledge",
+      "rule": "Must know value is NOI divided by the rate and that mortgage payments are not an operating expense.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRIA-VALUE-015": {
+      "mistakes": {
+        "0": "The learner thinks a defect is curable whenever it is physically possible to fix it.",
+        "1": "The learner believes any loss that is not worth fixing must be external.",
+        "3": "The learner treats a poor layout as physical wear that repair can cure."
+      },
+      "defence": "",
+      "revision": "90d71f50a564a8dbc15952cf8db63e188f42ff9cca425ffc00d77100cf557ca7",
+      "novice": "knowledge",
+      "rule": "Must know a floor plan is functional obsolescence and that cost above value added makes it incurable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRIA-VALUE-041": {
+      "mistakes": {
+        "0": "The learner adds land to the new cost and leaves out depreciation.",
+        "1": "The learner stops at the depreciated building and forgets to add the land.",
+        "3": "The learner divides effective age by remaining life, 15/45, and depreciates by a third."
+      },
+      "defence": "",
+      "revision": "c70082ef0ffed3eca03f08adc1a32731220435f48f7d95efb2954d98628fcf60",
+      "novice": "knowledge",
+      "rule": "Must compute straight-line age-life depreciation (15 of 60 years) and add land.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRIA-VALUE-042": {
+      "mistakes": {
+        "1": "The learner subtracts the porch because the comparable does not have it.",
+        "2": "The learner makes the time adjustment and forgets the porch.",
+        "3": "The learner takes the porch off first and then applies the 3% increase."
+      },
+      "defence": "",
+      "revision": "11dccd14157ce05191e35c3a9ede426ebb0dcb3f913bb9632ff6eb9ddd6ad9fb",
+      "novice": "knowledge",
+      "rule": "Must apply the time adjustment to the sale price and then add the porch, in that order.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRIA-VALUE-043": {
+      "mistakes": {
+        "0": "The learner believes a price opinion is a lesser grade of appraisal.",
+        "2": "The learner thinks any paid estimate of value needs an appraiser certificate.",
+        "3": "The learner believes only a lender's order makes a broker price opinion lawful."
+      },
+      "defence": "Two options allow the opinion and two bar it, each with a sensible reason, so the reader must know both the permission and how the statute classes it.",
+      "revision": "2f786b6c7f24b148002be415387a185ee461a07ac4791935327ca5129fa783e8",
+      "novice": "knowledge",
+      "rule": "Must know Iowa treats a licensee's broker price opinion as permitted and not an appraisal.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRIA-VALUE-044": {
+      "mistakes": {
+        "0": "The learner sees the $9,000 income gap as 20% of $45,000 and cuts the comparable's price by 20%.",
+        "1": "The learner takes the $9,000 difference in income straight off the comparable's price.",
+        "2": "The learner inverts the income ratio and multiplies the price by 54/45."
+      },
+      "defence": "",
+      "revision": "d49102485e3471c1c2623867c97e99f4f6a4b90ab00011cb8bdd43b5b7a0a935",
+      "novice": "knowledge",
+      "rule": "Must know income capitalization: derive the 6% rate and divide $45,000 by it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-FIN-041": {
+      "mistakes": {
+        "1": "The learner believes a small percentage charge is always permitted.",
+        "2": "The learner recalls a months-of-interest formula used in other prepayment laws.",
+        "3": "The learner applies the declining federal style of early-year penalty cap."
+      },
+      "defence": "The other options are the usual shapes of a real penalty, so the reader has to know that Iowa bars it and that a duplex is covered.",
+      "revision": "224d1fe7b1dd1fd66a7f6c587107d85542b94af4c95570f0aa68c8ba7b4bdb53",
+      "novice": "knowledge",
+      "rule": "Must know Iowa bars prepayment penalties on owner-occupied one- and two-family purchase loans.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRIA-FIN-042": {
+      "mistakes": {
+        "0": "The learner thinks 10% equity is enough to ask.",
+        "1": "The learner uses the 78% point at which insurance ends automatically.",
+        "3": "The learner believes the borrower needs 25% equity."
+      },
+      "defence": "",
+      "revision": "427735592c2d441d0cf0757d6d7045ae3a85ca49a965b0bfb6fda893b0761c8c",
+      "novice": "knowledge",
+      "rule": "Must know borrower-requested PMI cancellation starts at 80% of original value.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRIA-FIN-043": {
+      "mistakes": {
+        "0": "The learner puts these charges in the group that may not rise at all.",
+        "1": "The learner believes the allowance is 5 percent.",
+        "3": "The learner believes the allowance is 20 percent."
+      },
+      "defence": "Zero tolerance is a real rule for other fees and the other figures are equally neat percentages, so the reader must know which group these charges fall in.",
+      "revision": "b793372f0c22f9374b5c0f430336f68ef5934372ca660715e7d19e89db17bdbc",
+      "novice": "knowledge",
+      "rule": "Must know recording fees and a lender-listed title company fall in the 10% tolerance bucket.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-FIN-044": {
+      "mistakes": {
+        "1": "The learner applies the 41 percent total debt ratio to housing costs.",
+        "2": "The learner uses the 28 percent housing ratio of conventional loans.",
+        "3": "The learner uses the 31 percent housing ratio of FHA loans."
+      },
+      "defence": "",
+      "revision": "1beedb679335bfa3d3eb12092e1d0a37ddcfb5b0aa1a29c7382c2a7dc4807d6f",
+      "novice": "knowledge",
+      "rule": "Must know the USDA 29% housing ratio.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-FIN-045": {
+      "mistakes": {
+        "0": "The learner adds index and margin and overlooks the cap.",
+        "1": "The learner adds the margin to the old rate and ignores the index.",
+        "2": "The learner treats the index alone as the new rate."
+      },
+      "defence": "",
+      "revision": "7f34a7c29b2d42a4ef79284474fe2fbde06cacdcea1edb34aa8b8caf7d6bc7d4",
+      "novice": "knowledge",
+      "rule": "Must know the periodic cap limits index plus margin (7.75%) to 7%.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-FIN-046": {
+      "mistakes": {
+        "0": "The learner believes the buyer recovers only the kickback.",
+        "2": "The learner triples the kickback instead of the title charge.",
+        "3": "The learner believes the remedy is a refund of the charge."
+      },
+      "defence": "",
+      "revision": "5b5ddb120a9e3152c825dcacb7c1544e100cbdac7e114e40e55858ada53fe1ad",
+      "novice": "knowledge",
+      "rule": "Must know RESPA damages are three times the charge paid ($1,200), not the $500 kickback.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-FIN-047": {
+      "mistakes": {
+        "1": "The learner borrows a short notice period from landlord and tenant law.",
+        "2": "The learner believes the buyer has two months to cure, as in some foreclosures.",
+        "3": "The learner confuses the cure period with the 90 days for recording the contract."
+      },
+      "defence": "",
+      "revision": "9b9daf945acecc0180f64079b6996964c78a12f2425ca04523af9e9720342b6c",
+      "novice": "knowledge",
+      "rule": "Must recall the 30-day cure period in Iowa forfeiture.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRIA-AGENCY-041": {
+      "mistakes": {
+        "0": "The learner believes reliable testimony can replace the signed writing.",
+        "1": "The learner thinks the buyer's own preparation counts as part performance.",
+        "3": "The learner thinks the seller's reliance conduct binds him without money or possession."
+      },
+      "defence": "All four are acts that seem to confirm a deal, and only knowledge of the part-payment exception separates the seller's receipt of money.",
+      "revision": "2a486447cb3533dc7cccf8a9b565b5aef99981fb8b9ffe78c6a367c9bc8c6c5f",
+      "novice": "knowledge",
+      "rule": "Must know part payment accepted by the seller takes an oral land contract out of the statute of frauds.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-AGENCY-008": {
+      "mistakes": {
+        "0": "The learner believes a stated period binds the offeror without payment.",
+        "1": "The learner believes a written promise needs no consideration.",
+        "2": "The learner reads the day three facts as a rule that offers lapse in three days."
+      },
+      "defence": "A promise to hold an offer open sounds binding, so the reader must know that only paid-for time creates an option.",
+      "revision": "835af35790ddc561ef7778d43db4f3c76bbca4ed0f46b9b53f0b84f89d63d506",
+      "novice": "knowledge",
+      "rule": "Must know an unpaid promise to hold an offer open can be revoked.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-AGENCY-010": {
+      "mistakes": {
+        "0": "The learner confuses assignment with novation and thinks the buyer is out.",
+        "2": "The learner believes the investor owes nothing because he never dealt with the seller.",
+        "3": "The learner knows both are liable but reverses who is primary."
+      },
+      "defence": "",
+      "revision": "6f990344d3525677cad939dcecce15669ad1025300fd64180735e727a8796c25",
+      "novice": "knowledge",
+      "rule": "Must know that without a release the assigning buyer stays liable as surety and the assuming investor is primary.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-AGENCY-018": {
+      "mistakes": {
+        "0": "The learner thinks a contract that courts will not enforce never had legal effect.",
+        "2": "The learner believes either party may now choose to cancel it.",
+        "3": "The learner confuses signing the contract or the passing of time with full performance."
+      },
+      "defence": "",
+      "revision": "e16e071453c54903b39306f7aae61d15771155428b4e63fccf2c43ce9ee43905",
+      "novice": "knowledge",
+      "rule": "Must know the difference between void, voidable and unenforceable after the limitation period runs.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRIA-AGENCY-024": {
+      "mistakes": {
+        "0": "The learner believes only seasonal or half-year leases may be oral.",
+        "2": "The learner recalls the three-year limit used in some other places.",
+        "3": "The learner confuses the lease rule with the five-year limit for suing on oral contracts."
+      },
+      "defence": "",
+      "revision": "2e308ae254ec460aa0ddc6cb259700efe42a6a896cb52a25423b17fbd3850cb9",
+      "novice": "knowledge",
+      "rule": "Must know the lease term Iowa's statute of frauds exempts from writing; one year is a common guess but the others are believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-AGENCY-042": {
+      "mistakes": {
+        "0": "The learner believes acceptance takes effect only when it is received.",
+        "1": "The learner believes a revocation received before the letter arrives defeats the acceptance.",
+        "3": "The learner believes the letter lost its effect by arriving after the revocation."
+      },
+      "defence": "Each day in the stem has an option built on it, so the reader must know that acceptance works on mailing while revocation works on receipt.",
+      "revision": "5233e3a619cf83d6b1fbdabcdb3de217a663b85d1f120b4eb913e364948918aa",
+      "novice": "knowledge",
+      "rule": "Must know the mailbox rule makes acceptance effective on dispatch.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-AGENCY-043": {
+      "mistakes": {
+        "1": "The learner believes the buyer must know of the death before the offer ends.",
+        "2": "The learner applies the rule for signed contracts, which do bind an estate.",
+        "3": "The learner believes the executor can complete an offer that is still alive."
+      },
+      "defence": "",
+      "revision": "92710fe25ba854f2d706032e10ce65bafa2a26442ff1cc9ebb758326de8dd2fb",
+      "novice": "knowledge",
+      "rule": "Must know an offeror's death ends the offer even if the offeree does not know of it.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-AGENCY-044": {
+      "mistakes": {
+        "0": "The learner believes there is a short grace period of a few days after expiration.",
+        "2": "The learner believes there is a ten-day period, as for other broker duties.",
+        "3": "The learner thinks only a new listing would cut off the protection."
+      },
+      "defence": "Sending a list after expiration is a familiar practice, so the reader must know that Iowa closes the time when the listing expires.",
+      "revision": "8bfb5afa24b272aec2a77aa091a3dcaf7b5a73cf264da604d599f6ca8c8770cd",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for delivering protected buyer names under an Iowa protective clause; before or after expiry both sound reasonable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRIA-AGENCY-045": {
+      "mistakes": {
+        "0": "The learner mixes in a three-day right to cancel.",
+        "1": "The learner believes a signed waiver is always binding.",
+        "2": "The learner believes the change to paper needs the other side's consent."
+      },
+      "defence": "A signed waiver would normally bind, so the reader has to know that this statute forbids it.",
+      "revision": "f0ed6211401c766d82848e3277611d3820e4d986c62ae6ee018a543ad65c98b5",
+      "novice": "knowledge",
+      "rule": "Must know the electronic transactions law does not let the right to refuse later electronic dealings be waived by the electronic contract.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-AGENCY-046": {
+      "mistakes": {
+        "1": "The learner counts three months back from March 1.",
+        "2": "The learner applies a 60-day notice before the lease ends.",
+        "3": "The learner thinks notice is timely up to the day the lease ends."
+      },
+      "defence": "",
+      "revision": "06a6dd9f624c36649021fdd0d931d39575d5fcdc5481d3435a0a99503d689683",
+      "novice": "knowledge",
+      "rule": "Must know the September 1 farm tenancy termination notice date.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRIA-AGENCY-047": {
+      "mistakes": {
+        "0": "The learner believes the titled spouse alone can sell.",
+        "1": "The learner thinks the wife's protection is only a money share.",
+        "3": "The learner believes the defect is one that only the buyer can raise."
+      },
+      "defence": "",
+      "revision": "f4f7a18ae559ebf4b8b2e906a87c8a84f394a252aeb47e076d3807b1faa68465",
+      "novice": "knowledge",
+      "rule": "Must know Iowa requires both spouses to sign a homestead conveyance even when only one holds title.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRIA-AGENCY-048": {
+      "mistakes": {
+        "0": "The learner believes every contract sale needs the statement.",
+        "1": "The learner believes a second sale already makes the seller a regular contract seller.",
+        "3": "The learner believes only a large-volume seller is covered."
+      },
+      "defence": "All four are plausible cutoffs, so the reader must know that Iowa exempts occasional sellers and draws the line at four contracts.",
+      "revision": "a30ffc377895c1eef47a9077bcae6586d80a8b5b86813c72de94291f44a22e72",
+      "novice": "knowledge",
+      "rule": "Must know the Iowa threshold number of residential installment contracts in the past year that triggers the seller's disclosure statement; One, Two, Four, Ten are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-AGENCY-049": {
+      "mistakes": {
+        "1": "The learner uses the two-year limit for injury claims.",
+        "2": "The learner uses the limit for oral contracts.",
+        "3": "The learner uses the limit for court judgments."
+      },
+      "defence": "",
+      "revision": "aa226a8f8bb47d6dd699b89f974699ce4231a5e8721bcfc5ab49eaace72e0e18",
+      "novice": "knowledge",
+      "rule": "Must recall Iowa's ten-year limit on written contracts.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-AGENCY-050": {
+      "mistakes": {
+        "0": "The learner believes recording is due almost at once after signing.",
+        "1": "The learner applies the shorter thirty-day period for sellers with four or more contracts in a year to a seller with only one.",
+        "2": "The learner uses the 180-day period for recording farm land leases and conveyances."
+      },
+      "defence": "",
+      "revision": "d0f4261babb194da07a0f9779a993183130f85e213fd34f500bfd2c452947949",
+      "novice": "knowledge",
+      "rule": "One has to know that Iowa gives a seller with few installment contracts in a year 180 days to record, while frequent contract sellers get 90; the stem's 'only contract' does not reveal which figure applies.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-AGENCY-020": {
+      "mistakes": {
+        "0": "The learner believes every real estate licensee is a special agent.",
+        "1": "The learner believes broad management duties amount to authority over all the owner's affairs.",
+        "2": "The learner thinks a hired manager is an agent under another agent."
+      },
+      "defence": "",
+      "revision": "43265abbb7e9af883a6f126d543ed91f78bc7a4346b20e5ab7b85694c9359426",
+      "novice": "knowledge",
+      "rule": "Must know the special, general and universal agent categories.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRIA-AGENCY-023": {
+      "mistakes": {
+        "0": "The learner takes the owner's statement to the roofer as an express grant to the manager.",
+        "1": "The learner believes the job title alone implies power despite the express cap.",
+        "3": "The learner believes the owner must have approved the order afterwards."
+      },
+      "defence": "",
+      "revision": "9c58ae2acb433c12dcb2c56ffa63495750cf8368679d20b9596aba5e873a6bfa",
+      "novice": "knowledge",
+      "rule": "Must know the difference between apparent, implied and express authority.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRIA-AGENCY-031": {
+      "mistakes": {
+        "0": "The learner believes an unexpired term removes the power to revoke.",
+        "1": "The learner takes a share of the rents for an interest in the property.",
+        "3": "The learner believes money spent on the owner's behalf locks in the agency."
+      },
+      "defence": "",
+      "revision": "08d24b9b8c59724fa63a0bd54e1adef43364006f32b4cd995688bc384039e39a",
+      "novice": "knowledge",
+      "rule": "Must know agency coupled with an interest requires an interest in the property itself.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-AGENCY-051": {
+      "mistakes": {
+        "0": "The learner takes an open listing for an exclusive one.",
+        "2": "The learner believes the broker recovers only expenses if absent from the final deal.",
+        "3": "The learner believes the owner's right to sell directly defeats every open listing claim."
+      },
+      "defence": "An owner may sell without a fee on an open listing, so the reader must know that this broker's showing still makes her the procuring cause.",
+      "revision": "982b47737f228f8901e1357a81d0af60fcbf38dc47fa75552d96b34ade256965",
+      "novice": "knowledge",
+      "rule": "Must know an open listing owner who sells directly may or may not owe the broker who was procuring cause.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRIA-AGENCY-052": {
+      "mistakes": {
+        "0": "The learner believes a commission is never earned before closing.",
+        "1": "The learner believes the broker is limited to expenses when no sale happens.",
+        "2": "The learner believes the loss is split when the seller backs out."
+      },
+      "defence": "Payment at closing is the everyday practice, so the reader must know that the commission is earned when the buyer is produced.",
+      "revision": "c23b2291b7865aee5e928bceacadd7eb4f133e15f7e57a717140974904a0ac21",
+      "novice": "knowledge",
+      "rule": "Must know the commission is earned on a ready, willing and able buyer even without closing.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-AGENCY-053": {
+      "mistakes": {
+        "0": "The learner believes taking a listing puts the broker in charge of the premises.",
+        "1": "The learner believes the statute makes seller and broker jointly responsible.",
+        "2": "The learner believes whoever opens the door is responsible for hazards inside."
+      },
+      "defence": "",
+      "revision": "310279dcf405dc033b2e274fa71d1d94da29420e9cb29146e2c688417cda8e1b",
+      "novice": "knowledge",
+      "rule": "Must know the Iowa statute assigning premises safety at a showing; any of the four could be it.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRIA-AGENCY-054": {
+      "mistakes": {
+        "0": "The learner believes the supervising broker always represents both sides.",
+        "2": "The learner believes agents at one firm share both clients.",
+        "3": "The learner believes an in-house sale makes everyone at the firm a dual agent."
+      },
+      "defence": "The answer runs against the common rule that an in-house sale means dual agency, so the reader needs the appointed agency statute.",
+      "revision": "44d976b77569971c54fc10a808ec289b90d93d1bb44f9e8de87ccddbdb22ec6d",
+      "novice": "knowledge",
+      "rule": "One has to know how Iowa treats appointed agency: whether appointing separate agents for seller and buyer leaves the designated broker as dual agent, the agents too, or no one. All four options are plausible and the stem does not point to any of them.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRIA-AGENCY-055": {
+      "mistakes": {
+        "0": "The learner believes a limited service broker's work ends with entry in the listing service.",
+        "1": "The learner believes the seller takes over as soon as an offer arrives.",
+        "3": "The learner believes the duty ends at signing and overlooks the contingencies."
+      },
+      "defence": "A limited fee suggests a limited duty, so the reader must know that the statutory minimum runs to completion.",
+      "revision": "5cb029128940d702ffa2af99d0dbe1800c26265236707740b569f55138fe147b",
+      "novice": "knowledge",
+      "rule": "Must know how long Iowa's minimum brokerage services last; several end points are believable.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-AGENCY-056": {
+      "mistakes": {
+        "1": "The learner believes the exception starts above six units, or that all apartments are covered.",
+        "2": "The learner believes the rule covers commercial space.",
+        "3": "The learner believes an open house visitor needs an agreement too."
+      },
+      "defence": "Four and six units look alike, so the reader must know that the exception begins above four units and which other showings are excepted.",
+      "revision": "475dd6194ff0750aff6bbff5f8d36b1f45724a91d9767e74612a57528cd95e81",
+      "novice": "knowledge",
+      "rule": "The public open house can be dropped as an obvious exception, but choosing among a six-unit building, a retail store and a four-unit building requires knowing that Iowa's signed buyer agreement rule covers residential property of one to four units.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRIA-AGENCY-057": {
+      "mistakes": {
+        "0": "The learner believes consent is what makes the second listing proper.",
+        "2": "The learner treats it as dual agency that both sides must approve.",
+        "3": "The learner believes only similarly priced houses compete unfairly."
+      },
+      "defence": "Loyalty suggests that consent is needed, so the reader must know that the rule expressly allows competing listings.",
+      "revision": "0216b3ec1176f4881756d2d8b184e7aa4677e7ddd7eaf8bbc59eb3d12bc54c19",
+      "novice": "knowledge",
+      "rule": "Must know whether listing competing properties breaches duty or needs consent in Iowa.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRIA-ENV-006": {
+      "mistakes": {
+        "0": "The learner believes the record can go after one year.",
+        "2": "The learner applies the five-year period for other brokerage records.",
+        "3": "The learner applies a seven-year period used for tax and business papers."
+      },
+      "defence": "",
+      "revision": "c7c28109362c9c743708f937468d00d755c7fbef14945d80f979742b104d4691",
+      "novice": "knowledge",
+      "rule": "Must recall the three-year retention period for lead disclosures.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRIA-ENV-041": {
+      "mistakes": {
+        "1": "The learner believes disclosure duties begin only with a question from the buyer.",
+        "2": "The learner knows the general duty and misses its listed exceptions.",
+        "3": "The learner believes structural facts matter only to the party lending on the house."
+      },
+      "defence": "",
+      "revision": "85c53ec2f31fd1470e6756fa6d6bc9264314364ed32d737634a56d8a9c27206c",
+      "novice": "knowledge",
+      "rule": "Must know whether a defect already found by the buyer's inspector still has to be disclosed; intuition alone points to the wrong or a doubtful choice.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-ENV-042": {
+      "mistakes": {
+        "0": "The learner treats 180 days as six calendar months and counts back from September 30 by month.",
+        "1": "The learner counts back 90 days instead of 180.",
+        "3": "The learner uses the one-year limit for the whole inquiry and overlooks the shorter one for site visits."
+      },
+      "defence": "",
+      "revision": "9f57b09712a1c5168f377dd23fcb252e6a6ca84196698f7aacf2d139fde8e4a7",
+      "novice": "knowledge",
+      "rule": "One has to know the site inspection must fall within 180 days before acquisition (April 3), not 90 days, one year or six calendar months (March 30).",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRIA-ENV-043": {
+      "mistakes": {
+        "0": "The learner attaches the inspection exemption to sales instead of leases.",
+        "1": "The learner believes a clean inspection removes the disclosure duty altogether.",
+        "3": "The learner believes a pre-1978 house can never be exempt."
+      },
+      "defence": "",
+      "revision": "d3ecd71aa90f022a0b92e869a25d90952ac2fab26239a3d01a2f16a861cfbfaa",
+      "novice": "knowledge",
+      "rule": "Must know a lead-free certification exempts leases but not sales.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-ENV-044": {
+      "mistakes": {
+        "1": "The learner believes recent pumping proves the system works and replaces the inspection.",
+        "2": "The learner believes the buyer can waive the inspection as a contract contingency.",
+        "3": "The learner believes the inspection is a lender's requirement and falls away with cash."
+      },
+      "defence": "Recent pumping and a buyer's waiver both sound like good excuses, so the reader has to know that only the age of the system is on the exemption list.",
+      "revision": "958d2095b243eea7755f00f9eca8b09dbe01ad65b764b1c19c0d87d3214b9896",
+      "novice": "knowledge",
+      "rule": "Must know which septic inspection exemption exists (a system under two years old).",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRIA-PRACT-032": {
+      "mistakes": {
+        "0": "The learner believes interest follows the tenant, who still owns the deposit.",
+        "1": "The learner believes the law divides the interest as a compromise.",
+        "2": "The learner applies the rule for interest on a broker's common trust account."
+      },
+      "defence": "The tenant owns the deposit and state funds do take other trust interest, so the reader must know the five-year rule in favor of the landlord.",
+      "revision": "5f12d2bec36b12567dbca94940067aaa94f9f7df0665686ad68a8fba07b70240",
+      "novice": "knowledge",
+      "rule": "Must know Iowa's rule on who keeps deposit interest in the early years; tenant and split answers sound just as fair.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-PRACT-041": {
+      "mistakes": {
+        "0": "The learner recalls a five-day pay notice used in other laws.",
+        "2": "The learner applies the cure period for other lease breaches.",
+        "3": "The learner applies the ten-day notice for ending a week-to-week tenancy."
+      },
+      "defence": "",
+      "revision": "cf3cdb7707fe2399fe0d2f38d29972d8bda5cda04ea7ef19a66ea4b64b9de80d",
+      "novice": "knowledge",
+      "rule": "Must recall Iowa's three-day notice period for unpaid rent.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-PRACT-042": {
+      "mistakes": {
+        "1": "The learner deducts the carpet wear as well.",
+        "2": "The learner deducts only the rent.",
+        "3": "The learner deducts only the broken door."
+      },
+      "defence": "All four refunds come from the same bills, so the reader must know that rent and damage may be withheld but wear may not.",
+      "revision": "e79655980a19fc8424e8d9f8420af16e3a7c6c30c34218de0f2c481769020700",
+      "novice": "knowledge",
+      "rule": "Must apply that unpaid rent and damage are deductible but ordinary carpet wear is not.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRIA-PRACT-043": {
+      "mistakes": {
+        "0": "The learner believes notice in June ends the tenancy at the next rent date.",
+        "1": "The learner counts 30 days from the notice and ignores the rental date.",
+        "3": "The learner believes two full rental months must pass after June."
+      },
+      "defence": "",
+      "revision": "4100e248e3874966ea6c9950d2756011b0687974695b7d7e2db2fe68bd234c5d",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day notice must end at a rent period, giving August 1 rather than July 10.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRIA-TITLE-043": {
+      "mistakes": {
+        "0": "The learner believes home warranties are treated as an unlawful insurance product.",
+        "2": "The learner believes a state guaranty program displaces private mortgage insurance.",
+        "3": "The learner believes professional liability cover is run only through the state's group policy."
+      },
+      "defence": "",
+      "revision": "5eb92bd7f152b418ee4254922b46c5e7d4a97edebf7a26bec106876d4dd9f01d",
+      "novice": "knowledge",
+      "rule": "Must know Iowa bars commercial title insurance.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRIA-TITLE-044": {
+      "mistakes": {
+        "0": "The learner believes title can pass only by a fresh deed after the inheritance.",
+        "1": "The learner believes a deed by a non-owner is void for good.",
+        "2": "The learner believes the grantee must sue in time to claim the later title."
+      },
+      "defence": "",
+      "revision": "53950a068a8438b2220d5de058f4945ca9b0076a73a91181213ee88350131baa",
+      "novice": "knowledge",
+      "rule": "Must know the after-acquired title rule passes title to the grantee automatically.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRIA-TITLE-045": {
+      "mistakes": {
+        "0": "The learner recalls the sixty-day period for abandoned property.",
+        "1": "The learner takes the reduced period that a mortgage may provide as the default.",
+        "2": "The learner confuses foreclosure with the longer time an owner gets to redeem after a property tax sale."
+      },
+      "defence": "Sixty days and six months are real shortened redemption periods, so the reader must know the default that applies without them.",
+      "revision": "22f40f6d4575447e5b44582c73041260f0fbd95ea549f8a9c36ddd6fd15f9431",
+      "novice": "knowledge",
+      "rule": "Must know Iowa's statutory redemption period for an occupied single-family home in foreclosure with redemption (one year absent a shorter mortgage term); the four durations give no order cue.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRIA-TITLE-046": {
+      "mistakes": {
+        "0": "The learner believes the first to record always wins.",
+        "2": "The learner believes value alone protects a later buyer.",
+        "3": "The learner believes the older deed always wins, whatever the later buyer knew."
+      },
+      "defence": "",
+      "revision": "0f655fa984aa6337f531a70779bd3bff330f4febd7fe270a94fbaf2188d8d2e5",
+      "novice": "knowledge",
+      "rule": "Must know Iowa is race-notice, so Bea's knowledge defeats her earlier recording.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-PRACT-044": {
+      "mistakes": {
+        "0": "The learner applies the 180-day limit for employment discrimination charges.",
+        "1": "The learner applies the longer 300-day employment limit.",
+        "3": "The learner applies the two-year limit for a federal lawsuit."
+      },
+      "defence": "Each other period is a real civil rights deadline, so the reader must know which one goes with a housing complaint to HUD.",
+      "revision": "21f70dcce330020090063482cccbe2ba7c3e041654cc62525b145b298a34af50",
+      "novice": "knowledge",
+      "rule": "Must recall HUD's one-year filing deadline, distinct from 180 days and two years.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-PRACT-045": {
+      "mistakes": {
+        "1": "The learner believes only a person's own home can qualify.",
+        "2": "The learner mixes the limit with the two-year period between exempt sales.",
+        "3": "The learner takes the four-unit limit for owner-occupied buildings."
+      },
+      "defence": "",
+      "revision": "07d992f1ef12b5071f03c096eefb7db36fc22f1115b9e6f53e9e0a90506e7b24",
+      "novice": "knowledge",
+      "rule": "Must know the Fair Housing Act cap on houses owned for the private-sale exemption; four bare numbers give no cue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-PRACT-046": {
+      "mistakes": {
+        "0": "The learner believes a question about a listing goes stale after a month.",
+        "2": "The learner believes an inquiry allows six months of calls.",
+        "3": "The learner applies the period that follows a completed transaction."
+      },
+      "defence": "The 540-day period is genuine for customers, so the reader must know that an inquiry gives only the shorter one.",
+      "revision": "ddf45c6b5bae579da3c4c8ad441491d3867d9e5f9de075e6c8bb849f951b17ab",
+      "novice": "knowledge",
+      "rule": "Must know the Do Not Call inquiry exception lasts three months, not the 18-month transaction period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-PRACT-047": {
+      "mistakes": {
+        "0": "The learner recalls the individual maximum from a much older version of the act.",
+        "1": "The learner recalls the maximum in force before the 2004 increase.",
+        "2": "The learner gives the corporate maximum."
+      },
+      "defence": "",
+      "revision": "03b9f22a651cec2a8466ca8265af5b590e45584880ae247104b426c28db58b2e",
+      "novice": "knowledge",
+      "rule": "Must recall the Sherman Act individual fine of $1 million.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-PRACT-048": {
+      "mistakes": {
+        "1": "The learner believes the list must be refreshed every week.",
+        "2": "The learner believes a refresh every two months is enough.",
+        "3": "The learner recalls the older quarterly update rule."
+      },
+      "defence": "",
+      "revision": "6a2c2b6343331a2517a063b2de77d3b3e4c800daa95b925f6391cf6fc541c2d3",
+      "novice": "knowledge",
+      "rule": "Must recall the 31-day registry version requirement.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRIA-PRACT-049": {
+      "mistakes": {
+        "0": "The learner applies the rule for buildings with elevators.",
+        "1": "The learner believes a fixed share of units must be accessible.",
+        "3": "The learner believes the rules apply only where an elevator is installed."
+      },
+      "defence": "",
+      "revision": "0de4d8ce5f276beaaa6741803a640e9476fc861b6d5ef5631276e291c1072051",
+      "novice": "knowledge",
+      "rule": "Must know that in non-elevator buildings of four or more units only ground-floor units are covered.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-PRACT-050": {
+      "mistakes": {
+        "0": "The learner reverses the signs on the deposits and the checks.",
+        "1": "The learner adds the deposits and leaves out the checks.",
+        "3": "The learner subtracts the checks and leaves out the deposits."
+      },
+      "defence": "Every balance uses the same three figures, so the reader must know which way each adjustment goes.",
+      "revision": "65ff9dc96c40f3b1aff49decb4a6e447c4a5e7e8c6c405b14d519ade3c22663a",
+      "novice": "knowledge",
+      "rule": "Must know to add deposits in transit and subtract outstanding checks.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-PRACT-051": {
+      "mistakes": {
+        "1": "The learner believes the rule is about relative type size.",
+        "2": "The learner believes any readable mention on the ad is enough.",
+        "3": "The learner believes a link to the full details satisfies the rule."
+      },
+      "defence": "",
+      "revision": "5533c305bed5493316375499a23522befcc02b8a84c2b9450d5b311f3270344b",
+      "novice": "knowledge",
+      "rule": "Must know Iowa's placement or size rule for the brokerage name in team ads.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRIA-PRACT-052": {
+      "mistakes": {
+        "0": "The learner believes the state gives short-term permits for a single deal.",
+        "1": "The learner believes the seller's consent cures the lack of a license.",
+        "2": "The learner believes a reciprocity agreement alone lets her earn the fee."
+      },
+      "defence": "",
+      "revision": "fcd5b9409080db72b839eb7281b511194928d7aff6313b80b0f169133a420490",
+      "novice": "knowledge",
+      "rule": "Must know the conditions for splitting a fee with an out-of-state broker.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRIA-MATH-041": {
+      "mistakes": {
+        "0": "The learner forgets to take off the first $500.",
+        "2": "The learner charges eighty cents per $1,000.",
+        "3": "The learner divides by $1,000 and charges a full dollar for each."
+      },
+      "defence": "Both leading figures differ only by the first $500, so the reader must apply the exemption and the rate as stated.",
+      "revision": "5a3331cb9be119634417090a39fa5de40dca99c09ccdc892974ad6161ed89a9d",
+      "novice": "knowledge",
+      "rule": "Must apply the exempt first $500 and the per-$500 rate (569 units).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-MATH-042": {
+      "mistakes": {
+        "1": "The learner counts 18 days by leaving out the closing day.",
+        "2": "The learner gives the seller's 11 days to the buyer.",
+        "3": "The learner gives the buyer 12 days, counting from the start of the month through closing."
+      },
+      "defence": "The amounts are all whole numbers of days at $90, so the reader has to count the days and assign the closing day as told.",
+      "revision": "a1a532358bd781c4e19bee4723b1a7dc20925753d6f20814309076133b8f8283",
+      "novice": "knowledge",
+      "rule": "Must count 19 buyer days including June 12 out of 30 and prorate.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRIA-MATH-043": {
+      "mistakes": {
+        "0": "The learner gives the salesperson's share instead of the firm's.",
+        "1": "The learner takes the firm's 35% from the whole commission without splitting it.",
+        "3": "The learner applies a customary 60/40 split instead of the 65% stated, so the firm keeps 40% of its half."
+      },
+      "defence": "The two largest answers are the salesperson's share and an unsplit share, so the reader must carry out both splits in order.",
+      "revision": "564d3925721db74da4b27b65fec0f14bfc1c12024ee99cbd1d32eb849cb5bfeb",
+      "novice": "knowledge",
+      "rule": "Must compute the split in sequence: half of 6%, then the firm's 35% share.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-MATH-044": {
+      "mistakes": {
+        "0": "The learner divides the whole tract and forgets the streets.",
+        "2": "The learner finds the lots lost to streets instead of those that remain.",
+        "3": "The learner divides by 0.8 instead of multiplying, which enlarges the tract."
+      },
+      "defence": "All four counts come from the same figures, so the reader needs the size of an acre and must remove the streets.",
+      "revision": "8b40e967723a7f1fe65f890f224bcf63e55d9edf495a7836ecc0003cdf424ab5",
+      "novice": "knowledge",
+      "rule": "Must know an acre is 43,560 square feet, then remove 20% for streets.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-LIC-001": {
+      "mistakes": {
+        "0": "The learner believes experience must be nearly current.",
+        "1": "The learner uses the 24 months of experience as the expiration limit.",
+        "2": "The learner uses the five-year record keeping period."
+      },
+      "defence": "",
+      "revision": "b1c3c1a4e868dcbb7f6d0a40d05b1ba6839f7a706629bdb0bb4ce4b90143b7b2",
+      "novice": "knowledge",
+      "rule": "Must recall how recently an expired license must have lapsed to count as experience.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-LIC-002": {
+      "mistakes": {
+        "0": "The learner believes every active officer must be a broker.",
+        "1": "The learner believes one broker's license covers the other active officers.",
+        "2": "The learner believes the inactive officer needs a license too."
+      },
+      "defence": "",
+      "revision": "95196688fddae4101f4134a1a1058b662e735499470d2d3142c4820c451697fb",
+      "novice": "knowledge",
+      "rule": "Must know which officers of a brokerage corporation need licenses and of what type.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-LIC-003": {
+      "mistakes": {
+        "0": "The learner gives the per claim minimum.",
+        "2": "The learner uses the band for the smallest firms.",
+        "3": "The learner uses the band for the largest firms."
+      },
+      "defence": "Every amount appears in the same rule, so the reader must know which one goes with a firm of 25.",
+      "revision": "82e1ae2553232da7fdf6f00145c5024f9cdae86f960c40926eb5e779ad34983a",
+      "novice": "knowledge",
+      "rule": "Must recall the minimum aggregate limit for a firm of that size.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRIA-LIC-004": {
+      "mistakes": {
+        "0": "The learner believes the fee is charged once.",
+        "1": "The learner counts only full months and drops March.",
+        "3": "The learner counts December as a month too."
+      },
+      "defence": "All four fees are multiples of $25, so the reader must know that the charge is monthly and that part of a month counts.",
+      "revision": "9356cd0721dfc033b17758e0604db8f6e4c984e7ca75f61f52d5d84cf3738689",
+      "novice": "knowledge",
+      "rule": "Must recall the Iowa reinstatement fee amount.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-LIC-005": {
+      "mistakes": {
+        "1": "The learner believes renewal can wait until the license is usable again.",
+        "2": "The learner believes a suspended license must be reinstated and not renewed.",
+        "3": "The learner believes suspension stops the license term from running."
+      },
+      "defence": "Suspension seems to freeze everything, so the reader must know that the duty to renew keeps running.",
+      "revision": "0c00f53bb839ab0ac48443d8ff99adf621de9384828c8e5028b1146597a79161",
+      "novice": "knowledge",
+      "rule": "Must know suspension does not extend or excuse the renewal deadline.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRIA-LIC-006": {
+      "mistakes": {
+        "0": "The learner takes a 72-hour notice period from other rules.",
+        "2": "The learner uses the ten calendar days for removing or correcting advertising.",
+        "3": "The learner believes a month is allowed for filing business changes."
+      },
+      "defence": "",
+      "revision": "3a16b87fbf996f1e17497ca8eeb06d543ff16143c40c54d78ed64db26266a87f",
+      "novice": "knowledge",
+      "rule": "Must recall the notice period for a change in business form.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-LIC-007": {
+      "mistakes": {
+        "0": "The learner believes only a third of the required hours may carry over.",
+        "1": "The learner carries over every extra hour and misses the cap.",
+        "2": "The learner takes half of the hours completed instead of half of those required."
+      },
+      "defence": "",
+      "revision": "5dca858824d8c92928fa256be9640c726b537a9038f56f64f39208bdc4cd3ed7",
+      "novice": "knowledge",
+      "rule": "Must recall the carryover limit for elective hours.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-LIC-008": {
+      "mistakes": {
+        "1": "The learner uses the 12 mandatory law and ethics hours as the online limit.",
+        "2": "The learner uses the carryover limit or half of the hours.",
+        "3": "The learner believes there is no limit on online study."
+      },
+      "defence": "",
+      "revision": "637fc84738f393aa568f7ad76ed55f9b87d0c19a1577de9496c8c0421f452237",
+      "novice": "knowledge",
+      "rule": "Must know whether Iowa limits online continuing education hours.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-LIC-009": {
+      "mistakes": {
+        "0": "The learner believes the discipline itself extends to every licensee.",
+        "1": "The learner believes there is a month to wind up business.",
+        "3": "The learner believes the licenses exist only as part of the corporation's license."
+      },
+      "defence": "The harsher outcomes sound natural when a firm is disciplined, so the reader must know that inactive status with a right to transfer is the rule.",
+      "revision": "b682858ce2264d04691ec3865cadbdb11d8c5f02aee6fbe6f8ab48792d20d0b9",
+      "novice": "knowledge",
+      "rule": "Must know the effect of a firm's suspension on its salespersons' licenses.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-LIC-010": {
+      "mistakes": {
+        "0": "The learner recalls the general licensing board penalty that this section replaces.",
+        "1": "The learner believes the cap is double what the statute allows.",
+        "3": "The learner uses the penalty for acting without a license."
+      },
+      "defence": "",
+      "revision": "61d665c91ed6fb371d37f4e3ef7c08b6073c12b5034143b6937eab2a4f02f806",
+      "novice": "knowledge",
+      "rule": "One has to know Iowa's statutory per-violation civil penalty cap for trust account violations; $1,000, $2,500, $5,000 and $10,000 are all believable ceilings, and 'largest' in the stem asks for the legal cap, not the biggest number listed.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-LIC-011": {
+      "mistakes": {
+        "1": "The learner believes signs must come down within three days.",
+        "2": "The learner uses the five working days for reporting business changes.",
+        "3": "The learner believes there is a month to remove signs."
+      },
+      "defence": "",
+      "revision": "6e8753784ead35840e1963a35663e68a5247d6f11081ee1b5cd4d4371f86ed9a",
+      "novice": "knowledge",
+      "rule": "Must recall the deadline for removing signs after revocation.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-LIC-012": {
+      "mistakes": {
+        "0": "The learner believes reinstatement restores the license that was given up.",
+        "1": "The learner believes she returns one step lower but still as a broker.",
+        "2": "The learner believes she can hold the license without practicing."
+      },
+      "defence": "",
+      "revision": "e51ee287ef7bdcb7ddf7773c755acf59437cf08defacb8c8475046c62da4393a",
+      "novice": "knowledge",
+      "rule": "Must know a broker who surrendered in discipline returns by applying for a salesperson license.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-TRU-001": {
+      "mistakes": {
+        "0": "The learner uses the banking-day deadline for depositing trust money.",
+        "2": "The learner believes a full month after the statement is allowed.",
+        "3": "The learner ties the fix to the quarterly transfer of interest."
+      },
+      "defence": "",
+      "revision": "c3c7a1ebefb467fd65a1cd9101464cc97a4067c685d3107669a434d6aed34bc0",
+      "novice": "knowledge",
+      "rule": "Must recall the deadline for covering bank fees that exceed the broker's funds.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-TRU-002": {
+      "mistakes": {
+        "1": "The learner uses the wait that applies to paying a buyer.",
+        "2": "The learner adds the 30-day wait to the 30-day notice.",
+        "3": "The learner believes a full year must pass."
+      },
+      "defence": "",
+      "revision": "ecfe0569bb0a6599c0528b8c783c9aa116a4896ebb794864c6ce70cf7c31ea61",
+      "novice": "knowledge",
+      "rule": "Must recall the waiting period for releasing a disputed deposit without a release or lawsuit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-TRU-003": {
+      "mistakes": {
+        "0": "The learner believes the usual split of a forfeited deposit between seller and broker applies automatically.",
+        "1": "The learner believes an earned commission may be taken straight from trust money the broker already holds.",
+        "3": "The learner believes the buyer whose deal collapsed owes the listing broker the commission."
+      },
+      "defence": "All four are places a broker might look for the money, and the broker already holds the deposit, so the reader must know that Iowa bars taking it even when the commission is earned.",
+      "revision": "9ff87d6a020d8a05f5c2e2b996aa962585cd7295d2a8dd4d977a9d43af6dfdd9",
+      "novice": "knowledge",
+      "rule": "Must know that in Iowa a broker who earned a commission on a collapsed sale pursues it as a claim against the seller and may not take it from the earnest money; claim against seller, buyer or deduction are all plausible to a beginner.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-TRU-004": {
+      "mistakes": {
+        "0": "The learner believes licensing related interest supports licensee education.",
+        "2": "The learner believes interest follows the person who paid the deposit.",
+        "3": "The learner believes interest may offset the account's service charges."
+      },
+      "defence": "",
+      "revision": "0bd166fa4eb96bad6e4f698e25e45ec1bb460f387c192421d333999c8ccfe9f2",
+      "novice": "knowledge",
+      "rule": "Must know interest on the common trust account goes to the state housing trust fund.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRIA-MGT-001": {
+      "mistakes": {
+        "0": "The learner uses the quarterly schedule for sending interest to the state.",
+        "1": "The learner believes fees may be settled with the yearly accounting.",
+        "2": "The learner uses the five banking days for depositing trust money."
+      },
+      "defence": "Quarterly and five-day periods are both real trust account timings, so the reader must know which one governs management fees.",
+      "revision": "ab541bcd73fe447553752c8e0b78b517144ac2085e65f56c676176ed0666ccce",
+      "novice": "knowledge",
+      "rule": "Must recall how often earned management fees must be withdrawn from trust.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-MGT-002": {
+      "mistakes": {
+        "0": "The learner uses the cap for rents of $700 or less.",
+        "1": "The learner believes the cap is 10 percent of the rent.",
+        "2": "The learner counts seven days at $20 and misses the monthly cap."
+      },
+      "defence": "",
+      "revision": "7bb204a4cb177ae901cab236d5c9a2a60d03bbe0472a171526b0dd92fcc87a0f",
+      "novice": "knowledge",
+      "rule": "Must recall Iowa's late fee caps tied to rent level.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRIA-MGT-003": {
+      "mistakes": {
+        "0": "The learner believes the limit is one month's rent.",
+        "2": "The learner believes the limit is one and a half months' rent.",
+        "3": "The learner believes the limit is three months' rent."
+      },
+      "defence": "",
+      "revision": "111c74ab9d17082b26b60d740135675834023f375609db4d91f6b3d23ffa32af",
+      "novice": "knowledge",
+      "rule": "Must recall the two-month cap on security deposits.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-CON-001": {
+      "mistakes": {
+        "0": "The learner believes a call from the seller removes every restriction.",
+        "1": "The learner believes no agreement may be signed while another is in force.",
+        "3": "The learner believes the other broker controls whether the seller may sign."
+      },
+      "defence": "Waiting until the listing ends sounds safest, so the reader must know that a seller's own call permits signing now with a later start.",
+      "revision": "72bb8236cedb0d6805270fc9cbee0aac6137e98e1c25c8745bbf991de43f9aaf",
+      "novice": "knowledge",
+      "rule": "Must know a listed seller who initiates contact may sign a listing that starts after the current one expires.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-CON-002": {
+      "mistakes": {
+        "1": "The learner believes recovering out-of-pocket cost is not a charge.",
+        "2": "The learner believes written disclosure makes the fee proper.",
+        "3": "The learner believes the client's agreement in the listing allows the fee."
+      },
+      "defence": "A disclosed or agreed fee is normally lawful, so the reader must know that the court rule bars every charge for this work.",
+      "revision": "ca6b970887f5f06f09cef88d45151c99da937ddd29a4115a5189a77e55f168db",
+      "novice": "knowledge",
+      "rule": "Must know Iowa's rule on charging for filling out a form agreement; nothing, costs or a disclosed fee are all believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRIA-CON-003": {
+      "mistakes": {
+        "0": "The learner applies a three-day cooling-off period.",
+        "2": "The learner believes there is a ten-day review period.",
+        "3": "The learner believes the seller's rights end when a new buyer takes over the contract."
+      },
+      "defence": "",
+      "revision": "0cf757eec61edc4188fcf9fb3390ee9b61fceead8fc787170797471759aea046",
+      "novice": "knowledge",
+      "rule": "Must know the wholesaler disclosure remedy lasts until closing.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRIA-CON-004": {
+      "mistakes": {
+        "0": "The learner knows only the cutoff at acceptance of an offer.",
+        "1": "The learner believes the deal is still open to referral until financing is settled.",
+        "2": "The learner believes the fee can be requested any time before it is paid at closing."
+      },
+      "defence": "",
+      "revision": "b281390d0d3cf750371cf9385a0ccab83cb71865e0a2ab955a577e5642a8efaa",
+      "novice": "knowledge",
+      "rule": "Must know the point after which a referral fee request is prohibited.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRIA-CON-005": {
+      "mistakes": {
+        "1": "The learner uses the three-year period for the lead disclosure.",
+        "2": "The learner uses a common tax record period.",
+        "3": "The learner uses the limit for suing on a written contract."
+      },
+      "defence": "Each period is a real record or limitation period elsewhere, so the reader must know the one for brokerage copies.",
+      "revision": "5c0fbe57c084a1a10bd97afbc256e0b364794570edbcc1ed333e2305b116752d",
+      "novice": "knowledge",
+      "rule": "Must know the Iowa broker record retention period; three, five, seven and ten years are all common.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRIA-AGY-001": {
+      "mistakes": {
+        "0": "The learner believes a second appointment replaces the first.",
+        "1": "The learner applies the rule for duties after an agency has ended.",
+        "3": "The learner believes two agents share one set of duties."
+      },
+      "defence": "",
+      "revision": "25f4fbe143bb1808479f3fb1e178308f43887516b4b5703157e75316a7fa849d",
+      "novice": "knowledge",
+      "rule": "Must know whether an added appointed agent leaves the first appointment's duties intact.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRIA-AGY-002": {
+      "mistakes": {
+        "0": "The learner believes a supervisor is always taken to know what an agent knows.",
+        "1": "The learner believes both agents in the same sale share knowledge along with the broker.",
+        "3": "The learner applies the common law rule that a firm's knowledge is shared by all."
+      },
+      "defence": "",
+      "revision": "85abd93e5779486ba4b769f0a5bb03bba4d9bc0267faf83f8d4731dc616d164b",
+      "novice": "knowledge",
+      "rule": "Must know whether appointed agency imputes a client's confidence to the designated broker or others.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRIA-AGY-003": {
+      "mistakes": {
+        "1": "The learner knows a new signed form is needed but not that a verbal one comes first.",
+        "2": "The learner believes a change in representation ends the agency.",
+        "3": "The learner believes the regulator must be told of each change."
+      },
+      "defence": "",
+      "revision": "196f106e139e74cf2513f3d2b791b83347e2af045a6f37bfbb00b9507abdbe8c",
+      "novice": "knowledge",
+      "rule": "Must know what Iowa requires when an agency disclosure becomes inaccurate; new signed form, commission notice and withdrawal all sound plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-AGY-004": {
+      "mistakes": {
+        "0": "The learner believes the duty arises with the first showing.",
+        "1": "The learner believes the disclosure travels with the offer.",
+        "2": "The learner believes it is enough to settle roles when the contract is made."
+      },
+      "defence": "A showing and a written offer are both natural moments to disclose, so the reader must know that the statute fixes the start of negotiations.",
+      "revision": "509c20c51adc6d7311e19ecec7feda292fcf675d179af4f1984cb27f8cd4de76",
+      "novice": "knowledge",
+      "rule": "Must know the point at which representation must be disclosed to the listing licensee; several moments are believable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-DSC-001": {
+      "mistakes": {
+        "0": "The learner uses the period for personal delivery.",
+        "2": "The learner believes the buyer has a week.",
+        "3": "The learner uses the ten-day period for a lead paint inspection."
+      },
+      "defence": "",
+      "revision": "d77f9e49b9fb6f85b0e47fc5cbc51ccc7b7ee3842d6501d8d98c43838e1f8ae4",
+      "novice": "knowledge",
+      "rule": "Must recall the revocation period after a mailed disclosure statement (five days versus three).",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRIA-DSC-002": {
+      "mistakes": {
+        "1": "The learner believes a niece is too distant for the family exemption.",
+        "2": "The learner believes the form of deed never affects the disclosure duty.",
+        "3": "The learner believes a sale between co-owners is an ordinary sale."
+      },
+      "defence": "",
+      "revision": "1307530f659b303834fab34819a43c8dbf742905494c6910095b24c190ad0ca6",
+      "novice": "knowledge",
+      "rule": "Must know which transfers Iowa exempts from disclosure, including how close a relative must be (niece versus first cousin).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRIA-DSC-003": {
+      "mistakes": {
+        "0": "The learner believes the recorder certifies the absence of hazards.",
+        "1": "The learner believes the seller's condition form covers the subject.",
+        "3": "The learner believes a professional must swear to the absence of hazards."
+      },
+      "defence": "All four are places where property facts get recorded, so the reader must know that the statement moves to the first page of the deed.",
+      "revision": "35c2e6370c8e50bbc144f268fa55b03f44d4e2c558495a52127e7818515c2a60",
+      "novice": "knowledge",
+      "rule": "Must know the no-hazard statement goes on the first page of the deed.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-CIV-001": {
+      "mistakes": {
+        "0": "The learner uses the limit that applies without the homestead credit.",
+        "2": "The learner confuses the limit with the exemption for renting fewer than four rooms.",
+        "3": "The learner believes small apartment buildings of up to six units are exempt."
+      },
+      "defence": "",
+      "revision": "1abf84216a8f68b950d072d671d43c86327025ccda9fd465209dd34de3320194",
+      "novice": "knowledge",
+      "rule": "Must recall the unit limit for the owner-occupant exemption with homestead credit.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-AST-001": {
+      "mistakes": {
+        "0": "The learner believes opening a door for a buyer is only clerical work.",
+        "1": "The learner believes hosting is allowed if no questions are answered.",
+        "2": "The learner believes finding prospects is not a licensed activity."
+      },
+      "defence": "All four are routine office tasks, so the reader must know that the rule treats rentals differently from sales.",
+      "revision": "b42dc5bbf211ec654f61c7fe59700c29667eb57e4009d2619231154c9056c2ca",
+      "novice": "knowledge",
+      "rule": "Must know which activity Iowa exempts for unlicensed assistants; showing a rental versus phoning cannot be reasoned out.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRIA-AST-002": {
+      "mistakes": {
+        "0": "The learner believes the designated broker has the first duty for everyone in the office.",
+        "1": "The learner believes supervision goes with the office manager's post.",
+        "2": "The learner knows both are responsible and assumes the shares are equal."
+      },
+      "defence": "",
+      "revision": "6eb2cd18da4a304f676766e33e30ab2c3c946ca06dc3f1f46dfe5bd19e54da9e",
+      "novice": "knowledge",
+      "rule": "Must know Iowa puts primary supervision of a personal assistant on the employing salesperson or the broker; both are believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-BRK-001": {
+      "mistakes": {
+        "0": "The learner believes misleading ads must be fixed within three days.",
+        "2": "The learner uses the five working days for reporting business changes.",
+        "3": "The learner believes the correction can wait for a monthly ad cycle."
+      },
+      "defence": "",
+      "revision": "b9188fbe054dbc12a5cf93416dcdc75a2191bd644376490512b086dfb39bda0b",
+      "novice": "knowledge",
+      "rule": "Must recall the Iowa deadline for correcting a material ad error; all four periods are believable.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-BRK-002": {
+      "mistakes": {
+        "0": "The learner believes an executor's general powers are enough.",
+        "1": "The learner believes the senior licensee takes over the pending deals.",
+        "3": "The learner believes a sole proprietor's business passes to the spouse to finish."
+      },
+      "defence": "",
+      "revision": "a6ec4b70889da2708e8d8468f220223a6d89f61f6baca441d3ce6de61e7e18c3",
+      "novice": "knowledge",
+      "rule": "Must know the executor may conclude pending business only if a licensed broker or attorney, or who else may.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRIA-BRK-003": {
+      "mistakes": {
+        "1": "The learner believes pay must go to the current designated broker personally.",
+        "2": "The learner believes a salesperson can be paid only through her current firm.",
+        "3": "The learner believes the current firm may choose how the pay is routed."
+      },
+      "defence": "",
+      "revision": "8fe782efee822eea4cce027bc48ca2f27531479a8dee44a665a1c23dbb2ffb39",
+      "novice": "knowledge",
+      "rule": "Must know whether a former firm pays the salesperson directly or through the new broker.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRIA-BRK-004": {
+      "mistakes": {
+        "0": "The learner believes the supervising broker must have a stake.",
+        "2": "The learner extends the spouse rule to all relatives.",
+        "3": "The learner believes a license is what qualifies a person to own shares."
+      },
+      "defence": "",
+      "revision": "03479d807f11f3061e0c8b2433668a4e189dbd110e65af95a0f0376483ec4d86",
+      "novice": "knowledge",
+      "rule": "Must know which others may hold stock in a salesperson's commission corporation.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRIA-BRK-005": {
+      "mistakes": {
+        "0": "The learner recalls the 5 percent mark used for major shareholders.",
+        "1": "The learner believes only a 10 percent holding is significant.",
+        "2": "The learner believes only a stake large enough to influence the company counts."
+      },
+      "defence": "Five, ten and twenty percent are familiar ownership marks, so the reader must know that this rule starts just above 1 percent.",
+      "revision": "f4ba8e004957b926947e13d5c0ce616cec74bd26afd3f0ff89e433a3afe04fcf",
+      "novice": "knowledge",
+      "rule": "Must recall the ownership percentage that triggers disclosure of an affiliated title company.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRIA-BRK-006": {
+      "mistakes": {
+        "1": "The learner believes a license number must appear in all advertising.",
+        "2": "The learner believes the responsible broker must be named on every page.",
+        "3": "The learner believes the public must be told where deposits are held."
+      },
+      "defence": "A license number or a broker's name is a common advertising item, so the reader must know which three facts this rule lists.",
+      "revision": "f191d0131e6e6c32a1210973504b23ad69a726bda4567278240b4c3c8ce4f07e",
+      "novice": "knowledge",
+      "rule": "Must know which item Iowa requires on every web page; license states, broker name and license number all look possible.",
+      "pick": 0,
+      "why": "G"
+    }
+  }
+}

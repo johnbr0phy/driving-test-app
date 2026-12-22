@@ -2655,8 +2655,8 @@
           "claim": "The ETS outline covers this task in Content Topics, I.B Algebra.",
           "url": "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5165.pdf",
           "edition": "ETS Praxis Mathematics (5165) Study Companion",
-          "locator": "Content Topics, I.B Algebra",
-          "quote": "Uses the method of completing the square to transform any quadratic equation in x into the equivalent form ( x − p)2 = q"
+          "locator": "Content Topics, I.B.1.b, Algebra, page 7",
+          "quote": "Understands how to rewrite algebraic expressions for specific purposes (e.g., factored form to find zeros, vertex form to find maxima or minima)"
         }
       ],
       "calculations": [
@@ -2680,9 +2680,9 @@
         }
       ],
       "review": {
-        "revision": "bd79608eef8403bdd1f2e4a458b545abc958d8b0bc1b005e819a611c60372ee7",
-        "reviewer": "subject-math-a",
-        "reason": "The inner term x² − 6x requires a shift of 3. The added 9 is scaled by 2, giving 7 − 18 = −11. A shift of 6 produces −24x, and subtracting only 2 leaves constant 16.",
+        "revision": "e97b0857d73340de4588bda9d5bb65b2e749779adb813ea90393ad67f0a3d96b",
+        "reviewer": "vertex-form-reader",
+        "reason": "ETS I.B.1.b covers vertex form. Applying the OpenStax square and distribution rules gives 2[(x − 3)² − 9] + 7 = 2(x − 3)² − 11. Subtracting 2 instead gives a constant of 16 on expansion. Both squares with x − 6 give a linear term of −24x.",
         "math": "checked",
         "official": true,
         "question": true,

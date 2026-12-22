@@ -1,0 +1,1698 @@
+{
+  "author": "author-builder",
+  "novice": "novice-reader",
+  "choices": "options-only-reader",
+  "reviewer": "subject-reviewer",
+  "items": {
+    "REBRID-PROP-041": {
+      "mistakes": {
+        "0": "Thinks a tenant gets a grace month after leaving to collect belongings, as with abandoned personal goods.",
+        "1": "Thinks the right lasts as long as the space is empty and nobody else needs it.",
+        "2": "Mixes the removal right up with the three-day notice used in Idaho evictions."
+      },
+      "defence": "",
+      "revision": "9a1fee802b9c5d1b7d3a3fc4220d1ac5549b39482f6f9b8877c455b3bfc922ee",
+      "novice": "knowledge",
+      "rule": "One must know trade fixtures must be removed before the lease ends.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-PROP-042": {
+      "mistakes": {
+        "0": "Thinks a debt takes on the character of the land that secures it.",
+        "2": "Thinks owning shares in a company that holds land is the same as owning the land.",
+        "3": "Thinks money paid for the use of land becomes an interest in the land."
+      },
+      "defence": "",
+      "revision": "30103917fa34d5172c9a58adaf76ea7e5f1f9c1127f1e4cf8db132682fc5c9b3",
+      "novice": "knowledge",
+      "rule": "One must know Idaho lists water or ditch rights as real property while shares, notes and deposits are personal.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-PROP-047": {
+      "mistakes": {
+        "1": "Thinks a water right is separate property that stays with the seller unless the deed names it.",
+        "2": "Thinks that because the state licenses water use the right returns to it when the land is sold.",
+        "3": "Thinks irrigation districts own the individual water rights of land they serve."
+      },
+      "defence": "Seller is just as natural an answer, since many people expect a separately licensed right to need its own transfer. Only the appurtenance rule of 55-617 settles silence in favor of the buyer.",
+      "revision": "d7f28d1404dae4302255dc4fce5118d074b0832228f344610e800f1ea3cdb3e8",
+      "novice": "knowledge",
+      "rule": "One must know water rights are appurtenant and pass with the land when the deed is silent.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-PROP-014": {
+      "mistakes": {
+        "0": "Looks only at the rise in buyer demand and ignores the larger rise in listings.",
+        "1": "Thinks any increase on both sides cancels out, whatever the sizes.",
+        "3": "Thinks demand moves prices first and new supply can only stop the rise."
+      },
+      "defence": "",
+      "revision": "9bac62a6e92121c7d48d4e21849cdc55aa69d1f745df14522b8c23800e13fe76",
+      "novice": "knowledge",
+      "rule": "One must reason that supply growing faster than demand pushes prices down; this is basic economics that the question tests.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-PROP-043": {
+      "mistakes": {
+        "0": "Thinks yard work on a rental is always upkeep that can be deducted in the year paid.",
+        "2": "Thinks all site work counts as a depreciable land improvement like a fence or a road.",
+        "3": "Thinks every cost of getting a rental ready is added to the building and depreciated with it."
+      },
+      "defence": "",
+      "revision": "140f6f266d5170c33897936863fe7308cc268aa6c2098b9bbcaa4dbd7c2356cf",
+      "novice": "knowledge",
+      "rule": "One must know that land improvements such as grading and landscaping are 15-year property; land or building treatment are plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRID-PROP-044": {
+      "mistakes": {
+        "0": "Thinks numbering begins in the southeast corner rather than the northeast.",
+        "1": "Thinks the first row runs down the east side, or confuses the northwest corner with the southeast.",
+        "3": "Thinks the last row also runs west, which would put section 31 in the southeast."
+      },
+      "defence": "All four choices are corner sections, so seeing the options does not show which corner is meant. The solver must know the start corner and that the direction alternates row by row.",
+      "revision": "44d8de45e680898d790985ac89c6cd83e4cd3857e78074ad4ba5172cdd8b1b88",
+      "novice": "knowledge",
+      "rule": "One must know the serpentine section numbering that puts 36 in the southeast corner.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRID-PROP-045": {
+      "mistakes": {
+        "0": "Divides by four once too often, treating the W 1/2 as another quarter.",
+        "1": "Stops at the quarter of a quarter and forgets to halve it.",
+        "2": "Takes half of one quarter section and skips the other quarter in the description."
+      },
+      "defence": "",
+      "revision": "cc6e05862c712a21e0cb6abaaaea089acc69701bed2e3da973a6d5b8a570dad4",
+      "novice": "knowledge",
+      "rule": "One must know a section is 640 acres and halve and quarter it correctly to reach 20 acres.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-PROP-046": {
+      "mistakes": {
+        "1": "Carries the 300-foot mailing rule for special use permits over to variances.",
+        "2": "Thinks everyone living under the same zoning rule has a right to notice of an exception to it.",
+        "3": "Thinks notice is owed only to people who have already filed an objection."
+      },
+      "defence": "",
+      "revision": "5c9aaafebe9e3a54cc549dd96cb3ae2ed3da27ab958f3b0fbc879e49616f906c",
+      "novice": "knowledge",
+      "rule": "Must know Idaho's variance notice group; adjoining owners, same zone and 300 feet are all reasonable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-PROP-024": {
+      "mistakes": {
+        "0": "Thinks an easement that loses its separate parcel survives as a personal right.",
+        "2": "Thinks an appurtenant easement always runs with the dominant land, even under common ownership.",
+        "3": "Thinks a right in one's own land becomes mere permission that can be withdrawn."
+      },
+      "defence": "The options do not define merger, and \"continues with Parcel A\" is the general rule for appurtenant easements. The solver has to know that common ownership of both parcels is the exception.",
+      "revision": "dabb79cfeca09b37dbd80031415b258d75e06259971304264ea9f9a3f81e40b2",
+      "novice": "knowledge",
+      "rule": "One must know the merger doctrine for easements when both parcels come into one owner.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-PROP-018": {
+      "mistakes": {
+        "1": "Thinks every easement attaches to some parcel, even when no land benefits.",
+        "2": "Thinks the party holding the easement is itself called the dominant tenement.",
+        "3": "Thinks lines crossing another's land are an intrusion even when the company has the right to run them."
+      },
+      "defence": "Appurtenant easement and dominant tenement are real terms from the same topic. The solver must know that the lack of a benefited parcel is what separates in gross from appurtenant.",
+      "revision": "d3695cf0d019397f6ce94737ef5d711a6ffc9b8b92f2601600b0eb90dcaa34c8",
+      "novice": "knowledge",
+      "rule": "One must know the term easement in gross for an easement with no benefited land.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-TITLE-041": {
+      "mistakes": {
+        "0": "Thinks equal co-owners named in one deed automatically get survivorship.",
+        "1": "Reads severalty as several owners rather than a single one.",
+        "2": "Thinks Idaho being a community property state makes all co-owned land community property."
+      },
+      "defence": "Joint tenancy is what many people expect for two friends on one deed. The answer rests on the default rule for a silent grant, which has to be learned.",
+      "revision": "f96e32c6e458601374aca04483cf22e3c810fe90ed0e3182b753c7caf2c67ec4",
+      "novice": "knowledge",
+      "rule": "One must know tenancy in common is the default for unrelated co-owners.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRID-TITLE-042": {
+      "mistakes": {
+        "0": "Thinks a deed passes whatever its words claim, regardless of what the signer owns.",
+        "1": "Thinks overstating the estate voids the whole deed.",
+        "3": "Thinks the life tenant and the later owner each hold half of the fee."
+      },
+      "defence": "",
+      "revision": "8e4cdd3c00ec957b6df7e676dd0178bdc5ae0de9cd42f0665d7c52c60837b37c",
+      "novice": "knowledge",
+      "rule": "One must know that a grantor conveys no more than he owns, so the buyer gets the life estate; void is a tempting alternative.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-TITLE-007": {
+      "mistakes": {
+        "0": "Thinks a lease counted in months is always a month-to-month tenancy.",
+        "1": "Thinks a lease with no renewal clause can be ended by either side whenever they like.",
+        "2": "Thinks a lease that will run out leaves the tenant at sufferance from the start."
+      },
+      "defence": "",
+      "revision": "5fbb2100ae293a273c7733d076830ee27a595c7277e0fb211a32feb354969f39",
+      "novice": "knowledge",
+      "rule": "One must know that a lease with fixed start and end dates is an estate for years, even though it is under a year.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRID-TITLE-043": {
+      "mistakes": {
+        "0": "Ranks the two by recording date and ignores the start of the work.",
+        "1": "Thinks priority goes to whoever starts the court action first.",
+        "3": "Thinks the equal footing rule among lien claimants also covers a lender."
+      },
+      "defence": "",
+      "revision": "0c37e6aba5bb50cf03b56011287ec8c9d48a8c0a9948e71498993e3c6ae07060",
+      "novice": "knowledge",
+      "rule": "One must know a mechanic's lien takes priority from the start of work, not from filing.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-TITLE-044": {
+      "mistakes": {
+        "1": "Thinks a community property state requires the buyer's marital status on the deed.",
+        "2": "Thinks the deed carries the tax reporting details collected at closing.",
+        "3": "Thinks the person receiving title must sign and acknowledge the deed too."
+      },
+      "defence": "Marital status is a common entry on deeds in practice and a notarized signature sounds more formal than an address. Which one the statute requires for the grantee has to be known.",
+      "revision": "394852a9985cf2e3e073b56004aa8d04399bc3c731ec11ff5370c94fc0a1675d",
+      "novice": "knowledge",
+      "rule": "One must know Idaho requires the grantee's complete mailing address on a deed; marital status and taxpayer number sound possible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-TITLE-045": {
+      "mistakes": {
+        "0": "Treats a grant deed as if it carried the promises of a general warranty deed.",
+        "2": "Thinks the implied covenant covers encumbrances made by anyone, not only by the grantor.",
+        "3": "Thinks a deed vouches for the location of the land as well as its title."
+      },
+      "defence": "",
+      "revision": "d3e500277ba965fa4da22af713a10cc25e37c921734ff4c74f637c2760518c8d",
+      "novice": "knowledge",
+      "rule": "One must know the implied covenant in a grant deed (no prior conveyance of the estate); title defense and freedom from encumbrances are plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-TITLE-046": {
+      "mistakes": {
+        "0": "Thinks income always keeps the character of the property that produces it.",
+        "1": "Thinks the rents only change character once they are commingled.",
+        "3": "Thinks the husband's labor is what gives the community a claim on the rents."
+      },
+      "defence": "Many community property states treat such rents as separate, so option A is a sound guess for a person with general knowledge. Only Idaho's 32-906 points to the key.",
+      "revision": "07940cfb511ed1f74aaa06cc78782dfe78aace34dd7276ed638d6c61f3fb0dc6",
+      "novice": "knowledge",
+      "rule": "Must know that in Idaho income from separate property is community property unless a written agreement says otherwise; a beginner would likely say rents from a premarital house are hers alone.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRID-TITLE-047": {
+      "mistakes": {
+        "1": "Uses the older five-year period Idaho had before it was lengthened.",
+        "2": "Assumes the ten-year period common for possession claims elsewhere.",
+        "3": "Assumes a fifteen-year period, another common length for these claims."
+      },
+      "defence": "",
+      "revision": "d81c2541ba6d429da052baab5997f3744e8e80b1286d50e2068ca175863e8730",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's adverse possession period of 20 years; all values are plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-VALUE-041": {
+      "mistakes": {
+        "0": "Thinks lenders average the price and the appraisal.",
+        "2": "Thinks the professional appraisal always sets the value for the loan.",
+        "3": "Thinks the official tax value is the government's measure for federal lending rules."
+      },
+      "defence": "",
+      "revision": "ce9e92734bf01aa6602440bfd0310c5741eaccceafc1927ddab5cf44e06de83e",
+      "novice": "knowledge",
+      "rule": "One must know that loan-to-value uses the lower of price and appraised value; a beginner asked which value is appraised could pick 420,000.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRID-VALUE-019": {
+      "mistakes": {
+        "0": "Thinks a higher rate means the property earns more and is worth more.",
+        "1": "Thinks value depends on income alone, so flat income means flat value.",
+        "2": "Thinks the capitalization rate is a loan rate that acts only through the debt."
+      },
+      "defence": "",
+      "revision": "f67cde342567c79f52e819df136e7da89b4e6ebfbec77a7fa49fa1aec2dc9a1d",
+      "novice": "knowledge",
+      "rule": "One must know that value equals income divided by rate, so a higher rate lowers value.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRID-VALUE-001": {
+      "mistakes": {
+        "0": "Confuses the date of the report with the date the value applies to.",
+        "1": "Thinks the value is fixed when the buyer and seller agree on a price.",
+        "3": "Thinks the lender needs the value as of the day the loan funds."
+      },
+      "defence": "Each option is a real date in a sale and the report date looks the most official. The solver must know the appraisal convention that separates the effective date from the report date.",
+      "revision": "3ff2beb5cd6fefe44c286cc3312a56dc79f5b2ed58b8cb332cd190ab27770c2d",
+      "novice": "knowledge",
+      "rule": "Must know the default effective date is the inspection date; report date and contract date are also plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRID-VALUE-042": {
+      "mistakes": {
+        "0": "Remembers the residential threshold that applied before it was raised.",
+        "1": "Uses the commercial real estate threshold for a home loan.",
+        "2": "Uses the limit for the business loan exemption."
+      },
+      "defence": "",
+      "revision": "146540dc176fda336822f791871bd4d58a54ff4ec6cd9e87a5e063b3a4c00fe3",
+      "novice": "knowledge",
+      "rule": "One must know the 400,000 dollar residential appraisal threshold.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRID-VALUE-043": {
+      "mistakes": {
+        "1": "Thinks a state license is enough for any loan under $1 million.",
+        "2": "Thinks licensed and certified are interchangeable in the federal rule.",
+        "3": "Thinks a price opinion can stand in for an appraisal on a commercial loan."
+      },
+      "defence": "Certified, licensed and either-one are all offered, and nothing in them shows which the rule wants. The $500,000 commercial line must be known.",
+      "revision": "e3c461651deb226301832efe803df5b7cfb48b40a7ee70b5b473b78f2f75877c",
+      "novice": "knowledge",
+      "rule": "Needs the federal appraiser tiers: a $900,000 commercial loan repaid from rents is above the commercial threshold and gets no business-loan exception, so it requires a state certified appraiser; a beginner can drop the broker price opinion but cannot reliably choose among licensed, either, and certified.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-VALUE-023": {
+      "mistakes": {
+        "0": "Thinks the private body that sponsors the standards also polices the states.",
+        "2": "Thinks the board that writes appraisal standards oversees state licensing.",
+        "3": "Thinks the board that sets qualification criteria also monitors how states apply them."
+      },
+      "defence": "",
+      "revision": "bad40dcb51bacbf351754c6c4bb9bab6a5fe1967c09146923023294c8891e1bd",
+      "novice": "knowledge",
+      "rule": "One must distinguish the Appraisal Subcommittee from the Foundation and its two boards.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-VALUE-007": {
+      "mistakes": {
+        "0": "Adds value for a better feature instead of removing it from the comparable.",
+        "2": "Adjusts the subject because it is the one that lacks the view.",
+        "3": "Raises the subject to match the comparable's better view."
+      },
+      "defence": "The four options are every mix of add or subtract with subject or comparable. Picking one needs both rules: adjust the comparable, and subtract for superior.",
+      "revision": "c018fa6fda9806bd72a29c33c69d009e80f8b1140fa21df3199770386deb16e4",
+      "novice": "knowledge",
+      "rule": "One must know adjustments are made to the comparable and that a superior comparable is adjusted downward.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRID-VALUE-015": {
+      "mistakes": {
+        "0": "Thinks anything that can physically be fixed is curable, whatever the cost.",
+        "1": "Treats a design fault as physical wear.",
+        "2": "Thinks loss of market appeal always comes from outside the property."
+      },
+      "defence": "",
+      "revision": "b3a49cd7daa8f0c5374607ad23a8f28c8bcdd3863ebc0bff1d3168950f1c52ea",
+      "novice": "knowledge",
+      "rule": "One must know a design flaw is functional obsolescence and that cost above value added makes it incurable.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRID-VALUE-044": {
+      "mistakes": {
+        "0": "Thinks everything in the cost approach is valued by cost, land included.",
+        "1": "Thinks land is valued by capitalizing ground rent as the normal step.",
+        "3": "Thinks land depreciates with age like the building."
+      },
+      "defence": "",
+      "revision": "3d87351f9a2c5d3b8a0cb6c4c32701b9aebfa6ecfcc14d913640635e012d802a",
+      "novice": "knowledge",
+      "rule": "One must know that the cost approach values land separately by comparing sales; depreciation, reproduction cost and capitalization all sound like appraisal methods.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRID-VALUE-045": {
+      "mistakes": {
+        "1": "Thinks a broker's own interest is a private matter outside the written opinion.",
+        "2": "Thinks the disclaimer is good practice rather than a legal requirement.",
+        "3": "Thinks the opinion need only state a price and not how it was reached."
+      },
+      "defence": "Three comparable sales is the habit most people expect of any price opinion, so it looks more like a requirement than the broker's own interest does. The solver must know the list in 54-4105, which asks for market data but sets no number.",
+      "revision": "78b0674949ddbec44fda163c5c5d02723d5b4601fcc6a5465fe02b08331ec385",
+      "novice": "knowledge",
+      "rule": "Must know the statutory contents of an Idaho broker price opinion and that no minimum of three comparables is set; three comps sounds like a standard requirement, so the number alone does not safely mark it.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-AGENCY-018": {
+      "mistakes": {
+        "0": "Thinks a contract that can no longer be enforced never had legal effect.",
+        "1": "Thinks the passing of time gives a party a choice to cancel.",
+        "2": "Thinks a contract whose time has run out counts as completed."
+      },
+      "defence": "",
+      "revision": "681550dd646e4ddbd9b2a20a889f25e15acffd30544d374278aff6d2a1c5551b",
+      "novice": "knowledge",
+      "rule": "One must know a time-barred contract is unenforceable rather than void.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRID-AGENCY-041": {
+      "mistakes": {
+        "1": "Thinks a signed grant passes title at once even with a condition to be met first.",
+        "2": "Thinks an interest that waits on an event is a life estate.",
+        "3": "Confuses a condition before title passes with one that can take title back later."
+      },
+      "defence": "The deed that may be forfeited is a close and real alternative. The solver must know that a condition precedent stops title from passing, unlike a condition subsequent.",
+      "revision": "8c2bf785cda50704af40f45e07051d04106b93aac4ca1c0128fc5fcced9d862c",
+      "novice": "knowledge",
+      "rule": "One must know that a grant subject to a condition not yet performed is treated as a contract to convey; a forfeitable deed is a plausible error.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-AGENCY-042": {
+      "mistakes": {
+        "0": "Applies the ordinary minor's right to disaffirm and misses the marriage exception.",
+        "1": "Thinks a contract signed under 18 has no legal effect at all.",
+        "3": "Thinks the contract waits for the buyer to reach 18."
+      },
+      "defence": "",
+      "revision": "32d75aafdda3fde30436fc2cd293e8782573573932f732f2bb9740794bec59e3",
+      "novice": "knowledge",
+      "rule": "One must know that marriage removes minority in Idaho, making the contract binding; a beginner would likely say voidable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-AGENCY-043": {
+      "mistakes": {
+        "0": "Thinks a written contract cures an agent's oral authority.",
+        "2": "Thinks the agent becomes the seller when the owner is not bound.",
+        "3": "Thinks the buyer's payment replaces the missing written authority."
+      },
+      "defence": "",
+      "revision": "fcb4f10cf667889add56dda11e7fabdf650f26dcb976df72f086de5d4c909638",
+      "novice": "knowledge",
+      "rule": "One must know that an agent's authority to sign a land contract must be in writing; binding the owner is the intuitive wrong answer.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRID-AGENCY-005": {
+      "mistakes": {
+        "0": "Thinks any loosely worded offer fails for want of a definite price.",
+        "2": "Thinks unilateral means that only one side can get out.",
+        "3": "Thinks executory describes an offer that can be dropped at will."
+      },
+      "defence": "",
+      "revision": "01d50c49c41c0ce5333ce9719419f4a2aee0a49955d4ca8a3d3ed1dc331fdcd4",
+      "novice": "knowledge",
+      "rule": "One must know the term illusory contract as opposed to unilateral or executory.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-AGENCY-010": {
+      "mistakes": {
+        "0": "Thinks assumption by the assignee works as a release of the first buyer.",
+        "1": "Thinks two obligors split the price between them.",
+        "3": "Thinks telling the seller about the assignment ends the buyer's liability."
+      },
+      "defence": "Release by assumption is what most lay readers expect. The key turns on the surety rule and on the missing release, which the solver must know how to use.",
+      "revision": "9ac47ff0c15d3b9137a3a2f579388d4400e05b448acd5dfba48b85cc7f2819c5",
+      "novice": "knowledge",
+      "rule": "One must know that without a release or novation the assignor stays secondarily liable as surety.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRID-AGENCY-044": {
+      "mistakes": {
+        "1": "Uses the two-year limit that applies to personal injury and malpractice claims.",
+        "2": "Uses the three-year limit for claims such as fraud or trespass.",
+        "3": "Uses the four-year limit that applies when the contract is oral, not written."
+      },
+      "defence": "All four are evenly spaced, plausible limitation periods and the stem gives no hint of length. Idaho's period for written contracts in 5-216 must be known and kept apart from the oral limit in 5-217.",
+      "revision": "ac49d75a5891afc3cc74167480334472a2bd5f9b96450ce1cee1e69a19c11d08",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's limitation period for actions on a written contract (5 years, against 4 years for oral contracts); the options 2 to 5 years are evenly spaced and equally plausible, and the stem gives no clue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRID-AGENCY-008": {
+      "mistakes": {
+        "0": "Thinks a promise to keep an offer open is binding without payment.",
+        "1": "Thinks any stated deadline creates an option.",
+        "2": "Thinks breaking the promise to wait is a breach of contract although no contract exists."
+      },
+      "defence": "",
+      "revision": "a39b919f288eac66d09d5eabd766ac3d81225f69012e3b6a7e29e895ac7c0d33",
+      "novice": "knowledge",
+      "rule": "One must know an unpaid promise to hold an offer open has no consideration and can be revoked; a beginner would likely honour the five days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRID-AGENCY-045": {
+      "mistakes": {
+        "0": "Confuses the loan rule with the $10,000 cash reporting line.",
+        "2": "Assumes a lower consumer-credit style limit applies to bank promises.",
+        "3": "Assumes only large loans of six figures need a written promise."
+      },
+      "defence": "The options are four round dollar amounts with no hint among them. The threshold is a figure of the Idaho statute of frauds that must be known.",
+      "revision": "1b114e23bab6d210311a11b53876dd2f552bbe1997e383157f27fbdd4dfd0801",
+      "novice": "knowledge",
+      "rule": "One must know the Idaho statute of frauds dollar threshold for a bank loan commitment; all four amounts are plausible round figures, and picking a middle value still leaves a toss-up between $25,000 and $50,000.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRID-AGENCY-020": {
+      "mistakes": {
+        "0": "Thinks being limited to one property makes the manager a special agent, like a listing broker.",
+        "1": "Thinks broad duties at a building amount to power over all the owner's affairs.",
+        "2": "Thinks anyone who hires contractors for an owner is a subagent."
+      },
+      "defence": "Special agent is the usual answer for real estate brokers, so it pulls hard. The solver must know that continuity of service, not the type of work, makes the manager a general agent.",
+      "revision": "bd69453bd880b2492935bdedfe32da8eb295e09cddd836b12273fde66515ef9e",
+      "novice": "knowledge",
+      "rule": "One must know a property manager with continuing authority is a general agent as opposed to special or universal.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRID-AGENCY-031": {
+      "mistakes": {
+        "0": "Thinks a fixed term takes away the power to revoke, not just the right.",
+        "1": "Thinks exclusive means the listing cannot be ended early.",
+        "3": "Thinks paying the agent gives the agent an interest in the property."
+      },
+      "defence": "A long contract and an exclusive listing both sound harder to end. The solver must separate the power to revoke from liability for doing so and know what an interest in the property means.",
+      "revision": "8c1b9bf1065ae5943c583336b32adb7318da727f1749e70f1ae0b3e8929dca0e",
+      "novice": "knowledge",
+      "rule": "Must know an agency coupled with an interest is irrevocable; long contract, paid fee and exclusive listing all seem to bind the principal.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRID-AGENCY-025": {
+      "mistakes": {
+        "1": "Thinks approval after the act is the same as assigning the task beforehand.",
+        "2": "Thinks dealing with an unauthorized act means cancelling it.",
+        "3": "Confuses adopting a past act with leading a third party to believe in authority."
+      },
+      "defence": "",
+      "revision": "56cecfb50cf17fbb723262f1e3cf55fc0bd662a41b0e7a8b11f160ca3ef1ae37",
+      "novice": "knowledge",
+      "rule": "One must know the term ratification for approving an unauthorized act.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRID-AGENCY-046": {
+      "mistakes": {
+        "0": "Thinks signing on as a client creates fiduciary duties, as in the common law.",
+        "1": "Thinks exclusivity raises the level of duty owed.",
+        "2": "Thinks an agent assigned to one client owes that client a fiduciary duty."
+      },
+      "defence": "A signed representation agreement is what creates fiduciary duties under ordinary agency law, so it is a strong rival. The solver must know that Idaho's 54-2094 reverses that default unless greater duties are promised in writing.",
+      "revision": "dbef78effb43d42e4b49bc80fe901b09afd75566b8f96f5b9aad8f4f0beb00a4",
+      "novice": "knowledge",
+      "rule": "Must know Idaho agency duties are nonfiduciary unless the brokerage agrees in writing to greater duties; a beginner would likely pick the signed representation agreement.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-AGENCY-021": {
+      "mistakes": {
+        "1": "Thinks conversion happens as soon as money is in the wrong account, before any is used.",
+        "2": "Thinks holding client funds is itself a hidden gain.",
+        "3": "Thinks any misuse of a client's money is called self-dealing."
+      },
+      "defence": "",
+      "revision": "3b906ec5189f33dcbcf4c35709cec75d1a9cfb87007d46d057118a003a018229",
+      "novice": "knowledge",
+      "rule": "One must know that commingling is mixing funds and conversion is spending them; the terms are not defined in the stem.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-AGENCY-047": {
+      "mistakes": {
+        "0": "Thinks a buyer's agent must at least look the home over for defects.",
+        "2": "Thinks representing the buyer includes verifying what the seller says.",
+        "3": "Thinks the brokerage must provide or arrange a professional inspection by law."
+      },
+      "defence": "",
+      "revision": "541096e55081f516c57d576ed2a9dccf33db78218271a43eaf431eafaad9164d",
+      "novice": "knowledge",
+      "rule": "One must know Idaho imposes no inspection duty on the agent absent written agreement; a walk-through sounds like a minimum duty to a beginner.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-PRACT-041": {
+      "mistakes": {
+        "0": "Gives the per-occurrence minimum for an individual licensee.",
+        "1": "Gives the yearly aggregate for an individual licensee.",
+        "3": "Gives the firm's yearly aggregate instead of the per-occurrence figure."
+      },
+      "defence": "",
+      "revision": "b087249d3231a137ea2d1528c9126bfd2e9c4fb672b3937ba6141b15e392dc9f",
+      "novice": "knowledge",
+      "rule": "One must know the Idaho minimum errors and omissions limit per occurrence.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRID-PRACT-042": {
+      "mistakes": {
+        "0": "Uses the $3,000 figure from bank rules on money orders and transfers.",
+        "1": "Uses a $5,000 figure known from bank suspicious activity reports.",
+        "2": "Thinks the line has been raised above $10,000 with inflation."
+      },
+      "defence": "All four are round sums and the smaller ones belong to other cash rules. The reader must know the figure for a trade or business.",
+      "revision": "ff04065c9bd22fdbf7b381ecfc451cb585dcc8b9ac6f40a8efb7287847ad9e89",
+      "novice": "knowledge",
+      "rule": "One must know the 10,000 dollar cash reporting threshold; many beginners have heard it from banking, but it is the fact tested.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRID-PRACT-043": {
+      "mistakes": {
+        "0": "Thinks a one-time thank-you to a friend is not a finder's fee.",
+        "2": "Thinks a professional in the deal may share the commission because he helped close it.",
+        "3": "Thinks an assistant may take a direct cut of the commission for work done on the sale."
+      },
+      "defence": "The assistant and the friend both did something for the sale while the buyer did not, so the options lean away from the key. The statutory exception for a party has to be known.",
+      "revision": "7fb63f084faec799ad17da9006ae0f6bd9c08e6aea185f218b914f6688bbbde3",
+      "novice": "knowledge",
+      "rule": "Must know a principal in the sale may receive part of the commission; assistant and friend are tempting payees.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRID-PRACT-001": {
+      "mistakes": {
+        "0": "Thinks both exclusive listings let the owner sell without a fee.",
+        "1": "Remembers that open listings allow owner sales but forgets that they allow many brokers.",
+        "3": "Thinks a net listing lets the owner avoid the commission."
+      },
+      "defence": "",
+      "revision": "af824202567481abbfb4452f88c597c8287321079c9b34d47a38a3972b51df75",
+      "novice": "knowledge",
+      "rule": "One must know an exclusive agency listing as distinct from open and exclusive right to sell.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-PRACT-044": {
+      "mistakes": {
+        "1": "Thinks the person found by the broker must agree to the fee.",
+        "2": "Thinks the person who is to be paid is the one who must sign.",
+        "3": "Thinks a commission agreement is a contract between the buyer and the broker."
+      },
+      "defence": "",
+      "revision": "38b84938973bd075860ae38f5625761bf7cd20ba8642acde00e97e49ef9cf811",
+      "novice": "knowledge",
+      "rule": "One must know who must sign an Idaho commission agreement for finding a buyer, here the buyer; a beginner might name the broker or both.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRID-PRACT-045": {
+      "mistakes": {
+        "0": "Assumes a two-week limit as used in some other tenancy rules.",
+        "1": "Assumes a longer period to allow for repairs and billing.",
+        "2": "Assumes a two-month limit is allowed when the lease says nothing."
+      },
+      "defence": "The options are plain day counts and each is a real limit somewhere. Idaho's default for a silent lease has to be remembered.",
+      "revision": "3a7b19ce6587755a47d20ce8cf9b7bb5ff6ab373c9fd9bf46907c664bf1f0931",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's default 21-day deposit return period.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRID-PRACT-046": {
+      "mistakes": {
+        "0": "Thinks a simple clear majority of units is enough.",
+        "1": "Remembers a high share but thinks it is three quarters.",
+        "3": "Applies the rule for housing meant only for people 62 or older."
+      },
+      "defence": "",
+      "revision": "461e1170f05354159ca30c23389ed463b6195b68f4d05d4727671ab56b339043",
+      "novice": "knowledge",
+      "rule": "One must know the 80 percent rule for housing for older persons.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-PRACT-047": {
+      "mistakes": {
+        "1": "Thinks the exemption is only for a person who owns one house.",
+        "2": "Thinks any professional help with the sale ends the exemption.",
+        "3": "Thinks using a lawyer makes the sale a business transaction."
+      },
+      "defence": "",
+      "revision": "c2fbd348d98a540e47842bdcb17384e43f14d6aa7cd4cb9da9590a46e4a965d5",
+      "novice": "knowledge",
+      "rule": "One must know that using a broker forfeits the single-family owner exemption.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRID-PRACT-048": {
+      "mistakes": {
+        "0": "Uses the 180-day limit known from job discrimination charges.",
+        "2": "Uses the time limit for filing an agency complaint instead of a lawsuit.",
+        "3": "Assumes a general five-year limit for federal claims."
+      },
+      "defence": "",
+      "revision": "45170dd4701925d1a5c4a834574c72472f25841612f1f01527d945daafa047bf",
+      "novice": "knowledge",
+      "rule": "One must know the private-suit limit is two years, distinct from the one-year HUD complaint and the 180-day periods.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRID-PRACT-049": {
+      "mistakes": {
+        "0": "Thinks a month is the usual follow-up time for an inquiry.",
+        "2": "Thinks a question gives half a year of permission.",
+        "3": "Applies the period for a purchase or transaction to a simple inquiry."
+      },
+      "defence": "",
+      "revision": "ef589150e292ad50ddf711f5cbec2d3ec8dd7f8661e0dce928450a2c14919c97",
+      "novice": "knowledge",
+      "rule": "One must know the 90-day inquiry exception as opposed to the 18-month established business relationship period.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-PRACT-050": {
+      "mistakes": {
+        "0": "Thinks price fixing is a minor offence with a misdemeanor-length term.",
+        "1": "Assumes the general five-year federal felony maximum.",
+        "2": "Uses the maximum for mail or wire fraud, which can be charged alongside."
+      },
+      "defence": "",
+      "revision": "1023f31c3c3a505b0389b8dc56eed9b6b4c497367f40a694787f36030ca59463",
+      "novice": "knowledge",
+      "rule": "One must know the Sherman Act maximum prison term of 10 years.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-PRACT-051": {
+      "mistakes": {
+        "1": "Thinks only the business that serves the public is covered.",
+        "2": "Thinks access is a building matter for the owner alone.",
+        "3": "Thinks a lease clause can shift the duty away from one party completely."
+      },
+      "defence": "",
+      "revision": "3890db32a11f611604883b51804b57da666945c1aea87d53e4e6597bdeb586d2",
+      "novice": "knowledge",
+      "rule": "One must know ADA duties fall on both landlord and tenant; the lease-names option is a plausible mistake.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRID-ENV-019": {
+      "mistakes": {
+        "0": "Thinks letters later in the alphabet mean less risk.",
+        "1": "Places D between the high-risk and low-risk zones.",
+        "3": "Confuses D with the V zones for coastal flooding."
+      },
+      "defence": "",
+      "revision": "c921721f812b40dbc46e41f8e644838f99d299204addd8d04531d137a8504964",
+      "novice": "knowledge",
+      "rule": "One must know FEMA Zone D means undetermined risk.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRID-ENV-041": {
+      "mistakes": {
+        "0": "Applies the 110-gallon exclusion for any small tank system (40 CFR 280.10) to farm tanks.",
+        "2": "Thinks the farm exclusion covers only a smaller tank.",
+        "3": "Takes the aboveground oil storage figure in the spill prevention rule (40 CFR 112.1) for the underground farm limit."
+      },
+      "defence": "The options are four bare sizes, and two of the wrong ones are limits in other federal tank rules. The solver must know the farm figure.",
+      "revision": "5a9defa905c7158b77ec8d076797b204ac161c7ef84c80d65633e74841138337",
+      "novice": "knowledge",
+      "rule": "One has to know the federal UST exclusion for noncommercial farm or residential motor fuel tanks is 1,100 gallons or less; 110, 660 and 1,320 gallons are all plausible tank thresholds, and neither the stem wording nor the value order points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRID-ENV-008": {
+      "mistakes": {
+        "0": "Takes the level at which EPA says to consider fixing as the level to fix.",
+        "1": "Thinks action starts at double the real level.",
+        "2": "Thinks only a very high reading calls for a repair."
+      },
+      "defence": "The options are four bare numbers, and 2 pCi/L is also in the EPA advice. The solver must know which of the two the firm recommendation uses.",
+      "revision": "b9554385322bf043aab57d75fdbe9b4639955ff6f3236cb0328155e5544dacc3",
+      "novice": "knowledge",
+      "rule": "One must know the EPA action level of 4 pCi/L.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRID-ENV-042": {
+      "mistakes": {
+        "0": "Thinks interviews go stale after three months.",
+        "1": "Applies the one-year limit for the whole inquiry to the interviews.",
+        "3": "Thinks a report stays good for two years."
+      },
+      "defence": "",
+      "revision": "685ade83a2b01156d4964730d1abed72bd0efabca83b607c33dddd9e8c500e3b",
+      "novice": "knowledge",
+      "rule": "One must know interviews are among the components that must be within 180 days, not one year.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-ENV-014": {
+      "mistakes": {
+        "1": "Thinks not having caused the pollution is enough to be innocent.",
+        "2": "Thinks the contiguous owner protection covers a buyer who knows of the contamination.",
+        "3": "Thinks a buyer who finances the purchase gets the lender's protection."
+      },
+      "defence": "All four are real Superfund protections. The solver must know that knowledge before closing defeats the innocent and contiguous owner defenses but not this one.",
+      "revision": "2b55d14d6159f02dafa3657fc0c9f7be10ab9409578502a3fd2ea0e30f607854",
+      "novice": "knowledge",
+      "rule": "One must know that only the bona fide prospective purchaser defense allows knowledge of contamination; innocent landowner sounds tempting to a beginner.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRID-ENV-006": {
+      "mistakes": {
+        "1": "Thinks the form can go once the first year of ownership has passed.",
+        "2": "Assumes a five-year federal record rule.",
+        "3": "Applies the seven-year habit used for tax papers."
+      },
+      "defence": "",
+      "revision": "c07beace344e9bdab70a4351cd5cc7d97bcfd4f5ae512ad9718dde5a948d773e",
+      "novice": "knowledge",
+      "rule": "One must know the three-year lead disclosure retention period.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRID-ENV-043": {
+      "mistakes": {
+        "0": "Thinks the rule binds agents only, so an owner sale is free of it.",
+        "2": "Thinks only buyers who will live in the home are protected.",
+        "3": "Thinks the rule is for sales and not for leases."
+      },
+      "defence": "",
+      "revision": "66cc7526415674787630a0cfe3989dc7c33b0756262d9b1a53aa33bc09bec46a",
+      "novice": "knowledge",
+      "rule": "One must know foreclosure sales are exempt from lead disclosure.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRID-ENV-044": {
+      "mistakes": {
+        "0": "Remembers business days but not the right number.",
+        "1": "Confuses it with the ten-day period known from lead inspections.",
+        "3": "Thinks a late disclosure keeps the right open until the sale closes."
+      },
+      "defence": "",
+      "revision": "00a9805aa1e2d5002980489dc8ae083fbec71905281cf9f39ec2449fdc039f11",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's rescission window for a late disclosure form.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRID-ENV-045": {
+      "mistakes": {
+        "0": "Thinks an owner who never lived there has nothing to disclose.",
+        "1": "Thinks a four-unit building is commercial property outside the act.",
+        "2": "Thinks the form is due only when a deed passes at closing."
+      },
+      "defence": "",
+      "revision": "3bc69c8baf2b3bb0d5c6d39c900886129b9996b5288d58852c493791cb8526e9",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's exemption for a sale to a tenant who has occupied for a year or more; other choices sound equally exempt.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRID-FIN-002": {
+      "mistakes": {
+        "1": "Thinks package means several lots bundled together.",
+        "2": "Thinks a wraparound loan wraps around several properties.",
+        "3": "Thinks open-end refers to lots leaving the mortgage over time."
+      },
+      "defence": "",
+      "revision": "8972e8392c558d34da0a847d0c3d6e4ab44755ac404f04c3aec44fead935e8d3",
+      "novice": "knowledge",
+      "rule": "One must know the term blanket mortgage with release clause; package mortgage is a tempting name for one covering many items.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRID-FIN-041": {
+      "mistakes": {
+        "0": "Thinks any lease of the home lets the lender call the loan.",
+        "1": "Thinks adding or changing an owner always triggers the clause.",
+        "2": "Thinks an inheritance is a transfer that lets the lender call the loan."
+      },
+      "defence": "",
+      "revision": "7ca5f2cf98d2cdc236fe32471f4ff610e5b81eccf1c835f38849a492e91db557",
+      "novice": "knowledge",
+      "rule": "One must know the Garn-St Germain exemptions, namely that a lease with an option to buy is not protected while spouse, short lease and death transfers are.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-FIN-042": {
+      "mistakes": {
+        "0": "Thinks a lender must decide within the first days, as with early disclosures.",
+        "2": "Assumes the length of a typical rate lock or closing.",
+        "3": "Assumes a two-month limit to allow for appraisal and underwriting."
+      },
+      "defence": "The options are bare day counts, all realistic for a loan. The Regulation B notice period must be known.",
+      "revision": "a8822d8824763283ab071993892ddbdd00f64dea4baf754dba92e96d7ab982ec",
+      "novice": "knowledge",
+      "rule": "One must know Regulation B's 30-day notice period.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-FIN-043": {
+      "mistakes": {
+        "0": "Thinks the insurance ends when a quarter of the value is paid off.",
+        "1": "Confuses the borrower's right to ask at 80% with automatic termination.",
+        "3": "Thinks 10% equity is enough to end the insurance."
+      },
+      "defence": "",
+      "revision": "857db1420c61654c2461f8daef07168a6fee23ad05574e4cef0817e373bd6e80",
+      "novice": "knowledge",
+      "rule": "One must know automatic PMI termination is at 78 percent, distinct from the 80 percent request point.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRID-FIN-044": {
+      "mistakes": {
+        "0": "Thinks government charges are outside any limit because the lender does not set them.",
+        "1": "Thinks a broker is a third party whose fee may change freely.",
+        "2": "Thinks underwriting cost is unknown until the file is finished."
+      },
+      "defence": "A recording fee set by the county looks just as far from the lender's control. The solver must know which tolerance group each charge is in.",
+      "revision": "a9275c04fedf2fdffba66f37a9e4095f5bfaf42769736e8d2cce7b562a3f98d4",
+      "novice": "knowledge",
+      "rule": "Must know the TRID tolerance buckets, where property insurance has no limit and recording and lender fees are limited.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRID-FIN-045": {
+      "mistakes": {
+        "1": "Applies the normal period even though the notice was never given.",
+        "2": "Uses the one-year limit for a damages suit.",
+        "3": "Assumes a longer five-year limit for a lender's failure."
+      },
+      "defence": "Three business days is the well-known figure and is on the list. The solver must know that a missing notice extends it and to what length.",
+      "revision": "c3c6f050a2c0425b2684d43f9eddf3bdad7a90994a659c709430a7473f5093d9",
+      "novice": "knowledge",
+      "rule": "Must know the 3-year outer limit; 3 business days echoes the normal period and 1 or 5 years are plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRID-FIN-046": {
+      "mistakes": {
+        "0": "Thinks disclosure makes a referral fee lawful.",
+        "2": "Thinks an owner may take a cut of each policy rather than of profits.",
+        "3": "Thinks rent is always a fair payment even when it follows referrals."
+      },
+      "defence": "",
+      "revision": "2b33d11d0bcf62e73207168099aae791b6d0ea8bf570e3d75e053d4507197b2f",
+      "novice": "knowledge",
+      "rule": "One must know RESPA affiliated business rules allow only a return on ownership interest; the other three are payments that vary with referrals, though a beginner needs that idea to reject them.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-FIN-047": {
+      "mistakes": {
+        "0": "Confuses the monthly one-twelfth deposit with the cushion.",
+        "1": "Thinks the servicer may hold three months of payments.",
+        "3": "Thinks the servicer may hold four months of payments."
+      },
+      "defence": "One-twelfth is the more familiar escrow fraction and is on the list. The solver must know the separate limit for the cushion, equal to two months.",
+      "revision": "4629bb6abf86afbfdcf0f934bdde1e693e1adbbf75a02947cb03e9087003c61d",
+      "novice": "knowledge",
+      "rule": "One must know RESPA limits the cushion to one-sixth.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRID-MATH-001": {
+      "mistakes": {
+        "0": "Divides the square feet in an acre by the area of the parcel, turning the conversion upside down.",
+        "1": "Doubles the product of the sides, as if both pairs of sides counted for area the way they do for a perimeter.",
+        "2": "Changes square feet to square yards by dividing by 3 instead of 9 before using 4,840 square yards to the acre."
+      },
+      "defence": "The options are four plain acreages and none is marked by its form. The solver must know the 43,560 square feet in an acre and divide the right way round.",
+      "revision": "a28cb980aa8239ceca5b39cc2d9d7153a659e6cdb6d9b2f9047b9741d8fc4fba",
+      "novice": "knowledge",
+      "rule": "One has to know that an acre is 43,560 square feet: 330 x 264 = 87,120, which is 2 acres.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRID-MATH-004": {
+      "mistakes": {
+        "1": "Thinks a one-point rise costs one year of net income.",
+        "2": "Divides the income by 0.8 and takes that as the fall.",
+        "3": "Divides the income by 0.7 and takes that as the fall."
+      },
+      "defence": "Only the income is repeated from the stem and no option looks special. The fall has to be computed from two capitalized values.",
+      "revision": "c479e5d00746cb4fc66404d0decafb74dc999eaef61f840145e3bac357b5c18a",
+      "novice": "knowledge",
+      "rule": "One must apply value = income / rate at both rates and subtract (1,200,000 minus 1,050,000).",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-MATH-005": {
+      "mistakes": {
+        "0": "Deducts both the mortgage interest and the tax depreciation as if they were operating expenses.",
+        "1": "Thinks mortgage interest is an operating expense and deducts it, leaving out only the depreciation.",
+        "3": "Capitalizes the effective gross income without taking off operating expenses."
+      },
+      "defence": "Each wrong amount comes from the same formula with a different set of deductions, so the figures alone do not show which is right. The solver must know which costs an appraiser disregards.",
+      "revision": "cec45268a0e183ca1055091f6b10a8be0703c09c79d78576f310767f1949d502",
+      "novice": "knowledge",
+      "rule": "Must know that NOI deducts operating expenses only, not mortgage interest or tax depreciation: (95,000-35,000)/0.08 = 750,000. Each other option is a plausible slip (deduct all: 500,000; deduct interest: 600,000; capitalize income before expenses: 1,187,500).",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRID-MATH-041": {
+      "mistakes": {
+        "0": "Applies the 4% rate to the whole price.",
+        "2": "Averages the two rates to 5% and applies that to the whole price.",
+        "3": "Applies the 6% rate to the whole price."
+      },
+      "defence": "",
+      "revision": "f13578035e645b006f59bc6fc8c4ea112007508c6c7c9a7a38ebbbe586121cec",
+      "novice": "knowledge",
+      "rule": "One must compute the two tiers: 12,000 plus 6,000.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRID-MATH-012": {
+      "mistakes": {
+        "0": "Figures the points on the $80,000 down payment.",
+        "1": "Figures the points on the purchase price.",
+        "2": "Charges a single point on the loan and drops the extra half point."
+      },
+      "defence": "Each wrong amount is a real step gone wrong on a figure from the stem. The solver must know that points are charged on the loan amount, not on the price or the down payment.",
+      "revision": "a7ccb6475178950e6cb91904824ba313440d75b80fafc64d8e92398137807626",
+      "novice": "knowledge",
+      "rule": "One has to know a discount point is 1% of the loan amount, not the price: $320,000 loan x 1.5% = $4,800 (on the price it would be the offered $6,000).",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRID-MATH-015": {
+      "mistakes": {
+        "0": "Thinks the seller is credited, as when taxes were prepaid.",
+        "2": "Uses the 225 days that belong to the buyer.",
+        "3": "Uses the buyer's days and also credits the seller for them."
+      },
+      "defence": "",
+      "revision": "83e4f8b28d4572fbdb57fd489cee0848f50ef7d9474a30116918dd90f09d7099",
+      "novice": "knowledge",
+      "rule": "One must compute 3600/360 x 135 = 1350 and know that taxes unpaid and owed by the seller are a seller debit.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRID-MATH-042": {
+      "mistakes": {
+        "0": "Removes the land but uses the 39-year life for commercial buildings.",
+        "1": "Keeps the land in and uses the 39-year life.",
+        "3": "Uses 27.5 years but forgets to take out the land."
+      },
+      "defence": "Each wrong figure is the exact result of a common slip. The solver must know the 27.5-year life and that land is left out.",
+      "revision": "54b1f4f91268203a0f6624e697b8dd8704d62a6ab4d88c4b8bfd3f239576d977",
+      "novice": "knowledge",
+      "rule": "One must remove land and divide 275,000 by the 27.5-year residential life.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRID-PRACT-032": {
+      "mistakes": {
+        "1": "Bases the fee on scheduled rent, including rent never collected.",
+        "2": "Bases the fee on net operating income.",
+        "3": "Bases the fee on the $40,000 gap between collected rent and net income."
+      },
+      "defence": "",
+      "revision": "c8c39f000aa731172d3f753517352d429125bc89a05cc896cbc0f1d87dc6c6e1",
+      "novice": "knowledge",
+      "rule": "Must know the fee is figured on collected rent; scheduled rent and net income give other listed amounts.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRID-COM-001": {
+      "mistakes": {
+        "1": "Thinks the penalty is a small administrative fine.",
+        "2": "Remembers half of the real limit.",
+        "3": "Confuses the penalty with the $10,000 recovery fund limit."
+      },
+      "defence": "",
+      "revision": "b4920e465692ec5ca6dd1e149143a7b0e3201d646fc9a961cf951ae9119daf58",
+      "novice": "knowledge",
+      "rule": "One must know the statutory civil penalty cap of 5,000 dollars.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRID-COM-002": {
+      "mistakes": {
+        "0": "Confuses the payout with the $20,000 balance the fund must keep.",
+        "1": "Thinks each of the three buyers can collect $10,000.",
+        "3": "Thinks each of the three buyers can collect $20,000."
+      },
+      "defence": "The amounts are round multiples with no hint among them, and $30,000 fits three buyers at $10,000 each. The per-licensee yearly cap must be known.",
+      "revision": "af82d2e6b9d56b3769b8981b39135769bbbe23d110813ddf2d964cb4b4628633",
+      "novice": "knowledge",
+      "rule": "One must know the recovery fund's per-licensee per-year cap.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRID-LIC-001": {
+      "mistakes": {
+        "0": "Thinks a one-time permit covers a home sale as well.",
+        "2": "Thinks it is a temporary license good for a period of time.",
+        "3": "Thinks it depends on the out-of-state broker bringing his own client."
+      },
+      "defence": "",
+      "revision": "c889d8e07ef6a879af46fe277614b5ade2b4a5503160e5e97a4b93ed154794ce",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's cooperative license is limited to a single commercial transaction; a single residential sale is equally plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-LIC-002": {
+      "mistakes": {
+        "0": "Thinks a power of attorney covers repeated sales, not just a single transaction.",
+        "1": "Thinks the owner exemption still needs a broker at closing.",
+        "2": "Thinks avoiding a percentage commission is what removes the need for a license."
+      },
+      "defence": "A power of attorney is a real exemption in the same section, so it is a strong rival. The solver must know that the statute defines a regular employee by tax withholding.",
+      "revision": "41a0e388ae04fed6f4f20bcfa63125fb12dea0ad42c0f4aa78515e19be5f3a6f",
+      "novice": "knowledge",
+      "rule": "One must know the Idaho builder-employee exemption requires payroll tax withholding (true employee status); broker closing and power of attorney are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRID-LAW-001": {
+      "mistakes": {
+        "0": "Thinks only a token sum may be kept in the account.",
+        "2": "Remembers a larger cushion for bank charges than Idaho allows.",
+        "3": "Thinks the firm may keep a working reserve in the account."
+      },
+      "defence": "All four are round amounts that could cover bank fees. The exact cap in 54-2042(7) must be known.",
+      "revision": "d1c1e85b8cb60ee65f486e96958467fe22819854392a5acb1fcf42eeb8bb17ee",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's cap on broker funds kept in trust for bank charges.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-LAW-002": {
+      "mistakes": {
+        "1": "Thinks the person whose money it is may decide alone.",
+        "2": "Thinks the seller controls the deposit once the offer is accepted.",
+        "3": "Thinks a special trust account needs an order from the regulator."
+      },
+      "defence": "",
+      "revision": "9e801e2e27f62e96f47dba305bb5ab75dcbe97ac4bb9c3e2062a63f3619b020c",
+      "novice": "knowledge",
+      "rule": "One must know who has authority to direct an interest-bearing trust deposit; buyer, seller and both are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRID-LAW-003": {
+      "mistakes": {
+        "0": "Thinks the broker has three banking days, a common period in other deadlines.",
+        "1": "Counts from acceptance of the offer instead of receipt of the money.",
+        "2": "Thinks the deposit only has to be in the account by closing."
+      },
+      "defence": "Acceptance is the trigger in many places and is offered with the same one-day length. The solver must know that Idaho counts from receipt.",
+      "revision": "7103dcfdaba50ff7365878805447c9f22e5b7dca82aaaff2432f9ac54221f9e3",
+      "novice": "knowledge",
+      "rule": "Must know Idaho's deposit deadline; next, third and offer-acceptance-based days all sound like real rules.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRID-LAW-004": {
+      "mistakes": {
+        "0": "Thinks an accountant who handles client books may also hold trust money.",
+        "1": "Thinks any regulated firm that holds customer funds qualifies.",
+        "3": "Thinks a lender already in the transaction is an approved depository."
+      },
+      "defence": "Every option is a licensed professional or firm that handles money. The solver must know the closed statutory list.",
+      "revision": "f30b1c938f2a399146b6557a417ae6ba905aced8cc88c764e6535fad980eee6e",
+      "novice": "knowledge",
+      "rule": "One must know which outside holder Idaho permits for a broker trust account without extra approval.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRID-LAW-005": {
+      "mistakes": {
+        "0": "Thinks recording of the deed is what earns and frees the commission.",
+        "1": "Thinks the title company's bill proves that the sale closed.",
+        "2": "Thinks the lender must approve payments out of the broker's trust account."
+      },
+      "defence": "",
+      "revision": "b7eabff88b8f33350bf1ca52ba982f5b97e43817daa813c521487cc51d50f4bb",
+      "novice": "knowledge",
+      "rule": "One must know the Idaho documentation needed before drawing a commission without a written release.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-LAW-006": {
+      "mistakes": {
+        "0": "Applies the rule for a broker who both lists and sells to a cooperative sale.",
+        "2": "Thinks the broker who drafted the contract answers for the file.",
+        "3": "Thinks responsibility follows the larger share of the commission."
+      },
+      "defence": "",
+      "revision": "ec994726561e4ca0d06332e49b1ca39cc9d5318fd630bffd86f2be314e8a2b85",
+      "novice": "knowledge",
+      "rule": "One must know which broker Idaho names as responsible in a cooperative sale; listing, selling and fund-holding brokers are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRID-LAW-007": {
+      "mistakes": {
+        "0": "Counts three years from the closing date instead of from the end of the year.",
+        "1": "Counts 2024 as the first of the three calendar years.",
+        "3": "Uses a five-year period counted from closing."
+      },
+      "defence": "",
+      "revision": "0ebcc59c9315a90d597976605df123709836955c6aa2275a71a50da61fc8baaf",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's retention period and that it runs to the end of a calendar year (three years after the year of closing), not from the closing date.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRID-LAW-008": {
+      "mistakes": {
+        "1": "Thinks it is due at first contact, like the agency brochure.",
+        "2": "Thinks it is due only once there is a contract.",
+        "3": "Thinks a disclosure in the closing papers is in time."
+      },
+      "defence": "All four are real moments in a sale and disclosure at the first showing sounds the safest. The solver must know the statutory deadline.",
+      "revision": "5abddab960aa8bf6a449f6cf08d8ed5d7ed0799154c3096f1f87b5fc4162d995",
+      "novice": "knowledge",
+      "rule": "Must know the written disclosure deadline; first showing, offer and acceptance are all early and plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-LAW-009": {
+      "mistakes": {
+        "0": "Thinks registering the assumed name with the state is enough.",
+        "1": "Thinks giving notice is enough and no approval is needed.",
+        "3": "Thinks the notice takes effect by itself after a waiting period."
+      },
+      "defence": "",
+      "revision": "e40877108873fd322662256fb0625be275afcd1915a96dbe485e330488f09d31",
+      "novice": "knowledge",
+      "rule": "One must know Idaho makes a new business name usable only after Commission approval rather than mailing or state filing.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-LAW-010": {
+      "mistakes": {
+        "1": "Thinks control by the associate is enough.",
+        "2": "Thinks a spouse may co-own the company because of community property.",
+        "3": "Thinks every owner must work under the paying broker."
+      },
+      "defence": "",
+      "revision": "ea86b206915e70c7fb3882b9a65ff6a6bd04bdb72fad3a4398a0822318de1c82",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's ownership condition for paying an associate's commission to an unlicensed entity; all four ownership rules are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRID-LAW-011": {
+      "mistakes": {
+        "0": "Thinks the associate must be licensed on the day he is paid.",
+        "1": "Thinks an associate gives up earned fees when his license lapses.",
+        "2": "Thinks the parties to the sale must agree to pay someone inactive."
+      },
+      "defence": "",
+      "revision": "d5322c43caa165ee31bce0e4365441192c517cdca1e8215d6cef3d3fcfe83b28",
+      "novice": "knowledge",
+      "rule": "One must know that compensation is allowed for work done while properly licensed, even after the license goes inactive; a beginner could as easily pick the wait-until-active option.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-LAW-012": {
+      "mistakes": {
+        "0": "Thinks the fee can be arranged any time before the sale closes.",
+        "2": "Thinks a set number of days after the referral is allowed.",
+        "3": "Thinks the contract is needed only when money changes hands."
+      },
+      "defence": "",
+      "revision": "94b94c6f41bf616cf70f99b82b695a2ecaa256645d90aa61e0f9a5dfa374f5de",
+      "novice": "knowledge",
+      "rule": "One must know when Idaho requires the company referral fee contract to exist.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-LAW-013": {
+      "mistakes": {
+        "0": "Thinks the title company's knowledge of the price terms is enough.",
+        "1": "Thinks filing the agreement with the regulator makes it lawful.",
+        "3": "Thinks it is no secret if both brokers know of it."
+      },
+      "defence": "",
+      "revision": "b615991b173541e4be615fe6d0b793dab9b4b6f4ec39f298151de68d027169bb",
+      "novice": "knowledge",
+      "rule": "One must know which party's written disclosure cures a double contract; underwriter, Commission, title company and brokers are all plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-LAW-014": {
+      "mistakes": {
+        "1": "Thinks the duty stops once the seller accepts an offer.",
+        "2": "Thinks the duty stops once the first sale becomes firm.",
+        "3": "Thinks the duty follows the listing period and not the sale."
+      },
+      "defence": "",
+      "revision": "3013bb126881cda7549fcc10cd74809a179cae97cade9d9b24aa289c7973b2d5",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's duty to tender offers ends at closing rather than at first acceptance.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRID-LAW-015": {
+      "mistakes": {
+        "0": "Thinks paying out during a dispute is always a license violation.",
+        "2": "Thinks the recovery fund pays for any loss a broker causes.",
+        "3": "Thinks the Commission fines a broker who chooses the wrong party."
+      },
+      "defence": "",
+      "revision": "cb3d21a3498dab215f76ac91e26cc3b506fbd1ce792e1780a3d951efd48719c7",
+      "novice": "knowledge",
+      "rule": "One must know that a reasonable disbursement shields the broker from license discipline but not from a party's civil suit.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-AGY-001": {
+      "mistakes": {
+        "0": "Thinks separate initials make the clause valid.",
+        "1": "Thinks short agreements are free of the rule.",
+        "2": "Thinks stating the fee clearly satisfies the rule."
+      },
+      "defence": "",
+      "revision": "324cbc8d9d220016b06f85f8658e50ca4d1e04242d3e5a5589671d99195c2e64",
+      "novice": "knowledge",
+      "rule": "One must know which Idaho representation agreement can require a cancellation notice after expiration.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-AGY-002": {
+      "mistakes": {
+        "0": "Thinks price can be left open until an offer comes in.",
+        "1": "Thinks a listing may run until it is cancelled.",
+        "2": "Thinks the fee may be settled later in the sale contract."
+      },
+      "defence": "",
+      "revision": "719b806131e7b4132e46f1372d6eb8d4abfca62e152c7c03d1718a27c2762bae",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's required contents of a representation agreement; a legal description looks as required as the rest.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-AGY-003": {
+      "mistakes": {
+        "0": "Thinks being paid makes the brokerage keep the customer's secrets like a client's.",
+        "2": "Thinks a paying customer is owed advice on price.",
+        "3": "Thinks the fee buys a check of the other party's finances."
+      },
+      "defence": "Keeping motives confidential sounds like the natural extra for a paying customer. The solver must know which duties belong to clients only and which one the agreement adds.",
+      "revision": "901d92ab8aa95aa38a5ba2440b6c68898e67632d677e5dbefaf8f5781593e27f",
+      "novice": "knowledge",
+      "rule": "One must know which duty Idaho adds under a compensation agreement with a customer.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-AGY-004": {
+      "mistakes": {
+        "0": "Thinks the designated broker can approve a waiver.",
+        "1": "Thinks a narrow waiver for low offers is allowed.",
+        "3": "Thinks clients can contract out of any duty in the listing."
+      },
+      "defence": "",
+      "revision": "67b09f0ac8c1025a83ae150c6be3124bf256ad4fe7e2c2eafd77fd3870e8977d",
+      "novice": "knowledge",
+      "rule": "One must know whether Idaho allows waiving the duty to present offers; a beginner cannot tell Never from the conditional options.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRID-AGY-005": {
+      "mistakes": {
+        "1": "Applies the written consent rule for limited dual agency.",
+        "2": "Thinks two competing buyers are a conflict that forces one out.",
+        "3": "Thinks assigned agents are required for competing buyers."
+      },
+      "defence": "",
+      "revision": "8a0dce0ccb4bac85415abb430f45c76bd2a086c5081d60fc57f544b90629e73b",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's rule for competing buyer clients (written notice rather than consent or reassignment); consent is a strong wrong pull.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-AGY-006": {
+      "mistakes": {
+        "1": "Thinks every breach must be reported to the regulator.",
+        "2": "Thinks a leak automatically ends the dual agency.",
+        "3": "Thinks replacing the agents cures the breach."
+      },
+      "defence": "Reporting to the Commission or ending the agency sounds at least as serious a response. The solver must know the single step the statute prescribes.",
+      "revision": "39fe054929715c761d4ba5f884be354756043a0f655687a9e55ec81b1e08fbca",
+      "novice": "knowledge",
+      "rule": "One must know the Idaho duty after a confidentiality breach in dual agency (notify the affected client in writing); reporting to the Commission or ending the agency are plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-AGY-007": {
+      "mistakes": {
+        "0": "Thinks loyalty to the new client requires sharing what the brokerage knows.",
+        "2": "Thinks the former client can block the new representation.",
+        "3": "Thinks a past client on the other side rules out agency."
+      },
+      "defence": "",
+      "revision": "1bec9894b52dcd87fa461ef61e5c7788120d7966c232c9f15e292390917ee432",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's disclosure for conflicts with a former client; consent or nonagency options sound plausible to a beginner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-AGY-008": {
+      "mistakes": {
+        "0": "Thinks consent needs a specific buyer to be in view.",
+        "1": "Thinks consent is due when the two clients' interests first meet in an offer.",
+        "2": "Thinks consent belongs in the purchase agreement."
+      },
+      "defence": "The options are in time order, but later ones look right to anyone who thinks consent needs a known buyer. The rule on advance consent must be known.",
+      "revision": "f1da9de357323b5a0f41893b2a11215a24ea8533e7302bd718663827dc0b6cb8",
+      "novice": "knowledge",
+      "rule": "One must know Idaho allows consent to limited dual agency as early as the listing agreement; later moments are plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRID-AGY-009": {
+      "mistakes": {
+        "0": "Thinks every offer must be checked for the buyer's funds.",
+        "1": "Thinks the check starts when the seller accepts.",
+        "3": "Thinks only a cash buyer has to be checked."
+      },
+      "defence": "A buyer's written offer is the natural moment to check funds, so it draws a general guess. The solver must know that Idaho starts the duty only on the seller's written request.",
+      "revision": "c5ec8152c05da37e50544e4bf3858813941f7b12871afbfc62b49ade4ce7095a",
+      "novice": "knowledge",
+      "rule": "Must know the Idaho duty to seek proof of the buyer's ability arises only on the trigger set by law; an all-cash offer, a written offer or acceptance are all plausible moments to ask.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRID-AGY-010": {
+      "mistakes": {
+        "1": "Thinks signing and paying a brokerage makes a person its client.",
+        "2": "Thinks a fee agreement is a limited form of representation.",
+        "3": "Thinks the agent who deals with the buyer is an assigned agent."
+      },
+      "defence": "Three of the four options use the word client, and paying a firm normally makes one a client. The solver must know that Idaho ties client status to a representation agreement.",
+      "revision": "ef0cfd7f7b67e4c5ebf13bd8029abe70fdd6e64159a3fd67e25fea5fff3658ab",
+      "novice": "knowledge",
+      "rule": "One must know Idaho treats a signer of a compensation-only agreement as a customer, not a client; a beginner would likely say client.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRID-CALC-001": {
+      "mistakes": {
+        "0": "Takes off 50% and forgets the $125,000 cap.",
+        "2": "Uses the older $100,000 cap.",
+        "3": "Takes off 25% of the assessed value."
+      },
+      "defence": "",
+      "revision": "20a2158e486a4dbf34f6860ac3ca7e9446507414d4d768543c7b4ab79bb1fe72",
+      "novice": "knowledge",
+      "rule": "One must know the Idaho homestead exemption (half the value up to the 125,000 dollar cap) and compute 310,000 less that.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-CALC-002": {
+      "mistakes": {
+        "0": "Counts only the three full months before April.",
+        "1": "Counts five months by starting in December.",
+        "3": "Charges a full year of interest at once."
+      },
+      "defence": "",
+      "revision": "8bd401b4524180ddaa3c37d65189c54de906b4e022c4452d7b98be4eca1e8d88",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's 1% monthly delinquency interest and that it runs from January 1, giving four months on 2,400.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-CALC-003": {
+      "mistakes": {
+        "0": "Charges the $15 deed fee for both documents.",
+        "1": "Uses the general rate of $10 plus $3 a page for both.",
+        "2": "Charges the $45 trust deed fee for both documents."
+      },
+      "defence": "",
+      "revision": "0fa24ac2bf07b828f34812ca023301c7ae49d8897401a12774a28ad5ade0f402",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's recording fee schedule (flat per instrument, higher for long deeds of trust).",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRID-CALC-004": {
+      "mistakes": {
+        "0": "Takes 30% of the whole fee and skips the split with the other broker.",
+        "1": "Gives the associate's share instead of what the broker keeps.",
+        "3": "Stops at the listing side's share before paying the associate."
+      },
+      "defence": "The amounts are results of the same chain stopped at different steps, so none stands out. The split has to be followed to the end.",
+      "revision": "3ab1acc86b60a8c6cf072323268062b401d9aaf780b151deaedad3dac61bb652",
+      "novice": "knowledge",
+      "rule": "One must chain 420,000 x 5% x 55% and keep the remaining 30%, knowing the split order.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRID-CALC-005": {
+      "mistakes": {
+        "0": "Counts only this year's share and misses the unpaid half of last year.",
+        "2": "Counts only last year's unpaid half.",
+        "3": "Adds all of last year's tax to this year's share."
+      },
+      "defence": "",
+      "revision": "aa420c56e0d345ea279b200edb219e89ecea82702aa8b07f7b164726f4201cb2",
+      "novice": "knowledge",
+      "rule": "One must add the 1,800 unpaid prior-year half to five months of this year's 3,600 (1,500) for 3,300.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRID-PRIN-001": {
+      "mistakes": {
+        "0": "Assumes a short three-month period for a small tract.",
+        "1": "Uses the period for a tract of more than 20 acres.",
+        "2": "Thinks a court sale allows two years to redeem."
+      },
+      "defence": "",
+      "revision": "7feb08ebf8da684e3064fe933c29995a9b09f2b03a81ec8ab5d83cb6100ba9fd",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's redemption period turns on tract size (one year for 20 acres or less is not guessable from the numbers).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRID-PRIN-002": {
+      "mistakes": {
+        "1": "Confuses the cure period with a lender's 30-day breach letter.",
+        "2": "Uses the three-month cure period known from other places.",
+        "3": "Confuses the cure period with the six-month redemption after a court sale."
+      },
+      "defence": "",
+      "revision": "5217c590c05c189cca3f29ab08b3d55d9f2efd89224068c7275bdc34a2bb1358",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's 115-day cure period after recording the notice of default.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRID-PRIN-003": {
+      "mistakes": {
+        "0": "Thinks the spouse who receives the property must sign to accept it.",
+        "2": "Applies the joinder rule for selling community property to an outsider.",
+        "3": "Thinks a lender must sign any change of title."
+      },
+      "defence": "",
+      "revision": "154c248a5121c4531c1434544b8cde276f37fbf0ced530e8b5a03a580e3eb477",
+      "novice": "knowledge",
+      "rule": "One must know that a spouse conveying community property to the other spouse signs alone; the community wording pushes a beginner toward both signatures.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRID-PRIN-004": {
+      "mistakes": {
+        "1": "Thinks a couple of dry seasons without use is enough to lose the right.",
+        "2": "Assumes a ten-year term for losing a property right.",
+        "3": "Uses the twenty-year period for adverse possession."
+      },
+      "defence": "",
+      "revision": "4d33f69770ebe84915f12efc461614e6b2d2e13a2e3d442196b7a4dec9441287",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's forfeiture period for unused water rights; the four year values give no cue.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRID-PRIN-005": {
+      "mistakes": {
+        "0": "Thinks any split of a parcel is a subdivision.",
+        "1": "Uses a lower lot count found in local ordinances.",
+        "3": "Thinks only larger developments count."
+      },
+      "defence": "",
+      "revision": "681a75b1ea78243339859c7a2ca42acd7734b60412fe47cab9e47e257541b838",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's subdivision threshold of five lots.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-PRIN-006": {
+      "mistakes": {
+        "0": "Thinks the county can take title after one missed year.",
+        "1": "Assumes a five-year period used in other tax sale laws.",
+        "2": "Thinks the county must wait seven years as for old debts."
+      },
+      "defence": "The options are four plain year counts and each is believable. The redemption period in 63-1005 must be known.",
+      "revision": "a5bcf4306de71a233c0546e6997ef9c732f6404dd81161b547bec81fad956631",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's three-year period before a tax deed.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRID-MAN-001": {
+      "mistakes": {
+        "0": "Applies the corporation rule to an LLC.",
+        "1": "Applies the partnership rule to an LLC.",
+        "2": "Thinks the designated broker must control the company."
+      },
+      "defence": "Officer and general partner are the statutory posts for other entity types. The solver must match the right post to an LLC.",
+      "revision": "fef8de0d44800a6d21954c1dae953c5c8323f3e70a58dfe05381d4ce465471b0",
+      "novice": "knowledge",
+      "rule": "One must know Idaho requires the designated broker of an LLC to be a member or manager.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRID-MAN-002": {
+      "mistakes": {
+        "0": "Uses the three-day limit for notices when an associate leaves.",
+        "2": "Assumes a longer period counted in calendar days.",
+        "3": "Assumes the firm has a month to find a successor."
+      },
+      "defence": "",
+      "revision": "170f5e28b083e80c3d343bd0989067a38542d5e89426fc5a7e6f5b34c657803f",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's deadline to replace a departed designated broker.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRID-MAN-003": {
+      "mistakes": {
+        "0": "Thinks a branch is licensed according to its number of agents.",
+        "1": "Thinks licensing follows county lines.",
+        "3": "Thinks advertising from an address makes it a licensed office."
+      },
+      "defence": "",
+      "revision": "5d83f41395d0e2fbddb130a66d50ad593861029002c65c708ca196b0da5ef97b",
+      "novice": "knowledge",
+      "rule": "One must know what triggers a separate branch license in Idaho (trust funds or original files).",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRID-MAN-004": {
+      "mistakes": {
+        "1": "Thinks limited broker is the name for someone who runs only one office.",
+        "2": "Thinks two years of sales practice qualifies a person to manage.",
+        "3": "Thinks the designated broker may choose any supervised licensee."
+      },
+      "defence": "",
+      "revision": "bdc68f56be8a17909a71ad011842980bc12dc7fa6b1c1311b74a9839ed400ca1",
+      "novice": "knowledge",
+      "rule": "One must know the license level Idaho requires for a branch manager.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRID-MAN-005": {
+      "mistakes": {
+        "1": "Thinks one broker means one trust account.",
+        "2": "Thinks the firms must trade under a single licensed name.",
+        "3": "Thinks the firms must be under common ownership."
+      },
+      "defence": "",
+      "revision": "117bba49bbf8f87fba228523fe43feb50cad12d8442d09f8fb7f6105540d6703",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's condition for one designated broker serving two brokerages; location, ownership, name and account are all plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRID-MAN-006": {
+      "mistakes": {
+        "0": "Assumes a full working week is allowed.",
+        "1": "Uses the limit for reporting a termination for cause to the Commission.",
+        "3": "Assumes a calendar-day limit of nearly three weeks."
+      },
+      "defence": "Ten business days is a real limit in the same section. The solver must know which of the two notices has the shorter limit.",
+      "revision": "06491772bfd7ab0af6461c88410edb167417939250ba1598c31b9d177d57df29",
+      "novice": "knowledge",
+      "rule": "One must know Idaho's deadline for written notice to a terminated associate.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRID-MAN-007": {
+      "mistakes": {
+        "0": "Uses the limit for giving notice to the associate.",
+        "2": "Assumes a one-month reporting period.",
+        "3": "Thinks the matter is only raised when the license is renewed."
+      },
+      "defence": "",
+      "revision": "7db6fcf51529fea6fc5d71089587b8149c99ebbb075c457c59f70ae1351dc766",
+      "novice": "knowledge",
+      "rule": "One must know the specific Idaho deadline for reporting an associate dismissed for violations; all four timings are plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-MAN-008": {
+      "mistakes": {
+        "0": "Thinks a limited broker may not handle client money.",
+        "1": "Thinks limited refers to the type of property.",
+        "2": "Thinks limited refers to the agency roles the broker may take."
+      },
+      "defence": "",
+      "revision": "f30dc467dad33fc954629bac0ce468c9c000725bd76799fefc583ce0269390c0",
+      "novice": "knowledge",
+      "rule": "One must know what Idaho's limited broker license forbids (having associates).",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRID-MAN-009": {
+      "mistakes": {
+        "0": "Thinks opening a door is clerical because no advice is given.",
+        "1": "Thinks explaining a printed clause is only passing on information.",
+        "2": "Thinks a small repair matter is not real negotiation."
+      },
+      "defence": "",
+      "revision": "c91f62c96fabe4eb803f8fbfb7e953907cad0079cc0420f1ac1c0481cc412a37",
+      "novice": "knowledge",
+      "rule": "Must know the limits on unlicensed assistants; letting buyers view a vacant listing and helping with a market analysis both sound clerical.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRID-MAN-010": {
+      "mistakes": {
+        "0": "Thinks listings are assets that the estate inherits.",
+        "2": "Thinks a listing belongs to the associate who took it.",
+        "3": "Thinks a contract with an end date survives the broker's death."
+      },
+      "defence": "",
+      "revision": "fabc49ebe6c8d40dd75d77d37f979f8126f6f95db45bf99d67c5c753665af9cc",
+      "novice": "knowledge",
+      "rule": "One must know what happens to listings without offers when a sole proprietor's brokerage is closed out.",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

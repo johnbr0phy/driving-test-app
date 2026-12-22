@@ -1,0 +1,79 @@
+{
+ "code": "ID",
+ "name": "Idaho",
+ "examLabel": "Idaho Broker",
+ "fullName": "Idaho real estate broker exam",
+ "total": 130,
+ "general": 80,
+ "passPct": 75,
+ "blueprint": {
+  "rebProperty": 10,
+  "rebTitle": 8,
+  "rebValue": 10,
+  "rebAgency": 15,
+  "rebPractice": 12,
+  "rebEnvironment": 9,
+  "rebFinance": 8,
+  "rebMath": 8,
+  "rebIDCommission": 2,
+  "rebIDLicense": 2,
+  "rebIDLaw": 15,
+  "rebIDAgency": 10,
+  "rebIDCalc": 5,
+  "rebIDPrinciples": 6,
+  "rebIDManage": 10
+ },
+ "vendor": "Pearson VUE",
+ "sourceLine": "Source-checked practice on the Pearson VUE Idaho broker outlines (April 2025) and current Idaho law. Not affiliated with the Idaho Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+ "passLine": "The real exam needs a scaled score of 75, which is not a percentage of correct answers.",
+ "trainingCovers": "Idaho law and national broker topics",
+ "setNames": {
+  "1": "Idaho License Law & Brokerage Management",
+  "2": "Idaho Agency, Practice & Closing Costs",
+  "3": "Property, Title, Value & Math",
+  "4": "Contracts, Practice, Disclosures & Finance"
+ },
+ "setCategories": {
+  "1": [
+   "rebIDLaw",
+   "rebIDManage"
+  ],
+  "2": [
+   "rebIDAgency",
+   "rebIDPrinciples",
+   "rebIDCalc",
+   "rebIDCommission",
+   "rebIDLicense"
+  ],
+  "3": [
+   "rebProperty",
+   "rebTitle",
+   "rebValue",
+   "rebMath"
+  ],
+  "4": [
+   "rebAgency",
+   "rebPractice",
+   "rebEnvironment",
+   "rebFinance"
+  ]
+ },
+ "note": "80 national and 50 Idaho items. National counts are those of the broker outline effective April 1, 2025; Idaho counts are the broker percentages of the July 15, 2017 outline times 50. The pass mark is a scaled 75, modelled as 75%. 27 adapted national items and 103 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+ "categoryLabels": {
+  "rebProperty": "Real Property Characteristics",
+  "rebTitle": "Ownership, Title & Conveyance",
+  "rebValue": "Valuation & Appraisal",
+  "rebAgency": "Contracts & Agency",
+  "rebPractice": "Real Estate Practice",
+  "rebEnvironment": "Disclosures & Environmental Issues",
+  "rebFinance": "Financing & Settlement",
+  "rebMath": "Real Estate Calculations",
+  "rebIDCommission": "Idaho: Commission Powers",
+  "rebIDLicense": "Idaho: Licensing",
+  "rebIDLaw": "Idaho: License Law and Trust Accounts",
+  "rebIDAgency": "Idaho: Agency",
+  "rebIDCalc": "Idaho: Closing Costs and Taxes",
+  "rebIDPrinciples": "Idaho: Principles and Practices",
+  "rebIDManage": "Idaho: Brokerage Management"
+ }
+}

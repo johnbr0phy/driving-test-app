@@ -336,14 +336,14 @@
       "state": "IA",
       "questionId": "REBRIA-FIN-043",
       "category": "rebFinance",
-      "question": "A Loan Estimate lists $2,400 for recording and a lender-listed title company. What is the most they may total without a refund?",
+      "question": "A Loan Estimate lists $2,400 for recording and an unaffiliated title company the borrower picked from the lender's shopping list. What is the most they may total without a refund?",
       "optionA": "$2,400",
       "optionB": "$2,520",
       "optionC": "$2,640",
       "optionD": "$2,880",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "Recording fees and listed third-party services may together rise by no more than 10%. That is $2,400 x 1.10 = $2,640.",
+      "explanation": "Recording fees and unaffiliated services the borrower could shop for and picked from the lender's list may together rise by no more than 10%. That is $2,400 x 1.10 = $2,640.",
       "sourceQuestionId": "REBRIA-FIN-043"
     }
   },
@@ -715,14 +715,14 @@
       "state": "IA",
       "questionId": "REBRIA-AGENCY-052",
       "category": "rebAgency",
-      "question": "A ready, willing and able buyer meets the listing's exact terms, but the seller refuses to sell. What is the broker owed?",
+      "question": "During the listing term, a broker finds a ready, willing and able buyer on the listing's exact terms. The seller refuses to sell. What is the broker owed?",
       "optionA": "Nothing without a closing",
       "optionB": "The broker's costs only",
       "optionC": "Half the commission",
       "optionD": "The full commission",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "The commission is earned when such a buyer is found on the listing's terms. A seller's capricious refusal does not end the duty to pay.",
+      "explanation": "The commission is earned when the broker finds such a buyer within the listing term. A seller's capricious refusal does not end the duty to pay.",
       "sourceQuestionId": "REBRIA-AGENCY-052"
     }
   },
@@ -832,14 +832,14 @@
       "state": "IA",
       "questionId": "REBRIA-ENV-041",
       "category": "rebEnvironment",
-      "question": "The buyer's inspector has already found a cracked beam that an Iowa listing agent knows of. Must the agent disclose it?",
-      "optionA": "No, as the buyer's inspector knows",
-      "optionB": "No, unless the buyer asks",
-      "optionC": "Yes, as every known defect counts",
-      "optionD": "Yes, but only to the lender",
+      "question": "When may an Iowa home inspector first charge the buyer to fix a roof leak his report found?",
+      "optionA": "12 months after the report",
+      "optionB": "6 months after the report",
+      "optionC": "Once the sale closes",
+      "optionD": "Once the buyer consents in writing",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Licensees must disclose material adverse facts they know, except facts known to a person who inspected the property for the party.",
+      "explanation": "A home inspector may not do paid repairs on a structure if the inspector prepared its inspection report within the past 12 months. Radon and wood-destroying insect work is excepted.",
       "sourceQuestionId": "REBRIA-ENV-041"
     }
   },
@@ -985,7 +985,7 @@
       "state": "IA",
       "questionId": "REBRIA-TITLE-044",
       "category": "rebTitle",
-      "question": "Mia deeds Raj an Iowa farm she does not own yet, then inherits it. Who owns it?",
+      "question": "Mia gives Raj a warranty deed to an Iowa farm she does not own, then inherits it. Who owns it?",
       "optionA": "Raj, once Mia signs a new deed",
       "optionB": "Mia, as the first deed was void",
       "optionC": "Mia, unless Raj sues within a year",
@@ -1026,7 +1026,7 @@
       "optionD": "Al, as his deed is older",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "An unrecorded deed fails only against later buyers for value who have no notice of it.",
+      "explanation": "An unrecorded deed fails against a later buyer for value only if that buyer had no notice of it. Bea knew of Al's deed.",
       "sourceQuestionId": "REBRIA-TITLE-046"
     }
   },
@@ -1784,14 +1784,14 @@
       "state": "IA",
       "questionId": "REBRIA-CIV-001",
       "category": "rebIADisclosure",
-      "question": "With the homestead tax credit, an Iowa owner-occupant's rentals escape state housing discrimination law in buildings of up to how many units?",
+      "question": "With the homestead credit, renting in an Iowa owner-occupied building is exempt from housing bias sections 216.8 and 216.8A up to how many units?",
       "optionA": "Two",
       "optionB": "Four",
       "optionC": "Three",
       "optionD": "Six",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "With the homestead credit the exemption covers buildings for up to four families. Without it, the limit is two families.",
+      "explanation": "With the homestead credit or exemption, the exception covers buildings for up to four families. Without either, the limit is two families. Advertising is not exempt.",
       "sourceQuestionId": "REBRIA-CIV-001"
     }
   },
@@ -1893,7 +1893,7 @@
       "optionD": "Any licensed salesperson",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "A broker may pay a commission to a corporation wholly owned by the salesperson, or owned with a spouse.",
+      "explanation": "A broker may pay a commission to a corporation the salesperson wholly owns, or owns with a spouse, if the corporation itself does no work that needs a license.",
       "sourceQuestionId": "REBRIA-BRK-004"
     }
   },

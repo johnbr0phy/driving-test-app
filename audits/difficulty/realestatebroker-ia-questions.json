@@ -266,15 +266,15 @@
     },
     "REBRIA-FIN-043": {
       "mistakes": {
-        "0": "The learner puts these charges in the group that may not rise at all.",
-        "1": "The learner believes the allowance is 5 percent.",
-        "3": "The learner believes the allowance is 20 percent."
+        "0": "The learner applies zero tolerance, the rule for lender and affiliate charges, to recording fees and a listed unaffiliated provider.",
+        "1": "The learner believes the group may rise by only 5 percent.",
+        "3": "The learner applies 10 percent to each of the two charges and adds the allowances, giving 20 percent on the total."
       },
-      "defence": "Zero tolerance is a real rule for other fees and the other figures are equally neat percentages, so the reader must know which group these charges fall in.",
-      "revision": "b793372f0c22f9374b5c0f430336f68ef5934372ca660715e7d19e89db17bdbc",
+      "defence": "",
+      "revision": "e46e46b78c08953be0255ff11fb8cd87014fc055acd46aef94d0e9c9c3f43a47",
       "novice": "knowledge",
-      "rule": "Must know recording fees and a lender-listed title company fall in the 10% tolerance bucket.",
-      "pick": 2,
+      "rule": "Must know that recording fees and shopped-list unaffiliated third-party charges share a 10% cumulative tolerance, then compute $2,400 x 1.10 = $2,640; $2,400 (zero tolerance), $2,520 and $2,880 all look possible.",
+      "pick": 1,
       "why": "G"
     },
     "REBRIA-FIN-044": {
@@ -565,16 +565,16 @@
     },
     "REBRIA-AGENCY-052": {
       "mistakes": {
-        "0": "The learner believes a commission is never earned before closing.",
-        "1": "The learner believes the broker is limited to expenses when no sale happens.",
-        "2": "The learner believes the loss is split when the seller backs out."
+        "0": "The learner believes a commission is never earned until the sale closes, because it is usually paid then.",
+        "1": "The learner believes a seller who backs out owes only reimbursement of marketing expenses.",
+        "2": "The learner believes a failed sale splits the loss, as when a forfeited deposit is shared between seller and broker."
       },
-      "defence": "Payment at closing is the everyday practice, so the reader must know that the commission is earned when the buyer is produced.",
-      "revision": "c23b2291b7865aee5e928bceacadd7eb4f133e15f7e57a717140974904a0ac21",
+      "defence": "The options-only reader picked it from subject knowledge, not from wording. Most lay readers expect no closing, no pay, and only the rule that producing a ready, willing and able buyer earns the commission rejects that option.",
+      "revision": "738ab20747fb73d77114a64cf3659cefdfff2029e50b0270f3f3a7cf8ee0ba80",
       "novice": "knowledge",
-      "rule": "Must know the commission is earned on a ready, willing and able buyer even without closing.",
+      "rule": "Must know that a broker earns the full commission on producing a ready, willing and able buyer on the listing terms even if the seller refuses; the no-closing-no-pay answer is a real trap.",
       "pick": 3,
-      "why": "S"
+      "why": "K"
     },
     "REBRIA-AGENCY-053": {
       "mistakes": {
@@ -656,16 +656,16 @@
     },
     "REBRIA-ENV-041": {
       "mistakes": {
-        "1": "The learner believes disclosure duties begin only with a question from the buyer.",
-        "2": "The learner knows the general duty and misses its listed exceptions.",
-        "3": "The learner believes structural facts matter only to the party lending on the house."
+        "1": "The learner remembers that a waiting period exists but believes it is half a year, not twelve months.",
+        "2": "The learner believes the conflict of interest ends when the buyer takes title, so repairs may be sold after closing.",
+        "3": "The learner carries over the written disclosure and acknowledgment that cures an inspector's interest in the transfer and thinks it also permits paid repairs."
       },
-      "defence": "",
-      "revision": "85c53ec2f31fd1470e6756fa6d6bc9264314364ed32d737634a56d8a9c27206c",
+      "defence": "The options-only reader marked the right pick as a guess. All four are believable triggers, and nothing in their wording shows that Iowa uses a fixed period, that it is twelve months, or that consent and closing do not lift it.",
+      "revision": "4015299a1ae0c36303e77f21247a1f3971b022aade7969e96079afdbe63742c9",
       "novice": "knowledge",
-      "rule": "Must know whether a defect already found by the buyer's inspector still has to be disclosed; intuition alone points to the wrong or a doubtful choice.",
-      "pick": 2,
-      "why": "S"
+      "rule": "Must know Iowa's waiting period (12 months after the inspection report) before an inspector may charge to repair a defect he reported; 6 months, written consent and closing are all believable triggers.",
+      "pick": 0,
+      "why": "G"
     },
     "REBRIA-ENV-042": {
       "mistakes": {
@@ -773,15 +773,15 @@
     },
     "REBRIA-TITLE-044": {
       "mistakes": {
-        "0": "The learner believes title can pass only by a fresh deed after the inheritance.",
-        "1": "The learner believes a deed by a non-owner is void for good.",
-        "2": "The learner believes the grantee must sue in time to claim the later title."
+        "0": "The learner believes the first deed passed nothing, so the inherited title reaches Raj only through a second conveyance.",
+        "1": "The learner believes a deed from someone without title is void for all purposes and cannot affect title she gets later.",
+        "2": "The learner believes Raj has only a time-limited claim on the warranty instead of title passing to him automatically."
       },
-      "defence": "",
-      "revision": "53950a068a8438b2220d5de058f4945ca9b0076a73a91181213ee88350131baa",
+      "defence": "The options split evenly between Mia and Raj, and one Raj option requires a new deed while the other does not. Common sense says a person cannot give what she does not own, so choosing the automatic transfer needs the after-acquired title rule.",
+      "revision": "5543ec03f742e056d37a37d3718ed9f7a3405adfe31dcd528fc50db1677a087c",
       "novice": "knowledge",
-      "rule": "Must know the after-acquired title rule passes title to the grantee automatically.",
-      "pick": 1,
+      "rule": "Must know the after-acquired title doctrine: title the warranty grantor later inherits passes to the grantee automatically, without a new deed.",
+      "pick": 3,
       "why": "S"
     },
     "REBRIA-TITLE-045": {
@@ -799,16 +799,16 @@
     },
     "REBRIA-TITLE-046": {
       "mistakes": {
-        "0": "The learner believes the first to record always wins.",
-        "2": "The learner believes value alone protects a later buyer.",
-        "3": "The learner believes the older deed always wins, whatever the later buyer knew."
+        "0": "The learner treats Iowa as a pure race state where the first to record wins even with knowledge of the earlier deed.",
+        "2": "The learner believes paying value alone protects a later buyer and forgets the requirement of no notice.",
+        "3": "The learner applies first in time, first in right and ignores that an unrecorded deed can lose to a later buyer without notice."
       },
-      "defence": "",
+      "defence": "The options split evenly between Al and Bea and each gives a reason of the same shape. The stem supplies both Bea's knowledge and her earlier recording, so the reader must know that under Iowa's recording act notice defeats the first to record.",
       "revision": "0f655fa984aa6337f531a70779bd3bff330f4febd7fe270a94fbaf2188d8d2e5",
       "novice": "knowledge",
-      "rule": "Must know Iowa is race-notice, so Bea's knowledge defeats her earlier recording.",
-      "pick": 2,
-      "why": "G"
+      "rule": "Must know that a buyer with actual knowledge of an earlier unrecorded deed is not protected by recording first in Iowa; first-to-record and paid-value answers are tempting.",
+      "pick": 1,
+      "why": "S"
     },
     "REBRIA-PRACT-044": {
       "mistakes": {
@@ -1384,14 +1384,14 @@
     },
     "REBRIA-CIV-001": {
       "mistakes": {
-        "0": "The learner uses the limit that applies without the homestead credit.",
-        "2": "The learner confuses the limit with the exemption for renting fewer than four rooms.",
-        "3": "The learner believes small apartment buildings of up to six units are exempt."
+        "0": "The learner recalls the general owner-occupied exception for two families and does not know that the homestead credit raises it to four.",
+        "2": "The learner confuses the building limit with the separate exception for renting fewer than four rooms and takes three as the most.",
+        "3": "The learner believes the homestead credit extends the exception to small apartment buildings of more than four units."
       },
       "defence": "",
-      "revision": "1abf84216a8f68b950d072d671d43c86327025ccda9fd465209dd34de3320194",
+      "revision": "2015db2aeda7869959ed8ada0836a4dae00f2dab23ee43ce5c6f43d5d1821e9c",
       "novice": "knowledge",
-      "rule": "Must recall the unit limit for the owner-occupant exemption with homestead credit.",
+      "rule": "Must know the Iowa unit cap for the owner-occupied exemption when the homestead credit applies; two, three, four and six are all plausible numbers, and the familiar federal four-unit figure pulls guessers elsewhere.",
       "pick": 2,
       "why": "G"
     },
@@ -1462,16 +1462,16 @@
     },
     "REBRIA-BRK-004": {
       "mistakes": {
-        "0": "The learner believes the supervising broker must have a stake.",
-        "2": "The learner extends the spouse rule to all relatives.",
-        "3": "The learner believes a license is what qualifies a person to own shares."
+        "0": "The learner believes that because commissions must flow through the employing broker, only that broker may share in the corporation.",
+        "2": "The learner knows there is a family allowance but believes it reaches relatives beyond the spouse.",
+        "3": "The learner believes that holding a license is what qualifies someone to own shares in a corporation that receives commissions."
       },
       "defence": "",
       "revision": "03479d807f11f3061e0c8b2433668a4e189dbd110e65af95a0f0376483ec4d86",
       "novice": "knowledge",
-      "rule": "Must know which others may hold stock in a salesperson's commission corporation.",
-      "pick": 2,
-      "why": "G"
+      "rule": "Must know the Iowa limit on who may hold shares in a salesperson's commission corporation; spouse, family, broker and licensee options are all reasonable restrictions.",
+      "pick": 0,
+      "why": "K"
     },
     "REBRIA-BRK-005": {
       "mistakes": {

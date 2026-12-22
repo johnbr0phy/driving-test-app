@@ -849,11 +849,32 @@
           "quote": "The aggregate amount of charges for third-party services and recording fees paid by or imposed on the consumer does not exceed the aggregate amount of such charges disclosed under paragraph (e)(1)(i) of this section by more than 10 percent"
         },
         {
+          "claim": "The 10 percent group leaves out services paid to the creditor or its affiliate.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "Code of Federal Regulations, 2026 edition, 12 CFR 1026.19",
+          "locator": "12 CFR 1026.19(e)(3)(ii)(B)",
+          "quote": "The charge for the third-party service is not paid to the creditor or an affiliate of the creditor"
+        },
+        {
           "claim": "The 10 percent group covers third-party services the consumer may shop for.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
           "edition": "Code of Federal Regulations, 2026 edition, 12 CFR 1026.19",
           "locator": "12 CFR 1026.19(e)(3)(ii)(C)",
           "quote": "The creditor permits the consumer to shop for the third-party service"
+        },
+        {
+          "claim": "Some charges fall outside the 10 percent limit, whatever the final amount.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "Code of Federal Regulations, 2026 edition, 12 CFR 1026.19",
+          "locator": "12 CFR 1026.19(e)(3)(iii), opening words",
+          "quote": "An estimate of any of the charges specified in this paragraph (e)(3)(iii) is in good faith if it is consistent with the best information reasonably available to the creditor at the time it is disclosed, regardless of whether the amount paid by the consumer exceeds the amount disclosed under paragraph (e)(1)(i) of this section."
+        },
+        {
+          "claim": "One such charge is a provider the borrower picks who is not on the lender's list, so the 10 percent limit needs a pick from the list.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "Code of Federal Regulations, 2026 edition, 12 CFR 1026.19",
+          "locator": "12 CFR 1026.19(e)(3)(iii)(D)",
+          "quote": "Charges paid to third-party service providers selected by the consumer consistent with paragraph (e)(1)(vi)(A) of this section that are not on the list provided under paragraph (e)(1)(vi)(C) of this section"
         },
         {
           "claim": "Amounts above the limit must be refunded.",
@@ -880,9 +901,9 @@
         }
       ],
       "review": {
-        "revision": "6982e36f8597695ef0877f546564006d44c655fe7626bd0b6e501c85b6be76bf",
+        "revision": "dfa40ef043928aaaae589a780402db0a1cec94753c3dda9f7548e5c73399b3bb",
         "reviewer": "reader-realestatebroker-ia",
-        "reason": "12 CFR 1026.19(e)(3)(ii) lets recording fees and shoppable third-party services rise by 10 percent in aggregate, and (f)(2)(v) requires a refund above that. $2,400 x 1.10 is $2,640. 0, 5 and 20 percent are not the limit for this group.",
+        "reason": "Read 1026.19(e)(1)(vi), (e)(3) and (f)(2)(v) in the 2026 CFR. Recording fees and a shoppable service from an unaffiliated provider on the written list sit in one aggregate that may exceed the estimate by up to 10 percent; the unlimited group in (e)(3)(iii)(D) needs a provider not on the list. Recomputed: 10 percent of $2,400 is $240, total $2,640. $2,400 is the zero-tolerance result, $2,520 is a 5 percent rise and so not the most, and $2,880 is a 20 percent rise whose excess over $2,640 must be refunded. The stem gives no revised estimate, so (e)(3)(iv) does not disturb the figure.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1662,18 +1683,18 @@
       "author": "builder-realestatebroker-ia",
       "citations": [
         {
-          "claim": "Refusal does not relieve the seller.",
+          "claim": "A broker who finds the buyer within the listing term is owed the commission despite the seller's refusal.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
-          "locator": "Compensation of the agent",
-          "quote": "the broker has found a customer ready, willing and able to purchase upon the price and terms in such contract. The principal will not be relieved from liability by a capricious refusal to consummate a sale"
+          "locator": "If Broker Performs Within Time Limit Broker is Entitled to Commission",
+          "quote": "Revocation of a broker's authorization cannot operate to deprive the broker of the compensation contracted for or its equivalent in damages, for nonperformance of the owner's contract if, within the time specified in the listing agreement, the broker has found a customer ready, willing and able to purchase upon the price and terms in such contract. The principal will not be relieved from liability by a capricious refusal to consummate a sale"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "eaad2d90e4756674e7a5ce5956fe0498eda2286d549c51ef114a91b942eb5aa5",
+        "revision": "972f2e3ae86911da7e7b4a5e0a579eba02eadd7b9cd71ea131fdfab4be17e108",
         "reviewer": "reader-realestatebroker-ia",
-        "reason": "Chapter 10 treats the commission as earned when a ready, willing and able buyer is found on the listing terms, and a capricious refusal does not relieve the principal. No closing is required, and costs or half are not the measure.",
+        "reason": "Read the compensation section of chapter 10 in context. A broker who produces a ready, willing and able buyer on the listing's terms within its period has earned the contracted compensation, and the principal is not relieved by a capricious refusal. The chapter allows a listing to make payment depend on a condition such as closing, but the stem states none and a seller who prevents the condition still owes, so nothing without a closing fails. No passage measures the pay by costs or by half. The book is a California regulator's, used for a general agency rule; a search of Iowa decisions showed the same rule described for Murphy v. Brown (1961) and Blunt v. Wentland, seen in summaries only, and nothing contrary in chapter 543B.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1901,25 +1922,32 @@
       "author": "builder-realestatebroker-ia",
       "citations": [
         {
-          "claim": "Known material facts must be disclosed, with exceptions.",
-          "url": "https://www.legis.iowa.gov/docs/code/543B.pdf",
-          "edition": "Iowa Code 2027, chapter 543B, Real Estate Brokers and Salespersons, printed November 23, 2026",
-          "locator": "Section 543B.56(1), paragraph b",
-          "quote": "Disclose to each party all material adverse facts that the licensee knows except for the following:"
+          "claim": "These acts by a home inspector are unlawful.",
+          "url": "https://www.legis.iowa.gov/docs/code/558A.pdf",
+          "edition": "Iowa Code 2027, chapter 558A, Real Estate Disclosures, printed November 23, 2026",
+          "locator": "Section 558A.4A(3), paragraph a, opening words",
+          "quote": "who does any of the following commits an unlawful practice under section 714.16, subsection 2, paragraph “a”:"
         },
         {
-          "claim": "Facts the inspector knows are excepted.",
-          "url": "https://www.legis.iowa.gov/docs/code/543B.pdf",
-          "edition": "Iowa Code 2027, chapter 543B, Real Estate Brokers and Salespersons, printed November 23, 2026",
-          "locator": "Section 543B.56(1), paragraph b(4)",
-          "quote": "Material adverse facts that are known to a person who conducts an inspection on behalf of the party."
+          "claim": "Paid repairs are barred for 12 months after the report, with no exception for a closed sale or the buyer's consent.",
+          "url": "https://www.legis.iowa.gov/docs/code/558A.pdf",
+          "edition": "Iowa Code 2027, chapter 558A, Real Estate Disclosures, printed November 23, 2026",
+          "locator": "Section 558A.4A(3), paragraph a(1)",
+          "quote": "Performs or offers to perform for an additional fee any repairs to a structure with respect to which the home inspector has prepared a home inspection report within the preceding twelve months."
+        },
+        {
+          "claim": "Radon and wood-destroying insect work is excepted.",
+          "url": "https://www.legis.iowa.gov/docs/code/558A.pdf",
+          "edition": "Iowa Code 2027, chapter 558A, Real Estate Disclosures, printed November 23, 2026",
+          "locator": "Section 558A.4A(3), paragraph a(1)",
+          "quote": "This subparagraph does not apply to remediation for radon or wood-destroying insects."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d0af1b6ed355bf4b2fa49066dacef41556b3a3f2bfc6d64f95fd5d277941d0cb",
+        "revision": "62fbe07e954a6a2d85b48806ac8996f5531282f4060ee71c11f0aa13007ba1fd",
         "reviewer": "reader-realestatebroker-ia",
-        "reason": "Section 543B.56(1)(b)(4) excepts material adverse facts known to a person inspecting on behalf of the party, and the buyer's inspector knows of the beam. The exception does not depend on a question, and it defeats both Yes options.",
+        "reason": "Read all of section 558A.4A in the 2027 Code. Subsection 3a(1) makes it unlawful for the inspector to do repairs for an additional fee on a structure he reported on within the preceding twelve months, so 12 months is the first open date and 6 months falls inside the bar. Neither closing nor the buyer's written consent lifts it: the written-disclosure route in 3a(2) concerns inspecting property the inspector has an interest in, not repairs. A roof leak is outside the only work exceptions, radon and wood-destroying insects, and the home warranty company exception in 3b is not on these facts. Both explanation sentences track 3a(1).",
         "math": "none",
         "official": true,
         "question": true,
@@ -1929,7 +1957,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.legis.iowa.gov/docs/code/543B.pdf": "54e4c0b779259d2e818451fc71aeac62a0f2fd9ced417bb53198b02d8df9f2fe"
+        "https://www.legis.iowa.gov/docs/code/558A.pdf": "34dd421e2126646ccdb1e39a2bb368b6b0dfd3345d388f3dd5a168481b953d9e"
       }
     },
     "REBRIA-ENV-042": {
@@ -2265,13 +2293,20 @@
           "edition": "Iowa Code 2027, chapter 557, Real Property in General, printed November 23, 2026",
           "locator": "Section 557.4",
           "quote": "Where a deed purports to convey a greater interest than the grantor was at the time possessed of, any after-acquired interest of such grantor, to the extent of that which the deed purports to convey, inures to the benefit of the grantee."
+        },
+        {
+          "claim": "A warranty deed purports to convey and warrant the full title.",
+          "url": "https://www.legis.iowa.gov/docs/code/558.pdf",
+          "edition": "Iowa Code 2027, chapter 558, Conveyances, printed November 23, 2026",
+          "locator": "Section 558.19(3)",
+          "quote": "And I warrant the title against all persons whomsoever"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "96e4ea50b7cfb42a6a53ea938cfc0f5894e03c68377e4c0ea32ba3ad16a4cec8",
+        "revision": "b7eba579fc6d1e72652bf084a41f3fa960b2a6e8ef199215e97e69b9f48ff546",
         "reviewer": "reader-realestatebroker-ia",
-        "reason": "Section 557.4 passes a grantor's later-acquired interest to the grantee when the deed purported to convey more than she had. It works by itself, so no new deed or suit is needed and Mia does not keep the farm.",
+        "reason": "Read sections 557.4 and 558.19 in the 2027 Code. A warranty deed purports to convey the full fee, so under 557.4 the interest Mia later inherits inures to Raj by operation of law. That needs no second deed, which defeats the option tied to a new signature, and the statute gives the later title effect through the first deed instead of treating it as void. It sets no one-year suit requirement. The exception in 557.4 covers a spouse who joined only to release dower or homestead, which is not Mia. The explanation is a fair paraphrase of the first sentence of 557.4.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2281,7 +2316,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.legis.iowa.gov/docs/code/557.pdf": "8d2172a59ee08b748b30185f8a4835ee669d37156cc36719f8bc2cdbbeab010e"
+        "https://www.legis.iowa.gov/docs/code/557.pdf": "8d2172a59ee08b748b30185f8a4835ee669d37156cc36719f8bc2cdbbeab010e",
+        "https://www.legis.iowa.gov/docs/code/558.pdf": "207fe1a5ffccee117d192c110e834bc56d71f2536eb68bc2f65c04e65d2c82ff"
       }
     },
     "REBRIA-TITLE-045": {
@@ -2337,25 +2373,25 @@
       "author": "builder-realestatebroker-ia",
       "citations": [
         {
-          "claim": "Only a buyer without notice is protected.",
+          "claim": "A later buyer for value is protected only without notice.",
           "url": "https://www.legis.iowa.gov/docs/code/558.pdf",
           "edition": "Iowa Code 2027, chapter 558, Conveyances, printed November 23, 2026",
           "locator": "Section 558.41(1)",
           "quote": "An instrument affecting real estate is of no validity against subsequent purchasers for a valuable consideration, without notice"
         },
         {
-          "claim": "Recording would have protected Al against all.",
+          "claim": "The rule also protects the state and its subdivisions in condemnation, and recording ends both protections.",
           "url": "https://www.legis.iowa.gov/docs/code/558.pdf",
           "edition": "Iowa Code 2027, chapter 558, Conveyances, printed November 23, 2026",
           "locator": "Section 558.41(1)",
-          "quote": "unless the instrument is filed and recorded in the county in which the real estate is located, as provided in this chapter."
+          "quote": "any of its political subdivisions during and after condemnation proceedings against the real estate, unless the instrument is filed and recorded in the county in which the real estate is located, as provided in this chapter."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "417783c28c66e291472f46abfaf06e3039177ea663fa02ab52ddc5d921d5f051",
+        "revision": "018b6e3c427d80e67dd78119d63fd73e8cb562d38bac716cc8597635e1360ea5",
         "reviewer": "reader-realestatebroker-ia",
-        "reason": "Section 558.41(1) makes an unrecorded instrument invalid only against later purchasers for value without notice. Bea knew of Al's deed, so recording first and paying value do not help her, and mere age of a deed is not the test.",
+        "reason": "Read section 558.41 in the 2027 Code. An unrecorded instrument is invalid only against later purchasers for value without notice. Bea knew of Al's deed, so she is outside the protected class and Al's deed holds against her. Recording first does not cure her notice, and paying value is only one of the two requirements, so neither Bea option works. Al's older date is not the ground either, since an older unrecorded deed would lose to a buyer for value without notice. The explanation states the purchaser limb correctly and applies the fact given in the stem.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3988,25 +4024,39 @@
       "author": "builder-realestatebroker-ia",
       "citations": [
         {
-          "claim": "The limit is four families with the credit.",
+          "claim": "Renting is exempt from sections 216.8 and 216.8A in owner-occupied buildings for up to four families with the homestead credit or exemption.",
           "url": "https://www.legis.iowa.gov/docs/code/216.pdf",
           "edition": "Iowa Code 2027, chapter 216, Office of Civil Rights, printed November 23, 2026",
           "locator": "Section 216.12(1), paragraph e",
           "quote": "The rental or leasing of a housing accommodation in a building which contains housing accommodations for not more than four families living independently of each other, if the owner resides in one of the housing accommodations for which the owner qualifies for the homestead tax credit or exemption"
         },
         {
-          "claim": "The limit is two families otherwise.",
+          "claim": "The limit is two families without either.",
           "url": "https://www.legis.iowa.gov/docs/code/216.pdf",
           "edition": "Iowa Code 2027, chapter 216, Office of Civil Rights, printed November 23, 2026",
           "locator": "Section 216.12(1), paragraph b",
           "quote": "The rental or leasing of a dwelling in a building which contains housing accommodations for not more than two families living independently of each other, if the owner resides in one of the housing accommodations."
+        },
+        {
+          "claim": "The exception lifts sections 216.8 and 216.8A.",
+          "url": "https://www.legis.iowa.gov/docs/code/216.pdf",
+          "edition": "Iowa Code 2027, chapter 216, Office of Civil Rights, printed November 23, 2026",
+          "locator": "Section 216.12(1), opening words",
+          "quote": "The provisions of sections 216.8 and 216.8A shall not apply to:"
+        },
+        {
+          "claim": "Advertising is not exempt.",
+          "url": "https://www.legis.iowa.gov/docs/code/216.pdf",
+          "edition": "Iowa Code 2027, chapter 216, Office of Civil Rights, printed November 23, 2026",
+          "locator": "Section 216.12(2)",
+          "quote": "The exceptions to the requirements of sections 216.8 and 216.8A provided for dwellings specified in subsection 1, paragraphs “b”, “c”, and “e”, do not apply to advertising related to those dwellings."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "cb80f69aa290402cec528652437145b5ab65afcde984a4ce0fb0c73cbb17973d",
+        "revision": "6b18dc16c6bd105f45c1281d9c0db4abf892994f8811467d9bae66100940d310",
         "reviewer": "reader-realestatebroker-ia",
-        "reason": "Section 216.12(1)(e) exempts rentals in buildings for not more than four families where the owner lives in a unit that qualifies for the homestead credit. Two is the paragraph b limit without the credit, and three and six are not limits there.",
+        "reason": "Settled against section 216.12(1) in the 2027 Code, as amended in 2026. Paragraph e exempts renting in a building for not more than four families when the resident owner qualifies for the homestead tax credit or exemption; paragraph b is the separate two-family exception that needs no credit. The stem states the credit, so four is the maximum, two is the paragraph b limit the blind reader recalled, three is below the maximum and six exceeds it. I also read section 425.1: the credit survives in paragraph b of subsection 2 for disabled veterans and certain survivors, while other owners now get the exemption, so the premise is still a live one. The opening phrase is clumsy but can only refer to the owner of the building. Subsection 2 withholds the exception from advertising, as the explanation says.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4198,18 +4248,18 @@
       "author": "builder-realestatebroker-ia",
       "citations": [
         {
-          "claim": "Only a spouse may share ownership.",
+          "claim": "Only a spouse may share ownership, and the corporation may not do licensed work.",
           "url": "https://www.legis.iowa.gov/docs/code/543B.pdf",
           "edition": "Iowa Code 2027, chapter 543B, Real Estate Brokers and Salespersons, printed November 23, 2026",
-          "locator": "Section 543B.34(1), paragraph i(2)",
-          "quote": "A broker may pay a commission to a corporation which is wholly owned, or owned with a spouse, by a salesperson or broker associate employed by or otherwise associated with the broker"
+          "locator": "Section 543B.34(1), paragraph i(2), with (a)",
+          "quote": "A broker may pay a commission to a corporation which is wholly owned, or owned with a spouse, by a salesperson or broker associate employed by or otherwise associated with the broker, if all of the following conditions are met: (a) The corporation does not engage in real estate transactions as a third-party agent or in any other activity requiring a license under this chapter."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "5749bea5f03e297ee7d0fe3578a7790098412b8dd8b6f6ed91940a9d4fd7ae7b",
+        "revision": "af831fa1cd18cddf5c6c62b2b850c850ea4e1817d945dcf4bf282429ceb0bc09",
         "reviewer": "reader-realestatebroker-ia",
-        "reason": "Section 543B.34(1)(i)(2) allows payment to a corporation wholly owned by the salesperson or owned with a spouse. Her broker, other relatives and other licensees are not permitted owners under that wording.",
+        "reason": "Read section 543B.34(1)(e) and (i) in the 2027 Code. Both allow commission to go to a corporation wholly owned by the salesperson, or owned with a spouse, and name no other co-owner. That shuts out the employing broker, other relatives and fellow licensees, whose licenses do not matter to the ownership test. The explanation repeats the ownership rule and condition (a), that the corporation does nothing requiring a license; conditions (b) and (c) only preserve supervision and personal liability and do not widen who may own shares.",
         "math": "none",
         "official": true,
         "question": true,

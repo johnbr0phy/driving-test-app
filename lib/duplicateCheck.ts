@@ -94,7 +94,8 @@ const STATE_FAMILY_WORDS = STATE_FAMILIES.flatMap((familyId) => {
   const e = EXAMS.find((x) => x.id === familyId);
   if (!e) return [];
   // "Business and Law" says nothing on its own, so that family goes by its full name ("contractor").
-  const short = strongWords(e.shortName || e.name);
+  // "Georgia adjuster exam" is the claims adjuster family without the word "claims".
+  const short = strongWords(e.shortName || e.name).filter((w) => w !== "claims");
   const standalone: Record<string, string> = stateFamilyEntry(familyId)?.standaloneStates ?? {};
   return [{ id: e.id, name: e.name, strong: short.length > 0 ? short : strongWords(e.name), standalone }];
 });
@@ -193,7 +194,7 @@ export function checkDuplicate(c: DuplicateCandidate, repoRoot = process.cwd()):
       for (const st of candStates) {
         if (EXAM_VARIANTS.some((v) => v.variantOf === f.id && v.jurisdiction?.code === st.code)) continue;
         if (f.standalone[st.code]) {
-          review.push(`${st.name} has its own standalone test for "${f.name}": ${f.standalone[st.code]}. Never add a ${st.name} row.`);
+          if (f.standalone[st.code] !== id) review.push(`${st.name} has its own standalone test for "${f.name}": ${f.standalone[st.code]}. Never add a ${st.name} row.`);
           continue;
         }
         review.push(

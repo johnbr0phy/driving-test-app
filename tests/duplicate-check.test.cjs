@@ -81,6 +81,7 @@ for (const c of STATE_OF_NATIONAL) {
 const STATE_OF_FAMILY = [
   { name: "Arizona cosmetology written exam", search: [], family: "cosmetology", state: "Arizona" },
   { name: "New York security guard exam", search: ["new york security guard test"], family: "security", state: "New York" },
+  { name: "Wyoming adjuster license exam", search: ["wyoming insurance adjuster"], family: "adjuster", state: "Wyoming" },
 ];
 
 for (const c of STATE_OF_FAMILY) {
@@ -95,6 +96,15 @@ for (const c of STATE_OF_FAMILY) {
     assert.ok(!r.reasons.some((x) => x.includes("no state family yet")), r.reasons.join("; "));
   });
 }
+
+test("Texas and Florida adjuster exams point to the tests they already have", () => {
+  for (const [state, own] of [["Texas", "txadjuster"], ["Florida", "fladjuster"]]) {
+    const r = checkDuplicate({ id: "candidate", name: `${state} claims adjuster license exam`, region: "US" });
+    assert.equal(r.buildable, false);
+    assert.ok(r.reasons.some((x) => x.includes(own)), r.reasons.join("; "));
+    assert.ok(!r.reasons.some((x) => x.includes("add " + state + " as a row")), r.reasons.join("; "));
+  }
+});
 
 test("a national exam with no state name is not flagged as a state version", () => {
   const r = checkDuplicate({ id: "candidate", name: "AWS Certified Welding Inspector exam", region: "US", search: ["cwi practice test"] });

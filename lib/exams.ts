@@ -45072,6 +45072,20 @@ const STATE_FAMILY_TEMPLATES: Record<string, StateFamilyTemplate> = {
       { name: "Labor Laws & Jobsite Safety", categories: ["cblLabor", "cblSafety"] },
     ],
   },
+  // The national claims adjuster exam (/adjuster, block 58500) stays as it is and is the
+  // family's "Other state" version. Each state row names its own sets, state insurance law
+  // first, because every state's adjuster outline differs (Dec 22 2026). Texas and Florida
+  // keep their standalone tests (txadjuster, fladjuster) and never get a row here.
+  adjuster: {
+    family: adjuster, idPrefix: "adjuster", stateCodePrefix: "ADJUSTER", questionPrefix: "ADJ", slugBase: "/adjuster",
+    title: "Claims Adjuster", short: "Adjuster", progress: "claims adjuster", generalWord: "General",
+    sets: [
+      { name: "Regulation & Adjusting Practice", categories: ["adjRegulation", "adjPractice"] },
+      { name: "Insurance Terms & Policy Provisions", categories: ["adjConcepts", "adjContracts"] },
+      { name: "Homeowners & Personal Auto", categories: ["adjHomeowners", "adjPersonalAuto"] },
+      { name: "Commercial Lines & Workers' Comp", categories: ["adjCommProperty", "adjLiability", "adjCommAutoWc"] },
+    ],
+  },
   cosmetology: {
     family: cosmetology, idPrefix: "cosmetology", stateCodePrefix: "COSMO", questionPrefix: "COSMO", slugBase: "/cosmetology",
     title: "Cosmetology", short: "Cosmetology", progress: "cosmetology", generalWord: "National",

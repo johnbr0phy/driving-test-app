@@ -179,6 +179,7 @@ FACTS = [
     ("F201", "OPS", "condition", "A hospital pharmacy may receive drug samples from a manufacturer at the written request of a licensed prescriber; a retail pharmacy may not.", "21 USC 353(d)(3)(A); 21 CFR 203.3(q)"),
     ("F203", "OPS", "number", "A pharmacy under the EPA hazardous waste pharmaceutical rules may accumulate noncreditable waste on site for up to one year without a permit.", "40 CFR 266.502(f)(1)"),
     ("F204", "OPS", "condition", "Under EPA rules an expired hazardous drug can count as potentially creditable only if it is in original packaging, undispensed and less than one year past its expiration date.", "40 CFR 266.500, potentially creditable"),
+    ("F205", "MED", "rule", "FDA-approved dronabinol oral solution is in Schedule II, so it follows the Schedule II prescription rules, while FDA-approved synthetic dronabinol in sesame oil in soft gelatin capsules is in Schedule III.", "21 CFR 1308.12(f)(2); 21 CFR 1308.13(g)(1)"),
 ]
 
 EVIDENCE = {
@@ -1457,7 +1458,33 @@ EVIDENCE = {
   "edition": "eCFR, current December 22, 2026",
   "locator": "40 CFR 266.500, potentially creditable",
   "quote": "Potentially creditable hazardous waste pharmaceutical means a prescription hazardous waste pharmaceutical that has a reasonable expectation to receive manufacturer credit and is— (1) In original manufacturer packaging (except pharmaceuticals that were subject to a recall); (2) Undispensed; and (3) Unexpired or less than one year past expiration date."
- }
+ },
+ "F205": [
+  {
+   "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-21?part=1308",
+   "edition": "eCFR, current December 22, 2026",
+   "locator": "21 CFR 1308.12(f)(2)",
+   "quote": "§ 1308.12 Schedule II. (a) Schedule II shall consist of the drugs and other substances, by whatever official name, common or usual name, chemical name, or brand name designated, listed in this section."
+  },
+  {
+   "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-21?part=1308",
+   "edition": "eCFR, current December 22, 2026",
+   "locator": "21 CFR 1308.12(f)(2)",
+   "quote": "(2) Dronabinol [(-)-delta-9-trans tetrahydrocannabinol] in an oral solution in a drug product approved for marketing by the U.S. Food and Drug Administration (7365)"
+  },
+  {
+   "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-21?part=1308",
+   "edition": "eCFR, current December 22, 2026",
+   "locator": "21 CFR 1308.13(g)(1)",
+   "quote": "§ 1308.13 Schedule III. (a) Schedule III shall consist of the drugs and other substances, by whatever official name, common or usual name, chemical name, or brand name designated, listed in this section."
+  },
+  {
+   "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-21?part=1308",
+   "edition": "eCFR, current December 22, 2026",
+   "locator": "21 CFR 1308.13(g)(1)",
+   "quote": "(1) Dronabinol (synthetic) in sesame oil and encapsulated in a soft gelatin capsule in a U.S. Food and Drug Administration approved product"
+  }
+ ]
 }
 
 TOPICS = {
@@ -1638,5 +1665,6 @@ TOPICS = {
  "F198": "storage, security and samples",
  "F201": "storage, security and samples",
  "F203": "pharmaceutical waste",
- "F204": "pharmaceutical waste"
+ "F204": "pharmaceutical waste",
+ "F205": "Schedule II prescriptions"
 }

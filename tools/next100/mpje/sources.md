@@ -20,7 +20,7 @@ Every question is original. No official sample, past or commercial question was 
 - 21 CFR part 1305 (eCFR, current December 22, 2026), https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-21?part=1305 , fetched 2026-12-22: order forms.
 - 21 CFR part 1306 (eCFR, current December 22, 2026), https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-21?part=1306 , fetched 2026-12-22: prescriptions.
 - 21 CFR part 1307 (eCFR, current December 22, 2026), https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-21?part=1307 , fetched 2026-12-22: 5% rule.
-- 21 CFR part 1308 (eCFR, current December 22, 2026), https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-21?part=1308 , fetched 2026-12-22: schedules.
+- 21 CFR part 1308 (eCFR, current December 22, 2026), https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-21?part=1308 , fetched 2026-12-22: schedules, including the split of dronabinol (oral solution in Schedule II, soft gelatin capsules in Schedule III).
 - 21 CFR part 1311 (eCFR, current December 22, 2026), https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-21?part=1311 , fetched 2026-12-22: electronic prescriptions.
 - 21 CFR part 1314 (eCFR, current December 22, 2026), https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-21?part=1314 , fetched 2026-12-22: pseudoephedrine retail sales.
 - 21 CFR part 1316 (eCFR, current December 22, 2026), https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-21?part=1316 , fetched 2026-12-22: inspections.

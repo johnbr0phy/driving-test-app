@@ -1260,7 +1260,7 @@
       "author": "builder-realestatebroker-ok",
       "citations": [
         {
-          "claim": "Deposit is due by the end of the third banking day",
+          "claim": "Deposit is due by the end of the third banking day after acceptance or receipt of the funds",
           "url": "https://oklahoma.gov/content/dam/ok/en/orec/documents/meetings/Nov%201%202026%20OREC%20Code%20and%20Rules%20Book.pdf",
           "edition": "Oklahoma Real Estate License Code and Rules, 2026 edition, effective November 1, 2026",
           "locator": "OAC 605:10-13-1(a)(1)(D)",
@@ -1282,9 +1282,9 @@
         }
       ],
       "review": {
-        "revision": "826581035a437a5d82273b0bf20881740e732fd4bd7d5d899353205031e55f6d",
+        "revision": "8ff0b104f0ccb659bb31caf2bbb5d3c904acf2e6c0a3263d20e0ebb8818d4fd4",
         "reviewer": "reader-realestatebroker-ok",
-        "reason": "OAC 605:10-13-1(a)(1)(D) ends the default deposit time with the third banking day after acceptance. June 1, 2026 is a Monday, so June 2, 3 and 4 are the three banking days and June 4 is the last date. The other dates count one, two or four days.",
+        "reason": "OAC 605:10-13-1(a)(1)(D) sets the deadline at the end of the third banking day following acceptance or receipt, unless all interested parties agree otherwise in writing. Paragraph (2) lists earnest money among these funds. The broker held the money before acceptance, so the acceptance limb is the one that runs; reading the receipt limb to run earlier would leave the acceptance wording with nothing to do. June 1, 2026 is a Monday, so banking days one to three are June 2, 3 and 4. June 2 and June 3 stop after one and two banking days, and June 5 is the fourth. Both explanation sentences match the rule and the count.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1796,13 +1796,20 @@
           "edition": "Oklahoma Statutes, Title 60, Property, complete title PDF dated November 6, 2026",
           "locator": "60 O.S. 334",
           "quote": "When a person affixes his property to the land of another without an agreement permitting him to remove it, the thing affixed belongs to the owner of the land, unless he chooses to require or permit the former to remove it"
+        },
+        {
+          "claim": "Only a tenant has a separate right to remove some fixtures during the term",
+          "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os60.pdf",
+          "edition": "Oklahoma Statutes, Title 60, Property, complete title PDF dated November 6, 2026",
+          "locator": "60 O.S. 334",
+          "quote": "Provided, that a tenant may remove from the demised premises at any time during the continuance of his term any thing affixed thereto for purpose of trade, manufacture, ornament or domestic use, if the removal can be effected without injury to the premises, unless the thing has, by the manner in which it is affixed, become an integral part of the premises."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "e066af0f674fe295ffea0501b50cbd9fb3413af94e10a3d6a91bacc241cd3b77",
+        "revision": "e6d2678d55c8c703b865ff270bd3f4b8a3d8cb348bed673ec04c66c1f3711202",
         "reviewer": "reader-realestatebroker-ok",
-        "reason": "60 O.S. 334 gives the affixed thing to the landowner unless he requires or permits removal. The no-damage removal right belongs to tenants, the man has no lease, and the section mentions no payment by either side.",
+        "reason": "60 O.S. 334 gives a thing affixed to another's land without a removal agreement to the landowner, unless he chooses to require or permit its removal. 60 O.S. 7 treats a thing bolted to a permanent structure as affixed, so the shed qualifies. The no-injury removal right belongs only to a tenant during the term, and the stem says the man is not one. The section has no route for him to gain the shed by paying for use of the land and puts no duty on the landowner to pay its value. The explanation restates the rule and the tenant proviso, correctly limited to some fixtures.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1958,11 +1965,18 @@
       "author": "builder-realestatebroker-ok",
       "citations": [
         {
-          "claim": "Owners of 20% or more of the lot area can trigger the higher vote",
+          "claim": "Owners of 20% or more of the area of the lots included in the change can trigger the higher vote",
           "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os11.pdf",
           "edition": "Oklahoma Statutes, Title 11, Cities and Towns, complete title PDF dated November 11, 2026",
           "locator": "11 O.S. 43-105(B)",
           "quote": "the owners of twenty percent (20%) or more of the area of the lots included in a proposed change"
+        },
+        {
+          "claim": "A protest is timely if filed at least three days before the hearing",
+          "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os11.pdf",
+          "edition": "Oklahoma Statutes, Title 11, Cities and Towns, complete title PDF dated November 11, 2026",
+          "locator": "11 O.S. 43-105(B)",
+          "quote": "Protests against proposed changes shall be filed at least three (3) days before the date of the public hearings."
         },
         {
           "claim": "Three-fourths of a body over seven, three-fifths otherwise",
@@ -1974,9 +1988,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f1917ac788c336967aa5c92f746cc4e496cfc5c46a37cdaa56f1c18b88f171f0",
+        "revision": "9e3cafcd7e07bb35a25483db7872254bb2e7a2aa7eedfbf1430f1375a0c10819",
         "reviewer": "reader-realestatebroker-ok",
-        "reason": "11 O.S. 43-105(B)(1) is met by owners of 20 percent or more of the area of the lots in the change, and 30 percent of that area qualifies. A body of nine has more than seven members, so three-fourths of all members applies. Three-fifths is for seven or fewer.",
+        "reason": "11 O.S. 43-105(B) triggers the higher vote when timely protests come from owners of 20% or more of the area of the lots included in the change, and 30% passes that. Nine members is more than seven, so the change needs three-fourths of all the members of the governing body. Three-fifths is for bodies of seven or fewer, a majority of all members is less than the section allows once the protest is sufficient, and two-thirds of those present appears nowhere in it. The explanation gives the same trigger, both fractions and the size split. Only comparisons with 20% and seven are needed, no calculation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3249,11 +3263,11 @@
       "author": "builder-realestatebroker-ok",
       "citations": [
         {
-          "claim": "Records are kept for 5 years",
+          "claim": "Covered records are kept for 5 years from the date produced",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-5.pdf",
           "edition": "16 CFR 310.5, 2026 edition",
           "locator": "16 CFR 310.5(a)",
-          "quote": "Any seller or telemarketer must keep, for a period of 5 years from the date the record is produced"
+          "quote": "Any seller or telemarketer must keep, for a period of 5 years from the date the record is produced unless specified otherwise, the following records relating to its telemarketing activities"
         },
         {
           "claim": "Each call is one of the records",
@@ -3265,9 +3279,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5887b41205206782eb6142b966aa2ec7755d93f18d26f0eb66d294d1a723ef5c",
+        "revision": "9167c62ee3e3e1e2d44de090154b4c60b9c3dc0eca34bdbb03e12777acffbf6b",
         "reviewer": "reader-realestatebroker-ok",
-        "reason": "16 CFR 310.5(a), 2026 edition, keeps records for 5 years from the date produced, and (a)(2) covers each call. Two years was the earlier period, and one and three years are not in the rule.",
+        "reason": "16 CFR 310.5(a), as amended in 2024, makes a seller or telemarketer keep the listed records for 5 years from the date each is produced, and (a)(2) lists a record of each telemarketing call. No shorter period is set for call records; the manual dialing proviso only drops certain data fields. One, two and three years are therefore all too short. The stem limits itself to covered calls, which deals with the exemptions in 310.6. The explanation gives the period and its starting date as the rule does.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3389,11 +3403,18 @@
           "quote": "The number of payments or period of repayment."
         },
         {
-          "claim": "Only a down payment amount or percentage is one",
+          "claim": "A down payment term needs an amount or percentage, so \"Low down payment\" states no trigger",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-24.pdf",
           "edition": "12 CFR 1026.24, 2026 edition",
           "locator": "12 CFR 1026.24(d)(1)(i)",
           "quote": "The amount or percentage of any downpayment."
+        },
+        {
+          "claim": "The down payment term is limited to credit sales, so the explanation does not list it",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-2.pdf",
+          "edition": "12 CFR 1026.2, 2026 edition",
+          "locator": "12 CFR 1026.2(a)(18)",
+          "quote": "Downpayment means an amount, including the value of property used as a trade-in, paid to a seller to reduce the cash price of goods or services purchased in a credit sale transaction."
         },
         {
           "claim": "A payment amount is a trigger",
@@ -3412,9 +3433,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b6baf71277be758a27c53bdb5fbbad1691a32a5fc99eb5fb8f6ddf23f0d88efa",
+        "revision": "3e08eb79fff9e8e8704a751c47291fd4b9896b3e82d682af3a1d8a968113f3c7",
         "reviewer": "reader-realestatebroker-ok",
-        "reason": "12 CFR 1026.24(d)(1)(ii) makes the period of repayment a trigger, and 30-year states one. An annual percentage rate is not listed, low down payment states no amount or percentage, and naming loan programs is not listed.",
+        "reason": "12 CFR 1026.24(d)(1) lists four triggering terms, and (ii) is the number of payments or period of repayment, which a 30-year loan term states. The quoted passages cover the whole list. An APR is a rate, not the amount of a finance charge, and is not on the list; it is one of the terms (d)(2)(iii) requires once something else triggers. Low down payment gives no amount or percentage under (i), and naming FHA and VA buyers states no credit term on the list. The explanation names items (ii), (iii) and (iv) without claiming to be complete, and its APR sentence follows from the closed list.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3424,7 +3445,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-24.pdf": "766d04f318e710339da8eca5f120712f44294617d9c5a6232ea6b2246d60f4b7"
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-24.pdf": "766d04f318e710339da8eca5f120712f44294617d9c5a6232ea6b2246d60f4b7",
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-2.pdf": "b620267c6d723372ef93f522ec7dfb91925fde3b26eda7404c880c67945119b8"
       }
     },
     "REBROK-PRACT-045": {
@@ -3881,6 +3903,27 @@
       "author": "builder-realestatebroker-ok",
       "citations": [
         {
+          "claim": "The disclosure duty covers target housing offered for sale",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap63A-subchapI-sec4852d.pdf",
+          "edition": "42 U.S.C. 4852d, 2024 edition",
+          "locator": "42 U.S.C. 4852d(a)(1)",
+          "quote": "the disclosure of lead-based paint hazards in target housing which is offered for sale or lease"
+        },
+        {
+          "claim": "The seller must hand over any lead report it has",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap63A-subchapI-sec4852d.pdf",
+          "edition": "42 U.S.C. 4852d, 2024 edition",
+          "locator": "42 U.S.C. 4852d(a)(1)(B)",
+          "quote": "disclose to the purchaser or lessee the presence of any known lead-based paint, or any known lead-based paint hazards, in such housing and provide to the purchaser or lessee any lead hazard evaluation report available to the seller or lessor"
+        },
+        {
+          "claim": "The required warning covers dwellings built before 1978, so a 1960 home is within the law",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap63A-subchapI-sec4852d.pdf",
+          "edition": "42 U.S.C. 4852d, 2024 edition",
+          "locator": "42 U.S.C. 4852d(a)(3)",
+          "quote": "Every purchaser of any interest in residential real property on which a residential dwelling was built prior to 1978 is notified"
+        },
+        {
           "claim": "Knowing violators owe three times the damages",
           "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap63A-subchapI-sec4852d.pdf",
           "edition": "42 U.S.C. 4852d, 2024 edition",
@@ -3905,9 +3948,9 @@
         }
       ],
       "review": {
-        "revision": "1311b7924c4658321e57925c83365fb7087f0e14b35a15d2accbba54aeeb9cab",
+        "revision": "e9b830f364713808b8b0c5d9a1814721791eb99e784054da351d882a96879976",
         "reviewer": "reader-realestatebroker-ok",
-        "reason": "42 U.S.C. 4852d(b)(3) makes a knowing violator liable to the purchaser for 3 times the damages, and the fuller quotation now carries the knowing condition. 8,000 x 3 = 24,000. One, two and ten times are not the statutory multiple.",
+        "reason": "42 U.S.C. 4852d(a)(1)(B) makes the seller of target housing hand over any lead hazard evaluation report it has, and the warning statement in (a)(3) speaks to homes built before 1978, so a 1960 home fits. Subsection (b)(3) makes a knowing violator liable to the purchaser for 3 times the damages incurred. 8,000 x 3 = 24,000. $8,000 is the loss alone, $16,000 is double and $80,000 is tenfold, none of which the statute uses. The civil money penalty in (b)(1) is separate and is not damages to the buyer. The explanation states the multiplier and the product correctly.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -4143,11 +4186,11 @@
           "quote": "In a credit transaction in which a security interest is or will be retained or acquired in a consumer’s principal dwelling"
         },
         {
-          "claim": "It runs to midnight of the third business day",
+          "claim": "It runs to midnight of the third business day after the last of signing, the notice and the disclosures",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-23.pdf",
           "edition": "12 CFR 1026.23, 2026 edition",
-          "locator": "12 CFR 1026.23(a)(3)",
-          "quote": "midnight of the third business day following consummation"
+          "locator": "12 CFR 1026.23(a)(3)(i)",
+          "quote": "The consumer may exercise the right to rescind until midnight of the third business day following consummation, delivery of the notice required by paragraph (b) of this section, or delivery of all material disclosures, whichever occurs last."
         },
         {
           "claim": "For rescission, Saturdays count",
@@ -4172,9 +4215,9 @@
         }
       ],
       "review": {
-        "revision": "a9e62d4e1513aba626cad00d760cdad7f843765d99874e965aff2838957b169e",
+        "revision": "35e57797066aabecdff9904e34bc78121c3d58b7bd4f173a13d0ca2207f5a974",
         "reviewer": "reader-realestatebroker-ok",
-        "reason": "12 CFR 1026.23(a)(3) ends the right at midnight of the third business day, and 1026.2(a)(6) counts Saturday but not Sunday for rescission. June 5, 2026 is a Friday, so June 6, 8 and 9 count and June 9 ends it. The other dates count Sunday or leave out Saturday.",
+        "reason": "12 CFR 1026.23(a)(3)(i) ends the right at midnight of the third business day after the last of consummation, the notice and the material disclosures, all on Friday June 5 here. For rescission 1026.2(a)(6) counts every calendar day except Sundays and the listed federal holidays. Saturday June 6 is day one, Sunday June 7 is skipped, Monday June 8 is day two and Tuesday June 9 is day three, which matches 5 + 3 + 1 = 9. June 8 counts Sunday, June 10 leaves out Saturday, and June 11 is a business day further still. A home equity loan on the main home is not a purchase loan exempt under 1026.23(f). The explanation lists the right days and rule.",
         "math": "checked",
         "official": true,
         "question": true,

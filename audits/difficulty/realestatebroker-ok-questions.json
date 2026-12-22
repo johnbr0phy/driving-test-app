@@ -474,15 +474,15 @@
     },
     "REBROK-TRU-001": {
       "mistakes": {
-        "1": "Believes the deposit is due on the next banking day.",
-        "2": "Counts the day of acceptance as the first banking day.",
-        "3": "Counts one day too many after acceptance."
+        "1": "Believes trust money must always go in by the next banking day after acceptance.",
+        "2": "Counts the day of acceptance as the first of the three banking days.",
+        "3": "Starts the count a day late, treating June 2 as day zero, and lands on the fourth banking day."
       },
-      "defence": "",
-      "revision": "7ba8f25fc63a06e2f21522ee0a1adf132dc6d9701352f7f10d1b61f1ddd891b6",
+      "defence": "The four options are consecutive dates in the same form, so the options-only pick was a one in four guess, tagged as a guess. Choosing June 4 takes knowing Oklahoma's three banking day limit and that the day of acceptance is not counted.",
+      "revision": "395c020bb0740a1a79822004c00860dcc994f632b12e52734123f65e075d5207",
       "novice": "knowledge",
-      "rule": "Must know Oklahoma's default deadline for depositing earnest money after acceptance; June 2 through June 5 are all equally plausible and the stem gives no clue.",
-      "pick": 2,
+      "rule": "One has to know Oklahoma's default earnest money deadline, counted in banking days after acceptance when the broker already holds the money. The four consecutive dates give no cue.",
+      "pick": 0,
       "why": "G"
     },
     "REBROK-TRU-002": {
@@ -682,16 +682,16 @@
     },
     "REBROK-PROP-043": {
       "mistakes": {
-        "1": "Applies the tenant's right to remove fixtures to someone with no lease.",
-        "2": "Believes paying for the use of the land restores ownership.",
-        "3": "Believes the landowner must pay for the benefit received."
+        "1": "Gives any person who attaches something the right to remove it without injury that the statute gives only to a tenant.",
+        "2": "Believes paying for the use of the land cures the lack of permission and keeps the shed his.",
+        "3": "Believes the landowner would be unjustly enriched and so owes the builder the value of what was attached."
       },
-      "defence": "Removal without damage sounds fair and is the true rule for tenants. One must know that it does not reach a person with no lease.",
-      "revision": "70ecd267bb4b6ad645e534dfcb19f3cf7eb74d037a68806fde720692da6f69cc",
+      "defence": "Two options favor each side, so the set does not show who wins. The options-only reader tagged the pick as knowledge of the fixture rule, not a cue. A novice can fairly think the owner of the shed keeps it or must be paid for it, and only the Oklahoma rule on affixed property excludes both.",
+      "revision": "80fbe90867f0521260a58db9dec54937947b9adf6213114ffdb91d5110cd5d8b",
       "novice": "knowledge",
-      "rule": "Must know Oklahoma's rule for fixtures attached to another's land without agreement.",
+      "rule": "One has to know Oklahoma's rule that a non-tenant who affixes property to another's land without a removal agreement leaves control with the landowner, who may keep it or require removal; the other outcomes sound equally fair.",
       "pick": 0,
-      "why": "S"
+      "why": "K"
     },
     "REBROK-PROP-044": {
       "mistakes": {
@@ -747,15 +747,15 @@
     },
     "REBROK-PROP-048": {
       "mistakes": {
-        "0": "Applies the three-fifths vote of a council with seven or fewer members.",
-        "2": "Believes a protest does not change the ordinary majority.",
-        "3": "Applies a two-thirds vote known from other lawmaking."
+        "0": "Applies the vote for a governing body of seven or fewer members to a council of nine.",
+        "2": "Believes a protest is only advisory and leaves the ordinary majority vote in place.",
+        "3": "Borrows the common two-thirds supermajority and counts only those who attend, not the whole council."
       },
       "defence": "",
-      "revision": "2c4da44cf7d08b2642ceb6a4b9c1e758cdea33fcba67021623d5154e76fb1cd8",
+      "revision": "ee33961824e68d5074c4a0f4294bb3da7040de3143c82b5959e4ddd128260253",
       "novice": "knowledge",
-      "rule": "Must know the supermajority a sufficient protest triggers in Oklahoma and whether it counts all members; three-fourths and three-fifths of all members both look reasonable.",
-      "pick": 2,
+      "rule": "One has to know the supermajority Oklahoma requires when a sufficient protest is filed against rezoning; three-fourths, three-fifths and two-thirds are all plausible thresholds.",
+      "pick": 3,
       "why": "G"
     },
     "REBROK-PROP-049": {
@@ -1241,15 +1241,15 @@
     },
     "REBROK-PRACT-043": {
       "mistakes": {
-        "0": "Assumes a one-year record period.",
-        "1": "Applies the former two-year record period.",
-        "2": "Applies the three-year lead disclosure record period."
+        "0": "Believes call records are short-lived logs that need to be kept for only a year.",
+        "1": "Uses the two-year retention period that applied before the 2024 amendment of the rule.",
+        "2": "Assumes the three-year period common for other business and brokerage records also covers telemarketing calls."
       },
       "defence": "",
-      "revision": "0743274083a13ed91f269842621729bd1170e26f953b8403606afbfe4b54a143",
+      "revision": "937c854ff590963279b16c2e015f657bba3fa2151e7ca95dbe4af2a989809736",
       "novice": "knowledge",
-      "rule": "Must know the Telemarketing Sales Rule's record retention period.",
-      "pick": 2,
+      "rule": "One has to know the Telemarketing Sales Rule retention period for call records (5 years); 1, 2, 3 and 5 years are all plausible.",
+      "pick": 1,
       "why": "G"
     },
     "REBROK-PRACT-001": {
@@ -1280,14 +1280,14 @@
     },
     "REBROK-PRACT-023": {
       "mistakes": {
-        "0": "Believes any stated rate triggers the added terms.",
-        "1": "Believes a general mention of the down payment triggers them.",
-        "3": "Believes naming a loan program triggers them."
+        "0": "Believes that quoting any rate, even the APR itself, triggers the added disclosures.",
+        "1": "Believes any mention of a down payment is a trigger, when only its amount or percentage is.",
+        "3": "Believes naming a government loan program counts as advertising specific credit terms."
       },
       "defence": "",
       "revision": "54850421647c6376292be37cea6f7317b4683bf308ccfa1eacb7e6dc832d55b0",
       "novice": "knowledge",
-      "rule": "Must know the repayment period is a triggering term while stating the APR alone is not.",
+      "rule": "One has to know the Regulation Z triggering terms include the repayment period (30-year), while stating the APR or a vague down payment phrase does not trigger added disclosures.",
       "pick": 0,
       "why": "S"
     },
@@ -1462,15 +1462,15 @@
     },
     "REBROK-ENV-044": {
       "mistakes": {
-        "1": "Believes only the actual loss is recovered.",
-        "2": "Believes the law doubles damages.",
-        "3": "Believes a knowing violation multiplies damages by ten."
+        "1": "Believes the buyer recovers only the actual loss, as in an ordinary contract claim.",
+        "2": "Believes the federal lead law doubles the damages for a knowing violation.",
+        "3": "Believes a knowing violation carries tenfold punitive damages."
       },
       "defence": "",
-      "revision": "b3bfcd6ebc5da2de230d007166bc166a9af19bf9efef5592ea7ad11acc06dee9",
+      "revision": "f2b72a5cc028e8f3ffd75f9ea410a7e314929dfc0a308e6c00d1a4d76e8aa575",
       "novice": "knowledge",
-      "rule": "Must know the lead law allows treble damages.",
-      "pick": 1,
+      "rule": "One has to know federal lead disclosure law gives treble damages for a knowing violation ($24,000); single, double and tenfold amounts remain plausible to a novice.",
+      "pick": 2,
       "why": "G"
     },
     "REBROK-ENV-045": {
@@ -1553,14 +1553,14 @@
     },
     "REBROK-FIN-045": {
       "mistakes": {
-        "0": "Counts calendar days and includes Sunday.",
-        "1": "Believes Saturday does not count as a business day.",
-        "2": "Leaves out Saturday and also misses the first weekday."
+        "0": "Counts three straight calendar days and so includes Sunday.",
+        "1": "Leaves out Saturday as well as Sunday, using an office-day meaning of business day.",
+        "2": "Leaves out the whole weekend and also starts the count a day late."
       },
-      "defence": "June 8, June 9 and June 10 follow from three different day counts. One must know that Saturday counts and Sunday does not.",
-      "revision": "6ccc703bc377328c128fffee092288abd278252c06ab3f7b13690f79cee1d617",
+      "defence": "",
+      "revision": "373fa485ee0dd75350629e5f4d1a02a515278f0333b41e4579d3e9fa9e3b4725",
       "novice": "knowledge",
-      "rule": "Must know the rescission window is three business days, that Saturday counts and Sunday does not (June 6, 8, 9); June 8, 9, 10 and 11 all look plausible to a novice.",
+      "rule": "One has to know rescission runs until midnight of the third business day and that Saturday counts while Sunday does not (June 9). The four consecutive dates give no cue.",
       "pick": 1,
       "why": "G"
     },

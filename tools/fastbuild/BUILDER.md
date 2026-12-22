@@ -30,6 +30,10 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
   its edition and the precise page or section for each fact. Use passages whose text can
   be retrieved and matched. If a fact cannot be supported, replace it before writing.
   Save that passage in `EVIDENCE` (section 2) while the page is open; nobody looks for it again.
+- **A source must open on GitHub too** (Dec 22 2026: 16 state versions and cfer re-reviewed). Never
+  cite www.fda.gov, www.cdc.gov, www.osha.gov or www.hhs.gov: they refuse GitHub's servers. Use the
+  regulation on www.govinfo.gov. Fetch a law page several times: section 54.1-700 on
+  law.lis.virginia.gov is served in two versions, so its check fails by chance.
 - **If no official outline, handbook or primary law can be fetched, stop and return
   `failed: <why>`.**
 - **A test with no right answers is not built** (Dec 6 2026, postal474): a personality,

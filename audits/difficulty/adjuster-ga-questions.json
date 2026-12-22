@@ -6,29 +6,29 @@
   "items": {
     "ADJGA-LAW-001": {
       "mistakes": {
-        "0": "The learner uses the 10-day period for tendering payment on an agreed claim.",
-        "1": "The learner uses the 30-day investigation period that applies when no proof of loss is required.",
-        "3": "The learner applies the 60-day period that the rule gives to fire and extended coverage losses."
+        "0": "The learner confuses the 10-day period for paying an undisputed claim with the period for affirming or denying liability.",
+        "1": "The learner uses the 30-day investigation period that applies only when the insurer does not require a proof of loss.",
+        "3": "The learner applies the period for fire or extended coverage policies to a motor vehicle claim."
       },
       "defence": "",
-      "revision": "7e34c4356497ae87911816930fc0ca94333f84b41d5dbeacd429e8460e33394c",
+      "revision": "7e63a787e61f33acfb2aae2496b6769db14a91059fa7fdf0101ad6e7f80e26c5",
       "novice": "knowledge",
-      "rule": "Must know Georgia's deadline to affirm or deny after proof of loss.",
+      "rule": "Must know Georgia's deadline to affirm or deny after completed proof of loss is 15 days, not 10, 30 or 60.",
       "pick": 1,
-      "why": "S"
+      "why": "G"
     },
     "ADJGA-LAW-002": {
       "mistakes": {
-        "1": "The learner thinks the two-year requirement is a round 15 hours, less than the rule asks.",
-        "2": "The learner applies the reduced hours that need 20 years of continuous licensing.",
-        "3": "The learner assumes 20 hours are owed each year and doubles them for the biennial period."
+        "1": "The learner thinks adjusters owe a smaller requirement than the standard one for resident licensees.",
+        "2": "The learner gives the reduced minimum that applies only after 20 years of continuous licensing.",
+        "3": "The learner confuses continuing education with prelicensing, where each major line takes 20 hours and two lines make 40."
       },
-      "defence": "",
-      "revision": "e94cf856ecfc4b52e27e7c72f8b3869dd57c471f254bb5c7cb785137e475d06c",
+      "defence": "The options-only reader said it recalled 24 hours as a common licensing figure, which is subject knowledge. The 20-hour choice is a real Georgia minimum, so the 20-year threshold must be known to separate the two.",
+      "revision": "b42d538f207cf75063ad5ca2a51014c35fa7ad80ce7a93eda52ddc6637792579",
       "novice": "knowledge",
-      "rule": "Must know Georgia's CE hour count and whether long licensure changes it.",
-      "pick": 2,
-      "why": "G"
+      "rule": "Must know Georgia's biennial CE hours and whether nine years licensed qualifies for the long-tenure reduction.",
+      "pick": 0,
+      "why": "K"
     },
     "ADJGA-LAW-003": {
       "mistakes": {
@@ -136,15 +136,15 @@
     },
     "ADJGA-RPT-003": {
       "mistakes": {
-        "0": "The learner assumes the rule protects the insured with a lower 10% cap.",
-        "1": "The learner rounds the cap to a quarter of the car's value.",
-        "3": "The learner thinks parts can be depreciated until half of the car's value is gone."
+        "0": "The learner thinks the state holds these deductions to a tenth of the car's value.",
+        "1": "The learner thinks the cap is a quarter of the car's value.",
+        "3": "The learner thinks an insurer may deduct up to half the car's value for age and wear."
       },
       "defence": "",
-      "revision": "de099bc19a186151ec7a98501a1ad4e7883aca954ee07de493ba1b8a646bf62c",
+      "revision": "a5a8e3120557a59407cf079d67d2bc17cdd2e3de8ded7d1a40e50f64b2fc294c",
       "novice": "knowledge",
-      "rule": "Must know Georgia's cap percentage on betterment and depreciation.",
-      "pick": 1,
+      "rule": "Must know Georgia's percentage cap on betterment and depreciation deductions; nothing in the stem points to any of the four values.",
+      "pick": 0,
       "why": "G"
     },
     "ADJGA-RPT-004": {
@@ -162,27 +162,27 @@
     },
     "ADJGA-RPT-005": {
       "mistakes": {
-        "1": "The learner uses the 5 business days for explaining a delay.",
-        "2": "The learner thinks payment has a period of its own that is twice the actual one.",
-        "3": "The learner recalls a long file-closing period and misses that agreed money is due quickly."
+        "1": "The learner confuses payment with the 5 business days for telling the claimant that more time is needed.",
+        "2": "The learner thinks the insurer has almost three weeks to issue payment once the amount is settled.",
+        "3": "The learner thinks a general prompt payment period of a month and a half applies to an agreed claim."
       },
-      "defence": "",
-      "revision": "08f7bf16d73204f7382d78e02c02e4c544e859d8725dc2a8afa8585f4255d341",
+      "defence": "The options-only reader marked its pick a guess: all four choices are bare periods of days, and nothing in them points to the 10-day payment rule.",
+      "revision": "12cab8b8aa7c30f644277f3738a4543ea5799e9192eda5814fb49bf317272f11",
       "novice": "knowledge",
-      "rule": "Must know Georgia's deadline to tender an agreed auto payment.",
-      "pick": 2,
-      "why": "K"
+      "rule": "Must know Georgia's deadline to pay an agreed first-party auto claim is 10 days.",
+      "pick": 0,
+      "why": "G"
     },
     "ADJGA-RPT-006": {
       "mistakes": {
-        "0": "The learner thinks the agent has to pass the notice on before it binds the insurer.",
-        "1": "The learner treats the insurer's internal claim setup as the start of notice.",
-        "3": "The learner confuses first notice of a claim with the later sworn proof of loss."
+        "0": "The learner applies the 10-day payment period to the acknowledgment and counts it from May 1.",
+        "1": "The learner counts 10 days from the date the insurer itself received the claim.",
+        "3": "The learner counts the 15 days from May 10, thinking notice to the agent does not bind the insurer."
       },
       "defence": "",
-      "revision": "8d12f85933b8a01c8c0db308705b357a78a0afb5192498021a58032ddf1348ea",
+      "revision": "f13b3ce12ef831af633d6632e2d04e4e2e353e366fef92fc7df4f5575b051dbb",
       "novice": "knowledge",
-      "rule": "Must know Georgia treats notice to the agent as notice to the insurer; \"When the agent is told\" is a fair guess but the others are plausible claim-process steps.",
+      "rule": "Must know the Georgia acknowledgment period and that it runs from notice to the agent (May 1), not receipt by the insurer; May 16, 20 and 25 all look workable.",
       "pick": 3,
       "why": "G"
     },
@@ -201,16 +201,16 @@
     },
     "ADJGA-PRV-015": {
       "mistakes": {
-        "0": "The learner thinks the lender's rights are no better than those of the owner who burned the store.",
-        "1": "The learner thinks the lender must take title to the building before it can be paid.",
-        "2": "The learner thinks only the policyholder can authorize a payment under the policy."
+        "0": "The learner thinks the insurer may wait for a criminal conviction for arson before paying the lender.",
+        "1": "The learner thinks the lender must own the building before it can collect on the policy.",
+        "2": "The learner thinks the lender must cancel the loan in exchange for the insurance payment."
       },
-      "defence": "Arson by the owner makes a denial for everyone look natural. The separate right in the mortgageholder clause has to be known.",
-      "revision": "e09ac5c84d5ad77b923a9b4d02cd92e89e93c5822e0ff8811afa4c75aaad93a4",
+      "defence": "",
+      "revision": "c124492efd7b6c8a2b2fe41e41b2da65b22b2f3bc59f7cc4fa7163dde3c058cd",
       "novice": "knowledge",
-      "rule": "Must know the mortgageholder's rights survive the insured's arson.",
-      "pick": 3,
-      "why": "S"
+      "rule": "Must know the mortgageholder condition lets the insurer require payment of premium due before the mortgageholder is paid; conviction or foreclosure sound plausible.",
+      "pick": 2,
+      "why": "G"
     },
     "ADJGA-PRV-101": {
       "mistakes": {
@@ -474,15 +474,15 @@
     },
     "ADJGA-CON-021": {
       "mistakes": {
-        "0": "The learner reduces the damages by 60%, which is the pure comparative rule.",
+        "0": "The learner applies the pure rule and pays the driver the 40% share caused by others.",
         "2": "The learner multiplies the damages by the driver's own share of fault.",
-        "3": "The learner thinks fault does not reduce damages at all."
+        "3": "The learner thinks modified comparative negligence leaves the award unreduced."
       },
-      "defence": "Each figure results from a real fault calculation. The bar on recovery in the modified rule has to be known.",
+      "defence": "",
       "revision": "63f7483f09839623be7db1a517bf8d81f0aeaba8f69e776b4a8180bd90e73535",
       "novice": "knowledge",
-      "rule": "Must know that modified comparative negligence bars recovery once the claimant's fault reaches or passes the 50/51% threshold, so 60% recovers nothing; a beginner would likely compute $20,000 (the pure comparative figure).",
-      "pick": 2,
+      "rule": "Must know modified comparative negligence bars recovery when the driver's fault exceeds 50 percent; otherwise the pure comparative $20,000 is tempting.",
+      "pick": 0,
       "why": "G"
     },
     "ADJGA-CON-023": {
@@ -786,40 +786,40 @@
     },
     "ADJGA-HOM-024": {
       "mistakes": {
-        "1": "The learner thinks loss of use pays the living costs of the tenant.",
-        "2": "The learner thinks the cover keeps up the owner's loan payments and not the lost rent.",
-        "3": "The learner confuses Coverage D with the cover for other structures."
+        "1": "The learner confuses the owner's lost rent with additional living expense, the other loss of use coverage.",
+        "2": "The learner thinks lost rent is treated as the owner's personal property.",
+        "3": "The learner thinks a rented building falls under other structures and that its rent goes with it."
       },
-      "defence": "Rent, hotel costs and loan payments are all costs that follow a fire. Which one Coverage D pays depends on knowing the dwelling form.",
-      "revision": "09b1587521b46582706ee8e632d6cf690732958c97508ec63f6ee4eae76bc24c",
+      "defence": "The options-only reader marked its pick a guess: the options are only coverage letters, so nothing shows which one stands for fair rental value.",
+      "revision": "01b1d0d2b82341a903f5de726919340a98278dd6b6e4de2f1687da510c326315",
       "novice": "knowledge",
-      "rule": "Must know dwelling Coverage D is fair rental value; \"Lost rental value\" fits an owner of a rented house but Coverage D's content still needs knowing against mortgage payments or tenant's hotel.",
+      "rule": "Must know the dwelling form's letters: fair rental value is Coverage D, as distinct from E (additional living expense), B and C.",
       "pick": 0,
-      "why": "S"
+      "why": "G"
     },
     "ADJGA-DWL-101": {
       "mistakes": {
-        "0": "The learner applies the rule of the broader forms, where the amount is additional insurance.",
-        "1": "The learner thinks the 10% is added on top of the Coverage A limit.",
-        "3": "The learner thinks one payment under the coverage uses up the whole limit."
+        "0": "The learner applies the DP-1 rule, under which a payment for other structures reduces the Coverage A limit.",
+        "1": "The learner adds the 10% other structures amount to the limit on the house itself.",
+        "3": "The learner thinks the whole 10% allowance is set aside for other structures and taken off Coverage A."
       },
-      "defence": "",
-      "revision": "def8ef084916f6b78a7cfb46efc1a481a649b66f321c4d138d80ce005175764d",
+      "defence": "The options-only reader marked its pick a guess. The stem mentions a $15,000 payment, which makes $185,000 attractive, and it is right under the DP-1, so the form difference must be known.",
+      "revision": "d48b1d6c759e6d807ad8e6b4ae2eeb45f64141b224a82f4fda370727887bd5d1",
       "novice": "knowledge",
-      "rule": "Must know DP-1 other structures is part of, not additional to, Coverage A.",
-      "pick": 0,
+      "rule": "Must know that the DP-3 other-structures extension is additional insurance and does not reduce Coverage A, unlike the tempting subtraction to $185,000.",
+      "pick": 2,
       "why": "G"
     },
     "ADJGA-ADJ-024": {
       "mistakes": {
-        "0": "The learner thinks a home must have a permanent foundation to count as a dwelling.",
-        "2": "The learner thinks federal rules require a slab at the site.",
-        "3": "The learner thinks the usual support blocks are what the definition requires."
+        "0": "The learner thinks the federal floor area threshold is lower than it is, about the size of a small trailer.",
+        "2": "The learner uses the 400 square foot figure associated with recreational park trailers.",
+        "3": "The learner thinks the test starts at the floor area of a typical full single-section home."
       },
-      "defence": "A foundation is what most people expect of a permanent home. The federal definition has to be known.",
-      "revision": "f5567c6543bc2fd6ff031235612422af2c2a21dcd85f7404011576a4f06839b2",
+      "defence": "The options-only reader said it recognized 320 square feet from the federal definition, which is subject knowledge. The 400 figure is a genuine size limit for park model units, so the options alone do not settle it.",
+      "revision": "cc55129c2814ad55fbcdd3a7fc830f5873885588fa5f8198c4c92775ec493007",
       "novice": "knowledge",
-      "rule": "Must know the federal definition requires a permanent chassis; permanent foundation is the tempting wrong answer.",
+      "rule": "Must know the federal definition's on-site threshold of 320 square feet.",
       "pick": 1,
       "why": "K"
     },
@@ -864,42 +864,42 @@
     },
     "ADJGA-AUT-005": {
       "mistakes": {
-        "0": "The learner thinks the driver's own policy always pays first.",
-        "1": "The learner applies sharing between policies, which is for vehicles the insured owns.",
-        "2": "The learner thinks only cars listed in the policy are insured."
+        "0": "The learner thinks the driver's own policy pays first whichever car is driven.",
+        "1": "The learner thinks the two policies split a loss on a borrowed car evenly.",
+        "2": "The learner thinks the policy covers only cars listed in the Declarations."
       },
-      "defence": "A driver's own policy paying first is a common belief. The excess rule for vehicles not owned has to be known.",
+      "defence": "The options-only reader marked its pick a guess: primary, shared and excess are all real ways that policies combine, so the non-owned vehicle clause must be known.",
       "revision": "9c7e137d12ef0a539cb890dcfb553decadcfd3a1dab39787dedb9786448a1469",
       "novice": "knowledge",
-      "rule": "Must know a temporary substitute counts as a covered auto so coverage is primary under the policy definition, against the usual non-owned excess rule.",
+      "rule": "Must know that PAP liability on a non-owned auto, including a temporary substitute, is excess over the owner's insurance.",
       "pick": 3,
-      "why": "S"
+      "why": "G"
     },
     "ADJGA-AUT-006": {
       "mistakes": {
-        "0": "The learner uses the four-day period for physical damage cover not already on the policy.",
-        "2": "The learner uses the 30-day period of the business auto form.",
-        "3": "The learner thinks a new car stays covered for two months without a request."
+        "0": "The learner uses the four-day period that applies only to physical damage coverage when no listed auto carries it.",
+        "2": "The learner recalls the 30-day period from older policies or from other insurance and applies it to this form.",
+        "3": "The learner thinks an additional car is covered automatically for two months."
       },
       "defence": "",
       "revision": "1898c699d674c1883544345fc6232d6ff3d29dbf6e3d4c50684949c0ec654545",
       "novice": "knowledge",
-      "rule": "Must know the 2005 PAP notice period for an additional auto.",
-      "pick": 3,
+      "rule": "Must know the 2005 PAP's 14-day window to request liability coverage for an additional auto.",
+      "pick": 2,
       "why": "G"
     },
     "ADJGA-AUT-008": {
       "mistakes": {
-        "0": "The learner thinks only two-wheeled motorcycles are excluded and three-wheelers are covered.",
-        "2": "The learner thinks the policy limits large vehicles by counting wheels.",
-        "3": "The learner thinks the exclusion begins below two wheels, which would leave motorcycles covered."
+        "0": "The learner thinks registration turns a golf cart into an ordinary road vehicle and so lifts the exclusion.",
+        "2": "The learner thinks the exception follows the place of use, so carts kept to a course are covered.",
+        "3": "The learner thinks low speed makes a cart an acceptable risk and is the test for the exception."
       },
-      "defence": "Two, three and four each draw a believable line for motorcycles. The policy exclusion has to be known.",
-      "revision": "f10967c5183a67db4126b59d8c3ba9e4773c2b5a1d358d41969ff3705b71cb4c",
+      "defence": "",
+      "revision": "57aeb43100cc7a52398f6edccc6dd28cc7a8e355780c32f3875d581996ead247",
       "novice": "knowledge",
-      "rule": "Must know the fewer-than-four-wheels exclusion.",
-      "pick": 1,
-      "why": "G"
+      "rule": "Must know the off-road vehicle exclusion excepts golf carts the insured does not own; street registration, speed and course use sound just as likely.",
+      "pick": 2,
+      "why": "S"
     },
     "ADJGA-AUT-013": {
       "mistakes": {
@@ -955,16 +955,16 @@
     },
     "ADJGA-AUT-102": {
       "mistakes": {
-        "0": "The learner thinks garagekeepers cover pays for any theft of a customer's car.",
-        "2": "The learner thinks the shop's cover sits above the owner's own auto policy.",
-        "3": "The learner thinks theft deductibles apply and misses that employee theft is excluded."
+        "0": "The learner thinks payment starts at the theft because the firm needs a replacement car immediately.",
+        "2": "The learner applies the 24-hour wait used in personal auto for losses other than theft.",
+        "3": "The learner borrows the 72-hour wait used in the business income form."
       },
-      "defence": "Theft of a customer's car sounds like the very loss this coverage insures. The employee theft exclusion has to be known.",
-      "revision": "46e17fa9a7588961d6fdb64842f3bfc6b717ff3121cd3a235b820f282a30d93f",
+      "defence": "",
+      "revision": "4a2a545500daae9927189553e73308aaccf53ab9ed0c3c40c1959acb9f709734",
       "novice": "knowledge",
-      "rule": "Must know how garagekeepers coverage treats theft by the insured's own employee (dishonesty exclusion); paying the car's value looks just as natural.",
-      "pick": 1,
-      "why": "G"
+      "rule": "Must know the Business Auto theft transportation expense waiting period is 48 hours, not the 24 hours, 72 hours or immediate start.",
+      "pick": 0,
+      "why": "S"
     },
     "ADJGA-AUT-103": {
       "mistakes": {
@@ -1033,16 +1033,16 @@
     },
     "ADJGA-CPR-022": {
       "mistakes": {
-        "0": "The learner thinks every explosion inside heating equipment is excluded.",
-        "1": "The learner thinks the boiler exclusion also removes the fire that follows.",
-        "2": "The learner thinks the employee theft exclusion reaches theft by customers."
+        "0": "The learner thinks the boiler exclusion also reaches gas exploding inside a furnace.",
+        "1": "The learner thinks the excluded boiler explosion takes any resulting fire out of cover too.",
+        "2": "The learner thinks the dishonest acts exclusion applies to customers as well as employees."
       },
       "defence": "",
-      "revision": "bc104e04486e45b103e0fb791efe9ae39c7458e22b1b3bacc38af4804c576680",
+      "revision": "d6aa740133a1bdd8f360612f240bf21128a35528640c5716481b5e8d26aa50fb",
       "novice": "knowledge",
-      "rule": "Must know steam boiler explosion is excluded while fuel gas explosion and ensuing fire are covered.",
+      "rule": "Must know that the special form excludes explosion of the insured's own steam boiler, yet still covers furnace gas explosion and an ensuing fire.",
       "pick": 1,
-      "why": "S"
+      "why": "K"
     },
     "ADJGA-CPR-018": {
       "mistakes": {
@@ -1059,16 +1059,16 @@
     },
     "ADJGA-HOM-030": {
       "mistakes": {
-        "1": "The learner thinks heating equipment on a low floor is never insured.",
-        "2": "The learner thinks cleanup is an uninsured maintenance cost.",
-        "3": "The learner thinks costs before the flood arrives cannot be insured."
+        "1": "The learner thinks the flood policy leaves out mechanical equipment such as furnaces.",
+        "2": "The learner thinks cleanup is an indirect cost that a policy for direct flood loss does not pay.",
+        "3": "The learner thinks costs incurred before any flood damage cannot be covered."
       },
       "defence": "",
       "revision": "a08ab1a6ad87eae4fdee3737480cf0fd42751556aab6afaea626e16c7f530ee6",
       "novice": "knowledge",
-      "rule": "Must know the flood Dwelling Form pays debris removal, flooded furnace and pre-flood sandbags but not temporary living expense; a beginner could guess hotel bills but this is coverage knowledge.",
-      "pick": 3,
-      "why": "S"
+      "rule": "Must know the flood Dwelling Form excludes additional living expenses while paying for sandbags, debris removal and the furnace.",
+      "pick": 2,
+      "why": "G"
     },
     "ADJGA-HOM-031": {
       "mistakes": {
@@ -1098,15 +1098,15 @@
     },
     "ADJGA-COM-101": {
       "mistakes": {
-        "0": "The learner thinks crop damage must be reported the next day.",
-        "2": "The learner thinks a farmer has over a week to report after finding damage.",
-        "3": "The learner thinks a general 30-day claim notice applies to crops."
+        "0": "The learner thinks crop damage must be reported by the next day because crops deteriorate quickly.",
+        "2": "The learner thinks the policy gives a period of days after discovery, as many property claim deadlines do.",
+        "3": "The learner thinks a farmer has a month from finding the damage to give notice."
       },
-      "defence": "",
+      "defence": "The options-only reader marked its pick a guess: four bare time periods do not show which one the crop policy sets, so the 72-hour discovery rule has to be known.",
       "revision": "06234e2a46254002634de7889e9429fca932a7fe06b3ed076c66b7d72e4851b1",
       "novice": "knowledge",
-      "rule": "Must know the federal crop notice deadline of 72 hours.",
-      "pick": 3,
+      "rule": "Must know the federal crop policy's 72-hour notice of damage; 24 hours, 10 days and 30 days are equally plausible.",
+      "pick": 1,
       "why": "G"
     },
     "ADJGA-COM-102": {
@@ -1124,16 +1124,16 @@
     },
     "ADJGA-COM-103": {
       "mistakes": {
-        "1": "The learner thinks the seasonal increase is a small 10% margin.",
-        "2": "The learner thinks the busy season adds half of the limit.",
-        "3": "The learner thinks the limit doubles in the peak season."
+        "1": "The learner thinks a coverage period cannot run past the policy expiration date.",
+        "2": "The learner confuses the period of restoration with the later recovery period in extended business income.",
+        "3": "The learner thinks the loss period closes when the insurer issues payment."
       },
-      "defence": "Every share is a believable seasonal increase. The businessowners provision has to be known.",
-      "revision": "50069ca9ad7653359ea42f2f0b4561f2d7042a112ad5cab820533dff95e70657",
+      "defence": "The options-only reader said it recalled the definition of the period of restoration, which is subject knowledge. Expiration and the recovery of sales are both natural end points to anyone who does not know that definition.",
+      "revision": "dfd4ea4cd9eb0a67af67346e40ea990711833aba8442142bb4f8dd5407ce0e09",
       "novice": "knowledge",
-      "rule": "Must know the 125% seasonal increase.",
+      "rule": "Must know the period of restoration ends when the property should be repaired with reasonable speed and is not cut off by policy expiration; return of sales is a tempting alternative.",
       "pick": 0,
-      "why": "S"
+      "why": "K"
     },
     "ADJGA-COM-104": {
       "mistakes": {
@@ -1150,15 +1150,15 @@
     },
     "ADJGA-COM-105": {
       "mistakes": {
-        "0": "The learner works out the 5% and forgets that the lesser amount applies.",
-        "1": "The learner uses the homeowners form's 10% for ordinance or law.",
-        "2": "The learner uses the 25% share from the debris removal provision."
+        "0": "The learner takes 5% of the building limit and forgets that the lesser of that figure and $10,000 applies.",
+        "1": "The learner thinks code upgrade coverage is 10% of the building limit.",
+        "2": "The learner thinks code upgrade coverage is a quarter of the building limit, like the 25% cap used for debris removal."
       },
-      "defence": "",
-      "revision": "0d27d884348f585d30c0035def4d4b5a8b5aa53934cf2f2b1351b890bddd152b",
+      "defence": "The options-only reader marked its pick a guess: with the limit given, $15,000 is the exact 5% figure, so the reader must know the flat $10,000 cap and the lesser-of rule to reject it.",
+      "revision": "7518df4612427d05392d0cb00a15778b76f29b891e75befec4320170c46ef5c4",
       "novice": "knowledge",
-      "rule": "Must know the built-in increased cost of construction cap of $10,000 or 5%.",
-      "pick": 0,
+      "rule": "Must know increased cost of construction is the lesser of $10,000 or 5 percent of the limit, so the $15,000 5 percent figure is not payable.",
+      "pick": 3,
       "why": "G"
     },
     "ADJGA-LIA-009": {
@@ -1215,28 +1215,28 @@
     },
     "ADJGA-LIA-015": {
       "mistakes": {
-        "0": "The learner thinks the work exclusion takes in everything harmed by the bad roof.",
-        "1": "The learner confuses damage to a sofa with the cost of withdrawing a faulty product.",
-        "3": "The learner thinks finished work has no cover unless it is added."
+        "0": "The learner thinks liability insurance acts as a warranty on the work and not as cover for other property.",
+        "1": "The learner thinks everything the roofer is liable for is paid, overlooking the exclusion for the insured's own finished work.",
+        "3": "The learner thinks faulty workmanship removes all cover, including resulting damage to other property."
       },
-      "defence": "The faulty work exclusion makes a denial look right. The difference between the work and other property has to be known.",
-      "revision": "15a901a02f8105cf87b5a290bc9ca74ff381d16d0a0dc4372a3faab7151e4149",
+      "defence": "",
+      "revision": "31a48b81ef5e8bb9a928d984b38de38fd82f12705ebe49407ec40c0e35d1c7f2",
       "novice": "knowledge",
-      "rule": "Must know the your-work exclusion does not reach damage to the customer's other property.",
-      "pick": 2,
+      "rule": "Must know the your-work exclusion removes damage to the roofer's own completed roof while damage to the customer's sofa is still covered.",
+      "pick": 1,
       "why": "S"
     },
     "ADJGA-LIA-101": {
       "mistakes": {
-        "0": "The learner uses the 30-day period for newly acquired property.",
-        "2": "The learner uses the 60-day period from the property conditions.",
-        "3": "The learner uses the 180-day period from the replacement cost option."
+        "0": "The learner applies the 30-day period that property forms use for newly acquired property.",
+        "2": "The learner thinks automatic cover for a new organization lasts two months.",
+        "3": "The learner thinks the buyer has half a year to add the new organization to the policy."
       },
       "defence": "",
-      "revision": "b7d28f9db3af35e975c8b0b0aeafc92e5961ed90fc69cc762b13d7590fa02dd0",
+      "revision": "5ab251546403f5d937bf54a4a26757a9cc6c6cccba4cee7eb5ab275f4137efa2",
       "novice": "knowledge",
-      "rule": "Must know the 90-day automatic coverage for newly acquired organizations.",
-      "pick": 3,
+      "rule": "Must know the CGL automatically covers a newly acquired organization until the 90th day; 30, 60 and 180 are all believable.",
+      "pick": 2,
       "why": "G"
     },
     "ADJGA-CAW-007": {

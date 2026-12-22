@@ -12,7 +12,6 @@ All 100 questions are original Tigertest practice items: 48 reuse national quest
 - 13 CFR 115.10, January 1, 2024 edition. https://www.govinfo.gov/content/pkg/CFR-2024-title13-vol1/pdf/CFR-2024-title13-vol1-sec115-10.pdf
 - 24 CFR 3280.2, April 1, 2024 edition. https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-sec3280-2.pdf
 - 44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition. https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf
-- 7 CFR 457.8, January 1, 2024 edition. https://www.govinfo.gov/content/pkg/CFR-2024-title7-vol6/pdf/CFR-2024-title7-vol6-sec457-8.pdf
 - Cornell Legal Information Institute, Wex. https://www.law.cornell.edu/wex/comparative_negligence
 - Cornell Legal Information Institute, Wex. https://www.law.cornell.edu/wex/special_damages
 - Cornell Legal Information Institute, Wex. https://www.law.cornell.edu/wex/warranty
@@ -52,6 +51,7 @@ All 100 questions are original Tigertest practice items: 48 reuse national quest
 - Saylor Academy, Risk Management for Enterprises and Individuals, open textbook. https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-01-commercial-package-policy-and-.html
 - Saylor Academy, Risk Management for Enterprises and Individuals, open textbook. https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html
 - Saylor Academy, Risk Management for Enterprises and Individuals, open textbook. https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-03-commercial-general-liability-p.html
+- USDA Risk Management Agency, Common Crop Insurance Policy, Basic Provisions, 27-BR, released April 2026. https://www.rma.usda.gov/sites/default/files/2026-06/Basic-Provisions-27-BR.pdf
 
 Every cited passage was found in the text of its page or PDF on 2026-12-22.
 
@@ -59,8 +59,8 @@ Every cited passage was found in the text of its page or PDF on 2026-12-22.
 
 | Question | National question | Source and locator |
 |---|---|---|
-| ADJGA-LAW-001 |  | Ga. Comp. R. & Regs. 120-2-52-.03, as amended effective July 1, 2022: Paragraph (3) |
-| ADJGA-LAW-002 |  | Ga. Comp. R. & Regs. 120-2-3-.15: Paragraph (1); Georgia Office of Insurance and Safety Fire Commissioner, Rule 120-2-3-.25 PDF: Paragraph (1)(e) |
+| ADJGA-LAW-001 |  | Ga. Comp. R. & Regs. 120-2-52-.03, as amended effective July 1, 2022: Paragraph (3); Ga. Comp. R. & Regs. 120-2-52-.03, as amended effective July 1, 2022: Paragraph (5); Ga. Comp. R. & Regs. 120-2-52-.02, effective April 18, 1994: Purpose |
+| ADJGA-LAW-002 |  | Ga. Comp. R. & Regs. 120-2-3-.15: Paragraph (1); Georgia Office of Insurance and Safety Fire Commissioner, Rule 120-2-3-.25 PDF: Paragraph (1)(e); Ga. Comp. R. & Regs. 120-2-3-.15: Paragraph (2)(c), Workers' Compensation Adjuster Exception |
 | ADJGA-LAW-003 |  | Georgia Office of Insurance and Safety Fire Commissioner, Rule 120-2-3-.25 PDF: Paragraph (5)(a) |
 | ADJGA-LAW-004 |  | Georgia H.B. 254 (2021), as passed House and Senate, Act 185, effective July 1, 2021: Section 4, O.C.G.A. 33-23-43.8(b), lines 282 to 284; Georgia H.B. 254 (2021), as passed House and Senate, Act 185, effective July 1, 2021: Section 4, O.C.G.A. 33-23-43.8(b), line 284; Georgia H.B. 254 (2021), as passed House and Senate, Act 185, effective July 1, 2021: Section 4, O.C.G.A. 33-23-43.8(b), line 283 |
 | ADJGA-LAW-005 |  | Ga. Comp. R. & Regs. 120-2-53-.03, effective October 6, 1997: Paragraph (2) |
@@ -72,9 +72,9 @@ Every cited passage was found in the text of its page or PDF on 2026-12-22.
 | ADJGA-RPT-003 |  | Ga. Comp. R. & Regs. 120-2-52-.04, effective April 18, 1994: Paragraph (2)(c); Ga. Comp. R. & Regs. 120-2-52-.04, effective April 18, 1994: Paragraph (2); Ga. Comp. R. & Regs. 120-2-52-.02, effective April 18, 1994: Purpose |
 | ADJGA-RPT-004 |  | Ga. Comp. R. & Regs. 120-2-52-.06: Paragraph (a)1; Ga. Comp. R. & Regs. 120-2-52-.06: Paragraph (a)2 |
 | ADJGA-RPT-005 |  | Ga. Comp. R. & Regs. 120-2-52-.03, as amended effective July 1, 2022: Paragraph (4) |
-| ADJGA-RPT-006 |  | Ga. Comp. R. & Regs. 120-2-52-.03, as amended effective July 1, 2022: Paragraph (1) |
+| ADJGA-RPT-006 |  | Ga. Comp. R. & Regs. 120-2-52-.03, as amended effective July 1, 2022: Paragraph (1); Ga. Comp. R. & Regs. 120-2-52-.02, effective April 18, 1994: Purpose |
 | ADJGA-PRV-014 | ADJ-PRV-014 | ISO Homeowners 3 Special Form, HO 00 03 05 11: Sections I and II, Condition A, Liberalization Clause |
-| ADJGA-PRV-015 | ADJ-PRV-015 | ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section F, Additional Condition 2, Mortgageholders |
+| ADJGA-PRV-015 | ADJ-PRV-015 | ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section F, Additional Condition 2, Mortgageholders; ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section F, Additional Condition 2, Mortgageholders, paragraph d(1); ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section F, Additional Condition 2, Mortgageholders, paragraph c; ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section F, Additional Condition 2, Mortgageholders, paragraph e(1) |
 | ADJGA-PRV-101 |  | ISO Homeowners 3 Special Form, HO 00 03 05 11: Section I, Condition L, Mortgage Clause |
 | ADJGA-PRV-102 |  | ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section E, Loss Condition 5, Recovered Property |
 | ADJGA-PRV-103 |  | ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section E, Loss Condition 2, Appraisal |
@@ -120,14 +120,14 @@ Every cited passage was found in the text of its page or PDF on 2026-12-22.
 | ADJGA-HOM-020 | ADJ-HOM-020 | ISO Homeowners 3 Special Form, HO 00 03 05 11: Section II, Coverage F, Medical Payments to Others; ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section I, Coverage C, Medical Payments |
 | ADJGA-HOM-021 | ADJ-HOM-021 | ISO Homeowners 3 Special Form, HO 00 03 05 11: Section II, Exclusions, paragraph E; ISO Homeowners 3 Special Form, HO 00 03 05 11: Definitions, Business |
 | ADJGA-HOM-024 | ADJ-HOM-024 | ISO Dwelling Policy Program Forms Filing DP-2013-OFR13, 07 14 editions: DP 00 01 and DP 00 03, Coverages and Perils Insured Against |
-| ADJGA-DWL-101 |  | ISO Dwelling Policy Program Forms Filing DP-2013-OFR13, 07 14 editions: DP 00 01, Other Coverages 1, Other Structures |
+| ADJGA-DWL-101 |  | ISO Dwelling Policy Program Forms Filing DP-2013-OFR13, 07 14 editions: DP 00 03, Other Coverages 1, Other Structures; ISO Dwelling Policy Program Forms Filing DP-2013-OFR13, 07 14 editions: DP 00 01, Other Coverages 1, Other Structures; ISO Dwelling Policy Program Forms Filing DP-2013-OFR13, 07 14 editions: DP DS 01, Dwelling Property Policy Declarations |
 | ADJGA-ADJ-024 | ADJ-ADJ-024 | 24 CFR 3280.2, April 1, 2024 edition: 24 CFR 3280.2, Manufactured home |
 | ADJGA-DWL-102 |  | ISO Homeowners 3 Special Form, HO 00 03 05 11: Section I, Coverage C, Special Limits Of Liability, a; ISO Homeowners 3 Special Form, HO 00 03 05 11: Section I, Coverage C, Special Limits Of Liability, b |
 | ADJGA-DWL-103 |  | ISO Homeowners 3 Special Form, HO 00 03 05 11: Section I, Additional Coverage 5, Property Removed |
 | ADJGA-DWL-104 |  | ISO Homeowners 3 Special Form, HO 00 03 05 11: Section I, Conditions, C. Duties After Loss, 6 |
 | ADJGA-AUT-005 | ADJ-AUT-005 | ISO Personal Auto Policy, PP 00 01 01 05: Part A, Liability Coverage |
 | ADJGA-AUT-006 | ADJ-AUT-006 | ISO Personal Auto Policy, PP 00 01 01 05: Definitions |
-| ADJGA-AUT-008 | ADJ-AUT-008 | ISO Personal Auto Policy, PP 00 01 01 05: Part A, Liability Coverage |
+| ADJGA-AUT-008 | ADJ-AUT-008 | ISO Personal Auto Policy, PP 00 01 01 05: Part A, Liability Coverage, Exclusion B.1 |
 | ADJGA-AUT-013 | ADJ-AUT-013 | ISO Personal Auto Policy, PP 00 01 01 05: Part D, Coverage for Damage to Your Auto |
 | ADJGA-AUT-014 | ADJ-AUT-014 | ISO Personal Auto Policy, PP 00 01 01 05: Part D, Coverage for Damage to Your Auto |
 | ADJGA-CAW-003 | ADJ-CAW-003 | ISO Business Auto Coverage Form, CA 00 01 10 13: Section I, Covered Autos, Description Of Covered Auto Designation Symbols |
@@ -143,16 +143,16 @@ Every cited passage was found in the text of its page or PDF on 2026-12-22.
 | ADJGA-HOM-030 | ADJ-HOM-030 | 44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition: Article V.A, Exclusions; 44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition: Article III.C.1, Debris Removal; 44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition: Article III.A, Coverage A, Building Property; 44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition: Article III.C.2.a, Sandbags, Supplies, and Labor |
 | ADJGA-HOM-031 | ADJ-HOM-031 | 44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition: Article III.C.2.b, Property Removed to Safety |
 | ADJGA-HOM-032 | ADJ-HOM-032 | 44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition: Article VII, Requirements in Case of Loss; ISO Homeowners 3 Special Form, HO 00 03 05 11: Section I, Condition C, Duties After Loss |
-| ADJGA-COM-101 |  | 7 CFR 457.8, January 1, 2024 edition: Section 14, Duties in the Event of Damage |
+| ADJGA-COM-101 |  | USDA Risk Management Agency, Common Crop Insurance Policy, Basic Provisions, 27-BR, released April 2026: Section 14(b)(1), Duties in the Event of Damage, Loss, Abandonment, Destruction, or Alternative Use of Crop or Acreage |
 | ADJGA-COM-102 |  | ISO Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07: Section A.5.a, Civil Authority |
 | ADJGA-COM-103 |  | Saylor Academy, Risk Management for Enterprises and Individuals, open textbook: Section 15.2, Business Owners Policy |
 | ADJGA-COM-104 |  | ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section A.5.c, Valuable Papers And Records |
-| ADJGA-COM-105 |  | ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section A.4.e, Increased Cost Of Construction |
+| ADJGA-COM-105 |  | ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section A.4.e, Increased Cost Of Construction; ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section A.4.e(1), Increased Cost Of Construction |
 | ADJGA-LIA-009 | ADJ-LIA-009 | ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section III, Limits of Insurance |
 | ADJGA-LIA-016 | ADJ-LIA-016 | ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section V, Definition 9, Insured contract |
 | ADJGA-LIA-020 | ADJ-LIA-020 | Saylor Academy, Risk Management for Enterprises and Individuals, open textbook: Section 15.3, Liability policies |
 | ADJGA-LIA-007 | ADJ-LIA-007 | ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section I, Coverage C, Medical Payments |
-| ADJGA-LIA-015 | ADJ-LIA-015 | ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section I, Coverage A, paragraph 1.a; ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section I, Coverage A, Exclusion l |
+| ADJGA-LIA-015 | ADJ-LIA-015 | ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section I, Coverage A, paragraph 1.a; ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section I, Coverage A, Exclusion l; ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section V, definition 16.a; ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section V, definition 16.a(2) |
 | ADJGA-LIA-101 |  | ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section II, Who Is An Insured, paragraph 4 |
 | ADJGA-CAW-007 | ADJ-CAW-007 | NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15): Part Two, Employers Liability Insurance, paragraph B |
 | ADJGA-LIA-102 |  | 13 CFR 115.10, January 1, 2024 edition: Definitions, Obligee, (1)(ii); 13 CFR 115.10, January 1, 2024 edition: Definitions, Final Bond; 13 CFR 115.10, January 1, 2024 edition: Definitions, Principal |

@@ -20,7 +20,7 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
   find one source for every paper and large topic, hardest first, before a second for any
   (hutruck, nodrosje: deferred, part of the outline had no source).
 - Every fact in a question traces to a primary source you read. Prep sites, forums and AI answers
-  never confirm a fact. Never use official sample, past or commercial questions, even reworded.
+  never confirm a fact. Never use official, past or commercial questions, even reworded.
 - Skip what changes often or is disputed (fees, fines, indexed amounts, office-holders, pending
   reforms). State or provincial rules are "varies by state" in stem and key, never one state's.
 - `sources.md`: a line that every question is original; sections for outline, format, law or
@@ -29,11 +29,12 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
 - For the [evidence gate](../evidence/README.md), cite the final public HTTPS document,
   its edition and the precise page or section for each fact. Use passages whose text can
   be retrieved and matched. If a fact cannot be supported, replace it before writing.
-  Save that passage in `EVIDENCE` (section 2) while the page is open; nobody looks for it again.
+  Save that passage in `EVIDENCE` (section 2) while the page is open.
 - **A source must open on GitHub too** (Dec 22 2026: 16 state versions and cfer re-reviewed). Never
   cite www.fda.gov, www.cdc.gov, www.osha.gov or www.hhs.gov: they refuse GitHub's servers. Use the
-  regulation on www.govinfo.gov. Fetch a law page several times: section 54.1-700 on
-  law.lis.virginia.gov is served in two versions, so its check fails by chance.
+  regulation on www.govinfo.gov. Fetch every source three times: one served in two versions (section
+  54.1-700 on law.lis.virginia.gov) or near the checker's 45 seconds (mpje, deferred on one 1.6 MB
+  doh.wa.gov PDF that took 1 to 45) fails by chance. Cite a steadier official copy.
 - **If no official outline, handbook or primary law can be fetched, stop and return
   `failed: <why>`.**
 - **A test with no right answers is not built** (Dec 6 2026, postal474): a personality,
@@ -376,14 +377,14 @@ then three wrong options of the same shape and length.
   for the same reason, such as three immediate errors against one long-term policy.
 - **Check that a cited section is in force** (Dec 15 2026, accalw): ORG-031 was keyed on Companies
   Act 2006 s 22(2), which was never commenced. Before a law fact goes on the sheet, read the
-  section's commencement note on the official text, not only its wording.
+  section's commencement note.
 - **Rule out the other option the rule also fits** (Dec 15 2026, accalw SAL-036): when a second
   option shares the keyed feature (EXW and FOB buyers both contract carriage), name the exception in
   the stem or pick a feature only the key has. A duty owed to one person but carried out through
   another (disclosure to a buyer, sent to the buyer's agent) never has both as options (Dec 22 2026,
   careco REP-017).
 - **One `Q = [` list per q file** (Dec 15 2026, accalw): fixers left earlier copies of the list
-  above the live one. Edit the list in place.
+  above the live one. Edit in place.
 - **Fixes use the approved sheet**: a replaced item takes another approved fact, never one made up
   at fix time. An item the novice or blind read flags in two rounds is not reworded a third time:
   replace it with a question on an unused approved number, sequence or role fact of its category

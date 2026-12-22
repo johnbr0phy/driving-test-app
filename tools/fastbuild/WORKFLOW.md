@@ -346,8 +346,21 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   failed check only, so the builder sees `PASS stem length`. Missing: `check_bank.py` fails on a
   median over 20 (and on the article limit, which has the same gap), so the write step and every fix
   round catch it before the reads. A check at Integrate alone is too late, since trimmed stems need
-  fresh reads and source checks. mpje needs its stems trimmed, then the reads and evidence again;
-  its reviewed bank is in commit b7c56d6a1.
+  fresh reads and source checks. mpje's stems were trimmed later the same day (median 18) and every
+  question was read again. The check in `check_bank.py` is still missing.
+- One slow source should not defer a finished bank (Dec 22 2026, mpje). All 200 questions had passed
+  every read, and `review.py record` wrote both records, but its last live check blocked 9 questions
+  that cite one file, the USP <797> addendum on doh.wa.gov, with "source exceeds size or time limit".
+  The file is 1.6 MB, far under the 40 MB limit. In the Learn step the same fetcher got it in 0.5 and
+  37.8 seconds and then failed at 45.4, so the server is slow, not the citation wrong. `passages.py`
+  already classes this error as `Unreachable`, but `record` counts it as blocked, and `Sources` keeps
+  the failure for the whole run, so one slow fetch blocks every question on that file. Three parts:
+  (1) when only unreachable sources are left, `record` fetches those files again with a fresh
+  `Sources`, up to three times some minutes apart, and still fails if one never opens; (2)
+  `review.py quotes` prints the seconds per source and warns over 15, so the builder finds a steadier
+  copy before writing; (3) `DEFERRED.md` says "source slow, run the record step again" for this case,
+  not "change the citation". mpje resumes at the record step. No question needs a change unless the
+  file keeps failing. The PR check meets the same server, so a steadier copy is still better.
 - `scaffold.ts` should update the per-region count tests (`tests/uk-basics.test.cjs`,
   `tests/uk-pages.test.cjs`). Adding ukplab1 failed both until the count went from 49 to 50 by hand. Seen again on 2026-12-13 with ukecs (52 to 53).
 - Avoid facts whose official sources disagree with each other or with another body's edition. On
@@ -531,7 +544,7 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   sends is in FACTS, EVIDENCE and the topic map, and it should refuse an id that is already on the
   cut list. `BUILDER.md` section 2 now says both to the builder.
 - `BUILDER.md` is about 37 KB, twice the 19 KB the Learn step is told to keep it under (Dec 22
-  2026). Each run adds dated examples and none are removed; the last Dec 22 run cut as much as it
+  2026). Each run adds dated examples and none are removed; the last Dec 22 runs cut as much as they
   added, so the size stayed the same. John decides: a pruning pass that
   keeps each rule and its last two examples, or a higher limit.
 - A blind agreement just under the floor defers at once with no list of the items (Dec 22 2026,
@@ -694,3 +707,4 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
 | 2026-12-22 | onmortgage (resumed from its options-only deferral) | 1 (onmortgage) | none | One exam and no deferral, so no fault met the bar for a new rule, and the card already names nearly all of them. The main fault was again the key guessable without the knowledge: everyday-word definitions, the safest or most complete option, the term's plain meaning, the stem paraphrasing the key term, wrong options nobody would pick. Fixed by moving 31 questions, the 11 deferred ones included, to other approved facts and using the rule for the neighbouring case as wrong options. New here, one exam only: a stem whose listed steps gave away the next one. The subject reader raised 7 objections, all settled (a missing condition, a defensible wrong option, an explanation claiming too much, an outdated fact). Options-only 56%, blind 0.97 and 36 novice giveaways on the first full read, 3 fix rounds, last re-read clean; evidence 200 of 200 verified, difficulty 200 of 200 recorded. |
 | 2026-12-22 | cfer, careco, huvadasz (three earlier deferrals, retried) | 0 | cfer (5 novice giveaways left after 3 fix rounds, one over the replace limit; 4 are harassment questions), careco (one flagged question, ONRE-REP-017, after 3 fix and 3 replace rounds), huvadasz (blind agreement 0.885, under the 0.90 floor) | Main fault: facts and keys that common sense gives away. The fact gate cut at least 40 facts in careco, 36 of them the compliant, consenting or disclosing answer, and 32 in huvadasz, 17 of them common sense, then the hunt organiser's or an authority's duty, quotes narrower than the fact and figures only one text gives. In cfer questions: the key as the safest or most inclusive option, the stem or the term's name giving the key, wrong options nobody would pick. Two deferrals look like gate steps rather than bad banks: the saved passage confirms the careco key and 22 of the 23 huvadasz keys the reader missed (Open changes). |
 | 2026-12-22 | mpje | 0 | mpje (stem length: median 22 words, 130 of 200 stems over 20, against the limit of 20 in `tools/check_stem_length.py`; found after wiring, so the build was reverted and its research and question files kept) | The workflow reported it ready: every gate passed, but `check_bank.py` does not fail on a long median (Open changes). The fact gate cut 26 facts: 14 for common sense alone (the compliant answer, an obvious ban), then duties of the OTC maker, prescriber, employer, software maker or state program, and quotes that stop before a condition or start after the subject. Question faults were shapes the card already names: strawman options, the stem or a term naming the key, the odd one out by kind, one option containing the others, a key looser than the regulation, two questions giving each other away. Options-only 57%, blind 0.995 and 34 novice giveaways on the first full read, 3 fix rounds, last re-read clean; subject reader 7 objections settled; evidence 200 of 200 verified, difficulty 200 of 200 recorded. |
+| 2026-12-22 | mpje (resumed after its stem-length revert) | 0 | mpje (evidence record: 9 of 200 questions cite one doh.wa.gov PDF that timed out in the final check) | The deferral was a step, not the bank: the file opens in 0.5 to over 45 seconds, and the record step fetches it once (Open changes). Stems were trimmed from a median of 22 words to 18. One exam, and `BUILDER.md` section 4 already names its question faults: the key as the odd one out, the broadest or the middle option, the only one using both stem dates or the only one that fits; the stem giving the count, reason or exception; shared words pointing to the key; wrong options nobody would pick. The subject reader found one stem stricter than the regulation and two explanations broader than the passage. The recall items were fixed by turning them into dated cases with common mistakes as wrong options. |

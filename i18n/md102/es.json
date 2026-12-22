@@ -233,8 +233,8 @@
  },
  "MD102-INF-030": {
   "question": "Intune banderas un portátil como no compatible. ¿Qué servicio puede negar las solicitudes de recursos de la nube basado en ese resultado?",
-  "optionA": "Intune Enrollment Status Page",
-  "optionB": "Entra Conditional Access",
+  "optionA": "Página de estado de inscripción de Intune",
+  "optionB": "Acceso condicional de Entra",
   "optionC": "Defender Antivirus",
   "optionD": "Windows Hello for Business",
   "explanation": "Conditional Access utiliza el estado de cumplimiento informado para tomar decisiones de acceso."
@@ -577,7 +577,7 @@
  },
  "MD102-DEV-025": {
   "question": "Los usuarios llegan al escritorio antes de instalar las aplicaciones necesarias. ¿Qué función de provisión puede detener eso?",
-  "optionA": "Enrollment Status Page",
+  "optionA": "Página de estado de inscripción",
   "optionB": "Marca Company Portal",
   "optionC": "Limite de inscripción de dispositivos",
   "optionD": "Anillo Windows Update",
@@ -676,7 +676,7 @@
   "optionA": "Cliente de provisión intune",
   "optionB": "Administrador de inscripción de dispositivos",
   "optionC": "Operador de despliegue Autopilot",
-  "optionD": "Intune Management Extension",
+  "optionD": "Extensión de administración de Intune",
   "explanation": "La preparación de dispositivos Autopilot utiliza un grupo de seguridad de dispositivos propiedad de Intune Provisioning Client."
  },
  "MD102-DEV-038": {
@@ -820,7 +820,7 @@
   "optionA": "Motor de políticas de dispositivos",
   "optionB": "Autoridad de certificación de raíz",
   "optionC": "Servicio de validación SCEP",
-  "optionD": "Intune Management Extension",
+  "optionD": "Extensión de administración de Intune",
   "explanation": "El cliente genera la solicitud. Cloud PKI valida el desafío a través de su servicio de validación SCEP."
  },
  "MD102-DEV-056": {
@@ -883,7 +883,7 @@
   "question": "Quiere vincular una guía interna de actualización de una política de actualización declarativa de iOS. ¿Qué ajuste cabe?",
   "optionA": "Soporte de perfil de inscripción URL",
   "optionB": "Company Portal privacidad URL",
-  "optionC": "Software Update Details URL",
+  "optionC": "URL de detalles de la actualización de software",
   "optionD": "Actualizar la dirección del servidor",
   "explanation": "En una política de actualización declarativa Apple, Software Update Details URL vincula a los usuarios a una página con información sobre la publicación."
  },
@@ -908,7 +908,7 @@
   "optionA": "Protección de los explosivos",
   "optionB": "Control de dispositivos",
   "optionC": "Aislamiento de aplicaciones y navegadores",
-  "optionD": "Attack Surface Reduction Rules",
+  "optionD": "Reglas de reducción de la superficie expuesta a ataques",
   "explanation": "El perfil Control de Dispositivos restringe el uso extraíble de los medios."
  },
  "MD102-SEC-011": {
@@ -1036,7 +1036,7 @@
   "optionA": "Actualizaciones de calidad",
   "optionB": "Actualizaciones de la función",
   "optionC": "Actualizaciones del conductor",
-  "optionD": "Delivery Optimization",
+  "optionD": "Optimización de distribución",
   "explanation": "Una política de actualización de características controla la versión de Windows ofrecida mientras que la configuración de anillo influencia reinicia."
  },
  "MD102-SEC-027": {
@@ -1089,7 +1089,7 @@
  },
  "MD102-SEC-033": {
   "question": "¿Qué componente actúa como instalador gestionado para etiquetar las implementaciones de Windows para la confianza de Control de aplicaciones?",
-  "optionA": "Intune Management Extension",
+  "optionA": "Extensión de administración de Intune",
   "optionB": "Cliente de Windows Update",
   "optionC": "Microsoft Defender Antivirus",
   "optionD": "Company Portal",
@@ -1209,9 +1209,9 @@
  },
  "MD102-APP-012": {
   "question": "¿Qué infraestructura existente se extiende Tunnel para MAM para servir dispositivos móviles no inscritos?",
-  "optionA": "Entra Application Proxy",
+  "optionA": "Proxy de aplicación de Entra",
   "optionB": "Puerta de acceso remoto",
-  "optionC": "Intune Certificate Connector",
+  "optionC": "Conector de certificados de Intune",
   "optionD": "Portal de entrada de Microsoft Tunnel",
   "explanation": "El túnel para MAM requiere una pasarela de Microsoft Tunnel desplegada para servir dispositivos Android e iOS sin inscribir."
  },
@@ -1274,7 +1274,7 @@
  "MD102-APP-020": {
   "question": "Los desarrolladores no pueden integrar el SDK Intune directamente. ¿Qué alternativa puede preparar software compatible para la configuración MAM?",
   "optionA": "Herramienta de embalaje MSIX",
-  "optionB": "Intune Management Extension",
+  "optionB": "Extensión de administración de Intune",
   "optionC": "Microsoft Win32 Content Prep Tool",
   "optionD": "Intune App Wrapping Tool",
   "explanation": "Wrapping es una alternativa para la integración directa de SDK para aplicaciones compatibles que soportan la protección y configuración de aplicaciones."
@@ -1340,7 +1340,7 @@
   "optionA": "Company Portal",
   "optionB": "Servicio de instalación de Windows solo",
   "optionC": "Agente de Windows Update",
-  "optionD": "Intune Management Extension",
+  "optionD": "Extensión de administración de Intune",
   "explanation": "La extensión de gestión Intune implementa aplicaciones Win32."
  },
  "MD102-APP-029": {
@@ -1451,7 +1451,7 @@
   "question": "¿Qué fuente de datos informa de evaluaciones de riesgos por el Intune Vulnerability Remediation Agent?",
   "optionA": "Inventario de aplicaciones de Intune",
   "optionB": "Microsoft Defender",
-  "optionC": "Windows Event Forwarding",
+  "optionC": "Reenvío de eventos de Windows",
   "optionD": "Entra sign-in registros",
   "explanation": "El agente utiliza datos de vulnerabilidad de Defender para priorizar el trabajo de rehabilitación."
  },
@@ -1531,7 +1531,7 @@
   "question": "Las consultas de dispositivo intune fallan después de un cambio de firewall. ¿Qué servicio de notificación debe permanecer accesible?",
   "optionA": "Azure Notification Hubs",
   "optionB": "Notificaciones de cambio de Microsoft Graph",
-  "optionC": "Windows Event Forwarding",
+  "optionC": "Reenvío de eventos de Windows",
   "optionD": "Windows Push Notification Services",
   "explanation": "Las consultas del dispositivo en tiempo real fallan cuando Windows Push Notification Services está bloqueado."
  },
@@ -1585,10 +1585,10 @@
  },
  "MD102-OPS-023": {
   "question": "Un equipo necesita Security Copilot para priorizar las correcciones usando los hallazgos de Defender. ¿Qué agente Intune encaja?",
-  "optionA": "Conditional Access Optimization Agent",
-  "optionB": "Phishing Triage Agent",
-  "optionC": "Vulnerability Remediation Agent",
-  "optionD": "Threat Intelligence Briefing Agent",
+  "optionA": "Agente de optimización del acceso condicional",
+  "optionB": "Agente de clasificación de casos de phishing",
+  "optionC": "Agente de corrección de vulnerabilidades",
+  "optionD": "Agente de informes de inteligencia de amenazas",
   "explanation": "El Vulnerability Remediation Agent evalúa el riesgo utilizando datos Defender para priorizar las correcciones."
  },
  "MD102-OPS-024": {

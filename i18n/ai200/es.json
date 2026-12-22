@@ -345,10 +345,10 @@
  },
  "AI200-ORC-024": {
   "question": "Container Apps referencias secretas Key Vault. ¿Qué papel necesita la identidad administrada de la aplicación?",
-  "optionA": "Key Vault Secrets Officer",
-  "optionB": "Key Vault Reader",
+  "optionA": "Responsable de secretos de Key Vault",
+  "optionB": "Lector de Key Vault",
   "optionC": "AcrPull",
-  "optionD": "Key Vault Secrets User",
+  "optionD": "Usuario de secretos de Key Vault",
   "explanation": "Leer el secreto necesita Key Vault Secrets User. Officer añade crear y eliminar derechos que la aplicación no necesita."
  },
  "AI200-ORC-025": {
@@ -484,7 +484,7 @@
   "optionA": "TOP N junto con ORDER BY VectorDistance",
   "optionB": "SELECT * con un WHERE on VectorDistance",
   "optionC": "TOP N sin ORDER BY",
-  "optionD": "ORDER BY VectorDistance, no TOP",
+  "optionD": "ORDER BY VectorDistance, sin TOP",
   "explanation": "Seleccione TOP N y ORDER BY VectorDistance. Sin ellos la consulta devuelve más resultados y cuesta más RUs."
  },
  "AI200-COS-014": {
@@ -660,7 +660,7 @@
   "optionA": "CREATE EXTENSION diskann",
   "optionB": "SET diskann.enabled = on",
   "optionC": "CREATE EXTENSION pg_diskann CASCADE",
-  "optionD": "CREATE EXTENSION vector only",
+  "optionD": "Solo CREATE EXTENSION vector",
   "explanation": "DiskANN está habilitado con CREATE EXTENSION pg_diskann CASCADE, y un índice utiliza USING diskann."
  },
  "AI200-PGS-016": {
@@ -994,7 +994,7 @@
  "AI200-MSG-021": {
   "question": "¿Qué controlador de Event Grid debe realizar el apretón de manos de validación en su propio código?",
   "optionA": "Función activada por HTTP",
-  "optionB": "Event Grid trigger",
+  "optionB": "Desencadenador de Event Grid",
   "optionC": "Cola de Service Bus",
   "optionD": "Carpeta de almacenamiento",
   "explanation": "Un disparador Event Grid maneja validación para usted. Una función de HTTP contrincada recibe la solicitud cruda y debe responderla."
@@ -1145,7 +1145,7 @@
  },
  "AI200-FUN-016": {
   "question": "¿En Flex Consumption, que activa escala como grupo en lugar de por función?",
-  "optionA": "Timer, Queue and Service Bus",
+  "optionA": "Temporizador, cola y Service Bus",
   "optionB": "Event Hubs, Cosmos DB y Service Bus",
   "optionC": "Service Bus, HTTP y Queue",
   "optionD": "HTTP, Blob (Event Grid) y Durable",
@@ -1281,17 +1281,17 @@
  },
  "AI200-SEC-009": {
   "question": "Una aplicación solo lee secretos de Key Vault. ¿Qué rol debe recibir su identidad?",
-  "optionA": "Key Vault Secrets User",
-  "optionB": "Key Vault Secrets Officer",
-  "optionC": "Key Vault Administrator",
-  "optionD": "Key Vault Reader",
+  "optionA": "Usuario de secretos de Key Vault",
+  "optionB": "Responsable de secretos de Key Vault",
+  "optionC": "Administrador de Key Vault",
+  "optionD": "Lector de Key Vault",
   "explanation": "Key Vault Secrets User permite leer valores de secretos. Key Vault Secrets Officer también permite crearlos y eliminarlos, permisos que esta aplicación no necesita."
  },
  "AI200-SEC-010": {
   "question": "Una tarea de rotación crea y elimina secretos. ¿Qué rol de Key Vault necesita?",
-  "optionA": "Key Vault Secrets User",
-  "optionB": "Key Vault Secrets Officer",
-  "optionC": "Key Vault Reader",
+  "optionA": "Usuario de secretos de Key Vault",
+  "optionB": "Responsable de secretos de Key Vault",
+  "optionC": "Lector de Key Vault",
   "optionD": "App Configuration Data Owner",
   "explanation": "Crear y eliminar secretos requiere Key Vault Secrets Officer. El rol Key Vault Secrets User solo permite leerlos."
  },

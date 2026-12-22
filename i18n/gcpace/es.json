@@ -225,10 +225,10 @@
  },
  "GCPACE-SET-029": {
   "question": "¿Qué papel permite que un usuario cree un presupuesto en una cuenta de facturación?",
-  "optionA": "Billing Account Costs Manager",
-  "optionB": "Billing Account User",
-  "optionC": "Billing Account Viewer",
-  "optionD": "Project Billing Manager",
+  "optionA": "Gestor de costos de cuentas de facturación (Billing Account Costs Manager)",
+  "optionB": "Usuario de cuentas de facturación (Billing Account User)",
+  "optionC": "Lector de cuentas de facturación (Billing Account Viewer)",
+  "optionD": "Gestor de facturación de proyectos (Project Billing Manager)",
   "explanation": "Crear un presupuesto en una cuenta de facturación necesita Billing Account Costs Manager o Billing Account Administrator."
  },
  "GCPACE-SET-030": {
@@ -257,10 +257,10 @@
  },
  "GCPACE-SET-033": {
   "question": "Google dice que un papel de cuenta de facturación puede ser concedido ampliamente. ¿Cuál?",
-  "optionA": "Billing Account User",
-  "optionB": "Billing Account Administrator",
-  "optionC": "Billing Account Costs Manager",
-  "optionD": "Billing Account Creator",
+  "optionA": "Usuario de cuentas de facturación (Billing Account User)",
+  "optionB": "Administrador de cuentas de facturación (Billing Account Administrator)",
+  "optionC": "Gestor de costos de cuentas de facturación (Billing Account Costs Manager)",
+  "optionD": "Creador de cuentas de facturación (Billing Account Creator)",
   "explanation": "Billing Account User solo permite a un usuario vincular proyectos a la cuenta de facturación, por lo que Google dice que puede ser otorgada ampliamente."
  },
  "GCPACE-SET-034": {
@@ -289,10 +289,10 @@
  },
  "GCPACE-SET-037": {
   "question": "¿Qué papel de facturación puede gestionar presupuestos y datos de costos de exportación, pero no puede ver datos de precios?",
-  "optionA": "Billing Account Costs Manager",
-  "optionB": "Billing Account Viewer",
-  "optionC": "Billing Account Administrator",
-  "optionD": "Billing Account User",
+  "optionA": "Gestor de costos de cuentas de facturación (Billing Account Costs Manager)",
+  "optionB": "Lector de cuentas de facturación (Billing Account Viewer)",
+  "optionC": "Administrador de cuentas de facturación (Billing Account Administrator)",
+  "optionD": "Usuario de cuentas de facturación (Billing Account User)",
   "explanation": "Billing Account Costs Manager puede gestionar presupuestos y datos de costos de exportación, pero no puede ver datos de precios."
  },
  "GCPACE-SET-038": {
@@ -1019,7 +1019,7 @@
   "question": "Un equipo Shared VPC tiene Network Admin. ¿Cuál papel debe gestionar sus reglas VPC firewall en su lugar?",
   "optionA": "Network User",
   "optionB": "Visualizador de red",
-  "optionC": "Shared VPC Admin",
+  "optionC": "Administrador de VPC compartida (Shared VPC Admin)",
   "optionD": "Administrador de seguridad",
   "explanation": "Network Admin controla los recursos de red excepto las reglas de cortafuegos y certificados SSL, que Security Admin gestiona."
  },
@@ -1185,7 +1185,7 @@
  },
  "GCPACE-OPS-017": {
   "question": "¿Qué rol permite a un auditor leer los registros de auditoría de Data Access?",
-  "optionA": "Private Logs Viewer",
+  "optionA": "Lector de registros privados (Private Logs Viewer)",
   "optionB": "Logs Viewer",
   "optionC": "Logs Writer",
   "optionD": "Monitoring Viewer",
@@ -1401,7 +1401,7 @@
  },
  "GCPACE-IAM-016": {
   "question": "Una política de denegación bloquea un permiso para todos los usuarios en un proyecto. ¿Quién puede todavía utilizar el permiso?",
-  "optionA": "Organization Administrators",
+  "optionA": "Administradores de la organización (Organization Administrators)",
   "optionB": "Project Owners",
   "optionC": "Usuarios con roles personalizados",
   "optionD": "Principales excepciones enumeradas",
@@ -1457,9 +1457,9 @@
  },
  "GCPACE-IAM-023": {
   "question": "¿Qué cuenta de servicio tiene el email PROJECT_ID@appspot.gserviceaccount.com?",
-  "optionA": "Compute Engine default",
+  "optionA": "Cuenta predeterminada de Compute Engine",
   "optionB": "Agente de servicio Cloud Build",
-  "optionC": "App Engine default",
+  "optionC": "Cuenta predeterminada de App Engine",
   "optionD": "Cuenta gestionada por el usuario",
   "explanation": "La cuenta de servicio predeterminada del App Engine es PROJECT_ID@appspot.gserviceaccount.com."
  },
@@ -1489,10 +1489,10 @@
  },
  "GCPACE-IAM-027": {
   "question": "Un desarrollador debe crear VMs que funcionen como una cuenta de servicio. ¿Qué papel en esa cuenta necesitan?",
-  "optionA": "Service Account Token Creator",
-  "optionB": "Service Account Admin",
-  "optionC": "Service Account User",
-  "optionD": "Service Account Key Admin",
+  "optionA": "Creador de tokens de cuentas de servicio (Service Account Token Creator)",
+  "optionB": "Administrador de cuentas de servicio (Service Account Admin)",
+  "optionC": "Usuario de cuentas de servicio (Service Account User)",
+  "optionD": "Administrador de claves de cuentas de servicio (Service Account Key Admin)",
   "explanation": "El papel Service Account User permite que un usuario adjunte una cuenta de servicio a recursos como VM."
  },
  "GCPACE-IAM-028": {
@@ -1515,16 +1515,16 @@
   "question": "¿Quién crea y administra agentes de servicio?",
   "optionA": "Project Owners",
   "optionB": "Google",
-  "optionC": "Organization Administrators",
-  "optionD": "Service Account Admins",
+  "optionC": "Administradores de la organización (Organization Administrators)",
+  "optionD": "Administradores de cuentas de servicio (Service Account Admins)",
   "explanation": "Los agentes de servicio son creados y gestionados por Google, y no aparecen en la lista de cuentas de servicio del proyecto."
  },
  "GCPACE-IAM-031": {
   "question": "Cuenta de servicio Delegados a B, que impersona C. ¿Qué papel debe tener B en C para la cadena de delegación de credenciales de la IAM?",
-  "optionA": "Service Account User",
-  "optionB": "Service Account Admin",
-  "optionC": "Service Account Token Creator",
-  "optionD": "Service Account Key Admin",
+  "optionA": "Usuario de cuentas de servicio (Service Account User)",
+  "optionB": "Administrador de cuentas de servicio (Service Account Admin)",
+  "optionC": "Creador de tokens de cuentas de servicio (Service Account Token Creator)",
+  "optionD": "Administrador de claves de cuentas de servicio (Service Account Key Admin)",
   "explanation": "Cada delegado necesita Service Account Token Creator en la siguiente cuenta en la cadena. B es el último delegado y necesita ese papel en C."
  },
  "GCPACE-IAM-032": {

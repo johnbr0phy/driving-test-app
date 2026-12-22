@@ -65,10 +65,10 @@
  },
  "SC300-USR-009": {
   "question": "¿Qué papel de directorio mínimo permite a un técnico crear un grupo que pueda tener roles Entra?",
-  "optionA": "Privileged Role Administrator",
+  "optionA": "Administrador de roles con privilegios (Privileged Role Administrator)",
   "optionB": "Administrador de grupos",
-  "optionC": "Privileged Authentication Administrator",
-  "optionD": "Identity Governance Administrator",
+  "optionC": "Administrador de autenticación con privilegios (Privileged Authentication Administrator)",
+  "optionD": "Administrador de gobernanza de identidades (Identity Governance Administrator)",
   "explanation": "Privileged Role Administrator es el papel mínimo para crear un grupo que pueda asignar funciones."
  },
  "SC300-USR-010": {
@@ -145,18 +145,18 @@
  },
  "SC300-USR-019": {
   "question": "Un diseñador debe definir nuevos atributos salariales sin asignar valores. ¿Qué papel cabe?",
-  "optionA": "Attribute Assignment Administrator",
+  "optionA": "Administrador de asignación de atributos (Attribute Assignment Administrator)",
   "optionB": "Administrador de registros de atributos",
-  "optionC": "Attribute Definition Administrator",
-  "optionD": "Attribute Definition Reader",
+  "optionC": "Administrador de definición de atributos (Attribute Definition Administrator)",
+  "optionD": "Lector de definiciones de atributos (Attribute Definition Reader)",
   "explanation": "El papel de definición controla los conjuntos y campos disponibles. La asignación de valores reales es un permiso separado."
  },
  "SC300-USR-020": {
   "question": "Un técnico debe establecer un atributo de proyecto en un director de servicio. ¿Qué papel permite esto?",
-  "optionA": "Attribute Definition Administrator",
-  "optionB": "Attribute Assignment Reader",
-  "optionC": "Cloud Application Administrator",
-  "optionD": "Attribute Assignment Administrator",
+  "optionA": "Administrador de definición de atributos (Attribute Definition Administrator)",
+  "optionB": "Lector de asignaciones de atributos (Attribute Assignment Reader)",
+  "optionC": "Administrador de aplicaciones en la nube (Cloud Application Administrator)",
+  "optionD": "Administrador de asignación de atributos (Attribute Assignment Administrator)",
   "explanation": "El papel de asignación puede actualizar valores sobre los directores de servicio y los usuarios. Definir los campos es una tarea diferente."
  },
  "SC300-USR-021": {
@@ -185,10 +185,10 @@
  },
  "SC300-USR-024": {
   "question": "Un analista debe actualizar un atributo de seguridad personalizado existente en los empleados. ¿Qué papel otorga eso?",
-  "optionA": "Attribute Definition Reader",
+  "optionA": "Lector de definiciones de atributos (Attribute Definition Reader)",
   "optionB": "Administrador de registros de atributos",
-  "optionC": "Attribute Definition Administrator",
-  "optionD": "Attribute Assignment Administrator",
+  "optionC": "Administrador de definición de atributos (Attribute Definition Administrator)",
+  "optionD": "Administrador de asignación de atributos (Attribute Assignment Administrator)",
   "explanation": "Actualizar valores en los usuarios es una tarea de asignación. Definir el atributo es un permiso separado."
  },
  "SC300-USR-025": {
@@ -258,7 +258,7 @@
  "SC300-USR-033": {
   "question": "Un invitado carece de otro proveedor de identidad utilizable. ¿Qué inconveniente puede enviar Entra?",
   "optionA": "Email contraseña única",
-  "optionB": "Temporary Access Pass",
+  "optionB": "Pase de acceso temporal (Temporary Access Pass)",
   "optionC": "Enlace de redención de invitación solo",
   "optionD": "Sincronización de la contraseña",
   "explanation": "Los códigos de pases de una sola vez pueden autenticar a los huéspedes B2B sin otro proveedor de identidad utilizable."
@@ -385,7 +385,7 @@
  },
  "SC300-AUT-001": {
   "question": "Un empleado no tiene factores registrados. ¿Qué credencial Entra puede arrancar la configuración sin contraseña?",
-  "optionA": "Temporary Access Pass",
+  "optionA": "Pase de acceso temporal (Temporary Access Pass)",
   "optionB": "Código de acceso por correo electrónico",
   "optionC": "Token de identificación",
   "optionD": "B2B código de redención de invitación",
@@ -402,15 +402,15 @@
  "SC300-AUT-003": {
   "question": "Un Global Administrator pierde una clave de seguridad. ¿Qué papel permite a un colega emitir un TAP?",
   "optionA": "Administrador de autenticación",
-  "optionB": "Privileged Role Administrator",
-  "optionC": "Privileged Authentication Administrator",
+  "optionB": "Administrador de roles con privilegios (Privileged Role Administrator)",
+  "optionC": "Administrador de autenticación con privilegios (Privileged Authentication Administrator)",
   "optionD": "Administrador de directivas de autenticación",
   "explanation": "El papel privilegiado puede emitir pases a otros administradores. El Administrador de Autenticación ordinario maneja a los miembros."
  },
  "SC300-AUT-004": {
   "question": "Un gerente pide a un operador que cambie el alcance de TAP. ¿Qué papel maneja esto?",
-  "optionA": "Privileged Authentication Administrator",
-  "optionB": "Conditional Access Administrator",
+  "optionA": "Administrador de autenticación con privilegios (Privileged Authentication Administrator)",
+  "optionB": "Administrador de acceso condicional (Conditional Access Administrator)",
   "optionC": "Administrador de autenticación",
   "optionD": "Administrador de directivas de autenticación",
   "explanation": "Los administradores de políticas de autenticación pueden editar la orientación normativa de TAP."
@@ -643,7 +643,7 @@
   "question": "Un analista verifica un falso positivo. ¿Cuál papel menos privilegiado puede descartar el riesgo del usuario?",
   "optionA": "Security Operator",
   "optionB": "Security Reader",
-  "optionC": "Security Administrator",
+  "optionC": "Administrador de seguridad (Security Administrator)",
   "optionD": "Global Reader",
   "explanation": "Security Operator es el papel menos privilegiado para descartar el riesgo de usuario."
  },
@@ -713,7 +713,7 @@
  },
  "SC300-AUT-042": {
   "question": "Un usuario con el rol Security Reader necesita descartar alertas de usuario que ya se han verificado como benignas. ¿Qué cambio de rol requiere los mínimos privilegios adicionales?",
-  "optionA": "Security Administrator",
+  "optionA": "Administrador de seguridad (Security Administrator)",
   "optionB": "Security Operator",
   "optionC": "Global Administrator",
   "optionD": "Global Reader",
@@ -929,7 +929,7 @@
  },
  "SC300-APP-013": {
   "question": "El personal remoto necesita una aplicación interna web a través de Entra. ¿Qué servicio puede publicarlo?",
-  "optionA": "Entra Application Proxy",
+  "optionA": "Proxy de aplicación de Entra (Entra Application Proxy)",
   "optionB": "Autenticación paso a paso",
   "optionC": "Sincronización de componentes cruzados",
   "optionD": "Un solo signo sin costura",
@@ -1417,17 +1417,17 @@
  },
  "SC300-GOV-026": {
   "question": "Un técnico administra las asignaciones de recursos de Azure en PIM. ¿Qué papel en ese recurso permite esto?",
-  "optionA": "Security Administrator",
-  "optionB": "User Access Administrator",
+  "optionA": "Administrador de seguridad (Security Administrator)",
+  "optionB": "Administrador de acceso de usuario (User Access Administrator)",
   "optionC": "Administrador de grupos",
-  "optionD": "Privileged Role Administrator",
+  "optionD": "Administrador de roles con privilegios (Privileged Role Administrator)",
   "explanation": "Recursos Azure Los propietarios y administradores de acceso a usuarios pueden gestionar asignaciones de recursos en PIM."
  },
  "SC300-GOV-027": {
   "question": "¿Qué función mínima permite a un técnico editar los ajustes de rol del directorio Entra en PIM?",
   "optionA": "User Administrator",
   "optionB": "Security Operator",
-  "optionC": "Privileged Role Administrator",
+  "optionC": "Administrador de roles con privilegios (Privileged Role Administrator)",
   "optionD": "Administrador de autenticación",
   "explanation": "Privileged Role Administrator es el papel mínimo para gestionar los ajustes de rol Entra en PIM."
  },
@@ -1458,7 +1458,7 @@
  "SC300-GOV-031": {
   "question": "Un empleado debe aprobar la activación de un compañero de PIM. ¿Qué papel administrativo debe tener el aprobador?",
   "optionA": "Global Reader",
-  "optionB": "Privileged Role Administrator",
+  "optionB": "Administrador de roles con privilegios (Privileged Role Administrator)",
   "optionC": "Ninguna necesaria",
   "optionD": "Security Operator",
   "explanation": "Un aprobador de activación no necesita un papel administrativo asignado."
@@ -1561,9 +1561,9 @@
  },
  "SC300-GOV-044": {
   "question": "Un auditor quiere ajustes de diagnóstico para eventos de atributo de seguridad personalizados. ¿Qué papel puede configurar esto?",
-  "optionA": "Attribute Definition Administrator",
-  "optionB": "Attribute Assignment Administrator",
-  "optionC": "Attribute Log Reader",
+  "optionA": "Administrador de definición de atributos (Attribute Definition Administrator)",
+  "optionB": "Administrador de asignación de atributos (Attribute Assignment Administrator)",
+  "optionC": "Lector del registro de atributos (Attribute Log Reader)",
   "optionD": "Administrador de registros de atributos",
   "explanation": "Los diagnósticos de registro de atributos de seguridad personalizados requieren acceso de Attribute Log Administrator."
  },
@@ -1587,7 +1587,7 @@
   "question": "Un dashboard muestra un porcentaje que refleja la alineación con las recomendaciones de identidad de Microsoft. ¿Qué métrica es esta?",
   "optionA": "Nivel de riesgo de usuario",
   "optionB": "Nivel de riesgo de ingreso",
-  "optionC": "Identity Secure Score",
+  "optionC": "Puntuación segura de identidad (Identity Secure Score)",
   "optionD": "Finalización de la revisión de acceso",
   "explanation": "Este porcentaje compara la configuración de inquilino con las acciones de seguridad recomendadas. No mide el riesgo de un inicio de sesión en particular."
  },

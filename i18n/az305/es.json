@@ -1065,7 +1065,7 @@
  },
  "AZ305-HAV-014": {
   "question": "Una aplicación web se ejecuta en App Service en dos regiones. ¿Qué debe sentarse frente a ella para fallar entre ellos?",
-  "optionA": "Regional Application Gateway",
+  "optionA": "Application Gateway regional",
   "optionB": "Un router global",
   "optionC": "Emparejamiento global de redes virtuales",
   "optionD": "Balance de carga interna",
@@ -1412,7 +1412,7 @@
   "optionA": "Azure SQL Database",
   "optionB": "Azure SQL Managed Instance",
   "optionC": "SQL Server en Azure VMs",
-  "optionD": "Business Critical Managed Instance",
+  "optionD": "Instancia administrada de nivel crítico para la empresa",
   "explanation": "Azure Database Migration Service mueve SQL Server a Azure SQL Database solo fuera de línea, pero a SQL Managed Instance o SQL Server en un VM en línea o fuera de línea."
  },
  "AZ305-MIG-006": {

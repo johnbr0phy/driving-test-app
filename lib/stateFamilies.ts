@@ -52,6 +52,17 @@ export const STATE_FAMILY_REGISTRY = [
     searchPattern: /\breal ?est\w*\b(?! brokers?\b)|\brealtor\b|\bdre\b/,
   },
   {
+    // Texas and Florida sell their own personal lines exams (txpersonal, flpersonal):
+    // familiesIn() in lib/testSearch.ts sends those searches to them.
+    id: "personallines",
+    stateOnly: false,
+    bankStem: "personal-lines-insurance",
+    bankModule: "personalLinesStates",
+    bankLabel: "personal lines insurance",
+    terms: { exam: "personal lines insurance exam", title: "Personal Lines Insurance Practice Exam", licence: "personal lines insurance license" },
+    searchPattern: /\bpersonal lines?\b/,
+  },
+  {
     id: "insurance",
     stateOnly: false,
     bankStem: "life-health",

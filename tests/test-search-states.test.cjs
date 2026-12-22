@@ -49,6 +49,20 @@ test("Texas personal lines searches open the dedicated license exam", () => {
   assert.deepEqual(hrefs("Texas property and casualty"), ["/property-casualty-insurance/tx/dashboard"]);
 });
 
+test("Florida personal lines searches open the dedicated license exam", () => {
+  for (const query of ["Florida personal lines insurance", "FL personal lines", "Florida personal lines agent", "20-44 license"]) {
+    assert.equal(hrefs(query)[0], "/florida-personal-lines/dashboard", query);
+  }
+  assert.deepEqual(hrefs("Florida property and casualty"), ["/property-casualty-insurance/fl/dashboard"]);
+});
+
+test("a personal lines search opens the personal lines family, never property and casualty", () => {
+  for (const query of ["personal lines insurance", "Vermont personal lines", "Vermont personal lines property and casualty"]) {
+    assert.equal(hrefs(query)[0], "/personal-lines-insurance/dashboard", query);
+  }
+  assert.deepEqual(hrefs("Ohio property and casualty"), ["/property-casualty-insurance/oh/dashboard"]);
+});
+
 test("texas life finds both life exams while the name is being typed", () => {
   for (const query of ["texas lif", "texas life", "Texas Life practice test", "life texas"]) {
     const result = searchAllTests(query, "US");

@@ -45122,6 +45122,19 @@ const STATE_FAMILY_TEMPLATES: Record<string, StateFamilyTemplate> = {
       { name: "Financing & Calculations", categories: ["rebFinance", "rebMath"] },
     ],
   },
+  // The national personal lines exam (/personal-lines-insurance, block 6230800) stays as it is
+  // and is the family's "Other state" version. Each state row names its own sets, state law
+  // first. Texas and Florida keep their own exams (txpersonal, flpersonal) and get no row.
+  personallines: {
+    family: personallines, idPrefix: "personallines", stateCodePrefix: "PERSONALLINES", questionPrefix: "PLINS", slugBase: "/personal-lines-insurance",
+    title: "Personal Lines Insurance", short: "Personal Lines", progress: "personal lines", generalWord: "General",
+    sets: [
+      { name: "Insurance Basics & Policy Provisions", categories: ["plinsGeneral", "plinsBasics"] },
+      { name: "Homeowners Policies", categories: ["plinsHome"] },
+      { name: "Personal Auto Policy", categories: ["plinsAuto"] },
+      { name: "Dwelling, Flood & Umbrella", categories: ["plinsDwelling", "plinsOther"] },
+    ],
+  },
   cosmetology: {
     family: cosmetology, idPrefix: "cosmetology", stateCodePrefix: "COSMO", questionPrefix: "COSMO", slugBase: "/cosmetology",
     title: "Cosmetology", short: "Cosmetology", progress: "cosmetology", generalWord: "National",

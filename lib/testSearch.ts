@@ -298,14 +298,15 @@ function correctDrivingTypos(terms: string[]): string | null {
 // Families sold by state (lib/stateFamilies.ts). Each test's state versions live
 // outside the catalog (EXAM_VARIANTS), so a search has to name them to reach them.
 const STATE_FAMILIES: { id: string; pattern: RegExp }[] = STATE_FAMILY_REGISTRY.map((f) => ({ id: f.id, pattern: f.searchPattern }));
-const INSURANCE_FAMILIES = new Set(["insurance", "pnc"]);
+const INSURANCE_FAMILIES = new Set(["insurance", "pnc", "personallines"]);
 
 /** Which state-sold families the query is about, however long the sentence around it. */
 function familiesIn(q: string): TestCatalogEntry[] {
-  // Texas Personal Lines is a separate license listed directly in the catalog.
-  if (/\bpersonal lines?\b/.test(q) && /\b(texas|tx)\b/.test(q)) return [];
-  // "insurance" alone means both lines; "life" or "home" picks one.
-  const line = /\b(life|health)\b/.test(q) ? "insurance" : /\b(property|casualty|p ?& ?c|auto|home)\b/.test(q) ? "pnc" : null;
+  // Texas and Florida personal lines are separate licenses listed directly in the catalog.
+  const personal = /\bpersonal lines?\b/.test(q);
+  if (personal && /\b(texas|tx|florida|fl)\b/.test(q)) return [];
+  // "insurance" alone means both lines; "life" or "home" picks one. "personal lines" is its own license.
+  const line = personal ? "personallines" : /\b(life|health)\b/.test(q) ? "insurance" : /\b(property|casualty|p ?& ?c|auto|home)\b/.test(q) ? "pnc" : null;
   return STATE_FAMILIES.filter((f) => f.pattern.test(q) && (!line || f.id === line || !INSURANCE_FAMILIES.has(f.id)))
     .map((f) => TEST_CATALOG.find((t) => t.id === f.id))
     .filter((t): t is TestCatalogEntry => Boolean(t));

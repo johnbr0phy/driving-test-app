@@ -39,13 +39,20 @@
           "edition": "La. R.S. 37:1463, Louisiana Legislature statute text read 2026-12-22",
           "locator": "R.S. 37:1463(D)",
           "quote": "Payments for claims based upon judgment against any one licensed real estate broker or real estate salesperson shall not exceed in the aggregate fifty thousand dollars."
+        },
+        {
+          "claim": "A separate $20,000 limit covers all claims from one transaction.",
+          "url": "https://legis.la.gov/legis/LawPrint.aspx?d=93303",
+          "edition": "La. R.S. 37:1463, Louisiana Legislature statute text read 2026-12-22",
+          "locator": "R.S. 37:1463(C)",
+          "quote": "Payments for claims arising out of the same transaction shall be limited in the aggregate to twenty thousand dollars regardless of the number of claimants or parcels of real estate involved in the transaction."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "764ec6d38b16c463feb54d1e2122e7e936bb7657490b2eed51d024208db7bfe9",
+        "revision": "43038628ff22076b7618c21914f3c5b8e30f802b96e5d165c97cefdf491c80f1",
         "reviewer": "reader-realestatebroker-la",
-        "reason": "37:1463(D) sets $50,000 in all for judgments against one licensee. The $20,000 in (A) and (C) is per claim and per transaction; $40,000 and $100,000 are nowhere in the section.",
+        "reason": "R.S. 37:1463(D), read in full, caps payments on judgments against any one licensed broker or salesperson at $50,000 in the aggregate, which is the several-sales, one-broker case in the stem. The $20,000 in subsections A and C is the per-claimant and per-transaction cap, so it is not his total. $40,000 and $100,000 appear nowhere in the section. The explanation's second sentence is subsection C.",
         "math": "none",
         "official": true,
         "question": true,
@@ -71,9 +78,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b3cb768ab908c9c7725a3c7f933fcae4dd04cb9000b31e1bd5da4ee0ca62e9cf",
+        "revision": "72fe30e0beca2a826e54bea4becae75be430016034e1c11e20aa78f4a5cc62bb",
         "reviewer": "reader-realestatebroker-la",
-        "reason": "37:1457(B) sends every judicial proceeding on commission actions to the Nineteenth Judicial District Court in East Baton Rouge, which rules out her home parish, the supreme court and a federal court as the filing court.",
+        "reason": "R.S. 37:1457(B) says all judicial proceedings on commission actions shall be filed in and decided by the Nineteenth Judicial District Court in East Baton Rouge Parish. The word all leaves no room for the broker's home parish, a first filing in the Supreme Court or a federal district court. Subsections A and E show that this covers appeals and judicial review of final decisions.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1012,7 +1019,7 @@
       "author": "builder-realestatebroker-la",
       "citations": [
         {
-          "claim": "A co-owner may freely alienate her share.",
+          "claim": "A co-owner may freely lease, alienate or encumber her share; doing so with the whole needs every co-owner's consent.",
           "url": "https://legis.la.gov/legis/LawPrint.aspx?d=111001",
           "edition": "Louisiana Civil Code art. 805, Louisiana Legislature text read 2026-12-22",
           "locator": "Civil Code art. 805",
@@ -1021,9 +1028,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f8f29be184b479b9b44c1e9f48a38bbcebf767729c35b74ad4f4bb1db2832983",
+        "revision": "e84891eb4696f887ef258c0c11ad69cdbfb7f8f4cbef49ca56f87ca0231992c5",
         "reviewer": "reader-realestatebroker-la",
-        "reason": "Art. 805 lets a co-owner freely alienate her share and asks everyone's consent only for the whole. Partition, a first offer to the others and unanimity are therefore not conditions.",
+        "reason": "Civil Code art. 805 lets a co-owner freely lease, alienate or encumber her share and asks for every co-owner's consent only for the entire thing. The stem concerns only her undivided share, so the objection does not matter. Freely excludes a prior partition or a duty to offer the share to the others first, and the stem mentions no agreement creating one. Sell and mortgage are fair plain words for alienate and encumber.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1607,18 +1614,25 @@
       "author": "builder-realestatebroker-la",
       "citations": [
         {
-          "claim": "The client standard is knew or should have known.",
+          "claim": "Liability to the client needs only that the licensee knew or should have known, so actual knowledge or intent is not required.",
           "url": "https://legis.la.gov/legis/LawPrint.aspx?d=107859",
           "edition": "La. R.S. 9:3893, Louisiana Legislature statute text read 2026-12-22",
           "locator": "R.S. 9:3893(D)",
           "quote": "A licensee shall not be liable to a client for providing false information to the client if the false information was provided to the licensee by a customer unless the licensee knew or should have known the information was false."
+        },
+        {
+          "claim": "A customer is a person no licensee represents, for whom the licensee does ministerial acts.",
+          "url": "https://legis.la.gov/legis/LawPrint.aspx?d=107857",
+          "edition": "La. R.S. 9:3891, Louisiana Legislature statute text read 2026-12-22",
+          "locator": "R.S. 9:3891(7)",
+          "quote": "\"Customer\" means a person who is not being represented by a licensee but for whom the licensee is performing ministerial acts."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "6d2057454fa327a213de9c81f1874d6cad7313024e1e5c13592c83242ca7057a",
+        "revision": "0679b826b2bce7a1451c7a07da27d36ca99d21b7ce9aa84b3b92ea78334c8da3",
         "reviewer": "reader-realestatebroker-la",
-        "reason": "9:3893(D) frees the licensee from liability to her client for a customer's falsehood unless she knew or should have known. Only actual knowledge is too narrow, whether or not she knew too wide, and writing is irrelevant.",
+        "reason": "R.S. 9:3893(D) removes the shield for a customer's false information when the licensee knew or should have known it was false, so constructive knowledge is the lowest trigger. Actual knowledge also makes her liable but is a higher state than the least asked for; intent goes beyond both. Good-faith repetition with neither state is exactly what the subsection protects. Subsection E keeps misrepresentation law as it was and does not lower the bar. The seller is her client and the liar a customer, as 9:3891(7) uses the word.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1628,7 +1642,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://legis.la.gov/legis/LawPrint.aspx?d=107859": "9e668944c08c8dfe5dcf87f69478a193fd359de47bec7526850ede6e3cceb43b"
+        "https://legis.la.gov/legis/LawPrint.aspx?d=107859": "9e668944c08c8dfe5dcf87f69478a193fd359de47bec7526850ede6e3cceb43b",
+        "https://legis.la.gov/legis/LawPrint.aspx?d=107857": "28725ce7fd1dd5091d7454481078b8b20b4f86d9306abde24fa67c39972dde6c"
       }
     },
     "REBRLA-AGY-010": {
@@ -1861,32 +1876,32 @@
       "author": "builder-realestatebroker-la",
       "citations": [
         {
-          "claim": "Excess or deficiency goes to the western and northern sections.",
+          "claim": "Excess or deficiency goes to the western and northern sections or half-sections.",
           "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf",
           "edition": "43 U.S.C. 751, 2024 edition",
           "locator": "43 U.S.C. 751",
           "quote": "the excess or deficiency shall be specially noted, and added to or deducted from the western and northern ranges of sections or half-sections in such township"
         },
         {
-          "claim": "Irregular northern sections contain lots.",
+          "claim": "Irregular sections on both the north and west edges contain lots.",
           "url": "https://az.blm.gov/surveys/Library/2015%20Specs%20for%20Desc%20of%20Land.pdf",
           "edition": "2015 edition",
-          "locator": "Chapter II, lots",
-          "quote": "an irregular section 3 will normally contain four lots adjoining the north boundary of the township"
+          "locator": "Chapter II, irregular sections and lots",
+          "quote": "The sections along the north tier and west range of a regular township are typically irregular sections and contain lots."
         },
         {
-          "claim": "Such parcels are called government lots.",
+          "claim": "Such parcels are commonly called government lots.",
           "url": "https://az.blm.gov/surveys/Library/2015%20Specs%20for%20Desc%20of%20Land.pdf",
           "edition": "2015 edition",
           "locator": "Lot, definition",
-          "quote": "The term “government lot” is commonly used by persons in the"
+          "quote": "The term “government lot” is commonly used by persons in the non-Federal sector in referring to such a legal subdivision of a section."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "784596f0e444e8e2a6f55080083c913dbeb4d1f9032c5efdfe719f74e100a44f",
+        "revision": "bbb2c75c60cbdd9193865ed1735ce4f71ec23304dd1bca53d01f96c4955e6e42",
         "reviewer": "reader-realestatebroker-la",
-        "reason": "43 U.S.C. 751 puts excess or deficiency in the western and northern ranges of sections, and the BLM guide shows the resulting lots on the north boundary. Any option with south or east is contradicted.",
+        "reason": "43 U.S.C. 751, Fifth, has any excess or deficiency added to or deducted from the western and northern ranges of sections or half-sections, and treats all other sections as holding the full legal quantity. That rules out every pair with south or east. The BLM specifications confirm irregular sections with lots on the north tier and west range, and record that non-Federal users commonly say government lot.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3258,18 +3273,18 @@
           "quote": "whether or not the third person reasonably believes from the principal’s words, written or spoken, or from his conduct that he has in fact consented to the agent’s actions."
         },
         {
-          "claim": "A limit not disclosed to the third party does not release the principal.",
+          "claim": "A secret limit does not release the principal when the agent acts within the scope of the business he is employed in.",
           "url": "https://www.govinfo.gov/content/pkg/USREPORTS-76/pdf/USREPORTS-76-766.pdf",
           "edition": "Butler v. Maples, 76 U.S. 766 (1869)",
-          "locator": "76 U.S. at 770, jury charge in a judgment the Court affirmed",
-          "quote": "not disclosed to the party with whom the agent deals, the principal would still be bound"
+          "locator": "76 U.S. at 776, opinion of the Court",
+          "quote": "a principal is bound by all that his general agent has done within the scope of the business in which he was employed, and this, though the agent may have violated special or secret instructions given him, but not disclosed to the party with whom the agent deals."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "bdd65ea47671a98c171f477c7d8af3b4277d7caca38f34437a2c66f794306ce9",
+        "revision": "244377fd08218c59917e8951e53eb594cca748692293e9dd2c47e0b707ad3d3f",
         "reviewer": "reader-realestatebroker-la",
-        "reason": "Section 39.1 bases apparent authority on what the third party reasonably believes, and the charge at 76 U.S. 770 binds the principal despite undisclosed instructions. The roofer was unaware of the cap, so neither no option nor a $1,000 limit holds.",
+        "reason": "Butler v. Maples, 76 U.S. at 776, approves the charge that a principal is bound by a general agent's acts within the business he is employed in despite secret instructions not disclosed to the other party. The stem makes him her manager who places repair orders, with a hidden cap and an unaware roofer, so the full order binds her. The textbook section defines apparent authority as the third party's reasonable belief drawn from the principal's words or conduct; here that is putting him in the manager's post. Exceeding the cap is no defence, nothing limits her to $1,000, and ratification matters only where authority was lacking.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4349,6 +4364,20 @@
           "quote": "on the termination date if, on that date, the mortgagor is current on the payments required by the terms of the residential mortgage transaction"
         },
         {
+          "claim": "Automatic termination does not apply to certain loans.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4902.pdf",
+          "edition": "12 U.S.C. 4902, 2024 edition",
+          "locator": "12 U.S.C. 4902(g)(1)",
+          "quote": "The termination and cancellation provisions in subsections (a) and (b) do not apply to any residential mortgage transaction that, at the"
+        },
+        {
+          "claim": "Those are loans classed as high risk when they are made.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4902.pdf",
+          "edition": "12 U.S.C. 4902, 2024 edition",
+          "locator": "12 U.S.C. 4902(g)(1), continued on the next page",
+          "quote": "time at which the residential mortgage transaction is consummated, has high risks associated with the extension of the loan"
+        },
+        {
           "claim": "The termination date is set at 78 percent.",
           "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4901.pdf",
           "edition": "12 U.S.C. 4901, 2024 edition",
@@ -4358,9 +4387,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6c928b1301ab8cdaeb97ff96b84f6118dbeac01a85a4152be736cb959ff0fb04",
+        "revision": "28d0bbb22f6ee8c910730752dd25d01871f280c00b2f19701741f25e36b5355e",
         "reviewer": "reader-realestatebroker-la",
-        "reason": "12 U.S.C. 4902(b)(1) ends the insurance on the termination date if payments are current, and 4901(18) fixes it at a scheduled 78 percent of original value. Eighty percent is for cancellation on request; 75 and 90 are not used.",
+        "reason": "12 U.S.C. 4902(b)(1) ends the insurance on the termination date for a current borrower, and 4901(18) fixes that date when the balance is first scheduled to reach 78 percent of original value, for fixed and adjustable loans alike. 80 percent is the borrower-requested cancellation date, not automatic. 75 and 90 percent are not in the automatic rule. The stem's not-high-risk condition removes the 4902(g) exception, including its 77 percent point for some loans.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4555,11 +4584,18 @@
       "author": "builder-realestatebroker-la",
       "citations": [
         {
-          "claim": "The rate is 10 percent for a residence up to $1,000,000.",
+          "claim": "The rate is 10 percent for a residence up to $1,000,000, unless the (b)(5) exemption applies.",
           "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap3-subchapA-sec1445.pdf",
           "edition": "26 U.S.C. 1445, 2024 edition",
           "locator": "26 U.S.C. 1445(c)(4)",
           "quote": "with respect to which the amount realized for such property does not exceed $1,000,000, and (C) to which subsection (b)(5) does not apply, subsection (a) shall be applied by substituting ‘‘10 percent’’ for ‘‘15 percent’’."
+        },
+        {
+          "claim": "A residence sold for $300,000 or less is exempt, so the 10 percent rate starts above $300,000.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap3-subchapA-sec1445.pdf",
+          "edition": "26 U.S.C. 1445, 2024 edition",
+          "locator": "26 U.S.C. 1445(b)(5)",
+          "quote": "the property is acquired by the transferee for use by him as a residence, and (B) the amount realized for the property does not exceed $300,000."
         },
         {
           "claim": "The usual rate is 15 percent.",
@@ -4586,9 +4622,9 @@
         }
       ],
       "review": {
-        "revision": "57ce191f0c282d1b5f6aab3af5db6a067847eac69ce00a2b623cb4e40f065853",
+        "revision": "21733a20bff7994a169181cb3e9c6e990d64742492dbe28358c673269eba0546",
         "reviewer": "reader-realestatebroker-la",
-        "reason": "26 U.S.C. 1445(c)(4) lowers 15 percent to 10 for a buyer's residence at $1,000,000 or less, and $800,000 is above the (b)(5) exemption. Ten percent is $80,000; $120,000 is the general rate and $24,000 and $160,000 use no rate in the section.",
+        "reason": "26 U.S.C. 1445(c)(4) puts 10 percent in place of 15 when the buyer acquires the property as a residence, the amount realized is at most $1,000,000 and the $300,000 exemption in (b)(5) does not apply. At $800,000 all three hold, so 0.10 x 800,000 = $80,000, recomputed. $120,000 is the 15 percent general rate, $160,000 is 20 percent and $24,000 is 3 percent, none of which applies. Generally allows for affidavits and IRS certificates.",
         "math": "checked",
         "official": true,
         "question": true,

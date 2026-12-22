@@ -19,27 +19,27 @@
     },
     "REBRLA-COM-002": {
       "mistakes": {
-        "0": "The $20,000 cap for one transaction is the most the fund ever pays for a broker.",
-        "1": "The fund's total for a broker is twice the cap for one transaction.",
-        "3": "The fund covers a broker up to a round $100,000, as an insurance policy might."
+        "0": "The learner applies the cap on all claims from one transaction to the licensee's whole record of sales.",
+        "1": "The learner believes the fund stops after paying two full $20,000 transaction limits for the same broker.",
+        "3": "The learner believes the fund pays up to five full transaction limits before a single licensee is cut off."
       },
-      "defence": "All four are round sums, and only the statute separates the $20,000 transaction cap from the $50,000 licensee cap.",
+      "defence": "The options-only reader called this a guess. All four are bare round sums, and the real $20,000 transaction cap competes directly, so choosing correctly means knowing which cap applies per licensee.",
       "revision": "818da4f82a272088edbf06eca72fbedff0ccb43e078cd78cc8ee05250e31a8d3",
       "novice": "knowledge",
-      "rule": "Must know the Louisiana recovery fund per-licensee cap; the dollar amounts give no cue.",
+      "rule": "Must know Louisiana's per-licensee aggregate cap on recovery fund payments; four bare dollar figures with no cue in the stem.",
       "pick": 2,
       "why": "G"
     },
     "REBRLA-COM-003": {
       "mistakes": {
-        "0": "A licensee sues the commission in the district court of the parish where she works.",
-        "1": "Appeals from a state agency go directly to the state's highest court.",
-        "3": "A licensing decision raises federal due process rights, so a federal court reviews it."
+        "0": "The learner applies the ordinary idea that a person files in the court of her own home parish.",
+        "1": "The learner thinks a statewide agency's final decision is reviewed directly by the state's highest court.",
+        "3": "The learner thinks a challenge to a government licensing decision is a federal matter."
       },
-      "defence": "Suing at home in Lafayette is the ordinary venue assumption; a learner has to know that the license law fixes one court for all these cases.",
-      "revision": "025038ed5ccaa0f4a3a16e41a20eb35f29b70eadd9cf6eddcd8444859423e4d5",
+      "defence": "The options-only reader marked this as known, not as a surface clue. The home parish court has the same form as the key and is the natural guess, so the fixed venue for commission cases has to be known.",
+      "revision": "e4cfb3363f4f959fb54f6da0dbc97622e628e50e159803e504934a9143a31ef8",
       "novice": "knowledge",
-      "rule": "Must know judicial review is filed in the 19th district, East Baton Rouge.",
+      "rule": "Must know appeals of final Commission decisions go to the East Baton Rouge district court; the broker's home parish court is an equally sensible guess.",
       "pick": 2,
       "why": "K"
     },
@@ -409,16 +409,16 @@
     },
     "REBRLA-CIV-005": {
       "mistakes": {
-        "1": "An undivided share cannot be sold until a court divides the land.",
-        "2": "Co-owners have a right to buy the share before an outsider can.",
-        "3": "One objection from a co-owner blocks any sale of any interest."
+        "1": "The learner thinks an undivided share cannot be transferred until a court has divided the property into separate parts.",
+        "2": "The learner thinks co-owners have an automatic right of first refusal over each other's shares.",
+        "3": "The learner applies the unanimous consent needed to sell the whole property to the sale of one share."
       },
-      "defence": "The stem stresses the others' objection, which invites a consent answer; the rule for a share as opposed to the whole has to be known.",
+      "defence": "",
       "revision": "df053b9087f3c73edb00d00cedbe161918329de51b37a97b3108800d20dbaaa7",
       "novice": "knowledge",
-      "rule": "Must know a Louisiana co-owner may sell her undivided share without consent.",
-      "pick": 0,
-      "why": "K"
+      "rule": "Must know a Louisiana co-owner may freely sell her undivided share without the others' consent; first offer, unanimity and prior partition are all believable.",
+      "pick": 2,
+      "why": "S"
     },
     "REBRLA-CIV-006": {
       "mistakes": {
@@ -643,16 +643,16 @@
     },
     "REBRLA-AGY-009": {
       "mistakes": {
-        "1": "A spoken statement can never make an agent liable to a client.",
-        "2": "An agent guarantees the truth of everything she passes to a client.",
-        "3": "Only an agent who knowingly repeats a lie can be liable to her client."
+        "1": "The learner treats liability to a client as fraud only, so she thinks the agent must have meant to deceive.",
+        "2": "The learner thinks an agent guarantees every fact she passes to her client, with no protection for innocent repetition.",
+        "3": "The learner thinks a licensee may ignore warning signs and answers only for falsehoods she was really aware of."
       },
-      "defence": "Actual knowledge is the closest rival and a common legal standard, so the words \"should have known\" must be known.",
-      "revision": "554ef7ba8faf80e18159f9312c7be8d6c6c4f53ce3b0b857c39c8f03e0ec0b60",
+      "defence": "The options form a ladder of four mental states of similar length, and each is the real threshold in some area of law. Picking the negligence rung requires knowing that the Louisiana statute says knew or should have known; the novice reader took actual knowledge to be the rule.",
+      "revision": "9ceedc1255ddc258c914cc0a29db6e9579b9c386d5055b255d80548ca3c8b4da",
       "novice": "knowledge",
-      "rule": "Must know Louisiana's actual-knowledge standard for passing on client information; 'knew or should have known' is the usual competing guess.",
+      "rule": "Must know Louisiana shields a licensee who passes on a customer's false statement unless she actually knew it was false; 'should have known' is an equally tempting negligence standard.",
       "pick": 0,
-      "why": "K"
+      "why": "S"
     },
     "REBRLA-AGY-010": {
       "mistakes": {
@@ -747,15 +747,15 @@
     },
     "REBRLA-PROP-041": {
       "mistakes": {
-        "0": "Corrections fall on the north and east because surveys start in the southwest.",
-        "1": "Shortages are left at the corner where section numbering ends, the southeast.",
-        "2": "Shortages are pushed to the south and west edges of the township."
+        "0": "The learner thinks the error falls on the east edge because section numbering begins in the northeast corner.",
+        "1": "The learner thinks the error is left on the edges where the survey lines start instead of where they end.",
+        "2": "The learner knows the west edge is used but thinks the survey runs from north to south, leaving the error at the southern edge."
       },
-      "defence": "The four direction pairs look alike, so nothing but the survey rule points to north and west.",
+      "defence": "",
       "revision": "080666eb77fccc76fc33664468f65bb272f413041632910458876f5adb8b3c87",
       "novice": "knowledge",
-      "rule": "Must know survey excess and shortage is placed in the north and west sections of a township.",
-      "pick": 3,
+      "rule": "Must know that survey shortages and excesses are thrown into the north tier and west column of sections; all four edge pairs look equally likely.",
+      "pick": 0,
       "why": "G"
     },
     "REBRLA-PROP-042": {
@@ -1189,16 +1189,16 @@
     },
     "REBRLA-AGENCY-047": {
       "mistakes": {
-        "0": "The owner is bound only up to the limit she set.",
-        "1": "An order over the limit binds her only if she later approves it.",
-        "3": "An agent who exceeds his actual authority never binds the owner."
+        "0": "The learner thinks the hidden cap splits the contract, so the owner owes the roofer only the part she privately authorised.",
+        "1": "The learner thinks any act beyond actual authority leaves the principal free until she approves it, forgetting apparent authority.",
+        "3": "The learner thinks a private instruction to the agent limits outsiders even when they were never told of it."
       },
-      "defence": "The cap was real, which makes \"no\" look fair, so the learner has to know that a secret limit does not affect a third party.",
+      "defence": "There are two Yes and two No options of similar length, and ratification is an equally technical doctrine that really does bind principals in other cases. The words secretly and unaware are facts the rule turns on; a beginner must still know that an undisclosed limit fails against a third party and that the whole order binds.",
       "revision": "f4872b2874f1f6b2be9ffc3fbe665c322b8bee9368288bce8859deb4934ebbb7",
       "novice": "knowledge",
-      "rule": "Must know apparent authority binds the principal despite a secret limit.",
+      "rule": "Must know a private limit on a manager's authority does not bind an unaware third party, so apparent authority binds the owner for the whole order; 'secretly/unaware' hints at it, but No-over-the-cap and capped-at-$1,000 remain plausible to a novice.",
       "pick": 2,
-      "why": "K"
+      "why": "S"
     },
     "REBRLA-AGENCY-048": {
       "mistakes": {
@@ -1579,14 +1579,14 @@
     },
     "REBRLA-FIN-042": {
       "mistakes": {
-        "1": "The insurance ends automatically at 75 percent of original value.",
-        "2": "The 80 percent level for a requested cancellation is also the automatic one.",
-        "3": "The insurance ends once the borrower has 10 percent equity."
+        "1": "The learner thinks the lender keeps the insurance until the borrower has a full one-quarter equity stake.",
+        "2": "The learner confuses the point at which a borrower may ask for cancellation with the later point at which it ends automatically.",
+        "3": "The learner thinks a ten percent equity stake is enough for the insurance to drop off by itself."
       },
-      "defence": "Eighty percent is the better-known figure, so the learner must separate cancellation on request from automatic termination.",
-      "revision": "d2747fdcf2a067207c579d95c70f6fed91d69717f20317ab4cb85291f765ef3d",
+      "defence": "",
+      "revision": "a0ed332e15e7737ac22e62de0257db849f6d64b5185397140d5d8146deb2b790",
       "novice": "knowledge",
-      "rule": "Must know automatic PMI termination is 78 percent, not the 80 percent borrower-request point.",
+      "rule": "Must know automatic PMI termination is at 78 percent of original value, as opposed to the 80 percent borrower-request point.",
       "pick": 1,
       "why": "G"
     },
@@ -1644,16 +1644,16 @@
     },
     "REBRLA-FIN-047": {
       "mistakes": {
-        "0": "Withholding is about 3 percent of the price.",
-        "1": "The ordinary 15 percent rate applies even to a buyer's own residence.",
-        "3": "The top capital gains rate of 20 percent is withheld."
+        "0": "The learner thinks federal withholding is a small 3 percent deposit, like the low rates some states use for nonresident sellers.",
+        "1": "The learner applies the general 15 percent rate and misses the lower rate for a buyer who will live in the home.",
+        "3": "The learner withholds 20 percent, mistaking a capital gains tax rate for the withholding rate on the sale price."
       },
-      "defence": "",
+      "defence": "With the options alone there are only four dollar amounts and no price to work from, so the pick had no usable cue. The answer needs the residence rate, its price band and the calculation, and the general 15 percent rate gives a listed wrong amount.",
       "revision": "65b30a08190a1e987aa36c937b533cb56bb645c7c69dbaafd30c2cd82108b425",
       "novice": "knowledge",
-      "rule": "Must know the FIRPTA residence tiers: 10% for price over 300,000 up to 1,000,000.",
-      "pick": 0,
-      "why": "G"
+      "rule": "Must know FIRPTA tiers: a residence buyer paying over $300,000 but not over $1,000,000 withholds 10 percent ($80,000), not 15 percent or zero.",
+      "pick": 2,
+      "why": "S"
     },
     "REBRLA-MATH-041": {
       "mistakes": {

@@ -412,7 +412,7 @@
       "optionD": "180 days",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "The lien is extinguished automatically if the lienor does not sue within 60 days after service of the notice. Without a notice of contest, a lien lasts 1 year after recording.",
+      "explanation": "The lien is extinguished automatically if the lienor does not sue within 60 days after service of the notice. Without a notice of contest, a lien normally ends 1 year after recording unless a suit to enforce it is started in that time.",
       "sourceQuestionId": "CBLFL-LAW-012"
     }
   },
@@ -422,7 +422,7 @@
       "state": "FL",
       "questionId": "CBLFL-LAW-013",
       "category": "cblFLRules",
-      "question": "Except for air-conditioning replacement, a Florida building department needs the notice of commencement before first inspection when the contract exceeds:",
+      "question": "A Florida roofing permit needs a filed copy of the notice of commencement before first inspection when the direct contract exceeds:",
       "optionA": "$1,000",
       "optionB": "$5,000",
       "optionC": "$10,000",
@@ -906,14 +906,14 @@
       "state": "FL",
       "questionId": "CBLFL-CON-009",
       "category": "cblFLContracts",
-      "question": "In a Florida negligence suit, a visitor is found 60 percent at fault for her own $100,000 loss. What may she recover?",
+      "question": "In a Florida negligence suit, a jobsite visitor is 60 percent at fault for her own $100,000 loss. What may she recover?",
       "optionA": "$40,000",
       "optionB": "$50,000",
       "optionC": "$0",
       "optionD": "$60,000",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "In a negligence action, a party found greater than 50 percent at fault for her own harm may not recover any damages.",
+      "explanation": "In a negligence action covered by section 768.81, a party found greater than 50 percent at fault for her own harm may not recover any damages. This bar does not apply to medical negligence claims.",
       "sourceQuestionId": "CBLFL-CON-009"
     }
   },
@@ -932,7 +932,8 @@
       "state": "FL",
       "questionId": "CBLFL-CON-011",
       "category": "cblFLContracts",
-      "sourceQuestionId": "CBL-RSK-011"
+      "sourceQuestionId": "CBL-RSK-011",
+      "explanation": "Inland marine coverage insures property that moves from one location to another. An equipment floater protects a contractor's tools and construction equipment against damage, loss and theft."
     }
   },
   {
@@ -941,7 +942,8 @@
       "state": "FL",
       "questionId": "CBLFL-CON-012",
       "category": "cblFLContracts",
-      "sourceQuestionId": "CBL-CON-022"
+      "sourceQuestionId": "CBL-CON-022",
+      "explanation": "A novation substitutes a new party and releases the old one. A party who only delegates its duties stays liable on the contract unless there is a novation."
     }
   },
   {
@@ -1684,14 +1686,14 @@
       "state": "FL",
       "questionId": "CBLFL-TAX-014",
       "category": "cblFLTaxes",
-      "question": "A Florida corporation has $150,000 of net income for state tax and the full exemption. At 5.5 percent, what is its Florida income tax?",
+      "question": "A corporation has $150,000 of income apportioned to Florida before the full exemption. At 5.5 percent, what tax is due?",
       "optionA": "$5,500",
       "optionB": "$2,750",
       "optionC": "$11,000",
       "optionD": "$8,250",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "The first $50,000 of net income is exempt, so the tax is $100,000 x 0.055 = $5,500. Taxing the full $150,000 would give $8,250.",
+      "explanation": "The first $50,000 is exempt, leaving net income of $100,000: $100,000 x 0.055 = $5,500. Taxing the full $150,000 would give $8,250.",
       "sourceQuestionId": "CBLFL-TAX-014"
     }
   },

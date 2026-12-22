@@ -804,18 +804,18 @@
           "quote": "who fails to institute a suit to enforce his or her lien within 60 days after service of such notice is extinguished automatically"
         },
         {
-          "claim": "Ordinary duration is one year.",
+          "claim": "The lien ends one year after recording unless a suit to enforce it is started in that time.",
           "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter713/All",
           "edition": "2026 Florida Statutes",
           "locator": "Section 713.22(1)",
-          "quote": "A lien provided by this part does not continue for a longer period than 1 year after the claim of lien has been recorded"
+          "quote": "A lien provided by this part does not continue for a longer period than 1 year after the claim of lien has been recorded or 1 year after the recording of an amended claim of lien that shows a later date of final furnishing of labor, services, or materials, unless within that time an action to enforce the lien is commenced in a court of competent jurisdiction."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "06f3a95a80bd9e8baef8ed47b638c2615dda71c7bc0ba9acfffa1e3c59fd7de3",
+        "revision": "4d6459b0205ea1e2602e4dede94b678788711cd698a4669c2a5315f22951af5d",
         "reviewer": "reader-contractorlaw-fl",
-        "reason": "Section 713.22(2) extinguishes a lien when suit is not brought within 60 days after service of the notice of contest. Subsection (1) supports the one-year ordinary duration in the explanation. Twenty, 90 and 180 days are not the contest period.",
+        "reason": "Section 713.22(2) lets an owner shorten the enforcement period by recording a notice of contest, and extinguishes the lien if no suit is started within 60 days after service; the statutory form repeats 60 days from service. That fixes 60 days and rules out 90 and 180. The 20 days in section 713.21 is the time to answer a court summons to show cause, a different procedure from the notice named in the stem. The 1 year default in the explanation is subsection (1), and 'normally' allows for its amended-claim case.",
         "math": "none",
         "official": true,
         "question": true,
@@ -848,9 +848,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c9ce8a9efe15947de2251dbb6682f8601e1a88ddf8986a99d9668e3ccdda9253",
+        "revision": "d08af06f2399d6518925125c5bfd17bc822c2db7ef297b046087a6f9608d2db2",
         "reviewer": "reader-contractorlaw-fl",
-        "reason": "Section 713.135(1)(e) requires a copy of the notice of commencement before the first inspection when the direct contract is greater than $5,000. The stem sets aside the separate air-conditioning rule, which rests on $15,000. Neither $1,000 nor $10,000 is the trigger.",
+        "reason": "Section 713.135(1)(e) makes the permit applicant file a copy of the notice of commencement before the first inspection if the direct contract is greater than $5,000, which matches the stem's wording. Nothing in the subsection sets a $1,000 or $10,000 trigger. The $15,000 figure belongs only to repair or replacement of an existing heating or air-conditioning system, so a roofing contract stays under the $5,000 rule. The explanation states both thresholds as the subsection does.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2071,18 +2071,25 @@
       "author": "builder-contractorlaw-fl",
       "citations": [
         {
-          "claim": "Over 50 percent at fault recovers nothing.",
+          "claim": "In a negligence action to which section 768.81 applies, a party over 50 percent at fault recovers nothing.",
           "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter768/All",
           "edition": "2026 Florida Statutes",
           "locator": "Section 768.81(6)",
-          "quote": "any party found to be greater than 50 percent at fault for his or her own harm may not recover any damages"
+          "quote": "In a negligence action to which this section applies, any party found to be greater than 50 percent at fault for his or her own harm may not recover any damages."
+        },
+        {
+          "claim": "The bar does not apply to medical negligence.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter768/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 768.81(6)",
+          "quote": "This subsection does not apply to an action for damages for personal injury or wrongful death arising out of medical negligence pursuant to chapter 766."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "926c9aad4462610981826abd685c27ef9790ddd5b985c5d8ad9f69592ec588ac",
+        "revision": "3e9dc5a33d76231c9e220596a6547c2bc7ea05f15824ddc7b737697fbea128ef",
         "reviewer": "reader-contractorlaw-fl",
-        "reason": "Section 768.81(6) bars any damages for a party greater than 50 percent at fault for her own harm in a negligence action. She is at 60 percent and this is not medical negligence, so the $40,000 comparative share and the other sums are not recoverable.",
+        "reason": "Section 768.81(6) says a party found greater than 50 percent at fault for his or her own harm may not recover any damages in a negligence action. The visitor's 60 percent is over that line, so the result is $0 without any calculation. Subsection (2) reduces damages by the claimant's share only subject to subsection (6), so $40,000 is not available, and $50,000 and $60,000 match no rule in the section. A jobsite injury is not medical negligence and none of the subsection (4) exclusions is suggested. The medical negligence sentence in the explanation is the second sentence of subsection (6).",
         "math": "none",
         "official": true,
         "question": true,
@@ -2150,9 +2157,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5fc85918c3869124af1da3e56167fb750f0e668f4266507e324287baca09f8e6",
+        "revision": "020c2487e569e22392a40765c25572300b6cf3c6a48e72af50605122fadec984",
         "reviewer": "reader-contractorlaw-fl",
-        "reason": "The risk text says inland marine meets the needs of businesses that move property between locations, unlike coverage tied to described premises, and the construction text says builder's risk excludes contractor equipment, which a floater insures. In that context \"wherever it is\" means away from fixed premises. The other two policies cover workers and employment claims.",
+        "reason": "The Saylor chapter says firms that move property from place to place often meet that need with inland marine insurance, and adds that it protects inland transportation and specialized equipment. Bartholomew describes the equipment floater as covering tools and construction equipment, theft included, and says builder's risk policies exclude construction equipment, so builder's risk fails. The same book describes workers' compensation as covering employee injury or death, and employment practices cover concerns claims by workers, so neither insures tools. Both explanation sentences match the two quotes.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2186,9 +2193,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d8f8a75c102a6b302a153519ae9be80908542478f36440e8d9c157b8c4777dcc",
+        "revision": "6267e01d602ffef3bb210a43c738d5c2698ee510cbb7802ca4ad21a625580eea",
         "reviewer": "reader-contractorlaw-fl",
-        "reason": "The text describes a novation as substituting a new person for the original obligor, who is discharged, by mutual agreement. The delegation passage says the original party otherwise stays liable. Assignment lacks the release, rescission ends the contract and ratification approves an act.",
+        "reason": "Saylor section 18.1 defines novation as replacing an original party with the consent of the remaining party, the original obligor being discharged, which is every element of the stem. Section 17.2 says handing over duties leaves the delegator liable absent a novation, so assignment does not supply the release. Rescission in the text is giving up the duties to perform, not carrying on with a new party; the text files novation under ways to end the old bargain, but the named term for a party swap is novation. Ratification approves an earlier act and replaces nobody. The explanation follows both passages.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4501,6 +4508,13 @@
       "author": "builder-contractorlaw-fl",
       "citations": [
         {
+          "claim": "Net income is what remains after the exemption.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter220/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 220.12",
+          "quote": "or that share of its adjusted federal income for such year which is apportioned to this state under s. 220.15, plus nonbusiness income allocated to this state pursuant to s. 220.16, less the exemption allowed by s. 220.14."
+        },
+        {
           "claim": "$50,000 exemption.",
           "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter220/All",
           "edition": "2026 Florida Statutes",
@@ -4546,9 +4560,9 @@
         }
       ],
       "review": {
-        "revision": "7012a00446f2901eb0c808b58667d291fb6ebc846bb50a7674fa4bbf57101eb7",
+        "revision": "f39355c2c0416eacec412a3608baa6c905d76c53d6bc9d0e49ad5028b9142b07",
         "reviewer": "reader-contractorlaw-fl",
-        "reason": "Section 220.14(1) exempts $50,000 of net income and 220.11(2)(a) sets 5.5 percent, which the stem also states. ($150,000 - $50,000) x 0.055 = $5,500. $8,250 skips the exemption, $2,750 taxes only the exempt part and $11,000 adds it.",
+        "reason": "Section 220.12 defines net income as the income apportioned to Florida less the section 220.14 exemption, which is $50,000, and section 220.11(2)(a) taxes net income at 5 1/2 percent; section 220.1105(5) confirms 5.5 percent for years from 2022. I recomputed 150,000 - 50,000 = 100,000 and 100,000 x 0.055 = 5,500. The other amounts are tax on 50,000 (2,750), on 200,000 (11,000) and on the unreduced 150,000 (8,250), none of which is net income. The stem says the full exemption applies and has not been taken, which removes the short-year and controlled-group reductions; its dollar amount is the knowledge tested.",
         "math": "checked",
         "official": true,
         "question": true,

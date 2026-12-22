@@ -318,28 +318,28 @@
     },
     "CBLFL-LAW-012": {
       "mistakes": {
-        "1": "Confuses it with the 20-day period to show cause after a court summons.",
-        "2": "Uses the 90-day period for recording the lien.",
-        "3": "Thinks the contest notice only cuts the one-year life in half."
+        "1": "The learner mixes up the notice of contest with a court summons to show cause, which a lienor must answer within 20 days.",
+        "2": "The learner reuses the 90 day period for recording a claim of lien as the period for suing on it.",
+        "3": "The learner believes a notice of contest halves the ordinary one year life of a lien."
       },
       "defence": "",
       "revision": "1d589de67c3a2b88aa0a3ffa9700396259972f0349f766ebd7b51f6a75f5b415",
       "novice": "knowledge",
-      "rule": "Must know a notice of contest shortens the suit period to 60 days.",
+      "rule": "Must know that serving a notice of contest of lien shortens the lienor's time to sue to 60 days; 20, 90 and 180 days are all believable deadlines.",
       "pick": 2,
       "why": "G"
     },
     "CBLFL-LAW-013": {
       "mistakes": {
-        "0": "Believes nearly every permitted job needs the recorded notice.",
-        "2": "Assumes the threshold is a round $10,000.",
-        "3": "Applies the separate heating and air-conditioning amount to all contracts."
+        "0": "The learner believes nearly every permitted job, even a very small one, needs the notice copy on file.",
+        "2": "The learner knows small contracts are exempt but believes the exemption runs up to $10,000.",
+        "3": "The learner believes the heating and air-conditioning replacement threshold covers every trade, roofing included."
       },
-      "defence": "The $15,000 option is a real threshold in the same section and $10,000 is the roundest number, so the current $5,000 trigger must be known.",
-      "revision": "d7fae329be4a7f8e4e1c74ead2a4ab4cef6b2a12798c66a825f188e79074041f",
+      "defence": "",
+      "revision": "7838ec53733e36c0d6e4c987ac230ab9570824e56b51e026f214228a8e6ec778",
       "novice": "knowledge",
-      "rule": "Must know the $5,000 notice of commencement inspection threshold (versus other lien thresholds).",
-      "pick": 1,
+      "rule": "Must know the dollar threshold of the direct contract that triggers filing the notice of commencement before first inspection ($5,000); all four amounts look plausible.",
+      "pick": 2,
       "why": "G"
     },
     "CBLFL-LAW-014": {
@@ -721,16 +721,16 @@
     },
     "CBLFL-CON-009": {
       "mistakes": {
-        "0": "Applies pure comparative fault and reduces the loss by 60 percent.",
-        "1": "Thinks recovery is capped at half once fault is shared.",
-        "3": "Awards her own percentage of fault instead of the defendant's."
+        "0": "The learner applies pure comparative negligence and only reduces the loss by the visitor's 60 percent share.",
+        "1": "The learner reads the 50 percent rule as a cap that limits recovery to half of the loss.",
+        "3": "The learner awards the visitor her own share of fault instead of the share caused by others."
       },
       "defence": "",
-      "revision": "bd85152c6aed1773020171f77d0aab1f36b9374e12cf6e93b92f22a1b1931939",
+      "revision": "0407a11c2ca2c7cb2b91c2ff1f3c2c000ea2e6c7eeacf7a0934f5720bccc1a20",
       "novice": "knowledge",
-      "rule": "Must know Florida bars recovery when the claimant is more than 50 percent at fault; $40,000 is the pure comparative trap.",
-      "pick": 0,
-      "why": "G"
+      "rule": "Must know Florida's modified comparative negligence bar: a party more than 50 percent at fault recovers nothing. A beginner would likely reduce the loss by 60 percent and pick $40,000.",
+      "pick": 1,
+      "why": "S"
     },
     "CBLFL-CON-010": {
       "mistakes": {
@@ -747,27 +747,27 @@
     },
     "CBLFL-CON-011": {
       "mistakes": {
-        "1": "Believes the policy on the building under construction also covers the contractor's equipment.",
-        "2": "Thinks the policy that protects workers also protects the tools they carry.",
-        "3": "Reads employment practices as covering the way employees use equipment on each job."
+        "1": "The learner believes the policy on the work in progress also insures the contractor's own movable tools and equipment.",
+        "2": "The learner believes the policy covering injured crew members also pays for the tools they use.",
+        "3": "The learner takes employment practices cover to insure items used by employees, not claims employees bring against the firm."
       },
       "defence": "",
       "revision": "5a87df2fcf5b5384a03ee7c29cd203ce6a90c7f96201d9cc3b7815b8a9703cc9",
       "novice": "knowledge",
-      "rule": "Must know mobile tools are covered by inland marine, not builder's risk.",
+      "rule": "Must know that movable tools and equipment are insured under inland marine, a name that does not suggest job-site tools. Employment practices and workers' compensation can be ruled out, but builder's risk remains tempting.",
       "pick": 2,
       "why": "G"
     },
     "CBLFL-CON-012": {
       "mistakes": {
-        "0": "Thinks passing a contract to someone else always frees the original party.",
-        "1": "Confuses replacing a party with cancelling the contract.",
-        "3": "Believes the parties' approval of the change is ratification of the contract."
+        "0": "The learner believes transferring contract rights to someone else also releases the original party from its duties.",
+        "1": "The learner believes releasing the old party cancels the contract, when here it continues with a new party.",
+        "3": "The learner takes everyone's agreement to the change as ratification, which is really approving an earlier unauthorized act."
       },
-      "defence": "All four are contract law terms and assignment also moves a contract to someone else, so the release of the old party must be linked to novation.",
+      "defence": "All four choices are single legal nouns ending in -tion, so without the stem nothing sets novation apart. The stem describes the arrangement in plain words and repeats no part of the term. Assignment is the familiar word for bringing in someone new, so a learner has to know that full consent plus release of the old party makes it a novation, since handing over duties alone leaves the original party liable.",
       "revision": "982fbb0f3d4346cba1f67feacb080250ebf4cf1f80f41fb3d16583edbc60afe0",
       "novice": "knowledge",
-      "rule": "Must know the term novation as distinct from assignment.",
+      "rule": "Must know the term novation and tell it apart from assignment, which also swaps a party but does not by itself release the old one; the stem uses no wording that points to the term.",
       "pick": 2,
       "why": "G"
     },
@@ -1436,14 +1436,14 @@
     },
     "CBLFL-TAX-014": {
       "mistakes": {
-        "1": "Taxes the exempt $50,000 instead of the income above it.",
-        "2": "Adds the $50,000 exemption to income instead of subtracting it.",
-        "3": "Taxes all $150,000 without the exemption."
+        "1": "The learner applies the 5.5 percent rate to the $50,000 exemption instead of to the income left after it.",
+        "2": "The learner adds the $50,000 exemption to income instead of subtracting it, and taxes $200,000.",
+        "3": "The learner applies the rate to the whole $150,000 and forgets to subtract the exemption."
       },
-      "defence": "Each amount is a clean 5.5 percent of a different base, so the reader must know both the size of the exemption and that it is subtracted.",
-      "revision": "6557e656f2addb2a389bf353f673c29fb99b8b688e5b2fdf70b29ae790191873",
+      "defence": "The four amounts are equal steps of $2,750, so nothing in their form marks $5,500. The stem never gives the exemption amount, and using only its two figures leads to $8,250; reaching $5,500 takes knowing that Florida exempts $50,000 and that it comes off income before the rate is applied.",
+      "revision": "5f44e380846637aa6437b81453aa2ac2bb151f23df1379bccfdd4928c11d1ffb",
       "novice": "knowledge",
-      "rule": "One has to know the Florida corporate income tax exemption is $50,000; the stem gives the rate but not the exemption amount.",
+      "rule": "Must know the Florida corporate income tax exemption is $50,000 and subtract it before applying 5.5 percent; the stem does not give the amount, and skipping it yields the offered $8,250.",
       "pick": 0,
       "why": "S"
     },

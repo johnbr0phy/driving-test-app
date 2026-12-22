@@ -6,3 +6,6 @@ import "./states/contractorlaw-fl";
 import "./states/contractorlaw-va";
 import "./states/contractorlaw-ga";
 import "./states/contractorlaw-nc";
+import "./states/contractorlaw-sc";
+import "./states/contractorlaw-ms";
+import "./states/contractorlaw-ut";

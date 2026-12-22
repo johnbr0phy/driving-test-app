@@ -11,3 +11,6 @@ State versions:
 - `contractorlaw-va` (`/contractor-business-law/va/dashboard`): block 16481600, 98 questions on the Class A outlines (24 Virginia, 50 General, 24 Advanced). The real exam passes each part on its own; practice shows one score with a 71% target.
 - `contractorlaw-ga` (`/contractor-business-law/ga/dashboard`): block 18832650, 50 questions on the PSI Georgia outline, 70% to pass.
 - `contractorlaw-nc` (`/contractor-business-law/nc/dashboard`): block 13381500, 40 questions on the PSI North Carolina outline, 70% to pass, 21 of them on licensing.
+- `contractorlaw-sc` (`/contractor-business-law/sc/dashboard`): block 12593350, 50 questions on the PSI South Carolina commercial contractor outline, 70% to pass. The outline has no licensing topic.
+- `contractorlaw-ms` (`/contractor-business-law/ms/dashboard`): block 17126850, 50 questions on the PSI Mississippi outline, 70% to pass.
+- `contractorlaw-ut` (`/contractor-business-law/ut/dashboard`): block 10092200, 60 questions on the Prov Utah outline, 70% to pass. Recheck the bulletin and rule R156-55a in January 2027 (H.B. 40).

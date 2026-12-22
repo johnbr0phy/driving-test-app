@@ -310,6 +310,8 @@ function familiesIn(q: string): TestCatalogEntry[] {
   if (/\bpersonal lines?\b/.test(q) && /\b(texas|tx)\b/.test(q)) return [];
   // "georgia insurance adjuster" is the adjuster exam, never the agent ones; a public adjuster has a test of its own.
   if (/\badjust[eo]rs?\b/.test(q)) return /\bpublic\b/.test(q) ? [] : TEST_CATALOG.filter((t) => t.id === "adjuster");
+  // "ohio title insurance" is the title agent exam, never the life and health or property and casualty ones.
+  if (/\btitle (?:insurance|agents?|producers?|examiners?)\b/.test(q)) return TEST_CATALOG.filter((t) => t.id === "titleagent");
   // "insurance" alone means both lines; "life" or "home" picks one.
   const line = /\b(life|health)\b/.test(q) ? "insurance" : /\b(property|casualty|p ?& ?c|auto|home)\b/.test(q) ? "pnc" : null;
   // A state whose exam is its own catalog test (California contractors: the CSLB

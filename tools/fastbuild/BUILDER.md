@@ -75,8 +75,8 @@ fact to the quote (Dec 21 2026, fortianalyzer: 4 facts cut). The quote runs thro
 carries the answer and holds every detail the fact adds (how often, the second party, the format,
 what happens next), each condition, each list item and each strength or order word ("main", "best",
 "cannot", "first": a sequence fact needs the step before or after in the quote). Check the fact against it clause by clause: a quote that stops short, or starts after
-the condition, gets the fact cut (Dec 22 2026: uscgab, dp700, awsdop, faaatp, faacfii, dp600,
-sc401, uscgoiler, huvadasz, 28 cuts). It becomes the evidence of every
+the condition, gets the fact cut (Dec 22 2026, 10 exams;
+last personallines, a list item without its "we do not cover"). It becomes the evidence of every
 question on that fact. Check with `check_facts.py <dir> --evidence` and
 `python3 -I tools/fastbuild/review.py quotes tools/next100/<id>`, which opens each page. A page it
 cannot open cannot support a fact: find the rule on another official page.
@@ -116,8 +116,7 @@ what words mean. Mix the types.
    plainly unfit, and the cautious step itself (discard it, change it): test the limit that triggers it. In licence and
    civics exams, so do the considerate or humane act, an obvious ban and what any resident knows
    (parliament passes laws); test who yields, the distance, the exception (Dec 6 to 10 2026,
-   28 exams; Dec 22 2026: uscgoiler 22 of 40 cuts, sc401 14 of 25, huvadasz 17 of 32, mostly
-   chapter-summary lists, the cautious step and names).
+   28 exams; Dec 22 2026: uscgoiler, sc401, huvadasz, about half their cuts).
 2. **The candidate uses it on the job or in the real exam.** Not a regulation, clause, part or
    unit number, a course code, an appendix letter, an accreditation date or a document's history,
    nor the exam's own admin: admission forms, certificates, appeals, the practical part's pass
@@ -257,6 +256,9 @@ then three wrong options of the same shape and length.
   not 'loses the ability') (Dec 7 to 10 2026, 9 exams; last fltlsae, flcam, huhorgasz): keep its
   conditions, check each direction word against the page, never call one of two methods the rule.
 - **Stems** 12 to 18 words median, no made-up scenario around a plain fact, no stacked qualifiers.
+  Over 20 the site check fails, and `check_bank.py` prints PASS whatever the length, so run
+  `python3 -I tools/check_stem_length.py <bankFile>` after the write and after every fix round and
+  read the median (Dec 22 2026, personallines: passed every gate at 27, then taken out).
   When the real exam is built on cases (clinical exams), 60% or more are short cases whose details
   decide the answer, median 16 to 20 words; set `caseShareMin` in `topics.json`.
 - **Options** are bare noun or verb phrases (20 to 35 chars average; facts 1 to 3 words). Under a
@@ -386,8 +388,7 @@ then three wrong options of the same shape and length.
 - **Fixes use the approved sheet**: a replaced item takes another approved fact, never one made up
   at fix time. An item the novice or blind read flags in two rounds is not reworded a third time:
   replace it with a question on an unused approved number, sequence or role fact of its category
-  and topic (Dec 22 2026: uscgab, awsdop, dp600 and uscgoiler were each deferred with 2 to 4 items
-  left after 3 rounds). Never fill a topic from another topic's fact.
+  and topic (Dec 22 2026, 4 exams deferred; last uscgoiler). Never fill a topic from another topic's fact.
 - **Stem and options match in kind**: a stem asking for a job gets jobs, not objects; "per session"
   stems do not get "a day" options.
 - **No option set shared between questions.**

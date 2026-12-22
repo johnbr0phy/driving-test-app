@@ -82,6 +82,7 @@ const STATE_OF_FAMILY = [
   { name: "Arizona cosmetology written exam", search: [], family: "cosmetology", state: "Arizona" },
   { name: "New York security guard exam", search: ["new york security guard test"], family: "security", state: "New York" },
   { name: "Wyoming adjuster license exam", search: ["wyoming insurance adjuster"], family: "adjuster", state: "Wyoming" },
+  { name: "Wyoming title insurance agent exam", search: ["wyoming title agent"], family: "titleagent", state: "Wyoming" },
 ];
 
 for (const c of STATE_OF_FAMILY) {

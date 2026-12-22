@@ -1,0 +1,2608 @@
+{
+  "author": "builder-mpje",
+  "novice": "novice-mpje",
+  "choices": "choices-mpje",
+  "reviewer": "reader-mpje",
+  "items": {
+    "MPJE-PRA-001": {
+      "revision": "1c20feba7cca4f4eca14a669b1f3903315ab307e369dc75f0ed7280f5cbaf108",
+      "novice": "knowledge",
+      "rule": "Must know the 5 percent interstate limit without an MOU.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Mixes the cap up with the round ten percent used in other pharmacy thresholds",
+        "2": "Recalls a larger share tied to the memorandum-of-understanding route",
+        "3": "Thinks the pharmacy only has to keep most of its compounding in state"
+      },
+      "defence": "Four plain percentages give no hint, so the statutory figure for states without a memorandum must be recalled"
+    },
+    "MPJE-PRA-002": {
+      "revision": "5459e8b5005fdcb8121d78dfd277c065dae8c3201cf9b2fa8b1ada3961f2d539",
+      "novice": "knowledge",
+      "rule": "Must know the prescriber determines significant difference.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes the professional making the product also judges whether the change is needed",
+        "2": "Assumes the state regulator of compounding approves each change to a commercial drug",
+        "3": "Assumes FDA rules on copies mean an FDA office must judge each case"
+      },
+      "defence": "Pharmacist and prescriber both exercise clinical judgment in compounding, so the statute's allocation of this decision has to be known"
+    },
+    "MPJE-PRA-003": {
+      "revision": "8f137b5a59aa8083a624afa8f9f318dfb2cd4fc861b9e3a801b7090ad8912f20",
+      "novice": "knowledge",
+      "rule": "Must know shortage list status permits 503B bulk compounding.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Carries over the 503A monograph route to an outsourcing facility",
+        "1": "Carries over the 503A approved-component route to an outsourcing facility",
+        "3": "Thinks a patient-specific order lifts the bulk substance limits on the facility"
+      },
+      "defence": "A and B are correct for 503A pharmacies, so the choice turns on knowing which bulk routes belong to 503B"
+    },
+    "MPJE-PRA-004": {
+      "revision": "3c3212970288d099aeb927de9e90913b2511efb7df9dcc8003886f59767e406f",
+      "novice": "knowledge",
+      "rule": "Must know the 10 day refrigerated limit for that Category 2 case.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Picks the room-temperature limit for the same preparation",
+        "1": "Recalls the old low-risk refrigerated limit of 14 days",
+        "2": "Picks the frozen limit for the same preparation"
+      },
+      "defence": "A and C are true limits of this same preparation in other storage, so the refrigerated figure itself must be known"
+    },
+    "MPJE-PRA-005": {
+      "revision": "94bbfcb332677539384a2b7a585c40d34b59e96451131b6813657109e0dcfbe4",
+      "novice": "knowledge",
+      "rule": "Must know annual aseptic competency for Category 1 and 2 staff.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Applies the stricter Category 3 interval to Category 1 and 2 staff",
+        "2": "Assumes the competency is an annual training item",
+        "3": "Assumes a two-year cycle like many license renewals"
+      },
+      "defence": "Three months is a real interval in the same section, so one must match the interval to the preparation category"
+    },
+    "MPJE-PRA-006": {
+      "revision": "f02140ac13a13819428508451f60a7a312f1553396c5fd36e0fecf85c21b5bb1",
+      "novice": "knowledge",
+      "rule": "Must know the 90 day BUD for nonaqueous oral liquids.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the nonpreserved aqueous limit because the product is an oral liquid",
+        "2": "Uses the preserved aqueous limit for a product with no water",
+        "3": "Uses the limit for other nonaqueous forms and misses the oral liquid line"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-007": {
+      "revision": "527b3c959669958aa5211719ac66189df0d6146d5fd0a1ac816bcc4183894ae8",
+      "novice": "knowledge",
+      "rule": "Must know unpacking areas must be neutral or negative pressure.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Carries the negative-pressure storage rule over to unpacking",
+        "1": "Thinks only negative pressure is a problem for incoming stock",
+        "3": "Confuses hazardous handling with a positive-pressure sterile buffer room"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-008": {
+      "revision": "938c9e553d84d7771a2e8bf255c86dc9d491fe21fc894220580031315de7f754",
+      "novice": "knowledge",
+      "rule": "Must know at least 3 packages or 10 percent, whichever is greater.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes ten percent of 20 and forgets the floor of three",
+        "1": "Uses a quarter of the packages as the sample",
+        "2": "Thinks half of the suspect stock must be checked"
+      },
+      "defence": "Two is exactly ten percent of 20, so one must know both the percentage and the floor of three packages"
+    },
+    "MPJE-PRA-009": {
+      "revision": "ff66bb8d390abace778ac09c7a9671e97481f6a7aa4200f7990ac964d6bbaaa6",
+      "novice": "knowledge",
+      "rule": "Must know market withdrawal versus stock recovery and Class III recall definitions.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the lowest recall class covers minor violations",
+        "2": "Overlooks that the drug was already distributed",
+        "3": "Thinks any safety-minded removal is called a safety alert"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-010": {
+      "revision": "1b3cc93b596fb3c9843444cf5eb1847b40cc49d58eadaaa8d03b78af8a044950",
+      "novice": "knowledge",
+      "rule": "Must know breaches under 500 are reported to HHS within 60 days after year end.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Uses the patient notice deadline for the report to HHS",
+        "2": "Has the right starting point but the wrong number of days",
+        "3": "Combines a 30-day limit with the discovery date"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-011": {
+      "revision": "0e2ad54737d0b110788a78007ec7cf1f7b4c5a6ab38a490d88b282bed570b381",
+      "novice": "knowledge",
+      "rule": "Must know HIPAA gives 60 days to act on an amendment.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes a short administrative reply time of ten days",
+        "1": "Uses the 30-day limit for requests to access records",
+        "3": "Adds the 30-day extension that the stem rules out"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-012": {
+      "revision": "2636c20e366b32ce863cdf94bbfafd061fd01c088e903e909124b83622767dc7",
+      "novice": "knowledge",
+      "rule": "Must know residents use the hospital DEA number plus a hospital-assigned internal code.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the supervising physician's registration covers the resident",
+        "1": "Thinks a state license number is what singles out the resident",
+        "2": "Replaces both parts, using the supervisor and the license"
+      },
+      "defence": "The options cross two base numbers with two suffixes, so both parts of the DEA identifier have to be known"
+    },
+    "MPJE-PRA-013": {
+      "revision": "04086b54832bda934e0e84e49f46faa060e413b942888d4dc4ebcd9de6f16205",
+      "novice": "knowledge",
+      "rule": "Must know anticipatory compounding needs a prescription history, so a prescription must come first.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Knows the limited-quantities rule but forgets it rests on a history of past prescriptions",
+        "2": "Borrows the 503B office-use label and thinks it works for a 503A pharmacy",
+        "3": "Treats a contract with the clinic as proof of an established relationship"
+      },
+      "defence": "B quotes a real part of the same rule, so the choice needs knowledge that limited quantities depend on prescription history"
+    },
+    "MPJE-PRA-014": {
+      "revision": "b9b2317b499abbf0d9a5dda151acfe2d52137fd96d61c866995c3c1767d6007e",
+      "novice": "knowledge",
+      "rule": "Must know a component of an FDA-approved drug qualifies as a 503A bulk substance.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Takes the certificate of analysis, a separate required document, as a substitute for a monograph",
+        "2": "Takes registered manufacture, which every bulk substance needs, as enough by itself",
+        "3": "Thinks a substance cleared for outsourcing facilities is automatically open to 503A pharmacies"
+      },
+      "defence": "A and C are true requirements of 503A too, so one must know which condition actually replaces the missing monograph"
+    },
+    "MPJE-PRA-015": {
+      "revision": "5e20ab0e08613e24b9dcbb8e5a9034798f689ce9cfdfd26536b24bfa9dccc808",
+      "novice": "knowledge",
+      "rule": "Must know 503A exempts compliant compounding from CGMP.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks individual compounding is outside USP standards because the product is not marketed",
+        "1": "Thinks a patient prescription removes any concern about copying commercial drugs",
+        "3": "Thinks a pharmacist may pick any bulk substance once a prescription exists"
+      },
+      "defence": "All four are real drug quality rules, so one must know that 503A waives the manufacturing one and keeps the rest"
+    },
+    "MPJE-PRA-016": {
+      "revision": "dab53bb5f59b4b50ff838a960143cfe02e0f389ba6e0ac35cec7ff9e1ff57dd9",
+      "novice": "knowledge",
+      "rule": "Must know only 503B facilities may supply office stock without patient names.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a state license by itself permits supplying clinics with office stock",
+        "1": "Thinks a hospital pharmacy is exempt from needing a named patient",
+        "2": "Confuses filling prescriptions for other pharmacies with supplying stock to clinics"
+      },
+      "defence": "The options only name facility types, so the difference between 503A and 503B on patient prescriptions has to be known"
+    },
+    "MPJE-PRA-017": {
+      "revision": "cc95b714147a201dfd5a3687c04fa284f1939782b6801da85d989c54b61442cb",
+      "novice": "knowledge",
+      "rule": "One has to know that 'Not for resale' stays on the 503B label while 'Office Use Only' is omitted when dispensed on a patient-specific prescription.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks all outsourcing facility products are office stock and need that wording",
+        "2": "Thinks both statements go on every 503B label whatever the route",
+        "3": "Thinks a named patient's prescription removes both 503B statements"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-018": {
+      "revision": "4d0c9aa2fab69e4ae1d79fc1915bba67552f6037a3620047658c9c5981b4cb45",
+      "novice": "knowledge",
+      "rule": "Must know a 503B facility need not be a licensed pharmacy.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks that without a pharmacy license no pharmacist is needed either",
+        "2": "Thinks registration with FDA is optional because the state oversees compounding",
+        "3": "Thinks labeling duties apply only to conventional manufacturers"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-019": {
+      "revision": "678051835ef7872423aa45803cc037b4173646d21530b698475a6df83cd9f7c9",
+      "novice": "knowledge",
+      "rule": "Must know immediate-use administration must begin within 4 hours.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Recalls the older one-hour immediate-use limit from the previous chapter",
+        "1": "Assumes one nursing shift is the allowed time for immediate use",
+        "3": "Mixes this up with the 12-hour limits for single-dose vials or Category 1 storage"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-020": {
+      "revision": "a0e5ac481ba349279e156291e7b215fa4a8804b5cf7d0e513672950c20eda7bb",
+      "novice": "knowledge",
+      "rule": "Must know immediate use allows no more than 3 different sterile products.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks only one drug and one diluent are allowed together",
+        "1": "Mixes the product count with the 4-hour administration window",
+        "2": "Overestimates how much mixing the immediate-use exception tolerates"
+      },
+      "defence": "The options are four neighbouring small numbers, so the stated product maximum must be remembered"
+    },
+    "MPJE-PRA-021": {
+      "revision": "06062ee883467a7cb958d26621c82133e770f100087f74b73d4ec21b3b5c7aca",
+      "novice": "knowledge",
+      "rule": "Must know the refrigerated Category 1 limit of 24 hours.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Adds the 12-hour room limit to the 24-hour refrigerated limit",
+        "2": "Recalls the old low-risk 48-hour room-temperature limit",
+        "3": "Thinks refrigeration gives a three-day allowance for any sterile product"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-022": {
+      "revision": "a84e776adbab188c922f319f5928b5386e821f0dbe35a7de4a56e3c0c079c872",
+      "novice": "knowledge",
+      "rule": "Must know Category 1 room temperature BUD is 12 hours.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the 4-hour immediate-use window instead of the Category 1 limit",
+        "2": "Uses the 24-hour refrigerated limit for a product kept at room temperature",
+        "3": "Adds the 12-hour and 24-hour limits together for 36 hours"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-023": {
+      "revision": "36de690946f51ac0a8a90d5d1982ad0a5a17dddf85be0758723731bac39a1f0b",
+      "novice": "knowledge",
+      "rule": "Must know a segregated compounding area supports Category 1 only.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Reverses the two categories and gives the less controlled room to Category 2",
+        "1": "Thinks an ISO 5 hood alone is enough for either category",
+        "3": "Thinks the hood protects every category, whatever room it stands in"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-024": {
+      "revision": "6989831fdd03f24168323835f342db555913aa2c814d949bf226f26181c221ef",
+      "novice": "knowledge",
+      "rule": "Must know the 1 day room temperature limit for nonsterile-component Category 2 without sterility testing.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the limit for preparations made only from sterile components",
+        "1": "Assumes a one-week allowance whatever the starting material",
+        "2": "Uses the old refrigerated or nonsterile aqueous 14-day figure"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-025": {
+      "revision": "d43d131733ca6f01d9a3b8a2ae850c75a8a9afb5b81928d3459a363ece472502",
+      "novice": "knowledge",
+      "rule": "Must know opened single-dose ampules cannot be stored at all.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Extends the no-storage rule for ampules to every single-dose container",
+        "2": "Thinks a punctured vial loses sterility at once even with a preservative",
+        "3": "Thinks a bulk package must be emptied in one session under this chapter"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-026": {
+      "revision": "1c1849007b0d0a0d584862c00b349ef073d9398df5059657d3af2df381c35b5e",
+      "novice": "knowledge",
+      "rule": "Must know the 28-day multiple-dose vial limit.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes a one-week limit for any opened container",
+        "2": "Borrows the 14-day limit for nonpreserved aqueous preparations",
+        "3": "Miscounts the four-week limit as three weeks"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-027": {
+      "revision": "af0617d016281cf82f5a0958173ed14d745a40cb91635235d437bd82977509ee",
+      "novice": "knowledge",
+      "rule": "Must know cleanroom recertification is every 6 months.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses a three-month interval as if certification were quarterly",
+        "1": "Counts nine months from February instead of six",
+        "3": "Assumes recertification is once a year"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-028": {
+      "revision": "00a4df7454972bf14bb19c7b15f1012ace8c7f64577fe7246857db5fab57da21",
+      "novice": "knowledge",
+      "rule": "Must know the monthly surface sampling frequency.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the tighter interval meant for more demanding Category 3 work",
+        "1": "Thinks surface sampling follows a quarterly quality review",
+        "2": "Uses the 6-month air sampling and recertification interval for surfaces"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-029": {
+      "revision": "f2788e5f8c0ab19be8da851977985d31ae05c9d0092537ab55a3013b147b155e",
+      "novice": "knowledge",
+      "rule": "Must know the 14 day BUD for nonpreserved aqueous preparations.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes one week is the standard for any refrigerated suspension",
+        "2": "Recalls the old 30-day limit for water-containing topicals",
+        "3": "Thinks a compounded oral liquid keeps for about two months"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-030": {
+      "revision": "5fab715b7a632b3c863a24077d81ec77be9745a037fc768d79268001c9076091",
+      "novice": "knowledge",
+      "rule": "Must know the USP 795 BUD for preserved aqueous preparations is 35 days.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes three weeks as a middle value between the two aqueous limits",
+        "2": "Borrows the 28-day limit for punctured multiple-dose vials",
+        "3": "Borrows the 45-day frozen limit for sterile preparations"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-031": {
+      "revision": "400c5ad672315f2b0cfd06bef72996ce7d48d39139160637dd3d0b840f4c090e",
+      "novice": "knowledge",
+      "rule": "Must know the 180 day BUD for nonaqueous dosage forms under USP 795.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes ointments last about as long as a two-month supply",
+        "1": "Assumes a four-month limit for water-free products",
+        "3": "Thinks a product with no water is good for a full year"
+      },
+      "defence": "All four are plausible shelf lives for an ointment, so the default for other nonaqueous forms must be known"
+    },
+    "MPJE-PRA-032": {
+      "revision": "b5c60bd68001c8b28987e0c12b8e1c3db108b99b31b25d44ae61030779d56384",
+      "novice": "knowledge",
+      "rule": "One has to know the revised USP <795> limit for components that arrive without a vendor expiration date.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the ingredient limit with the 180-day limit for finished nonaqueous products",
+        "1": "Assumes the one-year convention used for repackaged drugs",
+        "2": "Confuses it with the two-year DEA record period"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-033": {
+      "revision": "56f460f7376382c9eb3ac46ac4f1b4430b8dd89c4bae963376f101cb12f4b71e",
+      "novice": "knowledge",
+      "rule": "Must know sterile hazardous compounding and nonsterile both have set glove pair numbers under USP 800.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a single pair of chemotherapy gloves is enough for any compounding",
+        "2": "Thinks double gloving is needed only for sterile hazardous work",
+        "3": "Thinks a sterile outer pair is added on top of the two pairs"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-034": {
+      "revision": "f680fad564cbef015e5c9837aec2bde1498bdd081459bb35b05844c35eba94dd",
+      "novice": "knowledge",
+      "rule": "Must know 12 air changes for hazardous drug storage rooms.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Guesses a figure close to ordinary office ventilation",
+        "2": "Halves the required rate, as in older general room guidance",
+        "3": "Rounds the minimum down to an easy ten"
+      },
+      "defence": "The options are bare ventilation rates, so the hazardous drug storage minimum itself must be recalled"
+    },
+    "MPJE-PRA-035": {
+      "revision": "248c790441891b56fe85198ca5a94379aeb9b0680248889d47b5359bb5c0bf0f",
+      "novice": "knowledge",
+      "rule": "Must know the 30 minute glove change interval.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes hourly glove changes are frequent enough",
+        "1": "Assumes gloves last for a typical long compounding session",
+        "3": "Uses the gown interval of 2 to 3 hours for gloves"
+      },
+      "defence": "All four intervals sound workable, so the chapter's default for gloves must be known apart from the gown interval"
+    },
+    "MPJE-PRA-036": {
+      "revision": "dd52a1e98ffc89518fecac8a1f00b49a5724ad56c9487e1137f9e5b071b22306",
+      "novice": "knowledge",
+      "rule": "Must know the 2 to 3 hour gown change interval.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies the 30-minute glove interval to gowns",
+        "1": "Thinks a gown may be worn for half a shift",
+        "2": "Thinks a gown lasts a full shift if it looks clean"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-037": {
+      "revision": "883221cc68c8a6879b622920498cf583ba870dabb577703ffbe60f84d699bc5a",
+      "novice": "knowledge",
+      "rule": "Must know closed-system devices are mandatory for administration, not for compounding.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks compounding, where the device is only recommended, is the mandatory step",
+        "2": "Confuses the glove and pressure rules for receiving with a device rule",
+        "3": "Thinks moving closed containers needs a transfer device"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-038": {
+      "revision": "b9242cc9eb1be589f5c78edd763e90fb4444cbb263810b8af2f2a6512ace89d5",
+      "novice": "knowledge",
+      "rule": "Must know the DSCSA retention period of 6 years.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the DEA two-year record period for supply chain records",
+        "2": "Assumes a three-year period like other business records",
+        "3": "Assumes a five-year period from state or tax record rules"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-039": {
+      "revision": "1da68b533296b4df4d61a1be4056b3642764af2d6ad922f588f3ade093719b3e",
+      "novice": "knowledge",
+      "rule": "Must know the 24 hour illegitimate product notification.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Doubles the period, thinking two days are allowed",
+        "1": "Uses the 72-hour Schedule II shortfall limit",
+        "3": "Thinks business days apply because partners must be written to"
+      },
+      "defence": "Each deadline sounds reasonable for an urgent notice, so the statutory number of hours has to be known"
+    },
+    "MPJE-PRA-040": {
+      "revision": "d6992f537c54c0da88d6d4bdde08d2889fe4adb6ee6f1f145ae2a2a3eff9e78b",
+      "novice": "knowledge",
+      "rule": "Must know the verification sample is 3 packages or 10 percent, whichever is greater.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the floor of three without comparing it with ten percent",
+        "1": "Takes five percent of the 80 packages",
+        "2": "Takes twenty percent of the 80 packages"
+      },
+      "defence": "Three is a true figure in the rule, so the choice needs both the percentage and the \"whichever is greater\" test"
+    },
+    "MPJE-PRA-041": {
+      "revision": "ae03da968a6d12c3d0185e541e2b9f9f9128c9a33bd5051a7af9c15f6ca7c756",
+      "novice": "knowledge",
+      "rule": "Must know dispensing to another pharmacy for a specific patient is outside DSCSA transaction documents.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks the seller must at least attest that the product is legitimate",
+        "2": "Thinks the buyer must still get the product and lot details",
+        "3": "Applies the general transfer rule and misses the specific patient exemption"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-042": {
+      "revision": "1d01d4c3b0f9104f87be0662c349bc7ca592ee5161d9136e01cbe2aeb5c50b42",
+      "novice": "knowledge",
+      "rule": "Must know transaction history was dropped from DSCSA pharmacy documents in 2023.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the statement was dropped once tracing became electronic",
+        "2": "Mixes up transaction information and transaction history",
+        "3": "Thinks electronic data exchange replaced the identifier on the package"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-043": {
+      "revision": "e017af705428e2822112110147be3beecb8650a963848c57361bc7c27962e77f",
+      "novice": "knowledge",
+      "rule": "Must know the trading partner remains responsible despite a third-party agreement.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the parties may shift the legal duty by contract",
+        "1": "Thinks whoever holds the records takes over the duty",
+        "3": "Reads the duty to keep a copy as the step that transfers responsibility"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-044": {
+      "revision": "ae0d28a58c53088eb6919fcc888a0b3aa81c0d548d1526cc88cd0dabecace435",
+      "novice": "knowledge",
+      "rule": "Must know the DSCSA response time of 1 business day.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Uses the 24-hour illegitimate product notice period",
+        "1": "Assumes a full working week to gather the data",
+        "2": "Assumes a two-week administrative response time"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-045": {
+      "revision": "79f416285793a0e32f679d84eec121e255f410bdaa1199efd4a2b7309eba06a4",
+      "novice": "knowledge",
+      "rule": "Must know insanitary holding conditions make a drug adulterated even without contamination.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Mixes up storage conditions with labeling and dispensing faults",
+        "2": "Takes the supply chain term for counterfeit or diverted product",
+        "3": "Thinks a dirty stockroom voids the drug's FDA approval"
+      },
+      "defence": "All four are real legal labels for bad drugs, and \"no contamination\" tempts a reader away, so the insanitary conditions rule must be known"
+    },
+    "MPJE-PRA-046": {
+      "revision": "a389d724159b41f8e9dd94dce06e099c30bfa89a0d8560d78a91c32fcf57def6",
+      "novice": "knowledge",
+      "rule": "Must know unauthorized refilling is misbranding while insanitary conditions are adulteration.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Swaps the terms and calls a storage problem misbranding",
+        "2": "Thinks compounding faults are a labeling offence, not adulteration",
+        "3": "Confuses unfair pricing rules with the misbranding provisions"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-047": {
+      "revision": "faa8a799f3251ff69da612efa20616885f313f93bc12e7e835a607c41063b700",
+      "novice": "knowledge",
+      "rule": "One has to know that a remote probability of serious harm defines Class II; the word remote pulls a beginner toward Class III.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Sees \"serious harm\" and stops at the most severe class",
+        "1": "Reads \"remote\" as meaning no harm is likely",
+        "3": "Thinks a small risk means no recall at all"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-048": {
+      "revision": "a7b7924e0327ab92ab12b655ee74c6e02fbfbf5aedd48ef8e5ec12192d50c912",
+      "novice": "knowledge",
+      "rule": "Must know only the manufacturer may reimport a U.S.-made prescription drug.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a wholesale license covers bringing exported stock back",
+        "1": "Thinks a hospital may reimport for its own patients without permission",
+        "2": "Thinks general importer registration covers reimporting US-made drugs"
+      },
+      "defence": "Every option is a legitimate handler of drugs, so one must know the reimport limit names a single party"
+    },
+    "MPJE-PRA-049": {
+      "revision": "6b3fa85fbead1b4108a72eaaf4fb8b46cabda764446f6a356ba1ad4c28cc59f2",
+      "novice": "knowledge",
+      "rule": "Must know treatment disclosures are exempt from minimum necessary.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks an insurer may see everything because it pays",
+        "2": "Thinks an accrediting survey must have complete records",
+        "3": "Thinks a business associate contract removes the limit"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-050": {
+      "revision": "4575d85a3d8581f1386b8c5b520e9b5bfae174f257f5ef84aef14a9d9a41e9c0",
+      "novice": "knowledge",
+      "rule": "Must know the HIPAA outer limit of 60 days from discovery (July 31).",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts 30 days, a common notice period in state laws",
+        "2": "Counts 45 days from discovery",
+        "3": "Counts 90 days from discovery"
+      },
+      "defence": "The dates only show different day counts, so the 60-day outer limit must be known before counting"
+    },
+    "MPJE-PRA-051": {
+      "revision": "2f055442d020f8126f1a8d7bc1a42d378acba5d3afff0932449260eb67564840",
+      "novice": "knowledge",
+      "rule": "Must know breaches over 500 residents of a state require media notice.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Attributes a state law notice duty to HIPAA",
+        "1": "Thinks the licensing board is the default recipient of pharmacy incidents",
+        "3": "Borrows a duty from state financial data breach laws"
+      },
+      "defence": "The other recipients appear in real state breach laws, so one must know which extra notice comes from HIPAA"
+    },
+    "MPJE-PRA-052": {
+      "revision": "4f351fa0ecc4a2545f4002c25198f2adc3b8d5eee286b13485439f6c9c3cb387",
+      "novice": "knowledge",
+      "rule": "Must know the accounting reaches back 6 years.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the two-year DEA record period",
+        "1": "Uses the shorter period proposed for electronic record disclosures",
+        "2": "Assumes a long medical record retention period applies"
+      },
+      "defence": "The options are bare periods that all occur in health record rules, so the accounting period must be recalled"
+    },
+    "MPJE-PRA-053": {
+      "revision": "6f2e17e5d314238d9c4b916a02ba9072e9ef8931b836315217998d7eaca6d344",
+      "novice": "knowledge",
+      "rule": "One has to know that disclosures for treatment, payment and health care operations are left out of the HIPAA accounting.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks sending a vaccine record to a registry counts as treatment",
+        "2": "Thinks safety reports to FDA are confidential and left out",
+        "3": "Thinks legally compelled disclosures need not be listed"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-054": {
+      "revision": "56b370f0ff019ffeb27ce4c5859b509aad3fca942865ee77dc280950565f5796",
+      "novice": "knowledge",
+      "rule": "One must know that HIPAA requires agreeing to withhold from a health plan when the item is paid in full, and that payment by another person on the patient's behalf counts; 'he did not pay' stays a tempting rival.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a patient has a right to restrict any disclosure",
+        "2": "Thinks the patient himself must be the payer",
+        "3": "Applies the general right to refuse and misses the paid-in-full exception"
+      },
+      "defence": "Both yes and both no options carry believable reasons, so one must know the paid-in-full rule and that another person may pay"
+    },
+    "MPJE-PRA-055": {
+      "revision": "bc5694a8f85c8f751d77d80c364c27e2c4c64d95701bd59a8356448d289dbd32",
+      "novice": "knowledge",
+      "rule": "Must know the HIPAA face-to-face marketing exception.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies the opt-out used in fundraising to marketing",
+        "1": "Thinks disclosing the payment replaces the authorization",
+        "3": "Thinks a one-time mailing is too small to count as marketing"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-056": {
+      "revision": "7a36c7dbe048a23f02ef6e0b08adab740f175bc0b67103d9dad1f378ba99db5b",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's 10 working day offer window.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the vaccine must be offered almost before work starts",
+        "1": "Assumes one working week is the limit",
+        "2": "Recalls a seven-day limit from another safety or drug rule"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-057": {
+      "revision": "8fec4400c21eb954b47c02890aeb129e3692cb6306706ec50ede38a59e086b4d",
+      "novice": "knowledge",
+      "rule": "Must know OSHA permits either a mechanical device or a one-handed technique, against the intuitive device-first choice.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Adds a protective glove condition that the rule does not contain",
+        "2": "Reads the two methods as an order of preference",
+        "3": "Remembers the general ban on recapping but not the exceptions"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-058": {
+      "revision": "bfadc474271b64f0c1486ce17c7ca744f3bffa0c242728028927224347c74201",
+      "novice": "knowledge",
+      "rule": "Must know an employee agent may communicate a Schedule IV oral prescription.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the person who phones needs a personal registration",
+        "2": "Thinks an oral controlled prescription must be spoken by the prescriber",
+        "3": "Applies the Schedule II written rule to a Schedule IV drug"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-059": {
+      "revision": "00bad6471bedf831cb4e6cd3db3b6c21665ea6147dfcff53f0f9b8ea7c3da01e",
+      "novice": "knowledge",
+      "rule": "Must know DEA's pharmacist definition turns on state authorization to dispense.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks each person who dispenses needs an individual registration",
+        "1": "Thinks finishing the degree gives the status before licensing",
+        "3": "Confuses the authority to sign order forms with authority to dispense"
+      },
+      "defence": ""
+    },
+    "MPJE-PRA-060": {
+      "revision": "4754888a88b6a35f70f936fd69c4eb9ab9f4e67cfd098a525c5e4f6f641939bb",
+      "novice": "knowledge",
+      "rule": "Must know the 5 percent limit to get 100 of 2,000.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies one percent, or slips a digit when taking five percent",
+        "1": "Applies ten percent of total orders instead of five percent",
+        "2": "Applies thirty percent, the share linked to memorandum states"
+      },
+      "defence": "The calculation cannot start without knowing the rate, and each wrong figure is a clean percentage of 2,000"
+    },
+    "MPJE-MED-001": {
+      "revision": "7bc55d07d797a521e49798a9f10ecf7ffd45fc4365a33bdbf07b94568acf2db7",
+      "novice": "knowledge",
+      "rule": "Must know long-term care residents are a Schedule II fax exception.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks being homebound is the same as living in a care facility",
+        "2": "Thinks an emergency room visit counts as an emergency exception",
+        "3": "Thinks a stable, known patient needs less paperwork"
+      },
+      "defence": "Every patient has a sympathetic reason for a fax, so one must know the regulation's short list of settings"
+    },
+    "MPJE-MED-002": {
+      "revision": "1616af6ecae8c2f2a9d8a04d194c7ca8cbaf93dec2dff2bacff4dc4c2e2774af",
+      "novice": "knowledge",
+      "rule": "Must know inactive ingredients may differ between pharmaceutical equivalents and bioequivalence is needed for therapeutic equivalence.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Skips the bioequivalence that a therapeutic rating also needs",
+        "2": "Thinks different fillers and dyes make the products alternatives",
+        "3": "Assumes identical active ingredients prove equal absorption"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-003": {
+      "revision": "f79b0e11ee8b8a2c01223b9f56e88a62d7478641f9a1a27d30277fa6e161f629",
+      "novice": "knowledge",
+      "rule": "Must know that DEA gives the prescriber 7 days to deliver or postmark the signed prescription for an emergency Schedule II oral order; 72 hours, 14 and 30 days are all believable deadlines and neither the stem nor the order of values points to 7.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Carries over the 72 hours allowed for supplying the rest of a short-stocked Schedule II partial fill to the follow-up prescription",
+        "1": "Remembers a grace period counted in weeks and doubles the one-week period, perhaps to allow for mailing time",
+        "3": "Applies the 30-day limit for completing a partial fill requested by the patient or prescriber to the follow-up prescription"
+      },
+      "defence": "All four options are plausible regulatory periods in the same form, and 72 hours and 30 days are real Schedule II limits for other events, so choosing 7 days needs recall of the follow-up period in 1306.11(d)(4). Nothing in the stem hints at the length."
+    },
+    "MPJE-MED-004": {
+      "revision": "11a51a0403ae5910eeabcda19d039f58dd287f9dee77df84d7b668076765631c",
+      "novice": "knowledge",
+      "rule": "Must know a requested Schedule II partial fill expires 30 days after writing.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Starts the 30 days at the first partial fill, not the writing date",
+        "1": "Uses the 60-day limit for terminally ill patients",
+        "2": "Combines the wrong length with the wrong starting date"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-005": {
+      "revision": "db5fe9281035a10a9dd95815cb2693c7b35ac72224bced3ecb20e20a398cd04e",
+      "novice": "knowledge",
+      "rule": "Must know the 72 hour completion window for a shortage partial fill.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses the 7-day follow-up period for emergency oral orders",
+        "2": "Assumes a two-week wait for back-ordered stock",
+        "3": "Uses the 30-day limit for patient-requested partial fills"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-006": {
+      "revision": "85693a426aa3befe20c75989dbca2d681af8a53b28dca454e2b843cc7ad6b6c6",
+      "novice": "knowledge",
+      "rule": "Must know the 6 month limit runs from the issue date, not first fill.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Counts six months from the first fill",
+        "2": "Applies a one-year limit from the issue date",
+        "3": "Applies a one-year limit from the first fill"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-007": {
+      "revision": "fdd281e15ed84a37908f8201f50b9b78e0b6a143df4be67de4278aab5482771d",
+      "novice": "knowledge",
+      "rule": "Must know initials and date alone are deemed a full refill.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the label is the fallback record for the quantity",
+        "1": "Thinks an unrecorded quantity repeats the previous refill",
+        "3": "Thinks the patient's statement fills the gap in the record"
+      },
+      "defence": "Every option is a believable way to reconstruct a quantity, so the regulation's presumption must be known"
+    },
+    "MPJE-MED-008": {
+      "revision": "c69377f44dfa4e7703a61422d547daddab5dee94cbe528a8892c258ae4ccefdf",
+      "novice": "knowledge",
+      "rule": "Must know one-time transfer applies without a shared real-time database.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks it can be sent out and then sent back once",
+        "1": "Confuses the maximum of five refills with the number of transfers",
+        "2": "Uses the rule for pharmacies that share a database"
+      },
+      "defence": "C is right for pharmacies with a shared database, so one must know what changes when there is none"
+    },
+    "MPJE-MED-009": {
+      "revision": "44fe8914680f2eb56863f8f385f79f494ec87ed0826f5ddaac63f623e3726c3f",
+      "novice": "knowledge",
+      "rule": "Must know the 3 day methadone bridging supply.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses the 7-day figure from other Schedule II rules",
+        "2": "Thinks two weeks are allowed while a program place is found",
+        "3": "Thinks an ordinary one-month supply may be dispensed"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-010": {
+      "revision": "07af4367fe44b6cc6068045b0ecc2347df01f81547ae00fd7ad1062901471170",
+      "novice": "knowledge",
+      "rule": "Must know the transfer warning applies to Schedules II to IV but not V.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks only the most restricted prescription drugs need the warning",
+        "2": "Thinks Schedule IV drugs are too low in risk to need it",
+        "3": "Assumes the warning goes on every prescribed controlled substance"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-011": {
+      "revision": "655a83d58a10bea94279df5ee9e6f4b757bb6a2865eddcca923d67536d09dbb8",
+      "novice": "knowledge",
+      "rule": "Must know the prednisone exemption is 105 mg per package, or 21 tablets of 5 mg.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Picks a standard month's supply without applying the 105 mg cap",
+        "1": "Divides by 2.5 mg or doubles the 21-tablet limit",
+        "3": "Picks a common bottle count and overlooks the milligram cap"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-012": {
+      "revision": "5f7f60109f19fd73e93a3da85228f66344bab68c1e535dc253f7d629b466a48c",
+      "novice": "knowledge",
+      "rule": "Must know irregularity reports also go to the medical director.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes facility management must get every compliance report",
+        "1": "Thinks irregularities go to regulators like a reportable event",
+        "2": "Thinks resident notification rules cover the pharmacist's report"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-013": {
+      "revision": "40a9e08bdca9d519dd0fc08b02e4801d8d4edfe8f391bb2fedf2e0ea19bd1581",
+      "novice": "knowledge",
+      "rule": "Must know the signed original is reviewed before dispensing though preparation may start earlier.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks nothing may be prepared from a fax",
+        "2": "Uses the 72-hour limit for completing a short fill",
+        "3": "Uses the 7-day follow-up period for emergency oral orders"
+      },
+      "defence": "Each time point exists somewhere in the Schedule II rules or practice, so one must know what the fax alone allows"
+    },
+    "MPJE-MED-014": {
+      "revision": "28830ee624e9117fce7443c0c2bfc3fd9db11d7599bb6a2efd20733cf08074b1",
+      "novice": "knowledge",
+      "rule": "Must know the fax itself is the original for hospice patients.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Adds the call-back step used for unknown callers",
+        "2": "Applies the general rule for faxes and misses the hospice exception",
+        "3": "Applies the follow-up rule for emergency oral prescriptions"
+      },
+      "defence": "C and D are the right answers for other Schedule II situations, so the hospice exception has to be known"
+    },
+    "MPJE-MED-015": {
+      "revision": "24fcc4cd8b84b26e52fc4c91ca37afd7cc2656001184b5714a57342a4ec5a27f",
+      "novice": "knowledge",
+      "rule": "Must know the fax exception covers compounded parenteral or infusion narcotics.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks any compounded narcotic qualifies for the fax exception",
+        "1": "Thinks any route other than swallowing qualifies",
+        "3": "Thinks a small emergency-size supply avoids the original"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-016": {
+      "revision": "4642b3cba03ffe3842df44f1faa0bb4048017af1a66b2088a7a15063189ea965",
+      "novice": "knowledge",
+      "rule": "Must know multiple Schedule II prescriptions may total 90 days.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts only the refills and forgets the first prescription",
+        "1": "Counts four monthly supplies, which is 120 days",
+        "2": "Uses the six-month limit of Schedule III and IV"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-017": {
+      "revision": "413721f1b10204df1338c216126d39eb15673c07306a4587dbcce40811d19c06",
+      "novice": "knowledge",
+      "rule": "One has to know that dronabinol oral solution (Syndros) is Schedule II while dronabinol capsules and buprenorphine films and patches are Schedule III; the two drug pairs and dosage forms give no clue, and an opioid guess points to buprenorphine.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks both dronabinol forms share one schedule",
+        "2": "Assumes a potent opioid patch is Schedule II like fentanyl",
+        "3": "Assumes opioid use disorder drugs are Schedule II like methadone"
+      },
+      "defence": "Needs the split of dronabinol by dosage form; buprenorphine, a strong opioid, looks the likelier Schedule II drug."
+    },
+    "MPJE-MED-018": {
+      "revision": "41cbd47155b69dfbfd50a8cd2a45d79d76ec04dc5bf527e4edaee7e67769d492",
+      "novice": "knowledge",
+      "rule": "Must know the follow-up prescription is dated as of the oral order.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the follow-up documents the day the drug left the pharmacy",
+        "2": "Thinks the end of the emergency supply has to be shown",
+        "3": "Confuses the postmark rule for mailing with a date on the prescription"
+      },
+      "defence": "Each date is a real event in an emergency fill, so one must know which one the rule wants on the prescription"
+    },
+    "MPJE-MED-019": {
+      "revision": "ccc38dbaca9d125ea6f36afe39c6aef4c71ffef7e734d96080e8a2d688bd61ed",
+      "novice": "knowledge",
+      "rule": "Must know the nearest DEA office is notified of a missing follow-up.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Knows DEA is told but not that the local office receives it",
+        "1": "Treats the missing paper as a complaint about the physician",
+        "3": "Thinks pharmacy problems always go to the pharmacy board first"
+      },
+      "defence": "All four are real oversight bodies, two of them inside DEA, so the regulation's named recipient must be known"
+    },
+    "MPJE-MED-020": {
+      "revision": "32020c2fc82046e91897948be270c81f3407b35dd1bacf57f8119769a56bc3b0",
+      "novice": "knowledge",
+      "rule": "One has to know that an oral Schedule II prescription needs an emergency with no suitable alternative, while Schedule III may be phoned in; the urgency in the stem makes Either drug tempting.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Reverses the schedules, thinking urgent need favors the stronger drug",
+        "1": "Thinks immediate need alone makes an emergency",
+        "2": "Thinks no controlled drug may be ordered by phone"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-021": {
+      "revision": "eb75630c17913cd127870e194326ea36ff3ae1ed6fddaa0648bfd6e196cd0ed6",
+      "novice": "knowledge",
+      "rule": "Must know oxycodone is Schedule II and cannot be refilled, so only 60.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks one refill is allowed when the prescriber wrote it",
+        "2": "Honors both refills on top of the first fill",
+        "3": "Thinks a half quantity can be added as a partial refill"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-022": {
+      "revision": "de8f30804273027f82d14c6f2ccf908c21002f25bb67af8009d32f2713325ca1",
+      "novice": "knowledge",
+      "rule": "Must know terminally ill Schedule II partial fills run 60 days from issue.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the 30-day limit for requested partial fills",
+        "2": "Counts a 90-day supply period as the validity",
+        "3": "Uses the six-month limit of Schedule III and IV"
+      },
+      "defence": "Each date fits a different real limit, so one must know that terminal illness gives 60 days and count from issue"
+    },
+    "MPJE-MED-023": {
+      "revision": "8cc8e794b53ab269b01db63d0cd16cb1806d3f4609df1a3610dc1aeb011d66bc",
+      "novice": "knowledge",
+      "rule": "Must know a missing terminally ill notation makes partial filling a violation of the Act.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Borrows the deemed-full-amount rule for refills marked only with initials",
+        "1": "Falls back to the 72-hour limit for shortages",
+        "3": "Falls back to the 30-day limit for requested partial fills"
+      },
+      "defence": "A, B and D echo true rules for other record or partial fill cases, so the consequence of the missing notation must be known"
+    },
+    "MPJE-MED-024": {
+      "revision": "e152dacb4a9f397191752d1c5aa62d6677959f7a7a3e48aa08fff1a0fe815e88",
+      "novice": "knowledge",
+      "rule": "One has to know the Schedule IV six-month limit from the issue date and apply it to the monthly fills, giving six fills of 20.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the limit of five refills to partial fills",
+        "1": "Counts seven pickups by including September 20",
+        "2": "Looks only at the total prescribed and ignores the time limit"
+      },
+      "defence": "Each figure follows from one believable rule, so the solver must know the six-month cutoff and that five refills do not limit partial fills"
+    },
+    "MPJE-MED-025": {
+      "revision": "2524c5ff02037a0f7a6417de8b1992c2adb0fd7e829a5fbed99ed05edad9a944",
+      "novice": "knowledge",
+      "rule": "Must know the Schedule III 6 month limit applies to partial fills.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Uses the Schedule II limit for terminally ill patients",
+        "2": "Uses the 90-day total for multiple Schedule II prescriptions",
+        "3": "Uses the one-year life of an ordinary prescription"
+      },
+      "defence": "The four durations all belong to some prescription rule, so the one for Schedule III partial fills must be known"
+    },
+    "MPJE-MED-026": {
+      "revision": "86d4b6accb75c20fedb5f45575f83cef24f3b36588e12fdf50f0645f32142f23",
+      "novice": "knowledge",
+      "rule": "Must know the Schedule IV cap of 5 refills.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Links two refills to three 30-day fills, the Schedule II pattern",
+        "2": "Thinks Schedule IV follows a three-refill limit",
+        "3": "Counts the first fill as one of the five"
+      },
+      "defence": "The options are neighbouring small counts, so the DEA refill maximum has to be recalled"
+    },
+    "MPJE-MED-027": {
+      "revision": "05c1f01f17d0df179179cc4a37d4745940583ba834c3ad81bf7adae3fbae1231",
+      "novice": "knowledge",
+      "rule": "Must know the 5 refill total, leaving 3.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the prescriber may only match the original number",
+        "1": "Counts to a total of six dispensings instead of five refills",
+        "3": "Thinks a phone call starts a fresh allowance of five"
+      },
+      "defence": "All four are small whole numbers, so one must know the ceiling of five and that existing refills count toward it"
+    },
+    "MPJE-MED-028": {
+      "revision": "c03edc3938a9bf0e984be4a0cb82a5ccb650b63007353df1d33e912b596e43df",
+      "novice": "knowledge",
+      "rule": "Must know a phoned-in added refill cannot exceed the originally authorized quantity of 60.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes the quantity of the existing refills as the ceiling",
+        "1": "Adds the first fill and one refill together",
+        "2": "Doubles the first quantity, as if two months could be added"
+      },
+      "defence": "Thirty and sixty both come from the stem, so one must know which earlier quantity sets the ceiling"
+    },
+    "MPJE-MED-029": {
+      "revision": "fe29a2a90c33a1435250c7091b5e6e32c75b34f9b571b18624db54113f4eb6dd",
+      "novice": "knowledge",
+      "rule": "Must know VOID goes on the face of the original prescription.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Confuses it with the transfer details written on the reverse",
+        "2": "Mixes up the invalidated original and the receiving copy",
+        "3": "Gets both the document and the side wrong"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-030": {
+      "revision": "bf46b4b814a113e195f114bbee0819ccf5eddf592d1e6772069d0f9e03f18ddb",
+      "novice": "knowledge",
+      "rule": "One has to know that an unfilled electronic controlled substance prescription may be transferred between retail pharmacies only once.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a return to the original pharmacy merely undoes the first transfer and does not count as a second one.",
+        "2": "Reads the one-time limit as one transfer out per pharmacy, so B still has its own transfer to a new pharmacy but cannot reverse the first.",
+        "3": "Thinks an electronic prescription can keep moving between pharmacies until it is filled, because nothing has been dispensed yet."
+      },
+      "defence": ""
+    },
+    "MPJE-MED-031": {
+      "revision": "754a997f9f8be3e942d2f4c52c27a537011baf504df145f7aa72a26568418044",
+      "novice": "knowledge",
+      "rule": "Must know only unfilled electronic prescriptions may be transferred.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the remaining part of an electronic fill can be moved",
+        "1": "Thinks the paper itself can be passed to another pharmacy",
+        "3": "Thinks the rest of a paper prescription moves like a refill"
+      },
+      "defence": "The options cross two formats with two fill states, so both conditions of the transfer rule must be known"
+    },
+    "MPJE-MED-032": {
+      "revision": "ec4c216ba240c58d857751c38c15269dc54082a62d8254bba0d09787f9467c16",
+      "novice": "knowledge",
+      "rule": "Must know the transfer of an electronic prescription must be electronic, never fax.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a fax is allowed when the electronic route breaks down",
+        "1": "Applies the phone transfer used for Schedule III to V refills",
+        "2": "Thinks a pharmacist's signature makes a fax valid"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-033": {
+      "revision": "b1381ca32ab8a2526a704e1a5cbf9ba897477daa86c4e2bdf4c684d224f5e835",
+      "novice": "knowledge",
+      "rule": "One has to know DEA's corresponding responsibility: the prescriber is responsible and the filling pharmacist shares it; the word dispensing otherwise pulls toward the pharmacist alone.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks store management shares the duty instead of the prescriber",
+        "2": "Thinks the prescriber's duty ends when the prescription is written",
+        "3": "Thinks a pharmacist may rely on the prescriber's judgment"
+      },
+      "defence": "The word \"dispensing\" points to the pharmacist alone, so one must know the rule holds the prescriber responsible too"
+    },
+    "MPJE-MED-034": {
+      "revision": "52316be22f8f51be7e618775017d2b5ccf205faaf16f7574cbba44690095dd03",
+      "novice": "knowledge",
+      "rule": "Must know the term corresponding responsibility.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the last professional before the patient has the main duty",
+        "2": "Thinks the prescriber passes authority to the pharmacist",
+        "3": "Borrows a word from negligence law for shared fault"
+      },
+      "defence": "All four adjectives fit the sentence, so the regulation's own term must be remembered"
+    },
+    "MPJE-MED-035": {
+      "revision": "21bea531386be61f39943a154bb66829f343e7f121b46c47876581faf8f47e71",
+      "novice": "knowledge",
+      "rule": "Must know a prescription cannot be used to obtain office stock.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Turns ethical advice against treating family into a DEA ban",
+        "1": "Thinks five refills is above the Schedule IV limit",
+        "3": "Thinks a controlled prescription is valid only in the patient's state"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-036": {
+      "revision": "45c58efeffd1ed3a6adb362beb544fa8a68105d75b0af74e510d386c6dfab5e6",
+      "novice": "knowledge",
+      "rule": "Must know methadone for opioid use disorder cannot be dispensed from a retail prescription.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a drug for opioid use disorder must itself be controlled and clinic-only",
+        "1": "Recalls the former special waiver for buprenorphine as a ban",
+        "2": "Thinks the combination product is stricter than buprenorphine alone"
+      },
+      "defence": "All four drugs treat opioid use disorder, so one must know the schedules and which one may not be prescribed for it"
+    },
+    "MPJE-MED-037": {
+      "revision": "6160250c013a419250e654055bf073d9bc7f56cc0e81f40f486da165729786bc",
+      "novice": "knowledge",
+      "rule": "Must know opioid use disorder prescribing is limited to Schedules III to V.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks methadone in Schedule II may be prescribed along with buprenorphine",
+        "2": "Thinks all schedules with accepted narcotics are open to prescribing",
+        "3": "Thinks buprenorphine's Schedule III is too strict for prescriptions"
+      },
+      "defence": "The options are overlapping schedule groups, so one must know where the prescribing line falls"
+    },
+    "MPJE-MED-038": {
+      "revision": "0856d8cdc05382613a743c545858d6c930d13534a3e25aac7e75875e47a1f325",
+      "novice": "knowledge",
+      "rule": "Must know GHB prescriptions must state the medical need.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a dose check by weight must be shown",
+        "2": "Thinks a recent examination date must be documented",
+        "3": "Thinks the risk of misuse requires a stated place of use"
+      },
+      "defence": "Each detail sounds like a sensible safeguard for a misused drug, so the specific requirement must be known"
+    },
+    "MPJE-MED-039": {
+      "revision": "833f57928c68db59107939b3fa7c2e8803fb733f5e39f496f608bba654bf319a",
+      "novice": "knowledge",
+      "rule": "Must know a prescription must be dated on the day signed, so postdating is not allowed.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a federal 14-day life applies to Schedule II prescriptions",
+        "1": "Treats the later date as a valid do-not-fill-before date",
+        "3": "Thinks an early signature is enough to make it valid"
+      },
+      "defence": "Yes and no both come with believable reasons, so one must know that dating is tied to the day of signing"
+    },
+    "MPJE-MED-040": {
+      "revision": "ddc72437df3651fa21b995491d30e517dfc27f87768df4ded47228929e8ec981",
+      "novice": "knowledge",
+      "rule": "Must know a faxed prescription needs a manual signature.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks no controlled prescription may be faxed at all",
+        "1": "Thinks an electronic signature is valid in every format",
+        "2": "Thinks the registration number makes up for the signature"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-041": {
+      "revision": "7811523a5a4882d312b3145309dd04bef83748fa6f933d6f4093adfe43e710e5",
+      "novice": "knowledge",
+      "rule": "Must know the 7 day limit for partially labeled institutional dispensing.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Uses the three-day limit from emergency narcotic treatment",
+        "2": "Uses a 14-day facility dispensing cycle",
+        "3": "Uses an ordinary monthly supply for a resident"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-042": {
+      "revision": "82e8e8670b2837c166c89d38ff292e9618727113aea2fb9d6505b30d2bbb9e27",
+      "novice": "knowledge",
+      "rule": "Must know a Medication Guide is required with every dispensing, including refills.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a reminder summary is enough after the first fill",
+        "2": "Thinks only new content has to be given again",
+        "3": "Confuses the patient's right to ask with the pharmacy's duty"
+      },
+      "defence": "Giving nothing or a summary looks practical for a repeat patient, so one must know the rule covers refills"
+    },
+    "MPJE-MED-043": {
+      "revision": "02d5e5cb5fdf3cabf8a76e8559da5c595261f30d0aea6f77d89194f6314147aa",
+      "novice": "knowledge",
+      "rule": "Must know the prescriber may direct that a guide be withheld.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the pharmacist may use professional judgment to hold it back",
+        "1": "Thinks the company that writes the guide controls who gets it",
+        "3": "Thinks a family member may decide for the patient"
+      },
+      "defence": "Each party has some role around the guide, so one must know who the FDA exemption names"
+    },
+    "MPJE-MED-044": {
+      "revision": "b3e459adfdbd22b4052e1402dabb3e39fc11bb426b41beed7894dc513ef6eff9",
+      "novice": "knowledge",
+      "rule": "Must know the oral contraceptive insert is repeated every 30 days in long-term care.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes the insert follows a weekly medication-cart exchange cycle",
+        "1": "Assumes it follows a 90-day supply, as with retail refills",
+        "2": "Thinks a twice-yearly reminder is enough once she has had the first insert"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-045": {
+      "revision": "531a086407d29df19a8d821b7b4e6ae1c6c3c49a447a8bfdb295bc8d50719889",
+      "novice": "knowledge",
+      "rule": "Must know the guide must still be given when the patient asks despite the prescriber's direction.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the prescriber's instruction stands until lifted",
+        "2": "Thinks oral counseling replaces the written guide",
+        "3": "Thinks the prescriber alone may answer her questions"
+      },
+      "defence": "The three wrong steps all respect the prescriber's instruction, so one must know that the patient's request overrides it"
+    },
+    "MPJE-MED-046": {
+      "revision": "002e0baa639215b6a5cc259350ab392bab1915826d76f00527b36940383eb45a",
+      "novice": "knowledge",
+      "rule": "Must know a statement on the vial cap is an accepted method while website, posting and reading aloud are not.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Treats the statement like a posted counseling notice that all patients can see",
+        "2": "Confuses oral counseling with distributing the written statement",
+        "3": "Thinks online availability counts as distributing it with each prescription"
+      },
+      "defence": "Needs to know that 209.11(b) names the preprinted vial cap; a sign or oral statement is a common way to satisfy other notice duties."
+    },
+    "MPJE-MED-047": {
+      "revision": "0fc049e473891b772a189e54d168ece9820340ba1ad0cb1ab97c1a0fedd7b4d0",
+      "novice": "knowledge",
+      "rule": "One has to know that the FDA side effects statement is required with refills as well as new prescriptions.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Borrows an annual schedule from privacy or counseling paperwork",
+        "1": "Believes only first fills carry patient information, as with many counseling rules",
+        "3": "Treats the statement as optional information given on request"
+      },
+      "defence": "Needs the rule that refills are covered too; many counseling duties apply to new prescriptions only, so the No options stay credible."
+    },
+    "MPJE-MED-048": {
+      "revision": "7cebbc68b0c8c59e42ad221605fec49c2948e400aa08faec659a68b9c228a1e5",
+      "novice": "knowledge",
+      "rule": "Must know only the prescriber or purchaser may request a non-child-resistant cap for one prescription.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a pharmacist's professional judgment can replace the purchaser's request",
+        "1": "Forgets the prescriber can direct it and gives that role to the pharmacist",
+        "2": "Assumes the pharmacist may decide for an elderly or arthritic patient"
+      },
+      "defence": "Needs to know the statute's two parties, prescriber and purchaser; the other pairs each combine one right party with the pharmacist."
+    },
+    "MPJE-MED-049": {
+      "revision": "55d02965883a41102e71566d06bb7a5a207d8f9d82025c510525f4ef8b922406",
+      "novice": "knowledge",
+      "rule": "One has to know that the packaging exemption covers sublingual nitroglycerin and not other sublingual tablets such as buprenorphine.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes addiction treatment tablets get easy access like emergency drugs",
+        "2": "Assumes any fast-dissolving bedtime tablet is exempt",
+        "3": "Generalizes the nitroglycerin exemption to every sublingual tablet"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-050": {
+      "revision": "f9c2a0c9c3228c563c5fc6bc62d2a0c902d181692162ffa782ed578feb833305",
+      "novice": "knowledge",
+      "rule": "Must know the prednisone exemption covers no more than 105 mg per package and tablet form.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Judges by the small tablet count and does not work out 120 mg",
+        "2": "Sees only seven tablets and misses that they total 140 mg",
+        "3": "Checks only the 50 mg total and forgets the exemption is for tablets"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-051": {
+      "revision": "c4376c1e108a1e12edf00716be66a0949ba6b874ac6b3cdf603eafb57a7a3d22",
+      "novice": "knowledge",
+      "rule": "Must know the federal counseling offer mandate is tied to Medicaid.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses Medicaid with Medicare, whose Part D plans run their own programs",
+        "1": "Assumes the federal law covers everyone because states later extended counseling",
+        "3": "Assumes a federal health system must be the target of a federal law"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-052": {
+      "revision": "7c43448bbadf4245ef6c8a1282a3cf00ae8ad020f2a2b28dbc3cb97c7c5ac09d",
+      "novice": "knowledge",
+      "rule": "Must know long-term care drug regimen review is monthly.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Mistakes frequent nursing or cart checks for the pharmacist's review",
+        "1": "Confuses it with quarterly resident assessments or committee meetings",
+        "2": "Assumes a stable resident needs only a half-yearly medication review"
+      },
+      "defence": "Needs the monthly interval in 483.45(c)(1); quarterly and weekly cycles also exist in long-term care work."
+    },
+    "MPJE-MED-053": {
+      "revision": "8269e3e8d492ebae250afb47f757ca2c093675e4a21fb82c340d82b30d3536ab",
+      "novice": "knowledge",
+      "rule": "Must know interchangeability is defined relative to the reference product.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes products related to one reference can all replace each other",
+        "2": "Applies therapeutic class substitution to any insulin of that type",
+        "3": "Assumes two interchangeables for one reference are interchangeable with each other"
+      },
+      "defence": "Needs the definition's single comparator; the interchangeable-to-interchangeable option is a very common misconception."
+    },
+    "MPJE-MED-054": {
+      "revision": "ec9ae9c7f85fd870c2a3489a4f393df37a75c0b69d54144ae11bf7a0fa376203",
+      "novice": "knowledge",
+      "rule": "One must know that therapeutic equivalence requires pharmaceutical equivalence (same salt or ester), so bioequivalent tablets with different salts are only pharmaceutical alternatives.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks equivalence is only judged between a generic and a brand",
+        "2": "Treats matching strength as enough for pharmaceutical equivalence",
+        "3": "Treats bioequivalence alone as the test for therapeutic equivalence"
+      },
+      "defence": "Needs the two-part definition and that salt identity belongs to it; bioequivalence sounds sufficient without it."
+    },
+    "MPJE-MED-055": {
+      "revision": "231a8ccba8de68f15f9d0a9c2dc29242caa68eab5cc1d93926c08947a1d4e60b",
+      "novice": "knowledge",
+      "rule": "Must know different dosage forms make pharmaceutical alternatives, not equivalents.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Sees equal strength and salt and overlooks the different dosage form",
+        "1": "Assumes the same drug and dose means the same therapeutic rating",
+        "3": "Uses the biological product term for any products that can be swapped"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-056": {
+      "revision": "01b59604c46ffd043edff769fc7ed2f6506f08ed90c3aaca6741caf206701203",
+      "novice": "knowledge",
+      "rule": "One has to know that pharmaceutical alternatives share the therapeutic moiety but may differ in salt, form or strength.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Imports the same-salt condition from pharmaceutical equivalents",
+        "1": "Imports the identical dosage form condition from pharmaceutical equivalents",
+        "2": "Imports the identical amount condition from pharmaceutical equivalents"
+      },
+      "defence": "Needs to separate alternatives from equivalents; each other option is a real condition of pharmaceutical equivalence."
+    },
+    "MPJE-MED-057": {
+      "revision": "53d1e6686a05f1e686fcca82e6002168dc4643c500328d1dc33df024b67d3284",
+      "novice": "knowledge",
+      "rule": "Must know the vaccine law's record list omits injection site.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Remembers charting guidance but not that the statute names the lot number",
+        "2": "Thinks the lot number alone identifies the vaccine so the maker is not listed",
+        "3": "Thinks only the pharmacist's name is needed, not an address"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-058": {
+      "revision": "b1493658a8e04a782777a4e323ab3b293b2bdb5350d5ceedb5c231ff44ca4e76",
+      "novice": "knowledge",
+      "rule": "Must know the federal record lists the administrator's name, address and title.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes the usual professional identifier, the license, is recorded",
+        "2": "Confuses the federal record with immunization training requirements",
+        "3": "Uses chart-initialing habits and billing identifiers"
+      },
+      "defence": "Needs the statute's own list; a license number is the more natural identifier for a pharmacist to expect."
+    },
+    "MPJE-MED-059": {
+      "revision": "b64288ef5887fc8a039355552fe60fd4a50fbf445267254942a2c062b03ebf4a",
+      "novice": "knowledge",
+      "rule": "One has to know that the telemedicine rule sets identity verification before filling, not merely before handing over the drug.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Applies the usual pickup ID check, which happens after filling",
+        "1": "Links identity checks with insurance claims, not with filling",
+        "3": "Thinks the initial supply is exempt and only refills need the check"
+      },
+      "defence": ""
+    },
+    "MPJE-MED-060": {
+      "revision": "46783978c49f9f2f85c1f54354226b71e1346279365ea3e2f2293b6fc841d1ee",
+      "novice": "knowledge",
+      "rule": "Must know a new prescription is needed after the 72 hour window.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks telling the prescriber, which is required, also extends the time",
+        "1": "Thinks recording the shortage on the prescription keeps it open",
+        "2": "Thinks a patient request turns it into a 30-day partial fill"
+      },
+      "defence": "The stem hides the 72-hour cutoff, so one must know it and that notifying the prescriber is not enough"
+    },
+    "MPJE-REG-001": {
+      "revision": "1852a89c1b06e3633d5207b5309a730447713261fdf42493d6f5e78bbac1d188",
+      "novice": "knowledge",
+      "rule": "Must know the replacement 222 needs a statement with the lost form's serial number and date.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks a copy of the lost form is enough to identify it",
+        "2": "Uses the drug loss report for a lost order form",
+        "3": "Thinks DEA must cancel the number before a new order"
+      },
+      "defence": "Needs the 1305.16(a) statement; Form 106 and a marked duplicate are credible steps after any DEA loss."
+    },
+    "MPJE-REG-002": {
+      "revision": "cbfdcc0758be32782d53a0e6a8ddb806ff7a2c837b20bdfe410b2590a7a3f2f7",
+      "novice": "knowledge",
+      "rule": "Must know the exact-count threshold is over 1,000 units.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks any ordinary 100-count bottle or larger needs an exact count",
+        "2": "Takes the common 500-count stock bottle as the threshold",
+        "3": "Thinks only very large bulk containers trigger the exact count"
+      },
+      "defence": "Needs the 1,000-unit figure; 100, 500 and 5,000 are all plausible container sizes."
+    },
+    "MPJE-REG-003": {
+      "revision": "9b06735d92d813f751a3d1ac1a8f95c92f7b98658e1c68eb7b969d5b3af73a2f",
+      "novice": "knowledge",
+      "rule": "Must know the red C goes in the lower right corner.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Remembers the letter but places it at the top of the page",
+        "1": "Thinks the stamp shows the actual schedule number",
+        "3": "Combines the schedule-number error with the wrong corner"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-004": {
+      "revision": "cbf4433c785bda73748ec1f07c9fe0cdfba8dd3958cace1893b3dd95f23bb77b",
+      "novice": "knowledge",
+      "rule": "Must know a 222 power of attorney is signed by registrant, appointee and two witnesses.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Forgets that the person receiving the power also signs",
+        "1": "Substitutes a notary for the two witnesses",
+        "2": "Treats it as an ordinary notarized power of attorney and omits the appointee"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-005": {
+      "revision": "fe9e1843e206fe3c95792e78f2b975c6cc6bbc81b463bcbcf8c971b44a780a92",
+      "novice": "knowledge",
+      "rule": "Must know the supplier reports in-transit losses.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks the intended recipient reports because the drugs were its order",
+        "2": "Thinks the party that physically lost it reports to DEA",
+        "3": "Thinks the maker tracks its product all the way to the pharmacy"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-006": {
+      "revision": "3785af8ecfb327f56e136b58881fd5c0412f2aabe1e21aafd841476129d4345e",
+      "novice": "knowledge",
+      "rule": "Must know Form 106 is due within 45 days.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Merges the form's deadline with the first written notice",
+        "2": "Confuses it with the 14-day notice for a transfer",
+        "3": "Assumes a one-month filing period"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-007": {
+      "revision": "6a850494ee6f02a2a72a078552360a1d77c96d92aa7046f2fd023130e57de348",
+      "novice": "knowledge",
+      "rule": "Must know the 5 percent rule to compute 2,000 units.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies 1 percent instead of 5 percent",
+        "1": "Applies 2.5 percent, half the real limit",
+        "3": "Applies 10 percent instead of 5 percent"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-008": {
+      "revision": "f27a71c0ac72b942433cb5384564dc1823dab784115ae2a84bf4c6d548b651a3",
+      "novice": "knowledge",
+      "rule": "Must know the general first-offense FDCA term is 1 year.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Splits the one- and three-year limits",
+        "1": "Uses the higher limit for intent or a repeat offense",
+        "2": "Assumes a typical five-year federal felony maximum"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-009": {
+      "revision": "5811acefa03b375c65c1cd83cb7d6c7779a76469cb10624278ef7f2ca5ec365b",
+      "novice": "knowledge",
+      "rule": "Must know the long-term care disposal deadline of 3 business days.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Confuses it with the one-business-day theft notice",
+        "2": "Allows a full working week, longer than the rule",
+        "3": "Allows two working weeks as for less urgent disposal"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-010": {
+      "revision": "b3dc07ba8863aefe9e96c7dcc2600bbe5681fe14b1eac9c26a89884fc4289a05",
+      "novice": "knowledge",
+      "rule": "Must know the inventory is biennial.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes the DEA inventory is annual",
+        "2": "Confuses the inventory with the 3-year registration cycle",
+        "3": "Assumes a five-year cycle from other record rules"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-011": {
+      "revision": "6ceee1ad44b1dc6655d143a9f54244a651bf42ffda84d888a4a1c8bcd2929fda",
+      "novice": "knowledge",
+      "rule": "One has to know that a new registrant with no stock records a zero initial inventory rather than counting the first delivery.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks an inventory needs actual stock and so waits for the delivery",
+        "1": "Confuses a receipt record with an inventory",
+        "3": "Thinks a new business gets a month to take its first count"
+      },
+      "defence": "Needs the rule that a zero record is itself the inventory; counting the first delivery is the intuitive reading."
+    },
+    "MPJE-REG-012": {
+      "revision": "f383b29e8c47fc9e74d918f6203084e9e481a005fdc716c5fa815fff84e71a20",
+      "novice": "knowledge",
+      "rule": "One has to know the DEA inventory must record whether it was taken at opening or close of business, not a clock hour.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Turns the opening or close entry into a start time",
+        "1": "Thinks the length of the count must be documented",
+        "2": "Thinks the date is enough because no hour is required"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-013": {
+      "revision": "57012068ff6ff54ce79fd1edacf099eeb6ad78b22a7affdf4b7216e5c8cc0f92",
+      "novice": "knowledge",
+      "rule": "Must know DEA does not require a pharmacy perpetual inventory.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks running records make the two-year count unnecessary",
+        "2": "Thinks a new pharmacy can wait for the first biennial count",
+        "3": "Thinks supplier invoices held elsewhere remove the need for receipt records"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-014": {
+      "revision": "10d0ffea2a47746ae404a75d97193ce69493229ddcb0aaee36b346d5c738b56d",
+      "novice": "knowledge",
+      "rule": "Must know DEA retention is 2 years.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses record retention with the 3-year registration period",
+        "2": "Uses a state board's or tax record's five-year period",
+        "3": "Uses a longer Medicare or tax-style retention period"
+      },
+      "defence": "Needs DEA's own 2-year figure; many states and payers use 3, 5 or 7 years or more."
+    },
+    "MPJE-REG-015": {
+      "revision": "fad979a56f5551cd10328cc47dcd3eb9cced0777f27ebdf8d470cdb8d7810590",
+      "novice": "knowledge",
+      "rule": "Must know paper Schedule II prescriptions need a separate file.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes the drugs with the strictest abuse risk share one file",
+        "1": "Thinks one controlled file is enough because it is apart from ordinary ones",
+        "3": "Extends the red-stamp option for Schedules III to V to Schedule II"
+      },
+      "defence": "Needs to know that the old three-file systems still isolate Schedule II, while the red mark applies to lower schedules."
+    },
+    "MPJE-REG-016": {
+      "revision": "d95f5168828d104a6a47eefaf97ccc5c4e417d122f9ad3083709ff9998282028",
+      "novice": "knowledge",
+      "rule": "Must know executed order forms and inventories cannot be kept centrally.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Pairs order forms correctly but treats invoices like them",
+        "1": "Keeps inventories local but thinks shipping papers must also stay",
+        "2": "Assumes delivery paperwork must stay where the drugs arrive"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-017": {
+      "revision": "f615a46908be349d107ef2892659af307e4e02dc4919103c2a464d0d5c553ddd",
+      "novice": "knowledge",
+      "rule": "Must know only Schedules III to V records may be mixed with business records if retrievable.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the dividing line is Schedule IV, not Schedule II",
+        "2": "Thinks only the least restricted schedule gets this freedom",
+        "3": "Thinks readily retrievable records are acceptable for every schedule"
+      },
+      "defence": "Needs the split between Schedule II and Schedules III to V; the all-schedules option reads just as naturally."
+    },
+    "MPJE-REG-018": {
+      "revision": "f7b10971fa901b9ec7adb3ccfd2701ba59343f391ea985173e4176f489e5bb66",
+      "novice": "knowledge",
+      "rule": "Must know Form 222 is valid for 60 days.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Borrows a short dispensing time limit for the form",
+        "2": "Uses a one-month limit as for other Schedule II deadlines",
+        "3": "Confuses it with the 45-day limit for DEA Form 106"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-019": {
+      "revision": "369ded296c0bff39b5193ea686ac9a2627abef17b1d496b9a37b5c33b7d53bb8",
+      "novice": "knowledge",
+      "rule": "Must know the original goes to the supplier and the purchaser keeps a copy.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the signed original must stay with the buyer as proof",
+        "1": "Thinks the original goes to DEA as on the old triplicate form's DEA copy",
+        "3": "Combines keeping the original with reporting orders to DEA"
+      },
+      "defence": "Needs the single-sheet procedure; the old triplicate form and usual habits make keeping the original sound right."
+    },
+    "MPJE-REG-020": {
+      "revision": "a0b8246afbc5436dc605ca1964f8471c16f40d26bcab31d6e04b82dc9228d46c",
+      "novice": "knowledge",
+      "rule": "Must know an altered Form 222 cannot be filled and needs a new form.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Uses the initialing practice for corrected prescriptions",
+        "1": "Thinks supplier confirmation can cure a clear correction",
+        "2": "Thinks a signed explanation makes the change valid"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-021": {
+      "revision": "08952d99738a755ba2aec95a9f4cb1486dd51824d497bb66f1ff6c95c90ddc38",
+      "novice": "knowledge",
+      "rule": "Must know stolen 222 forms go to the DEA Special Agent in Charge.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks the office that issues the forms receives the loss report",
+        "2": "Thinks the pharmacy's licensing board is the first contact",
+        "3": "Thinks warning the supplier satisfies the reporting duty"
+      },
+      "defence": "Needs the named DEA recipient; the registration section issues the forms, so it is a serious rival."
+    },
+    "MPJE-REG-022": {
+      "revision": "a8f1246ea4f02ed3210119ea7adb4dca775c848439a37555d635fb89334f28de",
+      "novice": "knowledge",
+      "rule": "One has to know that DEA registration is per physical location, so a second store is not covered by the first registration or an owner-wide one.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a nearby store under one owner shares the registration",
+        "2": "Thinks stores can be added as branches to one registration",
+        "3": "Thinks registration belongs to the owner, not to the place"
+      },
+      "defence": "Needs the location-based rule; owner-level or branch registration is how many business licenses work."
+    },
+    "MPJE-REG-023": {
+      "revision": "45561bcd2348bb0e672e782e24ee135267361b1c58587c2e7cac79900c2c137e",
+      "novice": "knowledge",
+      "rule": "One has to know a Form 222 goes to a single supplier but can list several drugs, giving three forms rather than six.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks one form can list several suppliers and items",
+        "1": "Counts one form for each drug, not for each supplier",
+        "3": "Counts a form for each drug and supplier pair"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-024": {
+      "revision": "0e87e28ccf4f7a6783cf9d7f4dfbaf74a83e446f473395d7c323709c083a8e03",
+      "novice": "knowledge",
+      "rule": "Must know which items may share an electronic Schedule II order.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the order system is limited to controlled drugs",
+        "1": "Thinks lower schedules need a separate controlled order",
+        "2": "Applies the Schedule I and II purpose of the paper form"
+      },
+      "defence": "Needs 1305.21(c); limiting the order to Schedule II drugs is the natural assumption from the paper form."
+    },
+    "MPJE-REG-025": {
+      "revision": "66e78f74f8729ec405af8922f4d144f00a89ed7c9297afc98d52a55d7ccda1f7",
+      "novice": "knowledge",
+      "rule": "Must know pharmacy DEA registration renews every 3 years.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses it with yearly self-certification or distributor registration",
+        "2": "Uses a shorter period that resembles the first-period assignment",
+        "3": "Confuses it with the two-year inventory or state license cycle"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-026": {
+      "revision": "aa2c1f43e72ad6711761fff05ff2e302c788c46d4c653894270fe5e87f761a71",
+      "novice": "knowledge",
+      "rule": "Must know oxycodone transfers between registrants use Form 222.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the transfer of stock with a destruction record",
+        "2": "Confuses stock leaving the pharmacy with a loss report",
+        "3": "Thinks the buyer proves its registration with the application form"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-027": {
+      "revision": "64e8cf7b32f8d88535d95f8b61b0ffc93db671439a28783890675c616e99a6a7",
+      "novice": "knowledge",
+      "rule": "Must know the advance notice period for a registration transfer is 14 days.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses a short business-day notice from another DEA rule",
+        "1": "Thinks one week's notice is enough for the transfer",
+        "3": "Uses a 10-day notice period from other filings"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-028": {
+      "revision": "995ce946ab6b236904dffb41cb359760190914b343b179e83a132d02d07c8762",
+      "novice": "knowledge",
+      "rule": "Must know theft needs written DEA field office notice within one business day.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Uses the 3-business-day period from long-term care disposal",
+        "1": "Thinks there is a week to investigate before notifying",
+        "2": "Confuses it with the 14-day transfer notice"
+      },
+      "defence": "Needs the one-business-day limit; learners who know the 45-day Form 106 period may accept a week or two."
+    },
+    "MPJE-REG-029": {
+      "revision": "5f47a68a3ad2deaea2cd9f51aa9aa12b542a23e6c125dc9a04c0ae9e616d558d",
+      "novice": "knowledge",
+      "rule": "Must know two of the registrant's employees may witness destruction.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks a DEA agent must attend any destruction",
+        "2": "Thinks the state must supply an independent witness",
+        "3": "Thinks independence requires witnesses from outside the pharmacy"
+      },
+      "defence": "Needs 1317.95(d)(2); requiring an outside or government witness sounds safer to someone who does not know it."
+    },
+    "MPJE-REG-030": {
+      "revision": "efc293603982c97ca76848648d1d5d28bd7937476ded66f987cde884fa8bec8d",
+      "novice": "knowledge",
+      "rule": "Must know DEA Form 41 is the destruction form.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the Schedule II order form with the destruction record",
+        "2": "Treats destroyed stock as a loss to be reported",
+        "3": "Confuses a registration application with a disposal record"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-031": {
+      "revision": "b426b3a7282997661c4a9d5e29d7ed26285813a1cdabf9d601f75683eae8f33c",
+      "novice": "knowledge",
+      "rule": "Must know wasted partial doses are recorded without Form 41.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Extends the stock destruction form to syringe waste",
+        "1": "Treats wasted drug as a loss that needs a report",
+        "3": "Thinks leftover drug from a given dose needs no accounting"
+      },
+      "defence": "Needs the wastage exception in 1304.21(e); using Form 41 for any destroyed morphine is a common belief."
+    },
+    "MPJE-REG-032": {
+      "revision": "13daaa815d6b5b82066d693ea3a11806f0f09b9eeb788bb5f7ae66aa164dde79",
+      "novice": "knowledge",
+      "rule": "Must know methadone is Schedule II and therefore needs an order form.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes buprenorphine shares methadone's schedule",
+        "1": "Thinks every codeine product is Schedule II",
+        "2": "Thinks an approved sodium oxybate product stays in Schedule I"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-033": {
+      "revision": "dd0cb27b64e15bcf638748aebabe68a4ad5c9fbc26b180df6ed3d0f0b43ac22d",
+      "novice": "knowledge",
+      "rule": "Must know the pharmacy modifies its DEA registration to become a collector.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the destruction form authorizes the receptacle",
+        "2": "Thinks taking drugs back makes the pharmacy a distributor",
+        "3": "Thinks a state take-back program supplies the authority"
+      },
+      "defence": "Needs 1317.40(a); a separate distributor registration or a state program is a reasonable guess."
+    },
+    "MPJE-REG-034": {
+      "revision": "2dcdc7ab0c6ee746e189ca79706ef2c1ceb12557bc93b2700c7524d8ccd43eb6",
+      "novice": "knowledge",
+      "rule": "One has to know that DEA forbids counting, sorting or inventorying drugs deposited in a collection receptacle.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks only DEA has authority to count returned drugs",
+        "2": "Extends the two-employee safeguard to counting",
+        "3": "Thinks good two-year records make the count proper"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-035": {
+      "revision": "e53b3cf7ffe0ee7f9c84a98db797db89596dc8fe39d527d20a4ae070a9da4506",
+      "novice": "knowledge",
+      "rule": "Must know only the ultimate user, not staff, may deposit drugs in the receptacle.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a technician may help since the bin is right there",
+        "1": "Thinks pharmacist-only handling applies as for stock",
+        "3": "Extends the two-employee rule for destruction to deposits"
+      },
+      "defence": "Needs the ban on transferring to staff; having a pharmacist take the drug seems more secure to a learner."
+    },
+    "MPJE-REG-036": {
+      "revision": "d23ee93831f0266d8dba25fb921e50f64f604398c94242c31902bdf50f4feada",
+      "novice": "knowledge",
+      "rule": "Must know consent may be withdrawn until the inspection ends.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks consent is fixed as soon as inspectors start",
+        "1": "Thinks a signed consent form is binding",
+        "2": "Thinks handing over records waives any later objection"
+      },
+      "defence": "Needs the 1316.08 right to withdraw during inspection; consent becoming final at signing or start is an easy assumption."
+    },
+    "MPJE-REG-037": {
+      "revision": "48a035d963f28d7f254f13cb3fa6c969196c8901a29d645e504cfb1112157fc8",
+      "novice": "knowledge",
+      "rule": "Must know FDA classifies every recall, including firm-initiated ones.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks FDA classifies only recalls it asked for",
+        "2": "Thinks the party starting the recall grades the hazard",
+        "3": "Thinks the firm proposes the class and FDA only signs off"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-038": {
+      "revision": "ef55dc44ea83f44f41b1b74a88434ffdeab581001a79df136923bb8348be1f44",
+      "novice": "knowledge",
+      "rule": "Must know the program petition must precede a civil suit above the threshold.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks liability must be tested against the manufacturer first",
+        "2": "Thinks negligence claims avoid the compensation program",
+        "3": "Thinks lasting harm allows a direct suit"
+      },
+      "defence": "Needs the petition-first rule; ordinary negligence law would make a careless pharmacist directly suable."
+    },
+    "MPJE-REG-039": {
+      "revision": "d00815683589f93783c5a31af0d48ed536ca3bc25df8addf0252234f3805c948",
+      "novice": "knowledge",
+      "rule": "Must know the compensation program threshold of 1,000 dollars.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks small claims up to a few thousand dollars are exempt",
+        "1": "Uses a common small-claims court ceiling",
+        "3": "Assumes only large claims need the federal program"
+      },
+      "defence": ""
+    },
+    "MPJE-REG-040": {
+      "revision": "683cb9d827070ed3dd11677943a9335855151b56e270a7b6d842a3ca2cc3e9cb",
+      "novice": "knowledge",
+      "rule": "Must know the intent-to-defraud FDCA maximum of 3 years.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Treats it as a minor offense with a short term",
+        "1": "Uses the basic limit that needs no intent",
+        "2": "Confuses it with the higher term for specific drug marketing offenses"
+      },
+      "defence": "Needs the figure in 333(a)(2); both 1 year and 10 years are real maximums elsewhere in the section."
+    },
+    "MPJE-OPS-001": {
+      "revision": "65aebe4bd445d89576fe1267657b104f30acb3d585ec1f4fe016c54f4960633e",
+      "novice": "knowledge",
+      "rule": "Must know the pharmacist checks with the originally intended pharmacy to avoid a duplicate fill.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Uses the usual call to the prescriber for prescription questions",
+        "2": "Thinks the vendor's log shows whether it was dispensed",
+        "3": "Thinks a failed controlled prescription must be cleared by DEA"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-002": {
+      "revision": "2ca2e5affc3116296310973fc3c88bd409db02779a8ff666b11dfb3e0953b68e",
+      "novice": "knowledge",
+      "rule": "Must know the daily refill printout is due within 72 hours.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a daily printout must arrive the same day",
+        "2": "Thinks a daily report is due by the next day",
+        "3": "Uses a two-day limit, shorter than the rule's three days"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-003": {
+      "revision": "82dba4f40b0f99805f403d5eebec2cb2bf10ccb5338c2667ff3358e5d6d3e6e2",
+      "novice": "knowledge",
+      "rule": "Must know central-fill labels carry the retail pharmacy's name and address.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the pharmacy that filled it must be named",
+        "1": "Knows the prescriber's name is on the label and adds an address",
+        "3": "Thinks the label must trace the product to its maker"
+      },
+      "defence": "Needs 1306.24(b); naming the pharmacy that did the filling is the straightforward guess."
+    },
+    "MPJE-OPS-004": {
+      "revision": "355b1df91790bc35f7a05c027d3af8bd501466743cf50f2387ee0d186764c4a8",
+      "novice": "knowledge",
+      "rule": "Must know the daily limit of 3.6 grams.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Invents a daily figure between the daily and monthly limits",
+        "1": "Uses the 30-day limit for mail or mobile sales",
+        "2": "Uses the 30-day retail purchase limit as the daily one"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-005": {
+      "revision": "a5e2e6bb091142369a52fc60eba1321f023cf23aa54cc131b7aacc3925dee9ae",
+      "novice": "knowledge",
+      "rule": "Must know the single-package logbook exemption is 60 mg.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses a child's dose as the cutoff",
+        "2": "Uses the strength of one ordinary tablet as the cutoff",
+        "3": "Uses the strength of one extended-release tablet as the cutoff"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-006": {
+      "revision": "c41ae861de57a5b21a99c5a3fd13166f0eb7f40389b6d489864f098ec09097a4",
+      "novice": "knowledge",
+      "rule": "Must know the 240 mL per 48 hours limit.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the 8-ounce limit that applies to opium products",
+        "2": "Adds the opium and nonopium limits together",
+        "3": "Uses a pint stock bottle or doubles the opium limit"
+      },
+      "defence": "Needs to know which of the two limits is for nonopium products; 240 mL is the real opium limit."
+    },
+    "MPJE-OPS-007": {
+      "revision": "9a98193baaaa449d6bf16178122f1f6c4e9504fc4263409898d9a36bce9c87fc",
+      "novice": "knowledge",
+      "rule": "Must know acetaminophen with codeine tablets are Schedule III.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the schedule of codeine by itself",
+        "1": "Groups it with tramadol and other milder pain drugs",
+        "3": "Confuses the tablet with codeine cough syrup"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-008": {
+      "revision": "289f7fcdb6eff2c03fa3dfa9ad60a2dffdb3b1a1ba350d56d00096a2b4a20a3a",
+      "novice": "knowledge",
+      "rule": "Must know DEA allows dispersal through noncontrolled stock as the alternative to locking.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks staff-only access behind the counter is enough",
+        "1": "Thinks an alarm replaces the locked cabinet",
+        "2": "Thinks video surveillance replaces the locked cabinet"
+      },
+      "defence": "Needs the dispersal exception; alarms and cameras sound more secure than spreading Schedule II stock around."
+    },
+    "MPJE-OPS-009": {
+      "revision": "48d85443fe8c58b049c1db0685b422ec0d9f8c4ebe33db134b61a246763c3975",
+      "novice": "knowledge",
+      "rule": "Must know the EPA creditable window is less than one year past expiry.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Assumes credit lapses soon after expiration",
+        "2": "Assumes a half-year return window from a supplier policy",
+        "3": "Overstates the window beyond one year"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-010": {
+      "revision": "800c35fc00046d99892fd3bfd93591f6d93483433bb14b5394118c7bc6498d0f",
+      "novice": "knowledge",
+      "rule": "Must know the one business day report for electronic record tampering.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Uses the three-business-day long-term care limit",
+        "2": "Assumes two working weeks to investigate first",
+        "3": "Uses the 15-day period from pseudoephedrine loss reports"
+      },
+      "defence": "Needs the 1311.215(c) deadline; the longer periods allow for the investigation a learner expects."
+    },
+    "MPJE-OPS-011": {
+      "revision": "683308ec4f7d89ee3dc2550ff200e0659accdeb1277406d470737bff08ed0eb7",
+      "novice": "knowledge",
+      "rule": "Must know whether an electronic prescription altered in transmission is void despite a phone correction.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks confirming who the patient is cures the error",
+        "1": "Thinks an address is a detail the prescriber can fix by phone",
+        "3": "Thinks only drug, strength and dose changes matter"
+      },
+      "defence": "Needs both that the address is required content and that alteration voids it; correcting an address by phone is accepted in other cases."
+    },
+    "MPJE-OPS-012": {
+      "revision": "956b462ce56585460f5ec538622573b537c5ea591fe1826e2c6177ef576b2ea6",
+      "novice": "knowledge",
+      "rule": "One has to know Part D permits computer-generated fax only for temporary transmission failure, not for an office lacking e-prescribing software.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the exception is for offices with no e-prescribing system",
+        "1": "Thinks fax is a general fallback for any prescriber",
+        "2": "Thinks fax was abolished with no exception at all"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-013": {
+      "revision": "252fe98006a655f5d7c56e04d1651568a0ca2292bad46567a815111ef6ada7d8",
+      "novice": "knowledge",
+      "rule": "Must know a signed log book is the permitted alternative to the printout.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks stored data proves the refill entries without a signature",
+        "2": "Thinks labels document each refill well enough",
+        "3": "Knows a signature is needed but thinks weekly is enough"
+      },
+      "defence": "Needs the named alternative in 1306.22(f)(3); a signed weekly report has the signature that a learner looks for."
+    },
+    "MPJE-OPS-014": {
+      "revision": "120cd32966fa86950f66505424154bb4bd9fe6d50837454f25845cf3f14fa3a0",
+      "novice": "knowledge",
+      "rule": "Must know the log book is signed each day.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a weekly review of refills is enough",
+        "2": "Thinks sign-off follows monthly record closing",
+        "3": "Confuses signing with the 72-hour printout delivery limit"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-015": {
+      "revision": "83e71174efe9faabd2de93aad81d417439340059207b3480eea8b481cfe6a0da",
+      "novice": "knowledge",
+      "rule": "Must know CENTRAL FILL is written on the face of the original prescription.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the back, where transfers and refills are often noted",
+        "1": "Thinks the note goes on the copy sent to central fill",
+        "3": "Combines the back-of-form habit with the wrong document"
+      },
+      "defence": "Needs the words face and original from 1306.27; refill and transfer notes make the back a natural choice."
+    },
+    "MPJE-OPS-016": {
+      "revision": "2fd55a3ee34790bc9dc2f3eac03b7427462796951d8dd003581d074cdddfcda1",
+      "novice": "knowledge",
+      "rule": "One has to know that oxycodone is Schedule II and that central fill may not prepare an emergency oral Schedule II prescription.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks oral orders for any controlled drug are barred at central fill",
+        "1": "Thinks Schedule II drugs can never be centrally filled",
+        "2": "Thinks controlled drugs in general are outside central fill"
+      },
+      "defence": "Needs oxycodone's schedule and that the bar is tied to oral Schedule II orders; signed oxycodone looks just as suspect."
+    },
+    "MPJE-OPS-017": {
+      "revision": "20a72ca3cbeb06c32cd8be97081d812af49dc0068e61b437e028e79699bb4bfc",
+      "novice": "knowledge",
+      "rule": "Must know the label carries a unique identifier for the central fill pharmacy.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks both pharmacies must be named in full",
+        "2": "Thinks patients need a direct number for the filling pharmacy",
+        "3": "Thinks the filling pharmacist's initials identify the site"
+      },
+      "defence": "Needs to know the identifier replaces a name and address, which is the fuller and safer-sounding choice."
+    },
+    "MPJE-OPS-018": {
+      "revision": "bde01aded7abb6ae90e58f051f97f22efefef6b8925f206968ccec494072b794",
+      "novice": "knowledge",
+      "rule": "Must know common ownership removes the need for a central fill contract.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Overgeneralizes and forgets that separate owners need a contract",
+        "2": "Thinks a written contract is always needed, even in one chain",
+        "3": "Thinks DEA approves central fill contracts in advance"
+      },
+      "defence": "Needs the either-or test of contract or common owner; a contract kept by both is good practice and tempting."
+    },
+    "MPJE-OPS-019": {
+      "revision": "fed050bdaa5d5bf102dca8f19c1214a1f792c20989a67d298d2f03219bbf821c",
+      "novice": "knowledge",
+      "rule": "Must know only a single package of 60 mg or less is exempt.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Remembers the single-package part but not the 60 mg cap",
+        "1": "Adds the packages to 60 mg and misses that it must be one package",
+        "3": "Applies the 60 mg cap to each package separately"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-020": {
+      "revision": "06173e127364950ab4508cdd3acf2a1f42113c02f324bbc5ea1e5129f8656151",
+      "novice": "knowledge",
+      "rule": "Must know the pharmacy needs a separate registration at the nursing home.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the pharmacy's own registration follows its machine",
+        "1": "Thinks the supplier of the stock covers the machine",
+        "2": "Thinks the site where drugs are kept must register itself"
+      },
+      "defence": "Needs both who registers and where; the nursing home as holder or the existing registration are credible."
+    },
+    "MPJE-OPS-021": {
+      "revision": "a5480fdbd37e7a92647c4bb8bb7efbdd68fd1e73fb1791de6246e5d5136160fa",
+      "novice": "knowledge",
+      "rule": "Must know the 3.6 gram daily limit to subtract 2.4.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Starts from a 3-gram daily limit and gets 0.6",
+        "2": "Repeats the amount already sold as if it were what remains",
+        "3": "Gives the whole daily limit without subtracting the morning sale"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-022": {
+      "revision": "28cecb6fcbcd54b7fe3917ae2ecf05067c44db70f56e29b535e0135bbbec8e50",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day retail limit of 9 grams.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the daily sales limit for the 30-day period",
+        "2": "Picks a figure between the daily and 30-day limits",
+        "3": "Uses the 30-day limit for mail-order or mobile vendor sales"
+      },
+      "defence": "Needs to match 9 grams with 30-day retail purchases; 3.6 and 7.5 are real limits in the same rules."
+    },
+    "MPJE-OPS-023": {
+      "revision": "911dcd74dbd2e5e2a1809ed1e4ad011e5620ee4e611401f9ca573731f7a5a81b",
+      "novice": "knowledge",
+      "rule": "Must know the 9 gram 30 day limit to subtract 7.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Subtracts from an 8-gram limit instead of 9",
+        "1": "Subtracts from a 10-gram limit instead of 9",
+        "3": "Subtracts from a mistaken 12-gram limit"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-024": {
+      "revision": "d0302de7408f11c7563c5409c0155fd3d7fee8723c401814a080b5df6b837bd5",
+      "novice": "knowledge",
+      "rule": "Must know the logbook entry retention of 2 years.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks it follows the yearly self-certification cycle",
+        "1": "Thinks theft-prone products need a longer record than DEA drugs",
+        "2": "Borrows the six-year period from privacy records"
+      },
+      "defence": "Needs the logbook's own two-year period; the longer choices resemble other health record rules."
+    },
+    "MPJE-OPS-025": {
+      "revision": "5144bf7a5a5409dff7555b9792554f6361ba454ea313be42a556f2bc27cd4e4e",
+      "novice": "knowledge",
+      "rule": "Must know self-certification renews yearly.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks certification is checked twice a year",
+        "2": "Uses the middle of the first-period range as the renewal cycle",
+        "3": "Uses the two-year record or inventory interval"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-026": {
+      "revision": "994a9ee64525ad9f3701282acfec7d927397fa343820ea4e310d8cdff2730d42",
+      "novice": "knowledge",
+      "rule": "One has to know that self-certification is made for each place of business, not per chain, state or seller.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks certification follows state licensing",
+        "2": "Thinks one corporate filing covers all stores",
+        "3": "Confuses the store's certification with training of each seller"
+      },
+      "defence": "Needs the place-of-business rule; one filing per chain or per trained seller is a believable scheme."
+    },
+    "MPJE-OPS-027": {
+      "revision": "6790072e0df4c436a8cdbc6cda78ae22c1469f36d5512d7992e0b4cbe4d96960",
+      "novice": "knowledge",
+      "rule": "Must know the written listed-chemical loss report is due in 15 days.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes a very short written follow-up to the oral report",
+        "1": "Assumes a one-month filing period",
+        "3": "Uses the DEA Form 106 deadline for controlled substances"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-028": {
+      "revision": "9a28a365badb3f6c68ed2fa0b63dd2e467093e8093672eda3c15ba9338fcadb2",
+      "novice": "knowledge",
+      "rule": "Must know a locked cabinet may be in a customer area, as an alternative to behind the counter.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Adds a line-of-sight condition from collection receptacle rules",
+        "1": "Reads behind the counter literally and misses the cabinet provision",
+        "2": "Thinks these products need vault-like storage"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-029": {
+      "revision": "a51cf39df49b3097a692e7e1ed48ba2d6c4a110f0e1f106d4a395275bbc513b9",
+      "novice": "knowledge",
+      "rule": "Must know the codeine over-the-counter limit runs over 48 hours.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the limit resets after 24 hours",
+        "2": "Counts 72 hours or skips two full days",
+        "3": "Thinks the limit is weekly"
+      },
+      "defence": "Needs the 48-hour period from 1306.26(b); a daily, three-day or weekly limit gives each other time."
+    },
+    "MPJE-OPS-030": {
+      "revision": "a1f76b9a4ea2546a55c7f5d07fefc30d96206f5c6292149079da00fe83eb465d",
+      "novice": "knowledge",
+      "rule": "Must know a nonpharmacist may take payment after the pharmacist completes the professional sale.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks supervision allows a clerk to make the sale",
+        "2": "Thinks Schedule V status removes the pharmacist requirement",
+        "3": "Overextends the pharmacist-only rule to payment"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-031": {
+      "revision": "d41e26a7bc827590858e91f6924f79adc0810509b6e7034e10844fb30cbfa0c2",
+      "novice": "knowledge",
+      "rule": "Must know Schedule V nonprescription sales go in a bound record book.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses it with the log for pseudoephedrine sales",
+        "1": "Thinks Schedule V sales go with prescriptions although there is none",
+        "3": "Thinks any paper register is enough, bound or not"
+      },
+      "defence": "Needs the word bound and that this is a separate book; the pseudoephedrine log is a familiar rival for cough and cold sales."
+    },
+    "MPJE-OPS-032": {
+      "revision": "c7a54fc8ebe6324d2d1f21a451156f13a620add6d048ead529d3d246224b3ba4",
+      "novice": "knowledge",
+      "rule": "Must know the Schedule III ceiling of 90 mg per dosage unit.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes the common tablet strength as the legal limit",
+        "1": "Takes the strongest common tablet strength as the limit",
+        "2": "Guesses a round figure short of the legal limit"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-033": {
+      "revision": "57e7b2dfd8bc10292a5790be6cfaf9aa6d1bce47ed8d2c771088e61726536c37",
+      "novice": "knowledge",
+      "rule": "Must know the Schedule V codeine ceiling of 200 mg per 100 mL.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses the limit for dihydrocodeine, ethylmorphine or opium",
+        "2": "Overestimates the limit by adding neighboring limits",
+        "3": "Uses a round upper figure, unaware of the 200 mg cap"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-034": {
+      "revision": "3a25e5b313663d64e721128569ebca7328f7fa7881eebc69daae218df601ab75",
+      "novice": "knowledge",
+      "rule": "Must know the Schedule V codeine limit of 200 mg per 100 mL, which 8 mg per 5 mL is within.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Places every codeine combination with the tablets in Schedule III",
+        "2": "Thinks a mild prescription cough drug sits in Schedule IV",
+        "3": "Thinks a weak cough syrup is outside the schedules"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-035": {
+      "revision": "2b919c15d7666d0b026eae3c753183aac414aa5afece4f2ac8eef668efe9458e",
+      "novice": "knowledge",
+      "rule": "Must know approved GHB products are Schedule III.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Uses the schedule of GHB that is not an approved product",
+        "1": "Thinks strict distribution means Schedule II",
+        "3": "Groups it with other sleep medicines in Schedule IV"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-036": {
+      "revision": "6373e0f476037e7ab56ac3f4131ac8f92ba1651af17e07d350e74e1a8da6cf2f",
+      "novice": "knowledge",
+      "rule": "Must know which schedules may be dispersed in noncontrolled stock (II to V).",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks Schedule II always has to be locked up",
+        "1": "Thinks Schedule II and III both have to be locked up",
+        "2": "Thinks only the lowest-risk schedule may be dispersed"
+      },
+      "defence": "Needs to know Schedule II is included; the belief that Schedule II must be locked is widespread."
+    },
+    "MPJE-OPS-037": {
+      "revision": "cfae9e744b27bc17a2ea9c942c23f147978fe723e0f9ee2c5f3bd9917adbb0f3",
+      "novice": "knowledge",
+      "rule": "Must know samples may go only to hospital or health care entity pharmacies on a prescriber request.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks any licensed community pharmacy may hold samples",
+        "2": "Thinks a pharmacy that ships drugs may take samples by mail",
+        "3": "Thinks bulk handling makes central fill an authorized recipient"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-038": {
+      "revision": "3deec682bddfbdd924e10b64ef05c4268b1ed710dd5b31faae623bd63780a684",
+      "novice": "knowledge",
+      "rule": "Must know samples require a prescriber's written request.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the receiving pharmacist makes the request",
+        "2": "Confuses samples with a Schedule II order",
+        "3": "Thinks formulary committee approval authorizes samples"
+      },
+      "defence": "Needs who must make the request; the pharmacist who will receive the samples is the obvious candidate."
+    },
+    "MPJE-OPS-039": {
+      "revision": "1a435f5cc20998f49ec09abfa9de81606e10a79ec74ab43d9d0e6ade019d23de",
+      "novice": "knowledge",
+      "rule": "Must know the EPA pharmaceutical rule allows one year of accumulation.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the 90-day limit for large quantity generators",
+        "1": "Uses the 180-day limit for small quantity generators",
+        "3": "Uses the 270-day limit for long-distance shipping by small generators"
+      },
+      "defence": ""
+    },
+    "MPJE-OPS-040": {
+      "revision": "ebf3aa434c91ef484e8056f1d33579f789bc3fb232ace4b9f80ca9665a528e0a",
+      "novice": "knowledge",
+      "rule": "Must know only undispensed drugs less than a year past expiry are potentially creditable.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Overlooks that 13 months passes the one-year limit",
+        "1": "Thinks an unexpired date outweighs having been dispensed",
+        "2": "Checks only the expiration date and ignores dispensing"
+      },
+      "defence": ""
+    }
+  }
+}

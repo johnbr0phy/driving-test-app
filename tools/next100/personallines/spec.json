@@ -1,0 +1,251 @@
+{
+  "id": "personallines",
+  "stateCode": "PERSONALLINES",
+  "idBase": "auto",
+  "slug": "/personal-lines-insurance",
+  "landingPath": "/personal-lines-insurance-practice-test",
+  "bankFile": "data/personal-lines-insurance-questions.json",
+  "sourcesDir": "tools/next100/personallines",
+  "name": "Personal Lines Insurance Practice Test",
+  "shortName": "Personal Lines Insurance",
+  "examLabel": "personal lines insurance exam",
+  "fullName": "Personal Lines Insurance producer license exam (general portion)",
+  "questionIdPrefix": "PLINS-",
+  "icon": "umbrella",
+  "passPct": 70,
+  "blueprintComment": "Personal lines producer exams are set by each state. Weights follow the Ohio Personal Lines outline, Series 11-43 (PSI bulletin with remote testing ended 3/13/2026; checked 2026-12-22): 100 questions, 2 hours, 70% to pass; insurance regulation 10%, general insurance 10%, property and casualty basics 17%, dwelling ('14) 10%, homeowners ('22) 23%, auto (personal auto '18) 23%, other coverages 7%. State regulation is left out and the other 90% scaled to 50 by largest remainder: 5.56, 9.44, 5.56, 12.78, 12.78, 3.89, giving 6, 9, 5, 13, 13, 4. General and dwelling tie; general takes the question because it also holds the federal rules the outline lists under regulation (1.3). The Indiana outline (100 questions, 100 minutes) covers the same topics.",
+  "categories": [
+    {
+      "key": "plinsGeneral",
+      "label": "General Insurance & Federal Rules",
+      "perTest": 6,
+      "segment": "GEN"
+    },
+    {
+      "key": "plinsBasics",
+      "label": "Property & Casualty Basics",
+      "perTest": 9,
+      "segment": "BAS"
+    },
+    {
+      "key": "plinsDwelling",
+      "label": "Dwelling Policies",
+      "perTest": 5,
+      "segment": "DWL"
+    },
+    {
+      "key": "plinsHome",
+      "label": "Homeowners Policies",
+      "perTest": 13,
+      "segment": "HOM"
+    },
+    {
+      "key": "plinsAuto",
+      "label": "Personal Auto Policy",
+      "perTest": 13,
+      "segment": "AUT"
+    },
+    {
+      "key": "plinsOther",
+      "label": "Flood, Umbrella & Other Coverages",
+      "perTest": 4,
+      "segment": "OTH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Insurance Basics & Policy Provisions",
+      "categories": [
+        "plinsGeneral",
+        "plinsBasics"
+      ]
+    },
+    {
+      "name": "Homeowners Policies",
+      "categories": [
+        "plinsHome"
+      ]
+    },
+    {
+      "name": "Personal Auto Policy",
+      "categories": [
+        "plinsAuto"
+      ]
+    },
+    {
+      "name": "Dwelling, Flood & Umbrella",
+      "categories": [
+        "plinsDwelling",
+        "plinsOther"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your personal lines progress and track every question you miss",
+    "trainingSub": "Four sets that follow the general sections of the state personal lines outlines, from insurance basics to homeowners, auto, dwelling, flood and umbrella coverage. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions weighted like a state personal lines outline, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Insurance Basics & Policy Provisions.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your personal lines exam."
+    ],
+    "sourceLine": "Based on state personal lines exam outlines, standard ISO policy forms and federal law. Original questions; your state's own laws are not included."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 255,
+    "saturation": 14,
+    "lightness": 12,
+    "comment": "Personal Lines Insurance theme: midnight slate"
+  },
+  "mascot": "pnc",
+  "catalog": {
+    "blurb": "Practice for the general portion of the personal lines insurance producer exam: homeowners, dwelling and personal auto policies, NFIP flood coverage, umbrella liability, policy provisions and insurance basics, with no commercial lines and no single state's law.",
+    "org": "State insurance departments · PSI, Pearson VUE and Prometric",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "personal lines insurance producer exam general portion national personal lines pre-licensing iso ho-3 pp 00 01 dp-3 series 11-43",
+    "searchCases": [
+      [
+        "personal lines insurance practice test",
+        "US"
+      ],
+      [
+        "personal lines insurance producer exam",
+        "US"
+      ]
+    ],
+    "related": [
+      "pnc",
+      "txpersonal",
+      "flpersonal"
+    ]
+  },
+  "shareCard": {
+    "description": "Homeowners, personal auto, dwelling, flood and umbrella questions for the personal lines producer exam."
+  },
+  "teacherLed": "a personal lines pre-licensing program",
+  "facts": {
+    "answer": "The personal lines exam is a state license exam for producers who sell home, auto and other noncommercial insurance to individuals and families. Each state sets its own exam, with a general portion on policies and insurance principles and a part on that state's law. Ohio's exam, for example, has 100 questions, a 2-hour limit and a minimum passing score of 70%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "Varies by state; 100 in Ohio, Indiana and Alabama"
+      },
+      {
+        "label": "Time",
+        "value": "Varies by state; 2 hours in Ohio and Alabama, 1 hour 40 minutes in Indiana"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Set by each state; 70% in Ohio and Alabama"
+      }
+    ],
+    "basedOn": "the Ohio PSI bulletin, the Indiana personal lines content outline and the University of Alabama testing page, checked December 2026",
+    "source": {
+      "name": "PSI: Ohio Insurance License Examination bulletin",
+      "url": "https://test-takers.psiexams.com/api/content/bulletin/5493"
+    }
+  },
+  "landing": {
+    "title": "Free Personal Lines Insurance Practice Test 2026 - Producer Exam Prep",
+    "metaDescription": "Personal lines insurance practice: 200 original questions on homeowners, personal auto, dwelling, flood and umbrella policies and provisions. Start free.",
+    "description": "Practice for the general portion of the personal lines insurance producer exam: 200 original questions on homeowners, dwelling and personal auto policies, NFIP flood insurance, umbrella liability, policy provisions, negligence, contract law and federal rules. Four 50-question tests weighted like a state personal lines outline, with a 70% pass mark and an explanation on every question.",
+    "keywords": "personal lines insurance practice test, personal lines producer exam, personal lines practice exam 2026, homeowners insurance exam questions, personal auto policy practice questions, HO-3 practice questions, dwelling policy exam questions",
+    "currency": "USD",
+    "subtitle": "200 personal lines questions with a 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 personal lines insurance practice questions",
+      "4 practice tests of 50 questions with a 70% pass mark",
+      "Tests weighted like a state personal lines outline",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Insurance Basics & Policy Provisions to Dwelling, Flood & Umbrella. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the general sections of a state personal lines outline, with a 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on State Personal Lines Outlines",
+    "blueprintIntro": "Each state publishes its own outline, but the general topics are much the same. The practice tests here use the weights of Ohio's Series 11-43 outline without its state regulation section. Homeowners and auto carry the most questions. Your state's own laws are not covered, so study those from your state's outline.",
+    "contentAreas": [
+      {
+        "name": "General insurance",
+        "weight": "10%"
+      },
+      {
+        "name": "Property and casualty insurance basics",
+        "weight": "17%"
+      },
+      {
+        "name": "Dwelling policy",
+        "weight": "10%"
+      },
+      {
+        "name": "Homeowners policy",
+        "weight": "23%"
+      },
+      {
+        "name": "Auto insurance",
+        "weight": "23%"
+      },
+      {
+        "name": "Other coverages and options",
+        "weight": "7%"
+      },
+      {
+        "name": "Insurance regulation (state law not covered here)",
+        "weight": "10%"
+      }
+    ],
+    "studyHeading": "How to Pass the Personal Lines Exam",
+    "studyTips": [
+      {
+        "title": "Compare the property forms side by side",
+        "body": "Put HO-3, HO-4, HO-5 and HO-8 next to DP-1 and DP-3. For each one, know whether the building and the belongings are insured for named or open perils, and how losses are paid."
+      },
+      {
+        "title": "Know the auto policy part by part",
+        "body": "Learn who is insured under Parts A, B, C and D, since the answer changes from part to part. Then learn the exclusions together with their exceptions."
+      },
+      {
+        "title": "Study the numbers in groups",
+        "body": "Put the day counts together, such as proof of loss, appraisal and cancellation notice. Then do the same with percentages and dollar limits, and note which policy edition each one comes from."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book. After each test, drill the questions you missed, and study your state's own insurance law from its outline."
+      }
+    ],
+    "faqHeading": "Personal Lines Insurance Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is a personal lines insurance license?",
+        "a": "It lets a producer sell property and casualty insurance to individuals and families for noncommercial purposes, such as homeowners, renters, personal auto and umbrella policies. A full property and casualty license also covers commercial insurance."
+      },
+      {
+        "q": "How many questions are on the personal lines exam?",
+        "a": "It depends on your state. The Ohio, Indiana and Alabama exams each have 100 questions, and Indiana notes that unscored trial questions may be added. Check the candidate bulletin for your state before you book."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "Each state sets its own passing score. Ohio and Alabama both use 70%, and the practice tests here use 70% too."
+      },
+      {
+        "q": "Does this practice test cover my state's insurance law?",
+        "a": "No. It covers the general portion: policies, provisions, insurance principles and federal rules. Every state adds questions on its own laws, such as licensing, minimum auto limits and cancellation notice, so study those from your state's outline."
+      },
+      {
+        "q": "Which policy forms are the questions based on?",
+        "a": "Standard ISO forms: the homeowners, dwelling and personal auto policies that state outlines name. Where a dollar limit changed between editions, the question says which edition it means. States and insurers can change these forms, so your own policy may differ."
+      },
+      {
+        "q": "Are these the real personal lines exam questions?",
+        "a": "No. State exam questions are confidential. Every question here is written by Tigertest from published outlines, standard policy forms and federal law. Tigertest is not affiliated with any state insurance department, PSI, Pearson VUE or Prometric."
+      }
+    ],
+    "ctaHeading": "Ready for Your Personal Lines License?",
+    "ctaText": "Start for free. No account required. 200 questions across the general sections of the outline.",
+    "teachClass": "a personal lines pre-licensing class",
+    "teachWhat": "outline sections"
+  }
+}

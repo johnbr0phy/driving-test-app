@@ -11611,6 +11611,20 @@
     --brand-gradient-to: 165 40% 96%;
   }
 
+  /* MPJE pharmacy law theme: near-black plum */
+  [data-theme="mpje"] {
+    --brand: 330 76% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 330 40% 96%;
+    --brand-hover: 330 76% 5%;
+    --brand-dark: 330 76% 5%;
+    --brand-darker: 330 71% 4%;
+    --brand-muted: 330 30% 68%;
+    --brand-border: 330 30% 80%;
+    --brand-border-light: 330 25% 90%;
+    --brand-gradient-to: 320 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11657,6 +11671,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="mpje"] {
+    --brand: 330 76% 49.2%;
+    --brand-hover: 330 76% 41.2%;
+    --brand-light: 330 40% 13%;
+    --brand-gradient-to: 320 40% 11%;
+    --brand-border-light: 330 25% 24%;
+    --brand-border: 330 30% 34%;
+    --brand-muted: 330 30% 45%;
+    --brand-dark: 330 76% 65%;
+    --brand-darker: 330 71% 78%;
   }
 
   .dark [data-theme="onmortgage"] {

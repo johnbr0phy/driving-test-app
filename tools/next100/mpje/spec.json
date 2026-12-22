@@ -1,0 +1,234 @@
+{
+  "id": "mpje",
+  "stateCode": "MPJE",
+  "idBase": "auto",
+  "slug": "/mpje",
+  "landingPath": "/mpje-practice-test",
+  "bankFile": "data/mpje-questions.json",
+  "sourcesDir": "tools/next100/mpje",
+  "name": "MPJE Practice Test",
+  "shortName": "MPJE",
+  "examLabel": "MPJE",
+  "fullName": "Multistate Pharmacy Jurisprudence Examination (MPJE), federal law",
+  "questionIdPrefix": "MPJE-",
+  "icon": "pill",
+  "passPct": 75,
+  "blueprintComment": "NABP MPJE Content Outline released June 10, 2026, in force March 1, 2027 (nabp.pharmacy, checked 2026-12-22): Pharmacy and Pharmacist Practice 30%, Medication Use Process 30%, Regulatory Authority and Legal Obligations 20%, Pharmacy Operations 20% of about 100 scored questions; the Uniform MPJE outline has the same domains and weights. Scaled to 50: 15, 15, 10, 10. Federal law only. Pass mark: scaled 75 on a 0 to 100 scale, not a percentage.",
+  "categories": [
+    {
+      "key": "mpjePractice",
+      "label": "Pharmacy & Pharmacist Practice",
+      "perTest": 15,
+      "segment": "PRA"
+    },
+    {
+      "key": "mpjeMedicationUse",
+      "label": "Medication Use Process",
+      "perTest": 15,
+      "segment": "MED"
+    },
+    {
+      "key": "mpjeRegulatory",
+      "label": "Regulatory Authority & Legal Obligations",
+      "perTest": 10,
+      "segment": "REG"
+    },
+    {
+      "key": "mpjeOperations",
+      "label": "Pharmacy Operations",
+      "perTest": 10,
+      "segment": "OPS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Compounding, Supply Chain & Privacy",
+      "categories": [
+        "mpjePractice"
+      ]
+    },
+    {
+      "name": "Prescriptions, Refills & Labels",
+      "categories": [
+        "mpjeMedicationUse"
+      ]
+    },
+    {
+      "name": "DEA Records, Orders & Inspections",
+      "categories": [
+        "mpjeRegulatory"
+      ]
+    },
+    {
+      "name": "E-Prescribing, OTC Sales & Security",
+      "categories": [
+        "mpjeOperations"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your MPJE progress and track every question you miss",
+    "trainingSub": "Four sets that follow the four domains of NABP's MPJE Content Outline, from compounding law and prescriptions to DEA records and pharmacy security. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 federal pharmacy law questions in the MPJE's domain proportions",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Compounding, Supply Chain & Privacy.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Now add your own state's pharmacy law."
+    ],
+    "sourceLine": "Based on NABP's MPJE Content Outline and current federal law. Original questions; your state's pharmacy rules are also tested on the real exam and can be stricter."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 330,
+    "saturation": 76,
+    "lightness": 8,
+    "comment": "MPJE pharmacy law theme: near-black plum"
+  },
+  "mascot": "ptcb",
+  "catalog": {
+    "blurb": "Practice for the MPJE, NABP's pharmacy jurisprudence exam: federal rules on prescriptions, controlled substance records and order forms, compounding, drug supply chain security, patient privacy, electronic prescribing and pseudoephedrine sales, weighted like the four domains of the NABP outline.",
+    "org": "NABP · MPJE Content Outline (from March 1, 2027)",
+    "group": "Healthcare certification exams",
+    "aliases": "mpje umpje uniform mpje pre-mpje nabp mpje multistate pharmacy jurisprudence examination multistate pharmacy jurisprudence exam",
+    "searchCases": [
+      [
+        "mpje",
+        "US"
+      ],
+      [
+        "umpje",
+        "US"
+      ],
+      [
+        "multistate pharmacy jurisprudence examination",
+        "US"
+      ]
+    ],
+    "related": [
+      "naplex",
+      "ptcb",
+      "excpt"
+    ]
+  },
+  "teacherLed": "a pharmacy law course or MPJE review program",
+  "facts": {
+    "answer": "The MPJE (Multistate Pharmacy Jurisprudence Examination) is NABP's pharmacy law exam, used by state boards of pharmacy to license pharmacists. It has 120 questions in 2.5 hours, of which 100 are scored, and a scaled score of 75 passes. It tests federal and state law together; this practice test covers the federal part.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "120 (100 scored, 20 unscored pretest)"
+      },
+      {
+        "label": "Time",
+        "value": "2.5 hours"
+      },
+      {
+        "label": "Passing score",
+        "value": "Scaled 75 on a 0 to 100 scale (not a percentage)"
+      },
+      {
+        "label": "Outline",
+        "value": "New MPJE Content Outline from March 1, 2027"
+      },
+      {
+        "label": "This practice test",
+        "value": "Federal pharmacy law; state rules are not included"
+      }
+    ],
+    "basedOn": "NABP's MPJE Content Outline (in force March 1, 2027) and current federal statutes and regulations, checked December 2026",
+    "source": {
+      "name": "NABP: MPJE Content Outline",
+      "url": "https://nabp.pharmacy/news/blog/mpje-content-outline/"
+    }
+  },
+  "landing": {
+    "title": "Free MPJE Practice Test 2026 - Federal Pharmacy Law Questions",
+    "metaDescription": "MPJE practice: 200 original federal pharmacy law questions on prescriptions, DEA records, compounding, HIPAA and pharmacy operations. Start free.",
+    "description": "Practice for the Multistate Pharmacy Jurisprudence Examination (MPJE): 200 original questions on the federal law every state exam builds on, split over the four domains of the NABP outline in force from March 1, 2027. Four 50-question tests cover prescriptions and refills, controlled substance records and order forms, compounding, drug supply chain security, patient privacy, electronic prescribing and pseudoephedrine sales, with an explanation on every question.",
+    "keywords": "MPJE practice test, MPJE practice questions, MPJE 2027, UMPJE practice test, uniform MPJE, pharmacy jurisprudence exam questions, federal pharmacy law questions, MPJE content outline",
+    "currency": "USD",
+    "subtitle": "200 federal pharmacy law questions weighted like the MPJE outline. Free to start, no account needed.",
+    "featureList": [
+      "200 MPJE practice questions on federal pharmacy law",
+      "4 practice tests of 50 questions",
+      "Tests weighted like the four domains of the NABP outline",
+      "4 training sets by domain",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets, one for each domain of the MPJE outline, from Compounding, Supply Chain & Privacy to E-Prescribing, OTC Sales & Security. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests with the outline's split: 15 questions each on pharmacist practice and medication use, 10 each on regulatory obligations and pharmacy operations.",
+    "blueprintHeading": "Built on the NABP MPJE Content Outline",
+    "blueprintIntro": "NABP replaces the older MPJE Competency Statements with a new Content Outline on March 1, 2027. It has four domains, and the Uniform MPJE uses the same four with the same weights. The practice tests keep that split in 50 questions.",
+    "contentAreas": [
+      {
+        "name": "1. Pharmacy and Pharmacist Practice",
+        "weight": "30%"
+      },
+      {
+        "name": "2. Medication Use Process",
+        "weight": "30%"
+      },
+      {
+        "name": "3. Regulatory Authority and Legal Obligations",
+        "weight": "20%"
+      },
+      {
+        "name": "4. Pharmacy Operations",
+        "weight": "20%"
+      }
+    ],
+    "studyHeading": "How to Prepare for the MPJE",
+    "studyTips": [
+      {
+        "title": "Learn the federal baseline first",
+        "body": "Refill limits, partial fills, order forms, inventories and record retention come from federal law and apply in every state. Get those numbers firm, then note each place where your state is stricter."
+      },
+      {
+        "title": "Sort the rules by schedule",
+        "body": "Many questions turn on whether a drug is in Schedule II or in Schedules III to V. For each rule on faxes, refills, transfers, partial fills and filing, ask what changes between the two groups."
+      },
+      {
+        "title": "Add your state's law",
+        "body": "The real exam does not tell you whether a question is about federal or state law, and you answer by the law of the state where you want a license. Read your board of pharmacy's practice act and rules alongside these questions."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by domain. After each test, drill the questions you missed and retrain your weakest domain before the next one."
+      }
+    ],
+    "faqHeading": "MPJE Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the MPJE?",
+        "a": "NABP lists 120 computer-based questions in 2.5 hours. 100 of them count toward your score and 20 are unscored pretest questions mixed in with the rest."
+      },
+      {
+        "q": "What score do you need to pass the MPJE?",
+        "a": "A scaled score of 75 on a scale of 0 to 100. A scaled 75 is not the same as answering 75% of the questions correctly. The 75% line on the practice tests here is only a target to aim for."
+      },
+      {
+        "q": "Does this practice test cover my state's law?",
+        "a": "No. It covers federal pharmacy law, which every state's exam builds on. Not in this practice test: your own state's rules, such as technician ratios, continuing education, state schedules and shorter controlled substance limits. Study those from your board of pharmacy."
+      },
+      {
+        "q": "What changes on the MPJE in March 2027?",
+        "a": "For exams given on or after March 1, 2027, NABP uses a new Content Outline with four domains: Pharmacy and Pharmacist Practice 30%, Medication Use Process 30%, Regulatory Authority and Legal Obligations 20%, and Pharmacy Operations 20%. Exams through February 28, 2027 follow the older Competency Statements."
+      },
+      {
+        "q": "What is the Uniform MPJE?",
+        "a": "The Uniform MPJE (UMPJE) is a version launched in 2026 whose questions are the same in every state that uses it. Its outline has the same four domains and weights as the new MPJE outline. Your board of pharmacy decides which exam you take."
+      },
+      {
+        "q": "Are these real MPJE questions?",
+        "a": "No. Every question is written by Tigertest from the published outline and from federal statutes and regulations. Tigertest is not affiliated with NABP, and nothing here is legal advice."
+      }
+    ],
+    "ctaHeading": "Ready to Practice for the MPJE?",
+    "ctaText": "Start for free. No account required. 200 questions across all four domains of the outline.",
+    "teachClass": "a pharmacy law class",
+    "teachWhat": "pharmacy law topics"
+  }
+}

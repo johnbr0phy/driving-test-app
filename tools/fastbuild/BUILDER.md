@@ -75,8 +75,7 @@ fact to the quote (Dec 21 2026, fortianalyzer: 4 facts cut). The quote runs thro
 carries the answer and holds every detail the fact adds (how often, the second party, the format,
 what happens next), each condition, each list item and each strength or order word ("main", "best",
 "cannot", "first": a sequence fact needs the step before or after in the quote). Check the fact against it clause by clause: a quote that stops short, or starts after
-the condition, gets the fact cut (Dec 22 2026: uscgab, dp700, awsdop, faaatp, faacfii, dp600,
-sc401, uscgoiler, huvadasz, 28 cuts). It becomes the evidence of every
+the condition, gets the fact cut (Dec 22 2026: 10 exams, about 30 cuts; last huvadasz, mpje). It becomes the evidence of every
 question on that fact. Check with `check_facts.py <dir> --evidence` and
 `python3 -I tools/fastbuild/review.py quotes tools/next100/<id>`, which opens each page. A page it
 cannot open cannot support a fact: find the rule on another official page.
@@ -115,9 +114,8 @@ what words mean. Mix the types.
    whose every item is sensible, visible damage that takes gear out of service, a ban on something
    plainly unfit, and the cautious step itself (discard it, change it): test the limit that triggers it. In licence and
    civics exams, so do the considerate or humane act, an obvious ban and what any resident knows
-   (parliament passes laws); test who yields, the distance, the exception (Dec 6 to 10 2026,
-   28 exams; Dec 22 2026: uscgoiler 22 of 40 cuts, sc401 14 of 25, huvadasz 17 of 32, mostly
-   chapter-summary lists, the cautious step and names).
+   (parliament passes laws); test who yields, the distance, the exception (Dec 6 to 22 2026,
+   about 30 exams; last huvadasz, 17 of 32 cuts, and mpje, 14 of 26).
 2. **The candidate uses it on the job or in the real exam.** Not a regulation, clause, part or
    unit number, a course code, an appendix letter, an accreditation date or a document's history,
    nor the exam's own admin: admission forms, certificates, appeals, the practical part's pass
@@ -131,7 +129,7 @@ what words mean. Mix the types.
    choices that bind an authority, warden, school, registrar, prescriber, doctor or court, nor another
    role's duty (hunt organiser, reserve analyst, adjuster; air traffic control, the operator or the master in a pilot or seaman exam: faaatp, uscgab, faacfii (what a controller must issue or may not exceed); in an analyst or user exam the
    administrator's CLI, tenant and system settings, profiles and licences: fortianalyzer, dp600), nor rules for a class the licence does
-   not cover (Dec 7 to 10 2026, 17 exams; last flcam, huhorgasz, huvadasz, coa, cpo, cosmoinstructor).
+   not cover (Dec 7 to 22 2026, 18 exams; last huvadasz, cosmoinstructor, mpje).
    A professional or expert exam tests choices between workable designs under two or more
    constraints, not recall from the tier below (awssap, awsdop, faaatp); set its `caseShareMin` to 0.6 or more in
    `topics.json`. `check_facts.py` counts a case only when the stem names a person; where stems
@@ -258,7 +256,10 @@ then three wrong options of the same shape and length.
   conditions, check each direction word against the page, never call one of two methods the rule.
 - **Stems** 12 to 18 words median, no made-up scenario around a plain fact, no stacked qualifiers.
   When the real exam is built on cases (clinical exams), 60% or more are short cases whose details
-  decide the answer, median 16 to 20 words; set `caseShareMin` in `topics.json`.
+  decide the answer, median 16 to 20 words; set `caseShareMin` in `topics.json`. A median over
+  20 defers any exam, and `check_bank.py` does not fail on it: run
+  `python3 -I tools/check_stem_length.py <bankFile>` after the write and each fix round, and trim
+  before the reads, never a condition the key needs (Dec 22 2026, mpje: median 22).
 - **Options** are bare noun or verb phrases (20 to 35 chars average; facts 1 to 3 words). Under a
   quarter may start with The/A/An.
 - **Key length spread**: over the whole bank the key is the longest, second, third and shortest

@@ -1006,7 +1006,7 @@
           "quote": "Within ten (10) business days after each deposit is due under the sales contract, the Licensee’s broker shall make written request to the title company or attorney to provide written verification of receipt of the deposit"
         },
         {
-          "claim": "No request is needed when the seller chose the holder.",
+          "claim": "No request is needed when the seller or seller's agent nominated the holder in writing.",
           "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
           "edition": "Florida Real Estate Commission law book, 2022",
           "locator": "Rule 61J2-14.008(2)(b)",
@@ -1015,9 +1015,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e1ea0813cf0167649274ea4390bdd8c6b1213b52ab7e3803d75a9e499b6f05df",
+        "revision": "6fd180fd5bd3277939f57250cbf195f9063d4d886388c30bc5935e87ec45e182",
         "reviewer": "reader-realestatebroker-fl",
-        "reason": "Rule 61J2-14.008(2)(b) gives ten business days after the deposit is due for the written verification request. The exception for a holder nominated by the seller is ruled out in the stem; 1, 3 and 5 days are other or invented periods.",
+        "reason": "Rule 61J2-14.008(2)(b), read in the commission law book and matched against the current rule text (last amended 6-21-10), gives the broker ten business days after each deposit is due to make the written request to the title company. The stem removes the only exception by saying neither the seller nor the seller's agent nominated the holder. One day is the associate's delivery deadline in 61J2-14.009, three days is the 'immediately' deposit deadline in 61J2-14.008(3), and five days appears nowhere in the rule. The second ten-day period, for reporting to the seller's side, is the same number and does not create a competing answer. Both explanation sentences restate the two quoted clauses.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2199,7 +2199,7 @@
       "author": "builder-realestatebroker-fl",
       "citations": [
         {
-          "claim": "Notice is due within 30 days and a day before closing.",
+          "claim": "The commission notice is due within 30 days and a day before closing.",
           "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
           "edition": "2026 Florida Statutes",
           "locator": "Section 475.705(3)",
@@ -2215,9 +2215,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ad8a75a0b861ede77f8744a837d93f518546b2f2a7163adcb4ed324a5122aa5d",
+        "revision": "5f8e7fc6a3d3d4284301b2bd81c4cce4245ba33a91b0c8c17fda8320522c3716",
         "reviewer": "reader-realestatebroker-fl",
-        "reason": "475.705(3) calls for the notice within 30 days after the commission is earned and at least 1 day before closing. With closing months away the 30 days control; 90 days is the leasing rule in 475.807.",
+        "reason": "Section 475.705(3) requires a broker enforcing a commercial sales commission lien to deliver the commission notice to the owner within 30 days after the commission is earned and at least 1 day before closing. The stem puts closing months away, so the 30-day limit is the one that controls. The late-delivery exception in 475.705(4) needs a contract made without the broker's knowledge, which the stem does not suggest. Ninety days is the 475.807(1)(a) limit for recording a leasing lien notice, five days is the owner's time to dispute the claim after closing in the notice form, and 45 days is not a delivery period in this part. Both explanation sentences are in the quoted passages.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2763,14 +2763,14 @@
       "author": "builder-realestatebroker-fl",
       "citations": [
         {
-          "claim": "The nonrecurring tax is 2 mills.",
+          "claim": "The nonrecurring tax is 2 mills on debt secured by Florida real property.",
           "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter199/All",
           "edition": "2026 Florida Statutes",
           "locator": "Section 199.133(1)",
-          "quote": "A one-time nonrecurring tax of 2 mills is hereby imposed on each dollar of the just valuation of all notes, bonds, and other obligations for payment of money which are secured by mortgage"
+          "quote": "A one-time nonrecurring tax of 2 mills is hereby imposed on each dollar of the just valuation of all notes, bonds, and other obligations for payment of money which are secured by mortgage, deed of trust, or other lien upon real property situated in this state."
         },
         {
-          "claim": "Assuming a taxed debt adds no tax.",
+          "claim": "Assuming a taxed debt adds no tax if the amount owed is unchanged.",
           "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter199/All",
           "edition": "2026 Florida Statutes",
           "locator": "Section 199.145(3)",
@@ -2792,9 +2792,9 @@
         }
       ],
       "review": {
-        "revision": "e457b370075b6dad76fce7411a88e387b518f88f3288cadeaec29b82fe7c475e",
+        "revision": "22cc7ccc701a8e911acf862b949766981806b171cb291c61e5d44e4e18918e1a",
         "reviewer": "reader-realestatebroker-fl",
-        "reason": "199.133(1) taxes new secured debt at 2 mills: $60,000 x 0.002 = $120. The assumed mortgage is recorded, and 199.135 makes the tax payable at recording, so 199.145(3) adds nothing. The rest tax the assumed debt or use the 35-cent rate.",
+        "reason": "Section 199.133(1) taxes each dollar of an obligation secured by Florida real property at 2 mills, and 199.145(3) adds no tax on an assumption when the tax was already paid and the debt is unchanged, which the stem states. Only the $60,000 obligation is taxed: 60,000 x 0.002 = 120, recomputed exactly. $320 taxes 160,000 at 2 mills, $210 is 60,000 at the 35 cents per $100 documentary stamp rate, and $560 is 160,000 at that rate, so none answers a question about the intangible tax. The refinancing and future advance rules in 199.143 and 199.145(4) are not triggered by a separate new mortgage. The explanation's rate, product and assumption rule are all in the quotes.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -3037,14 +3037,14 @@
           "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter197/All",
           "edition": "2026 Florida Statutes",
           "locator": "Section 197.122(1)",
-          "quote": "All taxes imposed pursuant to the State Constitution and laws of this state shall be a first lien, superior to all other liens, on any property against which the taxes have been assessed and shall continue in full force from January 1 of the year the taxes were levied until discharged by payment"
+          "quote": "All taxes imposed pursuant to the State Constitution and laws of this state shall be a first lien, superior to all other liens, on any property against which the taxes have been assessed and shall continue in full force from January 1 of the year the taxes were levied until discharged by payment or until barred under chapter 95."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "406eef56349fce2e215cb7f185ac5b12878d2c0de2c2a1f5f4e45f63934c4c4a",
+        "revision": "2874fa7698bbea14664f87556d0bf5447a5d68edd1d999fae23d9964a3385522",
         "reviewer": "reader-realestatebroker-fl",
-        "reason": "197.122(1) makes property taxes a first lien from January 1 of the year levied. A May closing does not move that date, and November 1 and April 1 relate to payment and delinquency.",
+        "reason": "Section 197.122(1) of the 2026 statutes makes property taxes a first lien in force from January 1 of the year they were levied. The stem asks about that year's tax, so a May closing falls after the lien has already begun and has no effect on its date. April 1 in the same subsection is the date by which taxes must be paid in the following year, not when the lien starts; November 1 is when taxes become due and payable under 197.333, not when the lien starts. The explanation restates the quoted sentence, and its remark about the closing date follows because the statute ties the lien only to January 1.",
         "math": "none",
         "official": true,
         "question": true,

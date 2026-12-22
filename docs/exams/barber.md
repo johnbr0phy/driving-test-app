@@ -43,3 +43,7 @@
 - `barber-in` (`/barber/in/dashboard`, landing `/barber-practice-test/indiana`): state `BARBER_IN`, block 10305250, prefix `BARBERIN-`, pass at 75%. Follows Indiana's own outline in the [PSI Indiana bulletin](../barber-state-sources/in.md) (effective May 27, 2025): 100 general and 10 state questions plus 10 unscored, in 120 minutes. 22 questions are adapted from the national bank and 88 were written for this version. On July 20, 2026 the board discussed moving to the PSI national exam; no adoption was found by December 22, 2026, so recheck the outline at each change scan.
 
 All of these versions offer four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/barber/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py barber`. Sources checked for national questions that these forms reuse are in `tools/barber/sources.md`.
+
+## New Jersey Barber Theory Examination
+
+- `barber-nj` (`/barber/nj/dashboard`, landing `/barber-practice-test/new-jersey`): state `BARBER_NJ`, block 10377900, prefix `BARBERNJ-`, pass at 75% (N.J.A.C. 13:28-1.2). The exam has 105 scored plus 10 unscored questions in 120 minutes, developed by NIC and given by Prometric. The practice exam follows the [bulletin effective December 1, 2026](../barber-state-sources/nj.md): scientific concepts 35, implements and equipment 10, hair care services 40, facial hair and skin care 15, state law 5. The practical test is omitted.

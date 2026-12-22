@@ -7602,6 +7602,220 @@
       "heroLead": "Study by topic or take a 110-question practice exam. The real theory test allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 110 questions",
       "note": "New Jersey Cosmetologist-Hair Stylist, NIC theory bulletin effective December 1, 2026: 110 scored plus 10 unscored in 120 minutes, pass at 75% (N.J.A.C. 13:28-1.2). Practice matches the scored topic counts and omits unscored items and the practical test. Not the beautician exam. 10 shared items and 100 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "idBase": 10072900,
+      "examLabel": "Minnesota Cosmetologist Written Exams",
+      "fullName": "Minnesota cosmetologist written exams",
+      "total": 190,
+      "general": 20,
+      "passPct": 75,
+      "blueprint": {
+        "mnSafety": 25,
+        "mnClients": 4,
+        "mnAnatomy": 8,
+        "mnShampoo": 5,
+        "mnStyling": 7,
+        "mnCutting": 12,
+        "mnColor": 12,
+        "mnTexture": 11,
+        "mnEsthetics": 8,
+        "mnNails": 8,
+        "mnGeneral": 4,
+        "mnLicensing": 8,
+        "mnPractice": 14,
+        "mnEnforcement": 4,
+        "mnpSafety": 9,
+        "mnpShampoo": 7,
+        "mnpStyling": 6,
+        "mnpColor": 8,
+        "mnpWaving": 4,
+        "mnpRelaxing": 4,
+        "mnpCutting": 8,
+        "mnpSkin": 5,
+        "mnpRemoval": 3,
+        "mnpNails": 4,
+        "mnpEnhance": 2
+      },
+      "categoryLabels": {
+        "mnSafety": "Safety and Infection Control",
+        "mnClients": "Client Services",
+        "mnAnatomy": "Hair, Skin and Nail Anatomy",
+        "mnShampoo": "Shampooing and Scalp Care",
+        "mnStyling": "Hairstyling",
+        "mnCutting": "Haircutting",
+        "mnColor": "Haircoloring",
+        "mnTexture": "Chemical Texture",
+        "mnEsthetics": "Skin Care",
+        "mnNails": "Nail Care",
+        "mnGeneral": "Minnesota Board and Scope",
+        "mnLicensing": "Minnesota Licensing",
+        "mnPractice": "Minnesota Salon Practice",
+        "mnEnforcement": "Minnesota Enforcement",
+        "mnpSafety": "Practical: Safety",
+        "mnpShampoo": "Practical: Shampoo and Analysis",
+        "mnpStyling": "Practical: Styling",
+        "mnpColor": "Practical: Haircolor",
+        "mnpWaving": "Practical: Permanent Waving",
+        "mnpRelaxing": "Practical: Relaxing",
+        "mnpCutting": "Practical: Haircutting",
+        "mnpSkin": "Practical: Facials and Makeup",
+        "mnpRemoval": "Practical: Hair Removal",
+        "mnpNails": "Practical: Manicure and Pedicure",
+        "mnpEnhance": "Practical: Nail Enhancements"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the December 2026 PSI Minnesota cosmetology bulletin and Minnesota law and rules. Independent practice, unaffiliated with PSI or the Minnesota Board of Cosmetology.",
+      "passLine": "Each of the three exams requires 75%.",
+      "trainingCovers": "safety, hair, haircolor, texture, skin, nails and Minnesota law",
+      "setNames": {
+        "1": "Minnesota Law",
+        "2": "Safety, Clients & Anatomy",
+        "3": "Shampoo, Styling & Cutting",
+        "4": "Haircolor, Perms & Relaxers",
+        "5": "Skin Care & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "mnGeneral",
+          "mnLicensing",
+          "mnPractice",
+          "mnEnforcement"
+        ],
+        "2": [
+          "mnSafety",
+          "mnpSafety",
+          "mnClients",
+          "mnAnatomy"
+        ],
+        "3": [
+          "mnShampoo",
+          "mnpShampoo",
+          "mnStyling",
+          "mnpStyling",
+          "mnCutting",
+          "mnpCutting"
+        ],
+        "4": [
+          "mnColor",
+          "mnpColor",
+          "mnTexture",
+          "mnpWaving",
+          "mnpRelaxing"
+        ],
+        "5": [
+          "mnEsthetics",
+          "mnpSkin",
+          "mnpRemoval",
+          "mnNails",
+          "mnpNails",
+          "mnpEnhance"
+        ]
+      },
+      "heroLead": "Practice General Theory, State and Written Practical separately, with 100, 30 and 60 questions, or take all three together.",
+      "testsHeading": "Combined practice with 190 questions",
+      "note": "Minnesota Cosmetologist, PSI bulletin effective 12/15/2026. General Theory 100 scored in 2 hours, State 30 in 1 hour, Written Practical 60 in 2 hours, 75% on each. Practice omits the 20 unscored items. 20 adapted national items and 170 new items. Dashboard: five training sets (30, 46, 45, 39 and 30 questions), three short tests, three papers and the combined test, twelve steps.",
+      "statePapers": [
+        {
+          "label": "General Theory",
+          "minutes": 120,
+          "categories": [
+            "mnSafety",
+            "mnClients",
+            "mnAnatomy",
+            "mnShampoo",
+            "mnStyling",
+            "mnCutting",
+            "mnColor",
+            "mnTexture",
+            "mnEsthetics",
+            "mnNails"
+          ]
+        },
+        {
+          "label": "State Exam",
+          "minutes": 60,
+          "categories": [
+            "mnGeneral",
+            "mnLicensing",
+            "mnPractice",
+            "mnEnforcement"
+          ]
+        },
+        {
+          "label": "Written Practical",
+          "minutes": 120,
+          "categories": [
+            "mnpSafety",
+            "mnpShampoo",
+            "mnpStyling",
+            "mnpColor",
+            "mnpWaving",
+            "mnpRelaxing",
+            "mnpCutting",
+            "mnpSkin",
+            "mnpRemoval",
+            "mnpNails",
+            "mnpEnhance"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 12574050,
+      "examLabel": "Kentucky Cosmetology Theory",
+      "fullName": "Kentucky cosmetology theory exam",
+      "total": 100,
+      "general": 42,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 19,
+        "psiStyle": 2,
+        "psiCut": 3,
+        "psiColor": 10,
+        "psiTexture": 12,
+        "psiSkin": 4,
+        "psiLash": 4,
+        "psiRemove": 8,
+        "psiNails": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the September 2026 PSI Kentucky Cosmetology Test Taker Guide and the Kentucky Board of Cosmetology rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Consultation, Cutting & Styling",
+        "3": "Haircoloring & Chemical Texture",
+        "4": "Skin, Lashes, Hair Removal & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiCut",
+          "psiStyle"
+        ],
+        "3": [
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiSkin",
+          "psiLash",
+          "psiRemove",
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Kentucky Cosmetology, PSI National Master Cosmetology theory, Kentucky test taker guide V1.3 effective 9/8/2026, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts and omits unscored items. 42 shared items and 58 items written for this form, 27 of them on Kentucky rules or statutes. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
     }
   ],
   "esthetician": [
@@ -7967,6 +8181,103 @@
         "vaEstFacials": "Skin Analysis, Facials and Equipment",
         "vaEstServices": "Makeup, Hair Removal and Other Services"
       }
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 12654750,
+      "examLabel": "New Jersey Skin Care Theory Exam",
+      "fullName": "New Jersey Skin Care Theory Examination",
+      "total": 105,
+      "general": 53,
+      "passPct": 75,
+      "blueprint": {
+        "njEstLaw": 5,
+        "njEstInfection": 14,
+        "njEstScience": 41,
+        "njEstFacials": 27,
+        "njEstServices": 18
+      },
+      "categoryLabels": {
+        "njEstLaw": "New Jersey State Law",
+        "njEstInfection": "Infection Control and Safety",
+        "njEstScience": "Skin Science",
+        "njEstFacials": "Facials and Skin Analysis",
+        "njEstServices": "Makeup and Hair Removal"
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Based on the New Jersey State Board of Cosmetology and Hairstyling rules (N.J.A.C. 13:28) and the New Jersey Skin Care Theory Examination bulletin effective December 1, 2026. Independent practice, unaffiliated with the Board, NIC or Prometric.",
+      "trainingCovers": "New Jersey law, infection control, skin science, facials, makeup and hair removal",
+      "setNames": {
+        "1": "New Jersey State Law",
+        "2": "Scientific Concepts",
+        "3": "Facials & Skin Analysis",
+        "4": "Makeup & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "njEstLaw"
+        ],
+        "2": [
+          "njEstInfection",
+          "njEstScience"
+        ],
+        "3": [
+          "njEstFacials"
+        ],
+        "4": [
+          "njEstServices"
+        ]
+      },
+      "heroLead": "105 scored questions cover scientific concepts, skin care services and New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 105 questions",
+      "note": "New Jersey Skin Care Theory Examination for the skin care specialist license, Candidate Information Bulletin effective December 1, 2026: 115 items, 10 unscored, 120 minutes. N.J.A.C. 13:28-1.2 sets 75 percent on the theory portion. Practice matches the 105 scored section counts (Scientific Concepts 55, Skin Care and Services 45, New Jersey State Law 5); the split inside the first two sections is ours, as the bulletin prints none. 53 national items and 52 items written for this form. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 10936950,
+      "examLabel": "Kentucky Esthetician Theory",
+      "fullName": "Kentucky esthetician theory exam",
+      "total": 75,
+      "general": 25,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 14,
+        "psiSkin": 13,
+        "psiMakeup": 2,
+        "psiLash": 5,
+        "psiRemove": 11
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the September 2026 PSI Kentucky Esthetician Test Taker Guide and the Kentucky Board of Cosmetology infection control regulation. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Skin Analysis",
+        "3": "Skin Care & Makeup",
+        "4": "Lashes, Brows & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin",
+          "psiMakeup"
+        ],
+        "4": [
+          "psiLash",
+          "psiRemove"
+        ]
+      },
+      "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 75 questions",
+      "note": "Kentucky Esthetician, PSI National Esthetician Theory, Kentucky Esthetician Test Taker Guide V1.3 effective 9/8/2026, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 25 shared items and 50 items written for this form, 24 of them on 201 KAR 12:100 or KRS 317A.130. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
     }
   ],
   "barber": [
@@ -8535,6 +8846,57 @@
       "heroLead": "Study by topic or take a 110-question practice exam: 100 general questions and 10 Indiana law questions. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 110 questions",
       "note": "Indiana Barber, PSI Candidate Information Bulletin, effective May 27, 2025: 100 general and 10 state scored items plus 10 experimental, 120 minutes, 75% to pass. Indiana's own outline, not NIC. 22 adapted national items and 88 new items. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 10377900,
+      "examLabel": "New Jersey Barber Theory Exam",
+      "fullName": "New Jersey barber theory exam",
+      "total": 105,
+      "general": 19,
+      "passPct": 75,
+      "blueprint": {
+        "njBarLaw": 5,
+        "njBarScience": 35,
+        "njBarTools": 10,
+        "njBarHair": 40,
+        "njBarFacial": 15
+      },
+      "categoryLabels": {
+        "njBarLaw": "New Jersey State Law",
+        "njBarScience": "Scientific Concepts",
+        "njBarTools": "Implements and Equipment",
+        "njBarHair": "Hair Care Services",
+        "njBarFacial": "Facial Hair and Skin Care"
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Based on the New Jersey Barber Theory Examination bulletin (effective December 1, 2026), New Jersey law and the rules of the State Board of Cosmetology and Hairstyling. Independent practice, unaffiliated with the board, NIC or Prometric.",
+      "trainingCovers": "New Jersey law, science, tools, hair care, facial hair and skin care",
+      "setNames": {
+        "1": "New Jersey Law & Tools",
+        "2": "Scientific Concepts",
+        "3": "Hair Care Services",
+        "4": "Facial Hair & Skin Care"
+      },
+      "setCategories": {
+        "1": [
+          "njBarLaw",
+          "njBarTools"
+        ],
+        "2": [
+          "njBarScience"
+        ],
+        "3": [
+          "njBarHair"
+        ],
+        "4": [
+          "njBarFacial"
+        ]
+      },
+      "heroLead": "105 scored questions cover 100 on barbering and 5 on New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 105 questions",
+      "note": "New Jersey Barber Theory Examination, NIC bulletin delivered by Prometric, effective December 1, 2026: 105 scored and 10 unscored items in 120 minutes. The 75 percent pass mark comes from N.J.A.C. 13:28-1.2(b). 19 adapted national items and 86 new items. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
     }
   ],
   "nailtech": [

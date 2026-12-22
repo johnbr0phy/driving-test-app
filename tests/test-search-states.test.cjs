@@ -49,6 +49,16 @@ test("Texas personal lines searches open the dedicated license exam", () => {
   assert.deepEqual(hrefs("Texas property and casualty"), ["/property-casualty-insurance/tx/dashboard"]);
 });
 
+test("title insurance searches open the title agent exam, never the other insurance exams", () => {
+  for (const q of ["title insurance", "ohio title insurance", "florida title insurance agent exam", "nj title producer", "wyoming title agent license"]) {
+    const found = hrefs(q);
+    assert.match(found[0], /^\/title-insurance-agent\/(?:[a-z]{2}\/)?dashboard$/, q);
+    assert.ok(!found.some((h) => /^\/(?:life-health|property-casualty)-insurance\//.test(h)), `${q}: ${found.join(", ")}`);
+  }
+  // The agent exams keep their own searches.
+  assert.deepEqual(hrefs("Ohio property and casualty insurance"), ["/property-casualty-insurance/oh/dashboard"]);
+});
+
 test("texas life finds both life exams while the name is being typed", () => {
   for (const query of ["texas lif", "texas life", "Texas Life practice test", "life texas"]) {
     const result = searchAllTests(query, "US");

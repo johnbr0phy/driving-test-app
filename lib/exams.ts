@@ -45058,6 +45058,19 @@ const STATE_FAMILY_TEMPLATES: Record<string, StateFamilyTemplate> = {
       { name: "Financing & Calculations", categories: ["rebFinance", "rebMath"] },
     ],
   },
+  // The national title agent exam (/title-insurance-agent, block 42300) stays as it is and is the
+  // family's "Other state" version. Each state row names its own sets, state title insurance law
+  // first, because every state's title agent outline differs (Dec 22 2026).
+  titleagent: {
+    family: titleagent, idPrefix: "titleagent", stateCodePrefix: "TITLEAGENT", questionPrefix: "TIA", slugBase: "/title-insurance-agent",
+    title: "Title Insurance Agent", short: "Title Agent", progress: "title insurance agent", generalWord: "General",
+    sets: [
+      { name: "Insurance Basics & Real Property", categories: ["taPrinciples", "taProperty"] },
+      { name: "Search, Surveys & Clearing Title", categories: ["taDescriptions", "taSearch"] },
+      { name: "Commitments & Policy Forms", categories: ["taPolicies"] },
+      { name: "Escrow, Closing & Federal Rules", categories: ["taClosing", "taFederal"] },
+    ],
+  },
   cosmetology: {
     family: cosmetology, idPrefix: "cosmetology", stateCodePrefix: "COSMO", questionPrefix: "COSMO", slugBase: "/cosmetology",
     title: "Cosmetology", short: "Cosmetology", progress: "cosmetology", generalWord: "National",

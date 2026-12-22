@@ -8,7 +8,11 @@ const { STATE_FAMILIES } = require('../lib/stateFamilies.ts');
 const { getSiteTigerAsset, getTigerAsset, hasTigerSet } = require('../lib/tigerAssets.ts');
 
 test('all registered state variants have family artwork for every progress expression', () => {
-  assert.deepEqual(new Set(EXAM_VARIANTS.map(exam => exam.variantOf)), new Set(STATE_FAMILIES));
+  // A new family is merged before its first state row, so every family is checked here itself.
+  for (const { variantOf } of EXAM_VARIANTS) assert.ok(STATE_FAMILIES.includes(variantOf), variantOf);
+  for (const family of STATE_FAMILIES) {
+    for (const id of [family, `${family}-ga`]) assert.equal(hasTigerSet(id), true, id);
+  }
   for (const { id, variantOf, jurisdiction } of EXAM_VARIANTS) {
     assert.equal(id, `${variantOf}-${jurisdiction.code.toLowerCase()}`);
     assert.equal(hasTigerSet(id), true, id);

@@ -304,6 +304,8 @@ const INSURANCE_FAMILIES = new Set(["insurance", "pnc"]);
 function familiesIn(q: string): TestCatalogEntry[] {
   // Texas Personal Lines is a separate license listed directly in the catalog.
   if (/\bpersonal lines?\b/.test(q) && /\b(texas|tx)\b/.test(q)) return [];
+  // "ohio title insurance" is the title agent exam, never the life and health or property and casualty ones.
+  if (/\btitle (?:insurance|agents?|producers?|examiners?)\b/.test(q)) return TEST_CATALOG.filter((t) => t.id === "titleagent");
   // "insurance" alone means both lines; "life" or "home" picks one.
   const line = /\b(life|health)\b/.test(q) ? "insurance" : /\b(property|casualty|p ?& ?c|auto|home)\b/.test(q) ? "pnc" : null;
   return STATE_FAMILIES.filter((f) => f.pattern.test(q) && (!line || f.id === line || !INSURANCE_FAMILIES.has(f.id)))

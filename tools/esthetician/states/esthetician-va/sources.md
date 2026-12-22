@@ -21,21 +21,21 @@ The [NIC National Esthetics Theory Examination bulletin](https://prov-testing.gi
 | `vaEstScience` | Scientific Concepts | Anatomy and physiology, skin histology, skin disorders, hair, chemistry | 41 |
 | `vaEstFacials` | Skin Care and Services | Consultation, skin analysis, contraindications, facial procedures, sun protection, electrical equipment | 27 |
 | `vaEstServices` | Skin Care and Services | Makeup, other services, hair removal | 18 |
-| `vaEstLaw` | Virginia State Law | 18VAC41-70 and the statute it rests on | 10 |
+| `vaEstLaw` | Virginia State Law | 18VAC41-70 | 10 |
 
 ## Virginia references
 
 The bulletin names [18VAC41-70, Esthetics Regulations](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/) as the state law reference, for study only. The ten law questions rest on these texts, each fetched 2026-12-22:
 
 - [Virginia Administrative Code, 18VAC41-70-250, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section250/)
-- [Code of Virginia, section 54.1-700, text read 2026-12-22](https://law.lis.virginia.gov/vacode/title54.1/chapter7/section54.1-700/)
+- [Virginia Administrative Code, 18VAC41-70-40, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section40/)
 - [Virginia Administrative Code, 18VAC41-70-70, effective August 15, 2024](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section70/)
 - [Virginia Administrative Code, 18VAC41-70-270, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section270/)
 - [Virginia Administrative Code, 18VAC41-70-160, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section160/)
 - [Virginia Administrative Code, 18VAC41-70-30, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section30/)
 - [Virginia Administrative Code, 18VAC41-70-280, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section280/)
 
-The statute is the [Code of Virginia, Title 54.1, Chapter 7](https://law.lis.virginia.gov/vacode/title54.1/chapter7/). Its definitions in section 54.1-700 set the esthetician and master esthetician scopes, which one law question tests. Sections 18VAC41-70-10, 15, 20, 40, 60, 80, 140 and 260 were also read and no question rests on them.
+Sections 18VAC41-70-10, 15, 20, 60, 80, 140 and 260 were also read and no question rests on them.
 
 ## Technical references
 
@@ -141,7 +141,7 @@ Public texts support the general questions. Each quoted passage was matched agai
 | ID after `ESTHVA-` | Source and fact checked |
 |---|---|
 | VALAW-001 | Virginia Administrative Code, 18VAC41-70-250, effective December 1, 2025, 18VAC41-70-250 B 2. A master esthetician may use trichloroacetic acid of less than 20%. Also Virginia Administrative Code, 18VAC41-70-250, effective December 1, 2025, 18VAC41-70-250 B: Nonprescriptive hydroxy acids are on the list. Also Virginia Administrative Code, 18VAC41-70-250, effective December 1, 2025, 18VAC41-70-250 B 1: Jessner solutions are on the list. |
-| VALAW-002 | Code of Virginia, section 54.1-700, text read 2026-12-22, Section 54.1-700, "Master esthetician"; Code of Virginia, section 54.1-700, text read 2026-12-22, Section 54.1-700, "Esthetics"; Code of Virginia, section 54.1-700, text read 2026-12-22, Section 54.1-700, "Esthetics"; Code of Virginia, section 54.1-700, text read 2026-12-22, Section 54.1-700, "Esthetics". Lymphatic drainage, chemical exfoliation and microdermabrasion belong to the master esthetician. Esthetics includes lash and brow tinting and perming and lightening body hair. Esthetics includes nonlaser electrical skin care. Esthetics includes hair removal by chemical means. |
+| VALAW-002 | Virginia Administrative Code, 18VAC41-70-40, effective December 1, 2025, 18VAC41-70-40 D. A candidate who does not apply for initial licensure within five years of passing both exams must retake both. |
 | VALAW-003 | Virginia Administrative Code, 18VAC41-70-70, effective August 15, 2024, 18VAC41-70-70 A; Virginia Administrative Code, 18VAC41-70-70, effective August 15, 2024, 18VAC41-70-70 A; Virginia Administrative Code, 18VAC41-70-70, effective August 15, 2024, 18VAC41-70-70 A. Supervision is by a licensee in the same scope of practice. Estheticians may supervise waxing temporary license holders. Master estheticians, not estheticians, supervise across the two esthetics scopes. |
 | VALAW-004 | Virginia Administrative Code, 18VAC41-70-70, effective August 15, 2024, 18VAC41-70-70 B. A temporary license lasts 90 days and is not issued again. |
 | VALAW-005 | Virginia Administrative Code, 18VAC41-70-270, effective December 1, 2025, 18VAC41-70-270 D 9. Only sterile styptic powder or sterile liquid astringent may check bleeding. |

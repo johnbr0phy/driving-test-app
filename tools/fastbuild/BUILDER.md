@@ -164,12 +164,19 @@ Every topic gets three or more facts, two of them rules the candidate applies at
 cannot empty it (nabnha, cpo). A fact carries two questions, so a topic also needs half its `min`
 in facts plus one spare; a topic the sources give fewer facts gets a lower `min` in the plan,
 before the gate, never after (Dec 21 2026, cfer: deferred, a topic with 2 facts and a `min` of 6).
+Count again after the gate: a topic the cuts left without a spare gets a top-up through the gate
+before any question is written, because a fix-time replacement needs an approved fact of the same
+topic that no question uses (Dec 22 2026, uscgab: deferred on one item; engine order telegraph
+kept 2 facts for 3 questions at a `min` of 3, and the only unused fact was another topic's).
 A common topic whose first source will not open
 gets another official source, never a silent drop; if none opens, return failed.
 
 **Soft subjects** (Dec 6 to 7 2026: cosmoinstructor, coa, nycfood, sgsecurity). Teaching,
-communication, history taking, patient instructions, hygiene, safety and guard duties and room or
-stock management are mostly common sense or one manual's model. Draft these categories
+communication, history taking, patient instructions, hygiene, safety and guard duties, room or
+stock management, and the ethics, disclosure and fraud parts of a licence exam (Dec 22 2026,
+onmortgage: 22 of 40 cuts common sense, then deferred with 11 giveaways after 3 rounds; take
+who must give what to whom, by when and above which amount, never whether it is allowed) are
+mostly common sense or one manual's model. Draft these categories
 first, from the text the exam owner names. Use settled distinctions people mix up (reliability or validity) and case rules. If one cannot reach its count, return failed early; never
 fill it from a neighbouring trade.
 
@@ -190,8 +197,7 @@ stated as the owner states it, scale included; `passPct` follows the awsdea conv
 the top of the scale), and `sources.md` records the conversion. Landing copy: say what Tigertest adds; never claim everything is free, never
 guarantee a pass, never state a fee or figure not from the owner.
 
-- **Theme colour** (Dec 12 2026: the scaffolder moved 4 of 5 themes 50 to 60 degrees off the
-  spec's hue, because the spec's colour was taken). Pick a colour dark enough for white text, then
+- **Theme colour** (Dec 12 2026: the scaffolder moved 4 of 5 taken hues by 50 to 60 degrees). Pick a colour dark enough for white text, then
   check it is free before you write `theme`. Taken means another theme within 8 degrees of hue,
   under 15 apart in saturation and under 8 apart in lightness. This prints the clashing themes, or
   `free`, for hue 44, saturation 80, lightness 14:
@@ -199,8 +205,7 @@ guarantee a pass, never state a fee or figure not from the owner.
   python3 -I -c "import re,sys;h,s,l=map(float,sys.argv[1:4]);c=open('app/globals.css').read().split('/* Dark mode.')[0];print([m[0] for m in re.findall(r'\[data-theme=\"([^\"]+)\"\]\s*\{[^}]*?--brand:\s*([\d.]+)\s+([\d.]+)%\s+([\d.]+)%',c) if min(abs(float(m[1])-h),360-abs(float(m[1])-h))<=8 and abs(float(m[2])-s)<15 and abs(float(m[3])-l)<8] or 'free')" 44 80 14
   ```
   Change the saturation or lightness first, then the hue by a few degrees, until it prints `free`.
-- **Search aliases** (Dec 12 2026, pl300: its title "Data Analyst" and two aliases made "data
-  analyst certification" open pl300, not dataplus). Before you write `catalog.aliases`, run every
+- **Search aliases** (Dec 12 2026, pl300 took "data analyst certification" from dataplus). Before you write `catalog.aliases`, run every
   generic phrase in the title and the aliases (everyday words with no exam code or owner name)
   through the current search:
   ```bash
@@ -209,8 +214,8 @@ guarantee a pass, never state a fee or figure not from the owner.
   When another exam comes first, leave that phrase out of the aliases. The exam code and the
   owner's name carry the exam's own searches.
   Run every `searchCases` phrase the same way, and the catalog blurb too: its words also match.
-  On Dec 12 2026 (group 3) "california teacher exam" opened cbest, "google cloud engineer" opened
-  gcppde, and the blurb word "life" put csetms in the state search "california life". A search
+  (Dec 12 2026: "california teacher exam" opened cbest, the blurb word "life" put csetms in
+  "california life".) A search
   case names the exam (code, owner or full title), and a blurb avoids a bare word that a state
   exam uses (life, health, property, real estate) where another word says the same.
 
@@ -287,8 +292,7 @@ then three wrong options of the same shape and length.
   A figure that another common text gives differently (a burns fluid rate of 3 or 4 mL, a load
   restraint of the whole weight or 0.8 of it, a scan time, an age cut-off) gets its source named
   in the stem when the item is written, not at fix time: in 4 of 5 exams on Dec 12 2026 a blind
-  reader picked the other text's figure (amccat SUR-012, CHD-014; ukcpc2 LDS-001; cam1 POS-019;
-  hkiiqe2 PRO-007).
+  reader picked the other text's figure (amccat, ukcpc2, cam1, hkiiqe2).
   When the source gives a figure for one group only (novice, intermediate or advanced lifters;
   adults; one exam version), name that group in the stem and the fact. Otherwise an option meant
   as wrong is right for another group (Dec 12 2026, issacpt: ACSM 2009 rest and lifting speed).
@@ -297,8 +301,7 @@ then three wrong options of the same shape and length.
   1998 and the Road Transport (Working Time) Regulations 2005), every stem and its fact name the
   set. Where a rule covers one group only (new residents, not visitors; a crew driver, not a solo
   driver), the stem names that group; so do the International or Inland Rules, a build date and
-  a distance from land (Dec 22 2026, uscgab: 3 stems). ukcpc2 needed 11 stems fixed and had one key that was wrong
-  for domestic drivers; cam1 LIC-015 gave a new residents' rule to a visitor.
+  a distance from land (Dec 22 2026, uscgab: 3 stems; uscgoiler: a key without its distance).
 - **Distractors are plausible errors**: the adjacent number, the other standard's rule, the right
   step at the wrong time, the rule for the neighbouring case; never another kind of goal or thing
   than the key (Dec 22 2026: faaatp, dp700). Every option fits the stem's actor, product and
@@ -320,7 +323,7 @@ then three wrong options of the same shape and length.
     options and ask which instruction or figure. A yes or no verdict with unsafe wrong options,
     and a "why" or "what happens if" stem whose key is the everyday-sense purpose or result, are
     cued by nature: ask for the limit, time, step or who, from a number, sequence or role fact
-    (Dec 21 2026, cfer: deferred three times, 26 giveaways left after the third);
+    (Dec 21 2026, cfer: deferred three times, 26 giveaways left after the third; onmortgage);
   - the key is the odd one out by kind (the one person among organizations, the one routine
     item among big decisions, the one narrow source among broad ones, the one local body
     among outside ones or general item among specific ones (cfer), the one value in seconds), or by
@@ -338,7 +341,7 @@ then three wrong options of the same shape and length.
     joins both stem conditions, choose other elements (Dec 22 2026: uscgab, sc401);
   - the key is the only plain option: every wrong option carries "only", "only if", "never", "no others"
     or another limit, or the key is the only lenient (or only strict) option among the four (Dec 12
-    2026, calrbs MGT-001, MGT-024, LAW-028 and 8 more found by a bank-wide scan). Split such
+    2026, calrbs: 11 items). Split such
     conditions two and two: two options with a limit and two without, two lenient and two strict.
   - in a math exam, the key is the only irregular-looking or longest number (Dec 12 2026,
     clepalg NUM-002: the one non-repeating decimal among short rational ones). Give the key a
@@ -378,9 +381,9 @@ then three wrong options of the same shape and length.
   above the live one. Edit the list in place, never paste a new one above it.
 - **Fixes use the approved sheet**: a replaced item takes another approved fact, never one made up
   at fix time. An item the novice or blind read flags in two rounds is not reworded a third time:
-  replace it with a question on another approved number, sequence or role fact of its category
-  (Dec 22 2026: uscgab, awsdop, dp600 and uscgoiler were each deferred with 2 to 4 items left
-  after 3 rounds).
+  replace it with a question on an unused approved number, sequence or role fact of its category
+  and topic (Dec 22 2026: uscgab, awsdop, dp600 and uscgoiler were each deferred with 2 to 4 items
+  left after 3 rounds). Never fill a topic from another topic's fact.
 - **Stem and options match in kind**: a stem asking for a job gets jobs, not objects; "per session"
   stems do not get "a day" options.
 - **No option set shared between questions.**
@@ -408,8 +411,8 @@ After the final blind read, a separate collector records passages and calculatio
 finished bank. The independent evidence reader must be able to reproduce each calculation
 in the answer and explanation, including units and rounding. Keep all inputs available.
 
-Every rewrite is a new item. On Dec 13 2026 the attheorie and cacsc2 retries fixed cues and
-blind-review findings, and the rewrites brought new cues three rounds running. So after any fix,
+Every rewrite is a new item. On Dec 13 2026 the attheorie and cacsc2 rewrites brought new cues three
+rounds running. So after any fix,
 reread the changed items options-only before their blind reread, and stop at round 4: tag what is
 left and name it in the PR. On a retry, top up the fact sheet and pass the fact gate before you
 write or change a single question, even when the old bank is still on disk.

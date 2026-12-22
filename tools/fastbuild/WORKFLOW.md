@@ -415,6 +415,10 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   NFPA, API, ASME). It also applies to a site that blocks automated reading: on Dec 10 2026
   ascpmla was picked again and spent four searches to find ascp.org still returning 403. An exam
   whose `FAILED.md` says `blocked` is not picked again until the named document is in its folder.
+  Seen again on Dec 22 2026: nzdg stopped after research. The Land Transport Rule: Dangerous Goods
+  2005 is published only on nzta.govt.nz, which serves a bot block page, and legislation.govt.nz
+  answers with a challenge; the pages that open cover three of the seven outcomes of unit standard
+  16718. The one fetch at the picks step should use the same fetcher as `review.py quotes`.
 
 - Stop re-picking exams the fact gate defers twice on the same soft category (Dec 10 2026).
   coa (deferred Dec 7 twice and Dec 10, history taking one fact short) and cosmoinstructor
@@ -456,10 +460,21 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   said "done" in the same step as the write that failed. Every packet reader now saves about 50
   answers at a time next to their item ids and runs `review.py answered` until it prints COMPLETE,
   and a retry runs only the reader that is unfinished.
+  Seen again later on Dec 22 2026, at another place: dp600 and sc401 were deferred at the re-read
+  of the changed items ("a reader wrote no complete answers file, twice"). Their last packets held
+  1 and about 10 questions, and no reader of the three (options-only, novice, blind) left any
+  answers file in the round folder, so the readers did not start or stopped before the first write;
+  nobody lost count. Three parts are still missing: (1) `readRound` reports which reader left no
+  file and what it returned, and that goes into `DEFERRED.md`; (2) a reader with no file at all is
+  started again up to three times, since a packet of 10 costs little; (3) such an exam is listed as
+  "review not run" and resumes at that re-read, as part (3) above already asks. Both banks were
+  edited after their last clean read, so neither can be wired until the re-read runs.
 - The Learn step sees at most 40 faults per exam, fact cuts first, so an exam with 40 or more cuts
   shows none of its question faults (sgsecurity on Dec 7 2026: three blind fix rounds, no reason
   given; nodrosje on Dec 8 2026: 36 cuts left room for four question faults). Pass a count of cuts per level test with a few examples, and every question fault.
   Seen again on Dec 22 2026: uscgoiler showed its 40 fact cuts and none of its question faults.
+  Seen a third time the same day: onmortgage showed 40 fact cuts and none of the question faults
+  that deferred it at the options-only gate.
 
 - Clinical exams: the subject reader now sees the passage behind every key (step 6b, Dec 21 2026).
   The fnp rebuild went further, with one reviewer per 50 questions who opened every cited source. Lower
@@ -532,6 +547,19 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   whether a `perTest` move can clear a short category (Dec 12 2026, careco: REP one fact short,
   every other category at its minimum, so no move could fit). careco is also a case for the one
   extra top-up round for a category at most two facts short, described above.
+- The same count per topic, after the fact gate (Dec 22 2026, uscgab: deferred on one question).
+  The replace step asks for an approved fact that no question uses, in the same category and topic
+  plan. The topic 'engine order telegraph' had 2 approved facts left and 3 questions at a `min` of
+  3, the only unused helm fact belonged to another topic, and `check_bank.py --require-facts`
+  refused the swap. Two parts: (1) after the gate, `check_facts.py` prints the facts per topic
+  beside half the topic's `min` plus one and fails a topic under it, so the top-up happens before
+  the write (`BUILDER.md` section 2 now says so to the builder); (2) when the replace step finds no
+  unused fact in the topic, the workflow runs one top-up round for that topic through the fact gate
+  before it defers. uscgab needs one engine order telegraph fact from NAVEDTRA 14067 chapter 2, or
+  John's word that the topic's `min` may drop to 2 (the draft is in its `DEFERRED.md`).
+- `check_facts.py` checks the topic plan only when `topics.json` exists, while `BUILDER.md` asks for
+  one in every exam (Dec 22 2026: onmortgage reached the options-only gate with no `topics.json`
+  and no `TOPICS`). The check should fail a sheet without one.
 - A `scaffold.ts --theme-check <hue> <saturation> <lightness>` mode that builders may run, with
   the scaffolder's own clash and white-text rules, in place of the one-line check in `BUILDER.md`
   section 3 (Dec 12 2026: 4 of 5 themes moved 50 to 60 degrees).
@@ -561,6 +589,11 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   - `check_facts.py` should warn when over a third of a category's facts are of type rule or
     condition with a verdict, purpose or duty as the answer, so a sheet that can only give cued
     questions is topped up before any question is written.
+  Seen again on Dec 22 2026: onmortgage was deferred after three rounds with 7 surface-cue hits and
+  11 confirmed giveaways, 10 of them in ethics, disclosure, fraud, law and licensing. Its fact gate
+  had already cut 22 facts as the compliant or sensible answer, and what stayed in those categories
+  still gave verdict questions. The warning above would have flagged the sheet; `BUILDER.md` now
+  lists these categories under soft subjects. Third exam deferred this way (fortianalyzer, cfer).
 - The case-share check fits clinical exams only (Dec 22 2026, gcpdevops: deferred with 200
   questions written and every other check passing). `check_facts.py` counts a stem as a case only
   when it names a person (patient, woman, child, student and similar), so a cloud bank with a
@@ -623,3 +656,4 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
 | 2026-12-22 | faaatp, dp700, uscgab, awsans, awsdop, gcpdevops | 2 (faaatp, dp700) | uscgab, awsdop (novice or blind read: no complete answers file, twice; both banks written), gcpdevops (bank checks: case stems 2% where topics.json wants 60%, because the check counts only stems that name a person), awsans (retired: last exam day 2026-12-31, no replacement) | No deferral came from a bank's content. Fact gate cuts, 18 to 28 per exam: names that give the answer away (permission, view, metric, parameter and mode names in dp700 and awsdop), quotes that stop before the fact's last detail (11 cuts in four exams), another party's duty (air traffic control, the operator, the maker, the master), the tier below, and in uscgab nine facts from a Navy manual the Coast Guard exam is not set from. In questions: a stem word echoed in the key, the key as the odd one out by kind or form, the only option using both stem numbers, items plain logic settles, and distractors from another category. faaatp and dp700: options-only 34% and 32%, blind 0.995 and 0.97, 3 fix rounds each, last re-read clean. See Open changes for the reader file, the case-share check and the retired list. |
 | 2026-12-22 | faacfii, uscgab, awsdop, dp600, sc401, uscgoiler (uscgab and awsdop resumed at the reads) | 1 (faacfii) | uscgab, awsdop, dp600, uscgoiler (novice or blind re-read: 2 to 4 items still flagged after 3 fix rounds, every other item clean), sc401 (blind agreement 0.895, under the 0.90 floor) | Four of five deferrals were finished banks with a handful of items a novice could still answer; no step replaces such items (Open changes). Fact gate cuts: names and settings that give the answer away again (dp600, sc401, uscgoiler, faacfii), about 22 of 40 uscgoiler cuts and 14 of 25 sc401 cuts common sense, quotes narrower than the fact in all four new exams (13 cuts), the controller's or administrator's duty, Navy-manual figures in a Coast Guard exam again, and in sc401 a retiring feature and a topic outside the outline. In questions: the stem or the term's name giving the key, the key as the only option fitting the stem's actor or product, a 2 by 2 grid where common sense settles one half, a stem word echoed in the key, two-part options needing a reread. faacfii: options-only 54%, blind 0.99, 16 novice giveaways on the first read, 2 fix rounds, subject reader 2 objections settled. |
 | 2026-12-22 | uscgab (third run, resumed at the reads) | 1 (uscgab) | none | One exam, so no fault came up in two exams; every question fault was a shape the card already names. Fact top-up: F191 and F192 reached the gate before they were in `facts.py`, were cut, and their ids were reused (Open changes). In questions: the stem or order name restating the key ("Hold" and cannot slip, clockwise and right-laid), the key as the only option naming the stem's action, the largest figure as key, distractors that were opposites of the key or unrelated to the stem; one item could not be fixed by rewording and was replaced from another approved fact. The subject reader found 3 stems missing a deciding condition (International or Inland Rules, distance from land, build date) and one explanation claiming too much. Options-only 46%, blind 0.995 and 6 novice giveaways on the first read, 4 fix rounds, last re-read clean; evidence 200 of 200 verified, difficulty 200 of 200 recorded. |
+| 2026-12-22 | uscgoiler, uscgab, dp600, sc401 (three resumed at the reads), onmortgage, nzdg | 1 (uscgoiler) | uscgab (one question not replaced: its topic had no unused approved fact), dp600, sc401 (re-read of the changed items: no reader left an answers file, twice), onmortgage (options-only: 7 surface-cue hits after 3 rounds, 11 confirmed giveaways), nzdg (blocked: the Dangerous Goods Rule is only on nzta.govt.nz, which blocks automated reading) | Three of five deferrals were steps, not content: a re-read that never ran (dp600, sc401) and a replacement with no spare fact in its topic (uscgab); see Open changes. onmortgage: the fact gate cut 40 facts, 22 of them the compliant or sensible answer, then licence and employer admin, private lending outside the level 1 licence and facts restating another; its ethics, disclosure and fraud questions stayed guessable. Question faults in the four resumed banks were shapes the card already names: the stem or a term's name giving the key, the key as the only option with a qualifier, a source or the stem's subject, the most complete or extreme option, filler distractors, stems needing a second read. uscgoiler: options-only 56%, blind 1 and novice 11 giveaways on the first full read, 2 fix rounds, subject reader 4 objections settled, 200 of 200 verified. |

@@ -25,7 +25,7 @@ import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
 import { useAuth } from "@/contexts/AuthContext";
 import { useSuggestedState } from "@/components/dashboard/DmvStatePicker";
-import { ExamConfig, examBaseLanguage, examFamilyId, examLanguages, getExamById, getExamVariant, getExamVariants } from "@/lib/exams";
+import { ExamConfig, examBaseLanguage, examFamilyId, examPracticeLanguages, getExamById, getExamVariant, getExamVariants } from "@/lib/exams";
 import { useTestLanguage } from "@/hooks/useTestLanguage";
 import { mayForwardToVariant } from "@/lib/stateForward";
 import { states } from "@/data/states";
@@ -153,7 +153,7 @@ export function ExamStatePrompt({ exam }: { exam: ExamConfig }) {
 /** Whether the family dashboard may send this person on to a state version by itself (lib/stateForward.ts). */
 function useMayForward(exam: ExamConfig) {
   const family = getExamById(examFamilyId(exam)) ?? exam;
-  const { lang } = useTestLanguage(family.id, examLanguages(family), examBaseLanguage(family));
+  const { lang } = useTestLanguage(family.id, examPracticeLanguages(family), examBaseLanguage(family));
   const completedTests = useStore((s) => s.completedTests);
   const currentTests = useStore((s) => s.currentTests);
   const trainingSets = useStore((s) => s.trainingSets);

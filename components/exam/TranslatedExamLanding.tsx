@@ -2,8 +2,9 @@ import { shareImageUrl } from "@/lib/shareImageUrl";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Image from "next/image";
+import Link from "next/link";
 import { ExternalLink, Monitor, Smartphone } from "lucide-react";
-import type { Language } from "@/i18n";
+import { isLanguage, type TestLanguage } from "@/i18n";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { EXAM_FACTS } from "@/lib/examFacts";
 import { landingUpdatedAt } from "@/lib/landingDates";
@@ -15,7 +16,8 @@ import { regionOfTest, type TestRegion } from "@/lib/region";
 import type { TranslatedLandingContent } from "@/lib/landingContent";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
+import { ExamLanguageLinks, ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
+import { isHeld } from "@/lib/indexHold";
 import { SITE_URL } from "@/lib/siteUrl";
 
 export type { TranslatedLandingContent };
@@ -26,8 +28,7 @@ export type { TranslatedLandingContent };
 // `lang` is the exam's base language and the URL is its landingPath).
 // Rendered from one content file per exam and language in lib/landings/. The
 // app behind it is the same /<slug>/* routes in that language; the CTA
-// switches the app language. app/es/examen-practica-cdl is the hand-written
-// original this follows.
+// selects the language for this exam.
 // Optional sections: `samples` (six bank questions with a Quiz node; the page
 // must import its bank module, "@/lib/banks/<id>", first) and `related` (the
 // exam's hub group and its country page).
@@ -44,7 +45,7 @@ export function translatedLandingCurrency(region: TestRegion) {
   return CURRENCY[region] ?? "USD";
 }
 
-function urls(examId: string, lang: Language) {
+function urls(examId: string, lang: TestLanguage) {
   const found = landingUrls(examId, lang);
   // A landing written before its exam or translation is wired (a builder's
   // page ahead of the ExamConfig) is a 404, not a failed build.
@@ -52,7 +53,7 @@ function urls(examId: string, lang: Language) {
   return found;
 }
 
-function landingUrls(examId: string, lang: Language) {
+function landingUrls(examId: string, lang: TestLanguage) {
   // A native-language v2 exam (the Italian A2 test, CILS B2) uses this page too.
   const exam = landingExam(examId);
   if (!exam) return null;
@@ -60,7 +61,7 @@ function landingUrls(examId: string, lang: Language) {
   return path ? { exam, url: `${siteUrl}${path}` } : null;
 }
 
-export function translatedLandingMetadata(examId: string, lang: Language, c: TranslatedLandingContent): Metadata {
+export function translatedLandingMetadata(examId: string, lang: TestLanguage, c: TranslatedLandingContent): Metadata {
   // Metadata is built when the page module loads, where notFound() cannot run.
   const found = landingUrls(examId, lang);
   if (!found) return { title: c.metaTitle, robots: { index: false, follow: false } };
@@ -69,7 +70,9 @@ export function translatedLandingMetadata(examId: string, lang: Language, c: Tra
     title: c.metaTitle,
     description: c.metaDescription,
     keywords: c.keywords,
-    alternates: { canonical: url, languages: examLandingAlternates(examId) },
+    ...(isHeld(url)
+      ? { robots: { index: false, follow: true }, alternates: { canonical: url } }
+      : { alternates: { canonical: url, languages: examLandingAlternates(examId) } }),
     openGraph: {
       title: c.metaTitle,
       description: c.metaDescription,
@@ -91,7 +94,7 @@ export function TranslatedExamLanding({
   related = false,
 }: {
   examId: string;
-  lang: Language;
+  lang: TestLanguage;
   content: TranslatedLandingContent;
   samples?: boolean;
   related?: boolean;
@@ -262,10 +265,18 @@ export function TranslatedExamLanding({
               </div>
             ))}
           </div>
+          {c.faqLink && (
+            <p className="mt-12 text-center text-gray-600 dark:text-gray-300">
+              {c.faqLink.prompt}{" "}
+              <Link href={c.faqLink.href} className="text-brand-dark font-medium hover:underline">
+                {c.faqLink.label}
+              </Link>
+            </p>
+          )}
         </div>
       </div>
 
-      {related && <ExamRelatedTests examId={examId} lang={lang} />}
+      {related && isLanguage(lang) ? <ExamRelatedTests examId={examId} lang={lang} /> : <ExamLanguageLinks examId={examId} lang={lang} />}
 
       {/* Final CTA */}
       <div className="relative overflow-hidden">

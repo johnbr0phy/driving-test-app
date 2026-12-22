@@ -2,6 +2,17 @@
 
 Moved verbatim from CLAUDE.md on 2026-11-20. Keep it current when the code changes.
 
+### Translated test landings
+
+A full practice translation gets one stable URL. A translated menu, a PDF, a study aid or a search term alone adds no landing. Keep the existing URL and search intent on published pages. Do not generate combinations of city, state, year, language and keyword. DMV language coverage follows the state-specific banks.
+
+- **Make the page useful before the click.** Import the bank, use `translatedLandingMetadata` and render `TranslatedExamLanding` with `samples`. See `app/es/nyc-food-protection-practice-test/page.tsx`. Include an answerable free question, explanations, the exam format, a concrete study example, helpful FAQs and a link to the issuing authority. Check facts against that authority and access limits against the actual locks. Distinguish languages offered by Tigertest from those offered by the authority. Keep the visible page and structured data consistent.
+- **Keep languages separate.** The URL fixes the page language. Let the visitor change it via regular links. Starting practice must open the same bank in that language. Keep the practice app, results, filters and query variants out of search. Use the page's own canonical and the same `examLandingAlternates` set on each published version. Include the page itself and an appropriate `x-default`. Check the document language, sitemap and rendered links.
+- **Hold incomplete translations.** Keep unfinished banks out of `ExamConfig.translations`. When a full test is ready but its new landing needs work, put that path in `HELD_FROM_INDEX`. It stays usable with noindex and is absent from hreflang, the sitemap and IndexNow. Keep published pages available. Avoid cosmetic date changes or automatic publication of generated drafts.
+- **Review a small release.** Run `node --test tests/translated-landings.test.cjs tests/translated-banks.test.cjs` and verify the rendered page and practice flow. After release, inspect representative URLs in Search Console. Check the selected canonical, index status, impressions and clicks by language and visits that lead to practice. Pause expansion if pages are treated as duplicates, point to the wrong language, or fail to help learners start practice. Check the Manual Actions report before expanding. No release cadence guarantees indexing.
+
+Google's guidance covers [localized pages](https://developers.google.com/search/docs/specialty/international/localized-versions), [AI-assisted content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) and [scaled content and doorway abuse](https://developers.google.com/search/docs/essentials/spam-policies).
+
 ### SEO conventions
 
 - **Playable topic questions (Dec 14 2026).** On `/questions/<exam>/<topic>`, `TopicTryQuestion` offers new visitors one extra playable question before the printed examples. Its candidate IDs exclude the printed samples and the teacher page's examples. The landing picker intersects this list with unlocked training parts or the topic's free drill, excluding held-out tests. The AFQT composite can use any matching free drill. No matching spare question means no card. Most-missed pages are unchanged. The answer counts in the linked step and in the existing first-answer funnel. Compare topic visits, first answers and net sales by first landing. No new tracking or search pages.

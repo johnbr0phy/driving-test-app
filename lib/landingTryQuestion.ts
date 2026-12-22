@@ -12,7 +12,7 @@ import { isPrintable, samplePassage } from "@/lib/v2/printable";
 import { getExamV2ByPath, v2Routes } from "@/lib/v2/registry";
 import { drillKey, drillQuestions } from "@/lib/v2/training";
 import type { DrillDef, QuestionV2 } from "@/lib/v2/types";
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 
 // ─── "Try one now" on a landing ──────────────────────────────────────────────
 // One real question from a free training set or drill. Record the answer
@@ -90,7 +90,7 @@ function cardCost(stem: string, options: string[]): number {
 }
 
 /** Prefer a compact plain question, then a standalone question, then a passage. */
-function pickV2(dashboardHref: string, lang?: Language, topic?: TryTopic): LandingTryQuestion | null {
+function pickV2(dashboardHref: string, lang?: TestLanguage, topic?: TryTopic): LandingTryQuestion | null {
   const exam = getExamV2ByPath(dashboardHref);
   if (!exam) return null;
   const pageLang = lang ?? exam.language ?? "en";
@@ -189,7 +189,7 @@ const TRICKY_PENALTY = 150;
  * landing passes the state, so the card asks about that state's own law);
  * falls back to any question when none in the free sets does.
  */
-export function pickLandingTryQuestion(dashboardHref: string, lang?: Language, opts: { examId?: string; mention?: string; topic?: TryTopic } = {}): LandingTryQuestion | null {
+export function pickLandingTryQuestion(dashboardHref: string, lang?: TestLanguage, opts: { examId?: string; mention?: string; topic?: TryTopic } = {}): LandingTryQuestion | null {
   const { mention, topic } = opts;
   if (topic && !topic.ids.size) return null;
   const base = (opts.examId ? getExamById(opts.examId) : undefined) ?? getExamByPath(dashboardHref);

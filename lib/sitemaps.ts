@@ -1,4 +1,4 @@
-import { EXAMS, examLandingPath } from "./exams";
+import { translatedLandings, EXAMS, examLandingPath } from "./exams";
 import { EXAMS_V2 } from "./v2/registry";
 import { states, getStateByCode } from "@/data/states";
 import { VI_STATE_CODES } from "@/data/viStates";
@@ -182,7 +182,7 @@ export async function buildSegmentAll(segment: SitemapSegment): Promise<SitemapE
         ...(await mostMissedEntries()),
         // Translated landings (/es/examen-practica-cdl).
         ...EXAMS.flatMap((exam) =>
-          Object.values(exam.translations ?? {}).map((tr) => ({
+          translatedLandings(exam).map(([, tr]) => ({
             url: `${SITE_URL}${tr.landingPath}`,
             lastModified: landingUpdatedAt(exam.id),
             changeFrequency: "monthly" as const,

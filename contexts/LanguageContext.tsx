@@ -2,9 +2,8 @@
 
 import { createContext, useContext, useEffect, useMemo, useCallback, useState } from "react";
 import { useParams, usePathname, useRouter } from "next/navigation";
-import { Language, createT, interfaceForTest, type EnglishLocale } from "@/i18n";
-import { bn } from "@/i18n/nycfood/bn";
-import { ru } from "@/i18n/nycfood/ru";
+import { Language, interfaceForTest, type EnglishLocale, type TestLanguage } from "@/i18n";
+import { createTestT } from "@/i18n/testOnly";
 import { useStore } from "@/store/useStore";
 import { isDmvLandingPath, pageLanguage, testPageLanguage, pageEnglishLocale } from "@/lib/pageLanguage";
 import { interfaceLanguageChoice, emailPageLanguage, languageIsChosen, readLanguageCookie, writeLanguageCookie } from "@/lib/language";
@@ -16,6 +15,8 @@ import { isHomeLanguage } from "@/lib/homeLanguages";
 interface LanguageContextType {
   /** The language this page shows its chrome in (lib/pageLanguage.ts). */
   language: Language;
+  /** The active bank's language, including exam-only options. Null off test pages. */
+  testLanguage: TestLanguage | null;
   englishLocale: EnglishLocale;
   /** The person's own choice, stored and synced; pages may override it. */
   preferredLanguage: Language;
@@ -25,6 +26,7 @@ interface LanguageContextType {
 
 const LanguageContext = createContext<LanguageContextType>({
   language: "en",
+  testLanguage: null,
   englishLocale: "en-US",
   preferredLanguage: "en",
   setLanguage: () => {},
@@ -36,8 +38,7 @@ export function useLanguage() {
 }
 
 export function useTranslation() {
-  const { t, language, englishLocale, preferredLanguage, setLanguage } = useLanguage();
-  return { t, language, englishLocale, preferredLanguage, setLanguage };
+  return useLanguage();
 }
 
 export function LanguageProvider({ children, documentRoot = false }: {
@@ -78,11 +79,10 @@ export function LanguageProvider({ children, documentRoot = false }: {
   // Read after mount so the root layout still supports static rendering.
   const emailLang = mounted ? emailPageLanguage(pathname, window.location.search) : null;
   const testLang = testPageLanguage(pathname, preferredLanguage, testLanguages ?? {}, dmvState);
-  const language =
-    emailLang ??
-    homeLang ??
-    (testLang && interfaceForTest(testLang)) ??
-    pageLanguage(pathname, pagePreferred, chosen);
+  // Both an exam URL and an active test can request exam-only copy. The
+  // shared controls use a site dictionary for any labels it doesn't define.
+  const contentLang = emailLang ?? homeLang ?? testLang ?? pageLanguage(pathname, pagePreferred, chosen);
+  const language = interfaceForTest(contentLang);
 
   // Cookie-only visitors (including geo-selected UK) may not have an account
   // or a persisted store pick. Read after mount to preserve hydration parity.
@@ -110,19 +110,15 @@ export function LanguageProvider({ children, documentRoot = false }: {
   const brazilian = language === "pt" && (
     pathname === "/br" || urlLang === "pt-BR" || getExamByPath(pathname)?.locale === "pt-BR"
   );
-  const pageLang = urlLang ?? (brazilian ? "pt-BR" : testLang ?? language);
+  const pageLang = urlLang ?? (brazilian ? "pt-BR" : contentLang);
   const documentLang = pageLang === "en" ? englishLocale : pageLang;
 
   const locale = brazilian ? "pt-BR" : englishLocale;
-  const t = useMemo(() => {
-    const fallback = createT(language, locale);
-    const labels: Record<string, string> | undefined = testLang === "ru" ? ru : testLang === "bn" ? bn : undefined;
-    return labels ? (key: string) => labels[key] ?? fallback(key) : fallback;
-  }, [language, locale, testLang]);
+  const t = useMemo(() => createTestT(contentLang, locale), [contentLang, locale]);
 
   const value = useMemo(
-    () => ({ language, englishLocale, preferredLanguage, setLanguage, t }),
-    [language, englishLocale, preferredLanguage, setLanguage, t]
+    () => ({ language, testLanguage: testLang, englishLocale, preferredLanguage, setLanguage, t }),
+    [language, testLang, englishLocale, preferredLanguage, setLanguage, t]
   );
 
   return (

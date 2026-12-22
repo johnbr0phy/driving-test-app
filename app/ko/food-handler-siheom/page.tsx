@@ -1,11 +1,9 @@
-import type { Metadata } from "next";
+import "@/lib/banks/foodhandler";
 import content from "@/lib/landings/foodhandler.ko.json";
-import { TranslatedExamLanding, translatedLandingMetadata, type TranslatedLandingContent } from "@/components/exam/TranslatedExamLanding";
+import { TranslatedExamLanding, translatedLandingMetadata } from "@/components/exam/TranslatedExamLanding";
 
-const c = content as TranslatedLandingContent;
-
-export const metadata: Metadata = translatedLandingMetadata("foodhandler", "ko", c);
+export const metadata = translatedLandingMetadata("foodhandler", "ko", content);
 
 export default function Page() {
-  return <TranslatedExamLanding examId="foodhandler" lang="ko" content={c} />;
+  return <TranslatedExamLanding examId="foodhandler" lang="ko" content={content} samples />;
 }

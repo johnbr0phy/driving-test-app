@@ -1,0 +1,83 @@
+{
+  "landingPath": "/es/examen-practica-cdl",
+  "name": "Examen de práctica CDL",
+  "examLabel": "CDL Conocimientos Generales",
+  "fullName": "examen de conocimientos generales de la CDL",
+  "trainingSets": {
+    "1": {
+      "name": "Inspección del vehículo",
+      "weightLabel": "14% de cada examen"
+    },
+    "2": {
+      "name": "Control básico y frenos",
+      "weightLabel": "20% de cada examen",
+      "partNames": [
+        "Control básico del vehículo",
+        "Sistemas de frenos"
+      ]
+    },
+    "3": {
+      "name": "Sistemas del vehículo y carga",
+      "weightLabel": "16% de cada examen",
+      "partNames": [
+        "Manejo de la carga",
+        "Sistemas del vehículo"
+      ]
+    },
+    "4": {
+      "name": "Conducción segura y peligros",
+      "weightLabel": "24% de cada examen",
+      "partNames": [
+        "Velocidad, espacio y observación",
+        "Problemas en la carretera",
+        "Detectar peligros"
+      ]
+    },
+    "5": {
+      "name": "Condiciones de manejo",
+      "weightLabel": "12% de cada examen",
+      "partNames": [
+        "Manejo de noche",
+        "Manejo con mal tiempo",
+        "Montañas y cruces de ferrocarril"
+      ]
+    },
+    "6": {
+      "name": "Emergencias, alcohol y drogas",
+      "weightLabel": "14% de cada examen",
+      "partNames": [
+        "Procedimientos de emergencia",
+        "Alcohol y drogas"
+      ]
+    }
+  },
+  "categoryLabels": {
+    "vehicleInspection": "Inspección del vehículo",
+    "basicControl": "Control básico del vehículo",
+    "brakingSystems": "Sistemas de frenos",
+    "vehicleSystems": "Sistemas del vehículo",
+    "cargoHandling": "Manejo de la carga",
+    "safeDriving": "Conducción segura",
+    "hazardPerception": "Percepción de peligros",
+    "weatherDriving": "Manejo con mal tiempo",
+    "nightDriving": "Manejo de noche",
+    "mountainDriving": "Manejo en montañas",
+    "railroadCrossings": "Cruces de ferrocarril",
+    "emergencyProcedures": "Procedimientos de emergencia",
+    "alcoholDrugs": "Alcohol y drogas"
+  },
+  "copy": {
+    "guestPrompt": "para guardar tu progreso de la CDL y ver cada pregunta que fallas",
+    "trainingHeading": "Practica por tema",
+    "trainingSub": "Seis grupos que cubren todo el manual de conocimientos generales. Respuesta al instante, y las preguntas que fallas vuelven hasta que las domines.",
+    "testsHeading": "Exámenes de práctica · 50 preguntas como el examen real",
+    "heroSubs": [
+      "Seis temas, seis exámenes. La conducción segura tiene más preguntas.",
+      "Domina cada grupo y luego haz un examen.",
+      "Sigue así. Haz un examen de práctica para ver cómo vas.",
+      "Corrige las fallas y vuelve a intentarlo.",
+      "Todo listo. Programa tu examen de conocimientos de la CDL."
+    ],
+    "sourceLine": "Cubre el examen de conocimientos generales de la CDL. Se aprueba con 80% en el examen real."
+  }
+}

@@ -24,10 +24,9 @@ import { useThemePath } from "@/hooks/useThemePath";
 import { states } from "@/data/states";
 import { navigationCopy } from "@/i18n/navigation";
 import { catalogShortName } from "@/components/home/catalogLabels";
-import { createT, DMV_LANGUAGES, type Language } from "@/i18n";
-import { examBaseLanguage, examLandingPath, examLanguages, getExamByPath, getExamVariants } from "@/lib/exams";
-import { useTestLanguage } from "@/hooks/useTestLanguage";
-import { isDmvLandingPath, isDmvPath } from "@/lib/pageLanguage";
+import { DMV_LANGUAGES, type TestLanguage } from "@/i18n";
+import { examBaseLanguage, examLandingPath, examLandingLanguages, getExamByPath, getExamVariants } from "@/lib/exams";
+import { examForAppPath, examLandingLanguage, isDmvLandingPath, isDmvPath } from "@/lib/pageLanguage";
 import { classExamHome } from "@/lib/classes";
 import { REGIONS, regionHomePath } from "@/lib/region";
 import { getCatalogEntry, type TestCatalogEntry } from "@/lib/testCatalog";
@@ -96,10 +95,11 @@ export function SiteHeader() {
 
 function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath: string; examId?: string; v2Id?: string }) {
   const { user } = useAuth();
-  const { t: pageT, language: pageLanguage } = useTranslation();
+  const { t, language: pageLanguage, testLanguage } = useTranslation();
   const hydrated = useHydration();
   const guest = useStore((s) => s.isGuest);
   const selectedState = useStore((s) => s.selectedState);
+  const setTestLanguage = useStore((s) => s.setTestLanguage);
   const [searchOpen, setSearchOpen] = useState(false);
   const teaches = useTeaches();
   const studentClass = useStudentClass();
@@ -113,15 +113,9 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
   const exam = examId ? getExamByPath(themePath) : undefined;
   const examV2 = v2Id ? getExamV2ByPath(themePath) : undefined;
   const dmv = !exam && !examV2 && isDmvPath(themePath);
-  // On a v1 exam the labels follow the test's language (a translated landing, its own).
-  const landingLang = exam
-    ? (Object.entries(exam.translations ?? {}).find(([, tr]) => tr?.landingPath === path)?.[0] as Language | undefined)
-    : undefined;
-  const { lang: testLang } = useTestLanguage(exam?.id ?? "", exam ? examLanguages(exam) : ["en"], exam ? examBaseLanguage(exam) : "en");
-  // Only on the exam's own pages: a neutral page (/settings) wears the
-  // current test's header but keeps the page's language.
-  const onExamPage = !!exam && getExamByPath(path)?.id === exam.id;
-  const t = onExamPage ? createT(landingLang ?? testLang, exam?.locale === "pt-BR" ? "pt-BR" : undefined) : pageT;
+  // The provider resolves the page language once, including exam-only copy.
+  // A neutral page can wear the last test's theme without inheriting its language.
+  const landingLang = exam && examLandingLanguage(exam, path);
   const copy = navigationCopy(pageLanguage, path);
   const searchHome = SEARCH_HOMES.has(path);
   const onTeach = path === "/teach" || path.startsWith("/teach/");
@@ -155,16 +149,15 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
   const teachHref = teaches ? (lastClass ? `/teach/classes/${lastClass}` : "/teach") : studentClass ? classExamHome(studentClass.examId) : "/teach";
   const stateName = states.find((s) => s.code === selectedState)?.name;
   // A native exam (German, Swedish...) is named in its own language while its pages run in it.
-  const chipLang = exam ? (landingLang ?? testLang) : pageLanguage;
-  const chipShort = chipTest ? catalogShortName(chipTest, chipLang) : "";
+  const chipLang = testLanguage ?? landingLang ?? pageLanguage;
+  const chipShort = chipTest ? exam?.translations?.[chipLang]?.shortName ?? catalogShortName(chipTest, chipLang) : "";
   const chipLabel = chipTest ? (chipTest.id === "dmv" && stateName ? `DMV · ${stateName}` : chipShort) : "";
 
   // Your Stats for the test on screen.
   let statsPath: string | null = null;
   if (dmv && (user || (guest && dmvStarted))) statsPath = "/stats";
   if (exam && (user || (guest && examStarted))) {
-    const variant = getExamVariants(exam.id).find((v) => path === v.slug || path.startsWith(`${v.slug}/`));
-    statsPath = `${variant?.slug ?? exam.slug}/stats`;
+    statsPath = `${examForAppPath(exam, path).slug}/stats`;
   }
   if (examV2 && hydrated && (user || v2Progress)) statsPath = v2Routes(examV2).stats;
   // Tiger Time (components/DailyRank.tsx): once there is 1 correct answer
@@ -214,24 +207,28 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
     }
   }
 
-  const onLanding = !!exam && (path === examLandingPath(exam) || !!landingLang);
-  const landing = onLanding || (!!exam?.landingPath && path.startsWith(`${exam.landingPath}/`)) ||
+  const landing = !!landingLang ||
     path === examV2?.landingPath || isDmvLandingPath(path) || HOME_PATHS.has(path);
 
   // Languages: the DMV landing and a translated exam's landings switch by URL here.
   let languages: ReactNode = null;
   if (path === "/dmv-practice-test") languages = <LanguageSwitcher languages={DMV_LANGUAGES} />;
-  if (exam) {
-    const langs = examLanguages(exam);
-    if (onLanding && langs.length > 1) {
-      const pageLang: Language = landingLang ?? examBaseLanguage(exam);
-      const hrefs: Partial<Record<Language, string>> = {};
+  if (exam && landingLang && !path.startsWith(`${examLandingPath(exam)}/`)) {
+    const langs = examLandingLanguages(exam);
+    if (langs.length > 1) {
+      const hrefs: Partial<Record<TestLanguage, string>> = {};
       for (const lang of langs) {
-        if (lang === pageLang) continue;
         const href = lang === examBaseLanguage(exam) ? examLandingPath(exam) : exam.translations?.[lang]?.landingPath;
         if (href) hrefs[lang] = href;
       }
-      languages = <LanguageSwitcher languages={langs} current={pageLang} hrefs={hrefs} />;
+      languages = (
+        <LanguageSwitcher
+          languages={langs}
+          current={landingLang}
+          hrefs={hrefs}
+          onSelect={lang => setTestLanguage(exam.id, lang)}
+        />
+      );
     }
   }
 

@@ -20,7 +20,11 @@ import { PSI_LABELS } from "./psiTheory";
 import TRAINING_PARTS from "./trainingParts.json";
 import STATE_VARIANT_SPECS from "./stateVariantSpecs.json";
 import type { Language, TestLanguage } from "@/i18n";
-import { nycFoodCopy } from "@/i18n/nycfood/copy";
+import cdlEs from "./examTranslations/cdl.es.json";
+import nycfoodEs from "./examTranslations/nycfood.es.json";
+import nycfoodZh from "./examTranslations/nycfood.zh.json";
+import nycfoodRu from "./examTranslations/nycfood.ru.json";
+import nycfoodBn from "./examTranslations/nycfood.bn.json";
 import foodhandlerEs from "./examTranslations/foodhandler.es.json";
 import foodhandlerVi from "./examTranslations/foodhandler.vi.json";
 import foodhandlerKo from "./examTranslations/foodhandler.ko.json";
@@ -180,19 +184,14 @@ export interface ExamConfig {
   english?: { name: string; shortName: string; fullName: string };
   /** Review state per language: "machine" (machine-translated), "model"
    *  (written natively by a model), "native" (a paid native reviewer is done). */
-  review?: Partial<Record<Language, "machine" | "model" | "native">>;
-  /** Other languages the exam is offered in (a translated bank in
-   *  lib/banks/<examId>.ts plus this copy). The language switcher shows on the
-   *  exam's app pages only when there is at least one. Any language but the
-   *  base one: a German-base exam may carry `en`. */
-  translations?: Partial<Record<Language, ExamTranslation>>;
-  /** Interactive test languages that share the base landing page. */
-  practiceTranslations?: Partial<Record<TestLanguage, Omit<ExamTranslation, "landingPath">>>;
+  review?: Partial<Record<TestLanguage, "machine" | "model" | "native">>;
+  /** A full translation ships with its matching question bank and landing. */
+  translations?: Partial<Record<TestLanguage, ExamTranslation>>;
 }
 
 /** Everything a person reads in an ExamConfig, in one other language. */
 export interface ExamTranslation {
-  /** The exam's landing page in this language (/es/examen-practica-cdl). */
+  /** Indexable URL in the language of this bank. */
   landingPath: string;
   /** Short credential name in this language, when it differs from the base one. */
   shortName?: string;
@@ -210,8 +209,11 @@ export interface ExamTranslation {
 
 /** A translation loaded from lib/examTranslations/*.json, checked for the
  *  one shape JSON cannot express (five hero subtitles). */
-function examTranslation(json: Omit<ExamTranslation, "copy"> & { copy: Omit<ExamTranslation["copy"], "heroSubs"> & { heroSubs: string[] } }): ExamTranslation {
-  if (json.copy.heroSubs.length !== 5) throw new Error(`${json.landingPath}: heroSubs needs 5 lines`);
+type TranslationJson = Omit<ExamTranslation, "copy"> & {
+  copy: Omit<ExamTranslation["copy"], "heroSubs"> & { heroSubs: string[] };
+};
+function examTranslation(json: TranslationJson): ExamTranslation {
+  if (json.copy.heroSubs.length !== 5) throw new Error(`${json.name}: heroSubs needs 5 lines`);
   return json as ExamTranslation;
 }
 
@@ -334,49 +336,7 @@ const cdl: ExamConfig = {
     analyticsKey: "cdl",
   },
   translations: {
-    es: {
-      landingPath: "/es/examen-practica-cdl",
-      name: "Examen de práctica CDL",
-      examLabel: "CDL Conocimientos Generales",
-      fullName: "examen de conocimientos generales de la CDL",
-      trainingSets: {
-        1: { name: "Inspección del vehículo", weightLabel: "14% de cada examen" },
-        2: { name: "Control básico y frenos", weightLabel: "20% de cada examen", partNames: ["Control básico del vehículo", "Sistemas de frenos"] },
-        3: { name: "Sistemas del vehículo y carga", weightLabel: "16% de cada examen", partNames: ["Manejo de la carga", "Sistemas del vehículo"] },
-        4: { name: "Conducción segura y peligros", weightLabel: "24% de cada examen", partNames: ["Velocidad, espacio y observación", "Problemas en la carretera", "Detectar peligros"] },
-        5: { name: "Condiciones de manejo", weightLabel: "12% de cada examen", partNames: ["Manejo de noche", "Manejo con mal tiempo", "Montañas y cruces de ferrocarril"] },
-        6: { name: "Emergencias, alcohol y drogas", weightLabel: "14% de cada examen", partNames: ["Procedimientos de emergencia", "Alcohol y drogas"] },
-      },
-      categoryLabels: {
-        vehicleInspection: "Inspección del vehículo",
-        basicControl: "Control básico del vehículo",
-        brakingSystems: "Sistemas de frenos",
-        vehicleSystems: "Sistemas del vehículo",
-        cargoHandling: "Manejo de la carga",
-        safeDriving: "Conducción segura",
-        hazardPerception: "Percepción de peligros",
-        weatherDriving: "Manejo con mal tiempo",
-        nightDriving: "Manejo de noche",
-        mountainDriving: "Manejo en montañas",
-        railroadCrossings: "Cruces de ferrocarril",
-        emergencyProcedures: "Procedimientos de emergencia",
-        alcoholDrugs: "Alcohol y drogas",
-      },
-      copy: {
-        guestPrompt: "para guardar tu progreso de la CDL y ver cada pregunta que fallas",
-        trainingHeading: "Practica por tema",
-        trainingSub: "Seis grupos que cubren todo el manual de conocimientos generales. Respuesta al instante, y las preguntas que fallas vuelven hasta que las domines.",
-        testsHeading: "Exámenes de práctica · 50 preguntas como el examen real",
-        heroSubs: [
-          "Seis temas, seis exámenes. La conducción segura tiene más preguntas.",
-          "Domina cada grupo y luego haz un examen.",
-          "Sigue así. Haz un examen de práctica para ver cómo vas.",
-          "Corrige las fallas y vuelve a intentarlo.",
-          "Todo listo. Programa tu examen de conocimientos de la CDL.",
-        ],
-        sourceLine: "Cubre el examen de conocimientos generales de la CDL. Se aprueba con 80% en el examen real.",
-      },
-    },
+    es: examTranslation(cdlEs),
   },
 };
 
@@ -17274,7 +17234,12 @@ const fdnys12: ExamConfig = {
 
 const nycfood: ExamConfig = {
   id: "nycfood",
-  practiceTranslations: nycFoodCopy,
+  translations: {
+    es: examTranslation(nycfoodEs),
+    zh: examTranslation(nycfoodZh),
+    ru: examTranslation(nycfoodRu),
+    bn: examTranslation(nycfoodBn),
+  },
   stateCode: "NYCFOOD",
   idBase: 65800,
   slug: "/nyc-food-protection",
@@ -45348,24 +45313,22 @@ export function examBaseLanguage(exam: ExamConfig): Language {
   return exam.language ?? "en";
 }
 
-/** Languages an exam is offered in, its base language first. */
-export function examLanguages(exam: ExamConfig): Language[] {
-  const base = examBaseLanguage(exam);
-  return [base, ...(Object.keys(exam.translations ?? {}) as Language[]).filter((l) => l !== base)];
+/** Shared by test pickers, landing links and search indexes, in display order. */
+export function translatedLandings(exam: ExamConfig) {
+  return Object.entries(exam.translations ?? {}).filter(
+    (entry): entry is [TestLanguage, ExamTranslation] => entry[0] !== examBaseLanguage(exam) && !!entry[1]
+  );
 }
 
-/** Choices for the dashboard and server, including exams without separate localized landing URLs. */
 export function examPracticeLanguages(exam: ExamConfig): TestLanguage[] {
-  const languages = examLanguages(exam);
-  if (!exam.practiceTranslations) return languages;
-  return [...new Set([...languages, ...Object.keys(exam.practiceTranslations) as TestLanguage[]])];
+  return [examBaseLanguage(exam), ...translatedLandings(exam).map(([code]) => code)];
 }
 
-/** The language an exam's content shows in: the person's choice when the
- *  exam is offered in it, the exam's base language otherwise (an English-UI
- *  person opening a German exam gets German questions). */
+export const examLandingLanguages = examPracticeLanguages;
+
+/** Resolve a site language for consumers without a per-exam selection. */
 export function examLanguage(exam: ExamConfig, language: Language): Language {
-  return examLanguages(exam).includes(language) ? language : examBaseLanguage(exam);
+  return examPracticeLanguages(exam).includes(language) ? language : examBaseLanguage(exam);
 }
 
 /** English names for English surfaces (catalog, /tests, llms.txt...). */
@@ -45379,8 +45342,7 @@ const localized = new Map<string, ExamConfig>();
  *  blueprint and everything else stay as they are. */
 export function localizeExam(exam: ExamConfig, lang: TestLanguage): ExamConfig {
   if (lang === examBaseLanguage(exam)) return exam;
-  const tr = exam.practiceTranslations?.[lang] ??
-    (lang === "ru" || lang === "bn" ? undefined : exam.translations?.[lang]);
+  const tr = exam.translations?.[lang];
   if (!tr) return exam;
   const key = `${exam.id}:${lang}`;
   const cached = localized.get(key);

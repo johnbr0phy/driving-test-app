@@ -3,6 +3,7 @@
 import { useCallback } from "react";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { useStore } from "@/store/useStore";
+import { examBaseLanguage, examPracticeLanguages, getExamById } from "@/lib/exams";
 import type { TestLanguage } from "@/i18n";
 import { dmvLanguagesFor, testLanguageFor } from "@/lib/testLanguage";
 
@@ -27,4 +28,14 @@ export function useTestLanguage<L extends TestLanguage>(examId: string, offered:
 export function useDmvTestLanguage() {
   const state = useStore((s) => s.selectedState);
   return useTestLanguage("dmv", dmvLanguagesFor(state), "en");
+}
+
+/** Follow the language of a landing without rewriting the site preference. */
+export function selectLandingLanguage(examId: string, lang?: TestLanguage) {
+  const exam = getExamById(examId);
+  if (!exam?.translations) return;
+  // Base landings omit lang. Following a link back to English must also
+  // replace a saved translation when the learner starts this test.
+  const choice = lang ?? examBaseLanguage(exam);
+  if (examPracticeLanguages(exam).includes(choice)) useStore.getState().setTestLanguage(exam.id, choice);
 }

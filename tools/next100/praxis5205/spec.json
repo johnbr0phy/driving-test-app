@@ -1,0 +1,120 @@
+{
+  "id": "praxis5205",
+  "stateCode": "PRAXIS5205",
+  "idBase": "auto",
+  "slug": "/praxis-teaching-reading-elementary",
+  "landingPath": "/praxis-teaching-reading-elementary-practice-test",
+  "bankFile": "data/praxis5205-questions.json",
+  "sourcesDir": "tools/next100/praxis5205",
+  "name": "Praxis Teaching Reading: Elementary (5205) Practice Test",
+  "shortName": "Praxis 5205",
+  "examLabel": "Praxis Teaching Reading: Elementary",
+  "fullName": "ETS Praxis Teaching Reading: Elementary (5205), selected-response practice",
+  "questionIdPrefix": "PRAXIS5205-",
+  "icon": "book",
+  "passPct": null,
+  "blueprintComment": "ETS 5205 Study Companion, March 2026 PDF, pages 3 to 9. The 150-minute exam has 90 selected responses and 3 constructed responses. Scale the five selected-response counts of 14, 18, 21, 21 and 16 to 50 by largest remainder. The tied seat goes to the earlier category. Classroom assessment runs across the five areas. No constructed responses, ETS score conversion or common pass mark.",
+  "categories": [
+    {"key": "praxis5205Emergent", "label": "Sound Awareness and Early Literacy", "perTest": 8, "segment": "EML"},
+    {"key": "praxis5205Decoding", "label": "Phonics and Decoding", "perTest": 10, "segment": "DEC"},
+    {"key": "praxis5205Vocabulary", "label": "Vocabulary and Fluency", "perTest": 12, "segment": "VOC"},
+    {"key": "praxis5205Comprehension", "label": "Reading Comprehension", "perTest": 11, "segment": "CMP"},
+    {"key": "praxis5205Writing", "label": "Written Expression", "perTest": 9, "segment": "WRT"}
+  ],
+  "trainingSets": [
+    {"name": "Sound Awareness and Early Literacy", "categories": ["praxis5205Emergent"]},
+    {"name": "Phonics and Decoding", "categories": ["praxis5205Decoding"]},
+    {"name": "Vocabulary and Fluency", "categories": ["praxis5205Vocabulary"]},
+    {"name": "Reading Comprehension", "categories": ["praxis5205Comprehension"]},
+    {"name": "Written Expression", "categories": ["praxis5205Writing"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your Praxis 5205 scores and review the questions you miss",
+    "trainingSub": "Practice the five selected-response areas for grades K to 6. Work through examples of student reading and writing, then revisit the questions you missed.",
+    "testsHeading": "Practice tests · 50 selected-response questions each",
+    "heroSubs": [
+      "Start with Sound Awareness and Early Literacy, the first of five sets.",
+      "Use each student's response to decide which skill to teach next.",
+      "Try a mixed test to see which reading skills need more practice.",
+      "Review missed questions and revisit the topics behind them.",
+      "You've finished all five sets and four tests. Set aside time for written-response practice too."
+    ],
+    "sourceLine": "Original questions based on the five selected-response areas in the ETS Praxis 5205 Study Companion. The three written responses are outside this practice."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {"hue": 90, "saturation": 10, "lightness": 18, "comment": "Praxis 5205, dark olive gray"},
+  "mascot": "praxis",
+  "catalog": {
+    "blurb": "Practice the five selected-response areas of ETS Praxis Teaching Reading: Elementary (5205). Interpret student work and choose instruction for sound awareness, decoding, vocabulary, fluency, comprehension and writing.",
+    "org": "Educational Testing Service (ETS)",
+    "group": "US teacher certification exams",
+    "aliases": "praxis 5205 ets 5205 praxis5205 praxis teaching reading elementary ets teaching reading elementary 5205",
+    "searchCases": [["praxis 5205", "US"], ["ets 5205", "US"], ["praxis teaching reading elementary", "US"]],
+    "related": ["praxis5001", "praxisplt", "foundreading"]
+  },
+  "shareCard": {
+    "description": "Practice the five selected-response areas of Praxis Teaching Reading: Elementary (5205) with classroom examples and explanations."
+  },
+  "facts": {
+    "answer": "Praxis Teaching Reading: Elementary (5205) tests how beginning teachers support reading and writing in kindergarten through grade six. ETS allows 150 minutes for 90 selected-response questions and 3 constructed responses. The written responses count for about 25% of the score. Tigertest covers the five selected-response areas only.",
+    "rows": [
+      {"label": "Format", "value": "Computer delivered"},
+      {"label": "Time", "value": "150 minutes"},
+      {"label": "Selected response", "value": "90 questions, about 75% of the score"},
+      {"label": "Constructed response", "value": "3 questions, about 25% of the score"},
+      {"label": "Passing score", "value": "Set by the state or licensing agency"}
+    ],
+    "basedOn": "the ETS Praxis 5205 Study Companion and 2026-27 Praxis Tests Information Bulletin, checked December 2026",
+    "source": {
+      "name": "ETS Praxis Teaching Reading: Elementary (5205) Study Companion",
+      "url": "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5205.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Praxis 5205 Practice Test 2026 - Teaching Reading: Elementary",
+    "metaDescription": "Practice the selected-response portion of Praxis Teaching Reading: Elementary (5205) with 200 original questions and explanations. Free to start.",
+    "description": "Practice deciding what to teach when a child blends sounds, misreads a word or struggles to explain a passage. The 200 original questions cover all five selected-response areas of Praxis 5205. Each answer includes an explanation. The three constructed-response tasks on the ETS exam require separate practice.",
+    "keywords": "Praxis 5205 practice test, Praxis Teaching Reading Elementary, ETS 5205 selected response, Praxis 5205 phonics, Praxis 5205 reading comprehension, Praxis 5205 written expression",
+    "currency": "USD",
+    "subtitle": "200 questions for the selected-response portion of Praxis Teaching Reading: Elementary. Free to start, no account needed.",
+    "featureList": [
+      "200 original Praxis 5205 selected-response questions",
+      "5 training sets for the 5 selected-response areas",
+      "4 mixed practice tests of 50 questions",
+      "Classroom examples from kindergarten through grade six",
+      "Answer explanations and review of missed questions"
+    ],
+    "howTrain": "Start with one skill, such as decoding. Read what the student said or wrote, choose a response and use the explanation to understand the error. Missed questions come back for another try.",
+    "howTest": "Take a 50-question test covering the five selected-response areas. Review your score out of 50 and the explanations for missed items. The tests omit written tasks and do not estimate an ETS score.",
+    "blueprintHeading": "How the Praxis 5205 topics fit together",
+    "blueprintIntro": "ETS gives approximate counts for the 90 selected-response questions. Each practice test has 8 questions on early literacy, 10 on phonics, 12 on vocabulary and fluency, 11 on comprehension and 9 on writing. Assessment appears across these areas. The percentages below refer to the full ETS exam.",
+    "contentAreas": [
+      {"name": "Phonological and phonemic awareness and emergent literacy", "weight": "14 questions (11%)"},
+      {"name": "Phonics and decoding", "weight": "18 questions (15%)"},
+      {"name": "Vocabulary and fluency", "weight": "21 questions (18%)"},
+      {"name": "Comprehension of literary and informational text", "weight": "21 questions (18%)"},
+      {"name": "Written expression", "weight": "16 questions (13%)"},
+      {"name": "Assessment and instructional decision making, written responses excluded here", "weight": "3 questions (25%)"}
+    ],
+    "studyHeading": "How to study for Praxis 5205",
+    "studyTips": [
+      {"title": "Say the word before counting sounds", "body": "Try separating a word into sounds with your eyes closed. Then look at its spelling and mark which letters go with each sound. This helps you spot the difference between a blend and a digraph."},
+      {"title": "Look for what the student already knows", "body": "If a student reads a word list accurately but pauses in the middle of phrases, read the choices for a way to practice phrasing in sentences. A word list alone cannot show how the student uses expression."},
+      {"title": "Match the evidence to the skill", "body": "Compare what a child understands during a read-aloud with what the child understands when reading independently. Think through which parts of the task change when someone else reads the words."},
+      {"title": "Rehearse a written explanation", "body": "After each practice test, pick one student example. Write down what the response shows, which activity you would choose and how you would check progress. Prepare separately for the three constructed responses."}
+    ],
+    "faqHeading": "Praxis Teaching Reading: Elementary questions",
+    "faqs": [
+      {"q": "What does Praxis 5205 cover?", "a": "ETS tests beginning teachers on literacy instruction from kindergarten through grade six. Topics include oral language, sound awareness, phonics, word meanings, fluent reading, comprehension and writing. Teachers also interpret assessments and adapt instruction."},
+      {"q": "How long is the ETS exam?", "a": "The computer-delivered exam lasts 150 minutes. It contains 90 selected-response questions and 3 constructed-response questions. Each shorter practice test here contains 50 single-answer questions."},
+      {"q": "Does this include the constructed responses?", "a": "No. These sets cover the selected-response portion, worth about 75% of the ETS score. The three written tasks concern emergent readers, independent readers and learners with diverse needs. They account for about 25% of the score."},
+      {"q": "Why is there a Written Expression set?", "a": "Written Expression is one of the five selected-response areas. You choose how to teach and assess writing, including spelling, sentence construction and revision. ETS lists the written tasks in a separate sixth category."},
+      {"q": "What score do I need to pass Praxis 5205?", "a": "Your state or licensing agency sets the qualifying score. Check which test and score it accepts before registering. Tigertest reports how many questions you answered correctly and does not convert the result into an ETS score."},
+      {"q": "When can I retake the exam?", "a": "The 2026-27 Praxis bulletin says the new test date must be at least 28 days after your previous test date. Check current ETS requirements when scheduling."},
+      {"q": "Are these official ETS questions?", "a": "No. Tigertest writes original classroom examples and questions using the ETS content outline and public literacy teaching guides. Tigertest is independent of ETS."}
+    ],
+    "ctaHeading": "Practice teaching reading",
+    "ctaText": "Start for free with sound awareness and early literacy, then try a mixed Praxis 5205 practice test."
+  }
+}

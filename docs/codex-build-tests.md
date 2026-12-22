@@ -143,6 +143,22 @@ Run the isolated regression tests with `python3 -I tools/codex/test_review_bank.
 Private packets stay outside the checkout. Shared CI checks published evidence
 for new and changed rows. Include verified counts and any remaining gaps in the PR.
 
+### Classroom and accounting cases, December 2026
+
+- In Praxis 5205, specify the observable task. A spoken rime can have different
+  spellings. Retelling events in order does not establish their cause. When a pupil
+  reads twice, give the time and errors for each trial and say what the teacher
+  wants to measure. Check whether a second intervention could also meet that goal.
+- In Philippine CPA practice, name the reporting party and the event that starts
+  a deadline. Distinguish default terms from negotiated terms. State any opening
+  inventory, losses or alternative use of capacity that could change a calculation.
+  Before accepting a key, vary each omitted assumption and check if a different
+  choice becomes defensible.
+- Run each question through the app's option shuffler. A pair of letter examples
+  can look like a reference to answer positions. Praxis 5205 used a different letter
+  pair to exercise the same skill. Confirm that the correct text stays attached to
+  the key and that all four positions are reachable after the change.
+
 ## Other exam formats
 
 Keep the existing review procedure for other bank formats. The author cannot act as blind reader.

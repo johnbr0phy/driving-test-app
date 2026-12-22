@@ -45,6 +45,30 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  phcpa: {
+    answer:
+      "The Philippine CPA board exam covers six subjects. Five papers contain 70 multiple-choice questions each and Regulatory Framework for Business Transactions contains 100. Tigertest mixes all six in shorter practice tests.",
+    rows: [
+      { label: "Official format", value: "Six papers, 450 multiple-choice questions in total" },
+      { label: "General pass rule", value: "75% general average with no subject below 65%" },
+      { label: "Practice format", value: "Four mixed tests of 50 questions, scored by number correct" },
+    ],
+    basedOn: "PRC Board of Accountancy Resolution 30 of 2022 and section 16 of Republic Act 9298",
+    source: { name: "PRC Board of Accountancy tables of specifications", url: "https://www.prc.gov.ph/sites/default/files/2022-30%20BOA%20TOS%20Final.pdf" },
+  },
+  praxis5205: {
+    answer:
+      "Praxis Teaching Reading: Elementary (5205) tests how beginning teachers support reading and writing in kindergarten through grade six. ETS allows 150 minutes for 90 selected-response questions and 3 constructed responses. The written responses count for about 25% of the score. Tigertest covers the five selected-response areas only.",
+    rows: [
+      { label: "Format", value: "Computer delivered" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Selected response", value: "90 questions, about 75% of the score" },
+      { label: "Constructed response", value: "3 questions, about 25% of the score" },
+      { label: "Passing score", value: "Set by the state or licensing agency" },
+    ],
+    basedOn: "the ETS Praxis 5205 Study Companion and 2026-27 Praxis Tests Information Bulletin, checked December 2026",
+    source: { name: "ETS Praxis Teaching Reading: Elementary (5205) Study Companion", url: "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5205.pdf" },
+  },
   cabc4: {
     answer:
       "The ICBC Class 4 knowledge test is part of getting a commercial driver's licence in British Columbia. Both restricted and unrestricted applicants study the Class 4 chapters in Driving Commercial Vehicles. ICBC also tests traffic signs.",

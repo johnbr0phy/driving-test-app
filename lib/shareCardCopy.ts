@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  praxis5205: { description: "Practice the five selected-response areas of Praxis Teaching Reading: Elementary (5205) with classroom examples and explanations." },
   awsscs: { description: "Practice AWS security decisions across six SCS-C03 domains. Investigate missing CloudTrail events, choose controls for a VPC, evaluate IAM access and verify S3 retention." },
   jpjdla: { title: "JDLA G practice in Japanese", description: "Study AI and deep learning in Japanese with 200 original questions and explanations." },
   nold: { title: "Øv til løyveeksamen for drosje", description: "200 spørsmål på bokmål om drosjeløyve, ansatte, priser og økonomi. Se forklaringen etter hvert svar." },

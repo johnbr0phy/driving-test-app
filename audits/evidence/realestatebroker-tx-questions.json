@@ -224,18 +224,18 @@
           "quote": "Under this rule, neither the business entity license nor any sponsored sales agent’s license will become inactive right away. Rather, the entity and agents will be given a “safe harbor” or grace period of 14 days from the broker’s death before their licenses inactivate."
         },
         {
-          "claim": "An approved replacement avoids that",
-          "url": "https://www.trec.texas.gov/sites/default/files/2025-2026%20TREC%20Broker%20Responsibility%20Course%20Manual.pdf",
-          "edition": "TREC Broker Responsibility Course manual, 2025-2026",
-          "locator": "Broker succession, Scenario 2",
-          "quote": "TREC has to verify that the new broker is in good standing and has managing authority for the entity."
+          "claim": "The licenses go inactive when 14 days expire unless TREC approves a new designated broker first",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "Texas Real Estate Commission rules, 22 TAC Part 23, web text read 2026-12-22",
+          "locator": "22 TAC 535.124, Death of a Designated Broker",
+          "quote": "If the business entity broker sponsors any sales agents, the license of the business entity and any sponsored sales agent becomes inactive upon the expiration of 14 days after the date the designated broker dies, unless prior to the 14th day, the entity: names a new designated broker; provides to the Commission the information required by section 535.53(b)(5) of this chapter (relating to Business Entity; Designated Broker); and the Commission approves the new designated broker."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "4ef3d83b9d09ed530607c98f3c197869bc73d485728a7a0f6380378507694994",
+        "revision": "fa1a7a471d52a0a1adab574986c5d72a35dbf2f3ba9573b29d7a638667e8069f",
         "reviewer": "reader-realestatebroker-tx",
-        "reason": "I read rule 535.124 on the TREC rules page as well as the manual: entity and agent licenses go inactive on expiry of 14 days after the death unless a new designated broker is approved. The stem says there is none, so neither the date of death nor 30 or 90 days fits.",
+        "reason": "The current text of 22 TAC 535.124 on TREC's site makes the entity's license and its sponsored agents' licenses inactive upon the expiration of 14 days after the designated broker dies, unless a new one is named and approved before then. The course manual says they do not go inactive right away, which settles the blind reader's pick of the date of death as wrong. Immediate inactivation is the manual's Scenario 1, the death of an individual sponsoring broker. The stem says a corporation, and no 30 or 90 day grace period is given.",
         "math": "none",
         "official": true,
         "question": true,
@@ -245,7 +245,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.trec.texas.gov/sites/default/files/2025-2026%20TREC%20Broker%20Responsibility%20Course%20Manual.pdf": "272d640c9e41fe84b8ffb77403eb4e1f8b0b902c3e57f596d788a05fe8721ba8"
+        "https://www.trec.texas.gov/sites/default/files/2025-2026%20TREC%20Broker%20Responsibility%20Course%20Manual.pdf": "272d640c9e41fe84b8ffb77403eb4e1f8b0b902c3e57f596d788a05fe8721ba8",
+        "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules": "c40b08b271e0a5f5f721feafe55107539b2c2375ebfc0ea9b524e67b53c55671"
       }
     },
     "REBRTX-LIC-004": {
@@ -404,13 +405,27 @@
           "edition": "TREC Legal Update I, 2026-2027, 12th edition",
           "locator": "Obligation to Respond Timely, TREC Rule 535.157",
           "quote": "requires brokers and sales agents to respond to their client, a broker, or sales agent representing another party to a real estate transaction, or an unrepresented party to a real estate transaction within two calendar days."
+        },
+        {
+          "claim": "The two-day rule in its own words, limited to a real estate transaction",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "Texas Real Estate Commission rules, 22 TAC Part 23, web text read 2026-12-22",
+          "locator": "22 TAC 535.157, Obligation to Respond Timely",
+          "quote": "A broker or sales agent must respond to his or her principal, a broker or sales agent representing another party to a real estate transaction, or an unrepresented party to a real estate transaction within two calendar days."
+        },
+        {
+          "claim": "The duty is tied to a real estate transaction",
+          "url": "https://www.trec.texas.gov/sites/default/files/Legal%20Update%20I%202026-2027.pdf",
+          "edition": "TREC Legal Update I, 2026-2027, 12th edition",
+          "locator": "Obligation to Respond Timely, TREC Rule 535.157",
+          "quote": "There will likely be times when you need to respond on weekends or holidays, but only when an inquiry is tied to a real estate transaction."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "ddabbb36ae76063034837c99951cd37fef2266876e124aa6e30a6fdf87eff8a0",
+        "revision": "fac77c0729334a0be2bcf7531b490ae5ebeba6016b8fded649ac4b3b06ee587b",
         "reviewer": "reader-realestatebroker-tx",
-        "reason": "Rule 535.157, which I read in the rules, sets two calendar days for a reply to another party's agent in a transaction. The rule counts calendar days, so the business-day choices fail, and one day is too strict.",
+        "reason": "22 TAC 535.157 requires a response within two calendar days to, among others, a sales agent representing another party to a real estate transaction. The pending sale and the buyer's agent put the inquiry squarely inside that. One day is shorter than the deadline, and the three and five day options use business days, which the rule does not. Legal Update I confirms weekends and holidays count.",
         "math": "none",
         "official": true,
         "question": true,
@@ -420,7 +435,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.trec.texas.gov/sites/default/files/Legal%20Update%20I%202026-2027.pdf": "cbc70f205cf3d1aba35967b1f77a4d21aeb5e07204f85763c325a2d8a5b49a7e"
+        "https://www.trec.texas.gov/sites/default/files/Legal%20Update%20I%202026-2027.pdf": "cbc70f205cf3d1aba35967b1f77a4d21aeb5e07204f85763c325a2d8a5b49a7e",
+        "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules": "c40b08b271e0a5f5f721feafe55107539b2c2375ebfc0ea9b524e67b53c55671"
       }
     },
     "REBRTX-CND-006": {
@@ -729,18 +745,25 @@
       "author": "builder-realestatebroker-tx",
       "citations": [
         {
-          "claim": "Direct delivery needs consent and a copy",
+          "claim": "Direct delivery needs the party's broker's consent and a copy to that broker, with no negotiating; the party's own consent is not listed",
           "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1101.htm",
           "edition": "Texas Legislature statute text, chapter 1101, read 2026-12-22",
           "locator": "Occupations Code 1101.557(c)(3)",
-          "quote": "the sole delivery of an offer to a party does not violate Section 1101.652(b)(22) if: (A) the party's broker consents to the delivery; (B) a copy of the offer is sent to the party's broker, unless a governmental agency using a sealed bid process does not allow a copy to be sent;"
+          "quote": "the sole delivery of an offer to a party does not violate Section 1101.652(b)(22) if: (A) the party's broker consents to the delivery; (B) a copy of the offer is sent to the party's broker, unless a governmental agency using a sealed bid process does not allow a copy to be sent; and (C) the person delivering the offer does not engage in another activity that directly or indirectly violates Section 1101.652(b)(22)."
+        },
+        {
+          "claim": "The ban is on negotiating with another broker's exclusive client",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1101.htm",
+          "edition": "Texas Legislature statute text, chapter 1101, read 2026-12-22",
+          "locator": "Occupations Code 1101.652(b)(22)",
+          "quote": "negotiates or attempts to negotiate the sale, exchange, or lease of real property with an owner, landlord, buyer, or tenant with knowledge that that person is a party to an outstanding written contract that grants exclusive agency to another broker in connection with the transaction;"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "06c84528e9313a84321f4c93765dd7ea08f6afb10805dbdde14a649ed624aaac",
+        "revision": "8ecb89d7b6ca54151d8e5181bc4a0d301463291c98c111b2455f2163eea316c8",
         "reviewer": "reader-realestatebroker-tx",
-        "reason": "1101.557(c)(3) lets an offer go straight to a represented party when that party's broker consents and is sent a copy. Consent is given in the stem, so the copy is what remains; the lawyer, dual agency and waiting period are not conditions.",
+        "reason": "Occupations Code 1101.557(c)(3) protects sole delivery of an offer to a party if the party's broker consents, that broker is sent a copy and the deliverer does not otherwise negotiate. The seller's consent is nowhere in the list, so seller-only and both-consents fail. A copy is a separate condition joined by 'and', so a copy without the broker's consent is not enough. The explanation states the same three conditions.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1283,11 +1306,11 @@
       "author": "builder-realestatebroker-tx",
       "citations": [
         {
-          "claim": "Controlling rent from single-family homes for others takes a license",
+          "claim": "Controlling rent from single-family homes for another, for compensation, requires a license",
           "url": "https://www.trec.texas.gov/sites/default/files/2025-2026%20TREC%20Broker%20Responsibility%20Course%20Manual.pdf",
           "edition": "TREC Broker Responsibility Course manual, 2025-2026",
-          "locator": "Property management, TREC Rule 535.4(h)",
-          "quote": "controls the acceptance or deposit of rent from a resident of a single-family residential real property unit"
+          "locator": "Broker Responsibilities for Property Management, Section 1101.002(1)(A)(x), page 27",
+          "quote": "a real estate license is required if on behalf of another for compensation (or with the expectation of receiving compensation), the person controls the acceptance or deposit of rent from a resident of a single-family residential real property unit"
         },
         {
           "claim": "Deciding where rent is deposited is control of it",
@@ -1302,13 +1325,34 @@
           "edition": "TREC Legal Update II, 2026-2027 edition",
           "locator": "Legal Update II, unlicensed assistants, page 13",
           "quote": "Many property management activities, such as bookkeeping and arranging for repairs, do not generally require a license."
+        },
+        {
+          "claim": "Only an owner or the owner's employee, or an on-site apartment manager, is exempt",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2026%20TREC%20Broker%20Responsibility%20Course%20Manual.pdf",
+          "edition": "TREC Broker Responsibility Course manual, 2025-2026",
+          "locator": "Licensing Exceptions for Leasing and Property Management, page 27",
+          "quote": "An owner or the owner’s employee who leases the owner’s improved or unimproved real estate."
+        },
+        {
+          "claim": "The exemption covers control of rent by those people only",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2026%20TREC%20Broker%20Responsibility%20Course%20Manual.pdf",
+          "edition": "TREC Broker Responsibility Course manual, 2025-2026",
+          "locator": "Licensing Exceptions for Leasing and Property Management, page 27",
+          "quote": "This means that even if the individuals above leasing property or control the acceptance or deposit of rent, they are exempt from holding a real estate license under TRELA."
+        },
+        {
+          "claim": "TREC does not treat an independent contractor as an employee",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "Texas Real Estate Commission rules, 22 TAC Part 23, web text read 2026-12-22",
+          "locator": "22 TAC 535.5, License Not Required",
+          "quote": "An employee of a business entity means a person employed and directly compensated by the business entity. An independent contractor is not an employee."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "b6d8c21c73dc05bba90182dd91c4441bf91574e1c069ba01fd90f4013eb995e2",
+        "revision": "c67b3e80dc318131c1ccd5890b940be68b92ed8b1e4e9d7592e088ae409875f2",
         "reviewer": "reader-realestatebroker-tx",
-        "reason": "Rule 535.4(h) treats authority to determine where rent is deposited as control of rent, and 1101.002 makes that brokerage for single-family homes. Repairs and bookkeeping do not generally need a license, and setting rents or not leasing is no defense.",
+        "reason": "TREC Rule 535.4(h) says authority to determine where to deposit the rent is control of it, and 1101.002(1)(A)(x) makes that brokerage when done for another for pay on single-family units, which rental houses are. Legal Update II says arranging repairs generally needs no license, so that reason fails. Leasing is not the only trigger, and who sets the rent is no exemption. Lou is a contractor, and Rules 535.5 and 535.34 both say a contractor is not an employee, so the owner's-employee exemption is closed.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1319,7 +1363,8 @@
       "verified_on": "2026-12-22",
       "documents": {
         "https://www.trec.texas.gov/sites/default/files/2025-2026%20TREC%20Broker%20Responsibility%20Course%20Manual.pdf": "272d640c9e41fe84b8ffb77403eb4e1f8b0b902c3e57f596d788a05fe8721ba8",
-        "https://www.trec.texas.gov/sites/default/files/Legal%20Update%20II%202026-2027.pdf": "ed1e8466f07f793ea527ac0f8151f85d1ae57263a87fa22039202cc68c42f867"
+        "https://www.trec.texas.gov/sites/default/files/Legal%20Update%20II%202026-2027.pdf": "ed1e8466f07f793ea527ac0f8151f85d1ae57263a87fa22039202cc68c42f867",
+        "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules": "c40b08b271e0a5f5f721feafe55107539b2c2375ebfc0ea9b524e67b53c55671"
       }
     },
     "REBRTX-CAS-002": {
@@ -3122,13 +3167,20 @@
           "edition": "16 CFR 310.4, January 1, 2026 edition",
           "locator": "16 CFR 310.4(b)(3)",
           "quote": "A seller or telemarketer will not be liable for violating § 310.4(b)(1)(ii) and (iii) if it can demonstrate that"
+        },
+        {
+          "claim": "The protection covers calls made in error",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-4.pdf",
+          "edition": "16 CFR 310.4, January 1, 2026 edition",
+          "locator": "16 CFR 310.4(b)(3)(vi)",
+          "quote": "Any subsequent call otherwise violating paragraph (b)(1)(ii) or (iii) of this section is the result of error and not of failure to obtain any information necessary to comply with a request pursuant to paragraph (b)(1)(iii)(A) of this section not to receive further calls by or on behalf of a seller or charitable organization."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "3049fe1def3b027f979b34fc76f45789280eb6a254050e746d13de6861e077c7",
+        "revision": "9defa57ef5f925017d1f59e5d0a24e11fddaa97963b3798c1cc45d424bee4522",
         "reviewer": "reader-realestatebroker-tx",
-        "reason": "16 CFR 310.4(b)(3)(iv) requires a registry version obtained no more than 31 days before the call, as part of the defense for calls made in error. The other ages are not in the rule.",
+        "reason": "16 CFR 310.4(b)(3)(iv) conditions the safe harbor on a registry version obtained no more than 31 days before the date any call is made. Copies 90 or 180 days old fail that, and 7 days is stricter than the stated maximum. The explanation correctly presents the limit as part of the protection for erroneous calls, which (b)(3) and (b)(3)(vi) support.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3350,11 +3402,11 @@
       "author": "builder-realestatebroker-tx",
       "citations": [
         {
-          "claim": "Calls are allowed from 8 a.m. to 9 p.m. at the called location",
+          "claim": "Without prior consent, calls are allowed only from 8 a.m. to 9 p.m. at the called location",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-4.pdf",
           "edition": "16 CFR 310.4, January 1, 2026 edition",
           "locator": "16 CFR 310.4(c)",
-          "quote": "a telemarketer to engage in outbound telephone calls to a person’s residence at any time other than between 8:00 a.m. and 9:00 p.m. local time at the called person’s location."
+          "quote": "Without the prior consent of a person, it is an abusive telemarketing act or practice and a violation of this part for a telemarketer to engage in outbound telephone calls to a person’s residence at any time other than between 8:00 a.m. and 9:00 p.m. local time at the called person’s location."
         }
       ],
       "calculations": [
@@ -3363,12 +3415,18 @@
           "result": "11",
           "unit": "",
           "target": "answer"
+        },
+        {
+          "expression": "8+3",
+          "result": "11",
+          "unit": "",
+          "target": "explanation"
         }
       ],
       "review": {
-        "revision": "324d8600a6759f56c012212720f7509de69e5654f0a94d277e2a18343dff533c",
+        "revision": "0a380a7e182c150a5e4908f8a711ca98084566c4893313b1c5a6bf9231bcdda9",
         "reviewer": "reader-realestatebroker-tx",
-        "reason": "16 CFR 310.4(c) allows calls from 8:00 a.m. at the called person's location. The caller is three hours ahead, so 8:00 there is 11:00 on her clock.",
+        "reason": "16 CFR 310.4(c) bars calls to a residence without prior consent outside 8:00 a.m. to 9:00 p.m. local time at the called person's location. The caller's clock is three hours ahead, so 8:00 + 3 = 11:00 a.m. for her. At 8:00 or 9:00 a.m. on her clock it is 5:00 or 6:00 a.m. at the homes, and noon is an hour later than the earliest lawful time.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -4008,6 +4066,27 @@
           "edition": "12 U.S.C. 4901 and 4902, 2024 edition",
           "locator": "12 U.S.C. 4902(b)",
           "quote": "A requirement for private mortgage insurance in connection with a residential mortgage transaction shall terminate with respect to payments for that mortgage insurance made by the mortgagor— (1) on the termination date if, on that date, the mortgagor is current on the payments required by the terms of the residential mortgage transaction;"
+        },
+        {
+          "claim": "The rule covers a loan on a one-unit main home",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4901.pdf",
+          "edition": "12 U.S.C. 4901 and 4902, 2024 edition",
+          "locator": "12 U.S.C. 4901(15)",
+          "quote": "The term ‘‘residential mortgage transaction’’ means a transaction consummated on or after the date that is 1 year after July 29, 1998, in which a mortgage, deed of trust, purchase money security interest arising under an installment sales contract, or equivalent consensual security interest is created or retained against a single-family dwelling that is the principal residence of the mortgagor to finance the acquisition, initial construction, or refinancing of that dwelling."
+        },
+        {
+          "claim": "A single-family dwelling is one unit",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4901.pdf",
+          "edition": "12 U.S.C. 4901 and 4902, 2024 edition",
+          "locator": "12 U.S.C. 4901(17)",
+          "quote": "The term ‘‘single-family dwelling’’ means a residence consisting of 1 family dwelling unit."
+        },
+        {
+          "claim": "High-risk loans are outside the rule, so the stem says a standard loan",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4901.pdf",
+          "edition": "12 U.S.C. 4901 and 4902, 2024 edition",
+          "locator": "12 U.S.C. 4902(g)(1)",
+          "quote": "Exceptions for high risk loans (1) In general The termination and cancellation provisions in subsections (a) and (b) do not apply to any residential mortgage transaction that, at the"
         }
       ],
       "calculations": [
@@ -4027,9 +4106,9 @@
         }
       ],
       "review": {
-        "revision": "5b0edb37c150b05416c24bc056ef470029bb3e46c09bd73ad0509205c546da72",
+        "revision": "cca5601b511021af27bbb180117489afc58802f398c3f3e5b63617708d0d971c",
         "reviewer": "reader-realestatebroker-tx",
-        "reason": "12 U.S.C. 4901(18) and 4902(b) end the insurance when the balance is first scheduled to reach 78 percent of original value if payments are current. $250,000 x 0.78 = $195,000.",
+        "reason": "12 U.S.C. 4901(18)(A) sets the termination date of a fixed-rate loan at the first scheduled 78 percent of original value, and 4902(b)(1) ends the insurance then if the borrower is current. I recomputed 0.78 x 250,000 = 195,000. $200,000 is 80 percent, the borrower-requested cancellation point, $187,500 is 75 percent and $225,000 is 90 percent. The stem gives the original value, a one-unit main home and a standard loan, which meets definitions (15) and (17) and avoids the high-risk exception in 4902(g).",
         "math": "checked",
         "official": true,
         "question": true,
@@ -4089,18 +4168,25 @@
       "author": "builder-realestatebroker-tx",
       "citations": [
         {
-          "claim": "The disclosure is due by the time of the referral",
+          "claim": "The disclosure must be kept for five years after it is executed",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf",
+          "edition": "12 CFR 1024.15, January 1, 2026 edition",
+          "locator": "12 CFR 1024.15(d)",
+          "quote": "Any documents provided pursuant to this section shall be retained for 5 years after the date of execution."
+        },
+        {
+          "claim": "A person referring a buyer to a provider she partly owns must give a written disclosure of that interest",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf",
           "edition": "12 CFR 1024.15, January 1, 2026 edition",
           "locator": "12 CFR 1024.15(b)(1)",
-          "quote": "The disclosures must be provided on a separate piece of paper no later than the time of each referral"
+          "quote": "The person making each referral has provided to each person whose business is referred a written disclosure, in the format of the Affiliated Business Arrangement Disclosure Statement set forth in appendix D of this part, of the nature of the relationship (explaining the ownership and financial interest) between the provider of settlement services (or business incident thereto) and the person making the referral"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "0723cba83597d2df1427741f56e0fa2b9103b90d1bfdc5d1cbbe5164956c4222",
+        "revision": "69252655684ee2e08b9c5f55ac986f47f9a8cb4373c3e7819e728c85edbb4ebb",
         "reviewer": "reader-realestatebroker-tx",
-        "reason": "12 CFR 1024.15(b)(1) requires the affiliated business disclosure on a separate paper no later than the time of each referral. The exceptions are for lenders and attorneys, not this broker.",
+        "reason": "I read all of 12 CFR 1024.15. Paragraph (b)(1) requires the written ownership disclosure from a referring person, and paragraph (c) names real estate brokers among them. Paragraph (d) keeps any document provided under the section for 5 years after execution, so three and four years are too short and seven exceeds the rule. No other period appears in the section.",
         "math": "none",
         "official": true,
         "question": true,

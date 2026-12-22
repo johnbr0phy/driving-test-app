@@ -447,6 +447,10 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   joined and scored; (3) if it still fails, report the exam as "review not run" with the bank kept,
   so the next run starts at the blind review, not at research. The same split suits the
   options-only reader. nojeger's review was finished and it was wired later the same day.
+  Seen again on Dec 22 2026: uscgab and awsdop, two written banks of 200, were deferred the same
+  way ("novice or blind read: no complete answers file, twice"). Two of three deferrals in that run
+  came from this missing step, none from the banks. Both resume at the reads (`resume` and
+  `factsReady`).
 
 - The Learn step sees at most 40 faults per exam, fact cuts first, so an exam with 40 or more cuts
   shows none of its question faults (sgsecurity on Dec 7 2026: three blind fix rounds, no reason
@@ -487,6 +491,9 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   lost a round to reruns). The scorer's completeness check caught it; the prompt should prevent it.
 - The picks step still offered nbrctmc (Dec 13 2026, third time, after Dec 7 and Dec 10). Keep a
   retired list in `tools/queue/` that the picks step reads before it ranks.
+  Dec 22 2026: awsans was picked with its last exam day on 2026-12-31 and no replacement named.
+  The list should also hold exams with an announced last day, and the picks step should skip any
+  whose last day is under six months away.
 - A `facts.py` with a plain list (nccercore) breaks when a cut fact is set to None; the issacpt
   rule (None for positional ids) applies only where ids are positional. `check_facts.py` could
   accept both, or the fact gate prompt could name which the sheet uses.
@@ -523,6 +530,18 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   - `check_facts.py` should warn when over a third of a category's facts are of type rule or
     condition with a verdict, purpose or duty as the answer, so a sheet that can only give cued
     questions is topped up before any question is written.
+- The case-share check fits clinical exams only (Dec 22 2026, gcpdevops: deferred with 200
+  questions written and every other check passing). `check_facts.py` counts a stem as a case only
+  when it names a person (patient, woman, child, student and similar), so a cloud bank with a
+  situation sentence in 199 of 200 stems scored 2% against a `caseShareMin` of 0.6, which
+  `BUILDER.md` section 2 asks of every professional exam. Builders have met this three ways: awsdop,
+  awsdea and az305 set `caseShareMin` to 0 with a note, 20 or more exams (gcworkspace, pcap, feee,
+  nabcep, faaiar) carry the figure under a `professionalCases` key that nothing reads, and gcpdevops
+  kept 0.6 and failed. John decides: (1) the check also counts a stem with a situation sentence
+  before the question (a full stop, then the question) when `topics.json` says the exam's cases
+  name no person, or (2) such exams set 0 and the share is left to the readers. Until then a
+  builder settles the value before writing and does not change it after a check fails. gcpdevops
+  needs only this decision, then the reads.
 - Generated files (`lib/examSources.json`, bank sizes, training parts) must be built with no
   untracked exam research in the checkout: `build_exam_sources.py` reads every
   `tools/next100/*/sources.md`, so unbuilt research made the file stale on the PR branch and failed
@@ -570,3 +589,4 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
 | 2026-12-21 | fortianalyzer, cfer | 0 | fortianalyzer (options-only: 12 confirmed surface cues after 3 rounds, over 3% of items), cfer (bank checks: the topic 'training and competency records' has 2 approved facts, so 4 questions at most where topics.json wants 6 to 10; every other gate passed) | fortianalyzer: the fact gate cut 31 facts, about 20 of them names that give the answer away (a status, function, widget or column name) and the built-in-item pattern written once per feature, then administrator duties in an analyst exam and quotes narrower than the fact; in questions the key echoed the stem's feature word or was the one broad option. cfer: nothing compares a topic's facts with its minimum questions before the bank is written. Research for both is kept. |
 | 2026-12-21 | cfer (resume, one training-records fact added) | 0 | cfer (options-only: 8 confirmed surface cues after 3 rounds, over 3% of items) | The fact gate cut 4 of the added training-records facts (common sense, the manager's or vendor's duty, one restating F150); the topic kept 3 facts. In questions the key stood out by shape: the only option naming the manufacturer or deferring to a regulator, the only hedged, moderate, strict or thorough option, a yes or no verdict against unsafe options, a stem word or synonym echoed in the key. Second options-only deferral of the day; see Open changes. |
 | 2026-12-21 | cfer (second resume) | 0 | cfer (options-only: 7 surface-cue hits by the first reader after 3 rounds, over 3% of items; 26 confirmed giveaways left with the scouts' cues) | The same option shapes as the first resume, in all seven categories: the key as the only safe, thorough, most complete, most frequent or most inclusive option, the only one deferring to the manufacturer or an authority, the only hedged or two-part one, the odd one out by kind, the meeting point or narrowest corner of permuted options, a yes or no verdict, a stem word or day number echoed, and an everyday-sense purpose or consequence against contrived wrong options. Rewriting options on the same facts did not clear them; see Open changes for a rewrite pass before round 1 of a resume. |
+| 2026-12-22 | faaatp, dp700, uscgab, awsans, awsdop, gcpdevops | 2 (faaatp, dp700) | uscgab, awsdop (novice or blind read: no complete answers file, twice; both banks written), gcpdevops (bank checks: case stems 2% where topics.json wants 60%, because the check counts only stems that name a person), awsans (retired: last exam day 2026-12-31, no replacement) | No deferral came from a bank's content. Fact gate cuts, 18 to 28 per exam: names that give the answer away (permission, view, metric, parameter and mode names in dp700 and awsdop), quotes that stop before the fact's last detail (11 cuts in four exams), another party's duty (air traffic control, the operator, the maker, the master), the tier below, and in uscgab nine facts from a Navy manual the Coast Guard exam is not set from. In questions: a stem word echoed in the key, the key as the odd one out by kind or form, the only option using both stem numbers, items plain logic settles, and distractors from another category. faaatp and dp700: options-only 34% and 32%, blind 0.995 and 0.97, 3 fix rounds each, last re-read clean. See Open changes for the reader file, the case-share check and the retired list. |

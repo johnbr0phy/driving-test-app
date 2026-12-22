@@ -67,7 +67,10 @@ Every fact has a passage (a list of them when one is not enough): the final publ
 `sources.md`, the edition, the page or section, and 20 or more characters copied word for word that
 state the whole fact, its condition and exception included. A quote about one of two things the
 fact names (local, not global; two log types, not the third) supports that one only: narrow the
-fact to the quote (Dec 21 2026, fortianalyzer: 4 facts cut). It becomes the evidence of every
+fact to the quote (Dec 21 2026, fortianalyzer: 4 facts cut). The quote runs through the word that
+carries the answer and holds every detail the fact adds (how often, the second party, the format,
+what happens next); one that stops short gets the fact cut (Dec 22 2026: uscgab, dp700, awsdop,
+faaatp, 11 cuts). It becomes the evidence of every
 question on that fact. Check with `check_facts.py <dir> --evidence` and
 `python3 -I tools/fastbuild/review.py quotes tools/next100/<id>`, which opens each page. A page it
 cannot open cannot support a fact: find the rule on another official page.
@@ -91,7 +94,8 @@ what words mean. Mix the types.
    time, the order of steps, who does what, which rule fits which case. Cut most: arithmetic where
    the fact gives every number (test the rate, not 5% of 800); a meaning the name gives away
    ("annual" inspection, double block and bleed, test-retest, batch cost), in a product exam also a
-   status, function, widget, column or menu name that says what it does, and "a built-in item
+   status, function, widget, column, menu, permission, view, metric, parameter or mode name that
+   says what it does (Dec 22 2026, dp700, awsdop: about 20 cuts), and "a built-in item
    cannot be edited or deleted, clone it", which goes on the sheet once, not once per feature
    (Dec 21 2026, fortianalyzer: 20 of 31 cuts); the only sensible
    order (order, goods, invoice); a fact that states its own reason, and a rule's purpose or what
@@ -114,12 +118,14 @@ what words mean. Mix the types.
    the employer or the insurer (proof tests, design dimensions, spacing and siting distances,
    labelling, records, notices, form filing, staffing thresholds), nor deadlines, limits and
    choices that bind an authority, warden, school, registrar, prescriber, doctor or court, nor another
-   role's duty (hunt organiser, reserve analyst, adjuster; in an analyst or user exam the
+   role's duty (hunt organiser, reserve analyst, adjuster; air traffic control, the operator or the master in a pilot or seaman exam: faaatp, uscgab; in an analyst or user exam the
    administrator's CLI, system settings, profiles and licences: fortianalyzer), nor rules for a class the licence does
    not cover (Dec 7 to 10 2026, 17 exams; last flcam, huhorgasz, huvadasz, coa, cpo, cosmoinstructor).
    A professional or expert exam tests choices between workable designs under two or more
-   constraints, not recall from the tier below (awssap); set its `caseShareMin` to 0.6 or more in
-   `topics.json`. At every level, no fact twice: no worked example of a formula on the sheet, no fact that restates part of another,
+   constraints, not recall from the tier below (awssap, awsdop, faaatp); set its `caseShareMin` to 0.6 or more in
+   `topics.json`. `check_facts.py` counts a case only when the stem names a person; where stems
+   name none (cloud, engineering), settle the value before writing and never change it after a
+   check fails (Dec 22 2026, gcpdevops: deferred; WORKFLOW.md, Open changes). At every level, no fact twice: no worked example of a formula on the sheet, no fact that restates part of another,
    its mirror case, or what follows once its limit is passed.
 4. **It is the field's settled rule, not one study's result** (one incident story,
    one article's data table or example figure), and no
@@ -132,7 +138,7 @@ what words mean. Mix the types.
    manual the exam is set from: then fact and stem name that manual ("S-12 guide: ..."), also
    where a national code or agency may differ (NFPA 25, USDA).
    Never a universal rule: a maker's limit, one insurer's policy figure or class label (sgcomgi:
-   naming the insurer in the stem does not make it exam content), one manual's label, classification, rule of thumb or preferred technique (a knot, a riding or braking style: nobat, nomc), even with the manual named unless the exam is set from it (Dec 10 2026, cosmoinstructor: BLM, NHI, Idaho POST; coa), one contract's specification, or
+   naming the insurer in the stem does not make it exam content), one manual's label, classification, rule of thumb or preferred technique (a knot, a riding or braking style: nobat, nomc), even with the manual named unless the exam is set from it (Dec 10 2026, cosmoinstructor: BLM, NHI, Idaho POST; coa), another service's practice, orders or gear (Dec 22 2026, uscgab: 9 Navy-manual facts cut from a Coast Guard exam), one contract's specification, or
    another country's glossary term or authority. A threshold, cut-off, age band or time range that
    standard texts give differently (cold shock, night vision, a historical period) fails unless the
    fact names its source (8 exams; last nobat, nosamfunn). A rule or figure from an edition over five years old is checked against
@@ -282,7 +288,8 @@ then three wrong options of the same shape and length.
   driver), the stem names that group. ukcpc2 needed 11 stems fixed and had one key that was wrong
   for domestic drivers; cam1 LIC-015 gave a new residents' rule to a visitor.
 - **Distractors are plausible errors**: the adjacent number, the other standard's rule, the right
-  step at the wrong time. No strawmen, no "All/None of the above", no "Both A and B".
+  step at the wrong time, the rule for the neighbouring case; never another kind of goal or thing
+  than the key (Dec 22 2026: faaatp, dp700). No strawmen, no "All/None of the above", no "Both A and B".
 - **No answer patterns**: for "report / tell the supervisor / stop / call 911" type principles,
   make the safe move wrong in at least a third of items that offer it, and give a wrong option the
   same move with wrong timing, person or scope. Never reuse a key word for word in a category.
@@ -292,7 +299,7 @@ then three wrong options of the same shape and length.
   - the key is the only hedged, moderate or two-part option ("only what is necessary", "yes, if
     fully informed") against flat extremes ("never", "always", "without any explanation");
   - the key is the only option that defers to an authority (the manufacturer's instructions, a
-    regulator, the standard), or the only safe, thorough or most complete one (a stopping rule
+    regulator, the standard), or the only safe, middle-ground, thorough or most complete one (a stopping rule
     that waits for a result, the one mechanism among bare claims), or the end of a scale (the most
     frequent, the most inclusive). Give the authority, the thorough form or the extreme to two
     options and ask which instruction or figure. A yes or no verdict with unsafe wrong options,
@@ -301,7 +308,8 @@ then three wrong options of the same shape and length.
     (Dec 21 2026, cfer: deferred three times, 26 giveaways left after the third);
   - the key is the odd one out by kind (the one person among organizations, the one routine
     item among big decisions, the one narrow source among broad ones, the one local body
-    among outside ones or general item among specific ones (cfer), the one value in seconds). Fact versus opinion items make the key the odd one out
+    among outside ones or general item among specific ones (cfer), the one value in seconds), or by
+    form (one Set among three Add, the one Deny, one interactive run among unattended ones: awsdop, dp700). Fact versus opinion items make the key the odd one out
     by nature: give all four options one frame with checkable describing words, so only the
     judgement word differs (Dec 12 2026, csetms PED-011, parapro RCS-038, RCS-041);
   - the key is the meeting point: each wrong option changes one element of the key, so the key
@@ -319,6 +327,11 @@ then three wrong options of the same shape and length.
     clepalg NUM-002: the one non-repeating decimal among short rational ones). Give the key a
     wrong twin of the same length and look, such as a repeating decimal of the same digits, and
     show enough digits that the pattern of each option cannot be read two ways.
+  - the stem hands over the answer (Dec 22 2026: awsdop, faaatp, dp700): the key is the only
+    option using every number or name in the stem, the stem states the figure to compute from, the
+    stem term is the key in other words (endurance, minimum fuel flow), or plain logic settles it
+    ("a role cannot grant above itself", "Viewer is read-only"). Give each stem value to two
+    options, and ask the case that logic does not settle.
   Make at least two wrong options sound as reasonable: a wrong rule, the right move with the wrong condition or scope.
 - **Exceptions and limits as the source scopes them** (Dec 12 2026): before an item rests on an
   exception, read which paragraphs the exception names. caific RRS-007 keyed "discretionary

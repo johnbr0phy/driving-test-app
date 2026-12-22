@@ -9,3 +9,4 @@ import "./states/realestatebroker-ny";
 import "./states/realestatebroker-va";
 import "./states/realestatebroker-pa";
 import "./states/realestatebroker-wa";
+import "./states/realestatebroker-mi";

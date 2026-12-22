@@ -11149,6 +11149,77 @@
         "rebWATrust": "Washington: Trust Accounts, Records and Property Management",
         "rebWAAgency": "Washington: Brokerage Relationships"
       }
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "idBase": 11703650,
+      "examLabel": "Michigan Broker",
+      "fullName": "Michigan real estate broker exam",
+      "total": 115,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 12,
+        "rebTitle": 4,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebMILicense": 7,
+        "rebMIConduct": 15,
+        "rebMIAgency": 5,
+        "rebMIActs": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Michigan broker outline (bulletin updated July 2026) and current Michigan law. Not affiliated with LARA or PSI; confirm rules in official LARA materials.",
+      "passLine": "The real exam needs 90 of 120 points (75%) on one combined national and Michigan test.",
+      "trainingCovers": "Michigan law and national broker topics",
+      "setNames": {
+        "1": "Michigan License Law & Licensee Duties",
+        "2": "Michigan Agency, Housing & Land Laws",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebMILicense",
+          "rebMIConduct"
+        ],
+        "2": [
+          "rebMIAgency",
+          "rebMIActs"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "115 scored items worth 120 points in the PSI bulletin (updated 7/6/2026). 40 Michigan items is the sum of the printed counts and 75 national is the rest. Two-point and unscored questions are not modelled. 22 adapted national items and 93 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebMILicense": "Michigan: Department, Board & Licensing",
+        "rebMIConduct": "Michigan: Rules for Licensee Activity",
+        "rebMIAgency": "Michigan: Agency & Broker Relationships",
+        "rebMIActs": "Michigan: Land, Housing & Other State Laws"
+      }
     }
   ]
 }

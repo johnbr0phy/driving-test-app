@@ -439,14 +439,14 @@
     "state": "FL",
     "questionId": "REBRFL-ESC-006",
     "category": "rebFLEscrow",
-    "question": "A deposit goes to a title company the seller did not choose. Within how many business days after it is due must the Florida licensee's broker request written verification?",
+    "question": "A deposit goes to a title company that neither the seller nor the seller's agent nominated in writing. Within how many business days after it is due must the Florida licensee's broker request written verification?",
     "optionA": "1 business day",
     "optionB": "3 business days",
     "optionC": "5 business days",
     "optionD": "10 business days",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The written request to the title company is due within ten business days after the deposit is due under the contract.",
+    "explanation": "The written request to the title company is due within ten business days after the deposit is due under the contract. No request is needed if the seller or seller's agent nominated the holder in writing.",
     "sourceQuestionId": "REBRFL-ESC-006"
   },
   {
@@ -889,14 +889,14 @@
     "state": "FL",
     "questionId": "REBRFL-CON-002",
     "category": "rebFLContracts",
-    "question": "With closing months away, when must a Florida broker deliver lien notice after earning a commercial sales commission?",
+    "question": "With closing months away, how soon after earning a commercial sales commission must a Florida broker seeking a lien deliver the commission notice to the owner?",
     "optionA": "Within 30 days",
     "optionB": "Within 45 days",
     "optionC": "Within 90 days",
     "optionD": "Within 5 days",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The broker delivers the notice within 30 days after the commission is earned and at least 1 day before the closing. The 90-day period belongs to leasing commissions.",
+    "explanation": "The broker delivers the notice within 30 days after the commission is earned and at least 1 day before the closing. The 90-day period is for recording a lien notice for a leasing commission.",
     "sourceQuestionId": "REBRFL-CON-002"
   },
   {
@@ -1114,14 +1114,14 @@
     "state": "FL",
     "questionId": "REBRFL-CLO-002",
     "category": "rebFLClosing",
-    "question": "What nonrecurring intangible tax is due on assuming a recorded $100,000 Florida mortgage and signing another for $60,000?",
+    "question": "A buyer assumes a $100,000 Florida mortgage, balance unchanged and intangible tax already paid, and signs another for $60,000. What nonrecurring intangible tax is due?",
     "optionA": "$320",
     "optionB": "$120",
-    "optionC": "$200",
+    "optionC": "$560",
     "optionD": "$210",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The tax is 2 mills on new debt secured by Florida real property: $60,000 x 0.002 = $120. No further tax is due on an assumed debt already taxed.",
+    "explanation": "The tax is 2 mills on new debt secured by Florida real property: $60,000 x 0.002 = $120. No further tax is due on assuming a debt already taxed if the amount owed stays the same.",
     "sourceQuestionId": "REBRFL-CLO-002"
   },
   {
@@ -1226,7 +1226,7 @@
     "optionD": "January 1",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Property taxes are a first lien from January 1 of the year they are levied until paid.",
+    "explanation": "Property taxes are a first lien on the property from January 1 of the year they are levied, whenever the sale closes.",
     "sourceQuestionId": "REBRFL-CLO-009"
   },
   {

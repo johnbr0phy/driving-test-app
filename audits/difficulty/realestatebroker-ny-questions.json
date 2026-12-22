@@ -292,14 +292,14 @@
     },
     "REBRNY-ADV-005": {
       "mistakes": {
-        "0": "Applies the business-card rule requiring both to an ordinary ad",
-        "1": "Thinks online contact details are now mandatory",
-        "3": "Thinks the agent must be directly reachable"
+        "0": "An ad must show both the brokerage's address and its telephone number, as a business card must.",
+        "1": "Advertising rules now require an electronic contact for the brokerage besides its telephone number.",
+        "3": "The public must be able to reach the agent handling the home directly, so the agent's own number has to be in the ad."
       },
-      "defence": "",
+      "defence": "The stem asks for a further detail, which pulls a beginner toward the address. Choosing 'None' takes knowledge that the rule joins address and telephone with 'or' for this kind of ad. The options-only reader picked the address.",
       "revision": "287cca3d67af9732383b56fc3f51ec1696e157da3f98188110275aba5e6532fb",
       "novice": "knowledge",
-      "rule": "One has to know New York's ad rule on which brokerage contact details are required, and whether a telephone number already satisfies it so that no address or other detail is needed.",
+      "rule": "Need to know New York is satisfied by the brokerage name plus telephone number, so nothing more is required. The stem's wording pushes a beginner to name an extra detail such as the address, so 'None' is not an easy guess.",
       "pick": 0,
       "why": "S"
     },
@@ -357,15 +357,15 @@
     },
     "REBRNY-DIS-001": {
       "mistakes": {
-        "0": "Thinks disclosure any time before closing is enough",
-        "1": "Confuses the duty to the buyer with the listing stage",
-        "3": "Thinks a period after contract is allowed"
+        "0": "The notice is a closing document, so it is in time if the buyer has it before title passes.",
+        "1": "The no-electricity notice follows the same timing as the agency disclosure form.",
+        "3": "The notice follows the timing of the property condition disclosure statement, which is due before the buyer signs the contract."
       },
       "defence": "",
-      "revision": "782e65b00138b267b2a3382b14ea9bf639829b4b2aa6b260d3a29a537e56726d",
+      "revision": "4fd4de9d56f26f0f37e3360b49c4bc96d49a5eafebc58257443774de6f9e22fa",
       "novice": "knowledge",
-      "rule": "Must know the no-electricity notice must precede acceptance of a purchase offer; before listing or before deed are alternatives needing the rule, though 'before accepting an offer' is a moderately natural guess.",
-      "pick": 3,
+      "rule": "Need to know the no-electric-service notice is tied to the buyer signing the contract. A beginner may lean to that as the usual disclosure point, but offer acceptance, first substantive contact (agency disclosure timing) and deed delivery are all believable triggers.",
+      "pick": 1,
       "why": "K"
     },
     "REBRNY-DIS-002": {
@@ -474,16 +474,16 @@
     },
     "REBRNY-CON-005": {
       "mistakes": {
-        "0": "Confuses it with delayed-marketing listing choices",
-        "2": "Thinks owners must be given a say in which brokers show",
-        "3": "Thinks owners must be offered control of the split"
+        "0": "The owner chooses in the listing agreement whether the listing or the selling broker holds the deposit in escrow.",
+        "2": "Since an MLS listing opens the house to many brokers, the agreement must let the owner choose who arranges the visits.",
+        "3": "Since an MLS sale can involve two brokers, the agreement must let the owner choose which of them decides how the commission is divided."
       },
-      "defence": "All four are things an owner might want to control; only the regulation shows that offer submission is the required option.",
-      "revision": "a0bd8d324e13a3ba17f8191760cfac02ce6d37f30c49e17f2ae5516302825fab",
+      "defence": "All four options share the 'Which broker ...' form and similar length, and each names a real task in a sale shared by two brokers. 'Negotiated' is the regulation's own word, not a cue that this task is the mandatory choice. A reader has to know the specific MLS exclusive listing rule, because deposits, showings and commission are just as natural for a homeowner to decide.",
+      "revision": "9e1462fff61ddcf4d28d020ccc226540e20e5fe9712ee1a60b8657781814b2e4",
       "novice": "knowledge",
-      "rule": "Must know the mandated MLS listing option on who presents negotiated offers.",
+      "rule": "Need the New York MLS rule that the exclusive listing lets the homeowner choose whether negotiated offers go through the listing or the selling broker. Commission split, showings and deposit are equally reasonable things for an agreement to let an owner choose.",
       "pick": 1,
-      "why": "K"
+      "why": "S"
     },
     "REBRNY-CON-006": {
       "mistakes": {
@@ -968,16 +968,16 @@
     },
     "REBRNY-FAI-002": {
       "mistakes": {
-        "0": "Thinks a single investor-owned unit is too small to cover",
-        "1": "Thinks any single house is exempt",
-        "2": "Thinks owner occupancy exempts a building of any size"
+        "0": "The six fair housing hours in the salesperson qualifying course must be repeated at each renewal.",
+        "1": "Fair housing has the same two-hour minimum as cultural competency and implicit bias training.",
+        "2": "The 2.5-hour minimum for ethical business practices is the one that applies to fair housing."
       },
-      "defence": "Two options have an owner living there; the size limit in the state exception decides between them.",
-      "revision": "c4fa13a2df6f71c7b1f38669852c9cfdbee4a33fc043f0da758686ef28ad3e79",
+      "defence": "All four figures are plausible course lengths, and three of the four are real New York hour requirements for some subject or course besides the key. Only knowing which minimum goes with fair housing settles it; the options-only reader tagged the pick a guess.",
+      "revision": "3ddaa34e64ac33e2fc67998a2e53f984e681ac4215041f6515d9b1f60900e664",
       "novice": "knowledge",
-      "rule": "Must know which owner-occupied size is exempt from source of income protection (six units or more threshold details).",
+      "rule": "Need the specific New York minimum of fair housing hours within renewal continuing education. 2, 2.5, 3 and 6 are all believable hour counts, and value order does not point to one.",
       "pick": 3,
-      "why": "S"
+      "why": "G"
     },
     "REBRNY-FAI-003": {
       "mistakes": {
@@ -1046,16 +1046,16 @@
     },
     "REBRNY-FAI-008": {
       "mistakes": {
-        "0": "Thinks existing relationships are exempt",
-        "2": "Thinks untargeted flyers are not solicitation",
-        "3": "Thinks mail not addressed by name is allowed"
+        "0": "Because the Secretary of State issues the nonsolicitation order, a newspaper must also be cleared by the Secretary before brokers may advertise in it.",
+        "2": "The newspaper exception is about fair competition, so the paper must be open to every broker's advertising.",
+        "3": "The order bans solicitation inside a geographic area, so a newspaper is allowed only if it is published somewhere else."
       },
-      "defence": "",
-      "revision": "aa5693164775d97e658fb1bce09319a4fb593679cb204641b066c4b01bbf7420",
+      "defence": "Each option is a believable limit on an exception to a state order, and nothing in the stem mentions price or distribution. Picking the right one requires knowing that the rule separates paid newspapers from free papers left at every home. The options-only reader tagged the pick a guess.",
+      "revision": "37526c7f2d1755c8324c6788bbbfbced23bc953b3d9dc9f0d5fdce831c19cea8",
       "novice": "knowledge",
-      "rule": "Must know a nonsolicitation order permits general advertising such as a citywide newspaper ad; a beginner may guess it as least targeted, but the rule decides among flyers and ads.",
-      "pick": 3,
-      "why": "S"
+      "rule": "Need the nonsolicitation exception's definition of an allowed newspaper (sold by copy or subscription). Publication outside the area or Secretary of State approval sound at least as likely to a beginner.",
+      "pick": 1,
+      "why": "G"
     },
     "REBRNY-FAI-009": {
       "mistakes": {
@@ -1137,14 +1137,14 @@
     },
     "REBRNY-LEA-003": {
       "mistakes": {
-        "1": "Overstates the longest notice period",
-        "2": "Uses the notice for a stay under one year",
-        "3": "Uses the notice for one to two years"
+        "2": "The month's notice that applies to a tenant of under one year applies however long the tenant has lived there.",
+        "3": "Any tenant past the first year gets 60 days, with no longer notice after two years.",
+        "1": "The notice keeps growing with each year of occupancy, so a third year adds another 30 days."
       },
-      "defence": "30, 60 and 90 days are all real tiers of this rule; one must know that two or more years in place brings the longest.",
+      "defence": "The options are evenly spaced notice periods, and three of them are real New York tiers. A reader needs to know both that notice depends on length of occupancy and that the 90-day tier starts at two years; the options-only reader tagged the pick a guess.",
       "revision": "eba09ef365fe13e6b4100c83b5b1e34f3361451149164ffe0ec62277097cf4c9",
       "novice": "knowledge",
-      "rule": "One has to know New York's tiered nonrenewal notice: 90 days for occupancy of more than two years.",
+      "rule": "Need the New York tiers for nonrenewal notice by length of occupancy (30, 60, 90 days) and that two years or more means 90. The four evenly spaced values give no cue, and 120 is a tempting 'longest' guess.",
       "pick": 0,
       "why": "G"
     },

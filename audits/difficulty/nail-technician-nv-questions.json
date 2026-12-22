@@ -565,14 +565,14 @@
     },
     "NAILNV-NVENH-001": {
       "mistakes": {
-        "1": "Knows a methacrylate is banned but not which one",
-        "2": "Confuses the ingredient known for gel allergies with the banned liquid",
-        "3": "Swaps the common permitted acrylic liquid with the banned one"
+        "1": "The learner believes the ban covers methacrylates by family and picks butyl methacrylate as the harsher one, though the rule names only the methyl form.",
+        "2": "The learner knows HEMA as a common cause of allergy in gel products and assumes that a known allergen must be the monomer the state bans.",
+        "3": "The learner mixes up two near-identical names and thinks ethyl methacrylate, the usual salon acrylic liquid, is the prohibited one instead of its methyl relative."
       },
-      "defence": "Four near-identical chemical names, all used in acrylic chemistry; the reader must know which one the rule names.",
+      "defence": "The options are four methacrylates with matching name and abbreviation forms, and nothing in the stem or wording points to one. The options-only reader tagged its pick as knowledge, and the novice reader said the rule has to be known; picking MMA takes knowing which monomer nail salons may not use.",
       "revision": "efb45d929592c3642e12046f7209cffa1a01e95f27ca0b5628b7e4659607df48",
       "novice": "knowledge",
-      "rule": "Must know MMA is the banned monomer; a well-known fact but still the thing tested.",
+      "rule": "Must know that methyl methacrylate is the prohibited liquid monomer while ethyl methacrylate and the other methacrylates named are not; all four names look alike and nothing in the stem points to one.",
       "pick": 0,
       "why": "K"
     },
@@ -851,14 +851,14 @@
     },
     "NAILNV-NVLAW-016": {
       "mistakes": {
-        "0": "Gives the third offense fine",
-        "1": "Gives the second offense fine",
-        "2": "Thinks a display fault draws only a token fine"
+        "0": "The learner recalls the top figure in the row and applies the third-offense amount to a first offense.",
+        "1": "The learner remembers the middle figure in the row and gives the second-offense amount as the starting fine.",
+        "2": "The learner assumes a posting lapse is minor paperwork that draws only a token fine, below anything the row for this violation lists."
       },
-      "defence": "Two wrong amounts are the second and third offense fines for the same violation.",
+      "defence": "",
       "revision": "516a930df2f60e099052bf7d8e5615686abd6478b4cb9f940f97ddacc91e51e0",
       "novice": "knowledge",
-      "rule": "Must know Nevada's first-offense fine amount.",
+      "rule": "Must know Nevada's scheduled first-offense amount for failing to post a license at the workstation; $50, $200, $500 and $1,000 are all believable fines, and 'it is only paperwork' does not settle between the lower amounts.",
       "pick": 1,
       "why": "G"
     },

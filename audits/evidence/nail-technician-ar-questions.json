@@ -104,7 +104,7 @@
       "author": "builder-nailtech-ar",
       "citations": [
         {
-          "claim": "A two-year establishment license expires on December 31 or on the owner's birthday. A one-year license expires on December 31.",
+          "claim": "A two-year establishment license expires on December 31, or on the owner's birthday in conjunction with her individual license. A one-year license expires on December 31.",
           "url": "https://healthy.arkansas.gov/wp-content/uploads/Cosmetology_and_Body_Art_Law-2025.pdf",
           "edition": "Arkansas Department of Health, Cosmetology and Body Art Law (Ark. Code Title 17, Chapter 26), as amended through Acts 629, 484 and 267 of 2025, PDF read 2026-12-22",
           "locator": "17-26-319(b), page 11",
@@ -113,9 +113,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8441be26dcee8c9d3405a1b27202457e682a93be3cbfe85817e4de91a0e6fbe0",
+        "revision": "9da22959f784b765ea6745483d002f0f0b9a74efa89567afc82d1714ee4cbb92",
         "reviewer": "reader-nailtech-ar",
-        "reason": "Section 319(b) gives an owner two biennial choices, December 31 or the owner's birthday, plus an annual December 31. June 30 and the issue date are not in the list, so every other pair contains a wrong date.",
+        "reason": "Read 17-26-319 in full on page 11 of the Health Department's 2025 compilation. Subsection (b) lets the establishment owner choose annual December 31, biennial December 31, or biennial on the owner's birthday in conjunction with the individual license. For a two-year license that leaves exactly December 31 or her birthday. June 30 is nowhere in the section, which removes two options, and the issue date is not one of the choices, which removes the December 31 or issue date pair. The stem makes her a licensed manicurist and the salon hers, so the birthday choice is open to her. The December 31 date the rules set for body art establishments concerns a different license. Both explanation sentences restate (b)(1) to (3). No calculation is needed.",
         "math": "none",
         "official": true,
         "question": true,
@@ -888,14 +888,14 @@
       "author": "builder-nailtech-ar",
       "citations": [
         {
-          "claim": "Immediate use covers only the person who poured the chemical and only the work shift in which it was poured.",
+          "claim": "Immediate use covers only the person who filled the bottle from a labeled container, and only the work shift in which it was filled.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
           "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
           "locator": "1910.1200(c), Immediate use, p. 544",
           "quote": "Immediate use means that the hazardous chemical will be under the control of and used only by the person who transfers it from a labeled container and only within the work shift in which it is transferred."
         },
         {
-          "claim": "Immediate use covers only the person who poured the chemical and only the work shift in which it was poured.",
+          "claim": "A portable bottle filled from a labeled container for the immediate use of the person who filled it needs no label under the federal rule.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
           "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
           "locator": "1910.1200(f)(8), p. 548",
@@ -911,9 +911,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fdde05e835eef0ea2f9a4bc3fa6f1c340100699aa95424baea0a74639285e4b2",
+        "revision": "2c7bb0e20165af3c3e1268a5d17cf6078007ea9ae435fe68dd45cd2f289a06fb",
         "reviewer": "reader-nailtech-ar",
-        "reason": "Immediate use in 1910.1200(c) covers only the person who transferred the chemical and only that work shift, and (f)(8) waives the label for it. A day, a week and an empty bottle all outlast a shift. The explanation correctly warns that the state rule on page 30 has no such exemption.",
+        "reason": "Read 29 CFR 1910.1200(c) and (f)(8) in the GPO text. Paragraph (f)(8) lifts the label duty only for portable containers filled from labeled ones for the transferring employee's immediate use, and (c) defines immediate use as that person's use 'only within the work shift in which it is transferred', which is the keyed limit. Until empty sets no time limit, and 24 hours or one week would both run past the shift, so none of the three fits the definition. The stem gives both conditions (labeled source, only you use it) and says federal. The Arkansas clause in the explanation is Section 205, Bottles and Containers; on the page image the sentence is unstruck text on page 30, and it covers establishments and mobile salons. No arithmetic is involved.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3649,14 +3649,21 @@
       "author": "builder-nailtech-ar",
       "citations": [
         {
-          "claim": "The adhesive bond is stronger than the nail plate's natural bond, so a strain lifts the plate. The overlay traps moisture; it does not dry the bed.",
+          "claim": "The adhesive bond is stronger than the nail plate's natural bond, which makes acrylic wearers prone to the plate lifting.",
           "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
           "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
           "locator": "Onycholysis",
           "quote": "Patients who wear acrylic nails are predisposed to onycholysis because the adhesive that bonds the extension to the nail is stronger than the natural bond"
         },
         {
-          "claim": "The adhesive bond is stronger than the nail plate's natural bond, so a strain lifts the plate. The overlay traps moisture; it does not dry the bed.",
+          "claim": "An extension can lever the plate off the bed.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Onycholysis",
+          "quote": "Acrylic nails lead to traumatic onycholysis when extensions lever the nail plate from the bed"
+        },
+        {
+          "claim": "The overlay traps moisture; it does not dry the bed.",
           "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
           "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
           "locator": "Onycholysis",
@@ -3665,9 +3672,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "afad93eba2e8506a7ca829cd533844fcc6d72a5b29703852db83287a2d6bccb3",
+        "revision": "2d73e900ea21730e34947e8e918b2d0347947e884fb97d98a999a12570251954",
         "reviewer": "reader-nailtech-ar",
-        "reason": "The review says the adhesive bond is stronger than the natural bond, which predisposes wearers to onycholysis. It says the overlay overhydrates the bed, contradicting drying, and mentions no slowed growth or dissolving.",
+        "reason": "Read the whole Onycholysis section and the sculptured nails section of Reinecke and Hinshaw. The article says acrylic wearers are predisposed because the adhesive is stronger than the nail's natural bond, and that extensions lever the plate from the bed, which is the keyed mechanism and the first explanation sentence. Drying is contradicted: the article says acrylics reduce evaporation and leave nail and bed excessively hydrated. It ties acrylate monomers to allergic contact dermatitis, not to dissolving the bed, and it names no effect of weight on matrix growth; slower growth would not detach a plate anyway. The article's phrase 'bond of the nail to the nail plate' is a slip for nail bed, clear from its own definition of onycholysis just above. Nothing to compute.",
         "math": "none",
         "official": true,
         "question": true,

@@ -1,0 +1,1881 @@
+{
+  "bank": "data/adjuster-ky-questions.json",
+  "sources": "tools/adjuster/states/adjuster-ky/sources.md",
+  "items": {
+    "ADJKY-LAW-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "An independent adjuster completes at least 24 hours, 3 of them in ethics.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57336",
+          "edition": "Kentucky Revised Statutes, KRS 304.9-295, effective July 15, 2026",
+          "locator": "KRS 304.9-295, subsection (5)(a)",
+          "quote": "satisfactorily complete a minimum of twenty-four (24) hours of continuing education courses, of which three (3) hours shall have a course concentration in ethics in accordance with subsection (4)"
+        },
+        {
+          "claim": "The hours are reported every two years.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57336",
+          "edition": "Kentucky Revised Statutes, KRS 304.9-295, effective July 15, 2026",
+          "locator": "KRS 304.9-295, subsection (5)(b)",
+          "quote": "Continuing education hours shall be reported to the commissioner on a biennial basis"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4642d7904093e47b8d18497b3678f9ac52b186ee08bbabc3cd57f1c26554b12c",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Current KRS 304.9-295 (chapter index links this July 15, 2026 version). Subsection (5)(a) sets a 24 hour minimum with 3 in ethics for independent adjusters and (5)(b) makes reporting biennial. That rules out both 12 hour options and the 6 hour ethics option.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57336": "29361731bb25cc3b20d28ec81051d102fedc780b03f77ed7c47e4de0dfdecbfa"
+      }
+    },
+    "ADJKY-LAW-002": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "A licensee reports a served indictment to the commissioner within 30 days of service.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=16957",
+          "edition": "Kentucky Revised Statutes, KRS 304.9-467, effective July 15, 2010",
+          "locator": "KRS 304.9-467, subsection (3)",
+          "quote": "Within thirty (30) days of service upon the licensee of any criminal complaint, information, or indictment in any jurisdiction, the licensee shall submit to the commissioner the following"
+        },
+        {
+          "claim": "The report includes a written statement and the charging document.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=16957",
+          "edition": "Kentucky Revised Statutes, KRS 304.9-467, effective July 15, 2010",
+          "locator": "KRS 304.9-467, subsection (3)(a) and (b)",
+          "quote": "A written statement explaining the circumstances of each incident; (b) A copy of the charging document"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "54ebbed9806f348277eb8905ccfcb73751bf98039657928694110da7b7ae1522",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "KRS 304.9-467 is still the version listed in the live chapter 304 index and covers anyone licensed under subtitle 9, which includes adjusters. Subsection (3) runs 30 days from service of an indictment, not from conviction, so A and C use the wrong trigger and B the wrong number of days. Paragraphs (a) and (b) require the statement and the charging document.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=16957": "c030415311be3ab5f7065406b9c7fa474d1ae2b223a42af148e9fffdefdd3da5"
+      }
+    },
+    "ADJKY-LAW-003": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "The apprentice license lasts at most 12 months and is nonrenewable.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56894",
+          "edition": "Kentucky Revised Statutes, KRS 304.9-432, effective April 13, 2026",
+          "locator": "KRS 304.9-432, subsection (4)(e)",
+          "quote": "The apprentice adjuster license shall be for a time period not to exceed twelve (12) months and is nonrenewable"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "06a1412cedbd4149d693c6f9f527d54fbd5e351796deb3a787e47d0d9dcf1911",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "KRS 304.9-432(4)(e), in the text effective April 13, 2026 that the statute index lists today, caps the apprentice license at twelve months and calls it nonrenewable. Subsection (1) gives the same twelve-month cap and (2)(d) allows only one temporary license. That rules out both six-month options and the renewable twelve-month option. The two-year pause in subsection (6) concerns only people supervised by public adjusters and does not change the term.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56894": "83b38e428ddbb57691d4b07b5346b081db06f29d3430af8ed84c9453cd606a6b"
+      }
+    },
+    "ADJKY-LAW-004": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Days are Monday through Friday, except holidays.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/7539/document.engrossed.pdf",
+          "edition": "806 KAR 12:095, Unfair claims settlement practices for property and casualty insurance, effective November 30, 2021",
+          "locator": "806 KAR 12:095, Section 1(5)",
+          "quote": "\"Days\" means any day, Monday through Friday, except holidays"
+        },
+        {
+          "claim": "A claim notice is acknowledged within 15 days.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/7539/document.engrossed.pdf",
+          "edition": "806 KAR 12:095, Unfair claims settlement practices for property and casualty insurance, effective November 30, 2021",
+          "locator": "806 KAR 12:095, Section 5(1)",
+          "quote": "upon receiving notification of a claim shall, within fifteen (15) days, acknowledge the receipt of the notice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "da4a99abfea2e19f5baf95f6ac9e4c1eaa66b648b16208b4d3b8bd597080f3ea",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Opened 806 KAR 12:095 (current text, history ends 11-30-2021, expires 2028). Section 1(5) defines Days as Monday through Friday except holidays, and Section 5(1) sets the acknowledgment period in plain 'days', not the 'calendar days' used in Section 6. That rules out counting weekends (A, B) and counting holidays (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/7539/document.engrossed.pdf": "55d59a12ebc87f6c36e30c755e44cc7354e34450aac0f03f3e8a352f02cfdec3"
+      }
+    },
+    "ADJKY-LAW-005": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "A settlement delayed without a good faith attempt bears 12% annual interest from the expiry of the 30 days.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17038",
+          "edition": "Kentucky Revised Statutes, KRS 304.12-235, effective July 13, 1990",
+          "locator": "KRS 304.12-235, subsection (2)",
+          "quote": "the value of the final settlement shall bear interest at the rate of twelve percent (12%) per annum from and after the expiration of the thirty (30) day period"
+        },
+        {
+          "claim": "Claims under any insurance contract, homeowners included, are payable within 30 days of notice and proof of claim.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17038",
+          "edition": "Kentucky Revised Statutes, KRS 304.12-235, effective July 13, 1990",
+          "locator": "KRS 304.12-235, subsection (1)",
+          "quote": "All claims arising under the terms of any contract of insurance shall be paid to the named insured person or health care provider not more than thirty (30) days from the date upon which notice and proof of claim"
+        },
+        {
+          "claim": "The interest applies when the insurer makes no good faith attempt to settle within the 30 days.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17038",
+          "edition": "Kentucky Revised Statutes, KRS 304.12-235, effective July 13, 1990",
+          "locator": "KRS 304.12-235, subsection (2)",
+          "quote": "If an insurer fails to make a good faith attempt to settle a claim within the time prescribed in subsection (1) of this section, the value of the final settlement shall bear interest at the rate of twelve percent (12%) per annum"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a8b57b15a609643dcbc8753797bb259810fe2715986e8818da0d81cc281e4675",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "KRS 304.12-235 is still the current text. Subsection (1) covers claims under any insurance contract, so homeowners is included, and (2) puts 12 percent a year on the final settlement after the 30 days when no good faith attempt was made. No other rate appears in the section, so 6, 8 and 18 percent fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17038": "8e22ecbf07216216710e557217a4e1602b9ad92b3d2fce1782bcc71b7d7cf836"
+      }
+    },
+    "ADJKY-LAW-006": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Pain and suffering is recoverable when medical expense exceeds $1,000, or for a fracture or permanent injury.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30030",
+          "edition": "Kentucky Revised Statutes, KRS 304.39-060, effective July 15, 2010",
+          "locator": "KRS 304.39-060, subsection (2)(b)",
+          "quote": "exceed one thousand dollars ($1,000), or the injury or disease consists in whole or in part of permanent disfigurement, a fracture to a bone, a compound, comminuted, displaced or compressed fracture, loss of a body member, permanent injury within reasonable medical probability"
+        },
+        {
+          "claim": "The threshold applies to tort damages for pain and suffering.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30030",
+          "edition": "Kentucky Revised Statutes, KRS 304.39-060, effective July 15, 2010",
+          "locator": "KRS 304.39-060, subsection (2)(b)",
+          "quote": "a plaintiff may recover damages in tort for pain, suffering, mental anguish and inconvenience"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aeb3a206115777095044628427f987c2082960d5caec09b49351d3ffb7957605",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Opened KRS 304.39-060(2)(b), still the listed text; the 2026 no-fault act (ch. 149) amended .39-020, .39-130 and .39-210, not this section. Non-permanent sprains meet none of the injury categories, leaving medical expense that must exceed $1,000; $500, $2,500 and $5,000 are not the statutory figure. Fracture and permanent injury are listed as alternative gateways.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30030": "f7f4aec5ed69ae9725443d7583d5c2944ef68e038267ccc558069bb8c1732298"
+      }
+    },
+    "ADJKY-LAW-007": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "The coverage on the occupied vehicle applies.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30029",
+          "edition": "Kentucky Revised Statutes, KRS 304.39-050, effective June 17, 1978",
+          "locator": "KRS 304.39-050, subsection (1)",
+          "quote": "is the security covering the vehicle occupied by the injured person at the time of the accident"
+        },
+        {
+          "claim": "The injured person's own coverage applies only when the occupied vehicle has none.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30029",
+          "edition": "Kentucky Revised Statutes, KRS 304.39-050, effective June 17, 1978",
+          "locator": "KRS 304.39-050, subsection (2)",
+          "quote": "If there is no security covering the vehicle, any contract of basic reparation insurance under which the injured person is a basic reparation insured shall apply"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7ea4adc05f6b012e8ecdd0ee2874f0568062d371da37f667d64462a7de76f171",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "KRS 304.39-050(1) makes the security on the vehicle the injured person occupied the applicable basic reparation cover. The stem says the friend's car is insured, so the fallback in (2) to a policy covering the passenger personally is not reached, which excludes the passenger's own and the parents' policies. Fault plays no part in the priority rule, so 'at-fault driver's' is not a basis for payment. The section still carries its 1978 text in the current index.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30029": "5a5adf7c31f0f22cf776444711cf6e9f591baf52328cba7a6e8f4d53c88e4357"
+      }
+    },
+    "ADJKY-LAW-008": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Fraud of $500 up to $10,000 is a Class D felony.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57396",
+          "edition": "Kentucky Revised Statutes, KRS 304.47-020, effective July 15, 2026",
+          "locator": "KRS 304.47-020, subsection (2)(a)",
+          "quote": "Five hundred dollars ($500) or more but less than ten thousand dollars ($10,000), in which case it is a Class D felony"
+        },
+        {
+          "claim": "Fraud of $10,000 up to $1,000,000 is a Class C felony.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57396",
+          "edition": "Kentucky Revised Statutes, KRS 304.47-020, effective July 15, 2026",
+          "locator": "KRS 304.47-020, subsection (2)(b)",
+          "quote": "Ten thousand dollars ($10,000) or more but less than one million dollars ($1,000,000), in which case it is a Class C felony"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ddef807e16817c1935b1b4fda310d319b1d01e9eadd5fe9ba59bb4adfe78b8cd",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Opened KRS 304.47-020 as amended effective July 15, 2026, the version listed today. Subsection (2)(a) makes a fraud aggregate of $500 or more but under $10,000 a Class D felony, which holds $8,000. Class A misdemeanor is the default below $500, Class C starts at $10,000 and Class B at $1,000,000, so B, C and D fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57396": "b547488a63606876f678c9a5283ceea78d8fbde47fb9cf09979625c5e56c773f"
+      }
+    },
+    "ADJKY-WC-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "No income benefits are payable for the first 7 days unless disability lasts more than two weeks.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=47615",
+          "edition": "Kentucky Revised Statutes, KRS 342.040, effective July 14, 2018",
+          "locator": "KRS 342.040, subsection (1)",
+          "quote": "no income benefits shall be payable for the first seven (7) days of disability unless disability continues for a period of more than two (2) weeks"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10-7",
+          "result": "3",
+          "target": "answer",
+          "unit": ""
+        }
+      ],
+      "review": {
+        "revision": "732cdb434042c1ddffc9974c1c2a0d56d006532382c0f639ac027115b6c39322",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "KRS 342.040(1), current version, pays nothing for the first 7 days unless disability runs past two weeks. Ten days is more than 7 and under 14, so there is no payback to day one and 10 - 7 = 3 days, days 8 to 10, are paid. All 10, the last 7 and none each misapply the wait.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=47615": "51945f0833532a2241bb3589f5ae12de07c9f91cbfa62eb05f1cbe18df2da37c"
+      }
+    },
+    "ADJKY-WC-002": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "An employee's intentional failure to use a safety appliance decreases compensation 15%.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=32429",
+          "edition": "Kentucky Revised Statutes, KRS 342.165, effective July 15, 2010",
+          "locator": "KRS 342.165, subsection (1)",
+          "quote": "intentional failure of the employee to use any safety appliance furnished by the employer"
+        },
+        {
+          "claim": "The decrease is 15% of each payment.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=32429",
+          "edition": "Kentucky Revised Statutes, KRS 342.165, effective July 15, 2010",
+          "locator": "KRS 342.165, subsection (1)",
+          "quote": "shall be decreased fifteen percent (15%) in the amount of each payment"
+        },
+        {
+          "claim": "An employer's intentional violation increases compensation 30%.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=32429",
+          "edition": "Kentucky Revised Statutes, KRS 342.165, effective July 15, 2010",
+          "locator": "KRS 342.165, subsection (1)",
+          "quote": "shall be increased thirty percent (30%) in the amount of each payment"
+        },
+        {
+          "claim": "The increase applies to the employer's intentional failure to comply with safety law.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=32429",
+          "edition": "Kentucky Revised Statutes, KRS 342.165, effective July 15, 2010",
+          "locator": "KRS 342.165, subsection (1)",
+          "quote": "intentional failure of the employer to comply with any specific statute or lawful administrative regulation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8062ca2518b9e67e9243970581660c08858e1bd204ab23ab4f24b84d787a6784",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "KRS 342.165(1), current in the chapter 342 index, cuts each payment 15% when the accident is caused in any degree by the employee's intentional failure to use a furnished safety appliance; the harness facts match and causation is stated. 30% is the increase for the employer's intentional violation, no half reduction exists, and full payment ignores the decrease.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=32429": "a2cb31fd38c36097503410b2ba26b37ed4e40f6326f4aa23572c787064043b40"
+      }
+    },
+    "ADJKY-WC-003": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "People employed in agriculture are exempt.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51336",
+          "edition": "Kentucky Revised Statutes, KRS 342.650, effective June 29, 2021",
+          "locator": "KRS 342.650, subsection (5)",
+          "quote": "The following employees are exempt from the coverage of this chapter"
+        },
+        {
+          "claim": "Agricultural employees are on the exempt list.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51336",
+          "edition": "Kentucky Revised Statutes, KRS 342.650, effective June 29, 2021",
+          "locator": "KRS 342.650, subsection (5)",
+          "quote": "(5) Any person employed in agriculture"
+        },
+        {
+          "claim": "A minor is an employee even if unlawfully employed.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43049",
+          "edition": "Kentucky Revised Statutes, KRS 342.640, effective July 15, 2014",
+          "locator": "KRS 342.640, subsection (1)",
+          "quote": "Every person, including a minor, whether lawfully or unlawfully employed, in the service of an employer"
+        },
+        {
+          "claim": "Corporate executive officers are employees.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43049",
+          "edition": "Kentucky Revised Statutes, KRS 342.640, effective July 15, 2014",
+          "locator": "KRS 342.640, subsection (2)",
+          "quote": "Every executive officer of a corporation"
+        },
+        {
+          "claim": "Volunteer fire department members are employees.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43049",
+          "edition": "Kentucky Revised Statutes, KRS 342.640, effective July 15, 2014",
+          "locator": "KRS 342.640, subsection (3)",
+          "quote": "Every person who is a member of a volunteer ambulance service, fire, or police department shall be deemed"
+        },
+        {
+          "claim": "An employer may elect to cover an exempt employee.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=32536",
+          "edition": "Kentucky Revised Statutes, KRS 342.660, effective July 15, 2010",
+          "locator": "KRS 342.660, subsection (1)",
+          "quote": "may elect to be subject to this chapter"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a3800b22de58fcba11da901c42530f41fbcbb77fc75aa800de1ebe87a54746c6",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "KRS 342.650(5) exempts any person employed in agriculture, and 342.660(1) lets the employer elect coverage, matching the stem's condition. KRS 342.640(1) covers minors even when unlawfully employed, (2) covers every executive officer of a corporation, so a president, and (3) deems volunteer fire department members employed by the political subdivision. No other entry on the exemption list describes those three workers. All three sections are the versions in the current chapter index.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51336": "0acfa0cffc00b75ed86694a8eab42671f5599e6d715a3313a4f30cecb0acdef7",
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43049": "06c31786b0ba66c1e4e54146954e81720b25813bab57e496111f1b45f8a6ae89",
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=32536": "25ceb2f48ddc5cd01e0e6641d1ab24a876e50879114f10e3715cfa625bb971a6"
+      }
+    },
+    "ADJKY-WC-004": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "A remarrying widow or widower is paid two years of benefits in a lump sum.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=32550",
+          "edition": "Kentucky Revised Statutes, KRS 342.750, effective July 15, 2010",
+          "locator": "KRS 342.750, subsection (1)(c)",
+          "quote": "Two (2) years' indemnity benefits in one (1) lump sum shall be payable to a widow or widower upon remarriage"
+        },
+        {
+          "claim": "Weekly benefits to a widow or widower run during widowhood or widowerhood.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=32550",
+          "edition": "Kentucky Revised Statutes, KRS 342.750, effective July 15, 2010",
+          "locator": "KRS 342.750, subsection (1)(a)",
+          "quote": "during widowhood or widowerhood"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d27eb9b09443a1fb20adf90d25d3cdb860d6d83471147abe121c0a7e1acd8505",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Opened KRS 342.750, still the version in the live chapter 342 index. Subsection (1)(a) pays the weekly benefit only during widowhood, and (1)(c) pays two years of indemnity benefits in one lump sum on remarriage. One year contradicts (1)(c); nothing gives half benefits to 65, and lifetime weekly benefits contradict (1)(a).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=32550": "dfec0f1da6404a6cafa83b6c73a174a0a9d89214043706a871640238c809150a"
+      }
+    },
+    "ADJKY-WC-005": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Income benefits end at age 70 or four years after the injury, whichever is later.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=47625",
+          "edition": "Kentucky Revised Statutes, KRS 342.730, effective July 14, 2018",
+          "locator": "KRS 342.730, subsection (4)",
+          "quote": "All income benefits payable pursuant to this chapter shall terminate as of the date upon which the employee reaches the age of seventy (70), or four (4) years after the employee's injury or last exposure, whichever last occurs."
+        },
+        {
+          "claim": "Total disability benefits otherwise run during the disability, with no fixed number of weeks.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=47625",
+          "edition": "Kentucky Revised Statutes, KRS 342.730, effective July 14, 2018",
+          "locator": "KRS 342.730, subsection (1)(a)",
+          "quote": "For temporary or permanent total disability, sixty-six and two-thirds percent (66-2/3%)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "68+4",
+          "result": "72",
+          "target": "explanation",
+          "unit": ""
+        }
+      ],
+      "review": {
+        "revision": "3a03921450d5181a6598c1e784a81353b7ff30381b51e860341d96ff8a859184",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "KRS 342.730(4), current version, ends benefits at age 70 or four years after injury, whichever is last. Injury at 68 puts four years at 68 + 4 = 72, after 70, so age 70 is wrong. The 520 week cap in (1)(d) is for permanent partial disability only, and the cutoff applies during life, so benefits do not run to death.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=47625": "eebb95a2e6d4769e6403df7b9caec27b9857f665fe9c366d6ce23c8a8645a7e3"
+      }
+    },
+    "ADJKY-CAW-007": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Employers liability excludes liability assumed under a contract.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf",
+          "edition": "NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15)",
+          "locator": "WC 00 00 00 C, Part Two, Employers Liability Insurance, paragraph C.1",
+          "quote": "Liability assumed under a contract. This exclusion does not apply to a warranty that your work will be done in a workmanlike manner"
+        },
+        {
+          "claim": "It covers care and loss of services claims.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf",
+          "edition": "NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15)",
+          "locator": "WC 00 00 00 C, Part Two, Employers Liability Insurance, paragraph B",
+          "quote": "For care and loss of services"
+        },
+        {
+          "claim": "It covers a third party's suit to recover damages claimed against it over the injury.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf",
+          "edition": "NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15)",
+          "locator": "WC 00 00 00 C, Part Two, Employers Liability Insurance, paragraph B",
+          "quote": "For which you are liable to a third party by reason of a claim or suit against you by that third party to recover the damages claimed against"
+        },
+        {
+          "claim": "It covers suits against the employer in another capacity.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf",
+          "edition": "NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15)",
+          "locator": "WC 00 00 00 C, Part Two, Employers Liability Insurance, paragraph B",
+          "quote": "claimed against you in a capacity other than as employer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "24c8ee5298e6f4397fdec8802e0cd7b09a66a1d0ad01ac5dd437eb63796342a8",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Read Part Two B and C of WC 00 00 00 C. Exclusion C.1 removes liability assumed under a contract. B.1 pays third-party-over claims, B.2 care and loss of services, and B.4 claims in a capacity other than employer such as product maker, so the other three suits are within the listed damages. The workmanlike-work warranty exception does not touch the option as worded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf": "859f3b76b855df640165823d0b23014c8393b22c8fe86c943e81718110794050"
+      }
+    },
+    "ADJKY-CLM-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "The insurer reopens a total loss claim when told within 35 days that no comparable vehicle can be bought.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/7539/document.engrossed.pdf",
+          "edition": "806 KAR 12:095, Unfair claims settlement practices for property and casualty insurance, effective November 30, 2021",
+          "locator": "806 KAR 12:095, Section 7(1)(c)",
+          "quote": "If the insurer is notified within thirty-five (35) days of the receipt of the settlement check that the insured cannot purchase a comparable motor vehicle for fair market value"
+        },
+        {
+          "claim": "The insurer must then reopen the claim file.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/7539/document.engrossed.pdf",
+          "edition": "806 KAR 12:095, Unfair claims settlement practices for property and casualty insurance, effective November 30, 2021",
+          "locator": "806 KAR 12:095, Section 7(1)(c)",
+          "quote": "the insurer shall reopen its claim file and comply with the following procedures"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fee430ba75f0078ec26a5790b4754b1f646c5a12e5856c2d3284eb801fe1c69e",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "806 KAR 12:095, Section 7(1)(c) requires reopening when notice comes within thirty-five days of receipt of the settlement check. It applies to values set under paragraph (b)3, which includes recognized valuation publications, as the stem says. 10, 20 and 60 days do not match that limit. The 2021 engrossed text is still the file on the regulation's page. Section 1(5) defines days as weekdays other than holidays; the item repeats the regulation's own unit and does not call them calendar days.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/7539/document.engrossed.pdf": "55d59a12ebc87f6c36e30c755e44cc7354e34450aac0f03f3e8a352f02cfdec3"
+      }
+    },
+    "ADJKY-CLM-002": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "A letter is due 45 calendar days after the initial notification and every 45 days after that.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/7539/document.engrossed.pdf",
+          "edition": "806 KAR 12:095, Unfair claims settlement practices for property and casualty insurance, effective November 30, 2021",
+          "locator": "806 KAR 12:095, Section 6(1)(d)",
+          "quote": "forty-five (45) calendar days from the date of the initial notification and every forty-five (45) calendar days thereafter, send to the first-party claimant a letter stating the reasons additional time is needed for investigation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b4b86f199898047e70a55420eb82f6bd44cda481db96d228fcc225b7a1bef31f",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Read Section 6(1) of 806 KAR 12:095 in full. The first notice is due within 30 calendar days of proof of loss under (c); if the investigation stays incomplete, (d) requires a letter 45 calendar days later and every 45 calendar days after that. The stem starts after the first notice, so the 30-day figure does not apply, and 15 and 60 appear nowhere in this duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/7539/document.engrossed.pdf": "55d59a12ebc87f6c36e30c755e44cc7354e34450aac0f03f3e8a352f02cfdec3"
+      }
+    },
+    "ADJKY-CLM-003": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "A payment may be called final only after the limit is paid or a compromise is agreed.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/7539/document.engrossed.pdf",
+          "edition": "806 KAR 12:095, Unfair claims settlement practices for property and casualty insurance, effective November 30, 2021",
+          "locator": "806 KAR 12:095, Section 4(4)",
+          "quote": "that payment is \"final\" or \"a release\" of any claim unless: (a) The policy limit has been paid; or (b) There has been a compromise settlement agreed to by the first-party claimant and the insurer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "debd0575102cd8cf40fa539c213981504571773fcf5a50643c75af884e275d25",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "806 KAR 12:095 Section 4(4), in force with expiration in 2028, bars calling a first-party payment final unless the policy limit was paid or a compromise was agreed. The stem removes the compromise, leaving only the limit. Paying the insurer's own estimate, 30 days of silence and a proof of loss are not exceptions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/7539/document.engrossed.pdf": "55d59a12ebc87f6c36e30c755e44cc7354e34450aac0f03f3e8a352f02cfdec3"
+      }
+    },
+    "ADJKY-CLM-004": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "The insurer pays the difference or names a shop that will repair for its estimate.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/7539/document.engrossed.pdf",
+          "edition": "806 KAR 12:095, Unfair claims settlement practices for property and casualty insurance, effective November 30, 2021",
+          "locator": "806 KAR 12:095, Section 8(1)(c)",
+          "quote": "the insurer shall pay the difference between the written estimate and a higher estimate obtained by the insured or promptly provide the insured with the name of at least one (1) repair shop that will make the repairs for the amount of the written estimate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "79e0a3c559225100c8af1b23366dd630abf7be8b655c2f55f3a26fca577c44c6",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "806 KAR 12:095 Section 8(1)(c) on the live regulation page (effective 11-30-2021, expiry 2028) gives two choices when the insured's written estimate is higher: pay the difference, or promptly name at least one shop that will repair for the insurer's estimate. Splitting, a neutral third estimate and an insurer-owned shop appear nowhere in the subsection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/7539/document.engrossed.pdf": "55d59a12ebc87f6c36e30c755e44cc7354e34450aac0f03f3e8a352f02cfdec3"
+      }
+    },
+    "ADJKY-CLM-005": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "An insurer may ask for a nonwaiver agreement when a loss is reported late.",
+          "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf",
+          "edition": "FEMA, NFIP Claims Manual, June 2025",
+          "locator": "NFIP Claims Manual, Claims Journey, Write Your Own Company Rules, page Claims Journey 6",
+          "quote": "When there is a delay in reporting the loss, NFIP insurers may require the use of a non-waiver agreement"
+        },
+        {
+          "claim": "If the policyholder refuses, the insurer may send a reservation of rights.",
+          "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf",
+          "edition": "FEMA, NFIP Claims Manual, June 2025",
+          "locator": "NFIP Claims Manual, Claims Journey, Write Your Own Company Rules, page Claims Journey 6",
+          "quote": "If the policyholder refuses to sign the non-waiver agreement, the insurer may decide to send a Reservation of Rights"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "38568da005c785630562de95510c64a6663a225f77cfcd549867667e5a0fa14b",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "The June 2025 Claims Manual, page Claims Journey 6, covers late reporting: the insurer may require a non-waiver agreement and, if the policyholder refuses to sign, may send a Reservation of Rights while the adjuster continues. FEMA's manual list shows no later claims edition. Subrogation is against third parties, appraisal settles price disputes, and nothing in this passage provides for rescission, so none of those answers the refusal described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf": "81feb63f1a2f68d4774e25148a45d7c029a04cd2db3f7f4ebdce19a23b672c6b"
+      }
+    },
+    "ADJKY-CLM-006": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "The Preliminary Report is due within 15 calendar days of the assignment.",
+          "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf",
+          "edition": "FEMA, NFIP Claims Manual, June 2025",
+          "locator": "NFIP Claims Manual, Timely Reporting",
+          "quote": "The NFIP Preliminary Report is due within 15 calendar days of receipt of the loss assignment"
+        },
+        {
+          "claim": "The Closing Report follows within 45 days after the Preliminary Report.",
+          "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf",
+          "edition": "FEMA, NFIP Claims Manual, June 2025",
+          "locator": "NFIP Claims Manual, Timely Reporting",
+          "quote": "Report to the NFIP insurer within 45 days after the Preliminary Report"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f204b15a3c77e651d558e188b0271e7ef9957a7f1e463dee0c3d7260d9a3d5f",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Opened the June 2025 NFIP Claims Manual, Timely Reporting and Table 4; I found no newer edition. The Preliminary Report is due within 15 calendar days of receiving the assignment. The 45 days run from that report to the Closing Report and 30 days is the interval for Interim Reports, so D and B are other deadlines, and no 5-day deadline is given there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf": "81feb63f1a2f68d4774e25148a45d7c029a04cd2db3f7f4ebdce19a23b672c6b"
+      }
+    },
+    "ADJKY-CLM-007": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "The notice duty does not apply to auto glass.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=40253",
+          "edition": "Kentucky Revised Statutes, KRS 304.12-275, effective July 12, 2012",
+          "locator": "KRS 304.12-275, subsection (3)",
+          "quote": "The obligations set forth in this section shall not apply to the replacement or repair of automobile glass"
+        },
+        {
+          "claim": "The insurer informs a claimant of the right to choose the repair facility.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=40253",
+          "edition": "Kentucky Revised Statutes, KRS 304.12-275, effective July 12, 2012",
+          "locator": "KRS 304.12-275, subsection (1)",
+          "quote": "he or she has the right to choose the repair facility of his or her choice to repair a damaged vehicle"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f86e490de43e7562bc16ae0cfb7f58784242782aa9cb3c2e2838ce3870c00fe1",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "KRS 304.12-275(3), current, exempts only replacement or repair of automobile glass. Subsection (1) speaks of any claimant with a motor vehicle damage claim, so third-party claims and motorcycles stay in, and the mandated notice in (2) names the lessee, so leased cars stay in.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=40253": "227573fc611ea259fcb9b4277bf2846efead1ad9137e897bc5ef4efb0aa7646a"
+      }
+    },
+    "ADJKY-CON-002": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Morale hazard is carelessness, which often comes from having an insurer to pay.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-05-perils-and-hazards.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 1.4, Perils and Hazards",
+          "quote": "Rather, morale hazards involve attitudes of carelessness and lack of concern."
+        },
+        {
+          "claim": "The indifference occurs because an insurer will pay.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-05-perils-and-hazards.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 1.4, Perils and Hazards",
+          "quote": "Often, such lack of concern occurs because a third party (such as an insurer) is available to pay for losses."
+        },
+        {
+          "claim": "Moral hazard involves dishonesty, such as causing a loss for gain.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-05-perils-and-hazards.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 1.4, Perils and Hazards",
+          "quote": "They involve dishonesty on the part of people who take out insurance"
+        },
+        {
+          "claim": "Moral hazard includes intentionally causing losses.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-05-perils-and-hazards.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 1.4, Perils and Hazards",
+          "quote": "encouraging those who transfer risks to cause losses intentionally for monetary gain"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91b77f5fc907abae59345afd707a451be66c3432b8dfd2af4da727621a101e36",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "The Perils and Hazards section defines morale hazard as carelessness and lack of concern, often because an insurer is available to pay, and uses not locking a car as its example, which parallels the unlocked warehouse. Moral hazard there needs dishonesty, absent here; the attitude is intangible so not a physical hazard, and it has nothing to do with the legal environment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-05-perils-and-hazards.html": "d0699437e0a97a9253ac491baa2174225e60c35343321105f7dc0f3c1f4bce58"
+      }
+    },
+    "ADJKY-LIA-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "After a release, the claim against other persons falls by the released person's equitable share.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17782",
+          "edition": "Kentucky Revised Statutes, KRS 411.182, effective July 15, 1988",
+          "locator": "KRS 411.182, subsection (4)",
+          "quote": "the claim of the releasing person against other persons shall be reduced by the amount of the released persons' equitable share of the obligation"
+        },
+        {
+          "claim": "Releasing one liable person does not end the claim against the others.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17782",
+          "edition": "Kentucky Revised Statutes, KRS 411.182, effective July 15, 1988",
+          "locator": "KRS 411.182, subsection (4)",
+          "quote": "it shall not be considered to discharge any other persons liable upon the same claim unless it so provides"
+        },
+        {
+          "claim": "Each party's equitable share follows its percentage of fault.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17782",
+          "edition": "Kentucky Revised Statutes, KRS 411.182, effective July 15, 1988",
+          "locator": "KRS 411.182, subsection (3)",
+          "quote": "each party's equitable share of the obligation to each claimant in accordance with the respective percentages of fault"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b35cf810ac03013fd2afc28fcaa27402815822e4d1dfec6eda5e63565c71c913",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "KRS 411.182(4) reduces the claim against the others by the released person's equitable share of the obligation, and (3) sets equitable shares by percentages of fault. The statute therefore does not use the settlement amount. The same subsection says a release does not discharge others unless it so provides, so the claim does not end, and nothing fixes the cut at half. The 1988 text is the one in the current chapter index.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17782": "9939ea05212a4dc743c070477e3f19fe087ede19ca29de40169e02697e653f1d"
+      }
+    },
+    "ADJKY-CON-023": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "An employer answers for employees' negligence within the scope of employment, which is vicarious liability.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s10-03-negligence.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, open textbook, web edition read 2026-12-22",
+          "locator": "Chapter 7, Negligence",
+          "quote": "an employer is responsible for the negligence of his employees if they were acting in the scope of employment. This rule of vicarious liability is often called respondeat superior"
+        },
+        {
+          "claim": "Vicarious liability imputes the negligence of one person to another.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s10-03-negligence.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, open textbook, web edition read 2026-12-22",
+          "locator": "Chapter 7, Negligence",
+          "quote": "Under certain circumstances, the liability is imputed to others."
+        },
+        {
+          "claim": "Res ipsa loquitur is a rule of evidence, not imputed liability.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s10-03-negligence.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, open textbook, web edition read 2026-12-22",
+          "locator": "Chapter 7, Negligence",
+          "quote": "Res ipsa loquitur is a rule of circumstantial evidence that permits the jury to draw an inference of negligence"
+        },
+        {
+          "claim": "Assumption of risk concerns a person who knowingly takes a risk.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s10-03-negligence.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, open textbook, web edition read 2026-12-22",
+          "locator": "Chapter 7, Negligence",
+          "quote": "when a person knowingly takes a risk, he or she must suffer the consequences"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3dce47a500b178482a937bdb578eca743dbc3550a28be768dc7e713ebc241617",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Read the Vicarious Liability passage in the negligence chapter: liability is imputed to an employer for employees acting in the scope of employment, and a delivery driver on the route is in scope. Assumption of risk is a defense and res ipsa loquitur an evidence rule in the same chapter; negligent entrustment is by definition the owner's own fault in handing over the vehicle, not imputed fault.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s10-03-negligence.html": "e71f94a3a25c6b0004a6acfea5090ce01cd7794de8c4f972eba0213c95c0f5f7"
+      }
+    },
+    "ADJKY-CTR-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Property insurance is enforceable for those with an insurable interest at the time of loss.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17124",
+          "edition": "Kentucky Revised Statutes, KRS 304.14-060, effective June 18, 1970",
+          "locator": "KRS 304.14-060, subsection (1)",
+          "quote": "except for the benefit of persons having an insurable interest in the things insured as at the time of the loss"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a3b31adb3ec622aa8581a1fcfe35aea12ac96ac84a0d01cc90bf09780333c89b",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "KRS 304.14-060(1), current, enforces property insurance only for persons with an insurable interest in the things insured as at the time of the loss. The section fixes that single moment, so issue, claim filing and premium payment dates are not the test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17124": "46fc7c37b42c59250c830a9ab46c0cc415822a92a5543f75dd04f398e732de25"
+      }
+    },
+    "ADJKY-CTR-002": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Application statements are representations and not warranties.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17130",
+          "edition": "Kentucky Revised Statutes, KRS 304.14-110, effective April 4, 1994",
+          "locator": "KRS 304.14-110, introduction",
+          "quote": "shall be deemed to be representations and not warranties"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "629202754e6ccbe997a920dac18ea64eca55c027690b242741b7626dec728699",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "The opening sentence of KRS 304.14-110, still listed as in force, deems all statements in an insurance application to be representations and not warranties. That expressly rules out A, and the section gives no status of condition or stipulation. The explanation only restates the statute.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17130": "95ee243e2b8739cb3e59063b7c32bde91cb17caf315381266e93302f585849c5"
+      }
+    },
+    "ADJKY-PRV-015": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "A mortgagee submits a sworn statement of loss within 60 days after notice that the insured did not.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "HO 00 03 05 11, Section I, Condition L, Mortgage Clause",
+          "quote": "Submits a signed, sworn statement of loss within 60 days after receiving notice from us of your failure to do so"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4266b67b20af686378c3ed90956e51057229f70332de4dd7ca2c583cbba431d9",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "HO 00 03 05 11, Section I Condition L.2.c preserves the mortgagee's claim if it submits a signed, sworn statement of loss within 60 days after the insurer gives notice of the insured's failure. The stem's lender has been notified, so 60 days is the period. The 10-day figure in L.3 is for notice of cancellation, and 30 and 90 days do not appear in the clause. The later 03 22 edition was opened and has the same 60-day wording.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJKY-DWL-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Vandalism is excluded after more than 60 consecutive days of vacancy.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO Dwelling Policy Program Forms Filing DP-2013-OFR13, 07 14 editions",
+          "locator": "Dwelling forms, DP 00 02 07 14, Vandalism or Malicious Mischief",
+          "quote": "if the dwelling has been vacant for more than 60 consecutive days immediately before the loss"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4710d01c82d71e6d81b70dfd0cca50961171e3d5412b0f1b5f13ac76c7f96e47",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Read the vandalism peril in the 07 14 dwelling forms filing: the DP 00 02 text, the DP 00 03 text and the basic form text all remove loss on the Described Location when the dwelling was vacant more than 60 consecutive days immediately before it. No form uses 14, 30 or 90 days for this. The under-construction exception does not touch a house described as vacant.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf": "68d169d4baeb57165d7cdf21ef4125a3d5c47dafe5d0c70d88cd1d53b38c17a0"
+      }
+    },
+    "ADJKY-HOM-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Theft of jewelry is limited to $1,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "HO 00 03 05 11, Coverage C, Special Limits of Liability, item e",
+          "quote": "$1,500 for loss by theft of jewelry, watches, furs, precious and semiprecious stones"
+        },
+        {
+          "claim": "Theft of firearms is limited to $2,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "HO 00 03 05 11, Coverage C, Special Limits of Liability, item f",
+          "quote": "$2,500 for loss by theft of firearms and related equipment"
+        },
+        {
+          "claim": "Theft of silverware is limited to $2,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "HO 00 03 05 11, Coverage C, Special Limits of Liability, item g",
+          "quote": "$2,500 for loss by theft of silverware"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5d9e623cf697dd4c46bc69dd84b0672292170cb7bea6883a299c5d439cbec996",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "The stem fixes the 2011 edition and no endorsement, so the later 2022 limits do not matter. Coverage C special limit e caps theft of jewelry at 1,500 dollars; burglary is theft. 200 is the money limit, 2,500 is the firearms and silverware limit, and 6,000 ignores the cap. No deductible is given and the stem asks for the most payable.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJKY-HOM-002": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Property usually at another residence is limited to 10% of Coverage C unless the form's flat minimum is greater. The minimum in this edition is $1,000, below the $10,000 that 10% gives here.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "HO 00 03 05 11, Coverage C, Limit For Property At Other Locations",
+          "quote": "residence, other than the \"residence premises\", is 10% of the limit of liability for Coverage C, or $1,000, whichever is greater"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.10*100000",
+          "result": "10,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "0.10*100000",
+          "result": "10,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "fbfaedf0bdfd2ec38a25778d9321fbf745eaa2c0a6185aa9500569f3bf5f5790",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "HO 00 03 05 11, Coverage C, item 2.a limits property usually located at an insured's other residence to 10% of Coverage C or $1,000, whichever is greater. I recomputed 0.10 x $100,000 = $10,000, which exceeds $1,000, so the flat figure does not control. $50,000 matches no rule and $100,000 ignores the limit. The exceptions, for property moved out of an unfit residence premises or into a newly acquired principal residence, do not fit belongings usually kept at a lake cabin. The explanation's minimum clause is the quoted whichever-is-greater wording.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJKY-HOM-003": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Intentional damage by an insured 13 or older is excluded.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "HO 00 03 05 11, Section II, Additional Coverages, Damage To Property Of Others",
+          "quote": "Caused intentionally by an \"insured\" who is 13 years of age or older"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "80a8320f745397d4db2bb3276fb26424148355b5131a6168d94a5a2da4c4037b",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "HO 00 03 05 11, Section II Additional Coverages C.2.b bars payment for damage caused intentionally by an insured who is 13 years of age or older. The threshold is stated once, so 10, 16 and 18 are wrong as the minimum age. The 03 22 edition raises the dollar limit for this coverage but keeps the age of 13, and the item does not mention the dollar limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJKY-HOM-008": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Civil authority loss of use is limited to two weeks.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-01-packaging-coverage-homeowners-.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 13.1, Homeowners forms",
+          "quote": "additional living expense and fair rental value loss will be paid for a period not exceeding two weeks"
+        },
+        {
+          "claim": "When authorities bar use of the home because of damage next door, loss of use applies for no more than two weeks.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage D, paragraph 3, Civil Authority Prohibits Use",
+          "quote": "If a civil authority prohibits you from use of the \"residence premises\" as a result of direct damage to neighboring premises by a Peril Insured Against, we cover the loss as provided in 1. Additional Living Expense and 2. Fair Rental Value above for no more than two weeks."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f562d790b46d350686b2cecdc7725d2b6a9418d5577cbceb978a460a698bbf76",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Read Coverage D, paragraph 3 of HO 00 03 05 11: when a civil authority bars use because a covered peril directly damaged neighboring premises, additional living expense is paid for no more than two weeks. A neighbor's house fire fits that trigger. FC&S commentary on the 03 22 edition reports the same two weeks, so three, 30 and 60 days all miss the limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-01-packaging-coverage-homeowners-.html": "fc67a970db36399b8e34044ab1998d55d291ab26428d54f8f4ba7958ac019a2d",
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJKY-HOM-004": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Trees are covered only for listed perils, and wind is not listed.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "HO 00 03 05 11, Section I, Additional Coverages, Trees, Shrubs And Other Plants",
+          "quote": "for loss caused by the following Perils Insured Against: a. Fire or Lightning; b. Explosion; c. Riot or Civil Commotion; d. Aircraft; e. Vehicles not owned or operated by a resident of the \"residence premises\"; f. Vandalism or Malicious Mischief; or g. Theft"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e60247eb4e975c95e5b0dc2f8e0b6281a5dba080658c6417f3cf5c493d1f4ae5",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "HO 00 03 05 11 Additional Coverage 3 lists seven perils for trees, and windstorm is not one, so the tree itself draws 0. The 500 dollar per tree cap and the 400 value matter only after a listed peril. Debris removal for wind-felled trees is separate and needs a damaged structure or blocked access, which the stem excludes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJKY-HOM-021": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Section II excludes bodily injury arising out of a business conducted from an insured location.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section II, Exclusions, paragraph E",
+          "quote": "\"Bodily injury\" or \"property damage\" arising out of or in connection with a \"business\" conducted from an \"insured location\" or engaged in by an \"insured\""
+        },
+        {
+          "claim": "The business exclusion applies to both Coverages E and F.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section II, Exclusions, paragraph E",
+          "quote": "Coverages E and F do not apply to the following"
+        },
+        {
+          "claim": "A part-time trade or occupation counts as a business.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Definitions, Business",
+          "quote": "A trade, profession or occupation engaged in on a full-time, part-time or occasional basis"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "78283c4b0d5cee67122a2c884635200cb5c11707979691d2c90795a616626f52",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Section II Exclusion E.2 removes from both Coverage E and Coverage F injury connected with a business conducted from an insured location, and a full-time tax practice is a profession under Business definition a. The exceptions (rental of the premises, an insured under 21 working part time) do not fit, so neither coverage pays. FC&S analysis of the 03 22 edition shows the operative exclusion is retained there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJKY-HOM-030": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "The flood policy excludes additional living expenses.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition",
+          "locator": "Article V.A, Exclusions",
+          "quote": "Any additional living expenses incurred while the insured building is being repaired or is unable to be occupied for any reason"
+        },
+        {
+          "claim": "It excludes loss of use.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition",
+          "locator": "Article V.A, Exclusions",
+          "quote": "Loss of use of the insured property or described location"
+        },
+        {
+          "claim": "It pays for sandbags bought to protect the building.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition",
+          "locator": "Article III.C.2, Loss Avoidance Measures",
+          "quote": "We will pay up to $1,000 for costs you incur to protect the insured building from a flood or imminent danger of flood"
+        },
+        {
+          "claim": "The flood policy pays to remove flood debris from insured property.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition",
+          "locator": "Article III.C.1, Debris Removal",
+          "quote": "We will pay the expense to remove nonowned debris that is on or in insured property"
+        },
+        {
+          "claim": "Furnaces are insured building property.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition",
+          "locator": "Article III.A, Coverage A, Building Property",
+          "quote": "Furnaces and radiators; k. Garbage disposal units"
+        },
+        {
+          "claim": "Sandbags are among the loss avoidance expenses paid.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition",
+          "locator": "Article III.C.2, Loss Avoidance Measures",
+          "quote": "Your reasonable expenses to buy: (i) Sandbags, including sand to fill them"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4d0f063e1cb6f19ca67093231ad89924f49b50e01d0eb5767313ae9389c0df65",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Dwelling Form Article V.A.5 excludes additional living expenses while the building is repaired, which is what hotel costs are. Furnaces are listed building property in III.A, including below the lowest elevated floor; III.C.1 pays for removing debris; and III.C.2 pays up to $1,000 for loss avoidance, including sandbags. So the other three are covered items. The eCFR version history shows no amendment to Appendix A(1) after October 1, 2021, so the 2024 print is the text in force.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf": "b26193f375e2f1a047076ceed18b9ef73995bc3d60c0af0ffec84c2ec753e350"
+      }
+    },
+    "ADJKY-UMB-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Property in the insured's care, custody or control is excluded.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-04-personal-umbrella-liability-po.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 13.4, Exclusions",
+          "quote": "Property damage to any property in the care, custody, or control of the insured, or owned by the insured"
+        },
+        {
+          "claim": "A typical umbrella covers personal injury liability.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-04-personal-umbrella-liability-po.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 13.4, Excess and Broad",
+          "quote": "A typical umbrella policy covers personal injury liability"
+        },
+        {
+          "claim": "An umbrella pays after auto or homeowners limits are exhausted.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-04-personal-umbrella-liability-po.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 13.4, Excess and Broad",
+          "quote": "They pay only after the limits of underlying coverage, such as your auto or homeowners policy, have been exhausted"
+        },
+        {
+          "claim": "Slander is a kind of personal injury offense in liability insurance.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section V, Definitions, Personal and advertising injury, item d",
+          "quote": "Oral or written publication of material that slanders or libels a person or organization"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6ad6f5a13891945a856716c148d38f7e5801f0f4e1f13a0f0715ccd20f8660e4",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Read all of Section 13.4. Its typical exclusions list property damage to property in the insured's care, custody or control, which a borrowed trailer is. The same section says umbrellas cover personal injury liability (slander is such an offense in the CGL definition) and pay above exhausted auto and homeowners limits, so A, B and D describe covered claims.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-04-personal-umbrella-liability-po.html": "fae107fbd01f0d543764655c408d11261657b9c88a93c4159b63e548e794a330",
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "ADJKY-AUT-006": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "An additional newly acquired auto is covered if the insurer is asked to insure it within 14 days.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Definitions",
+          "quote": "for this coverage to apply to a \"newly acquired auto\" which is in addition to any vehicle shown in the Declarations, you must ask us to insure it within 14 days after you become the owner"
+        },
+        {
+          "claim": "A replacement vehicle has liability coverage without asking.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Definitions",
+          "quote": "If a \"newly acquired auto\" replaces a vehicle shown in the Declarations, coverage is provided for this vehicle without your having to ask us to insure it."
+        },
+        {
+          "claim": "The coverage is the broadest provided for any vehicle in the Declarations.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Definitions",
+          "quote": "have the broadest coverage we now provide for any vehicle shown in the Declarations"
+        },
+        {
+          "claim": "The 14-day rule covers every coverage except Coverage for Damage to Your Auto, so it covers liability.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Definitions",
+          "quote": "For any coverage provided in this policy except Coverage For Damage To Your Auto, a \"newly acquired auto\" will have the broadest coverage we now provide for any vehicle shown in the Declarations"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "68e3ae47115ea8a4f2ea78432e25e9ab87480bfe0889f318ef2ce8291a38516b",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "PP 00 01 01 05 definition K.2.a requires a request within 14 days of ownership for an additional auto, for every coverage except damage to your auto, so liability is included. The 4 day period belongs to collision and other than collision when no declared auto has them; 30 and 60 days appear nowhere here. The replacement car sentence matches K.2.a, and the stem names the edition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "ADJKY-AUT-014": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Upset of the covered auto is collision even without hitting anything.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part D, Coverage for Damage to Your Auto",
+          "quote": "\"Collision\" means the upset of \"your covered auto\" or a \"non-owned auto\" or their impact with another vehicle or object."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "80347ec2ecf5001aa44c10a8508538b91c6bd11835264a6e7f34ce33e03c42fa",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Part D paragraph B defines collision as upset of the covered auto or its impact with another vehicle or object, so an overturn alone qualifies. Upset is not among the ten listed other-than-collision causes, Part D is damage to the insured's own car rather than liability, and collision is an insurable loss there, not an excluded one. The 09 18 edition text has the same upset wording.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "ADJKY-AUT-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Expenses after a total theft are paid from 48 hours after the theft.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "PP 00 01 01 05, Part D, Transportation Expenses, B.1",
+          "quote": "we will pay only expenses incurred during the period: a. Beginning 48 hours after the theft"
+        },
+        {
+          "claim": "For other losses, expenses are paid once the auto is out of use more than 24 hours.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "PP 00 01 01 05, Part D, Transportation Expenses, B.2",
+          "quote": "beginning when the auto is withdrawn from use for more than 24 hours"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c19dcbe3fd8ed38b132f3f2d53992d93f2129de95dc794b13e82f6552d65c0c2",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "PP 00 01 01 05, Part D Transportation Expenses B.1.a pays, after a total theft, only for expenses in the period beginning 48 hours after the theft. The 24-hour rule in B.2 is limited to losses other than theft, which defeats the 24-hour option; the form has no immediate start and no 72-hour wait. The 09 18 edition was opened and keeps both periods word for word.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "ADJKY-AUT-002": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "A hit-and-run vehicle must hit the insured, a family member or their vehicle.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "PP 00 01 01 05, Part C, Insuring Agreement, C.3",
+          "quote": "Which is a hit-and-run vehicle whose operator or owner cannot be identified and which hits: a. You or any \"family member\"; b. A vehicle which you or any \"family member\" are \"occupying\""
+        },
+        {
+          "claim": "Uninsured motorists coverage pays for bodily injury, not car repairs.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "PP 00 01 01 05, Part C, Insuring Agreement, A",
+          "quote": "We will pay compensatory damages which an \"insured\" is legally entitled to recover from the owner or operator of an \"uninsured motor vehicle\" because of \"bodily injury\""
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b7360115d83019daed31388794a521d80bf03870960a22e4c43b172caef99f82",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Read Part C of PP 00 01 01 05. An unidentified vehicle is an uninsured motor vehicle only if it hits the insured, a family member, an occupied vehicle or the covered auto; here nothing was hit. Kentucky decisions such as State Farm v. Baldwin keep the contact requirement. A police report does not replace the hit, and the part pays bodily injury, not repairs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "ADJKY-AUT-003": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "An underinsured motorist has less liability coverage than the judgment against that party.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54466",
+          "edition": "Kentucky Revised Statutes, KRS 304.39-320, effective April 2, 2024",
+          "locator": "KRS 304.39-320, subsection (1)",
+          "quote": "a party with motor vehicle liability insurance coverage in an amount less than a judgment recovered against that party for damages on account of injury due to a motor vehicle accident"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2956a0d0376f1e51e42e76b1dffa1c919d943f5b5dbe26b7fa6908ce5e675ee0",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "KRS 304.39-320(1), current 2024 version, defines an underinsured motorist by liability coverage less than a judgment recovered against that party for injury damages. It makes no comparison with the injured person's liability or underinsured limits, nor with the state minimum, so those three options fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54466": "66a15dd26688aacdee3377ba2375541e442834f04ade1abef981ee4a3cc51114"
+      }
+    },
+    "ADJKY-CPR-002": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "The first named insured may cancel.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/IL00171198.pdf",
+          "edition": "ISO Common Policy Conditions, IL 00 17 11 98",
+          "locator": "Common Policy Conditions, paragraphs A and E",
+          "quote": "The first Named Insured shown in the Declarations may cancel this policy by mailing or delivering to us advance written notice of cancellation."
+        },
+        {
+          "claim": "Cancellation notice goes to the first named insured.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/IL00171198.pdf",
+          "edition": "ISO Common Policy Conditions, IL 00 17 11 98",
+          "locator": "Common Policy Conditions, paragraphs A and E",
+          "quote": "We may cancel this policy by mailing or delivering to the first Named Insured written notice of cancellation"
+        },
+        {
+          "claim": "The first named insured is responsible for premium.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/IL00171198.pdf",
+          "edition": "ISO Common Policy Conditions, IL 00 17 11 98",
+          "locator": "Common Policy Conditions, paragraphs A and E",
+          "quote": "The first Named Insured shown in the Declarations: 1. Is responsible for the payment of all premiums"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18d052863ed3c8f09071c7b91598fa05e9f9144c49eacab7961fed2785ec71ea",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "IL 00 17 11 98 condition A.1 gives the insured-side right to cancel to the first Named Insured shown in the Declarations, and A.2 to the insurer. No right is given to other named insureds, additional insureds or a mortgageholder. Condition E.1 makes the same first Named Insured responsible for premiums, as the explanation says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/IL00171198.pdf": "b157b4a3d67e763c7c77f1821965fb4eb626319f68fb4ad8f20d61f4eb5d9967"
+      }
+    },
+    "ADJKY-BOP-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "The businessowners policy provides business income coverage for one year of interruption, so 60 days and 120 days are too short and two years is too long. It has no stated dollar limit or coinsurance requirement.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.2, Business Owners Policy",
+          "quote": "The policy also provides business income loss for one year of interruption without a stated dollar limit or coinsurance requirement"
+        },
+        {
+          "claim": "The coverage is part of the policy without an endorsement.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.2, Business Owners Policy",
+          "quote": "Many small businesses are prone to ignore this exposure, which is why the coverage is included automatically"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d0e0ebf5f478fe5e3ab2eee55ecbb642c681d7942a0ddcde48378d5dbc671fe0",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Section 15.2 describes ISO's businessowners policy and says it provides business income loss for one year of interruption, with no stated dollar limit or coinsurance requirement, included automatically. That supports the key, unendorsed, and every explanation clause. The source is a textbook, not the form, so I checked it against ISO's own businessowners overview, which gives loss during the period of restoration within 12 consecutive months after the damage, in addition to the property limits. The form's 60 day figures concern ordinary payroll and the extended period after operations resume, not income lost during repairs, and 120 days and two years match no such limit. No calculation is needed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html": "40caa42d9d7acadf6c06a164bb3b5d88e99c74f1add17619c2d0265f9a668f77"
+      }
+    },
+    "ADJKY-CPR-007": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "The value at the time of loss is multiplied by the coinsurance percentage.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section F, Additional Condition 1, Coinsurance",
+          "quote": "Multiply the value of Covered Property at the time of loss by the Coinsurance percentage"
+        },
+        {
+          "claim": "The limit is divided by that figure.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section F, Additional Condition 1, Coinsurance",
+          "quote": "Divide the Limit of Insurance of the property by the figure determined in Step (1)"
+        },
+        {
+          "claim": "The loss before the deductible is multiplied by that fraction.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section F, Additional Condition 1, Coinsurance",
+          "quote": "Multiply the total amount of loss, before the application of any"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.90*1000000",
+          "result": "900,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "600000/900000*90000",
+          "result": "60,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "bb00efc92aca81ea80ab87d3d7b69ce5689b9479eb70c254401bfacc6352d1fc",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Read the Coinsurance condition in CP 00 10 10 00; the 09 25 edition has the same steps. I recomputed 90% of $1,000,000 = $900,000, then $600,000/$900,000 x $90,000 = $60,000, which is below the limit and before any deductible as asked. $54,000 applies 60%, $81,000 applies the 90% to the loss, and $90,000 ignores the penalty.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJKY-CRM-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Loss sustained before cancellation is covered if discovered within 60 days, unless paragraph (2) on ERISA plans applies.",
+          "url": "https://amtrustfinancial.com/getmedia/bfbc3d1a-eec5-49d0-b55e-4b86d345a7b5/Commercial-Crime-Policy-Loss-Discovered-%28Specimen%29.pdf",
+          "edition": "ISO Commercial Crime Policy (Discovery Form), CR 00 22 06 22",
+          "locator": "CR 00 22 06 22, Extended Period To Discover Loss, paragraph (1)",
+          "quote": "Except as provided in Paragraph (2) below, no later than 60 days from the date of that cancellation"
+        },
+        {
+          "claim": "Only ERISA employee benefit plans have one year, so the stem limits the loss to business-owned money.",
+          "url": "https://amtrustfinancial.com/getmedia/bfbc3d1a-eec5-49d0-b55e-4b86d345a7b5/Commercial-Crime-Policy-Loss-Discovered-%28Specimen%29.pdf",
+          "edition": "ISO Commercial Crime Policy (Discovery Form), CR 00 22 06 22",
+          "locator": "CR 00 22 06 22, Extended Period To Discover Loss, paragraph (2)",
+          "quote": "No later than one year from the date of that cancellation or termination with regard to any \"ERISA employee benefit plan\""
+        },
+        {
+          "claim": "The discovery period ends early only if replacement insurance takes effect, so the stem states there is none.",
+          "url": "https://amtrustfinancial.com/getmedia/bfbc3d1a-eec5-49d0-b55e-4b86d345a7b5/Commercial-Crime-Policy-Loss-Discovered-%28Specimen%29.pdf",
+          "edition": "ISO Commercial Crime Policy (Discovery Form), CR 00 22 06 22",
+          "locator": "CR 00 22 06 22, Extended Period To Discover Loss, paragraph (1)",
+          "quote": "this extended period to \"discover\" loss terminates immediately upon the effective date of any other insurance obtained by you or that Insured"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "97bbf1c33b7f73a9f54bf8eeac66e86a46e65b0eb874d5baacf9411c97efb129",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "CR 00 22 06 22 Condition E.1.j(1) allows discovery up to 60 days after cancellation for loss sustained before it. The one year in j(2) is only for ERISA employee benefit plans, and the money here belongs to the business; no replacement insurance cuts the period short. The 120 days is the proof of loss deadline and 30 days is not in the condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://amtrustfinancial.com/getmedia/bfbc3d1a-eec5-49d0-b55e-4b86d345a7b5/Commercial-Crime-Policy-Loss-Discovered-%28Specimen%29.pdf": "d78f1324912f634424c04e4a06f4f03d69917b4debd027d91a0662b234cdadae"
+      }
+    },
+    "ADJKY-BLR-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Explosion of the insured's steam boilers is excluded, but resulting fire damage is paid.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf",
+          "edition": "ISO Causes of Loss Special Form, CP 10 30 10 00",
+          "locator": "CP 10 30 10 00, B. Exclusions, 2.e",
+          "quote": "steam boilers, steam pipes, steam engines or steam turbines owned or leased by you, or operated under your control. But if explosion of steam boilers, steam pipes, steam engines or steam turbines results in fire or combustion explosion, we will pay for the loss or damage caused by that fire"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9bb7f813e00278d71610364feb6cdb1df7402cc852909e3c8f56de3b86bb5992",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Exclusion B.2.e of CP 10 30 removes explosion of steam boilers owned, leased or operated by the insured, then gives back loss caused by a resulting fire. So the explosion damage is unpaid and the fire damage paid, which defeats A, C and D. The furnace-gas exception concerns a different explosion. I read the same wording in the 09 17 edition sample.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf": "4536d8d7b70aa4896c591bcabdd8853950ae8e4285233345b021a7bb8a57763b"
+      }
+    },
+    "ADJKY-CRP-001": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Notice of damage is due within 72 hours of discovery and no later than 15 days after the insurance period ends.",
+          "url": "https://www.rma.usda.gov/sites/default/files/2026-06/Basic-Provisions-27-BR.pdf",
+          "edition": "Common Crop Insurance Policy, Basic Provisions, 27-BR, released April 2026",
+          "locator": "27-BR, Section 14, Your Duties, (b)(1)",
+          "quote": "within 72 hours of your initial discovery of damage or loss of production (but not later than 15 days after the end of the insurance period"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7da30a76ad2c34411aeb16531fd1b196d9464ca131ee660f546377bd102e4745",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Section 14(b)(1) of the 27-BR Basic Provisions, read in full, requires notice by unit within 72 hours of initial discovery of damage to a planted crop. 24 hours and 7 days appear nowhere in that duty. The 15 days in the same sentence runs from the end of the insurance period, not from discovery, and the 15 days in (b)(4) is only for written confirmation, so neither makes 15 days a second answer. Both explanation clauses are in the quoted sentence. No calculation is needed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.rma.usda.gov/sites/default/files/2026-06/Basic-Provisions-27-BR.pdf": "158923ecadff351f5baac4e77e92d800711edf6b63a0df35f7e923fa9ef88202"
+      }
+    },
+    "ADJKY-CRP-002": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "Hail and fire may be excluded from the policy only with additional coverage of at least 65 percent of the approved yield, so 50% is too low and 75% and 85% are above the minimum.",
+          "url": "https://www.rma.usda.gov/sites/default/files/2026-06/Basic-Provisions-27-BR.pdf",
+          "edition": "Common Crop Insurance Policy, Basic Provisions, 27-BR, released April 2026",
+          "locator": "27-BR, Section 3(j)",
+          "quote": "Hail and fire coverage may be excluded from the covered causes of loss for an insured crop only if you select additional coverage of not less than 65 percent of the approved yield indemnified at the 100 percent"
+        },
+        {
+          "claim": "The same sentence also requires hail and fire coverage of the same or a higher dollar amount, bought from the same insurer or any other source.",
+          "url": "https://www.rma.usda.gov/sites/default/files/2026-06/Basic-Provisions-27-BR.pdf",
+          "edition": "Common Crop Insurance Policy, Basic Provisions, 27-BR, released April 2026",
+          "locator": "27-BR, Section 3(j)",
+          "quote": "and you have purchased the same or a higher dollar amount of coverage for hail and fire from us or any other source"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0de27854369eed45d3cac2ade3b16d48bec7777f48d95362e58adedfdcc38d7",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Section 3(j) allows hail and fire to be excluded only with additional coverage of not less than 65 percent of approved yield at the 100 percent price election or an FCIC equivalent, plus hail and fire cover of the same or a higher dollar amount from the insurer or any other source. That is a floor, so 50% fails it, and 75% and 85% qualify but are not the lowest level asked for. The explanation leaves out the price election detail but states nothing the clause contradicts. The figure is read directly, not computed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.rma.usda.gov/sites/default/files/2026-06/Basic-Provisions-27-BR.pdf": "158923ecadff351f5baac4e77e92d800711edf6b63a0df35f7e923fa9ef88202"
+      }
+    },
+    "ADJKY-LIA-009": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "The general aggregate covers Coverage C, Coverage B, and Coverage A other than the products-completed operations hazard.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section III, Limits of Insurance",
+          "quote": "Medical expenses under Coverage C; b. Damages under Coverage A, except damages because of \"bodily injury\" or \"property damage\" included in the \"products-completed operations hazard\"; and c. Damages under Coverage B."
+        },
+        {
+          "claim": "Products-completed operations has its own aggregate.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section III, Limits of Insurance",
+          "quote": "The Products-Completed Operations Aggregate Limit is the most we will pay under Coverage A for damages because of \"bodily injury\" and \"property damage\" included in the \"products-completed operations hazard\"."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a0042489b4f9c17db10d251ecea6cbb9df65f9e1c07d3f9c4697a1860ed9fda0",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "CG 00 01 07 98, Section III paragraph 2 adds up Coverage C medical expenses, Coverage B damages and Coverage A damages, but carves out the products-completed operations hazard, which paragraph 3 puts under its own aggregate. Medical payments, personal and advertising injury and premises injury all fall inside the general aggregate. The 04 13 edition has the same paragraph 2, so the older cited edition does not change the key.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "ADJKY-LIA-015": {
+      "author": "builder-adjuster-ky",
+      "citations": [
+        {
+          "claim": "The form pays damages because of bodily injury or property damage.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage A, paragraph 1.a",
+          "quote": "We will pay those sums that the insured becomes legally obligated to pay as damages because of \"bodily injury\" or \"property damage\" to which this insurance applies."
+        },
+        {
+          "claim": "Only damage to the insured's own work is excluded.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage A, Exclusion l",
+          "quote": "\"Property damage\" to \"your work\" arising out of it or any part of it and included in the"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d3158afeb8e4947027dfd84e3c47db3b0348c74d9b0a3e5181c9b08460e59bd",
+        "reviewer": "reader-adjuster-ky",
+        "reason": "Read Coverage A, exclusions j, l and m, and the 'your work' definition in CG 00 01 07 98. The flashing is the roofer's work, but the furniture is the homeowner's other property that was physically injured, so exclusions l, j(6) and m do not reach it and there is no general faulty workmanship exclusion. Coverage C pays only medical expenses for bodily injury.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    }
+  }
+}

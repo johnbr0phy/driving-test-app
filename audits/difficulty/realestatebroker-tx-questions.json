@@ -71,14 +71,14 @@
     },
     "REBRTX-LIC-003": {
       "mistakes": {
-        "1": "Applies the rule for an individual broker's death, where agents go inactive at once",
-        "2": "Assumes the common 30-day notice period applies to succession",
-        "3": "Assumes a business gets a full quarter to replace its broker"
+        "1": "The candidate applies the rule for an individual sponsoring broker, whose agents go inactive at once, to a business entity's designated broker.",
+        "2": "The candidate confuses the grace period with the 30-day notice a broker gives sponsored agents before going inactive.",
+        "3": "The candidate believes TREC gives a company a full quarter to replace a designated broker who has died."
       },
-      "defence": "Immediate, 30-day and 90-day effects are all believable; the answer turns on rule 535.124's 14-day grace period for entities.",
+      "defence": "",
       "revision": "b696254f9912954a68c35fc4997e514b672fbe3ea52c6e8e134efbc7f1c8a9fe",
       "novice": "knowledge",
-      "rule": "Must know when sponsored licenses go inactive after the designated broker dies; a date and three periods are all plausible.",
+      "rule": "Has to know when Texas makes sponsored licenses inactive after a corporation's designated broker dies with no replacement; immediate, 14, 30 and 90 days are each plausible grace periods.",
       "pick": 3,
       "why": "G"
     },
@@ -149,14 +149,14 @@
     },
     "REBRTX-CND-005": {
       "mistakes": {
-        "0": "Thinks another agent's question must be answered by the next day",
-        "1": "Confuses this with a three-business-day federal disclosure period",
-        "2": "Thinks a working week is a reasonable response time under the rule"
+        "0": "The candidate believes a pending sale imposes a next-day answer on the listing broker.",
+        "1": "The candidate believes the response deadline counts business days, like the three-business-day periods in federal mortgage rules.",
+        "2": "The candidate believes a license holder has a full working week to answer another party's agent."
       },
       "defence": "",
-      "revision": "e7ff99d5a1d43cd080298897d993f42ec589c8a493fc2be98456f22a94c263c2",
+      "revision": "66e1d138b9167d3be7de2fb04e67678243e7c854ce78724045e9864081734cba",
       "novice": "knowledge",
-      "rule": "Must know the Texas deadline for a listing broker to answer a buyer's agent; all four periods are plausible.",
+      "rule": "Has to know the specific Texas deadline and day type for a listing broker to answer the buyer's agent; one, two, three and five days are all reasonable.",
       "pick": 1,
       "why": "G"
     },
@@ -292,14 +292,14 @@
     },
     "REBRTX-BRK-007": {
       "mistakes": {
-        "1": "Thinks a represented seller may receive an offer only with counsel present",
-        "2": "Thinks direct delivery turns the buyer's agent into the seller's agent",
-        "3": "Mistakes the two-day reply rule for a waiting period before delivery"
+        "1": "The candidate believes the seller, as owner of the property and client, can waive the listing broker's role by agreeing to take the offer directly.",
+        "2": "The candidate believes the law adds the client's own consent to the broker's consent before an offer can be handed over.",
+        "3": "The candidate believes sending the listing broker a copy replaces the broker's consent, when both are required."
       },
-      "defence": "Consent forms, counsel and a waiting period all look like safeguards; the copy requirement comes only from section 1101.557(c)(3).",
-      "revision": "e63ffb685e4d8dbd458faae75c3872ce888b2d212f42d8e28a4353dc1f822d53",
+      "defence": "",
+      "revision": "59259825917aa08c9eb37447e2c837708769c9ffc486240ffcfd994ed06e77af",
       "novice": "knowledge",
-      "rule": "Must know the rule that the listing broker gets a copy when an offer goes directly to the seller; a test-wise reader may lean to 'send the listing broker a copy' as the only courteous, relevant choice, since dual agency consent, a two-day wait and a lawyer present are unrelated or unreasonable.",
+      "rule": "Has to know whose consent Texas requires to bypass the listing broker on an exclusive listing; seller only, broker only and both all sound sensible to a beginner, so wording gives no safe pick.",
       "pick": 2,
       "why": "S"
     },
@@ -526,14 +526,14 @@
     },
     "REBRTX-CAS-001": {
       "mistakes": {
-        "1": "Thinks arranging repairs for others is itself licensed work",
-        "2": "Thinks only selling and leasing are brokerage",
-        "3": "Thinks the owner's control of the rent amount removes the need"
+        "1": "The candidate believes any paid property management task, including arranging repairs, is brokerage that needs a license.",
+        "2": "The candidate believes only selling or leasing needs a license and does not know that controlling rent from houses is also listed as brokerage.",
+        "3": "The candidate believes a manager is only doing clerical work as long as the owner keeps the decision on the rent amount."
       },
-      "defence": "Two choices say yes and two say no, so the reason must be known: rule 535.4(h) turns on the deposit decision, not on repairs or leasing.",
-      "revision": "7753e100cd04040657e6b437c6d4809e546927de754f546780d4e7503dc5856d",
+      "defence": "",
+      "revision": "648d1520b2261fb128433ae13f809fe772b97dd81d0852044a1eba2bc17afe7e",
       "novice": "knowledge",
-      "rule": "Must know that controlling rent deposits triggers the Texas property management license requirement; arranging repairs for pay is a plausible competing reason.",
+      "rule": "Has to know that in Texas controlling the deposit of residential rent for another is what triggers licensing for a manager, while arranging repairs does not; both Yes and both No options sound reasonable.",
       "pick": 2,
       "why": "S"
     },
@@ -1215,15 +1215,15 @@
     },
     "REBRTX-PRACT-007": {
       "mistakes": {
-        "0": "Thinks the list must be refreshed every week",
-        "1": "Uses the older three-month refresh period",
-        "3": "Thinks two updates a year are enough"
+        "0": "The candidate believes the federal rule requires callers to refresh their registry copy every week.",
+        "1": "The candidate believes a quarterly refresh of the registry copy is enough, as under the rule's older three-month limit.",
+        "3": "The candidate believes the registry changes slowly enough that the rule asks for a new copy only twice a year."
       },
-      "defence": "Weekly, quarterly and half-yearly updates all look sensible; the 31-day limit in the telemarketing rule must be known.",
+      "defence": "",
       "revision": "ae1b5598c1309f7de6d10218bc1b58f771e535048c70d6f44b0c2e873e4506e8",
       "novice": "knowledge",
-      "rule": "Must know the telemarketing rule's 31-day scrub interval for the registry.",
-      "pick": 2,
+      "rule": "Has to know the telemarketing rule's 31-day registry scrub limit; 7, 31, 90 and 180 days are all believable, and the odd figure 31 alone is not a dependable cue.",
+      "pick": 1,
       "why": "G"
     },
     "REBRTX-PRACT-001": {
@@ -1293,15 +1293,15 @@
     },
     "REBRTX-PRACT-034": {
       "mistakes": {
-        "1": "Subtracts the three hours",
-        "2": "Uses the caller's own clock for the 8:00 start",
-        "3": "Thinks calls may start at 9:00 on the caller's clock"
+        "1": "The candidate believes the permitted calling window opens at 9:00 a.m. at the called home and adds three hours to that.",
+        "2": "The candidate believes the 8:00 a.m. start is measured on the caller's own clock.",
+        "3": "The candidate believes the window opens at 9:00 a.m. on the caller's own clock, mixing up the 9:00 p.m. close with the opening hour."
       },
-      "defence": "Each clock time fits a real mistake; the 8:00 a.m. start, whose clock controls and the direction of the shift must be known.",
-      "revision": "e73956606edd96afabfe9389cebb3af52ff254bd5ac6833d53b590c5e9a7061e",
+      "defence": "The options are four ordinary morning hours with no cue. The reader must know that the federal window opens at 8:00 a.m. and runs on the called person's local time before the three-hour shift can be applied in the right direction.",
+      "revision": "4cdcbb9b92083599465eccef9a9f1ab671998f612441ed3a3dc251063dfa0358",
       "novice": "knowledge",
-      "rule": "Must know calls may not start before 8 a.m. at the called party's location.",
-      "pick": 0,
+      "rule": "Has to know the federal earliest calling hour is 8 a.m. in the called person's local time, then add three hours to get 11 a.m.; 12 noon (from a 9 a.m. start) remains a believable alternative.",
+      "pick": 1,
       "why": "G"
     },
     "REBRTX-PRACT-035": {
@@ -1540,14 +1540,14 @@
     },
     "REBRTX-FIN-021": {
       "mistakes": {
-        "0": "Uses 75 percent of the original value",
-        "1": "Uses the 80 percent point, where the borrower may ask for cancellation",
-        "3": "Uses 90 percent of the original value"
+        "0": "The candidate believes automatic termination waits until the balance is scheduled to reach 75% of original value.",
+        "1": "The candidate confuses automatic termination with the 80% point at which a borrower may ask for cancellation.",
+        "3": "The candidate believes the insurance falls away once the borrower has 10% equity, at 90% of original value."
       },
-      "defence": "The 80 percent request point gives a close, tempting figure; the solver must know automatic termination is at 78 percent.",
-      "revision": "b80a200e3c067d0a426d89ead9f5bcb3264777f6f8756cbf7e94c23527a5d244",
+      "defence": "Nothing in the four dollar amounts marks one as correct, and $200,000 is the familiar 80% figure. Picking $195,000 for a reason takes knowing that automatic termination is set at 78% of original value and not at the 80% request point.",
+      "revision": "6dfa81792118b46b4282719163dade72d7f602c3727fb40cd01597f287f22508",
       "novice": "knowledge",
-      "rule": "Must know automatic PMI termination at 78 percent of original value.",
+      "rule": "Has to know automatic PMI termination is at 78% of original value (78% of $250,000 = $195,000), not the 80% borrower-request point ($200,000); all four are plausible percentages.",
       "pick": 2,
       "why": "G"
     },
@@ -1566,16 +1566,16 @@
     },
     "REBRTX-FIN-023": {
       "mistakes": {
-        "1": "Thinks the notice is part of opening escrow",
-        "2": "Uses the Closing Disclosure deadline",
-        "3": "Uses the Loan Estimate deadline"
+        "1": "The candidate carries over the three-year retention period of the Loan Estimate and other mortgage disclosures to the affiliated business disclosure.",
+        "2": "The candidate assumes RESPA papers follow the four-year period that Texas broker records follow.",
+        "3": "The candidate assumes federal settlement papers must be kept for the seven years commonly advised for tax and business records."
       },
-      "defence": "The three-day choices are true federal deadlines for other disclosures; the solver must know the affiliated business notice is tied to the referral.",
-      "revision": "b1da8d8053552c1482fd4619b7e2ce28014f861c7a97fe31c54a3f2b1be0c84d",
+      "defence": "",
+      "revision": "7b041ffb59bda668be25de4c595ef33655f0fbb9126b06c19ee5ab3af8e382bd",
       "novice": "knowledge",
-      "rule": "Must know RESPA requires the affiliated business disclosure no later than the referral, not at a closing or application milestone.",
-      "pick": 0,
-      "why": "K"
+      "rule": "Has to know RESPA's five-year retention period for affiliated business disclosures; three, four, five and seven years are all ordinary record-keeping periods.",
+      "pick": 2,
+      "why": "G"
     },
     "REBRTX-FIN-024": {
       "mistakes": {

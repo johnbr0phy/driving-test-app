@@ -475,7 +475,7 @@
           "quote": "the standard policy of title insurance protects against:  off-record hazards such as forgery"
         },
         {
-          "claim": "Known defects and off-record easements are not covered.",
+          "claim": "Defects known to the owner and not disclosed to the insurer, and off-record easements, are not covered.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
           "locator": "Standard policy",
@@ -484,9 +484,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "571f839c2b7100954e58016b1aae6af5fb94c586beef4d71939e251a511c000c",
+        "revision": "d30c9fb039e435706a9fe0cd2639637296928a39df589fa83bd76b5d33c45901",
         "reviewer": "reader-realestatebroker-va",
-        "reason": "The standard policy list opens with forgery, and the next paragraph excludes defects known to the holder and easements not shown by public records. That leaves the forged deed alone and defeats the combined option.",
+        "reason": "The standard policy passage names forgery among the off-record hazards covered, which makes the forged deed the covered loss. The next paragraph of the same section excludes defects known to the holder and not disclosed to the insurer, and easements not shown by the public records, so the easement option, the known defect option and the combined option all fail. Every explanation clause is in those two passages.",
         "math": "none",
         "official": true,
         "question": true,
@@ -967,11 +967,11 @@
           "quote": "with respect to a fixed rate mortgage, the date on which the principal balance of the mortgage, based solely on the initial amortization schedule for that mortgage, and irrespective of the outstanding balance for that mortgage on that date, is first scheduled to reach 78 percent of the original value of the property securing the loan;"
         },
         {
-          "claim": "Insurance ends if payments are current.",
+          "claim": "Insurance ends automatically if payments are current.",
           "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4901.pdf",
           "edition": "12 U.S.C. 4901 and 4902, 2024 edition",
           "locator": "12 U.S.C. 4902(b)",
-          "quote": "A requirement for private mortgage insurance in connection with a residential mortgage transaction shall terminate with respect to payments for that mortgage insurance made by the mortgagor— (1) on the termination date if, on that date, the mortgagor is current on the payments required by the terms of the residential mortgage transaction;"
+          "quote": "(b) Automatic termination A requirement for private mortgage insurance in connection with a residential mortgage transaction shall terminate with respect to payments for that mortgage insurance made by the mortgagor— (1) on the termination date if, on that date, the mortgagor is current on the payments required by the terms of the residential mortgage transaction;"
         }
       ],
       "calculations": [
@@ -991,9 +991,9 @@
         }
       ],
       "review": {
-        "revision": "6638190614e3d5a8fe0c2dcbabb95862efe910262d70eda8fc2bc77e3dffd25c",
+        "revision": "42b288a241671b5a84eb1bd9755ba0da3d4f2fa0861e43d620804c65056e8684",
         "reviewer": "reader-realestatebroker-va",
-        "reason": "4901(18)(A) fixes termination at 78 percent of original value on the initial schedule, and 4902(b) requires current payments, both in the stem. 300,000 x 0.78 = 234,000 rechecked. 240,000 is the 80 percent request level.",
+        "reason": "12 U.S.C. 4901(18)(A) sets the fixed-rate termination date when the balance is first scheduled to reach 78 percent of original value, and 4902(b)(1) ends the insurance then if payments are current, as the stem states. 300,000 x 0.78 = 234,000. $240,000 is the 80 percent level for a borrower's cancellation request, while $225,000 is 75 percent and $270,000 is 90 percent. The high-risk loan exception is not raised by the stem.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1339,18 +1339,25 @@
       "author": "builder-realestatebroker-va",
       "citations": [
         {
-          "claim": "An inquiry about other terms does not end the offer.",
+          "claim": "An acceptance that changes a material term is a counteroffer, not an acceptance.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
-          "locator": "Rejection by the offeree",
-          "quote": "An unequivocal rejection ends the offer, but simple discussion and preliminary bargaining do not do so when they involve no more than inquiries or suggestions for different terms."
+          "locator": "Acceptance",
+          "quote": "Acceptance must be absolute and unqualified, because if it modifies the terms of the offer in any material way, it becomes a counteroffer. As already noted, this terminates the original offer."
+        },
+        {
+          "claim": "A qualified acceptance cancels the original offer, which cannot be accepted later unless the offeror repeats it.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Item 3, Failure of offeree to fulfill a condition prescribed by the offeror",
+          "quote": "If the offeree makes a qualified acceptance (as by changing the price), in effect a counteroffer is made and the original offer is cancelled. It cannot later be accepted, unless revived by the offeror repeating it."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "8ca9d96d269c1cfa3ab3bebddbdd04861ce66a99ba5841e1c5c4130edbed8649",
+        "revision": "13f6fcf8d61315178c52b7291cf95e517286377fc61af4e5635671890c5757fc",
         "reviewer": "reader-realestatebroker-va",
-        "reason": "The rejection passage says inquiries or suggestions about terms do not end an offer. The seller asked a question and then signed the open $300,000 offer. It is not a counteroffer, no reply was needed, and no one agreed to $310,000.",
+        "reason": "The Reference Book requires absolute, unqualified acceptance; a material change makes a counteroffer and cancels the original offer. Moving closing up a month alters when both sides must perform, so it is a material change and the signature is a qualified acceptance. No contract forms on either date, which excludes both accepted options, and the original offer is ended, so it does not stay open. The passage also says it can be accepted later only if the offeror repeats it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1773,33 +1780,40 @@
       "author": "builder-realestatebroker-va",
       "citations": [
         {
-          "claim": "The bank balance is adjusted for outstanding checks before comparison.",
+          "claim": "The bank balance is adjusted for outstanding checks, deposits in transit and other items not yet on the statement.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
           "locator": "Reconciling the Bank Account Record With the Bank Statement",
-          "quote": "bank statement balance as adjusted for outstanding checks, deposits in transit"
+          "quote": "bank statement balance as adjusted for outstanding checks, deposits in transit, and other transactions not yet included in the bank statement"
+        },
+        {
+          "claim": "A fee shown on the statement must be entered in the books.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
+          "locator": "Reconciliation of Accounting Records, Purpose",
+          "quote": "any entry or transaction shown on the bank statement must be reflected on the bank account record"
         }
       ],
       "calculations": [
         {
-          "expression": "19800-1200",
-          "result": "18,600",
+          "expression": "19800-1200+900",
+          "result": "19,500",
           "unit": "$",
           "target": "answer",
           "format": "grouped-en"
         },
         {
-          "expression": "19800-1200",
-          "result": "18,600",
+          "expression": "19800-1200+900",
+          "result": "19,500",
           "unit": "$",
           "target": "explanation",
           "format": "grouped-en"
         }
       ],
       "review": {
-        "revision": "3f53eff4eb5e36c0d03262b56ec5a2c63303274762f02bbf4bcd1d28e87402e9",
+        "revision": "3785e52520bbaa839d50ce443476de8de4d33d6bf3f2dfdfab2efd99e386fd44",
         "reviewer": "reader-realestatebroker-va",
-        "reason": "The reconciliation passage adjusts the bank balance for outstanding checks. The payment is in the books but not cleared: 19,800 - 1,200 = 18,600 rechecked. 21,000 adds it, 19,800 ignores it, 1,200 is only the difference.",
+        "reason": "The Reference Book compares the book balance with the bank balance adjusted for outstanding checks, deposits in transit and items not yet on the statement. The uncleared $1,200 check comes off and the uncleared $900 deposit goes on: 19,800 - 1,200 + 900 = 19,500. The $50 fee is already on the statement, so the second passage puts it in the books; $19,450 deducts it twice, $20,100 reverses the two items and $18,600 omits the deposit.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1851,7 +1865,7 @@
       "author": "builder-realestatebroker-va",
       "citations": [
         {
-          "claim": "Managers usually base fees on gross rents collected, before expenses. Collected rent is $100,000 - $10,000 = $90,000, and 7% of that is $6,300.",
+          "claim": "The base property managers usually use is gross rents collected.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref22.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 22, Property Management, as posted 2026-12-22",
           "locator": "Earnings",
@@ -1882,9 +1896,9 @@
         }
       ],
       "review": {
-        "revision": "bd0e0c713504624966086516ee407fe81d66e02a4effcf618f73d715ddc9ee23",
+        "revision": "26227b7ea32ea9ba6faa9c6153d42b7280cf1a01812bd7ecbed98d3e4123f7e3",
         "reviewer": "reader-realestatebroker-va",
-        "reason": "The earnings passage bases usual fees on gross rents collected. 100,000 - 10,000 = 90,000 and 7% is 6,300, rechecked. The others use scheduled rent, net income, or scheduled rent less expenses.",
+        "reason": "The Earnings section says managers usually base fees on a percentage of gross rents collected, which fixes the base the stem asks for. Collected rent is 100,000 - 10,000 = 90,000 and 7 percent is 6,300. $7,000 uses scheduled rent, $4,200 uses scheduled rent less expenses, and $3,500 uses net income after vacancy and expenses. The blind reader's note about collected rent is the tested rule, not an unstated assumption.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -2015,11 +2029,11 @@
       "author": "builder-realestatebroker-va",
       "citations": [
         {
-          "claim": "Pay tied to output under a written contract.",
+          "claim": "The rule requires pay tied to sales or other output, and a written contract stating the agent is not treated as an employee.",
           "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleC-chap25-sec3508.pdf",
           "edition": "U.S. Code, 2024 edition",
           "locator": "Section 3508(b)(1)",
-          "quote": "is directly related to sales or other output (including the performance of services) rather than to the number of hours worked, and (C) the services performed by the individual are performed pursuant to a written contract between such individual and the person for whom the services are performed and such contract provides that the individual will not be treated as an employee"
+          "quote": "is directly related to sales or other output (including the performance of services) rather than to the number of hours worked, and (C) the services performed by the individual are performed pursuant to a written contract between such individual and the person for whom the services are performed and such contract provides that the individual will not be treated as an employee with respect to such services for Federal tax purposes"
         },
         {
           "claim": "Not treated as an employee.",
@@ -2038,9 +2052,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d2aca4409b31e7e8b1a7dabe3f6dad0c88601ef317da2309f4ba844c1f402a10",
+        "revision": "8287642ef554c09b6fd94edb2946b9c17f4a14066149784c85e6f31ce4e3a2ac",
         "reviewer": "reader-realestatebroker-va",
-        "reason": "26 U.S.C. 3508(b)(1) asks for a license, pay tied substantially to sales or output rather than hours, and a written contract. Office space, years licensed and number of firms are not in the test.",
+        "reason": "Section 3508(b)(1) has three elements: a licensed agent, substantially all pay tied to sales or output, and a written contract providing the individual will not be treated as an employee for federal tax purposes. The stem supplies the first two, leaving the contract. The full definition contains no test of control over hours, no payment of expenses and no IRS statement, so those options fail and the explanation's last sentence is right.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2231,7 +2245,7 @@
       "author": "builder-realestatebroker-va",
       "citations": [
         {
-          "claim": "Triggering terms.",
+          "claim": "The amount or percentage of any down payment is a triggering term.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-24.pdf",
           "edition": "Code of Federal Regulations, 2026 edition",
           "locator": "12 CFR 1026.24(d)",
@@ -2254,9 +2268,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b97c9ae12f2ae7c18f522eb1eabae8e02837b255dcb30107a5e82bfd663d2627",
+        "revision": "fa7c1fe3b790de519630c4cac979464e668a0cc8cf6940054e96a81c563256d4",
         "reviewer": "reader-realestatebroker-va",
-        "reason": "1026.24(d)(1) lists four triggers, first the amount or percentage of any downpayment. The APR is a required added term, not a trigger; vague low payments state no amount and seller financing states no term.",
+        "reason": "12 CFR 1026.24(d)(1)(i) lists the amount or percentage of any downpayment, so 'Only 5% down' triggers (d)(2) in this seller's credit sale. The list of four is complete: an APR is not on it and is instead an added term, 'Low monthly payments' states no payment amount, and 'Seller financing available' states no listed term. I read (c) and (f) too: a lone APR and an unquantified payment phrase trigger nothing there either. The explanation's added terms are (d)(2)(ii) and (iii).",
         "math": "none",
         "official": true,
         "question": true,
@@ -3164,15 +3178,22 @@
           "claim": "Periodic withdrawals within six months.",
           "url": "https://register.dls.virginia.gov/vol42/iss14/v42i14.pdf",
           "edition": "Virginia Register, volume 42, issue 14, final regulation effective April 1, 2026",
-          "locator": "18VAC135-20-181",
+          "locator": "18VAC135-20-181 A 2 c",
           "quote": "does not constitute \"commingling of funds\" as set forth by subdivision D 2 of this section, provided that there are periodic withdrawals of the funds at intervals of not more than six months, and that the licensee can at all times accurately identify the total funds in that account which belong to the licensee and the firm."
+        },
+        {
+          "claim": "Money due to the firm is paid to it when due.",
+          "url": "https://register.dls.virginia.gov/vol42/iss14/v42i14.pdf",
+          "edition": "Virginia Register, volume 42, issue 14, final regulation effective April 1, 2026",
+          "locator": "18VAC135-20-181 A 2 b",
+          "quote": "paid to the firm from the escrow account when funds become due to the licensee"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "53d70f66188c4f688f4ec8fefc5b034ac7778eeae2c9657e553f31502d102aed",
+        "revision": "e98069a5b868a9b06970cf6269a3eaef7afdfbab7f67751b1609b622cd29f4ed",
         "reviewer": "reader-realestatebroker-va",
-        "reason": "18VAC135-20-181(A)(2)(c) avoids commingling for identified money belonging to the licensee if withdrawn at intervals of not more than six months. Shorter intervals are not required and 12 months exceeds the limit.",
+        "reason": "18VAC135-20-181 A 2 c, the new section and not the repealed 180, says licensee money in escrow is not commingling if identified and withdrawn at intervals of not more than six months. The current Administrative Code page has the same words. 'At least how often' asks for the longest permitted interval: 30 days and three months are stricter than required, and 12 months exceeds the limit. Item A 2 b supports payment to the firm when the money becomes due.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3976,15 +3997,22 @@
           "claim": "Four-unit limit.",
           "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?212+ful+CHAP0478+pdf",
           "edition": "2021 Acts of Assembly, Special Session, chapter 478; passage unchanged in Code of Virginia § 36-96.2 as read 2026-12-22",
-          "locator": "Code of Virginia § 36-96.2",
+          "locator": "Code of Virginia § 36-96.2(I)",
           "quote": "from denying or limiting the rental or occupancy of a rental dwelling unit to a person because of such person's source of funds, provided that such owner does not own more than four rental dwelling units in the Commonwealth at the time of the alleged discriminatory housing practice."
+        },
+        {
+          "claim": "The exemption is lost with more than a 10 percent interest in more than four units.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?212+ful+CHAP0478+pdf",
+          "edition": "2021 Acts of Assembly, Special Session, chapter 478; passage unchanged in Code of Virginia § 36-96.2 as read 2026-12-22",
+          "locator": "Code of Virginia § 36-96.2(I)",
+          "quote": "However, if an owner, whether individually or through a business entity, owns more than a 10 percent interest in more than four rental dwelling units in the Commonwealth at the time of the alleged discriminatory housing practice, the exemption provided in this subsection shall not apply."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "4baa2cd79a588e2a32f496cdd28e1b2ea7f508b274045194cac255a77eecf251",
+        "revision": "a4ceb0a59c7a784370d7bdaf08040173eb368178426a58dd3c97f2270a4caf4e",
         "reviewer": "reader-realestatebroker-va",
-        "reason": "Section 36-96.2(I) exempts an owner of not more than four rental dwelling units in the Commonwealth from the source of funds rule; both the current and July 2027 texts agree. Three is the by-owner sale rule in (A).",
+        "reason": "Section 36-96.2(I) exempts an owner who does not own more than four rental dwelling units in the Commonwealth, so the maximum is four; two and three understate it and ten exceeds it. The second sentence supports the loss of the exemption at more than a 10 percent interest in more than four units, individually or through a business entity. The 2021 act matches the current Code text, and the version effective July 2027 keeps this subsection.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4001,18 +4029,25 @@
       "author": "builder-realestatebroker-va",
       "citations": [
         {
-          "claim": "Fifteen-day approval period.",
+          "claim": "Denying the rental is not unlawful if the source of funds is not approved within 15 days of the request for tenancy approval.",
           "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?212+ful+CHAP0478+pdf",
           "edition": "2021 Acts of Assembly, Special Session, chapter 478; passage unchanged in Code of Virginia § 36-96.2 as read 2026-12-22",
-          "locator": "Code of Virginia § 36-96.2",
-          "quote": "if such source is not approved within 15 days of the person's submission of the request for tenancy approval."
+          "locator": "Code of Virginia § 36-96.2(J)",
+          "quote": "It shall not be unlawful under this chapter for an owner or an owner's managing agent to deny or limit a person's rental or occupancy of a rental dwelling unit based on the person's source of funds for that unit if such source is not approved within 15 days of the person's submission of the request for tenancy approval."
+        },
+        {
+          "claim": "The small-owner exemption does not reach a landlord with 20 units.",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?212+ful+CHAP0478+pdf",
+          "edition": "2021 Acts of Assembly, Special Session, chapter 478; passage unchanged in Code of Virginia § 36-96.2 as read 2026-12-22",
+          "locator": "Code of Virginia § 36-96.2(I)",
+          "quote": "from denying or limiting the rental or occupancy of a rental dwelling unit to a person because of such person's source of funds, provided that such owner does not own more than four rental dwelling units in the Commonwealth at the time of the alleged discriminatory housing practice."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "0d326383e7df12f1647795a4c685702f929d496f0f1ded9af0b911b516b9542a",
+        "revision": "097a761c1439efc1748536936dcdf8a1595693f82de418bb499ee34ccfbcc9fc",
         "reviewer": "reader-realestatebroker-va",
-        "reason": "Section 36-96.2(J) allows denial if the source is not approved within 15 days after the request for tenancy approval is submitted. 10, 30 and 45 days are not in the section.",
+        "reason": "Section 36-96.2(J) makes a source of funds denial lawful if the source is not approved within 15 days of the request for tenancy approval, so 15 days is the wait. Ten days is too early, and 30 and 45 days are longer than the statute requires. With 20 units the owner cannot use the four-unit exemption in (I), so the wait matters. The current Code text is the same.",
         "math": "none",
         "official": true,
         "question": true,

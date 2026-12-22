@@ -6,14 +6,14 @@
   "items": {
     "NAILMI-INF-009": {
       "mistakes": {
-        "1": "Uses antiseptic and disinfectant as one word for germ killer, so assumes quats go on skin.",
-        "2": "Thinks a product that kills bacteria, fungi and viruses must kill spores too.",
-        "3": "Reads an unfamiliar chemical name as a nail prep product."
+        "1": "The learner believes that the word chloride in an ingredient name means the product releases chlorine like bleach does.",
+        "2": "The learner believes that the benz- in benzalkonium marks it as a phenol compound, because phenol is built on a benzene ring.",
+        "3": "The learner believes that benzalkonium is a kind of alcohol because benzalkonium chloride and alcohol are both sold as hand and skin antiseptics."
       },
-      "defence": "Disinfectant, antiseptic and sterilant all name germ control products; only knowing that quats go on surfaces and spare spores separates them.",
-      "revision": "0cb8a0a730d07be0cb80234b00b79aedb2df2e4d633c75e73f78541281b36fef",
+      "defence": "The options-only reader marked the pick as a guess, and the options are four parallel disinfectant classes. Choosing needs the fact that benzalkonium chloride is a quaternary ammonium compound, and the word chloride pulls an untrained reader toward bleach.",
+      "revision": "6702625094c96eaa8100f90697296119c565ac393c5810d7be615d8592e3c3a6",
       "novice": "knowledge",
-      "rule": "Must know quats are disinfectants rather than antiseptics or sterilants.",
+      "rule": "Has to know that benzalkonium chloride is a quaternary ammonium compound; the word chloride actually pulls a beginner toward chlorine bleach.",
       "pick": 0,
       "why": "G"
     },
@@ -71,16 +71,16 @@
     },
     "NAILMI-MISAFE-004": {
       "mistakes": {
-        "0": "Thinks sharing a tool between patrons is what triggers sterilizing.",
-        "1": "Thinks a sharp metal edge is what triggers sterilizing.",
-        "2": "Thinks foot work always calls for the higher level."
+        "0": "The learner believes that sterilizing needs double the 10 minute soak that Michigan sets for disinfecting.",
+        "1": "The learner believes that a sterilant is so much stronger than a disinfectant that Michigan allows half the usual 10 minute soak.",
+        "2": "The learner believes that a sterilant soak must run about as long as a full autoclave cycle, around half an hour."
       },
-      "defence": "The other three describe tools that also seem risky; the test taker must know that skin penetration is the dividing line.",
-      "revision": "d5b3d155bb390fa06b9df5aa087c2d96d7e283ec2dfb3eed0b3087bb42bba950",
+      "defence": "The options-only reader marked the pick as a guess, and all four figures are round times used in salon sanitation. Choosing needs the Michigan rule that sets a 10 minute floor for liquid sterilant when the maker gives no other period.",
+      "revision": "c420cae999e1bc62d8f180e5a37e33ef987071218bb40105477bc1274ec94305",
       "novice": "knowledge",
-      "rule": "Must know sterilization applies to tools that penetrate below the top skin layer; a beginner with a sense that invasive tools need sterilizing may lean there, but cutting edges and pedicure tools compete.",
+      "rule": "Has to know Michigan's minimum sterilant soak when the label is silent; 5, 10, 20 and 30 minutes are all plausible figures.",
       "pick": 3,
-      "why": "S"
+      "why": "G"
     },
     "NAILMI-MISAFE-005": {
       "mistakes": {
@@ -149,29 +149,29 @@
     },
     "NAILMI-MISAFE-010": {
       "mistakes": {
-        "1": "Thinks the liner changes nothing and the full basin routine still applies.",
-        "2": "Thinks the edges and drain are what the liner misses.",
-        "3": "Thinks a liner removes every disinfecting duty."
+        "1": "The learner believes that debris removal is a special step for screens because they trap skin and hair, and that a pusher can go straight into the disinfectant.",
+        "2": "The learner believes that a pusher may be put away damp after disinfection and that only pedicure basin parts have to be dried.",
+        "3": "The learner believes that a screen must be soaked while a pusher may just be wiped, not knowing that Michigan lets either one be soaked or scrubbed with a wipe or spray."
       },
-      "defence": "Nothing further and the whole basin are both reasonable readings of a liner rule; the exception for removable parts has to be known.",
-      "revision": "e4055e2de92e0f3f18dfc5c4140385ac14015835eb860a16d9b7daf539d048a8",
+      "defence": "",
+      "revision": "503c2b6f50923fef5498ba522b8c55b9063e9d43a5a989527d0dbe9c1baad88f",
       "novice": "knowledge",
-      "rule": "Must know that screens and removable parts still need disinfecting with a liner; 'nothing further' and rim/drain are plausible, though parts outside the liner can be partly reasoned.",
-      "pick": 0,
-      "why": "S"
+      "rule": "Has to know that Michigan's pedicure basin procedure adds a water rinse for the removed screen that the metal implement procedure does not require; debris removal, drying and soaking all sound like they could differ or be shared, so wording gives nothing away.",
+      "pick": 1,
+      "why": "K"
     },
     "NAILMI-MISAFE-011": {
       "mistakes": {
-        "1": "Applies the wipe method for metal tools to a brush.",
-        "2": "Applies the spray and towel method for metal tools to a brush.",
-        "3": "Thinks a brush only needs washing."
+        "1": "The learner believes that metal implements must always be fully immersed and that a disinfectant wipe or spray is never enough for them in Michigan.",
+        "2": "The learner believes that a file bit has to be soaked because debris packs into its grooves, not knowing that Michigan also accepts scrubbing removable electrical parts with a wipe or spray.",
+        "3": "The learner believes that the screen must be soaked because the basin itself has disinfectant circulated through it for 10 minutes."
       },
-      "defence": "The stem itself raises the wipe method, so the reader must know that dusters have their own immersion rule.",
-      "revision": "e543120644f71a1f977e44ae612088c70dc9671497fb0dbc2810bd4b1fdd0a0c",
+      "defence": "",
+      "revision": "daf9d01cca3419e5ca304ed069a2b07a971ab7441c23039eb8101da1ec67c466",
       "novice": "knowledge",
-      "rule": "Must know which method the rule requires for a nail duster; wet sanitizer, wipe, washing and spray are all believable.",
+      "rule": "Has to know which item Michigan limits to a wet sanitizer soak; screen, pusher, file bit and duster are all salon items a beginner could defend, and the stem wording points to none of them.",
       "pick": 3,
-      "why": "S"
+      "why": "G"
     },
     "NAILMI-MISAFE-012": {
       "mistakes": {

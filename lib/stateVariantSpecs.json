@@ -7548,6 +7548,60 @@
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
       "note": "Colorado Cosmetologist, PSI National Cosmetology Theory, Colorado Cosmetology Test Taker Guide v1.6 effective 6/23/2026, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 53 shared items and 47 items written for this form, 19 of them on 4 CCR 731-1. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 14375250,
+      "examLabel": "New Jersey Cosmetologist Theory",
+      "fullName": "New Jersey Cosmetologist-Hair Stylist theory exam",
+      "total": 110,
+      "general": 10,
+      "passPct": 75,
+      "blueprint": {
+        "njScience": 35,
+        "njHair": 45,
+        "njSkin": 10,
+        "njNails": 10,
+        "njBarber": 5,
+        "njLaw": 5
+      },
+      "categoryLabels": {
+        "njScience": "Scientific Concepts",
+        "njHair": "Hair Care and Services",
+        "njSkin": "Skin Care and Services",
+        "njNails": "Nail Care and Services",
+        "njBarber": "Barbering",
+        "njLaw": "New Jersey State Law"
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Based on the New Jersey Cosmetologist-Hair Stylist Theory Examination bulletin (effective December 1, 2026) and the New Jersey Cosmetology and Hairstyling Act. Independent practice, unaffiliated with the Board, NIC or Prometric.",
+      "trainingCovers": "scientific concepts, hair, skin, nails, barbering and New Jersey law",
+      "setNames": {
+        "1": "Scientific Concepts",
+        "2": "Hair Care & Services",
+        "3": "Skin & Nail Care",
+        "4": "Barbering & New Jersey Law"
+      },
+      "setCategories": {
+        "1": [
+          "njScience"
+        ],
+        "2": [
+          "njHair"
+        ],
+        "3": [
+          "njSkin",
+          "njNails"
+        ],
+        "4": [
+          "njBarber",
+          "njLaw"
+        ]
+      },
+      "heroLead": "Study by topic or take a 110-question practice exam. The real theory test allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "New Jersey Cosmetologist-Hair Stylist, NIC theory bulletin effective December 1, 2026: 110 scored plus 10 unscored in 120 minutes, pass at 75% (N.J.A.C. 13:28-1.2). Practice matches the scored topic counts and omits unscored items and the practical test. Not the beautician exam. 10 shared items and 100 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps)."
     }
   ],
   "esthetician": [
@@ -8675,6 +8729,69 @@
       "testsHeading": "Full practice exam with 110 questions",
       "note": "Virginia Nail Technician written exam, Prov Candidate Information Bulletin VA CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 120 questions, 10 unscored pilot items, 90 minutes, passing score 75. Practice matches the 110 scored topic counts (Scientific Concepts 40, Nail Technology Procedures 60, State Law 10), split by the NIC nail technology outline. 38 adapted national items and 72 items written for this form. Written practice only.",
       "passLine": "Practice shows raw scores. The real exam requires a passing score of 75."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 16963000,
+      "examLabel": "New Jersey Manicurist Theory Exam",
+      "fullName": "New Jersey Manicurist theory exam",
+      "total": 110,
+      "general": 29,
+      "passPct": 75,
+      "blueprint": {
+        "njNailLaw": 5,
+        "njNailHair": 5,
+        "njNailInfection": 16,
+        "njNailAnatomy": 14,
+        "njNailChemistry": 10,
+        "njNailClientCare": 11,
+        "njNailTools": 12,
+        "njNailManiPedi": 18,
+        "njNailEnhance": 19
+      },
+      "categoryLabels": {
+        "njNailLaw": "New Jersey State Law",
+        "njNailHair": "Hair Removal",
+        "njNailInfection": "Infection Control and Safety",
+        "njNailAnatomy": "Anatomy and Physiology",
+        "njNailChemistry": "Chemistry of Nail Products",
+        "njNailClientCare": "Pre-Service and Post-Service",
+        "njNailTools": "Nail Service Tools",
+        "njNailManiPedi": "Manicure and Pedicure Services",
+        "njNailEnhance": "Nail Enhancements"
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Based on the New Jersey State Board of Cosmetology and Hairstyling rules (N.J.A.C. 13:28) and the New Jersey Manicurist Theory Examination bulletin effective December 1, 2026. Independent practice, unaffiliated with the Board, NIC or Prometric.",
+      "trainingCovers": "New Jersey law, hair removal, scientific concepts, tools, manicures, pedicures and enhancements",
+      "setNames": {
+        "1": "New Jersey Law & Hair Removal",
+        "2": "Scientific Concepts",
+        "3": "Client Care, Tools & Manicures",
+        "4": "Nail Enhancements"
+      },
+      "setCategories": {
+        "1": [
+          "njNailLaw",
+          "njNailHair"
+        ],
+        "2": [
+          "njNailInfection",
+          "njNailAnatomy",
+          "njNailChemistry"
+        ],
+        "3": [
+          "njNailClientCare",
+          "njNailTools",
+          "njNailManiPedi"
+        ],
+        "4": [
+          "njNailEnhance"
+        ]
+      },
+      "heroLead": "110 scored questions cover scientific concepts, nail procedures, hair removal and New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "New Jersey Manicurist Theory Examination, Candidate Information Bulletin effective December 1, 2026: 120 items, 10 unscored, 120 minutes. N.J.A.C. 13:28-1.2 sets 75 percent on the theory portion. Practice matches the 110 scored section counts (Scientific Concepts 40, Nail Technology Procedures 60, Hair Removal 5, New Jersey State Law 5); the split inside the first two sections is ours, as the bulletin prints none. 29 adapted national items and 81 items written for this form. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
     }
   ]
 }

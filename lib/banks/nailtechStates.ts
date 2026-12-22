@@ -10,3 +10,4 @@ import "./states/nailtech-mi";
 import "./states/nailtech-co";
 import "./states/nailtech-oh";
 import "./states/nailtech-va";
+import "./states/nailtech-nj";

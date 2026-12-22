@@ -1,0 +1,2718 @@
+{
+  "bank": "data/realestatebroker-wv-questions.json",
+  "sources": "tools/realestatebroker/states/realestatebroker-wv/sources.md",
+  "items": {
+    "REBRWV-PROP-041": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Growing crops agreed to be severed before sale are goods.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Crops",
+          "quote": "industrial growing crops and things attached to or forming part of the land which are agreed to be severed before sale or under a contract of sale, are treated as goods"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PROP-042": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A tenant may remove items affixed for trade during the tenancy, if removal does no damage.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Fixtures, exception for tenants",
+          "quote": "A tenant may, during the term of the tenancy, remove from the premises anything the tenant has affixed thereto for purposes of trade, manufacture, ornament or domestic use, provided the removal can be accomplished without damage to the premises."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PROP-043": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A tenant's leasehold estate is a form of personal property.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref09.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 9, Landlord and Tenant, as posted 2026-12-22",
+          "locator": "Leasehold estates",
+          "quote": "Although the lessee has an estate/interest in real property, the estate is in fact a form of personal property, governed by laws applicable to personal property."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PROP-044": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A lot is a legal subdivision of a section that is not an aliquot part.",
+          "url": "https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf",
+          "edition": "Bureau of Land Management, Specifications for Descriptions of Land, revised 2017",
+          "locator": "Definitions, Lot",
+          "quote": "A legal subdivision of a section that is not described as an aliquot part"
+        },
+        {
+          "claim": "Such a lot is commonly called a government lot.",
+          "url": "https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf",
+          "edition": "Bureau of Land Management, Specifications for Descriptions of Land, revised 2017",
+          "locator": "Definitions, Lot",
+          "quote": "The term “government lot” is commonly used by persons in the non-Federal sector in referring to such a legal subdivision of a section."
+        },
+        {
+          "claim": "Aliquot parts are halves or fourths of a section.",
+          "url": "https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf",
+          "edition": "Bureau of Land Management, Specifications for Descriptions of Land, revised 2017",
+          "locator": "Definitions, Aliquot part",
+          "quote": "An area that is a legal subdivision of a section by division into halves or fourths ad infinitum; except lots."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PROP-045": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A section has 640 acres.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Description by Township and Section",
+          "quote": "each section in a township is 640 acres"
+        },
+        {
+          "claim": "A quarter of a quarter section has 40 acres.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Description by Township and Section",
+          "quote": "a quarter of a quarter-section (the smallest squares in the township plat) is 40 acres"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "640/4/4/2",
+          "result": "20",
+          "unit": "",
+          "target": "answer"
+        }
+      ]
+    },
+    "REBRWV-PROP-046": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Sections are numbered from the northeast, west and then east alternately, to 36.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf",
+          "edition": "43 U.S.C. 751, 2024 edition",
+          "locator": "43 U.S.C. 751, Third",
+          "quote": "The sections shall be numbered, respectively, beginning with the number one in the northeast section and proceeding west and east alternately through the township with progressive numbers, until the thirty-six be completed."
+        },
+        {
+          "claim": "A township is six miles square.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf",
+          "edition": "43 U.S.C. 751, 2024 edition",
+          "locator": "43 U.S.C. 751, First",
+          "quote": "so as to form townships of six miles square"
+        },
+        {
+          "claim": "Section lines are one mile apart, so each row holds six sections.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf",
+          "edition": "43 U.S.C. 751, 2024 edition",
+          "locator": "43 U.S.C. 751, Third",
+          "quote": "at the distance of one mile from each other"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PROP-011": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Ranges run east or west from a principal meridian and townships north or south from a base line.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Description by Township and Section",
+          "quote": "In land descriptions, we move “townships” (north or south) from a principal base line and “ranges” (east or west) from a principal meridian"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PROP-018": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A utility's right over land with no dominant tenement is an easement in gross.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Easements in Gross",
+          "quote": "Public utilities frequently enjoy easements to erect poles and string wires over private lands, yet own no related dominant tenement. Such easements are technically known as easements in gross, and are personal rights attached to the person of the easement holder and not attached to any specific land/property"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PROP-024": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An easement ends by merger of it and the servient tenement in one person.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Termination of Easements",
+          "quote": "Easements may be extinguished or terminated in several ways, including express release, legal proceedings, nonuse of a prescriptive easement for five years, abandonment, merger of the servient tenement and the easement in the same person"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PROP-047": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Listed special uses in a zone need a conditional use permit or special use permit.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref18.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 18, Planning, Zoning, and Redevelopment, as posted 2026-12-22",
+          "locator": "Conditional use permits",
+          "quote": "list special land uses that are authorized in a zone subject to the granting of a conditional use permit or special use permit"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-TITLE-004": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Each tenant in common may possess the whole and none may claim a specific part.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Tenancy in common",
+          "quote": "This means each owner has a right to possession and none can exclude the others nor claim any specific portion for him or herself alone."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-TITLE-041": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "After one of three joint tenants conveys, the other two remain joint tenants of two-thirds.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Joint tenancy, severance",
+          "quote": "If title is in A, B and C as joint tenants, and A conveys to D, then B and C continue as joint tenants as to a two-thirds interest and D owns a one-third interest, as tenant in common."
+        },
+        {
+          "claim": "The surviving joint tenant takes the deceased's interest.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Joint tenancy",
+          "quote": "If one joint tenant dies, the surviving joint tenant (or tenants) become(s) the owner(s) of the property to the exclusion of the heirs or devisees of the deceased."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1/3+1/3",
+          "result": "2/3",
+          "unit": "",
+          "target": "answer",
+          "format": "fraction"
+        }
+      ]
+    },
+    "REBRWV-TITLE-007": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An estate for years lasts a fixed period, which may be under a year.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref09.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 9, Landlord and Tenant, as posted 2026-12-22",
+          "locator": "Types of Leasehold Estates",
+          "quote": "An estate for years is one which is to continue for a definite period fixed in advance by agreement between landlord and tenant. The name is somewhat misleading because the period may be for less than a year"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-TITLE-042": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "On breach of a condition subsequent the grantor gains a power to terminate the estate.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Distinction between Covenants and Conditions",
+          "quote": "If there is a condition subsequent in a deed, the title vests immediately in the grantee, but upon breach of the condition, the grantor has the power to terminate the estate."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-TITLE-043": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A quitclaim deed passes only the interest held when it is executed.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref07.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 7, Principal Instruments of Transfer, as posted 2026-12-22",
+          "locator": "Quitclaim Deed",
+          "quote": "A quitclaim deed is a deed by which a grantor transfers only the interest the grantor has at the time the conveyance is executed. There are no implied warranties in connection with a quitclaim deed."
+        },
+        {
+          "claim": "A quitclaim deed does not convey after-acquired title.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref07.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 7, Principal Instruments of Transfer, as posted 2026-12-22",
+          "locator": "Quitclaim Deed",
+          "quote": "a quitclaim deed does not convey any after-acquired title."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-TITLE-016": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The standard policy covers forgery.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Standard policy",
+          "quote": "off-record hazards such as forgery, impersonation, or lack of capacity of a party to any transaction involving title to the land"
+        },
+        {
+          "claim": "Unrecorded claims of persons in possession are not covered.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Standard policy",
+          "quote": "nor against rights or claims of persons in physical possession of the land/property, yet which are not shown by the public records"
+        },
+        {
+          "claim": "Zoning is not covered.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Standard policy",
+          "quote": "nor against zoning ordinances"
+        },
+        {
+          "claim": "The standard policy does not cover matters a correct survey would show.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Standard policy, limits",
+          "quote": "nor against rights or claims not shown in public records, yet which could be ascertained by physical inspection of the land/property"
+        },
+        {
+          "claim": "A correct survey is one of the ways to find those uncovered claims.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Standard policy, limits",
+          "quote": "land/property, or by a correct survey; nor against mining claims"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-TITLE-017": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Marketable title is title free from plausible or reasonable objections, not perfect title.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Marketable title",
+          "quote": "It does not mean a perfect title, but rather one that is free from plausible or reasonable objections."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-TITLE-044": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Obligatory advances share the senior loan's priority despite intervening liens.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Future advances",
+          "quote": "these “obligatory advances” have the same priority as the loan secured by the senior deed of trust, regardless of intervening liens (monetary claims)."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-VALUE-006": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Highest and best use must be legal, possible, feasible and the most productive.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Highest and best use",
+          "quote": "The appraiser applies four accepted tests in arriving at the highest and best use for a property. The use must be (1) Legally permissible; (2) Physically possible; (3) Economically feasible; and (4) The most productive use."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "500000-110000",
+          "result": "390,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-VALUE-041": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Plottage is added value from combining parcels under one ownership.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Plottage or assemblage",
+          "quote": "Plottage or assemblage. An added increment of value when several parcels of land are combined under one ownership to produce greater utility than when the parcels are under separate ownership."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-VALUE-042": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The four elements of value are utility, scarcity, demand and transferability.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Four elements of value",
+          "quote": "There are four elements of value, all of which are essential. These are utility, scarcity, demand (together with financial ability to purchase), and transferability. None alone will create value, but all must be present to achieve value for a property."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-VALUE-003": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The inspection date is generally the effective date of value unless otherwise instructed.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Appraisal Report",
+          "quote": "The time of inspection of the physical improvements is generally taken as the effective date of value unless otherwise informed by either the property owner, owner’s attorney, or a court of law."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-VALUE-023": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The Appraisal Subcommittee monitors state requirements.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap34A-sec3332.pdf",
+          "edition": "12 U.S.C. 3332, 2024 edition",
+          "locator": "Section 3332(a)(1)",
+          "quote": "The Appraisal Subcommittee shall— (1) monitor the requirements established by States"
+        },
+        {
+          "claim": "The Appraisal Subcommittee reviews the Appraisal Foundation.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap34A-sec3332.pdf",
+          "edition": "12 U.S.C. 3332, 2024 edition",
+          "locator": "Section 3332(b)",
+          "quote": "The Appraisal Subcommittee shall monitor and review the practices, procedures, activities, and organizational structure of the Appraisal Foundation."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-VALUE-043": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Commercial transactions of $500,000 or less are exempt.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec34-43.pdf",
+          "edition": "12 CFR 34.43, January 1, 2026 edition",
+          "locator": "12 CFR 34.43(a)(13)",
+          "quote": "The transaction is a commercial real estate transaction that has a transaction value of $500,000 or less"
+        },
+        {
+          "claim": "A certified or licensed appraiser is required except in listed transactions.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec34-43.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 34.43(a)",
+          "quote": "appraiser is required for all real estate-related financial transactions except those in which:"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-VALUE-015": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Functional obsolescence is curable when correcting it costs less than the market pays.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Functional obsolescence",
+          "quote": "Curable functional obsolescence will provide a positive return if repaired. This occurs when it costs less to correct the deficiency than the market is willing to pay for it."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-VALUE-017": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Operating expenses, including reserves for replacements, are deducted from effective gross income.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Determining Net Annual Income",
+          "quote": "Deduct from effective gross income the estimated probable future annual expenses of operation (fixed expenses, variable expenses, reserves for replacements"
+        },
+        {
+          "claim": "Mortgage principal and interest are not allowable expenses.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Income approach, expenses",
+          "quote": "such as principal and interest payments on mortgages and depreciation allowance for income tax purposes, must be disregarded by the appraiser as not being allowable expense items."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180000-62000-6000",
+          "result": "112,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000-62000-6000",
+          "result": "112,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-VALUE-044": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The depreciated cost of improvements is deducted from the sale price.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Site valuation, abstraction",
+          "quote": "The depreciated cost of the improvements is deducted from the selling price of the property."
+        },
+        {
+          "claim": "The difference approximates land value.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Site valuation, abstraction",
+          "quote": "The difference represents an approximation of land value."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "280000*0.75",
+          "result": "210,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "310000-280000*0.75",
+          "result": "100,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "310000-280000*0.75",
+          "result": "100,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-VALUE-007": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Subtract the adjustment if the comparable is superior.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Sales comparison example, note",
+          "quote": "Subtract the adjustment if the comparable is superior to the subject property."
+        },
+        {
+          "claim": "Add the adjustment if the comparable is inferior.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Sales comparison example, note",
+          "quote": "Add the adjustment if the comparable is inferior to the subject property."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400000-20000+8000",
+          "result": "388,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "400000-20000+8000",
+          "result": "388,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-AGENCY-041": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A unilateral agreement has one party's promise, as in an open listing.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Consideration in the Listing Context",
+          "quote": "A unilateral agreement is one in which one party makes a promise to induce some act or performance by the other party, but the latter can act or not act as he chooses. For example, in the case of an open listing, the intended seller agrees to pay compensation to the real estate broker if the broker procures a buyer, but there is no obligation on the part of the broker to do so"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-005": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A low price does not void the contract.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Sufficient Consideration",
+          "quote": "There is no requirement of adequacy to make the contract enforceable."
+        },
+        {
+          "claim": "Specific performance needs adequate consideration.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Sufficient Consideration",
+          "quote": "It is only in an action for specific performance that the amount is important, and in this event the equitable remedy will be denied unless an adequate consideration is proved."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-006": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A changed price is a counteroffer that ends the offer, which cannot later be accepted unless repeated.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Termination of offer",
+          "quote": "If the offeree makes a qualified acceptance (as by changing the price), in effect a counteroffer is made and the original offer is cancelled. It cannot later be accepted, unless revived by the offeror repeating it."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-007": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Inquiries or suggestions for different terms do not end an offer.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Rejection by the offeree",
+          "quote": "An unequivocal rejection ends the offer, but simple discussion and preliminary bargaining do not do so when they involve no more than inquiries or suggestions for different terms."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-008": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An offer may be revoked before acceptance despite a stated period, unless paid for as an option.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Communication of Notice of Revocation",
+          "quote": "This can be done anytime before the other party has communicated acceptance. It is effective even if the offeror said the offer would be kept open for a stated period of time which has not yet elapsed. If the offeree pays to keep the offer open for a prescribed period of time, an option is created, and the offeror must abide by its terms."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-018": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A valid contract barred by the statute of limitations is unenforceable.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Classification",
+          "quote": "An unenforceable contract is valid, but for some reason cannot be proved or sued upon by one or both of the parties (e.g., a contract that cannot be enforced because of the passage of time under the statute of limitations)"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-010": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An unreleased assignor stays secondarily liable as surety or guarantor.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Assignable contract",
+          "quote": "Even if the assignee assumes the obligation, the assignor still remains secondarily liable as a surety or guarantor, unless the obligee releases the assignor."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-042": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Acceptance is effective when mailed, even if the letter is lost.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Acceptance",
+          "quote": "A contract is made when the acceptance is mailed or put in the course of transmission by a prescribed or reasonable mode (e.g., by deposit of a telegram for transmission). This is so even though the letter of acceptance is lost and never reaches the party making the offer, because the acceptance has been placed in the course of transmission by the offeree"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-036": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An offer must be definite and certain in its terms.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Definite contract terms",
+          "quote": "the offer must be definite and certain in its terms."
+        },
+        {
+          "claim": "Courts cannot make contracts or fix terms for the parties.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Definite contract terms",
+          "quote": "Courts cannot make contracts for the parties, nor fix terms and conditions."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-020": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A general agent conducts a series of transactions involving continuity of service.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "General and Special Agents Defined",
+          "quote": "A general agent is one who is authorized to conduct a series of transactions involving a continuity of service."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-043": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A second broker appointed without the principal's consent is the listing broker's agent; with consent, the principal's subagent.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Subagency",
+          "quote": "When another agent is appointed by the listing broker with the express or implied authority of the principal, the second broker becomes the subagent of the principal. (Civil Code § 2351). On the other hand, where the listing broker appoints another broker without the consent of the principal, the second broker becomes the agent of the listing broker."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-031": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Agency is revocable at any time unless coupled with an interest, as with a co-owning broker.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "When Principal May Revoke Agency",
+          "quote": "the principal has an absolute power under the law to revoke the agency at any time unless the agency is coupled with an interest. For example, when the principal owns a real property with the agent who is a real estate broker, and the two principals appoint the broker as the property manager, the purpose and scope of the agency is coupled with the broker's interest as a joint owner of the property."
+        },
+        {
+          "claim": "A right to a commission under a listing is not such an interest.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Time When Revocation Can Be Made",
+          "quote": "A real estate broker's right to earn a commission under a listing agreement is not considered to be an interest in the contract which precludes termination by death, incapacity or revocation on the part of the principal. This is true even if the broker is given a particular time within which to perform under the terms of the listing agreement"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-025": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Ratification has the consequences of original authorization.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Ratification of Unauthorized Acts",
+          "quote": "Once ratified the legal consequences are the same as though the act had been originally authorized."
+        },
+        {
+          "claim": "The principal must know all material facts.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Ratification",
+          "quote": "The principal must have knowledge of all the material facts"
+        },
+        {
+          "claim": "Ratification may be by words or conduct adopting the act.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Ratification",
+          "quote": "Generally an act may be ratified by any words or conduct showing an intention upon the part of the principal to adopt the agent's act as the principal's own."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-044": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Undisclosed dual agency allows rescission without showing injury.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Dual Agency",
+          "quote": "an undisclosed dual agency is a ground for rescission by any principal without any necessity of showing injury."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGENCY-045": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An agent who misstates the price and keeps the difference must disgorge the secret profit, whatever the property was worth.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "No Secret Profits",
+          "quote": "where an agent falsely represents the amount at which a property may be purchased by an offeror and then purchases for him or herself at a lower amount permitting the agent to pocket the difference, the agent will be compelled to disgorge the secret profits. The fact that the offeror was willing to pay the larger amount or that the property may have been worth the amount paid by the offeror is immaterial"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300000-280000",
+          "result": "20,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-PRACT-012": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The bank balance is adjusted for outstanding checks and deposits in transit.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
+          "locator": "Reconciling the Bank Account Record With the Bank Statement",
+          "quote": "bank statement balance as adjusted for outstanding checks, deposits in transit"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "19800-1200+500",
+          "result": "19,100",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "19800-1200+500",
+          "result": "19,100",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-PRACT-011": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Trust liability is the total of positive balances; negative balances are not deducted.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
+          "locator": "Trust Fund Liability",
+          "quote": "The aggregate trust fund liability at any one time for a trust account with multiple beneficiaries is equal to the total positive balances due to all beneficiaries of the account at the time. Note that beneficiary accounts with negative balances are not deducted from other accounts when calculating the aggregate trust fund liability."
+        },
+        {
+          "claim": "Funds on deposit must equal the aggregate trust fund liability.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
+          "locator": "Trust fund liability",
+          "quote": "Funds on deposit in the trust account must always equal the broker’s aggregate trust fund liability."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6500+2900",
+          "result": "9,400",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "6500+2900",
+          "result": "9,400",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-PRACT-041": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Pay must relate to sales, not hours, under a written contract saying the agent is not an employee.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleC-chap25-sec3508.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 3508(b)(1)",
+          "quote": "is directly related to sales or other output (including the performance of services) rather than to the number of hours worked, and (C) the services performed by the individual are performed pursuant to a written contract between such individual and the person for whom the services are performed and such contract provides that the individual will not be treated as an employee"
+        },
+        {
+          "claim": "The rule covers licensed real estate agents.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleC-chap25-sec3508.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 3508(b)(1)",
+          "quote": "such individual is a licensed real estate agent, (B) substantially all of the remuneration (whether or not paid in cash) for the services performed by such individual as a real estate agent is directly related to sales or other output"
+        },
+        {
+          "claim": "Such a person is not treated as an employee.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleC-chap25-sec3508.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 3508(a)(1)",
+          "quote": "the individual performing such services shall not be treated as an employee"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRACT-042": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A sale ends open listings and other brokers need not be notified.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Time When Revocation Can Be Made",
+          "quote": "If the listing is an open one, a sale negotiated by the owner or by a broker terminates the listing and notice of termination need not be given to brokers other than the broker who has presented the offer which has been accepted"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRACT-005": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Asset managers make owner-type decisions on change of use, refinancing and sale and often supervise other managers.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref22.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 22, Property Management, as posted 2026-12-22",
+          "locator": "Types of property managers",
+          "quote": "types of decisions that an owner would relative to change of use, refinancing and sale. Asset managers frequently supervise other property managers."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRACT-043": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An exclusive right to sell pays the broker whoever finds the buyer.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Exclusive Right to Sell",
+          "quote": "the broker is entitled to a commission provided only that the property is sold, rented or leased, or encumbered during the listing period, regardless of who procures the buyer"
+        },
+        {
+          "claim": "Under an exclusive agency the owner may sell without owing a commission.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Exclusive Agency",
+          "quote": "under an exclusive agency agreement, the owner retains the right to sell, encumber or rent/lease the property on his or her own and, in that event, the owner can terminate the agency agreement and defeat the broker's claim to a commission"
+        },
+        {
+          "claim": "Under an open listing the owner may sell without owing a commission.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Open Listing",
+          "quote": "the sale of the property by either the owner or any subsequently hired agent will defeat the original broker's right to a commission"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRACT-044": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The exemption requires a sale without using a broker's services.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap45-subchapI-sec3603.pdf",
+          "edition": "United States Code, 2024 edition",
+          "locator": "42 U.S.C. 3603(b)",
+          "quote": "without the use in any manner of the sales or rental facilities or the sales or rental services of any real estate broker, agent, or salesman"
+        },
+        {
+          "claim": "Attorneys and title companies may be used.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap45-subchapI-sec3603.pdf",
+          "edition": "42 U.S.C. 3603, 2024 edition",
+          "locator": "42 U.S.C. 3603(b)(1)",
+          "quote": "nothing in this proviso shall prohibit the use of attorneys, escrow agents, abstractors, title companies, and other such professional assistance as necessary to perfect or transfer the title"
+        },
+        {
+          "claim": "The owner may not own more than three such houses.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap45-subchapI-sec3603.pdf",
+          "edition": "United States Code, 2024 edition",
+          "locator": "42 U.S.C. 3603(b)",
+          "quote": "such private individual owner does not own more than three such single-family houses at any one time"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRACT-045": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The exemption is limited to an owner of no more than three single-family houses.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap45-subchapI-sec3603.pdf",
+          "edition": "United States Code, 2024 edition",
+          "locator": "42 U.S.C. 3603(b)",
+          "quote": "such private individual owner does not own more than three such single-family houses at any one time"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRACT-046": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A person is vicariously liable for an agent's discrimination regardless of knowledge.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol1/pdf/CFR-2025-title24-vol1-sec100-7.pdf",
+          "edition": "24 CFR 100.7, April 1, 2025 edition",
+          "locator": "24 CFR 100.7(b)",
+          "quote": "A person is vicariously liable for a discriminatory housing practice by the person’s agent or employee, regardless of whether the person knew or should have known of the conduct that resulted in a discriminatory housing practice, consistent with agency law."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRACT-021": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Price fixing does not require agreement on exactly the same price.",
+          "url": "https://www.justice.gov/atr/file/810261/dl",
+          "edition": "U.S. Department of Justice, Antitrust Division primer, as posted 2026-12-22",
+          "locator": "Price Fixing",
+          "quote": "Price fixing is an agreement among competitors to raise, fix, or otherwise maintain the price at which their goods or services are sold. It is not necessary that the competitors agree to charge exactly the same price"
+        },
+        {
+          "claim": "Adhering to a minimum fee schedule is price fixing.",
+          "url": "https://www.justice.gov/atr/file/810261/dl",
+          "edition": "U.S. Department of Justice, Antitrust Division primer, as posted 2026-12-22",
+          "locator": "Price Fixing",
+          "quote": "Adhere to a minimum fee or price schedule."
+        },
+        {
+          "claim": "Price fixing is a per se violation.",
+          "url": "https://www.justice.gov/atr/file/810261/dl",
+          "edition": "U.S. Department of Justice, Antitrust Division primer, as posted 2026-12-22",
+          "locator": "Antitrust primer, price fixing",
+          "quote": "are per se violations of the Sherman Act."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRACT-047": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The report is due within 15 days of receipt.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol15/pdf/CFR-2025-title26-vol15-sec1-6050I-1.pdf",
+          "edition": "26 CFR 1.6050I-1, April 1, 2025 edition",
+          "locator": "26 CFR 1.6050I-1(e)(1)",
+          "quote": "by the 15th day after the date the cash is received"
+        },
+        {
+          "claim": "A business receiving more than $10,000 cash in one or related transactions must report.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap61-subchapA-partIII-subpartB-sec6050I.pdf",
+          "edition": "26 U.S.C. 6050I, 2024 edition",
+          "locator": "26 U.S.C. 6050I(a)",
+          "quote": "(a) Cash receipts of more than $10,000 Any person— (1) who is engaged in a trade or business, and (2) who, in the course of such trade or business, receives more than $10,000 in cash in 1 transaction (or 2 or more related transactions), shall make the return"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRACT-048": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A transaction supports calls for 540 days.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-2.pdf",
+          "edition": "16 CFR 310.2, January 1, 2026 edition",
+          "locator": "16 CFR 310.2(q)(1)",
+          "quote": "The person’s purchase, rental, or lease of the seller’s goods or services or a financial transaction between the person and seller, within the 540 days"
+        },
+        {
+          "claim": "An inquiry supports calls for 90 days.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-2.pdf",
+          "edition": "Code of Federal Regulations, 2026 edition",
+          "locator": "16 CFR 310.2, established business relationship",
+          "quote": "The person’s inquiry or application regarding a good or service offered by the seller, within the 90 days immediately preceding the date of a telemarketing call"
+        },
+        {
+          "claim": "The relationship allows calls unless the person has objected.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-4.pdf",
+          "edition": "16 CFR 310.4, January 1, 2026 edition",
+          "locator": "16 CFR 310.4(b)(1)(iii)(B)",
+          "quote": "Can demonstrate that the seller has an established business relationship with such person, and that person has not stated that he or she does not wish to receive outbound telephone calls"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-ENV-008": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "EPA advises considering a fix between 2 and 4 pCi/L.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/hmbuygud.pdf",
+          "edition": "EPA 402/K-24/001, March 2024 (revised)",
+          "locator": "Radon risk section",
+          "quote": "Consider fixing when the radon level is between 2 and 4 pCi/L."
+        },
+        {
+          "claim": "EPA advises fixing at 4 pCi/L or higher.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/hmbuygud.pdf",
+          "edition": "EPA, Home Buyer's and Seller's Guide to Radon, as posted 2026-12-22",
+          "locator": "Recommendations",
+          "quote": "Fix the home if the radon level is 4 picocuries per liter (pCi/L) or higher."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-ENV-019": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Zone D is an area of undetermined but possible flood hazards.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/pdf/CFR-2025-title44-vol1-sec64-3.pdf",
+          "edition": "44 CFR 64.3, 2025 edition",
+          "locator": "Zone symbol table",
+          "quote": "Area of undetermined but possible, flood hazards"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-ENV-024": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A UST has 10 percent or more of its volume, pipes included, underground.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol29/pdf/CFR-2025-title40-vol29-sec280-12.pdf",
+          "edition": "40 CFR 280.12, July 1, 2025 edition",
+          "locator": "Definition of underground storage tank",
+          "quote": "means any one or combination of tanks (including underground pipes connected thereto) that is used to contain an accumulation of regulated substances, and the volume of which (including the volume of underground pipes connected thereto) is 10 percent or more beneath the surface of the ground."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3000*0.10",
+          "result": "300",
+          "unit": "gallons",
+          "target": "answer"
+        }
+      ]
+    },
+    "REBRWV-ENV-015": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "All appropriate inquiries must be conducted within one year before acquisition.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol30/pdf/CFR-2025-title40-vol30-sec312-20.pdf",
+          "edition": "40 CFR 312.20, July 1, 2025 edition",
+          "locator": "Paragraph (a)",
+          "quote": "must be conducted within one year prior to the date of acquisition of the subject property"
+        },
+        {
+          "claim": "Listed components must be updated within 180 days.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol30/pdf/CFR-2025-title40-vol30-sec312-20.pdf",
+          "edition": "40 CFR 312.20, July 1, 2025 edition",
+          "locator": "Paragraph (b)",
+          "quote": "the following components of the all appropriate inquiries must be conducted or updated within 180 days of and prior to the date of acquisition of the subject property: (1) Interviews with past and present owners, operators, and occupants (see § 312.23); (2) Searches for recorded environmental cleanup liens (see § 312.25); (3) Reviews of federal, tribal, state, and local government records (see § 312.26); (4) Visual inspections of the facility and of adjoining properties"
+        },
+        {
+          "claim": "Visual inspections are one of those components.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol30/pdf/CFR-2025-title40-vol30-sec312-20.pdf",
+          "edition": "40 CFR 312.20, July 1, 2025 edition",
+          "locator": "Paragraph (b)",
+          "quote": "Visual inspections of the facility and of adjoining properties"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-ENV-041": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "EPA: under about 10 square feet of mold can usually be handled by the owner.",
+          "url": "https://www.epa.gov/sites/default/files/2016-10/documents/moldguide12.pdf",
+          "edition": "EPA, A Brief Guide to Mold, Moisture, and Your Home, as posted 2026-12-22",
+          "locator": "Who should do the cleanup",
+          "quote": "If the moldy area is less than about 10 square feet (less than roughly a 3 ft. by 3 ft. patch), in most cases, you can handle the job yourself"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-ENV-006": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Sellers and agents keep the disclosure for 3 years from completion of the sale.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-113.pdf",
+          "edition": "40 CFR 745.113, July 1, 2025 edition",
+          "locator": "Paragraph (c)(1)",
+          "quote": "The seller, and any agent, shall retain a copy of the completed attachment required under paragraph (a) of this section for no less than 3 years from the completion date of the sale."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-ENV-042": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Leases of 100 days or less with no renewal or extension are exempt.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-101.pdf",
+          "edition": "40 CFR 745.101, July 1, 2025 edition",
+          "locator": "40 CFR 745.101(c)",
+          "quote": "Short-term leases of 100 days or less, where no lease renewal or extension can occur."
+        },
+        {
+          "claim": "The rule applies to leases of target housing, including subleases.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-101.pdf",
+          "edition": "40 CFR 745.101, July 1, 2025 edition",
+          "locator": "40 CFR 745.101(a)",
+          "quote": "This subpart applies to all transactions to sell or lease target housing, including subleases, with the exception of the following: (a) Sales of target housing at foreclosure."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-ENV-014": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A bona fide prospective purchaser may acquire property knowing of contamination.",
+          "url": "https://www.epa.gov/enforcement/bona-fide-prospective-purchasers",
+          "edition": "EPA web page, read 2026-12-22",
+          "locator": "Overview",
+          "quote": "Persons may now acquire property knowing, or having reason to know, of contamination on the property if they: acquire property after January 11, 2002, do not impede the performance of a response action or natural resource restoration, and meet the threshold criteria and ongoing obligations"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-ENV-043": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Sales of target housing at foreclosure are an exception to the rule.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-101.pdf",
+          "edition": "40 CFR 745.101, July 1, 2025 edition",
+          "locator": "40 CFR 745.101(a)",
+          "quote": "This subpart applies to all transactions to sell or lease target housing, including subleases, with the exception of the following: (a) Sales of target housing at foreclosure."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-FIN-019": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The margin does not change after closing.",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/",
+          "edition": "CFPB web page, read 2026-12-22",
+          "locator": "Answer",
+          "quote": "The margin is set in your loan agreement and won't change after closing."
+        },
+        {
+          "claim": "The index fluctuates with market conditions.",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/",
+          "edition": "CFPB web page, read 2026-12-22",
+          "locator": "Answer",
+          "quote": "the index is an interest rate that fluctuates periodically based on general market conditions."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-FIN-002": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A blanket mortgage covers several parcels and usually contains a release clause.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref12.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 12, Real Estate Finance, as posted 2026-12-22",
+          "locator": "Blanket Deeds of Trust or Mortgages",
+          "quote": "A blanket deed of trust or mortgage is a loan which covers more than just one parcel of property. Usually, the loan contains a “release clause” providing for release of a particular parcel upon the repayment of a specified portion of the loan."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-FIN-041": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "USDA guaranteed loan ratios are 29 percent for housing costs and 41 percent for total debt.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol15/pdf/CFR-2026-title7-vol15-sec3555-151.pdf",
+          "edition": "7 CFR 3555.151, January 1, 2026 edition",
+          "locator": "7 CFR 3555.151(h)(1)(i)",
+          "quote": "other real estate assessments does not exceed 29 percent of the applicant’s repayment income and the monthly amount of PITI plus recurring monthly debts (total debt) does not exceed 41 percent of the applicant"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-FIN-042": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The termination date is when the scheduled balance first reaches 78 percent of original value.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4901.pdf",
+          "edition": "12 U.S.C. 4901 and 4902, 2024 edition",
+          "locator": "12 U.S.C. 4901(18)",
+          "quote": "with respect to a fixed rate mortgage, the date on which the principal balance of the mortgage, based solely on the initial amortization schedule for that mortgage, and irrespective of the outstanding balance for that mortgage on that date, is first scheduled to reach 78 percent of the original value of the property securing the loan;"
+        },
+        {
+          "claim": "Private mortgage insurance ends on the termination date if the borrower is current.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4901.pdf",
+          "edition": "12 U.S.C. 4901 and 4902, 2024 edition",
+          "locator": "12 U.S.C. 4902(b)",
+          "quote": "A requirement for private mortgage insurance in connection with a residential mortgage transaction shall terminate with respect to payments for that mortgage insurance made by the mortgagor— (1) on the termination date if, on that date, the mortgagor is current on the payments required by the terms of the residential mortgage transaction;"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300000*0.78",
+          "result": "234,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "300000*0.78",
+          "result": "234,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-FIN-014": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An inaccurate APR, a changed loan product or an added prepayment penalty triggers it.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "Paragraph (f)(2)(ii)",
+          "quote": "(A) The annual percentage rate disclosed under § 1026.38(o)(4) becomes inaccurate, as defined in § 1026.22. (B) The loan product is changed, causing the information disclosed under § 1026.38(a)(5)(iii) to become inaccurate. (C) A prepayment penalty is added"
+        },
+        {
+          "claim": "These are the changes requiring a new waiting period.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "12 CFR 1026.19(f)(2)(ii)",
+          "quote": "Changes before consummation requiring a new waiting period. If one of the following disclosures provided under paragraph (f)(1)(i) of this section becomes inaccurate in the following manner before consummation"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-FIN-043": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The only thing of value received may be a return on an ownership interest.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf",
+          "edition": "12 CFR 1024.15, January 1, 2026 edition",
+          "locator": "12 CFR 1024.15(b)(3)",
+          "quote": "The only thing of value that is received from the arrangement other than payments listed in § 1024.14(g) is a return on an ownership interest or franchise relationship."
+        },
+        {
+          "claim": "Bona fide dividends related to ownership are permissible.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf",
+          "edition": "12 CFR 1024.15, January 1, 2026 edition",
+          "locator": "12 CFR 1024.15(b)(3)(i)(A)",
+          "quote": "Bona fide dividends, and capital or equity distributions, related to ownership interest or franchise relationship, between entities in an affiliate relationship, are permissible"
+        },
+        {
+          "claim": "No fee, kickback or thing of value may be given for referrals.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-14.pdf",
+          "edition": "12 CFR 1024.14, January 1, 2026 edition",
+          "locator": "Paragraph (b)",
+          "quote": "No person shall give and no person shall accept any fee, kickback or other thing of value pursuant to any agreement or understanding, oral or otherwise, that business incident to or part of a settlement service involving a federally related mortgage loan shall be referred to any person."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-FIN-044": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The cushion may be no greater than one-sixth of estimated annual escrow payments.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-17.pdf",
+          "edition": "12 CFR 1024.17, January 1, 2026 edition",
+          "locator": "Paragraph (c)(1)",
+          "quote": "the servicer may charge the borrower a cushion that shall be no greater than one-sixth (1⁄6) of the estimated total annual payments from the escrow account"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4800/6",
+          "result": "800",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "4800/6",
+          "result": "800",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWV-TITLE-019": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An escrow holder is a neutral stakeholder entitled to file interpleader.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref08.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 8, Escrow, as posted 2026-12-22",
+          "locator": "Escrow holder as neutral stakeholder",
+          "quote": "the escrow holder is only a neutral stakeholder who is not to be concerned with controversies among the principals. As such, an escrow holder is entitled to file an action of interpleader and for declaratory relief to ask a court of competent jurisdiction to resolve the controversies"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MATH-041": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An acre is 43,560 square feet.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Land measurements",
+          "quote": "an acre is 43,560 square feet"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3*43560/396",
+          "result": "330",
+          "unit": "feet",
+          "target": "answer"
+        },
+        {
+          "expression": "3*43560/396",
+          "result": "330",
+          "unit": "feet",
+          "target": "explanation"
+        },
+        {
+          "expression": "3*43560",
+          "result": "130,680",
+          "unit": "square feet",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-MATH-042": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Land income is deducted from net income to find the building's income.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Building residual technique",
+          "quote": "Deduct income to the land from total net income to determine the income attributable to the building."
+        },
+        {
+          "claim": "The building's income is divided by its capitalization rate.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Residual Techniques",
+          "quote": "Direct capitalization may then be used to value the residual (unknown component) by dividing the net income necessary to support that component, by an appropriate market derived capitalization rate."
+        },
+        {
+          "claim": "The building's capitalized value is added to the land value.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Building residual technique",
+          "quote": "Add the capitalized value of the building to the land value to arrive at the value of the whole property."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300000*0.06",
+          "result": "18,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-300000*0.06",
+          "result": "72,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(90000-300000*0.06)/0.09",
+          "result": "800,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(90000-300000*0.06)/0.09+300000",
+          "result": "1,100,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(90000-300000*0.06)/0.09+300000",
+          "result": "1,100,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-MATH-043": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Property taxes are levied according to value.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref16.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 16, Taxation and Assessments, as posted 2026-12-22",
+          "locator": "Property Taxes",
+          "quote": "Property taxes are levied according to the value (ad valorem) of the property"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "250000*0.6",
+          "result": "150,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "250000*0.6/100*1.2",
+          "result": "1,800",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "250000*0.6/100*1.2",
+          "result": "1,800",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-MATH-044": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A commission is paid to a broker, who may pay part of it to a salesperson.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Compensation of licensed salespersons",
+          "quote": "Commissions can only be paid to a licensed real estate broker who, in turn, may pay all or a portion of the commission to a licensed salesperson"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400000*0.06",
+          "result": "24,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "400000*0.06/2",
+          "result": "12,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "400000*0.06/2*0.3",
+          "result": "3,600",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "400000*0.06/2*0.3",
+          "result": "3,600",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-MATH-012": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "One point equals one percent of the loan amount.",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/",
+          "edition": "CFPB web page, read 2026-12-22",
+          "locator": "How points work",
+          "quote": "One point equals one percent of the loan amount."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "500000*0.75",
+          "result": "375,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*0.75*0.0225",
+          "result": "8,437.50",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*0.75*0.0225",
+          "result": "8,437.50",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-MATH-015": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The seller reimburses the consumer for the prorated amount of unpaid taxes.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf",
+          "edition": "12 CFR 1026.38, January 1, 2026 edition",
+          "locator": "12 CFR 1026.38(j)(2)(viii)",
+          "quote": "The prorated amount of any unpaid taxes due from the seller to reimburse the consumer at the real estate closing"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2920/365*100",
+          "result": "800",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "2920/365*100",
+          "result": "800",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWV-MATH-045": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Residential rental property is depreciated straight line over 27.5 years.",
+          "url": "https://www.irs.gov/pub/irs-prior/p527--2025.pdf",
+          "edition": "IRS Publication 527 (2025)",
+          "locator": "Publication 527 (2025), depreciation deduction example",
+          "quote": "This means using the straight line method over a recovery period of 27.5 years."
+        },
+        {
+          "claim": "The cost of land cannot be depreciated.",
+          "url": "https://www.irs.gov/pub/irs-prior/p527--2025.pdf",
+          "edition": "IRS Publication 527, 2025",
+          "locator": "What Rental Property Can't Be Depreciated",
+          "quote": "You can’t depreciate the cost of land because land generally doesn’t wear out, become obsolete, or get used up."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "350000-75000",
+          "result": "275,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(350000-75000)/27.5",
+          "result": "10,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(350000-75000)/27.5",
+          "result": "10,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-PRACT-032": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Property managers usually base fees on a percentage of gross rents collected.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref22.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 22, Property Management, as posted 2026-12-22",
+          "locator": "Earnings",
+          "quote": "Property managers usually base their fees on a percentage of the gross rents collected."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8*900",
+          "result": "7,200",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8*900*0.08",
+          "result": "576",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "8*900*0.08",
+          "result": "576",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWV-COM-001": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An examination based on a complaint is limited to the violation charged.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2002_SESSIONS/RS/BILLS/SB453%20SUB2%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by SB 453 (2002), this passage unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-7(k)",
+          "quote": "May examine the books and records relating to the real estate business of a licensee if the licensee is charged in a complaint of any violation of this article, commission rule, or any order or final decision issued by the commission: Provided, That such examination shall not extend beyond the specific violation charged in the complaint"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-COM-002": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "For fraud the two-year limit runs from discovery.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-20(a)",
+          "quote": "where the licensee is alleged to have engaged in fraud, deceit, or misrepresentation, more than two years after the date at which the complainant discovered, or through reasonable diligence should have discovered, the alleged unprofessional conduct"
+        },
+        {
+          "claim": "Without fraud, the two years run from the acts alleged.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-20(a)",
+          "quote": "no disciplinary action may be brought against a licensee upon any complaint that is filed more than two years after the acts or omissions alleged in the complaint"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-COM-003": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A corporation's first conviction carries a fine of $2,000 to $5,000.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-22(c)",
+          "quote": "Any corporation, association, or partnership convicted of a first violation of this article or the commission’s rules, shall be fined not less than $2,000 nor more than $5,000"
+        },
+        {
+          "claim": "A later conviction carries up to $10,000.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-22(d)",
+          "quote": "Any corporation, association, or partnership convicted of a second or subsequent violation, shall be fined not less than $5,000 nor more than $10,000"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-COM-004": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The penalty is one to three times the compensation received.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-22(g)",
+          "quote": "he or she shall also be subject to a penalty of not less than the value of the compensation received nor more than three times the value of the compensation received, as may be determined by a court of competent jurisdiction"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4000*3",
+          "result": "12,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBRWV-COM-005": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A second conviction carries up to one year in jail.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-22(b)",
+          "quote": "Any person convicted of a second or subsequent violation shall be fined not less than $2,000 nor more than $5,000, or confined in jail for a term not to exceed one year, or both fined and confined"
+        },
+        {
+          "claim": "A first conviction carries up to 90 days.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-22(a)",
+          "quote": "Any person convicted of a first violation shall be fined not less than $1,000 nor more than $2,000, or confined in jail not more than 90 days, or both fined and confined"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-COM-006": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A first reinstatement application must wait two years when the order sets no terms.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-4-11",
+          "edition": "174 CSR 4, section 11, effective 2007, as read 2026-12-22",
+          "locator": "174 CSR 4-11.1",
+          "quote": "If an order of revocation does not establish terms upon which reinstatement might occur, an initial application for reinstatement may not be made until two (2) years has elapsed from the date the order becomes effective"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-COM-007": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A civil judgment must reach the Commission before the next renewal.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-20",
+          "edition": "174 CSR 1, section 20, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-20.2",
+          "quote": "the duty of the licensee to supply the Commission with a copy of the judgment or final disposition of the case prior to the date of the licensee's next renewal"
+        },
+        {
+          "claim": "The duty covers civil suits over real property transactions.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-20",
+          "edition": "174 CSR 1, section 20, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-20.2",
+          "quote": "When any licensee is a party to any civil suit or proceeding arising out of any transaction involving real property other than actions for eviction or for the collection of back rent"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-COM-008": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A licensee must supply the charge within 30 days of notice.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-20",
+          "edition": "174 CSR 1, section 20, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-20.3",
+          "quote": "it is the duty of the licensee to supply the Commission, within thirty (30) days of the notice of the criminal offense, with a copy of the petition, complaint, warrant, indictment, or information"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-COM-009": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An answer is due within 20 days of service.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-20(c)",
+          "quote": "The accused party shall file an answer within 20 days of the date of service."
+        },
+        {
+          "claim": "A late answer may count as an admission.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-20(c)",
+          "quote": "Failure of the licensee to file a timely response may be considered an admission of the allegations in the complaint"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-LIC-001": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Three of seven hours must be broker-level for brokers and associate brokers.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-16(a)",
+          "quote": "For brokers and associate brokers, three of the required seven hours shall be from the broker-level education curriculum approved by the commission."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-LIC-002": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The September to October late fee is $75.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-2-2",
+          "edition": "174 CSR 2, section 2, effective April 10, 2024, as read 2026-12-22",
+          "locator": "174 CSR 2-2.5.b",
+          "quote": "For each license renewal paid or postmarked from September 1 through October 31 after the renewal fee was due: $75.00"
+        },
+        {
+          "claim": "The yearly broker renewal fee is $150.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-2-2",
+          "edition": "174 CSR 2, section 2, effective April 10, 2024, as read 2026-12-22",
+          "locator": "174 CSR 2-2.4.a",
+          "quote": "broker / associate broker fee: $150.00"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "150+75",
+          "result": "225",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "150+75",
+          "result": "225",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBRWV-LIC-003": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A career total of 40 closed transactions qualifies.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/hb5632%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as amended by HB 5632 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-12(a)(1)",
+          "quote": "regardless of the number of years as a licensed salesperson: a minimum of 40 closed transactions"
+        },
+        {
+          "claim": "The other route is 20 closed transactions in two years.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/hb5632%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as amended by HB 5632 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-12(a)(1)",
+          "quote": "during the two years prior to the date of application showing the applicant's representation of a buyer or seller in a minimum of 20 closed transactions"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-LIC-004": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The course must fall within the three years before application.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-14(c)",
+          "quote": "shall have been completed during the three-year period preceding the date of application in order to be accepted by the commission"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-LIC-005": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A former broker with an active salesperson's license reinstates by application and fee, without the exam.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-10",
+          "edition": "174 CSR 1, section 10, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-10.2",
+          "quote": "The former broker may reinstate the broker's license at any future date without taking the broker's examination upon filing the appropriate application and fee, as long as the broker applicant is the holder of an active salesperson's license."
+        },
+        {
+          "claim": "A broker may inactivate the broker's license and be issued a salesperson's license.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-10",
+          "edition": "174 CSR 1, section 10, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-10.2",
+          "quote": "The holder of a broker's license may, during the term of that license, request inactivation of the broker's license and upon filing the appropriate application and payment of the proper fee, be issued a salesperson's license."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-LIC-006": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A licensee who qualified by passing both exams is exempt from continuing education at the first renewal, if renewed by June 30.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-8",
+          "edition": "174 CSR 1, section 8, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-8.5.a",
+          "quote": "A licensee who qualified for licensure by passing both the national and state licensing examinations is exempt from the continuing education requirement for their first renewal if the licensee renews on or before June 30 of that fiscal year"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-LIC-007": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The auctioneer exemption covers bankruptcy receivers and trustees and fiduciaries under a deed of trust or will.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-5(c)(9)",
+          "quote": "only when the person so licensed is retained to conduct an auction by: (A) A receiver or trustee in bankruptcy; (B) A fiduciary acting under the authority of a deed of trust or will; or"
+        },
+        {
+          "claim": "It also covers a fiduciary of a decedent's estate.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-5(c)(9)(C)",
+          "quote": "(C) A fiduciary of a decedent’s estate."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-LIC-008": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Managing real estate for compensation is a broker's act.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/hb5632%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as amended by HB 5632 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-4, \"Broker\"",
+          "quote": "Lists, sells, purchases, exchanges, options, rents, manages, leases, or auctions any interest in real estate"
+        },
+        {
+          "claim": "A manager for one owner only is exempt.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-5(c)(8)",
+          "quote": "Any person employed exclusively to act as the management or rental agent for the real estate of one person or entity."
+        },
+        {
+          "claim": "An owner is exempt.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-5(c)(1)",
+          "quote": "Any person acting on his or her own behalf as owner or lessor of real estate."
+        },
+        {
+          "claim": "A receiver is exempt.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-5(c)(5)",
+          "quote": "Any person acting as a receiver, trustee, administrator, executor, guardian, conservator, or under the order of any court"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-LIC-009": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Clerical staff may book rentals of up to 30 consecutive days.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-5(c)(10)(B)",
+          "quote": "Accept and process rental reservations or bookings for a period not to exceed 30 consecutive days in a manner and procedure predetermined by the broker"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-LIC-010": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A nonresident with a home-state office need not keep one in West Virginia.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2025_SESSIONS/RS/bills/sb747%20enr.htm",
+          "edition": "W. Va. Code 30-40-17, as amended by SB 747 (2025), effective July 10, 2025",
+          "locator": "§30-40-17(a)(1)",
+          "quote": "That a nonresident broker who maintains a definite place of business in his or her jurisdiction of residence may not be required to maintain an office in this state"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-LIC-011": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The certification must be obtained within 60 days before applying.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-7",
+          "edition": "174 CSR 1, section 7, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-7.3",
+          "quote": "shall be evidenced by a certification of licensure obtained from the regulatory body of each state of licensure within 60 days prior to submitting an application for a license in West Virginia"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-LIC-012": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The replacement license is free in the same term.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-19(e)",
+          "quote": "That the commission shall issue a replacement license for any licensee so affected to a new broker, without charge, if a proper application is submitted to the commission during the same license term"
+        },
+        {
+          "claim": "Revoking the broker's license suspends the affiliated salesperson's license, so she needs a replacement.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-19(e)",
+          "quote": "The revocation of a broker’s license shall automatically suspend the license of every associate broker and salesperson affiliated with the broker"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-LIC-013": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The yearly broker renewal fee is $150.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-2-2",
+          "edition": "174 CSR 2, section 2, effective April 10, 2024, as read 2026-12-22",
+          "locator": "174 CSR 2-2.4.a",
+          "quote": "broker / associate broker fee: $150.00"
+        },
+        {
+          "claim": "The yearly branch office renewal fee is $150.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-2-2",
+          "edition": "174 CSR 2, section 2, effective April 10, 2024, as read 2026-12-22",
+          "locator": "174 CSR 2-2.4.c",
+          "quote": "branch office fee: $150.00"
+        },
+        {
+          "claim": "A paper renewal carries a separate processing fee.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-2-2",
+          "edition": "174 CSR 2, section 2, effective April 10, 2024, as read 2026-12-22",
+          "locator": "174 CSR 2-2.16.b",
+          "quote": "the licensee shall pay a $35.00 processing fee in addition to all other renewal fees"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "150+150",
+          "result": "300",
+          "unit": "$",
+          "target": "answer"
+        }
+      ]
+    },
+    "REBRWV-LIC-014": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A nonresident appoints the executive director as agent for service.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-15(b)(5)",
+          "quote": "For non-resident applicants, submit an irrevocable written designation that appoints the executive director of the commission to act as the non-resident licensee’s agent, upon whom all judicial and other process or legal notices directed to the licensee may be served"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRA-001": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "All parties must get written notice before a broker pays a co-broker.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-10",
+          "edition": "174 CSR 1, section 10, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-10.5",
+          "quote": "A broker shall provide written notice to all parties prior to paying a portion of his or her compensation to a broker representing another party to the transaction."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRA-002": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Social media ads must give the required information within two clicks.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-17",
+          "edition": "174 CSR 1, section 17, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-17.4",
+          "quote": "This information must be accessible with no more than two mouse clicks when advertising on social media."
+        },
+        {
+          "claim": "The two-click limit covers the information required in advertising.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-17",
+          "edition": "174 CSR 1, section 17, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-17.4",
+          "quote": "The information required in section 17.1 and 17.2 of this rule must appear on the home page or the screen that is first seen by the viewer."
+        },
+        {
+          "claim": "That information includes a licensed office address.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-17",
+          "edition": "174 CSR 1, section 17, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-17.1",
+          "quote": "the company name, the name of the responsible broker and the term \"Broker,\" the physical address of a licensed office location, and a phone number"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRA-003": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A nominal closing gift needs no broker approval.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-18",
+          "edition": "174 CSR 1, section 18, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-18.6.a",
+          "quote": "Providing a closing gift of nominal value to a party to the transaction, which may be done without the approval of the licensee's responsible broker"
+        },
+        {
+          "claim": "Rebates, inducements and discounts need the broker's written permission.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-18",
+          "edition": "174 CSR 1, section 18, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-18.1.c",
+          "quote": "Offers the rebates, inducements, or other discounts only with written permission, under direct supervision, and in the name of the responsible broker."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRA-004": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Prize records are kept five years.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-18",
+          "edition": "174 CSR 1, section 18, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-18.4",
+          "quote": "The responsible broker will maintain these records of the offering for five (5) years."
+        },
+        {
+          "claim": "The records include who received each prize.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-18",
+          "edition": "174 CSR 1, section 18, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-18.4.b",
+          "quote": "The name and address of each person who received a prize, certificate, gift, or lot"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRA-005": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The fair market value must be disclosed in writing.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-18",
+          "edition": "174 CSR 1, section 18, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-18.1.b",
+          "quote": "the fair market value of any rebate, inducement or other discount offered"
+        },
+        {
+          "claim": "The terms must be disclosed in writing.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-18",
+          "edition": "174 CSR 1, section 18, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-18.1.a",
+          "quote": "Discloses to the client or customer, in a clear and conspicuous manner and in writing, the terms of any rebate, inducement or other discount offered"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRA-006": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A licensee-owner has an unlicensed person's rights.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-17",
+          "edition": "174 CSR 1, section 17, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-17.5",
+          "quote": "A licensee who is the owner of the property has all the rights of an unlicensed person with regard to that property."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRA-007": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A team ad must name at least one licensed member.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-17",
+          "edition": "174 CSR 1, section 17, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-17.1.a",
+          "quote": "The name of at least one associate broker or salesperson who is a team member"
+        },
+        {
+          "claim": "A team ad need not name every member.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-17",
+          "edition": "174 CSR 1, section 17, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-17.1",
+          "quote": "An advertisement for specific property or service by a team is not required to include the name of each team member"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRA-008": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "No post-expiration fee is allowed once the person signs with a different broker.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-26(c)",
+          "quote": "No provision may be inserted in any contract for representation that would obligate the person signing the contract to pay a fee, commission, or other valuable consideration to the broker, after the contract’s expiration date, if the person subsequently enters into a contract for representation with a different broker."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRA-009": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Changing another licensee's fee needs that licensee's prior written consent.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-19(a)(38)",
+          "quote": "Induces any person to alter, modify, or change another licensee’s fee or commission for brokerage services, without that licensee’s prior written consent"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRA-010": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Business cards need the licensee name, company name and contact information.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-17",
+          "edition": "174 CSR 1, section 17, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-17.3",
+          "quote": "Advertising which is not for a specific property or service must include the licensee name, company name, and contact information."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-PRA-011": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A salesperson may designate an entity to receive compensation.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/hb5632%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as amended by HB 5632 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-4, \"Salesperson\"",
+          "quote": "a salesperson may designate an entity to receive any compensation payable to the salesperson, including, but not limited to, a limited liability corporation or an S-corporation"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGY-001": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Licensee and client sign when the agency is created.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-16",
+          "edition": "174 CSR 1, section 16, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-16.1",
+          "quote": "A notice of agency relationship and consent form shall be signed by the licensee and the client at the time the agency relationship is created."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGY-002": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "With designated agents, the broker is a disclosed dual agent.",
+          "url": "https://rec.wv.gov/media/31/download?inline",
+          "edition": "West Virginia Real Estate Commission, A Guide to Agency Relationships, revised October 24, 2024",
+          "locator": "Dual Agency, item b",
+          "quote": "designated by the Broker, one to represent only the interests of the Seller and one to represent only the interests of the Buyer. The broker is a disclosed dual agent."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGY-003": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Every team member is listed on or attached to the form.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-16",
+          "edition": "174 CSR 1, section 16, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-16.1",
+          "quote": "All members of a team must be listed on or attached to any Notice of Agency Relationship form signed by a team member."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-AGY-004": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Every party signs the agency form before negotiations start.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-16",
+          "edition": "174 CSR 1, section 16, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-16.1",
+          "quote": "Prior to the initiation of negotiations, each licensee's agency form shall be signed by all parties."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-FHA-001": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The election must be made within 20 days after service.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/sb300%20sub1%20enr.htm",
+          "edition": "W. Va. Code, chapter 16B, article 18, as enacted by SB 300 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§16B-18-13(a)",
+          "quote": "not later than 20 days after the receipt by the electing person of service"
+        },
+        {
+          "claim": "A party may elect a civil action instead of a Commission hearing.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/sb300%20sub1%20enr.htm",
+          "edition": "W. Va. Code, chapter 16B, article 18, as enacted by SB 300 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§16B-18-13(a)",
+          "quote": "may elect to have the claims asserted in that charge decided in a civil action"
+        },
+        {
+          "claim": "The civil action chosen by election is brought in circuit court.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/sb300%20sub1%20enr.htm",
+          "edition": "W. Va. Code, chapter 16B, article 18, as enacted by SB 300 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§16B-18-13(o)(1)",
+          "quote": "a civil action on behalf of the aggrieved person in the appropriate circuit court seeking relief under this subsection"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-FHA-002": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The rooming house exemption covers up to four rented rooms.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/sb300%20sub1%20enr.htm",
+          "edition": "W. Va. Code, chapter 16B, article 18, as enacted by SB 300 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§16B-18-4(a)",
+          "quote": "the rental of a room or rooms in a rooming house occupied by the owner as a place of residence and containing no more than four rented rooms or rooms to be rented"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-FHA-003": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The limit is $10,000 with no prior violation.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/sb300%20sub1%20enr.htm",
+          "edition": "W. Va. Code, chapter 16B, article 18, as enacted by SB 300 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§16B-18-13(g)(3)",
+          "quote": "exceeding $10,000 if the respondent has not been adjudged to have committed any prior discriminatory housing practice"
+        },
+        {
+          "claim": "One prior violation raises it to $25,000.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/sb300%20sub1%20enr.htm",
+          "edition": "W. Va. Code, chapter 16B, article 18, as enacted by SB 300 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§16B-18-13(g)(3)",
+          "quote": "in an amount not exceeding $25,000 if the respondent has been adjudged to have committed one other discriminatory housing practice"
+        },
+        {
+          "claim": "Two or more prior violations raise it to $50,000.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/sb300%20sub1%20enr.htm",
+          "edition": "W. Va. Code, chapter 16B, article 18, as enacted by SB 300 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§16B-18-13(g)(3)",
+          "quote": "exceeding $50,000 if the respondent has been adjudged to have committed two or more discriminatory housing practices"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-FHA-004": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The exemption applies solely to familial status.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/sb300%20sub1%20enr.htm",
+          "edition": "W. Va. Code, chapter 16B, article 18, as enacted by SB 300 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§16B-18-4(a)",
+          "quote": "Solely for the purposes of familial status, nothing in section five shall apply to"
+        },
+        {
+          "claim": "It covers owner-occupied buildings of up to four units.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/sb300%20sub1%20enr.htm",
+          "edition": "W. Va. Code, chapter 16B, article 18, as enacted by SB 300 (2024), unchanged in the Code read 2026-12-22",
+          "locator": "§16B-18-4(a)(2)",
+          "quote": "Rooms or units in dwellings containing living quarters occupied or intended to be occupied by no more than four families living independently of each other, if the owner actually maintains and occupies one of such living quarters as his residence"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-001": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The salesperson delivers trust funds by the next business day.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-15",
+          "edition": "174 CSR 1, section 15, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-15.2",
+          "quote": "shall immediately or by the next business day following receipt pay over or deliver the trust funds to the responsible broker"
+        },
+        {
+          "claim": "The broker deposits them by the next business day after receipt.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-15",
+          "edition": "174 CSR 1, section 15, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-15.3",
+          "quote": "every broker who receives any trust funds shall immediately or by the next business day following receipt deposit the trust funds in the broker's trust account"
+        },
+        {
+          "claim": "The next-business-day deposit rule yields only to a different term in the purchase agreement.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-15",
+          "edition": "174 CSR 1, section 15, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-15.3",
+          "quote": "Unless otherwise directed or allowed in the signed purchase agreement, every broker who receives any trust funds"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-002": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Trust account changes are reported within 10 days.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-18(k)",
+          "quote": "The broker shall notify the commission, within 10 days of the establishment of or any change to a trust fund account."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-003": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Only one other licensed member or officer may disburse.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-18(g)",
+          "quote": "That only one other member or officer of a corporation, association, or partnership, who is licensed under the provisions of this article, may be authorized to disburse funds from the account"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-004": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The insurance rule may be met with multiple accounts or a cash sweep account.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-15",
+          "edition": "174 CSR 1, section 15, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-15.5",
+          "quote": "may be complied with either through the use of multiple trust accounts at various financial institutions or the use of a cash sweep account"
+        },
+        {
+          "claim": "Excess funds are trust funds above the insured amount.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-15",
+          "edition": "174 CSR 1, section 15, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-15.5",
+          "quote": "For brokers with excess funds, which means trust account funds in excess of the amount that is insured against loss by the broker's financial institution"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-005": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A broker may keep up to $100 of her own in the account.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-18(f)",
+          "quote": "prevents the broker from depositing a maximum of $100 of his or her own money in the trust fund account to maintain a minimum balance in the account"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-006": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Interest may not benefit the broker or any licensee.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-15",
+          "edition": "174 CSR 1, section 15, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-15.4.b",
+          "quote": "No interest, privilege, or other compensation received or obtained by virtue of establishing or maintaining any interest-bearing trust account shall benefit the broker or any other licensee."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-007": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The bank must report checks returned for insufficient funds.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/hb3203%20enr.htm",
+          "edition": "W. Va. Code, chapter 30, article 40, as enacted by HB 3203 (2023), unchanged in the Code read 2026-12-22",
+          "locator": "§30-40-18(i)(7)",
+          "quote": "Certification that the financial institution will notify the Real Estate Commission if any checks drawn against the account are returned for insufficient funds"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-008": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The title must include the words Trust Fund Account.",
+          "url": "https://rec.wv.gov/media/32/download?inline",
+          "edition": "West Virginia Real Estate Commission, Trust Fund Account Statement and Consent to Examine, as posted 2026-12-22",
+          "locator": "Exact Title of the Account",
+          "quote": "The words “Trust Fund Account” must be included in the title of the account"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-009": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "An appointed branch manager needs two years of experience.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-14",
+          "edition": "174 CSR 1, section 14, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-14.2",
+          "quote": "the licensee must be an active licensee and have at least two (2) years actual experience"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-010": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "Sign lettering is at least 1 inch high.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-13",
+          "edition": "174 CSR 1, section 13, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-13.1",
+          "quote": "Every sign shall prominently display the name of the broker, the term \"Broker\" and the company name, with all lettering not less than 1 inch in height."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-011": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A subdivision shelter without closings or permanent staff is not a branch office.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-14",
+          "edition": "174 CSR 1, section 14, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-14.1",
+          "quote": "A temporary shelter in a subdivision being sold by the broker, for the convenience and protection of licensees, clients and customers and at which transactions are not closed and licensees are not permanently assigned, is not considered to be a branch office."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-012": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A non-broker licensee may close out the business for up to six months.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-11",
+          "edition": "174 CSR 1, section 11, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-11.1.a",
+          "quote": "for a temporary period not to exceed six (6) months from the date of Commission approval of a non-broker licensee to serve in that capacity"
+        },
+        {
+          "claim": "The salesperson may be allowed to complete the sole proprietor broker's existing business.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-11",
+          "edition": "174 CSR 1, section 11, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-11.1.a",
+          "quote": "permit an associate broker or a designated salesperson licensed with the sole proprietor broker to complete and close the then existing business of that broker"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-013": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The governing body must name a successor in a new resolution.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-11",
+          "edition": "174 CSR 1, section 11, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-11.1.b",
+          "quote": "the governing body of the business organization must execute a new subordination resolution which names a successor broker for the business organization"
+        },
+        {
+          "claim": "It must be sworn to and notarized before any real estate business.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-11",
+          "edition": "174 CSR 1, section 11, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-11.1.b",
+          "quote": "be sworn to and notarized prior to the transaction of any real estate business"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-014": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "New licensees must be given information on the License Act.",
+          "url": "https://rec.wv.gov/media/157/download?inline",
+          "edition": "174 CSR 1, section 21, effective June 4, 2026",
+          "locator": "174 CSR 1-21.1.i",
+          "quote": "Failing to provide new salespersons or associate brokers with information regarding the requirements of the WV Real Estate License Act"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-015": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The broker confirms supervised licensees' continuing education before renewal.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-8",
+          "edition": "174 CSR 1, section 8, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-8.4",
+          "quote": "It is the responsibility of the broker to confirm that all licensees under his or her supervision comply with this requirement prior to the submission of their license renewal application."
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-016": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The broker returns the certificate to the Commission at once.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-9",
+          "edition": "174 CSR 1, section 9, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-9.3",
+          "quote": "Upon the separation of a licensee from the current responsible broker, the responsible broker shall immediately return the license certificate to the Commission for appropriate action"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-017": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "The new broker's sworn statement is required.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-9",
+          "edition": "174 CSR 1, section 9, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-9.5",
+          "quote": "the application shall include a sworn statement by the new responsible broker confirming the transfer"
+        }
+      ],
+      "calculations": []
+    },
+    "REBRWV-MGT-018": {
+      "author": "builder-realestatebroker-wv",
+      "citations": [
+        {
+          "claim": "A name change is reported within 30 days.",
+          "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-174-1-12",
+          "edition": "174 CSR 1, section 12, effective May 5, 2025, as read 2026-12-22",
+          "locator": "174 CSR 1-12.3",
+          "quote": "Each broker shall notify the Commission in writing of any change in the name of the broker's business organization name or trade name within thirty (30) days of such change."
+        }
+      ],
+      "calculations": []
+    }
+  }
+}

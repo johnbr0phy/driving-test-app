@@ -1,0 +1,76 @@
+{
+  "code": "WV",
+  "name": "West Virginia",
+  "examLabel": "West Virginia Broker",
+  "fullName": "West Virginia real estate broker exam",
+  "total": 140,
+  "general": 80,
+  "passPct": 75,
+  "blueprint": {
+    "rebProperty": 10,
+    "rebTitle": 8,
+    "rebValue": 10,
+    "rebAgency": 15,
+    "rebPractice": 12,
+    "rebEnvironment": 9,
+    "rebFinance": 8,
+    "rebMath": 8,
+    "rebWVCommission": 9,
+    "rebWVLicense": 14,
+    "rebWVPractice": 11,
+    "rebWVAgency": 4,
+    "rebWVFairHousing": 4,
+    "rebWVManagement": 18
+  },
+  "vendor": "Pearson VUE",
+  "sourceLine": "Source-checked practice on the Pearson VUE national and West Virginia broker outlines (handbook Feb 2026) and current West Virginia law. Not affiliated with the West Virginia Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+  "passLine": "The real exam needs a scaled score of 75 on each part. If you fail one part you retake only that one, within 90 days of passing the other.",
+  "trainingCovers": "West Virginia law and national broker topics",
+  "setNames": {
+    "1": "West Virginia License Law & Management",
+    "2": "Property, Title, Value & Math",
+    "3": "West Virginia Practice, Agency & Contracts",
+    "4": "Practice, Disclosures & Finance"
+  },
+  "setCategories": {
+    "1": [
+      "rebWVCommission",
+      "rebWVLicense",
+      "rebWVManagement"
+    ],
+    "2": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebMath"
+    ],
+    "3": [
+      "rebWVPractice",
+      "rebWVAgency",
+      "rebWVFairHousing",
+      "rebAgency"
+    ],
+    "4": [
+      "rebPractice",
+      "rebEnvironment",
+      "rebFinance"
+    ]
+  },
+  "note": "80 national and 60 state items, the scored counts in the Pearson VUE outlines (national broker effective Apr 1, 2025; West Virginia broker effective Jan 1, 2024; handbook Feb 2026). 38 adapted national items and 102 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. The pass mark is a scaled 75; practice uses 75 percent. Statutes are cited to enrolled acts because the online Code prints the date on each page. Recheck the handbook in 2027.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebWVCommission": "West Virginia: Real Estate Commission",
+    "rebWVLicense": "West Virginia: Licensing",
+    "rebWVPractice": "West Virginia: Practice and Advertising",
+    "rebWVAgency": "West Virginia: Agency Relationships",
+    "rebWVFairHousing": "West Virginia: Fair Housing",
+    "rebWVManagement": "West Virginia: Broker Management"
+  }
+}

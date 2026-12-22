@@ -244,6 +244,13 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    onmaProducts: "Mortgage Products & Loan Insurance",
+    onmaLicensing: "Licensing, Advertising & Records",
+    onmaLaw: "Property, Contract, Privacy & Anti-Money Laundering Law",
+    onmaDisclosure: "Relationships & Disclosure",
+    onmaQualifying: "Qualifying the Borrower",
+    onmaFraud: "Mortgage Fraud",
+    onmaEthics: "Suitability, Ethics & Complaints",
     uscgoilerGeneral: "General Engineering",
     uscgoilerSystems: "Shipboard Systems",
     uscgoilerSteam: "Steam Propulsion",

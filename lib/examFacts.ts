@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  onmortgage: {
+    answer:
+      "The Ontario Mortgage Agent Level 1 exam is the final exam of an FSRA-approved Mortgage Agent Level 1 course, which every new mortgage agent in Ontario must pass before applying for a licence. Each approved provider sets its own exam; the Mortgage Professionals Canada exam has 50 multiple-choice questions and a 60% pass mark.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice (Mortgage Professionals Canada course)" },
+      { label: "Pass mark", value: "60% (Mortgage Professionals Canada course)" },
+      { label: "Who sets it", value: "Each FSRA-approved course provider" },
+      { label: "After passing", value: "Apply for the licence within two years" },
+    ],
+    basedOn: "FSRA's Become a Mortgage Agent Level 1 page, the MBRCC Mortgage Associates Program Competencies and Curriculum and the Mortgage Professionals Canada course page, checked December 2026",
+    source: { name: "FSRA: Become A Mortgage Agent Level 1", url: "https://www.fsrao.ca/licensing/mortgage-agent-level-1/become-mortgage-agent-level-1" },
+  },
   uscgoiler: {
     answer:
       "The QMED Oiler exam is the US Coast Guard exam for the Oiler rating, one of the Qualified Member of the Engine Department ratings on a merchant mariner credential. Table 1 to 46 CFR 12.505(c) lists its subjects in six groups: general engineering, electrical, safety and environmental protection, shipboard equipment and systems, steam propulsion and motor propulsion.",

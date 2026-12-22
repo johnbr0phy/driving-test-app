@@ -82,3 +82,10 @@ Every page below was fetched again on 2026-12-22 with the repo's evidence fetche
 - The deferral left 11 questions to replace, four of them in Suitability, Ethics & Complaints, where only five approved facts had room for a second question. Four facts were added there (F195 to F198), each from an FSRA page already listed above; the fact gate cut all four (brokerage duties, a repeat of the six-year retention, and private-lender Form 2, all off the level 1 agent's work), and they were dropped without replacement because the sheet's counts still hold. Every other category had enough approved facts with room (8 to 26), so nothing was added to them.
 - FSRA's "Become A Mortgage Agent Level 1" page was read again: the approved education program is still required and no replacement is announced.
 - Not taken on the second read: the 10 business day rule for complaints about non-qualified syndicated mortgages (outside the level 1 licence), penalty amounts in Guidance MB0054INT (they change), and anything further from the 2008 FSCO checklist (out of date).
+
+## Third run (2026-12-22)
+
+- Owner check: a search of fsrao.ca on 2026-12-22 returned FSRA's "Become A Mortgage Agent Level 1" page still describing the approved education program and its four providers, with no retirement or replacement. The page itself refused this run's direct read (HTTP 403), so this rests on the search result and on the earlier read the same day.
+- No fact was added or changed. The 11 questions named in DEFERRED.md need replacements in DIS 2, ETH 4, FRD 1, LAW 2, LIC 1 and MTG 1. Approved facts still have room there for DIS 18, ETH 9, FRD 8, LAW 28, LIC 19 and MTG 13 more questions, at two questions a fact.
+- Facts with a role, condition or exception that suit the four ETH replacements: F178, F181, F182, F193, F194.
+- There is no topic plan (`topics.json`) for this exam; the deferral did not ask for one, so none was added.

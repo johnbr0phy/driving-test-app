@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  onmortgage: { description: "200 original questions for Ontario's Mortgage Agent Level 1 course exam: products, FSRA rules, disclosure, qualifying, fraud and ethics." },
   uscgoiler: { description: "Practice for the Coast Guard QMED Oiler exam: pumps, valves, lubrication, steam and diesel plants, generators, firefighting and pollution rules." },
   uscgab: { description: "Practice for the Coast Guard Able Seaman deck exam: Navigation Rules, helm orders, knots, ground tackle, lifeboats and pollution rules." },
   faacfii: { description: "Practice for the FAA Flight Instructor Instrument knowledge test: instructor rules, IFR regulations, instruments, navigation, holding, approaches and weather." },

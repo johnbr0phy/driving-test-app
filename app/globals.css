@@ -11541,6 +11541,20 @@
     --brand-gradient-to: 14 40% 96%;
   }
 
+  /* Ontario Mortgage Agent Level 1 theme (Canada): midnight ink blue */
+  [data-theme="onmortgage"] {
+    --brand: 243 100% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 243 40% 96%;
+    --brand-hover: 243 100% 5%;
+    --brand-dark: 243 100% 5%;
+    --brand-darker: 243 95% 4%;
+    --brand-muted: 243 30% 68%;
+    --brand-border: 243 30% 80%;
+    --brand-border-light: 243 25% 90%;
+    --brand-gradient-to: 233 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11587,6 +11601,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="onmortgage"] {
+    --brand: 243 100% 50%;
+    --brand-hover: 243 100% 42%;
+    --brand-light: 243 40% 13%;
+    --brand-gradient-to: 233 40% 11%;
+    --brand-border-light: 243 25% 24%;
+    --brand-border: 243 30% 34%;
+    --brand-muted: 243 30% 45%;
+    --brand-dark: 243 100% 72%;
+    --brand-darker: 243 95% 78%;
   }
 
   .dark [data-theme="uscgoiler"] {

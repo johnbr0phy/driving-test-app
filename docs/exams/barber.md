@@ -9,3 +9,21 @@
 ## Florida written practice
 
 `barber-fl` uses the existing state picker, `BARBER_FL`, block 35700 and prefix `BARBERFL-`. The 100 questions follow the [Florida outline](../barber-state-sources/fl.md), with four training sets, three short tests and a full practice form. The full barber licence has a different examination from the restricted licence. This practice covers the full barber examination. Rebuild with `python3 -I tools/statefamily/build.py barber`.
+
+## Pennsylvania theory exam
+
+- `barber-pa` (`/barber/pa/dashboard`, landing `/barber-practice-test/pennsylvania`): state `BARBER_PA`, block 12302850, prefix `BARBERPA-`. The practice exam has the 110 scored questions of the [Pearson VUE handbook and outline](../barber-state-sources/pa.md) (May 2026): Pennsylvania law 10, safety 28, hair and scalp 8, shaving 8, cutting and styling 28, chemical services 22, skin care 6. The outline gives ranges, and each count falls inside its range. The real exam also has unscored questions and allows 2 hours 15 minutes. Its scaled score of 75 is not a raw percentage, so practice shows raw scores (`passPct: null`). Its categories are `paBar*`, named in the row's `categoryLabels`. 25 questions map to the national bank and 85 were written for this form.
+
+## Ohio Barber Theory exam
+
+- `barber-oh` (`/barber/oh/dashboard`, landing `/barber-practice-test/ohio`): state `BARBER_OH`, block 17446850, prefix `BARBEROH-`. The Ohio State Cosmetology and Barber Board gives 100 multiple choice questions in 90 minutes, and its packet names no vendor. The practice exam follows the shares of the board's [Barber Theory packet](../barber-state-sources/oh.md) (9/2025 revision): infection control 25, anatomy 10, hair care 30, chemistry 5, tools 15, skin care 5, rules 10. The packet publishes no pass mark, so practice shows raw scores (`passPct: null`). Its categories are `ohBar*`, named in the row's `categoryLabels`. 20 questions map to the national bank and 80 were written for this form, 27 of the 100 on Ohio Revised Code Chapter 4709 or Ohio Administrative Code 4713.
+
+## Michigan theory exam
+
+- `barber-mi` (`/barber/mi/dashboard`, landing `/barber-practice-test/michigan`): state `BARBER_MI`, block 18719600, prefix `BARBERMI-`, pass at 56 of 85 (`passPct: 65`, which rounds up to 56). Uses the PSI national outline of the [PSI Michigan Barber Test Taker Guide](../barber-state-sources/mi.md) (V1.0, effective May 20, 2026): 85 scored plus 10 unscored questions in 120 minutes, no state law section, the same scored topic counts as `barber-ca`. 47 questions map to the national bank and 38 were written for this form. The Board's rules work group meets on January 11, 2027: check its page after that date.
+
+## Virginia written exam
+
+- `barber-va` (`/barber/va/dashboard`, landing `/barber-practice-test/virginia`): state `BARBER_VA`, block 18460150, prefix `BARBERVA-`. Prov gives the NIC theory exam plus Virginia state law: 70 questions, 10 of them unscored, in 90 minutes. The practice exam has the 60 scored questions of the [Prov bulletin](../barber-state-sources/va.md) (revised December 21, 2026): state law 10, scientific concepts 20, tools 5, hair care 15, facial hair and skin care 10. The bulletin gives a passing score of 75 without a scale, so practice shows raw scores (`passPct: null`). Its categories are `vaBar*`, named in the row's `categoryLabels`. 7 questions map to the national bank and 53 were written for this form, 10 of them on 18VAC41-20.
+
+All four offer four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/barber/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py barber`. Sources checked for national questions that these forms reuse are in `tools/barber/sources.md`.

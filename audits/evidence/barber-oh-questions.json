@@ -1,0 +1,3180 @@
+{
+  "bank": "data/barber-oh-questions.json",
+  "sources": "tools/barber/states/barber-oh/sources.md",
+  "items": {
+    "BARBEROH-BLE": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio's rule calls for one part bleach to nine parts cool or cold water.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+          "edition": "Ohio Administrative Code rule 4713-1-01, effective January 2, 2025, page read 2026-12-22",
+          "locator": "Paragraph (E)(1)",
+          "quote": "sodium hypochlorite (bleach) solution with a concentration of at minimum 5.25 per cent sodium hypochlorite mixed in a solution of one part bleach to nine parts cool or cold water"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "acc3b20360167c2b6ce6cce93dd19cb462c1b0c901e61fc434c88a0f492e5ff4",
+        "reviewer": "reader-barber-oh",
+        "reason": "Rule 4713-1-01(E)(1) and (E)(2) both state one part bleach to nine parts cool or cold water for bleach of at least 5.25 percent. No other ratio appears, so 1:4, 1:19 and 1:49 are out.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01": "0cb9dbf67e511fc030af010304471c61e5c55f408e1de144d865463c58d4b76b"
+      }
+    },
+    "BARBEROH-BLT": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "With a bleach solution, Ohio's contact time is at least 10 minutes.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+          "edition": "Ohio Administrative Code rule 4713-1-01, effective January 2, 2025, page read 2026-12-22",
+          "locator": "Paragraph (E)(1)",
+          "quote": "If using a bleach solution, the contact time shall be at least ten minutes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c40c3036885de1f5b1eba4351e9d3a5781ace76e2dde83af7e1c34038a900460",
+        "reviewer": "reader-barber-oh",
+        "reason": "(E)(1) sets at least ten minutes of contact for a bleach solution, and 4713-15-03(A)(5) repeats it. 2:00 plus 10 minutes is 2:10. 2:05 is too short; 2:15 and 2:30 meet the time but are not the earliest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01": "0cb9dbf67e511fc030af010304471c61e5c55f408e1de144d865463c58d4b76b"
+      }
+    },
+    "BARBEROH-STA": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio requires stations and chairs to be cleaned and disinfected at least once daily.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
+          "locator": "Paragraph (A)(3)",
+          "quote": "All service stations and chairs shall be cleaned and disinfected with an appropriate disinfectant at least once daily."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d511564a219d26189c03eba438e101a981e6a027df82ecec1c8192c4bb8b2aa0",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-15-03(A)(3) requires service stations and chairs to be cleaned and disinfected at least once daily. (A)(2) only asks that they be clean before a service, so after every patron is not the disinfecting minimum, and twice daily or weekly is not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+      }
+    },
+    "BARBEROH-FRE": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio has towels washed in a washing machine with laundry detergent.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11",
+          "edition": "Ohio Administrative Code rule 4713-15-11, effective January 1, 2026, page read 2026-12-22",
+          "locator": "Rule text",
+          "quote": "All cloth towels, robes, and similar items, except for those exposed to blood or body fluids as described in paragraph (D)(2) of rule 4713-15-03 of the Administrative Code, shall be laundered in a washing machine with laundry detergent used according to manufacturer's directions."
+        },
+        {
+          "claim": "They must be dried before they are used.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11",
+          "edition": "Ohio Administrative Code rule 4713-15-11, effective January 1, 2026, page read 2026-12-22",
+          "locator": "Rule text",
+          "quote": "Laundered items shall be dried prior to use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "986129cf94515729c274d823fb2cf3a0329a85eb7291b180ee90c012d68493a4",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-15-11 asks for a washing machine, laundry detergent used as directed, and drying before use. It has no water temperature, bleach or separate-load rule. The blood exception is excluded by the stem.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11": "14d398512912dafae6a3f09b212390b2df48d84949e622b1c3dcd64dc37e6b96"
+      }
+    },
+    "BARBEROH-BRI": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio treats natural-bristle brushes as porous, so they are discarded after each use.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
+          "locator": "Paragraph (B)",
+          "quote": "Porous implements, including all types of brushes with natural bristles, shall be discarded after each use"
+        },
+        {
+          "claim": "They may not be cleaned or disinfected for reuse.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
+          "locator": "Paragraph (B)",
+          "quote": "shall not be cleaned or disinfected for reuse"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c237a436b2a61deea74fee8e49043b1e5293a41437801a72a38bb6d117b19ab1",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-15-03(B) names natural-bristle brushes as porous, to be discarded after each use and not cleaned or disinfected for reuse. That rules out soaking, washing and keeping it for the same patron.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+      }
+    },
+    "BARBEROH-STR": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "In Ohio a straight razor stropped on a porous strop must be cleaned and disinfected before it is used on a patron.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
+          "locator": "Paragraph (F)",
+          "quote": "Any straight razor that has been stropped using a porous strop must be cleaned and disinfected in accordance with paragraph (A)(1) of this rule prior to use on a patron."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "071cac29705c7a52c64bcdafa7185e161e986599945d4235de86eff12e4c1406",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-15-03(F) says a razor stropped on a porous strop must be cleaned and disinfected under (A)(1) before use, and (A)(1) puts cleaning before disinfecting. Both steps must follow stropping, so every order with cleaning or disinfecting before the strop fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+      }
+    },
+    "BARBEROH-TOW": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio requires an item used to clean up blood to be discarded in double bags or a biohazard container.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
+          "locator": "Paragraph (D)(2)",
+          "quote": "Any towel, cloth, or other item used to clean a spill of blood or bodily fluids shall be discarded by placing in double bags, or in a biohazard container."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8015843f17a97184b459f1b878dcddfb382bbee3959c6d653669011b0da8f566",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-15-03(D)(2) has any towel used on a blood spill discarded in double bags or a biohazard container, and the laundering rule excepts such towels. Washing, bleaching and the ordinary trash are therefore not allowed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+      }
+    },
+    "BARBEROH-MOP": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio's rule has mops used on a blood spill immersed in a bleach solution.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
+          "locator": "Paragraph (D)(4)",
+          "quote": "Any mops, brushes, buckets, or similar items used to clean the spill area shall be disinfected by immersing in a bleach solution mixed and used in accordance with rule 4713-1-01 of the Administrative Code."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1725981699ef20f9def5527c86b88e2875bed2c2539aaeb517118ea9b3e2f5b8",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-15-03(D)(4) names one method for mops used on a blood spill: immersion in a bleach solution mixed under 4713-1-01. The question asks which product that paragraph names, so quats, phenolics and alcohol do not fit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+      }
+    },
+    "BARBEROH-STY": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio allows styptics only in liquid or powder form.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-07",
+          "edition": "Ohio Administrative Code rule 4713-15-07, effective February 16, 2018, page read 2026-12-22",
+          "locator": "Rule text",
+          "quote": "Styptics to arrest bleeding shall be used only in liquid or powder form"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "43b607557ad62b0e9c074b43af36d34df0735565a692ef21752d344e00175af0",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-15-07 limits styptics to liquid or powder form. Board rules bind barbers under 4713-8-08(B)(2). With powder given, liquid is the only other form; pencil, gel and paste are outside the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-07": "ebf44898e50f62fe98db70045072c5094d76b3baf4fed41956c8f3f1646ad56e"
+      }
+    },
+    "BARBEROH-CAP": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "In Ohio a cape may touch a patron only if it has not been used on another patron since it was laundered.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-05",
+          "edition": "Ohio Administrative Code rule 4713-15-05, effective January 1, 2026, page read 2026-12-22",
+          "locator": "Rule text",
+          "quote": "A cape may come in direct contact with a patron only if it has not been used on another patron prior to being properly laundered"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "47c10044145c623565e76a1e1e6f149d9d607f29ff2c49a54a543e2ea8378e65",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-15-05 lets a cape touch a patron only if it has not been used on another patron since proper laundering. Disinfecting is not laundering, no dry-cut exception exists, and 'never' contradicts the permission.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-05": "f234ddcb785490371578a2d4e1a0768cc8e9cd656c71745e830482a1942495cc"
+      }
+    },
+    "BARBEROH-TAL": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio lets powder be applied with a single-use item, a clean towel or a synthetic brush.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-09",
+          "edition": "Ohio Administrative Code rule 4713-15-09, effective February 12, 2024, page read 2026-12-22",
+          "locator": "Paragraph (A)",
+          "quote": "shall be applied with a single-use disposable item, a clean towel, or synthetic brush"
+        },
+        {
+          "claim": "A brush with natural bristles must be thrown away after each use.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
+          "locator": "Paragraph (B)",
+          "quote": "Porous implements, including all types of brushes with natural bristles, shall be discarded after each use"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7a4ece539eb6d29761c16454af9e24b204842dcb2d593e3bbe0bed35d5dfdc28",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-15-09(A) lists a single-use disposable item, a clean towel or a synthetic brush. A cleaned towel is the reusable one offered. 4713-15-03(B) bars reuse of the natural-bristle duster, and puffs and sponges are not listed reusable applicators.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-09": "a764a9ec63f515f70c3db1a0909909715598ca112ab4cd9b61d1c8c421872255",
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+      }
+    },
+    "BARBEROH-FLO": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio requires nonabsorbent floor covering for at least a three foot radius from the center of the chair.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10",
+          "edition": "Ohio Administrative Code rule 4713-15-10, effective May 30, 2022, page read 2026-12-22",
+          "locator": "Rule text",
+          "quote": "Floor covering shall be totally nonabsorbent and shall extend at least in a three foot radius from the center of any styling or shampoo service chair"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7c2f58338cff94d15c351e3eb92d924fd27a7849a32e0fe9939358cff5f3f0a2",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-15-10 sets at least a three foot radius from the center of any styling chair. 2 feet falls short, and 4 or 5 feet is more than the rule demands.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10": "ddb1b7025f491ad4aef055a299db90a7521d60afdbdfcb2ca1c4e34e073cbda5"
+      }
+    },
+    "BARBEROH-BOI": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Autoclaves normally run at 121 °C, or in some cases 132 °C.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.2, Autoclaves",
+          "quote": "Standard operating temperatures for autoclaves are 121 °C or, in some cases, 132 °C"
+        },
+        {
+          "claim": "Some endospores survive boiling.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.2, Boiling",
+          "quote": "some endospores are able to survive up to 20 hours of boiling"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bd656213dbe1c0d194e73c43abc29f00c544d67189b0b627a22cb641c8449588",
+        "reviewer": "reader-barber-oh",
+        "reason": "The section gives 121 C, or in some cases 132 C, as the standard autoclave temperature. It says endospores can survive long boiling, so 100 C is not it; 71 C is pasteurizing range and 171 C is dry-heat range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms": "2f90790169b421d846e004734a02de64872540c09dbdd61bbb72765c70c3321b"
+      }
+    },
+    "BARBEROH-TBC": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "For items that contact blood, Ohio requires a product registered as effective against Mycobacterium tuberculosis, HIV-1 and hepatitis B virus.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+          "edition": "Ohio Administrative Code rule 4713-1-01, effective January 2, 2025, page read 2026-12-22",
+          "locator": "Paragraph (E)(2)",
+          "quote": "that is also registered as effective against mycobacterium tuberculosis, human HIV-1, and hepatitis B virus on non-porous surfaces"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "162a8bc13d9c7a62d47bf7507d1d599385af09df2f462361d40a0f3f34dca136",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-1-01(E)(2) requires the hospital-level product for blood contact to be registered against Mycobacterium tuberculosis, HIV-1 and hepatitis B virus. It is the only bacterium in that list; staph, tetanus and strep are not named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01": "0cb9dbf67e511fc030af010304471c61e5c55f408e1de144d865463c58d4b76b"
+      }
+    },
+    "BARBEROH-WAS": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio requires solid waste to be collected or disposed of at least once each week.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-11-03",
+          "edition": "Ohio Administrative Code rule 4713-11-03, effective February 21, 2019, page read 2026-12-22",
+          "locator": "Paragraph (E)",
+          "quote": "Solid wastes shall be collected or disposed of at least once each week."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "03c1a7a72ad5ab0250214f68f40639a7aeb1ff25500494719889845e6b6cc1cd",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-11-03(E), which covers barber shops, requires solid waste to be collected or disposed of at least once each week. One week is the longest allowed gap; two weeks breaks it and shorter gaps are not the limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-11-03": "5292904b5c3db6b6b6e04ebf00a1ae7bf14dc51f9429018008cc7f9f0b93e650"
+      }
+    },
+    "BARBEROH-HEP": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The federal rule makes the vaccine available within 10 working days of initial assignment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(f)(2)(i)",
+          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0bc8026a803c8cb74cc78d1d64c10496b9c983454a0234417f94c1a38da4d09a",
+        "reviewer": "reader-barber-oh",
+        "reason": "1910.1030(f)(2)(i) has the vaccine made available after training and within 10 working days of initial assignment for exposed employees. 30 and 60 days are later than allowed, and the rule does not demand it before the first shift.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BARBEROH-SDS": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Section 4 of a safety data sheet is first-aid measures.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)(iv)",
+          "quote": "(iv) Section 4, First-aid measures"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5071b50f484cb27d40b2dc8cad3db0f12517844bc7444535b0abc0b4f3f132a5",
+        "reviewer": "reader-barber-oh",
+        "reason": "1910.1200(g)(2) lists the sheet sections in order. Section 4 is first-aid measures; 2 is hazard identification, 6 accidental release and 8 exposure controls, so none of the others is first aid.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "BARBEROH-QUA": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Quats act on fungi, protozoans and enveloped viruses, but endospores are unaffected.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Quaternary ammonium salts",
+          "quote": "They are also active against fungi, protozoans, and enveloped viruses, but endospores are unaffected."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "65131fa17a34946f3d9249361c2ea7ba92a5c5e29f4eb54502ca8e249a9bf1cf",
+        "reviewer": "reader-barber-oh",
+        "reason": "Section 13.3 says quats act on fungi, protozoans and enveloped viruses while endospores are unaffected. The three other options are exactly the groups listed as susceptible.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "BARBEROH-STP": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Cocci in a chain-like arrangement are called streptococci.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit II, Classes of bacteria",
+          "quote": "When cocci are in a chain-like arrangement they are called streptococci"
+        },
+        {
+          "claim": "Cocci in clusters are staphylococci, and cocci in pairs are diplococci.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit II, Classes of bacteria",
+          "quote": "when in a group or cluster they are called staphylococci and when in pairs they are called diplococci"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e44648089f27573b9502a96af4163fe31b280a8f73b2f813eb6153a357113a3e",
+        "reviewer": "reader-barber-oh",
+        "reason": "The unit defines chain-like cocci as streptococci, clusters as staphylococci and pairs as diplococci. Spirilla are corkscrew shaped, so they are not round.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBEROH-TIN": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Tinea barbae is similar to barber's itch, but a fungus causes it.",
+          "url": "https://medlineplus.gov/ency/article/000823.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus, Folliculitis, page read 2026-12-22",
+          "locator": "Causes",
+          "quote": "Tinea barbae is similar to barber's itch, but the infection is caused by a fungus."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cbad4efb9bcfb7a6fc6745019b3ac0637faeea5a512c1dcb4592811b843dc267",
+        "reviewer": "reader-barber-oh",
+        "reason": "The Causes section contrasts staph barber's itch with tinea barbae, which it says is caused by a fungus. That excludes bacterium, virus and mite.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/000823.htm": "ffbcc62a90b5637f09a38f2082b682f6a8292f0abd49640c3e6bcfbe3778dc97"
+      }
+    },
+    "BARBEROH-ECP": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The plan is reviewed and updated at least annually.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(c)(1)(iv)",
+          "quote": "The Exposure Control Plan shall be reviewed and updated at least annually"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "38d6dbf050ef6cc38119e45fb1a8c3aadda7538fec87f5a20c68e30bae000912",
+        "reviewer": "reader-barber-oh",
+        "reason": "1910.1030(c)(1)(iv) requires review and update at least annually, and also when tasks change. So yearly is the minimum; six months is stricter than required and two or three years is too long.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BARBEROH-LAB": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "No label is required when the container is only for the immediate use of the employee who makes the transfer.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(f)(8)",
+          "quote": "The employer is not required to label portable containers into which hazardous chemicals are transferred from labeled containers, and which are intended only for the immediate use of the employee who performs the transfer."
+        },
+        {
+          "claim": "Immediate use means within the same work shift.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(c), Immediate use",
+          "quote": "only within the work shift in which it is transferred"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "133df8f8aed796d335d2cf5b429ec37c730b6a0048a3c7337e7999a5f80ad458",
+        "reviewer": "reader-barber-oh",
+        "reason": "(f)(8) drops the label for a portable container meant only for the immediate use of the employee who makes the transfer, and (c) limits that to the same shift. Bottle size, telling co-workers and a nearby data sheet are not grounds in that exemption.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "BARBEROH-ALC": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Alcohol disrupts membranes.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Alcohols",
+          "quote": "by disrupting membranes, which leads to cell lysis"
+        },
+        {
+          "claim": "Alcohol may inactivate enveloped viruses and should not be relied on for nonenveloped viruses.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Alcohols",
+          "quote": "may also be viricidal for enveloped viruses only"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e083c78c8f69edeaec3808164ef194eecd32c2195efa1dfe86542bc64e34c178",
+        "reviewer": "reader-barber-oh",
+        "reason": "Section 13.3 says alcohols disrupt membranes and may be viricidal for enveloped viruses only. Nonenveloped viruses lack that membrane, and DNA or RNA type is not the deciding feature.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "BARBEROH-BIO": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The label is fluorescent orange or orange-red, with lettering in a contrasting color.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(g)(1)(i)(C)",
+          "quote": "These labels shall be fluorescent orange or orange-red or predominantly so, with lettering and symbols in a contrasting color."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "913460c397b4a02eb22107d0bce776b86ee3374380f7335394b1a18d7e244bb9",
+        "reviewer": "reader-barber-oh",
+        "reason": "1910.1030(g)(1)(i)(C) requires fluorescent orange or orange-red with contrasting lettering. A red container may replace a label, but no red and white, yellow and black, or blue and white label is allowed for.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BARBEROH-SCA": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Scabies is diagnosed by looking at the rash and finding burrows in the skin.",
+          "url": "https://medlineplus.gov/scabies.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Scabies, page read 2026-12-22",
+          "locator": "Diagnosis",
+          "quote": "Your health care provider diagnoses scabies by looking at the skin rash and finding burrows in the skin."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "db3449f3a5e4bee75046d49e155f86778fce80a95ee72fefd06b3b53a3d0819c",
+        "reviewer": "reader-barber-oh",
+        "reason": "The Diagnosis passage says scabies is diagnosed by the rash and by finding burrows in the skin. Burrows come from the mite; ringworm, impetigo and psoriasis are not diagnosed by burrows.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/scabies.html": "796ebfd136312f477fd1be34d9853baa43dcab2fe4fb6fd3578a077e29ece207"
+      }
+    },
+    "BARBEROH-N11": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Cranial nerve XI is the spinal accessory nerve.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 13.4, Table 13.3",
+          "quote": "XI Spinal Accessory Motor"
+        },
+        {
+          "claim": "It controls the muscles of the neck, along with cervical spinal nerves.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 13.4, Cranial nerves",
+          "quote": "The spinal accessory nerve is responsible for controlling the muscles of the neck, along with cervical spinal nerves."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "81fd0d05f0c6e4a095097b1021a15f691416fb5903b7429c20843e9564e42112",
+        "reviewer": "reader-barber-oh",
+        "reason": "Table 13.3 lists XI as spinal accessory, motor to head and neck, and the text says it controls the neck muscles with cervical spinal nerves. The tongue is XII, the cheeks are VII and the eyes are III, IV and VI.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system": "ed9fe42538d9facfac8989b09c385aafb43ef8e4374b9dfa1bdb1f7a41d030a5"
+      }
+    },
+    "BARBEROH-N05": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The trigeminal nerve is responsible for cutaneous sensations of the face.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 13.4, Cranial nerves",
+          "quote": "The trigeminal nerve is responsible for cutaneous sensations of the face and controlling the muscles of mastication."
+        },
+        {
+          "claim": "The facial nerve is responsible for the muscles of facial expression.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 13.4, Cranial nerves",
+          "quote": "The facial nerve is responsible for the muscles involved in facial expressions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3b734925008d5c492cd29a4bc81ceb7f3e8b1f8c1839177c2f6cfe254657088d",
+        "reviewer": "reader-barber-oh",
+        "reason": "The text gives the trigeminal nerve cutaneous sensation of the face, and the facial nerve the muscles of expression. The vagus serves the trunk organs and the hypoglossal the tongue, so only the trigeminal carries razor feel.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system": "ed9fe42538d9facfac8989b09c385aafb43ef8e4374b9dfa1bdb1f7a41d030a5"
+      }
+    },
+    "BARBEROH-SCM": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The sternocleidomastoid is the major muscle that laterally flexes and rotates the head.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 11.3, Muscles that move the head",
+          "quote": "The major muscle that laterally flexes and rotates the head is the sternocleidomastoid."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d8a9736c355b7a09128d6ad8da31b8fa42bb63a45097f24701bbd66d13d0b2d",
+        "reviewer": "reader-barber-oh",
+        "reason": "Section 11.3 names the sternocleidomastoid as the major muscle that laterally flexes and rotates the head. The platysma, temporalis and occipitofrontalis act on skin, jaw and scalp.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back": "a91c625c9db14d2b2109469101c114930631255b1e774fb28246c840f96016b1"
+      }
+    },
+    "BARBEROH-MAS": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The masseter elevates the mandible to close the mouth.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 11.3, Muscles of the lower jaw",
+          "quote": "The masseter muscle is the main muscle used for chewing because it elevates the mandible (lower jaw) to close the mouth"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b22cd54c37095ece0852a4689b1fd743a79f822dae5c016b0d5c09b149d31df9",
+        "reviewer": "reader-barber-oh",
+        "reason": "Section 11.3 says the masseter elevates the mandible to close the mouth. The buccinator compresses the cheek, the orbicularis oris closes the lips and the zygomaticus lifts the mouth corner; the temporalis is not offered.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back": "a91c625c9db14d2b2109469101c114930631255b1e774fb28246c840f96016b1"
+      }
+    },
+    "BARBEROH-TMP": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The temporal bone forms the lower lateral side of the skull.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 7.2, Temporal bone",
+          "quote": "The temporal bone forms the lower lateral side of the skull"
+        },
+        {
+          "claim": "The parietal bone forms most of the upper lateral side.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 7.2, Parietal bone",
+          "quote": "The parietal bone forms most of the upper lateral side of the skull"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f7696a691d400a07e8876437f84d3d67aea250ba85fb6a4d32f29419cc9ea5ed",
+        "reviewer": "reader-barber-oh",
+        "reason": "Section 7.2 puts the temporal bone at the lower lateral side of the skull, with the parietal bone bounded below by it. The occipital is behind, the frontal in front and the zygomatic is a face bone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull": "db55d64c8c7db0929d65ed6cb3c60edfdd63dfca495808869d2e5a937db23fd8"
+      }
+    },
+    "BARBEROH-CAT": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The catagen phase lasts only 2 to 3 weeks.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Hair growth",
+          "quote": "The catagen phase lasts only 2 to 3 weeks"
+        },
+        {
+          "claim": "The anagen phase before it typically lasts 2 to 7 years.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Hair growth",
+          "quote": "The length of this phase is measured in years, typically from 2 to 7 years."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "67f5cc72367d26c1fafe17891185bea2a7243b5132caeb0483884e67c5d09f0a",
+        "reviewer": "reader-barber-oh",
+        "reason": "Section 5.2 gives catagen 2 to 3 weeks, anagen 2 to 7 years and telogen 2 to 4 months. Exogen is not given that length, so only catagen matches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "BARBEROH-BAS": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The stratum basale is the deepest epidermal layer.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum basale",
+          "quote": "The stratum basale (also called the stratum germinativum) is the deepest epidermal layer"
+        },
+        {
+          "claim": "All of the keratinocytes are produced from its single layer of cells.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum basale",
+          "quote": "All of the keratinocytes are produced from this single layer of cells"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1a31da0d61020a17f71ef710e4361a9de9f6f962a7bb8ae2446d5e3cc320d9f0",
+        "reviewer": "reader-barber-oh",
+        "reason": "Section 5.1 says all keratinocytes are produced from the single cell layer of the stratum basale. The spinosum, granulosum and corneum hold cells already pushed upward.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "BARBEROH-WAV": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "In cross-section, wavy hair is oval.",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Introduction, Mr. Wavy",
+          "quote": "A cross-sectional view under a microscope would show me to be oval"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a8775c10a102efea7ee0a4ef547f911e062b1d3fb5960d9233d0191f6f6d8cf1",
+        "reviewer": "reader-barber-oh",
+        "reason": "The guide's Mr. Wavy gives an oval cross-section; the same pages give straight hair as round and curly hair as almost flat. Crescent is not one of its shapes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED138745.pdf": "5cb840c1f0ae981862af0258e951222d005a594a63a4d881d537cdca76681398"
+      }
+    },
+    "BARBEROH-MAN": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The occipital bone forms the back of the skull.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 7.2, Occipital bone",
+          "quote": "The occipital bone is the single bone that forms the posterior skull"
+        },
+        {
+          "claim": "The parietal bones form most of the upper sides.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 7.2, Parietal bone",
+          "quote": "The parietal bone forms most of the upper lateral side of the skull"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0031a818d8a5157289a76542528b05ceceb572e0c3215e7646e8bda684cb6fab",
+        "reviewer": "reader-barber-oh",
+        "reason": "Section 7.2 says the occipital bone is the single bone forming the posterior skull. The parietals form the upper sides, and the sphenoid and ethmoid lie deep, not at the back.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull": "db55d64c8c7db0929d65ed6cb3c60edfdd63dfca495808869d2e5a937db23fd8"
+      }
+    },
+    "BARBEROH-PHE": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Pheomelanin is the form of melanin that provides a red color.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Melanin",
+          "quote": "Eumelanin exists as black and brown, whereas pheomelanin provides a red color."
+        },
+        {
+          "claim": "Melanin gives hair and skin their color.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Melanocytes",
+          "quote": "Melanin gives hair and skin its color"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "41c40ecc20f48132bd2ebea4acc6ae3c37d4a12158f5ee3ef45accc3232394fd",
+        "reviewer": "reader-barber-oh",
+        "reason": "Section 5.1 says pheomelanin provides a red color while eumelanin is black and brown, and that melanin colors the hair. Carotene and hemoglobin are not the hair pigments described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "BARBEROH-GRD": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Guards are numbered by the length they leave: No. 4 is 13 mm and No. 3 is 9 mm.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 1, Cutting tools and equipment, Clippers",
+          "quote": "No. 1 = 3mm No. 2 = 6mm No.3 = 9mm No.4 = 13mm"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "09332973b64e9183a88f7b7cf2e1a7af529af04011f609d430690a083e6298f3",
+        "reviewer": "reader-barber-oh",
+        "reason": "The guide's list gives No. 1 = 3, No. 2 = 6, No. 3 = 9 and No. 4 = 13 mm. So 13 is the only match; 6 and 9 belong to smaller guards and 4 confuses the number with millimeters.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBEROH-E45": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The most common elevation for a graduated haircut is 45 degrees.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 3, Cutting techniques, Graduated haircut",
+          "quote": "The most common elevation is 45 degrees. In a graduated haircut, there is a visual build-up of weight in a given area."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5f91d3b472fe1505475f8ae0a15cfbf888d84d5b12798202acb43c96a2c2698f",
+        "reviewer": "reader-barber-oh",
+        "reason": "The Afro guide says in its graduated haircut passage that the most common elevation is 45 degrees. 0 is a blunt cut and 90 and above belongs to layers.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBEROH-THN": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Coarse-textured hair is thinned approximately 2 inches from the scalp.",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Use of Thinning Shears, item 7",
+          "quote": "Thin coarse-textured hair approximately 2 inches from scalp."
+        },
+        {
+          "claim": "Closer in, the thinned hair sticks out through the outer layers.",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Use of Thinning Shears, caution",
+          "quote": "the thinned hair will stick out through the outer layers of hair"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9fa3b71c0a66aec67a13aee0a3394f429779b0c00adae212206db04fa3ee0f8",
+        "reviewer": "reader-barber-oh",
+        "reason": "Item 7 of the thinning page gives about 2 inches for coarse hair, against 1 inch for fine and 1 1/2 for medium. Its caution says coarse hair thinned close to the scalp sticks out, so shorter options fail, and 4 inches is not given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED138745.pdf": "5cb840c1f0ae981862af0258e951222d005a594a63a4d881d537cdca76681398"
+      }
+    },
+    "BARBEROH-EFF": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Slithering, or effilating, is thinning hair with regular haircutting scissors.",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Manipulating techniques with scissors, Slithering",
+          "quote": "Slithering (effilating)"
+        },
+        {
+          "claim": "Slithering is thinning hair with regular haircutting scissors.",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Manipulating techniques with scissors, Slithering",
+          "quote": "with regular haircutting scissors, bysliding the scissors up and down the hair strand"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4b18d5b456ffe41a900b0f55962f5c20550073ea26e0b2ab43866900afcc1251",
+        "reviewer": "reader-barber-oh",
+        "reason": "The page heading reads Slithering (effilating) and describes sliding regular scissors along the strand to thin it. The guide treats shingling as a close nape cut, and clubbing and singeing are not thinning by sliding scissors.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED138745.pdf": "5cb840c1f0ae981862af0258e951222d005a594a63a4d881d537cdca76681398"
+      }
+    },
+    "BARBEROH-PAR": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The parietal ridge is the widest area of the head.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 1, Reference points, Parietal ridge",
+          "quote": "This is the widest area of the head, starting at the temples and ending at the bottom of the crown."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1a35b3df560fed8e0fb073428c35fcc7dcbf861ea38ec67403d310e51de4c516",
+        "reviewer": "reader-barber-oh",
+        "reason": "The reference points section says the parietal ridge is the widest area of the head. The occipital bone protrudes at the base, and the crown and apex are at the top, so none is the widest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBEROH-HOR": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Horizontal lines build weight.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 1, Reference points, lines",
+          "quote": "Horizontal lines build weight."
+        },
+        {
+          "claim": "Vertical lines remove weight.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 1, Reference points, lines",
+          "quote": "Vertical lines remove weight to create graduated or layered haircuts with higher elevations"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e76c48b28120e46eb04ea703c3a9669f3c476e62ab337199805ced2ab1b31baa",
+        "reviewer": "reader-barber-oh",
+        "reason": "The cutting line passage says horizontal lines build weight and vertical lines remove it. It gives diagonal lines a blending role and does not credit curved lines with building weight.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBEROH-NAP": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The nape area is tapered first and the sides second.",
+          "url": "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf",
+          "edition": "New York Department of State, List of Tasks Evaluated: Barber practical examination, page read 2026-12-22",
+          "locator": "Haircutting tasks 3 and 4",
+          "quote": "NAPE AREA (First) - Tapers the nape area using a #1 or lower blade(s)"
+        },
+        {
+          "claim": "The nape area is tapered first and the sides second.",
+          "url": "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf",
+          "edition": "New York Department of State, List of Tasks Evaluated: Barber practical examination, page read 2026-12-22",
+          "locator": "Haircutting tasks 3 and 4",
+          "quote": "SIDE (Second) - The sideburns are then cut up to the temple using clipper over comb technique"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de1b9f5851f344dad70040faaf547a9e1ae9c4e4a163da36a95f9643a271bbef",
+        "reviewer": "reader-barber-oh",
+        "reason": "The practical task list tapers the nape first, the sides second and the top last. The South African barbering guide's haircut steps run in the same order, so the sequence is not one state's alone. Sideburns and temples come second and the crown later.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf": "5f7ef2419ccd545be42e9c085fa42db411efe23ea07f94fdd5d295aaed023851"
+      }
+    },
+    "BARBEROH-COW": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "A natural parting forms where hair follicles are arranged in opposite directions.",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Hair growth patterns, natural parting",
+          "quote": "Hair follicles are arranged in opposite directions, causing a natural parting."
+        },
+        {
+          "claim": "Style with it and do not try to change it.",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Hair growth patterns, natural parting",
+          "quote": "Style with the natural part. Do not try to change it."
+        },
+        {
+          "claim": "A swirling pattern is a whorl.",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Hair growth patterns, whorl",
+          "quote": "a whorl. Hair takes a swirling direction, usually in the crown area."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c63d7595fe0bf4bf4facf1988e6b3db31088afc0e1b0193e4fc0983a55bc0a3a",
+        "reviewer": "reader-barber-oh",
+        "reason": "The hair growth pattern page shows three patterns side by side: follicles in opposite directions cause a natural parting, 'Style with the natural part. Do not try to change it', and the picture with a swirling direction is labelled a whorl, which rules out the swirl option. The page treats the parting as growth, so combing habit is out, and says nothing of wide follicle spacing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED138745.pdf": "5cb840c1f0ae981862af0258e951222d005a594a63a4d881d537cdca76681398"
+      }
+    },
+    "BARBEROH-REG": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Shingling gives a very close fitted effect at the nape, with the hair getting gradually longer toward the crown.",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Manipulating techniques with scissors, Shingling",
+          "quote": "very close fitted effect at the nape area, with the hair getting"
+        },
+        {
+          "claim": "Shingling gives a very close fitted effect at the nape, with the hair getting gradually longer toward the crown.",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Haircutting terms, shingling",
+          "quote": "Cutting hair extremely short'at neckline area, gradually lengthening rowyd crown."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7016c939bdb513481e745ec2da2c77535cd54bf15a62ae1b3e935e6e75257f02",
+        "reviewer": "reader-barber-oh",
+        "reason": "The scissors technique page says shingling gives a very close fitted effect at the nape with hair gradually longer toward the crown, and the glossary says extremely short at the neckline, gradually lengthening. The same glossary makes slithering a sliding thinning method and club cutting a straight blunt cut. Feathering is layering held away from the scalp, not a close nape cut.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED138745.pdf": "5cb840c1f0ae981862af0258e951222d005a594a63a4d881d537cdca76681398"
+      }
+    },
+    "BARBEROH-SA2": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Area 2 is shaved with the backhand stroke.",
+          "url": "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf",
+          "edition": "New York Department of State, List of Tasks Evaluated: Barber practical examination, page read 2026-12-22",
+          "locator": "Shaving task 6",
+          "quote": "Shaving Area 2 is executed with back-hand stroke"
+        },
+        {
+          "claim": "Areas 1, 3 and 4 use the freehand stroke.",
+          "url": "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf",
+          "edition": "New York Department of State, List of Tasks Evaluated: Barber practical examination, page read 2026-12-22",
+          "locator": "Shaving task 6",
+          "quote": "Shaving Areas 1, 3, and 4 are executed with free-hand stroke"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4eb4b44a2f15c720036f04f67d6e756e30e78f38ee762aefcd9d3bc7bc1d1bd4",
+        "reviewer": "reader-barber-oh",
+        "reason": "Shaving task 6 says area 2 is executed with a backhand stroke, areas 1, 3 and 4 with freehand and area 5 with reverse freehand. Reverse backhand is not assigned to area 2.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf": "5f7ef2419ccd545be42e9c085fa42db411efe23ea07f94fdd5d295aaed023851"
+      }
+    },
+    "BARBEROH-SA5": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Area 5 is shaved with the reverse freehand stroke.",
+          "url": "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf",
+          "edition": "New York Department of State, List of Tasks Evaluated: Barber practical examination, page read 2026-12-22",
+          "locator": "Shaving task 6",
+          "quote": "Area 5 is executed with reverse free-hand stroke"
+        },
+        {
+          "claim": "Areas 1, 3 and 4 are shaved freehand.",
+          "url": "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf",
+          "edition": "New York Department of State, List of Tasks Evaluated: Barber practical examination, page read 2026-12-22",
+          "locator": "Shaving task 6",
+          "quote": "Shaving Areas 1, 3, and 4 are executed with free-hand stroke"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "38fc79b4154d41a9f19b625809d650c7f31276963f581e0498df89d360f24d36",
+        "reviewer": "reader-barber-oh",
+        "reason": "Shaving task 6 assigns reverse freehand to area 5 and freehand to areas 1, 3 and 4. The three wrong options are therefore all freehand areas.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf": "5f7ef2419ccd545be42e9c085fa42db411efe23ea07f94fdd5d295aaed023851"
+      }
+    },
+    "BARBEROH-PNT": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The razor moves in a sawing motion with its point leading.",
+          "url": "https://files.eric.ed.gov/fulltext/ED112217.pdf",
+          "edition": "Pace F, Barbering: A Teacher's Guide, New Jersey Department of Education and Rutgers (April 1975), ERIC ED112217",
+          "locator": "Student information sheet B, Shaving, item 13",
+          "quote": "Stroke the razor in a sawing movement with the point of the razor leading."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ffe281b88a3eb5296d11529aed92a8f01a193d2b1b5ba98882831270fa6cebe",
+        "reviewer": "reader-barber-oh",
+        "reason": "Item 13 of the shaving sheet tells the barber to stroke in a sawing movement with the point leading; the state task list and the BC text agree. The heel, the back and an even edge are therefore not the leading part.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED112217.pdf": "336fdd49896f5590384fe03ad3c84abb12dcbc4eea07ddb10e615f18e7c2f348"
+      }
+    },
+    "BARBEROH-LAT": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Lather is rubbed in against the grain.",
+          "url": "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf",
+          "edition": "New York Department of State, List of Tasks Evaluated: Barber practical examination, page read 2026-12-22",
+          "locator": "Shaving task 4",
+          "quote": "lather/cream must be rubbed in against the grain and provide complete coverage for the areas to be shaved"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8cd3b46e2db84f8a536177f2319a3d8fe4a78efc4e1bdbd05316e076940c8462",
+        "reviewer": "reader-barber-oh",
+        "reason": "Shaving task 4 says lather must be rubbed in against the grain. With the grain is the shaving direction, and the list gives neither straight down nor ear to chin as the rubbing direction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf": "5f7ef2419ccd545be42e9c085fa42db411efe23ea07f94fdd5d295aaed023851"
+      }
+    },
+    "BARBEROH-FIN": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The finish around the ears and down the neck uses freehand and reverse backhand strokes.",
+          "url": "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf",
+          "edition": "New York Department of State, List of Tasks Evaluated: Barber practical examination, page read 2026-12-22",
+          "locator": "Haircutting task 9, finish",
+          "quote": "Starts at temple and proceeds to arch toward side burn in front and around ears and straight down sides of neck. Appropriately uses free-hand and reverse backhand strokes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "be4f405edf486a595bb0a599eec6bd6b10d147501c7346b04256c98097757d8b",
+        "reviewer": "reader-barber-oh",
+        "reason": "Haircut task 9 covers the temple, around the ears and the sides of the neck and names freehand and reverse backhand strokes. The other pairs include a stroke that finish does not list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2025/04/barber_list-of-tasks-evaluated_04.2025.pdf": "5f7ef2419ccd545be42e9c085fa42db411efe23ea07f94fdd5d295aaed023851"
+      }
+    },
+    "BARBEROH-BMP": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "To limit razor bumps, never go over an area more than twice.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/razor-bump-remedies",
+          "edition": "American Academy of Dermatology, Razor bump remedies, last updated 2/7/22",
+          "locator": "Tip 2",
+          "quote": "Use short strokes, and never go over an area more than twice."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "19d726c839b515294c2895861994106b4352c0238cbea5d985901a1b04e6b59f",
+        "reviewer": "reader-barber-oh",
+        "reason": "The dermatology page's tip says never to go over an area more than twice. Once is stricter than the stated maximum, and three or four passes exceed it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/razor-bump-remedies": "896acda5342664f128dfd2930abc97c710ac6f88979eaa687b0ef1e7ae87765a"
+      }
+    },
+    "BARBEROH-BRD": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Facial hair is wet for a shave but must be dry for a trim.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Salon practice, Step by step trimming facial hair, step 1",
+          "quote": "When shaving, the facial hair should be wet, when trimming the facial hair, it must be dry."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0592abf8e298e93982f628a0e65ee9a7c2f0173f150e38230a0d854697603413",
+        "reviewer": "reader-barber-oh",
+        "reason": "Step 1 has the washed beard bone dry and says facial hair must be dry for trimming but wet for shaving. Damp, soaking and lathered beards all break that.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBEROH-MUS": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The optimal angle for the blade while shaving the skin is 30 degrees.",
+          "url": "https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/introduction-to-the-straight-razor-shave/",
+          "edition": "BCcampus, Barbering Techniques for Hairstylists (2021), web edition read 2026-12-22",
+          "locator": "Section 4.1, Razor strokes and positions",
+          "quote": "The optimal angle for the blade while shaving the skin is 30 degrees"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "34f6dbf88d1e0c3c16b9382de7d4983b8c52fbefc1a06f848c77f4e9335492b9",
+        "reviewer": "reader-barber-oh",
+        "reason": "Section 4.1 gives 30 degrees as the optimal blade angle on the skin. 10, 60 and 90 degrees are not given and differ clearly from it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/introduction-to-the-straight-razor-shave/": "ab99c79ceeeaa5aaae777c827d0c67c29955c5e58021b18d5332a90d77cae15d"
+      }
+    },
+    "BARBEROH-CLD": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Lathering begins at the facial hairline, covers the entire scalp and ends at the nape.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Shampoo hair, performance guide, step 10",
+          "quote": "Lather hair beginning at facial hairline, working in circular motion covering entire scalp and ending at nape area."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "894df8eeebd31c8ceaec6fac8d1e27c97434e0a5506ac6953e5842e23570ac38",
+        "reviewer": "reader-barber-oh",
+        "reason": "Step 10 has lathering begin at the facial hairline, cover the scalp and end at the nape. The nape is the end point, and the crown and behind the ears are not starting points.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "BARBEROH-SEB": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "In seborrhea the gland overproduces oil.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, Diseases of the sebaceous glands, seborrhea",
+          "quote": "Again in this case the gland overproduces oil, and oil settles on the skin surface."
+        },
+        {
+          "claim": "Asteatosis is a condition of too little oil.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, Diseases of the sebaceous glands, asteatosis",
+          "quote": "Asteatosis is a condition of too little oil."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c095a3663ebdc5dccaa7b3fd15fbff182f5030d79bb3fe2ad1fab60a29c65691",
+        "reviewer": "reader-barber-oh",
+        "reason": "The unit describes seborrhea as an overproducing oil gland that commonly affects the scalp, and asteatosis as too little oil. Anhidrosis concerns sweat and canities concerns gray hair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBEROH-ELA": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Wet hair with normal elasticity stretches up to 50 percent, so 10 inches can reach 15.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Analyse the hair, elasticity",
+          "quote": "Wet hair with normal elasticity will stretch up to 50 percent of its original length and return to that same length without breaking."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10*1.5",
+          "result": "15",
+          "unit": "inches",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "1fd7417c7d5913cd5e47a993a7636c05c9d4b6f26952b271fe8aa2f60e8b6843",
+        "reviewer": "reader-barber-oh",
+        "reason": "The elasticity passage says wet hair stretches up to 50 percent of its length without breaking. 10 x 1.5 = 15 inches, checked. 12 inches is the dry-hair 20 percent figure, 11 is 10 percent and 20 is double.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBEROH-POR": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Healthy hair with a compact cuticle layer naturally resists being penetrated by moisture.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Analyse the hair, porosity",
+          "quote": "Healthy hair with a compact cuticle layer is naturally resistant to being penetrated by moisture"
+        },
+        {
+          "claim": "Hair with low porosity is resistant.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Analyse the hair, porosity",
+          "quote": "Hair with low porosity is resistant."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bfad5872a0d7c4815bdb2e477fc2397ab0593ee63aa191e17be2836f46f37db0",
+        "reviewer": "reader-barber-oh",
+        "reason": "The porosity passage says healthy hair with a compact cuticle resists moisture and low-porosity hair is resistant. It ties porosity to the cuticle, not to the cortex, medulla or pigment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBEROH-DEM": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Demi-permanent dyes use a lower peroxide concentration of 2 percent, against 6 percent in permanent dyes.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
+          "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
+          "locator": "Demi-permanent dyes",
+          "quote": "The concentration of hydrogen peroxide is lower (2%) as compared to permanent hair dyes (6%)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e2d622365a561004bca721476b3d0196333871d75a494ce02dc045ed5582c240",
+        "reviewer": "reader-barber-oh",
+        "reason": "The review gives 2 percent peroxide in demi-permanent dyes against 6 percent in permanent dyes. 12 and 20 percent are above both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt": "adcb22049b92f8e29e59f1da4d6517bc7e2608f6ef1d98417d633215691d8eca"
+      }
+    },
+    "BARBEROH-V30": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "30 volume contains 9 percent peroxide.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, NSQF Level 3, Class XI student handbook (first edition, February 2017), read 2026-12-22",
+          "locator": "Hydrogen peroxide, volumes",
+          "quote": "30 Volume: This contains 9% peroxide"
+        },
+        {
+          "claim": "10 volume contains 3 percent.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, NSQF Level 3, Class XI student handbook (first edition, February 2017), read 2026-12-22",
+          "locator": "Hydrogen peroxide, volumes",
+          "quote": "10 Volume: This contains 3% peroxide"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd9596526fb7e98a0a891513fdd471a988718a99d9df9bd6f996ed80800830b8",
+        "reviewer": "reader-barber-oh",
+        "reason": "The developer list gives 30 volume = 9 percent, with 10 volume = 3 percent. 15 percent is not listed, and 30 percent takes the volume number as the percent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf": "b1b8482cce9e286de93f2dacbe93c166b30b3615ed768c927e6da073571467ff"
+      }
+    },
+    "BARBEROH-BLU": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Complementary colors neutralize each other.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, NSQF Level 3, Class XI student handbook (first edition, February 2017), read 2026-12-22",
+          "locator": "Colour wheel, complementary colours",
+          "quote": "Complementary colours neutralize each other."
+        },
+        {
+          "claim": "Blue is the complement of orange.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, NSQF Level 3, Class XI student handbook (first edition, February 2017), read 2026-12-22",
+          "locator": "Colour wheel, complementary colours",
+          "quote": "Blue and orange • Red and green"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bb53249812ae40763a4172bbff7c124a16d79537cd186448771865f78756854c",
+        "reviewer": "reader-barber-oh",
+        "reason": "The handbook says complementary colors neutralize each other and pairs blue with orange. It pairs violet with yellow and green with red, so those do not cancel orange.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf": "b1b8482cce9e286de93f2dacbe93c166b30b3615ed768c927e6da073571467ff"
+      }
+    },
+    "BARBEROH-LIT": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "On virgin hair, the first application of lightener starts about 1/2 to 1 inch from the scalp.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Bleaching and coloring hair, lightener application",
+          "quote": "Apply to both top and underside of strand, starting about 1/2 to 1 inch from scalp"
+        },
+        {
+          "claim": "On virgin hair, the first application of lightener starts about 1/2 to 1 inch from the scalp.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Bleaching and coloring hair, lightener application",
+          "quote": "TASK: Apply Virgin Bleach"
+        },
+        {
+          "claim": "Body heat at the scalp is one reason.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Bleaching and coloring hair, answers",
+          "quote": "Because of body heat at scalp and the ends are more porous."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dc8b585abe303d131b26ea036b3f95db9006a4addf648574a037900bcceff62b",
+        "reviewer": "reader-barber-oh",
+        "reason": "The question now names virgin hair and the first application, matching the task Apply Virgin Bleach (V-TECS 78), step 8c: start about 1/2 to 1 inch from scalp. The scalp area is only reached in the later reapplication, so 'Right at the scalp' no longer fits, and the other two distances miss the stated range. The guide's own answer gives body heat at the scalp as a reason.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "BARBEROH-MET": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "A cold wave cannot be given over hair that contains a metallic tint.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VIII, Metallic tints",
+          "quote": "you cannot perform a cold wave over hair that contains a metallic tint."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dac8d605e2218d8fc1e19202f9a0e75d4e991779bf430602d7511e4a0ec53e98",
+        "reviewer": "reader-barber-oh",
+        "reason": "The metallic tint passage says a cold wave cannot be performed over hair containing a metallic tint. It puts no such bar on aniline, temporary or semi-permanent color.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBEROH-ACB": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "An acid-balanced shampoo or a normalizing lotion neutralizes the remaining hydroxide ions.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 7, Unit 1, Chemical relaxers, neutralization",
+          "quote": "the application of an acid-balanced shampoo or a normalizing lotion neutralizes any remaining hydroxide ions to lower the pH of the hair and scalp."
+        },
+        {
+          "claim": "An oxidizing neutralizer is of no benefit and damages the hair.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 7, Unit 1, Chemical relaxers, neutralization",
+          "quote": "application of a neutralizer that contains an oxidizing agent will not be of any benefit and will only damage the hair"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ce9d8a4c202e1a7a97b137882af3dc103f403738a5655e0377909ff2035446b2",
+        "reviewer": "reader-barber-oh",
+        "reason": "The hydroxide passage says an acid-balanced shampoo or a normalizing lotion neutralizes the remaining hydroxide, and an oxidizing neutralizer gives no benefit and damages the hair. That excludes thio neutralizer and peroxide; protein filler is not a neutralizer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBEROH-INC": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Hydroxide relaxers are not compatible with permanent waving or thio relaxers because the chemistry differs.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 7, Unit 1, Chemical relaxers, compatibility",
+          "quote": "Hydroxide relaxers are not compatible with thio relaxers, permanent waving, or soft curl perms because they use a different chemistry."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7eae0e1c7d8cf62779b1b8e909ef514cec57b6a2fb8944ce1ab8650f9c719f02",
+        "reviewer": "reader-barber-oh",
+        "reason": "The guide says hydroxide relaxers are not compatible with thio relaxers, permanent waving or soft curl perms. It does not bar a hydroxide retouch, demi color or thermal styling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBEROH-RES": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Application begins in the most resistant area, usually at the back of the head.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 7, Unit 1, Relaxer application procedure",
+          "quote": "Begin application in the most resistant area, usually at the back of the head."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1ed42555468967d1fe5f55c3f3791dba8820e2bcc18711f214d980b878a95e0",
+        "reviewer": "reader-barber-oh",
+        "reason": "The relaxer procedure begins in the most resistant area, usually at the back of the head, and repeats this for thio, retouch and hydroxide work. The hairline, top and temples are not the start.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBEROH-WIG": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "A human hair wig is cleaned every 2 to 4 weeks, depending on how often it is worn.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Performing wig services, V-TECS 97, answers",
+          "quote": "Human hair wig should be cleaned every 2-4 weeks, depending on how often worn."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b3e1210ee9bbf1abf2a225ef4ebe5a4d3fb242ccdff2ba68fb5f525cd43994be",
+        "reviewer": "reader-barber-oh",
+        "reason": "The answer key says a human hair wig should be cleaned every 2 to 4 weeks depending on wear. The stem gives regular wear, so every wearing, 2 to 4 months or yearly does not fit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "BARBEROH-PH2": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Each whole step on the pH scale is a tenfold change, and two steps are a 100-fold change.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 1, Basics of chemistry, pH scale",
+          "quote": "A change of two whole numbers represents a change of 10 times 10, or a 100-fold change."
+        },
+        {
+          "claim": "Each whole step on the pH scale is a tenfold change, and two steps are a 100-fold change.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 1, Basics of chemistry, pH scale",
+          "quote": "a change of one whole number represents a tenfold change in pH."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10*10",
+          "result": "100",
+          "unit": "times",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "db41f6eb7ead47b47135b04338416d9198dd2cf710aa7d2d9de8433052eb6320",
+        "reviewer": "reader-barber-oh",
+        "reason": "The pH passage says a change of two whole numbers is 10 times 10, or 100-fold. pH 8 to 10 is two steps, and I checked 10 x 10 = 100. 2 counts steps, 10 is one step and 20 adds instead of multiplying.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBEROH-RED": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Adding hydrogen to a compound to break its bonds is called reduction.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VII, Chemistry of the cold wave",
+          "quote": "When hydrogen is added to a compound to break the bonds of the compound, we use the term reduction."
+        },
+        {
+          "claim": "Free hydrogen atoms break up the sulfur bonds.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VII, Chemistry of the cold wave",
+          "quote": "free hydrogen atoms will break up the sulfur bonds"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "092ceb7544e2c52d1193b129c3d27bc277711bfcbb54c2797c9a3c17be8e84c7",
+        "reviewer": "reader-barber-oh",
+        "reason": "The chemistry unit calls adding hydrogen to break bonds reduction and says hydrogen atoms break the sulfur bonds in waving. Oxidation adds oxygen, neutralization is a later step and emulsification mixes liquids.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBEROH-SUS": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Suspensions contain substances which will not dissolve.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VII, Mixtures, suspension",
+          "quote": "Suspensions contain substances which will not dissolve."
+        },
+        {
+          "claim": "After stirring, the substance falls to the bottom.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VII, Mixtures, suspension",
+          "quote": "After stirring, the substance falls to the bottom"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b12c7b92e472263db07cd6d8dbe8c7d61d6fd4b5d066e363a9240d75f1cca069",
+        "reviewer": "reader-barber-oh",
+        "reason": "The mixture list says suspensions hold substances that will not dissolve and that fall to the bottom after stirring. Solutions dissolve, colloids stay clumped and cloudy, and emulsions mix two liquids.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBEROH-NEU": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The thio neutralizer is an oxidizing agent, usually hydrogen peroxide.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 7, Unit 1, Chemical relaxers, thio neutralization",
+          "quote": "is an oxidizing agent, usually hydrogen peroxide, just as in permanents."
+        },
+        {
+          "claim": "It rebuilds the disulfide bonds that the relaxer broke.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 7, Unit 1, Chemical relaxers, thio neutralization",
+          "quote": "The oxidation reaction caused by the neutralizer rebuilds the disulfide bonds that were broken by the thio relaxer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26b2e3e649a260852bd509acc3e69b694b327d125734805ffffa5ad3206a39b4",
+        "reviewer": "reader-barber-oh",
+        "reason": "The thio neutralization passage says the neutralizer is an oxidizing agent, usually hydrogen peroxide, which rebuilds the disulfide bonds. Ammonium hydroxide and sodium hydroxide are alkalis and citric acid is not an oxidizer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBEROH-ANI": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The main cleansing agents in shampoo are anionic.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
+          "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
+          "locator": "Shampoos, surfactants",
+          "quote": "The main cleansing agents are anionic."
+        },
+        {
+          "claim": "Cationic, amphoteric and nonionic surfactants are added to reduce static.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
+          "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
+          "locator": "Shampoos, surfactants",
+          "quote": "Cationic, amphoteric and nonionic surfactants are added to some shampoo formulas to reduce the static electricity generating effects caused by the anionic surfactants."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "777b252bbfab6100d1c073a0d230732756e4d63b4c734a0668668b4962613c40",
+        "reviewer": "reader-barber-oh",
+        "reason": "The review says the main cleansing agents are anionic, with cationic, amphoteric and nonionic surfactants added to cut static. So the other three have a secondary role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt": "adcb22049b92f8e29e59f1da4d6517bc7e2608f6ef1d98417d633215691d8eca"
+      }
+    },
+    "BARBEROH-HON": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The razor is drawn from heel to point with the edge on the front side of the moving blade.",
+          "url": "https://www.gutenberg.org/cache/epub/52850/pg52850.txt",
+          "edition": "McConnaughay TJ, Barbers' Manual (Chicago, 1898), Project Gutenberg eBook 52850",
+          "locator": "Honing",
+          "quote": "Then place the razor on the hone and draw very lightly from heel to point so that the edge of the razor will always be on the front side of the moving blade."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "98ce51fa436b5604e143a628f0f77c2df54bf542364d94c7add19696d7661555",
+        "reviewer": "reader-barber-oh",
+        "reason": "The manual draws the razor lightly from heel to point with the edge always at the front of the moving blade, and the BC text also has the edge lead on a hone. Back-first options describe stropping, and point to heel reverses the draw.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.gutenberg.org/cache/epub/52850/pg52850.txt": "9cab214d2e314da1973ff7b0b71c072ef1d6872d7be1678a967624dd87754689"
+      }
+    },
+    "BARBEROH-TNG": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "In the freehand hold, the little finger rests on the end of the tang.",
+          "url": "https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/introduction-to-the-straight-razor-shave/",
+          "edition": "BCcampus, Barbering Techniques for Hairstylists (2021), web edition read 2026-12-22",
+          "locator": "Section 4.1, Freehand stroke",
+          "quote": "resting the little finger on the end of the tang"
+        },
+        {
+          "claim": "The thumb rests on the side of the shank.",
+          "url": "https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/introduction-to-the-straight-razor-shave/",
+          "edition": "BCcampus, Barbering Techniques for Hairstylists (2021), web edition read 2026-12-22",
+          "locator": "Section 4.1, Freehand stroke",
+          "quote": "The thumb should rest firmly on the side of the shank"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "07a58d5d301874deff8a20b83434df9e1a506ca2f87c4daba348756d4572ee28",
+        "reviewer": "reader-barber-oh",
+        "reason": "The freehand passage rests the little finger on the end of the tang and the thumb on the side of the shank. The index and middle fingers are not placed on the tang end.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/introduction-to-the-straight-razor-shave/": "ab99c79ceeeaa5aaae777c827d0c67c29955c5e58021b18d5332a90d77cae15d"
+      }
+    },
+    "BARBEROH-RNG": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The ring finger goes in the finger hole, not the middle finger.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 2, Cutting tools, Shears",
+          "quote": "The ring finger-hole is where you place your ring finger. Do not use your middle finger when cutting"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f16e6b53cab539e91b4d308bc588e05cce20794dbee3eba7e6847b56021c0a86",
+        "reviewer": "reader-barber-oh",
+        "reason": "The shears passage says the ring finger goes in the finger hole and warns against the middle finger. The thumb hole takes the thumb, and the index and little fingers are not given the hole.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBEROH-SNG": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Single-edged thinning shears have one notched blade.",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Haircutting implements and their uses, thinning shears",
+          "quote": "notched blade, used to thin and remove"
+        },
+        {
+          "claim": "They remove more hair than double-edged shears.",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Haircutting implements and their uses, thinning shears",
+          "quote": "Double-edged shears iètnoves less hair than singleedged silears."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8e50c2bca92fa73aaed7b666af087336628d67170070e2a5905dced8b6554312",
+        "reviewer": "reader-barber-oh",
+        "reason": "The implement list describes single-edged thinning shears with one notched blade and says double-edged shears remove less hair. So one notched blade takes more, and both blades or either kind fails; no notches is not a thinning shear there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED138745.pdf": "5cb840c1f0ae981862af0258e951222d005a594a63a4d881d537cdca76681398"
+      }
+    },
+    "BARBEROH-GFI": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ground fault interrupters compare the currents in the live, or hot, wire and the neutral wire.",
+          "url": "https://openstax.org/books/college-physics-2e/pages/23-8-electrical-safety-systems-and-devices",
+          "edition": "OpenStax, College Physics 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 23.8, ground fault interrupter",
+          "quote": "GFIs compare the currents in the live/hot and neutral wires."
+        },
+        {
+          "claim": "They cut the power when more than about 5 mA leaks away.",
+          "url": "https://openstax.org/books/college-physics-2e/pages/23-8-electrical-safety-systems-and-devices",
+          "edition": "OpenStax, College Physics 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 23.8, ground fault interrupter",
+          "quote": "GFIs are usually set to interrupt the circuit if the leakage current is greater than 5 mA"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "503ee8423261ebb73b902b0f3eecbeb799efc14134b138af88dced3cda0edc5b",
+        "reviewer": "reader-barber-oh",
+        "reason": "Section 23.8 says GFIs compare the currents in the hot and neutral wires and trip above about 5 mA of leakage. It compares neither voltages, ground-wire current nor heat.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/college-physics-2e/pages/23-8-electrical-safety-systems-and-devices": "58e0ad63eff125d96665bb966b1c924ec4fb84d8137287c5706a5dcf3fffb6f2"
+      }
+    },
+    "BARBEROH-AMP": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The SI unit for current is the ampere, or amp.",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-1-current",
+          "edition": "OpenStax, College Physics 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 20.1",
+          "quote": "The SI unit for current is the ampere (A)"
+        },
+        {
+          "claim": "Watts are units of power.",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+          "edition": "OpenStax, College Physics 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 20.4",
+          "quote": "Power has familiar units of watts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1ab79b1e09d92609c14d9bcd74dd328c84e9e8b0ceab98058eb3efa6f5737cef",
+        "reviewer": "reader-barber-oh",
+        "reason": "Section 20.1 gives the ampere as the SI unit for current and 20.4 gives watts for power. Volts measure potential difference and ohms measure resistance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/college-physics-2e/pages/20-1-current": "82dded5ba4273afd6d56af18f8aac5263106a0f58aa2d49dcf6166a047a853bc",
+        "https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy": "e9ee5f0e18a4d4e789af181ade2ab6b7dccbfb46a2d58b8f1110cb033088b8b6"
+      }
+    },
+    "BARBEROH-SIL": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Silver is the very best conductor, and copper is next best.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit X, Conductors and insulators",
+          "quote": "Silver is the very best conductor and copper is next best."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "63d35f041a071e17e50a3ed5f3060adfbb83bda79a25bb2f6b674a35c015681d",
+        "reviewer": "reader-barber-oh",
+        "reason": "The conductor passage says silver is the very best conductor and copper next best. Gold and aluminum rank below, and copper is only second.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBEROH-CYC": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Most alternating current reverses direction 120 times a second, which is called 60 cycles.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit X, Types of current",
+          "quote": "reverses its direction 120 times in a second. This is called 60 cycles"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "164940ab7ffc1b4bc00e3970619778dedad1f802cc7041df8279216f12d5aa5b",
+        "reviewer": "reader-barber-oh",
+        "reason": "The current types passage says 60-cycle current reverses direction 120 times a second, since each cycle has two reversals. 60 counts cycles, 30 halves and 240 doubles again.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBEROH-HFL": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "High-frequency current is stepped up by a machine to a much higher frequency.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit X, Alternating current in massage",
+          "quote": "High - frequency current. This is weak 60-cycle current stepped up by a machine to much higher frequency. This can a. provide soothing heat treatments"
+        },
+        {
+          "claim": "It can provide soothing heat treatments.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit X, Alternating current in massage",
+          "quote": "provide soothing heat treatments"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "514bf9d69634998f7304e09bec73fd1ebda3beb7df84941d80c95cd49c36be2e",
+        "reviewer": "reader-barber-oh",
+        "reason": "The massage current list says high-frequency current can provide soothing heat treatments. It gives galvanic current effects on blood supply and nerves and faradic current muscle tone; sinusoidal is not credited with heat.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBEROH-FAR": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Faradic current is a weak alternating current believed to improve muscle tone.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit X, Alternating current in massage",
+          "quote": "\"Faradic\" current. This weak A-C current is believed to improve muscle tone and increase the activity of the sweat glands."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "baa6a1f230e57a42ad73d709d17623647676ea16cf387af576037b87ecf1bd97",
+        "reviewer": "reader-barber-oh",
+        "reason": "Unit X, Alternating Current in Massage, item 1 names faradic current as the weak A-C current believed to improve muscle tone. Item 2 gives high-frequency soothing heat and relief of muscle ache, the direct (galvanic) list gives blood supply and nerve soothing, and static is not listed as a treatment current.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBEROH-TTH": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The more teeth in the shear, the less hair is removed per cut.",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 2, Cutting tools, Texturizing shears",
+          "quote": "The more teeth in the shear, the less hair removed per cut."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "788cf78a5ecd4e32269bcb0d9a7254d08c7b0bcf0a6efbf784fa9240a0887917",
+        "reviewer": "reader-barber-oh",
+        "reason": "The texturizing shears passage says more teeth means less hair removed per cut. The stem holds all else equal, so 40 teeth removes the least and 7, 14 and 28 remove more.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBEROH-BCB": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "A tapered cutting comb suits mustache trims and blending in tight areas such as around the ears.",
+          "url": "https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/barbering-tools/",
+          "edition": "BCcampus, Barbering Techniques for Hairstylists (2021), web edition read 2026-12-22",
+          "locator": "Section 2.1, Combs",
+          "quote": "The tapered cutting comb is ideal for moustache trims and blending in tight areas such as around the ears."
+        },
+        {
+          "claim": "The all-purpose comb is for cutting over a comb when length is removed.",
+          "url": "https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/barbering-tools/",
+          "edition": "BCcampus, Barbering Techniques for Hairstylists (2021), web edition read 2026-12-22",
+          "locator": "Section 2.1, Combs",
+          "quote": "The all-purpose cutting comb is useful for scissor-over-comb and clipper-over-comb techniques, when removing length through the beard or nape areas."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b682908a5fc45ae33057d957da79e63ade592456522827cd60b95112fd15e4d4",
+        "reviewer": "reader-barber-oh",
+        "reason": "The comb section calls the tapered cutting comb ideal for mustache trims and tight areas such as around the ears, and gives the all-purpose comb the over-comb work. Tail and wide-tooth combs are not named for this.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/barbering-tools/": "58854fa7d7a1177e9296bc2dab7fb5ea205f3be1be2b82b4283fdc70b8509a67"
+      }
+    },
+    "BARBEROH-NOT": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "On a strop, the blade is passed with the back leading.",
+          "url": "https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/introduction-to-the-straight-razor-shave/",
+          "edition": "BCcampus, Barbering Techniques for Hairstylists (2021), web edition read 2026-12-22",
+          "locator": "Section 4.1, How to hone and strop the razor",
+          "quote": "the blade is passed, leading with the back, along a canvas or leather strap"
+        },
+        {
+          "claim": "On a hone, the edge leads.",
+          "url": "https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/introduction-to-the-straight-razor-shave/",
+          "edition": "BCcampus, Barbering Techniques for Hairstylists (2021), web edition read 2026-12-22",
+          "locator": "Section 4.1, How to hone and strop the razor",
+          "quote": "leading with the edge, over a gritted stone"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e9b279c520eba8950b3ff877f0540aa2c4a320e8c0c0af4710997def519d6101",
+        "reviewer": "reader-barber-oh",
+        "reason": "The honing and stropping passage has the blade passed over the strop with the back leading, and over the stone with the edge leading. The point and heel are ends, not the leading side.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/introduction-to-the-straight-razor-shave/": "ab99c79ceeeaa5aaae777c827d0c67c29955c5e58021b18d5332a90d77cae15d"
+      }
+    },
+    "BARBEROH-GAL": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Direct current was originally called galvanic current.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit X, Types of current",
+          "quote": "Direct current (originally called galvanic current)"
+        },
+        {
+          "claim": "It moves in only one direction.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit X, Types of current",
+          "quote": "flow of electrons which move in only one direction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6e5616ece687c81ad7de6996afcea37a7b9f6c4bb688da72a654b65a893050b8",
+        "reviewer": "reader-barber-oh",
+        "reason": "The current passage says direct current moves in only one direction and was originally called galvanic. Faradic and high-frequency are listed as alternating, and sinusoidal current also alternates.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBEROH-VOL": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Electrons need a push to flow, and that push is called voltage.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit X, Electricity, voltage",
+          "quote": "For electricity to flow you need first to give the electrons a \"push\""
+        },
+        {
+          "claim": "Electrons need a push to flow, and that push is called voltage.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit X, Electricity, voltage",
+          "quote": "The \"push\" is called voltage. But you also need a complete circuit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "438ad4939dd46585454f7a3f386fd7698d8f9dc8397e0739377804a2468d37df",
+        "reviewer": "reader-barber-oh",
+        "reason": "The passage says electrons need a push to flow and that the push is called voltage. Amperage is the flow, wattage the power and resistance opposes flow.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBEROH-LAN": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio allows a sterile, single-use lancet to enhance the opening in a comedo or to extract a milia.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-08",
+          "edition": "Ohio Administrative Code rule 4713-8-08, effective January 2, 2025, page read 2026-12-22",
+          "locator": "Paragraph (G)",
+          "quote": "Barbers may use a sterile, single-use, disposable lancet to enhance the opening in a comedo or to create a small opening in the dead surface corneum to facilitate extraction of a milia."
+        },
+        {
+          "claim": "A barber may not use a lancet for any other purpose.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-08",
+          "edition": "Ohio Administrative Code rule 4713-8-08, effective January 2, 2025, page read 2026-12-22",
+          "locator": "Paragraph (G)",
+          "quote": "Barbers shall not pierce the stratum corneum or use a lancet for any other purpose."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac9882f2a7955e9eb00934d9a571d732d5e5fad6609aa0308f40c1fec850b889",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-8-08(G) allows a sterile lancet to enhance a comedo opening or to extract a milia, and for no other purpose. Boils, ingrown hairs and skin tags are therefore excluded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-08": "6faffe8812d7fc58f2a5935dbe2673f77c43e4c32cc5d3d95cd147dbe01682a9"
+      }
+    },
+    "BARBEROH-PEE": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio's standard limit is a 30 percent solution or less, with a pH of at least 3.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-08",
+          "edition": "Ohio Administrative Code rule 4713-8-08, effective January 2, 2025, page read 2026-12-22",
+          "locator": "Paragraph (J)",
+          "quote": "Chemical peels performed by a barber shall be mixed and used at an ingredient concentration of thirty per cent solution or less at final formulation with a pH value not less than three, unless all of the following conditions are met"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bd5c5d6b2a34dd20586442b0b2011beb6d51fc843badda5cb08ad34f0d480086",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-8-08(J) limits peels to thirty percent or less with a pH of at least three, unless listed conditions on commercial products are met. The stem says standard limit and barber-mixed, so 30 is right and 10, 20 and 50 are not.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-08": "6faffe8812d7fc58f2a5935dbe2673f77c43e4c32cc5d3d95cd147dbe01682a9"
+      }
+    },
+    "BARBEROH-DIR": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Massage moves from the insertion of a muscle toward its origin.",
+          "url": "https://files.eric.ed.gov/fulltext/ED112217.pdf",
+          "edition": "Pace F, Barbering: A Teacher's Guide, New Jersey Department of Education and Rutgers (April 1975), ERIC ED112217",
+          "locator": "Student information sheet E, Massage, item 6",
+          "quote": "from the insertion of a muscle toward its origin."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a39e8d3891607842ad596112abe617613a30a1f7abc4b6a09482f87699c269cb",
+        "reviewer": "reader-barber-oh",
+        "reason": "Item 6 of the massage sheet gives the correct direction as from the insertion of a muscle toward its origin. The reverse, a center-out stroke and a cross stroke all differ from that.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED112217.pdf": "336fdd49896f5590384fe03ad3c84abb12dcbc4eea07ddb10e615f18e7c2f348"
+      }
+    },
+    "BARBEROH-PET": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Petrissage is kneading and squeezing.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Intervention, massage techniques",
+          "quote": "petrissage (kneading and squeezing)"
+        },
+        {
+          "claim": "Effleurage is long, gliding strokes and tapotement is rhythmic tapping.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Intervention, massage techniques",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f75ca3a635b81d8917271c0060dfebb913e420746808afcdebb4260fd889da63",
+        "reviewer": "reader-barber-oh",
+        "reason": "The technique list defines petrissage as kneading and squeezing, effleurage as long gliding strokes, tapotement as rhythmic tapping and friction as deep circular rubbing. Only petrissage kneads.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a"
+      }
+    },
+    "BARBEROH-EXF": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio barbers may exfoliate stratum corneum cells only.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-08",
+          "edition": "Ohio Administrative Code rule 4713-8-08, effective January 2, 2025, page read 2026-12-22",
+          "locator": "Paragraph (F)",
+          "quote": "Barbers may exfoliate stratum corneum cells only."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a7b761b24f5f58c76333b1992ff261ad64dcb42488e79fca3b7c5be0f0a5f316",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-8-08(F) says barbers may exfoliate stratum corneum cells only. The granulosum, spinosum and papillary layers are deeper and so barred.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-08": "6faffe8812d7fc58f2a5935dbe2673f77c43e4c32cc5d3d95cd147dbe01682a9"
+      }
+    },
+    "BARBEROH-EXP": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Every license under Ohio's barber chapter expires on August 31 of each even-numbered year.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4709.11",
+          "edition": "Ohio Revised Code section 4709.11, effective October 24, 2024, page read 2026-12-22",
+          "locator": "Paragraph 1",
+          "quote": "expires on the thirty-first day of August of each even-numbered year"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "462c016ec138830ee7e89b7c98b6cb4c1fd64590bd3d21c1d6598fbe0f1e367a",
+        "reviewer": "reader-barber-oh",
+        "reason": "4709.11 says every license under the chapter expires on August 31 of each even-numbered year. The odd-year, January and December options change the date or the year.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4709.11": "e351801005522aaff1317eecb3ff5ed762ea2549d062cd1e5bc68d2082ca3078"
+      }
+    },
+    "BARBEROH-CEH": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio requires one hour on laws or rules and three hours on safety and infection control.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-21-03",
+          "edition": "Ohio Administrative Code rule 4713-21-03, effective January 2, 2025, page read 2026-12-22",
+          "locator": "Paragraph (B)(1)(a)",
+          "quote": "One hour of continuing education concerning updates of Ohio laws or rules regulating the practice of the branches of cosmetology and/or barbering, as applicable"
+        },
+        {
+          "claim": "Ohio requires one hour on laws or rules and three hours on safety and infection control.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-21-03",
+          "edition": "Ohio Administrative Code rule 4713-21-03, effective January 2, 2025, page read 2026-12-22",
+          "locator": "Paragraph (B)(1)(a)",
+          "quote": "Three hours of continuing education concerning safety and infection control."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1+3",
+          "result": "4",
+          "unit": "hours",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "cf3c0b47e4005094a45ada260189b95d9f62cc13b4ba1ca43fc1e8d06dfca8de",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-21-03(B)(1)(a) lists one hour on laws or rules and three hours on safety and infection control for a barber license each biennial period. I checked 1 + 3 = 4, so 2, 8 and 12 are wrong.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-21-03": "ec7bbc073805994fc4d5d7680d5b2eda63fd265b1997dbe4f89bc95f6658ed1b"
+      }
+    },
+    "BARBEROH-CEA": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Licensees who are 65 or older before the renewal period starts are exempt.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-21-03",
+          "edition": "Ohio Administrative Code rule 4713-21-03, effective January 2, 2025, page read 2026-12-22",
+          "locator": "Paragraph (F)",
+          "quote": "Licensees who are age sixty-five or older before the start of a renewal period, or who have held a board license for thirty or more years before the start of a renewal period, are exempt from the requirement to complete continuing education hours."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "561d5e18db21c6a7d89170ab3165868aa0e183ed1132c650c957125ec3bf506e",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-21-03(F) exempts licensees aged sixty-five or older before the renewal period starts. The other route is 30 years of licensure, not an age, so 55, 60 and 70 do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-21-03": "ec7bbc073805994fc4d5d7680d5b2eda63fd265b1997dbe4f89bc95f6658ed1b"
+      }
+    },
+    "BARBEROH-HRS": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "With a current cosmetology or hair designer license, Ohio requires at least 1,000 hours.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4709.07",
+          "edition": "Ohio Revised Code section 4709.07, effective October 24, 2024, page read 2026-12-22",
+          "locator": "Division (A)(5)",
+          "quote": "at least one thousand hours of board-approved training from a school and has a current cosmetology or hair designer license"
+        },
+        {
+          "claim": "Without one, it requires 1,800.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4709.07",
+          "edition": "Ohio Revised Code section 4709.07, effective October 24, 2024, page read 2026-12-22",
+          "locator": "Division (A)(5)",
+          "quote": "at least one thousand eight hundred hours of board-approved training from a school"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a387fe4330689438b9d49d30617deef17667d2a78788121d6b897fd816c0e20c",
+        "reviewer": "reader-barber-oh",
+        "reason": "4709.07(A)(5) accepts 1,000 hours with a current cosmetology or hair designer license and otherwise 1,800. 500 and 1,500 are not in the section, and 1,800 is the figure without a license.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4709.07": "54b0ef240019752c00f3b5b082c20af6ac9aa6cbe32c549f6b2d02caf98ca70d"
+      }
+    },
+    "BARBEROH-AGE": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "An Ohio applicant needs an eighth grade education or its equivalent.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4709.07",
+          "edition": "Ohio Revised Code section 4709.07, effective October 24, 2024, page read 2026-12-22",
+          "locator": "Division (A)(2)",
+          "quote": "Has an eighth grade education or an equivalent education"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0dc3baed98aa903fbb6ebd59057d969bdb16b97c8e8336c5f4026181e8385109",
+        "reviewer": "reader-barber-oh",
+        "reason": "4709.07(A)(2) requires an eighth grade education or an equivalent. No diploma, tenth grade or sixth grade standard appears in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4709.07": "54b0ef240019752c00f3b5b082c20af6ac9aa6cbe32c549f6b2d02caf98ca70d"
+      }
+    },
+    "BARBEROH-INS": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio accepts at least 18 months of work experience in a licensed barber shop.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4709.072",
+          "edition": "Ohio Revised Code section 4709.072, effective October 24, 2024, page read 2026-12-22",
+          "locator": "Division (A)(2)(a)",
+          "quote": "Has at least eighteen months of work experience in a licensed barber shop"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "200a7d0afce8c6faf40c6b6b068324b9c180ee2a61d4dab2056cf800cd14286c",
+        "reviewer": "reader-barber-oh",
+        "reason": "4709.072(A)(2)(a) requires at least eighteen months of work experience in a licensed barber shop. The other route is a year as an assistant instructor, not shop experience, so 6 months is too short and 3 or 5 years exceeds the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4709.072": "b556bd8e32a1de595b9b9f8f75cb1baf4fff4d21c364fa3c667f42820018763a"
+      }
+    },
+    "BARBEROH-POL": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio sets August 15 of each even-numbered year as the deadline for a barber's continuing education.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-21-03",
+          "edition": "Ohio Administrative Code rule 4713-21-03, effective January 2, 2025, page read 2026-12-22",
+          "locator": "Paragraph (B)",
+          "quote": "Continuing education for a barber or barber instructor license shall be completed on or before the fifteenth of August of every even-numbered year."
+        },
+        {
+          "claim": "The license itself expires on August 31.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4709.11",
+          "edition": "Ohio Revised Code section 4709.11, effective October 24, 2024, page read 2026-12-22",
+          "locator": "Section text",
+          "quote": "expires on the thirty-first day of August of each even-numbered year"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f2d653c5165aeaef113f845455f5a1a9ce0b6cf3772b144405b4cdd039776134",
+        "reviewer": "reader-barber-oh",
+        "reason": "4713-21-03(B) sets August 15 of every even-numbered year for barber continuing education, and 4709.11 repeats it and sets expiry at August 31. July 1 and September 1 are not the course deadline.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-21-03": "ec7bbc073805994fc4d5d7680d5b2eda63fd265b1997dbe4f89bc95f6658ed1b",
+        "https://codes.ohio.gov/ohio-revised-code/section-4709.11": "e351801005522aaff1317eecb3ff5ed762ea2549d062cd1e5bc68d2082ca3078"
+      }
+    },
+    "BARBEROH-NAT": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Ohio's practice of barbering does not include natural hair styling.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4709.01",
+          "edition": "Ohio Revised Code section 4709.01, effective October 24, 2024, page read 2026-12-22",
+          "locator": "Division (A)(2)",
+          "quote": "\"The practice of barbering\" does not include the practice of natural hair styling."
+        },
+        {
+          "claim": "It does include facials, permanent waving and fitting head caps for wigs.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4709.01",
+          "edition": "Ohio Revised Code section 4709.01, effective October 24, 2024, page read 2026-12-22",
+          "locator": "Division (A)(1)",
+          "quote": "(c) Facials, skin care, or scalp massages; (d) Shampooing, bleaching, coloring, straightening, or permanent waving hair; (e) Cutting, fitting, or forming head caps for wigs or hair pieces."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "16b82c8b1324ed4600b9cf9718a2c45e2730d30999595f4103c0900361fe18a3",
+        "reviewer": "reader-barber-oh",
+        "reason": "4709.01(A)(2) excludes natural hair styling from barbering. (A)(1) includes facials, permanent waving and fitting head caps for wigs, so the other three fall inside.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4709.01": "a5af3dee69ae7d02a57ccf523f5e1ce7dc4f80af6889609e99f2a265eb3629d0"
+      }
+    },
+    "BARBEROH-MED": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "Massage therapy in an Ohio barber shop takes a license issued by the state medical board.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4709.02",
+          "edition": "Ohio Revised Code section 4709.02, effective October 24, 2024, page read 2026-12-22",
+          "locator": "Division (H)(1)",
+          "quote": "Massage therapy, unless the individual has a current, valid license issued by the state medical board"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0a03a12a7935f26b67b06a7fc2a90da214aec44a2014119168af26c70e2c0c98",
+        "reviewer": "reader-barber-oh",
+        "reason": "4709.02(H)(1) allows massage therapy in a barber shop only with a current license issued by the state medical board. The barber board, nursing board and local health board are not the issuer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4709.02": "3d8b5ee29e5bc9d13d1bad8718143f4b84f02834d94613f7129cb4ba78b14971"
+      }
+    },
+    "BARBEROH-DAY": {
+      "author": "builder-barber-oh",
+      "citations": [
+        {
+          "claim": "The Ohio board does not count more than 10 hours of instruction per day.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4709.073",
+          "edition": "Ohio Revised Code section 4709.073, effective October 24, 2024, page read 2026-12-22",
+          "locator": "Section text",
+          "quote": "shall not take into account more than ten hours of instruction per day"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "53ac889ad9aa083cab124f87c2fd5adf79c69484ca04c5fe2dd6e16078115f49",
+        "reviewer": "reader-barber-oh",
+        "reason": "4709.073 says the board shall not take into account more than ten hours of instruction per day. Of 12 hours, 10 count; 6 and 8 are too low and 12 ignores the cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4709.073": "2b285ffe5f9dc0eda36b2e486ef35ad32e4ab0abc075ce00b0cc2036367f714b"
+      }
+    }
+  }
+}

@@ -8040,6 +8040,225 @@
       "heroLead": "Practice all 100 questions on the full Florida barber exam. The restricted barber exam has a different outline.",
       "testsHeading": "Full practice exam with 100 questions",
       "note": "Florida Barber, August 2024. 55 adapted national items and 45 new items. Written practice only."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 12302850,
+      "examLabel": "Pennsylvania Barber Theory Exam",
+      "fullName": "Pennsylvania barber theory exam",
+      "total": 110,
+      "general": 25,
+      "passPct": null,
+      "blueprint": {
+        "paBarLaw": 10,
+        "paBarSafety": 28,
+        "paBarHair": 8,
+        "paBarShave": 8,
+        "paBarCut": 28,
+        "paBarChemical": 22,
+        "paBarSkin": 6
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Pennsylvania State Board of Barber Examiners exam materials and the May 2026 outline. Independent practice, unaffiliated with the board or Pearson VUE.",
+      "trainingCovers": "Pennsylvania law, safety, hair, cutting, shaving, chemical services and skin",
+      "setNames": {
+        "1": "Pennsylvania Law & Skin Care",
+        "2": "Safety & Sanitation",
+        "3": "Cutting, Styling & Shaving",
+        "4": "Hair & Chemical Services"
+      },
+      "setCategories": {
+        "1": [
+          "paBarLaw",
+          "paBarSkin"
+        ],
+        "2": [
+          "paBarSafety"
+        ],
+        "3": [
+          "paBarCut",
+          "paBarShave"
+        ],
+        "4": [
+          "paBarHair",
+          "paBarChemical"
+        ]
+      },
+      "heroLead": "110 scored questions cover 100 general questions and 10 Pennsylvania law questions. The real exam allows 2 hours 15 minutes and also includes unscored questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "Pennsylvania Barber, Pearson VUE handbook and outline, May 2026. 25 adapted national items and 85 new items. Written practice only.",
+      "passLine": "Practice shows raw scores. The real exam requires a scaled score of 75.",
+      "categoryLabels": {
+        "paBarLaw": "Pennsylvania Law",
+        "paBarSafety": "Rules, Regulations and Safety",
+        "paBarHair": "Hair and Scalp Structure and Care",
+        "paBarShave": "Shaving and Beard Design",
+        "paBarCut": "Hair Cutting and Styling",
+        "paBarChemical": "Chemical Services",
+        "paBarSkin": "Skin Care"
+      }
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "idBase": 17446850,
+      "examLabel": "Ohio Barber Theory Exam",
+      "fullName": "Ohio Barber Theory exam",
+      "total": 100,
+      "general": 20,
+      "passPct": null,
+      "blueprint": {
+        "ohBarSafety": 25,
+        "ohBarAnatomy": 10,
+        "ohBarHair": 30,
+        "ohBarChem": 5,
+        "ohBarTools": 15,
+        "ohBarSkin": 5,
+        "ohBarLaw": 10
+      },
+      "vendor": "Ohio State Cosmetology and Barber Board",
+      "sourceLine": "Based on the Ohio State Cosmetology and Barber Board Barber Theory Testing Information Packet (9/2025 revision), Ohio Revised Code Chapter 4709 and Ohio Administrative Code 4713. Independent practice, unaffiliated with the board.",
+      "passLine": "Practice shows raw scores. The board's packet publishes no numeric pass mark.",
+      "trainingCovers": "infection control and safety, haircutting, shaving and chemical services, tools and chemistry, anatomy, skin care and Ohio rules",
+      "setNames": {
+        "1": "Infection Control & Safety",
+        "2": "Hair Care Services",
+        "3": "Tools, Equipment & Chemistry",
+        "4": "Anatomy, Skin Care & Ohio Rules"
+      },
+      "setCategories": {
+        "1": [
+          "ohBarSafety"
+        ],
+        "2": [
+          "ohBarHair"
+        ],
+        "3": [
+          "ohBarTools",
+          "ohBarChem"
+        ],
+        "4": [
+          "ohBarAnatomy",
+          "ohBarSkin",
+          "ohBarLaw"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 multiple choice questions in 90 minutes.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Ohio Barber Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, seven subject areas, no vendor. 20 reused national items, all reworded, and 80 new items; 27 rest on ORC Chapter 4709 or OAC 4713. Written practice only. Raw scores because no numeric pass mark is published. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "categoryLabels": {
+        "ohBarSafety": "Infection Control & Safety",
+        "ohBarAnatomy": "Anatomy & Physiology",
+        "ohBarHair": "Hair Care Services",
+        "ohBarChem": "Product Knowledge & Chemistry",
+        "ohBarTools": "Implements, Tools & Equipment",
+        "ohBarSkin": "Skin Care Services",
+        "ohBarLaw": "Rules and Regulations"
+      }
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "idBase": 18719600,
+      "examLabel": "Michigan Barber Theory",
+      "fullName": "Michigan barber theory exam",
+      "total": 85,
+      "general": 47,
+      "passPct": 65,
+      "blueprint": {
+        "psiSafety": 26,
+        "psiConsult": 13,
+        "psiStyle": 4,
+        "psiCut": 7,
+        "psiColor": 6,
+        "psiTexture": 6,
+        "psiSkin": 4,
+        "psiShave": 19
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Michigan Barber Test Taker Guide effective May 20, 2026. Independent practice, unaffiliated with PSI or the Michigan Board of Barber Examiners.",
+      "passLine": "The passing score on the real theory exam is 56 of 85 points.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care and shaving",
+      "setNames": {
+        "1": "Safety and infection control",
+        "2": "Client analysis and skin care",
+        "3": "Cutting, styling and chemical services",
+        "4": "Shaving"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiSkin"
+        ],
+        "3": [
+          "psiStyle",
+          "psiCut",
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiShave"
+        ]
+      },
+      "heroLead": "Study by topic or take an 85-question practice exam. The real theory exam allows 120 minutes, adds 10 unscored questions and needs 56 of 85 points to pass.",
+      "testsHeading": "Full practice exam with 85 questions",
+      "note": "Michigan Barber, PSI Test Taker Guide V1.0, effective May 20, 2026, 85 scored plus 10 unscored in 120 minutes, 56 of 85 points to pass (passPct 65 = ceil(0.65 x 85) = 56). 47 shared items and 38 items written for this form. Theory only: the practical exam is separate."
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 18460150,
+      "examLabel": "Virginia Barber Written Exam",
+      "fullName": "Virginia Barber written exam",
+      "total": 60,
+      "general": 7,
+      "passPct": null,
+      "blueprint": {
+        "vaBarLaw": 10,
+        "vaBarScience": 20,
+        "vaBarTools": 5,
+        "vaBarHair": 15,
+        "vaBarFacial": 10
+      },
+      "categoryLabels": {
+        "vaBarLaw": "State Law",
+        "vaBarScience": "Scientific Concepts",
+        "vaBarTools": "Implements and Equipment",
+        "vaBarHair": "Hair Care Services",
+        "vaBarFacial": "Facial Hair and Skin Care"
+      },
+      "vendor": "Prov",
+      "sourceLine": "Based on the Virginia Board for Barbers and Cosmetology regulations (18VAC41-20) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Board, NIC or Prov.",
+      "passLine": "Practice shows raw scores. The real exam requires a passing score of 75.",
+      "trainingCovers": "Virginia law, scientific concepts, tools, hair care, facial hair and skin care",
+      "setNames": {
+        "1": "Virginia State Law",
+        "2": "Scientific Concepts",
+        "3": "Hair Care and Tools",
+        "4": "Facial Hair and Skin Care"
+      },
+      "setCategories": {
+        "1": [
+          "vaBarLaw"
+        ],
+        "2": [
+          "vaBarScience"
+        ],
+        "3": [
+          "vaBarTools",
+          "vaBarHair"
+        ],
+        "4": [
+          "vaBarFacial"
+        ]
+      },
+      "heroLead": "60 scored questions cover 50 national theory questions and 10 Virginia law questions. The real exam allows 90 minutes and adds 10 unscored pilot questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Virginia Barber, Prov Candidate Information Bulletin VA CIB 2026.12.21, section 5.2, 60 scored plus 10 unscored in 90 minutes. Practice matches the scored topic counts. 7 adapted national items and 53 new items. Eight dashboard steps: four training sets, three short tests and the full form. Written practice only."
     }
   ],
   "nailtech": [

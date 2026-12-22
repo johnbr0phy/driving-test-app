@@ -1,0 +1,2180 @@
+{
+  "bank": "data/barber-va-questions.json",
+  "sources": "tools/barber/states/barber-va/sources.md",
+  "items": {
+    "BARBERVA-VALAW-001": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "90 days and no subsequent license",
+          "url": "https://www.dpor.virginia.gov/sites/default/files/boards/BarberCosmo/REG-A425REGS_BarberCosmo.pdf",
+          "edition": "Virginia DPOR, Barbering and Cosmetology Regulations, 18VAC41-20, last updated September 13, 2024",
+          "locator": "18VAC41-20-90 B (section not amended by the December 1, 2025 rule)",
+          "quote": "The temporary license will remain in force for 90 days, and no subsequent temporary license will be issued."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4502c370b3d5fb086f98acd3ce40338a071a83df2bc5179d7bac3520289f4b64",
+        "reviewer": "reader-barber-va",
+        "reason": "Section 90 B of the board booklet says the temporary license stays in force 90 days and no subsequent one is issued. The booklet predates the December 2025 rule, but that rule's amending list skips section 90 and today's online code reads the same. The 60-day options miss the term and both 'plus one more' options contradict the bar on a second license.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/BarberCosmo/REG-A425REGS_BarberCosmo.pdf": "1555e992a2dd16b675fc0e804d806960020f12dafff50753750fecb7ae32c7f5"
+      }
+    },
+    "BARBERVA-VALAW-002": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Felony convictions within 10 years, any jurisdiction, must be disclosed",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-20 A 4 (the register page strikes out 20 and underlines 10, so the period is now 10 years)",
+          "quote": "felony convictions [ in Virginia and all other jurisdictions ] within 20 10 years of the date of application."
+        },
+        {
+          "claim": "The rule reduced what criminal history applicants report",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-20, rule summary, item (ii)",
+          "quote": "reducing criminal history reporting requirements"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d6627575f8765b97a8797744029bb55779e09ba130424f2ca9170291db099740",
+        "reviewer": "reader-barber-va",
+        "reason": "Section 20 A 4 of the final rule strikes 20 and inserts 10, and the current code reads all felony convictions in Virginia and all other jurisdictions within 10 years of application. The misdemeanor clause was struck, so no 3, 5 or 7 year look-back exists for this applicant.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/details.aspx?id=11929": "4c4ceeb270901d865ebc896d8096764cef363ce2d4f00105867918ee1f6a60fe"
+      }
+    },
+    "BARBERVA-VALAW-003": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "A passed exam is not repeated",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-60 B (struck words are repealed text, underlined words are new)",
+          "quote": "Any applicant who passes [ one part of either ] the [ practical or written ] examination [ shall will ] not be required to take that [ part examination ] again"
+        },
+        {
+          "claim": "Both exams within one year of the initial exam date",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-60 B (struck words are repealed text, underlined words are new)",
+          "quote": "provided both [ parts examinations ] are passed within one year of the initial examination date."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0dfe6f12bfa731adb57569415732057fb03f6385e87d15acfd3a0c1e4f590a59",
+        "reviewer": "reader-barber-va",
+        "reason": "Section 60 B, read with the strike and insert marks, credits a passed exam only if both are passed within one year of the initial examination date; 60 E uses the same year for reexamination. Six months, two and three years appear nowhere in that rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/details.aspx?id=11929": "4c4ceeb270901d865ebc896d8096764cef363ce2d4f00105867918ee1f6a60fe"
+      }
+    },
+    "BARBERVA-VALAW-004": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Five years to apply after passing both, or retake both",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-60 D (struck words are repealed text, underlined words are new)",
+          "quote": "Any candidate failing to apply for initial licensure within five years of passing both a the practical examination and a written [ portions of an examination examinations ] shall will be required to retake both [ portions examinations ]."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2803c09ca6dbe660c5647dc89ab49f2b1d605cdd8e3f344d8998d8d54333572e",
+        "reviewer": "reader-barber-va",
+        "reason": "Section 60 D sends a candidate back to both exams if no initial application is made within five years of passing both. The stem says first license and after passing both, which matches. One year is the separate 60 B limit, two years is the license term and three years belongs to former licensees.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/details.aspx?id=11929": "4c4ceeb270901d865ebc896d8096764cef363ce2d4f00105867918ee1f6a60fe"
+      }
+    },
+    "BARBERVA-VALAW-005": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Spray or foam on a fixed blade, handle wiped",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-270 B 5",
+          "quote": "If the clipper blade cannot be removed, the use of a spray or foam used according to the manufacturer's instructions will be acceptable"
+        },
+        {
+          "claim": "Handle wiped",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-270 B 5",
+          "quote": "that the entire handle is also disinfected by wiping with the disinfectant solution"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a96f0de97200f1f1b4d8fdc976cf210daf51bd60fffb0a352ebcdbc34b91d40d",
+        "reviewer": "reader-barber-va",
+        "reason": "Section 270 B 5 accepts a spray or foam when the blade cannot be removed, with an EPA-registered product and the entire handle wiped with disinfectant solution. Wiping is named for the handle, not the blade, and gel is not mentioned, so every pair with wipe or gel fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/details.aspx?id=11929": "4c4ceeb270901d865ebc896d8096764cef363ce2d4f00105867918ee1f6a60fe"
+      }
+    },
+    "BARBERVA-VALAW-006": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Only sterile styptic powder or sterile liquid astringent, on a sterile single-use applicator",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-270 D 7 (struck words are repealed text, underlined words are new)",
+          "quote": "No substance other than a sterile styptic powder or sterile liquid astringent approved for homeostasis and applied with a sterile single-use applicator shall must be used to check bleeding"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "817753c659d4add45951288329fdbef9e485853de6f01eb477be02737f7a6858",
+        "reviewer": "reader-barber-va",
+        "reason": "Section 270 D 7 bars every substance except sterile styptic powder or sterile liquid astringent on a sterile single-use applicator. I weighed B 3, which lists styptic pencils among single-use items to discard; it bans reuse and gives no permission to check bleeding, so the specific rule excludes the pencil. Alum block and adhesive gel are neither listed form.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/details.aspx?id=11929": "4c4ceeb270901d865ebc896d8096764cef363ce2d4f00105867918ee1f6a60fe"
+      }
+    },
+    "BARBERVA-VALAW-007": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Self-inspection form kept five years, updated annually, for board review",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-270 I",
+          "quote": "maintain a self-inspection form on file to be updated on an annual basis, and kept for five years, so that it may be requested and reviewed by the board at its discretion."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "80db0a9ede5d26216fd4d2bb9b573652c9af8bf76e79a8a708b40b88dc1d350d",
+        "reviewer": "reader-barber-va",
+        "reason": "Section 270 I makes shops keep a self-inspection form, updated annually and kept five years for board review, and the current code matches. One year is only the update interval; two and three years are not in the paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/details.aspx?id=11929": "4c4ceeb270901d865ebc896d8096764cef363ce2d4f00105867918ee1f6a60fe"
+      }
+    },
+    "BARBERVA-VALAW-008": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Two years from the last day of the month of issue",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-160 (struck words are repealed text, underlined words are new)",
+          "quote": "A license or certificate issued under this chapter shall expire expires two years from the last day of the month in which it was issued."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2026+2",
+          "result": "2028",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ab8d333a6a60cff4c007aa6aac6ceda9f0c3724823925e79c37f6625338d8ac6",
+        "reviewer": "reader-barber-va",
+        "reason": "Section 160 runs the term two years from the last day of the month of issue. Issue on March 10, 2026 gives March 31, 2026 plus two years, March 31, 2028. The March 10 dates ignore the month-end rule and the 2029 dates assume three years.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/details.aspx?id=11929": "4c4ceeb270901d865ebc896d8096764cef363ce2d4f00105867918ee1f6a60fe"
+      }
+    },
+    "BARBERVA-VALAW-009": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Two-year limit on reinstatement",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-180 B (struck words are repealed text, underlined words are new)",
+          "quote": "license or certification within two years following the expiration date, reinstatement is no longer possible."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e753bc4c22ed5880b125e028d25f7d785836d99f24adbf25b045a7d4811d5106",
+        "reviewer": "reader-barber-va",
+        "reason": "Section 180 B ends reinstatement once a license has gone unrenewed for two years after expiration. Thirty days in 180 A is only when the reinstatement fee starts, a one-year cutoff is not in the section, and three years refers to prior licensure of someone reapplying.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/details.aspx?id=11929": "4c4ceeb270901d865ebc896d8096764cef363ce2d4f00105867918ee1f6a60fe"
+      }
+    },
+    "BARBERVA-VALAW-010": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Rinse and dry with a paper towel",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-270 B 2 c",
+          "quote": "Rinse thoroughly with clean water and dry thoroughly with a clean paper towel;"
+        },
+        {
+          "claim": "Wash first",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-270 B 2 b",
+          "quote": "Wash thoroughly with hot water and soap;"
+        },
+        {
+          "claim": "Immerse 10 minutes",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
+          "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
+          "locator": "18VAC41-20-270 B 2 d",
+          "quote": "Fully immerse implements into wet disinfectant solution for a minimum of 10 minutes; and"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d53ac4fb01bafd5f22cd20d2ddb427e803c381248fc918765d9f66f476d36515",
+        "reviewer": "reader-barber-va",
+        "reason": "Section 270 B 2 orders wash with hot water and soap, rinse and dry with a clean paper towel, then full immersion for at least 10 minutes. The cabinet belongs to storage in step e, alcohol is not a step, and leaving the comb wet skips the required drying.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://register.dls.virginia.gov/details.aspx?id=11929": "4c4ceeb270901d865ebc896d8096764cef363ce2d4f00105867918ee1f6a60fe"
+      }
+    },
+    "BARBERVA-INF-012": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Tinea barbae is fungal",
+          "url": "https://medlineplus.gov/ency/article/000823.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus, Folliculitis, page read 2026-12-22",
+          "locator": "Folliculitis, causes",
+          "quote": "Tinea barbae is similar to barber's itch, but the infection is caused by a fungus."
+        },
+        {
+          "claim": "Impetigo is bacterial",
+          "url": "https://medlineplus.gov/impetigo.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Impetigo, page read 2026-12-22",
+          "locator": "Summary",
+          "quote": "Impetigo is a skin infection caused by bacteria."
+        },
+        {
+          "claim": "Razor bumps",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/razor-bump-remedies",
+          "edition": "American Academy of Dermatology, Razor bump remedies, last updated 2/7/22",
+          "locator": "Introduction",
+          "quote": "razor bumps, medically known as pseudofolliculitis barbae"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c64993f3a876b8bbfcde37ba8709a2500ede267a012021f56cb23f87961c2751",
+        "reviewer": "reader-barber-va",
+        "reason": "MedlinePlus folliculitis page says tinea barbae differs from barber's itch because a fungus causes it. The impetigo page gives bacteria, AAD equates pseudofolliculitis barbae with razor bumps from curved hairs, and alopecia areata is autoimmune hair loss, not an infection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/000823.htm": "ffbcc62a90b5637f09a38f2082b682f6a8292f0abd49640c3e6bcfbe3778dc97",
+        "https://medlineplus.gov/impetigo.html": "836056741a88234da11fd518412b7ef6968a3fc928208a6282ff81b850a3008e",
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/razor-bump-remedies": "896acda5342664f128dfd2930abc97c710ac6f88979eaa687b0ef1e7ae87765a"
+      }
+    },
+    "BARBERVA-INF-004": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Staphylococci form grapelike clusters",
+          "url": "https://openstax.org/books/microbiology/pages/21-2-bacterial-infections-of-the-skin-and-eyes",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.2, Staphylococcal infections",
+          "quote": "gram-positive Staphylococcus species have cellular arrangements that form grapelike clusters"
+        },
+        {
+          "claim": "Chains, clusters and pairs",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit II, Classes of bacteria",
+          "quote": "When cocci are in a chain-like arrangement they are called streptococci, when in a group or cluster they are called staphylococci and when in pairs they are called diplococci."
+        },
+        {
+          "claim": "Bacilli are rod-shaped",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit II, Bacteria",
+          "quote": "Cocci are always round-shaped, bacilli are rod- or stick-shaped, and spirilla are corkscrew"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d1d114626b1b21a1494d304c73a88fa9e0923fe813d8b30a8ed8fd95e42a0052",
+        "reviewer": "reader-barber-va",
+        "reason": "OpenStax 21.2 describes Staphylococcus arrangements as grapelike clusters. The 1972 New Jersey text separately gives chains for streptococci, pairs for diplococci and rods for bacilli, so each other name has its own different arrangement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/21-2-bacterial-infections-of-the-skin-and-eyes": "8b7cf1c3db62b5ffa704bf0f7f13de5be32156eb317eaf6e6347349d53b3c378",
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBERVA-VASCI-001": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Endospores survive disinfection",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.1, Disinfection",
+          "quote": "Typical disinfection does not lead to sterilization because endospores tend to survive even when all vegetative cells have been killed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a3cd5f67f1de72bde89f9d2f97d1b0dda1d56fe14378c80d436e5ae9d700eb0",
+        "reviewer": "reader-barber-va",
+        "reason": "OpenStax 13.1 states that endospores tend to survive typical disinfection even when all vegetative cells are killed. Staphylococci are vegetative cells and dermatophyte fungi do not form endospores, so neither is the resistant form the passage describes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth": "7bae05655f50ef55cf4d515cb9e4eafdfeb3028318acf16884aa87cff7eb2d50"
+      }
+    },
+    "BARBERVA-VASCI-002": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Quats are cationic detergents",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Surfactants",
+          "quote": "Cationic detergents include an important class of disinfectants and antiseptics called the quaternary ammonium salts (quats)"
+        },
+        {
+          "claim": "Halogens are a different group",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Halogens",
+          "quote": "the halogens iodine, chlorine, and fluorine"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "699da74c048c4bb574deec6c4aa8b5c88b1cc0a18832ab3e6310c859ff7dc283",
+        "reviewer": "reader-barber-va",
+        "reason": "OpenStax 13.3 places quaternary ammonium salts among cationic detergents and ties the positive charge to the nitrogen. Anionic detergents carry the opposite charge, halogens are iodine, chlorine and fluorine, and alcohols are treated as their own group.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "BARBERVA-VASCI-003": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Autoclave pressure and temperature",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.2, Autoclaves",
+          "quote": "Standard operating temperatures for autoclaves are 121 °C or, in some cases, 132 °C, typically at a pressure of 15 to 20 pounds per square inch (psi)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3d844b0600197b3c20bb84a47ca4960bcc9fdb95c1777f14bf5e7846c28824b",
+        "reviewer": "reader-barber-va",
+        "reason": "OpenStax 13.2 gives 121 C, or in some cases 132 C, typically at 15 to 20 psi. The stem asks for the typical figure, so ranges from 30 psi upward do not match the operating pressure stated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms": "2f90790169b421d846e004734a02de64872540c09dbdd61bbb72765c70c3321b"
+      }
+    },
+    "BARBERVA-VASCI-004": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "10 working days",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "29 CFR 1910.1030(f)(2)(i)",
+          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "94665925a69e5d7cb038b75ad584018a080cad9275458707c4e3950cd280e9b1",
+        "reviewer": "reader-barber-va",
+        "reason": "29 CFR 1910.1030(f)(2)(i) requires hepatitis B vaccination to be made available within 10 working days of initial assignment for workers with occupational exposure. The stem keeps the assignment trigger, so it is not the post-exposure rule. Fifteen days is for the written medical opinion; 5 and 30 are not the limit here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "BARBERVA-VASCI-005": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "SDS sections 2, 4, 6 and 8",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(iv) Section 4, First-aid measures;"
+        },
+        {
+          "claim": "Section 2",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(ii) Section 2, Hazard(s) identification;"
+        },
+        {
+          "claim": "Section 6",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(vi) Section 6, Accidental release measures;"
+        },
+        {
+          "claim": "Section 8",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(viii) Section 8, Exposure controls/ personal protection;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d7f739c0dcc5b393f8ca27881bbda9a8193f362ab057c4dcda2cc99d1df0c784",
+        "reviewer": "reader-barber-va",
+        "reason": "The numbered list in 29 CFR 1910.1200(g)(2) puts first-aid measures at Section 4. Section 2 identifies hazards, Section 6 covers accidental releases and Section 8 exposure controls and protective equipment, exactly as the explanation says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "BARBERVA-VASCI-006": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Hyoid position",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit III, Bones of the neck",
+          "quote": "The U-shaped bone situated between the root of the tongue and the front part of the larynx"
+        },
+        {
+          "claim": "The hyoid is a neck bone",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit III, Bones of the neck",
+          "quote": "Bones of the Neck 1. Hyoid."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9ff77031596853584ad269bcfc433cfde3fab1155eada770d0d45b5c84f68537",
+        "reviewer": "reader-barber-va",
+        "reason": "Under Bones of the Neck, the New Jersey text describes the hyoid as the U-shaped bone between the root of the tongue and the front of the larynx. The ethmoid, vomer and sphenoid are skull or nasal bones above that position.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBERVA-VASCI-007": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Parietal bones meet at the top",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 7.2, Parietal Bone",
+          "quote": "These are paired bones, with the right and left parietal bones joining together at the top of the skull."
+        },
+        {
+          "claim": "Temporal bone position",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 7.2, Temporal Bone",
+          "quote": "The temporal bone forms the lower lateral side of the skull"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f1a02a82f639f2ed16492a1420b3e30473ab02e5ba921aea648637845c4e2891",
+        "reviewer": "reader-barber-va",
+        "reason": "OpenStax 7.2 says the right and left parietal bones join at the top of the skull. It sets the temporal bones on the lower lateral side; the zygomatic bones form the cheeks and the maxillae meet in the upper jaw.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull": "db55d64c8c7db0929d65ed6cb3c60edfdd63dfca495808869d2e5a937db23fd8"
+      }
+    },
+    "BARBERVA-VASCI-008": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Trigeminal sensation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 13.4, Cranial nerves",
+          "quote": "The trigeminal nerve is responsible for cutaneous sensations of the face and controlling the muscles of mastication."
+        },
+        {
+          "claim": "Facial nerve moves muscles",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 13.4, Cranial nerves",
+          "quote": "The facial nerve is responsible for the muscles involved in facial expressions"
+        },
+        {
+          "claim": "The accessory nerve is not a facial sensory nerve",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 13.4, Cranial nerves",
+          "quote": "The spinal accessory (CNXI) and hypoglossal (CNXII) nerves are also strictly motor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bc5726380dbf9cfafa41f7b1756eb86c88940fa920b0c861a5fb54e078cda7ae",
+        "reviewer": "reader-barber-va",
+        "reason": "OpenStax 13.4 assigns cutaneous sensation of the face to the trigeminal nerve and expression muscles to the facial nerve. It calls the accessory and hypoglossal nerves strictly motor, which rules both out.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system": "ed9fe42538d9facfac8989b09c385aafb43ef8e4374b9dfa1bdb1f7a41d030a5"
+      }
+    },
+    "BARBERVA-VASCI-009": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "These arteries are branches of the external carotid",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 20.5, Arteries of the head",
+          "quote": "The external carotid artery supplies blood to numerous structures within the face, lower jaw, neck, esophagus, and larynx. These branches include the lingual, facial, occipital, maxillary, and superficial temporal arteries."
+        },
+        {
+          "claim": "External carotid supply",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 20.5, Arteries of the head",
+          "quote": "The external carotid artery supplies blood to numerous structures within the face, lower jaw, neck, esophagus, and larynx."
+        },
+        {
+          "claim": "Internal carotid",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Figure 20.26",
+          "quote": "The internal carotid artery first forms the carotid sinus and then reaches the brain"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1798008590b968178bdadf5bb1e9d97fb977e64aa60806db14073a4eb4f20f9d",
+        "reviewer": "reader-barber-va",
+        "reason": "OpenStax 20.5 lists the facial, occipital and superficial temporal arteries as branches of the external carotid. The internal carotid runs into the cranium to the brain, the vertebral enters the skull through the cervical vertebrae and the subclavian continues to the arm.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways": "aabbe800cb4e462b39ab645f4ea2dcb6b1593a17b1b418b11c350d39764a7aa6"
+      }
+    },
+    "BARBERVA-VASCI-010": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Occipitofrontalis and orbicularis oculi",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 11.3, Muscles That Create Facial Expression",
+          "quote": "the orbicularis oculi is a circular muscle that closes the eye. The occipitofrontalis muscle moves up the scalp and eyebrows."
+        },
+        {
+          "claim": "Buccinator",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 11.3, Muscles That Create Facial Expression",
+          "quote": "the buccinator muscle, which compresses the cheek"
+        },
+        {
+          "claim": "The temporalis moves the lower jaw, not the scalp",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 11.3, Muscles That Move the Lower Jaw",
+          "quote": "it is assisted by the temporalis muscle, which retracts the mandible"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a122923a0c514f9f2ab5b2e29a36b47c835f8e8ec3f238d03c7a61d2fcb56a10",
+        "reviewer": "reader-barber-va",
+        "reason": "OpenStax 11.3 credits the occipitofrontalis with moving the scalp and eyebrows up. The same section has the orbicularis oculi closing the eye, the buccinator compressing the cheek and the temporalis retracting the jaw.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back": "a91c625c9db14d2b2109469101c114930631255b1e774fb28246c840f96016b1"
+      }
+    },
+    "BARBERVA-VASCI-011": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Blood and nerve supply",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 2, The dermal papilla",
+          "quote": "The dermal papilla contains the blood and nerve supply that provides the nutrients needed for hair growth."
+        },
+        {
+          "claim": "Position",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 2, The dermal papilla",
+          "quote": "The dermal papilla is a small, cone-shaped elevation located at the base of the hair follicle that fits into the hair bulb."
+        },
+        {
+          "claim": "Sebaceous glands",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 2, Sebaceous glands",
+          "quote": "The sebaceous glands secrete a fatty or an oily substance called sebum."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "47f92ea3f6847222db1ab221dd69428b60e367bd3594dc85d3ef646931eb4ae8",
+        "reviewer": "reader-barber-va",
+        "reason": "The Barbering guide says the dermal papilla sits at the base of the follicle, fits into the bulb and contains the blood and nerve supply for growth. The matrix is dividing cells, the inner root sheath is a covering, and sebaceous glands give sebum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VASCI-012": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Catagen length",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Growth cycles of hair",
+          "quote": "The catagen phase is very short, lasting from one to two weeks."
+        },
+        {
+          "claim": "Catagen is a transition",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Growth cycles of hair",
+          "quote": "The catagen phase is the brief transition period between the growth and resting phases of a hair follicle."
+        },
+        {
+          "claim": "Telogen length",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Growth cycles of hair",
+          "quote": "The telogen phase lasts for approximately three to six months."
+        },
+        {
+          "claim": "The anagen phase lasts years",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Growth cycles of hair",
+          "quote": "generally, lasts from three to five years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f6bbf6667bfd9adc7230babbdb7f8453447c781ca55dfe0ac9d0099f0a269051",
+        "reviewer": "reader-barber-va",
+        "reason": "The guide gives catagen one to two weeks, telogen about three to six months and anagen three to five years. Exogen is shedding, which the guide folds into the resting phase, and it is not given that length, so only catagen fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VASCI-013": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Greasy dandruff",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit V, The hair and scalp, dandruff",
+          "quote": "When dandruff takes on a greasy coating we call it pityriasis steatoides"
+        },
+        {
+          "claim": "Dry dandruff",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit V, vocabulary",
+          "quote": "Pityriasis capitis simplexdry, simple dandruff"
+        },
+        {
+          "claim": "Monilethrix is beaded hair",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit V, vocabulary",
+          "quote": "beaded hair; a condition where the hair resembles a string of beads"
+        },
+        {
+          "claim": "Trichoptilosis is split ends",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit V, Split hair ends",
+          "quote": "Split Hair Ends (trichoptilosis"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "526bc6ef477e32c077115734efbba68c9e89422d9c8cb77a1c803930846f334a",
+        "reviewer": "reader-barber-va",
+        "reason": "The New Jersey text calls dandruff with a greasy coating pityriasis steatoides and its vocabulary adds greasy or waxy. Capitis simplex is the dry kind, monilethrix is beaded hair and trichoptilosis is split ends.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBERVA-VASCI-014": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Melanocytes in the stratum basale",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Pigmentation",
+          "quote": "melanin is produced by cells called melanocytes, which are found scattered throughout the stratum basale of the epidermis."
+        },
+        {
+          "claim": "Deepest layer",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Basale",
+          "quote": "The stratum basale (also called the stratum germinativum) is the deepest epidermal layer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2ce8b3ed4c4905e9fe734aa15c3887efc04e24ae8f9a8bef0bdf86900af8571a",
+        "reviewer": "reader-barber-va",
+        "reason": "OpenStax 5.1 locates melanocytes scattered through the stratum basale and calls that the deepest epidermal layer. Pigment passes to keratinocytes that move up through the spinosum, granulosum and corneum, but the melanocytes themselves sit in the basale.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "BARBERVA-CHE-003": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Tenfold per step",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 1, The pH scale",
+          "quote": "a change of one whole number represents a tenfold change in pH."
+        },
+        {
+          "claim": "Two steps are 100-fold",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 1, The pH scale",
+          "quote": "a pH of 9 is 100 times more alkaline than a pH of 7."
+        },
+        {
+          "claim": "Water is pH 7",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 1, The pH scale",
+          "quote": "Pure water has a pH of 7, which is an equal balance of acid and alkaline."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10*10",
+          "result": "100",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "0e0a7ec709f723e828e9232fbdbcae5c7d6ab73b4488030377d170fb51e79c39",
+        "reviewer": "reader-barber-va",
+        "reason": "The guide states that one whole pH number is a tenfold change and that pH 9 is 100 times more alkaline than pH 7. I worked 9 minus 7 as two steps, 10 times 10, 100. Two is the difference, 10 is one step and 20 adds the steps instead of multiplying.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VASCI-015": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Main cleansers are anionic",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
+          "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
+          "locator": "Surfactants section",
+          "quote": "The main cleansing agents are anionic."
+        },
+        {
+          "claim": "Other types reduce static",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
+          "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
+          "locator": "Surfactants section",
+          "quote": "Cationic, amphoteric and nonionic surfactants are added to some shampoo formulas to reduce the static electricity generating effects caused by the anionic surfactants."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b42f8f2ce103f51bf371147dfe97e30037cc83f34e7182bd1fd14985fc0342ee",
+        "reviewer": "reader-barber-va",
+        "reason": "The surfactants section of the shampoo review says the main cleansing agents are anionic. It then says cationic, amphoteric and nonionic surfactants are added to some formulas to cut static, so none of those is the main cleanser.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt": "adcb22049b92f8e29e59f1da4d6517bc7e2608f6ef1d98417d633215691d8eca"
+      }
+    },
+    "BARBERVA-VASCI-016": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Salt bonds and pH",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Side bonds of the cortex",
+          "quote": "Salt bonds depend on pH, so they are easily broken by strong alkaline or acidic solutions"
+        },
+        {
+          "claim": "Hydrogen bonds",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Side bonds of the cortex",
+          "quote": "A hydrogen bond is a weak, bond that breaks easily by water or heat."
+        },
+        {
+          "claim": "Disulfide bonds are strong and differ from salt bonds",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Side bonds of the cortex",
+          "quote": "A disulphide bond is a strong, chemical, bond that is very different from the hydrogen bond or salt bond."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9af367bbd8f26a36f04aa09aad6faf122d336dacc3e39e162e970a1e8f1cd741",
+        "reviewer": "reader-barber-va",
+        "reason": "The side-bond passage says salt bonds depend on pH and are easily broken by strong alkaline or acidic solutions. Hydrogen bonds yield to water or heat, disulfide bonds are described as strong and different, and peptide bonds are the strong chain links rather than pH-dependent side bonds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VASCI-017": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Reducing agent",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 1, Basics of chemistry",
+          "quote": "A reducing agent is a substance that adds hydrogen to a chemical compound or subtracts oxygen from the compound."
+        },
+        {
+          "claim": "Oxidation combines with oxygen",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 1, Basics of chemistry",
+          "quote": "The term oxidation refers to a chemical reaction that combines a substance with oxygen to produce an oxide."
+        },
+        {
+          "claim": "Oxidation removes hydrogen",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 1, Basics of chemistry",
+          "quote": "oxidation also can occur when hydrogen subtracted from a substance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2da8c39272b507f0b9035cc06bff28ef953bde2f860d56ba2173e66ba2f6c4c0",
+        "reviewer": "reader-barber-va",
+        "reason": "The chemistry unit defines a reducing agent as adding hydrogen to a compound or subtracting oxygen from it. Adding oxygen or removing hydrogen is its definition of oxidation, and the two mixed options pair one reduction with one oxidation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-TOO-006": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Honing stroke",
+          "url": "https://www.gutenberg.org/cache/epub/52850/pg52850.txt",
+          "edition": "McConnaughay TJ, Barbers' Manual (Chicago, 1898), Project Gutenberg eBook 52850",
+          "locator": "Honing",
+          "quote": "Then place the razor on the hone and draw very lightly from heel to point so that the edge of the razor will always be on the front side of the moving blade."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a7c7471dde3136b624ce96c42353424ffadb37a79f76509e8e2bcce457b60637",
+        "reviewer": "reader-barber-va",
+        "reason": "The honing passage lays the razor on the hone and draws it from heel to point with the edge on the front side of the moving blade. Back-first options describe stropping direction and point-to-heel options reverse the stroke. The manual is old, but the stroke is the one still taught.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.gutenberg.org/cache/epub/52850/pg52850.txt": "9cab214d2e314da1973ff7b0b71c072ef1d6872d7be1678a967624dd87754689"
+      }
+    },
+    "BARBERVA-TOO-002": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Ring finger, not middle finger",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 2, Cutting tools",
+          "quote": "The ring finger-hole is where you place your ring finger. Do not use your middle finger when cutting"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a8012b200974c68b906f3c58d14044c720011ad1a5b40c3e4f6552caab454ae",
+        "reviewer": "reader-barber-va",
+        "reason": "The Afro guide's shears section places the ring finger in the ring-finger hole and warns against the middle finger when cutting. The little finger goes to the tang or finger rest, and the index finger is not given the hole.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBERVA-VATOO-001": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Compares hot and neutral currents",
+          "url": "https://openstax.org/books/college-physics-2e/pages/23-8-electrical-safety-systems-and-devices",
+          "edition": "OpenStax, College Physics 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 23.8, Figure 23.34",
+          "quote": "compares the currents in the live/hot and neutral wires and will trip if their difference exceeds a safe value."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "410948855658815b6ed6f418f1c0b5f4d68904428ae2ea8fe1cf1621d04c6cd9",
+        "reviewer": "reader-barber-va",
+        "reason": "Figure 23.34 in College Physics says the GFI compares currents in the hot and neutral wires and trips when the difference passes a safe value. It senses current, not voltage, and the text says it trips even when leakage returns by the ground wire, so ground is not the compared conductor.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/college-physics-2e/pages/23-8-electrical-safety-systems-and-devices": "58e0ad63eff125d96665bb966b1c924ec4fb84d8137287c5706a5dcf3fffb6f2"
+      }
+    },
+    "BARBERVA-VATOO-002": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Guard lengths",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 1, Cutting tools and equipment, Clippers",
+          "quote": "No. 1 = 3mm No. 2 = 6mm No.3 = 9mm No.4 = 13mm"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a31c147fdf892da3dc08ef5fd65eb8e17888810712eb811c0cfc259be75f9b84",
+        "reviewer": "reader-barber-va",
+        "reason": "The clipper section lists No. 1 to No. 4 as 3, 6, 9 and 13 mm. So 9 mm is No. 3, 25 mm is the top of the No. 5 to 8 range, and 4 mm confuses the guard number with a length.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VATOO-003": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Fixed blade up for outlines",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 7, Unit 1, Cutting tools",
+          "quote": "fixed blade up this provides a lining tool for cutting outline perimeter shapes such as necklines"
+        },
+        {
+          "claim": "Fixed blade down for removing hair",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 7, Unit 1, Cutting tools",
+          "quote": "Fixed blade down – the normal way for removing hair and using the different sized clipper attachment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c958dfcbca15dc0bd6952627e71592ad32f429a0a79bebb3bd58643b5ec6a430",
+        "reviewer": "reader-barber-va",
+        "reason": "The cutting-tools unit gives two holds: fixed blade down for removing hair with attachments, and reversed with fixed blade up as a lining tool for perimeter shapes such as necklines. The fixed-blade-down option is the normal hold, and a guard or a sideways turn is not the outlining hold described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VAHAR-001": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Direction of the check",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Hair porosity",
+          "quote": "Hold the strand securely with one hand while sliding the thumb and forefinger of the other hand from the end to the scalp."
+        },
+        {
+          "claim": "Smooth hair is resistant",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Hair porosity",
+          "quote": "If the hair feels smooth and the cuticle is compact, dense, and hard, it is resistant. If you can feel a slight roughness, it is porous."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f4b1d42dd5a6db48fedf88d64a052d38b3f9e05adffcb2d0bfb868bb503087be",
+        "reviewer": "reader-barber-va",
+        "reason": "The porosity check holds the strand with one hand while thumb and forefinger slide from the end to the scalp, against the cuticle. Scalp to end runs with the cuticle, and circling the root or starting mid-strand is not the test. The smooth and rough readings match the text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VAHAR-002": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Dry hair",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Hair elasticity",
+          "quote": "Dry hair stretches about 20 percent of its length."
+        },
+        {
+          "claim": "Wet hair",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Hair elasticity",
+          "quote": "Wet hair with normal elasticity will stretch up to 50 percent of its original length and return to that same length without breaking."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f25f444dce369245e3815eb281372f29754215d9fcbae458cce11fd552277a0b",
+        "reviewer": "reader-barber-va",
+        "reason": "The elasticity paragraph gives about 20 percent for dry hair and up to 50 percent for wet hair with normal elasticity. The stem says dry, so 50 is the wrong state, and 5 and 35 percent are not given for either.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VAHAR-003": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Density by color",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Hair density",
+          "quote": "Blond hair usually have the highest density, and people with red hair end to have the lowest."
+        },
+        {
+          "claim": "Density is hairs per square inch",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Hair density",
+          "quote": "Hair density measures the number of individual hair strands on 1square inch"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "850d026081738f2324e9c6f32f4ae8a981ee52e38c94a4824d01cecfe04fa58a",
+        "reviewer": "reader-barber-va",
+        "reason": "The density paragraph, which defines density as strands per square inch, says blond hair usually has the highest and red hair tends to the lowest. Black and brown therefore fall between, and the stem keeps the word usually.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-CUT-004": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Widest area",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 1, Reference points, lines and angles",
+          "quote": "Parietal ridge. This is the widest area of the head, starting at the temples and ending at the bottom of the crown."
+        },
+        {
+          "claim": "Crest area",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 1, Reference points, lines and angles",
+          "quote": "The parietal ridge is also referred to as the crest area"
+        },
+        {
+          "claim": "Apex",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 1, Reference points, lines and angles",
+          "quote": "Apex. This is the highest point on the top of the head."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "647596e72a9f3e69c4bce0f29bd220a353b587709652d20414ce84c93cf09991",
+        "reviewer": "reader-barber-va",
+        "reason": "The reference-point list calls the parietal ridge the widest area of the head and also names it the crest area. The apex is the highest point, the occipital bone is where the base of the skull protrudes, and the nape is below it at the neck.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBERVA-CUT-023": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "45 degrees in graduation",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 3, Cutting techniques",
+          "quote": "The most common elevation is 45 degrees. In a graduated haircut, there is a visual build-up of weight in a given area. The ends of the hair appear to be stacked."
+        },
+        {
+          "claim": "Blunt cut at 0 degrees",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 1, Reference points, lines and angles",
+          "quote": "In a blunt or one-length haircut, there is no elevation (0 degrees)."
+        },
+        {
+          "claim": "Layered cuts use higher elevations",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 3, Cutting techniques",
+          "quote": "Hair cut at higher elevations, usually 90 degrees and above. Layered haircuts generally have less weight than graduated haircuts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1606061e10fb21c5173d1daf98a0b369e759cf3df5cabfe3c7d03d0226f9704c",
+        "reviewer": "reader-barber-va",
+        "reason": "The graduated haircut paragraph says its most common elevation is 45 degrees and that the ends look stacked. Blunt cuts are given zero elevation, and layered cuts, uniform or long, are given 90 degrees and above.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBERVA-VAHAR-004": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Where not to thin",
+          "url": "https://files.eric.ed.gov/fulltext/ED112217.pdf",
+          "edition": "Pace F, Barbering: A Teacher's Guide, New Jersey Department of Education and Rutgers (April 1975), ERIC ED112217",
+          "locator": "Student Information Sheet B, Haircutting, item 9",
+          "quote": "Do not thin the hair at the hairline, in the hair part or on the hair ends."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "202052969dee15d9cdcb7ff2c34cf816cce21400ddef5491d02141d85cf68d49",
+        "reviewer": "reader-barber-va",
+        "reason": "Item 9 of the haircutting safety sheet forbids thinning at the hairline, in the part or on the hair ends. Of the four areas only the part is on that list; below the ridge, the crown and over the occipital bone are not barred there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED112217.pdf": "336fdd49896f5590384fe03ad3c84abb12dcbc4eea07ddb10e615f18e7c2f348"
+      }
+    },
+    "BARBERVA-VAHAR-005": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Comb position and angle",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 5, Salon practice, step 6",
+          "quote": "Starting in the nape area, place the haircutting comb against the scalp, teeth up. Angle the comb against the scalp from 0 to 45 degrees"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c062fb6db4a21767e7ca8480a79b024081351b49d5542bae60024562d9b3e724",
+        "reviewer": "reader-barber-va",
+        "reason": "Step 6 of the men's cut starts at the nape with teeth up and angles the comb 0 to 45 degrees from the scalp; the following steps call this the clipper-over-comb technique. The wider ranges lift the comb past the stated limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VAHAR-006": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Overdirection adds front length",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 5, Salon practice, step 11b",
+          "quote": "over direct the hair back toward the guideline in order to increase the length at the forehead."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b6e5fb3459d6ddfcf25f07168a9716fe93f2635d92c955bcd59cd3ed306ce2fc",
+        "reviewer": "reader-barber-va",
+        "reason": "Steps 11a and 11b cut a guide at the crown, then overdirect hair back toward it while moving to the forehead so front length increases. Cutting straight up keeps one length, forward overdirection shortens the front, and natural fall does not use the crown guide.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VAHAR-007": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Forms color with peroxide",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VIII, Aniline Derivative Tints",
+          "quote": "When para-phenylene-diamine is mixed with hydrogen peroxide, color molecules develop right in the solution"
+        },
+        {
+          "claim": "Aniline derivative",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VIII, Aniline Derivative Tints",
+          "quote": "It must be used together with a developer."
+        },
+        {
+          "claim": "The dye is an aniline derivative used for permanent color",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VIII, summary",
+          "quote": "The 4 basic types of \"permanent\" hair colorings are: Aniline derivatives, vegetable dyes, metallic dyes, and compounds. Para-phenylene-diamine is the main penetrating"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2eed542a0442fe32c0ecd9d389baca394395f8218c2e47e2be61644f2eff0f02",
+        "reviewer": "reader-barber-va",
+        "reason": "The aniline tint section says para-phenylenediamine mixed with hydrogen peroxide develops color molecules and names it the main penetrating agent of these permanent tints. Persulfate boosts bleach, ammonium hydroxide only supplies alkalinity and sodium hydroxide is a relaxer base; none is a dye.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBERVA-VAHAR-008": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "A whorl swirls, usually at the crown",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Hair Growth Patterns, whorl",
+          "quote": "a whorl. Hair takes a swirling direction, usually in the crown area."
+        },
+        {
+          "claim": "Cut too short, it stands up",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Hair Growth Patterns, whorl",
+          "quote": "If you cut this area too short, the hair will stand straight up."
+        },
+        {
+          "claim": "A cowlick is most often at the front hairline",
+          "url": "https://files.eric.ed.gov/fulltext/ED138745.pdf",
+          "edition": "New Jersey Department of Education, Vocational-Technical Curriculum Laboratory, Haircutting Guide for Cosmetology Students (1977), ERIC ED138745",
+          "locator": "Hair Growth Patterns, cowlick",
+          "quote": "cowlick is most often found is at the front hairline."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6816faa29113dadc4d78a1a3c6f56734a7fb1037863570a5142126cd00d1ae7a",
+        "reviewer": "reader-barber-va",
+        "reason": "The haircutting guide's growth-pattern page says a whorl swirls usually in the crown area and stands straight up if cut too short. It places the cowlick most often at the front hairline, and it does not name the temple or nape as the usual whorl site.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED138745.pdf": "5cb840c1f0ae981862af0258e951222d005a594a63a4d881d537cdca76681398"
+      }
+    },
+    "BARBERVA-VAHAR-009": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Horizontal lines build weight",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 1, Cutting lines",
+          "quote": "Horizontal lines build weight. These create one-length and lowelevation haircuts and to add weight"
+        },
+        {
+          "claim": "Vertical lines remove weight",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 1, Cutting lines",
+          "quote": "Vertical lines remove weight to create graduated or layered haircuts with higher elevations"
+        },
+        {
+          "claim": "Diagonal lines blend layers",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 1, Cutting lines",
+          "quote": "Diagonal lines create fullness and blend long layers into short layers."
+        },
+        {
+          "claim": "A softer look comes from razor cutting, not a horizontal line",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Afro, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 3, Razor Cutting",
+          "quote": "a razor cut gives a softer appearance than a scissor cut."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "053671fc2f31a64b402e51f32bc20039038d5b7e17b9cbbed7d1a5e67d68de11",
+        "reviewer": "reader-barber-va",
+        "reason": "The cutting-lines passage says horizontal lines build weight for one-length and low-elevation cuts. It gives removing weight to vertical lines and blending long layers into short ones to diagonals; a softer look is tied to razor cutting, not to a line direction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf": "16749e8dc2f6481618e106867e2ac881e98e9f106e43a022856bfbcdf1cfc146"
+      }
+    },
+    "BARBERVA-VAHAR-010": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Peroxide strength",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
+          "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
+          "locator": "Demi-permanent dyes",
+          "quote": "The concentration of hydrogen peroxide is lower (2%) as compared to permanent hair dyes (6%)."
+        },
+        {
+          "claim": "No lightening",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
+          "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
+          "locator": "Demi-permanent dyes",
+          "quote": "They do not lighten the hair shade."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2b3655dbc2b1a6ec9f69f9d014404f58f3a8d13974025b44d15b51394325be74",
+        "reviewer": "reader-barber-va",
+        "reason": "The review gives demi-permanent dyes 2 percent peroxide against 6 percent in permanent dyes and says they do not lighten the shade. Permanent color lifts, and temporary and semi-permanent colors work without a peroxide developer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt": "adcb22049b92f8e29e59f1da4d6517bc7e2608f6ef1d98417d633215691d8eca"
+      }
+    },
+    "BARBERVA-VAHAR-011": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Low-porosity hair",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Hair porosity",
+          "quote": "Chemical services performed on hair with low porosity require a more alkaline solution than those on hair with high porosity."
+        },
+        {
+          "claim": "Raises the cuticle",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Hair porosity",
+          "quote": "Alkaline solutions raise the cuticle and permit uniform saturation and processing on resistant hair."
+        },
+        {
+          "claim": "Low porosity is resistant",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Hair porosity",
+          "quote": "Hair with low porosity is resistant."
+        },
+        {
+          "claim": "Normal-porosity hair processes as expected",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Hair porosity",
+          "quote": "Hair with average porosity is normal. Chemical services performed on this type of hair will usually process as expected, according to the texture."
+        },
+        {
+          "claim": "Overly porous hair needs less alkaline",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Hair porosity",
+          "quote": "Chemical services performed on overly porous hair require less alkaline solutions with a lower pH, which help prevent additional over processing and damage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f7b6e1e7f2c22d7cb7c38f6003a9aab14d413cd99d122b477526c89f713fcdd",
+        "reviewer": "reader-barber-va",
+        "reason": "The porosity passage says low-porosity hair needs a more alkaline solution than high-porosity hair, because alkali raises the resistant cuticle. Normal hair processes as expected, and overly porous or over-processed hair needs a less alkaline, lower-pH solution.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VAHAR-012": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Thinning scissors over comb",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 5, Unit 2, Common cutting problems",
+          "quote": "In any area where clippers fade out to club cutting lengths you can resurface the hair by using thinning scissors over comb just in the very tip of the hair."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "933000aabf3e1bd89e2fb8b67d7e84952e48f8bd74d23b05fd3253877099b11f",
+        "reviewer": "reader-barber-va",
+        "reason": "The cutting-problems section says that when lengths between clippered and hand-cut areas are slightly uneven, thinning scissors over comb in the very tips resurfaces the hair. The stem's word slight matches that case, and a guarded clipper, razor or outliner is not offered as the remedy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VAHAR-013": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Pheomelanin",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 2, Hair pigment",
+          "quote": "Pheomelanin provides natural colours ranging from red and ginger to yellow and blond tones."
+        },
+        {
+          "claim": "Eumelanin",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 4, Unit 2, Hair pigment",
+          "quote": "Eumelanin provides natural dark brown to black colour to hair."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "92608ee2ee1c2765c3bc885222fb0a7af85a2fe65836d98d82da36b33c62dd95",
+        "reviewer": "reader-barber-va",
+        "reason": "The pigment section gives pheomelanin the red, ginger, yellow and blond range and eumelanin dark brown to black. Keratin is the hair's protein and carotene is not one of the two hair pigments it names.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VAFAC-001": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Areas 6 and 10",
+          "url": "https://dos.ny.gov/list-tasks-evaluated-barber",
+          "edition": "New York Department of State, List of Tasks Evaluated: Barber practical examination, page read 2026-12-22",
+          "locator": "Shaving areas 6 to 10",
+          "quote": "Shaving Areas 6, 8, and 9 are executed with back-hand stroke; Shaving Area 7 is executed with free-hand stroke; and Area 10 is executed with reverse free-hand stroke."
+        },
+        {
+          "claim": "Area 11",
+          "url": "https://dos.ny.gov/list-tasks-evaluated-barber",
+          "edition": "New York Department of State, List of Tasks Evaluated: Barber practical examination, page read 2026-12-22",
+          "locator": "Shaving areas 11 to 14",
+          "quote": "Shaving Areas 11 and 12 are executed with free-hand stroke"
+        },
+        {
+          "claim": "Area 14",
+          "url": "https://dos.ny.gov/list-tasks-evaluated-barber",
+          "edition": "New York Department of State, List of Tasks Evaluated: Barber practical examination, page read 2026-12-22",
+          "locator": "Shaving areas 11 to 14",
+          "quote": "Shaving Areas 13 and 14 are executed with reverse free-hand stroke."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c756768736d7995fefdbf06e434bd20b7b1bc435bc4565fc2ae4fe4c1f364ef5",
+        "reviewer": "reader-barber-va",
+        "reason": "The New York task list, which numbers 14 shaving areas, assigns the backhand stroke to areas 6, 8 and 9. It gives area 10 and area 14 the reverse freehand and area 11 the freehand stroke, so only area 6 among the options is backhand.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/list-tasks-evaluated-barber": "5f7ef2419ccd545be42e9c085fa42db411efe23ea07f94fdd5d295aaed023851"
+      }
+    },
+    "BARBERVA-VAFAC-002": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Point leads",
+          "url": "https://files.eric.ed.gov/fulltext/ED112217.pdf",
+          "edition": "Pace F, Barbering: A Teacher's Guide, New Jersey Department of Education and Rutgers (April 1975), ERIC ED112217",
+          "locator": "Student Information Sheet B, Shaving, item 13",
+          "quote": "Stroke the razor in a sawing movement with the point of the razor leading."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "79c246d845f7510b754631b0d82f460ede4525303d19e29edf766b2d1690201a",
+        "reviewer": "reader-barber-va",
+        "reason": "Item 13 of the shaving sheet calls for a sawing movement with the point of the razor leading, and the New York task list says the same. The heel trails, the back leads only in stropping, and the shoulder is not a leading part.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED112217.pdf": "336fdd49896f5590384fe03ad3c84abb12dcbc4eea07ddb10e615f18e7c2f348"
+      }
+    },
+    "BARBERVA-VAFAC-003": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Direction of massage",
+          "url": "https://files.eric.ed.gov/fulltext/ED112217.pdf",
+          "edition": "Pace F, Barbering: A Teacher's Guide, New Jersey Department of Education and Rutgers (April 1975), ERIC ED112217",
+          "locator": "Student Information Sheet E, Massage, item 6",
+          "quote": "Massage in the correct direction of movement, from the insertion of a muscle toward its origin."
+        },
+        {
+          "claim": "Movable end",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit III, muscles, origin and insertion",
+          "quote": "part (insertion) to the less movable part (origin)."
+        },
+        {
+          "claim": "The insertion is the more movable end",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit III, Muscles",
+          "quote": "the place where the muscle is attached to the bone that moves more"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b30d077205745133d9128516a527f451133589ef7c4f0e9b6295afcc2dbb25c",
+        "reviewer": "reader-barber-va",
+        "reason": "Item 6 of the massage sheet directs movement from a muscle's insertion toward its origin, and the New Jersey text repeats it as more movable to less movable part. Origin to insertion is the reverse, and working from or to the middle is not taught.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED112217.pdf": "336fdd49896f5590384fe03ad3c84abb12dcbc4eea07ddb10e615f18e7c2f348",
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBERVA-VAFAC-004": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Fixed blade away from the line",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 6, Unit 2, Removing unwanted hair",
+          "quote": "you take the electric clipper and turn them so that the fixed blade works away from the design line."
+        },
+        {
+          "claim": "Draw the clippers away",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 6, Unit 2, Removing unwanted hair",
+          "quote": "draw the clippers away over the neck/cheek or jaw to create a clean finish."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e93e79ead9ff6e543cbcaf2600f283c3f80a1bca749e5b4622502c07328bd920",
+        "reviewer": "reader-barber-va",
+        "reason": "The section on hair outside the style line turns the clipper so the fixed blade works away from the design line, then draws it away over neck, cheek or jaw. Working along, toward or across the line contradicts that direction and risks the line.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf": "a33b0aaaeb55cd843ccdd546c895e786f0179da9e42461fe0d929368491af5bc"
+      }
+    },
+    "BARBERVA-VAFAC-005": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Never more than twice",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/razor-bump-remedies",
+          "edition": "American Academy of Dermatology, Razor bump remedies, last updated 2/7/22",
+          "locator": "Tip 2",
+          "quote": "Use short strokes, and never go over an area more than twice."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7b3533251527354d4af49e47215130663f35483874dbfbaa93d1dc54524e3ccf",
+        "reviewer": "reader-barber-va",
+        "reason": "The AAD razor-bump page tells people to use short strokes and never go over an area more than twice. The stem asks for the maximum, so once is stricter than the advice, while three or four passes exceed it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/razor-bump-remedies": "896acda5342664f128dfd2930abc97c710ac6f88979eaa687b0ef1e7ae87765a"
+      }
+    },
+    "BARBERVA-VAFAC-006": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Four movements",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Intervention, massage techniques",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a029456c65cecd050750b540145973c3236f1b2e0c479f1ee3fbc7b0c283cc9c",
+        "reviewer": "reader-barber-va",
+        "reason": "The massage methods section defines effleurage as long, gliding strokes, petrissage as kneading and squeezing and tapotement as rhythmic tapping. It lists vibration separately as a shaking movement, so no other option glides.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a"
+      }
+    },
+    "BARBERVA-VAFAC-007": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Faradic current is the weak alternating current believed to improve muscle tone",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit X, Alternating current in massage",
+          "quote": "\"Faradic\" current. This weak A-C current is believed to improve muscle tone and increase the activity of the sweat glands."
+        },
+        {
+          "claim": "Galvanic is direct current",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit X, Types of current",
+          "quote": "Direct current (originally called galvanic current)"
+        },
+        {
+          "claim": "High-frequency current is a different, stepped-up current",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit X, Alternating current in massage",
+          "quote": "This is weak 60-cycle current stepped up by a machine to much higher frequency."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7e14843e589be823644eb6e3f18a444d4e54dc82e492a41e105bf79c6bede39",
+        "reviewer": "reader-barber-va",
+        "reason": "Unit X names two alternating currents in salons and says the weak faradic one is believed to improve muscle tone. High-frequency is the other and is credited with soothing heat and ache relief, galvanic is direct current, and static is not a flowing alternating current.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "BARBERVA-VAFAC-008": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Blue light kills C. acnes",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt",
+          "edition": "Cohen M and others, Home-based devices in dermatology: a systematic review of safety and efficacy, Arch Dermatol Res 2022;314(3):239-246, PMC8918178 version 1",
+          "locator": "Light emitting diode for acne vulgaris",
+          "quote": "Blue light (BL) light-emitting diodes (LEDs) activate endogenous porphyrins produced by C. acnes which induce free radical production resulting in bacterial cell death"
+        },
+        {
+          "claim": "Red light is anti-inflammatory",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt",
+          "edition": "Cohen M and others, Home-based devices in dermatology: a systematic review of safety and efficacy, Arch Dermatol Res 2022;314(3):239-246, PMC8918178 version 1",
+          "locator": "Light emitting diode for acne vulgaris",
+          "quote": "Red light (RL), in contrast, is believed to have an anti-inflammatory effect, attenuating cytokine release by macrophages"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ba9197042004597e2ca677243b6e186bd79d0bb195b222c389fb50008e4c7ce2",
+        "reviewer": "reader-barber-va",
+        "reason": "The device review says red light is believed to have an anti-inflammatory effect by lowering cytokine release. It credits the bacterial killing to blue light through porphyrins, and it makes no claim that red light dries oil or opens pores.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt": "65083b2655c38342881c6f78711c7f46befc143d0ab82f4c4c7c57f927880982"
+      }
+    },
+    "BARBERVA-VAFAC-009": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Kaolin is a common mask clay",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11854522.1/PMC11854522.1.txt",
+          "edition": "Chuesomboon P and others, Potential of Encapsulated Bovine Colostrum in Powder-Based Formulations for Facial Clay, Peel-Off Gel, and Sleeping Gel Masks, Gels 2025;11(2):111, PMC11854522 version 1",
+          "locator": "Section 2.5.1, Blank Powder for Conventional Facial Clay Masks",
+          "quote": "Talc and kaolin are among the most commonly used clay minerals in cosmetic products, especially in clay masks"
+        },
+        {
+          "claim": "Absorbs oil",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11854522.1/PMC11854522.1.txt",
+          "edition": "Chuesomboon P and others, Potential of Encapsulated Bovine Colostrum in Powder-Based Formulations for Facial Clay, Peel-Off Gel, and Sleeping Gel Masks, Gels 2025;11(2):111, PMC11854522 version 1",
+          "locator": "Section 2.5.1, Blank Powder for Conventional Facial Clay Masks",
+          "quote": "which functioned as absorbents to remove excess oil and impurities from the skin"
+        },
+        {
+          "claim": "Allantoin soothes",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11854522.1/PMC11854522.1.txt",
+          "edition": "Chuesomboon P and others, Potential of Encapsulated Bovine Colostrum in Powder-Based Formulations for Facial Clay, Peel-Off Gel, and Sleeping Gel Masks, Gels 2025;11(2):111, PMC11854522 version 1",
+          "locator": "Section 2.5.1, Blank Powder for Conventional Facial Clay Masks",
+          "quote": "allantoin was included for its skin-soothing and conditioning properties"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "11758c9c66412ac12230a4b1443c7872202447fc50a6e160a94343732f4d7caa",
+        "reviewer": "reader-barber-va",
+        "reason": "The clay mask section says talc and kaolin functioned as absorbents that remove excess oil and impurities. Soothing and conditioning are given to allantoin, and moisturizing or bleaching spots is not credited to kaolin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11854522.1/PMC11854522.1.txt": "b5e3ad884ddec49807aa34fe24c8d5b85f750a9a8ff27d1920389bc61203eebc"
+      }
+    },
+    "BARBERVA-VAFAC-010": {
+      "author": "builder-barber-va",
+      "citations": [
+        {
+          "claim": "Reaction with oxygen",
+          "url": "https://www.aad.org/public/diseases/acne/really-acne/symptoms",
+          "edition": "American Academy of Dermatology, Acne symptoms, page read 2026-12-22",
+          "locator": "Why are blackheads black?",
+          "quote": "Many people mistakenly believe the black speck is dirt. What you’re really seeing is a chemical reaction. When the buildup inside the pore reacts with oxygen in the air, the black color appears."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ba82def869f4a1fdad0c430945b3c2576cebcdd3c7a6ed3f7a6e654c804fb734",
+        "reviewer": "reader-barber-va",
+        "reason": "The AAD acne page says pore buildup reacting with oxygen in the air produces the black color and that people mistakenly think it is dirt. Blood and pigment in the pore wall are not part of the process it describes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/diseases/acne/really-acne/symptoms": "13042cb38443f1f1405b715153b1f07c6de1757cef93735c27387d15dae0d79c"
+      }
+    }
+  }
+}

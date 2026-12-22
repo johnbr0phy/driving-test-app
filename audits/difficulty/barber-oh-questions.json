@@ -1,0 +1,1308 @@
+{
+  "author": "barber-oh-author",
+  "novice": "barber-oh-novice-reader",
+  "choices": "barber-oh-choices-reader",
+  "reviewer": "barber-oh-subject-reviewer",
+  "items": {
+    "BARBEROH-BLE": {
+      "mistakes": {
+        "0": "Thinks a stronger 1 to 4 mix is needed to kill germs",
+        "2": "Recalls a 1 to 20 dilution as the salon standard",
+        "3": "Uses a weak food-surface style dilution for shop tools"
+      },
+      "defence": "Four ratios all look like real bleach dilutions. Only the board's own definition picks 1 to 9.",
+      "revision": "06fc9fe8900fc407de3f97b21835893aaae166d1a5a07cd174c5f858a80b2d02",
+      "novice": "knowledge",
+      "rule": "Must know the dilution Ohio's rule sets.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBEROH-BLT": {
+      "mistakes": {
+        "0": "Thinks five minutes of bleach contact is enough",
+        "1": "Adds a safety margin and believes the rule is 15 minutes",
+        "2": "Applies a 30-minute sterilizing soak to disinfection"
+      },
+      "defence": "The clock times show nothing about the rule. The 10-minute contact time must be known and added.",
+      "revision": "30765847c60813c0e502ab289ebafd84947381ece7b974cf3da0693d340ee5cd",
+      "novice": "knowledge",
+      "rule": "Must know the bleach contact time.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBEROH-STA": {
+      "mistakes": {
+        "1": "Applies the per-patron rule for implements to the chair and station",
+        "2": "Assumes an opening and a closing disinfection are both required",
+        "3": "Confuses chair disinfection with the weekly solid waste interval"
+      },
+      "defence": "",
+      "revision": "8084ac0c587f6cf4a79a855be287b1dd930e8028ae5d13934169def17fd85a34",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's minimum frequency for chairs and stations.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBEROH-FRE": {
+      "mistakes": {
+        "0": "Brings in a hot-water laundering standard that Ohio's rule does not contain",
+        "1": "Thinks towels need a disinfectant in the wash as tools do",
+        "3": "Extends the one-patron rule for towels to the wash load"
+      },
+      "defence": "Hot water and bleach sound more like a hygiene rule than plain drying. The learner must know that Ohio sets neither.",
+      "revision": "14adbaf099b1db195db1f2efda74f8fe5e1866e0f9610903fe4b5396b3fdf3db",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's laundering temperature or rule; bleach, drying, 160 F and separate loads all sound plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBEROH-BRI": {
+      "mistakes": {
+        "0": "Treats a natural-bristle brush like a synthetic one that can be immersed",
+        "1": "Thinks soap and drying is enough for an item that did not touch blood",
+        "2": "Believes a porous item may be reused if it stays with one patron"
+      },
+      "defence": "",
+      "revision": "b5e80111652e87b5a4edf8e8f5edd9bdb829a163a8398aaab1d835ca15cc32b3",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's rule for natural-bristle brushes.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-STR": {
+      "mistakes": {
+        "0": "Thinks the strop is a finishing step that comes after disinfection",
+        "2": "Thinks disinfecting alone after the strop is enough",
+        "3": "Thinks any final cleaning makes the razor ready after stropping"
+      },
+      "defence": "",
+      "revision": "a2b713550e278e433eefa204ae72f3dec17122bde0b8bc79d1663f99758aba47",
+      "novice": "knowledge",
+      "rule": "Must know where stropping falls relative to cleaning and disinfecting with a porous strop.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-TOW": {
+      "mistakes": {
+        "0": "Believes hot laundering makes a bloody towel reusable",
+        "1": "Carries the bleach rule for mops over to towels",
+        "3": "Knows it is discarded but misses the double-bag rule"
+      },
+      "defence": "",
+      "revision": "4d05e64a7f702dd6f83d2ac17d8b2c5085860aa5063f3efd16293721d956c42d",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's handling rule for blood-soiled cloth towels.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBEROH-MOP": {
+      "mistakes": {
+        "1": "Assumes the ordinary hospital-level tool disinfectant covers mops too",
+        "2": "Applies the tuberculocidal requirement for bloody objects to the mop",
+        "3": "Thinks rubbing alcohol is the usual blood clean-up product"
+      },
+      "defence": "",
+      "revision": "b8abf4bdd83a1260df63b75de1a4345bb212a0802bb195f0954978c40af57061",
+      "novice": "knowledge",
+      "rule": "Must know which disinfectant Ohio's rule names for blood on a mop; bleach, phenolic and quat are all plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBEROH-STY": {
+      "mistakes": {
+        "0": "Recalls the traditional styptic pencil, which would touch several patrons",
+        "2": "Thinks a squeezed gel is clean enough to be allowed",
+        "3": "Thinks any paste applied with a swab is allowed"
+      },
+      "defence": "The pencil is the best known styptic form. The learner must know that Ohio names liquid and powder only.",
+      "revision": "7e76b1d42c59fb6a554d3f50ed46d43b06cb03361a24da93921d390292ad8312",
+      "novice": "knowledge",
+      "rule": "Must know Ohio permits liquid styptic besides powder; pencil is the tempting wrong choice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-CAP": {
+      "mistakes": {
+        "0": "Thinks disinfecting a cloth cape replaces laundering",
+        "1": "Assumes the risk only matters when hair is wet",
+        "2": "Overextends the neck strip rule to a freshly laundered cape"
+      },
+      "defence": "",
+      "revision": "3c474a7c9f8364d4fa106cc205aa8a0da72baefcd4f124cd104d3f02aa948134",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's rule on capes touching the neck.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBEROH-TAL": {
+      "mistakes": {
+        "1": "Recalls the traditional neck duster and misses that natural bristle is single use",
+        "2": "Thinks a washed powder puff counts as clean",
+        "3": "Thinks a washed sponge can be reused though it is porous"
+      },
+      "defence": "A duster and a puff are the usual powder tools. The learner must know Ohio's list and the porous-item rule.",
+      "revision": "a582fd073a6f634c7bb179a54f42adf9ff753efdb6a365bd526b74a6c2d28074",
+      "novice": "knowledge",
+      "rule": "One has to know Ohio's rule on what may apply neck powder; the everyday guess is the duster, and nothing in the stem separates a cloth towel from a sponge or puff.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-FLO": {
+      "mistakes": {
+        "0": "Measures only the width of the chair itself",
+        "1": "Rounds the working area up to a larger circle",
+        "3": "Assumes the full reach of a barber moving around the chair"
+      },
+      "defence": "All four are plain distances. Only the rule text gives three feet.",
+      "revision": "4f0aae18f0544c13bb3aa347be7d1410c25077f0b55c6d77c0654b008c61ed55",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's floor distance.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBEROH-BOI": {
+      "mistakes": {
+        "0": "Takes a hot-water laundry or pasteurizing temperature for sterilizing",
+        "1": "Thinks steam in an autoclave is at the normal boiling point",
+        "2": "Confuses the autoclave with a dry-heat oven"
+      },
+      "defence": "",
+      "revision": "98cc7407cb994aaabdc083043c573dc7463ff1a91931ecfe80d1c35088e02068",
+      "novice": "knowledge",
+      "rule": "Must know autoclave temperature of 121 C; 100, 121 and 171 are all plausible sterilizing heats.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBEROH-TBC": {
+      "mistakes": {
+        "0": "Picks the common skin germ in barber shops",
+        "2": "Links blood and sharp tools with tetanus",
+        "3": "Picks strep because it infects cuts"
+      },
+      "defence": "",
+      "revision": "51cd4ffa92a5c62810787e35f0348fa5891b84b97c3ab5e4fe23e0e60327cc9a",
+      "novice": "knowledge",
+      "rule": "Must know hospital-level blood disinfection is keyed to tuberculosis.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBEROH-WAS": {
+      "mistakes": {
+        "0": "Assumes shop trash must leave every day like chair disinfection",
+        "1": "Assumes a midweek pickup is the legal limit",
+        "3": "Takes a household biweekly pickup as acceptable"
+      },
+      "defence": "",
+      "revision": "655ed48c5b9e8cda39c3985437095cf326939f312756c8297385f242c187cebc",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's maximum interval for waste pickup.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBEROH-HEP": {
+      "mistakes": {
+        "1": "Uses a one-month onboarding period",
+        "2": "Confuses the deadline with the spacing of the vaccine doses",
+        "3": "Assumes no exposed work may start until the vaccine is offered"
+      },
+      "defence": "",
+      "revision": "4484d76f652619952ef91d8c38aa0cb7178cfa5ad297c462c5184b8f4dd4dfa9",
+      "novice": "knowledge",
+      "rule": "Must know the 10 working day deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBEROH-SDS": {
+      "mistakes": {
+        "0": "Looks under hazard identification, which describes the danger only",
+        "2": "Reads a splash as an accidental release",
+        "3": "Goes to protective equipment instead of treatment"
+      },
+      "defence": "Section numbers carry no hint. The 16-section order must be known.",
+      "revision": "b5aaf09e8d0f0ef8741b08a376b05cd727ca928530e00cba5952a17289149f6e",
+      "novice": "knowledge",
+      "rule": "Must know SDS section numbering.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-QUA": {
+      "mistakes": {
+        "0": "Thinks quats only work on bacteria, so fungi survive",
+        "1": "Assumes larger single-celled organisms resist a surface disinfectant",
+        "2": "Confuses enveloped viruses with the harder nonenveloped ones"
+      },
+      "defence": "The learner must know that enveloped viruses are the easy ones and that spores resist quats. All options are real microbe groups.",
+      "revision": "bf85e272e4791c59a963d39c5e0e910533b892e62e0c590bb8ae9d6c9e80be40",
+      "novice": "knowledge",
+      "rule": "Must know quats do not kill endospores.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBEROH-STP": {
+      "mistakes": {
+        "1": "Swaps the chain and cluster names",
+        "2": "Uses the name for pairs of cocci",
+        "3": "Reads a chain as a spiral-shaped germ"
+      },
+      "defence": "",
+      "revision": "171f9ec7ed8f91fc9ce8977ae18b53ba5bbb3b7678096575bf13ca85f57fef5d",
+      "novice": "knowledge",
+      "rule": "Must know the strepto prefix means chains.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBEROH-TIN": {
+      "mistakes": {
+        "0": "Confuses tinea barbae with staph barber's itch",
+        "1": "Assumes a spreading beard rash is viral like a cold sore",
+        "3": "Confuses it with scabies, which a mite causes"
+      },
+      "defence": "",
+      "revision": "9430901d1990b5f7320e9ae048aab877f9a22b564a2d33c8076b7dfc988c07e9",
+      "novice": "knowledge",
+      "rule": "Must know tinea means a fungal infection.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBEROH-ECP": {
+      "mistakes": {
+        "0": "Assumes a safety plan is reviewed twice a year",
+        "1": "Ties the review to the two-year license period",
+        "2": "Confuses it with a longer record or training cycle"
+      },
+      "defence": "",
+      "revision": "7ee3395e4965ed3c2bdbd0bf994ee4ff77f117c70ab9a7cab35d9aade4d63d40",
+      "novice": "knowledge",
+      "rule": "Must know the federal review interval is annual.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-LAB": {
+      "mistakes": {
+        "0": "Invents a small-container size exemption",
+        "2": "Thinks spoken warnings can replace a label",
+        "3": "Thinks access to the data sheet replaces the label"
+      },
+      "defence": "",
+      "revision": "f341693b346c0a228b4e98df8bc16677062dadce0091fe40b51f538c9ec3f4b7",
+      "novice": "knowledge",
+      "rule": "Must know the federal immediate-use exemption.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBEROH-ALC": {
+      "mistakes": {
+        "0": "Assumes a virus without an envelope is less protected",
+        "1": "Thinks alcohol's target is the DNA inside the virus",
+        "3": "Thinks alcohol's target is the RNA inside the virus"
+      },
+      "defence": "",
+      "revision": "ebdd9a24f7eca4ee8aa6e6ca3db3a69c3226b655265ecd780d4479e25a746ab3",
+      "novice": "knowledge",
+      "rule": "One has to know that alcohol disrupts the lipid envelope, so enveloped viruses are the susceptible group; the enveloped/nonenveloped pair narrows it to two but does not say which.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBEROH-BIO": {
+      "mistakes": {
+        "1": "Recalls the caution or radiation sign colors",
+        "2": "Recalls red sharps containers and danger signs",
+        "3": "Recalls the blue and white of information signs"
+      },
+      "defence": "Red and white and yellow and black are both familiar warning colors. The specific biohazard color must be known.",
+      "revision": "c0e63072ac289f004be1e27eb3582390ac00d62b440cd9fd6ee391b461757dfc",
+      "novice": "knowledge",
+      "rule": "Must know the federal label color is orange.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBEROH-SCA": {
+      "mistakes": {
+        "0": "Takes the word ringworm to mean something tunnelling in the skin",
+        "2": "Links any itchy, crusted rash with impetigo",
+        "3": "Takes scaly patches for the tracks of a parasite"
+      },
+      "defence": "",
+      "revision": "0788118e42cf20594d7b639d986e427196b57ad586959a04ee951ae2da7e0aea",
+      "novice": "knowledge",
+      "rule": "Must know that burrows are the mark of scabies mites.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-N11": {
+      "mistakes": {
+        "0": "Confuses XI with XII, the hypoglossal nerve",
+        "1": "Confuses XI with VII, the facial nerve",
+        "2": "Confuses XI with the eye movement nerves"
+      },
+      "defence": "",
+      "revision": "c9c7a255fcb13dc4e3ab187e1c032dfe8b3863c4fc2dd306de99de31afee96e2",
+      "novice": "knowledge",
+      "rule": "Must know cranial nerve XI is the accessory nerve serving the neck.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBEROH-N05": {
+      "mistakes": {
+        "1": "Assumes the facial nerve carries facial feeling when it moves the muscles",
+        "2": "Knows the vagus as a major sensory nerve and extends it to the cheek",
+        "3": "Links the mouth area and cheek with the hypoglossal nerve"
+      },
+      "defence": "",
+      "revision": "0e51071d87181630c51f123e518ee530852aa8cfe37d4d7047245d71da1a678b",
+      "novice": "knowledge",
+      "rule": "Must know the trigeminal is the sensory nerve of the face.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-SCM": {
+      "mistakes": {
+        "0": "Picks the broad visible neck muscle",
+        "1": "Picks a muscle on the side of the head",
+        "3": "Thinks the scalp muscle moves the whole head"
+      },
+      "defence": "The long name is a small cue only. The learner must know the platysma is also in the neck but does not turn the head.",
+      "revision": "c9f32932b0e397939ef6a388320c3f6b59ebdf62208dbe045c25a53ce7f1a7f0",
+      "novice": "knowledge",
+      "rule": "Must know the sternocleidomastoid turns and tilts the head.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBEROH-MAS": {
+      "mistakes": {
+        "0": "Confuses the cheek muscle with the chewing muscle",
+        "1": "Reads closing the mouth as closing the lips",
+        "2": "Confuses raising the mouth corner with raising the jaw"
+      },
+      "defence": "",
+      "revision": "40e2a26c3d529929c41243087bbcdf4660cd9bfa0b7b835bfd9bb4161afa7f17",
+      "novice": "knowledge",
+      "rule": "Must know the masseter is the chewing muscle.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-TMP": {
+      "mistakes": {
+        "0": "Confuses the lower back of the skull with the lower side",
+        "2": "Places the forehead bone at the side",
+        "3": "Takes the cheekbone for the side of the skull"
+      },
+      "defence": "",
+      "revision": "7b88d418b1a7daa309e6e99a442cb539b518460d443c056da89f9e15ea7baf3a",
+      "novice": "knowledge",
+      "rule": "Must know the temporal bone's position.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-CAT": {
+      "mistakes": {
+        "0": "Confuses the growing phase with the short transition",
+        "1": "Thinks the resting phase is the brief one",
+        "3": "Thinks shedding is the brief named phase"
+      },
+      "defence": "",
+      "revision": "b8aa32abd4a63c47f9d97196cb9e28a2019a77013d135677cc54cc0638cd5c7a",
+      "novice": "knowledge",
+      "rule": "Must know catagen is the short transition phase.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-BAS": {
+      "mistakes": {
+        "1": "Thinks new cells form at the surface that sheds",
+        "2": "Thinks the granular layer is where cells are built",
+        "3": "Confuses the thick layer above with the dividing layer"
+      },
+      "defence": "All four are true epidermal layers. The learner must know which one divides.",
+      "revision": "e5986ad96855b772b2a6cb2fd6061a6dd1ac4f6c98d762dc4685672f6d5b0e17",
+      "novice": "knowledge",
+      "rule": "Must know the stratum basale makes new cells.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-WAV": {
+      "mistakes": {
+        "0": "Gives the straight hair shape",
+        "2": "Gives the very curly hair shape",
+        "3": "Assumes a bent strand has a bent cross-section"
+      },
+      "defence": "All are plausible shapes. The hair type to shape match must be known.",
+      "revision": "1e299d90332db079ee78a052b61a48572ccbdc8d5f37af3a04fbde04bf0e2555",
+      "novice": "knowledge",
+      "rule": "Must know the cross-section that goes with wavy hair.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-MAN": {
+      "mistakes": {
+        "0": "Extends the upper side bones to the back",
+        "1": "Knows the sphenoid as a skull bone but not that it is deep and forward",
+        "2": "Places a bone behind the nose at the back of the head"
+      },
+      "defence": "The learner has to place four real skull bones. No option says where it lies.",
+      "revision": "b1732a3b4a4897675959988acb3a22654e40ef79ca35fd27ae763a3686b23dd2",
+      "novice": "knowledge",
+      "rule": "Must know the occipital bone is at the back of the skull.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBEROH-PHE": {
+      "mistakes": {
+        "1": "Swaps the two melanin types",
+        "2": "Links orange-red food pigment with red hair",
+        "3": "Links the red of blood with red hair"
+      },
+      "defence": "",
+      "revision": "59a170abef360abfa45bde4abe75b3079f5bf936e6349b58f18fc490b8e1d98f",
+      "novice": "knowledge",
+      "rule": "Must know pheomelanin is the red pigment rather than eumelanin.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBEROH-GRD": {
+      "mistakes": {
+        "0": "Reads the guard number as millimeters",
+        "1": "Gives the No. 2 guard length",
+        "3": "Gives the No. 3 guard length"
+      },
+      "defence": "Three options are real guard lengths. The number to length list must be known.",
+      "revision": "d6d8ce46402d32e25cf863129834f7aabb4b4fc57ebe8ed5f4ecde436731a3d3",
+      "novice": "knowledge",
+      "rule": "Must know a No. 4 guard is about 13 mm.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBEROH-E45": {
+      "mistakes": {
+        "0": "Confuses graduation with a one-length blunt cut",
+        "1": "Confuses graduation with uniform layers",
+        "2": "Confuses graduation with long high-elevation layers"
+      },
+      "defence": "Each angle is the mark of a real cut type. The learner must match 45 degrees to graduation.",
+      "revision": "0c440ee800b42bfbed6c63087bdf075990866c1505e42e405020055da0ea61f7",
+      "novice": "knowledge",
+      "rule": "Must know graduation is cut at 45 degrees.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBEROH-THN": {
+      "mistakes": {
+        "0": "Thinks coarse hair needs thinning close in to lose more bulk",
+        "2": "Gives the distance for fine hair",
+        "3": "Overcorrects and leaves most of the bulk in place"
+      },
+      "defence": "",
+      "revision": "5aa93935303c8dcc9eb1a6704eb8af61148770c37400cdb8fd5df30b7d986b21",
+      "novice": "knowledge",
+      "rule": "Must know the starting distance for thinning coarse hair.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBEROH-EFF": {
+      "mistakes": {
+        "0": "Confuses thinning with the short nape cut",
+        "1": "Confuses thinning with blunt cutting",
+        "3": "Confuses it with burning the hair ends"
+      },
+      "defence": "",
+      "revision": "dfdd83aaa83a6d499fe706f9b2f3ecfd3f955dd8271f72ba4c2ca85cec1ef3ce",
+      "novice": "knowledge",
+      "rule": "Must know slithering means effilating.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBEROH-PAR": {
+      "mistakes": {
+        "1": "Takes the bone that sticks out most for the widest area",
+        "2": "Takes the rounded back top of the head as widest",
+        "3": "Confuses the highest point with the widest area"
+      },
+      "defence": "",
+      "revision": "20e24ef0f7942303bed643cc93b365eae15c54a63083972806454d98f8aa685a",
+      "novice": "knowledge",
+      "rule": "Must know the parietal ridge is the widest area.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBEROH-HOR": {
+      "mistakes": {
+        "0": "Swaps the effects of vertical and horizontal lines",
+        "2": "Thinks the blending diagonal line adds the most weight",
+        "3": "Thinks a rounded line makes the shape heavier"
+      },
+      "defence": "All four are line types used in cutting. The effect of each line must be known.",
+      "revision": "0c4065e31b88ecf9cd43ac1a4e43de8750b16db675e60a0127cc7b4ad914c9ec",
+      "novice": "knowledge",
+      "rule": "Must know a horizontal line builds weight.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-NAP": {
+      "mistakes": {
+        "0": "Starts at the front because the sideburns set the outline",
+        "1": "Starts at the sides where a fade is most visible",
+        "2": "Works from the top down"
+      },
+      "defence": "Nape is a real hair area like the other three. The sequence of the taper must be known.",
+      "revision": "3f3ba5f09288665aa0ba860ef216f51246f79b6803fa7a8fb62c95e91a09f7e3",
+      "novice": "knowledge",
+      "rule": "Must know the taught order of a clipper taper.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBEROH-COW": {
+      "mistakes": {
+        "1": "Thinks a parting is trained by styling",
+        "2": "Reads the visible gap as sparse follicles",
+        "3": "Confuses a parting with a whorl"
+      },
+      "defence": "",
+      "revision": "db3530213e463a19bd015d40f3c43af1384b0c4aa19c8de52b307092fed77025",
+      "novice": "knowledge",
+      "rule": "One has to know that a natural parting comes from follicles slanting in opposite directions, as distinct from the swirl pattern of a whorl or a combing habit; 'parting' hints at D but B and C remain believable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBEROH-REG": {
+      "mistakes": {
+        "0": "Confuses a thinning method with a nape cut",
+        "1": "Thinks a soft tapered edge is the same as a close nape",
+        "3": "Thinks blunt cutting gives the graduated neckline"
+      },
+      "defence": "",
+      "revision": "648cd77a74ddea600c7cda4998f83e9345806d995a730792ff093dda8d847a01",
+      "novice": "knowledge",
+      "rule": "Must know the term shingling among haircutting techniques.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBEROH-SA2": {
+      "mistakes": {
+        "0": "Carries the area 1 stroke straight on to area 2",
+        "1": "Gives the area 5 stroke",
+        "2": "Mixes up the backhand with its reverse form used at the neck"
+      },
+      "defence": "",
+      "revision": "b48fee3440d446eb4a7008abc2c14747cd9595cb74b7528600edef80837126d3",
+      "novice": "knowledge",
+      "rule": "Must know the stroke assigned to shave area 2.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBEROH-SA5": {
+      "mistakes": {
+        "0": "Thinks the first area opens with a reverse stroke",
+        "2": "Gives a freehand area on the same side of the face",
+        "3": "Places the change of stroke one area too early"
+      },
+      "defence": "",
+      "revision": "2d69bd60baca521dbd7b1558d750703bf02ae25db3d03ccb1976cda6693489ee",
+      "novice": "knowledge",
+      "rule": "Must know which of the 14 shave areas use reverse freehand.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBEROH-PNT": {
+      "mistakes": {
+        "0": "Reverses the ends of the blade in the sawing stroke",
+        "1": "Confuses shaving with stropping, where the back leads",
+        "3": "Thinks the blade is pushed flat with no sawing motion"
+      },
+      "defence": "",
+      "revision": "5ccb46c3d8ee63ba66d168d2f3b6edb5eb9523f924a5653ca037643169a41bf6",
+      "novice": "knowledge",
+      "rule": "Must know the point leads the stroke.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBEROH-LAT": {
+      "mistakes": {
+        "1": "Uses the shaving direction for the lathering",
+        "2": "Thinks lather should follow gravity",
+        "3": "Uses the path of the first shaving strokes"
+      },
+      "defence": "",
+      "revision": "8f7e8108398e3b164f599c3c2a02547e8272eaef66b24183aac28b7e17027de4",
+      "novice": "knowledge",
+      "rule": "Must know the direction lather is worked into the beard.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBEROH-FIN": {
+      "mistakes": {
+        "0": "Uses the two most common face strokes",
+        "2": "Uses the pair of strokes that belong to other face areas",
+        "3": "Assumes the outline uses the two backhand forms"
+      },
+      "defence": "",
+      "revision": "0ce84ab411966328c4e34adf0f2cdacbe958376141e92dc1aed8b7866c69addf",
+      "novice": "knowledge",
+      "rule": "Must know the two strokes used for the outline shave.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-BMP": {
+      "mistakes": {
+        "0": "Thinks any second pass is banned",
+        "1": "Assumes a three-pass shave is safe",
+        "2": "Thinks more light passes are gentler"
+      },
+      "defence": "Once is tempting as the most careful choice. The learner must know the stated limit is two.",
+      "revision": "0fef0add3edfa42d91078f1c65b5ef77fc0e7f775759e639d4efc4c5b85c69bc",
+      "novice": "knowledge",
+      "rule": "Must know the taught limit on razor passes for bumps.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBEROH-BRD": {
+      "mistakes": {
+        "1": "Thinks slightly damp hair cuts more evenly",
+        "2": "Carries over the wet state used for shaving",
+        "3": "Confuses a trim with a shave"
+      },
+      "defence": "Damp trimming is a common habit from haircutting. The wet for shaving, dry for trimming rule must be known.",
+      "revision": "0b26275de25978e159d775d77b5293567899a10cb6e432ac18bcf8c792af7939",
+      "novice": "knowledge",
+      "rule": "Must know whether beards are trimmed dry or damp.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBEROH-MUS": {
+      "mistakes": {
+        "0": "Lays the razor almost flat to avoid cuts",
+        "1": "Tilts the razor up as for scraping",
+        "3": "Holds the blade upright to the skin"
+      },
+      "defence": "",
+      "revision": "6be77080fd97935d83f43f13438d7ae90d68c9d79dd1023e0f792724ca501659",
+      "novice": "knowledge",
+      "rule": "Must know the razor stroke angle of about 30 degrees; 10 and 30 are both plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBEROH-CLD": {
+      "mistakes": {
+        "0": "Reverses the order and starts where it ends",
+        "1": "Starts where the shampoo is often poured",
+        "2": "Starts at the sides near the ears"
+      },
+      "defence": "",
+      "revision": "9164d2378977b4e78ffb65911dc5f3d56ed5f69272b1992b63faec3b6450b88b",
+      "novice": "knowledge",
+      "rule": "Must know the shampoo procedure starts at the front hairline; crown and nape are equally plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBEROH-SEB": {
+      "mistakes": {
+        "0": "Swaps too little oil with too much oil",
+        "2": "Confuses the oil glands with the sweat glands",
+        "3": "Confuses a hair color term with an oil gland disorder"
+      },
+      "defence": "Four technical names for real conditions. The meaning of each must be known.",
+      "revision": "b920cf1b1e078d0219da86b0035f433aeaa6caa7d468f2cac1f4c14f2a9c880b",
+      "novice": "knowledge",
+      "rule": "Must know the term seborrhea.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBEROH-ELA": {
+      "mistakes": {
+        "0": "Thinks healthy hair gives only about 10 percent",
+        "1": "Uses the 20 percent figure for dry hair",
+        "3": "Thinks wet hair can double in length"
+      },
+      "defence": "",
+      "revision": "af8a52d23ba7e3736598c7c328d36ae10c2d7b1ca0372cf139ff8553ffbd8f09",
+      "novice": "knowledge",
+      "rule": "Must know normal wet hair stretches about 50 percent.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-POR": {
+      "mistakes": {
+        "1": "Thinks the inner cortex keeps water out",
+        "2": "Thinks the core of the hair controls absorption",
+        "3": "Thinks darker hair is naturally more water resistant"
+      },
+      "defence": "The other options are all real parts of the hair. The learner must know that porosity depends on the cuticle.",
+      "revision": "9ed694410cfd9d02cd0dfe9305189a34d414c5e99d27ba5c165dab75ee773044",
+      "novice": "knowledge",
+      "rule": "Must know low porosity is a property of a tight cuticle layer; cortex, melanin and medulla are equally plausible hair terms to a novice. The word 'compact' hints slightly but still needs knowing the cuticle is the outer barrier.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBEROH-DEM": {
+      "mistakes": {
+        "0": "Gives the permanent color strength",
+        "2": "Gives a high-lift developer strength",
+        "3": "Confuses percent with 20 volume"
+      },
+      "defence": "",
+      "revision": "6292f4cdeb87492204c05a31ba8d276225270b7f0909b01c0ae5d5ddcaeeebaa",
+      "novice": "knowledge",
+      "rule": "Must know demi-permanent developer strength is about 2 percent.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBEROH-V30": {
+      "mistakes": {
+        "0": "Gives the 10 volume strength",
+        "1": "Halves the volume number",
+        "2": "Reads volume as percent"
+      },
+      "defence": "",
+      "revision": "997b1676e7cf2bfee934ac4fa0bc0d43220f2f9a5472b717d2efc5b69930ae02",
+      "novice": "knowledge",
+      "rule": "Must know 10 volume equals 3 percent.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-BLU": {
+      "mistakes": {
+        "1": "Uses the toner for yellow hair",
+        "2": "Uses the color that cancels red",
+        "3": "Thinks a warm neighbor color hides orange"
+      },
+      "defence": "All are real toner bases or hair tones. The color wheel pairs must be known.",
+      "revision": "1a0bdded792314300a22e2a5ba5c94026040b52ce6767f49a73ce5e41773e64f",
+      "novice": "knowledge",
+      "rule": "Must know blue sits opposite orange on the color wheel.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBEROH-LIT": {
+      "mistakes": {
+        "0": "Thinks scalp heat has no effect, or thinks of a retouch on new growth",
+        "1": "Treats lightener like a relaxer, which starts about 1/4 inch out",
+        "3": "Protects the scalp so widely that a band of dark hair is left"
+      },
+      "defence": "",
+      "revision": "fcb78f32597d07d380379f2fbc20e0c982815ab8e748fac76f2738f2ccd6de4a",
+      "novice": "knowledge",
+      "rule": "Must know that on virgin hair the lightener starts 1/2 to 1 inch off the scalp, because scalp heat speeds processing there; a beginner cannot choose between that, 1/8 to 1/4 inch and right at the scalp from the stem or option order.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-MET": {
+      "mistakes": {
+        "0": "Thinks permanent oxidation color blocks waving",
+        "1": "Thinks a coating rinse stops the lotion",
+        "2": "Thinks partly penetrating color reacts with waving lotion"
+      },
+      "defence": "",
+      "revision": "5e8b88b2ba57d526eceeb72c276fb6e9015f1def0da8c5b2bd71d7ad111ea920",
+      "novice": "knowledge",
+      "rule": "Must know metallic dyes react with waving solution.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBEROH-ACB": {
+      "mistakes": {
+        "0": "Uses the oxidizing neutralizer from thio services",
+        "2": "Uses the usual oxidizer to rebuild bonds",
+        "3": "Thinks a protein treatment restores the pH"
+      },
+      "defence": "Thio neutralizer carries the word from the stem and pulls the unsure away. Hydroxide chemistry must be known.",
+      "revision": "2a987c8f5bba89a3ce86fe12172dc7c49f90fa5a182ad96fec110bf0b536169c",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide relaxers take an acid-balanced normalizing lotion, not thio neutralizer or peroxide. 'Normalizing' loosely echoes 'neutralizes' but 'Thio neutralizer' is the stronger word-match lure.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-INC": {
+      "mistakes": {
+        "0": "Thinks a second hydroxide service on regrowth is barred",
+        "1": "Thinks any later chemical color is barred",
+        "3": "Thinks heat cannot follow a relaxer"
+      },
+      "defence": "",
+      "revision": "60d0ec47983573eb61ebc84f21481ff96976a9f0712dca062404e41afa7a38d0",
+      "novice": "knowledge",
+      "rule": "Must know thio and hydroxide chemistries are incompatible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBEROH-RES": {
+      "mistakes": {
+        "1": "Starts where the result shows most",
+        "2": "Starts at the top and works down",
+        "3": "Starts at the fine hair that processes fastest"
+      },
+      "defence": "",
+      "revision": "4424a2c228da8c61fd5c9b0d86d51adeef488b760b0d2c745d4b65442639311c",
+      "novice": "knowledge",
+      "rule": "Must know relaxer starts at the most resistant area, usually the back.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBEROH-WIG": {
+      "mistakes": {
+        "0": "Treats a wig like worn clothing",
+        "2": "Confuses weeks with months",
+        "3": "Thinks a wig needs only an annual service"
+      },
+      "defence": "",
+      "revision": "4e0f45b7ca81bac8d05c7829c823beac7285d17d91fd51d8eed0c192b1876d0c",
+      "novice": "knowledge",
+      "rule": "Must know the recommended wig cleaning interval.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBEROH-PH2": {
+      "mistakes": {
+        "0": "Subtracts the pH numbers",
+        "1": "Counts only one tenfold step",
+        "2": "Adds the two tens instead of multiplying"
+      },
+      "defence": "",
+      "revision": "6b40e9e7a6e0ba7fe057d8e095cb68df4408a24cb45209b2fb4dbbc871b1ba96",
+      "novice": "knowledge",
+      "rule": "Must know the pH scale is logarithmic.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-RED": {
+      "mistakes": {
+        "1": "Swaps the waving step with the oxygen step",
+        "2": "Confuses the lotion with the neutralizer that follows",
+        "3": "Thinks any lotion chemistry is an emulsion"
+      },
+      "defence": "",
+      "revision": "7829433fd84bc1f864ea9d5486d1e1364f9c8d1a37a2267e96429e1450e95451",
+      "novice": "knowledge",
+      "rule": "Must know that adding hydrogen is reduction.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-SUS": {
+      "mistakes": {
+        "0": "Assumes every lotion is an oil and water emulsion",
+        "1": "Thinks any powder in liquid makes a solution",
+        "3": "Confuses cloudy but stable particles with settling ones"
+      },
+      "defence": "Many lotions are emulsions, so that is a real pull. The settling clue has to be matched to the definition.",
+      "revision": "ce9513be5be81bfca9a1292b662d6c185685e86c8be148988a76ed4d1f360502",
+      "novice": "knowledge",
+      "rule": "Must know the term suspension for undissolved particles that settle; the word is not in the stem ('settles' does not restate it).",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBEROH-NEU": {
+      "mistakes": {
+        "0": "Confuses the alkali in the lotion with the neutralizer",
+        "1": "Uses the acid idea that fits hydroxide relaxers",
+        "2": "Confuses a relaxer ingredient with the neutralizer"
+      },
+      "defence": "An acid looks right to anyone who thinks neutralizing means changing pH. The learner must know that this step is oxidation.",
+      "revision": "19dea1384b3b40808f05d60c35187c5c2773f5dcd9b59141e4a0812dc5018227",
+      "novice": "knowledge",
+      "rule": "Must know thio is neutralized by an oxidizer, hydrogen peroxide.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBEROH-ANI": {
+      "mistakes": {
+        "0": "Confuses the conditioning surfactant with the cleanser",
+        "2": "Thinks a neutral, mild surfactant does the main cleaning",
+        "3": "Thinks the baby shampoo type is the standard cleanser"
+      },
+      "defence": "",
+      "revision": "f337d950d2f011ed25fcd1da12d0f1a9e4058d75dcdb389f2e239ebd8bddc06e",
+      "novice": "knowledge",
+      "rule": "Must know anionic surfactants are the main cleansers.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-HON": {
+      "mistakes": {
+        "0": "Knows the edge leads but reverses the draw",
+        "1": "Uses the stropping direction on the hone",
+        "3": "Reverses both the lead and the draw"
+      },
+      "defence": "",
+      "revision": "d26e514d4eace1098587410f31b9cf4e754e83b3230ac3c5232f1ba4fe78c3e8",
+      "novice": "knowledge",
+      "rule": "Must know honing direction and which end leads.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-TNG": {
+      "mistakes": {
+        "1": "Confuses the thumb's place on the shank with the tang",
+        "2": "Thinks the index finger steadies the end",
+        "3": "Thinks the middle finger hooks the tang"
+      },
+      "defence": "Each finger is an equal guess. The parts of the razor and the hold must be known.",
+      "revision": "3180515164a2790106bf329a101f939c8d148d948af4a4e192d69a25e8302ba8",
+      "novice": "knowledge",
+      "rule": "Must know the freehand grip places the little finger on the tang.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBEROH-RNG": {
+      "mistakes": {
+        "0": "Uses the pointing finger for control",
+        "2": "Holds shears like household scissors",
+        "3": "Confuses the finger rest with the finger hole"
+      },
+      "defence": "",
+      "revision": "1506d7b9f51da6d84c5eb7af75a05d9c08eac20992146de50e00606335e7d9c3",
+      "novice": "knowledge",
+      "rule": "Must know the ring finger goes in the finger hole.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBEROH-SNG": {
+      "mistakes": {
+        "0": "Thinks more notches remove more hair",
+        "1": "Thinks of regular shears, whose solid blades cut the whole section, as the strongest thinning tool",
+        "2": "Thinks the notch design makes no difference"
+      },
+      "defence": "",
+      "revision": "896fd1d18c14dc5c799d6cd43d27b8355b7c968ae54947d4ed2cccaab70d6d79",
+      "novice": "knowledge",
+      "rule": "Must know how one versus two notched blades changes the amount removed.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBEROH-GFI": {
+      "mistakes": {
+        "1": "Thinks a ground fault device watches voltage to ground",
+        "2": "Thinks it measures the ground wire because of its name",
+        "3": "Confuses it with a thermal cut-out"
+      },
+      "defence": "The name points toward the ground wire, which is wrong. The hot and neutral comparison must be known.",
+      "revision": "93e97780305fa5877e8d538acafa9fc0cd4fe7f321d13cc2840c8e4cdf2050a4",
+      "novice": "knowledge",
+      "rule": "Must know a GFCI compares hot and neutral current; several wire pairings sound plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBEROH-AMP": {
+      "mistakes": {
+        "0": "Confuses electrical pressure with flow",
+        "1": "Confuses power with flow",
+        "3": "Confuses resistance with flow"
+      },
+      "defence": "",
+      "revision": "5cbbdcfd3cf05305ae284e5892360347d67e0d59d193977a116bb49833b6d4d9",
+      "novice": "knowledge",
+      "rule": "Must know current is measured in amps.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBEROH-SIL": {
+      "mistakes": {
+        "0": "Assumes the usual wire metal is the best",
+        "1": "Assumes the most precious contact metal is the best",
+        "2": "Assumes the metal in power lines is the best"
+      },
+      "defence": "",
+      "revision": "f0be9f1615a61957789a00b797fc5f4456aa1c26b2b7033a64230ebff7f58583",
+      "novice": "knowledge",
+      "rule": "Must know silver beats copper.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBEROH-CYC": {
+      "mistakes": {
+        "0": "Halves the cycles instead of doubling them",
+        "2": "Counts one reversal per cycle",
+        "3": "Doubles twice, or takes the 240-volt figure"
+      },
+      "defence": "60 repeats the number in the stem and attracts the unsure. Two reversals in each cycle must be known.",
+      "revision": "c4b92e3a6daa402d35a4f82e54ae24a2c8e0d9194bb009ffd4c97983ff4b6f92",
+      "novice": "knowledge",
+      "rule": "Must know each cycle reverses twice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-HFL": {
+      "mistakes": {
+        "0": "Confuses the direct current that soothes nerves with a heat treatment",
+        "1": "Confuses the muscle toning current with a heating one",
+        "3": "Confuses another muscle current with a heating one"
+      },
+      "defence": "",
+      "revision": "c171a1a424700efbc770534b1b6c55e49bb0c6d670411ef115a970d42443942f",
+      "novice": "knowledge",
+      "rule": "Must know which electrical current gives heat; 'high-frequency' is not implied by the stem for a beginner.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBEROH-FAR": {
+      "mistakes": {
+        "1": "Confuses direct current's effects with muscle contraction",
+        "2": "Thinks a static shock works the muscles",
+        "3": "Confuses heat treatment with muscle toning"
+      },
+      "defence": "",
+      "revision": "8607f917dcab603c4377a9bc7bff2864ea15a69391c710b1a532c465c27d4c73",
+      "novice": "knowledge",
+      "rule": "Must know faradic current is the one for muscle tone.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBEROH-TTH": {
+      "mistakes": {
+        "0": "Thinks fewer teeth touch less hair",
+        "2": "Picks a low number of teeth as gentle",
+        "3": "Stops at a common count and misses the rule's direction"
+      },
+      "defence": "It is natural to think fewer teeth cut less. The learner must know that the relation runs the other way.",
+      "revision": "e1b72de421f8cc11a198c2683a2de46ecf5942c2de7c0ed3ea7dfa24fa3d4291",
+      "novice": "knowledge",
+      "rule": "Must know how tooth count relates to hair removed; either extreme looks possible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-BCB": {
+      "mistakes": {
+        "0": "Thinks the general comb suits every trim",
+        "1": "Thinks the thin tail helps with tight spots",
+        "2": "Thinks wide spacing suits coarse mustache hair"
+      },
+      "defence": "",
+      "revision": "530a7c255ecaf577e5d59068a4a161b9501819ca9e6f0b451980a1b2f7887fa5",
+      "novice": "knowledge",
+      "rule": "Must know the tapered comb is for tight areas; a tail comb is also tempting, and 'tapered' is not paraphrased in the stem.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-NOT": {
+      "mistakes": {
+        "1": "Uses the honing direction, which would cut the strop",
+        "2": "Uses the leading part of a shaving stroke",
+        "3": "Thinks the draw starts by pushing the heel ahead"
+      },
+      "defence": "",
+      "revision": "cc71da331544648863ebb366358dd5a5163b2bdcb4fe2013b18e32a2e05a1525",
+      "novice": "knowledge",
+      "rule": "Must know stropping is led by the back of the razor; a novice could reason the edge should not cut the leather, but still has to choose among back, heel and point, so it is basic trade knowledge.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBEROH-GAL": {
+      "mistakes": {
+        "0": "Thinks the muscle current flows one way",
+        "1": "Thinks the machine's stepped-up current flows one way",
+        "3": "Thinks a smooth wave means one direction"
+      },
+      "defence": "",
+      "revision": "32ed74d13825cfde0622be169c0e9f897de01d5f3bb78d3830eba0a706195f92",
+      "novice": "knowledge",
+      "rule": "Must know galvanic current is direct current.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBEROH-VOL": {
+      "mistakes": {
+        "0": "Confuses the amount of flow with the push",
+        "1": "Confuses power used with the push",
+        "2": "Confuses what opposes flow with what drives it"
+      },
+      "defence": "",
+      "revision": "8a9093f2994ba8aba801d3d04723d5bcf1c1c549f0bde7dba3c03e6a29ff5879",
+      "novice": "knowledge",
+      "rule": "Must know voltage is the electrical pressure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBEROH-LAN": {
+      "mistakes": {
+        "0": "Thinks any pus-filled bump may be opened",
+        "2": "Treats an ingrown hair as a blocked pore",
+        "3": "Thinks a small surface growth is cosmetic work"
+      },
+      "defence": "",
+      "revision": "1b18f73c01818b078aa02fcbeb523495109e14b680913cfaea883d70b33346b3",
+      "novice": "knowledge",
+      "rule": "Must know which lancet use Ohio permits; comedo and ingrown hair both look plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-PEE": {
+      "mistakes": {
+        "0": "Recalls a home-use acid strength",
+        "1": "Assumes barbers have a stricter limit than the rule sets",
+        "3": "Recalls a stronger medical peel"
+      },
+      "defence": "",
+      "revision": "fe4540de33a94ddafc57dc5664e008152f12d410d4be9dbea439784fc55448ec",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's peel strength limit.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBEROH-DIR": {
+      "mistakes": {
+        "1": "Reverses insertion and origin",
+        "2": "Thinks spreading outward from the belly of the muscle relaxes it",
+        "3": "Uses a cross-fiber friction idea on the face"
+      },
+      "defence": "",
+      "revision": "efde9ffaace46c0daa17073501b83d058a6f513758acca27f76527f48e0e037a",
+      "novice": "knowledge",
+      "rule": "Must know massage goes from insertion toward origin.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBEROH-PET": {
+      "mistakes": {
+        "0": "Confuses the gliding stroke with kneading",
+        "2": "Confuses tapping with squeezing",
+        "3": "Confuses deep rubbing with kneading"
+      },
+      "defence": "",
+      "revision": "97aa312c137621b461e4b129d165baa9e2aaddee6b2901e77d2e7a33953a20cb",
+      "novice": "knowledge",
+      "rule": "Must know the French massage term petrissage.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBEROH-EXF": {
+      "mistakes": {
+        "0": "Thinks the layer just under the surface may be reached",
+        "1": "Thinks exfoliation reaches the prickle cell layer",
+        "2": "Thinks a deep peel into the dermis is allowed"
+      },
+      "defence": "All are real skin layers. The learner must know which is the dead outer layer.",
+      "revision": "739029d317dc7233743916c1c4c89454b0ef54e0bb684cb5ef6a244a756a335a",
+      "novice": "knowledge",
+      "rule": "Must know the stratum corneum is the outer dead layer.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBEROH-EXP": {
+      "mistakes": {
+        "1": "Has the right day but the wrong year parity",
+        "2": "Uses the January, odd-year cycle of cosmetology licenses",
+        "3": "Assumes licenses end with the calendar year"
+      },
+      "defence": "",
+      "revision": "20ed35f6fc0171096362734d774822e8f546fafc4db6a4957e3171ef6424f66f",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's expiry month, day and year parity.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBEROH-CEH": {
+      "mistakes": {
+        "0": "Counts one hour for each year",
+        "1": "Doubles the total as if it were due each year",
+        "3": "Recalls a longer requirement for other beauty licenses"
+      },
+      "defence": "",
+      "revision": "c63b19f14039a1e62521c1e63ef739248337e2955ace31625a3a6d070bbb99bd",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's continuing education hour count.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBEROH-CEA": {
+      "mistakes": {
+        "0": "Uses an early retirement age",
+        "1": "Uses a senior discount age",
+        "2": "Thinks the exemption starts only well past normal retirement age"
+      },
+      "defence": "",
+      "revision": "621fa1aed1aafd26be9d7afa7b79fea6044706dc9b17643f3cda1fef96c5fe45",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's age exemption.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBEROH-HRS": {
+      "mistakes": {
+        "0": "Expects a much larger credit for the first license",
+        "2": "Recalls the usual cosmetology course length",
+        "3": "Misses the credit for the existing license"
+      },
+      "defence": "",
+      "revision": "44b904fa0e09856b37b18fa127e333306e555fca555dabea3c2fc6044f369adb",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's reduced hours for cosmetologists.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBEROH-AGE": {
+      "mistakes": {
+        "0": "Assumes a license needs a high school diploma",
+        "1": "Recalls the tenth grade rule used for other licenses",
+        "3": "Assumes only primary school is needed"
+      },
+      "defence": "A diploma is the common guess for a license. The learner must know that Ohio asks for eighth grade.",
+      "revision": "6675eb22c790cdef23db832823ffbce49cf1949cd32af1692372dd9a9ebea6b5",
+      "novice": "knowledge",
+      "rule": "Must know Ohio requires an eighth grade education; a novice would likely guess high school or tenth grade.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBEROH-INS": {
+      "mistakes": {
+        "1": "Thinks half a year of shop work is enough",
+        "2": "Doubles the real requirement",
+        "3": "Assumes teaching needs a senior barber"
+      },
+      "defence": "",
+      "revision": "b10d341cbeba3377fff296cf77aedfb0c7a6d2283e0223716c0fc6a3dcbcb2c7",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's instructor experience minimum.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBEROH-POL": {
+      "mistakes": {
+        "0": "Uses the license expiry date",
+        "2": "Assumes a mid-year cutoff",
+        "3": "Uses the renewal date in the statute"
+      },
+      "defence": "",
+      "revision": "17690e516f92fba7b1f67a72dcbc95381d41b20e1daaffa5b942b90c148ce736",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio CE deadline date; four plausible dates.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBEROH-NAT": {
+      "mistakes": {
+        "0": "Thinks facials belong only to estheticians",
+        "1": "Thinks wig work is outside barbering",
+        "2": "Thinks chemical waving belongs only to cosmetology"
+      },
+      "defence": "",
+      "revision": "a1b5c29bbeb878c284a732d4c9596e73e3a2bc757db1d3d84acc4f18220df4ee",
+      "novice": "knowledge",
+      "rule": "Must know what Ohio's barbering definition leaves out.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBEROH-MED": {
+      "mistakes": {
+        "1": "Assumes the shop's own board licenses everyone in it",
+        "2": "Treats massage therapy as nursing care",
+        "3": "Assumes the local health department licenses body work"
+      },
+      "defence": "",
+      "revision": "d2769094393955e30a6dc67fc724ed6868a464bbe9140ba55ce5b8aca286d2b6",
+      "novice": "knowledge",
+      "rule": "Must know the medical board licenses massage therapists in Ohio; the barber board is the trap.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBEROH-DAY": {
+      "mistakes": {
+        "0": "Assumes a half-day teaching cap",
+        "1": "Applies an eight-hour work day",
+        "3": "Thinks every hour trained counts"
+      },
+      "defence": "8 and 12 are both natural guesses. The ten-hour cap must be known.",
+      "revision": "0474ee4c60afa1a29a88a2cd7549616c8861aad543e70b1a911e0b20aba84086",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's daily cap on countable training hours.",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

@@ -19,16 +19,16 @@
     },
     "ESTHCO-INF-006": {
       "mistakes": {
-        "0": "Thinks the vaccine has to be offered almost at once, within the first few days on the job.",
-        "1": "Assumes the usual one-month new-hire window applies to the vaccine offer.",
-        "2": "Assumes a long benefits-style waiting period of about two months applies."
+        "0": "Believes the vaccine offer must be almost immediate, as with urgent care after an exposure, instead of within the pre-exposure deadline.",
+        "1": "Believes OSHA gives an employer about a month or more of onboarding time before the offer is due.",
+        "2": "Believes the offer can wait until the end of a probation period of a few months."
       },
-      "defence": "Four working-day counts with the same form give no surface cue; the 10 working day figure is a single number in 1910.1030(f)(2)(i) that has to be recalled, and 30 days is the more natural guess.",
-      "revision": "87d082d50312c8ac76a39668defa246214aef3d2c05a6c104807ecd49a280b7a",
+      "defence": "All four options are the same phrase with a different number, and 3, 30 and 60 are all believable legal deadlines, so the options-only pick of 10 needed recall of the OSHA bloodborne pathogens rule or was a one in four guess.",
+      "revision": "c6241a188d8543b30faef90fe31897d66b999f63c8da5718154aa1e3278dce27",
       "novice": "knowledge",
-      "rule": "Must know OSHA's 10 working days for offering the hepatitis B vaccine; 3, 30 and 60 are all plausible deadlines.",
+      "rule": "Must know the OSHA bloodborne pathogens deadline of 10 working days from initial assignment; 3, 10, 30 and 60 are all plausible deadlines.",
       "pick": 3,
-      "why": "G"
+      "why": "S"
     },
     "ESTHCO-INF-010": {
       "mistakes": {
@@ -552,15 +552,15 @@
     },
     "ESTHCO-COCONS-004": {
       "mistakes": {
-        "1": "Believes a quick patch test read in the same appointment is enough.",
-        "2": "Believes a second sign-off is needed and misses the patch test duty.",
-        "3": "Believes testing a small spot at the start of the service meets the rule."
+        "1": "Knows a patch test is still required but believes Colorado's waiting time is two days, not 24 hours.",
+        "2": "Believes the physician's written approval replaces the patch test as well as lifting the 6 week ban.",
+        "3": "Believes the 6 week ban after laser treatment is absolute and cannot be lifted by written approval."
       },
-      "defence": "Three of the four options are forms of skin testing that differ only in timing, so the 24-hour interval of Rule 1.9(D)(3) must be known; the stem does not hint at it.",
-      "revision": "4cc25aff3ba97312cf13cd628e37067d3eed1b5429890e14d5a1549264e784a7",
+      "defence": "",
+      "revision": "92bab6b993f0a9d3560342d25f66c9a4bdddec10cbd00dae840410577f8d8f6d",
       "novice": "knowledge",
-      "rule": "Must know Colorado's extra requirement after recent laser treatment among patch tests, test spot and second approval.",
-      "pick": 0,
+      "rule": "Must know the Colorado waiting period after laser before chemical resurfacing even with written physician approval; six weeks, the patch-test timings and immediate start all read as possible rules.",
+      "pick": 1,
       "why": "S"
     },
     "ESTHCO-COCONS-005": {
@@ -799,27 +799,27 @@
     },
     "ESTHCO-COLASH-001": {
       "mistakes": {
-        "0": "Believes an allergic reaction shows within the appointment.",
-        "2": "Believes a few hours is enough for a reaction to appear.",
-        "3": "Applies the 48 to 72 hour reading used for medical patch tests."
+        "0": "Believes hypertrichosis, extra hair growth, is the hair-pulling or lash-loss disorder that rules out extensions.",
+        "2": "Believes canities is a disease of the hair that weakens lashes, when it only means gray hair.",
+        "3": "Believes the brown patches of chloasma are an active eye-area skin disorder that bars lash services."
       },
       "defence": "",
-      "revision": "5172d464de83a5d39710cb567e110e50e968644440e09402115e09279f08ccc8",
+      "revision": "506de01216b242dd9062a0256faee6cbf586f02e72681545264a6d1f92debbaf",
       "novice": "knowledge",
-      "rule": "Must know the sheet's patch test duration; 24 and 72 hours and even 30 minutes are all plausible.",
-      "pick": 2,
+      "rule": "Must know that trichotillomania is compulsive hair pulling (including lashes), and that canities, hypertrichosis and chloasma name graying, excess hair and pigment patches; the terms give no clue to a beginner.",
+      "pick": 0,
       "why": "G"
     },
     "ESTHCO-COLASH-002": {
       "mistakes": {
-        "0": "Believes lash adhesive is safe from water as soon as it feels dry, a few hours after the appointment.",
-        "1": "Believes one night of curing is enough, so the lashes can be washed the next morning.",
-        "3": "Carries over the week-long keep dry advice given after permanent makeup or brow microblading."
+        "0": "Believes extensions last for a whole natural lash cycle before gaps need filling.",
+        "1": "Believes semi-permanent glue holds a full set for about three months without upkeep.",
+        "3": "Believes lashes shed so quickly that a set needs refilling at weekly visits."
       },
-      "defence": "All four options are time ranges in the same form and the stem gives no cue to the length. Same-day and overnight curing are both common beliefs about glue, so choosing 24 to 48 hours takes knowing the lash aftercare period.",
-      "revision": "ab09a15554cf0cdf134b555bf649e122f320280fc6c4e4d541f385ad6d02fecf",
+      "defence": "The options are four plain intervals, and weekly or 6 to 8 weeks fit other salon services such as blow-dries and haircuts, so choosing 3 to 4 weeks takes knowledge of how fast extensions shed with the natural lashes.",
+      "revision": "d75b10a3aff891740320bd91dfba9729e3e9fca9da1bea6dc471c827b5d96e0f",
       "novice": "knowledge",
-      "rule": "One has to know the sheet's waiting period for wetting new lash extensions is 24 to 48 hours. Only 5 to 7 days looks unreasonably long; 2 to 4 and 8 to 12 hours remain believable, though general familiarity with 24-48 hour aftercare advice could steer a guess.",
+      "rule": "Must know the lash fill interval as tied to the natural lash shedding cycle; 3 to 4 weeks competes with weekly and 6 to 8 weeks for someone who has not learned it.",
       "pick": 2,
       "why": "S"
     },
@@ -864,29 +864,29 @@
     },
     "ESTHCO-HRL-008": {
       "mistakes": {
-        "0": "Believes skin has settled by the next morning.",
-        "2": "Doubles the interval to be safe.",
-        "3": "Confuses the interval with longer aftercare advice periods."
+        "0": "Believes the coarse, large-area hair on the legs always grows back, so legs are the area where laser results are not permanent.",
+        "2": "Believes the dense underarm hair is too deep or hormone driven for laser treatment to remove for good.",
+        "3": "Believes hormone-sensitive bikini hair is the Academy's exception, when the Academy names the woman's face."
       },
-      "defence": "Twelve, 24, 48 and 72 hours are all intervals used in aftercare advice, so the options alone do not single one out; the 24 hour figure is the sheet's own.",
-      "revision": "b924e8986a608aa3d0b019f1916b703c06c3a4e92cef9d5538d2aaef90a29ce9",
+      "defence": "",
+      "revision": "e2cf60d7fc17b94889d27e2d82ae8fc441007224a5e0b73566db5a3a0e66c391",
       "novice": "knowledge",
-      "rule": "Must know the California sheet's re-waxing interval; 12, 24, 48 and 72 hours are all believable.",
-      "pick": 1,
-      "why": "S"
+      "rule": "Must know the AAD's stated exception is the female face; legs, underarms and bikini line are all common laser areas and the stem does not point to one.",
+      "pick": 2,
+      "why": "G"
     },
     "ESTHCO-CON-018": {
       "mistakes": {
-        "1": "Knows rosacea is on the sheet and places it on the stricter list.",
-        "2": "Knows diabetes needs a doctor's advice and takes that for a ban.",
-        "3": "Believes pregnancy is an absolute contraindication to waxing."
+        "1": "Believes an allergy medicine that dries or calms the skin makes waxing unsafe.",
+        "2": "Believes antidepressants are the medicine the Academy warns about because they can change skin sensitivity or bruising.",
+        "3": "Confuses blood pressure drugs with blood thinners and expects bleeding or bruising after waxing."
       },
-      "defence": "All four conditions appear on the sheet and the stem tells the reader two lists exist, so the task is to recall which list holds which condition; diabetes with its consult your doctor note is a strong rival to acne medication.",
-      "revision": "03a8c336097db85fbc38086a0056dff6f1d037a6943cb954aefcff57f9166000",
+      "defence": "All four options are common medicine classes in the same form, and nothing in them refers to skin thinning, so picking the antibiotic takes knowledge of the Academy's waxing cautions, which many beginners link only with retinoids.",
+      "revision": "5e1b5e66f14d4efc8f5761f800fa931cfeeeeea3d667fbaf230755da119fc39a",
       "novice": "knowledge",
-      "rule": "Must know which conditions the sheet puts on the do not wax list rather than the may want to skip list; rosacea, pregnancy, acne medication and diabetes all sound like plausible reasons to refuse a wax. Lay awareness that acne drugs and waxing clash may tilt a guess toward that option, but it does not rule out the other three.",
+      "rule": "Must know the AAD lists antibiotics among medicines that make waxing inadvisable; antidepressants, antihistamines and blood pressure drugs sound just as possible.",
       "pick": 0,
-      "why": "S"
+      "why": "G"
     },
     "ESTHCO-COREMO-001": {
       "mistakes": {
@@ -942,28 +942,28 @@
     },
     "ESTHCO-COREMO-005": {
       "mistakes": {
-        "1": "Links smoking and diabetes through poor circulation and healing.",
-        "2": "Takes phlebitis, a vein condition, for the capillary reason.",
-        "3": "Believes smoking and lupus are grouped as general health risks."
+        "1": "Confuses the name of the active growing stage with that of the resting stage.",
+        "2": "Believes the short transition, when the follicle changes and stops growing, is the resting stage itself.",
+        "3": "Believes the stage that follows rest, linked with hair being shed, is when the follicle is at rest."
       },
       "defence": "",
-      "revision": "f3dcae1c8a5a0777e1df307cba18fead924c693752f51a0be5945b64629774ce",
+      "revision": "f26fa0aba47962df2fa1f498266cf5b4b62b5086c2ec497e2306260cf243c868",
       "novice": "knowledge",
-      "rule": "Must know which reason the sheet gives for smokers and which condition shares it. A guess from smoking harming circulation or healing still leaves at least phlebitis and diabetes open, and lupus or rosacea could be argued as skin sensitivity.",
-      "pick": 2,
-      "why": "S"
+      "rule": "Must know the names of the hair cycle stages and that telogen is the resting one, not catagen or exogen.",
+      "pick": 1,
+      "why": "G"
     },
     "ESTHCO-COREMO-006": {
       "mistakes": {
-        "0": "Moves the powdering step of the wax preparation to tweezing.",
-        "2": "Moves the antiseptic cleanse of the wax preparation to tweezing.",
-        "3": "Moves the aftercare product to before the service."
+        "0": "Carries over the strip waxing rule, where the strip is pulled against the growth, to tweezing.",
+        "2": "Believes pulling sideways across the growth loosens the hair from the follicle more easily.",
+        "3": "Believes a vertical pull is the cleanest way to lift the whole hair out of the follicle."
       },
-      "defence": "",
-      "revision": "184a8d22d19edd87f328103389d25ccb6039eb913d3e0a362ebc408558b83177",
+      "defence": "Against the growth is the correct rule for removing a wax strip and straight up sounds natural to a beginner, so choosing with the growth requires knowing that tweezing differs from waxing; the options are parallel directions with no wording cue.",
+      "revision": "4c331be4fc824c8b2c58896f2709313b888acb6c55b3cb23b3ab72b488f403f7",
       "novice": "knowledge",
-      "rule": "Must know New York's task list step before tweezing; antiseptic or witch hazel and oil or cleansing cream are both sensible pre-tweezing applications.",
-      "pick": 2,
+      "rule": "Must know tweezing follows the direction of growth; a beginner is drawn to 'against the growth' or 'straight up', so no test-wise cue settles it.",
+      "pick": 1,
       "why": "G"
     },
     "ESTHCO-COREMO-007": {

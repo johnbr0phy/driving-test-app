@@ -266,14 +266,14 @@
     },
     "BARBERKS-LAW-021": {
       "mistakes": {
-        "1": "Thinks a product that kills bacteria must say so in addition to disinfectant",
-        "2": "Thinks a tuberculosis claim is the hospital-level test the shop rule uses",
-        "3": "Thinks germicide adds the missing coverage"
+        "1": "The barber believes the rule wants bacteria named as well, not seeing that bactericide only stands in for the word disinfectant and that a fungus claim is still missing.",
+        "2": "The barber believes Kansas demands a tuberculosis claim, as some other disinfection standards do, although the Kansas rule never names one.",
+        "3": "The barber believes the broad word germicide covers every organism, including fungi, so it would complete the label."
       },
-      "defence": "All four are real label claims. Knowing that fungicide sits in every three-term set is what decides it.",
+      "defence": "The options-only reader missed it by picking Tuberculocide, and the novice marked it as knowledge. All four options are real label claims, so the answer needs the trios in the Kansas rule, each of which includes fungicide.",
       "revision": "ee4d77e8ebe02c9afaf11212f455a8042b91e5de825164ba04eae05b4edb9045",
       "novice": "knowledge",
-      "rule": "One has to know which third word the Kansas rule pairs with disinfectant and virucide for combs and shears. Bactericide, fungicide, tuberculocide and germicide all sound like plausible label claims.",
+      "rule": "Must know which third claim the Kansas rule names beside disinfectant and virucide. Fungicide, bactericide, tuberculocide and germicide all sound like normal disinfectant label claims, and the stem rules none of them out.",
       "pick": 2,
       "why": "S"
     },
@@ -474,16 +474,16 @@
     },
     "BARBERKS-SCI-012": {
       "mistakes": {
-        "0": "Uses carrier in its everyday sense of anything that carries germs",
-        "1": "Thinks any place germs sit is a reservoir",
-        "3": "Uses vector for objects as well as animals"
+        "0": "The barber believes anything that carries germs is a carrier, when the term means a person who can spread them without showing symptoms.",
+        "1": "The barber believes any item holding germs is a reservoir, when the term means the place where a pathogen normally lives.",
+        "3": "The barber believes a vector is anything that moves germs between people, when it means an animal such as a tick or fly."
       },
-      "defence": "Carrier sounds right in plain English and vector is widely heard. The technical word for an object must be known.",
+      "defence": "The options-only reader's correct pick was marked as a guess. All four options are real infection terms of the same form, and three of them can sound like something that passes germs, so choosing needs the definition of a fomite as an inanimate item.",
       "revision": "ff775f45bb4933460e11023329931d8102683c1de66980d876e8c09085982e22",
       "novice": "knowledge",
-      "rule": "Must know the term fomite versus carrier, vector and reservoir.",
+      "rule": "Must know that a contaminated inanimate object is a fomite, as opposed to a vector, reservoir or carrier. The stem gives no wording clue to the term.",
       "pick": 2,
-      "why": "K"
+      "why": "G"
     },
     "BARBERKS-SCI-013": {
       "mistakes": {
@@ -500,16 +500,16 @@
     },
     "BARBERKS-SCI-014": {
       "mistakes": {
-        "0": "Thinks a bottle only needs labeling at monthly stock checks",
-        "2": "Thinks no label is needed as long as he alone uses it",
-        "3": "Thinks a week of personal use counts as immediate"
+        "0": "The barber believes the label exception is lost for more dangerous chemicals such as flammables, when it does not depend on the type of hazard.",
+        "2": "The barber believes immediate use means a single service, when it lasts for the whole work shift in the hands of the person who filled the bottle.",
+        "3": "The barber believes a container size sets when a label is needed, when the exception gives no volume limit."
       },
-      "defence": "",
-      "revision": "ec71914cc624fb1f61b9561d2cb939ad2d84187787ac583cce5b866e5f8a0be6",
+      "defence": "The options-only reader marked its correct pick as knowledge, not a wording cue. Hazard, client count and bottle size are all believable triggers, so the answer needs the federal definition of immediate use as the same person within the same work shift.",
+      "revision": "b4d340fcb2ef12e45581536f14d6faea52d84dc112c04ce10af978b4ef0286cf",
       "novice": "knowledge",
-      "rule": "Must know the federal immediate-use exemption covers only the work shift.",
-      "pick": 2,
-      "why": "G"
+      "rule": "Must know the federal hazard communication exemption for portable containers: it covers only immediate use by the person who did the transfer, so keeping it to the next shift requires a label. Size, flammability and a second client are all believable triggers to a beginner.",
+      "pick": 1,
+      "why": "K"
     },
     "BARBERKS-SCI-015": {
       "mistakes": {
@@ -1150,14 +1150,14 @@
     },
     "BARBERKS-HAIR-019": {
       "mistakes": {
-        "0": "Thinks a fixed guideline makes everything equal",
-        "1": "Thinks length builds where the hair is combed to",
-        "2": "Thinks pulling hair back cuts the front shorter"
+        "0": "The barber believes that cutting every section at the same guide always gives one even length, overlooking the extra distance the front hair travels to reach it.",
+        "1": "The barber believes length builds up where the hair is combed to, when it builds up at the hair farthest from the guide.",
+        "2": "The barber believes pulling front hair back to a crown guide exposes more of it to the cut and so shortens it."
       },
-      "defence": "The crown is where the hair is moved to, so it is the tempting wrong answer. Overdirection must be understood.",
-      "revision": "564b24932e0b9d8c50aab5ff2bc63818a4748ccca5cc4abfaeefa1bbb11b6ebf",
+      "defence": "The options-only reader's correct pick was marked as a guess. The options cover opposite results at the front and crown plus no change, and the stem does not name the technique or its result, so the answer needs an understanding of overdirection to a stationary guide.",
+      "revision": "6c3fcd20cbbeddd10dbf72054085c22d5fb58bd3f3945dec4ea363c8a6d8f303",
       "novice": "knowledge",
-      "rule": "Must know over-direction back to a guide leaves the front longer; needs haircutting geometry.",
+      "rule": "Must know overdirection: hair pulled back to a stationary crown guide travels farther the further forward it starts, so length increases toward the front. The stem does not state the result, and the other length outcomes look equally possible.",
       "pick": 3,
       "why": "G"
     },

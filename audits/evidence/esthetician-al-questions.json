@@ -65,11 +65,11 @@
       "author": "builder-esthetician-al",
       "citations": [
         {
-          "claim": "Hepatitis B vaccination is made available within 10 working days of initial assignment.",
+          "claim": "Hepatitis B vaccination is made available within 10 working days of initial assignment to employees with occupational exposure, unless they already had the full series, are immune, or cannot have the vaccine for medical reasons.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
           "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
           "locator": "29 CFR 1910.1030(f)(2)(i)",
-          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure"
+          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure unless the employee has previously received the complete hepatitis B vaccination series, antibody testing has revealed that the employee is immune, or the vaccine is contraindicated for medical reasons"
         },
         {
           "claim": "Employees who decline the vaccination sign a statement.",
@@ -88,9 +88,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c7c78a0547ada4f4dbc994abf675a3a0e1c0d1b93c21bbfd47ac94ae7a672325",
+        "revision": "263baaf9da130e3b8084c678946a86d431ef7d35050f157d6e267be0a3432fd9",
         "reviewer": "reader-esthetician-al",
-        "reason": "Paragraph (f)(2)(i) says the vaccination is made available after training and within 10 working days of initial assignment, which excludes 3, 30 and 60. Paragraph (f)(2)(iv) supports the signed declination statement.",
+        "reason": "Paragraph (f)(2)(i) of the bloodborne pathogens standard, read in the GPO text, requires the vaccination to be made available after training and within 10 working days of initial assignment to all employees with occupational exposure. That is a single outer limit, so 30 and 60 working days would break the rule and 3 working days is not a period this paragraph sets. The stem says unvaccinated, which removes the completed series exception, and the explanation gives the immunity and medical exceptions as the paragraph does. Paragraph (f)(2)(iv) has those who decline sign the appendix A statement, which is titled Hepatitis B Vaccine Declination, so the last sentence is supported.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2108,25 +2108,32 @@
       "author": "builder-esthetician-al",
       "citations": [
         {
-          "claim": "The panel found glycolic and lactic acid safe in cosmetic products at up to 10 percent, at a final pH of 3.5 or greater.",
+          "claim": "The panel found glycolic and lactic acid safe in cosmetic products at up to 10 percent, at a final pH of 3.5 or greater, when formulated to avoid increasing sun sensitivity or when directions include daily sun protection.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
           "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
           "locator": "Section II, CIR Expert Panel conclusion",
-          "quote": "the CIR Expert Panel concludes that Glycolic and Lactic Acid, their common salts and their simple esters, are safe for use in cosmetic products at concentrations ≤10 percent, at final formulation pH ≥3.5"
+          "quote": "the CIR Expert Panel concludes that Glycolic and Lactic Acid, their common salts and their simple esters, are safe for use in cosmetic products at concentrations ≤10 percent, at final formulation pH ≥3.5, when formulated to avoid increasing sun sensitivity or when directions for use include the daily use of sun protection"
         },
         {
-          "claim": "The 3.0 limit is for salon products.",
+          "claim": "The 3.0 limit is for salon products at up to 30 percent, for brief use with thorough rinsing, applied by trained professionals.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
           "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
           "locator": "Section II, CIR Expert Panel conclusion",
-          "quote": "These ingredients are safe for use in salon products at concentrations ≤30 percent, at final formulation pH ≥3.0"
+          "quote": "These ingredients are safe for use in salon products at concentrations ≤30 percent, at final formulation pH ≥3.0, in products designed for brief, discontinuous use followed by thorough rinsing from the skin, when applied by trained professionals"
+        },
+        {
+          "claim": "The salon limit also requires directions for daily sun protection.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, CIR Expert Panel conclusion, last clause (page 1723)",
+          "quote": "and when application is accompanied by directions for the daily use of sun protection"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "00b664be1a1a410ef60f5691616b00f7cfbf197eae3373926b75a8ad9cee74c3",
+        "revision": "f57b3dea568aab83ee036879172a2a90aecad1ccaf9c9a03aee771c654c39780",
         "reviewer": "reader-esthetician-al",
-        "reason": "The 2005 notice quotes the CIR panel: safe in cosmetic products at up to 10 percent at a final pH of 3.5 or more, and in salon products at up to 30 percent at pH 3.0 or more. The figures 2.0, 4.5 and 5.5 are not the panel's limit.",
+        "reason": "FDA's January 10, 2005 notice (70 FR 1722-1723) reproduces the 1998 CIR panel conclusion in full: cosmetic products at 10 percent or less are safe at final formulation pH of 3.5 or greater, so 3.5 is the lowest pH allowed for the class the stem names. 2.0 is below that floor, and 4.5 and 5.5 meet it but are not the lowest value. The separate 3.0 floor for salon products at up to 30 percent is not an option and the stem's 10 percent cosmetic wording rules it out. The sun sensitivity condition, brief use, thorough rinsing, trained professionals and daily sun protection directions in the explanation are each in the quoted sentences, the last one carried over to page 1723.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2298,18 +2305,25 @@
           "quote": "Shade is the mixture of a colour which reduces lightness. To obtain a deeper, richer red black is added to the bright red."
         },
         {
-          "claim": "Undertone describes the skin.",
+          "claim": "Undertone is warm or cool, and makeup colors are matched to it.",
           "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
           "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
-          "locator": "Unit 1, Glossary",
-          "quote": "Undertone Describes the shade of the skin."
+          "locator": "Unit 1, Session 4, Significance of colour wheel to makeup",
+          "quote": "The basic rule is to stick to cool colours for cool undertone and warm colours for warm undertone."
+        },
+        {
+          "claim": "Undertone is a property of the skin.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, learning outcomes",
+          "quote": "Perform tests to identify skin undertone"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "825cc904a2e3813967f1daa35b84e35ae1a9a86fd966c0b542ac2a509db0cb2a",
+        "revision": "059421e63b06072d4e9dadb4f5adb117df000d38896e8c68f1af26af3834c8a4",
         "reviewer": "reader-esthetician-al",
-        "reason": "The CBSE Class XII glossary defines a true tone as any hue with pure gray added. A tint is a color with white, a shade has its lightness reduced, as with black, and undertone describes the skin.",
+        "reason": "The government vocational handbook's makeup unit, in its Session 4 colour terms and again in its glossary, defines true tone as any hue with the addition of pure grey, which is the stem's exact condition. The same list gives tint as a colour mixed with white and shade as a mixture that reduces lightness, with black as its example, so neither names a hue with pure gray. Undertone is treated as a skin property found by tests and sorted as warm or cool, not as a mixture of pigments. These are also the standard color theory meanings, and all four explanation statements match the quoted lines.",
         "math": "none",
         "official": true,
         "question": true,

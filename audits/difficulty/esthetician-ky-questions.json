@@ -45,14 +45,14 @@
     },
     "ESTHKY-INF-011": {
       "mistakes": {
-        "0": "Believes steam in an autoclave is only as hot as boiling water.",
-        "1": "Thinks a little above boiling is enough once there is pressure.",
-        "2": "Gives the hot-air oven (dry heat) temperature."
+        "0": "The student believes that steam sterilizing happens at the boiling point of water, missing that pressure raises the steam above it.",
+        "1": "The student knows that pressure lifts steam above boiling but believes a small rise to 110 °C is the standard setting.",
+        "2": "The student confuses the autoclave with a dry-heat sterilizer, whose oven runs at up to about 170 °C."
       },
-      "defence": "All four are temperatures used or imagined for heat sterilizing; the steam-under-pressure figure has to be learned.",
+      "defence": "The options-only reader picked the key from recall (tag K), not from a cue: 121 °C is a memorized sterilizing figure, and the four temperatures share one format. The other values belong to boiling, a modest pressure rise and dry heat, so choosing between them requires knowing how an autoclave differs from those methods.",
       "revision": "11dce1d71a9eb6502d7af10e6add59cbac581f24c35f42ed61baf2194fd8c027",
       "novice": "knowledge",
-      "rule": "Must know 121 C is the autoclave standard.",
+      "rule": "Must know autoclaves run at 121 C; 100 C (boiling), 110 C and 170 C (dry-heat range) are all believable to a beginner and the stem gives no cue.",
       "pick": 3,
       "why": "K"
     },
@@ -227,14 +227,14 @@
     },
     "ESTHKY-KYSAFE-009": {
       "mistakes": {
-        "0": "Thinks a disinfectant must kill spores and forgets fungi.",
-        "2": "Leaves out viruses and treats spores as required.",
-        "3": "Leaves out bacteria because spores seem harder to kill."
+        "0": "The student believes a disinfectant must kill spores, confusing disinfection with sterilization, and overlooks the fungicidal requirement.",
+        "2": "The student thinks viruses are outside what a surface disinfectant is expected to kill and that spores take their place in the rule.",
+        "3": "The student assumes ordinary cleaning already deals with bacteria, so the rule only names the microbes thought harder to kill."
       },
-      "defence": "Three options include spores, so the learner must know that disinfection stops short of killing them.",
-      "revision": "da00679c640a578e9c4838302919cf01881d75da8561288c0c13a6166b256d09",
+      "defence": "The options-only reader picked the key from recall (tag K), not from a cue: every option lists three microbes and bacteria, viruses, fungi and spores each appear in exactly three options. Rejecting spores takes knowing that a disinfectant is bactericidal, virucidal and fungicidal while killing spores belongs to sterilization.",
+      "revision": "863224ff348a88866e9f970001fac491771df0738aa71eecddbf82e632b72639",
       "novice": "knowledge",
-      "rule": "Must know the three are bacteria, viruses and fungi; spores mark sterilization, which a beginner does not know.",
+      "rule": "Must know the rule requires bactericidal, virucidal and fungicidal action but not sporicidal; each microbe appears in three of the four options, so option overlap gives no clue.",
       "pick": 1,
       "why": "K"
     },
@@ -526,14 +526,14 @@
     },
     "ESTHKY-KYCONS-002": {
       "mistakes": {
-        "0": "Gives the glow of Pseudomonas.",
-        "1": "Gives the glow of depigmented skin, as in vitiligo.",
-        "3": "Gives the yellowish glow linked to yeast such as tinea versicolor."
+        "0": "The student believes any bacterial growth glows green under the lamp, confusing the acne bacterium with Pseudomonas.",
+        "1": "The student thinks the blue-white glow seen with pigment loss such as vitiligo is the sign of acne bacteria.",
+        "3": "The student assumes the glow takes the color of sebum or pus in a clogged follicle, so expects a pale yellow."
       },
-      "defence": "Each colour is a real Wood's lamp finding, so the organism must be matched to its colour.",
+      "defence": "",
       "revision": "a3f6c94c42764a0328770e26a682627ddfd87bd5f2dc659fcfc040fd7ab48773",
       "novice": "knowledge",
-      "rule": "Must know the Wood's lamp color for C. acnes is orange-red.",
+      "rule": "Must know that C. acnes porphyrins fluoresce orange-red under a Wood's lamp; all four glow colors are plausible and nothing in the stem points to one.",
       "pick": 1,
       "why": "G"
     },
@@ -669,16 +669,16 @@
     },
     "ESTHKY-KYSKIN-002": {
       "mistakes": {
-        "1": "Thinks the low pH of a strong peel is allowed in a home product.",
-        "2": "Thinks a leave-on acid must be only slightly acidic.",
-        "3": "Thinks that a product must match the skin's own pH."
+        "1": "The student believes that an acid exfoliant needs a very low pH to work and that the panel therefore allowed strongly acidic retail products.",
+        "2": "The student confuses the panel's safety floor with the mildly acidic pH of the skin's own surface, taken as about 4.5.",
+        "3": "The student believes a cosmetic acid must match the familiar skin-balanced pH of 5.5 to be considered safe."
       },
-      "defence": "5.5 is the familiar skin pH and tempts a guess; the panel's limit must be known.",
+      "defence": "",
       "revision": "24fd2875bd4a25c2207ff5d3fddea9a81313ad25cfcc823195b3481f4b76700b",
       "novice": "knowledge",
-      "rule": "Must know the Cosmetic Ingredient Review limit for consumer glycolic and lactic acid products is a final pH of at least 3.5 (at up to 10 percent). The stem gives no clue, and 2.0, 4.5 and 5.5 are all plausible pH values to a beginner.",
-      "pick": 0,
-      "why": "G"
+      "rule": "Must know the CIR consumer-product limit of final pH 3.5 at up to 10 percent; the order of values does not settle it, since 'lowest' could tempt 2.0 and a middle guess is split between 3.5 and 4.5.",
+      "pick": 3,
+      "why": "K"
     },
     "ESTHKY-KYSKIN-003": {
       "mistakes": {

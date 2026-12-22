@@ -297,11 +297,11 @@
       "author": "builder-barber-mi",
       "citations": [
         {
-          "claim": "Hepatitis B vaccine within 10 working days",
+          "claim": "Hepatitis B vaccine within 10 working days, unless already vaccinated, immune or medically contraindicated",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
           "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
           "locator": "1910.1030(f)(2)(i)",
-          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure"
+          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure unless the employee has previously received the complete hepatitis B vaccination series, antibody testing has revealed that the employee is immune, or the vaccine is contraindicated for medical reasons."
         },
         {
           "claim": "The vaccine follows the required training",
@@ -313,9 +313,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "54acfcace23be05d55382760133ad5f161bc598da5ecc1a77f2cb01093096a79",
+        "revision": "b647e3b803f683f0f5b2b754082091c9e870b9ca745c5811312f31a7cc938619",
         "reviewer": "reader-barber-mi",
-        "reason": "1910.1030(f)(2)(i) reads within 10 working days of initial assignment, after training, for employees with occupational exposure. The exceptions for immune or vaccinated staff do not alter the period. 3, 30 and 90 days do not fit.",
+        "reason": "Read 29 CFR 1910.1030(f) in the July 2024 GPO edition. Paragraph (f)(2)(i) says vaccination is made available after the required training and within 10 working days of initial assignment to employees with occupational exposure. The stem limits itself to the federal rule, uses working days and says 'unless exempt', covering the three listed exceptions. The rule sets one limit, so 3 days is shorter than the law demands and 30 or 90 days would be late; no other subparagraph gives a different time for new staff. The explanation repeats the training condition and exactly the three exceptions: full prior series, immunity by antibody test, medical contraindication.",
         "math": "none",
         "official": true,
         "question": true,
@@ -919,25 +919,39 @@
       "author": "builder-barber-mi",
       "citations": [
         {
-          "claim": "Above 1 percent, descending order",
+          "claim": "Grouping by the 1 percent line is an allowed alternative to one descending list",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec701-3.pdf",
+          "edition": "21 CFR 701.3, April 1, 2024 edition (GPO)",
+          "locator": "21 CFR 701.3(f)",
+          "quote": "As an alternative to listing all ingredients in descending order of predominance, ingredients may be grouped and the groups listed in the following manner and order:"
+        },
+        {
+          "claim": "Above 1 percent, descending order, color additives aside",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec701-3.pdf",
           "edition": "21 CFR 701.3, April 1, 2024 edition (GPO)",
           "locator": "21 CFR 701.3(f)(1)",
-          "quote": "present at a concentration greater than 1 percent, in descending order of predominance"
+          "quote": "Ingredients, other than color additives, present at a concentration greater than 1 percent, in descending order of predominance"
         },
         {
-          "claim": "At 1 percent or less, any order",
+          "claim": "At 1 percent or less, any order, color additives aside",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec701-3.pdf",
           "edition": "21 CFR 701.3, April 1, 2024 edition (GPO)",
           "locator": "21 CFR 701.3(f)(2)",
-          "quote": "present at a concentration of not more than 1 percent, without respect to order of predominance"
+          "quote": "Ingredients, other than color additives, present at a concentration of not more than 1 percent, without respect to order of predominance"
+        },
+        {
+          "claim": "Color additives may be listed in any order",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec701-3.pdf",
+          "edition": "21 CFR 701.3, April 1, 2024 edition (GPO)",
+          "locator": "21 CFR 701.3(f)(3)",
+          "quote": "Color additives, without respect to order of predominance."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d3531170d0d08ba32d62a96037b85a7d4f050e179d078beb8c8de272abe9d40d",
+        "revision": "b539a97c4246f27ae19ae82fb714d8a83682e02dc670f7ecd0e99ea015f1f4b8",
         "reviewer": "reader-barber-mi",
-        "reason": "701.3(f)(1) and (2) set the break at 1 percent: descending order above it, any order at or below it. Color additives have their own exception in (f)(3), which does not affect the figure asked. 5, 10 and 25 percent are not in the rule.",
+        "reason": "Read 21 CFR 701.3 whole in the 2024 GPO edition; the wording of (f) is the same in the current text online. Paragraph (f)(2) frees non-color ingredients from order only at a concentration of not more than 1 percent, which matches 'at or below' in the stem, while (f)(1) requires descending order for anything greater than 1 percent. So 5, 10 and 25 percent all reach into the group that must be ranked, and no other paragraph sets a higher cutoff. The explanation's three groups and their sequence follow (f)(1) to (f)(3), and 'lets' and 'may' reflect that grouping is an optional alternative.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1690,32 +1704,39 @@
           "quote": "resembling closed sacs or cysts. These sacs contain sebaceous matter."
         },
         {
-          "claim": "Asteatosis is too little oil",
-          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
-          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit IV, The skin, sebaceous gland diseases",
-          "quote": "Asteatosis is a condition of too little oil."
-        },
-        {
-          "claim": "Greasy dandruff is pityriasis steatoides",
-          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
-          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit V, Disorders of the scalp, dandruff",
-          "quote": "When dandruff takes on a greasy coating we call it pityriasis steatoides"
-        },
-        {
           "claim": "Steatoma is the name for a cyst in a sebaceous gland",
           "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
           "locator": "Unit IV glossary, steatoma",
           "quote": "Steatoma a fatty tumor; a cyst"
+        },
+        {
+          "claim": "A furuncle is a boil",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV glossary, furuncle",
+          "quote": "Furuncle (fyoor-UNK-l)a boil"
+        },
+        {
+          "claim": "A keratoma is a hard, thick patch of skin",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV glossary, keratoma",
+          "quote": "a thick, hard patch of epidermis"
+        },
+        {
+          "claim": "A keloid is an overgrown scar",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV glossary, keloid",
+          "quote": "a form of scar tissue that grows in ,excess amounts above the skin level"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "7f4e6c2d54f91cd4b8d0849dc9ea77d544cf55286c0488901f48f3dd7d39e80a",
+        "revision": "98abd6017beddb72a8a262421a00ec570c821fec7867cefc027fc5d97ef95320",
         "reviewer": "reader-barber-mi",
-        "reason": "Unit IV describes steatoma as sacs or cysts of sebaceous matter on the scalp, neck and back. The three wrong options describe seborrhea, pityriasis steatoides and asteatosis, each named separately in the text.",
+        "reason": "Read the skin unit and its glossary in the New Jersey Department of Education cosmetology text. Under the oil gland diseases the steatoma entry describes growths resembling closed sacs or cysts that contain sebaceous matter, most often on the scalp, neck and back, and the glossary calls it a cyst, which is the keyed option. The same glossary gives each distractor another name: furuncle is a boil, keratoma a thick, hard patch of epidermis, keloid excess scar tissue above the skin. The alternative gloss 'fatty tumor' is not offered, so nothing else fits. Every explanation clause is one of these entries.",
         "math": "none",
         "official": true,
         "question": true,

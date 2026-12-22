@@ -14,4 +14,3 @@ State versions:
 - `contractorlaw-sc` (`/contractor-business-law/sc/dashboard`): block 12593350, 50 questions on the PSI South Carolina commercial contractor outline, 70% to pass. The outline has no licensing topic.
 - `contractorlaw-ms` (`/contractor-business-law/ms/dashboard`): block 17126850, 50 questions on the PSI Mississippi outline, 70% to pass.
 - `contractorlaw-ut` (`/contractor-business-law/ut/dashboard`): block 10092200, 60 questions on the Prov Utah outline, 70% to pass. Recheck the bulletin and rule R156-55a in January 2027 (H.B. 40).
-- `contractorlaw-al` (`/contractor-business-law/al/dashboard`): block 18375600, 40 questions on the Prov outline of the Home Builders Licensure Board, 70% to pass. Not the general contractor board's exam.

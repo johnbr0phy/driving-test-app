@@ -1,0 +1,334 @@
+{
+  "id": "nvcam",
+  "stateCode": "NVCAM",
+  "idBase": "auto",
+  "slug": "/nevada-community-manager",
+  "landingPath": "/nevada-community-manager-practice-test",
+  "bankFile": "data/nvcam-questions.json",
+  "sourcesDir": "tools/next100/nvcam",
+  "name": "Nevada Community Manager Practice Test",
+  "shortName": "Nevada Community Manager",
+  "examLabel": "Nevada Community Manager exam",
+  "fullName": "Nevada Community Manager (community association manager) certificate exam",
+  "questionIdPrefix": "NVCAM-",
+  "icon": "building",
+  "passPct": 75,
+  "blueprintComment": "Pearson VUE Nevada Community Association Manager Content Outline (effective March 15, 2018, in outlines #092901 of 09/2025; checked 2026-12-22): 75 scored items in 13 sections, 4, 5, 7, 9, 10, 4, 3, 10, 5, 3, 5, 5, 5. The July 2025 candidate handbook's exam table says 100 questions, so no count is stated as certain; it gives 120 minutes and 75% to pass. Scaled to 50 by largest remainder: 3, 3, 5, 6, 7, 3, 2, 7, 3, 2, 3, 3, 3.",
+  "categories": [
+    {
+      "key": "nvcamTerms",
+      "label": "Terminology & Definitions",
+      "perTest": 3,
+      "segment": "TRM"
+    },
+    {
+      "key": "nvcamDocuments",
+      "label": "Governing Documents",
+      "perTest": 3,
+      "segment": "DOC"
+    },
+    {
+      "key": "nvcamGovernance",
+      "label": "Association Governance",
+      "perTest": 5,
+      "segment": "GOV"
+    },
+    {
+      "key": "nvcamMeetings",
+      "label": "Meetings & Elections",
+      "perTest": 6,
+      "segment": "MTG"
+    },
+    {
+      "key": "nvcamLaws",
+      "label": "Federal & State Laws",
+      "perTest": 7,
+      "segment": "LAW"
+    },
+    {
+      "key": "nvcamRegulators",
+      "label": "Regulatory Authority & Disputes",
+      "perTest": 3,
+      "segment": "REG"
+    },
+    {
+      "key": "nvcamTransition",
+      "label": "Developer Control & Transition",
+      "perTest": 2,
+      "segment": "DEV"
+    },
+    {
+      "key": "nvcamFinance",
+      "label": "Financial Management",
+      "perTest": 7,
+      "segment": "FIN"
+    },
+    {
+      "key": "nvcamReserves",
+      "label": "Reserves",
+      "perTest": 3,
+      "segment": "RSV"
+    },
+    {
+      "key": "nvcamFacilities",
+      "label": "Facilities Management",
+      "perTest": 2,
+      "segment": "FAC"
+    },
+    {
+      "key": "nvcamRisk",
+      "label": "Risk Management",
+      "perTest": 3,
+      "segment": "RSK"
+    },
+    {
+      "key": "nvcamEnforcement",
+      "label": "Enforcement Powers",
+      "perTest": 3,
+      "segment": "ENF"
+    },
+    {
+      "key": "nvcamEthics",
+      "label": "Business Ethics",
+      "perTest": 3,
+      "segment": "ETH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Terms, Documents & Governance",
+      "categories": [
+        "nvcamTerms",
+        "nvcamDocuments",
+        "nvcamGovernance"
+      ]
+    },
+    {
+      "name": "Meetings, Elections & Regulators",
+      "categories": [
+        "nvcamMeetings",
+        "nvcamRegulators"
+      ]
+    },
+    {
+      "name": "Federal & State Laws, Transition",
+      "categories": [
+        "nvcamLaws",
+        "nvcamTransition"
+      ]
+    },
+    {
+      "name": "Finance & Reserves",
+      "categories": [
+        "nvcamFinance",
+        "nvcamReserves"
+      ]
+    },
+    {
+      "name": "Facilities, Risk, Enforcement & Ethics",
+      "categories": [
+        "nvcamFacilities",
+        "nvcamRisk",
+        "nvcamEnforcement",
+        "nvcamEthics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Nevada Community Manager progress and track every question you miss",
+    "trainingSub": "Five sets that follow the 13 sections of the Nevada community manager outline, from governing documents and meetings to budgets, reserves, insurance, fines and ethics. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the Nevada outline's proportions, 75% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Terms, Documents & Governance.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Nevada Community Manager exam."
+    ],
+    "sourceLine": "Based on the Pearson VUE Nevada Community Association Manager outline and NRS and NAC chapters 116 and 116A as they stood in December 2026. Original questions; not legal advice."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 331,
+    "saturation": 75,
+    "lightness": 10,
+    "comment": "Nevada Community Manager theme: desert dusk plum"
+  },
+  "mascot": "realestate",
+  "catalog": {
+    "blurb": "Practice for the Nevada community manager certificate exam: NRS and NAC chapters 116 and 116A, governing documents, meetings and elections, resale packages, developer transition, budgets, assessments and liens, reserve studies, bids, association insurance, fines and hearings, and ethics, weighted like the 13 sections of the Pearson VUE outline with its 75% pass mark.",
+    "org": "Nevada Real Estate Division · Pearson VUE",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "nevada community manager nevada community association manager nevada cam nevada cam license nevada hoa manager nevada community manager certificate provisional community manager supervising community manager nrs 116 nrs 116a nac 116a nevada cicch",
+    "searchCases": [
+      [
+        "nevada community manager",
+        "US"
+      ],
+      [
+        "nevada cam license",
+        "US"
+      ],
+      [
+        "nevada hoa manager",
+        "US"
+      ]
+    ],
+    "related": [
+      "flcam",
+      "realestate",
+      "pnc"
+    ]
+  },
+  "teacherLed": "a Nevada community manager pre-certification program",
+  "facts": {
+    "answer": "The Nevada community manager exam is the state test for the certificate you need to manage a homeowners' association or other common-interest community in Nevada. The Nevada Real Estate Division owns it and Pearson VUE delivers it. You have 120 minutes and need 75% to pass. The content outline describes 75 scored questions in 13 sections, while the candidate handbook's table lists 100, so confirm the count when you book.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "75 scored in the content outline, 100 in the handbook's table, plus 5 to 10 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "120 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75% of questions correct"
+      },
+      {
+        "label": "Education",
+        "value": "At least 60 hours of approved courses"
+      }
+    ],
+    "basedOn": "the Pearson VUE Nevada content outlines (September 2025) and Nevada Real Estate Candidate Handbook (July 2025), checked December 2026",
+    "source": {
+      "name": "Pearson VUE: Nevada real estate content outlines",
+      "url": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/092901.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Nevada Community Manager Practice Test 2026 - CAM Certificate Exam Prep",
+    "metaDescription": "Nevada community manager practice test: 200 original questions on NRS 116 and 116A, meetings, budgets, reserves, insurance, fines and ethics. Start free.",
+    "description": "Practice for the Nevada community manager certificate exam: 200 original questions across the 13 sections of the Pearson VUE outline, from governing documents, board and owner meetings, elections and resale packages to developer transition, budgets, liens, reserve studies, bids, association insurance, fines, hearings and conflicts of interest. Four 50-question tests in the outline's proportions with the 75% pass mark and an explanation on every question.",
+    "keywords": "Nevada community manager practice test, Nevada community association manager exam, Nevada CAM license test, Nevada HOA manager exam, NRS 116 practice questions, NRS 116A community manager, Nevada community manager certificate 2026, Pearson VUE Nevada community manager",
+    "currency": "USD",
+    "subtitle": "200 Nevada community manager questions with the real 75% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Nevada community manager practice questions",
+      "4 practice tests of 50 questions with the 75% pass mark",
+      "Tests weighted like the 13 sections of the official outline",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Terms, Documents & Governance to Facilities, Risk, Enforcement & Ethics. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the Nevada outline, with the same 75% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Nevada Community Manager Outline",
+    "blueprintIntro": "Pearson VUE publishes how many of the outline's 75 scored questions come from each of its 13 sections, and the practice tests here keep that split in 50 questions. Federal and state laws and financial management carry the most, with meetings and elections close behind.",
+    "contentAreas": [
+      {
+        "name": "Terminology and definitions",
+        "weight": "4 of 75"
+      },
+      {
+        "name": "Governing documents of common-interest communities",
+        "weight": "5 of 75"
+      },
+      {
+        "name": "Governance of common-interest communities",
+        "weight": "7 of 75"
+      },
+      {
+        "name": "Meetings and elections",
+        "weight": "9 of 75"
+      },
+      {
+        "name": "Regulatory authorities and scope of oversight (federal and state laws)",
+        "weight": "10 of 75"
+      },
+      {
+        "name": "Regulatory authority",
+        "weight": "4 of 75"
+      },
+      {
+        "name": "Developer control and transition",
+        "weight": "3 of 75"
+      },
+      {
+        "name": "Financial management",
+        "weight": "10 of 75"
+      },
+      {
+        "name": "Reserves",
+        "weight": "5 of 75"
+      },
+      {
+        "name": "Facilities management",
+        "weight": "3 of 75"
+      },
+      {
+        "name": "Risk management",
+        "weight": "5 of 75"
+      },
+      {
+        "name": "Association powers of enforcement",
+        "weight": "5 of 75"
+      },
+      {
+        "name": "Business ethics",
+        "weight": "5 of 75"
+      }
+    ],
+    "studyHeading": "How to Pass the Nevada Community Manager Exam",
+    "studyTips": [
+      {
+        "title": "Learn the deadlines in groups",
+        "body": "Nevada law is full of day counts. Study them by task: 15 to 60 days for an owners' meeting notice, 10 days for a board meeting, 30 days for minutes, 21 days for copies of records, 30 to 60 days before the fiscal year for budgets."
+      },
+      {
+        "title": "Know who signs, votes and pays",
+        "body": "Many rules turn on the person, not the number. Sort out what the board may do alone, what needs an owner vote, who signs a reserve withdrawal, and what a community manager may never do."
+      },
+      {
+        "title": "Match the rule to the size",
+        "body": "Unit counts and budgets change the answer: 1,000 units for bids and developer control, 150 units for a website, and annual budget levels for a CPA review or an audit. Make a table with the line on each side."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the 75% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Nevada Community Manager Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What score do I need to pass the Nevada community manager exam?",
+        "a": "The July 2025 candidate handbook says you need to answer 75% of the questions correctly. If you pass, your score report says so and explains how to apply. If you do not, it gives a numeric score and diagnostic information to guide your study."
+      },
+      {
+        "q": "How many questions are on the Nevada community manager exam?",
+        "a": "The two official documents disagree. The content outline says the exam has 75 scored questions, and its 13 sections add up to 75. The handbook's exam table lists 100. Both add 5 to 10 unscored pretest questions, and the handbook gives 120 minutes. Ask Pearson VUE or the Nevada Real Estate Division when you book."
+      },
+      {
+        "q": "What does the exam cover?",
+        "a": "Thirteen sections: terminology, governing documents, governance, meetings and elections, federal and state laws, regulatory authority, developer control and transition, financial management, reserves, facilities management, risk management, enforcement powers and business ethics. Most of it rests on chapters 116 and 116A of the Nevada Revised Statutes and Nevada Administrative Code, with fair housing, disability access, debt collection and antenna rules from federal law."
+      },
+      {
+        "q": "What do I need for a Nevada community manager certificate?",
+        "a": "The handbook asks for at least 60 hours of prelicensing education in managing a common-interest community, a passing exam result from the last 12 months, fingerprints and Application Form 559. New managers start as provisional community managers and work under a supervising community manager for at least two years."
+      },
+      {
+        "q": "How do I register for the exam?",
+        "a": "Since July 29, 2025 you register and pay on the Nevada Real Estate Division website first. Pearson VUE then emails you an authorization to test with instructions for scheduling."
+      },
+      {
+        "q": "Are these the real Nevada exam questions?",
+        "a": "No. The state's exam questions are confidential. Every question here is written by Tigertest from the published outline and from Nevada and federal law. Tigertest is not affiliated with the Nevada Real Estate Division or Pearson VUE, and the questions are not legal advice."
+      }
+    ],
+    "ctaHeading": "Ready for Your Nevada Community Manager Certificate?",
+    "ctaText": "Start for free. No account required. 200 questions across all 13 sections of the outline.",
+    "teachClass": "a Nevada community manager pre-certification class",
+    "teachWhat": "outline sections"
+  }
+}

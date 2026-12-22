@@ -1,0 +1,253 @@
+{
+  "id": "cropadjuster",
+  "stateCode": "CROPADJ",
+  "idBase": "auto",
+  "slug": "/crop-adjuster",
+  "landingPath": "/crop-insurance-adjuster-practice-test",
+  "bankFile": "data/crop-insurance-adjuster-questions.json",
+  "sourcesDir": "tools/next100/cropadjuster",
+  "name": "Crop Insurance Adjuster Practice Test",
+  "shortName": "Crop Adjuster",
+  "examLabel": "crop adjuster exam",
+  "fullName": "Crop insurance adjuster license exam (Oklahoma Crop and Hail Adjuster outline)",
+  "questionIdPrefix": "CROPADJ-",
+  "icon": "umbrella",
+  "passPct": 70,
+  "blueprintComment": "Oklahoma Crop and Hail Adjuster content outline (PSI) effective 8/1/2026 (checked 2026-12-22): 35 scored questions plus 5 unscored, 60 minutes, 70% to pass. Licensing 3, State Insurance Statutes, Rules and Regulations 6, Crop-Hail Insurance 13, Multiple Peril Crop Insurance 13. Scaled to 50 by largest remainder: 4.3, 8.6, 18.6, 18.6; the last three tie for two seats, which go to the two larger sections: 4, 8, 19, 19. Each crop section is split in two (10 and 9) along the outline item list.",
+  "categories": [
+    {
+      "key": "cropLicensing",
+      "label": "Oklahoma Adjuster Licensing",
+      "perTest": 4,
+      "segment": "LIC"
+    },
+    {
+      "key": "cropStateLaw",
+      "label": "Claims Law & Unfair Practices",
+      "perTest": 8,
+      "segment": "LAW"
+    },
+    {
+      "key": "cropHailPolicy",
+      "label": "Crop-Hail Coverage & Loss Payment",
+      "perTest": 10,
+      "segment": "HAP"
+    },
+    {
+      "key": "cropHailClaims",
+      "label": "Crop-Hail Provisions & Claims",
+      "perTest": 9,
+      "segment": "HAC"
+    },
+    {
+      "key": "cropMpciBasics",
+      "label": "MPCI Eligibility & Guarantees",
+      "perTest": 10,
+      "segment": "MPB"
+    },
+    {
+      "key": "cropMpciClaims",
+      "label": "MPCI Options, Planting & Claims",
+      "perTest": 9,
+      "segment": "MPC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Crop-Hail Coverage & Loss Payment",
+      "categories": [
+        "cropHailPolicy"
+      ]
+    },
+    {
+      "name": "Crop-Hail Provisions & Claims",
+      "categories": [
+        "cropHailClaims"
+      ]
+    },
+    {
+      "name": "MPCI Eligibility & Guarantees",
+      "categories": [
+        "cropMpciBasics"
+      ]
+    },
+    {
+      "name": "MPCI Options, Planting & Claims",
+      "categories": [
+        "cropMpciClaims"
+      ]
+    },
+    {
+      "name": "Licensing, Claims Law & Unfair Practices",
+      "categories": [
+        "cropLicensing",
+        "cropStateLaw"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your crop adjuster progress and track every question you miss",
+    "trainingSub": "Five sets that follow the Oklahoma Crop and Hail Adjuster outline, from crop-hail coverage and deductibles to the federal multi-peril policy and claims law. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the outline's proportions, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Crop-Hail Coverage & Loss Payment.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your crop adjuster exam."
+    ],
+    "sourceLine": "Based on the Oklahoma Crop and Hail Adjuster outline effective August 1, 2026, and the federal Common Crop Insurance Policy. Original questions; state rules and private policy forms vary."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 52,
+    "saturation": 15,
+    "lightness": 14,
+    "comment": "Crop Insurance Adjuster theme: dark ripe-field umber"
+  },
+  "mascot": "pnc",
+  "catalog": {
+    "blurb": "Practice for the crop adjuster license exam: crop-hail policies, deductibles and appraisals, the federal multi-peril crop policy, replanting and prevented planting, hail damage counts and Oklahoma claims rules, weighted like the 2026 Crop and Hail Adjuster outline with its 70% pass mark.",
+    "org": "State insurance departments · Oklahoma Crop and Hail Adjuster outline (PSI)",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "crop insurance adjuster crop adjuster crop hail adjuster crop and hail adjuster crop loss adjuster multi-peril crop adjuster multiple peril crop insurance mpci adjuster oklahoma crop adjuster crop adjuster license crop adjuster exam hail claims adjuster",
+    "searchCases": [
+      [
+        "crop insurance adjuster",
+        "US"
+      ],
+      [
+        "crop adjuster license",
+        "US"
+      ],
+      [
+        "crop hail adjuster",
+        "US"
+      ],
+      [
+        "mpci adjuster",
+        "US"
+      ]
+    ],
+    "related": [
+      "adjuster",
+      "txadjuster",
+      "fladjuster",
+      "pnc"
+    ]
+  },
+  "shareCard": {
+    "description": "Crop-hail and federal multi-peril crop insurance practice for the crop adjuster license exam."
+  },
+  "teacherLed": "a crop adjuster licensing program",
+  "facts": {
+    "answer": "A crop insurance adjuster exam is set by each state that licenses crop adjusters, so there is no single national paper. This practice follows Oklahoma's Crop and Hail Adjuster exam, given by PSI: 35 scored multiple-choice questions plus 5 unscored ones in 60 minutes, with 70% correct needed to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "35 scored plus 5 unscored (Oklahoma)"
+      },
+      {
+        "label": "Time",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70% correct"
+      },
+      {
+        "label": "Given by",
+        "value": "PSI, at a test center or by remote proctor"
+      }
+    ],
+    "basedOn": "the Oklahoma Crop and Hail Adjuster content outline effective August 1, 2026, and the Oklahoma Insurance Department candidate bulletin, checked December 2026",
+    "source": {
+      "name": "PSI: Oklahoma Crop and Hail Adjuster content outline",
+      "url": "https://proctor2.psionline.com/media/programs/OKINS/cropx.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Crop Insurance Adjuster Practice Test 2026 - Crop-Hail and MPCI",
+    "metaDescription": "Crop adjuster exam practice: 200 original questions on crop-hail policies, multi-peril crop insurance, hail damage and claims law. 70% pass mark. Start free.",
+    "description": "Practice for the crop insurance adjuster license exam with 200 original questions weighted like the Oklahoma Crop and Hail Adjuster outline effective August 1, 2026: crop-hail coverage, deductibles, transit and replanting, appraisal, the federal Common Crop Insurance Policy, yield guarantees, units, prevented planting, loss notices and Oklahoma licensing and claims law. Four 50-question tests with the 70% pass mark and an explanation on every question.",
+    "keywords": "crop insurance adjuster practice test, crop adjuster exam, crop adjuster license, crop hail adjuster exam questions, multi-peril crop insurance adjuster, MPCI adjuster test, Oklahoma crop and hail adjuster exam, crop loss adjuster",
+    "currency": "USD",
+    "subtitle": "200 crop-hail and multi-peril questions with the 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 crop insurance adjuster practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Weighted like the 2026 Oklahoma Crop and Hail Adjuster outline",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Crop-Hail Coverage & Loss Payment to Licensing, Claims Law & Unfair Practices. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the outline, with the 70% pass mark and an explanation of the right answer on every question. They run longer than the 35 scored questions of the Oklahoma exam.",
+    "blueprintHeading": "Built on a Current State Crop Adjuster Outline",
+    "blueprintIntro": "Oklahoma publishes how many of its 35 scored Crop and Hail Adjuster questions come from each section, and the practice tests here keep that split in 50 questions. Crop-hail insurance and the federal multi-peril policy carry 13 questions each, about three quarters of the exam between them.",
+    "contentAreas": [
+      {
+        "name": "Licensing",
+        "weight": "3 of 35"
+      },
+      {
+        "name": "State Insurance Statutes, Rules, and Regulations",
+        "weight": "6 of 35"
+      },
+      {
+        "name": "Crop-Hail Insurance",
+        "weight": "13 of 35"
+      },
+      {
+        "name": "Multiple Peril Crop Insurance (MPCI)",
+        "weight": "13 of 35"
+      }
+    ],
+    "studyHeading": "How to Pass the Crop Adjuster Exam",
+    "studyTips": [
+      {
+        "title": "Keep the two policies apart",
+        "body": "Crop-hail is private insurance that pays by the acre on a percentage of damage. The federal multi-peril policy pays by the unit when production falls below a guarantee. Many wrong answers are simply the right rule from the other policy, so study notice periods, deductibles and replanting side by side."
+      },
+      {
+        "title": "Learn the deadlines as a table",
+        "body": "Loss notice, proof of loss, claim filing, record keeping, arbitration and the insurer's own reply times all have different clocks. Write them in one table by policy and by state law, then cover a column and test yourself."
+      },
+      {
+        "title": "Work the percentage plans",
+        "body": "Practise minimum loss, disappearing deductibles, increasing payment plans and the catastrophe award with your own numbers until you can say which part of a hail loss is paid."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Crop Adjuster Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the crop adjuster exam?",
+        "a": "It depends on the state. Oklahoma's Crop and Hail Adjuster exam has 35 scored questions plus 5 unscored ones, with 60 minutes to finish and 70% correct needed to pass. Other states set their own count, time and pass mark, so read your insurance department's candidate bulletin."
+      },
+      {
+        "q": "What does the crop adjuster exam cover?",
+        "a": "The Oklahoma outline effective August 1, 2026 has four sections: licensing 3 questions, state insurance statutes, rules and regulations 6, crop-hail insurance 13 and multiple peril crop insurance 13. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Can I use this practice test outside Oklahoma?",
+        "a": "Yes for the crop part. Crop-hail provisions and the federal Common Crop Insurance Policy make up about three quarters of the questions and are not Oklahoma law. The licensing and claims law questions name Oklahoma, so check your own state's rules for those."
+      },
+      {
+        "q": "Is crop-hail insurance the same as multi-peril crop insurance?",
+        "a": "No. Crop-hail is private insurance against hail and a few other perils, sold by the acre. Multi-peril crop insurance is the federally reinsured policy, which covers many natural causes of loss and compares a unit's production or revenue with a guarantee. Oklahoma lists them as separate classes of adjuster license."
+      },
+      {
+        "q": "Are these real exam questions?",
+        "a": "No. Every question is written by Tigertest from the published outline, the federal policy and handbooks, a standard crop-hail policy form and Oklahoma law. Tigertest is not affiliated with PSI, the Oklahoma Insurance Department or the USDA."
+      }
+    ],
+    "ctaHeading": "Ready to Work Your First Crop Claim?",
+    "ctaText": "Start for free. No account required. 200 questions across all four sections of the outline.",
+    "teachClass": "a crop adjuster licensing class",
+    "teachWhat": "outline sections"
+  }
+}

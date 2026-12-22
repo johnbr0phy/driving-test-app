@@ -4,6 +4,7 @@ import { FieldValue } from 'firebase-admin/firestore';
 import { isInternalEmail } from '@/lib/internal';
 import { regionFromCountry } from '@/lib/region';
 import { isBotRequest } from '@/lib/botUserAgent';
+import { createOnce } from '@/lib/server/createOnce';
 import { landingKey, normalizeLanding } from '@/lib/funnelLanding';
 import { dashboardLayoutDoc, isDashboardGroup, isLayoutCohort, isLayoutGroup, LANDING_ACTIVITY_DOC, LANDING_LAYOUT_DOC, LANDING_RETURNS_DOC, LAYOUT_RETURNS } from '@/lib/landingLayoutTest';
 import { CONSENT_COOKIE } from '@/lib/privacyRegion';
@@ -144,15 +145,16 @@ export async function POST(request: NextRequest) {
         // whose first visit predates it (or was made signed in).
         const source = typeof body.source === 'string' && VISIT_SOURCES.has(body.source) ? body.source : null;
         const landing = typeof body.landing === 'string' && /^\/[\w\-/.]{0,119}$/.test(body.landing) ? body.landing : null;
-        await db.doc(`signupOrigins/${signupUid}`).create({
+        // False when already recorded: the aggregate still counted.
+        await createOnce(db, db.doc(`signupOrigins/${signupUid}`), {
           origin: triedFirst ? 'tried' : 'cold',
           at: new Date().toISOString(),
           ...(source && { source }),
           ...(landing && { landing }),
           ...(/^[A-Z]{2}$/.test(ipCountry) && { country: ipCountry }),
         });
-      } catch {
-        // Already recorded: the aggregate still counted.
+      } catch (error) {
+        console.error('Error recording signup origin:', error);
       }
     }
 

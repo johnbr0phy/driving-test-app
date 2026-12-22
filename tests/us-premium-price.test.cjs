@@ -5,14 +5,14 @@ const { NextRequest } = require("next/server");
 const { activePriceTest, priceAssignment, PRICE_TESTS } = require("../lib/server/usPremiumPrice.ts");
 const { priceReport, historicalPriceSummary } = require("../lib/server/usPremiumPriceReport.ts");
 const store = new Map();
-const db = { collection: name => ({ doc: id => ({
-  create: async value => {
-    const key = name + "/" + id;
-    if (store.has(key)) throw Object.assign(Error("ALREADY_EXISTS"), { code: 6 });
-    store.set(key, value);
-  },
-  get: async () => ({ data: () => store.get(name + "/" + id) }),
-}) }) };
+const db = {
+  collection: name => ({ doc: id => ({
+    key: name + "/" + id,
+    get: async () => ({ exists: store.has(name + "/" + id), data: () => store.get(name + "/" + id) }),
+  }) }),
+  // ref.create() hangs on an existing document over REST, so the route must use createOnce().
+  runTransaction: async fn => fn({ get: ref => ref.get(), create: (ref, value) => { store.set(ref.key, value); } }),
+};
 const filename = require.resolve('../lib/firebase-admin.ts');
 require.cache[filename] = { id: filename, filename, loaded: true, exports: {
   getAdminDb: () => db, getAdminAuth: () => ({ verifyIdToken: async () => ({ uid: "abc", email: "learner@example.org" }) }),

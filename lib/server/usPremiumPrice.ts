@@ -3,6 +3,7 @@ import type { Firestore } from "firebase-admin/firestore";
 import type { NextRequest } from "next/server";
 import { childPreviewContext } from "@/lib/paywallPreviewContext";
 import { USD_PRICE, US_TEST_PRICE } from "@/lib/pricing";
+import { createOnce } from "@/lib/server/createOnce";
 import { paywallMeasurementAllowed } from "@/lib/server/paywallExperiment";
 import { visitorCountry } from "@/lib/server/visitorCountry";
 
@@ -37,12 +38,8 @@ type Assignment = NonNullable<ReturnType<typeof priceAssignment>>;
 
 export async function recordPriceExposure(db: Firestore, assignment: Assignment, when = new Date()) {
   const { id, test, arm } = assignment;
-  try {
-    // Create, never overwrite: simultaneous tabs and retries keep the original seven-day window.
-    await db.collection(PRICE_EXPOSURES).doc(id).create({ test, arm, exposedAt: when.toISOString() });
-  } catch (error) {
-    if ((error as { code?: number }).code !== 6) throw error; // ALREADY_EXISTS
-  }
+  // Create, never overwrite: simultaneous tabs and retries keep the original seven-day window.
+  await createOnce(db, db.collection(PRICE_EXPOSURES).doc(id), { test, arm, exposedAt: when.toISOString() });
 }
 
 // Link on our side only. The report joins by the original session ID after

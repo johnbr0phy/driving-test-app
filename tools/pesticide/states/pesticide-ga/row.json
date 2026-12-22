@@ -1,0 +1,72 @@
+{
+ "code": "GA",
+ "name": "Georgia",
+ "examLabel": "Georgia General Standards Exam",
+ "fullName": "Georgia pesticide applicator General Standards exam",
+ "total": 100,
+ "general": 77,
+ "passPct": 70,
+ "blueprint": {
+  "pestGALicense": 9,
+  "pestGASupervise": 6,
+  "pestGARecords": 8,
+  "pestLaws": 4,
+  "pestMgmt": 8,
+  "pestLabel": 10,
+  "pestForm": 10,
+  "pestHazard": 10,
+  "pestPpe": 6,
+  "pestEnv": 10,
+  "pestStore": 7,
+  "pestApply": 12
+ },
+ "categoryLabels": {
+  "pestGALicense": "Georgia: Licensing & Contractors",
+  "pestGASupervise": "Georgia: Supervising Uncertified Applicators",
+  "pestGARecords": "Georgia: Records, Posting & Vehicle Marking",
+  "pestLaws": "Federal Pesticide Laws",
+  "pestMgmt": "Pest Management & IPM",
+  "pestLabel": "Pesticide Labeling",
+  "pestForm": "Formulations & Adjuvants",
+  "pestHazard": "Pesticide Hazards & First Aid",
+  "pestPpe": "Personal Protective Equipment",
+  "pestEnv": "Pesticides in the Environment",
+  "pestStore": "Transport, Storage & Emergencies",
+  "pestApply": "Mixing, Calibration & Application"
+ },
+ "vendor": "Georgia Department of Agriculture",
+ "sourceLine": "Based on Georgia's pesticide rules (Chapter 40-21, versions effective December 21, 2026), Georgia pesticide law, 40 CFR and the National Pesticide Applicator Certification Core Manual. Independent practice, unaffiliated with the Georgia Department of Agriculture.",
+ "passLine": "The real exam requires 70 percent. You also need to pass at least one category exam, which is not covered here.",
+ "trainingCovers": "Georgia and federal pesticide law, labels, formulations, safety, the environment and application",
+ "setNames": {
+  "1": "Georgia & Federal Pesticide Law",
+  "2": "Pests, Labels & Formulations",
+  "3": "Hazards, PPE & Storage",
+  "4": "Environment & Application"
+ },
+ "setCategories": {
+  "1": [
+   "pestGALicense",
+   "pestGASupervise",
+   "pestGARecords",
+   "pestLaws"
+  ],
+  "2": [
+   "pestMgmt",
+   "pestLabel",
+   "pestForm"
+  ],
+  "3": [
+   "pestHazard",
+   "pestPpe",
+   "pestStore"
+  ],
+  "4": [
+   "pestEnv",
+   "pestApply"
+  ]
+ },
+ "heroLead": "Practice 23 questions on Georgia rules and 77 on the general standards. The real exam allows 2.5 hours.",
+ "testsHeading": "Full practice exam with 100 questions, a length we chose because Georgia does not publish one",
+ "note": "Georgia Department of Agriculture General Standards exam for commercial applicators, taken by computer at technical colleges (gapestexam.com). Official: 70 percent (exam page and Rule 40-21-3-.01), 2.5 hour limit, $45 testing center fee, ten outline areas in Rule 40-21-3-.01(a), effective December 21, 2026. Not published: the number of questions and the weight of each area, so the 100 questions and their split are Tigertest's practice choices. 13 adapted national items and 87 new items. Category exams and the structural pest control exams are not modelled. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps."
+}

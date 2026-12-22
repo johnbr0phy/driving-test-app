@@ -2,7 +2,7 @@ require("tsx/cjs");
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { searchAllTests } = require("../lib/testSearch.ts");
-const { EXAM_VARIANTS } = require("../lib/exams.ts");
+const { EXAM_VARIANTS, getExamById } = require("../lib/exams.ts");
 
 const hrefs = (q) => searchAllTests(q, "US").hits.map((h) => h.href);
 
@@ -47,6 +47,20 @@ test("Texas personal lines searches open the dedicated license exam", () => {
     assert.equal(hrefs(query)[0], "/txpersonal/dashboard");
   }
   assert.deepEqual(hrefs("Texas property and casualty"), ["/property-casualty-insurance/tx/dashboard"]);
+});
+
+test("adjuster searches keep the Texas and Florida tests and never open an agent exam", () => {
+  for (const q of ["texas adjuster", "tx adjuster", "texas insurance adjuster", "texas all lines adjuster", "texas claims adjuster exam", "property and casualty adjuster texas"]) {
+    assert.equal(hrefs(q)[0], "/texas-adjuster/dashboard", q);
+  }
+  for (const q of ["florida adjuster", "fl adjuster", "florida insurance adjuster license", "florida 6-20 adjuster", "florida all lines adjuster exam", "florida claims adjuster"]) {
+    assert.equal(hrefs(q)[0], getExamById("fladjuster").slug + "/dashboard", q);
+  }
+  for (const q of ["claims adjuster", "wyoming insurance adjuster", "wy claims adjuster", "wyoming property and casualty adjuster"]) {
+    assert.equal(hrefs(q)[0], "/adjuster/dashboard", q);
+  }
+  for (const q of ["public adjuster", "california public insurance adjuster"]) assert.equal(hrefs(q)[0], "/public-adjuster/dashboard", q);
+  assert.ok(!EXAM_VARIANTS.some((v) => v.variantOf === "adjuster" && ["TX", "FL"].includes(v.jurisdiction.code)));
 });
 
 test("texas life finds both life exams while the name is being typed", () => {

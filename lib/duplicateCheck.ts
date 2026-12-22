@@ -28,7 +28,7 @@ import { EXAMS_V2 } from "./v2/registry";
 import { TEST_CATALOG } from "./testCatalog";
 import { searchAllTests } from "./testSearch";
 import { regionOfTest, type Region } from "./region";
-import { STATE_FAMILIES } from "./stateFamilies";
+import { STATE_FAMILIES, stateFamilyEntry } from "./stateFamilies";
 import { states } from "@/data/states";
 
 export interface DuplicateCandidate {
@@ -91,7 +91,8 @@ const NATIONAL_WITHOUT_FAMILY = EXAMS.filter(
 /** State families (lib/stateFamilies.ts) with the words that identify each, for states they have no row for yet. */
 const STATE_FAMILY_WORDS = STATE_FAMILIES.flatMap((familyId) => {
   const e = EXAMS.find((x) => x.id === familyId);
-  return e ? [{ id: e.id, name: e.name, strong: [...new Set(significant(e.shortName || e.name, STATE_WORDS))].filter((w) => !WEAK_FAMILY_WORDS.has(w)) }] : [];
+  // "Georgia adjuster exam" is the claims adjuster family without the word "claims".
+  return e ? [{ id: e.id, name: e.name, strong: [...new Set(significant(e.shortName || e.name, STATE_WORDS))].filter((w) => !WEAK_FAMILY_WORDS.has(w) && w !== "claims") }] : [];
 });
 
 export function checkDuplicate(c: DuplicateCandidate, repoRoot = process.cwd()): DuplicateResult {
@@ -182,6 +183,11 @@ export function checkDuplicate(c: DuplicateCandidate, repoRoot = process.cwd()):
       if (f.id === id || f.strong.length === 0 || !f.strong.every((w) => textWords.has(w))) continue;
       for (const st of candStates) {
         if (EXAM_VARIANTS.some((v) => v.variantOf === f.id && v.jurisdiction?.code === st.code)) continue;
+        const own = stateFamilyEntry(f.id)?.standaloneStates?.[st.code];
+        if (own) {
+          if (own !== id) review.push(`${st.name} has its own ${f.id} test already (${own}): do not add a row or build another.`);
+          continue;
+        }
         review.push(
           `${st.name} version of "${f.name}" (${f.id}), a state family with no ${st.name} row yet: add ${st.name} as a row in lib/stateVariantSpecs.json. Do not build a standalone state exam.`,
         );

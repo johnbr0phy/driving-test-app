@@ -49,7 +49,7 @@ Q = [
      ['Cy alone', 'Ana and Ben', 'Ben and Cy'],
      'The duty comes from seeking to buy or sell an interest personally. It does not matter whether the agent is unrepresented or is represented by a brokerage.',
      'F433 RECO Bulletin 3.4 Personal trades'),
-    ("An Ontario buyer's agent learns that her father owns 10% of the home her client wants. Must she disclose his share?",
+    ("An Ontario buyer's agent learns her father owns 10% of the home her client wants. Must she disclose this?",
      'Yes, as he is related to her',
      ['Yes, as the share is at least 10%', 'No, as she owns no part herself', 'No, as only the seller must disclose it'],
      'The duty covers a property interest held by a person related to the agent, not only her own. No minimum share is set.',

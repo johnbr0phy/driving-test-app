@@ -31,17 +31,17 @@
       "defence": ""
     },
     "ONRE-REG-003": {
-      "revision": "d9d6d2cb38e8c4152ca62cb127cdd4cf14bb16b6652818c94d4a33be502966e1",
+      "revision": "9f32fac1eb10bba32220a77d89760f174d05af22254082328a2bca5939b3908e",
       "novice": "knowledge",
-      "rule": "Need to know the five or ten day period and what it runs from.",
-      "pick": 2,
-      "why": "G",
+      "rule": "Five or ten days, counted from handing in the notice or from its effective date, forms an even two-by-two that only the forwarding rule settles.",
+      "pick": 1,
+      "why": "S",
       "mistakes": {
-        "0": "Has the right starting point but remembers ten days instead of five",
-        "1": "Has five days but counts from the day the notice was handed in",
-        "3": "Gets both the number of days and the starting event wrong"
+        "0": "Has the right starting point but remembers a ten-day window instead of five",
+        "1": "Starts the five days when the notice is given rather than when the resignation takes effect",
+        "3": "Assumes RECO's clock starts with handing in the notice and lasts ten days"
       },
-      "defence": "The options cross two periods with two starting events, so the reader has to know both five days and that it runs from the effective date."
+      "defence": ""
     },
     "ONRE-REG-004": {
       "revision": "1760834f2356c6024b0c889a6efb1316fb957eed48c90afe2e118b0213755f9e",
@@ -109,15 +109,15 @@
       "defence": ""
     },
     "ONRE-REG-009": {
-      "revision": "2030658b814e214d30d6f6fe797f17f2c378c5078955b573574868fec7d24e1f",
+      "revision": "7012004613aad919e22bc52fad9266b3176c8798a77ea9faeaa911684aacf839",
       "novice": "knowledge",
-      "rule": "Must know the deadline for a renewal application relative to the expiry date.",
-      "pick": 1,
+      "rule": "A date after expiry can be ruled out, but one has to know whether RECO needs the complete application at expiry, one month before or two months before.",
+      "pick": 2,
       "why": "G",
       "mistakes": {
-        "1": "Assumes RECO needs a month of processing time beforehand",
-        "2": "Uses an early filing window as if it were the deadline",
-        "3": "Assumes there is a grace period after expiry"
+        "1": "Assumes RECO needs a month of processing time before expiry",
+        "2": "Mistakes the roughly 60-day opening of the renewal check for a filing deadline",
+        "3": "Believes there is a month's grace after expiry during which trading may go on"
       },
       "defence": ""
     },
@@ -187,15 +187,15 @@
       "defence": "Both a yes and a no have two reasons; the learner needs to know the fee must also arrive before expiry."
     },
     "ONRE-REG-015": {
-      "revision": "936d18517961451a76d2b8b8f27484437f5fc283bc5fc0bfddfab9c2ea04a1a0",
+      "revision": "6621f36128e56cfde03cc36deacb9d042a8115e60423eef5ef4f589f1ee377fc",
       "novice": "knowledge",
-      "rule": "Must know REALTOR is a CREA trademark tied to CREA membership rather than RECO registration.",
+      "rule": "One has to know that REALTOR is a trademark tied to CREA membership, not to RECO registration or brokerage approval, both of which sound plausible.",
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Treats REALTOR as a synonym for any registered real estate agent",
-        "1": "Thinks the brokerage's control over advertising covers who may use the title",
-        "3": "Assumes the title is a seniority mark earned with years in practice"
+        "0": "Treats REALTOR as a synonym for any RECO-registered salesperson",
+        "1": "Assumes the brokerage, which controls advertising, can grant use of the mark",
+        "3": "Thinks REALTOR is a senior title earned with time in the business"
       },
       "defence": ""
     },
@@ -395,17 +395,17 @@
       "defence": "Needs the rule that representation is irrelevant; each partial list follows a plausible theory about who represents whom."
     },
     "ONRE-ETH-011": {
-      "revision": "aafad92b23d1c9669a69ed31b7af6ac8d8c84d4e0cb7e3e4f4875da6b729b8f4",
+      "revision": "2e4609115555bf93546e16ab3f3bdb14e7e5dba344ce103d5058422535ac8f0f",
       "novice": "knowledge",
-      "rule": "Must know whether a relative's interest triggers disclosure regardless of size or only from a percentage threshold.",
-      "pick": 0,
-      "why": "S",
+      "rule": "One has to know whether a relative's ownership interest triggers disclosure by itself or only from a 10% threshold; the stem's 10% makes the threshold reason tempting.",
+      "pick": 2,
+      "why": "K",
       "mistakes": {
-        "0": "Imports a 10% ownership threshold that the bulletin does not contain",
-        "1": "Thinks only the agent's own ownership counts as a property interest",
-        "3": "Thinks the owner's side alone is responsible for revealing co-owners"
+        "0": "Imports the 10 per cent threshold used for brokerage share ownership into property interests",
+        "1": "Believes the duty covers only property the agent personally owns",
+        "3": "Thinks a co-owner's identity is purely a seller disclosure, not the buyer's agent's duty"
       },
-      "defence": ""
+      "defence": "The 10% in the stem makes the threshold answer tempting. Choosing between the two yes answers needs the knowledge that the duty turns on the family relationship and has no ownership floor."
     },
     "ONRE-ETH-012": {
       "revision": "ece0ac7eb10938c947d2585d2743f69b42427f3540fcc676211be7cff0d31e91",
@@ -486,17 +486,17 @@
       "defence": "The other options describe unusual but lawful terms; the reader has to know that representation itself is the compulsory part."
     },
     "ONRE-REP-002": {
-      "revision": "abc34cb0ce3f9a7233e2e47a03636ecdcbf87d257e35f17550ce3515526db94f",
+      "revision": "1cc93e1746fb1e888f0f7a015fb6a9162deef6954f0ef8ac2cc13798f383f704",
       "novice": "knowledge",
-      "rule": "One has to know that the seller's agent owes a self-represented buyer no confidentiality and must pass her ceiling to the seller; the words 'in confidence' pull a beginner toward keeping it.",
+      "rule": "'In confidence' pushes a beginner to keep it secret; one has to know that the seller's agent owes a self-represented buyer no confidentiality and must tell the seller.",
       "pick": 1,
-      "why": "K",
+      "why": "S",
       "mistakes": {
-        "0": "Thinks an agent owes confidentiality to anyone who speaks to them in confidence, client or not",
-        "2": "Applies the client consent rule for confidential information to a person who is not a client",
-        "3": "Thinks the buyer's information stays protected during negotiations and opens up only once there is a deal"
+        "0": "Thinks a confidence given to any agent must be kept, even by someone who is not a client",
+        "2": "Assumes the buyer's consent is needed before her information is passed on",
+        "3": "Believes the duty to tell the seller starts only once the parties have a deal"
       },
-      "defence": "The options set secrecy and two conditional versions against plain sharing. The reader must know that confidentiality is owed to clients only and that the agent's duty to the seller overrides the buyer's request."
+      "defence": "The words 'in confidence' pull towards secrecy or consent. The reader must know that the agent's confidentiality duty is owed to the client, not to a self-represented buyer."
     },
     "ONRE-REP-003": {
       "revision": "d7005fac2afa65cb993cad904f73d92ee2895cff76a7adda44b7475f99b3b198",
@@ -525,17 +525,17 @@
       "defence": ""
     },
     "ONRE-REP-005": {
-      "revision": "49e65b26af0dde4160c0a42849d9c90d496ab95bc2e0acdba937da08519c4fca",
+      "revision": "7caf954e8c87ea26e1b8298292f3e6bc0dfea09b3dddfc112325ab259716e3c4",
       "novice": "knowledge",
-      "rule": "Must know representation can arise from conduct such as giving offer advice without anything written.",
-      "pick": 1,
-      "why": "S",
+      "rule": "The stem rules out the two 'No agreement' choices, but choosing between a representation agreement and a service agreement without representation needs the rule that giving a buyer advice with nothing written can create implied representation.",
+      "pick": 0,
+      "why": "K",
       "mistakes": {
-        "1": "Thinks unwritten advice creates only a service arrangement",
-        "2": "Thinks nothing exists until the buyer signs a document",
-        "3": "Thinks the relationship begins with the first offer"
+        "1": "Relies on the former customer category, where services came without representation",
+        "2": "Believes representation can arise only from a signed document",
+        "3": "Thinks the relationship begins with the first formal step in a purchase, the offer"
       },
-      "defence": ""
+      "defence": "The reader must know that representation can be implied by conduct. Ordinary caution about contracts favours the signature answer, and the old customer relationship favours the service-only answer."
     },
     "ONRE-REP-006": {
       "revision": "ac47a02c00d3193dc6e5490099791c83d1bd2f61eba095da4cd03de4ecacb8a7",
@@ -850,17 +850,17 @@
       "defence": ""
     },
     "ONRE-DIS-010": {
-      "revision": "e4c2eb3cb2b321cf83f2e1d7bbe037feb153a0d414b49848196f5e36f6515ef0",
+      "revision": "46d361bb9e75c1e4ee4d2ec669612e85b5abdc6e8e870a48618b0afca5ef4ed0",
       "novice": "knowledge",
-      "rule": "Must know a sharing direction has to specify what contents of the offers may be shared; consent of bidders is a tempting alternative.",
-      "pick": 2,
-      "why": "G",
+      "rule": "'Share the offers with bidders' leaves both the recipients and the contents open, so one has to know that the Bulletin requires the direction to say which parts of the offers may be shared.",
+      "pick": 1,
+      "why": "S",
       "mistakes": {
-        "0": "Thinks the seller may choose which bidders get the information",
-        "2": "Thinks the bidders have to agree before anything is shared",
-        "3": "Thinks the seller must justify the decision in writing"
+        "0": "Thinks the seller must name which bidders receive the content",
+        "2": "Believes offer content belongs to the bidders and needs their permission",
+        "3": "Assumes the seller has to justify the choice in the direction"
       },
-      "defence": ""
+      "defence": "Naming recipients and getting bidder consent both sound like proper formalities. Knowledge of Bulletin 4.1 is needed to see that the parts must be named while the recipients are already fixed."
     },
     "ONRE-DIS-011": {
       "revision": "5d870250d75b4704c9dccaffa24a24bc9719c8f5533e01738960869ec457ff0a",
@@ -1071,17 +1071,17 @@
       "defence": "Consent and disclosure cure many problems in this field; the reader has to know that this type of fee is banned outright."
     },
     "ONRE-AGR-003": {
-      "revision": "fc17231793a6935a68fa484db9b3dab8cd38d56485766f3098d3daccdf0d70e7",
+      "revision": "20624792dabf71e8988a190c6008915e48413a4e2113822f50dbfaacd51cf707",
       "novice": "knowledge",
-      "rule": "One has to know that the fee clause in the purchase agreement binds only seller and buyer, even though the money relates to the buyer's brokerage, which makes seller and buyer's brokerage tempting.",
-      "pick": 2,
+      "rule": "The talk of brokerage fees pulls toward a brokerage being a party, so one has to know that a clause in the purchase agreement binds only the seller and the buyer.",
+      "pick": 3,
       "why": "S",
       "mistakes": {
-        "0": "Assumes the seller contracts with whoever is paid, so the buyer's brokerage must be a party",
-        "1": "Assumes the seller's brokerage promises the money because it may handle the payment to the buyer's side",
-        "3": "Pictures the older commission split in which the listing brokerage pays the co-operating brokerage"
+        "0": "Confuses the recipient of the payment with a party to the clause",
+        "1": "Thinks the seller's brokerage contracts with the buyer because it may disburse the money",
+        "3": "Pictures the older practice of one brokerage sharing commission with the other"
       },
-      "defence": "The clause concerns brokerage fees, which points a learner toward a brokerage as a party. The reader must know that it sits inside the seller and buyer's own contract and that the brokerage is at most the payee."
+      "defence": ""
     },
     "ONRE-AGR-004": {
       "revision": "fea65aaf89c9df967f145c41437684115cec4d84c56b3ab64daf9cabf6a8297f",
@@ -1136,15 +1136,15 @@
       "defence": "Needs to know a single-service agreement is allowed; many learners think representation must cover the whole deal."
     },
     "ONRE-AGR-008": {
-      "revision": "90ecb0fa90dfc3f371b8c2313618d0bd5ba32a5241be958ac073845b5edd84e4",
+      "revision": "2af474f2c1c251f434d04db806ffd9c2df7eba20f7b48ee00ae8408045e71adb",
       "novice": "knowledge",
-      "rule": "Need to know the expiry date must be on the first page and that initials are correct.",
+      "rule": "One has to know the Ontario rule that the expiry date must be prominent on the first page and whether initialling it there or elsewhere is required.",
       "pick": 1,
-      "why": "G",
+      "why": "S",
       "mistakes": {
-        "0": "Thinks a full signature is needed beside the expiry date",
-        "1": "Finds the page wrong but also doubts that initials are allowed",
-        "2": "Thinks initialling the date makes up for where it appears"
+        "0": "Thinks a full signature is needed beside the expiry date, so initials are a defect",
+        "1": "Spots the page problem but also believes initialling is improper",
+        "2": "Believes the date may appear anywhere so long as the seller has initialled it"
       },
       "defence": ""
     },
@@ -1214,30 +1214,30 @@
       "defence": "The reader has to know that the penalty is a limit to one agreement and not a loss of everything or a half reduction."
     },
     "ONRE-AGR-014": {
-      "revision": "9a28e181459c4d26cd6548bb61fd739028fb772fdb600155fc1b7e0f2cfd9432",
+      "revision": "f82e3375a8a030fd02b833664ac33d751e46dbd5a3c9e01531666451aba80bde",
       "novice": "knowledge",
-      "rule": "Need to know the multiple representation disclosure requires the rate the other side agreed to pay.",
+      "rule": "One has to know the disclosure duty when a brokerage is paid by both clients: whether the buyer must be told the seller's payment terms or whether they stay confidential. Confidentiality and full disclosure both sound plausible.",
       "pick": 1,
-      "why": "G",
+      "why": "S",
       "mistakes": {
-        "0": "Thinks the internal split with the salesperson is part of the terms",
-        "2": "Thinks the buyer is entitled to the brokerage's bottom line",
-        "3": "Confuses remuneration terms with an account of expenses"
+        "0": "Applies the general duty of confidentiality to the seller's fee terms",
+        "2": "Thinks disclosure is triggered only by a client's request",
+        "3": "Believes the combined sum is enough and the terms of each agreement can be withheld"
       },
-      "defence": "Telling one client what the other pays looks like a breach of confidence; the reader has to know this disclosure is compulsory."
+      "defence": "Being the fullest yes does not settle it, because fee terms look like private client information and the confidentiality answer is just as natural. The reader must know that when one brokerage is paid by both clients in a trade, the terms of both agreements go to both of them, unasked, and that a combined total is not enough."
     },
     "ONRE-AGR-015": {
-      "revision": "a45e3ea987c44d430531aa0b60989e9c9797b38ada8d925ae501fc8298b3794c",
+      "revision": "a99a8a729c0eab374df5ff61c7ee8a3c4ca5941a92f7ef6f5600b115e0dcc7c4",
       "novice": "knowledge",
-      "rule": "Need to know net-price commission (excess over list price) is prohibited; a test-wise reader may notice the odd excess-over-list option, but it is the fact being tested.",
-      "pick": 3,
-      "why": "G",
+      "rule": "Must know Ontario bans a fee based on the amount above list price outright; written consent, a cap or RECO approval are all tempting to a beginner.",
+      "pick": 2,
+      "why": "K",
       "mistakes": {
-        "0": "Sees the same $30,000 and misses that it does not depend on the list price",
-        "1": "Thinks a percentage may not be worked out on the higher sale price",
-        "3": "Thinks a flat amount and a percentage cannot be combined"
+        "0": "Assumes written client consent cures the arrangement, as it does for many other duties",
+        "1": "Thinks the concern is only an excessive fee, so a ceiling makes it lawful",
+        "3": "Believes RECO reviews and approves unusual fee arrangements"
       },
-      "defence": ""
+      "defence": "Consent in writing makes many practices lawful under TRESA, so the reader must know that this net-listing fee is banned outright and that RECO does not approve fees."
     },
     "ONRE-AGR-016": {
       "revision": "04ffad436633ffa97b062947705c6ddd8b48d55d8e9845228a800a0d392185e1",
@@ -1357,17 +1357,17 @@
       "defence": ""
     },
     "ONRE-LND-005": {
-      "revision": "cae99f881358d3cc24e863391843155ebb676da4e3af0f2f987a0822779e0eb7",
+      "revision": "cd661f5a3a616abab32c0f2434a4444b705c88861d629db692a5b948df06f0f4",
       "novice": "knowledge",
-      "rule": "Need to know that zoning changes must conform to the official plan; the current zoning bylaw is self-defeating, but the plan documents still need knowing, though 'official plan' stands out to some.",
-      "pick": 0,
-      "why": "K",
+      "rule": "One has to know that Ontario's Planning Act requires consent to sell or mortgage part of a lot, or to lease it for 21 years or more, so only the 20-year lease can proceed. Logic removes the 25-year lease (the 20-year one is shorter) and probably the sale, but a beginner could still plausibly pick the mortgage.",
+      "pick": 1,
+      "why": "S",
       "mistakes": {
-        "1": "Thinks the use must already fit the bylaw being changed",
-        "2": "Thinks subdivision plans set permitted uses",
-        "3": "Thinks a survey-type plan controls land use"
+        "1": "Knows long leases are limited but puts the cut-off above 25 years, or thinks no lease needs consent",
+        "2": "Thinks a mortgage is only security for a loan and does not count as dividing the land",
+        "3": "Assumes adding land to an adjoining lot is exempt because no separate new lot is created"
       },
-      "defence": "Needs the hierarchy of plan over bylaw; the zoning bylaw is the document learners associate with permitted use."
+      "defence": ""
     },
     "ONRE-LND-006": {
       "revision": "0f2adda73fb2b2d6a24188a2ceab487e3ad66192a9ead7353905ecc289ce5264",
@@ -1422,17 +1422,17 @@
       "defence": "Needs the cut-off for LTCQ parcels; a sale, survey or search date all look like natural reference points."
     },
     "ONRE-LND-010": {
-      "revision": "b3ecd2290cf8fb5bcca537e3f3e320a57bda39616c41978471bd6052de4a8874",
+      "revision": "34c6ea53e88ba1edd96b17cad1bb14dc7ae9debd0d1b695ce83831b1c5e26e0f",
       "novice": "knowledge",
-      "rule": "Need to know that LTCQ can be upgraded to Absolute title; the name is guessable only for someone who knows land titles classes.",
+      "rule": "Must know that a Land Titles Conversion Qualified title is not absolute and is upgraded only on the registered owner's application, not automatically; a beginner may lean to the owner but cannot rule out automatic upgrade or a lender application with certainty.",
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Confuses a class of interest with a quality of title",
-        "2": "Mixes up possession claims with the upgraded title",
-        "3": "Thinks the upgrade returns the land to the older system"
+        "0": "Thinks any parcel in the land titles system already has absolute title",
+        "2": "Assumes the party that wants the better title is the one who applies",
+        "3": "Believes registering a new mortgage triggers an automatic upgrade by the province"
       },
-      "defence": "Needs the classes of land titles; possessory and leasehold are real terms that compete with absolute."
+      "defence": "The lender is the one asking, and the province did the original conversion, so both look like possible movers. The reader must know that LTCQ is qualified title and that the registered owner applies."
     },
     "ONRE-LND-011": {
       "revision": "783449c0f58f3f89769acc351e6f33db63587dcf458292dc666c26d77a18746b",
@@ -1448,17 +1448,17 @@
       "defence": "Needs the list of required qualities; registration and living on the land sound like natural proof."
     },
     "ONRE-LND-012": {
-      "revision": "294f8ba87ac90958f18dff2d23fe51447cf5f91269eabb3bc4ad872b355950f1",
+      "revision": "5c3af40e7e6ae78bcec22dd06f2ab92c38f81803882edcd45a046d5953eff1ab",
       "novice": "knowledge",
-      "rule": "One has to know that a non-owner spouse may register a matrimonial home designation without the owner spouse's consent or a court order.",
-      "pick": 0,
-      "why": "S",
+      "rule": "One has to know whether designating a solely owned property as a matrimonial home needs both spouses' signatures, a court, or only the non-owner.",
+      "pick": 3,
+      "why": "K",
       "mistakes": {
-        "0": "Assumes nothing can be registered against a property without the registered owner's signature",
-        "1": "Assumes living together makes the husband's agreement necessary and only separation frees her to act alone",
-        "2": "Assumes a judge must stand in for the missing owner's consent, as with a court order dispensing with consent"
+        "0": "Thinks only a joint designation by both spouses can be registered",
+        "1": "Assumes consent is normally required and that separation removes the need for it",
+        "2": "Believes a court must replace the consent of the spouse on title"
       },
-      "defence": ""
+      "defence": "His sole ownership suggests that he has to sign. The reader needs the Family Law Act rule that a non-owning spouse can designate alone, without a court order."
     },
     "ONRE-LND-013": {
       "revision": "05c30083232b40d6d519dcb430e439fe120d0931fa84830892537e3579130db3",
@@ -1578,17 +1578,17 @@
       "defence": ""
     },
     "ONRE-LND-022": {
-      "revision": "bfae999ea17937283ee053b53fdda4462c16ccaed7567dc34c1a9e5d798048bb",
+      "revision": "7e06d805c995863255d55cf5b732c2bb2d0afa80ecf64c0fad85026125d87310",
       "novice": "knowledge",
-      "rule": "Must know a minor variance grants relief without amending the bylaw; 'changes for her lot' is tempting.",
+      "rule": "A beginner would likely think the limit changes for her lot; one has to know that a minor variance grants relief without amending the bylaw.",
       "pick": 1,
-      "why": "S",
+      "why": "K",
       "mistakes": {
-        "0": "Thinks the variance rewrites the limit for that property",
-        "2": "Thinks an approval sets a precedent for neighbours",
-        "3": "Confuses a variance with a rezoning"
+        "0": "Thinks a variance amends the bylaw text for the one lot that received it",
+        "2": "Believes relief for one owner resets the standard for neighbouring lots",
+        "3": "Confuses a minor variance with a rezoning to another zone"
       },
-      "defence": "Needs the difference between being excused and amending the bylaw; changing the limit for her lot is a tempting description."
+      "defence": "A lot-specific change to the height limit is the natural assumption, since she may now build higher. The reader must know the difference between relief from a bylaw and an amendment of it."
     },
     "ONRE-LND-023": {
       "revision": "d492805bf4f9f654ba83ee28e0d036f15e79fca21c6b1af820904e543e489062",
@@ -1656,17 +1656,17 @@
       "defence": ""
     },
     "ONRE-CON-004": {
-      "revision": "3ae265898ebf9028aa515165749a9e4b9b57c2384f6637578dd3540113b9541a",
+      "revision": "9e72cbb2a2398a0d097b96f5675d4e523e7fb59d3e4fdc07627ac0e84deb8c1e",
       "novice": "knowledge",
-      "rule": "Need to know that a condo common expense lien has priority over the mortgage.",
+      "rule": "A beginner would choose the mortgage or first registration; one has to know that the condominium lien for common expenses generally takes priority.",
       "pick": 3,
       "why": "K",
       "mistakes": {
-        "0": "Thinks a mortgage always comes first on a home",
-        "1": "Applies the usual rule that the earlier registration wins",
-        "2": "Thinks secured claims on one unit are paid in proportion"
+        "0": "Assumes a mortgage always ranks first because it is the largest secured loan",
+        "1": "Applies the ordinary first-registered, first-ranked rule for charges on land",
+        "2": "Thinks secured creditors of one unit share the proceeds in proportion"
       },
-      "defence": "First in time is the usual rule for land; the reader has to know that a common expense lien is an exception to it."
+      "defence": "The usual land registration rule points to the first-registered claim or the mortgage. The reader has to know that the Condominium Act gives common expense liens special priority."
     },
     "ONRE-CON-005": {
       "revision": "edcf6af9f1f7a5ea8bc7b66ff610441d7cc7c7dd6c3db47dcfa2de5213fa35e6",
@@ -2046,15 +2046,15 @@
       "defence": "Needs the yearly rule; paying at the end with the deposit is what many would expect."
     },
     "ONRE-LEA-010": {
-      "revision": "2aad1108a2d75b389fbe2386f0cd6b820b1b5075d2dfc325b156882ec8c92022",
+      "revision": "78468e668831245a7c8ce2450abffd152e20afafc76eb40a9df733c5bfc69b4a",
       "novice": "knowledge",
-      "rule": "Need to know the 12 month rule for rent increases; a beginner may guess one year but it is the fact itself.",
+      "rule": "One has to know that the first increase can come only 12 months after the tenancy starts, not on January 1 or after six months.",
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Thinks rent can be raised after six months",
-        "2": "Thinks increases take effect at the start of a calendar year",
-        "3": "Adds the 90-day notice on top of the 12 months"
+        "0": "Uses a six-month wait instead of twelve months",
+        "2": "Thinks rent may rise when the new calendar year's guideline takes effect",
+        "3": "Adds the 90-day notice period after the twelve months instead of running it within them"
       },
       "defence": ""
     },
@@ -2176,30 +2176,30 @@
       "defence": "Needs the sublet-assignment distinction; sublet is the everyday word for this."
     },
     "ONRE-LEA-020": {
-      "revision": "b611e5dd2183e8b06f2a3a2874e9b597669fb6694dabfd2e263a790930dc2e26",
+      "revision": "60717a528cefa74272b0bb7f3e4008094c91be8c63931244687d0051adfd8a7a",
       "novice": "knowledge",
-      "rule": "Need to know the form and timing rules for an agreement to terminate a tenancy.",
-      "pick": 0,
-      "why": "G",
+      "rule": "One has to know that a mutual agreement to end a tenancy must be in writing and needs no minimum notice period.",
+      "pick": 2,
+      "why": "S",
       "mistakes": {
-        "0": "Thinks an agreement to end must be on a form",
-        "1": "Thinks the tenant's notice period applies to agreements",
-        "2": "Combines a writing requirement with the notice period"
+        "0": "Thinks a signed Form N11 is mandatory for an agreement to end",
+        "1": "Applies the 60-day period for a tenant's notice to a mutual agreement",
+        "2": "Treats a mutual agreement like a formal notice, with both writing and 60 days"
       },
       "defence": ""
     },
     "ONRE-COM-001": {
-      "revision": "b59eedd2957a0d1ea4e6b0640d3c3020feea0ccb2e706a1716b76c22dda58516",
+      "revision": "872c9eb6ce9edeafab7b904123607297213fdee2c305b9aa24967ece6445e13a",
       "novice": "knowledge",
-      "rule": "Need to know distress and lease termination cannot both be used for the same arrears.",
-      "pick": 3,
-      "why": "G",
+      "rule": "Must know a commercial landlord cannot both distrain (seize and sell goods) and terminate by changing the locks; court order and timing options are equally plausible.",
+      "pick": 0,
+      "why": "K",
       "mistakes": {
-        "1": "Thinks the landlord may hold goods but not sell them",
-        "2": "Thinks appraisal is a rival remedy, not a step in the sale",
-        "3": "Thinks holding goods for days is unlawful"
+        "1": "Thinks a shortfall from the sale revives the right to end the tenancy",
+        "2": "Believes the remedies may be used one after the other once the sale is finished",
+        "3": "Carries over the residential rule that a lockout needs a tribunal or court order"
       },
-      "defence": ""
+      "defence": "Using the second remedy after a shortfall or a completed sale seems fair, and the court order answer fits residential law. The reader must know that these two commercial remedies are alternatives."
     },
     "ONRE-COM-002": {
       "revision": "bf0bd46089a3e381053c6949eec0617b5ccba251c3aea27c231b39cdf7626241",
@@ -2410,15 +2410,15 @@
       "defence": ""
     },
     "ONRE-FIN-002": {
-      "revision": "6648182e9015e59cb634af73794f84d8b449f6833e2ba479d182ba6f58746247",
+      "revision": "08f6249caa57a1d841b399f9af4933343500c723e585229e3ae27d05616539f4",
       "novice": "knowledge",
-      "rule": "Need to know which agent holds the FINTRAC verification duty when the other side is represented.",
+      "rule": "The seller's agent receives the money and is the tempting pick; one has to know that the duty to verify a represented buyer stays with the buyer's own agent.",
       "pick": 0,
-      "why": "K",
+      "why": "G",
       "mistakes": {
-        "0": "Assumes whoever receives the money must check identity",
-        "2": "Thinks each agent has a separate duty for one deposit",
-        "3": "Relies on the lender's own identity checks for its loan"
+        "0": "Assumes whoever physically receives the deposit must identify the payer",
+        "2": "Thinks each agent in the deal has a separate duty to identify the buyer",
+        "3": "Believes the lender's own identity check covers the real estate deposit"
       },
       "defence": ""
     },
@@ -2527,17 +2527,17 @@
       "defence": ""
     },
     "ONRE-FIN-011": {
-      "revision": "a15a589b7cbd903b4455c5a357bc9a0438c7b8bb7f586105d85cfaf86b7d2a95",
+      "revision": "6ab5690d684454e2b86cfcc01009474defed88329aa002be671b78fceefb95c2",
       "novice": "knowledge",
-      "rule": "Need to know the FINTRAC timing for verifying an individual on a deposit.",
-      "pick": 2,
-      "why": "S",
+      "rule": "One has to know FINTRAC's verification timing for an individual's deposit, at the time of the transaction, against the plausible 15-day, 30-day and before-closing limits.",
+      "pick": 1,
+      "why": "G",
       "mistakes": {
-        "0": "Borrows the 15-day deadline for filing a large cash report",
-        "1": "Uses the 30-day period that applies to corporations",
-        "3": "Thinks identity only has to be settled by closing"
+        "0": "Recalls the 15-day limit used for other FINTRAC reports and applies it to identification",
+        "1": "Applies the 30-day period for corporations and other entities to an individual",
+        "3": "Treats closing as the deadline for all paperwork in the sale"
       },
-      "defence": "Needs the person-versus-corporation distinction; 15 and 30 days are real FINTRAC periods for other duties."
+      "defence": ""
     },
     "ONRE-FIN-012": {
       "revision": "21f8a0a33be223a47a62220c694b295313fef8b9a719f5a107965e5eae1a2f79",

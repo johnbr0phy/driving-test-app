@@ -14,7 +14,7 @@ Q = [
      ['2%', '2.5%', '4%'],
      'A special assessment uses the same percentage as the regular common expenses. An equal split among 40 units would be 2.5%, but that is not the method.',
      'F548 CAO Condo Buyers Guide 11.5 Special Assessments'),
-    ('An Ontario condo owner stops paying both the common expenses and the mortgage. Which claim on the unit generally ranks first?',
+    ("An Ontario condo owner stops paying common expenses and the mortgage. Which claim on the unit generally ranks first?",
      "The condominium corporation's lien",
      ["The mortgage lender's claim", 'The claim that was registered first', 'Neither, as they share equally'],
      'A condominium lien for unpaid common expenses generally has priority over a mortgage on the unit.',

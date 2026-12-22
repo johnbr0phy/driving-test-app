@@ -44,7 +44,7 @@ Q = [
      ['Before any offer is reviewed', "Before the offer's conditions are met", 'Before the accepted offer closes'],
      'The disclosure is due as soon as possible after the offer is made and before any offer is accepted.',
      'F079 RECO Bulletin 3.1 Remuneration terms that might affect whether an offer is accepted'),
-    ("An Ontario seller's written direction says only: share the offers with the bidders. Under RECO Bulletin 4.1, what is missing from it?",
+    ("An Ontario seller's written direction says only: share the offers with bidders. Under RECO Bulletin 4.1, what is missing?",
      'Which parts of the offers to share',
      ['Which bidders to share them with', 'Proof that the bidders agree', 'Her reason for sharing them'],
      'The direction must clearly identify what parts of the content are to be shared. The seller does not pick the bidders: shared content goes to every person making one of the offers.',

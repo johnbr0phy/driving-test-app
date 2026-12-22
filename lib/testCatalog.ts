@@ -1063,7 +1063,7 @@ const GROUPS: { title: string; ids: string[] }[] = [
   { title: "Business and project management", ids: ["pmp", "pmiacp", "capm", "projectplus", "prince2", "cssyb", "cssgb", "psm", "pspo", "safe", "itil", "cobit"] },
   { title: "Human resources exams", ids: ["phr", "shrmcp", "aphr", "fpc", "sphr", "cpp"] },
   { title: "Emergency services", ids: ["fdnyf03", "emr", "emt", "aemt", "paramedic", "acls", "pals", "cpr", "ffi", "police", "corrections", "dispatcher", "ffii", "fdnys12", "fdnyf02", "fdnys13", "fdnyf01", "fdnys60", "fdnyp15", "fdnya35", "fdnyf60", "fdnyg82", "fdnyf40", "fdnyc93", "fdnyg23", "fdnyf92", "fdnys78"] },
-  { title: "Healthcare certification exams", ids: ["cfer", "cdm", "nclex", "nclexpn", "ccrn", "cnor", "cna", "hha", "cpcta", "mace", "ccma", "cma", "rma", "cmaa", "cehrs", "ncma", "cen", "cpc", "coc", "cpb", "cbcs", "crc", "cca", "ccs", "rhit", "rhia", "rbt", "qabaabat", "arrt", "arrtct", "lmrt", "nptepta", "nptept", "rdexam", "naplex", "ptcb", "excpt", "phleb", "cet", "cct", "crat", "danb", "danbrhs", "danbice", "nbdhe", "inbde", "htl", "ascpht", "cst", "crcst", "cbspd", "vtne", "bcba", "bcaba", "hspacer", "hspachl", "rpt", "ascppbt", "ncpt", "ascpmlt", "ascpmls", "hspacis", "pance", "ccht", "cmsrn", "tsc", "cota", "otr", "ardmsspi", "rncob", "fnp", "abo", "ncle", "arrtmammo", "nabnha", "ihsile", "pmhnp", "usmle1", "arrtbdo", "ardmsabd", "medsurgbc", "coa", "praxis5331", "comlex2ce", "ccm", "mpje"] },
+  { title: "Healthcare certification exams", ids: ["cdm", "nclex", "nclexpn", "ccrn", "cnor", "cna", "hha", "cpcta", "mace", "ccma", "cma", "rma", "cmaa", "cehrs", "ncma", "cen", "cpc", "coc", "cpb", "cbcs", "crc", "cca", "ccs", "rhit", "rhia", "rbt", "qabaabat", "arrt", "arrtct", "lmrt", "nptepta", "nptept", "rdexam", "naplex", "ptcb", "excpt", "phleb", "cet", "cct", "crat", "danb", "danbrhs", "danbice", "nbdhe", "inbde", "htl", "ascpht", "cst", "crcst", "cbspd", "cfer", "vtne", "bcba", "bcaba", "hspacer", "hspachl", "rpt", "ascppbt", "ncpt", "ascpmlt", "ascpmls", "hspacis", "pance", "ccht", "cmsrn", "tsc", "cota", "otr", "ardmsspi", "rncob", "fnp", "abo", "ncle", "arrtmammo", "nabnha", "ihsile", "pmhnp", "usmle1", "arrtbdo", "ardmsabd", "medsurgbc", "coa", "praxis5331", "comlex2ce", "ccm", "mpje"] },
   { title: "Psychology, social work and counseling exams", ids: ["aswbbach", "aswb", "aswbclin", "nce", "ncmhce", "eppp", "cadc"] },
   { title: "International doctor, nurse and pharmacist licensing exams", ids: ["gulfmd", "uknmc", "gulfrn", "hknurse", "aedhapharm", "ukplab1", "amccat", "ukmrcsa"] },
 ];
@@ -1934,6 +1934,8 @@ const SEARCH_ALIASES: Record<string, string> = {
  * exam; anything naming "pta" or "assistant" has its own key and keeps NPTE-PTA.
  */
 export const SEARCH_LEADS: Record<string, string> = {
+  // The technician exam is the plain CBSPD one; "cbspd cfer" and "gi scope" open the endoscope test.
+  cbspd: "cbspd",
   "8 collective investment module schemes": "sgm8",
   arrt: "arrt",
   // Preserve the established CMSRN search. ANCC and MEDSURG-BC queries have their own intent.

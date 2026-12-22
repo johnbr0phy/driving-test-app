@@ -1,0 +1,72 @@
+{
+ "code": "AL",
+ "name": "Alabama",
+ "examLabel": "Alabama Home Builder Business and Law",
+ "fullName": "Alabama home builder license Business and Law exam",
+ "total": 40,
+ "general": 15,
+ "passPct": 70,
+ "blueprint": {
+  "alCblOrg": 2,
+  "alCblContract": 5,
+  "alCblEstimate": 8,
+  "alCblFinance": 5,
+  "alCblLabor": 2,
+  "alCblLicense": 4,
+  "alCblLien": 1,
+  "alCblProject": 5,
+  "alCblRisk": 2,
+  "alCblSafety": 2,
+  "alCblBoard": 2,
+  "alCblTax": 2
+ },
+ "categoryLabels": {
+  "alCblOrg": "Business Organization",
+  "alCblContract": "Contract Management",
+  "alCblEstimate": "Estimating & Bidding",
+  "alCblFinance": "Financial Management",
+  "alCblLabor": "Labor Laws",
+  "alCblLicense": "Licensing Laws",
+  "alCblLien": "Lien Laws",
+  "alCblProject": "Project Management",
+  "alCblRisk": "Risk Management",
+  "alCblSafety": "Safety (Reporting)",
+  "alCblBoard": "Board Rules",
+  "alCblTax": "Tax Laws"
+ },
+ "vendor": "Prov",
+ "sourceLine": "Based on the Prov bulletin for the Alabama Home Builders Licensure Board (revised December 22, 2026), the Board's December 2026 law and rules, and open federal and textbook sources. For the home builder license, not the general contractor license. Independent practice, unaffiliated with the Board or Prov.",
+ "trainingCovers": "Alabama home builder licensing law and Board rules, bidding, contracts, finance, taxes, project work, labor, risk and safety reporting",
+ "setNames": {
+  "1": "Alabama License Law & Board Rules",
+  "2": "Bidding & Contracts",
+  "3": "Business, Finance & Tax",
+  "4": "Projects, Labor, Risk & Safety"
+ },
+ "setCategories": {
+  "1": [
+   "alCblLicense",
+   "alCblBoard",
+   "alCblLien"
+  ],
+  "2": [
+   "alCblEstimate",
+   "alCblContract"
+  ],
+  "3": [
+   "alCblFinance",
+   "alCblOrg",
+   "alCblTax"
+  ],
+  "4": [
+   "alCblProject",
+   "alCblRisk",
+   "alCblSafety",
+   "alCblLabor"
+  ]
+ },
+ "heroLead": "Practice the 40-question Business and Law exam for the Alabama home builder license. The real exam is open book and allows 2 hours.",
+ "testsHeading": "Full practice exam with 40 questions",
+ "passLine": "You need 28 of 40 correct (70%) to pass.",
+ "note": "Alabama HBLB Business and Law, Prov bulletin AL CIB 2026.12.22 (version 1.19, effective October 31, 2026): 40 questions, 120 minutes, 70%, open book, twelve topics. The separate Skill exam, which changes on January 1, 2027, and the Alabama Licensing Board for General Contractors exam are not modelled. 15 adapted national items and 25 new items. No official Alabama lien statute text was open, so the one lien item is on federal payment bond claims. Dashboard: four training sets (7, 13, 9 and 11 questions), three short tests and the full exam, eight steps."
+}

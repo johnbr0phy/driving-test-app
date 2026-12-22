@@ -1,0 +1,1733 @@
+{
+  "bank": "data/contractor-business-law-al-questions.json",
+  "sources": "tools/contractorlaw/states/contractorlaw-al/sources.md",
+  "items": {
+    "CBLAL-LIC-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The cost of the undertaking includes profit.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-2(5), page 1",
+          "quote": "The total cost of the materials, labor, supervision, overhead, and profit."
+        },
+        {
+          "claim": "Repair or improvement work over $10,000 is covered.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-1-.01(9)",
+          "quote": "when the cost of the undertaking exceeds $10,000 for repair, improvement, or reimprovement"
+        },
+        {
+          "claim": "A siding job over $10,000 may be done with a limited license because it is one trade and not structural.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2), example (v)",
+          "quote": "construction activity involves only one trade (siding installation) and it does not affect the structural integrity of the existing residence, Best Siding, LLC, may hold a residential home builders license with limitation"
+        },
+        {
+          "claim": "One-trade, non-structural work takes a limited license; only roofing takes a license limited to roofing.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-1-.01(9)",
+          "quote": "or does not involve more than one trade, a limited license is required, except that residential roofing requires a license limited to roofing"
+        },
+        {
+          "claim": "A license without limitation also covers the job, so the limited license is the least needed.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2)(b)1",
+          "quote": "license without limitation may engage in the business of residential home building, as referred to in Ala. Code § 34-14A-2(12) (1975), regardless of the scope of the construction"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "9400+1100",
+          "result": "10,500",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "0bd1ab03bf6ebf7779b18499335ee7111b1f97bb4dbac863e03655cd0e41cd87",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Section 34-14A-2(5) counts profit in the cost, so 9,400 + 1,100 = 10,500 and the repair passes the $10,000 line in rule 465-X-1-.01(9): some license is needed. Example (v) in 465-X-3-.04(2) gives siding alone a license with limitation. The unlimited license also allows it, but the stem now asks for the minimum. A roofer covers the external upper covering only (34-14A-2(17)), so the roofers license does not reach siding.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-042": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A covered building has at most three floors and four units.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-2(16), page 2",
+          "quote": "residence or structure that is not over three floors in height and that does not have more than four residential units"
+        },
+        {
+          "claim": "Building for sale is covered.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-2(16), page 2",
+          "quote": "A person who constructs a residence or structure for sale"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d0b1a150c0a43a0024f9725eedd29d3410272b8030109b32db42b3c0c6f1ccb",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Section 34-14A-2(16) names a person who builds a residence or structure for sale and limits it to three floors and four residential units. Three floors with four units is exactly at both limits. Four or five floors break the height limit whatever the unit count, and two floors with six units breaks the unit limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-043": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A sale or offer within one year is presumptive evidence of building for sale.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-6(5)b, page 5",
+          "quote": "within one year after completion of same is presumptive evidence that the construction was undertaken for the purpose of sale"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "da10dcedd962c953f0d528a3a126cf16e24d97da5c482340c828a7d19de889c8",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Section 34-14A-6(5) holds the owner exemption, and its paragraph b makes a sale or offer for sale within one year after completion presumptive evidence that the house was built for sale. The question asks for that period; 90 days, 2 years and 6 years do not appear in the exemption.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-044": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Notice is due within 10 days.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-7(e)(1), page 6",
+          "quote": "Each licensee shall notify the board within 10 days after notice of the institution of any felony criminal prosecution against him or her."
+        },
+        {
+          "claim": "The notice is in writing by certified mail.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-7(e)(1), page 6",
+          "quote": "The notification shall be in writing, by certified mail"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b647622b3a3d9bc6e831e1b3fc431cd2a5820e8a5e483fe3edcc5f55dc45999b",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Section 34-14A-7(e)(1) requires each licensee to notify the board within 10 days after notice that a felony prosecution has begun, in writing by certified mail; rule 465-X-1 repeats the 10 days as a violation if missed. So 5, 30 and 45 days are not the limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A new qualifying representative is designated within 45 days or the license is revoked.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(1)(b)2",
+          "quote": "new qualifying representative within 45 days after the previous designated qualifying representative ceases to hold that position, the license for that partnership, corporation, or limited liability company automatically shall be revoked, subject to a show cause hearing before the Board"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f7cbdbf6d23863d592e4fc9dcd1d153aec9f57072e05cc22054606aece24161",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Rule 465-X-3-.04(1)(b)2 applies when the representative leaves for any reason other than death or incapacity, which covers a resignation, and allows 45 days to designate a new one before automatic revocation subject to a show cause hearing. Paragraph (b)3 on hardship does not apply to resigning, so 135 days is wrong, and 30 and 90 days are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-042": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The cap per transaction is $30,000.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-7-.02(2)(b)",
+          "quote": "Payments for claims arising out of the same transaction shall not exceed $30,000 in the"
+        },
+        {
+          "claim": "The cap per licensee is $90,000.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-7-.02(2)(a)",
+          "quote": "Payments for claims based on judgments or settlements against any one licensee shall not exceed $90,000 in the aggregate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "94a77763f991e2597e8a903cd0792451ffe88390e681279b7647f1061df38904",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Section 34-14A-15 tells the board to set the caps by rule, and rule 465-X-7-.02(2)(b) sets $30,000 in the aggregate for claims from the same transaction. $90,000 is the (2)(a) cap for one licensee. Neither $10,000 nor $60,000 is a payment cap; the statute's sixty dollars is a licensee fee.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIEN-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Public property cannot be liened, so payment bonds are required on public work.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Labor and Material Payment Bonds",
+          "quote": "A mechanic’s lien cannot be placed against federal government or other public property. However, at the federal level, and in most states, public policy demands that subcontractors and suppliers on public projects be paid for their work. Thus, Congress has enacted the Miller Act"
+        },
+        {
+          "claim": "A supplier to a subcontractor gives the contractor written notice within 90 days of the last supply.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title40/pdf/USCODE-2023-title40-subtitleII-partA-chap31-subchapIII-sec3133.pdf",
+          "edition": "United States Code, 2023 edition",
+          "locator": "40 U.S.C. 3133(b)(2)",
+          "quote": "A person having a direct contractual relationship with a subcontractor but no contractual relationship, express or implied, with the contractor furnishing the payment bond may bring a civil action on the payment bond on giving written notice to the contractor within 90 days from the date on which the person did or performed the last of the labor or furnished or supplied the last of the material for which the claim is made"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c7b4d639b2daad4e606ca43f1444fb9cb299abff3f73c8e90c0707d1dd41119",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "The supplier has a contract with the subcontractor and none with the prime, which is the person described in 40 U.S.C. 3133(b)(2). That paragraph demands written notice to the contractor within 90 days of the last material supplied. One year is the limit for suit, not notice, and 30 or 60 days are not in the section. The textbook supports the statement that federal property cannot be liened.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc",
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title40/pdf/USCODE-2023-title40-subtitleII-partA-chap31-subchapIII-sec3133.pdf": "84d9d861c39ae86580c95983dbdfc9915da2b2660d07f2593b01e500f8085f0d"
+      }
+    },
+    "CBLAL-ORG-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The qualifying representative is a general partner of a partnership or an officer of a corporation.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(1)(b)1",
+          "quote": "an individual who is either a general partner (in the case of any partnership) or an officer (in the case of a corporation)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "93eb804600ea374aae989ea6b3af835d203218c49e0af7e7f5acf42fa64dac2f",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Both 34-14A-2(14)b and rule 465-X-3-.04(1)(b)1 name an officer for a corporation and a general partner for a partnership, with the experience requirement met by the stem. Shares, acting as registered agent and a superintendent's job are not offices, so none of those positions qualifies a person.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-ORG-006": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "An LLC elects C corporation status on Form 8832 and S status on Form 2553.",
+          "url": "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf",
+          "edition": "IRS Publication 3402 (Rev. March 2020)",
+          "locator": "LLCs Classified as Corporations",
+          "quote": "File Form 8832 to elect classification as a C corporation. File Form 2553 to elect classification as an S corporation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "16ea878579e8bc04cda8d2df0d5b0f9e515e66be7467565cd69b8cfe14875be7",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Publication 3402, under LLCs Classified as Corporations, tells an LLC to file Form 8832 for C corporation status and Form 2553 for S corporation status. The stem wants C status, so 2553 is excluded; Form 1065 is a partnership return and W-4 an employee's withholding certificate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf": "ba39598b20b9e6be43ff9783792007f11b3af54bd3284edbe422d4a968d02c36"
+      }
+    },
+    "CBLAL-CON-003": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Quantum meruit awards the reasonable value of services to prevent unjust enrichment.",
+          "url": "https://www.law.cornell.edu/wex/quantum_meruit",
+          "edition": "Wex, Legal Information Institute",
+          "locator": "Quantum meruit",
+          "quote": "Quantum meruit is Latin for \"as much as one has deserved.\" Quantum meruit is an equitable remedy that provides restitution for unjust enrichment, often employed in contract law. Quantum meruit damages are awarded in an amount considered reasonable to compensate a person who has provided services in a quasi-contractual relationship. This amount may also be described as the reasonable value of services rendered by one party to another."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "38fea6972dc6f95139b10baede3b343c63aeb82022a5a11632cf8723ea0bd39a",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "The Wex entry describes quantum meruit as restitution at the reasonable value of services in a quasi-contract and gives the Latin meaning quoted. Promissory estoppel rests on a relied-on promise, specific performance orders a contract to be carried out, and rescission cancels one, so none names payment for the value of work without a contract.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/wex/quantum_meruit": "267ff5eb5a5fd6256b7d20e3dc800aefa98b1b9971c6e6bbf50150bc636487a4"
+      }
+    },
+    "CBLAL-CON-022": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A new person can be substituted for the original obligor, who is then discharged.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Substituted Agreement",
+          "quote": "either a new contract or one whereby a new person is substituted for the original obligor, and the latter is discharged."
+        },
+        {
+          "claim": "A novation is a contract among all three persons that accepts the new party and discharges the original one.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Of course, the obligee may subsequently agree to accept the delegatee and discharge the obligor from any further responsibility for performing the duty. A contract among three persons having this effect is called a novation"
+        },
+        {
+          "claim": "Without a novation, the party who hands over a duty stays liable.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Such delegation, however, does not discharge the delegator, who remains liable on the contract absent a novation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3675474cadace5bfe0acb41e535cb5472c9098255f2883a6fbf7bb8dcca8a89e",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Section 17.2 calls a contract among all three persons that accepts the new party and discharges the first a novation, and its takeaway says a delegator stays liable without one. The release by agreement of all is stated in the stem. An assignment needs no such release, a waiver substitutes nobody, and ratification approves an earlier act.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html": "7cf3c4c035e57aaec3a4ede73b0c2e36bc60b31531db0e6b7ecdabbf76185f95",
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html": "89f3c0a72b9ae093267269c5438ebbde6a7be35dc9251e32a928afd7ddfc4efd"
+      }
+    },
+    "CBLAL-CON-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The right lasts until midnight of the third business day after the transaction.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-sec429-1.pdf",
+          "edition": "16 CFR, revised as of January 1, 2025",
+          "locator": "16 CFR 429.1(a)",
+          "quote": "may cancel this transaction at any time prior to midnight of the third business day after the date of this transaction"
+        },
+        {
+          "claim": "Saturday counts as a business day; Sunday and federal holidays do not.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-sec429-0.pdf",
+          "edition": "16 CFR, revised as of January 1, 2025",
+          "locator": "16 CFR 429.0(f)",
+          "quote": "Any calendar day except Sunday or any federal holiday"
+        },
+        {
+          "claim": "The rule covers sales of $25 or more at the buyer's residence.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-sec429-0.pdf",
+          "edition": "16 CFR, revised as of January 1, 2025",
+          "locator": "16 CFR 429.0(a)",
+          "quote": "which has a purchase price of $25 or more if the sale is made at the buyer’s residence"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "291f3a6bcabea44641cc329150a710d308806295063a96ab59017010f317f715",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "429.1(a) gives until midnight of the third business day after the sale and 429.0(f) removes only Sundays and federal holidays. After Thursday the days are Friday, Saturday and Monday. None of the exclusions in 429.0(a) fits: the roofer solicited, it was at the house, there was no credit and no emergency. Saturday, Sunday and Tuesday each miscount.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-sec429-1.pdf": "9d1ac3d7337ecb300726a5df26c3caac4b7192dffa74dbb771290d04818c412a",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-sec429-0.pdf": "5c2a21deae372cec1fc53addee85d1f555521c5706372a97a785f60714b2edae"
+      }
+    },
+    "CBLAL-CON-042": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Courts may refuse a rate with no reasonable relationship to the expected loss.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 17, page 281",
+          "quote": "may overturn liquidated damages assessments if the daily amount stated in the contract does not bear a reasonable relationship to the amount that the owner could be thought to be damaged"
+        },
+        {
+          "claim": "The owner need not prove damages.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 17, page 281",
+          "quote": "The owner does not have to prove the amount of damages or that any damages resulted as a consequence of late completion"
+        },
+        {
+          "claim": "The contractor usually has no input into the rate.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 17, page 279",
+          "quote": "In practice, the contractor usually has no input into the determination of the daily dollar amount(s)"
+        },
+        {
+          "claim": "A subcontractor failure seldom excuses the prime contractor.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 17, page 282",
+          "quote": "seldom constitutes a condition of force majeure, since both are under the control of the prime contractor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ace3444702c36be5c4119bd5aab7fb9c342ce0b32a90dfeeef1bce07cb351b26",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Page 281 says courts may overturn an assessment when the daily amount has no reasonable relation to the damage foreseeable when the contract was signed. The same page says no proof of damage is needed, page 279 that contractors usually have no input into the rate, and page 282 that a subcontractor's failure seldom excuses the prime, while the stem already says unexcused.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-CON-043": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Without agreement on price, the clause usually prescribes force account.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 14, page 223",
+          "quote": "the changes clause usually prescribes that payment will be made by the force account method"
+        },
+        {
+          "claim": "Records give the direct costs and fixed percentages cover overhead and profit.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 14, page 230",
+          "quote": "the records are used as the basis for computing the direct costs associated with the change. The force account provisions then state fixed percentages of labor, materials, equipment operation, and subcontract costs that are allowed for overhead and profit markups"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7e4eba23f16355d0cd04f8a9d97e7100a19a01793d8f54378aeabdb3d7bb0232",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Page 223 states that if owner and contractor do not agree on the price change, the changes clause usually prescribes the force account method, and page 230 describes daily records plus fixed percentages for overhead and profit. The book treats guaranteed maximum price, target estimate and fixed fee as payment terms for a whole contract.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-EST-011": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A percentage markup is applied to the cost it is based on: price = cost x (1 + percent markup).",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax",
+          "edition": "OpenStax, Contemporary Mathematics",
+          "locator": "Section 6.2, Markups",
+          "quote": "The formula for a markup based on a percentage is markup=percent markup×costmarkup=percent markup×cost, with the percent markup expressed as a decimal. The price of the item after the markup is retail price=cost+ markup"
+        },
+        {
+          "claim": "A profit margin is a share of the sales price, so it is divided by sales, not cost.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "net sales equaled $293,500 and cost of goods sold equaled $180,000. Therefore, the Gross Profit Margin Ratio is computed as 0.39"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "150000*1.14",
+          "result": "171,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100-10",
+          "result": "90",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "150000*1.14/0.90",
+          "result": "190,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150000*1.14/0.90",
+          "result": "190,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150000*1.14*1.10",
+          "result": "188,100",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "11c51e1b4d62a96d37111660af26c689f468c319106c53447a1ccb5c006bdbed",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "150,000 x 1.14 = 171,000 of cost and overhead. Profit of 10% of the bid leaves 90%, and 171,000 / 0.90 = 190,000, of which 19,000 is 10%. $186,000 is 150,000 x 1.24, $188,100 leaves only 9.1% of the bid, and $197,368 is 150,000 / 0.76, which wrongly takes overhead on the bid. The cited margin ratio divides by sales.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax": "9c3f6aaa11abc5b51d5cf2642e0e1443deac9d492adff4700b2e508803cd22f5",
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies": "59f77372c1b258c4fb4f815de1177b8ecaf884745acb812fdf095dd0bb8621ca"
+      }
+    },
+    "CBLAL-EST-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A board foot is measured on a board 12 inches long.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title7-vol10/pdf/CFR-2025-title7-vol10-sec1217-4.pdf",
+          "edition": "7 CFR, revised as of January 1, 2025",
+          "locator": "7 CFR 1217.4",
+          "quote": "a unit of measurement of softwood lumber represented by a board 12-inches long"
+        },
+        {
+          "claim": "The board is 1 inch thick.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title7-vol10/pdf/CFR-2025-title7-vol10-sec1217-4.pdf",
+          "edition": "7 CFR, revised as of January 1, 2025",
+          "locator": "7 CFR 1217.4",
+          "quote": "wide, and 1-inch thick or its cubic equivalent"
+        },
+        {
+          "claim": "Nominal thickness and width and actual length are used.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title7-vol10/pdf/CFR-2025-title7-vol10-sec1217-4.pdf",
+          "edition": "7 CFR, revised as of January 1, 2025",
+          "locator": "7 CFR 1217.4",
+          "quote": "is based on its nominal thickness and width and the actual length"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*8*12/12",
+          "result": "16",
+          "unit": "board feet",
+          "target": "explanation"
+        },
+        {
+          "expression": "60*2*8*12/12",
+          "result": "960",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "60*2*8*12/12",
+          "result": "960",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f3b1e86f58bd7ee8e123a4c03fae3180598fac3f7724e53611788222c97d4cfc",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "7 CFR 1217.4 defines a board foot as 12 in by 12 in by 1 in and uses nominal thickness and width with actual length. 2 x 8 x 12 / 12 = 16, times 60 is 960. The other counts leave out a dimension: 480 drops the thickness of 2, 720 is linear feet and 1,440 is thickness times length.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title7-vol10/pdf/CFR-2025-title7-vol10-sec1217-4.pdf": "be3c0165640090664160027671c322b45587064b32c31d754552a995ac5e99b9"
+      }
+    },
+    "CBLAL-EST-042": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A yard is 3 feet, so a cubic yard is 27 cubic feet.",
+          "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-10-systems-of-measurement",
+          "edition": "OpenStax, Elementary Algebra 2e",
+          "locator": "Section 1.10, U.S. System of Measurement",
+          "quote": "1yard(yd.)=3feet(ft.)"
+        },
+        {
+          "claim": "The volume of a prism is base area times height.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/10-7-volume-and-surface-area",
+          "edition": "OpenStax, Contemporary Mathematics",
+          "locator": "Section 10.7",
+          "quote": "the volume of a rectangular prism, given in cubic units, is equal to the area of the base times the height"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30*27*4/12",
+          "result": "270",
+          "unit": "cubic feet",
+          "target": "explanation"
+        },
+        {
+          "expression": "3*3*3",
+          "result": "27",
+          "unit": "cubic feet",
+          "target": "explanation"
+        },
+        {
+          "expression": "30*27*4/12/27",
+          "result": "10",
+          "unit": "cubic yards",
+          "target": "explanation"
+        },
+        {
+          "expression": "30*27*4/12/27*1.10",
+          "result": "11",
+          "unit": "cubic yards",
+          "target": "answer"
+        },
+        {
+          "expression": "30*27*4/12/27*1.10",
+          "result": "11",
+          "unit": "cubic yards",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f96bf0899aa741acbf8d482d9e11c753e33df728de80740b0913d94b69d8072b",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "30 x 27 x 4/12 = 270 cubic feet; at 27 cubic feet to the yard that is 10 cubic yards, and 10% more is 11. The sources give base area times height and 3 feet to the yard. 10 leaves waste out, 9 takes it off, and 33 is 297 cubic feet divided by 9.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/elementary-algebra-2e/pages/1-10-systems-of-measurement": "1b37a488c69763ad3cb76f7f4021ad699a56b1a5a72cd8a2da7dab7449dcae9f",
+        "https://openstax.org/books/contemporary-mathematics/pages/10-7-volume-and-surface-area": "0dd8d5199cf6729ac93cb15dc1628273d2f06ec8f11696501d2856ead973c913"
+      }
+    },
+    "CBLAL-EST-043": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Gross margin is revenue above cost.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "The gross profit margin ratio shows the margin of revenue above the cost of goods sold that can be used to cover operating expenses and profit."
+        },
+        {
+          "claim": "The ratio divides by sales.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "net sales equaled $293,500 and cost of goods sold equaled $180,000. Therefore, the Gross Profit Margin Ratio is computed as 0.39"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100-15",
+          "result": "85",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "68000/0.85",
+          "result": "80,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "68000/0.85",
+          "result": "80,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "68000*1.15",
+          "result": "78,200",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "000be6ad0175c069761aec8fb8d1ca74845ae4c7648875c629ba6aed0177750a",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "The cited ratio divides gross profit by sales, so with a 15% margin cost is 85% of price: 68,000 / 0.85 = 80,000, and 12,000 / 80,000 = 15%. $78,200 gives 13.0%, the new option $83,000 gives 18.1%, and $57,800 is below cost. $83,000 now follows from a believable slip, adding 15 as $15,000.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies": "59f77372c1b258c4fb4f815de1177b8ecaf884745acb812fdf095dd0bb8621ca"
+      }
+    },
+    "CBLAL-EST-044": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Reliance must be reasonable; a quote far below the others should make the prime suspect a mistake.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 12, page 195",
+          "quote": "the price quotation must not be so much lower than others received that the general contractor would have reason to suspect a mistake in the quotation"
+        },
+        {
+          "claim": "A court refused recovery where the bids for the same work differed greatly.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 12, page 196",
+          "quote": "there was such a great disparity in bids received from subcontractors for the same work that the prime contractor should not have relied on the low bid without verification"
+        },
+        {
+          "claim": "No contract between the two is needed.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 12, page 195",
+          "quote": "promissory estoppel does not depend on the existence of a contract between the general contractor and the subcontractor or material supplier"
+        },
+        {
+          "claim": "The subcontractor argued that its offer was never formally accepted, and was still held liable.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 12, page 196",
+          "quote": "no binding subcontract was formed since the prime had never formally accepted the offer"
+        },
+        {
+          "claim": "A subcontractor that refused because of its workload was still held liable.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 12, page 196",
+          "quote": "changes in our workload and other developments"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bfabca6afc7aff33ed634d74625877fb7100c2656a15bd5e74a3c19dff253a59",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Page 195 requires reasonable reliance and says the quote must not be so far below the others that the prime would suspect a mistake; page 196 gives a case refused on that ground. The stem states use in a winning bid. Page 195 says no contract is needed, and page 196 reports liability despite no formal acceptance and despite a plea of changed workload, so those three facts fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-EST-045": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The only remedy is withdrawal when correction would pass the second-lowest bid.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 12, page 194",
+          "quote": "if the correction of a mistake would result in the contract price increasing to a figure higher than that of the second lowest bid, the only remedy available to the bidder is the withdrawal of the mistaken bid"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a74b15e6acdad20d6be67940b2e5b888b662f5f00ec5b23f21f0529f4379b966",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Page 194 says that when correcting the mistake would lift the price above the second-lowest bid, withdrawal is the only remedy for the bidder; cancellation is for a contract already made, and the stem is before award. That rules out correction, and matching the next bid or negotiating would also be a price change the passage does not allow.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-EST-046": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Each side pays 6.2% plus 1.45%, a total of 12.4% plus 2.9%.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 9",
+          "quote": "For 2026, the social security tax rate is 6.2% (amount withheld) each for the employer and employee (12.4% total). The social security wage base limit is $184,500. The tax rate for Medicare is 1.45% (amount withheld) each for the employee and employer (2.9% total)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6.2+1.45",
+          "result": "7.65",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "20000*0.0765",
+          "result": "1,530",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "20000*0.0765",
+          "result": "1,530",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "2*20000*0.0765",
+          "result": "3,060",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "dc8aae727bded3d964c1379c44531e2946f72c3c0ba06827b808ecb28dd61dc0",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Section 9 of the 2026 Publication 15 gives 6.2% and 1.45% for the employer with no Medicare limit, and the stem puts all wages under the Social Security base. 20,000 x 0.0765 = 1,530. $290 is Medicare alone, $1,240 Social Security alone, and $3,060 adds the share withheld from employees.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    },
+    "CBLAL-EST-047": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The owner reimburses all costs and pays a fee fixed at the start.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 3, page 34",
+          "quote": "the owner reimburses all of the service provider’s costs and pays a fee that is fixed at the beginning of the contract"
+        },
+        {
+          "claim": "The fee does not rise with a cost overrun unless scope changes.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 3, page 34",
+          "quote": "if the costs overrun the original estimate without a change in scope, the provider of the services will not benefit by an increased fee"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "230000+16000",
+          "result": "246,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "230000+16000",
+          "result": "246,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "76f763590e5c8fcf2514941cd3a932b9641f1bf3bce503d60cd02a2686000277",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Page 34 says the owner reimburses all costs plus a fee fixed at the start, which does not rise on an overrun without a scope change. 230,000 + 16,000 = 246,000. $216,000 pays only the estimate, $230,000 drops the fee, and $248,400 is 230,000 x 1.08, a percentage fee. The stem states no ceiling on cost.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-FIN-009": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Straight-line depreciation is cost less salvage value over useful life.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Straight-line method",
+          "quote": "Straight-line method: ($10,000 – $1,000)/5 = $1,800 per year for both years."
+        },
+        {
+          "claim": "Book value is historical cost less accumulated depreciation.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Accumulated depreciation",
+          "quote": "Accumulated depreciation is subtracted from the historical cost of the asset on the balance sheet to show the asset at book value."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(90000-10000)/8",
+          "result": "10,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3*(90000-10000)/8",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "d774f489ecee6bb89f588b28b53e0147a71e65b9a0587e9dde9406a0b4443491",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Straight line is cost less salvage over life: (90,000 - 10,000) / 8 = 10,000 a year. Section 11.3 defines book value as cost less accumulated depreciation, so 90,000 - 30,000 = 60,000. $56,250 forgets salvage, $30,000 is the accumulated amount and $80,000 is the depreciable base.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs": "8b6fc3ac6ada4193b10e8560d9f1645a756f9949e3dff1f243398e76aa0d34d9"
+      }
+    },
+    "CBLAL-FIN-013": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Break-even sales are fixed costs divided by the contribution margin ratio.",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+          "edition": "OpenStax, Principles of Accounting, Volume 2",
+          "locator": "Section 3.2, break-even point in dollars",
+          "quote": "we know that Hicks had $18,000 in fixed costs and a contribution margin ratio of 80% for the Blue Jay model. We will use this ratio (Figure 3.9) to calculate the break-even point in dollars. Figure 3.9 Break-Even Point in Dollars. (attribution: Copyright Rice University, OpenStax, under CC BY-NC-SA 4.0 license) Applying the formula to Hicks gives this calculation: $18,0000.80=$22,500"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.70",
+          "result": "257,143",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "1ec5b90a9dd2d11880f327153289e69ab0b30ade73c691d34c7a27f8f43d066d",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "The Hicks example in section 3.2 divides fixed costs by the contribution margin ratio. 180,000 / 0.30 = 600,000, and 30% of that is 180,000. $257,143 is 180,000 / 0.70, $234,000 is 180,000 x 1.30, and $540,000 contributes only 162,000, short of fixed costs.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars": "424a0e277f5c1c12a934004a9cb0be3ba4fd3d6aa101021820b3646446205f53"
+      }
+    },
+    "CBLAL-FIN-014": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The debt-to-equity ratio is total liabilities over total equity.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.4, Debt-to-Equity Ratio",
+          "quote": "Both the debt-to-assets and debt-to-equity ratio have total liabilities in the numerator. The difference in the two ratios is the denominator. The denominator for the debt-to-equity ratio is total stockholder equity."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200000/250000",
+          "result": "0.8",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "200000/250000",
+          "result": "0.8",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "250000/200000",
+          "result": "1.25",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "fb77eee83d89cc3133297d0c174954e40a31c62c6d90d6b9d81848d7370812c6",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Section 6.4 puts total liabilities over total equity: 200,000 / 250,000 = 0.8. The inverse is 1.25, liabilities over assets of 450,000 is 0.44, and assets over equity is 1.8, so each other figure is a different ratio.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios": "47eabc95693341b9aaeec8a3c8c654e09f5183ae77a61488d8978d9635bf4c75"
+      }
+    },
+    "CBLAL-FIN-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The current ratio is current assets divided by current liabilities; working capital is a dollar amount.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.3, Liquidity Ratios",
+          "quote": "The current ratio is closely related to working capital; it represents the current assets divided by current liabilities. The current ratio utilizes the same amounts as working capital (current assets and current liabilities) but presents the amount in ratio, rather than dollar, form."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200000-20000",
+          "result": "180,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100000-20000",
+          "result": "80,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(200000-20000)/(100000-20000)",
+          "result": "2.25",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "(200000-20000)/(100000-20000)",
+          "result": "2.25",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "8598f31eb52dba42cf176109faf08c664953ee518b1706fcc9937475cee13343",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Section 6.3 defines current assets over current liabilities. A cash payment of a current payable takes 20,000 from each: 180,000 / 80,000 = 2.25. Cutting assets alone gives 1.8, cutting the liability alone gives 2.5, and 2.0 is the ratio before payment.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios": "b84eaca7c0f50ef735c39697b75d57d710c8add4d3ff738a8e5d220502149a24"
+      }
+    },
+    "CBLAL-FIN-042": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Percentage-of-completion revenue is the contract price times cost incurred over estimated total cost.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf",
+          "edition": "26 CFR, revised as of April 1, 2025",
+          "locator": "26 CFR 1.460-4(b)(2)",
+          "quote": "Computes the completion factor for the contract, which is the ratio of the cumulative allocable contract costs that the taxpayer has incurred through the end of the taxable year to the estimated total allocable contract costs that the taxpayer reasonably expects to incur under the contract; (ii) Computes the amount of cumulative gross receipts from the contract by multiplying the completion factor by the total contract price"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "240000/600000*100",
+          "result": "40",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "750000*240000/600000",
+          "result": "300,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "750000*240000/600000-260000",
+          "result": "40,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "750000*240000/600000-260000",
+          "result": "40,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "2d31d9ceb47886561e749f16f123c2411fa8aa611efdc5c7693ab69b53d16af6",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "26 CFR 1.460-4(b)(2) multiplies price by cost incurred over estimated total cost: 240,000 / 600,000 = 40%, and 40% of 750,000 is 300,000. Less 260,000 billed leaves 40,000 unbilled. $20,000 is billings less cost, $60,000 is earned revenue less cost, and $490,000 is price less billings.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf": "8d0c3eeb473113f273fbe11246263f60f402f23d693ad68ab5a0d89ece861789"
+      }
+    },
+    "CBLAL-LAB-007": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Minors of 16 and 17 may only work in trenches of four feet or less.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(a)(1), Order 17",
+          "quote": "Excavating, working in, or backfilling (refilling) trenches, except (i) manually excavating or manually backfilling trenches that do not exceed four feet in depth at any point, or (ii) working in trenches that do not exceed four feet in depth at any point."
+        },
+        {
+          "claim": "The order covers 16- and 17-year-olds.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(a), Order 17",
+          "quote": "The following occupations in excavation operations are particularly hazardous for the employment of persons between 16 and 18 years of age"
+        },
+        {
+          "claim": "The trench limit does not apply to apprentices or student-learners who meet the exemption conditions.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(b), Order 17",
+          "quote": "(b) Exemptions. This section shall not apply to the employment of apprentices or student-learners under the conditions prescribed in § 570.50 (b) and (c)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "47e0dca43a7c68d53ae5d123968b811dcb72d60076729e4fe03e1438460069a8",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Order 17 in 29 CFR 570.68(a)(1) lets workers between 16 and 18 be in trenches only if no point exceeds four feet, and paragraph (b) exempts qualifying apprentices and student-learners, whom the stem leaves out. Three feet is allowed by the order, and work between four and five or six feet is already barred.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf": "31f649414619949044fdbd0555a1532ddbefdc5dcb628c1ea1348971ed796127"
+      }
+    },
+    "CBLAL-LAB-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Firms with fewer than five employees are generally exempt.",
+          "url": "https://workforce.alabama.gov/employers/workers-compensation/insurance-compliance/",
+          "edition": "Alabama Department of Workforce, Insurance Compliance page, read December 2026",
+          "locator": "Who needs workers' compensation coverage?",
+          "quote": "If you regularly employ fewer than five employees—full-time or part-time, including corporate officers—you are generally not required to carry workers’ compensation insurance under Alabama law."
+        },
+        {
+          "claim": "Builders of new single-family detached homes must carry coverage.",
+          "url": "https://workforce.alabama.gov/employers/workers-compensation/insurance-compliance/",
+          "edition": "Alabama Department of Workforce, Insurance Compliance page, read December 2026",
+          "locator": "Who needs workers' compensation coverage?",
+          "quote": "The exception is businesses involved in constructing or assisting on-site with new single-family, detached residential homes, which are required to maintain coverage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1275872337dc2e76fa2ab52beac4b6f96e3f26d60c872fa6873e62bb5007d20e",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "The department's page exempts firms regularly employing fewer than five, except those building or assisting on site with new single-family detached homes. Of four-person firms, only the framer of new detached houses meets the exception. Older houses are not new, apartments are not single-family detached homes, and offices are not homes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://workforce.alabama.gov/employers/workers-compensation/insurance-compliance/": "d56d6f3fe7f129fae6cc836fdaaac930569718d48fa09f8b8e3f7bbf6124fa58"
+      }
+    },
+    "CBLAL-PRJ-003": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The path with the longest total duration sets the project duration.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The critical path is the path through the network that has the longest duration and therefore determines the duration of the project. The sums of the durations along all other paths through the network are shorter than the critical path"
+        },
+        {
+          "claim": "Float is how many days an activity can be delayed before it becomes critical.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The float is the number of days the activity can be delayed before it becomes critical"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4+3+5+2",
+          "result": "14",
+          "unit": "days",
+          "target": "explanation"
+        },
+        {
+          "expression": "14-(4+6+2)",
+          "result": "2",
+          "unit": "days",
+          "target": "explanation"
+        },
+        {
+          "expression": "(4+9+2)-(4+3+5+2)",
+          "result": "1",
+          "unit": "day",
+          "target": "answer"
+        },
+        {
+          "expression": "(4+9+2)-(4+3+5+2)",
+          "result": "1",
+          "unit": "day",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "034fdb76a86bdf5868d4a41c8cc10416f2ee00ec8d9fe880fc92dfc7768424be",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "A-C-D-E is 4 + 3 + 5 + 2 = 14 and A-B-E is 4 + 6 + 2 = 12, so B has 2 days of float under the handbook's definition. With B at 9 days its path is 15, one day past 14. Three ignores the float, two is the float, and a delay longer than the float does move the finish.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf": "7182d8e69bdf9aa4e83788a43c253e61539e204a743a717e6625fa0b86229597"
+      }
+    },
+    "CBLAL-PRJ-004": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Float is how many days an activity can be delayed before it becomes critical; critical activities have none.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The float is the number of days the activity can be delayed before it becomes critical. Activities with little float are near critical (and by definition activities on the critical path have zero float"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "9-4",
+          "result": "5",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "9-4",
+          "result": "5",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "32ee883326b09bd0cc84cce18f0a7370d5d94bba885bffc2c68ed007d6d0f1e7",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Y and W share predecessor X and successor Z, so W with 4 days can slip until it equals Y's 9: 5 days. The handbook defines float as the delay possible before an activity turns critical and gives critical ones zero. 4 and 9 are the two durations and 0 belongs to Y.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf": "7182d8e69bdf9aa4e83788a43c253e61539e204a743a717e6625fa0b86229597"
+      }
+    },
+    "CBLAL-PRJ-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "An added subcontractor is reported within three working days.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-13, page 12",
+          "quote": "the builder will submit the subcontractor's name, address and phone number to the municipality within three working days of hiring"
+        },
+        {
+          "claim": "The list, if requested, is due within 15 days of the permit.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-13, page 12",
+          "quote": "if requested, a list of the subcontractors with correct physical addresses and phone numbers involved in the construction project within 15 days of the issuance of the building permit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ec475d252d7ed8c6743e49d6ac8245dd68d635c49a232bfb8c331d8261cb70ab",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Section 34-14A-13 says that if the builder adds a subcontractor, the name, address and phone number go to the municipality within three working days of hiring. The 15 days there is for the requested first list, counted from the permit. The section has no 10 working day or 30 day period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-PRJ-042": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Some owners retain 10% on the first half and then stop.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 5, page 66",
+          "quote": "for the owner to retain 10% for the first 50% of the contract, then cease further retention"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "600000*0.5",
+          "result": "300,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "600000*0.5*0.10",
+          "result": "30,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "600000*0.5*0.10",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "47e289529a818262fdf3d23bda078274e93f30bb9d1136c7a9bb3e9ba1603fa1",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "The stem gives the term, matching the practice on page 66: 10% on the first half, then no more. The first half is 300,000, already passed at 450,000, so 30,000 is held. $45,000 keeps retaining, $60,000 uses the full price and $15,000 takes 10% of the 150,000 done after the halfway point.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-PRJ-043": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The term means forced completion in less time than proper extensions allow.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 19, page 317",
+          "quote": "Constructive acceleration is a forced completion of the contract work in a shorter period than should have been allowed by the issue of proper contract time extensions."
+        },
+        {
+          "claim": "An owner who fails to act on a valid claim creates it.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 19, page 317",
+          "quote": "If the owner either denies the claims or simply fails to act, the contractor must conclude that the contract time remains unchanged"
+        },
+        {
+          "claim": "Directed acceleration needs a directive from the owner, which is missing here.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 19, page 317",
+          "quote": "Completion of contract work at a pace that is faster than would ordinarily be required pursuant to a directive from the owner is called directed acceleration."
+        },
+        {
+          "claim": "A cardinal change is a change beyond the scope of the contract, not a lost time extension.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 14, Cardinal Changes",
+          "quote": "because of its size or the nature of the changed work, is clearly beyond the general scope of the contract"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f6cada25757bad0cad1f8723a51fe3552bf5af77f1fe3dc2cbf87618cefc1438",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Page 317 describes this very case: a supported claim for time, an owner who denies it or fails to act, and a contractor who must finish by the unextended date, called constructive acceleration. Directed acceleration needs an owner's directive, voluntary acceleration is the contractor's own choice, and a cardinal change is work beyond the contract's scope.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-RSK-011": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Property that moves between locations is insured under inland marine.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, v. 1.0 (open textbook)",
+          "locator": "Inland Marine",
+          "quote": "Many businesses, however, move property from one location to another or have specialized personal property that requires insurance coverage not intended by the BPP. These needs are often met by inland marine (IM) insurance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a3e85fa112a6d4b9502a4b0b8c57e06ed22046c7c757c1fefb573284b656cde",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "The Inland Marine passage says property that a business moves between locations is often insured this way because the ordinary property form covers it at the described premises, and that the cover is for inland transportation and specialized equipment. Umbrella and general liability answer claims by others, and builder's risk insures the work being built.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html": "40caa42d9d7acadf6c06a164bb3b5d88e99c74f1add17619c2d0265f9a668f77"
+      }
+    },
+    "CBLAL-RSK-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Both parties sign and one witness chosen by the homeowner attests.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-19(b)(2), page 16",
+          "quote": "the written disclosure shall be signed by the residential home builder and the homeowner, and attested by one witness selected by the homeowner"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b3e1e542145a7b77d0284cf9f8cc6ad99b27cc8d7abe0c9d235c55732a34836e",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Section 34-14A-19(b)(2), amended in 2026, requires for a builder without liability insurance the signatures of builder and homeowner and attestation by one witness selected by the homeowner. It asks for one witness, not two, and names neither a notary nor a filing with the Board.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-SAF-002": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Records go to an authorized government representative within four business hours.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-40.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.40(a)",
+          "quote": "When an authorized government representative asks for the records you keep under part 1904, you must provide copies of the records within four (4) business hours."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9dc39079416361444a8b2de7810842e093693e32bda675cf66727fc7118d89b3",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "29 CFR 1904.40(a) requires copies within four business hours of a request by an authorized government representative, and (b)(1)(i) includes a Labor Department representative conducting an inspection. Eight and 24 hours are the incident reporting times in 1904.39, and seven days is not a period in this section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-40.pdf": "34db07b1a92742515f372264c008cf2bb4e2b460cb0a426918f06f42240e8aba"
+      }
+    },
+    "CBLAL-SAF-006": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A death is reported only if it occurs within 30 days of the incident.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-39.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.39(b)(6)",
+          "quote": "You must only report a fatality to OSHA if the fatality occurs within thirty (30) days of the work-related incident."
+        },
+        {
+          "claim": "A reportable death is reported within eight hours.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-39.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.39(a)(1)",
+          "quote": "Within eight (8) hours after the death of any employee as a result of a work-related incident"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dacda05219c8db7744bb4ec81f2f7cfa46c59d999bf6583f1f5295b2912bcdb7",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "29 CFR 1904.39(b)(6) requires a report only if the death occurs within 30 days of the incident, so a death on day 45 is not reported, though it is still recorded. Both yes options fail for that reason, and the rule turns on time, not on where the worker died. The eight hours in the explanation is in 1904.39(a)(1).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-39.pdf": "ea661a3cbf89c77a64907d33ea8e14b89bfc35af9926cccb3d240d98db0ac3c5"
+      }
+    },
+    "CBLAL-TAX-014": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Backup withholding is 24% when the payee gives no correct TIN.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Backup withholding",
+          "quote": "You must generally withhold 24% of certain taxable payments if the payee fails to furnish you with their correct TIN."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd57419d5991f176f154e1487f1a4f7447439966604c3176b4ef57fdbb6a0358",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "The 2026 Publication 15 sets backup withholding at 24% when the payee gives no correct TIN and lists nonemployee compensation, which covers a subcontractor's reportable payment. 22%, 28% and 30% are not the rate stated there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    },
+    "CBLAL-TAX-018": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "$100,000 of tax on one day is deposited by the next business day by either kind of depositor.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 11, $100,000 Next-Day Deposit Rule",
+          "quote": "If you accumulate $100,000 or more in taxes on any day during a monthly or semiweekly deposit period (see Deposit period, earlier in this section), you must deposit the tax by the next business day, whether you’re a monthly or semiweekly schedule depositor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d5e03570c16c6d9abcdc2bab33ab4dcd34b38c32273869035b945a6ba45ba388",
+        "reviewer": "reader-contractorlaw-al",
+        "reason": "Section 11 of the 2026 Publication 15 requires the deposit by the next business day once $100,000 accumulates on any day, for monthly and semiweekly depositors alike. This replaces the 15th of the next month and the following Wednesday, and the passage gives no three business day option for that amount.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    }
+  }
+}

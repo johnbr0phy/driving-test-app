@@ -240,16 +240,16 @@
     },
     "REBROR-FIN-051": {
       "mistakes": {
-        "0": "The learner uses the 3% minimum of some conventional programs.",
-        "1": "The learner uses a 5% conventional down payment.",
-        "3": "The learner uses the 10% figure that FHA policy asks of low-score borrowers."
+        "0": "The candidate uses 3 percent, the older FHA figure and the minimum on some conventional loans.",
+        "1": "The candidate uses 5 percent, a common conventional down payment, for an FHA loan.",
+        "3": "The candidate uses 10 percent, which FHA policy asks only of borrowers with low credit scores."
       },
-      "defence": "Each amount is a round share a lender might ask for, so the 3.5 percent figure must be known and applied.",
-      "revision": "bc498420cceb946e9ed25ba702d6bf59fe081ded667fab564224b3ce1ed121d2",
+      "defence": "Each amount is a round, familiar down payment share of $320,000, so arithmetic alone cannot choose. The 3.5 percent minimum must be known; the options-only reader chose $16,000.",
+      "revision": "3b4d0c46cd0b41e0e188aa8dbd9ddd9124168f89bd9db0ae8e8332fb2c0c3ba1",
       "novice": "knowledge",
-      "rule": "Must know FHA's 3.5% minimum investment.",
-      "pick": 2,
-      "why": "G"
+      "rule": "Must know the FHA minimum investment is 3.5 percent of value ($11,200); 3, 5 and 10 percent are all believable down payments.",
+      "pick": 1,
+      "why": "S"
     },
     "REBROR-FIN-052": {
       "mistakes": {
@@ -461,15 +461,15 @@
     },
     "REBROR-AGENCY-057": {
       "mistakes": {
-        "0": "The learner assumes a business-week recording deadline.",
-        "2": "The learner assumes a one-month recording deadline.",
-        "3": "The learner assumes a two-month recording deadline."
+        "0": "The candidate believes recording must follow almost at once after signing, like a short delivery deadline.",
+        "2": "The candidate assumes the common one-month filing period applies to land sale contracts.",
+        "3": "The candidate believes a long contract allows about two months to record."
       },
-      "defence": "Four ordinary day counts are offered and nothing in the stem favors 15.",
+      "defence": "All four are ordinary filing periods in the same form and nothing in the stem favours one. The options-only reader chose 30 days; 15 must be known from ORS 93.635(1).",
       "revision": "229797483f2d798189c14bf623ea66e4e5750f7f0420f16fc21f3b6668fe1cee",
       "novice": "knowledge",
-      "rule": "Must know Oregon's recording deadline for a land sale contract; four plausible day counts.",
-      "pick": 1,
+      "rule": "Must know the Oregon recording deadline for a land sale contract (15 days after signing); 5, 30 and 60 days are all reasonable guesses.",
+      "pick": 2,
       "why": "G"
     },
     "REBROR-AGENCY-058": {
@@ -799,14 +799,14 @@
     },
     "REBROR-TITLE-053": {
       "mistakes": {
-        "0": "The learner thinks the latest will overrides an earlier deed.",
-        "1": "The learner tries to give effect to both papers by sharing.",
-        "3": "The learner thinks conflicting papers cancel and leave the heirs."
+        "0": "The candidate believes the latest document controls, so a later will overrides an earlier recorded transfer on death deed.",
+        "1": "The candidate believes two valid but conflicting gifts of the same home are shared equally between the people named.",
+        "3": "The candidate believes the conflicting deed and will cancel each other, leaving the home to pass by intestacy."
       },
-      "defence": "The later will looks like the owner's last word; the recording rule for revocation must be known.",
+      "defence": "The natural lay rule that the last wish wins points to Kim. Choosing Ana needs the rule that a will cannot revoke a recorded transfer on death deed; the options-only reader marked its pick a guess.",
       "revision": "51dd198a7226d113a9b67f2213848f785d28c6701428f9eb97d464c88d58290d",
       "novice": "knowledge",
-      "rule": "Must know a recorded transfer on death deed is not overridden by a later will; a beginner could think the later will wins.",
+      "rule": "Must know a recorded transfer on death deed is not revoked by a later will, so Ana takes; the common 'latest document wins' instinct points to Kim.",
       "pick": 2,
       "why": "G"
     },
@@ -903,16 +903,16 @@
     },
     "REBROR-PRACT-064": {
       "mistakes": {
-        "1": "The learner thinks the buyer only gets the charge back.",
-        "2": "The learner assumes double damages.",
-        "3": "The learner adds a refund of the charge on top of the treble amount."
+        "1": "The candidate believes the buyer simply gets back what she paid for the title service.",
+        "2": "The candidate believes RESPA doubles the charge, as some other consumer laws do.",
+        "3": "The candidate believes the buyer recovers her $900 back plus three times that amount as a penalty."
       },
-      "defence": "",
-      "revision": "7c9e5b1169471052a7cf6e0b664d9d6ed0fda783bfd3714cd13d8dcb461a0e4e",
+      "defence": "The four amounts are one, two, three and four times the charge in the same format, and the options-only reader chose the double amount. The multiplier and its base must be known from 12 U.S.C. 2607(d)(2).",
+      "revision": "f92a4988a27bfb677dfac72ca2aef02d514858ea6f303e7a6ca7732848f65645",
       "novice": "knowledge",
-      "rule": "Must know RESPA damages are three times the charge paid; the multiples are all offered.",
+      "rule": "Must know RESPA referral-fee liability is three times the charge paid for the settlement service ($2,700); one, two and four times are equally formatted, though a general hunch about treble damages could help.",
       "pick": 2,
-      "why": "G"
+      "why": "S"
     },
     "REBROR-PRACT-065": {
       "mistakes": {
@@ -1267,27 +1267,27 @@
     },
     "REBROR-ACT-006": {
       "mistakes": {
-        "0": "The learner assumes next-day delivery.",
-        "1": "The learner uses the five-day limit for depositing other funds.",
-        "2": "The learner uses the seven-day limit for document review."
+        "0": "The candidate believes the duty to deliver offers promptly means signed copies are due by the next banking day.",
+        "1": "The candidate believes signed copies may follow within a normal business week, as with some deposit or paperwork deadlines.",
+        "2": "The candidate believes the rule allows a full week and a little more, mixing it with longer record or notice periods."
       },
-      "defence": "Five and seven banking days are real Oregon deadlines for other duties, so delivery must be tied to three.",
-      "revision": "e3bfc256ad32fbae292728794fec4cfb3240d0834cb65c113362984e28f6460d",
+      "defence": "Every option is a count of banking days in the same form, and nothing in the stem hints at one. The options-only reader marked its pick a guess; the number comes only from OAR 863-015-0135(4).",
+      "revision": "7bf45e84752ecce5ebd9b025ef3801162b930ec3dc6254c0cb811182e61d8716",
       "novice": "knowledge",
-      "rule": "Must know the deadline for delivering signed copies.",
+      "rule": "Must know the Oregon deadline for delivering signed copies of an accepted offer is 3 banking days; 1, 5 and 7 are all plausible and nothing in the stem points to one.",
       "pick": 3,
       "why": "G"
     },
     "REBROR-ACT-007": {
       "mistakes": {
-        "0": "The learner thinks the claim follows the broker to her new firm.",
-        "1": "The learner thinks the person who did the work may sue the client.",
-        "3": "The learner thinks both firms have a claim."
+        "0": "The candidate believes a broker's pending commission claims move with her license to the new firm.",
+        "1": "The candidate believes the person who earned the commission owns the claim and can sue the client directly.",
+        "3": "The candidate believes any managing principal broker who has supervised the broker can bring the action."
       },
-      "defence": "The broker earned the fee and has moved, which points to her or the new firm; the time-of-claim rule must be known.",
-      "revision": "6cdcf66eb20a73cb6fd8217e83ce28a2d98161c09d49fa54fc664cdec1eb85d5",
+      "defence": "Three options name a managing principal broker in the same form and the fourth, the broker herself, is the natural lay choice. Picking the old firm needs the rule that standing is fixed when the claim arose, under ORS 696.710(2).",
+      "revision": "8dff9df78d0e5a22932971cdc558def83a0b8c468858e32800e2305fa1989ae4",
       "novice": "knowledge",
-      "rule": "Must know the commission action belongs to the managing principal broker of the firm where it was earned.",
+      "rule": "Must know the commission action is brought by the managing principal broker of the firm where the commission was earned, not the broker herself or the new firm; 'sue in her own name' is a natural lay guess.",
       "pick": 2,
       "why": "S"
     },
@@ -1423,16 +1423,16 @@
     },
     "REBROR-MGT-006": {
       "mistakes": {
-        "0": "The learner thinks a charge may start the day after rent is due.",
-        "1": "The learner charges on the fourth day while payment is still timely.",
-        "3": "The learner assumes a ten-day grace period."
+        "0": "The candidate believes rent is late for fee purposes the day after it is due, with no statutory waiting days.",
+        "1": "The candidate remembers the fourth day but treats it as the first day a fee may be charged, when the tenant can still pay without a fee through that day.",
+        "3": "The candidate confuses the late-fee waiting period with a longer grace or nonpayment notice period of about ten days."
       },
-      "defence": "July 4 and July 5 differ only by whether the fourth day must pass, which has to be known from the rule.",
-      "revision": "b0656d7b61310e90906d297e325300d724bd98e3519a53676db383dd483b1244",
+      "defence": "All four options are bare July dates, and the first, fourth and tenth days after or from the due date are all common grace rules. Only knowing that ORS 90.260 protects payment through the fourth day, and that the charge starts the day after, separates July 5 from July 4.",
+      "revision": "fbd0de30f3c89d3fc95c88ca43368eb79f289f1f926ec1d9305ce9804ad779c6",
       "novice": "knowledge",
-      "rule": "Must know Oregon's four-day grace period that makes July 5 the first late-charge day.",
+      "rule": "Must know Oregon allows a monthly late fee only after rent is unpaid through the fourth day of the rental period, so July 5; July 2, 4 and 11 are credible counts.",
       "pick": 2,
-      "why": "G"
+      "why": "S"
     },
     "REBROR-STAT-001": {
       "mistakes": {
@@ -1540,14 +1540,14 @@
     },
     "REBROR-STAT-009": {
       "mistakes": {
-        "0": "The learner assumes a short three-year recapture.",
-        "1": "The learner uses the limit for land inside the boundary or other farmland.",
-        "2": "The learner thinks every year of reduced tax is recaptured."
+        "0": "The candidate believes the look-back matches a short tax correction period of about three years.",
+        "1": "The candidate applies the five-year limit that covers nonexclusive farm land and land not remaining outside an urban growth boundary.",
+        "2": "The candidate believes the tax benefit is recaptured for every year the land was specially assessed, with no cap."
       },
-      "defence": "Five and 18 both have a basis, as the limit inside the boundary and the full time in the program, so the ten-year cap for land staying outside must be known.",
-      "revision": "e426b4d527c7e3da45a24f9c39343aa347bd62838db9f14707ef97ab2c4aef77",
+      "defence": "The 18 years in the stem draw a reader without the rule toward 18, and five is a real limit for other land. Ten needs both the lesser-of rule and the boundary condition in ORS 308A.703(3); the options-only reader marked its pick a guess.",
+      "revision": "d70215bbb52a92887b22e01517d0fc8d39159ec2d98f9b4a2247b3906d13c0fe",
       "novice": "knowledge",
-      "rule": "One has to know the cap on additional tax years for disqualified exclusive farm use land outside an urban growth boundary (10, not 5 or 3, nor the full 18 years held).",
+      "rule": "Must know the cap on additional tax years for disqualified exclusive farm use land outside an urban growth boundary (10); the 18 years of history lures toward 18, and 5 is also believable.",
       "pick": 3,
       "why": "G"
     },

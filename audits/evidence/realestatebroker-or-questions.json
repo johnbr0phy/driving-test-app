@@ -745,9 +745,9 @@
         }
       ],
       "review": {
-        "revision": "daa7bf59e2071c069247e8dfd391b472f8797f5aea51cd2b5a114923c6bfa0e0",
+        "revision": "518f5f2d3d607f36ec00f9d4ff0d984cc18f1caf0666dfa9b85762432767f9be",
         "reviewer": "reader-realestatebroker-or",
-        "reason": "12 U.S.C. 1709(b)(9)(A) requires at least 3.5 percent of appraised value, and 3.5% of 320,000 is 11,200. The options at 3, 5 and 10 percent miss the statutory least amount.",
+        "reason": "12 U.S.C. 1709(b)(9)(A) requires the mortgagor to have paid at least 3.5 percent of appraised value. 320,000 x 0.035 = $11,200, and price equals value so the base is not in doubt. $9,600 is 3 percent and falls below the floor; $16,000 (5 percent) and $32,000 (10 percent) exceed it and so are not the least. The Secretary's power to require more does not lower the statutory minimum the stem asks for.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1338,25 +1338,32 @@
       "author": "builder-realestatebroker-or",
       "citations": [
         {
-          "claim": "A contract to convey title more than 12 months later must be recorded by the seller within 15 days after signing.",
+          "claim": "A land sale contract that conveys title more than 12 months later, or a memorandum of it, must be recorded by the seller within 15 days after signing.",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
           "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
           "locator": "ORS 93.635(1)",
-          "quote": "shall be recorded by the conveyor not later than 15 days after the instrument is executed and the parties are bound thereby"
+          "quote": "all such instruments, or a memorandum thereof, shall be recorded by the conveyor not later than 15 days after the instrument is executed and the parties are bound thereby"
         },
         {
-          "claim": "A contract to convey title more than 12 months later must be recorded by the seller within 15 days after signing.",
+          "claim": "A land sale contract that conveys title more than 12 months later, or a memorandum of it, must be recorded by the seller within 15 days after signing.",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
           "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
           "locator": "ORS 93.635(1)",
           "quote": "All instruments contracting to convey fee title to any real property, at a time more than 12 months from the date that the instrument is executed and the parties are bound"
+        },
+        {
+          "claim": "Earnest money agreements and options are exempt.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.635(2)(a)-(b)",
+          "quote": "that subsection does not require such recordation of: (a) Earnest money or preliminary sales agreements; (b) Options"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "9f69e1fe1b2134956ec1bc54b7b35cd761cacf316766234311450fcce454f62f",
+        "revision": "69760bf46c8d5f136e7b5bf7ad8d2a393be9fdce794bc05f7e0bcb6c3dbcdbae",
         "reviewer": "reader-realestatebroker-or",
-        "reason": "ORS 93.635(1) covers contracts to convey fee title more than 12 months out and makes the conveyor record within 15 days of signing. A five-year contract qualifies. 5, 30 and 60 days are not in the section.",
+        "reason": "ORS 93.635(1) covers instruments contracting to convey fee title more than 12 months after signing and requires the conveyor to record the contract or a memorandum within 15 days after it is executed and binding. A five-year land sale contract is covered and the seller is the conveyor. Five days is not required, while 30 and 60 days are late. Subsection (2)(a)-(b) supports the stated exemptions for earnest money agreements and options. The 2025 edition reads the same.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2225,14 +2232,14 @@
       "author": "builder-realestatebroker-or",
       "citations": [
         {
-          "claim": "A recorded transfer on death deed is revoked only by another deed or a revocation instrument recorded before the owner dies.",
+          "claim": "The only instruments that can revoke a recorded transfer on death deed are another deed or a revocation instrument, recorded before the owner dies.",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
           "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
           "locator": "ORS 93.965(1)",
           "quote": "An instrument is effective to revoke a recorded transfer on death deed, or any part of it, only if the instrument:"
         },
         {
-          "claim": "A recorded transfer on death deed is revoked only by another deed or a revocation instrument recorded before the owner dies.",
+          "claim": "The only instruments that can revoke a recorded transfer on death deed are another deed or a revocation instrument, recorded before the owner dies.",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
           "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
           "locator": "ORS 93.965(1)(b)-(c)",
@@ -2248,9 +2255,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8776f644bbc660f684e415ffda4e99e7a683366683e50ab8681758e30268fcb0",
+        "revision": "ed597e906d14add7342a878d6fca9ed9870e80877fd7f1084e58648ad9cd0cc4",
         "reviewer": "reader-realestatebroker-or",
-        "reason": "ORS 93.965(1) revokes a recorded transfer on death deed only by a listed instrument recorded before death: another such deed, a revocation instrument or an inter vivos deed. A will is none of these, so Ana takes it all.",
+        "reason": "ORS 93.965(1) makes an instrument effective to revoke a recorded transfer on death deed only if it is a later transfer on death deed, an instrument of revocation or an inter vivos deed, recorded before the transferor's death. A will is none of these, so the deed stands and ORS 93.969(1)(a) passes the home to Ana at death. Kim's gift finds nothing to take, nothing in the statute splits the home, and heirs take only if the deed failed, which no stated fact suggests. The 2025 edition reads the same.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2509,9 +2516,9 @@
         }
       ],
       "review": {
-        "revision": "73c365eeed3a65a4f438ca36114183ffa1e5176c41ce54afa6b73c95ac17710c",
+        "revision": "a5806e3eb1594dbf9244f7a74e674367696ef12f93050ad38ceba7b9f6e8dfbe",
         "reviewer": "reader-realestatebroker-or",
-        "reason": "12 U.S.C. 2607(d)(2) makes violators liable for three times the charge paid for the settlement service, 3 x 900 = 2,700. Single and double fall short, and four times adds a refund the statute does not give.",
+        "reason": "12 U.S.C. 2607(a) forbids the referral fee and (d)(2) makes violators liable to the person charged for three times any charge paid for the settlement service. The base is her $900 title charge, not the size of the broker's fee, so 900 x 3 = $2,700. The single, double and quadruple amounts match no measure in subsection (d); court costs and attorney fees under (d)(5) are separate from these damages.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -3556,18 +3563,18 @@
       "author": "builder-realestatebroker-or",
       "citations": [
         {
-          "claim": "Copies signed by the seller and buyer must reach both within three banking days.",
+          "claim": "The licensee must deliver copies signed by the seller and buyer to both within three banking days after receiving the written acceptance.",
           "url": "https://secure.sos.state.or.us/oard/viewCompDocument.action?compDocRsn=1658",
           "edition": "Oregon Administrative Rules, 2026 Compilation, chapter 863, rules effective as of January 5, 2026; passage unchanged in the online rules as read 2026-12-22",
           "locator": "OAR 863-015-0135(4)",
-          "quote": "the licensee must deliver within three banking days true, legible copies of the offer or counter-offer, signed by the seller and buyer, to both the buyer and seller"
+          "quote": "When a licensee receives a written acceptance of an offer or counter-offer to purchase real property, the licensee must deliver within three banking days true, legible copies of the offer or counter-offer, signed by the seller and buyer, to both the buyer and seller"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "c06372b7dc5ec85a4016dc656f66aa791ef6e07f3cbed90bfeffcc09fa554926",
+        "revision": "6f81fefe11ad02fa0abeaa9ea38f609d58e5b13ffb32b7d85d71f60c3e27c8be",
         "reviewer": "reader-realestatebroker-or",
-        "reason": "OAR 863-015-0135(4) requires signed copies to both buyer and seller within three banking days of a written acceptance. Seven days is the document review limit, and 1 and 5 are not in this rule.",
+        "reason": "OAR 863-015-0135(4) gives a licensee who receives a written acceptance three banking days to deliver copies signed by seller and buyer to both of them. Section (2)'s prompt delivery covers unaccepted offers, so it sets no competing period. One day is not required, and five or seven would breach the rule. The explanation restates section (4) and adds nothing.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3607,9 +3614,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0bb3dca3d9df6b24c7cb98006f687b541fcd22ef503c16b05f53fe7415136ef7",
+        "revision": "e19fcf5943c74a9d27371607d0f63fa4ae1b9c46890744c0aa0ec4b884c65d34",
         "reviewer": "reader-realestatebroker-or",
-        "reason": "ORS 696.710(2) lets only the managing principal broker with whom the licensee was associated when the claim arose sue the client. She earned it at the old firm, so the new firm, the broker herself and either firm are excluded.",
+        "reason": "ORS 696.710(2), as amended by 2025 c.389 effective January 1, 2026, allows a suit for compensation from a client only by the managing principal broker the licensee was associated with when the cause of action arose. The seller refused payment when due before the move, so the claim arose at the old firm. That excludes the broker personally, the new firm's managing principal broker and the either-firm option. The three quoted fragments are one sentence split by the bill's struck text, and the codified 2025 text matches.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3989,6 +3996,13 @@
           "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2026-12-22",
           "locator": "ORS 90.260(1)(a)",
           "quote": "The rent payment is not received by the fourth day of the weekly or monthly rental period for which rent is payable"
+        },
+        {
+          "claim": "A written rental agreement must also provide for the late charge.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 90.260(1)(b)",
+          "quote": "There exists a written rental agreement that specifies: (A) The tenant’s obligation to pay a late charge on delinquent rent payments"
         }
       ],
       "calculations": [
@@ -4000,9 +4014,9 @@
         }
       ],
       "review": {
-        "revision": "3bb582f850339537336292e13fea2de7a6bb2f72f4e6fadfd560d50cc12ddda9",
+        "revision": "70c270ad01cef7b40977a68a9c5d5dda41c68638e49ec0e4b86247b4daf6ed80",
         "reviewer": "reader-realestatebroker-or",
-        "reason": "ORS 90.260(1)(a) allows a late charge only if rent is not received by the fourth day of the rental period. From July 1 the fourth day is July 4, so July 5 is the first day. July 2 and 4 are too early and July 11 is not the first.",
+        "reason": "ORS 90.260(1)(a) bars a late charge unless rent is not received by the fourth day of the monthly rental period, and (2)(b)-(c) start per-day and five-day charges on the fifth day. With July rent due July 1 the fourth day is July 4 and the first chargeable day is July 5 (4+1). July 2 and July 4 fall inside the protected days; July 11 is legal but not the earliest day the lease chose. The written-lease condition in the explanation is (1)(b). The 2025 edition reads the same.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -4334,13 +4348,20 @@
           "edition": "Oregon Laws 2025, chapter 533, effective September 26, 2025; the amended ORS 308A.703 as in the 2025 edition, read 2026-12-22",
           "locator": "ORS 308A.703(3)(e)",
           "quote": "Notwithstanding paragraphs (a) and (d) of this subsection, 10 years in the case of exclusive farm use zone farmland and nonexclusive farm use zone farmland disqualified under section 2 of this 2025 Act"
+        },
+        {
+          "claim": "The additional tax covers up to 10 years: with 18 straight years of assessment, the lesser figure is 10.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0533.pdf",
+          "edition": "Oregon Laws 2025, chapter 533, effective September 26, 2025; the amended ORS 308A.703 as in the 2025 edition, read 2026-12-22",
+          "locator": "ORS 308A.703(3)",
+          "quote": "The number of years for which additional taxes shall be calculated shall equal the lesser of the number of consecutive years the land had qualified for the special assessment program for which disqualification has occurred"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "fe16055c5b72bee4c6f6d770ef4c9968df2e261d0c3d56b9e18fb4ca8f5f8c44",
+        "revision": "09547058cc9087de4cc62ed7066f0341fcb9de372c2fdb4a17a4df96d32ba5ce",
         "reviewer": "reader-realestatebroker-or",
-        "reason": "ORS 308A.703(3)(a) sets ten years for exclusive farm use land that stays outside a growth boundary, taking the lesser of that and the years qualified. 18 is more than 10, so 10. Five is for land not in (a), and 3 is not listed.",
+        "reason": "ORS 308A.703(3) uses the lesser of consecutive years of qualification or, for exclusive farm use land remaining outside an urban growth boundary, ten years under (3)(a). Eighteen years exceeds the cap, so ten apply; this is a comparison, not a computation. Five is the (3)(d)(D) limit for such land not outside the boundary, eighteen ignores the cap, and three appears nowhere. 'Generally' in the explanation properly allows for the ten-year marijuana disqualification in (3)(e). No remediation plan is stated, so subsection (4) adds nothing.",
         "math": "none",
         "official": true,
         "question": true,

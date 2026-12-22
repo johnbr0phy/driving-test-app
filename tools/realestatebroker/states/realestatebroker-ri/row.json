@@ -1,0 +1,73 @@
+{
+  "code": "RI",
+  "name": "Rhode Island",
+  "examLabel": "Rhode Island Broker",
+  "fullName": "Rhode Island real estate broker exam",
+  "total": 140,
+  "general": 80,
+  "passPct": 70,
+  "blueprint": {
+    "rebProperty": 10,
+    "rebTitle": 8,
+    "rebValue": 10,
+    "rebAgency": 15,
+    "rebPractice": 12,
+    "rebEnvironment": 9,
+    "rebFinance": 8,
+    "rebMath": 8,
+    "rebRIDuties": 2,
+    "rebRILicense": 6,
+    "rebRIActivities": 22,
+    "rebRITopics": 18,
+    "rebRIBroker": 12
+  },
+  "vendor": "Pearson VUE",
+  "sourceLine": "Source-checked practice on the Pearson VUE broker outlines (national Apr 2025, Rhode Island Aug 2025) and current Rhode Island law. Not affiliated with the Rhode Island Department of Business Regulation or Pearson VUE; confirm rules in official Department materials.",
+  "passLine": "The real exam needs a scaled 70 on each part. If you fail one part, you can retake it alone within one year.",
+  "trainingCovers": "Rhode Island law and national broker topics",
+  "setNames": {
+    "1": "Rhode Island License Law & Brokerage",
+    "2": "Property, Title, Value & Math",
+    "3": "Rhode Island Special Topics & Agency",
+    "4": "Practice, Disclosures & Finance"
+  },
+  "setCategories": {
+    "1": [
+      "rebRIDuties",
+      "rebRILicense",
+      "rebRIActivities",
+      "rebRIBroker"
+    ],
+    "2": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebMath"
+    ],
+    "3": [
+      "rebRITopics",
+      "rebAgency"
+    ],
+    "4": [
+      "rebPractice",
+      "rebEnvironment",
+      "rebFinance"
+    ]
+  },
+  "note": "80 national and 60 state items, the counts in the Pearson VUE outlines (#094001, Oct 2025, also in handbook #094000, Jan 2026). The handbook's exam table prints 50 state questions for brokers; the outline's 60 is used because its topic counts add up to 60. The pass mark is a scaled 70, so passPct 70 is a practice line. 17 adapted national items and 123 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. R.I. Gen. Laws 5-20.5-1 and 5-20.5-2 change on Jan 1, 2027; no item rests on them.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebRIDuties": "Rhode Island: Department & Commission",
+    "rebRILicense": "Rhode Island: Licensing Requirements",
+    "rebRIActivities": "Rhode Island: Licensee Activities",
+    "rebRITopics": "Rhode Island: Additional Topics",
+    "rebRIBroker": "Rhode Island: Broker Duties"
+  }
+}

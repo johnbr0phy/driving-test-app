@@ -92,9 +92,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "201adeeab3671849325331f7b0d660cd5470805041e80f55ec1bd3bb0098a0a9",
+        "revision": "e90e52abf917488f12c7a9e5a708b2206d812af25ae57911bd29cd3104e8265d",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "R.C. 2305.04 allows 21 years from accrual for title or possession of land. The stem says the owner is an adult, which shuts off the ten-year disability extension apart from unsoundness of mind, noted in the explanation. No reading of the section yields 10, 15 or 20 years.",
+        "reason": "ORC 2305.04 gives twenty-one years from accrual to sue to recover title or possession, and it is the current text. Seven, eighteen and thirty years do not appear. 'Adult' removes the minority extension, and the stem gives no sign of unsoundness of mind. The explanation says such owners may get more time, which matches the section's ten years after the disability ends.",
         "math": "none",
         "official": true,
         "question": true,
@@ -179,13 +179,20 @@
           "edition": "Shah v. Smith, 2009-Ohio-743 (Ohio Court of Appeals, First District)",
           "locator": "Paragraph 11",
           "quote": "an easement is extinguished by merger when the dominant and servient tenements come into the ownership of the same party"
+        },
+        {
+          "claim": "An owner has no reason to hold an easement against himself.",
+          "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/1/2009/2009-Ohio-743.pdf",
+          "edition": "Shah v. Smith, 2009-Ohio-743 (Ohio Court of Appeals, First District)",
+          "locator": "Paragraph 12",
+          "quote": "there is no reason for an owner to hold an easement against himself"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d0956d6ce11f8986f087966eb17fb6878650acc5fb4cffa640b7214367732338",
+        "revision": "af8b94a38a81af48bd36c72e71b0a67a61d2534746bae68296aa2f17cc87ec90",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "Shah v. Smith at paragraph 11 says an easement is extinguished when the dominant and servient land come to one owner. A is dominant and B servient, and A's owner takes B, so nothing survives as appurtenant, in gross or as a license.",
+        "reason": "Shah v. Smith, paragraph 11, holds that an easement is extinguished by merger when both tenements come into the same ownership, and paragraph 12 confirms it ended at the time the Shahs owned both lots. So it neither continues (B) nor waits for a release (C). The case treats a later easement as one the parties newly create, not a paused one reviving (A). The last explanation sentence tracks paragraph 12.",
         "math": "none",
         "official": true,
         "question": true,
@@ -521,9 +528,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f81997ecd4676953fbd013acd67027cf96985fac6de5fbf35f744a1e47eb8bcf",
+        "revision": "e53fce544740d7a1b437dfd98bdb6b6525200b88ddd2851ffe0dcd47f4ce8f2a",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "R.C. 2329.33 lets the debtor redeem at any time before confirmation by deposit of the judgment, costs and interest. The bidding choice stops too soon, and the six-month and one-year periods run past confirmation. The abandoned-property exception it names is not raised by an occupied homeowner stem.",
+        "reason": "ORC 2329.33 lets the debtor redeem at any time before confirmation of the sale. I followed its opening exception to ORC 2308.03(C): for vacant and abandoned homes redemption also expires on confirmation, so the key holds there too. Sale start is too early; six months after sale and deed recording are not in the statute. The deposit of judgment, costs and interest is stated in the section.",
         "math": "none",
         "official": true,
         "question": true,
@@ -552,13 +559,27 @@
           "edition": "Ohio Revised Code 5302.17, effective January 30, 2014",
           "locator": "Last paragraph",
           "quote": "transfer as provided in section 2113.61 of the Revised Code, or an affidavit accompanied by a certified copy of a death certificate"
+        },
+        {
+          "claim": "The affidavit names the survivor.",
+          "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/53/5302/5302.17/1-30-2014/5302.17-1-30-2014.pdf",
+          "edition": "Ohio Revised Code 5302.17, effective January 30, 2014",
+          "locator": "Last paragraph",
+          "quote": "The affidavit shall recite the names of the other survivorship tenant or tenants"
+        },
+        {
+          "claim": "The affidavit describes the property.",
+          "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/53/5302/5302.17/1-30-2014/5302.17-1-30-2014.pdf",
+          "edition": "Ohio Revised Code 5302.17, effective January 30, 2014",
+          "locator": "Last paragraph",
+          "quote": "date of death of the decedent, and a description of the real property"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "fb8cf2871de5b87dac1b7f1f143bd6952713b09acb555174ec5aabb815c2d6d7",
+        "revision": "a9f577dbee7a4949befd54dcfbcece0af441498e1caa03d1c9568e3324b58053",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "The last part of R.C. 5302.17 allows recording by certificate of transfer or by affidavit with a certified death certificate. The key is one of these. No deed from the survivor, heirs or executor is called for because the interest already vested in the survivor.",
+        "reason": "The recording paragraph of ORC 5302.17 allows a certificate of transfer, or an affidavit with a certified death certificate, and requires the affidavit to name the survivor and describe the property. The stem's death certificate points to the affidavit route. A new deed, an heirs' quitclaim and a probated will are not listed, and title already vests in the survivor. Registered land has its own procedure, but the stem does not suggest it and asks only what she may file.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1076,18 +1097,18 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
-          "claim": "After five years or 20 percent, only foreclosure and judicial sale is allowed.",
+          "claim": "On a land installment contract, after five years or 20 percent, only foreclosure and judicial sale is allowed.",
           "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/53/5313/5313.07/11-25-1969/5313.07-11-25-1969.pdf",
           "edition": "Ohio Revised Code 5313.07, effective November 25, 1969",
           "locator": "First sentence",
-          "quote": "for a period of five years or more from the date of the first payment or has paid toward the purchase price a total sum equal to or in excess of twenty per cent thereof, the vendor may recover possession of his property only by use of a proceeding for foreclosure and judicial sale"
+          "quote": "If the vendee of a land installment contract has paid in accordance with the terms of the contract for a period of five years or more from the date of the first payment or has paid toward the purchase price a total sum equal to or in excess of twenty per cent thereof, the vendor may recover possession of his property only by use of a proceeding for foreclosure and judicial sale"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "49424d4c06191fbb688a0047b94a7637b685ab7c405a0dc4704795e54007e160",
+        "revision": "e3b826862db46e54a4c0675496e4afe407ee90a508e53c1153a3c23fce69c970",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "R.C. 5313.07 allows recovery only by foreclosure and judicial sale once the buyer has paid five years or 20 percent. 22 percent passes the mark, which rules out forfeiture and eviction alone, and a deed the seller records himself is not a listed route.",
+        "reason": "Read ORC 5313.07, 1969 text, still current. Payment of twenty per cent or more of the price, or five years of payments, means the vendor may recover possession only by foreclosure and judicial sale. The stated 22% is plainly over that line, so no calculation is needed. The forfeiture notice of 5313.06 and eviction serve contracts below both thresholds. The section leaves room for both parties to cancel under 5301.331, but a seller recording a deed back alone after default is not that agreement. The explanation gives both triggers and the single remedy as the section does.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1252,32 +1273,39 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
-          "claim": "An inquiry does not end the offer.",
+          "claim": "A counteroffer rejects the original offer.",
           "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s12-02-the-offer.html",
           "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
           "locator": "Section 9.2, The Offer",
-          "quote": "is not a counteroffer and would not terminate the offer"
+          "quote": "a response that varies the terms of an offer, is a rejection"
         },
         {
-          "claim": "The inquiry is about different terms.",
+          "claim": "Once the counteroffer is declined, the party who made it cannot bind the other by agreeing to the original price, even though the stated period of the offer has not run out.",
           "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s12-02-the-offer.html",
           "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
           "locator": "Section 9.2, The Offer",
-          "quote": "an inquiry by Smith as to whether Jones would consider taking less"
+          "quote": "Jones offers Smith a small parcel of land for $10,000 and says the offer will remain open for one month. Smith responds ten days later, saying he will pay $5,000. Jones’s original offer has thereby been rejected. If Jones now declines Smith’s counteroffer, may Smith bind Jones to his original offer by agreeing to pay the full $10,000? He may not, because once an original offer is rejected, all the terms lapse."
         },
         {
-          "claim": "A rejection ends the offer.",
+          "claim": "No withdrawal by the person who made the offer is needed, because the rejected offer cannot be revived.",
           "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s12-02-the-offer.html",
           "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
           "locator": "Section 9.2, The Offer",
-          "quote": "once an original offer is rejected, all the terms lapse"
+          "quote": "A subsequent change of mind by the offeree cannot revive the offer."
+        },
+        {
+          "claim": "A late acceptance after a rejection is only a new offer, which the other party may accept or refuse.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s12-02-the-offer.html",
+          "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
+          "locator": "Section 9.2, The Offer",
+          "quote": "Having rejected the original offer, Donna, by her second call, is not accepting but making an offer to buy."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "6fb6b188f8aa66bdad6756fae5448a511fc3d6f86fad51ccb9fd32c66678fde7",
+        "revision": "31e8d35c814706526d915568502876c4d22bdbb8fea6718762a54938a093b57e",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "Section 9.2 of the textbook says an inquiry about different terms is not a counteroffer and does not end the offer. The seller only asks a question, so there is no rejection and no assent, and nothing in the rule suspends an offer.",
+        "reason": "Read Section 9.2 of the textbook. Its Jones and Smith example matches these facts: a counteroffer rejects the original offer, and after it is declined the party who made it cannot bind the other by agreeing to the original price, although the stated month is still running. That defeats both the plain bound option and the deadline option. No withdrawal was needed, since a rejected offer cannot be revived by a change of mind. The Donna example treats the late yes as a new offer, so the buyer may accept or refuse. The prices are only labels and need no arithmetic. Each explanation sentence has its passage.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1554,25 +1582,25 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
-          "claim": "Each party must have agreed.",
+          "claim": "Agreeing to one electronic transaction leaves a party free to refuse electronic means for others, with no notice or consent condition.",
           "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/13/1306/1306.04/9-14-2000/1306.04-9-14-2000.pdf",
           "edition": "Ohio Revised Code 1306.04, effective September 14, 2000",
-          "locator": "Division (B)",
-          "quote": "apply only to transactions between parties each of which has agreed to conduct transactions by electronic means"
+          "locator": "Division (C)",
+          "quote": "A party that agrees to conduct a transaction by electronic means may refuse to conduct other transactions by electronic means."
         },
         {
-          "claim": "Agreement may be shown by conduct.",
+          "claim": "An advance promise to use electronic means for later transactions cannot give up that right.",
           "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/13/1306/1306.04/9-14-2000/1306.04-9-14-2000.pdf",
           "edition": "Ohio Revised Code 1306.04, effective September 14, 2000",
-          "locator": "Division (B)",
-          "quote": "Whether the parties agree to conduct a transaction by electronic means is determined from the context and surrounding circumstances, including the parties' conduct."
+          "locator": "Division (C)",
+          "quote": "The right granted by this division may not be waived by agreement."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d5c120c9675284e776a5bc62a2c297e484f9e246c410ee125073a4e312be4d2e",
+        "revision": "8a21b1dd22b0853b7810a908a95ad5a0d8e4559384e8e70a203da68808b6ccf8",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "R.C. 1306.04(B) judges agreement to deal electronically from context and surrounding circumstances, including conduct. That defeats the two only-by choices, and a broker's policy is not the conduct of the parties themselves.",
+        "reason": "ORC 1306.04(C), current since 2000, lets a party who agreed to one electronic transaction refuse others and says that right may not be waived by agreement. Her written promise is exactly such a waiver, so A fails. The division sets no notice condition (B) and no consent by the other side (D). Both explanation sentences restate division (C).",
         "math": "none",
         "official": true,
         "question": true,
@@ -1674,7 +1702,7 @@
           "quote": "revocation is effective only when the offeree actually receives it"
         },
         {
-          "claim": "Only an offer held open for payment cannot be revoked.",
+          "claim": "An offer held open for payment cannot be revoked.",
           "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s12-02-the-offer.html",
           "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
           "locator": "Section 9.2, The Offer",
@@ -1683,9 +1711,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0323031049b59820386f9f21ea0abc35e023e881f3c43ed38545cdbed83b1269",
+        "revision": "e12591551140089a5abbbbb5f04d7fee11be4a8ae541f012174d68a5d4f89373",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "Section 9.2 of the textbook lets an unpaid offer be revoked before acceptance despite its stated period, effective on receipt. So telling Ann works. A second acceptance alone does not notify her, her consent is not needed, and waiting is required only for a paid option.",
+        "reason": "Read Section 9.2 of the textbook, which states the common law that governs a land sale. An offeror may revoke before acceptance even if the offer says it stays open for a set period, and revocation works only when the offeree actually receives it, so telling Ann before she accepts ends it. The counteroffer is unpaid, so it is no option contract and need not wait until Friday, and her consent is not required. Accepting another offer does not end it at once: the text's indirect revocation example still depends on the offeree learning of the sale. The explanation's points on payment, the stated period and receipt are all in the quoted text.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1985,18 +2013,18 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
-          "claim": "Procuring cause starts an unbroken series of events.",
+          "claim": "The procuring cause is the one that starts a series of events leading, without a break, to a buyer on the owner's terms. In the stem those are Ann's talks. Writing the offer afterwards, holding a listing or listing first is not that cause.",
           "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/12/2010/2010-Ohio-3259.pdf",
           "edition": "Bergman Group v. OSI Dev., Ltd., 2010-Ohio-3259 (Ohio Court of Appeals, Twelfth District), quoting Bauman v. Worley (1957), 166 Ohio St. 471",
           "locator": "Paragraph 46",
-          "quote": "refers to a cause directly originating a series of events which[,] without break in their continuity[,] directly result in the accomplishment of the prime objective of the employment of the broker"
+          "quote": "refers to a cause directly originating a series of events which[,] without break in their continuity[,] directly result in the accomplishment of the prime objective of the employment of the broker, namely, the producing of a purchaser ready, willing and able to buy real estate on the owner's terms"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "f4a0b093d606dff7d6e545f2c2a968d5533db60c2dacbda850b047b015d9c152",
+        "revision": "7db73807d3b5c886f09763f6b7898a15911ad5c86c23568ea7c178295e44931a",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "Bergman paragraph 46 quotes the Ohio Supreme Court: procuring cause originates a series of events that, unbroken, directly brings the result. An earlier showing, drafting the offer or an older listing may each occur without starting that chain.",
+        "reason": "Paragraph 46 of Bergman, quoting the Ohio Supreme Court in Bauman v. Worley, makes the procuring cause the one who starts an unbroken series of events producing a ready buyer on the owner's terms, and paragraph 45 ties a commission to it. The stem gives Ann every element. Paragraph 60 denied a broker only after a long break and no part in the sale, which the stem rules out by 'unbroken'. Writing the offer, holding a listing or signing first is not in the test.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2127,6 +2155,13 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
+          "claim": "A buyer who receives the form after entering the contract may rescind it.",
+          "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/53/5302/5302.30/5-6-2005/5302.30-5-6-2005.pdf",
+          "edition": "Ohio Revised Code 5302.30, effective May 6, 2005",
+          "locator": "Division (K)(2)",
+          "quote": "receives a property disclosure form or an amendment of that form as described in division (G) of this section after the transferee has entered into a transfer agreement with respect to the property, the transferee, after receipt of the form or amendment, may rescind the transfer agreement"
+        },
+        {
           "claim": "The period is three business days after receipt.",
           "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/53/5302/5302.30/5-6-2005/5302.30-5-6-2005.pdf",
           "edition": "Ohio Revised Code 5302.30, effective May 6, 2005",
@@ -2141,12 +2176,25 @@
           "quote": "by the earlier of the date that is thirty days after the date upon which the transferor accepted the transferee's transfer offer or the date of the closing"
         }
       ],
-      "calculations": [],
+      "calculations": [
+        {
+          "expression": "4+3",
+          "result": "7",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "1+30",
+          "result": "31",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
       "review": {
-        "revision": "6cd2da22ef139a244604d1e6c508ade6e9b96c781a394da0e555dd523a95e86e",
+        "revision": "58980429bea1a9f10b626095e9ccf538ef3ea6c02b718fb3b1bf4df9ffdf82c7",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "R.C. 5302.30(K)(3)(a) gives three business days following receipt. May 4, 2026 is a Monday, so the days are Tuesday to Thursday, May 7. May 6 counts the receipt day and May 14 and June 3 use other periods. The outer limits in (K)(3)(b) are stated in the explanation and nothing in the stem triggers them.",
-        "math": "none",
+        "reason": "Read ORC 5302.30(K), still the May 6, 2005 text on the live page. The offer was accepted May 1 and the form came May 4, so (K)(2) applies, and (K)(3)(a) gives three business days following the date of receipt. Counting from the next day gives Tuesday 5, Wednesday 6, Thursday 7 May, with no weekend or holiday between; May 4, 2026 is a Monday. May 6 counts the day of receipt, May 14 has no basis, and June 3 is 30 days from receipt, while (K)(3)(b) runs 30 days from acceptance and only as an outer limit. May 1 plus 30 days is May 31, and closing is in June, so neither cap cuts the period short, as the explanation says.",
+        "math": "checked",
         "official": true,
         "question": true,
         "answer": true,
@@ -2225,6 +2273,20 @@
           "quote": "Usually the best thing is to leave asbestos-containing material alone if it is in good condition."
         },
         {
+          "claim": "Good-condition material should be checked by eye over time.",
+          "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+          "edition": "EPA web page, read 2026-12-22",
+          "locator": "What to Do If You Have Asbestos in Your Home",
+          "quote": "Keep an eye on asbestos-containing materials and visually check them over time for signs of wear or damage."
+        },
+        {
+          "claim": "Undamaged, undisturbed material does not call for testing.",
+          "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+          "edition": "EPA web page, read 2026-12-22",
+          "locator": "How to Identify Materials That May Contain Asbestos",
+          "quote": "Material that is in good condition and will not be disturbed (by remodeling, for example) should be left alone."
+        },
+        {
           "claim": "Disturbance can release fibers.",
           "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
           "edition": "EPA web page, read 2026-12-22",
@@ -2234,9 +2296,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ddff4beecef0150277011ba5950b08087622c020d0c5e24fefd6e1da67940f09",
+        "revision": "80c06f647e48ab1520e00f8b1824c210b1b0aa789024769a7debb1fe2699ed8d",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "The EPA page says it is usually best to leave asbestos material alone if it is in good condition and that disturbance or damage can release fibers. The stem's pipe insulation is intact and undisturbed, so removal, sealing and replacement are not the usual advice.",
+        "reason": "The live EPA page says it is usually best to leave asbestos material in good condition alone and to check it over time for wear or damage. It ties sealing, wrapping and removal to material more than slightly damaged or about to be disturbed, and mentions air monitoring only after abatement work, so A, B and C fail for undamaged insulation. The fiber release sentence is also on the page.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2549,11 +2611,11 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
-          "claim": "The hours follow the called person's local time.",
+          "claim": "Under the federal telemarketing rule, without prior consent, calls to a home may start at 8 a.m. in the called person's local time.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-4.pdf",
           "edition": "16 CFR 310.4, January 1, 2026 edition",
           "locator": "16 CFR 310.4(c)",
-          "quote": "outbound telephone calls to a person’s residence at any time other than between 8:00 a.m. and 9:00 p.m. local time at the called person’s location."
+          "quote": "Without the prior consent of a person, it is an abusive telemarketing act or practice and a violation of this part for a telemarketer to engage in outbound telephone calls to a person’s residence at any time other than between 8:00 a.m. and 9:00 p.m. local time at the called person’s location."
         }
       ],
       "calculations": [
@@ -2571,9 +2633,9 @@
         }
       ],
       "review": {
-        "revision": "a5ce3534dcfcdcb41c9da98f4253681361d6b7b13b8241946f4bd675c9d64d72",
+        "revision": "7e49f74e630c0f3da763ebc8933c31fe6c8ba977b24db35a92b48f7640160027",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "16 CFR 310.4(c) allows calls to a residence from 8 a.m. to 9 p.m. at the called person's location. Two zones west is two hours earlier, so 8 a.m. there is 10 a.m. at the brokerage. 8 and 9 a.m. are too early and 11 a.m. is not the earliest.",
+        "reason": "Read 16 CFR 310.4(c) in the 2026 edition. Without prior consent a residence may be called only from 8:00 a.m. to 9:00 p.m. local time at the called person's location, so the home's clock governs. A place two zones west runs two hours behind, so 8 a.m. there is 8 + 2 = 10 a.m. at the brokerage. At 8 or 9 a.m. office time it is only 6 or 7 a.m. at the home, and 11 a.m. is lawful but not the earliest time asked for. The stem says cold-call and names the federal rule, so consent and state limits do not disturb it. The explanation repeats the rule and the same conversion.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -2702,18 +2764,25 @@
           "quote": "when the data elements are not encrypted, redacted, or altered by any method"
         },
         {
-          "claim": "Social Security numbers are covered data.",
+          "claim": "A name linked to a Social Security number is covered data.",
           "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/13/1349/1349.19/3-30-2007/1349.19-3-30-2007.pdf",
           "edition": "Ohio Revised Code 1349.19, effective March 30, 2007",
           "locator": "Division (A)(7)(a)",
-          "quote": "in such a manner that the data elements are unreadable: (i) Social security number;"
+          "quote": "\"Personal information\" means an individual's name, consisting of the individual's first name or first initial and last name, in combination with and linked to any one or more of the following data elements, when the data elements are not encrypted, redacted, or altered by any method or technology in such a manner that the data elements are unreadable: (i) Social security number;"
+        },
+        {
+          "claim": "Notice is owed to Ohio residents when the breach creates a material risk of identity theft.",
+          "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/13/1349/1349.19/3-30-2007/1349.19-3-30-2007.pdf",
+          "edition": "Ohio Revised Code 1349.19, effective March 30, 2007",
+          "locator": "Division (B)(1)",
+          "quote": "to any resident of this state whose personal information was, or reasonably is believed to have been, accessed and acquired by an unauthorized person if the access and acquisition by the unauthorized person causes or reasonably is believed will cause a material risk of identity theft or other fraud to the resident"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "04e3fffa19939524da4066fb2593c336d8c15cb2c52e15ec8db73a07cba90bd6",
+        "revision": "61f10b0cd5546c2dfe36253c111f6a27ca432896bb57a8c1407439d6d5999560",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "R.C. 1349.19(B)(2) sets the most expedient time possible but not later than 45 days after discovery, and (A)(7) covers unencrypted Social Security numbers. Ten days is not the outside limit, and 90 days and six months exceed it.",
+        "reason": "Read ORC 1349.19, March 30, 2007 text, still current on the live page. Names linked to unencrypted Social Security numbers are personal information under (A)(7)(a)(i), and the likely identity theft in the stem meets the material risk test in (B)(1). Division (B)(2) sets the most expedient time possible but not later than forty-five days after discovery. Ten days is not a statutory limit, and 90 days or six months would be late. The law enforcement delay in (D) is not raised by the stem and is stated in the explanation, whose other clauses match (B)(1) and (B)(2).",
         "math": "none",
         "official": true,
         "question": true,
@@ -2746,9 +2815,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ec8ccc33dcf34f4cacf273afa23e95026b6602a79d171a2c3b4a2c3581132ff7",
+        "revision": "adfa5f93d6c885d05f007eee9015757c8f709929d81bbf5eb11463d2b71d388a",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "R.C. 1349.21(A)(2) allows disbursement against physically received, undeposited funds up to an aggregate of ten thousand dollars if deposit is intended by the next banking day, and (B)(2) includes personal checks. $1,000 and $5,000 understate the ceiling and $25,000 exceeds it.",
+        "reason": "Read ORC 1349.21, September 29, 2017 text, which the live page still shows as the latest. Undeposited checks cannot meet (A)(1), and personal checks are not the special or trust account funds of (A)(3), so only (A)(2) allows the payment: an aggregate not exceeding ten thousand dollars, physically received before disbursement and intended for deposit by the next banking day. (B)(2) names personal checks and repeats the ten thousand dollar aggregate. No $1,000 figure occurs anywhere in the section, so the blind reader's recalled $1,000 is not the current law; $5,000 understates the maximum and $25,000 exceeds it. Each explanation clause is in (A)(2).",
         "math": "none",
         "official": true,
         "question": true,
@@ -3179,11 +3248,11 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
-          "claim": "Collecting rents and deposits is allowed.",
+          "claim": "Interpreting a lease is barred.",
           "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/1301/5/5/1301$5-5-07_20190210.pdf",
           "edition": "Ohio Administrative Code 1301:5-5-07, effective February 10, 2019",
-          "locator": "Paragraph (A)(3)",
-          "quote": "Collects or accepts rents and/or security deposits which are made payable to the owner or real estate brokerage;"
+          "locator": "Paragraph (B)(5)",
+          "quote": "Interpret or provide their opinion concerning the terms or conditions of a lease agreement;"
         },
         {
           "claim": "The exemption covers supervised hourly or salaried workers.",
@@ -3193,25 +3262,32 @@
           "quote": "who works under the supervision of a principal broker or management level licensee and whose compensation for service is primarily on a salaried or hourly basis"
         },
         {
-          "claim": "Approving applications and arranging terms are barred.",
+          "claim": "Collecting deposits payable to the owner is allowed.",
           "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/1301/5/5/1301$5-5-07_20190210.pdf",
           "edition": "Ohio Administrative Code 1301:5-5-07, effective February 10, 2019",
-          "locator": "Paragraph (B)(3)",
-          "quote": "Approve applications or lease agreements, or settle or arrange the terms and conditions of a lease on behalf of the owner or brokerage;"
+          "locator": "Paragraph (A)(3)",
+          "quote": "Collects or accepts rents and/or security deposits which are made payable to the owner or real estate brokerage;"
         },
         {
-          "claim": "Interpreting a lease is barred.",
+          "claim": "Showing rental units is allowed.",
           "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/1301/5/5/1301$5-5-07_20190210.pdf",
           "edition": "Ohio Administrative Code 1301:5-5-07, effective February 10, 2019",
-          "locator": "Paragraph (B)(5)",
-          "quote": "Interpret or provide their opinion concerning the terms or conditions of a lease agreement;"
+          "locator": "Paragraph (A)(4)",
+          "quote": "Exhibits or shows residential rental units to prospective tenants;"
+        },
+        {
+          "claim": "Receiving leases to pass on for approval is allowed.",
+          "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/1301/5/5/1301$5-5-07_20190210.pdf",
+          "edition": "Ohio Administrative Code 1301:5-5-07, effective February 10, 2019",
+          "locator": "Paragraph (A)(7)",
+          "quote": "Receives applications and leases for submission to the owner or brokerage for approval."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "a4233d498294001f2d5224f2b6c97a758afc559c734f370993a0b6c3d144fb69",
+        "revision": "4b6cd994e6b33b457f02dd526034a3f6ad30f4a378962699831b4fd577d9526b",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "OAC 1301:5-5-07(A)(3) lets a supervised hourly worker collect deposits payable to the owner or brokerage. Paragraph (B)(3) bars approving applications and settling lease terms, and (B)(5) bars opinions on lease terms, which removes the other three.",
+        "reason": "OAC 1301:5-5-07(B)(5) bars the exempt assistant from interpreting or giving an opinion on lease terms, which is what explaining a clause is. Paragraphs (A)(3), (A)(4) and (A)(7) expressly permit the other three tasks as worded, including deposits payable to the owner and leases received for approval. Hourly pay and broker supervision match paragraph (A).",
         "math": "none",
         "official": true,
         "question": true,
@@ -3431,18 +3507,18 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
-          "claim": "Written notice is due in three business days, with proof and a copy to the division.",
+          "claim": "Unless the superintendent asked for the license, written notice is due in three business days, with proof and a copy to the division.",
           "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/1301/5/1/1301$5-1-06_20250328.pdf",
           "edition": "Ohio Administrative Code 1301:5-1-06, effective March 28, 2025",
           "locator": "Paragraph (A)",
-          "quote": "shall give the licensee notice in writing by hand delivery, mail, facsimile or email within three business days of returning the licensee's license to the division. The principal broker must maintain proof of delivery of the notice to the affiliated licensee and the principal broker shall copy the division on the notice given to the licensee."
+          "quote": "Any principal broker who, for any reason, other than the request of the superintendent, returns the license of a a licensee affiliated with the brokerage shall give the licensee notice in writing by hand delivery, mail, facsimile or email within three business days of returning the licensee's license to the division. The principal broker must maintain proof of delivery of the notice to the affiliated licensee and the principal broker shall copy the division on the notice given to the licensee."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "96ab80800efb3d3496738d4b0f0f73afa9dc6ed03958e3fd72caa2997f5ee376",
+        "revision": "ccb7e08165596ebc8df153da919307b80d40379b36285ce4b1e65b815425193c",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "OAC 1301:5-1-06(A) requires written notice within three business days of returning the license, with proof of delivery and a copy to the division. Ten business days, 15 and 30 days are not the period in the rule.",
+        "reason": "Read OAC 1301:5-1-06, effective March 28, 2025 and still the live version. Paragraph (A) requires written notice to the licensee within three business days of returning the license to the division, whenever the return was not at the superintendent's request. Here the broker chose to let her go, so that exception is out. Ten business days, 15 days and 30 days all overrun the period and appear nowhere in the rule; the separate three-day duty in (B) concerns returning a license on request. Proof of delivery and the copy to the division are in the same paragraph. The blind reader's low confidence reflects memory, not any gap in the rule.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3760,7 +3836,7 @@
           "quote": "any parcel of real estate in this state other than real estate containing one to four residential units"
         },
         {
-          "claim": "Condominiums sold unit by unit are left out.",
+          "claim": "Residential condominiums sold unit by unit are left out.",
           "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/13/1311/1311.85/3-27-2013/1311.85-3-27-2013.pdf",
           "edition": "Ohio Revised Code 1311.85, effective March 27, 2013",
           "locator": "Division (B)",
@@ -3776,9 +3852,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a4651a0fed66632c4a3aed946715bd6a5f12304f1c34587bba8996bf9891429d",
+        "revision": "70a6fcc2aca48b20af8218b67ca4d6819e39fbf2abcf9cb9d568269d2245d24a",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "R.C. 1311.86 gives the lien on commercial real estate. 1311.85(B) leaves out one to four residential units, condominiums conveyed unit by unit and public authority property, which match the three wrong choices. Five units in one parcel is above that line.",
+        "reason": "Read ORC 1311.85 and 1311.86, both the March 27, 2013 text and still current. The lien attaches to commercial real estate, defined as any parcel other than one with one to four residential units, so five apartments qualify and four do not. A residential condominium conveyed unit by unit is excluded even inside a building of more than four units, which settles the 50-unit distractor. Public authority land is excluded, and 1311.25(B) expressly includes a county. The signed written contract that 1311.86(A) requires is given in the stem. The explanation lists the same three exclusions.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4081,11 +4157,11 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
-          "claim": "Both clients get notice and an offer to resign.",
+          "claim": "When the brokerage's own failure lets a client's secrets reach the other client's in-house agent, it must do two things: notify both clients in writing and offer to resign representation of both.",
           "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/47/4735/4735.72/1-1-2005/4735.72-1-1-2005.pdf",
           "edition": "Ohio Revised Code 4735.72, effective January 1, 2005",
           "locator": "Division (E)(1)",
-          "quote": "(a) Notify both clients of the fact immediately in writing; (b) Offer to resign representation of both clients."
+          "quote": "If a brokerage determines that confidential information of one client in a dual agency relationship has become known to any licensee employed by or affiliated with the brokerage who is representing the other client in the dual agency relationship, as a result of the failure of the brokerage, its licensees, or its employees to maintain such confidentiality, the brokerage shall do both of the following: (a) Notify both clients of the fact immediately in writing; (b) Offer to resign representation of both clients."
         },
         {
           "claim": "No compensation is due from a client who accepts.",
@@ -4097,9 +4173,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "416c3283aec5223055eca5bbba2140477127781a61950b1d39b8db77d0d48225",
+        "revision": "c5ac21226f1789d39326a1ce10cdb8b6f0a9457804dfde2ee781de65e35a2cfa",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "R.C. 4735.72(E)(1) requires immediate written notice to both clients and an offer to resign representation of both. Resigning from one is less than that, and a cut fee or new agents are not the listed remedy. (E)(2) supports the compensation sentence.",
+        "reason": "Read ORC 4735.72 in full; the live page still shows the January 1, 2005 text. Division (E)(1) covers exactly this leak, caused by the brokerage's own failure and reaching the licensee for the other client, and lists two duties: immediate written notice to both clients and an offer to resign representation of both. With notice removed by the stem, resignation is all that is left. (E) says nothing of new agents or a cheaper fee, and (E)(2) removes pay only for a client who accepts. The rescission right in (F) concerns the agency agreement and a different breach, not a sale contract. Both explanation sentences follow (E)(1) and (E)(2).",
         "math": "none",
         "official": true,
         "question": true,
@@ -4181,14 +4257,14 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
-          "claim": "Only two duties remain, one being the accounting.",
+          "claim": "Exactly two duties remain after expiry, one being the accounting, so something is still owed and loyalty is not.",
           "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/47/4735/4735.74/9-10-2012/4735.74-9-10-2012.pdf",
           "edition": "Ohio Revised Code 4735.74, effective September 10, 2012",
           "locator": "Opening words and division (A)",
           "quote": "a licensee owes no further duty to a client after performance of all duties or after any contract has terminated or expired, except for both of the following: (A) Providing the client with an accounting of all moneys and property relating to the transaction;"
         },
         {
-          "claim": "Confidentiality is the other.",
+          "claim": "Confidentiality is the other, so it does not stand alone.",
           "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/47/4735/4735.74/9-10-2012/4735.74-9-10-2012.pdf",
           "edition": "Ohio Revised Code 4735.74, effective September 10, 2012",
           "locator": "Division (B)",
@@ -4204,9 +4280,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "901698677807ccd8c0cc21a24492ca58dfa8a926bfd77e6d9c5811325fc89a74",
+        "revision": "74a8844f6895b9460476df8f587daf43601ad820fbd9593130d6344c75e832ab",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "R.C. 4735.74 leaves only an accounting of money and property and confidentiality after an agreement expires, unless agreed otherwise in writing, which the stem excludes. Late offers, advice and a commission share are therefore not owed.",
+        "reason": "ORC 4735.74 ends all duties at expiry except 'both of the following': an accounting of money and property, and confidentiality. That defeats nothing (A), confidentiality alone (B) and loyalty (C). The stem excludes the written-agreement exception, and the explanation states it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4232,9 +4308,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2d0a1ca8fdcaf17b4e2c74bc4ca6065595785d955c5f3573b093497d7afba93e",
+        "revision": "de39f54c7fab80411fce2cc50ecfa2eb253674ea32abc76c7b3fb1e96d2f5ed9",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "R.C. 4735.74(B)(6) allows release of sales information asked for by a licensed or certified appraiser, or registered assistant, for an appraisal. No item in (B) covers another broker, a lender or an insurer simply asking, and the client has not consented.",
+        "reason": "I read all six exceptions in ORC 4735.74(B). Only (B)(6) covers sales information given on request, and it names only licensed or certified appraisers and registered appraiser assistants performing an appraisal. A broker pricing a listing, a lender and an investor fit none of the six; the stem excludes consent and states no legal order or public source. The blind reader's doubt about a broker's price opinion has no support in the text. The explanation gives the licence limit and purpose.",
         "math": "none",
         "official": true,
         "question": true,

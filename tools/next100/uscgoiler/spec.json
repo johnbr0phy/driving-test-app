@@ -1,0 +1,259 @@
+{
+  "id": "uscgoiler",
+  "stateCode": "USCGOILER",
+  "idBase": "auto",
+  "slug": "/uscg-qmed-oiler",
+  "landingPath": "/uscg-qmed-oiler-practice-test",
+  "bankFile": "data/uscg-qmed-oiler-questions.json",
+  "sourcesDir": "tools/next100/uscgoiler",
+  "name": "USCG QMED Oiler Practice Test",
+  "shortName": "USCG QMED Oiler",
+  "examLabel": "USCG QMED Oiler exam",
+  "fullName": "US Coast Guard Qualified Member of the Engine Department (QMED) Oiler rating exam",
+  "questionIdPrefix": "USCGOIL-",
+  "icon": "lifebuoy",
+  "passPct": 70,
+  "blueprintComment": "Table 1 to 46 CFR 12.505(c) (2025 CFR edition, GPO; checked 2026-12-22) lists the Oiler exam subjects in six groups but gives no weights. The NMC exam guide (seen in search summaries only; dco.uscg.mil returned 403) gives exam QMED03 two 70-question modules, Q804 Oiler Part I and Q805 Oiler Part II, 70 percent each. Weights are Tigertest's estimate from the number of Table 1 subjects marked for Oiler in each group (general 16, electrical 4, safety and environmental 10, shipboard systems 11, steam 11, motor 9), scaled to 50 and eased toward the propulsion and auxiliary plant an oiler tends on watch: General Engineering 11, Shipboard Systems 9, Steam Propulsion 9, Motor Propulsion 10, Electrical 4, Safety and Environmental Protection 7.",
+  "categories": [
+    {
+      "key": "uscgoilerGeneral",
+      "label": "General Engineering",
+      "perTest": 11,
+      "segment": "GEN"
+    },
+    {
+      "key": "uscgoilerSystems",
+      "label": "Shipboard Systems",
+      "perTest": 9,
+      "segment": "SYS"
+    },
+    {
+      "key": "uscgoilerSteam",
+      "label": "Steam Propulsion",
+      "perTest": 9,
+      "segment": "STM"
+    },
+    {
+      "key": "uscgoilerMotor",
+      "label": "Motor Propulsion",
+      "perTest": 10,
+      "segment": "MOT"
+    },
+    {
+      "key": "uscgoilerElectrical",
+      "label": "Electrical",
+      "perTest": 4,
+      "segment": "ELE"
+    },
+    {
+      "key": "uscgoilerSafety",
+      "label": "Safety & Environmental Protection",
+      "perTest": 7,
+      "segment": "SAF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "General Engineering",
+      "categories": [
+        "uscgoilerGeneral"
+      ]
+    },
+    {
+      "name": "Shipboard Systems",
+      "categories": [
+        "uscgoilerSystems"
+      ]
+    },
+    {
+      "name": "Steam Propulsion",
+      "categories": [
+        "uscgoilerSteam"
+      ]
+    },
+    {
+      "name": "Motor Propulsion",
+      "categories": [
+        "uscgoilerMotor"
+      ]
+    },
+    {
+      "name": "Electrical, Safety & Pollution Prevention",
+      "categories": [
+        "uscgoilerElectrical",
+        "uscgoilerSafety"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your QMED Oiler progress and track every question you miss",
+    "trainingSub": "Five sets that follow the Oiler exam subjects in 46 CFR 12.505, from pumps, valves and lubrication to the steam plant, the diesel plant, generators and oil pollution rules. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the Oiler exam subjects, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with General Engineering.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Time to book your Coast Guard exam."
+    ],
+    "sourceLine": "Based on the Oiler exam subjects in 46 CFR 12.505, 33 CFR 151 to 159, and US government engineering and fire safety manuals. Original questions; follow your vessel's own procedures."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 24,
+    "saturation": 66,
+    "lightness": 6,
+    "comment": "USCG QMED Oiler theme (US): engine room burnt umber"
+  },
+  "mascot": "boating",
+  "catalog": {
+    "blurb": "Practice for the US Coast Guard QMED Oiler rating exam (Q804 and Q805): engine room watch duties, pumps and valves, lubrication, the steam plant and the diesel plant, purifiers, steering gear, generators, shipboard firefighting and oil pollution rules.",
+    "org": "US Coast Guard National Maritime Center · 46 CFR 12.505",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "qmed oiler uscg oiler qmed q804 q805 qmed03 oiler part i oiler part ii qualified member of the engine department coast guard oiler merchant mariner oiler rfpew",
+    "searchCases": [
+      [
+        "qmed oiler",
+        "US"
+      ],
+      [
+        "uscg qmed oiler",
+        "US"
+      ],
+      [
+        "q804 oiler",
+        "US"
+      ]
+    ],
+    "related": [
+      "uscgab",
+      "uscgoupv"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice for the Coast Guard QMED Oiler exam: pumps, valves, lubrication, steam and diesel plants, generators, firefighting and pollution rules."
+  },
+  "teacherLed": "a QMED or marine engineering course",
+  "facts": {
+    "answer": "The QMED Oiler exam is the US Coast Guard exam for the Oiler rating, one of the Qualified Member of the Engine Department ratings on a merchant mariner credential. Table 1 to 46 CFR 12.505(c) lists its subjects in six groups: general engineering, electrical, safety and environmental protection, shipboard equipment and systems, steam propulsion and motor propulsion.",
+    "rows": [
+      {
+        "label": "Credential",
+        "value": "QMED rating endorsement, Oiler"
+      },
+      {
+        "label": "Exam subjects",
+        "value": "Table 1 to 46 CFR 12.505(c), Oiler column"
+      },
+      {
+        "label": "Minimum age",
+        "value": "18"
+      },
+      {
+        "label": "Service",
+        "value": "6 months in a rating at least equal to Wiper or Coal Passer, or approved training"
+      }
+    ],
+    "basedOn": "46 CFR 12.501 to 12.505 in the 2025 Code of Federal Regulations (GPO), checked December 2026",
+    "source": {
+      "name": "46 CFR 12.505: Examination requirements (QMED ratings)",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec12-505.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free USCG QMED Oiler Practice Test 2026 - Q804 & Q805 Exam Prep",
+    "metaDescription": "USCG QMED Oiler practice: 200 original questions on pumps, valves, lubrication, steam and diesel plants, generators, firefighting and pollution rules. Start free.",
+    "description": "Practice for the US Coast Guard QMED Oiler rating exam: 200 original questions on watch duties, pumps, valves, bearings and lubrication, heat exchangers, refrigeration, compressed air, purifiers, steering gear, the steam cycle, boilers and turbines, diesel engines, generators and motors, firefighting and oil pollution rules. Four 50-question tests with a 70% pass line and an explanation on every question.",
+    "keywords": "QMED oiler practice test, USCG oiler exam questions, Q804 Q805 oiler, QMED exam prep, Coast Guard oiler test 2026, engine department rating exam, oiler part 1 part 2 practice questions",
+    "currency": "USD",
+    "subtitle": "200 QMED Oiler exam questions with explanations. Free to start, no account needed.",
+    "featureList": [
+      "200 QMED Oiler practice questions",
+      "4 practice tests of 50 questions with a 70% pass line",
+      "Steam and motor propulsion both covered",
+      "5 training sets by exam subject group",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by subject group, from General Engineering to Electrical, Safety & Pollution Prevention. Master a subject, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests spread across the Oiler exam subjects, with a 70% pass line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Oiler Exam Subjects",
+    "blueprintIntro": "The Coast Guard lists the Oiler exam subjects in Table 1 to 46 CFR 12.505(c), in six groups. It does not publish how many questions come from each subject, so the tests here spread 50 questions over those groups. The split below is Tigertest's own.",
+    "contentAreas": [
+      {
+        "name": "General engineering: watch duties, pumps, valves, bearings, lubrication, heat exchangers, instruments, fuel properties",
+        "weight": "11 of 50 here"
+      },
+      {
+        "name": "Shipboard systems: refrigeration, compressed air, distilling plants, purifiers, fuel transfer, sewage, steering gear",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Steam propulsion: steam fundamentals, boilers and combustion, condensate and feed, turbines",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Motor propulsion: diesel principles, fuel, air and exhaust, cooling and lubrication, starting and drive",
+        "weight": "10 of 50 here"
+      },
+      {
+        "name": "Electrical: generators, motors, switchboard meters, electrical safety",
+        "weight": "4 of 50 here"
+      },
+      {
+        "name": "Safety and environmental protection: fire classes and agents, oil pollution rules, first aid and hazards",
+        "weight": "7 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Pass the QMED Oiler Exam",
+    "studyTips": [
+      {
+        "title": "Trace each system from end to end",
+        "body": "Follow the water around the steam cycle, the oil around a lube oil system and the refrigerant around a reefer plant, naming each part and what it does. Most questions ask what a part is for or what comes next, and both are easy once you can walk the loop."
+      },
+      {
+        "title": "Learn what an abnormal reading means",
+        "body": "An oiler's watch is rounds and readings. For each gauge you would log, learn what a high or low reading points to: a pressure drop across a strainer, a rising condensate level, a high exhaust temperature, a falling lube oil pressure, and what you do first."
+      },
+      {
+        "title": "Keep steam and diesel apart",
+        "body": "The exam covers both plants. Study them as two separate lists so a deaerating feed tank, an economizer and a gland seal do not blur with a turbocharger, a fuel rack and a governor. If your sea time is on one type, give the other one more hours."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by subject. Aim for 80% or better on all four practice tests before you sit the exam, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest subject."
+      }
+    ],
+    "faqHeading": "QMED Oiler Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What does the Coast Guard QMED Oiler exam cover?",
+        "a": "Table 1 to 46 CFR 12.505(c) lists the Oiler subjects in six groups: general subjects such as auxiliary machinery, bearings, heat exchangers, lubrication, pipes, fittings and valves, measuring instruments and watch duties; electrical subjects; safety and environmental protection; shipboard equipment and systems such as bilge, ballast, compressed air, desalination, fuel oil, refrigeration, sewage and steering; steam propulsion; and motor propulsion."
+      },
+      {
+        "q": "What are Q804 and Q805?",
+        "a": "They are the National Maritime Center's module codes for the Oiler exam, which it lists as exam QMED03: Q804 is Oiler Part I and Q805 is Oiler Part II. The practice tests here mix the subjects of both parts."
+      },
+      {
+        "q": "What is the pass mark for the QMED Oiler exam?",
+        "a": "The National Maritime Center's exam guide lists each Oiler module with a 70% minimum score. The practice tests here use the same 70% line. The NMC sets the current format, so confirm it with the NMC or your Regional Exam Center before you sit."
+      },
+      {
+        "q": "What do I need before I can test for QMED Oiler?",
+        "a": "Under 46 CFR part 12 you must be at least 18, pass the medical and drug test requirements, and show six months of service in a rating at least equal to Wiper or Coal Passer. Approved training can replace some or all of that service, depending on the program."
+      },
+      {
+        "q": "Does the Oiler exam cover both steam and diesel?",
+        "a": "Yes. The Oiler column of Table 1 to 46 CFR 12.505(c) marks subjects under both steam propulsion and motor propulsion, so the bank here covers boilers, turbines, condensate and feed systems as well as diesel engines and their support systems."
+      },
+      {
+        "q": "Are these the real Coast Guard exam questions?",
+        "a": "No. Every question here is written by Tigertest from the Code of Federal Regulations and US government engineering and fire safety manuals. None is copied from the Coast Guard's question bank or sample exams. Tigertest is not affiliated with the US Coast Guard."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your Oiler Rating?",
+    "ctaText": "Start for free. No account required. 200 questions across the Oiler exam subjects.",
+    "teachClass": "a QMED course",
+    "teachWhat": "engine room skills"
+  }
+}

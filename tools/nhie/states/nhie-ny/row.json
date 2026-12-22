@@ -1,0 +1,64 @@
+{
+ "code": "NY",
+ "name": "New York",
+ "examLabel": "New York Home Inspector Exam",
+ "fullName": "New York home inspection written exam",
+ "total": 100,
+ "general": 19,
+ "passPct": 70,
+ "passIsTarget": true,
+ "blueprint": {
+  "hinNYLaw": 14,
+  "hinNYEthics": 11,
+  "nhieExterior": 17,
+  "nhieStructure": 8,
+  "hinNYInterior": 6,
+  "nhieVentilation": 8,
+  "nhieElectrical": 11,
+  "nhieHvac": 16,
+  "nhiePlumbing": 9
+ },
+ "categoryLabels": {
+  "hinNYLaw": "New York: License Law",
+  "hinNYEthics": "New York: Ethics, Agreements & Reports",
+  "nhieExterior": "Site, Exterior & Roofing",
+  "nhieStructure": "Structural Systems",
+  "hinNYInterior": "Interior, Fireplaces & Chimneys",
+  "nhieVentilation": "Insulation & Ventilation",
+  "nhieElectrical": "Electrical Systems",
+  "nhieHvac": "Heating & Cooling",
+  "nhiePlumbing": "Plumbing Systems"
+ },
+ "vendor": "New York Department of State",
+ "sourceLine": "Source-checked practice on the New York 140-hour home inspection curriculum, Real Property Law Article 12-B and 19 NYCRR Part 197 (March 2026). Not affiliated with the New York Department of State; confirm rules in official materials.",
+ "passLine": "New York reports only passed or failed and does not publish the pass mark. 70% is our practice target.",
+ "trainingCovers": "New York license law, ethics and reports, structure, exterior, interior, electrical, heating, cooling and plumbing",
+ "setNames": {
+  "1": "New York License Law, Ethics & Reports",
+  "2": "Structure, Exterior & Roof",
+  "3": "Interior, Insulation & Electrical",
+  "4": "Heating, Cooling & Plumbing"
+ },
+ "setCategories": {
+  "1": [
+   "hinNYLaw",
+   "hinNYEthics"
+  ],
+  "2": [
+   "nhieExterior",
+   "nhieStructure"
+  ],
+  "3": [
+   "hinNYInterior",
+   "nhieVentilation",
+   "nhieElectrical"
+  ],
+  "4": [
+   "nhieHvac",
+   "nhiePlumbing"
+  ]
+ },
+ "heroLead": "New York license law and standards of practice, plus every house system. The real exam allows 2 1/2 hours.",
+ "testsHeading": "Full practice exam with 100 questions",
+ "note": "New York Department of State home inspection written exam, July to December 2026 and January to June 2027 information sheets: multiple choice, 150 minutes, passed or failed only. No question count, topic weights or pass mark is published, so 100 items and 70% are practice choices. 25 items for each of the four 25-hour classroom modules in 19 NYCRR 197-2.3. 19 adapted national items and 81 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps."
+}

@@ -1,0 +1,3507 @@
+{
+  "bank": "data/nhie-ny-questions.json",
+  "sources": "tools/nhie/states/nhie-ny/sources.md",
+  "items": {
+    "HINSPNY-LAW-001": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "A residential building has one to four dwelling units, with garages and carport.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-b(6), printed page 4",
+          "quote": "“Residential building” means a structure consisting of one to four dwelling units and their garages and carport"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "878e836e3b115001a2c100f3a294f04e64aaa010978456f9c8b65fd8c2f76c3e",
+        "reviewer": "reader-nhie-ny",
+        "reason": "444-b(6) defines a residential building as one to four dwelling units, so four is the ceiling. Two and three fall inside the range without being its limit, and six is outside it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-002": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Newly constructed or never occupied structures are excluded.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-b(6), printed page 4",
+          "quote": "shall not include any such structure newly constructed or not previously occupied as a dwelling unit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4135524274d997c0d77cb422fb9d8a83a559c127a38226deaa4db4777b832099",
+        "reviewer": "reader-nhie-ny",
+        "reason": "444-b(6) excludes a structure newly constructed or not previously occupied as a dwelling unit. That makes both covered options wrong, and the definition says nothing of a builder warranty or of who the client is.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-003": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The alternative is not less than one hundred supervised home inspections.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-e(1)(b)(ii), printed page 4",
+          "quote": "have performed not less than one hundred home inspections in the presence of and under the direct supervision of a home inspector licensed by the state of New York"
+        },
+        {
+          "claim": "The course is 140 hours.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-e(1)(b)(i), printed page 4",
+          "quote": "a course of study of not less than one hundred forty hours approved by the secretary"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5a9771b59348528a66e6b749f962233b27b07c1884270667791f76f66c116fdc",
+        "reviewer": "reader-nhie-ny",
+        "reason": "444-e(1)(b)(ii) sets not less than 100 supervised inspections as the alternative to the course in (b)(i). The 140 and 40 figures are course hours, and 250 belongs to the old grandfathering clause in 444-e(4)(b).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-004": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "At least forty of the 140 hours are unpaid field based inspections under direct supervision.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-e(1)(b)(i), printed page 4",
+          "quote": "a course of study of not less than one hundred forty hours approved by the secretary, of which at least forty hours shall have been in the form of unpaid field based inspections in the presence of and under the direct supervision"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bcb1561c4af5ae2f5349ebb4670a3dc756406061e2899549652645fa77c54085",
+        "reviewer": "reader-nhie-ny",
+        "reason": "444-e(1)(b)(i) says at least forty of the 140 hours are unpaid field based inspections, and 197-2.3 lists the same 40-hour module. No provision sets 20, 25 or 60.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-005": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Licenses and renewals run two years, except that the secretary may stagger expiration dates.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-f(1), printed page 5",
+          "quote": "Home inspector licenses and renewals thereof shall be issued for a period of two years, except that the secretary may, in order to stagger the expiration date thereof"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e1032ad980d6ef4ab2b3ae54f2c9b694300b7fa71763b3b8befa1b1974385b1e",
+        "reviewer": "reader-nhie-ny",
+        "reason": "444-f(1) issues licenses and renewals for two years, with a power to fix other dates only to stagger expirations. One, three and four years are not a stated term.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-006": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "24 hours within the two years before renewal.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-3.1(a), printed page 9",
+          "quote": "no renewal license shall be issued unless said licensee has completed 24 hours of approved continuing education within the two-year period immediately preceding such renewal"
+        },
+        {
+          "claim": "Six hours applied to licenses expiring before December 31, 2008.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-3.1(a), printed page 9",
+          "quote": "31, 2008, no renewal license shall be issued unless said licensee has completed 6 hours of approved continuing education"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "093e2bb61b643be37ba81c854810931e6dd6599d0b7f681f89a583f0592f3ab4",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-3.1(a) requires 24 approved hours in the two years before renewal for licenses expiring on or after December 31, 2008. The same paragraph confines 6 hours to earlier expirations, and it never mentions 12 or 40.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-007": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Two hours of credit for each hour of actual teaching.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-3.6(a), printed page 9",
+          "quote": "shall be credited with two hours for each hour of actual teaching performed"
+        },
+        {
+          "claim": "The same course counts once per license cycle.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-3.6(a), printed page 9",
+          "quote": "Credit shall not be awarded for teaching the same course more than once in a license cycle."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50045a5ee11849d74d582fe5d336663a2c11a032b3f24b0e0969454859375df6",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-3.6(a) credits two hours for each hour of actual teaching and bars repeat credit for the same course in one license cycle. The other rates do not appear.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-008": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Credit is given for attendance only.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-3.5(a), printed page 9",
+          "quote": "Any course for continuing education shall be accepted for credit on the basis of attendance only."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "48660bdf0f41aeb4f3f1def8aa441b0d0961d3999d1c96dbbb41e1996643fc03",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-3.5(a) accepts a continuing education course on the basis of attendance only. That rules out each option that adds or substitutes a test or report. The final examinations in the rules belong to the qualifying course.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-009": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The report is due no later than five business days after completion.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-g(3), printed page 5",
+          "quote": "No later than five business days after the completion of a home inspection on behalf of a client, each home inspector shall provide such client with a written report"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a61435957a5849960e0dd64df5649f3c1d60cab77ead53162f5dada6933028b6",
+        "reviewer": "reader-nhie-ny",
+        "reason": "444-g(3) requires the written report no later than five business days after completion. Three is stricter than the statute, and seven and ten would be late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-010": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Five years must pass after revocation.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-h(2), printed page 5",
+          "quote": "such license shall not be reinstated or reissued until after the expiration of a period of five years from the date of such revocation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "67b6d46705e14e620cb16dfb9c0be9a16832046757d14f7a9f948cdad81d4ac0",
+        "reviewer": "reader-nhie-ny",
+        "reason": "444-h(2) bars reinstating or reissuing a revoked license until five years after revocation. One, two and ten years are not in the provision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-011": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "No written request within thirty days makes the notice final.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-i, printed page 6",
+          "quote": "fails to make a written request for a hearing within thirty days after receipt of such notification, then the notification shall become the final determination of the department"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "81983fc92d8fca3b3dff2849ea6dfdeee172610525d6f8feeb571ecf8c95b28f",
+        "reviewer": "reader-nhie-ny",
+        "reason": "444-i makes the notice final if no written hearing request is made within thirty days after receipt. Any other period contradicts that sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-012": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "General liability of at least $150,000 per occurrence and $500,000 aggregate.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-1.1(a), printed page 6",
+          "quote": "general liability insurance of at least $150,000 per occurrence and $500,000 in the aggregate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "01d1f4e8abbc052474f2fdadd3a47e86fea7aa9f1c958e3cf5cd265e0334f4da",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-1.1(a) and (c)(5) both state $150,000 per occurrence and $500,000 in the aggregate. Each other pair changes at least one of those two figures.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-013": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Cancellation needs at least ten days' written notice to the Secretary.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-k(2), printed page 6",
+          "quote": "shall not be effective unless and until at least ten days’ notice of intention to cancel or nonrenew has been received in writing by the secretary"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7866d55f52e1b718d438a9220645ba1907a6c9b88d9386ed16a64cba736d4e4c",
+        "reviewer": "reader-nhie-ny",
+        "reason": "444-k(2) and 197-1.1(b) make cancellation ineffective until the Secretary has had at least ten days' written notice. The 30-day period belongs to hearing requests and the others are absent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-LAW-014": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The supreme court reviews license decisions under article 78.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-p, printed page 6",
+          "quote": "may be reviewed by the supreme court in the manner provided by article seventy-eight of the civil practice law and rules"
+        },
+        {
+          "claim": "Suspension, revocation and refusal to renew are covered.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-p, printed page 6",
+          "quote": "The action of the secretary in suspending, revoking, or refusing to issue or renew a license"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a001ddd2c23ef137a5eff9274f1593a2720e79d20ffca05885c832fbd7cbdfe5",
+        "reviewer": "reader-nhie-ny",
+        "reason": "444-p lets the supreme court review a suspension, revocation or refusal under article 78. It names no other court, so the Court of Appeals, Court of Claims and County Court are excluded as the reviewing court.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-ETH-001": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Required clauses are printed in type of not less than six point.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-4.2(a), printed page 11",
+          "quote": "All said contracts shall contain the following clauses which shall be printed in type size of not less than six point"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cf7d6bfa3bc85640525bcc816d6a2db4d851e4d4bbc84b29e470e7b2b740bd62",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-4.2(a) requires the two set clauses in type of not less than six point. Eight, ten and twelve point are allowed but are not the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-ETH-002": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Copies are kept for one year after last publication.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-4.9(e), printed page 12",
+          "quote": "an exact copy of each advertisement for a period of one year following the advertisement’s last publication"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f9ef66226b9ea28b80196eef625e0792112ed3f67ac6d87b5ded0af3441e22a",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-4.9(e) requires an exact copy for one year following the last publication. Six months is too short, and two or three years exceed what the rule asks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-ETH-003": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Conflicts are disclosed before accepting the assignment.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-4.7(b), printed page 11",
+          "quote": "Prior to accepting any home inspection assignment, home inspectors shall disclose to the potential client all known or potential conflicts of interest"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1b641239e62c0bb1b52494e7cae03f510a981ef19454a74bb693a2090d4c6fb",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-4.7(b) requires disclosure to the potential client prior to accepting any assignment. Waiting until the inspection or the report comes after acceptance, and the rule does not fix the moment as the first inquiry.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-ETH-004": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "An engineering heading needs an engineering license.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-4.9(c), printed page 12",
+          "quote": "Home inspectors shall not advertise home inspection services as an engineer or architect or under the heading of engineers, engineering, architects or architecture"
+        },
+        {
+          "claim": "The Education Department issues that license.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-4.9(c), printed page 12",
+          "quote": "unless the individual and/or firm is licensed to provide engineering or architectural services by the New York State Education Department"
+        },
+        {
+          "claim": "The Department of State licenses home inspectors.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-4.2(a), printed page 11",
+          "quote": "Home inspectors are licensed by the NYS Department of State."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "09fa268e1ee0c121f2a129efb5132843f9f606eea0d397e8e07c5808708f0600",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-4.9(c) bars an engineering heading unless the person or firm is licensed to provide those services by the State Education Department. The Department of State licenses home inspectors, and the rule names neither the Health nor the Labor Department.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-ETH-005": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The presence of aluminum branch wiring is described.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.9(b)(3), printed page 14",
+          "quote": "The presence of aluminum branch circuit wiring"
+        },
+        {
+          "claim": "Other conductors fall under a general hazard item.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.9(b)(5), printed page 14",
+          "quote": "The general condition and type of visible branch circuit conductors that may constitute a hazard"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ea60403505756365a8226365682a87a1008abbc720b3a9ecde19e1e6f9f2a390",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.9(b)(3) lists the presence of aluminum branch circuit wiring by name. Other conductors come in only through the hazard item in (b)(5), which names no wiring type.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-ETH-006": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Paid repairs to inspected systems are barred.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-g(4)(a), printed page 5",
+          "quote": "perform or offer to perform, for any additional fee, any repair, improvement or replacement of any component or system in a residential building"
+        },
+        {
+          "claim": "Items outside the standards of practice are not barred.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-g(4)(a), printed page 5",
+          "quote": "This paragraph shall not include repairs to components and systems not included in the standards of practice"
+        },
+        {
+          "claim": "Household appliances are outside the standards.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.12(b)(7), printed page 15",
+          "quote": "Observe and report on household appliances"
+        },
+        {
+          "claim": "Household appliances include kitchen appliances.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.1(l), printed page 12",
+          "quote": "means kitchen and laundry appliances, room air conditioners, and similar appliances"
+        },
+        {
+          "claim": "Faucets are inspected.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.8(a)(1), printed page 14",
+          "quote": "Interior water supply and distribution systems including fixtures and faucets"
+        },
+        {
+          "claim": "Garage door operators are inspected.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.12(a)(3), printed page 15",
+          "quote": "Observe, operate and report on garage doors, garage door safety devices and garage door operators"
+        },
+        {
+          "claim": "Gutters are part of roof drainage, which is inspected.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.1(z), printed page 12",
+          "quote": "means gutters, down spouts, leaders, splash blocks, and similar components"
+        },
+        {
+          "claim": "This list sets out what inspectors are not required to do.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.12(b), opening words, printed page 15",
+          "quote": "Home inspectors are not required to: 1. Ignite fires in a fireplace or stove"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21e79afea6b60c351f919842fa149d3c77d93ff5037b04ec8c773768bb512bb5",
+        "reviewer": "reader-nhie-ny",
+        "reason": "444-g(4)(a) bars paid repairs before closing but excepts items outside the standards. Under 197-5.12(b)(7) and 197-5.1(l) kitchen appliances are outside them. Gutters, faucets and garage door operators are all inspected items, so those repairs stay barred.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-ETH-007": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "A representative number is one per room.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.1(y), printed page 12",
+          "quote": "means for multiple identical components such as windows and electrical outlets, one such component per room"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "11ee27ef31e04ca685509bf2d8b93d014e36e16802e6d549280cf603cfc9c4a2",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.1(y) defines a representative number of identical windows and electrical outlets as one per room. Its only other measure, one per side of the building, is for exterior components.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-ETH-008": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Normal operating controls include a safety switch.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.1(o), printed page 12",
+          "quote": "means homeowner operated devices such as a thermostat, wall switch, or safety switch"
+        },
+        {
+          "claim": "Overload protection devices need not be operated.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.9(c)(7), printed page 14",
+          "quote": "Operate overload protection devices"
+        },
+        {
+          "claim": "Valves need not be operated.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.16(m)(3), printed page 17",
+          "quote": "Shut off valves or manual stop valves"
+        },
+        {
+          "claim": "This list sets out what inspectors are not required to do.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.9(c), opening words, printed page 14",
+          "quote": "Home inspectors are not required to: 1. Observe and report on remote control devices"
+        },
+        {
+          "claim": "This list sets out what inspectors are not required to operate.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.16(m), opening words, printed page 17",
+          "quote": "Home inspectors are not required to operate: 1. Any system or component that is shut down or otherwise inoperable"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "45d81a7d7604dabfb1332f724b1731986389a23a8b6113a237873456d85fcee7",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.1(o) names a thermostat, wall switch or safety switch. Overload devices are excluded from operation by 197-5.9(c)(7) and shutoff valves by 197-5.16(m)(3), and a relief valve is not a homeowner control of the listed kind.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-ETH-009": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The number goes on every report and in all advertising.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "Real Property Law section 444-g(2), printed page 5",
+          "quote": "shall display his or her license number and status as a licensed home inspector on every home inspection report and in all advertising"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f634c258bdda76837a087f0ededd3742e6b0d9c08b0a9b4ce085a8a06762b28f",
+        "reviewer": "reader-nhie-ny",
+        "reason": "444-g(2) requires the license number and status on every inspection report and in all advertising. The options naming agreements or invoices substitute a place that this duty does not mention.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-ETH-010": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Type, condition and observation methods are described.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.7(c), printed page 14",
+          "quote": "shall describe the observed condition and type of roofing materials and shall describe the methods used to observe the roofing"
+        },
+        {
+          "claim": "Life, installation and layers are not required.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.7(f), printed page 14",
+          "quote": "Home inspectors are not required to determine the remaining life expectancy of roof coverings, manufacturers' defects, installation methods or recalls or to determine the number of roof layers present"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aee19e9fb7d3618aa15c0c1708bd2182a4bcd3ccab9921ccebce650f9a2a1ccc",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.7(c) requires the report to describe the roofing's condition and type and the methods used to observe it. 197-5.7(f) says life expectancy, installation methods and the number of layers need not be determined.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-ETH-011": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Systems may be excluded if the client requests it.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.16(q), printed page 17",
+          "quote": "These Standards of Practice are not intended to limit home inspectors from excluding systems and components from the home inspection if requested by the client"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2751ae91352475ad1583402513e6f23509b309ab616f1c7fbdf5f980f4cb9885",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.16(q) says the standards do not limit inspectors from excluding systems if the client requests it. No condition about a plumber is attached, refusing the job is not required, and a separate report is not called for.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-EXT-001": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Damaged glass is not required.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.6(b)(9), printed page 13",
+          "quote": "The presence of safety-type glass or the integrity of thermal window seals or damaged glass"
+        },
+        {
+          "claim": "Driveways are required.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.6(a)(5), printed page 13",
+          "quote": "All adjacent walkways, patios and driveways on the subject property"
+        },
+        {
+          "claim": "Garage door operators are required.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.6(a)(2), printed page 13",
+          "quote": "All exterior doors including garage doors and operators"
+        },
+        {
+          "claim": "Steps are required.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.6(a)(3), printed page 13",
+          "quote": "All attached or adjacent decks, balconies, stoops, steps, porches and railings"
+        },
+        {
+          "claim": "This list sets out what inspectors are not required to do.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.6(b), opening words, printed page 13",
+          "quote": "Home inspectors are not required to observe and report on the following: 1. Screening, shutters, awnings"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7759f75d1068bf87c6d47a58f84bff94f294c23b162a9ce100964ec5c4191bfd",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.6(b)(9) puts damaged glass on the list that need not be reported. Garage door operators, steps and driveways are each on the required list in 197-5.6(a), items 2, 3 and 5.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-EXT-002": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "A minimum nominal 1-inch air space.",
+          "url": "https://basc.pnnl.gov/resource-guides/moisture-impact-fire-and-pest-resistant-exterior-siding",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "The International Residential Code requires a minimum nominal 1-inch air space between the WRB"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b2a4a25cd4c423201ada2581fb2c065f1bfcf4d878ee3633bb53d5dd243a36ff",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The DOE guide reports the IRC's minimum nominal 1-inch air space between the barrier and brick veneer, citing Table R703.8.4(1). It gives 1/4 inch only as advice behind stucco. No 2 or 4 inch minimum appears.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/moisture-impact-fire-and-pest-resistant-exterior-siding": "c8f496e3fcafc59e0c18783ced808000328dca6ea5920c32898e068b63dfb255"
+      }
+    },
+    "HINSPNY-EXT-003": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "At least four fasteners per strip shingle.",
+          "url": "https://basc.pnnl.gov/resource-guides/asphalt-shingle-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "not less than four fasteners per strip shingle"
+        },
+        {
+          "claim": "Six nails in high-wind areas.",
+          "url": "https://basc.pnnl.gov/resource-guides/asphalt-shingle-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "each shingle strip should be installed with six nails in high-wind areas"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a90191a78760f3cb4734521abfa6d924094813ecc6f1f17f0e1e6c02a9779ea",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide says codes follow the maker's instructions but not less than four fasteners per strip shingle. It gives six only for high-wind areas, and two or five are not stated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/asphalt-shingle-roofs": "f21767a929af2fb2eb77726faf81d24718c0b6c8ef9a93fdcbe6dc5a1fbb8a48"
+      }
+    },
+    "HINSPNY-EXT-004": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "A 2-inch or greater gap across the path is a deficiency.",
+          "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Trip-Hazard_20230811.pdf",
+          "edition": "NSPIRE Standard V3.0, published 08/11/23",
+          "locator": "Deficiency 1, criteria",
+          "quote": "2-inch or greater horizontal separation that is perpendicular to the path of travel"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5d7cf3c3caa9543eff442759ef5749ccd3feab8ff0119bc7d75f3a380af40f38",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The HUD standard's criterion is an unintended 2-inch or greater horizontal separation perpendicular to the path of travel. One half and 1 inch do not reach it, and 4 inches is beyond the point where it first applies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Trip-Hazard_20230811.pdf": "198a4338d2d79fd6e3ceb5520f148dd6a60511d23778e7ffd9da9276de1603b8"
+      }
+    },
+    "HINSPNY-EXT-005": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Asphalt shingles need a slope of 2 in 12 or more; 2 to 4 in 12 needs extra underlayment.",
+          "url": "https://basc.pnnl.gov/resource-guides/asphalt-shingle-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, roof slope",
+          "quote": "Asphalt shingles should only be installed on roof slopes of 2 in 12 or greater. For roof slopes from 2 in 12 up to 4 in 12, a double underlayment application is required."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "73c08fec896a4b5589cee72f59d0b3693f01641c2ab42be257b87f6ed736e0ec",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide says shingles should only be installed on slopes of 2 in 12 or greater, with double underlayment up to 4 in 12. So 1 in 12 is too flat, and 3 or 4 in 12 is not the lowest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/asphalt-shingle-roofs": "f21767a929af2fb2eb77726faf81d24718c0b6c8ef9a93fdcbe6dc5a1fbb8a48"
+      }
+    },
+    "HINSPNY-EXT-006": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Standing seam: one-quarter in 12.",
+          "url": "https://basc.pnnl.gov/resource-guides/metal-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, minimum slopes",
+          "quote": "For standing-seam roof systems, the minimum slope is one-quarter unit vertical in 12 units horizontal"
+        },
+        {
+          "claim": "Lapped, non-soldered, unsealed: three in 12.",
+          "url": "https://basc.pnnl.gov/resource-guides/metal-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, minimum slopes",
+          "quote": "For lapped, non-soldered-seam metal roofs without applied lap sealant, the minimum slope is three units vertical in 12 units horizontal"
+        },
+        {
+          "claim": "Lapped with sealant: one-half in 12.",
+          "url": "https://basc.pnnl.gov/resource-guides/metal-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, minimum slopes",
+          "quote": "For lapped, non-soldered-seam metal roofs with applied lap sealant, the minimum slope is one-half unit vertical in 12 units horizontal"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bb197fa835ebfdb242e8c85cf20281a7ade3eae13e56f0c4925b8da84c1e8c26",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide gives 1/4 in 12 for standing seam, 1/2 in 12 for lapped panels with sealant and 3 in 12 for lapped panels without. The last two are other options, and 2 in 12 is the asphalt shingle limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/metal-roofs": "e68dd4a51e908d21ff990ce65691bc2f6400d75c0bf01aa046fa537508697539"
+      }
+    },
+    "HINSPNY-EXT-007": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The ice barrier runs from the roof edge to at least 24 inches inside the wall line.",
+          "url": "https://basc.pnnl.gov/resource-guides/metal-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, ice barrier",
+          "quote": "extend from the lowest edges of all roof surfaces to a point not less than 24 inches inside the exterior wall line of the building"
+        },
+        {
+          "claim": "Steep roofs have an added minimum, so the stem is limited to an ordinary slope.",
+          "url": "https://basc.pnnl.gov/resource-guides/metal-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, ice barrier",
+          "quote": "If the slope of the roof is greater than 67%, the ice barrier should not be less than 36 inches measured along the slope from the eave edge of the building."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "79f31583e89630bb5aeeb56eaffc33368c59e7fc12e24fd1d5170ade356c7307",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide's ice barrier runs from the roof edge to not less than 24 inches inside the exterior wall line. The 36-inch rule for slopes over 67% is why the stem says ordinary slope. The shorter distances fall below the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/metal-roofs": "e68dd4a51e908d21ff990ce65691bc2f6400d75c0bf01aa046fa537508697539"
+      }
+    },
+    "HINSPNY-EXT-008": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "A cricket or saddle redirects water around the chimney where the slope meets its upper face.",
+          "url": "https://basc.pnnl.gov/resource-guides/chimneys-connected-roof-structure",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, chimney flashing",
+          "quote": "a cricket or saddle flashing should be installed to redirect rainwater that is draining down the roof slope around the chimney"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d9b1c0fe83ed767f890e70950b7fbf6a8b476781f1656c5c5822be40a2647b1a",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide places a cricket or saddle where the slope meets the chimney's upper face to redirect water around it. A drip edge sits at roof edges, counterflashing covers other flashing and a kickout sits where an eave ends at a wall.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/chimneys-connected-roof-structure": "20478fa9d32c02064278cfd29e23983406e360f57224cc93597def8026187490"
+      }
+    },
+    "HINSPNY-EXT-009": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Kick-out flashing at the roof-wall intersection diverts roof water into the gutter.",
+          "url": "https://basc.pnnl.gov/resource-guides/step-and-kick-out-flashing-roof-wall-intersections",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Scope tab",
+          "quote": "Step and kickout flashing should be installed at all roof-wall intersections to protect the wall and divert rainwater runoff into a gutter."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9b3027dfaca2efe77e731e718a731374ac657eeaa60c9b62e65b140a32dc5ca",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide calls for kickout flashing at roof-wall intersections to divert runoff into the gutter, which is the job where an eave ends at a sidewall. Valley flashing serves two roof planes, and the other two do not turn water out into a gutter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/step-and-kick-out-flashing-roof-wall-intersections": "797b25956ebf283fd2a529a2d72f36cea6f14bff3eeb9ae61b76996e27bc07f2"
+      }
+    },
+    "HINSPNY-EXT-010": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Counterflashing set in the mortar joints overlaps the step flashing.",
+          "url": "https://basc.pnnl.gov/resource-guides/chimneys-connected-roof-structure",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, chimney flashing",
+          "quote": "Counterflashing is embedded into the mortar joints of the brick layer and overlaps the base flashing and the step flashing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0ad50f083f3a5640eb788d98dc6197bdcf17a3d73a21a38a54a56b6c1d7baf1e",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide says counterflashing is embedded in the mortar joints and overlaps the base and step flashing. Face nailing, roofing cement and shingles do not form that joint.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/chimneys-connected-roof-structure": "20478fa9d32c02064278cfd29e23983406e360f57224cc93597def8026187490"
+      }
+    },
+    "HINSPNY-EXT-011": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Standard headlap is 3 inches.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf",
+          "edition": "NPS Preservation Brief 29",
+          "locator": "Slate roof construction, typical slate on open lath",
+          "quote": "with a standard headlap of 3\""
+        },
+        {
+          "claim": "Two inches on Mansard and particularly steep slopes.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf",
+          "edition": "NPS Preservation Brief 29",
+          "locator": "Slate roof construction, headlap",
+          "quote": "Headlap was generally reduced to 2\" (5 cm) on Mansard roofs and on particularly steep slopes"
+        },
+        {
+          "claim": "Four inches or more on low pitches.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf",
+          "edition": "NPS Preservation Brief 29",
+          "locator": "Slate roof construction, headlap",
+          "quote": "headlap was increased to 4\" (10 cm) or more on low pitched roofs"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "88d536ad6c2b452a015b7e2e0fcd2653940639e8c421e68894eaffeb3a9c13a0",
+        "reviewer": "reader-nhie-ny",
+        "reason": "Preservation Brief 29 gives a standard headlap of 3 inches, reduced to 2 on very steep roofs and increased to 4 or more on low ones. One, 6 and 8 inches are not given for ordinary slopes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf": "0f9f2cafad3c08d63a2c4f2821376874c2a7c7c0a3b8bf34a51fcdda64710a1d"
+      }
+    },
+    "HINSPNY-EXT-012": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "5 feet to daylight.",
+          "url": "https://basc.pnnl.gov/resource-guides/gutters-and-downspouts",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, downspouts",
+          "quote": "they should drain to daylight at least 5 feet from the foundation"
+        },
+        {
+          "claim": "10 feet for an underground catchment system.",
+          "url": "https://basc.pnnl.gov/resource-guides/gutters-and-downspouts",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, downspouts",
+          "quote": "or to an underground catchment system located at least 10 feet from the foundation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d70d45051e1433c606f7ec330accbbe89059af633a2696888b72b28d1e5d161e",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide says downspouts should drain to daylight at least 5 feet from the foundation, and at least 10 feet away for an underground catchment system. The stem's open ground takes the 5-foot rule, and 2 or 3 feet falls short.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/gutters-and-downspouts": "e093cf207e8a85cc38a60c21bda138e6a00ced25f961f7b84bbbf155014ec813"
+      }
+    },
+    "HINSPNY-EXT-013": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Center of the slot with a 1/32-inch clearance for expansion and contraction.",
+          "url": "https://basc.pnnl.gov/resource-guides/vinyl-siding-integrated-rigid-foam-existing-walls",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, installing panels",
+          "quote": "Fasten the first panel in the center of the nail hem slot, leaving a 1/32-inch clearance between the nail heads and the nail hem to allow for expansion and contraction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c35da6e8d3c87c005c48b5d884521a97115812d38646dd71ad78d3e8b3f24345",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide fastens panels in the center of the nail hem slot with a 1/32-inch clearance under the head for movement. A tight nail or one at the slot end stops the panel sliding one way or both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/vinyl-siding-integrated-rigid-foam-existing-walls": "8ebd66e3c42ec0f6a1fecf2b2334abf32a33b920636af651911ceb5b205d2270"
+      }
+    },
+    "HINSPNY-EXT-014": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Porches, balconies and raised floors more than 30 inches above the floor or grade below need guards at least 36 inches high.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.114(d)(1)",
+          "quote": "Porches, balconies, or raised floor surfaces located more than 30 inches above the floor or grade below must have guards not less than 36 inches in height."
+        },
+        {
+          "claim": "HUD property inspections use the same 30-inch trigger.",
+          "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Guardrail_20230811.pdf",
+          "edition": "NSPIRE Standard V3.0, published 08/11/23",
+          "locator": "Deficiency 1, Deficiency criteria",
+          "quote": "along a walking surface that is more than 30 inches above the floor or grade below"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5f96536b5cdfb528920108959b44dd25d2dde90de0059c18c4c983983476ecc1",
+        "reviewer": "reader-nhie-ny",
+        "reason": "Read deficiency 1 of HUD's guardrail standard in its unit, inside and outside versions: each cites a missing guardrail on a walking surface more than 30 inches above the floor or grade below, so 24 is too low and 36 and 42 are too high. The reworded explanation now ties the 36-inch guard height to porches, balconies and raised floors, as 24 CFR 3280.114(d)(1) does, and no longer covers the 34-inch stair guards. The rule's 42-inch figure for second-floor balconies is still at least 36. The 2025 CFR edition prints the same paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf": "cf9d09ef274634ec5e0c169d797cc51721b25e5438c3f76bc8cd72536b9e028c",
+        "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Guardrail_20230811.pdf": "4228a12aabaa8b98a16163ffb5bd84af98e38eab61e84d26ff5a439ba294f72a"
+      }
+    },
+    "HINSPNY-EXT-015": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The door must reverse on a 1 1/2-inch object, such as a 2 by 4 laid flat, on the floor.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol2/pdf/CFR-2024-title16-vol2-part1211.pdf",
+          "edition": "16 CFR part 1211, January 1, 2024 edition",
+          "locator": "Section 1211.16, instruction manual, installation item 8",
+          "quote": "high object (or a 2 by 4 board laid flat) on the floor"
+        },
+        {
+          "claim": "A monthly check uses the same test, and an operator that fails is adjusted, repaired or replaced.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol2/pdf/CFR-2024-title16-vol2-part1211.pdf",
+          "edition": "16 CFR part 1211, January 1, 2024 edition",
+          "locator": "Section 1211.16, instruction manual, user instructions",
+          "quote": "In the event the door does not reverse upon contact, adjust, repair, or replace the operator."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d78b6434fb3e8d59bb31c7df826f05d3a2c38a3325c1314914c0280f8edd88ce",
+        "reviewer": "reader-nhie-ny",
+        "reason": "16 CFR 1211.16 requires reversal on a 1 1/2-inch object or a 2 by 4 laid flat. A 2x4 on edge, two stacked boards and a 4x4 are all taller, so they are not the stated test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol2/pdf/CFR-2024-title16-vol2-part1211.pdf": "78958168464d1d0c203490b785f0ce6eedb208da175ddf74f7b788b0edb045d7"
+      }
+    },
+    "HINSPNY-EXT-016": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Caulk the head and side jambs, not the sill.",
+          "url": "https://basc.pnnl.gov/resource-guides/windows-and-doors-are-fully-flashed",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Caulk the outside edges of the head and side jambs and install the window."
+        },
+        {
+          "claim": "The sill is not caulked.",
+          "url": "https://basc.pnnl.gov/resource-guides/windows-and-doors-are-fully-flashed",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Do not caulk across the sill."
+        },
+        {
+          "claim": "Pan flashing goes at the sill.",
+          "url": "https://basc.pnnl.gov/resource-guides/windows-and-doors-are-fully-flashed",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Scope tab",
+          "quote": "Install rigid, flexible, or fluid-applied pan flashing at sills."
+        },
+        {
+          "claim": "Flashing directs water out.",
+          "url": "https://basc.pnnl.gov/resource-guides/windows-and-doors-are-fully-flashed",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Scope tab",
+          "quote": "Install properly lapped flashing around window and door openings to direct water out, not into the wall cavity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "373c8060c4c91ae366cb5ac4e24245f915192586022d8a4f52dbfd81415f8b07",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide caulks the head and side jambs and says not to caulk across the sill, where pan flashing drains outward. That excludes the head, the jambs and the claim that no part is left open.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/windows-and-doors-are-fully-flashed": "aa00c43ad694ec25c6b5d829576487e1ead54ddbe27ddf49ad444f0e56e08349"
+      }
+    },
+    "HINSPNY-EXT-017": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Finish grade falls 6 inches in 10 feet, a 5 percent slope, away from the foundation.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+          "edition": "EPA 402-F-13053, December 2013",
+          "locator": "Chapter 2, site drainage and foundation guidance, printed page 32",
+          "quote": "Specify a 5 percent—6 inches per 10 feet—slope to the finish grade away from the foundation"
+        },
+        {
+          "claim": "The slope is at least 6 inches within the first 10 feet.",
+          "url": "https://basc.pnnl.gov/resource-guides/patio-slabs-porch-slabs-walkways-and-driveways-slope-away-house",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "maintain a slope of at least 6 inches down within the first 10 feet away from the structure"
+        },
+        {
+          "claim": "Sloping the site drains surface water away so it does not saturate soil at the foundation.",
+          "url": "https://basc.pnnl.gov/resource-guides/final-grade-slopes-away-foundation",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "the best defense against water intrusion through the foundation is to prevent water from saturating the soil around the foundation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c285e591d9980914ddf544b6ada9b154bf796126429b678a508405c10fdb1049",
+        "reviewer": "reader-nhie-ny",
+        "reason": "EPA specifies 6 inches per 10 feet, a 5 percent slope, and the DOE guide gives the same 6 inches within 10 feet. Two and 3 inches are too little, and 18 inches is far more than the figure asked.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf": "5e3b1e39fe83ecc981d8e87b5cc9778c03eb5f6a9c45cb9486f9700ceb1a9e47",
+        "https://basc.pnnl.gov/resource-guides/patio-slabs-porch-slabs-walkways-and-driveways-slope-away-house": "45cde33ae72145271c950aaf43632dac386ecf5a81066963af1fcd02d9eb5950",
+        "https://basc.pnnl.gov/resource-guides/final-grade-slopes-away-foundation": "8d4a0f50e354cc9dd3e7f221c96a8d70e5d98eb58e7a86c36850cff74773e2c0"
+      }
+    },
+    "HINSPNY-STR-001": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Rust staining is often a precursor to spalling.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+          "edition": "NPS Preservation Brief 15",
+          "locator": "Corrosion of embedded reinforcing steel",
+          "quote": "rust staining (often a precursor to spalling)"
+        },
+        {
+          "claim": "Rust takes up more space than the steel it replaces.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+          "edition": "NPS Preservation Brief 15",
+          "locator": "Corrosion of embedded reinforcing steel",
+          "quote": "which expands and thus requires more space in the concrete than the steel did at the time of installation"
+        },
+        {
+          "claim": "The corrosion causes cracking and spalling.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+          "edition": "NPS Preservation Brief 15",
+          "locator": "Corrosion of embedded reinforcing steel",
+          "quote": "which cause cracking and spalling of the adjacent concrete"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7b3c2418b4f60ecf06d8f1ee1754f243c8d0c7aa6194669b8701b1a084a936da",
+        "reviewer": "reader-nhie-ny",
+        "reason": "Preservation Brief 15 calls rust staining often a precursor to spalling and explains that expanding rust cracks the concrete away. Map cracking is tied to shrinkage, and paste erosion and efflorescence are not steel corrosion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf": "a6adc6462e34ff5aad4c5523f7fff3310aad5d651c517b5c074c213696cc7af3"
+      }
+    },
+    "HINSPNY-STR-002": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Map cracks usually come from early-age shrinkage but may indicate alkali-silica reaction.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+          "edition": "NPS Preservation Brief 15",
+          "locator": "Signs of distress and deterioration, cracking",
+          "quote": "are usually related to early-age shrinkage but may also indicate other types of deterioration such as alkali-silica reaction"
+        },
+        {
+          "claim": "They are random surface cracks that look like lines on a map.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+          "edition": "NPS Preservation Brief 15",
+          "locator": "Signs of distress and deterioration, cracking",
+          "quote": "Random surface cracks, also called map cracks due to their resemblance to lines on a map"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1fc9867f0ef859791b5b63a7937a9cd68668099e16dfdc5d843c236d603dd521",
+        "reviewer": "reader-nhie-ny",
+        "reason": "Preservation Brief 15 says random map cracks are usually related to early-age shrinkage. Overload and settlement are described there as causes of structural cracks, and bar corrosion is tied to spalling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf": "a6adc6462e34ff5aad4c5523f7fff3310aad5d651c517b5c074c213696cc7af3"
+      }
+    },
+    "HINSPNY-STR-003": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Thermal cracks occur at ends or re-entrant corners.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+          "edition": "NPS Preservation Brief 15",
+          "locator": "Signs of distress and deterioration, cracking",
+          "quote": "These cracks frequently occur at the ends or re-entrant corners of older concrete structures that were built without expansion joints"
+        },
+        {
+          "claim": "The cracks come from temperature changes.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+          "edition": "NPS Preservation Brief 15",
+          "locator": "Signs of distress and deterioration, cracking",
+          "quote": "Thermally-induced cracks result from stresses produced by the expansion and contraction of the concrete during temperature changes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "52d0887bd55bb35f7b67a6d1e2f8a26d37bb04ac5d760a1c36229e4b7b8dc11b",
+        "reviewer": "reader-nhie-ny",
+        "reason": "Preservation Brief 15 says thermal cracks frequently occur at the ends or re-entrant corners of older structures without expansion joints. It does not place them over footings, at mid-height or along the bars.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf": "a6adc6462e34ff5aad4c5523f7fff3310aad5d651c517b5c074c213696cc7af3"
+      }
+    },
+    "HINSPNY-STR-004": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "New mortar must be softer and more vapor permeable than the units.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf",
+          "edition": "NPS Preservation Brief 2",
+          "locator": "Finding an appropriate mortar match",
+          "quote": "The new mortar must have greater vapor permeability and be softer (measured in compressive strength) than the masonry units."
+        },
+        {
+          "claim": "Stronger mortar moves stress into the units, causing cracking and spalling.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf",
+          "edition": "NPS Preservation Brief 2",
+          "locator": "Properties of mortar",
+          "quote": "resulting in permanent damage to the masonry, such as cracking and spalling"
+        },
+        {
+          "claim": "The damage comes from a mortar stronger than the units.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf",
+          "edition": "NPS Preservation Brief 2",
+          "locator": "Properties of mortar",
+          "quote": "A mortar that is stronger in compressive strength than the masonry units, will not"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1b6e5a4310d218b94cd9c307c0fa812d5a8471c069017d0a78fbbe315a497956",
+        "reviewer": "reader-nhie-ny",
+        "reason": "Preservation Brief 2 requires new mortar with greater vapor permeability and lower compressive strength than the units. Each other option reverses one or both of those properties.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf": "91739afedcb8a7b96464d63ff4b34d91b1ab21a8825ac8287c89c9315eea99f0"
+      }
+    },
+    "HINSPNY-STR-005": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Joists and beams stay at least 18 inches above crawl space soil.",
+          "url": "https://basc.pnnl.gov/resource-guides/termite-resistant-foundations-and-walls",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Establish a minimum clearance of 18 inches between wood foundation components (beams or joists) and soil in crawlspaces."
+        },
+        {
+          "claim": "In high termite hazard areas the clearance is 36 inches.",
+          "url": "https://basc.pnnl.gov/resource-guides/termite-resistant-foundations-and-walls",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "In areas of high termite hazard, clearance between beams or joists and soil should be 36 inches."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d5f6b02d1de9b6be5c02c7e1f7a37998e43ccd55fbeebbe04322fe4451166044",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide sets 18 inches between beams or joists and crawl space soil, and 36 inches in high termite hazard areas. Eight inches in the guide concerns siding above soil, and 12 and 24 are not the joist figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/termite-resistant-foundations-and-walls": "659b11e5bc7074b1c36b1d3c3b2025d28240e4ccb651c81aa3323642f33e97ea"
+      }
+    },
+    "HINSPNY-STR-006": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "A crack 1/4 inch or wider and 12 inches or longer is the deficiency.",
+          "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Foundation_20230811.pdf",
+          "edition": "NSPIRE Standard V3.0, published 08/11/23",
+          "locator": "Deficiency 1, Deficiency criteria",
+          "quote": "Crack is present with a width of ¼-inch or greater and a length of 12 inches or greater."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "928956379812cbbd4a9d262f6908fe52bcb98640fd4c51eb93b63cd364a7f77e",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The HUD deficiency criterion is a width of 1/4 inch or greater with a length of 12 inches or greater. One sixteenth is below it, and 1/2 and 3/4 inch are already past the starting point.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Foundation_20230811.pdf": "92c53e693bc4aa567684a6bef95ebb4d06d39fc29c1be45055da737a50e0ec55"
+      }
+    },
+    "HINSPNY-STR-007": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Water carries salts through masonry and leaves a whitish powder when it evaporates at the surface.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-01-cleaning-masonry.pdf",
+          "edition": "NPS Preservation Brief 1",
+          "locator": "Water-repellent coatings and waterproof coatings",
+          "quote": "If the water is permitted to come to the surface, the salts may appear on the masonry surface as efflorescence (a whitish powder) upon evaporation."
+        },
+        {
+          "claim": "EPA lists efflorescence as a sign of seepage in foundations.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+          "edition": "EPA 402-F-13053, December 2013",
+          "locator": "Chapter 4, foundation maintenance",
+          "quote": "Look for signs of seepage or wicking (e.g., water stains, damp materials, efflorescence"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0fb0ae3e948fb33acd5b743b2dc75ef4fff1d9e6639b1cc9c59583fa7e6a54e1",
+        "reviewer": "reader-nhie-ny",
+        "reason": "Preservation Brief 1 describes efflorescence as a whitish powder of salts left on evaporation, and EPA lists it as a sign of seepage. Mold is a growth, not a salt, and the sources give neither lime overdose nor aging paint as the cause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.nps.gov/orgs/1739/upload/preservation-brief-01-cleaning-masonry.pdf": "cca1ae9d908c9846c2a8a56b96e0fad6a42386ccbf77591e8193277be867a5e4",
+        "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf": "5e3b1e39fe83ecc981d8e87b5cc9778c03eb5f6a9c45cb9486f9700ceb1a9e47"
+      }
+    },
+    "HINSPNY-STR-008": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Perforations down in a gravel trench.",
+          "url": "https://basc.pnnl.gov/resource-guides/footing-drain-pipe",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Scope tab",
+          "quote": "Lay the drain pipe, perforations down, in a gravel trench"
+        },
+        {
+          "claim": "Beside, not on top of, the footings.",
+          "url": "https://basc.pnnl.gov/resource-guides/footing-drain-pipe",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Scope tab",
+          "quote": "Install drain pipe to sit outside of, not on top of, the footings"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "774f91079245e5368fb4801339ebcbdb6a71506bf6b5ed9cb6b0562ff8519193",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide lays drain pipe with perforations down in a gravel trench, beside and not on top of the footing. That excludes holes up, toward the soil or toward the footing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/footing-drain-pipe": "71950c6bf4d09b6ef635e6255ace436101236f9be6a8981b577dc7c9af077e1b"
+      }
+    },
+    "HINSPNY-INT-001": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Safety glazing is tempered glass, laminated glass or rigid plastic.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.1(bb), printed page 12",
+          "quote": "means tempered glass, laminated glass or rigid plastic"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "75f781c388c63605ead85e9728cf01558a421d84ff49d8acf27ab338542f9055",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.1(bb) defines safety glazing as tempered glass, laminated glass or rigid plastic. Wired, insulated and annealed glass are not in that closed definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-INT-002": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Thermal window seals need not be reported.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.6(b)(9), printed page 13",
+          "quote": "The presence of safety-type glass or the integrity of thermal window seals or damaged glass."
+        },
+        {
+          "claim": "Visible signs of water penetration are reported.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.12(a)(6), printed page 15",
+          "quote": "Observe and report on visible signs of water penetration."
+        },
+        {
+          "claim": "Exterior trim is reported.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.6(a)(1), printed page 13",
+          "quote": "All exterior walls and coverings, flashing and trim"
+        },
+        {
+          "claim": "Primary windows are operated and reported.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.12(a)(5), printed page 15",
+          "quote": "Observe, operate and report on a representative number of primary windows and interior doors"
+        },
+        {
+          "claim": "This list sets out what inspectors are not required to do.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.6(b), opening words, printed page 13",
+          "quote": "Home inspectors are not required to observe and report on the following: 1. Screening, shutters, awnings"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4db2f49e6f90e6f034601a4e84d37c61dd684615faeead751326caabdb7b9d1b",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.6(b)(9) excuses reporting on the integrity of thermal window seals. Water penetration, exterior trim and the operation of windows are required by 197-5.12(a)(6), 197-5.6(a)(1) and 197-5.12(a)(5).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-INT-003": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Handrails are 34 to 38 inches above the tread edge.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.114(c)(2), handrail height",
+          "quote": "Handrails must be installed between 34 inches and 38 inches measured vertically from the leading edge of the stairway treads"
+        },
+        {
+          "claim": "Up to 42 inches is permitted for the upper rail of a guard.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.114(c)(2), handrail height",
+          "quote": "except that handrails installed up to 42 inches high must be permitted if serving as the upper rails of guards"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8875d1658bcfbe8c9c9eddda9ecb9ebd3779d501920a928f2668644af281f97",
+        "reviewer": "reader-nhie-ny",
+        "reason": "24 CFR 3280.114(c)(2) sets 34 to 38 inches from the leading edge of the treads, with up to 42 inches only where the rail tops a guard. The other three ranges lie outside that band.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf": "cf9d09ef274634ec5e0c169d797cc51721b25e5438c3f76bc8cd72536b9e028c"
+      }
+    },
+    "HINSPNY-INT-004": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Same rule stated in the chimney figure.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Chimney height figure",
+          "quote": "Chimneys must be at least 2 feet higher than any portion of the building within 10 feet."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2fedde0811af73451595322237197cd508b1335d503522020acd8a737827ce54",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The brief says chimneys must be at least 2 feet higher than any portion of the building within 10 feet, and its drawing shows the same. Five, 15 and 20 feet are not the rule's distance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf": "1e28ec03724ca424936fa9ebd9c7fa720172a1c2725678dad879047a2c7afae7"
+      }
+    },
+    "HINSPNY-INT-005": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "2 inches for an interior masonry chimney with a fireclay liner, 1 inch for an exterior one.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Table of chimney clearances",
+          "quote": "Interior chimney masonry with fireclay liner 2"
+        },
+        {
+          "claim": "Exterior chimney 1 inch.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Table of chimney clearances",
+          "quote": "Exterior masonry chimney with fireclay liner 1"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d92d66dd8db8f1376fe25c720a025697f1603f24c169a6d1faad0e974f30b47",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The brief's chimney table gives 2 inches for interior masonry with a fireclay liner and 1 inch for exterior masonry. Three and 4 inches are not in that row.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf": "1e28ec03724ca424936fa9ebd9c7fa720172a1c2725678dad879047a2c7afae7"
+      }
+    },
+    "HINSPNY-INT-006": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The top edge is no closer than 4 inches and no more than 12 inches from the ceiling.",
+          "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Smoke-Alarm_20230811.pdf",
+          "edition": "NSPIRE Standard V3.0, published 08/11/23",
+          "locator": "Location, more information",
+          "quote": "If mounted on the wall, then the top edge of the smoke alarm cannot be closer than 4 inches or greater than 12 inches from the ceiling."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bc0429553a1c49273069b4572ad8a6a1dd60c458c5b9ae3262ad816bfa16ad1f",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The HUD standard keeps the top edge between 4 and 12 inches from the ceiling, so 12 is the maximum. Six is inside the band but is not the limit, and 18 and 24 are too low.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Smoke-Alarm_20230811.pdf": "fee2fc014e476d48bc8da5d95e81a4400b5ed60845a872ce28a01307dbe21cd8"
+      }
+    },
+    "HINSPNY-VEN-001": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "No duty to enter where there is no walkable floor or entry would be unsafe.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.15(b), printed page 16",
+          "quote": "Home inspectors are not required to enter any attic where no walkable floor is present or where entry would, in the opinion of the home inspector, be unsafe."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fc8f516cca7cf60bcdb6ca19b99c64b819e57c28e0d44de0af9f05855615d422",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.15(b) excuses entry where no walkable floor is present or where entry would be unsafe. The rule names no stairway, insulation or lighting condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-VEN-002": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "One square foot of net free area per 150 square feet of attic floor, up to 300.",
+          "url": "https://basc.pnnl.gov/resource-guides/condensation-control-attics-and-roofs-cold-weather",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, attic ventilation",
+          "quote": "Residential building codes typically require 1 square foot of net free area (NFA) per 150 (up to 300) square feet of attic floor space, measured at the ceiling plane"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff27e52cb84bc2b5df2fefd4b2587f7ced47c74350242ba9c7c0d3fd490e21df",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide gives 1 square foot of net free area per 150 square feet of attic floor, up to 300. The stem asks for the figure before any reduction, so 300 is the reduced ratio, and 50 and 500 are not code ratios.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/condensation-control-attics-and-roofs-cold-weather": "d33c8da274cac878fba675d3eed5c45256c7a43ca81935d3dfcf700aac5a4fcd"
+      }
+    },
+    "HINSPNY-VEN-003": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Fixtures not approved for insulation contact need 3 inches of clearance.",
+          "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "insulation has to be kept at least 3 inches from the fixture all the way around"
+        },
+        {
+          "claim": "The clearance lets heat dissipate.",
+          "url": "https://basc.pnnl.gov/resource-guides/insulating-and-air-sealing-existing-non-icat-recessed-lights",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Scope tab",
+          "quote": "a clearance of at least 3 inches on all sides of the fixture"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c8503afae79e0f1558255b1300522dfb6d6447c43de5a02297120affd6b38a9",
+        "reviewer": "reader-nhie-ny",
+        "reason": "Both DOE guides keep insulation at least 3 inches from a fixture not rated for contact, on all sides. One inch is too close, and 6 and 12 inches go beyond the stated clearance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space": "be4351586d6ce47e158eeb66fb848a4da2b59c262c3161578e6baa99f1a00d15",
+        "https://basc.pnnl.gov/resource-guides/insulating-and-air-sealing-existing-non-icat-recessed-lights": "01dbf3ada1897756f75c8672258786ac38ed7617c154b8ff1ea565ab15345f24"
+      }
+    },
+    "HINSPNY-VEN-004": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Above 400 cfm the exhaust fan needs a makeup air system.",
+          "url": "https://basc.pnnl.gov/resource-guides/kitchen-exhaust-fans",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Any installed exhaust fan operating in excess of 400 cfm must be provided with a makeup air system"
+        },
+        {
+          "claim": "A strong fan can backdraft vented appliances.",
+          "url": "https://basc.pnnl.gov/resource-guides/kitchen-exhaust-fans",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "can easily backdraft a non-sealed-combustion furnace, water heater, or fireplace"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a926289546f055d0f55cf6814a6460d00207f1e7b63ff50f48e395947bea9a4a",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide requires a makeup air system for any exhaust fan operating in excess of 400 cfm. The lower figures do not trigger it, and 600 is above the point where the duty starts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/kitchen-exhaust-fans": "491b3e14346776d88ce1e2a997a86a88d0e95bb4febd90472e58337e0e5771de"
+      }
+    },
+    "HINSPNY-VEN-005": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "5 feet per 90-degree bend and 2.5 feet per 45-degree bend.",
+          "url": "https://basc.pnnl.gov/resource-guides/proper-clothes-dryer-venting",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, duct length",
+          "quote": "This length should be decreased by 2.5 feet for every 45-degree bend the duct makes and 5 feet for every 90-degree bend the duct makes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2375f628370e0352d1170f338bac5b901794fca924c983e9f1c3490e8cc0b1c6",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide cuts the length by 5 feet for every 90-degree bend and 2.5 feet for every 45-degree bend. One and 10 feet are not given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/proper-clothes-dryer-venting": "01e4f29479e459053810b0a54ab1904922c664806432fbf1534be8b78d017c0f"
+      }
+    },
+    "HINSPNY-VEN-006": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The IRC through 2021 requires at least a 1-inch space.",
+          "url": "https://basc.pnnl.gov/resource-guides/construct-roofs-and-attics-ice-dam-prevention",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, maintain a 2-inch vent space",
+          "quote": "The IRC code through 2021 maintains that not less than a 1-inch space be provided between the insulation and the roof sheathing."
+        },
+        {
+          "claim": "A 2-inch space works better against ice dams.",
+          "url": "https://basc.pnnl.gov/resource-guides/construct-roofs-and-attics-ice-dam-prevention",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, maintain a 2-inch vent space",
+          "quote": "Field testing and experience has determined however that the added air flow provided by a 2-inch unobstructed air space is more effective at preventing ice dams"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a19ba91a3673352bcc709c864ac10fdee1635db9a27c9c6dc695578fb4cc8513",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide says the IRC through 2021 requires not less than 1 inch, and that field experience favors 2 inches. The 2-inch figure is therefore advice, and 1/2 and 3 inches are not stated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/construct-roofs-and-attics-ice-dam-prevention": "ede42c31d3bc0af3dc6df0c07adb1745e1472fee6d79ce18e780473049e28d00"
+      }
+    },
+    "HINSPNY-VEN-007": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "50 cfm intermittent or 20 cfm continuous.",
+          "url": "https://basc.pnnl.gov/resource-guides/bathroom-exhaust-fans",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, exhaust airflow",
+          "quote": "bathroom fans should have a mechanical exhaust capacity of ≥ 50 cfm for intermittent operation or ≥ 20 cfm of ventilation when operated continuously"
+        },
+        {
+          "claim": "The figures come from the 2021 IRC.",
+          "url": "https://basc.pnnl.gov/resource-guides/bathroom-exhaust-fans",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, exhaust airflow",
+          "quote": "the International Residential Code (IRC 2021, Section M1507)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "849ca981c9bf0bdb48e0901a553f6fb97a4c30ad176244f6ffdb66224352c84d",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide, citing IRC 2021 section M1507, gives at least 50 cfm for intermittent and 20 cfm for continuous operation. The 20 cfm option fits the other mode, and 35 and 100 are not the bathroom figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/bathroom-exhaust-fans": "9ca9310c577e93315cfd85545fca89893bc2c5fd1c51013f0c7b5b3a6671cfa3"
+      }
+    },
+    "HINSPNY-VEN-008": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Poly sheeting is Class 1 and kraft facing Class 2.",
+          "url": "https://basc.pnnl.gov/resource-guides/condensation-control-walls-cold-weather",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "a Class 1 (poly sheeting) or Class 2 (kraft-facing) vapor retarder is required on the interior side of the wall"
+        },
+        {
+          "claim": "Latex paint is Class 3.",
+          "url": "https://basc.pnnl.gov/resource-guides/condensation-control-walls-cold-weather",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "code permits use of a Class 3 vapor retarder (like latex paint)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0050fbd213108c52b55db93dd33dd4d3c8364352fe15039d0f5bd8a8899885b3",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide labels poly sheeting Class 1, kraft facing Class 2 and latex paint Class 3. Kraft is therefore Class II, and Class IV is not one of the retarder classes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/condensation-control-walls-cold-weather": "939acc8b70f58ad32e89aa8948c19bc5ba564ddb88edc6b18b78a5526876c782"
+      }
+    },
+    "HINSPNY-ELE-001": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Observation is made after removing the accessible panel covers.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.9(a)(3), printed page 14",
+          "quote": "by visual observation after removal of the readily accessible main and sub electric panel covers"
+        },
+        {
+          "claim": "Testing every receptacle and removing cover plates are not required.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.9(c)(10) and (11), printed page 15",
+          "quote": "Test every switch, receptacle and fixture; 11. Remove switch and outlet cover plates"
+        },
+        {
+          "claim": "Measuring voltage is not required.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.9(c)(14), printed page 15",
+          "quote": "Measure amperage, voltage or impedance"
+        },
+        {
+          "claim": "This list sets out what inspectors are not required to do.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.9(c), opening words, printed page 14",
+          "quote": "Home inspectors are not required to: 1. Observe and report on remote control devices"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "58b9703488e06a2b63ac0bde83014f07e99b7c6c6995a4dac320a999a6f76f2a",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.9(a)(3) calls for observation after removal of the readily accessible panel covers. 197-5.9(c)(10), (11) and (14) excuse testing every receptacle, removing cover plates and measuring voltage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-ELE-002": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "At least two small appliance circuits supply the countertop.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.805(a)(2)",
+          "quote": "must be supplied by not less than two small appliance branch circuits"
+        },
+        {
+          "claim": "They are 20-ampere circuits.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.805(a)(2)",
+          "quote": "ampere appliance branch circuits, in addition to the branch circuit specified in paragraph (a)(1)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "536c7d58ab45ac849a6563d6698935d08a78c9e5649cf9e5b6f2b9345991bc93",
+        "reviewer": "reader-nhie-ny",
+        "reason": "24 CFR 3280.805(a)(2) supplies kitchen countertop receptacles by not less than two small appliance circuits, and the section makes them 20-ampere circuits. One is below the minimum, and three or four exceed it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf": "cf9d09ef274634ec5e0c169d797cc51721b25e5438c3f76bc8cd72536b9e028c"
+      }
+    },
+    "HINSPNY-ELE-003": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Within 36 inches of the outside edge of each basin.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.806(d)(9)",
+          "quote": "shall be installed in bathrooms within 36 inches (914 mm) of the outside edge of each basin"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fe3d9f6d3f59da73440958c9b28613c81455caf78d688becab2b9679446e28f9",
+        "reviewer": "reader-nhie-ny",
+        "reason": "24 CFR 3280.806(d)(9) puts a wall receptacle within 36 inches of the outside edge of each basin. Twelve and 24 inches are tighter than the rule, and 72 would exceed it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf": "cf9d09ef274634ec5e0c169d797cc51721b25e5438c3f76bc8cd72536b9e028c"
+      }
+    },
+    "HINSPNY-ELE-004": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The width of the equipment or 30 inches, whichever is greater.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-303.pdf",
+          "edition": "29 CFR 1910.303, July 1, 2024 edition",
+          "locator": "Section 1910.303(g)(1)(i)(B)",
+          "quote": "shall be the width of the equipment or 762 mm (30 in.), whichever is greater"
+        },
+        {
+          "claim": "HUD also sets 30 inches.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.804(f)",
+          "quote": "A clear working space at least 30 inches wide and 30 inches in front of the distribution panelboard must be provided."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9966ff580f98cac45c9acfad90e2b80327dab7c91b5d6edd0e4430f4704ae438",
+        "reviewer": "reader-nhie-ny",
+        "reason": "29 CFR 1910.303(g)(1)(i)(B) sets the width as the equipment's width or 30 inches, whichever is greater, so 30 is the minimum. HUD's 3280.804(f) also gives 30. The 36 and 48 inch figures are depths, and 24 is too narrow.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-303.pdf": "a687e1bbb318cace2ecb7992a4a675151d4304709a112a1282c2f47af722bccf",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf": "cf9d09ef274634ec5e0c169d797cc51721b25e5438c3f76bc8cd72536b9e028c"
+      }
+    },
+    "HINSPNY-ELE-005": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "At least 3.0 feet from windows designed to be opened.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf",
+          "edition": "29 CFR 1910.304, July 1, 2024 edition",
+          "locator": "Section 1910.304(c)(3)(i)",
+          "quote": "shall have a clearance of not less than 914 mm (3.0 ft) from windows that are designed to be opened"
+        },
+        {
+          "claim": "Conductors above the top level of a window may be closer.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf",
+          "edition": "29 CFR 1910.304, July 1, 2024 edition",
+          "locator": "Section 1910.304(c)(3)(i)",
+          "quote": "conductors that run above the top level of a window may be less than 914 mm (3.0 ft) from the window"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d8735c0b94152639e7450cfa3dcdffa45e359c6f7cca2590d55fd73a84574131",
+        "reviewer": "reader-nhie-ny",
+        "reason": "29 CFR 1910.304(c)(3)(i) requires not less than 3 feet from windows designed to be opened, with an exception for conductors above the window top. The other distances belong to other rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf": "7e135e8c76bff2af2600e430fb1d781762b28a2379f034cb3e1a111ba82ab478"
+      }
+    },
+    "HINSPNY-ELE-006": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "At least 8.0 feet above the roof surface.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf",
+          "edition": "29 CFR 1910.304, July 1, 2024 edition",
+          "locator": "Section 1910.304(c)(4)",
+          "quote": "shall have a vertical clearance of not less than 2.44 m (8.0 ft) above the roof surface"
+        },
+        {
+          "claim": "3.0 feet is allowed at 300 volts or less on a slope of 4 in 12 or greater.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf",
+          "edition": "29 CFR 1910.304, July 1, 2024 edition",
+          "locator": "Section 1910.304(c)(4)(ii)",
+          "quote": "is permitted where the voltage between conductors does not exceed 300 and the roof has a slope of 102 mm (4 in.) in 305 mm (12 in.) or greater"
+        },
+        {
+          "claim": "The reduced clearance is 3.0 feet.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf",
+          "edition": "29 CFR 1910.304, July 1, 2024 edition",
+          "locator": "Section 1910.304(c)(4)(ii)",
+          "quote": "A reduction in clearance to 914 mm (3.0 ft) is permitted"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "449bc74f41462d7309b3ba569947ec86a21aa46dd5a12236315b1c1163257cd6",
+        "reviewer": "reader-nhie-ny",
+        "reason": "29 CFR 1910.304(c)(4) requires 8 feet above the roof surface. The 3-foot reduction needs a 4 in 12 slope, so it cannot apply to a flat roof, and with no foot traffic paragraph (c)(2) does not take over.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf": "7e135e8c76bff2af2600e430fb1d781762b28a2379f034cb3e1a111ba82ab478"
+      }
+    },
+    "HINSPNY-ELE-007": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Over 25 ohms needs one additional electrode at least 6 feet away.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol8/pdf/CFR-2024-title29-vol8-sec1926-405.pdf",
+          "edition": "29 CFR 1926.404, govinfo CFR-2024 package, page heading 7-1-23 Edition",
+          "locator": "Section 1926.404(f)(10), made electrodes, printed on the opening pages of the section 1926.405 file",
+          "quote": "which has a resistance to ground greater than 25 ohms shall be augmented by one additional electrode installed no closer than 6 feet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6cf3f1ee0281940b168d82609d571000952d412d2024b23aaf86754b35735259",
+        "reviewer": "reader-nhie-ny",
+        "reason": "29 CFR 1926.404(f)(10) requires one more electrode when a rod, pipe or plate has a resistance above 25 ohms, placed at least 6 feet away. The other values are not the trigger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol8/pdf/CFR-2024-title29-vol8-sec1926-405.pdf": "dc8b6298c39db7f121b7751fc8a68e78cb5a7e1e84ffafee908238580c9af98e"
+      }
+    },
+    "HINSPNY-ELE-008": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "No point along the floor line is more than 6 feet from an outlet.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.806(d)",
+          "quote": "so that no point along the floor line is more than 6 feet, measured horizontally, from an outlet in that space"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0141b20ad576ffbd20c2e341e241bdef507dab285a35d7d0c011a65d3db61caa",
+        "reviewer": "reader-nhie-ny",
+        "reason": "24 CFR 3280.806(d) spaces receptacles so that no point along the floor line is more than 6 feet from one. Twelve feet is only the resulting gap between two outlets, and 4 and 8 feet are not the limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf": "cf9d09ef274634ec5e0c169d797cc51721b25e5438c3f76bc8cd72536b9e028c"
+      }
+    },
+    "HINSPNY-ELE-009": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The GFCI interrupts power at a difference as little as 0.006 amperes.",
+          "url": "https://www.cpsc.gov/s3fs-public/099_0.pdf",
+          "edition": "CPSC Publication 099, September 2010",
+          "locator": "How do they work",
+          "quote": "differs by a very small amount (as little as 0.006 amperes) from the returning current, the GFCI interrupts power"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "74b192be2316a023bd45ac2e86e1b0470192bc21fb8cfd9b62eb53302e0f7192",
+        "reviewer": "reader-nhie-ny",
+        "reason": "CPSC 099 says the GFCI interrupts power when the currents differ by as little as 0.006 amperes. The other values are ten, a hundred and a thousand times larger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.cpsc.gov/s3fs-public/099_0.pdf": "16c10d7c71d697ab4a6be9713e359dac60f8b38d4882cf09e327f92bff4fb173"
+      }
+    },
+    "HINSPNY-ELE-010": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "A nongrounding receptacle may be replaced by a GFCI type marked No Equipment Ground.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf",
+          "edition": "29 CFR 1910.304, July 1, 2024 edition",
+          "locator": "Section 1910.304(b)(4), replacement of receptacles, item (C)(2)",
+          "quote": "A nongrounding-type receptacle may be replaced with a ground-fault circuit-interrupter-type of receptacle that is marked"
+        },
+        {
+          "claim": "A three-prong ungrounded outlet with GFCI protection is accepted in HUD inspections.",
+          "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Electrical-Conductor-Outlet-and-Switch_20230811.pdf",
+          "edition": "NSPIRE Standard V3.0, published 08/11/23",
+          "locator": "Deficiency 2, More information",
+          "quote": "A three-pronged, ungrounded outlet that is GFCI-protected is not considered a deficiency."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "342cfb0754f35e4b07c37c3ba406ff09d47d69fe1acf03d56632b85531fe5c2c",
+        "reviewer": "reader-nhie-ny",
+        "reason": "29 CFR 1910.304(b)(4) allows a marked GFCI receptacle where no grounding means exists, and HUD accepts a GFCI-protected ungrounded outlet. The other three-slot types would need a ground or separate GFCI protection that the stem does not give.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf": "7e135e8c76bff2af2600e430fb1d781762b28a2379f034cb3e1a111ba82ab478",
+        "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Electrical-Conductor-Outlet-and-Switch_20230811.pdf": "22d3170abe2227be55d9431a3903ba893a9fe92f6b554277b8e88ce8a1a8daed"
+      }
+    },
+    "HINSPNY-ELE-011": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Pigtailing with a special connector is a safe and permanent repair.",
+          "url": "https://www.cpsc.gov/s3fs-public/516.pdf",
+          "edition": "CPSC Publication 516, June 2011",
+          "locator": "Repair method 2, COPALUM",
+          "quote": "CPSC staff considers pigtailing with a COPALUM connector to be a safe and permanent repair of the existing aluminum wiring."
+        },
+        {
+          "claim": "Twist-on pigtailing does not solve the overheating problem.",
+          "url": "https://www.cpsc.gov/s3fs-public/516.pdf",
+          "edition": "CPSC Publication 516, June 2011",
+          "locator": "Pigtailing with twist-on connectors is not a recommended repair",
+          "quote": "this method of repair does not solve the problem of overheating present in aluminum-wired branch circuits"
+        },
+        {
+          "claim": "Twist-on connectors and CO/ALR devices are not acceptable permanent repairs.",
+          "url": "https://www.cpsc.gov/s3fs-public/516.pdf",
+          "edition": "CPSC Publication 516, June 2011",
+          "locator": "Other repair methods",
+          "quote": "CPSC staff does not consider either of these repairs an acceptable permanent repair."
+        },
+        {
+          "claim": "CO/ALR devices are an incomplete repair at best.",
+          "url": "https://www.cpsc.gov/s3fs-public/516.pdf",
+          "edition": "CPSC Publication 516, June 2011",
+          "locator": "CO/ALR switches and receptacles",
+          "quote": "CO/ALR devices must be considered, at best, an incomplete repair"
+        },
+        {
+          "claim": "Common hand crimps are not to be used.",
+          "url": "https://www.cpsc.gov/s3fs-public/516.pdf",
+          "edition": "CPSC Publication 516, June 2011",
+          "locator": "Common hand-crimped connectors",
+          "quote": "Do Not Use Common Hand-Crimped Connectors with Aluminum Wire"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a3018ef4733766b389d9aab2d23c90beaf1f6354381210914ec081972a42c522",
+        "reviewer": "reader-nhie-ny",
+        "reason": "CPSC 516 calls COPALUM pigtailing a safe and permanent repair. It rejects twist-on connectors and CO/ALR devices as permanent repairs and says not to use common hand crimps.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.cpsc.gov/s3fs-public/516.pdf": "2a464b043e493a49bbfc2b3e5cd1dad537d8dc12910f0092b4e88e99b38cd2ae"
+      }
+    },
+    "HINSPNY-HVC-001": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Operation is not required below 65 degrees Fahrenheit.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.11(b)(5), printed page 15",
+          "quote": "Operate equipment or systems if exterior temperature is below 65 degrees Fahrenheit"
+        },
+        {
+          "claim": "This list sets out what inspectors are not required to do.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.11(b), opening words, printed page 15",
+          "quote": "Home inspectors are not required to: 1. Activate or operate air conditioning systems that have been shut down"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18a47534a5d0014c1c9b652116054e1df9e73da5c66f1be8607e9377a56e4ca8",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.11(b)(5) excuses operation when the exterior temperature is below 65 degrees Fahrenheit. At 45 or 55 the duty is already excused, and 75 is above the cutoff.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-HVC-002": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Fixed supplementary heat is reported.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.10(a)(7), printed page 15",
+          "quote": "Observe and report on the operation of fixed supplementary heat units"
+        },
+        {
+          "claim": "Heat exchangers are not required.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.10(b)(2), printed page 15",
+          "quote": "Observe, evaluate and report on heat exchangers"
+        },
+        {
+          "claim": "Radiant floor and ceiling heat is not required.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.10(b)(13), printed page 15",
+          "quote": "Observe and report on in-floor and in-ceiling radiant heating systems"
+        },
+        {
+          "claim": "Heat reclaimers are accessories that need not be reported.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.10(b)(6), printed page 15",
+          "quote": "Observe and report on heating system accessories, such as humidifiers, air purifiers, motorized dampers and heat reclaimers"
+        },
+        {
+          "claim": "This list sets out what inspectors are not required to do.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.10(b), opening words, printed page 15",
+          "quote": "Home inspectors are not required to: 1. Activate or operate the heating systems that do not respond to the thermostats"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2e4c9dd57f81683237d8a0fc03c1ca0bb56e30a2893d4d8c6c60ee4dfa29d2ae",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.10(a)(7) requires a report on fixed supplementary heat units. In-floor radiant systems and accessories such as humidifiers and motorized dampers are excused by 197-5.10(b)(13) and (6).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-HVC-003": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The high limit is set to a maximum of 200 degrees F.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Test the safety controls, high-limit switch",
+          "quote": "Make sure the high-limit setting on the limit control is set to a maximum of 200"
+        },
+        {
+          "claim": "Combustion shuts down past the limit setting.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Test the safety controls, high-limit switch",
+          "quote": "Listen for the combustion being shut down as the heat exchanger area heats up beyond the limit control setting"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cf90befae82a57c5b17a5ba496b9581ada5fed286b7aae7e263310f332163f08",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The DOE brief says to make sure the high-limit setting is at a maximum of 200 degrees F. The lower values are permitted settings but not the maximum, and 250 exceeds it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf": "1e28ec03724ca424936fa9ebd9c7fa720172a1c2725678dad879047a2c7afae7"
+      }
+    },
+    "HINSPNY-HVC-004": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "In a split system the condenser and compressor are outside, the evaporator inside.",
+          "url": "https://basc.pnnl.gov/resource-guides/air-conditioning",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "the condenser and compressor are part of an outside unit, and the evaporator and expansion valve are located within the air handler in the inside unit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26b61c70bea125def838792e5cecbf3d0210fe6502170165894602f1a09c5ee2",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide places the condenser and compressor in the outside unit and the evaporator and expansion valve in the indoor air handler. Every other pair puts at least one indoor part outside.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/air-conditioning": "446dc624987735ede2a1af0e060109bc853376dbf3ef1f822761e6b3edfa1d14"
+      }
+    },
+    "HINSPNY-HVC-005": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Category I induced draft furnaces are 80% to 86%.",
+          "url": "https://basc.pnnl.gov/resource-guides/combustion-furnaces",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, Category I furnaces",
+          "quote": "Category 1 induced draft furnaces typically have efficiencies of 80% to 86%"
+        },
+        {
+          "claim": "Natural draft furnaces are usually 70% or less.",
+          "url": "https://basc.pnnl.gov/resource-guides/combustion-furnaces",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, Category I furnaces",
+          "quote": "natural draft furnaces have very low Annual Fuel Utilization Efficiency (AFUE) ratings, usually 70% or less"
+        },
+        {
+          "claim": "Condensing furnaces are 90% to 98%.",
+          "url": "https://basc.pnnl.gov/resource-guides/direct-vent-equipment",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Condensing furnaces have annual fuel utilization efficiencies (AFUE) of 90% to 98%."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6f60939465914410de74fd2f28df23863a90d1032971f2d800cf3653289dbb06",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide gives 80% to 86% for Category I induced draft furnaces, 70% or less for natural draft and, in the companion guide, 90% to 98% for condensing units. The 71% to 79% band is not assigned to the induced draft type.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/combustion-furnaces": "42e28289da2ab0ab90458874af2c2ad319035d0bdb04991e83401bc6c328aee0",
+        "https://basc.pnnl.gov/resource-guides/direct-vent-equipment": "4f7ffddd4e997c73ae1538d76e38affd9100a92ec9af45d73759ac6059ab9ef4"
+      }
+    },
+    "HINSPNY-HVC-006": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Category IV exhaust is under 140 degrees F.",
+          "url": "https://basc.pnnl.gov/resource-guides/combustion-furnaces",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, Category IV furnaces",
+          "quote": "because the exhaust gas temperature is low (under 140°F) after passing through two heat exchangers, the vent pipe for Category IV furnaces can be made of PVC"
+        },
+        {
+          "claim": "Category III exhaust is above 140 degrees F.",
+          "url": "https://basc.pnnl.gov/resource-guides/combustion-furnaces",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, Category III furnaces",
+          "quote": "the flue gases exit through the flue at temperatures above 140°F"
+        },
+        {
+          "claim": "Category III is noncondensing.",
+          "url": "https://basc.pnnl.gov/resource-guides/combustion-furnaces",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, Category III furnaces",
+          "quote": "Category III furnaces are standard- to high-efficiency, non-condensing, forced-draft appliances"
+        },
+        {
+          "claim": "Vapor condenses in Category IV furnaces.",
+          "url": "https://basc.pnnl.gov/resource-guides/combustion-furnaces",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, Category IV furnaces",
+          "quote": "allowing water vapor in the gases to condense on the secondary heat exchanger"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6542352015ecb061eb3f4a2b7cf45e7ca337462bf7a70aa30b78ea1610112d1b",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide puts Category IV condensing exhaust under 140 degrees F and Category III noncondensing exhaust above it. The other temperatures are not the dividing line.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/combustion-furnaces": "42e28289da2ab0ab90458874af2c2ad319035d0bdb04991e83401bc6c328aee0"
+      }
+    },
+    "HINSPNY-HVC-007": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "A noncondensing, forced-draft (Category III) furnace has its fan before the burner, pushing air through.",
+          "url": "https://basc.pnnl.gov/resource-guides/combustion-furnaces",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, Category III furnaces",
+          "quote": "non-condensing, forced-draft appliances (meaning they are equipped with a combustion fan that is located before the burner to push air through the combustion chamber and out of the flue vent)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "73eadefade5f795429ef6688e47814b49a825d09c886ce25abd06777047cfde1",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide's Category III section describes non-condensing, forced-draft furnaces with the combustion fan before the burner, pushing air through the chamber and out the flue. Limiting the stem to noncondensing furnaces removes the Category IV models, which the same page calls forced-draft but whose fan pulls air through, so after the heat exchanger no longer fits. The vent terminal and return duct are not where that fan sits, and the explanation matches the passage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/combustion-furnaces": "42e28289da2ab0ab90458874af2c2ad319035d0bdb04991e83401bc6c328aee0"
+      }
+    },
+    "HINSPNY-HVC-008": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "50 cubic feet per 1000 Btu/h of combined input.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Combustion air",
+          "quote": "the volume of space in which the combustion equipment is located must be 50 ft3 per 1000 Btu/h of combined input for all combustion appliances in the space"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "abb2a142f6e735c7e6041277001f705d3dfc1f7a8c8cffceb8ded749638cd605",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The DOE brief requires 50 cubic feet per 1,000 Btu/h of combined input for atmospheric units. Smaller volumes would be confined spaces, and 100 is double the stated figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf": "1e28ec03724ca424936fa9ebd9c7fa720172a1c2725678dad879047a2c7afae7"
+      }
+    },
+    "HINSPNY-HVC-009": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "It shuts off before removing moisture, which causes high humidity.",
+          "url": "https://basc.pnnl.gov/resource-guides/air-conditioning",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, sizing",
+          "quote": "quickly then shut off before the system has had time to remove moisture from the air, which can cause high humidity problems in the home"
+        },
+        {
+          "claim": "It brings the temperature down quickly.",
+          "url": "https://basc.pnnl.gov/resource-guides/air-conditioning",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, sizing",
+          "quote": "An oversized system will turn on and bring the air temperature down below the thermostat set point"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac4e5d08f065c838eb85f4adbecc1dd0ffe1b7811254dac97f4ff3c4b321f500",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide says an oversized unit cools quickly, then shuts off before removing moisture, which can cause high humidity. That fits cool but humid and excludes the dry and warm options.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/air-conditioning": "446dc624987735ede2a1af0e060109bc853376dbf3ef1f822761e6b3edfa1d14"
+      }
+    },
+    "HINSPNY-HVC-010": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The horizontal run is limited to 75% of chimney height.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Inspect the vent and chimney",
+          "quote": "The horizontal run cannot be more than 75% of the chimney height."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "615ac3b76c8635585b1fc782969bfe62cf245a31a66c24fe37750bb3d107b933",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The DOE brief says the horizontal run cannot be more than 75% of the chimney height. The other shares are not the limit it sets.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf": "1e28ec03724ca424936fa9ebd9c7fa720172a1c2725678dad879047a2c7afae7"
+      }
+    },
+    "HINSPNY-HVC-011": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Type L vent is for gas, propane and oil-fired appliances.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Vent types",
+          "quote": "Type L vent is double-wall pipe for gas, propane, and oil-fired combustion"
+        },
+        {
+          "claim": "Type L has a stainless steel inner pipe.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Vent types",
+          "quote": "This is much like Type B vent except the inner pipe is stainless steel."
+        },
+        {
+          "claim": "Type B is for gas or propane.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Vent types",
+          "quote": "Type B vent is double-wall pipe for gas- or propane-fired combustion appliances."
+        },
+        {
+          "claim": "Type BW is an oval B vent for wall furnaces, so it is a gas vent.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Vent types",
+          "quote": "Type BW vent is an oval B vent designed for wall furnaces."
+        },
+        {
+          "claim": "Schedule 40 PVC is for 90+ condensing units.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Vent types",
+          "quote": "PVC Schedule 40 pipe is used for 90+ condensing units."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d507e73f695289df48c4b1696e922e3abedb69ec1d9bccaad5680476c86ae8d4",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The brief's vent notes say Type L is double-wall pipe for gas, propane and oil-fired appliances with a stainless steel inner pipe. They give Type B for gas or propane, BW as an oval B vent for wall furnaces and Schedule 40 PVC for 90+ condensing units, so only L is made for oil. Dropping the word always settles the conflict with the brief's table, which also allows single-wall steel for oil equipment in conditioned space; that pipe is not an option here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf": "1e28ec03724ca424936fa9ebd9c7fa720172a1c2725678dad879047a2c7afae7"
+      }
+    },
+    "HINSPNY-HVC-012": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "90-degree elbows restrict draft.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Inspect the vent and chimney",
+          "quote": "Because of their restriction to draft"
+        },
+        {
+          "claim": "They equal 10 feet of horizontal run.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Inspect the vent and chimney",
+          "quote": "equivalent to 10’ of horizontal run"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd3f39ec755a764e77d125a5d3c034bc57c5ebf3e6048b1d22a10113bd5aeb87",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The brief says that because of their restriction to draft, 90-degree elbows are equivalent to 10 feet of horizontal run; I checked the sentence on the page image. The other lengths are not given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf": "1e28ec03724ca424936fa9ebd9c7fa720172a1c2725678dad879047a2c7afae7"
+      }
+    },
+    "HINSPNY-HVC-013": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Heat pumps: about 80 to 115 degrees F.",
+          "url": "https://basc.pnnl.gov/resource-guides/traditional-split-heat-pumps",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Heat pumps provide air at about 80°F to 115°F"
+        },
+        {
+          "claim": "Furnaces: 130 to 140 degrees F.",
+          "url": "https://basc.pnnl.gov/resource-guides/traditional-split-heat-pumps",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "furnaces generally deliver air to the living space at between 130°F and 140°F"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e38f86a929679a1fdfc3c6b0237aa48ad2f29d591fea57866ee04ffdd60e75c2",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide gives 80 to 115 degrees F for heat pumps and 130 to 140 for furnaces. That makes the 130 to 140 option the furnace range, 50 to 75 too cool to heat a house and 150 to 170 above both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/traditional-split-heat-pumps": "92d31171643fc2635c8546d035f6d302e200088ab6a465182084515f18938d21"
+      }
+    },
+    "HINSPNY-HVC-014": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Efficiency drops below about 35 degrees F and backup heat is often needed.",
+          "url": "https://basc.pnnl.gov/resource-guides/traditional-split-heat-pumps",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Because the heating efficiency of standard, central air-source heat pumps drops when outside temperatures drop below about 35°F, a backup heat source is often needed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f69cd3c71a02e994ebd8f881b858a84ae7e14dc8913cb3ad756efaf7bb88d22",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide says efficiency drops below about 35 degrees F, so a backup heat source is often needed. The stem asks for that guide's figure, which excludes 10, 20 and 50.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/traditional-split-heat-pumps": "92d31171643fc2635c8546d035f6d302e200088ab6a465182084515f18938d21"
+      }
+    },
+    "HINSPNY-HVC-015": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "15 to 20 years.",
+          "url": "https://basc.pnnl.gov/resource-guides/air-conditioning",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Retrofit tab, assessment",
+          "quote": "The typical lifespan of HVAC equipment is 15 to 20 years."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "16b138d2da276e4b41b91afabb7db293fbfbb62cc9819f7bed9c3c3b228dd01b",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide's retrofit tab says the typical lifespan of HVAC equipment is 15 to 20 years. The other ranges do not overlap it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/air-conditioning": "446dc624987735ede2a1af0e060109bc853376dbf3ef1f822761e6b3edfa1d14"
+      }
+    },
+    "HINSPNY-HVC-016": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "9 ppm is the maximum in a living area.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Carbon monoxide",
+          "quote": "9 ppm is the maximum allowable concentration in a Living Area."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "46bfe6b754d6c2a3ce802043521efda94c5f5aef16bd751812a9bb1332b5a9c4",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The brief states that 9 ppm is the maximum allowable concentration in a living area. Its 25 ppm figure is for a range-top burner reading, and 35 and 100 are not living-area limits there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf": "1e28ec03724ca424936fa9ebd9c7fa720172a1c2725678dad879047a2c7afae7"
+      }
+    },
+    "HINSPNY-PLB-001": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The report describes water heating equipment including capacity.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.8(d), printed page 14",
+          "quote": "the water heating equipment including capacity, and the energy source"
+        },
+        {
+          "claim": "Water temperature need not be determined.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.8(c)(1), printed page 14",
+          "quote": "Home inspectors are not required to: 1. Operate any main, branch or fixture valve, except faucets, or to determine water temperature"
+        },
+        {
+          "claim": "Remaining life need not be determined.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.16(k)(2), printed page 16",
+          "quote": "The remaining life expectancy of any system or component"
+        },
+        {
+          "claim": "This list sets out what inspectors are not required to determine.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.16(k), opening words, printed page 16",
+          "quote": "Home inspectors are not required to determine: 1. Conditions of systems or components that are not readily accessible"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "328776d279ee17b4eaec063771fbfed319a8c290f6f22d082977bfa71c5db89a",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.8(d) requires the report to describe the water heating equipment including capacity. Water temperature is excused by 197-5.8(c)(1) and remaining life by 197-5.16(k)(2), and recovery rate is not mentioned.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-PLB-002": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Drain and waste ejector pumps are operated.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.8(b)(3), printed page 14",
+          "quote": "Drain pumps and waste ejectors pumps"
+        },
+        {
+          "claim": "Well pumps need not be evaluated.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.8(c)(12), printed page 14",
+          "quote": "Evaluate the condition and operation of water wells and related pressure tanks and pumps"
+        },
+        {
+          "claim": "Jetted tubs are not required.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.8(c)(15), printed page 14",
+          "quote": "Observe and report on any spas, saunas, hot-tubs or jetted tubs"
+        },
+        {
+          "claim": "Fire sprinkler systems are not required.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.8(c)(5), printed page 14",
+          "quote": "Observe and report on fire sprinkler systems"
+        },
+        {
+          "claim": "This list sets out what inspectors are not required to do.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.8(c), opening words, printed page 14",
+          "quote": "Home inspectors are not required to: 1. Operate any main, branch or fixture valve"
+        },
+        {
+          "claim": "Home inspectors operate the readily accessible items on this list.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.8(b), opening words, printed page 14",
+          "quote": "In inspecting plumbing systems and components, home inspectors shall operate all readily accessible: 1. Fixtures and faucets"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aa0cc65d2d338cf2b8f71a3d00faf84abab4b23b41c9d976b4c8f1ae785ff6f0",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.8(b)(3) requires operating drain pumps and waste ejector pumps. Wells are excused by 197-5.8(c)(12), and pools and lawn irrigation by 197-5.16(b).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-PLB-003": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Functional flow is reasonable flow at the highest fixture with another running.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf",
+          "edition": "Home Inspection Professional Licensing, March 2026",
+          "locator": "19 NYCRR section 197-5.1(j), printed page 12",
+          "quote": "means a reasonable flow at the highest fixture in a dwelling when another fixture is operated simultaneously"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d7c1cf2bf26012089d9106bb1ed905e85bc7fc23ce692120b563f0e8ecb4ecdd",
+        "reviewer": "reader-nhie-ny",
+        "reason": "197-5.1(j) defines functional flow as reasonable flow at the highest fixture when another fixture is operated simultaneously. The lowest, nearest and water heater positions are not in the definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dos.ny.gov/system/files/documents/2026/03/home-inspection-professional-licensing-law_03.2026.pdf": "c238759c381f14d98016d2a01e3e0f37704a37c37dd2c031e20bcf0645c714ae"
+      }
+    },
+    "HINSPNY-PLB-004": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Above 80 psi most plumbing codes require a pressure reducing valve.",
+          "url": "https://basc.pnnl.gov/resource-guides/service-water-pressure",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Most plumbing codes require Pressure Reducing Valves on domestic systems where the pressure of the supplied water exceeds 80 psi, as higher pressures can rupture pipes and damage fixtures."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2b85f3815b0446008fc87db32492aa5064949583d9739dad540ed60c56ce9b76",
+        "reviewer": "reader-nhie-ny",
+        "reason": "The guide says most plumbing codes require the valve where supply pressure exceeds 80 psi. It gives 60 psi as a target for saving water, and 100 and 125 are above the point where the duty begins.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://basc.pnnl.gov/resource-guides/service-water-pressure": "9921aeebb82428c7a9c04c2777045b029425d6b304968ec4a2cd5627bc17a85f"
+      }
+    },
+    "HINSPNY-PLB-005": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The seal is 2 to 4 inches.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.606(a)(5), trap seal",
+          "quote": "shall have a water seal of not less than 2 inches and not more than 4 inches"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e6cfd803fb2a888b0def5d12f52cdc3aa75fa44ca876e794f1d607123d07372",
+        "reviewer": "reader-nhie-ny",
+        "reason": "24 CFR 3280.606(a)(5) sets a P-trap seal of not less than 2 and not more than 4 inches. One inch is too shallow, 3 is allowed but not the minimum, and 4 is the maximum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf": "cf9d09ef274634ec5e0c169d797cc51721b25e5438c3f76bc8cd72536b9e028c"
+      }
+    },
+    "HINSPNY-PLB-006": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "The valve starts relieving at or below 210 degrees F.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.609(c)(1)(ii)",
+          "quote": "and at or below a water temperature of 210"
+        },
+        {
+          "claim": "The sensing element is in the upper 6 inches of the tank.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.609(c)(1)(ii)",
+          "quote": "immersed in the hottest water within the upper 6 inches of the tank"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9257bc012f95cda02391fb9be20c5a80ddb663432091b595a5d437f5cad03e4e",
+        "reviewer": "reader-nhie-ny",
+        "reason": "24 CFR 3280.609(c)(1)(ii) sets the valve to start relieving at or below 210 degrees F, with its element in the top 6 inches of the tank. The lower options do not state the limit by which it must open.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf": "cf9d09ef274634ec5e0c169d797cc51721b25e5438c3f76bc8cd72536b9e028c"
+      }
+    },
+    "HINSPNY-PLB-007": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Outlets are at least 1 inch above the flood level.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.609(b)(3), rim outlets",
+          "quote": "The outlets of faucets, spouts, and similar devices shall be spaced at least 1 inch above the flood level of the fixture."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "018cc826f0cf7daaeec5b123c6d9a975af56d629c963523d377ecf11129b3f2e",
+        "reviewer": "reader-nhie-ny",
+        "reason": "24 CFR 3280.609(b)(3) spaces faucet and spout outlets at least 1 inch above the fixture's flood level. The 6-inch figure in the next paragraphs is for vacuum breakers, and the others are not given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf": "cf9d09ef274634ec5e0c169d797cc51721b25e5438c3f76bc8cd72536b9e028c"
+      }
+    },
+    "HINSPNY-PLB-008": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Shower and tub valves are set to a maximum of 120 degrees F.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.607(b)(3), shower and tub-shower valves",
+          "quote": "maximum setting of 120"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3fd287488c9b786c02763c2a0dc68feb28894b17bed9639acc29107511deffeb",
+        "reviewer": "reader-nhie-ny",
+        "reason": "24 CFR 3280.607(b)(3)(v) limits the handle stops to a maximum setting of 120 degrees F. One hundred is below that maximum, and 130 and 140 exceed it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf": "cf9d09ef274634ec5e0c169d797cc51721b25e5438c3f76bc8cd72536b9e028c"
+      }
+    },
+    "HINSPNY-PLB-009": {
+      "author": "builder-nhie-ny",
+      "citations": [
+        {
+          "claim": "Full size, by gravity, not trapped.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.609, relief valves, item (iii)",
+          "quote": "must drain fully by gravity, must not be trapped"
+        },
+        {
+          "claim": "Exterior relief drains end between 6 and 24 inches above grade.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.609(c)(1)(iii)",
+          "quote": "Exterior relief drains shall be directed down and shall terminate between 6″ and 24″ above finished grade."
+        },
+        {
+          "claim": "Outlets are not threaded and the end is visible.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.609(c)(1)(iii)",
+          "quote": "must not have their outlets threaded, and the end of the drain must be visible for inspection"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ad53f0c492ef3e52bad804d36cd62524265ee9958f5109df23419c75fe821a9b",
+        "reviewer": "reader-nhie-ny",
+        "reason": "24 CFR 3280.609(c)(1)(iii) ends exterior relief drains between 6 and 24 inches above finished grade, directed down, unthreaded and visible. Each other range has both ends wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf": "cf9d09ef274634ec5e0c169d797cc51721b25e5438c3f76bc8cd72536b9e028c"
+      }
+    }
+  }
+}

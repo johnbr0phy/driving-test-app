@@ -1,0 +1,3368 @@
+{
+  "bank": "data/nhie-tx-questions.json",
+  "sources": "tools/nhie/states/nhie-tx/sources.md",
+  "items": {
+    "HINSPTX-STR-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The inspector need not enter an attic with headroom under 30 inches.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(d)(2)(A)",
+          "quote": "enter attics or unfinished spaces where openings are less than 22 inches by 30 inches or headroom is less than 30 inches"
+        },
+        {
+          "claim": "The 18-inch headroom limit is the one for crawl spaces.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(a)(2)(A)",
+          "quote": "enter a crawl space or any area where headroom is less than 18 inches"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STR-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The inspector reports the approximate average depth of attic insulation. Types of materials in insulation and types of wood need not be determined.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(d)(1)(A)",
+          "quote": "report: (i) the vantage point from which the attic space was inspected; (ii) approximate average depth of attic insulation"
+        },
+        {
+          "claim": "The inspector reports the approximate average depth of attic insulation. Types of materials in insulation and types of wood need not be determined.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.230(d)(5)(C)",
+          "quote": "types of materials contained in insulation"
+        },
+        {
+          "claim": "The inspector reports the approximate average depth of attic insulation. Types of materials in insulation and types of wood need not be determined.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.227(d)(3)(C)",
+          "quote": "types of wood or preservative treatment and fastener compatibility"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELC-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "At 250-volt receptacles the inspector determines the presence of power.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.229(b)(1)(C)(viii)",
+          "quote": "deficiencies in 250 volt receptacles by determining the presence of power"
+        },
+        {
+          "claim": "Polarity and grounding are checked at 125-volt receptacles.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.229(b)(1)(C)(vii)",
+          "quote": "deficiencies in 125 volt receptacles by determining the: (I) presence of power; (II) correct polarity; and (III) presence of grounding"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELC-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The inspector is not required to test arc-fault devices when the property is occupied.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.229(b)(2)(H)",
+          "quote": "test arc-fault circuit interrupter devices when the property is occupied or damage to personal property may result"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELC-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Panel boards without at least 36 inches of clearance in front of them are reported as deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.229(a)(1)(F)",
+          "quote": "do not have a minimum of 36-inches of clearance in front of them"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-MEC-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A cooling system is reported as deficient when it fails to reach a difference of 15 to 22 degrees Fahrenheit.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.230(b)(1)(B)(ii)(I)",
+          "quote": "fails to achieve a 15 degrees Fahrenheit to 22 degrees Fahrenheit temperature differential"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-MEC-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Water supply is judged by viewing functional flow in two fixtures operated at the same time.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.231(a)(1)(B)(vi)(IV)",
+          "quote": "water supply, as determined by viewing functional flow in two fixtures operated simultaneously"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-MEC-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Installed photoelectric sensors more than six inches above the garage floor are reported as deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.232(g)(4)",
+          "quote": "installed photoelectric sensors located more than six inches above the garage floor"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-LIC-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The applicant must have held an apprentice inspector license for at least three months.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.108(a)(1)(A)",
+          "quote": "held an apprentice inspector license for at least three months"
+        },
+        {
+          "claim": "The 12-month period applies to a real estate inspector moving up to professional inspector.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.109(1)(A)",
+          "quote": "held a real estate inspector license for at least 12 months"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-LIC-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A professional inspector applicant needs at least 175 inspections under indirect supervision.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.109(1)(B)",
+          "quote": "performed at least 175 real estate inspections under indirect supervision"
+        },
+        {
+          "claim": "The figure of 25 is for the real estate inspector license.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.108(a)(1)(B)",
+          "quote": "performed at least 25 real estate inspections under direct supervision"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-LIC-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A sponsor must show at least 200 real estate inspections completed as a professional inspector.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.113",
+          "quote": "completed at least 200 real estate inspections as a professional inspector"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-LIC-004": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The liability policy needs a minimum limit of $100,000 per occurrence.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.1141(a)(1)",
+          "quote": "a liability insurance policy with a minimum limit of $100,000 per occurrence"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-LIC-005": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The surety may cancel only after giving the commission at least 90 days' written notice.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.1141(b)(4)",
+          "quote": "cancellable by the surety only after the surety has provided at least 90 days' written notice to the commission before the effective date of the cancellation"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-LIC-006": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Between 90 days and six months after expiration the fee is two times the renewal fee.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.203(a-1)",
+          "quote": "more than 90 days but less than six months, the person may renew the license by paying to the commission a fee equal to two times the required renewal fee"
+        },
+        {
+          "claim": "The 1-1/2 times fee covers the first 90 days.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.203(a-1)",
+          "quote": "expired for 90 days or less may renew the license by paying to the commission a fee equal to 1-1/2 times the required renewal fee"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-LIC-007": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A person whose license is revoked may not apply again until after the first anniversary of the revocation.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.401(b)",
+          "quote": "An inspector whose license is revoked under this section may not apply to the commission for a new license until after the first anniversary of the date of the revocation"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-LIC-008": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Knowingly engaging in the business of inspecting without a license is a Class A misdemeanor.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.407(a)",
+          "quote": "if the person does not hold a license under this chapter and knowingly engages in the business of real estate inspecting"
+        },
+        {
+          "claim": "Knowingly engaging in the business of inspecting without a license is a Class A misdemeanor.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.407(b)",
+          "quote": "An offense under this section is a Class A misdemeanor"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-LIC-009": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Direct supervision is given by a professional inspector or a real estate inspector who is physically present at the inspection.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.101(2)",
+          "quote": "under the direct supervision of a real estate inspector or professional inspector"
+        },
+        {
+          "claim": "Direct supervision is given by a professional inspector or a real estate inspector who is physically present at the inspection.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.104(1)(C)",
+          "quote": "physically present at the time and place of the inspection"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RUL-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "An inspector may not take repair work on inspected systems within 12 months of the date of the inspection.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.220(e)",
+          "quote": "within 12 months of the date of the inspection"
+        },
+        {
+          "claim": "An inspector may not take repair work on inspected systems within 12 months of the date of the inspection.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.220(e)",
+          "quote": "An inspector shall not accept employment to repair, replace, maintain or upgrade systems or components of property covered by the Standards of Practice"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RUL-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The report goes to the client within two days of receipt of full payment.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.222(b)(1)",
+          "quote": "deliver the report to the client within two days of receipt of payment in full for the inspection"
+        },
+        {
+          "claim": "Two days from completion applies only when payment came before the inspection.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.222(b)(2)",
+          "quote": "if payment in full is received before the scheduled inspection, deliver the report to the client within two days of completion of the inspection"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RUL-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "An inspector must notify the Commission within 10 days of the cancellation of the coverage.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.211",
+          "quote": "An inspector must notify the Commission within 10 days of the cancellation or non-renewal of professional liability insurance coverage"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RUL-004": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Re-inspections for the same client are exempt. Inspections for a prospective buyer or seller of one-to-four family homes, single-system ones included, use the form.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.223",
+          "quote": "re-inspections of a property performed for the same client"
+        },
+        {
+          "claim": "Re-inspections for the same client are exempt. Inspections for a prospective buyer or seller of one-to-four family homes, single-system ones included, use the form.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.223",
+          "quote": "inspections performed for a prospective buyer or prospective seller of substantially complete one-to-four family residential property shall be reported on Form REI 7-6"
+        },
+        {
+          "claim": "Re-inspections for the same client are exempt. Inspections for a prospective buyer or seller of one-to-four family homes, single-system ones included, use the form.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 1, Standards of Practice Reminder",
+          "quote": "the requirements in 535.223 apply to single system inspections"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RUL-005": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A real estate inspector's advertisement must also name the sponsoring professional inspector.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.221(b)",
+          "quote": "the name or assumed name of the person's sponsoring professional inspector"
+        },
+        {
+          "claim": "The license number is required in every inspector's ads.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.221(b)",
+          "quote": "The advertisements must also contain the license number of the person"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RUL-006": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The inspector notifies the Commission in writing within 30 days after starting or stopping use of a business name.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.221(c)",
+          "quote": "shall notify the Commission in writing within 30 days after the inspector starts or stops using a name in business"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RUL-007": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A home security company is not a settlement service provider, so a fee is allowed with written consent. Casualty insurance, home warranty and notary services are settlement services.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 2, Inspector Compensation and Referral Fees",
+          "quote": "allows inspectors to refer \"non-settlement\" services, such as a home security or pest control company, to their clients"
+        },
+        {
+          "claim": "A home security company is not a settlement service provider, so a fee is allowed with written consent. Casualty insurance, home warranty and notary services are settlement services.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 2, Inspector Compensation and Referral Fees",
+          "quote": "only if the inspector has the client's written consent"
+        },
+        {
+          "claim": "A home security company is not a settlement service provider, so a fee is allowed with written consent. Casualty insurance, home warranty and notary services are settlement services.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.220(e)",
+          "quote": "a person who provides services involving hazard, flood, or other casualty insurance, homeowner's warranties"
+        },
+        {
+          "claim": "A home security company is not a settlement service provider, so a fee is allowed with written consent. Casualty insurance, home warranty and notary services are settlement services.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.220(e)",
+          "quote": "a person who prepares documents, including notarization, delivery, and recordation"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RUL-008": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A license holder must take 32 hours of continuing education before renewal. Of these, 24 hours are in inspection subjects and eight in legal, ethics, standards and report writing.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.218(a)",
+          "quote": "Before renewal of an inspector license, a license holder must take 32 hours of continuing education"
+        },
+        {
+          "claim": "A license holder must take 32 hours of continuing education before renewal. Of these, 24 hours are in inspection subjects and eight in legal, ethics, standards and report writing.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.218(a)(1)",
+          "quote": "24 hours in the following subjects"
+        },
+        {
+          "claim": "A license holder must take 32 hours of continuing education before renewal. Of these, 24 hours are in inspection subjects and eight in legal, ethics, standards and report writing.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.218(a)(2)",
+          "quote": "eight hours of non-elective coursework in legal, ethics, SOPs, and report writing"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "24+8",
+          "result": "32",
+          "unit": "hours",
+          "target": "answer"
+        }
+      ]
+    },
+    "HINSPTX-PRO-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The professional inspector must immediately notify the apprentice in writing when ending the sponsorship.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.226",
+          "quote": "If the sponsorship has ended because the professional inspector has terminated the sponsorship, the professional inspector shall immediately so notify the apprentice or real estate inspector in writing"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Unless the consumer accepts by the 30th day after the offer is made, the offer is rejected.",
+          "url": "https://tcss.legis.texas.gov/resources/BC/htm/BC.17.htm",
+          "edition": "Texas Business and Commerce Code, Chapter 17, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 17.5052(e)",
+          "quote": "are accepted by the consumer not later than the 30th day after the date the offer is made, the offer is rejected"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The person must have held a license during the 24 months before applying for reinstatement.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.216",
+          "quote": "has held a professional inspector or real estate inspector license during the 24 months preceding the date the reinstatement application is filed"
+        },
+        {
+          "claim": "No examination is required.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.216",
+          "quote": "An applicant for reinstatement is not required to take an examination"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-004": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Eight hours of non-elective coursework cover legal, ethics, standards of practice and report writing.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.218",
+          "quote": "eight hours of non-elective coursework in legal, ethics, SOPs, and report writing"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-005": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "For conduct committed knowingly, the trier of fact may award not more than three times the economic damages.",
+          "url": "https://tcss.legis.texas.gov/resources/BC/htm/BC.17.htm",
+          "edition": "Texas Business and Commerce Code, Chapter 17, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 17.50(b)(1)",
+          "quote": "the trier of fact may award not more than three times the amount of economic damages"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-006": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A consumer must give written notice at least 60 days before filing the suit.",
+          "url": "https://tcss.legis.texas.gov/resources/BC/htm/BC.17.htm",
+          "edition": "Texas Business and Commerce Code, Chapter 17, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 17.505(a)",
+          "quote": "give written notice to the person at least 60 days before filing the suit"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-007": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A suit must be commenced within two years after the consumer discovered, or should have discovered, the act.",
+          "url": "https://tcss.legis.texas.gov/resources/BC/htm/BC.17.htm",
+          "edition": "Texas Business and Commerce Code, Chapter 17, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 17.565",
+          "quote": "within two years after the consumer discovered or in the exercise of reasonable diligence should have discovered the occurrence"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-008": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A valid waiver must be written and signed by a consumer who is represented by legal counsel in the purchase.",
+          "url": "https://tcss.legis.texas.gov/resources/BC/htm/BC.17.htm",
+          "edition": "Texas Business and Commerce Code, Chapter 17, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 17.42(a)(1)",
+          "quote": "the waiver is in writing and is signed by the consumer"
+        },
+        {
+          "claim": "A valid waiver must be written and signed by a consumer who is represented by legal counsel in the purchase.",
+          "url": "https://tcss.legis.texas.gov/resources/BC/htm/BC.17.htm",
+          "edition": "Texas Business and Commerce Code, Chapter 17, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 17.42(a)(3)",
+          "quote": "the consumer is represented by legal counsel in seeking or acquiring the goods or services"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-009": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "TREC's rule sets a reasonable time as 14 days from receipt of the request.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter N, read 2026-12-22",
+          "locator": "535.142",
+          "quote": "\"a reasonable time\" means 14 days from receipt of a request made by Commission staff"
+        },
+        {
+          "claim": "Staff may extend it for good cause on a written request.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter N, read 2026-12-22",
+          "locator": "535.142",
+          "quote": "Commission staff may agree to extend the time to respond for good cause upon receipt of a written request for more time"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-010": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The records must document continuous coverage for the preceding two year license period.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.211",
+          "quote": "to document to the Commission continuous coverage for the preceding two year license period"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-011": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The range is $500 to $3,000 per violation per day.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.219",
+          "quote": "An administrative penalty range of $500 - $3,000 per violation per day may be assessed for violations of the following sections of Chapter 1101, Chapter 1102 and this subchapter: §§1101.652(a)(3) - (4); §1102.301; 22 TAC §535.222; 22 TAC §535.226(d) - (e); and 22 TAC §§535.227 - 535.233"
+        },
+        {
+          "claim": "A history of violations can double it.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.219",
+          "quote": "The Commission may assess an administrative penalty of up to two times that outlined under subsections (c), (d), and (e) of this section"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-012": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "An inspector may not act in a transaction as both inspector and broker or sales agent.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.303",
+          "quote": "An inspector may not act in a transaction in the dual capacity of inspector and: (1) undisclosed principal; or (2) broker or salesperson"
+        },
+        {
+          "claim": "An inspector may not act in a transaction as both inspector and broker or sales agent.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "Frequently Asked Questions, inspecting and selling",
+          "quote": "specifically prohibits an inspector from acting in the capacity of an inspector and real estate agent in the same transaction"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-013": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The Texas Department of Licensing and Regulation regulates mold inspections. A TREC inspector license does not cover them.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "Frequently Asked Questions, mold inspections",
+          "quote": "Can I perform mold inspections under my TREC inspector license? No. The Texas Department of Licensing and Regulation regulates mold inspections."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-014": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The range is $1,000 to $5,000 per violation per day.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.219",
+          "quote": "An administrative penalty of $1,000 - $5,000 per violation per day may be assessed for violations of the following sections of Chapter 1101, Chapter 1102 and this subchapter: §§1101.652(a)(2), (5) - (6); §1102.101; §1102.102; §1102.103; §1102.302; §1102.303"
+        },
+        {
+          "claim": "It covers Section 1102.303, which bars an inspector from also being the broker or salesperson.",
+          "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1102.htm",
+          "edition": "Texas Occupations Code, Chapter 1102, text posted by the Texas Legislature, read 2026-12-22",
+          "locator": "Section 1102.303",
+          "quote": "An inspector may not act in a transaction in the dual capacity of inspector and: (1) undisclosed principal; or (2) broker or salesperson"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-015": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The inspector returns the key to the lockbox and has the agent take it out, which documents who is now responsible.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 2, Access to Property for Persons Other Than the Inspector",
+          "quote": "the inspector should return the key to the lockbox and have the agent retrieve the key to document the change in responsible parties"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-016": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The address, or another unique description of the property, goes on each page of the report.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.222(c)(2)",
+          "quote": "the address or other unique description of the property on each page of the report"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-017": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The short wording needs at least 12-point font.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 2, Consumer Information",
+          "quote": "“TREC Consumer Protection Notice” in at least 12-point font"
+        },
+        {
+          "claim": "The longer \"Texas Real Estate Commission Consumer Protection Notice\" may be 10-point.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 2, Consumer Information",
+          "quote": "“Texas Real Estate Commission Consumer Protection Notice” in at least 10-point font"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PRO-018": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The license holder must notify the Commission not later than the 30th day after the final conviction.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "Frequently Asked Questions, license holder convicted of a crime",
+          "quote": "A license holder is required to notify the Commission not later than the 30th day after the final conviction"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Finish grade falls 6 inches in 10 feet, a 5 percent slope, away from the foundation.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+          "edition": "EPA 402-F-13053, December 2013",
+          "locator": "Chapter 2, site drainage and foundation guidance, printed page 32",
+          "quote": "Specify a 5 percent—6 inches per 10 feet—slope to the finish grade away from the foundation"
+        },
+        {
+          "claim": "The slope is at least 6 inches within the first 10 feet.",
+          "url": "https://basc.pnnl.gov/resource-guides/patio-slabs-porch-slabs-walkways-and-driveways-slope-away-house",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "maintain a slope of at least 6 inches down within the first 10 feet away from the structure"
+        },
+        {
+          "claim": "Sloping the site drains surface water away so it does not saturate soil at the foundation.",
+          "url": "https://basc.pnnl.gov/resource-guides/final-grade-slopes-away-foundation",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "the best defense against water intrusion through the foundation is to prevent water from saturating the soil around the foundation"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6/(10*12)*100",
+          "result": "5",
+          "unit": "percent",
+          "target": "explanation"
+        }
+      ]
+    },
+    "HINSPTX-EXT-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "With lap sealant, a lapped metal roof can go as low as 1/2 in 12.",
+          "url": "https://basc.pnnl.gov/resource-guides/metal-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "metal roofs with applied lap sealant, the minimum slope is one-half unit vertical in 12 units horizontal (4%)"
+        },
+        {
+          "claim": "Without the sealant the minimum is 3 in 12.",
+          "url": "https://basc.pnnl.gov/resource-guides/metal-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "metal roofs without applied lap sealant, the minimum slope is three units vertical in 12 units horizontal (25%)"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Downspouts should terminate at least 5 feet from the foundation. The 10-foot distance is for an underground catchment system.",
+          "url": "https://basc.pnnl.gov/resource-guides/gutters-and-downspouts",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "They should terminate at least 5 feet from the foundation or to an underground catchment system located at least 10 feet from the foundation"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-004": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Gutters are installed to slope at least 1/16 inch per foot of run, which directs water toward the downspouts.",
+          "url": "https://basc.pnnl.gov/resource-guides/gutters-and-downspouts",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Install gutters along the roof eaves so they slope at least 1/16 inch per foot of run. This will provide positive drainage to direct water toward the downspouts."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-005": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The alarm sounds for 30 seconds or more, within 7 seconds of the door opening.",
+          "url": "https://www.cpsc.gov/s3fs-public/362%20Safety%20Barrier%20Guidelines%20for%20Pools.pdf",
+          "edition": "CPSC Publication 362",
+          "locator": "Door Alarms",
+          "quote": "Sound lasting for 30 seconds or more within 7 seconds after the door is opened"
+        },
+        {
+          "claim": "An adult may silence it for up to 15 seconds to pass through.",
+          "url": "https://www.cpsc.gov/s3fs-public/362%20Safety%20Barrier%20Guidelines%20for%20Pools.pdf",
+          "edition": "CPSC Publication 362",
+          "locator": "Door Alarms",
+          "quote": "automatic reset feature to temporarily deactivate the alarm for up to 15 seconds"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-006": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Over a non-solid surface such as grass or gravel the gap should not exceed 2 inches.",
+          "url": "https://www.cpsc.gov/s3fs-public/362%20Safety%20Barrier%20Guidelines%20for%20Pools.pdf",
+          "edition": "CPSC Publication 362",
+          "locator": "How to Prevent a Child from Getting UNDER a Pool Barrier",
+          "quote": "if the bottom of the gate or fence rests on a non-solid surface like grass or gravel, that measurement should not exceed 2 inches"
+        },
+        {
+          "claim": "The general limit is 4 inches.",
+          "url": "https://www.cpsc.gov/s3fs-public/362%20Safety%20Barrier%20Guidelines%20for%20Pools.pdf",
+          "edition": "CPSC Publication 362",
+          "locator": "How to Prevent a Child from Getting UNDER a Pool Barrier",
+          "quote": "the maximum clearance at the bottom of the barrier should not exceed 4 inches above the surface or ground"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-007": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "With horizontal members less than 45 inches apart, the spacing should not exceed 1 3/4 inches. The 4-inch limit applies when they are farther apart.",
+          "url": "https://www.cpsc.gov/s3fs-public/362%20Safety%20Barrier%20Guidelines%20for%20Pools.pdf",
+          "edition": "CPSC Publication 362",
+          "locator": "For a Barrier Made Up of Horizontal and Vertical Members",
+          "quote": "If the distance between the top side of the horizontal members is less than 45 inches, the horizontal members should be on the swimming pool side of the fence"
+        },
+        {
+          "claim": "With horizontal members less than 45 inches apart, the spacing should not exceed 1 3/4 inches. The 4-inch limit applies when they are farther apart.",
+          "url": "https://www.cpsc.gov/s3fs-public/362%20Safety%20Barrier%20Guidelines%20for%20Pools.pdf",
+          "edition": "CPSC Publication 362",
+          "locator": "For a Barrier Made Up of Horizontal and Vertical Members",
+          "quote": "The spacing between vertical members and within decorative cutouts should not exceed 1¾ inches"
+        },
+        {
+          "claim": "With horizontal members less than 45 inches apart, the spacing should not exceed 1 3/4 inches. The 4-inch limit applies when they are farther apart.",
+          "url": "https://www.cpsc.gov/s3fs-public/362%20Safety%20Barrier%20Guidelines%20for%20Pools.pdf",
+          "edition": "CPSC Publication 362",
+          "locator": "For a Barrier Made Up of Horizontal and Vertical Members",
+          "quote": "If the distance between the tops of the horizontal members is more than 45 inches, the horizontal members can be on the side of the fence facing away from the pool. The spacing between vertical members should not exceed 4 inches."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-008": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A release less than 54 inches from the bottom of the gate goes on the pool side, at least 3 inches below the top.",
+          "url": "https://www.cpsc.gov/s3fs-public/362%20Safety%20Barrier%20Guidelines%20for%20Pools.pdf",
+          "edition": "CPSC Publication 362",
+          "locator": "Gates",
+          "quote": "is less than 54 inches from the bottom of the gate, the release mechanism for the gate should be at least 3 inches below the top of the gate on the side facing the pool"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-009": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A guard is needed where the walking surface is more than 30 inches above the floor or grade below, and it is at least 36 inches high.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.114(d)(1)",
+          "quote": "Porches, balconies, or raised floor surfaces located more than 30 inches above the floor or grade below must have guards not less than 36 inches in height."
+        },
+        {
+          "claim": "HUD property inspections use the same 30-inch trigger.",
+          "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Guardrail_20230811.pdf",
+          "edition": "NSPIRE Standard V3.0, published 08/11/23",
+          "locator": "Deficiency 1, Deficiency criteria",
+          "quote": "along a walking surface that is more than 30 inches above the floor or grade below"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-010": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "On decks 30 inches or higher, spaces that pass an object greater than four inches in diameter are deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(j)(1)(B)(i)",
+          "quote": "on decks 30 inches or higher above the adjacent grade, spacings between intermediate balusters, spindles, or rails that permit passage of an object greater than four inches in diameter"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-011": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "On the open side of stair treads, spheres less than 4 3/8 inches may pass.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(h)(1)(A)",
+          "quote": "except that on the open side of the staircase treads, spheres less than 4-3/8 inches in diameter may pass through the guard rail balusters or spindles"
+        },
+        {
+          "claim": "Elsewhere the limit is 4 inches.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(h)(1)(A)",
+          "quote": "permit passage of an object greater than 4 inches in diameter"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-012": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Handrails go between 34 and 38 inches above the leading edge of the treads.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.114(c)(2)",
+          "quote": "Handrails must be installed between 34 inches and 38 inches measured vertically from the leading edge of the stairway treads"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-013": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "At least one handrail is installed on all stairways with four or more risers.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.114(c)(1)",
+          "quote": "must be installed on all stairways consisting of four or more risers"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-014": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The door must reverse on a 1 1/2-inch object, such as a 2 by 4 laid flat, on the floor.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol2/pdf/CFR-2024-title16-vol2-part1211.pdf",
+          "edition": "16 CFR part 1211, January 1, 2024 edition",
+          "locator": "Section 1211.16, instruction manual, installation item 8",
+          "quote": "high object (or a 2 by 4 board laid flat) on the floor"
+        },
+        {
+          "claim": "A monthly check uses the same test, and an operator that fails is adjusted, repaired or replaced.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol2/pdf/CFR-2024-title16-vol2-part1211.pdf",
+          "edition": "16 CFR part 1211, January 1, 2024 edition",
+          "locator": "Section 1211.16, instruction manual, user instructions",
+          "quote": "In the event the door does not reverse upon contact, adjust, repair, or replace the operator."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-015": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Testing the safety release first lets the inspector move the door by hand and find binding before using the operator.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Testing Garage Door Operator Safety Features",
+          "quote": "It is recommended to inspect the safety release first. This will allow the inspector to operate the door manually and ensure that there is no binding or other issues prior to using the garage door operator."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-016": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The control button goes at least 5 feet above the floor so small children cannot reach it.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol2/pdf/CFR-2024-title16-vol2-part1211.pdf",
+          "edition": "16 CFR part 1211, January 1, 2024 edition",
+          "locator": "16 CFR 1211.16, installation instructions",
+          "quote": "at a minimum height of 5 feet above floors, landings, steps, or any other adjacent walking surface so small children cannot reach it"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-017": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Asphalt shingles need a slope of 2 in 12 or more; 2 to 4 in 12 needs extra underlayment.",
+          "url": "https://basc.pnnl.gov/resource-guides/asphalt-shingle-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, roof slope",
+          "quote": "Asphalt shingles should only be installed on roof slopes of 2 in 12 or greater. For roof slopes from 2 in 12 up to 4 in 12, a double underlayment application is required."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-018": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "From 2 in 12 up to 4 in 12, double underlayment is required.",
+          "url": "https://basc.pnnl.gov/resource-guides/asphalt-shingle-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, roof slope",
+          "quote": "For roof slopes from 2 in 12 up to 4 in 12, a double underlayment application is required."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-019": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "EPA guidance requires at least a 1/4-in-12 pitch for low-slope membranes, to keep water draining.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+          "edition": "EPA 402-F-13053, December 2013",
+          "locator": "Chapter 2, roof and ceiling assembly design",
+          "quote": "this guidance requires at least a ¼-in-12 pitch (¼:12) to promote positive drainage in the face of deflection and construction tolerances"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-020": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Counterflashing set in the mortar joints overlaps the step flashing.",
+          "url": "https://basc.pnnl.gov/resource-guides/chimneys-connected-roof-structure",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, chimney flashing",
+          "quote": "Counterflashing is embedded into the mortar joints of the brick layer and overlaps the base flashing and the step flashing"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-021": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Step flashing extends at least 4 inches up the wall and at least 4 inches out along the roof deck.",
+          "url": "https://basc.pnnl.gov/resource-guides/step-and-kick-out-flashing-roof-wall-intersections",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Scope tab",
+          "quote": "Extend step flashing at least 4 inches up the wall from the roof deck and at least four inches out along the roof deck"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-022": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Drip edges should overlap a minimum of 3 inches at joints.",
+          "url": "https://basc.pnnl.gov/resource-guides/roof-edge-protection",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Drip edges should overlap a minimum of 3 inches at joints"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-023": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Codes often require at least a 1-inch gap behind masonry veneer, so water the masonry absorbs does not leak into the framed wall.",
+          "url": "https://basc.pnnl.gov/resource-guides/drainage-plane-behind-exterior-wall-cladding",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "To prevent the water absorbed by the masonry from leaking into the framed wall, building codes often require a minimum 1-inch gap behind masonry veneer"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-024": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The foundation wall should allow at least 6 inches between the siding and the ground after landscaping.",
+          "url": "https://basc.pnnl.gov/resource-guides/patio-slabs-porch-slabs-walkways-and-driveways-slope-away-house",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "at least 6 inches of distance can be maintained between the siding and ground surface after landscaping"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-025": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The federal rule says the manual release must be capable of being adjusted to a height of 6 feet above the garage floor.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol2/pdf/CFR-2024-title16-vol2-part1211.pdf",
+          "edition": "16 CFR part 1211, January 1, 2024 edition",
+          "locator": "1211.9(a)",
+          "quote": "It shall be capable of being adjusted to a height of 6 feet (1.8 m) above the garage floor"
+        },
+        {
+          "claim": "The release handle is red.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol2/pdf/CFR-2024-title16-vol2-part1211.pdf",
+          "edition": "16 CFR part 1211, January 1, 2024 edition",
+          "locator": "1211.9(a)",
+          "quote": "The gripping surface (handle) shall be colored red"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-026": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Slate is laid with a standard headlap of 3 inches.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf",
+          "edition": "NPS Preservation Brief 29",
+          "locator": "Slate roof construction",
+          "quote": "with a standard headlap of 3\""
+        },
+        {
+          "claim": "It was generally reduced to 2 inches on Mansard and very steep roofs.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf",
+          "edition": "NPS Preservation Brief 29",
+          "locator": "Slate roof construction",
+          "quote": "Headlap was generally reduced to 2\" (5 cm) on Mansard roofs and on particularly steep slopes"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-027": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Windows less than 24 inches from the floor and more than 72 inches above grade need fall protection.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(g)(1)(D)",
+          "quote": "the absence of fall protection at windows that are located less than 24 inches from the finished floor and greater than 72 inches from the finished grade"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-EXT-028": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The maker's instructions set the number, but not less than four fasteners per strip shingle.",
+          "url": "https://basc.pnnl.gov/resource-guides/asphalt-shingle-roofs",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "the number of fasteners is per manufacturer installation instructions but not less than four fasteners per strip shingle"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Map cracks are usually related to early-age shrinkage. They may also point to a reaction in the aggregate.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+          "edition": "NPS Preservation Brief 15",
+          "locator": "Signs of Distress and Deterioration",
+          "quote": "are usually related to early-age shrinkage but may also indicate other types of deterioration such as alkali-silica reaction"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Water carries salts through masonry and leaves a whitish powder when it evaporates at the surface.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-01-cleaning-masonry.pdf",
+          "edition": "NPS Preservation Brief 1",
+          "locator": "Water-repellent coatings and waterproof coatings",
+          "quote": "If the water is permitted to come to the surface, the salts may appear on the masonry surface as efflorescence (a whitish powder) upon evaporation."
+        },
+        {
+          "claim": "EPA lists efflorescence as a sign of seepage in foundations.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+          "edition": "EPA 402-F-13053, December 2013",
+          "locator": "Chapter 4, foundation maintenance",
+          "quote": "Look for signs of seepage or wicking (e.g., water stains, damp materials, efflorescence"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Joists and beams stay at least 18 inches above crawl space soil.",
+          "url": "https://basc.pnnl.gov/resource-guides/termite-resistant-foundations-and-walls",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Establish a minimum clearance of 18 inches between wood foundation components (beams or joists) and soil in crawlspaces."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-004": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The drain pipe is laid with the perforations down, in a trench of washed gravel or stone.",
+          "url": "https://basc.pnnl.gov/resource-guides/footing-drain-pipe",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Lay the drain pipe, perforations down, in a gravel trench"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-005": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The pipe sits outside of, not on top of, the footing and below the bottom of the slab.",
+          "url": "https://basc.pnnl.gov/resource-guides/footing-drain-pipe",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Scope tab",
+          "quote": "Install drain pipe to sit outside of, not on top of, the footings and below the bottom of the concrete slab or crawlspace floor"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-006": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Notches on the ends of joists may not exceed one-fourth of the joist depth.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.305(g)(5)(i)",
+          "quote": "Notches on the ends of joists shall not exceed one-fourth the joist depth"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-007": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The diameter of a hole may not exceed one-third of the joist depth.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.305(g)(5)(ii)",
+          "quote": "the diameter of any such hole shall not exceed one-third the depth of the joist"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-008": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Notches in the top or bottom of a joist may not be in the middle third of the span.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.305(g)(5)(iii)",
+          "quote": "shall not be located in the middle third of the span"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-009": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Holes bored in joists may not be within 2 inches of the top or bottom of the joist.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.305(g)(5)(ii)",
+          "quote": "Holes bored in joists shall not be within 2 inches of the top or bottom of the joist"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-010": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Headroom in all parts of a stairway must be at least 6 feet 8 inches.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.114(a)",
+          "quote": "The minimum headroom in all parts of the stairway must not be less than 6 feet 8 inches"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-011": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Habitable rooms need a ceiling of at least 7 feet over at least 50 percent of the floor area.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.104(a)",
+          "quote": "a minimum ceiling height of not less than 7 feet, 0 inches for a minimum of 50 percent of the room"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-012": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Clearance should be 36 inches in areas of high termite hazard.",
+          "url": "https://basc.pnnl.gov/resource-guides/termite-resistant-foundations-and-walls",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "In areas of high termite hazard, clearance between beams or joists and soil should be 36 inches"
+        },
+        {
+          "claim": "The usual minimum is 18 inches.",
+          "url": "https://basc.pnnl.gov/resource-guides/termite-resistant-foundations-and-walls",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Establish a minimum clearance of 18 inches between wood foundation components (beams or joists) and soil in crawlspaces"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-013": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The corrosion by-products expand and put high stress on the concrete next to the bar, which cracks and is displaced.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+          "edition": "NPS Preservation Brief 15",
+          "locator": "Signs of Distress and Deterioration",
+          "quote": "Spalling occurs when reinforcing bars corrode and the corrosion by-products expand, creating high stresses on the adjacent concrete, which cracks and is displaced"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-014": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "New mortar should be softer, measured in compressive strength, than the masonry units.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf",
+          "edition": "NPS Preservation Brief 2",
+          "locator": "Properties of mortar",
+          "quote": "The new mortar must have greater vapor permeability and be softer (measured in compressive strength) than the masonry units"
+        },
+        {
+          "claim": "Mortar stronger than the units causes them to crack and spall.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf",
+          "edition": "NPS Preservation Brief 2",
+          "locator": "Mortar properties",
+          "quote": "thus causing the stresses to be relieved through the masonry units-resulting in permanent damage to the masonry, such as cracking and spalling"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-015": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A stairway needs at least 36 inches of clear width at all points above the handrail height.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.114(b)",
+          "quote": "Stairways must not be less than 36 inches in clear width at all points above permitted handrail height"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-016": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The strip exposes the concrete across the top of the wall so termite activity is visible.",
+          "url": "https://basc.pnnl.gov/resource-guides/air-sealed-insulated-basements",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Pest section",
+          "quote": "typically a 3-inch gap in the insulation extending across the top of the foundation wall that exposes the concrete, so termite activity is visible"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-017": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Inspectors report retaining wall deficiencies related to foundation performance.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(a)(1)(D)(iii)",
+          "quote": "deficiencies in retaining walls related to foundation performance"
+        },
+        {
+          "claim": "Other retaining walls need not be inspected.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(a)(2)(C)",
+          "quote": "inspect retaining walls not related to foundation performance"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-STU-018": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Glazing in doors and fixed panels less than 60 inches above the floor that enclose bathtubs or showers must be safety glazing.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.113(c)(5)",
+          "quote": "Glazing in doors and fixed panels less than 60 inches above the room floor level that enclose bathtubs, showers"
+        },
+        {
+          "claim": "Glazing in doors and fixed panels less than 60 inches above the floor that enclose bathtubs or showers must be safety glazing.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.113(c)",
+          "quote": "the following locations and areas require the use of safety glazing"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELE-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The cable is secured within 12 inches of every cabinet, box or fitting, and at intervals of no more than 4 1/2 feet.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.808(d)",
+          "quote": "Cable shall be secured in place at intervals not exceeding 41⁄2 feet and within 12 inches from every cabinet, box or fitting"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELE-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "12 feet is the clearance row that covers residential property and driveways.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf",
+          "edition": "29 CFR 1910.304, July 1, 2024 edition",
+          "locator": "Table S-6, clearances from ground, 12-foot row",
+          "quote": "Over residential property and driveways. Over commercial areas subject to pedestrian traffic or to vehicular traffic other than truck traffic."
+        },
+        {
+          "claim": "12 feet is the federal minimum over areas with vehicles other than trucks.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol8/pdf/CFR-2024-title29-vol8-sec1926-404.pdf",
+          "edition": "29 CFR 1926.404, July 1, 2024 edition",
+          "locator": "Section 1926.404(c)(1)(ii)(B)",
+          "quote": "12 feet (3.66 m)—over areas subject to vehicular traffic other than truck traffic."
+        },
+        {
+          "claim": "10 feet applies over sidewalks.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol8/pdf/CFR-2024-title29-vol8-sec1926-404.pdf",
+          "edition": "29 CFR 1926.404, July 1, 2024 edition",
+          "locator": "Section 1926.404(c)(1)(ii)(A)",
+          "quote": "10 feet (3.05 m)—above finished grade, sidewalks"
+        },
+        {
+          "claim": "Public streets need 18 feet.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf",
+          "edition": "29 CFR 1910.304, July 1, 2024 edition",
+          "locator": "Table S-6, 18-foot row",
+          "quote": "Over public streets, alleys, roads, and driveways."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELE-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A nongrounding receptacle may be replaced by a GFCI type marked No Equipment Ground.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf",
+          "edition": "29 CFR 1910.304, July 1, 2024 edition",
+          "locator": "Section 1910.304(b)(4), replacement of receptacles, item (C)(2)",
+          "quote": "A nongrounding-type receptacle may be replaced with a ground-fault circuit-interrupter-type of receptacle that is marked"
+        },
+        {
+          "claim": "A three-prong ungrounded outlet with GFCI protection is accepted in HUD inspections.",
+          "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Electrical-Conductor-Outlet-and-Switch_20230811.pdf",
+          "edition": "NSPIRE Standard V3.0, published 08/11/23",
+          "locator": "Deficiency 2, More information",
+          "quote": "A three-pronged, ungrounded outlet that is GFCI-protected is not considered a deficiency."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELE-004": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Neutrals and grounds must be isolated in a subpanel, and the bonding screw or strap is removed from the neutral busbar.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Main Panels vs. Sub Panels",
+          "quote": "The neutrals and grounds must be isolated in a sub-panel"
+        },
+        {
+          "claim": "Neutrals and grounds must be isolated in a subpanel, and the bonding screw or strap is removed from the neutral busbar.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Main Panels vs. Sub Panels",
+          "quote": "The bonding screw and/or bonding strap must be removed from the neutral busbar in a sub-panel"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELE-005": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Bonding gives fault current a path back to the panel to trip a breaker.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, What Is Bonding",
+          "quote": "bonding provides a path for current to flow in order to trip a breaker if there is faulty or damaged equipment connected to the outlet"
+        },
+        {
+          "claim": "Grounding connects the system to the earth for surges and lightning.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Grounding vs. Bonding",
+          "quote": "Grounding connects a home's electrical system to the earth. It is designed to dissipate voltage spikes that occur during normal operation. These spikes can be caused by surges on the transmission lines, lightning strikes"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELE-006": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The clearance is not less than 3 feet from windows designed to be opened, doors, porches and balconies.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-304.pdf",
+          "edition": "29 CFR 1910.304, July 1, 2024 edition",
+          "locator": "1910.304(c)(3)(i)",
+          "quote": "shall have a clearance of not less than 914 mm (3.0 ft) from windows that are designed to be opened, doors, porches, balconies"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELE-007": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Receptacles less than five and a half feet above the floor that are not tamper resistant are deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.229(b)(1)(C)(vi)",
+          "quote": "receptacles less than five and a half feet above the floor that are not tamper resistant"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELE-008": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Receptacles within six feet of the outside edge of a sink, shower or bathtub need ground-fault protection.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.229(b)(1)(C)(i)(VII)",
+          "quote": "receptacles that are located within six feet of the outside edge of a sink, shower, or bathtub"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELE-009": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The list includes closets, hallways and laundry areas.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.229(b)(1)(C)(ii)",
+          "quote": "(XI) closets; (XII) hallways; and (XIII) laundry area"
+        },
+        {
+          "claim": "Bathroom receptacles are on the ground-fault list instead.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.229(b)(1)(C)(i)",
+          "quote": "the absence of ground-fault circuit interrupter protection in all: (I) bathroom receptacles"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELE-010": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The absence of anti-oxidants on aluminum conductor terminations is reported as deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.229(a)(1)(H)(iii)",
+          "quote": "anti-oxidants on aluminum conductor terminations"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELE-011": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The minimum circuit ampacity shows the current the wire must be rated to handle.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Air Conditioner Condenser Unit Breakers and Wire Sizing",
+          "quote": "the Minimum Circuit Ampacity (MCA) is listed at 28 amps. This indicates that the wire must be rated to handle at least 28 amps"
+        },
+        {
+          "claim": "Separate minimum and maximum figures cover the fuse or breaker.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Air Conditioner Condenser Unit Breakers and Wire Sizing",
+          "quote": "the minimum fuse or breaker size for this condenser unit is 40 amps, and the maximum size is 45 amps"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-ELE-012": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Trip ties are needed on 250-volt overcurrent devices and multi-wire branch circuits.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.229(a)(1)(H)(i)",
+          "quote": "trip ties on 250 volt overcurrent devices or multi-wire branch circuit"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "In a split system the condenser and compressor are outside, the evaporator inside.",
+          "url": "https://basc.pnnl.gov/resource-guides/air-conditioning",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "the condenser and compressor are part of an outside unit, and the evaporator and expansion valve are located within the air handler in the inside unit"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "PVC pipe vents 90 percent and higher condensing units.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Inspect the vent and chimney",
+          "quote": "PVC Schedule 40 pipe is used for 90+ condensing units."
+        },
+        {
+          "claim": "Low flue temperature allows PVC, and condensed water leaves by a drain.",
+          "url": "https://basc.pnnl.gov/resource-guides/direct-vent-equipment",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "The condensed water and carbon dioxide exit through a condensate drain, while the remaining flue gases exit to the outside through the sealed exhaust pipe, which can be made of PVC because of the low temperature of the gases"
+        },
+        {
+          "claim": "Condensing furnaces are 90 percent and up.",
+          "url": "https://basc.pnnl.gov/resource-guides/direct-vent-equipment",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Condensing furnaces have annual fuel utilization efficiencies (AFUE) of 90% to 98%."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Heating efficiency drops when it is below about 35 degrees F outside, so a backup heat source is often needed.",
+          "url": "https://basc.pnnl.gov/resource-guides/traditional-split-heat-pumps",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Because the heating efficiency of standard, central air-source heat pumps drops when outside temperatures drop below about 35°F, a backup heat source is often needed"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-004": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Cooling equipment need not be operated when the outdoor temperature is less than 60 degrees Fahrenheit.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.230(d)(3)(C)(i)",
+          "quote": "cooling equipment when the outdoor temperature is less than 60 degrees Fahrenheit"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-005": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Heat pumps need not be run in heat pump mode when it is above 70 degrees Fahrenheit outside.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.230(d)(3)(C)(ii)",
+          "quote": "heat pumps, in the heat pump mode, when the outdoor temperature is above 70 degrees Fahrenheit"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-006": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Category III is positive pressure and non-condensing, above 140 degrees F.",
+          "url": "https://basc.pnnl.gov/resource-guides/gas-fired-boilers",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "A Category III combustion appliance has a vent pipe that is under positive pressure and the appliance is non-condensing, meaning its flue gases only go through one heat exchanger then exit through the vent at temperatures above 140°F"
+        },
+        {
+          "claim": "Category IV is positive pressure below 140 degrees F.",
+          "url": "https://basc.pnnl.gov/resource-guides/gas-fired-boilers",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Category IV boilers are combustion appliances that have a vent pipe under positive pressure and flue gases under 140°F"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-007": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The usual sensible heat ratio is 0.75 to 0.80.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Air Conditioning",
+          "quote": "A residential A/C system is typically designed with a sensible heat ratio (SHR) of 0.75 to 0.80"
+        },
+        {
+          "claim": "The other 20 to 25 percent is latent heat, removed as moisture.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Air Conditioning",
+          "quote": "while the remaining 20% - 25% will be latent heat"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1-0.80)*100",
+          "result": "20",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(1-0.75)*100",
+          "result": "25",
+          "unit": "percent",
+          "target": "explanation"
+        }
+      ]
+    },
+    "HINSPTX-HVC-008": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The register with the lowest temperature is used, because averaging adds the effect of the ductwork.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Measuring Temperature Differential",
+          "quote": "the most accurate temperature differential is obtained by using only the lowest temperature reading"
+        },
+        {
+          "claim": "The register with the lowest temperature is used, because averaging adds the effect of the ductwork.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Measuring Temperature Differential",
+          "quote": "the effect of the ductwork should be removed from the equation as much as possible"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-009": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Latent heat is the energy held in evaporated moisture in the air.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Air Conditioning",
+          "quote": "Latent heat, as the name implies, is the hidden heat in the air. It is the heat energy contained in the evaporated moisture in the air"
+        },
+        {
+          "claim": "Sensible heat is what makes the air feel warm.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Air Conditioning",
+          "quote": "Sensible heat is the heat we most commonly think about. It is the heat that makes the air warm or hot."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-010": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Burners and ignition devices must be at least 18 inches above the lowest garage floor elevation, unless the unit is listed for floor installation.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.230(a)(1)(B)(v)",
+          "quote": "that are not a minimum of 18 inches above the lowest garage floor elevation, unless the unit is listed for garage floor installation"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-011": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A primary drain pipe that discharges in a sewer vent is reported as deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.230(b)(1)(B)(vii)",
+          "quote": "a primary drain pipe that discharges in a sewer vent"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-012": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A rise of over 75 to 80 degrees may indicate insufficient airflow or a malfunctioning unit.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Heating",
+          "quote": "A temperature rise of over 75-80 degrees may indicate insufficient airflow or malfunctioning units when heating"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-013": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Emergency pans should extend beyond the air handler or coil box by 3 inches or more on all sides.",
+          "url": "https://basc.pnnl.gov/resource-guides/hvac-has-corrosion-resistant-condensate-drain-pan",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "They should extend beyond the air handler or coil box by 3 inches or more on all sides"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-014": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Heat pumps supply air at about 80 to 115 degrees F.",
+          "url": "https://basc.pnnl.gov/resource-guides/traditional-split-heat-pumps",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Heat pumps provide air at about 80°F to 115°F"
+        },
+        {
+          "claim": "Furnaces generally deliver air at 130 to 140 degrees F.",
+          "url": "https://basc.pnnl.gov/resource-guides/traditional-split-heat-pumps",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "furnaces generally deliver air to the living space at between 130°F and 140°F"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-015": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Radiant heaters, steam systems and unvented gas heaters need not be operated. There is no weather limit on running electric furnaces or a heat pump's emergency heat.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.230(d)(3)(B)",
+          "quote": "radiant heaters, steam heat systems, or unvented gas-fired heating appliances"
+        },
+        {
+          "claim": "Radiant heaters, steam systems and unvented gas heaters need not be operated. There is no weather limit on running electric furnaces or a heat pump's emergency heat.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, System Operation and Performance",
+          "quote": "there are NO environmental limitations on operating a standard electric, emergency heat or gas furnace"
+        },
+        {
+          "claim": "Radiant heaters, steam systems and unvented gas heaters need not be operated. There is no weather limit on running electric furnaces or a heat pump's emergency heat.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.230(a)(1)(B)(viii)",
+          "quote": "deficiencies in mounting and performance of window and wall units"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-HVC-016": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A Category I appliance has its flue at negative pressure and a stack temperature above 140 degrees F, hot enough to avoid condensation.",
+          "url": "https://basc.pnnl.gov/resource-guides/gas-fired-boilers",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "A Category I boiler operates with the flue at negative pressure with respect to the combustion appliance zone (CAZ)"
+        },
+        {
+          "claim": "A Category I appliance has its flue at negative pressure and a stack temperature above 140 degrees F, hot enough to avoid condensation.",
+          "url": "https://basc.pnnl.gov/resource-guides/gas-fired-boilers",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "the stack temperature is above 140°F, which is hot enough to avoid condensation in the vent"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "One square foot of net free area per 150 square feet of attic floor, up to 300.",
+          "url": "https://basc.pnnl.gov/resource-guides/condensation-control-attics-and-roofs-cold-weather",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, attic ventilation",
+          "quote": "per 150 (up to 300) square feet of attic floor space, measured at the ceiling plane"
+        },
+        {
+          "claim": "Vents are split between low intake and high exhaust.",
+          "url": "https://basc.pnnl.gov/resource-guides/condensation-control-attics-and-roofs-cold-weather",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, attic ventilation",
+          "quote": "the net free area should be divided equally between passive exhaust and intake vents"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "In cold zones the vapor retarder goes on the interior side of the wall.",
+          "url": "https://basc.pnnl.gov/resource-guides/condensation-control-walls-cold-weather",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, vapor retarders",
+          "quote": "vapor retarder is required on the interior side of the wall"
+        },
+        {
+          "claim": "The interior is the warm in winter side.",
+          "url": "https://basc.pnnl.gov/resource-guides/condensation-control-walls-cold-weather",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, vapor retarders",
+          "quote": "(warm in winter side) of the wall"
+        },
+        {
+          "claim": "Condensation forms where indoor air meets cold outer layers.",
+          "url": "https://basc.pnnl.gov/resource-guides/condensation-control-walls-cold-weather",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "reducing the temperature of the outer portions of the wall below the dewpoint"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Fixtures not approved for insulation contact need 3 inches of clearance.",
+          "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "insulation has to be kept at least 3 inches from the fixture all the way around"
+        },
+        {
+          "claim": "The clearance lets heat dissipate.",
+          "url": "https://basc.pnnl.gov/resource-guides/insulating-and-air-sealing-existing-non-icat-recessed-lights",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Scope tab",
+          "quote": "a clearance of at least 3 inches on all sides of the fixture"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-004": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "35 feet, counting fittings, unless the maker allows more.",
+          "url": "https://basc.pnnl.gov/resource-guides/proper-clothes-dryer-venting",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, IRC Section M1502",
+          "quote": "The duct length from the wall to the outlet terminal should be no more than 35 feet, including equivalent length for any fittings."
+        },
+        {
+          "claim": "Each elbow shortens the allowed length.",
+          "url": "https://basc.pnnl.gov/resource-guides/proper-clothes-dryer-venting",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "How to Install Dryer Exhaust Duct",
+          "quote": "This length should be decreased by 2.5 feet for every 45-degree bend the duct makes and 5 feet for every 90-degree bend the duct makes."
+        },
+        {
+          "claim": "Maker data may be used instead.",
+          "url": "https://basc.pnnl.gov/resource-guides/proper-clothes-dryer-venting",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "follow the duct length recommendations specified by the manufacturer"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-005": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Above 400 cfm the exhaust fan needs a makeup air system.",
+          "url": "https://basc.pnnl.gov/resource-guides/kitchen-exhaust-fans",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Any installed exhaust fan operating in excess of 400 cfm must be provided with a makeup air system"
+        },
+        {
+          "claim": "A strong fan can backdraft vented appliances.",
+          "url": "https://basc.pnnl.gov/resource-guides/kitchen-exhaust-fans",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "can easily backdraft a non-sealed-combustion furnace, water heater, or fireplace"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-006": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The vent area may drop to 1 square foot per 1,500 with a vapor retarder on the ground.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3285.pdf",
+          "edition": "24 CFR part 3285, April 1, 2024 edition",
+          "locator": "Section 3285.505(a)",
+          "quote": "The total area of ventilation openings may be reduced to one square foot (ft.2) for every 1,500 square feet (ft.2) of the home’s floor area"
+        },
+        {
+          "claim": "The normal ratio is 1 to 150.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3285.pdf",
+          "edition": "24 CFR part 3285, April 1, 2024 edition",
+          "locator": "Section 3285.505(a)",
+          "quote": "must not be less than one square foot (ft.2) for every 150 square feet (ft.2) of the home’s floor area"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-007": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Indoor humidity is kept below 60 percent, ideally 30 to 50.",
+          "url": "https://www.epa.gov/sites/default/files/2016-10/documents/moldguide12.pdf",
+          "edition": "EPA 402-K-02-003, reprinted September 2012",
+          "locator": "Moisture and mold prevention and control tips, printed page 10",
+          "quote": "keep indoor humidity below 60 percent (ideally between 30 and 50 percent) relative humidity"
+        },
+        {
+          "claim": "Moisture control is mold control.",
+          "url": "https://www.epa.gov/sites/default/files/2016-10/documents/moldguide12.pdf",
+          "edition": "EPA 402-K-02-003, reprinted September 2012",
+          "locator": "Mold basics",
+          "quote": "The key to mold control is moisture control."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-008": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The guides advise a vent space at least 2 inches high at each soffit vent.",
+          "url": "https://basc.pnnl.gov/resource-guides/batt-insulation-existing-vented-attics",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "The vent space should be at least 2 inches high and the width of the framing bay at each soffit vent"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-009": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The transition duct connecting the dryer to the wall can be up to 8 feet long.",
+          "url": "https://basc.pnnl.gov/resource-guides/proper-clothes-dryer-venting",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "The transition duct (the visible piece of duct connecting the dryer to the wall) can be up to 8 feet"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-010": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The length is decreased by 5 feet for every 90-degree bend and 2.5 feet for every 45-degree bend.",
+          "url": "https://basc.pnnl.gov/resource-guides/proper-clothes-dryer-venting",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "This length should be decreased by 2.5 feet for every 45-degree bend the duct makes and 5 feet for every 90-degree bend the duct makes"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-011": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The lack of mechanical ventilation is deficient when the bathroom has no operable window.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.232(f)(1)",
+          "quote": "the lack of mechanical ventilation in a bathroom if no operable window is present"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-012": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The exhaust duct outlet is located at least 10 feet from any air inlet.",
+          "url": "https://basc.pnnl.gov/resource-guides/kitchen-exhaust-fans",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Locate the exhaust duct outlet vent on the exterior of the home at least 10 feet from any air inlet"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-013": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Polyethylene sheeting is Class I, rated 0.1 perm or less.",
+          "url": "https://basc.pnnl.gov/resource-guides/no-vapor-retarders-interior-side-air-permeable-foundation-insulation",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "defines Class I vapor retarders as a material or assembly with a rating of ≤0.1 perm. Examples of Class I vapor retarders include rubber membranes, polyethylene sheeting"
+        },
+        {
+          "claim": "Kraft-faced batts, low-perm paint and 1 inch of expanded polystyrene are Class II.",
+          "url": "https://basc.pnnl.gov/resource-guides/no-vapor-retarders-interior-side-air-permeable-foundation-insulation",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "Examples of Class II vapor retarders include kraft-faced fiberglass batt, low-perm paint, and 1 inch of expanded polystyrene rigid foam"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-014": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Intermittent bathroom fans need at least 50 cfm. The 20 cfm figure is for a fan that runs continuously.",
+          "url": "https://basc.pnnl.gov/resource-guides/bathroom-exhaust-fans",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "bathroom fans should have a mechanical exhaust capacity of ≥ 50 cfm for intermittent operation or ≥ 20 cfm of ventilation when operated continuously"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-015": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The sheeting is lapped up walls and piers at least 6 inches and mechanically fastened.",
+          "url": "https://basc.pnnl.gov/resource-guides/capillary-break-crawlspace-floors-polyethylene-lapped-walls-and-piers-or-secured",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Scope tab",
+          "quote": "Lap sheeting up walls and piers at least 6 inches and attach to the walls or piers with mechanical fasteners"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-016": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "At 50 percent relative humidity a surface must be around 20 degrees F cooler than the room air.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+          "edition": "EPA 402-F-13053, December 2013",
+          "locator": "Chapter 1, dew point",
+          "quote": "At 50 percent RH, a surface must be around 20°F cooler than the room air for condensation to occur"
+        },
+        {
+          "claim": "At 90 percent, 3 degrees F is enough.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+          "edition": "EPA 402-F-13053, December 2013",
+          "locator": "Chapter 1, dew point",
+          "quote": "has to be 3°F cooler than the air for condensation to occur"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-VEN-017": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Rising warm air leaves near the top and cold air is drawn in at the base: the stack effect.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+          "edition": "EPA 402-F-13053, December 2013",
+          "locator": "Chapter 1, air pressure and moisture",
+          "quote": "Buoyant warm air rises from the lower to the upper floors and then flows out near the top of the building. As a result, cold outdoor air is pulled into the building at its base."
+        },
+        {
+          "claim": "This is named the stack effect.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+          "edition": "EPA 402-F-13053, December 2013",
+          "locator": "Chapter 1, air pressure and moisture",
+          "quote": "under positive pressure during cold weather due to the stack effect"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PLB-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The lack of a pressure reducing valve is deficient when the water pressure exceeds 80 psi.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.231(a)(1)(B)(iii)",
+          "quote": "the lack of a pressure reducing valve when the water pressure exceeds 80 PSI"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PLB-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The lack of a visible expansion tank is deficient when a pressure reducing valve is in place.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.231(a)(1)(B)(iv)",
+          "quote": "the lack of a visible expansion tank when a pressure reducing valve, check valve, or backflow preventer is in place"
+        },
+        {
+          "claim": "The valve makes a closed system, so heated water has nowhere to expand.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 8, Expansion Devices",
+          "quote": "With a pressure-reducing valve installed, the water supply system is a closed system. Without an expansion tank, there is nowhere for the additional water volume to go"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PLB-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The vertical distance from a trap to the fixture outlet shall not exceed 24 inches.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.606(a)(8)",
+          "quote": "The vertical distance from a trap to the fixture outlet shall not exceed 24 inches"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PLB-004": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A gas appliance connector that exceeds six feet in length is reported as deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.231(d)(1)(B)(iii)",
+          "quote": "the absence of a gas appliance connector or one that exceeds six feet in length"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PLB-005": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The valve is set to start relieving at or below a water temperature of 210 degrees F.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.609(c)(1)(ii)",
+          "quote": "It shall be set to start relieving at a pressure of 150 psi or the rated working pressure of the tank whichever is lower and at or below a water temperature of 210 °F"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PLB-006": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Air admittance valves on vent stacks in the attic must be at least 6 inches above the insulation.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 8, Sink Drain Vents and Air Admittance Valves",
+          "quote": "are installed on the plumbing vent stacks in the attic, they must be a minimum of 6 inches above the insulation"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PLB-007": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "An air gap is mounted on the kitchen countertop near the sink and prevents backflow to the dishwasher.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Air Gap",
+          "quote": "An air gap is a device that is mounted on the kitchen countertop near the sink and is also designed to prevent backflow to the dishwasher"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PLB-008": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The standpipe extends not less than 18 inches or more than 42 inches above its trap.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.607(b)(5)",
+          "quote": "Each standpipe must extend not less than 18 inches or more than 42 inches above its trap"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PLB-009": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Horizontal plastic drain piping is supported every 4 feet or less.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.608(b)",
+          "quote": "horizontal plastic drainage piping must be supported at intervals not to exceed 4 feet"
+        },
+        {
+          "claim": "Horizontal plastic water piping needs a support every 3 feet.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.608(b)",
+          "quote": "horizontal plastic water piping must be supported at intervals not to exceed 3 feet"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-PLB-010": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The floor slopes uniformly to the drain at not less than 1/4 inch and not more than 1/2 inch per foot.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.607(b)(3)",
+          "quote": "shall slope uniformly to the drain at not less than one-fourth nor more than one-half inch per foot"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "At least 2 feet higher than any part of the building within 10 feet, and 3 feet above the roof.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Inspect the vent and chimney",
+          "quote": "higher than any portion of the building within 10"
+        },
+        {
+          "claim": "Same rule stated in the chimney figure.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Chimney height figure",
+          "quote": "Chimneys must be at least 2 feet higher than any portion of the building within 10 feet."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Masonry and metal chimneys extend at least 3 feet above the highest point where they pass through the roof.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Inspect the vent and chimney",
+          "quote": "Masonry and metal chimneys should extend at least 3’ above the highest point at which they pass through the roof of a building"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "2 inches for an interior masonry chimney with a fireclay liner, 1 inch for an exterior one.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Table of chimney clearances",
+          "quote": "Interior chimney masonry with fireclay liner 2"
+        },
+        {
+          "claim": "Exterior chimney 1 inch.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Table of chimney clearances",
+          "quote": "Exterior masonry chimney with fireclay liner 1"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-004": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Each 90-degree elbow restricts the draft as much as 10 feet of horizontal run.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Inspect the Vent and Chimney",
+          "quote": "Because of their restriction to draft, 90º elbows are"
+        },
+        {
+          "claim": "Each 90-degree elbow restricts the draft as much as 10 feet of horizontal run.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Inspect the Vent and Chimney",
+          "quote": "equivalent to 10’ of horizontal run"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-005": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "B vent usually needs 1 inch, per the manufacturer.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Table of vent connector clearances",
+          "quote": "Install per manufacturer’s instructions (usually 1”)"
+        },
+        {
+          "claim": "Air gap between the pipes insulates.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Vent types",
+          "quote": "An air gap between the pipes acts as an insulator."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-006": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Horizontal vent runs rise 1/4 inch per foot toward the outlet.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Inspect the vent and chimney",
+          "quote": "per linear foot in the direction of the outlet so that any condensate can run back to the combustion appliance"
+        },
+        {
+          "claim": "Stated for all horizontal runs.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Inspect the vent and chimney, photo caption",
+          "quote": "Horizontal vent runs must rise at least 1⁄4 inch per foot of run"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-007": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Type L vent has a stainless steel inner pipe and is used with oil-fired equipment.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Vent types",
+          "quote": "This is much like Type B vent except the inner pipe is stainless steel. L vent is always used with oil-fire equipment"
+        },
+        {
+          "claim": "Type B is for gas or propane.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Vent types",
+          "quote": "Type B vent is double-wall pipe for gas- or propane-fired combustion appliances"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-008": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The space must hold 50 cubic feet per 1,000 Btu per hour of combined input.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Combustion Air",
+          "quote": "To supply sufficient combustion air for atmospheric units, the volume of space in which the combustion equipment is located must be 50 ft3 per 1000 Btu/h"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-009": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Propane is heavier than air, so the test is made below the connection.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Check For Fuel Leaks",
+          "quote": "Propane or LPG is heavier than air so test below the connections"
+        },
+        {
+          "claim": "Natural gas is lighter, so it is tested above.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Check For Fuel Leaks",
+          "quote": "Natural gas is lighter than air so test above joints, fittings, and pipes"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-010": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The lack of a damper clamp is reported as a deficiency when artificial gas logs are present.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "Frequently Asked Questions, gas log fireplace",
+          "quote": "The lack of a damper clamp is required to be reported as a deficiency when a gas appliance or artificial gas logs (but not merely a log lighter pipe) is present"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-011": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The absence of fireblocking at the attic penetration of the chimney flue is deficient, where accessible.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(i)(1)(C)",
+          "quote": "the absence of fireblocking at the attic penetration of the chimney flue, where accessible"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-012": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The hearth extends at least 16 inches in front of the opening and at least 8 inches beyond each side.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.709(g)(1)(v)",
+          "quote": "The hearth shall extend at least 16 inches in front or and at least 8 inches beyond each side of the fireplace or fireplace stove opening"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-013": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Half-inch gypsum board on the garage side separates the garage.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.212(c)(1)",
+          "quote": "The garage must be separated from the manufactured home and its attic by not less than 1⁄2-inch gypsum board or equivalent applied to the garage side of the manufactured home"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-014": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A garage below habitable rooms needs 5/8-inch Type X.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.212(c)(1)",
+          "quote": "Garages beneath habitable rooms must be separated from all habitable rooms by 5⁄8-inch, Type X gypsum board or equivalent"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-015": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Solid wood or solid or honeycomb steel 1 3/8 inches thick, or 20-minute fire-rated.",
+          "url": "https://basc.pnnl.gov/resource-guides/exterior-doors-are-insulated-impact-rated-and-fire-rated",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab, 2021 International Residential Code",
+          "quote": "The 2021 International Residential Code requires openings between the garage and residence to be equipped with solid wood doors no less than 1-3/8 inches (35 mm) thick, solid or honeycomb-steel doors no less than 1-3/8 inches (35 mm) thick, or 20-minute fire-rated doors"
+        },
+        {
+          "claim": "Doors are also self-closing.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "Section 3280.212(e)(1)",
+          "quote": "20-minute fire-rated doors, and all doors shall be of the self-closing type"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-016": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The top of a wall-mounted alarm is not less than 4 inches and not more than 12 inches below the ceiling.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.209(d)(1)(ii)",
+          "quote": "On a wall with the top of the alarm not less than 4 inches below the ceiling, and not farther from the ceiling than 12 inches"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-017": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "L vent follows the maker's instructions, usually 3 inches.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Vent connector clearances table",
+          "quote": "Install per manufacturer’s instructions (usually 3”)"
+        },
+        {
+          "claim": "The 1-inch figure is the usual one for B vent.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Vent connector clearances table",
+          "quote": "Install per manufacturer’s instructions (usually 1”)"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-018": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "A smoke alarm within 20 feet horizontally of a cooking appliance needs a temporary silencing feature or must be the photoelectric type.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.209",
+          "quote": "within 20 feet horizontally of a cooking appliance must incorporate a temporary silencing feature or be of a photoelectric type"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-019": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Combustible material within thirty inches above the cooktop burners is deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.232(d)(3)",
+          "quote": "combustible material within thirty inches above the cook top burners"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-020": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The hearth extends at least 8 inches beyond each side.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.709(g)(1)(v)",
+          "quote": "at least 8 inches beyond each side of the fireplace or fireplace stove opening"
+        },
+        {
+          "claim": "The 16-inch figure is for the front of the opening.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.709(g)(1)(v)",
+          "quote": "The hearth shall extend at least 16 inches in front"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-FIR-021": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The alarm goes on the ceiling within 3 feet of the peak, measured horizontally, and at least 4 inches below it.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-part3280.pdf",
+          "edition": "24 CFR part 3280, April 1, 2024 edition",
+          "locator": "3280.209(d)(2)",
+          "quote": "smoke alarms must be mounted on the ceiling within 3 feet, measured horizontally, from the peak of the ceiling; at least 4 inches, measured vertically, below the peak of the ceiling"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The inspector reports the location of the water meter and the main shutoff valve, and the static water pressure. Life expectancy or age and utility sources need not be determined.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.231(a)(1)(A)",
+          "quote": "report: (i) location of water meter; (ii) location of homeowners main water supply shutoff valve; and (iii) static water pressure"
+        },
+        {
+          "claim": "The inspector reports the location of the water meter and the main shutoff valve, and the static water pressure. Life expectancy or age and utility sources need not be determined.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.227(d)(3)(F)",
+          "quote": "life expectancy or age; (v) energy efficiency, vapor barriers, or thermostatic performance"
+        },
+        {
+          "claim": "Water mains need not be inspected.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.231(a)(2)(D)(ii)",
+          "quote": "water-conditioning equipment, filter systems, water mains, private water supply systems"
+        },
+        {
+          "claim": "Utility sources need not be determined.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.227(d)(3)(F)(vii)",
+          "quote": "(vii) utility sources"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Effective, workmanlike past repairs need not be reported unless a standard says so.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.227(d)(2)(A)",
+          "quote": "past repairs that appear to be effective and workmanlike except as specifically required by these standards"
+        },
+        {
+          "claim": "The roof covering standard does: evidence of previous repairs must be reported.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(c)(1)(B)(iv)",
+          "quote": "evidence of previous repairs to the roof covering material, flashing details, skylights and other roof penetrations"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Entry is not required when the access opening is less than 24 inches wide and 18 inches high.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(a)(2)(A)",
+          "quote": "the access opening is less than 24 inches wide and 18 inches high"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-004": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Attic entry is not required where the opening is less than 22 inches by 30 inches.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(d)(2)(A)",
+          "quote": "enter attics or unfinished spaces where openings are less than 22 inches by 30 inches"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-005": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Moisture meters are listed as specialized equipment.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.227(a)(3)(C)(i)",
+          "quote": "specialized equipment, including but not limited to: (I) thermal imaging equipment; (II) moisture meters"
+        },
+        {
+          "claim": "Outlet testers, water pressure gauges and temperature testers are basic tools.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Using Specialized Equipment",
+          "quote": "basic tools such as an outlet tester, voltage sensor, flashlight, screwdriver, tape measure, water pressure gauge, temperature testing device"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-006": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Cosmetic means related only to appearance, and not to performance, operability or water penetration.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.227(b)(4)",
+          "quote": "Related only to appearance or aesthetics, and not related to performance, operability, or water penetration"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-007": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "TREC found the inspector could have cut the overpaint with a utility knife.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 8, Case Study, Plumbing Access Panel",
+          "quote": "the inspector could have used a simple utility knife to carefully cut through the overpaint located within the grooves of the access panel"
+        },
+        {
+          "claim": "The panel should have been inspected.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 8, Case Study, Plumbing Access Panel",
+          "quote": "was not designed to be permanently shut. It should have been inspected."
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-008": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The inspector reports the energy source and the capacity of the unit.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.231(b)(1)(A)(i)",
+          "quote": "report: (I) the energy source; (II) the capacity of the units"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-009": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Random sampling is not allowed for items such as receptacles, except for switches and outlets when aluminum branch wires are found.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Accessibility",
+          "quote": "Inspectors may not rely and report on a random sampling of items such as windows, doors, receptacles or switches during an inspection, other than switches and outlets when aluminum branch wires are found"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-010": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "An inspector may change the typeface if it is no smaller than a 10 point font.",
+          "url": "https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+          "edition": "22 TAC Chapter 535, Subchapter R, read 2026-12-22",
+          "locator": "535.223",
+          "quote": "change the typeface; provided that it is no smaller than a 10 point font"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-011": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Specialized equipment includes ladders capable of reaching surfaces over one story above ground surfaces.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.227(a)(3)(C)(i)(VI)",
+          "quote": "ladders capable of reaching surfaces over one story above ground surfaces"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-012": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "When general and specific provisions conflict, the specific provisions take precedence.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.227(e)",
+          "quote": "In the event of a conflict between the general provisions set out in this section, and the specific provisions specified elsewhere in the standards of practice, specific provisions shall take precedence"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-013": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The inspector reports the type of system and the type of water supply line.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.230(b)(2)(A)",
+          "quote": "the inspector shall report: (i) type of systems; and (ii) the type of water supply line"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-RPT-014": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Effective coverage need not be inspected.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.233(c)(2)(A)",
+          "quote": "for effective coverage of the irrigation system"
+        },
+        {
+          "claim": "Every zone is run manually, and surface leaks or a missing backflow device are deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.233(c)(1)",
+          "quote": "manually operate all zones or stations on the system through the controller; (B) report as Deficient: (i) the absence of a rain or moisture sensor; (ii) inoperative zone valves; (iii) surface water leaks; (iv) the absence of a backflow prevention device"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-001": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "With 20 percent or more of the slates broken, cracked, missing or sliding, replacement is usually less expensive than individual repairs.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf",
+          "edition": "NPS Preservation Brief 29",
+          "locator": "Repair or replacement",
+          "quote": "If 20% or more of the slates on a roof or roof slope are broken, cracked, missing, or sliding out of position, it is usually less expensive to replace the roof than to execute individual repairs"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-002": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Rust staining near embedded steel is often a precursor to spalling.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+          "edition": "NPS Preservation Brief 15",
+          "locator": "Causes of Deterioration",
+          "quote": "rust staining (often a precursor to spalling) on the concrete near the steel"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-003": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Inspectors are not qualified to determine that a foundation needs repair. They may report adverse performance and recommend a structural engineer.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Foundations, In Need of Repair",
+          "quote": "are not qualified to determine if a foundation is in need of repair"
+        },
+        {
+          "claim": "Inspectors are not qualified to determine that a foundation needs repair. They may report adverse performance and recommend a structural engineer.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Foundations",
+          "quote": "If, in the opinion of the inspector, the foundation is showing signs of adverse performance, the inspector must include that in the report"
+        },
+        {
+          "claim": "Inspectors are not qualified to determine that a foundation needs repair. They may report adverse performance and recommend a structural engineer.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Foundations",
+          "quote": "recommend that the client have the foundation further evaluated by a structural engineer"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-004": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Wood shingles with flat grain may curl.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-19-wood-shingle-roofs.pdf",
+          "edition": "NPS Preservation Brief 19",
+          "locator": "Treatments and Materials to Avoid",
+          "quote": "too wide shingles or those with flat grain (which may curl)"
+        },
+        {
+          "claim": "Excessively wide wood shingles tend to cup, curl and crack.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-19-wood-shingle-roofs.pdf",
+          "edition": "NPS Preservation Brief 19",
+          "locator": "Illustration 15 caption",
+          "quote": "excessively wide boards will tend to cup, curl and crack"
+        },
+        {
+          "claim": "Limiting shingle width keeps wood shingles from curling or cupping.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-19-wood-shingle-roofs.pdf",
+          "edition": "NPS Preservation Brief 19",
+          "locator": "Roof installation",
+          "quote": "To keep shingles from curling or cupping, the shingle width was generally limited to less than 10"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-005": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Wood destroying insect inspectors are licensed by the Structural Pest Control Service of the Texas Department of Agriculture.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "Frequently Asked Questions, termite infestation",
+          "quote": "These licenses are issued by the Texas Structural Pest Control Service of the Texas Department of Agriculture"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-006": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Rust, rot or splits will frequently be on the top of the pipe, so they may not be readily visible.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 8, Case Study, Cast Iron Pipes",
+          "quote": "Frequently, the rust, rotting or splits will be on the top of the pipe, so depending on your point of view, it may not be readily visible"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-007": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The system is reported as deficient below a 15-degree differential.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Air Conditioning",
+          "quote": "The SOPs do not allow inspectors to compensate for humidity or other factors"
+        },
+        {
+          "claim": "The standards do not let inspectors compensate for humidity.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 6, Air Conditioning",
+          "quote": "if it does not achieve the minimum 15degree differential"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-008": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The course says a regulator should be installed in a horizontal position, not at a vertical gas pipe.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 8, Gas Piping Systems and Gas Pressure Regulators",
+          "quote": "it should be installed in a horizontal position for proper operation. It should not be installed at a vertical gas pipe"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-009": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The air pressure inside the tank should be set to the same pressure as the incoming water.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 8, Expansion Devices",
+          "quote": "The air pressure inside the tank should be set to the same pressure as the incoming water pressure"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-010": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Failure to lose power when tripped is often caused by a miswired receptacle.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Ground-Fault Circuit Interrupter (GFCI) Devices",
+          "quote": "failure to lose power when tripped"
+        },
+        {
+          "claim": "Failure to lose power when tripped is often caused by a miswired receptacle.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Ground-Fault Circuit Interrupter (GFCI) Devices",
+          "quote": "The third example is often caused by a receptacle having been miswired"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-011": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The absence of a gas shutoff valve within 6 feet of the appliance is reported as deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.231(d)(1)(B)(ii)",
+          "quote": "the absence of a gas shutoff valve within six feet of the appliance"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-012": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "ENERGY STAR gives more than 10 years for a heat pump or air conditioner.",
+          "url": "https://www.energystar.gov/saveathome/heating-cooling/replace",
+          "edition": "ENERGY STAR web page, read 2026-12-22",
+          "locator": "When to replace",
+          "quote": "Your heat pump or air conditioner is more than 10 years old"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-013": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "ENERGY STAR gives more than 15 years for a furnace or boiler.",
+          "url": "https://www.energystar.gov/saveathome/heating-cooling/replace",
+          "edition": "ENERGY STAR web page, read 2026-12-22",
+          "locator": "When to replace",
+          "quote": "Your furnace or boiler is more than 15 years old"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-014": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Oven thermostat accuracy should be within 25 degrees F at a setting of 350 degrees F.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.232(d)(6)(A)",
+          "quote": "thermostat accuracy (within 25 degrees Fahrenheit at a setting of 350 degrees Fahrenheit)"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-015": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The temperature and pressure relief valve is on the top or side of the water heater, in the top 6 inches of the tank.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Water Heater Relief Valve Installation",
+          "quote": "The TPR valve is located on the top or side of the water heater (at the top 6 inches of the tank)"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-016": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Evidence of a past fire is not in itself a deficiency.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "Frequently Asked Questions, past attic fire",
+          "quote": "Evidence of a past fire is not, in itself, a deficiency"
+        },
+        {
+          "claim": "Any actual deficiencies due to the fire must be reported.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "Frequently Asked Questions, past attic fire",
+          "quote": "If there are any deficiencies due to fire or other causes, those deficiencies must be reported"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-017": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "Each overlapping shingle is staggered at least 1 1/2 inches to avoid a direct path for moisture into a joint.",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-19-wood-shingle-roofs.pdf",
+          "edition": "NPS Preservation Brief 19",
+          "locator": "Roof installation",
+          "quote": "It was important to stagger each overlapping shingle by a minimum of 1-1/2\" to avoid a direct path for moisture to penetrate a joint"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-018": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The main purpose of a condensate trap is to keep air from moving in or out of the coil box or air handler.",
+          "url": "https://basc.pnnl.gov/resource-guides/hvac-has-corrosion-resistant-condensate-drain-pan",
+          "edition": "Building America Solution Center guide, read 2026-12-22",
+          "locator": "Description tab",
+          "quote": "The primary purpose of a condensate trap is to prevent air from moving in or out of the coil box or air handler during operation"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-019": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "If the unit is more than 10 years old, the brief advises replacing the entire unit instead of the cracked heat exchanger.",
+          "url": "https://www.energy.gov/sites/default/files/2016/06/f32/CombustionAppliance%20Safety_Tech%20Brief.pdf",
+          "edition": "DOE Hot Climate Initiative technical brief, 2006 training series, posted June 2016",
+          "locator": "Inspect and Clean the Heat Exchanger",
+          "quote": "If the unit is more than 10 years old, replace the entire unit instead of just the cracked heat exchanger"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-020": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The wire must carry at least 28 amps, so #10 is the smallest common size.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Air Conditioner Condenser Unit Breakers and Wire Sizing",
+          "quote": "the smallest common wire size that can handle 30 amps is #10 wire; therefore, #10 wire is the minimum size wire that can supply this condenser unit"
+        },
+        {
+          "claim": "It may sit on a 40-amp breaker because the label, not the usual wire table, governs a condenser.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Air Conditioner Condenser Unit Breakers and Wire Sizing",
+          "quote": "#10 wire can be connected to the 40-amp breaker for this air conditioning unit"
+        },
+        {
+          "claim": "The condenser label requires wire rated for at least 28 amps.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Air Conditioner Condenser Unit Breakers and Wire Sizing",
+          "quote": "This indicates that the wire must be rated to handle at least 28 amps"
+        },
+        {
+          "claim": "The usual wire table does not necessarily govern a condenser.",
+          "url": "https://www.trec.texas.gov/sites/default/files/2025-2027%20LESOP%20Manual%20Ed%203.0.pdf",
+          "edition": "2025-2027 manual, Version 3.0",
+          "locator": "Module 7, Air Conditioner Condenser Unit Breakers and Wire Sizing",
+          "quote": "The numbers in the previous table do not necessarily apply to air conditioning condenser units"
+        }
+      ],
+      "calculations": []
+    },
+    "HINSPTX-DEF-021": {
+      "author": "builder-nhie-tx",
+      "citations": [
+        {
+          "claim": "The presence of copper gas line need not be reported as deficient. Dirty coils, water in the secondary pan and fogged insulated windows must be.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "Frequently Asked Questions, copper gas lines",
+          "quote": "the presence of copper gas line material is not required to be reported as deficient"
+        },
+        {
+          "claim": "Water in the secondary pan and dirty coils must be reported as deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.230(b)(1)(B)",
+          "quote": "(vi) water in the auxiliary/secondary drain pan"
+        },
+        {
+          "claim": "Dirty coils must be reported as deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.230(b)(1)(B)",
+          "quote": "(ix) dirty coils, where accessible"
+        },
+        {
+          "claim": "Fogged insulated windows must be reported as deficient.",
+          "url": "https://www.trec.texas.gov/online-sops",
+          "edition": "22 TAC 535.227 to 535.233 and TREC inspector questions and answers, read 2026-12-22",
+          "locator": "535.228(g)(1)(A)",
+          "quote": "insulated windows that are obviously fogged or display other evidence of broken seals"
+        }
+      ],
+      "calculations": []
+    }
+  }
+}

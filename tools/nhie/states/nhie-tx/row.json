@@ -1,0 +1,79 @@
+{
+ "code": "TX",
+ "name": "Texas",
+ "examLabel": "Texas Home Inspector Exam",
+ "fullName": "Texas real estate inspector exam",
+ "total": 200,
+ "general": 175,
+ "passPct": 74,
+ "blueprint": {
+  "hinTXLicense": 9,
+  "hinTXRules": 8,
+  "hinTXStructural": 2,
+  "hinTXElectrical": 3,
+  "hinTXMechanical": 3,
+  "nhieProfessional": 18,
+  "nhieExterior": 28,
+  "nhieStructure": 18,
+  "nhieElectrical": 12,
+  "nhieHvac": 16,
+  "nhieVentilation": 17,
+  "nhiePlumbing": 10,
+  "nhieFireplace": 21,
+  "nhieReporting": 14,
+  "nhieDefects": 21
+ },
+ "vendor": "Pearson VUE",
+ "sourceLine": "Source-checked practice on the Pearson VUE Texas inspector outlines (national Apr 2024, state Sept 2014, handbook Sept 2026) and current Texas law. Not affiliated with TREC, EBPHI or Pearson VUE; confirm rules in official TREC materials.",
+ "passLine": "The real exam needs 128 of 175 national answers and 19 of 25 Texas answers (18 for a real estate inspector), each part passed on its own.",
+ "trainingCovers": "Texas law and standards, and every house system",
+ "setNames": {
+  "1": "Texas Law, Standards & Ethics",
+  "2": "Exterior, Structure & Interiors",
+  "3": "Electrical, Plumbing, Heating & Exhaust",
+  "4": "Life Safety, Reporting & Defects"
+ },
+ "setCategories": {
+  "1": [
+   "hinTXLicense",
+   "hinTXRules",
+   "hinTXStructural",
+   "hinTXElectrical",
+   "hinTXMechanical",
+   "nhieProfessional"
+  ],
+  "2": [
+   "nhieExterior",
+   "nhieStructure"
+  ],
+  "3": [
+   "nhieElectrical",
+   "nhiePlumbing",
+   "nhieHvac",
+   "nhieVentilation"
+  ],
+  "4": [
+   "nhieFireplace",
+   "nhieReporting",
+   "nhieDefects"
+  ]
+ },
+ "note": "175 national and 25 Texas items, the scored counts in the Pearson VUE Texas handbook 104400 (Sept 2026; national outline effective Apr 1, 2024, Texas law outline effective Sept 2, 2014). National pass 128 of 175; state pass 18 of 25 (real estate inspector) or 19 of 25 (professional inspector). passPct 74 is both professional marks together, 147 of 200. 28 adapted national items and 172 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck TREC rule 535.227 to 535.233 in 2027.",
+ "categoryLabels": {
+  "hinTXLicense": "Texas: Licensing Law (Chapter 1102)",
+  "hinTXRules": "Texas: TREC Rules",
+  "hinTXStructural": "Texas: Structural Standards",
+  "hinTXElectrical": "Texas: Electrical Standards",
+  "hinTXMechanical": "Texas: Mechanical Standards",
+  "nhieProfessional": "Agreements, Ethics & Liability",
+  "nhieExterior": "Site, Exterior & Roofing",
+  "nhieStructure": "Structure & Interiors",
+  "nhieElectrical": "Electrical Systems",
+  "nhieHvac": "Heating & Cooling",
+  "nhieVentilation": "Insulation, Moisture & Exhaust",
+  "nhiePlumbing": "Plumbing & Fuel Systems",
+  "nhieFireplace": "Fireplaces, Chimneys & Life Safety",
+  "nhieReporting": "Inspection Methods & Limitations",
+  "nhieDefects": "Defects, Service Life & Referrals"
+ }
+}

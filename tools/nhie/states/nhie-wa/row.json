@@ -1,0 +1,71 @@
+{
+  "code": "WA",
+  "name": "Washington",
+  "examLabel": "Washington Home Inspector",
+  "fullName": "Washington home inspector exam",
+  "total": 199,
+  "general": 175,
+  "passPct": 70,
+  "passIsTarget": true,
+  "blueprint": {
+    "nhieExterior": 28,
+    "nhieStructure": 17,
+    "nhieElectrical": 12,
+    "nhieHvac": 16,
+    "nhieVentilation": 18,
+    "nhiePlumbing": 10,
+    "nhieFireplace": 21,
+    "nhieReporting": 14,
+    "nhieDefects": 21,
+    "nhieProfessional": 18,
+    "waHomeInspLaw": 12,
+    "waHomeInspStandards": 12
+  },
+  "vendor": "PSI",
+  "sourceLine": "Source-checked practice on the PSI Washington home inspector bulletin (Dec 2024) and current Washington law, including the standards of practice in force since Aug 2026. Not affiliated with the Department of Licensing, EBPHI or PSI; confirm rules in official materials.",
+  "passLine": "The real exam needs a scaled score of 70 on each portion.",
+  "trainingCovers": "Washington licensing law, standards of practice and the national outline",
+  "setNames": {
+    "1": "Washington Law, Reporting & Practice",
+    "2": "Site, Exterior, Roof & Structure",
+    "3": "Electrical, Plumbing & Fire Safety",
+    "4": "HVAC, Moisture & Defects"
+  },
+  "setCategories": {
+    "1": [
+      "waHomeInspLaw",
+      "waHomeInspStandards",
+      "nhieReporting",
+      "nhieProfessional"
+    ],
+    "2": [
+      "nhieExterior",
+      "nhieStructure"
+    ],
+    "3": [
+      "nhieElectrical",
+      "nhiePlumbing",
+      "nhieFireplace"
+    ],
+    "4": [
+      "nhieHvac",
+      "nhieVentilation",
+      "nhieDefects"
+    ]
+  },
+  "note": "175 national and 24 Washington items, the counts in the PSI bulletin (12/10/2024). National counts follow the printed task percentages. The state publishes no topic list for its 24 items, so the 12 and 12 split is ours. Both portions need a scaled score of 70 and the raw mark is not published, so 70% is a practice target. 36 adapted national items and 163 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+  "categoryLabels": {
+    "nhieExterior": "Site, Exterior & Roofing",
+    "nhieStructure": "Structure & Interiors",
+    "nhieElectrical": "Electrical Systems",
+    "nhieHvac": "Heating & Cooling",
+    "nhieVentilation": "Insulation, Moisture & Exhaust",
+    "nhiePlumbing": "Plumbing & Fuel Systems",
+    "nhieFireplace": "Fireplaces, Chimneys & Life Safety",
+    "nhieReporting": "Inspection Methods & Limitations",
+    "nhieDefects": "Defects, Service Life & Referrals",
+    "nhieProfessional": "Agreements, Ethics & Liability",
+    "waHomeInspLaw": "Washington: Licensing Law",
+    "waHomeInspStandards": "Washington: Standards & Ethics"
+  }
+}

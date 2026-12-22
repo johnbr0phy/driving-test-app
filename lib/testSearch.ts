@@ -1,6 +1,6 @@
 import { SEARCH_LEADS, TEST_CATALOG, TestCatalogEntry, haystack, searchAliases } from "./testCatalog";
 import { EXAM_VARIANTS } from "./exams";
-import { STATE_FAMILY_REGISTRY, type StateFamilyEntry } from "./stateFamilies";
+import { STATE_FAMILY_REGISTRY, stateFamilyEntry, type StateFamilyEntry } from "./stateFamilies";
 import { regionOfTest, Region, TestRegion } from "./region";
 import { states } from "@/data/states";
 import { HSPT_SCHOOLS } from "./hsptSchools";
@@ -308,6 +308,8 @@ const INSURANCE_FAMILIES = new Set(["insurance", "pnc"]);
 function familiesIn(q: string): TestCatalogEntry[] {
   // Texas Personal Lines is a separate license listed directly in the catalog.
   if (/\bpersonal lines?\b/.test(q) && /\b(texas|tx)\b/.test(q)) return [];
+  // "georgia insurance adjuster" is the adjuster exam, never the agent ones; a public adjuster has a test of its own.
+  if (/\badjust[eo]rs?\b/.test(q)) return /\bpublic\b/.test(q) ? [] : TEST_CATALOG.filter((t) => t.id === "adjuster");
   // "insurance" alone means both lines; "life" or "home" picks one.
   const line = /\b(life|health)\b/.test(q) ? "insurance" : /\b(property|casualty|p ?& ?c|auto|home)\b/.test(q) ? "pnc" : null;
   // A state whose exam is its own catalog test (California contractors: the CSLB
@@ -348,6 +350,8 @@ function familySearch(q: string, families: TestCatalogEntry[]): SearchResult | n
   const pattern = new RegExp(STATE_FAMILIES.filter((f) => families.some((t) => t.id === f.id)).map((f) => f.pattern.source).join("|"), "g");
   const state = familyState(q, pattern);
   if (!state) return null;
+  // "texas adjuster" is a test of its own in the catalog, which the ordinary search finds.
+  if (families.some((t) => stateFamilyEntry(t.id)?.standaloneStates?.[state.code])) return null;
   const hits: SearchHit[] = families.flatMap((test) => {
     const version = EXAM_VARIANTS.find((v) => v.variantOf === test.id && v.jurisdiction?.code === state.code);
     return version

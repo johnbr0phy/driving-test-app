@@ -38,6 +38,18 @@ export interface StateFamilyEntry {
 
 export const STATE_FAMILY_REGISTRY = [
   {
+    // "public adjuster" is its own exam (publicadjuster). An adjuster search that says
+    // "insurance" or "property and casualty" means this exam, not the agent ones (lib/testSearch.ts).
+    id: "adjuster",
+    stateOnly: false,
+    bankStem: "adjuster",
+    bankModule: "adjusterStates",
+    bankLabel: "claims adjuster",
+    terms: { exam: "claims adjuster exam", title: "Claims Adjuster Practice Exam", licence: "adjuster license" },
+    searchPattern: /(?<!\bpublic )(?<!\bpublic insurance )(?:\b(?:claims?|insurance|independent|company|staff|all[ -]lines?|property|casualty|and) )*\badjust[eo]rs?\b/,
+    standaloneStates: { TX: "txadjuster", FL: "fladjuster" },
+  },
+  {
     // "florida real estate broker" is this exam, so the real estate pattern leaves it out.
     id: "realestatebroker",
     stateOnly: false,

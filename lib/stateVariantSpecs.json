@@ -7278,6 +7278,200 @@
       "note": "North Carolina general contractor Business and Law, PSI bulletin updated 11/9/2026: 40 scored items, 90 minutes, 70%, open book. Counts are the bulletin outline. 3 adapted national items and 37 new items. Unscored items omitted. The small Business and Law area inside some trade exams is not modelled. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps."
     }
   ],
+  "adjuster": [
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "idBase": 17447200,
+      "examLabel": "Georgia Adjuster Exam",
+      "fullName": "Georgia adjuster license exam",
+      "total": 100,
+      "general": 48,
+      "passPct": 70,
+      "blueprint": {
+        "gaAdjLaw": 5,
+        "gaAdjReport": 9,
+        "gaAdjProvisions": 15,
+        "gaAdjTerms": 23,
+        "gaAdjDwelling": 14,
+        "gaAdjAuto": 9,
+        "gaAdjCommercial": 14,
+        "gaAdjLiability": 11
+      },
+      "categoryLabels": {
+        "gaAdjLaw": "Georgia Laws, Rules & Regulations",
+        "gaAdjReport": "Adjuster Duties & Reports",
+        "gaAdjProvisions": "Policy Contract Provisions",
+        "gaAdjTerms": "Insurance Terms & Concepts",
+        "gaAdjDwelling": "Fire, Dwelling & Homeowners",
+        "gaAdjAuto": "Personal & Business Auto",
+        "gaAdjCommercial": "Commercial Property, Marine & Flood",
+        "gaAdjLiability": "Liability, Bonds & Workers' Comp"
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Pearson VUE Georgia Adjuster content outline (effective October 22, 2024), Georgia insurance laws and rules, and standard policy forms. Independent practice, unaffiliated with the Georgia Office of Insurance and Safety Fire Commissioner or Pearson VUE.",
+      "passLine": "The real exam requires 70% of the questions correct.",
+      "trainingCovers": "Georgia law, adjuster reports, policy provisions, insurance terms, homeowners, auto, commercial property and liability",
+      "setNames": {
+        "1": "Georgia Law, Reports & Provisions",
+        "2": "Insurance Terms & Concepts",
+        "3": "Homeowners & Auto",
+        "4": "Commercial Property & Liability"
+      },
+      "setCategories": {
+        "1": [
+          "gaAdjLaw",
+          "gaAdjReport",
+          "gaAdjProvisions"
+        ],
+        "2": [
+          "gaAdjTerms"
+        ],
+        "3": [
+          "gaAdjDwelling",
+          "gaAdjAuto"
+        ],
+        "4": [
+          "gaAdjCommercial",
+          "gaAdjLiability"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 scored questions, adds 5 unscored ones and allows 2 hours.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Georgia Adjuster, Pearson VUE exam 12-GA-24: 100 scored plus 5 pretest items, 2 hours, 70% correct (content outlines #121102 effective October 22, 2024; candidate handbook #121100, November 2026). Outline sections: I terms 23, II products 48, III contract provisions 15, IV adjuster duties and report 9, V Georgia law 5. The outline gives section II one count; Tigertest splits it 14, 9, 14 and 11. 48 shared items and 52 separate items, 12 resting on Georgia law or rules. Public Adjuster (12-GA-20) and Workers' Compensation Adjuster are other licenses and are not modelled. Dashboard: four training sets (29, 23, 23 and 25 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "idBase": 15556750,
+      "examLabel": "North Carolina Adjuster",
+      "fullName": "North Carolina insurance adjuster license exam",
+      "total": 100,
+      "general": 35,
+      "passPct": 70,
+      "passIsTarget": true,
+      "blueprint": {
+        "ncAdjLaw": 15,
+        "ncAdjAuto": 15,
+        "ncAdjPersonal": 30,
+        "ncAdjCommercial": 18,
+        "ncAdjTerms": 7,
+        "ncAdjLoss": 8,
+        "ncAdjValue": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Pearson VUE North Carolina adjuster outline (#123415, March 2026), North Carolina statutes and rules, Rate Bureau forms and open sources. Not affiliated with NCDOI or Pearson VUE; confirm rules in official NCDOI materials.",
+      "passLine": "Aim for 70% in practice.",
+      "trainingCovers": "North Carolina law, the state personal auto policy, homeowners, commercial coverages and claims valuation",
+      "setNames": {
+        "1": "North Carolina Law & Auto Policy",
+        "2": "Fire, Dwelling, Homeowners & Flood",
+        "3": "Commercial Coverages",
+        "4": "Terms, Loss Reports & Valuation"
+      },
+      "setCategories": {
+        "1": [
+          "ncAdjLaw",
+          "ncAdjAuto"
+        ],
+        "2": [
+          "ncAdjPersonal"
+        ],
+        "3": [
+          "ncAdjCommercial"
+        ],
+        "4": [
+          "ncAdjTerms",
+          "ncAdjLoss",
+          "ncAdjValue"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 scored questions and allows 2 hours 15 minutes.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "North Carolina Adjusters (exam 26, company, independent or self-employed), Pearson VUE outline #123415 effective March 2, 2026: 100 scored plus up to 20 pretest questions in 2 hours 15 minutes, one part, scaled score of 70 to pass (not a percentage). Outline counts are 7/30/15/18/7-8/7-8/15; the form uses 8 loss report and 7 valuation items. 35 adapted national items and 65 separate items. Public Adjuster and Hail Adjuster are other exams and are not modelled. 4 sets (30, 30, 18, 22), 3 short tests and the full exam make 8 dashboard steps. Recheck homeowners items when the 2027 Rate Bureau homeowners program starts on June 1, 2027.",
+      "categoryLabels": {
+        "ncAdjLaw": "North Carolina: Statutes & Regulations",
+        "ncAdjAuto": "North Carolina: Personal Auto Policy",
+        "ncAdjPersonal": "Fire, Dwelling, Homeowners & Flood",
+        "ncAdjCommercial": "Commercial Insurance Coverages",
+        "ncAdjTerms": "Insurance Terms & Concepts",
+        "ncAdjLoss": "Loss Reports & Liability",
+        "ncAdjValue": "Loss & Damage Valuation"
+      }
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "idBase": 16731700,
+      "examLabel": "South Carolina Adjuster",
+      "fullName": "South Carolina Property, Casualty, Surety and Marine Insurance Adjuster exam",
+      "total": 100,
+      "general": 73,
+      "passPct": 70,
+      "passIsTarget": true,
+      "blueprint": {
+        "adjSCLicense": 7,
+        "adjSCClaims": 5,
+        "adjSCAuto": 7,
+        "adjSCComp": 8,
+        "adjConcepts": 11,
+        "adjContracts": 8,
+        "adjHomeowners": 12,
+        "adjPersonalAuto": 5,
+        "adjCommProperty": 16,
+        "adjLiability": 8,
+        "adjCommAutoWc": 5,
+        "adjPractice": 8
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE South Carolina Property, Casualty, Surety and Marine Insurance Adjuster outline (effective September 15, 2026) and the adjuster law in force since May 19, 2026. Not affiliated with the South Carolina Department of Insurance or Pearson VUE; confirm rules in official department materials.",
+      "passLine": "Aim for 70% in practice.",
+      "trainingCovers": "state law and general adjuster topics",
+      "setNames": {
+        "1": "South Carolina Insurance Law",
+        "2": "Insurance Terms & Policy Provisions",
+        "3": "Homes, Autos & Loss Adjusting",
+        "4": "Commercial, Marine & Liability Lines"
+      },
+      "setCategories": {
+        "1": [
+          "adjSCLicense",
+          "adjSCClaims",
+          "adjSCAuto",
+          "adjSCComp"
+        ],
+        "2": [
+          "adjConcepts",
+          "adjContracts"
+        ],
+        "3": [
+          "adjHomeowners",
+          "adjPersonalAuto",
+          "adjPractice"
+        ],
+        "4": [
+          "adjCommProperty",
+          "adjLiability",
+          "adjCommAutoWc"
+        ]
+      },
+      "note": "Pearson VUE InsSC-PCSMAdj11: 100 scored and 5 pretest items, 120 minutes, reported scaled score of 70 (not a percent correct, so 70% is a practice target). Outline effective September 15, 2026: 12 state law, 11 terms, 8 provisions, 61 policy knowledge, 8 duties. The 61 policy items include 7 on South Carolina auto law and 8 on its workers' compensation law, kept in set 1. The outline still cites repealed Chapter 47; licensing questions use Title 38, Chapter 91 (2026 Act No. 209). 20 national items and 80 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "adjSCLicense": "South Carolina: Licensing & Discipline",
+        "adjSCClaims": "South Carolina: Claims & Insurance Law",
+        "adjSCAuto": "South Carolina: Auto Insurance Law",
+        "adjSCComp": "South Carolina: Workers' Compensation Law",
+        "adjConcepts": "Insurance Terms & Concepts",
+        "adjContracts": "Contract Provisions",
+        "adjHomeowners": "Dwelling, Homeowners & Flood",
+        "adjPersonalAuto": "Personal Auto",
+        "adjCommProperty": "Commercial Property, Marine, Crime & Bonds",
+        "adjLiability": "Commercial Liability & Surplus Lines",
+        "adjCommAutoWc": "Commercial Auto & Workers' Comp Policy",
+        "adjPractice": "Adjuster Duties & Loss Valuation"
+      }
+    }
+  ],
   "_order": [
     "realestate-ca",
     "realestate-nj",
@@ -11845,6 +12039,236 @@
         "rebSCAgency": "South Carolina: Agency and Brokerage",
         "rebSCActs": "South Carolina: Other Statutes",
         "rebSCClosing": "South Carolina: Closing Details"
+      }
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 19772700,
+      "examLabel": "Alabama Broker",
+      "fullName": "Alabama real estate broker exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 8,
+        "rebValue": 10,
+        "rebAgency": 15,
+        "rebPractice": 12,
+        "rebEnvironment": 9,
+        "rebFinance": 8,
+        "rebMath": 8,
+        "rebALLicense": 14,
+        "rebALTrust": 6,
+        "rebALRecad": 5,
+        "rebALDiscipline": 15
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Alabama broker outlines (Feb 2026) and current Alabama law. Not affiliated with the Alabama Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs a scaled score of 70, which is not a raw percentage.",
+      "trainingCovers": "Alabama law and national broker topics",
+      "setNames": {
+        "1": "Alabama Licensing & Trust Funds",
+        "2": "Alabama RECAD & Violations",
+        "3": "Property, Title, Value & Math",
+        "4": "Agency, Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebALLicense",
+          "rebALTrust"
+        ],
+        "2": [
+          "rebALRecad",
+          "rebALDiscipline"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "80 national and 40 Alabama items, the scored counts in the Pearson VUE Alabama outlines (02/2026; national broker outline effective Apr 1, 2025, Alabama outline effective Feb 1, 2026). 32 adapted national items and 88 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck before Act 2025-379 takes effect on Oct 1, 2028.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebALLicense": "Alabama: Licensing and Companies",
+        "rebALTrust": "Alabama: Recovery Fund, Closing Statements and Trust Funds",
+        "rebALRecad": "Alabama: RECAD",
+        "rebALDiscipline": "Alabama: Violations and Discipline"
+      }
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "idBase": 18582200,
+      "examLabel": "Arkansas Broker",
+      "fullName": "Arkansas real estate broker exam",
+      "total": 120,
+      "general": 0,
+      "passPct": 70,
+      "blueprint": {
+        "rebARCommission": 5,
+        "rebARLicense": 12,
+        "rebAROther": 7,
+        "rebARSupervise": 8,
+        "rebARTrust": 8,
+        "rebARBusiness": 6,
+        "rebARAgency": 10,
+        "rebAgency": 10,
+        "rebProperty": 6,
+        "rebTitle": 6,
+        "rebValue": 6,
+        "rebARManage": 12,
+        "rebPractice": 5,
+        "rebEnvironment": 4,
+        "rebFinance": 12,
+        "rebMath": 3
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Arkansas unified broker outline (effective Dec 2025) and current Arkansas law. Not affiliated with AREC or Pearson VUE; confirm rules in official AREC materials.",
+      "passLine": "The real exam needs a scaled score of 70, which is not a percentage of correct answers.",
+      "trainingCovers": "Arkansas license law, trust funds, agency, contracts and property management",
+      "heroLead": "Arkansas license law, supervision, trust funds, agency and property management.",
+      "testsHeading": "Full-length practice exam · 120 questions weighted to the Pearson VUE Arkansas broker outline",
+      "setNames": {
+        "1": "Arkansas License Law & Commission",
+        "2": "Arkansas Brokerage, Trust Funds & Agency",
+        "3": "Property, Value & Management",
+        "4": "Contracts, Federal Law, Finance & Math"
+      },
+      "setCategories": {
+        "1": [
+          "rebARCommission",
+          "rebARLicense",
+          "rebAROther"
+        ],
+        "2": [
+          "rebARSupervise",
+          "rebARTrust",
+          "rebARBusiness",
+          "rebARAgency"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebARManage"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance",
+          "rebMath"
+        ]
+      },
+      "note": "120 items at the ten area percentages of the Pearson VUE Arkansas Unified Real Estate Broker outline (#090402, 06/2026, effective Dec 1, 2025), rounded to whole questions. One exam, no separate national part, so general is 0. 16 adapted national items and 104 new items. Official minutes are not published for this exam. Rules are 17 CAR Part 220 as amended September 20, 2026. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebARCommission": "Arkansas: Commission and Recovery Fund",
+        "rebARLicense": "Arkansas: Licensing",
+        "rebAROther": "Arkansas: Time-Shares and Auctions",
+        "rebARSupervise": "Arkansas: Broker Supervision",
+        "rebARTrust": "Arkansas: Trust Funds and Records",
+        "rebARBusiness": "Arkansas: Advertising, Listings and Pay",
+        "rebARAgency": "Arkansas: Agency and Disclosure",
+        "rebAgency": "Contracts & Agency",
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebARManage": "Arkansas: Property Management",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations"
+      }
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "idBase": 13411850,
+      "examLabel": "Iowa Broker",
+      "fullName": "Iowa real estate broker exam",
+      "total": 115,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 9,
+        "rebTitle": 7,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebIALicense": 12,
+        "rebIATrust": 7,
+        "rebIAOffice": 8,
+        "rebIAAgency": 9,
+        "rebIADisclosure": 4
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Iowa broker outlines (bulletin effective Dec 2025) and current Iowa law. Not affiliated with the Iowa Real Estate Commission or PSI; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs 60 of 80 national points and 30 of 40 Iowa answers, each part passed on its own.",
+      "trainingCovers": "Iowa law and national broker topics",
+      "setNames": {
+        "1": "Iowa License Law & Trust Accounts",
+        "2": "Iowa Agency, Disclosure & Broker Duties",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebIALicense",
+          "rebIATrust"
+        ],
+        "2": [
+          "rebIAAgency",
+          "rebIAOffice",
+          "rebIADisclosure"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "75 national and 40 Iowa items, the question counts in the PSI bulletin (effective 12/8/2025). National percentages are applied to 75 questions. The national part is worth 80 points because some questions score up to two; that is not modelled. 10 adapted national items and 105 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebIALicense": "Iowa: Licensing and Discipline",
+        "rebIATrust": "Iowa: Trust Accounts and Property Management",
+        "rebIAOffice": "Iowa: Broker Responsibilities",
+        "rebIAAgency": "Iowa: Contracts and Agency",
+        "rebIADisclosure": "Iowa: Disclosures and Civil Rights"
       }
     }
   ]

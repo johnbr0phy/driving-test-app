@@ -41,6 +41,7 @@ FAMILIES = {
     "barber": {"folder": "barber", "stem": "barber", "label": "barber"},
     "realestatebroker": {"folder": "realestatebroker", "stem": "realestatebroker", "label": "real estate broker"},
     "contractorlaw": {"folder": "contractorlaw", "stem": "contractor-business-law", "label": "contractor business and law"},
+    "adjuster": {"folder": "adjuster", "stem": "adjuster", "label": "claims adjuster"},
     "nailtech": {"folder": "nailtech", "stem": "nail-technician", "label": "manicurist"},
 }
 

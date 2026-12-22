@@ -1,4 +1,4 @@
-"""Build data/adjuster-questions.json from q_*.py. Usage: python3 -I build.py [out]"""
+"""Replaced by tools/statefamily/build.py adjuster (sources in tools/adjuster/). First build of data/adjuster-questions.json from q_*.py. Usage: python3 -I build.py [out]"""
 import importlib.util, json, sys, os
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))

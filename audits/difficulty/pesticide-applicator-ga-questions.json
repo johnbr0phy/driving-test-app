@@ -461,15 +461,15 @@
     },
     "PESTGA-LBL-001": {
       "mistakes": {
-        "1": "The learner uses the 4 hour interval seen on some low risk products.",
-        "2": "The learner uses the Category III and IV interval.",
-        "3": "The learner uses the Category I interval."
+        "1": "The candidate believes the 4-hour wait that the worker protection rules impose before certain early-entry tasks is itself the restricted-entry interval for a moderately toxic product.",
+        "2": "The candidate believes 12 hours is the default interval for every product below Category I, when it applies only if all active ingredients are in Category III or IV.",
+        "3": "The candidate believes Categories I and II share the longest interval because both count as highly hazardous, when 48 hours is set for Category I only."
       },
-      "defence": "",
-      "revision": "73379f57b89787365fa9d73733fd91bf8c5aecbefa2acddf25a46f1d6821847f",
+      "defence": "The options-only reader picked 24 hours but marked it a guess, and the novice reader said it took knowledge of the interval tiers. All four options are bare durations in the same form, and the stem gives no hint of which one goes with Category II, so the answer needs the tier table in 40 CFR 156.208(c)(2): 48 hours for Category I, 24 for II, 12 for III and IV.",
+      "revision": "87fc080dc41599a48e2b3157303533bedaa5d8ab793d5085b377b9972a89e18f",
       "novice": "knowledge",
-      "rule": "Must know REI by toxicity category (Category II is 24 hours)",
-      "pick": 2,
+      "rule": "Must know the federal Worker Protection Standard REI tiers: Toxicity Category I is 48 hours, II is 24 hours, III and IV are 12 hours; the stem and the four plausible durations give no cue which belongs to Category II.",
+      "pick": 0,
       "why": "G"
     },
     "PESTGA-LBL-002": {

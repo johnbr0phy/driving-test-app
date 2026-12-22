@@ -1292,18 +1292,32 @@
       "author": "builder-pesticide-ga",
       "citations": [
         {
-          "claim": "A sole Category II ingredient gets 24 hours.",
+          "claim": "Under the general rule a sole Category II ingredient gets 24 hours.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
           "edition": "40 CFR part 156, revised as of July 1, 2025",
           "locator": "156.208(c)(2)(ii)",
           "quote": "If the product contains only one active ingredient and it is in toxicity category II by the criteria in paragraph (c)(1) of this section, the restrictedentry interval shall be 24 hours."
         },
         {
-          "claim": "A sole Category I ingredient gets 48 hours.",
+          "claim": "A sole Category I ingredient gets 48 hours, the least the general rule gives that category.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
           "edition": "40 CFR part 156, revised as of July 1, 2025",
           "locator": "156.208(c)(2)(i)",
           "quote": "If the product contains only one active ingredient and it is in toxicity category I by the criteria in paragraph (c)(1) of this section, the restricted-entry interval shall be 48 hours."
+        },
+        {
+          "claim": "Some Category I products get more: 72 hours in dry outdoor areas for a cholinesterase-inhibiting organophosphorus ester.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
+          "edition": "40 CFR part 156, revised as of July 1, 2025",
+          "locator": "156.208(c)(2)(i)",
+          "quote": "If, in addition, the active ingredient is an organophosphorus ester that inhibits cholinesterase and that may be applied outdoors in an"
+        },
+        {
+          "claim": "The dry-area interval for those Category I products is 72 hours.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
+          "edition": "40 CFR part 156, revised as of July 1, 2025",
+          "locator": "156.208(c)(2)(i)",
+          "quote": "area where the average annual rainfall for the application site is less than 25 inches per year, the following statement shall be added to the restrictedentry interval statement: ‘‘(72 hours in outdoor areas where average annual rainfall is less than 25 inches a year).’’"
         },
         {
           "claim": "Category III and IV ingredients get 12 hours.",
@@ -1311,13 +1325,34 @@
           "edition": "40 CFR part 156, revised as of July 1, 2025",
           "locator": "156.208(c)(2)(iii)",
           "quote": "If the product contains only active ingredients that are in toxicity category III or IV by the criteria in paragraph (c)(1) of this section, the restricted-entry interval shall be 12 hours."
+        },
+        {
+          "claim": "The general rule does not cover fumigants.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
+          "edition": "40 CFR part 156, revised as of July 1, 2025",
+          "locator": "156.208(d)",
+          "quote": "The criteria for determining restricted-entry intervals in paragraph (c) of this section shall not apply to any product that is a fumigant."
+        },
+        {
+          "claim": "Fumigants have their own intervals.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
+          "edition": "40 CFR part 156, revised as of July 1, 2025",
+          "locator": "156.208(d)",
+          "quote": "Entry restrictions for fumigants have been or shall be established on a case-by-case basis at the time of registration, reregistration, or other Agency review process."
+        },
+        {
+          "claim": "A product-specific interval replaces the general rule.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part156.pdf",
+          "edition": "40 CFR part 156, revised as of July 1, 2025",
+          "locator": "156.208(e)(1)",
+          "quote": "shall supersede any restricted-entry interval applicable to the product under paragraph (c) of this section."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "2cf08f06c4b6c4db6562c2b0236ede90ff21d70d48e6cbfbdb8a6bb2a37de6f8",
+        "revision": "6e8bd3ef11a66c6a696a51c6e8c34b9a86dd8e860b7e44242d1c60d962039033",
         "reviewer": "reader-pesticide-ga",
-        "reason": "40 CFR 156.208(c)(2)(ii) sets 24 hours for a sole Category II ingredient, (i) sets 48 for Category I and (iii) sets 12 for III and IV. The stem states a single ingredient and asks for the minimum under federal rules. Four hours is not in this scale; product-specific and fumigant intervals are separate.",
+        "reason": "40 CFR 156.208(c)(2)(ii), read in the July 2025 edition and unchanged in the eCFR of 2026-12-18, sets 24 hours for a product whose only active ingredient is in toxicity category II. The stem fixes the three conditions that matter: sole ingredient, Category II, not a fumigant (paragraph (d) takes fumigants out). 'General rule' sets aside product-specific intervals under (e)(1) and older interim intervals under (f). 48 hours is the Category I figure in (c)(2)(i), 12 hours is the Category III and IV figure in (c)(2)(iii), and 4 hours is no tier of paragraph (c). The explanation's 'at least 48' for Category I is right because (c)(2)(i) adds a 72-hour dry-area statement for some organophosphorus esters. Its fumigant and product-specific clauses match the quoted (d) and (e)(1). It is a lookup, with no arithmetic.",
         "math": "none",
         "official": true,
         "question": true,

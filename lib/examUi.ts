@@ -5,8 +5,7 @@
 // are machine-translated, pending native review.
 
 import type { TestLanguage } from "@/i18n";
-import { ruUi } from "@/i18n/nycfood/ru";
-import { bnUi } from "@/i18n/nycfood/bn";
+import { testOnlyCopy } from "@/i18n/testOnly";
 
 export interface ExamUi {
   heroTitle: (done: number, total: number) => string;
@@ -748,7 +747,7 @@ const el: ExamUi = {
   dateLocale: "el-GR",
 };
 
-const EXAM_UI: Partial<Record<TestLanguage, ExamUi>> = { ru: ruUi, bn: bnUi, en, es, vi, ko, zh, ja, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
+const EXAM_UI: Partial<Record<TestLanguage, ExamUi>> = { en, es, vi, ko, zh, ja, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
 const EXAM_UI_MOCK: Partial<Record<TestLanguage, ExamUiMock>> = { en: enMock, es: esMock, ja: jaMock, hu: huMock };
 
 export function examUi(lang: TestLanguage, locale: "en-US" | "en-GB" | "pt-BR" = "en-US"): ExamUiFull {
@@ -775,5 +774,5 @@ export function examUi(lang: TestLanguage, locale: "en-US" | "en-GB" | "pt-BR" =
     };
   }
   if (lang === "en" && locale === "en-GB") return { ...en, ...enMock, dateLocale: "en-GB" };
-  return { ...(EXAM_UI[lang] ?? en), ...mock };
+  return { ...(testOnlyCopy(lang)?.ui ?? EXAM_UI[lang] ?? en), ...mock };
 }

@@ -19,16 +19,14 @@ The [NIC National Cosmetology Theory Examination bulletin](https://prov-testing.
 
 ## Virginia references
 
-The bulletin names [18VAC41-20, Barbering and Cosmetology Regulations](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/) as the state law reference. The ten law questions rest on these sections, each fetched 2026-12-22:
+The bulletin names 18VAC41-20, Barbering and Cosmetology Regulations, as the state law reference. The ten law questions rest on these sections, each fetched 2026-12-22:
 
-- [Virginia Administrative Code, 18VAC41-20-90, effective August 15, 2024](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section90/)
-- [Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section270/)
-- [Virginia Administrative Code, 18VAC41-20-160, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section160/)
-- [Virginia Administrative Code, 18VAC41-20-280, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section280/)
-- [Virginia Administrative Code, 18VAC41-20-180, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section180/)
-- [Virginia Administrative Code, 18VAC41-20-260, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section260/)
+- [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025, fetched 2026-12-22](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), for sections 270, 160, 280, 180 and 260
+- [Virginia Register of Regulations, Vol. 40, Issue 23 (July 1, 2024), fast-track regulation 18VAC41-20, effective August 15, 2024, fetched 2026-12-22](https://register.dls.virginia.gov/vol40/iss23/v40i23.pdf), for section 90
 
-The [Code of Virginia, Title 54.1, Chapter 7](https://law.lis.virginia.gov/vacode/title54.1/chapter7/) was read for the definitions the regulations rely on. No question rests on it.
+These are the dated issues that hold the latest amendment of each section. On 2026-12-22 the wording relied on, with the struck text left out, was compared with the online Virginia Administrative Code and was the same. The Register prints struck text beside new text, so some quotes in the evidence file contain repealed words, and each locator names them. The online Code pages are not cited because they print the current date.
+
+The Code of Virginia, Title 54.1, Chapter 7, was read for the definitions the regulations rely on. No question rests on it.
 
 ## Technical references
 
@@ -83,19 +81,19 @@ Public texts support the general questions. Each quoted passage was matched agai
 
 | ID after `COSMOVA-` | Source and fact checked |
 |---|---|
-| LAW-001 | Virginia Administrative Code, 18VAC41-20-90, effective August 15, 2024, 18VAC41-20-90 B. A temporary license lasts 90 days and is not issued again. |
-| LAW-002 | Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025, 18VAC41-20-270 B 2 d. Implements are fully immersed for at least 10 minutes. |
-| LAW-003 | Virginia Administrative Code, 18VAC41-20-160, effective December 1, 2025, 18VAC41-20-160. A license expires two years from the last day of the month of issue. |
-| LAW-004 | Virginia Administrative Code, 18VAC41-20-280, effective December 1, 2025, 18VAC41-20-280, subdivision 9. A change of name or address must be reported in writing within 30 days. |
-| LAW-005 | Virginia Administrative Code, 18VAC41-20-90, effective August 15, 2024, 18VAC41-20-90 A. Cosmetologists may also supervise nail and waxing temporary license holders. The general rule is supervision by a licensee in the same scope of practice. |
-| LAW-006 | Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025, 18VAC41-20-270 I. The self-inspection form is updated annually and kept for five years. |
-| LAW-007 | Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025, 18VAC41-20-270 F 3. A nail drill is used on the artificial nail surface only. |
-| LAW-008 | Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025, 18VAC41-20-270 E 2. The blood spill clean-up kit must contain bleach, among other listed items. |
-| LAW-009 | Virginia Administrative Code, 18VAC41-20-180, effective December 1, 2025, 18VAC41-20-180 B; Virginia Administrative Code, 18VAC41-20-180, effective December 1, 2025, 18VAC41-20-180 A. Reinstatement ends two years after expiration. After 30 days the reinstatement fee is due. |
-| LAW-010 | Virginia Administrative Code, 18VAC41-20-260, effective December 1, 2025, 18VAC41-20-260 A. Duplicate licenses are posted at every location where the licensee provides services. Licenses are displayed in the reception area or at individual work stations. |
+| LAW-001 | Virginia Register of Regulations, Vol. 40, Issue 23 (July 1, 2024), 18VAC41-20-90 B. A temporary license lasts 90 days and is not issued again. |
+| LAW-002 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-20-270 B 2 d. Implements are fully immersed for at least 10 minutes. |
+| LAW-003 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-20-160. A license expires two years from the last day of the month of issue. |
+| LAW-004 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-20-280, subdivision 9. A change of name or address must be reported in writing within 30 days. |
+| LAW-005 | Virginia Register of Regulations, Vol. 40, Issue 23 (July 1, 2024), 18VAC41-20-90 A. Cosmetologists may also supervise nail and waxing temporary license holders. The general rule is supervision by a licensee in the same scope of practice. |
+| LAW-006 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-20-270 I. The self-inspection form is updated annually and kept for five years. |
+| LAW-007 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-20-270 F 3. A nail drill is used on the artificial nail surface only. |
+| LAW-008 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-20-270 E 2. The blood spill clean-up kit must contain bleach, among other listed items. |
+| LAW-009 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-20-180 B; Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-20-180 A. Reinstatement ends two years after expiration. After 30 days the reinstatement fee is due. |
+| LAW-010 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-20-260 A. Duplicate licenses are posted at every location where the licensee provides services. Licenses are displayed in the reception area or at individual work stations. |
 | SCI-001 | OpenStax, Microbiology (2016), web edition read 2026-12-22, 13.1, Disinfection paragraph. Disinfection is not sterilization because endospores tend to survive. |
 | SCI-002 | National COSMO-INF-003. California Board of Barbering and Cosmetology, 2026 Barbering and Cosmetology Act and Regulations Excerpts (16 CCR Division 9), 16 CCR Article 12, section 979(a); California Board of Barbering and Cosmetology, 2026 Barbering and Cosmetology Act and Regulations Excerpts (16 CCR Division 9), 16 CCR Article 12, section 977, definition of non-electrical tools; California Board of Barbering and Cosmetology, 2026 Barbering and Cosmetology Act and Regulations Excerpts (16 CCR Division 9), 16 CCR Article 12, section 978(a)(6). Reusable non-electrical tools must be disinfected before use on each client. Combs, shears and metal nippers are tools of this kind. A state can require sterilization for certain tools, as California does for electrolysis. |
-| SCI-003 | National COSMO-INF-005. California Board of Barbering and Cosmetology, 2026 Barbering and Cosmetology Act and Regulations Excerpts (16 CCR Division 9), 16 CCR Article 12, section 977, definition of disinfectant; California Board of Barbering and Cosmetology, 2026 Barbering and Cosmetology Act and Regulations Excerpts (16 CCR Division 9), 16 CCR Article 12, section 979(a)(4); Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025, 18VAC41-20-270 B 6. The disinfectant must show bactericidal, fungicidal and virucidal activity. Tools are immersed in a disinfectant with those three claims. Virginia names the same three claims and no sporicidal claim. |
+| SCI-003 | National COSMO-INF-005. California Board of Barbering and Cosmetology, 2026 Barbering and Cosmetology Act and Regulations Excerpts (16 CCR Division 9), 16 CCR Article 12, section 977, definition of disinfectant; California Board of Barbering and Cosmetology, 2026 Barbering and Cosmetology Act and Regulations Excerpts (16 CCR Division 9), 16 CCR Article 12, section 979(a)(4); Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-20-270 B 6. The disinfectant must show bactericidal, fungicidal and virucidal activity. Tools are immersed in a disinfectant with those three claims. Virginia names the same three claims and no sporicidal claim. |
 | SCI-004 | California Board of Barbering and Cosmetology, 2026 Barbering and Cosmetology Act and Regulations Excerpts (16 CCR Division 9), 16 CCR Article 12, section 979(a)(3); California Board of Barbering and Cosmetology, 2026 Barbering and Cosmetology Act and Regulations Excerpts (16 CCR Division 9), 16 CCR Article 12, section 979(a)(4). Tools are dried completely after cleaning and before immersion. Immersion in disinfectant follows the drying step. |
 | SCI-005 | 29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026, 29 CFR 1910.1030(f)(1)(i). The employer makes the hepatitis B vaccine available to employees with occupational exposure. |
 | SCI-006 | 29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026, 29 CFR 1910.1030(g)(1)(i)(C); 29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026, 29 CFR 1910.1030(g)(1)(i)(E). Biohazard labels are fluorescent orange or orange-red. Red bags or red containers may replace the label. |

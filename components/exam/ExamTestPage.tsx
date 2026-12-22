@@ -128,9 +128,9 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
 
   // Keep the store's original question array for answer sync. Changing
   // language must not recreate the attempt or reshuffle its options.
-  const displayed = useMemo(() => source.practiceTranslations && questions.length
+  const displayed = useMemo(() => testLanguages.length > 1 && questions.length
     ? translateAttempt(source.id, questions, lang)
-    : questions, [source, questions, lang]);
+    : questions, [source, questions, lang, testLanguages]);
 
   const finish = (finalAnswers: { [key: number]: string }) => {
     if (finished.current) return;
@@ -275,7 +275,7 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
         }
       />
       <div className="relative container mx-auto px-4 py-8 max-w-lg md:max-w-2xl lg:max-w-4xl">
-        {source.practiceTranslations && (
+        {testLanguages.length > 1 && (
           <label className="mb-4 flex items-center justify-end gap-2 text-sm">
             {t("languageChoice.questionsIn")}
             <select className="rounded-lg border bg-white px-2 py-2 dark:bg-gray-900" value={lang}

@@ -10,11 +10,13 @@ import { ResultsDebriefBody } from "@/components/results/ResultsDebriefBody";
 import { ExamConfig, examFamilyId, isMockTest } from "@/lib/exams";
 import { checkoutLocation } from "@/lib/checkoutSteps";
 import { useLocalizedExam } from "@/hooks/useLocalizedExam";
+import { useReviewTranslation } from "@/components/exam/useReviewTranslation";
 import { useExamLocks } from "@/hooks/useExamLocks";
 import { AccountLoadRetry } from "@/components/AccountLoadRetry";
 
 export function ExamResultsPage({ exam }: { exam: ExamConfig }) {
-  const { exam: localized, routes, ui } = useLocalizedExam(exam);
+  const { exam: localized, routes, ui, lang } = useLocalizedExam(exam);
+  const translate = useReviewTranslation(exam, lang);
   const testId = useExamTestParam(routes, "results");
   const locks = useExamLocks(exam);
   // This exam's own paywall location and dashboard, never the DMV's defaults.
@@ -34,6 +36,7 @@ export function ExamResultsPage({ exam }: { exam: ExamConfig }) {
     document.getElementById("miss-drill")?.scrollIntoView({ behavior: "smooth" });
 
   const { stateName, attemptNumber, displayTestNumber, t } = results;
+  const review = translate ? { ...results, questions: translate(results.questions) } : results;
 
   const n = displayTestNumber(testId);
   const testLabel = routes.stateTestLabel?.(testId) ??
@@ -46,7 +49,7 @@ export function ExamResultsPage({ exam }: { exam: ExamConfig }) {
         {attemptNumber === 1 ? t("results.firstAttempt") : `${t("results.attempt")} ${attemptNumber}`}
       </p>
       <ResultsHeroDebrief results={results} onDrill={scrollToDrill} categoryLabels={localized.categoryLabels} />
-      <ResultsDebriefBody results={results} upgrade={upgrade} />
+      <ResultsDebriefBody results={review} upgrade={upgrade} />
     </div>
   );
 }

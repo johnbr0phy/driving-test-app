@@ -1,0 +1,3851 @@
+{
+  "bank": "data/realestatebroker-fl-questions.json",
+  "sources": "tools/realestatebroker/states/realestatebroker-fl/sources.md",
+  "items": {
+    "REBRFL-LIC-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Course completion lapses after 2 years without a pass.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.181(2)",
+          "quote": "if an applicant does not pass the licensing examination within 2 years after the successful course completion date, the applicant’s successful course completion is invalid for licensure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "442aca94f19fc29c2da10425e7f23811f17fcadf335412189ed5e91e998d1547",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.181(2) voids the course completion for licensure if the exam is not passed within 2 years of the completion date. One year ends too early and 4 or 5 years fall after the completion has lapsed. The separate 2-year life of the application does not change this.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-LIC-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The broker course is 72 hours.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-3.008(2)(a)",
+          "quote": "Any licensed sales associate desiring to become licensed as a broker must satisfactorily complete the Commissionprescribed course designated as Course II. This course will consist of 72 hours of 50 minutes each"
+        },
+        {
+          "claim": "The sales associate course is 63 hours.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-3.008(1)",
+          "quote": "This course will consist of 63 hours of 50 minutes each"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c159fea22d969fd9eb09e9a2dd987969d77436fbc45f034416a235196fd56865",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-3.008(2)(a) sets Course II for a sales associate becoming a broker at 72 hours; I found the same figure in the text as amended August 2022. 63 is Course I, and 45 and 60 are postlicensing totals.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-LIC-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Broker postlicensing is up to 60 hours before first renewal.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.17(4)(a)",
+          "quote": "in order for a person to maintain a valid broker’s license, which shall not exceed 60 classroom hours of 50 minutes each, inclusive of examination, prior to the first renewal following initial licensure"
+        },
+        {
+          "claim": "Sales associate postlicensing is up to 45 hours.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.17(3)(a)",
+          "quote": "in order for a person to maintain a valid sales associate’s license, which shall not exceed 45 classroom hours"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a4e496512bea3c412dc0dd5a46464ebca8729eb212740af01cb40e528ae4eff",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.17(4)(a) lets the commission require broker postlicensing of up to 60 hours before the first renewal. 45 is the sales associate cap in (3)(a); 14 and 30 are below what the commission can require.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-LIC-004": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The 14-hour course leads to a sales associate license; broker status needs requalification.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.17(4)(c)",
+          "quote": "she or he may be issued a sales associate’s license after providing proof that she or he has satisfactorily completed the 14-hour continuing education course within the 6 months following expiration of her or his broker’s license. To operate as a broker, the licensee must requalify by satisfactorily completing the broker’s prelicensure course and passing the state examination for licensure as a broker."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9cdfd9aab5b24ffa59c3bd476c811f3f1d5e505ec665b0d1d58c5b747a831222",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.17(4)(c) voids the broker license and lets the person get a sales associate license on proof of the 14-hour course within 6 months. It says broker work needs the course and exam again, so no broker or broker associate license can follow.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-LIC-005": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "28 hours for 12 to 24 months; 14 hours for 12 months or less.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.183(2)(a)",
+          "quote": "A licensee may reactivate a license that has been involuntarily inactive for 12 months or less by satisfactorily completing at least 14 hours of a commission-prescribed continuing education course. Notwithstanding the provisions of s. 455.271, a licensee may reactivate a license that has been involuntarily inactive for more than 12 months but fewer than 24 months by satisfactorily completing 28 hours of a commission-prescribed education course."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9a20319ecb101f61207e451d4b2992a3952f157b6f4ebd03f9671238ed483142",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.183(2)(a) gives 28 hours for more than 12 but fewer than 24 months. Eighteen months sits in that band; 14 hours is for 12 months or less, and neither 72 nor 12 is a figure for involuntary inactivity.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-LIC-006": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Unlicensed acts in the prior year can bar licensure.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.17(1)(b)",
+          "quote": "An application may be disapproved if the applicant has acted or attempted to act, or has held herself or himself out as entitled to act, during the period of 1 year next prior to the filing of the application"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "157f5c6c5ad07dbbb5759b64a7eb009a227a26b1d7f6b05cabfe39dca1449de4",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.17(1)(b) looks at acting as a broker during the 1 year next prior to filing. That fixed period excludes 6 months, 3 years and 7 years.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-LIC-007": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The tenant referral fee exemption is limited to $50.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.011(13)",
+          "quote": "for the act of paying a finder’s fee or referral fee to an unlicensed person who is a tenant in such apartment complex provided the value of the fee does not exceed $50 per transaction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "88c255413e83fbd4e42c25dd92989bbb3aefbf89af485128a288e1080c624497",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.011(13) exempts an owner paying an unlicensed tenant of the complex a referral fee of no more than $50 per transaction. The three larger sums exceed the exemption.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-LIC-008": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Salaried condo managers are exempt for rentals up to 1 year.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.011(5)",
+          "quote": "Any person employed for a salary as a manager of a condominium or cooperative apartment complex as a result of any activities or duties which the person may have in relation to the renting of individual units within such condominium or cooperative apartment complex if rentals arranged by the person are for periods no greater than 1 year."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a1cfe2d30f53ba0333dc18f950b20c27abb055129ad252a6411a1ef27af6231b",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.011(5) exempts a salaried condominium manager when the rentals arranged are for periods no greater than 1 year. The shorter limits are not the statutory maximum and 2 years goes past it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-OFF-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "A written agreement to cooperate comes before registration.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.22(2)",
+          "quote": "prior to registering such office or branch office, the broker shall agree in writing to cooperate and shall cooperate with any investigation initiated in accordance with this chapter or commission rules"
+        },
+        {
+          "claim": "Cooperation includes documents and appearances.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.22(2)",
+          "quote": "including, but not limited to, the broker promptly supplying any documents requested by any authorized representative of the department and by personally appearing at any designated office of the department or other location"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9edb9299af04eacad561faf99befefd4cde4d2ccaa39019489153b0a4a4857ce",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.22(2) requires a written agreement to cooperate with investigations before an office outside Florida is registered. The subsection asks for no second office, resident agent or bond.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-OFF-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Team and group are allowed words.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-10.026(4)",
+          "quote": "Real estate team or group names may include the word “team” or “group” as part of the name."
+        },
+        {
+          "claim": "Associates, Properties and Realty are barred.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-10.026(4)",
+          "quote": "Real estate team or group names shall not include the following words: 65 (a) Agency (b) Associates (c) Brokerage (d) Brokers (e) Company (f) Corporation (g) Corp. (h) Inc. (i) LLC (j) LP, LLP or Partnership (k) Properties (l) Property (m) Real Estate (n) Realty"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "45e1472d36e7d97fc89d2599b68d9600d9d55b6a7d54aee1ea24c10a88b9d4ef",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-10.026(4) permits \"group\" and lists Associates, Properties and Realty among barred words. Only the Group name avoids the list, which is unchanged in the current rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-OFF-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Team member records are monthly.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-10.026(3)",
+          "quote": "At least once monthly, the registered broker must maintain a current written record of each team’s or group’s members."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6072ec9489a41ac9a9ee50b89f8539cd1e0c56eb8711c3fc9bc81800a1930ff0",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-10.026(3) says at least once monthly the broker must maintain a current record of team members. Renewal, quarterly and yearly updates are all too rare.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-OFF-004": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Branch registrations do not transfer.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-10.023(3)",
+          "quote": "the registration of the office which was closed may not be transferred. Such new location is a new branch office which must be registered and the fee paid as though the other had not been closed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "88ccdea8b237a83dfe60396a126b54c0bfd9b17167b3b9fadabd26e800ac7da4",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-10.023(3) says the closed branch registration may not be transferred and the new location must be registered with the fee paid. No further fee applies only to reopening the first office, which is not what happened here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-OFF-005": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "A sole broker vacancy must be filled in 14 days.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-5.018(1)",
+          "quote": "such vacancy shall be filled within 14 calendar days during which no new brokerage business may be performed"
+        },
+        {
+          "claim": "Failure cancels the registration.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-5.018(2)",
+          "quote": "Failure to appoint another active or temporary broker within 14 calendar days will result in the automatic cancellation of the brokerage registration"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5c55417ca4821f6cdd05932cd6f9c5fe0700ae5cfba3396dcdacd22cfcd6304b",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-5.018(1) and (2) give 14 calendar days when the only active broker dies, then cancel the registration. 7 days belongs to subsection (6); 30 and 60 would run past cancellation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-OFF-006": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Only general partners need broker licenses.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.15",
+          "quote": "if the partnership is a limited partnership, only the general partners must be licensed brokers or brokerage corporations registered pursuant to this part."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "98c375efe0fe109a6b460367058dc461707e6189330abcc248655d92fc2e1ab1",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.15 says that in a limited partnership only the general partners must be licensed brokers or registered brokerage corporations. That excludes limited partners, all partners, and any single manager.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-OFF-007": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Control means more than 40 percent of voting stock.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-5.014",
+          "quote": "A person shall be deemed to be in control of a corporation where such person or spouse, children, or member of the household shall own or control, directly or indirectly, more than 40 percent of the voting stock"
+        },
+        {
+          "claim": "A revoked controlling person blocks registration.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-5.014",
+          "quote": "No registration shall be granted or renewed for any corporation if it shall appear that the individual(s) having control of the corporation has been denied, revoked, or suspended and not reinstated"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cd639410451a0508d82f83b311e068c639f62d584b91096e30a306b9cbfa7530",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-5.014 deems a person in control with more than 40 percent of the voting stock and refuses registration if that person is revoked and not reinstated. The 10 and 25 percent lines are too low and a majority is not needed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-OFF-008": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Firm name sits by the contact information online.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-10.025(3)(a)",
+          "quote": "the brokerage firm name as required in subsection (1), above, shall be placed adjacent to or immediately above or below the point of contact information."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5e299612b712fc9f590694e0711a4ceb1709e8d0e4be133a8fcc24e467c0c50e",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-10.025(3)(a) puts the firm name adjacent to or immediately above or below the point of contact information online. It says nothing about footers, photos or page tops.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-OFF-009": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The broker may keep only 25 percent when no rental is obtained.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.453(1)",
+          "quote": "a provision for the repayment of any amount over 25 percent of the fee to the prospective tenant if the prospective tenant does not obtain a rental."
+        },
+        {
+          "claim": "Demand must be timely.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.453(1)",
+          "quote": "A demand from the prospective tenant for the return of the fee, or any part thereof, shall be made within 30 days"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200-200*25/100",
+          "result": "150",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "200*25/100",
+          "result": "50",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "200-200*25/100",
+          "result": "150",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6c2aebaafc3d65c2b34a39f389415da68777d88b3d0b4e317f853b57cf86f079",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.453(1) requires repayment of anything over 25 percent of the fee when no rental is obtained: $200 less $50 is $150. The full refund is only for an inaccurate list and the stem says the list was accurate; the demand is stated to be timely.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-OFF-010": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The current license is surrendered within 7 days unless multiple licenses are held.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-5.018(6)",
+          "quote": "the broker shall surrender the current license within 7 calendar days, and apply for issuance or reissuance of a license in the corporate capacity. However, surrender of the broker’s current license is not required if the broker holds multiple licenses."
+        },
+        {
+          "claim": "The rule covers an active licensee who takes a corporate office.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-5.018(6)",
+          "quote": "If an active broker officer or director is already licensed as active when the broker takes the corporate office"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "81a129724ec17317360795c8cf7174b6f01d7b1af38a17d815c3ab46e48ac713",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-5.018(6) sets 7 calendar days to surrender the current license on taking a corporate office. The multiple-license exception is ruled out by the stem's single license, and 10, 21 and 30 days are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-MGT-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Income counts when made available.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-451-2.pdf",
+          "edition": "Code of Federal Regulations, 2025 edition",
+          "locator": "Section 1.451-2(a)",
+          "quote": "Income although not actually reduced to a taxpayer’s possession is constructively received by him in the taxable year during which it is credited to his account, set apart for him, or otherwise made available so"
+        },
+        {
+          "claim": "Substantial restrictions prevent constructive receipt.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-451-2.pdf",
+          "edition": "Code of Federal Regulations, 2025 edition",
+          "locator": "Section 1.451-2(a)",
+          "quote": "income is not constructively received if the taxpayer’s control of its receipt is subject to substantial limitations or restrictions."
+        },
+        {
+          "claim": "The money was available to draw on at any time.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-451-2.pdf",
+          "edition": "Code of Federal Regulations, 2025 edition",
+          "locator": "Section 1.451-2(a)",
+          "quote": "that he may draw upon it at any time, or so that he could have drawn upon it during the taxable year"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e48794eaa063e8877c6f9823a56dc30c6b60b0a00e62e7a92c74273883d089ca",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "1.451-2(a) treats income as received in the year it is made available without substantial restriction. The check was ready in December 2025, so 2025 applies, not the year earned, the year collected or a split.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-451-2.pdf": "4fe981ae528decfd6a6723ce0a8fe22d3fb049c1a78ae3787309edb861f1e4cc"
+      }
+    },
+    "REBRFL-MGT-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Pay must track output, not hours, with a written contract.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleC-chap25-sec3508.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 3508(b)(1)",
+          "quote": "is directly related to sales or other output (including the performance of services) rather than to the number of hours worked, and (C) the services performed by the individual are performed pursuant to a written contract between such individual and the person for whom the services are performed and such contract provides that the individual will not be treated as an employee"
+        },
+        {
+          "claim": "A qualified agent is not an employee for federal tax purposes.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleC-chap25-sec3508.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 3508(a)(1)",
+          "quote": "the individual performing such services shall not be treated as an employee"
+        },
+        {
+          "claim": "The first test is a real estate license.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleC-chap25-sec3508.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 3508(b)(1)(A)",
+          "quote": "such individual is a licensed real estate agent, (B) substantially all of the remuneration (whether or not paid in cash) for the services performed by such individual as a real estate agent"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "73004f781a6546116cce5552bce174218dc8347683ffb1eb1a17edb7d66dc816",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Section 3508(b)(1) tests licensing, pay tied to output and a written contract, all given in the stem. Hours control is not a condition, so the three choices that turn on hours fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleC-chap25-sec3508.pdf": "adf9f0fc607109c0609ae3d1a7d91fe85448b43cf161d3ee6c2ea331179bd6ac"
+      }
+    },
+    "REBRFL-MGT-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "A Florida associate looks to the registered employer for commission.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.42(1)(d)",
+          "quote": "no real estate sales associate, whether the holder of a valid and current license or not, shall commence or maintain any action for a commission or compensation in connection with a real estate brokerage transaction against any person except a person registered as her or his employer"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "500000*5/100*55/100*40/100",
+          "result": "5,500",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*5/100",
+          "result": "25,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "25000*45/100",
+          "result": "11,250",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "25000-11250",
+          "result": "13,750",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*5/100*55/100*40/100",
+          "result": "5,500",
+          "unit": "$",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "172f817c6a0e2aba0e1f00bc12e97e0f486fe07153f5319120263cb73c77521c",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "5% of $500,000 is $25,000; less 45% ($11,250) leaves $13,750; less 60% ($8,250) leaves $5,500. The other choices are the associate's share, a split that skips the other broker, and the amount before paying the associate.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-MGT-004": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The remaining start-up costs are deducted ratably over 180 months from the month business begins.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partVI-sec195.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 195(b)(1)(B)",
+          "quote": "the remainder of such start-up expenditures shall be allowed as a deduction ratably over the 180-month period beginning with the month in which the active trade or business begins."
+        },
+        {
+          "claim": "A limited first-year deduction comes first.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partVI-sec195.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 195(b)(1)(A)",
+          "quote": "the taxpayer shall be allowed a deduction for the taxable year in which the active trade or business begins in an amount equal to the lesser of"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "35a1f26de86e5ebaf79a2c76a19944eea19774d9f865ed0aa87dd1822d4fa9f3",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Section 195(b)(1)(B) spreads the remainder over 180 months from the month business begins, after the limited first-year deduction in (A). 60, 84 and 468 months are not the period in the current text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partVI-sec195.pdf": "3f826f1d9fdeec68339ce6edbaab0b497f3f3a3c998c3611bcfa477b0c007dfe"
+      }
+    },
+    "REBRFL-MGT-005": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Records used in litigation are kept at least 2 years after it ends and never less than 5 years in total.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.5015",
+          "quote": "If any brokerage record has been the subject of or has served as evidence for litigation, relevant books, accounts, and records must be retained for at least 2 years after the conclusion of the civil action or the conclusion of any appellate proceeding, whichever is later, but in no case less than a total of 5 years as set above."
+        },
+        {
+          "claim": "A listing agreement is normally kept 5 years from signing.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.5015",
+          "quote": "for at least 5 years from the date of execution by any party of any listing agreement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "56dfc8ae45b347a3346aee930a518f976547bd4b3e6d81ca4284eeb8339c984f",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.5015 requires at least 2 years after the civil action ends and never less than 5 in total. Eight years have already passed since signing, so only the 2 years remain; with no appeal nothing later resets the period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-MGT-006": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Rebates must be disclosed before the business is placed.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-10.028(1)",
+          "quote": "unless prior to the time of the placement of, or favor in, said business transaction, the licensee shall have fully advised the principal if any and all affected parties"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "51b1b77eeff1b07552776b15fa4d1ac21e68f0692a5b83ec0ba577ad2baa98a6",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-10.028(1) excuses a rebate only if the affected parties are fully advised prior to placing the business. Notice at closing, on receipt or afterwards comes after the order and leaves the violation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-ESC-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Limits are $1,000 for sales and $5,000 for property management accounts.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-14.010(2)",
+          "quote": "A broker may place and maintain up to $1,000 of personal or brokerage funds per each sales escrow account. A broker may place and maintain up to $5,000 of personal or brokerage funds per each property management escrow account."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f20347532367eb761ee5f6c61ac19d470448215b6a936fec72bd324ec20f26ce",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-14.010(2) allows up to $5,000 of brokerage funds in each property management escrow account. $1,000 is the sales account limit, and $500 and $2,500 are not limits in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-ESC-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Escrow errors may be corrected within 30 days.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-14.010(2)",
+          "quote": "reasonable amount of time shall be defined as 30 days from the date the last reconciliation statement was performed or should have been performed."
+        },
+        {
+          "claim": "The period applies when there is no shortage and no significant threat to the public.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-14.010(2)",
+          "quote": "A broker shall be provided a reasonable amount of time to correct escrow errors if there is no shortage of funds and such errors pose no significant threat to economically harm the public."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5c974fe8bd8fe6ae14a3ae65956556e5719c83649a28b1771e653e337fa2cd0e",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-14.010(2) defines reasonable time as 30 days from when the last reconciliation was or should have been done. The stem states both conditions, no shortage and no public threat, so 3, 15 and 60 days do not apply.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-ESC-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Another procedure is due within 30 business days.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-10.032(2)(b)",
+          "quote": "If the broker has requested an Escrow Disbursement Order and the broker is notified in writing that no Escrow Disbursement Order will be issued, then the broker shall institute another settlement procedure and so notify the Commission within 30 business days"
+        },
+        {
+          "claim": "The period runs from receipt of the notice.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-10.032(2)(b)",
+          "quote": "so notify the Commission within 30 business days after the broker’s receipt of such notification."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9a556224b6dccd14cf84b77211840ef9cb092088660c2eb630fbe053b4eb9263",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-10.032(2)(b) gives 30 business days from receipt of notice that no order will issue. The rule was amended in 2024 and I read the current text: this period is the same. 10 business days is for a settled or litigated dispute.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-ESC-004": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Mediation must finish within 90 days.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.25(1)(d)1.d.",
+          "quote": "the mediation process must be successfully completed within 90 days following the last demand or the licensee shall promptly employ one of the other escape procedures contained in this section."
+        },
+        {
+          "claim": "Mediation needs written consent of all parties.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.25(1)(d)1.d.",
+          "quote": "With the written consent of all parties, submit the matter to mediation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c4f1513e37f487d32e300b7625c3d213462f7537c1b7de60c70211791ace655e",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.25(1)(d)1.d requires mediation to be completed within 90 days following the last demand, or another escape procedure used. 30 and 60 days are shorter than the limit and 180 is past it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-ESC-005": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Good-faith financing failure allows direct return.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.25(1)(d)1.",
+          "quote": "if the buyer of real property in good faith fails to satisfy the terms in the financing clause of a contract for sale and purchase, the licensee may return the escrowed property to the purchaser without notifying the commission"
+        },
+        {
+          "claim": "Conflicting demands require notice to the commission.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.25(1)(d)1.",
+          "quote": "if conflicting demands have been made upon the licensee for the escrowed property, which property she or he still maintains in her or his escrow or trust account, the licensee shall promptly notify the commission of such doubts or conflicting demands"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ad9198c322cdbd711fac29af1bf344fb0806d6f17ec85a3663196c4c55c1c1dc",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.25(1)(d)1 lets the licensee return the deposit without notice when a good-faith buyer fails to satisfy the financing clause. The only other stated exception is a condominium cancellation; a job move, inspection dislike or repair default is not covered.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-ESC-006": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Verification is requested within ten business days.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-14.008(2)(b)",
+          "quote": "Within ten (10) business days after each deposit is due under the sales contract, the Licensee’s broker shall make written request to the title company or attorney to provide written verification of receipt of the deposit"
+        },
+        {
+          "claim": "No request is needed when the seller or seller's agent nominated the holder in writing.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-14.008(2)(b)",
+          "quote": "unless the deposit is held by a title company or by an attorney nominated in writing by a seller or seller’s agent."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6fd180fd5bd3277939f57250cbf195f9063d4d886388c30bc5935e87ec45e182",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-14.008(2)(b), read in the commission law book and matched against the current rule text (last amended 6-21-10), gives the broker ten business days after each deposit is due to make the written request to the title company. The stem removes the only exception by saying neither the seller nor the seller's agent nominated the holder. One day is the associate's delivery deadline in 61J2-14.009, three days is the 'immediately' deposit deadline in 61J2-14.008(3), and five days appears nowhere in the rule. The second ten-day period, for reporting to the seller's side, is the same number and does not create a competing answer. Both explanation sentences restate the two quoted clauses.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-ESC-007": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The associate's receipt is the broker's receipt.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-14.009",
+          "quote": "Receipt by a sales associate or any other representative of the brokerage firm constitutes receipt by the broker"
+        },
+        {
+          "claim": "The deadline is the third business day after receipt.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-14.008(3)",
+          "quote": "no later than the end of the third business day following receipt of the item to be deposited."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "46f8509e369960dfba72002ac92bc7cb0c66ee71ac15d17ec97d5ca0be87a826",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-14.009 makes the associate's Monday receipt the broker's receipt, and 14.008(3) allows to the end of the third business day following: Tuesday, Wednesday, Thursday. Friday counts from Tuesday and Wednesday counts Monday itself.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-ESC-008": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Fewer than five units is the exemption.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter83/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 83.49(2)",
+          "quote": "This subsection does not apply to any landlord who rents fewer than five individual dwelling units."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21a1ce563130fee8f9b4d656a660509ea61e547e582eb748d33e85b79fa72ad1",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "83.49(2) states that the notice subsection does not apply to a landlord renting fewer than five individual dwelling units. A cut-off of two or four is too low and ten is too high.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter83/All": "7bbe7736fdd20ab11a3577fce731346d18c0cacbc391eeb56adb8ee222fbe8fa"
+      }
+    },
+    "REBRFL-ESC-009": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The tenant gets at least 75 percent of the average rate or 5 percent simple.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter83/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 83.49(1)(b)",
+          "quote": "the tenant shall receive and collect interest in an amount of at least 75 percent of the annualized average interest rate payable on such account or interest at the rate of 5 percent per year, simple interest, whichever the landlord elects."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d9e3712d9955990aa3f7a17db6c662ea9a797879e75a272b788b27c4a070f5a",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "83.49(1)(b) gives the tenant at least 75 percent of the annualized average rate, or 5 percent simple interest if the landlord elects that. The stem says the account-rate method was elected, so 25, 50 and 95 percent fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter83/All": "7bbe7736fdd20ab11a3577fce731346d18c0cacbc391eeb56adb8ee222fbe8fa"
+      }
+    },
+    "REBRFL-ESC-010": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Trust liability is the sum of deposits held.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-14.012(2)",
+          "quote": "The broker’s trust liability is defined as the sum total of all deposits received, pending and being held by the broker at any point in time."
+        },
+        {
+          "claim": "A deposit is money delivered in a real estate transaction.",
+          "url": "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf",
+          "edition": "Florida Real Estate Commission law book, 2022",
+          "locator": "Rule 61J2-14.008(1)(a)",
+          "quote": "is a sum of money, or its equivalent, delivered to a real estate licensee, as earnest money, or a payment, or a part payment, in connection with any real estate transaction"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8000+12500+5000",
+          "result": "25,500",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8000+12500+5000",
+          "result": "25,500",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "ff1cd9ad6cb6d8f43cdc99f7de788f3d30c9f28bcbb0c4a7ac5f726a37ae4b82",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Rule 61J2-14.012(2) defines trust liability as the sum of deposits held: $8,000 + $12,500 + $5,000 = $25,500. The firm's $600 was not delivered as a deposit, so adding or subtracting it is wrong, as is omitting the $5,000.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www2.myfloridalicense.com/servop/testing/documents/FREC_printable_LawBook.pdf": "48b2cd9bb703b3db98428968b58652437475aa36a83e8693840b0f511135be85"
+      }
+    },
+    "REBRFL-DIS-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Suspension is capped at 10 years.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.25(1)",
+          "quote": "may suspend a license, registration, or permit for a period not exceeding 10 years; may revoke a license, registration, or permit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "363b17a42badaf6fed069afc9b10cf89595ff596b7f7d3fd4be2aafde8e57d0f",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.25(1) allows suspension for a period not exceeding 10 years, separate from revocation. The 2, 3 and 5 year choices are below the stated maximum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-DIS-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Felony pleas are reported within 30 days.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.25(1)(p)",
+          "quote": "Has failed to inform the commission in writing within 30 days after pleading guilty or nolo contendere to, or being convicted or found guilty of, any felony."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f83aae64caa5279ebd9b9b9c3865c1d3b7b723d6833f00cb09b2179d0f681010",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.25(1)(p) makes it a ground for discipline not to inform the commission in writing within 30 days after a nolo contendere plea to any felony. The clock starts at the plea, so 10, 14 and 90 days are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-DIS-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Complaints must be filed within 5 years.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.25(5)",
+          "quote": "An administrative complaint against a broker, broker associate, or sales associate shall be filed within 5 years after the time of the act giving rise to the complaint or within 5 years after the time the act is discovered or"
+        },
+        {
+          "claim": "Discovery includes when the act should have been discovered.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.25(5)",
+          "quote": "within 5 years after the time the act is discovered or should have been discovered with the exercise of due diligence."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5f8c75781653eaa6f487ef9a8f9ed88945d857b7f964b269c015243ff61e84ea",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.25(5) allows an administrative complaint within 5 years after the act or after it was or should have been discovered. No 1, 2 or 7 year limit appears there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-DIS-004": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The response period is 20 days.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter455/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 455.225(1)(b)",
+          "quote": "The subject may submit a written response to the information contained in such complaint or document within 20 days after service to the subject of the complaint or document. The subject’s written response shall be considered by the probable cause panel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7edf338a1c14b7ba50dde600cc046e3915d932b48f7ee11da6650b6ee4e94e9d",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "455.225(1)(b) allows a written response within 20 days after service of the complaint and has the probable cause panel consider it. The 5, 10 and 45 day choices do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter455/All": "a7cf0e00a9b9260c52ad666c9c11ddfe70e70aa78e03959063a82899aac19518"
+      }
+    },
+    "REBRFL-DIS-005": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Undisputed citations become final discipline.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter455/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 455.224(1)",
+          "quote": "if the subject does not dispute the matter in the citation with the department within 30 days after the citation is served, the citation becomes a final order and constitutes discipline."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "949f6e7d10f1611c92b5d5a5b2000a6017df52cb17b69a5dc4d1c99702ca4995",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "455.224(1) turns a citation not disputed within 30 days of service into a final order that constitutes discipline. Formal procedures follow only if the subject disputes it, and it neither lapses nor becomes private guidance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter455/All": "a7cf0e00a9b9260c52ad666c9c11ddfe70e70aa78e03959063a82899aac19518"
+      }
+    },
+    "REBRFL-DIS-006": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "One transaction is capped at $50,000.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.484(3)",
+          "quote": "Payments for claims arising out of the same transaction shall be limited, in the aggregate, to $50,000, regardless of the number of claimants"
+        },
+        {
+          "claim": "One licensee is capped at $150,000.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.484(4)",
+          "quote": "Payments for claims based upon judgments against any one broker or sales associate may not exceed, in the aggregate, $150,000."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "56c43cbe2fd7ea005bb59ee32e511b0f8767e6a574610718c6df7a43e509f823",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.484(3) limits claims from one transaction to $50,000 in total whatever the number of claimants. The two judgments add to $80,000, so the cap bites; $150,000 is the separate limit per licensee in (4).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-DIS-007": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The judgment must be against an individual licensee.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.483(1)(a)",
+          "quote": "Such person has received a final judgment in a court of competent civil jurisdiction in this state against an individual broker or sales associate"
+        },
+        {
+          "claim": "Entity judgments are excluded.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.483(2)(e)",
+          "quote": "The judgment is against a real estate brokerage corporation, partnership, limited liability company, or limited liability partnership."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "539c0912b8ad0eaeb910cdc78ce55006d27ae176014b5272da7ec3f7f1751be5",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.483(1)(a) requires a judgment against an individual broker or sales associate, and (2)(e) excludes corporate and LLC brokerages. An unlicensed agent is neither, and (2)(d) also needs an active license.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-DIS-008": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The fund covers compliant disbursements.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.482(2)",
+          "quote": "The Real Estate Recovery Fund shall also be disbursed as provided in s. 475.484, on order of the commission, as reimbursement to any broker or sales associate who is required by a court of competent civil jurisdiction to pay monetary damages due to a distribution of escrow moneys which is made in compliance with an escrow disbursement order issued by the commission."
+        },
+        {
+          "claim": "The broker must notify the commission and defend diligently.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.482(2)",
+          "quote": "in no case shall the fund be disbursed when the broker or sales associate fails to notify the commission and to diligently defend an action"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a2ee5c2bfb05910fc88e666b866ceb9de083a826164490eaa00285168bc01bb3",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.482(2) has the fund reimburse a licensee ordered to pay damages for a disbursement made under a commission order, if the commission was notified and the case diligently defended. The stem meets each condition; no such duty is placed on the paid party, title company or clerk.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-DIS-009": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Working for an unregistered employer is prohibited.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.42(1)(b)",
+          "quote": "A person licensed as a sales associate may not operate as a broker or operate as a sales associate for any person not registered as her or his employer."
+        },
+        {
+          "claim": "The default penalty is a second-degree misdemeanor.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.42(2)",
+          "quote": "Any person who violates any of the provisions of subsection (1) is guilty of a misdemeanor of the second degree, punishable as provided in s. 775.082 or s. 775.083, or, if a corporation, it is guilty of a misdemeanor of the second degree, punishable as provided in s. 775.083, except when a different punishment is prescribed by this chapter."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91debb8a07a2a0f197ba1a9412a6ba2c1a0c781a9e8d4a64a84189a6278777dd",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.42(1)(b) bars working for anyone but the registered employer and 475.42(2) makes subsection (1) violations second-degree misdemeanors by default. The felony in (1)(a) is for having no active license, and no other grade is set for (1)(b).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-VAL-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The overall rate is net income divided by price.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "The overall rate formula",
+          "quote": "The preferred method of Overall Rate derivation is from an analysis of comparable sales and their relationship between net income and sales price."
+        },
+        {
+          "claim": "Vacancy comes off potential gross income.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Income approach",
+          "quote": "Deduct from potential gross income an annual allowance for vacancy factor and rent collection loss."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(60000-60000*5/100-17000)/500000*100",
+          "result": "8",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "60000*5/100",
+          "result": "3,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "60000-60000*5/100-17000",
+          "result": "40,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(60000-60000*5/100-17000)/500000*100",
+          "result": "8",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "9595fa53fef8b2e000c9658e7b4a28fc6a42838e6003256cb6517baf9980de21",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "$60,000 less 5% ($3,000) and $17,000 is $40,000; over $500,000 that is 8%. 12%, 11.4% and 8.6% come from skipping both deductions, the expenses, or the vacancy. The reference method is general appraisal practice.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf": "9c51341cab0741eda8a7f56f0c91e481928e8d4f0a6d1c9501bdae55cfc5af75"
+      }
+    },
+    "REBRFL-VAL-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Recapture is 100 percent divided by remaining life.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Finding the Building Capitalization Rate",
+          "quote": "Remaining economic life is 25 years. Annual net income from building is $28,000. What is the interest rate on the land and the building investment? What is the Building capitalization rate? Recapture rate is 4% (100% ÷ 25)."
+        },
+        {
+          "claim": "The rate combines interest and recapture.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Finding the Building Capitalization Rate",
+          "quote": "The overall cap rate is the sum of the interest rate (return on) and recapture rate (return of)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "9+100/40",
+          "result": "11.5",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "100/40",
+          "result": "2.5",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "9+100/40",
+          "result": "11.5",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "09a50436bcd92780ada89ff812f24ede49d4e558de9de6a87920f72f8d61248e",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Recapture is 100% / 40 = 2.5% a year, and the reference chapter adds recapture to the return: 9% + 2.5% = 11.5%. 9% omits it, 6.5% subtracts it and 13% overstates it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf": "9c51341cab0741eda8a7f56f0c91e481928e8d4f0a6d1c9501bdae55cfc5af75"
+      }
+    },
+    "REBRFL-VAL-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Effective age replaces actual age.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Straight-line or age-life method",
+          "quote": "The effective age of the building is generally used instead of the actual age."
+        },
+        {
+          "claim": "Effective age is divided by effective age plus remaining life.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Measuring physical deterioration",
+          "quote": "A store building has a remaining useful life of 30 years and an effective age of 20 years."
+        },
+        {
+          "claim": "The worked example divides by the combined 50 years.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Measuring physical deterioration",
+          "quote": "is 40% depreciated (100% ÷ 50 = 2% x 20 years effective age = 40%)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300000*12/(12+48)",
+          "result": "60,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "300000*12/(12+48)",
+          "result": "60,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "12+48",
+          "result": "60",
+          "unit": "years",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0b042b4af71790835c5ebc2e91f1ccbe3c52d8ccd8ec47d6a8f838e3f0594c45",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "The reference uses effective age over effective age plus remaining life: 12 / 60 of $300,000 is $60,000. The $100,000, $75,000 and $125,000 choices use actual age, a 48-year base, or both.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf": "9c51341cab0741eda8a7f56f0c91e481928e8d4f0a6d1c9501bdae55cfc5af75"
+      }
+    },
+    "REBRFL-VAL-004": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Depreciated improvement cost comes off the sale price.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Site valuation, abstraction",
+          "quote": "The depreciated cost of the improvements is deducted from the selling price of the property."
+        },
+        {
+          "claim": "The difference is the land value.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Site valuation, abstraction",
+          "quote": "The difference represents an approximation of land value."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "500000-(450000-90000)",
+          "result": "140,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "450000-90000",
+          "result": "360,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000-(450000-90000)",
+          "result": "140,000",
+          "unit": "$",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "69ec69cbdfeec844384ade467e146f2351cb14df51a87bd470c913bcee4b6482",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Abstraction takes depreciated cost from the price: $450,000 - $90,000 = $360,000, and $500,000 - $360,000 = $140,000. The other values deduct only one figure or stop at the improvements.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf": "9c51341cab0741eda8a7f56f0c91e481928e8d4f0a6d1c9501bdae55cfc5af75"
+      }
+    },
+    "REBRFL-VAL-005": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Operating expenses come off effective gross income.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Determining net annual income",
+          "quote": "are to be deducted from the effective gross income to find the net operating income expected from the property."
+        },
+        {
+          "claim": "Mortgage payments and tax depreciation are disregarded.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Determining net annual income",
+          "quote": "such as principal and interest payments on mortgages and depreciation allowance for income tax purposes, must be disregarded by the appraiser as not being allowable expense items."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "120000-45000",
+          "result": "75,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "120000-45000",
+          "result": "75,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "63750207c7b3d9cfde9946fe871b62ce3af1922e764207f4e69cef534aa96049",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "The reference deducts operating expenses and says mortgage payments and tax depreciation must be disregarded, so $120,000 - $45,000 = $75,000. Each lower choice subtracts at least one of the disregarded items.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf": "9c51341cab0741eda8a7f56f0c91e481928e8d4f0a6d1c9501bdae55cfc5af75"
+      }
+    },
+    "REBRFL-VAL-006": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Income to the land is removed first.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Building residual technique",
+          "quote": "Deduct income to the land from total net income to determine the income attributable to the building."
+        },
+        {
+          "claim": "The building value is added to the land value.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Building residual technique",
+          "quote": "Add the capitalized value of the building to the land value to arrive at the value of the whole property."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(100000-200000*8/100)/(10/100)+200000",
+          "result": "1,040,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "200000*8/100",
+          "result": "16,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100000-200000*8/100",
+          "result": "84,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(100000-200000*8/100)/(10/100)",
+          "result": "840,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(100000-200000*8/100)/(10/100)+200000",
+          "result": "1,040,000",
+          "unit": "$",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d46b8e86121425acd4962e201aedb16a59de88d1f9dd9d3480c56efde809080e",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Land takes 8% of $200,000, or $16,000; the remaining $84,000 at 10% is $840,000; adding land gives $1,040,000. $840,000 stops short, and the other two capitalize all income at one rate.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf": "9c51341cab0741eda8a7f56f0c91e481928e8d4f0a6d1c9501bdae55cfc5af75"
+      }
+    },
+    "REBRFL-VAL-007": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Subtract for a superior comparable.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Sales comparison example, note",
+          "quote": "Subtract the adjustment if the comparable is superior to the subject property."
+        },
+        {
+          "claim": "Add for a feature the comparable lacks.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Sales comparison example, note",
+          "quote": "Add the adjustment if the comparable is inferior to the subject property."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300000-12000+20000",
+          "result": "308,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "0d0525431517d3ebca015b3e678bc36b3be6bb109ded3efa2301a034afa082c4",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "The chapter subtracts for a superior comparable and adds for an inferior one: $300,000 - $12,000 + $20,000 = $308,000. The other three figures are the remaining sign combinations.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf": "9c51341cab0741eda8a7f56f0c91e481928e8d4f0a6d1c9501bdae55cfc5af75"
+      }
+    },
+    "REBRFL-VAL-008": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The multiplier is sale price divided by monthly rent.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Gross rent multiplier",
+          "quote": "The Gross Rent Multiplier is found by dividing the sales price of an income property by its monthly rent."
+        },
+        {
+          "claim": "The multiplier is applied to the rent of the subject property.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Gross rent multiplier",
+          "quote": "The appraiser multiplies the selected Gross Rent Multiplier by the market rental of the subject property."
+        },
+        {
+          "claim": "The method uses gross income, not net income.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Gross rent multiplier",
+          "quote": "typical investors in certain types of income properties analyze and purchase them on a gross, rather than net, income basis."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "240000/1500*1800",
+          "result": "288,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "240000/1500",
+          "result": "160",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "240000/1500*1800",
+          "result": "288,000",
+          "unit": "$",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ef8f86c1d54ec0a1d101779684af4de8b8454f04b3d6b2397c6bcb1dc1974c96",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "The multiplier is price over gross monthly rent, $240,000 / $1,500 = 160, applied to $1,800 rent: $288,000. The other values come from putting rent after costs into one or both steps.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf": "9c51341cab0741eda8a7f56f0c91e481928e8d4f0a6d1c9501bdae55cfc5af75"
+      }
+    },
+    "REBRFL-VAL-009": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Deduct accrued depreciation from cost new, then add land value.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Cost approach steps 4 and 5",
+          "quote": "Deduct the amount of the accrued depreciation from the replacement cost new to find the estimate of the depreciated value of the improvements. 5. Add the estimated present depreciated value for the improvements to the value of the land."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400000-400000*10/50+90000",
+          "result": "410,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "400000*10/50",
+          "result": "80,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "400000-80000",
+          "result": "320,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "400000-400000*10/50+90000",
+          "result": "410,000",
+          "unit": "$",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "cfc15338435b71872975b2415af532620d8444476b200e313907ac66769f285a",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Depreciation is 10/50 of $400,000, or $80,000; the $320,000 left plus $90,000 of land is $410,000. The other choices leave out depreciation, leave out land, or subtract the land.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf": "9c51341cab0741eda8a7f56f0c91e481928e8d4f0a6d1c9501bdae55cfc5af75"
+      }
+    },
+    "REBRFL-AGY-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The definition covers lots for four units or fewer and farms of 10 acres or fewer.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.278(5)(a)",
+          "quote": "the sale of improved residential property of four units or fewer, the sale of unimproved residential property intended for use of four units or fewer, or the sale of agricultural property of 10 acres or fewer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c27389dd30bbbe274377dac63ed777f3956b2fa2054ebdba9df8f8e220ecc91",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.278(5)(a) includes unimproved residential land intended for four units or fewer, which covers a triplex lot. Twelve acres exceeds the farm limit, six units exceeds four, and a shop lot is not residential.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-AGY-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Designation excludes residential sales and needs $1 million in assets.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.2755(1)",
+          "quote": "in any real estate transaction other than a residential sale as defined in s. 475.278(5)(a), and where the buyer and seller have assets of $1 million or more, the broker at the request of the customers may designate sales associates to act as single agents"
+        },
+        {
+          "claim": "Residential sales cover four units or fewer and farms of 10 acres or fewer.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.278(5)(a)",
+          "quote": "the sale of improved residential property of four units or fewer, the sale of unimproved residential property intended for use of four units or fewer, or the sale of agricultural property of 10 acres or fewer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f48626c3f1aa0dbe30b32ff4d5e6db3afee8aa057a223d735b8385051fe67f15",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.2755(1) allows designated single agents only outside residential sales with $1 million in assets on each side. The shopping center is the only nonresidential deal: four units, eight farm acres and a house all fall in 475.278(5)(a).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-AGY-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Three duties apply without a brokerage relationship.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.278(4)(a)",
+          "quote": "with whom the licensee has no brokerage relationship the following duties: 1. Dealing honestly and fairly; 2. Disclosing all known facts that materially affect the value of the residential real property which are not readily observable to the buyer; and 3. Accounting for all funds entrusted to the licensee."
+        },
+        {
+          "claim": "The other listed duties belong to a transaction broker.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.278(2)",
+          "quote": "(c) Using skill, care, and diligence in the transaction; (d) Disclosing all known facts that materially affect the value of residential real property and are not readily observable to the buyer; (e) Presenting all offers and counteroffers in a timely manner, unless a party has previously directed the licensee otherwise in writing; (f) Limited confidentiality, unless waived in writing by a party."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8826dab533c6b0b5165dfcd65277f1a038f8a3231060d087d9e222f0b4b45698",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.278(4)(a) lists honest dealing, disclosure of known material facts and accounting for entrusted funds. Offers, limited confidentiality and skill, care and diligence appear only in the transaction broker list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-AGY-004": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Transaction brokerage is presumed without a writing.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.278(1)(b)",
+          "quote": "It shall be presumed that all licensees are operating as transaction brokers unless a single agent or no brokerage relationship is established, in writing, with a customer."
+        },
+        {
+          "claim": "Dual agency is not allowed.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.278(1)(a)",
+          "quote": "A real estate licensee may not operate as a disclosed or nondisclosed dual agent."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "07107e1c2332b770db9f98f3598cca3d12aba73f804f0d7123d634b1e40808c0",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.278(1)(b) presumes transaction brokerage unless another relationship is established in writing, and the stem has no writing. Dual agency is barred by (1)(a), and single agency and no relationship both need that writing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-AGY-005": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Marketable record title takes 30 years.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter712/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 712.02",
+          "quote": "has been vested with any estate in land of record for 30 years or more, shall have a marketable record title to such estate in said land, which shall be free and clear of all claims except the matters set forth as exceptions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "82b748923dcb34524fbf76441bebf9c5d30a14d10649eb66d569897e6f817468",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "712.02 gives marketable record title to an estate vested of record for 30 years or more, subject to the exceptions in 712.03. 7 and 20 years are too short and 50 is not required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter712/All": "549e7332c5308dc815c10e0adc3a15b0022f58add2de392837b7ec917b9ee114"
+      }
+    },
+    "REBRFL-AGY-006": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Deeds need two subscribing witnesses.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter689/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 689.01(1)",
+          "quote": "by instrument in writing, signed in the presence of two subscribing witnesses"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a8ffc17a7196d83bb3a0ba51337306a40a6ee16ba40a10fb5b1608f1db7a11ac",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "689.01(1) requires a signed writing in the presence of two subscribing witnesses to convey a freehold. None and one fall short and three is more than the statute asks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter689/All": "8ad4f0857771f3d1708d42df6919caf12e7244da6ae194e011e2f2d678e40972"
+      }
+    },
+    "REBRFL-CON-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The sale lien attaches to net proceeds only.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.703(1)",
+          "quote": "is a lien upon personal property, attaches to the owner’s net proceeds only, and does not attach to any interest in real property."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e722113bc65a869d44b4d317b80aa0fc705b50a31915d40187e9f477d1331fd",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.703(1) says the sales commission lien is on personal property, attaches to the owner's net proceeds only, and not to any interest in real property. That rules out title and other land, and the buyer's deposit is not the owner's proceeds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-CON-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The commission notice is due within 30 days and a day before closing.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.705(3)",
+          "quote": "within 30 days after a commission is earned by the broker pursuant to s. 475.703(2) and at least 1 day before the closing, deliver a copy of the commission notice"
+        },
+        {
+          "claim": "The 90-day period is for recording a leasing commission lien.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.807(1)(a)1.",
+          "quote": "The lien notice shall be recorded no later than the earlier of: 1. Ninety days after the tenant takes possession of the leased premises"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5f8e7fc6a3d3d4284301b2bd81c4cce4245ba33a91b0c8c17fda8320522c3716",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Section 475.705(3) requires a broker enforcing a commercial sales commission lien to deliver the commission notice to the owner within 30 days after the commission is earned and at least 1 day before closing. The stem puts closing months away, so the 30-day limit is the one that controls. The late-delivery exception in 475.705(4) needs a contract made without the broker's knowledge, which the stem does not suggest. Ninety days is the 475.807(1)(a) limit for recording a leasing lien notice, five days is the owner's time to dispute the claim after closing in the notice form, and 45 days is not a delivery period in this part. Both explanation sentences are in the quoted passages.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-CON-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "A tenant-paid commission lien attaches to the leasehold.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.803(1)",
+          "quote": "If the owner obligated to pay the commission is the tenant, the broker’s lien attaches to the tenant’s leasehold estate but not to the landlord’s interest in the commercial real estate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9adca6141d52cab716ead573ea9c5727faf3a3a2a08177820d0a751ca50873e3",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.803(1) attaches the lien to the tenant's leasehold estate when the tenant owes the commission and expressly not to the landlord's interest. Equipment is not an interest in the commercial real estate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-CON-004": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Ordinary leasing lien notices last 2 years.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.807(8)(a)",
+          "quote": "a lien notice recorded by a broker under this part for a claimed commission expires 2 years after the date of recording, unless within that time the broker commences an action to foreclose the lien under s. 475.809 and records a notice of lis pendens"
+        },
+        {
+          "claim": "Automatic renewal commission notices last 10 years.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.807(8)(b)",
+          "quote": "claims an automatic renewal commission that is earned but not then payable, the lien notice expires 10 years after the date of recording"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dbe056eb1688697d81b9a81d458d361ba07a59394f531443f2844fb7ba504c7b",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.807(8)(a) ends a leasing lien notice 2 years after recording unless a foreclosure action and lis pendens are filed. The 10 years in (8)(b) is only for automatic renewal commissions, which the word ordinary excludes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-CON-005": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The lien belongs to the named broker.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.703(4)(a)",
+          "quote": "Belongs to the broker named in the brokerage agreement and not to an employee or independent contractor of the broker."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0301b17f3bb6d302a5198f1d56a7ac8b608e7bb11cbe2c60228f7964aa735fb8",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.703(4)(a) gives the lien to the broker named in the agreement and not to an employee or independent contractor. That removes the associate, a joint lien and any licensee sharing the fee.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-CON-006": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Services must begin within 90 days.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.279(4)",
+          "quote": "A residential loan alternative agreement is void if listing services do not begin within 90 days after the execution of the agreement by both parties."
+        },
+        {
+          "claim": "Exclusive rights over 2 years with payment to the owner are covered.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.279(1)(b)",
+          "quote": "Grants an exclusive right to a person to act as a broker for the disposition of the property; 2. Has an effective duration, inclusive of renewals, of more than 2 years; and 3. Requires the person to pay monetary compensation to the seller or owner."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "891fdfa1e9f4303660a1e8377ef0aa63c7df4b0f32b90833c8bb67e5d661885b",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.279(1)(b) covers a paid exclusive listing right of more than 2 years, which the three-year deal meets, and (4) voids it if services do not begin within 90 days of execution. 30, 45 and 120 days are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-CON-007": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Cancellation runs 3 days from receipt.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter720/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 720.401(1)(b)",
+          "quote": "WRITTEN NOTICE OF THE BUYER’S INTENTION TO CANCEL WITHIN 3 DAYS AFTER RECEIPT OF THE DISCLOSURE SUMMARY OR PRIOR TO CLOSING, WHICHEVER OCCURS FIRST."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7936a01992f2336ef6476d94e2701f317c7d98a690b8193d6c45865ea8c38d54",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "720.401(1)(b) lets the buyer cancel within 3 days after receiving the summary or before closing, whichever is first. Closing is weeks away so the 3 days control; 7 and 15 days are condominium periods.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter720/All": "44174c16d9a64fac3a164a5b0130fc2d70d22f7b2f501b2a30d9bc7c0b65cd46"
+      }
+    },
+    "REBRFL-CON-008": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The resale cancellation period is 7 days.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter718/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 718.503(2)(d)2.",
+          "quote": "THIS AGREEMENT IS VOIDABLE BY BUYER BY DELIVERING WRITTEN NOTICE OF THE BUYER’S INTENTION TO CANCEL WITHIN 7 DAYS, EXCLUDING SATURDAYS, SUNDAYS, AND LEGAL HOLIDAYS"
+        },
+        {
+          "claim": "The period runs from signing and receipt of the documents.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter718/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 718.503(2)(d)2.",
+          "quote": "AFTER THE DATE OF EXECUTION OF THIS AGREEMENT BY THE BUYER AND RECEIPT BY BUYER OF A CURRENT COPY OF THE DECLARATION OF CONDOMINIUM, ARTICLES OF INCORPORATION, BYLAWS"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "98574c2edf65218486a9acfcce71175d3b110d8668dfc5efea3a23bcd9177b15",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "718.503(2)(d)2, the clause for a sale by a unit owner, gives 7 days excluding weekends and legal holidays. 15 days belongs to developer sales and 3 days is no longer in the resale clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter718/All": "7bf832578d090e040f7da5b34a3417e29470d499bacbad2fc6f1c535dfc2c923"
+      }
+    },
+    "REBRFL-CON-009": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Leases longer than 1 year need a signed writing.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter725/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 725.01",
+          "quote": "or for any lease thereof for a period longer than 1 year"
+        },
+        {
+          "claim": "No action lies on such a lease without a writing.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter725/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 725.01",
+          "quote": "No action shall be brought whereby to charge any executor or administrator"
+        },
+        {
+          "claim": "The writing must be signed by the party charged.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter725/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 725.01",
+          "quote": "unless the agreement or promise upon which such action shall be brought, or some note or memorandum thereof shall be in writing and signed by the party to be charged"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f00fe661e1b7de2d7fa931c7b947060e330f544e178c77c28f2591586713d292",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "725.01 requires a signed writing for a lease longer than 1 year, so a lease of exactly 1 year is the longest outside it. 3 and 6 months are shorter than the maximum and 2 years needs the writing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter725/All": "98735b38afd2bb9654a04c8b9d250e0f2a33c5f6ac369aac0441584cfe86ad5e"
+      }
+    },
+    "REBRFL-CON-010": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Flood disclosure is due by contract execution.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter689/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 689.302",
+          "quote": "A seller must complete and provide a flood disclosure to a purchaser of residential real property at or before the time the sales contract is executed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ab54a2ce1625553fb49d7ac4516488bfa5bb8dc007b461e0e97574f052726e3",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "689.302 requires the flood disclosure at or before the time the sales contract is executed. A showing is earlier than the deadline, and the third day after signing or ten days before closing is too late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter689/All": "8ad4f0857771f3d1708d42df6919caf12e7244da6ae194e011e2f2d678e40972"
+      }
+    },
+    "REBRFL-CON-011": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "A foreign broker must not violate Florida law.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 475.25(1)(h)",
+          "quote": "a licensed broker of this state may pay a referral fee or share a real estate brokerage commission with a broker licensed or registered under the laws of a foreign state so long as the foreign broker does not violate any law of this state."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "996a36290470b727a5ff2bc40bf79cc910a028e892112317295871d017ff4752",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "475.25(1)(h) permits sharing with a broker licensed in a foreign state so long as that broker does not violate Florida law. It sets no branch, resident agent or Florida license condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter475/All": "11b90df334e8a4ee8cf0ef489995e500d17eb31dc943efa1281b34874d3de71e"
+      }
+    },
+    "REBRFL-FIN-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Above 18 percent is usurious on loans up to $500,000.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter687/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 687.02(1)",
+          "quote": "at a higher rate of interest than the equivalent of 18 percent per annum simple interest are hereby declared usurious."
+        },
+        {
+          "claim": "Loans over $500,000 use the section 687.071 rate.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter687/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 687.02(1)",
+          "quote": "exceeds $500,000 in amount or value, then no contract to pay interest thereon is usurious unless the rate of interest exceeds the rate prescribed in s. 687.071."
+        },
+        {
+          "claim": "The section 687.071 rate is 25 percent.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter687/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 687.071(2)",
+          "quote": "at a rate exceeding 25 percent per annum"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "272226ca26b93b7e30883a4fb0f3459a96f362b9b1b890f003800aae45bc0513",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "687.02(1) makes anything above 18 percent simple interest usurious unless the loan exceeds $500,000. At $400,000 the 25 percent line does not apply; 45 is a criminal threshold and 12 is lawful but not the highest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter687/All": "9727bdae02ad574d36379cf5c7122db28461dfc35c9b9abbc0235ab27452a39e"
+      }
+    },
+    "REBRFL-FIN-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Mortgage fraud is a third-degree felony.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter817/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 817.545(5)(a)",
+          "quote": "Any person who violates subsection (2) commits a felony of the third degree"
+        },
+        {
+          "claim": "Over $100,000 it is a second-degree felony.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter817/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 817.545(5)(b)",
+          "quote": "the loan value stated on documents used in the mortgage lending process exceeds $100,000, commits a felony of the second degree"
+        },
+        {
+          "claim": "False statements in the lending process are covered.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter817/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 817.545(2)(a)",
+          "quote": "Makes any material misstatement, misrepresentation, or omission during the mortgage lending process with the intention that the misstatement, misrepresentation, or omission will be relied on by a mortgage lender"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "92b65039e22f4f8265310d64c10cf7a17a1a5a9501a913755f63c6db4a4a2465",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "817.545(5)(b) raises mortgage fraud to a second-degree felony when the stated loan value exceeds $100,000. At $300,000 the base third-degree grade no longer fits, and no first-degree or misdemeanor grade is given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter817/All": "3c52caac822f6739c0b6ee44e8b852c70ea296cf1004dc6e9d52ec8c18c7e91f"
+      }
+    },
+    "REBRFL-FIN-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "A new prepayment penalty, a changed product or an inaccurate APR restarts the waiting period.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "Paragraph (f)(2)(ii)",
+          "quote": "(A) The annual percentage rate disclosed under § 1026.38(o)(4) becomes inaccurate, as defined in § 1026.22. (B) The loan product is changed, causing the information disclosed under § 1026.38(a)(5)(iii) to become inaccurate. (C) A prepayment penalty is added"
+        },
+        {
+          "claim": "Corrected disclosures arrive three business days before closing.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "Paragraph (f)(1)(ii)(A)",
+          "quote": "the creditor shall ensure that the consumer receives the disclosures required under paragraph (f)(1)(i) of this section no later than three business days before consummation."
+        },
+        {
+          "claim": "These changes require a new waiting period.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "Paragraph (f)(2)(ii)",
+          "quote": "the creditor shall ensure that the consumer receives corrected disclosures containing all changed terms in accordance with the requirements of paragraph (f)(1)(ii)(A) of this section"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b2b59d418ef934d90ca57118c2290fe07dfc6a63679c4c39c8a0d458dbddd68f",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "1026.19(f)(2)(ii)(C) restarts the wait when a prepayment penalty is added, and receipt must be three business days before closing. Tuesday receipt counts Wednesday, Thursday, Friday. Nothing in the stem suggests an emergency waiver, and earlier days fall short.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf": "5269019d84cb7c806ba4ed5ba7771bdcedcefcdb3728caffd12416cd6976a15e"
+      }
+    },
+    "REBRFL-FIN-004": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "One point is 1% of the loan amount.",
+          "url": "https://files.consumerfinance.gov/f/201503_cfpb_your-home-loan-toolkit-web.pdf",
+          "edition": "CFPB Your home loan toolkit, last updated August 2015",
+          "locator": "Section 1, step 5, page 9",
+          "quote": "one point on a $100,000 loan, the loan officer is talking about one percent of the loan, which equals $1,000."
+        },
+        {
+          "claim": "Points are itemized as a percentage of the amount of credit extended and as a dollar amount.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-37.pdf",
+          "edition": "12 CFR 1026.37, January 1, 2026 edition",
+          "locator": "Paragraph (f)(1)(i)",
+          "quote": "The points paid to the creditor to reduce the interest rate shall be itemized separately, as both a percentage of the amount of credit extended and a dollar amount"
+        },
+        {
+          "claim": "A quarter point is entered as 0.25% of the loan amount; the sample charges $405 on a $162,000 loan.",
+          "url": "https://files.consumerfinance.gov/f/201311_cfpb_kbyo_closing-disclosure.pdf",
+          "edition": "CFPB sample Closing Disclosure, November 2013",
+          "locator": "Page 2, section A",
+          "quote": "0.25 % of Loan Amount (Points)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "320000*1.25/100",
+          "result": "4,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "320000*0.0125",
+          "result": "4,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "ad3dadcf5aaca60663ec54fa0b9413923c0e1dd3cc8787b48dcc43873354eb9b",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "The toolkit makes one point 1% of the loan and the regulation states points as a percentage of the credit extended: 1.25% of $320,000 is $4,000. $3,200 is one point and the others misplace the decimal.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.consumerfinance.gov/f/201503_cfpb_your-home-loan-toolkit-web.pdf": "eae4ec62ec46a96d1ac9157912f3fbaffa8f0c723da1407038257b2234c122e9",
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-37.pdf": "d433b7f9f095d20dd918a020f4a68eaed8b5b72885233bc91ceeb086e62552b1",
+        "https://files.consumerfinance.gov/f/201311_cfpb_kbyo_closing-disclosure.pdf": "f0979fd83afb89dc2b35686a74805cad7009a6172f65835874bd21eafdf95e4c"
+      }
+    },
+    "REBRFL-CLO-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The deed rate is 70 cents per $100.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter201/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 201.02(1)(a)",
+          "quote": "on each $100 of the consideration therefor the tax shall be 70 cents."
+        },
+        {
+          "claim": "Consideration includes an assumed mortgage.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter201/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 201.02(1)(a)",
+          "quote": "the amount of any mortgage, purchase money mortgage lien, or other encumbrance, whether or not the underlying indebtedness is assumed."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "260000/100*0.70",
+          "result": "1,820",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "260000/100*0.70",
+          "result": "1,820",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "260000/100",
+          "result": "2,600",
+          "unit": "units",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "36f2334f3b1cd098ca04e4a199ca7d6d7e04c326ecab431bd3c5b11d38b1652e",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "201.02(1)(a) counts an encumbrance as consideration whether or not assumed, so $160,000 + $100,000 = $260,000; at $0.70 per $100 that is $1,820. The others tax one part only or use half the rate.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter201/All": "31e08f71249ba72897898c560a61690e06c333b97344d7a1b8b15485ba4611f3"
+      }
+    },
+    "REBRFL-CLO-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The nonrecurring tax is 2 mills on debt secured by Florida real property.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter199/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 199.133(1)",
+          "quote": "A one-time nonrecurring tax of 2 mills is hereby imposed on each dollar of the just valuation of all notes, bonds, and other obligations for payment of money which are secured by mortgage, deed of trust, or other lien upon real property situated in this state."
+        },
+        {
+          "claim": "Assuming a taxed debt adds no tax if the amount owed is unchanged.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter199/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 199.145(3)",
+          "quote": "No additional nonrecurring tax shall be due upon the assumption of a note, bond, or other obligation for the payment of money if a nonrecurring tax has previously been paid and the amount of the indebtedness remains the same"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "60000*2/1000",
+          "result": "120",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "60000*0.002",
+          "result": "120",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "22cc7ccc701a8e911acf862b949766981806b171cb291c61e5d44e4e18918e1a",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Section 199.133(1) taxes each dollar of an obligation secured by Florida real property at 2 mills, and 199.145(3) adds no tax on an assumption when the tax was already paid and the debt is unchanged, which the stem states. Only the $60,000 obligation is taxed: 60,000 x 0.002 = 120, recomputed exactly. $320 taxes 160,000 at 2 mills, $210 is 60,000 at the 35 cents per $100 documentary stamp rate, and $560 is 160,000 at that rate, so none answers a question about the intangible tax. The refinancing and future advance rules in 199.143 and 199.145(4) are not triggered by a separate new mortgage. The explanation's rate, product and assumption rule are all in the quotes.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter199/All": "7e85af20aad12b30f56821ae60309fbb9164b50dca0ee735cc0d71745792dbab"
+      }
+    },
+    "REBRFL-CLO-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The note tax is 35 cents per $100, capped at $2,450.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter201/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 201.08(1)(a)",
+          "quote": "the tax shall be 35 cents on each $100 or fraction thereof of the indebtedness or obligation evidenced thereby. The tax on any document described in this paragraph 1may not exceed $2,450."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "985bccb2d5fcdae1e4953ab66cc9a7cbfd150df42a7003a12ec17b9c66b9116e",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "201.08(1)(a) taxes notes at 35 cents per $100 and caps the tax on documents in that paragraph at $2,450. $3,500 exceeds the cap; $1,000 is below it and $5,000 above it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter201/All": "31e08f71249ba72897898c560a61690e06c333b97344d7a1b8b15485ba4611f3"
+      }
+    },
+    "REBRFL-CLO-004": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Commissions appear in section H of Other Costs.",
+          "url": "https://files.consumerfinance.gov/f/201311_cfpb_kbyo_closing-disclosure.pdf",
+          "edition": "CFPB sample Closing Disclosure, November 2013",
+          "locator": "Page 2, section H",
+          "quote": "05 Real Estate Commission to Alpha Real Estate Broker"
+        },
+        {
+          "claim": "The second commission is on the next line of the same section.",
+          "url": "https://files.consumerfinance.gov/f/201311_cfpb_kbyo_closing-disclosure.pdf",
+          "edition": "CFPB sample Closing Disclosure, November 2013",
+          "locator": "Page 2, section H",
+          "quote": "06 Real Estate Commission to Omega Real Estate Broker"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "71fb0a076e164ccfbf4cb2a26d386f047239be911805b54ff54d329d480a369d",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "The sample Closing Disclosure lists both commissions on lines 05 and 06 of section H, part of Other Costs on page 2. Page 1 shows totals only, page 3 summarizes the transaction, and Loan Costs has sections A to D.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.consumerfinance.gov/f/201311_cfpb_kbyo_closing-disclosure.pdf": "f0979fd83afb89dc2b35686a74805cad7009a6172f65835874bd21eafdf95e4c"
+      }
+    },
+    "REBRFL-CLO-005": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Prorated unpaid taxes are due from the seller to reimburse the buyer at closing.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf",
+          "edition": "12 CFR 1026.38, January 1, 2026 edition",
+          "locator": "Paragraph (j)(2)(viii)",
+          "quote": "The prorated amount of any unpaid taxes due from the seller to reimburse the consumer at the real estate closing"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3600*135/360",
+          "result": "1,350",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3600*135/360",
+          "result": "1,350",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "ee0db672828dfd30ee3c7a40c42ff044765384a0af4112fdb9d8f18003d3b912",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "$3,600 x 135 / 360 = $1,350. 1026.38(j)(2)(viii) treats unpaid taxes as due from the seller to reimburse the buyer, so it is a seller debit and buyer credit. $2,250 is the buyer's 225 days, and the reversed entries fit prepaid tax.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf": "4de68979ddc23886a414547a136dd4a63ce62d5522dd87bfb24a2123c903cdfd"
+      }
+    },
+    "REBRFL-CLO-006": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The buyer owes the seller for prepaid assessments.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf",
+          "edition": "Code of Federal Regulations, 2026 edition",
+          "locator": "Paragraph (j)(1)",
+          "quote": "The prorated amount of any prepaid assessments due from the consumer to reimburse the seller at the real estate closing"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "450*20/30",
+          "result": "300",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "20*15",
+          "result": "300",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "450/30",
+          "result": "15",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "30-10",
+          "result": "20",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a63586671751f9a8222689919d0b4d36916c3964d8f21fa4223efc573099297c",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "The buyer is charged for June 11 to 30, 20 days at $15, or $300. 1026.38(j)(1) has the consumer reimburse the seller for prepaid assessments, so the seller is credited. $150 is the seller's 10 days and the reversed entries fit unpaid dues.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf": "4de68979ddc23886a414547a136dd4a63ce62d5522dd87bfb24a2123c903cdfd"
+      }
+    },
+    "REBRFL-CLO-007": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Quitclaim grantees are bona fide purchasers.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter695/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 695.01(2)",
+          "quote": "Grantees by quitclaim, heretofore or hereafter made, shall be deemed and held to be bona fide purchasers without notice within the meaning of the recording acts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "085330855508de941b925499f2357ff71c9f8bc6c7a2d0fb41fc1f4ff75b7d6b",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "695.01(2) deems grantees by quitclaim bona fide purchasers without notice under the recording acts. That directly contradicts notice of all claims, and creditor status or mere color of title is not what the section says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter695/All": "df6ce309e01cd6f4e26772e8d58b4e97dc6111e26163e6da65b476cd07f08e16"
+      }
+    },
+    "REBRFL-CLO-008": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Recorded maturity gives 5 years.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter95/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 95.281(1)(a)",
+          "quote": "If the final maturity of an obligation secured by a mortgage is ascertainable from the record of it, 5 years after the date of maturity."
+        },
+        {
+          "claim": "Otherwise the period is 20 years from the mortgage date.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter95/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 95.281(1)(b)",
+          "quote": "If the final maturity of an obligation secured by a mortgage is not ascertainable from the record of it, 20 years after the date of the mortgage"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac1ab365269d1e0550279dce491afc6c99dd50310a6afe8eac1a62cdd50dabd0",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "95.281(1)(a) ends the lien 5 years after a maturity date ascertainable from the record. 20 years runs from the mortgage date when maturity is not ascertainable; 10 and 30 are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter95/All": "f0fc7332df2975db98a1eb9c5d6b228df48652ad5f4a5e209c9e6dccddba158c"
+      }
+    },
+    "REBRFL-CLO-009": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The tax lien runs from January 1.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter197/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 197.122(1)",
+          "quote": "All taxes imposed pursuant to the State Constitution and laws of this state shall be a first lien, superior to all other liens, on any property against which the taxes have been assessed and shall continue in full force from January 1 of the year the taxes were levied until discharged by payment or until barred under chapter 95."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2874fa7698bbea14664f87556d0bf5447a5d68edd1d999fae23d9964a3385522",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Section 197.122(1) of the 2026 statutes makes property taxes a first lien in force from January 1 of the year they were levied. The stem asks about that year's tax, so a May closing falls after the lien has already begun and has no effect on its date. April 1 in the same subsection is the date by which taxes must be paid in the following year, not when the lien starts; November 1 is when taxes become due and payable under 197.333, not when the lien starts. The explanation restates the quoted sentence, and its remark about the closing date follows because the statute ties the lien only to January 1.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter197/All": "b4618ebb1cc549727611ec533b0d15362352e4ff3fedb1c81a03c6f37548138b"
+      }
+    },
+    "REBRFL-CLO-010": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Liens under sections 713.05 and 713.06 relate back to the notice of commencement.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter713/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 713.07(2)",
+          "quote": "Liens under ss. 713.05 and 713.06 shall attach and take priority as of the time of recordation of the notice of commencement, but in the event a notice of commencement is not filed, then such liens shall attach and take priority as of the time the claim of lien is recorded."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0b968942d50446302dd76e8521002d62fd8eb82b03d4f75c19dae82ff164a8b2",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "713.07(2) dates liens under 713.05 and 713.06, which covers those not in privity with the owner such as this subcontractor, from recording of the notice of commencement. The claim of lien date applies only if no notice was filed; work and contract dates are not used.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter713/All": "a5cf7d04496cff105742908155bb627a1f02e024a445702eb299f8ae5b163334"
+      }
+    },
+    "REBRFL-CLO-011": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Tax deed applications open after 2 years.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter197/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 197.502(1)",
+          "quote": "The holder of a tax certificate at any time after 2 years have elapsed since April 1 of the year of issuance of the tax certificate and before the cancellation of the certificate, may file the certificate and an application for a tax deed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c841ec250e9d15057398826fbf5cbd2609c9750a42d432d742c0a9367716c461",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "197.502(1) opens the tax deed application after 2 years have elapsed since April 1 of the issue year. Six months is too early, and 4 or 7 years is longer than the holder must wait.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter197/All": "b4618ebb1cc549727611ec533b0d15362352e4ff3fedb1c81a03c6f37548138b"
+      }
+    },
+    "REBRFL-CLO-012": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Discounts are 4 percent in November and 3 percent in December.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter197/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 197.162(1)",
+          "quote": "4 percent in the month of November or at any time within 30 days after the sending of the original tax notice; 3 percent in the following month of December"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4000-4000*3/100",
+          "result": "3,880",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "4000*3/100",
+          "result": "120",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "4000-4000*3/100",
+          "result": "3,880",
+          "unit": "$",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "7cac7531e986b1296385fa2addcbfa2eae37c5dfaeb9e7bd3bd6d8251dff294f",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "197.162(1) gives 3 percent in December: $4,000 - $120 = $3,880. The 4 percent alternative within 30 days of the notice is excluded by the stem; $3,920 and $3,960 are the January and February rates.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter197/All": "b4618ebb1cc549727611ec533b0d15362352e4ff3fedb1c81a03c6f37548138b"
+      }
+    },
+    "REBRFL-TAX-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The exclusion is up to $500,000 on a qualifying joint return.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partIII-sec121.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 121(b)(1) and (2)",
+          "quote": "shall not exceed $250,000. (2) Special rules for joint returns In the case of a husband and wife who make a joint return for the taxable year of the sale or exchange of the property— (A) $500,000 Limitation for certain joint returns"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "620000-500000",
+          "result": "120,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "620000-500000",
+          "result": "120,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "7c01cf5e5f606e7c200bba15ecfd29f5f58cdfac488c9eeb8cbeca2f22f01429",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Section 121(b)(2)(A) raises the exclusion to $500,000 for a qualifying joint return, and the stem says every test is met, so $620,000 - $500,000 = $120,000. $370,000 uses the $250,000 single limit; $0 and half have no basis.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partIII-sec121.pdf": "42dd1a230b1868e269b6616d84a3cfc9e0e6f483568fd2af2eb12add20944646"
+      }
+    },
+    "REBRFL-TAX-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The allowance is $25,000.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapE-partII-subpartC-sec469.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 469(i)(2)",
+          "quote": "The aggregate amount to which paragraph (1) applies for any taxable year shall not exceed $25,000."
+        },
+        {
+          "claim": "It phases out at 50 percent over $100,000.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapE-partII-subpartC-sec469.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 469(i)(3)(A)",
+          "quote": "the $25,000 amount under paragraph (2) shall be reduced (but not below zero) by 50 percent of the amount by which the adjusted gross income of the taxpayer for the taxable year exceeds $100,000."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "25000-(120000-100000)*50/100",
+          "result": "15,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "20000*50/100",
+          "result": "10,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "120000-100000",
+          "result": "20,000",
+          "unit": "$",
+          "format": "grouped-en",
+          "target": "explanation"
+        },
+        {
+          "expression": "25000-(120000-100000)*50/100",
+          "result": "15,000",
+          "unit": "$",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a117ccad9ee7aa20f903e014832e7a3fe17bebd03cac83699649a1d4529877a9",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Section 469(i) cuts the $25,000 allowance by 50 percent of income over $100,000: $20,000 over gives a $10,000 cut and $15,000 left. That is under the $30,000 loss, so it all can be used. The other values skip or misapply the cut.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapE-partII-subpartC-sec469.pdf": "e40841d52d531b438c462f6f957bb75f04c704ffeaa4040422e5adf5201d6f61"
+      }
+    },
+    "REBRFL-TAX-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Identification is due within 45 days.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapO-partIII-sec1031.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 1031(a)(3)(A)",
+          "quote": "on or before the day which is 45 days after the date on which the taxpayer transfers the property relinquished in the exchange"
+        },
+        {
+          "claim": "Receipt is limited to 180 days or the return due date.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapO-partIII-sec1031.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 1031(a)(3)(B)",
+          "quote": "such property is received after the earlier of— (i) the day which is 180 days after the date"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "808f750b16d1e50b1f1797ad1bbb79d9a4a9034f06e862b74c5e79af3c7a8d13",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Section 1031(a)(3)(A) requires identification on or before day 45 after the transfer. 180 days is the outer limit for receipt in (B), and 30 and 90 days are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapO-partIII-sec1031.pdf": "6181baac57c9c80c41d2d4407525866f8f3077314f534dda7d7b93d0256b0325"
+      }
+    },
+    "REBRFL-TAX-004": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Nonresidential real property is recovered over 39 years.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partVI-sec168.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 168(c), 1993 amendment note",
+          "quote": "substituted ‘‘39 years’’ for ‘‘31.5 years’’ in table item relating to nonresidential real property"
+        },
+        {
+          "claim": "Land is not depreciable.",
+          "url": "https://www.irs.gov/pub/irs-prior/p527--2025.pdf",
+          "edition": "IRS Publication 527, 2025",
+          "locator": "What Rental Property Can't Be Depreciated",
+          "quote": "You can’t depreciate the cost of land because land generally doesn’t wear out, become obsolete, or get used up."
+        },
+        {
+          "claim": "Nonresidential real property is depreciated straight-line.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partVI-sec168.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 168(b)(3)",
+          "quote": "The applicable depreciation method shall be the straight line method in the case of the following property: (A) Nonresidential real property."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1000000-220000)/39",
+          "result": "20,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1000000-220000",
+          "result": "780,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(1000000-220000)/39",
+          "result": "20,000",
+          "unit": "$",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "1b3e2ac39589e85fd0bc3005001171e9cd9e3a91d9024cba6a2d62bd36611ecf",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "I confirmed the current 168(c) table gives nonresidential real property 39 years and 168(b)(3) straight line. Land is out, so $780,000 / 39 = $20,000. The rest include land, use 27.5 years, or do both; full-year removes the convention issue.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partVI-sec168.pdf": "ef8871cb191ec4f37794e6f8e0369c82640411b21ce3b646ecd456fa5ea51b0f",
+        "https://www.irs.gov/pub/irs-prior/p527--2025.pdf": "20c826e98dce23d20f80ab89da7e668a8ee7162a2194f480ce417cff651201d6"
+      }
+    },
+    "REBRFL-TAX-005": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Income is the gross profit proportion of payments received.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapE-partII-subpartB-sec453.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 453(c)",
+          "quote": "the income recognized for any taxable year from a disposition is that proportion of the payments received in that year which the gross profit (realized or to be realized when payment is completed) bears to the total contract price."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "60000*80000/200000",
+          "result": "24,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "80000/200000*100",
+          "result": "40",
+          "unit": "percent",
+          "target": "explanation"
+        },
+        {
+          "expression": "60000*80000/200000",
+          "result": "24,000",
+          "unit": "$",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "8ad78a332f213e0d504b6d2afad8768685f000bfa86051f838b791eab5695b69",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Section 453(c) taxes payments at gross profit over contract price: $80,000 / $200,000 is 40%, and 40% of $60,000 is $24,000. $36,000 is recovered basis, $60,000 the whole payment and $80,000 the whole profit.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapE-partII-subpartB-sec453.pdf": "1d105bd8a2657c402cf9498461920343533fe5b763b58e4eb60dcf0b99bcf950"
+      }
+    },
+    "REBRFL-INV-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Vacancy and expenses come off potential gross income.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Income approach",
+          "quote": "Deduct from potential gross income an annual allowance for vacancy factor and rent collection loss."
+        },
+        {
+          "claim": "Value is income divided by the rate.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Capitalizing net annual operating income",
+          "quote": "dividing the income by the rate"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(150000-150000*8/100-50000)/(8/100)",
+          "result": "1,100,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150000*8/100",
+          "result": "12,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150000-12000-50000",
+          "result": "88,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(150000-150000*8/100-50000)/(8/100)",
+          "result": "1,100,000",
+          "unit": "$",
+          "format": "grouped-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "8df622eaa0bc60f6fdb9e51ebf3c1a7c192eeb7c02d267d3a1c7d2b49088523b",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "$150,000 less 8% vacancy ($12,000) and $50,000 leaves $88,000; divided by 8% it is $1,100,000. The other values capitalize income before vacancy, before expenses, or before both.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf": "9c51341cab0741eda8a7f56f0c91e481928e8d4f0a6d1c9501bdae55cfc5af75"
+      }
+    },
+    "REBRFL-INV-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Value is income divided by the capitalization rate.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Capitalizing net annual operating income",
+          "quote": "This may be merely the mathematical calculation of dividing the income by the rate"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "90000/(9/100)-90000/(10/100)",
+          "result": "100,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000/(9/100)",
+          "result": "1,000,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000/(10/100)",
+          "result": "900,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "6b6d027dc5c4097a7d7d499b75abdbad210de9eaca6059156c34893e3488c00b",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "$90,000 / 9% is $1,000,000 and $90,000 / 10% is $900,000, a fall of $100,000. The source says a lower rate gives a greater value, so the rises fail, and $90,000 is the income and not the change.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf": "9c51341cab0741eda8a7f56f0c91e481928e8d4f0a6d1c9501bdae55cfc5af75"
+      }
+    },
+    "REBRFL-INV-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Advance rent is income when received.",
+          "url": "https://www.irs.gov/pub/irs-prior/p527--2025.pdf",
+          "edition": "IRS Publication 527, 2025",
+          "locator": "Advance rent",
+          "quote": "Include advance rent in your rental income in the year you receive it regardless of the period covered or the method of accounting you use."
+        },
+        {
+          "claim": "A refundable deposit is not income when received.",
+          "url": "https://www.irs.gov/pub/irs-prior/p527--2025.pdf",
+          "edition": "IRS Publication 527, 2025",
+          "locator": "Security deposits",
+          "quote": "Don’t include a security deposit in your income when you receive it if you plan to return it to your tenant at the end of the lease."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1500+1500",
+          "result": "3,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1500+1500",
+          "result": "3,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "cf07afe0e1f6cc794cc7663e8d97ec6469a306b021543d36b9ef1405951bf684",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "Publication 527 counts advance rent when received and leaves out a deposit meant to be returned, so $1,500 + $1,500 = $3,000. The other totals include the refundable $2,000 or leave out the advance last month.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p527--2025.pdf": "20c826e98dce23d20f80ab89da7e668a8ee7162a2194f480ce417cff651201d6"
+      }
+    },
+    "REBRFL-INV-004": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "The test is the greater of 14 days or 10 percent of rental days.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partIX-sec280A.pdf",
+          "edition": "U.S. Code, 2024 edition",
+          "locator": "Section 280A(d)(1)",
+          "quote": "for a number of days which exceeds the greater of— (A) 14 days, or (B) 10 percent of the number of days during such year for which such unit is rented at a fair rental."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "250*10/100",
+          "result": "25",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "250*10/100",
+          "result": "25",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ad9d3e9cd43113875b71f0a912966fcd90312854939f442fae5da4219024ae74",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "280A(d)(1) treats the unit as a residence once personal use exceeds the greater of 14 days or 10 percent of fair rental days. 10% of 250 is 25, so 25 days is still allowed; 30 and 50 exceed it and 14 is the lower branch.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap1-subchapB-partIX-sec280A.pdf": "d75cb8c5dd14490a46b49e75715de29d58c7cd48614c95fc4c5f891f4a4f7b8e"
+      }
+    },
+    "REBRFL-ENV-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Only four facilities have statewide concurrency.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter163/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 163.3180(1)",
+          "quote": "Sanitary sewer, solid waste, drainage, and potable water are the only public facilities and services subject to the concurrency requirement on a statewide basis."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2daca58c4a389a1bedce39ea762f34dcf727e10ee81d90023ea955257b939d6b",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "163.3180(1) names sanitary sewer, solid waste, drainage and potable water as the only statewide concurrency items. Schools, parks and transportation apply only where a local government extends the requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter163/All": "28907d138b507ae9840b880c148d826cff70edcb432712f06b9097ce23309c85"
+      }
+    },
+    "REBRFL-ENV-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Interviews and other components must be updated within 180 days before acquisition.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol30/pdf/CFR-2025-title40-vol30-sec312-20.pdf",
+          "edition": "40 CFR 312.20, July 1, 2025 edition",
+          "locator": "Paragraph (b)",
+          "quote": "Notwithstanding paragraph (a) of this section, the following components of the all appropriate inquiries must be conducted or updated within 180 days of and prior to the date of acquisition of the subject property: (1) Interviews with past and present owners, operators, and occupants"
+        },
+        {
+          "claim": "Visual inspection is one of the 180-day components.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol30/pdf/CFR-2025-title40-vol30-sec312-20.pdf",
+          "edition": "40 CFR 312.20, July 1, 2025 edition",
+          "locator": "Paragraph (b)",
+          "quote": "Visual inspections of the facility and of adjoining properties"
+        },
+        {
+          "claim": "The general limit for the inquiries is one year before acquisition.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol30/pdf/CFR-2025-title40-vol30-sec312-20.pdf",
+          "edition": "40 CFR 312.20, July 1, 2025 edition",
+          "locator": "Paragraph (a)",
+          "quote": "must be conducted within one year prior to the date of acquisition of the subject property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "be59ceb0daf2afb5ab327c47a3c5bf4b545e4f0660eac8576b554d62a05fe239",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "40 CFR 312.20(b)(4) lists visual inspections among the parts conducted or updated within 180 days before acquisition, despite the one-year limit in (a). One year is therefore too old, and 30 or 90 days is stricter than required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol30/pdf/CFR-2025-title40-vol30-sec312-20.pdf": "e27e43d30e5d3ffee40bebf6c4a1c007988f71c1cb62cf95f6b6e0d3091dbe99"
+      }
+    },
+    "REBRFL-PRA-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Month-to-month notice is 30 days.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter83/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 83.57(3)",
+          "quote": "When the tenancy is from month to month, by giving not less than 30 days’ notice prior to the end of any monthly period"
+        },
+        {
+          "claim": "Week-to-week notice is 7 days.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter83/All",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 83.57(4)",
+          "quote": "When the tenancy is from week to week, by giving not less than 7 days’ notice prior to the end of any weekly period."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dea3178dd79a91c7fdc14fa3f9618d6b724f3c0baec68d71060c1239c0e58a8f",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "83.57(3) now requires not less than 30 days' notice before the end of a monthly period. 7 days is for week to week and 60 for year to year; the text no longer has 15 days for monthly tenancies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter83/All": "7bbe7736fdd20ab11a3577fce731346d18c0cacbc391eeb56adb8ee222fbe8fa"
+      }
+    },
+    "REBRFL-MKT-001": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "Price varies directly with demand and inversely with supply.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 15",
+          "locator": "Principle of supply and demand",
+          "quote": "Holds that price varies directly, but not necessarily proportionately, with demand, and inversely, but not necessarily proportionately, with supply."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "03f08fdfa686e319e365475bebe7298b94a00425b7dac2e51b188c884b1e4d51",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "The reference has price vary directly with demand and inversely with supply. With supply down 15% and demand down 5% there are fewer homes per buyer at the old price, so pressure is upward, not downward, neutral or limited to rents.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf": "9c51341cab0741eda8a7f56f0c91e481928e8d4f0a6d1c9501bdae55cfc5af75"
+      }
+    },
+    "REBRFL-MKT-002": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "A half-section is 320 acres.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 4",
+          "locator": "Township and section measurements",
+          "quote": "a half-section is 320 acres"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "320*6000",
+          "result": "1,920,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "320*6000",
+          "result": "1,920,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "7b2116494f890a417b7a890a7d043103268c841ab49d6228cf3c25c52ccee2d3",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "The reference gives a half-section as 320 acres, and 320 x $6,000 = $1,920,000. The other totals price 80, 160 and 640 acres.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf": "a3cde50683bacc863bd26feb6766967cd4cb9c32e22c513b267ab620efbdc623"
+      }
+    },
+    "REBRFL-MKT-003": {
+      "author": "builder-realestatebroker-fl",
+      "citations": [
+        {
+          "claim": "An acre is 43,560 square feet.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate Reference Book, chapter 4",
+          "locator": "Land measurements",
+          "quote": "an acre is 43,560 square feet"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20*(1-25/100)*43560/10890",
+          "result": "60",
+          "unit": "lots",
+          "target": "answer"
+        },
+        {
+          "expression": "20*(1-25/100)",
+          "result": "15",
+          "unit": "acres",
+          "target": "explanation"
+        },
+        {
+          "expression": "43560/10890",
+          "result": "four",
+          "unit": "",
+          "format": "cardinal-en",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "8aabfeebf46c64671f2932cf9cda164797e76ca8091bc170785d1e89b24e00e3",
+        "reviewer": "reader-realestatebroker-fl",
+        "reason": "25% of 20 acres is 5, leaving 15; 43,560 / 10,890 = 4 lots an acre, so 60. 80 ignores the streets, 45 deducts them twice and 75 takes off five lots in place of five acres.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf": "a3cde50683bacc863bd26feb6766967cd4cb9c32e22c513b267ab620efbdc623"
+      }
+    }
+  }
+}

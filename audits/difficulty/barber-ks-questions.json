@@ -1,0 +1,1633 @@
+{
+  "author": "builder-barber-ks",
+  "novice": "barber-ks-novice",
+  "choices": "barber-ks-choices",
+  "reviewer": "barber-ks-subject-reviewer",
+  "items": {
+    "BARBERKS-LAW-001": {
+      "mistakes": {
+        "0": "Puts G in the A to C group because it is early in the alphabet",
+        "1": "Puts G with D, E and F in the June group",
+        "2": "Assumes every license runs to the end of the calendar year"
+      },
+      "defence": "",
+      "revision": "b6d97835b7c6b238cc2e19ed78d6dd2f5b437c7c7a41b835491cbc6651bcfa55",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas alphabetical renewal schedule.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-LAW-002": {
+      "mistakes": {
+        "0": "Thinks missing a single annual renewal forces a new exam",
+        "1": "Assumes a two-year grace period like other trade licenses",
+        "3": "Recalls the five-year limit on civil records and applies it to lapsed licenses"
+      },
+      "defence": "",
+      "revision": "1725e5f0fa40687ee475a4d56ad3cea05a5117106916aa368814287422edbf94",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas lapse period that triggers re-examination.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-LAW-003": {
+      "mistakes": {
+        "0": "Thinks a temporary license is a one-time favor",
+        "1": "Assumes one license plus one retake is the limit",
+        "3": "Counts the first license plus three more, reading the cap as three repeats"
+      },
+      "defence": "",
+      "revision": "efd361c2e0876b4a6e38b59b2b599a7431b2095733d6e0e5e4fa3d9c165665e9",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas cap on temporary licenses per person; 1, 2 and 3 are all believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-LAW-004": {
+      "mistakes": {
+        "0": "Confuses the board's civil fine with the small criminal fines in the act",
+        "1": "Assumes a mid-size shop fine is the ceiling",
+        "2": "Thinks the cap stops below four figures"
+      },
+      "defence": "",
+      "revision": "ccdeb6ac42f6fd5f4ae1f92180ba4b4175f901634ffc7c41f17d951279054e6b",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas civil fine cap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-LAW-005": {
+      "mistakes": {
+        "0": "Thinks the permit covers a single demonstration date",
+        "2": "Assumes a two-week visiting permit",
+        "3": "Treats the permit like a one-month temporary license"
+      },
+      "defence": "",
+      "revision": "014349a95ec3a6f105b301f7d896cff5a304579ed58d52e9ccf5ef9c0972f79c",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas seminar permit limit.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERKS-LAW-006": {
+      "mistakes": {
+        "1": "Overstates both the heat and the time",
+        "2": "Knows the temperature but doubles the time",
+        "3": "Uses the 160 degree hospital laundry figure with the right time"
+      },
+      "defence": "",
+      "revision": "93c91b328c2213d3b74ae85524c35edeb81af5ce5f982d1192cbd349401e04bb",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas laundry temperature and time.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-LAW-007": {
+      "mistakes": {
+        "0": "Thinks a quick dip in alcohol disinfects",
+        "1": "Takes a shorter label contact time as the rule",
+        "3": "Doubles the time to be safe and takes it for the minimum"
+      },
+      "defence": "The four times are all ordinary soak times. Only the Kansas alcohol rule fixes ten minutes as the minimum.",
+      "revision": "917cfda840d28b99e76e2120271a29a0b867f085ad02f58bb577eeb82ebdc5ec",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas soak time for alcohol.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERKS-LAW-008": {
+      "mistakes": {
+        "0": "Thinks a clear solution can last two weeks",
+        "2": "Applies the daily change taught as good practice",
+        "3": "Believes clarity shows the solution is good for a month"
+      },
+      "defence": "Daily is the natural strict guess and the stem says the liquid looks clean. The weekly floor has to be known.",
+      "revision": "97fc17a97c0e10519171372b444b6a386555bc50e60470993f6573ac4d3fd469",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas change interval; daily is the strict guess but weekly is believable for a clear solution.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERKS-LAW-009": {
+      "mistakes": {
+        "0": "Thinks a bowl is acceptable if the towels in it are clean",
+        "1": "Remembers the styptic pencil as the usual fix for a nick",
+        "2": "Thinks a puff is fine for applying powder"
+      },
+      "defence": "",
+      "revision": "d2766994a6988f5b9f5feb394bcdefb9e4b451c6edab91e1cc351b9e3a07f30f",
+      "novice": "knowledge",
+      "rule": "Must know which item Kansas permits; a beginner cannot be sure the towel bowl is allowed over the styptic pencil or powder shaker.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERKS-LAW-010": {
+      "mistakes": {
+        "0": "Believes only disposable tissue may cover a headrest",
+        "1": "Believes only paper neck strips are sanitary",
+        "2": "Assumes electric devices that touch clients are banned"
+      },
+      "defence": "",
+      "revision": "c1051c1fcd96f3524210fe846b3e748db7947ea35ca87306ac5edee32862fd63",
+      "novice": "knowledge",
+      "rule": "Must know Kansas bans lather brushes; nothing in the options shows which is banned.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERKS-LAW-011": {
+      "mistakes": {
+        "1": "Guesses that half of a full course is needed",
+        "2": "Applies the length used for a full course in other settings",
+        "3": "Thinks a cosmetologist must repeat the regular course"
+      },
+      "defence": "",
+      "revision": "f2776db744b40750b4b31fb64b4ebb8af7b6d27007b1b0da825520b08ca0a2c9",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas hour requirement for cosmetologists.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERKS-LAW-012": {
+      "mistakes": {
+        "0": "Uses the shorter course length known from elsewhere",
+        "2": "Takes the maximum for the minimum",
+        "3": "Recalls an older, longer course length"
+      },
+      "defence": "",
+      "revision": "e2f9b2313d71c80b2400d52b65405fabbb3f10ca7ae1c0acef05b560589c7ba0",
+      "novice": "knowledge",
+      "rule": "Must know the minimum Kansas course length.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-LAW-013": {
+      "mistakes": {
+        "1": "Thinks a graduate must be of high school leaving age",
+        "2": "Uses the age for licensing without an exam",
+        "3": "Assumes full adult age as for other regulated trades"
+      },
+      "defence": "All four are familiar legal ages and 18 is the common guess. The statute's exam route has to be known.",
+      "revision": "876ea6bda7b7bc3f68c50f6aeeae8ebae3b973937ea2928e2c44e40b56a4dc46",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas minimum age; 16, 17 and 18 are believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-LAW-014": {
+      "mistakes": {
+        "0": "Thinks half a year of recent work proves skill",
+        "1": "Assumes one year of experience is enough",
+        "2": "Settles on a period between one and two years"
+      },
+      "defence": "",
+      "revision": "08693b15d72584b653d804873d81157d1fa00b9e773dc42b361d971a8f5943fd",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas reciprocity practice period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-LAW-015": {
+      "mistakes": {
+        "0": "Thinks a health certificate goes stale in days",
+        "2": "Assumes a two-month window",
+        "3": "Assumes a three-month window as for other medical forms"
+      },
+      "defence": "All four are normal validity periods for paperwork. Only the Kansas admission rule gives thirty days.",
+      "revision": "c825ad3b0c0651b2f6390a05babd426b65b4438d799ba64299c665856bc871da",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas certificate age limit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-LAW-016": {
+      "mistakes": {
+        "0": "Pictures ordinary door lettering",
+        "1": "Pictures a small window decal",
+        "2": "Thinks four inches is readable enough from the street"
+      },
+      "defence": "",
+      "revision": "266b0e60144071a735b3a937ee162dd1d15885e3c7f744c1acb319e769e15b1b",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas sign letter height.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-LAW-017": {
+      "mistakes": {
+        "1": "Thinks of bleach as the strongest common germ killer",
+        "2": "Applies the everyday shop disinfectant",
+        "3": "Applies the alcohol soak from the in-shop rule"
+      },
+      "defence": "",
+      "revision": "a7128886a534c29d62f0b0f40be6a1a5dc08bc10bfdb70111b6e09b48abe7676",
+      "novice": "knowledge",
+      "rule": "Must know which disinfectant the Kansas rule names for this case.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERKS-LAW-018": {
+      "mistakes": {
+        "0": "Assumes hands-on therapists are covered with physicians",
+        "2": "Assumes a dentist counts as licensed in medicine and surgery",
+        "3": "Thinks licensed massage work is outside the act"
+      },
+      "defence": "",
+      "revision": "a1cfa4b704133deba63735824e3c22c443b338b5cacf6e790ea322e9b24d5f9f",
+      "novice": "knowledge",
+      "rule": "Must know which professions the Kansas statute exempts; chiropractor, therapist and dentist are all health professions.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-LAW-019": {
+      "mistakes": {
+        "0": "Reads the license as covering the whole body",
+        "1": "Limits barbering to where shaving and cutting happen",
+        "2": "Thinks of barbering as hair only"
+      },
+      "defence": "All four areas are believable limits. The statutory phrase must be recalled, since head and neck is where most of the work is done.",
+      "revision": "4515abedb6639b0d9489951789352957aea2d326476f1d70911b447a25ae3dec",
+      "novice": "knowledge",
+      "rule": "Must know how Kansas defines the body area for barbering; head and neck, upper body and head are all plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERKS-LAW-020": {
+      "mistakes": {
+        "1": "Assumes local health inspectors write the shop standards",
+        "2": "Assumes the board that licenses doctors also writes the health standards for barber shops",
+        "3": "Thinks one beauty board sets standards for both trades"
+      },
+      "defence": "The stem does not name the office. A county officer or another licensing board is a natural guess, so the statute that gives this job to the health secretary has to be known.",
+      "revision": "a3047c757ce7eee76d049f611172e2c824eb47354b61e66894de2d4c8ea804a3",
+      "novice": "knowledge",
+      "rule": "One has to know that Kansas has the secretary of health and environment adopt the sanitation standards. 'Sanitation' only hints at a health official (two options), and the Board of Cosmetology is a tempting wrong guess for a barbering question.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-LAW-021": {
+      "mistakes": {
+        "1": "The barber believes the rule wants bacteria named as well, not seeing that bactericide only stands in for the word disinfectant and that a fungus claim is still missing.",
+        "2": "The barber believes Kansas demands a tuberculosis claim, as some other disinfection standards do, although the Kansas rule never names one.",
+        "3": "The barber believes the broad word germicide covers every organism, including fungi, so it would complete the label."
+      },
+      "defence": "The options-only reader missed it by picking Tuberculocide, and the novice marked it as knowledge. All four options are real label claims, so the answer needs the trios in the Kansas rule, each of which includes fungicide.",
+      "revision": "ee4d77e8ebe02c9afaf11212f455a8042b91e5de825164ba04eae05b4edb9045",
+      "novice": "knowledge",
+      "rule": "Must know which third claim the Kansas rule names beside disinfectant and virucide. Fungicide, bactericide, tuberculocide and germicide all sound like normal disinfectant label claims, and the stem rules none of them out.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERKS-LAW-022": {
+      "mistakes": {
+        "0": "Measures the gap between chair arms and not centers",
+        "1": "Thinks one arm's length on each side is enough",
+        "3": "Overestimates the working room required"
+      },
+      "defence": "",
+      "revision": "e7b24ac07e7c08fb0dc2ba4c41a669385f1e24878b802caf0f9b1edc7be6d006",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas chair spacing minimum.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-LAW-023": {
+      "mistakes": {
+        "0": "Thinks tools are done in one batch at closing",
+        "1": "Thinks cleaning up after a client satisfies the rule",
+        "3": "Thinks a morning soak covers the whole day"
+      },
+      "defence": "Just after a client is an equally sensible routine. The rule's own wording sets the moment before each person.",
+      "revision": "9b03eda22d909031f4a2be987241bf8b6b34927ad040d443808f970912a766ee",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas rule says just before each person; 'just after' is equally believable.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERKS-LAW-024": {
+      "mistakes": {
+        "0": "Expects a public majority on a state board",
+        "1": "Thinks a bare majority of barbers is required",
+        "3": "Forgets the public seat"
+      },
+      "defence": "",
+      "revision": "3a1e136ef91aa5be5926b405fdaac7f3a13ded59f289e4cabb0c65ccac001c47",
+      "novice": "knowledge",
+      "rule": "Must know the board's makeup; 3 and 4 are both believable, 5 less so.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-LAW-025": {
+      "mistakes": {
+        "0": "Thinks a paid judgment is forgotten after a year",
+        "1": "Assumes a two-year lookback",
+        "3": "Applies a ten-year lookback used for serious records"
+      },
+      "defence": "",
+      "revision": "dd25c4de1604a64ff5bf89a00c7bb36e2792d4f92ff215917f0477748608b9c3",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas lookback period after a civil judgment.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-SCI-001": {
+      "mistakes": {
+        "0": "Takes a much higher boiler pressure for the working one",
+        "1": "Assumes killing spores needs extreme pressure",
+        "2": "Doubles the usual pressure"
+      },
+      "defence": "Every option is an evenly spaced pressure range. Someone who has not learned autoclave settings has no way to place 121 degrees C.",
+      "revision": "6f74681a936b261a835f648d926840c568a417b2dddef3d5d7afdffaa2dedbed",
+      "novice": "knowledge",
+      "rule": "Must know 15 to 20 psi at 121 C.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERKS-SCI-002": {
+      "mistakes": {
+        "0": "Thinks an hour of boiling kills everything",
+        "1": "Thinks a few hours is enough for the toughest spores",
+        "2": "Underrates spores by assuming a working day of boiling is the limit"
+      },
+      "defence": "",
+      "revision": "3a535e50c9468e14486c0bc65b7c552ec6f5de27a76b41a4cafc0a247f1d81bd",
+      "novice": "knowledge",
+      "rule": "Must know the endospore survival figure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-SCI-003": {
+      "mistakes": {
+        "1": "Thinks alcohol works as a coating like oil",
+        "2": "Gives alcohol the action of an alkaline cleaner",
+        "3": "Gives alcohol the action of peroxide"
+      },
+      "defence": "Each option is a real way a product can act on cells. Matching protein denaturing to alcohol takes microbiology.",
+      "revision": "3d16a8b2daad07a008d30999369dc1ed852825168daec7e60b7ab21e61729c74",
+      "novice": "knowledge",
+      "rule": "Must know alcohol denatures proteins.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERKS-SCI-004": {
+      "mistakes": {
+        "1": "Assumes a hospital-type disinfectant kills all viruses",
+        "2": "Thinks quats act on bacteria only",
+        "3": "Reverses which viruses are easier to kill"
+      },
+      "defence": "",
+      "revision": "f553af05c670c4217fca61d530d7a00759c15daed2d0a2c1492af30dbd9eedb2",
+      "novice": "knowledge",
+      "rule": "Must know quats act on enveloped but not nonenveloped viruses.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERKS-SCI-005": {
+      "mistakes": {
+        "0": "Goes to first aid because an accident happened",
+        "2": "Goes to exposure controls for gloves and goggles",
+        "3": "Mixes up release measures with physical and chemical properties"
+      },
+      "defence": "",
+      "revision": "ea59ad02c8e42eb362e47b68801e9e41454437de2c80adb5de5b40ba41825629",
+      "novice": "knowledge",
+      "rule": "Must know SDS section 6 is accidental release.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-SCI-006": {
+      "mistakes": {
+        "1": "Recalls notice signs used on workplace walls",
+        "2": "Recalls caution from pesticide or older labels",
+        "3": "Swaps the two levels of severity"
+      },
+      "defence": "",
+      "revision": "ce900924d7402a2c7d2b577fce97665ee1c4f02d11dcab238cc16d25ca86036e",
+      "novice": "knowledge",
+      "rule": "Must know the two federal signal words are Danger and Warning, with Warning the less severe; Caution is a strong trap.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERKS-SCI-007": {
+      "mistakes": {
+        "0": "Confuses liquids with the combustible metals class",
+        "2": "Treats the fire like burning paper or cloth",
+        "3": "Links the shop's plugged-in tools with the fire"
+      },
+      "defence": "",
+      "revision": "0b6251ee84bcb429c1527b55f07ceba5c8ec2f38f32f3b6bfc77ba61f74811e8",
+      "novice": "knowledge",
+      "rule": "Must know flammable liquids are Class B.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERKS-SCI-008": {
+      "mistakes": {
+        "0": "Thinks cans must stay at room temperature",
+        "1": "Uses a warm-day figure as the limit",
+        "2": "Thinks the limit is about body heat"
+      },
+      "defence": "",
+      "revision": "43f8d9be91b5f6385f2f3451d9fc77882b516ff727b6e2d277c53cabf17de55c",
+      "novice": "knowledge",
+      "rule": "Must know the 120 F aerosol warning.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-SCI-009": {
+      "mistakes": {
+        "1": "Takes 15 days, the time allowed for the written opinion after an evaluation",
+        "2": "Assumes a month to set up vaccination",
+        "3": "Assumes a two-month new-hire period"
+      },
+      "defence": "The numbers are all common compliance deadlines. The bloodborne pathogens rule must be known to pick ten working days.",
+      "revision": "212155006bdc3f28655ad55b927d02db678e08cd37738ff900659d284eede9a4",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA 10 working day deadline.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-SCI-010": {
+      "mistakes": {
+        "0": "Confuses clusters with chains",
+        "1": "Forgets that spirilla are spiral, not round",
+        "3": "Confuses clusters with pairs"
+      },
+      "defence": "All four are genuine bacteria names. The prefix for cluster has to be learned.",
+      "revision": "f10b5ec2276e429edefcaeebac314a6f177755f86da5790fcd6f92a93c761a99",
+      "novice": "knowledge",
+      "rule": "Must know staphylococci form clusters.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-SCI-011": {
+      "mistakes": {
+        "0": "Assumes any contagious skin disease is bacterial",
+        "1": "Confuses scabies with ringworm",
+        "2": "Confuses scabies with head lice"
+      },
+      "defence": "Bacteria, fungi and lice all cause itchy or contagious scalp trouble. Tying scabies to a mite is subject knowledge.",
+      "revision": "d7efa3d789abe1833163a556d06de674ee5dec5f61613b1f89a87e2ab0152f15",
+      "novice": "knowledge",
+      "rule": "Must know scabies is caused by a mite, not a louse or fungus.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERKS-SCI-012": {
+      "mistakes": {
+        "0": "The barber believes anything that carries germs is a carrier, when the term means a person who can spread them without showing symptoms.",
+        "1": "The barber believes any item holding germs is a reservoir, when the term means the place where a pathogen normally lives.",
+        "3": "The barber believes a vector is anything that moves germs between people, when it means an animal such as a tick or fly."
+      },
+      "defence": "The options-only reader's correct pick was marked as a guess. All four options are real infection terms of the same form, and three of them can sound like something that passes germs, so choosing needs the definition of a fomite as an inanimate item.",
+      "revision": "ff775f45bb4933460e11023329931d8102683c1de66980d876e8c09085982e22",
+      "novice": "knowledge",
+      "rule": "Must know that a contaminated inanimate object is a fomite, as opposed to a vector, reservoir or carrier. The stem gives no wording clue to the term.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-SCI-013": {
+      "mistakes": {
+        "0": "Confuses plain soap with a bacteriostatic soap",
+        "1": "Thinks lather can break open tough cells",
+        "2": "Thinks washing works by killing germs"
+      },
+      "defence": "",
+      "revision": "04a59311080821e090aec567913661407d07bb0aa2876d44cf62128b3bad2578",
+      "novice": "knowledge",
+      "rule": "Must know plain soap removes rather than kills microbes; 'lifts them off alive' is distinctively worded but 'kills most' is the common belief.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERKS-SCI-014": {
+      "mistakes": {
+        "0": "The barber believes the label exception is lost for more dangerous chemicals such as flammables, when it does not depend on the type of hazard.",
+        "2": "The barber believes immediate use means a single service, when it lasts for the whole work shift in the hands of the person who filled the bottle.",
+        "3": "The barber believes a container size sets when a label is needed, when the exception gives no volume limit."
+      },
+      "defence": "The options-only reader marked its correct pick as knowledge, not a wording cue. Hazard, client count and bottle size are all believable triggers, so the answer needs the federal definition of immediate use as the same person within the same work shift.",
+      "revision": "b4d340fcb2ef12e45581536f14d6faea52d84dc112c04ce10af978b4ef0286cf",
+      "novice": "knowledge",
+      "rule": "Must know the federal hazard communication exemption for portable containers: it covers only immediate use by the person who did the transfer, so keeping it to the next shift requires a label. Size, flammability and a second client are all believable triggers to a beginner.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-SCI-015": {
+      "mistakes": {
+        "0": "Thinks a quick rinse clears the lotion",
+        "1": "Stops when the stinging eases",
+        "2": "Uses a shorter first aid figure for skin rinsing"
+      },
+      "defence": "",
+      "revision": "2b068ddc4301161a4513a4f05b7ab692bbed7306e6dd579ed884062ba58ec3a0",
+      "novice": "knowledge",
+      "rule": "Must know the 15 minute flush; picking the largest value is a common test-wise guess but not certain.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-SCI-016": {
+      "mistakes": {
+        "1": "Confuses chewing muscles with tongue movement",
+        "2": "Thinks the facial nerve runs every face muscle",
+        "3": "Confuses jaw muscles with neck and shoulder muscles"
+      },
+      "defence": "",
+      "revision": "78185d3ebbf50442a6ce851a48917a744b1416fa2bf1acd58ae7c62348710793",
+      "novice": "knowledge",
+      "rule": "Must know the trigeminal serves chewing; facial nerve is the tempting trap.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-SCI-017": {
+      "mistakes": {
+        "0": "Picks the cheek-area muscle that actually closes the jaw",
+        "1": "Confuses the ring muscle of the eye with the cheek",
+        "2": "Confuses the scalp muscle with a face muscle"
+      },
+      "defence": "",
+      "revision": "5bbc8fc1c5ec20d12f45c29a7532f84b73ca49195597a64d3c7285629db4573b",
+      "novice": "knowledge",
+      "rule": "Must know the buccinator is the cheek compressor; masseter is a real distractor.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-SCI-018": {
+      "mistakes": {
+        "0": "Thinks the artery that feeds the arm also feeds the scalp",
+        "2": "Links the occipital artery with the artery in the neck bones",
+        "3": "Swaps the two carotid arteries"
+      },
+      "defence": "Internal and external carotid look equally good, and the vertebral suits the back of the head. Branches must be learned.",
+      "revision": "72ec64d3fcf4fbf0b282c1432f9b42d3fa385d574f3b62ca79c97f9cfb281d7f",
+      "novice": "knowledge",
+      "rule": "Must know which carotid supplies the outer head; 'external' is suggestive for superficial vessels but needs anatomy.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-SCI-019": {
+      "mistakes": {
+        "0": "Swaps the two ends of the muscle",
+        "1": "Confuses the covering tissue with an attachment",
+        "3": "Confuses the middle of the muscle with its end"
+      },
+      "defence": "",
+      "revision": "1594df90fa02af26f54b87d085063fdc858e7c0e8691166f133d04ef4a882252",
+      "novice": "knowledge",
+      "rule": "Must know origin is the fixed attachment and insertion the movable one.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-SCI-020": {
+      "mistakes": {
+        "0": "Thinks pigment forms where keratin granules form",
+        "1": "Picks the spiny layer that only receives pigment from below",
+        "3": "Thinks color is made in the visible surface layer"
+      },
+      "defence": "The other layers are real and pigment is seen at the surface. The site of the cells must be known.",
+      "revision": "00041e3260f29858ae3a7b295afbb919cc7697ae0943a1df4365442166ea0c8b",
+      "novice": "knowledge",
+      "rule": "Must know melanocytes sit in the basal layer.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERKS-SCI-021": {
+      "mistakes": {
+        "1": "Places the thick-skin layer near the base",
+        "2": "Reverses the order and starts from the surface",
+        "3": "Skips the spiny layer"
+      },
+      "defence": "",
+      "revision": "63dc1e3b5964091f1c045311907c09551285b5a6d23458ec70c4db2f457d87e6",
+      "novice": "knowledge",
+      "rule": "Must know the order of the epidermal layers.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERKS-SCI-022": {
+      "mistakes": {
+        "0": "Confuses resting with the growth phase",
+        "1": "Confuses resting with the short catagen phase",
+        "3": "Overestimates the rest because hair loss seems slow to recover"
+      },
+      "defence": "",
+      "revision": "070f6bdb0a097189175c2eed30194ad9a38357729d5857f2b3da5129065b546e",
+      "novice": "knowledge",
+      "rule": "Must know telogen lasts about 2 to 4 months.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERKS-SCI-023": {
+      "mistakes": {
+        "0": "Mistakes any raised spot for one with pus",
+        "1": "Thinks every small raised spot is a papule even when it is fluid and passing",
+        "3": "Thinks macule covers any temporary mark"
+      },
+      "defence": "Papule is also raised and is a strong rival. The transient dermal swelling has to be linked with the word wheal.",
+      "revision": "fcda1c7a009ae36083eae97ece25f00180f8bebba7a299c7e04db426533fa408",
+      "novice": "knowledge",
+      "rule": "Must tell wheal from macule, papule and pustule by definition.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-SCI-024": {
+      "mistakes": {
+        "1": "Confuses it with anidrosis",
+        "2": "Confuses a sweat gland disorder with dry skin",
+        "3": "Confuses it with seborrhea"
+      },
+      "defence": "The prefix does not reveal odor to a beginner. Three neighboring gland disorders are offered.",
+      "revision": "8d474e848aa96eb09493ccf04489e74680a60f6c7d8aa1db3675118d780aa18b",
+      "novice": "knowledge",
+      "rule": "Must know bromidrosis is foul-smelling sweat rather than anhidrosis or oil conditions; the 'brom' root is not obvious to a beginner.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERKS-SCI-025": {
+      "mistakes": {
+        "0": "Confuses it with a keloid",
+        "1": "Confuses it with psoriasis or dry eczema",
+        "2": "Confuses it with a boil or folliculitis"
+      },
+      "defence": "",
+      "revision": "7b80dc9f1e1a573c3bd010c577a78b591d7c16d1d8b5177a7990f10947666ebf",
+      "novice": "knowledge",
+      "rule": "Must know steatoma means a sebaceous cyst; 'steat' meaning fat is not beginner knowledge.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-SCI-026": {
+      "mistakes": {
+        "0": "Confuses it with alopecia areata or ringworm",
+        "2": "Confuses it with psoriasis",
+        "3": "Swaps the two kinds of dandruff"
+      },
+      "defence": "Dry and greasy dandruff are both offered. The term steatoides has to be known to tell them apart.",
+      "revision": "799bf8a445bbb9a895aad08db6cabba0abd13c9335ae8de1e683c575997738ae",
+      "novice": "knowledge",
+      "rule": "Must know steatoides means the greasy, oily form of pityriasis (dandruff); without the 'steat' root, dry simple dandruff, silvery scales and bald patches remain open.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-SCI-027": {
+      "mistakes": {
+        "1": "Applies the cause of acne to hair loss",
+        "2": "Confuses it with traction alopecia",
+        "3": "Confuses the round patches with ringworm"
+      },
+      "defence": "Traction and fungus also cause patchy loss. The autoimmune cause is specific to this diagnosis.",
+      "revision": "460dcc96d3c5d4b1864e7fe50d11983550b3f7ef24b7906c93c4f24e6cffc43c",
+      "novice": "knowledge",
+      "rule": "Must know alopecia areata is autoimmune.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERKS-SCI-028": {
+      "mistakes": {
+        "0": "Thinks any visible mole is a warning by size",
+        "1": "Sets the size sign at half the real figure",
+        "3": "Thinks only a very large mole matters"
+      },
+      "defence": "",
+      "revision": "478243debe990206959d376acc707088fd3d68fa6f256f028f35a2ff9dc70b50",
+      "novice": "knowledge",
+      "rule": "Must know the 6 mm melanoma rule.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-SCI-029": {
+      "mistakes": {
+        "1": "Reverses oxidation and reduction",
+        "2": "Confuses oxidation with dehydration",
+        "3": "Thinks oxidation takes oxygen away"
+      },
+      "defence": "",
+      "revision": "132086ef1dde04c452d9d98c5bb7ad3c9f4e94af37ba7890187c7ab1fca41bce",
+      "novice": "knowledge",
+      "rule": "Must know oxidation can mean loss of hydrogen; 'oxygen removed' is opposite but the other choices remain.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-SCI-030": {
+      "mistakes": {
+        "0": "Confuses pH with the effect of water and heat",
+        "1": "Thinks of the bonds a relaxer breaks",
+        "2": "Confuses the long chain bonds with the weak side bonds"
+      },
+      "defence": "",
+      "revision": "af226b94926bb01f22c443684504e09a6cda08ee97e3e055f423c401cf2acfcb",
+      "novice": "knowledge",
+      "rule": "Must know salt bonds are pH dependent; 'salt' beside acid and alkali is weak help, disulfide and hydrogen remain plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-CHE-003": {
+      "mistakes": {
+        "0": "Subtracts the two pH numbers and stops",
+        "1": "Multiplies the difference by ten",
+        "2": "Counts two tenfold steps and not three"
+      },
+      "defence": "",
+      "revision": "692317e3139e6ddfcbf8b3243fc6e12570cd6f90976f8690893b0b2487eda1d8",
+      "novice": "knowledge",
+      "rule": "Must know the pH scale is logarithmic, so 3 units is 1,000 times.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-SCI-031": {
+      "mistakes": {
+        "1": "Thinks the orange pigment of carrots colors hair",
+        "2": "Links red with blood pigment",
+        "3": "Swaps the two melanins"
+      },
+      "defence": "",
+      "revision": "2f3ce07b55e4dc23a1782ff2d7962da1881bf411f23c226d5e97dcb0eb7d4695",
+      "novice": "knowledge",
+      "rule": "Must know pheomelanin is the red pigment.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERKS-SCI-032": {
+      "mistakes": {
+        "1": "Thinks minor means under a few percent",
+        "2": "Uses five percent as a common trace cutoff",
+        "3": "Thinks only the main ingredients need ordering"
+      },
+      "defence": "",
+      "revision": "87f71ddb85358dd1aa81178276744c783e417ef301bb0b9746ccd085992ba81a",
+      "novice": "knowledge",
+      "rule": "Must know the 1 percent labeling threshold.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-SCI-033": {
+      "mistakes": {
+        "0": "Thinks the thick pigmented layer is the core",
+        "1": "Reverses inner and outer",
+        "3": "Confuses a follicle structure with the shaft"
+      },
+      "defence": "",
+      "revision": "e2bcf0fc70ce54556ed654b0fe35092f68f27e7b5fd4ca8ab53cf766d4c59a4e",
+      "novice": "knowledge",
+      "rule": "Must know the medulla is innermost; cortex is a believable rival.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERKS-ANA-014": {
+      "mistakes": {
+        "0": "Confuses it with the term for gray hair",
+        "1": "Confuses it with excess hair growth",
+        "2": "Confuses split ends with beaded hair"
+      },
+      "defence": "All four are Greek or Latin hair terms, and the stem gives no clue to the roots. The term has to be learned.",
+      "revision": "0f0671e8c9a3253c883ed9c01dbcc1360b89821e33d9660cbe8b9d2ce8e36446",
+      "novice": "knowledge",
+      "rule": "Must know trichoptilosis; the 'tricho' root also appears in hypertrichosis, so it cannot be settled by roots.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERKS-TOOL-001": {
+      "mistakes": {
+        "0": "Halves the cycles when they should be doubled",
+        "1": "Counts one change per cycle",
+        "3": "Slips a decimal place and multiplies by ten"
+      },
+      "defence": "",
+      "revision": "d23ae7d346b719aab358be20aa2d11f68e26db69032ffabe32805c7be5aceedb",
+      "novice": "knowledge",
+      "rule": "Must know 60 cycles means two direction changes per cycle; 60 is the trap.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERKS-TOOL-002": {
+      "mistakes": {
+        "0": "Links the costliest metal with the best conductor",
+        "1": "Picks copper because wiring is made of it",
+        "2": "Picks aluminum because power lines use it"
+      },
+      "defence": "",
+      "revision": "9b0f4d114200af5a21254f34eb4088c2a37c9f710c02190afa527608aa60eb6d",
+      "novice": "knowledge",
+      "rule": "Must know silver beats copper in conductivity.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-TOOL-003": {
+      "mistakes": {
+        "1": "Thinks a painful shock level is the trip point",
+        "2": "Thinks the trip point is half of a dangerous current",
+        "3": "Uses a current that can stop the heart as the setting"
+      },
+      "defence": "The four are round values with nothing in the stem to rank them. The 5 mA harmless-shock limit must be known.",
+      "revision": "b8f6fd32b793fc3b10e78fad110bb2dcfdf613e5ec3ec4a299b58245ec7cb253",
+      "novice": "knowledge",
+      "rule": "Must know the GFCI trip level of about 5 mA.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERKS-TOOL-004": {
+      "mistakes": {
+        "0": "Thinks the return wire is the one to interrupt",
+        "2": "Thinks the safety wire holds the safety device",
+        "3": "Thinks both return paths must be opened"
+      },
+      "defence": "",
+      "revision": "25d8c17eea0f5382816dbc73559989992dcef76d24160ae3bddbb1421fd8ae51",
+      "novice": "knowledge",
+      "rule": "Must know breakers interrupt the hot wire; 'hot' is a likely guess but neutral and ground remain believable to someone without electrical study.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERKS-TOOL-005": {
+      "mistakes": {
+        "0": "Thinks a No. 1 is a finger-width guard",
+        "1": "Counts one size too low",
+        "3": "Counts one size too high"
+      },
+      "defence": "",
+      "revision": "206e50a5ef47c71130a00664bc8365e10fa1cb0c1d94498227c157a01de54eea",
+      "novice": "knowledge",
+      "rule": "Must know guard numbers in millimeters (No. 3 is about 9 to 10 mm).",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-TOOL-006": {
+      "mistakes": {
+        "0": "Thinks the number of notched blades makes no difference",
+        "1": "Thinks more teeth means more hair cut",
+        "3": "Thinks two notched blades cannot cut at all"
+      },
+      "defence": "",
+      "revision": "3468b0d82556946ed6db7d614bdc8a8817c66c4317decc2a37a936d2b0c2bf14",
+      "novice": "knowledge",
+      "rule": "Must know two notched blades remove less hair; intuition points the other way.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-TOOL-007": {
+      "mistakes": {
+        "1": "Thinks the guard makes the blade side irrelevant",
+        "2": "Confuses normal cutting with turning the clipper on its side around the ear",
+        "3": "Confuses clipping with the reversed grip for outlining"
+      },
+      "defence": "Up and down are both real grips for different jobs. The stem does not say which goes with a guard.",
+      "revision": "dfaab9fff15731549508d4e0f2a9dae7a096e2aaf09eb5f323dc05c22f57d483",
+      "novice": "knowledge",
+      "rule": "Must know the clipper is held fixed blade up when attaching a guard.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-TOO-006": {
+      "mistakes": {
+        "0": "Applies the stropping motion in reverse order",
+        "1": "Knows the edge leads but reverses the stroke",
+        "2": "Leads with the back as in stropping"
+      },
+      "defence": "",
+      "revision": "6983c7bb9ca53c93c0a2cc9d0e3c9ea894f4769707fd45e27a4d7f92407c1146",
+      "novice": "knowledge",
+      "rule": "Must know honing is edge first, heel to point.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-TOOL-008": {
+      "mistakes": {
+        "0": "Confuses the brace with the shank where the middle finger rests",
+        "1": "Puts the pointing finger on the brace for control",
+        "2": "Puts the ring finger on the brace, though it goes in the hole"
+      },
+      "defence": "Any finger could rest on a part called a brace. The correct hold must have been taught.",
+      "revision": "6c7d0aec1c76a95fdc1a5b075184c5320f5d005947672f8971c0bc6cd5847514",
+      "novice": "knowledge",
+      "rule": "Must know the little finger rests on the brace (tang); ring finger is the common confusion.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERKS-TOOL-009": {
+      "mistakes": {
+        "0": "Confuses it with the direct current used to soothe nerves",
+        "1": "Confuses warming high-frequency treatment with muscle toning",
+        "2": "Thinks static electricity is used as a treatment"
+      },
+      "defence": "",
+      "revision": "b4e3b4bd683ad83d9826880d46e47caf3aa2762ea05636852489262cb6ff64e1",
+      "novice": "knowledge",
+      "rule": "Must know that faradic current is the one used to tone muscles and stimulate sweat gland activity; the stem gives no verbal link to Faradic over Galvanic, High-frequency or Static, and all four read as plausible shop currents to a beginner.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-001": {
+      "mistakes": {
+        "0": "Uses a 10 percent stretch",
+        "2": "Uses the 50 percent figure for wet hair",
+        "3": "Thinks hair can double in length"
+      },
+      "defence": "Length gains of 10, 20, 50 and 100 percent are all offered. The dry-hair figure must be known before the sum works.",
+      "revision": "366e6f6312dff13769f7ec7fd3a64dd4eb4ca846d2647747b40afd94c819ef8d",
+      "novice": "knowledge",
+      "rule": "Must know dry hair stretches about one fifth.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-002": {
+      "mistakes": {
+        "0": "Uses the dry-hair figure",
+        "2": "Overestimates how far water softens the strand",
+        "3": "Thinks wet hair can double and recover"
+      },
+      "defence": "The dry-hair value is offered as a rival. The wet limit of 50 percent has to be known.",
+      "revision": "146a8dd7090c6684cca6c33d9f81fb3f175e65e8a2ce976c578fc7eccf2ac7eb",
+      "novice": "knowledge",
+      "rule": "Must know wet normal hair stretches about 50 percent.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-003": {
+      "mistakes": {
+        "0": "Thinks porosity is the same all over the head",
+        "1": "Checks only the front and back",
+        "3": "Confuses the check with full sectioning of the head"
+      },
+      "defence": "",
+      "revision": "d0d59d5c6084b64ba067300a1e1b2a77ff11f4ac0b7b03c56d42310366e0cf1a",
+      "novice": "knowledge",
+      "rule": "Must know porosity strands are taken from four areas.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-004": {
+      "mistakes": {
+        "1": "Thinks dark hair looks denser so has more strands",
+        "2": "Thinks the most common color has the most strands",
+        "3": "Reverses the ranking and picks the lowest"
+      },
+      "defence": "Dark hair looks thicker, so appearance points away from blond. The density ranking must be learned.",
+      "revision": "9bb4d162da72222c69a987bd0d8fb121cfb7645fcbbfcdcb84171913a9f2c6d2",
+      "novice": "knowledge",
+      "rule": "Must know blond hair has the highest density.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-005": {
+      "mistakes": {
+        "0": "Thinks the core gives hair its stretch",
+        "2": "Confuses elasticity with porosity, a cuticle matter",
+        "3": "Confuses the follicle lining with a layer of the strand"
+      },
+      "defence": "Cuticle is a common rival because damage shows there. Knowing which layer holds the stretch is needed.",
+      "revision": "1cee48e25e2e291d5c6f5350d4c6dfa1db501f0dbfd35635ae66ad85507f9541",
+      "novice": "knowledge",
+      "rule": "Must know elasticity comes from the cortex.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-HAIR-006": {
+      "mistakes": {
+        "0": "Thinks acidic hair is as acid as lemon juice",
+        "2": "Confuses healthy hair with neutral water",
+        "3": "Takes the pH of an alkaline product for that of hair"
+      },
+      "defence": "",
+      "revision": "4ecc08b35ea4b489df3bb9c1d6b90bcc1a11e104dcb3b1f404acc77df3a5b62f",
+      "novice": "knowledge",
+      "rule": "Must know hair and skin average about pH 5.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-007": {
+      "mistakes": {
+        "1": "Thinks the movement finishes at the top of the head",
+        "2": "Thinks the movement works inward to the sides",
+        "3": "Confuses the starting point with the end"
+      },
+      "defence": "",
+      "revision": "410e23e76dbd87706d53c989222660cbdf22a1e8eff4de494da8cfd6324c604b",
+      "novice": "knowledge",
+      "rule": "Must know the standard shampoo movement ends at the nape or hairline as taught; several endpoints are believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-008": {
+      "mistakes": {
+        "1": "Thinks detergents are milder and leave oil behind",
+        "2": "Thinks detergent leaves nothing to rinse",
+        "3": "Judges cleansing by the amount of lather"
+      },
+      "defence": "Richer lather is the popular belief. The hard water problem with soap is chemistry a candidate must have met.",
+      "revision": "3f7f9ba8f694d10664795575875d1793d3ee8295cb44fd7d3299c6d6b0cbf39c",
+      "novice": "knowledge",
+      "rule": "Must know detergents perform in hard water without scum; richer lather is a believable rival.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERKS-HAIR-009": {
+      "mistakes": {
+        "1": "Thinks softer razored ends add body",
+        "2": "Thinks thinning the strand creates fullness",
+        "3": "Thinks volume from layers makes hair look denser"
+      },
+      "defence": "Layers are widely believed to add body. The effect of one length on thin hair must be known.",
+      "revision": "19c1cac763120a18c165a40ae76d8160855fda5bba6f69bfc00778ca75670c24",
+      "novice": "knowledge",
+      "rule": "Must know blunt cutting adds apparent thickness compared with layering, slithering or razoring.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-010": {
+      "mistakes": {
+        "1": "Confuses it with slide cutting",
+        "2": "Confuses it with thinning",
+        "3": "Confuses it with bevel or taper cutting"
+      },
+      "defence": "",
+      "revision": "05e460a9ab4f76ce96496d2ceea0eaf513d6658d308dd58a1c80d2f983cec4e6",
+      "novice": "knowledge",
+      "rule": "Must know club cutting is blunt straight-across cutting.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERKS-HAIR-011": {
+      "mistakes": {
+        "0": "Thins close to the scalp to remove the most bulk",
+        "1": "Uses the distance for fine hair",
+        "2": "Moves too far out for fear of short ends"
+      },
+      "defence": "",
+      "revision": "b837c8aed44397738f3c8d48fbae88db36bcb8f260be240acaae845acb669bd4",
+      "novice": "knowledge",
+      "rule": "Must know the thinning distance for coarse hair.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-012": {
+      "mistakes": {
+        "0": "Avoids the crown because of its whorl",
+        "1": "Thinks the sides are too short to thin",
+        "2": "Thinks a bony area should not be thinned"
+      },
+      "defence": "",
+      "revision": "30831401ecf65931544e9af0c3b3a2984f77ca2c1ef3eb32d00c58b948133710",
+      "novice": "knowledge",
+      "rule": "Must know thinning is avoided at the hairline; crown and hairline are both believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-013": {
+      "mistakes": {
+        "0": "Confuses vertical with horizontal lines that make one-length cuts",
+        "1": "Confuses vertical with diagonal lines",
+        "3": "Reverses the effect of vertical and horizontal lines"
+      },
+      "defence": "Build weight and remove weight are direct opposites on offer. Line theory has to be learned.",
+      "revision": "eb8866d81c09b53aea3d9ccb8eb19711ac814ec42e19e65fca4db55254be2ce1",
+      "novice": "knowledge",
+      "rule": "Must know vertical cutting lines remove weight; 'blend layers' is also plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-014": {
+      "mistakes": {
+        "0": "Thinks the curve at the top back is meant",
+        "1": "Confuses the side test with the comb balanced on top",
+        "2": "Confuses the side test with the one for the back of the head"
+      },
+      "defence": "The same comb test finds other reference points too. Knowing which one belongs to the side is the skill.",
+      "revision": "e59872ac0a36bad627a8a46408adbd336cd9806d66afce5f1c96a702112b3b4f",
+      "novice": "knowledge",
+      "rule": "Must know the parietal ridge landmark.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-015": {
+      "mistakes": {
+        "1": "Thinks the comb saws across to catch hair",
+        "2": "Applies the upward motion used on larger areas",
+        "3": "Reverses the usual direction of travel"
+      },
+      "defence": "Moving up is the normal rule for this technique. The sideburn exception must be known.",
+      "revision": "43a1f979da1dfc32b4e209ad0746c8ca40fe725825a0950a1c3c5d829374deca",
+      "novice": "knowledge",
+      "rule": "Must know whether the comb is held still for shear-over-comb on a sideburn; moving up is the tempting guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-016": {
+      "mistakes": {
+        "0": "Applies ordinary scissor action",
+        "1": "Thinks the closed blades are simply drawn along the hair",
+        "3": "Thinks the blades must be spread wide to slide"
+      },
+      "defence": "",
+      "revision": "986871468c8a15d1598eac62559909c341fb64e6f3504f58e8a68768857a912e",
+      "novice": "knowledge",
+      "rule": "Must know slide cutting uses partly open shears.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-017": {
+      "mistakes": {
+        "0": "Confuses 90 with the 45-degree result",
+        "1": "Thinks lifting the hair builds a weight line",
+        "3": "Confuses high elevation with a cut at zero elevation"
+      },
+      "defence": "",
+      "revision": "e9ed99c874ae32d9f4f243ffcdecb4655b8b4814acab8ca4795bec26128bcc02",
+      "novice": "knowledge",
+      "rule": "Must know 90 degree elevation gives equal (uniform) lengths.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-018": {
+      "mistakes": {
+        "1": "Thinks water makes hair cling to the teeth",
+        "2": "Thinks the problem lies in the clipper",
+        "3": "Thinks wet hair is lifted and not weighed down"
+      },
+      "defence": "Sticking to the comb and clogging the blades are both believable to anyone who has handled wet hair. The reason taught is the bend.",
+      "revision": "4ac5a17565607638b24e976030ae4bb59dd99b12b89314a8bc8ffb1faf8cbfd5",
+      "novice": "knowledge",
+      "rule": "Must know wet hair bends or lies away from the comb; sticking or clogging are believable alternatives.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERKS-HAIR-019": {
+      "mistakes": {
+        "0": "The barber believes that cutting every section at the same guide always gives one even length, overlooking the extra distance the front hair travels to reach it.",
+        "1": "The barber believes length builds up where the hair is combed to, when it builds up at the hair farthest from the guide.",
+        "2": "The barber believes pulling front hair back to a crown guide exposes more of it to the cut and so shortens it."
+      },
+      "defence": "The options-only reader's correct pick was marked as a guess. The options cover opposite results at the front and crown plus no change, and the stem does not name the technique or its result, so the answer needs an understanding of overdirection to a stationary guide.",
+      "revision": "6c3fcd20cbbeddd10dbf72054085c22d5fb58bd3f3945dec4ea363c8a6d8f303",
+      "novice": "knowledge",
+      "rule": "Must know overdirection: hair pulled back to a stationary crown guide travels farther the further forward it starts, so length increases toward the front. The stem does not state the result, and the other length outcomes look equally possible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-020": {
+      "mistakes": {
+        "0": "Confuses the side widest point with the top point",
+        "2": "Starts the fringe too far back",
+        "3": "Confuses the end corners with the starting point"
+      },
+      "defence": "",
+      "revision": "2c9bd192e0c0a35a9e82dabffcf51ca73fd83f8f2c78d7e4c7702e2ff94742e1",
+      "novice": "knowledge",
+      "rule": "Must know the bang section begins at the apex.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-021": {
+      "mistakes": {
+        "0": "Uses feathering loosely for any soft thinning",
+        "2": "Confuses thinning with blunt cutting",
+        "3": "Confuses thinning with close tapering at the nape"
+      },
+      "defence": "",
+      "revision": "16edc3bc59c684050dfa1a79ef9fd93d1f517560fb7870cee55ddcea0008b147",
+      "novice": "knowledge",
+      "rule": "Must know effilating is another word for slithering.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERKS-CUT-009": {
+      "mistakes": {
+        "1": "Thinks light oil lets the razor glide on dry hair",
+        "2": "Borrows powder from work with dry shaving or clippers",
+        "3": "Applies the dry-hair rule for clipper work"
+      },
+      "defence": "Clipper work is best on dry hair, so dry is a real rival. The razor rule must be known.",
+      "revision": "21288800fa2497e705b60c06dc44a2cd7e8c83f278a7f63b0e56dd8eb97830d6",
+      "novice": "knowledge",
+      "rule": "Must know razor cutting is done on wet hair.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERKS-HAIR-022": {
+      "mistakes": {
+        "1": "Thinks a rounded base leaves no lines",
+        "2": "Applies the usual roller base to the hairline",
+        "3": "Thinks an even square base spreads the hair best"
+      },
+      "defence": "",
+      "revision": "5525b0a976bc81cb98bb4bea07c0f54a93b7fc6c272d5945a9bb5bf74ec2e164",
+      "novice": "knowledge",
+      "rule": "Must know triangular bases prevent hairline splits.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-023": {
+      "mistakes": {
+        "0": "Thinks a small nudge is enough to raise a ridge",
+        "1": "Halves the travel, mixing it up with the width of a finger",
+        "3": "Draws the comb the width of a whole wave"
+      },
+      "defence": "",
+      "revision": "4ef41c81a92ad66c1c9f5da128493e8c592d1ddbe421a385fde7f85cc6ca34ad",
+      "novice": "knowledge",
+      "rule": "One must know the draw distance used to form the first finger wave ridge (about 1 inch); 1/4, 1/2, 1 and 2 inches are all conceivable to a beginner and neither the stem nor the order of values points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-024": {
+      "mistakes": {
+        "0": "Thinks average hair is the hardest to change",
+        "2": "Thinks thickness of the strand decides resistance",
+        "3": "Thinks delicate hair resists the press"
+      },
+      "defence": "",
+      "revision": "978cfe11ec4d341eaa6eed470defd2f30e568b57c6a853df4ac1246117b010a4",
+      "novice": "knowledge",
+      "rule": "Must know wiry curly hair resists pressing most; coarse is a tempting guess.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERKS-HAIR-025": {
+      "mistakes": {
+        "0": "Treats the wig like clothing worn next to the skin",
+        "1": "Thinks a wig needs only seasonal cleaning",
+        "3": "Washes the wig as often as natural hair"
+      },
+      "defence": "The same numbers are paired with four different units. Only the wig care schedule tells weeks from wearings or months.",
+      "revision": "5322d3f61cd65a27e808794e20974c009ce4ad1fde1d3d19cf7cfb40cbcda96d",
+      "novice": "knowledge",
+      "rule": "Must know the wig cleaning interval.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERKS-HAIR-026": {
+      "mistakes": {
+        "0": "Thinks volume and percent are the same number",
+        "1": "Confuses 12 percent with the standard 6 percent developer",
+        "2": "Counts one developer step too low"
+      },
+      "defence": "",
+      "revision": "469145cf79904a9437ee07c997fb9b4ff4aecb39bbcf61ec511e31aa553f8993",
+      "novice": "knowledge",
+      "rule": "Must know the volume scale (3 percent equals 10 volume), so 12 percent is 40; the 12 volume option is a trap.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-HAIR-027": {
+      "mistakes": {
+        "0": "Picks a warm color near yellow",
+        "1": "Uses the neutralizer for orange tones",
+        "3": "Uses the neutralizer for red tones"
+      },
+      "defence": "Blue is a common guess because blue shampoos exist. The color wheel pair has to be known.",
+      "revision": "7c70922571a379b2b887b5c91c612fb43f34d508af8039ba447124f8b08a7dab",
+      "novice": "knowledge",
+      "rule": "Must know the color wheel complement: violet neutralizes yellow.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERKS-HAIR-028": {
+      "mistakes": {
+        "1": "Mixes up copper with silver, whose coating the solution cannot get through",
+        "2": "Takes the boiling for the ordinary fizz of peroxide on clean hair",
+        "3": "Confuses boiling with the instant color change that lead gives"
+      },
+      "defence": "Copper, silver and lead are all metals used in dyes, and plain peroxide is known to fizz. Which metal boils has to be learned.",
+      "revision": "eb3f86a475073497ec3b711d2dd5aa5cfbcb9891ad84c58a88ccc90281dcb442",
+      "novice": "knowledge",
+      "rule": "Must know that in the peroxide strand test, boiling (rather than darkening or no change) signals copper; nothing in the stem points to one metal over another.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-029": {
+      "mistakes": {
+        "0": "Confuses the mid-lengths with the porous ends",
+        "1": "Thinks finer hair at the scalp explains the order",
+        "3": "Thinks pigment differs along a virgin strand"
+      },
+      "defence": "Porosity and darker roots both sound like good reasons. The effect of scalp heat on processing speed has to be known.",
+      "revision": "90cde3f2466eb486f82fb38bfce18706ba6dfbc88732fa68a1a38a84d921f5b9",
+      "novice": "knowledge",
+      "rule": "Must know scalp heat speeds processing so the mid-lengths lag; porosity is a tempting rival.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERKS-HAIR-030": {
+      "mistakes": {
+        "0": "Thinks a test can be done at the booking stage weeks before",
+        "2": "Thinks a same-day check is enough",
+        "3": "Thinks a reaction shows within a few hours"
+      },
+      "defence": "All four waits sound workable to a beginner. The reaction window has to be known.",
+      "revision": "93acc64afe431f1d5c86bd2b8e3863142f00f61ba268440104feb99fb5a3a53b",
+      "novice": "knowledge",
+      "rule": "Must know the 24 to 48 hour patch test timing, a widely printed hair dye warning but still a fact.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-HAIR-031": {
+      "mistakes": {
+        "0": "Thinks any darker shade needs a filler",
+        "2": "Thinks only a big change exposes missing pigment",
+        "3": "Thinks filler is only for blond to near black"
+      },
+      "defence": "The levels are evenly spread and nothing in the stem marks the threshold. It has to be learned.",
+      "revision": "a5b192524cd6f1d905ee5f8ca8d4d68b4162dfcccbaa434a161b35c86b586c3d",
+      "novice": "knowledge",
+      "rule": "Must know the filler threshold in levels.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-HAIR-032": {
+      "mistakes": {
+        "1": "Uses the strength for permanent dye",
+        "2": "Uses a 30 volume lightening strength",
+        "3": "Uses the strongest developer"
+      },
+      "defence": "",
+      "revision": "321b01ea6b5ba7fe5d958d466a5f16465a20d1e184a64133fa6e6098dcd2a3d6",
+      "novice": "knowledge",
+      "rule": "Must know demi-permanent uses about 2 percent peroxide; lowest value is a hint only if one knows demi is gentle.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-HAIR-033": {
+      "mistakes": {
+        "0": "Thinks peroxide builds up strength after mixing",
+        "2": "Thinks the mix turns acidic as it stands",
+        "3": "Thinks the problem is only that the mix separates"
+      },
+      "defence": "Settling and strength changes are everyday ideas about mixtures. Molecule growth is specific color chemistry.",
+      "revision": "21aa13667c6f5e83f663d4f272fb24543dd7a9408df056c7dd56a549ae8acfee",
+      "novice": "knowledge",
+      "rule": "Must know developed dye molecules grow too large to enter the hair.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-HAIR-034": {
+      "mistakes": {
+        "0": "Knows not to shampoo but leaves the hair damp",
+        "1": "Shampoos first as for most services",
+        "3": "Treats it like a perm or a thio service on damp clean hair"
+      },
+      "defence": "Two separate conditions must both be right, and washing first is the normal habit in other services.",
+      "revision": "87b33bdfd0f4abb95ddf2fc323358c357f68c46f14a16d100cdc26b77741fe7e",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide relaxers go on dry unwashed hair.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERKS-HAIR-035": {
+      "mistakes": {
+        "0": "Thinks no-lye means neutral",
+        "1": "Thinks gentler on the scalp means gentler on the hair",
+        "2": "Thinks a milder relaxer works without breaking bonds"
+      },
+      "defence": "",
+      "revision": "6a0a7a527f735b22e2521fd51c0eb07e5ba92dc3913bdf522cc115b455d575aa",
+      "novice": "knowledge",
+      "rule": "Must know no-lye hydroxides are gentler on the scalp; 'damages less' and 'irritates less' both sound like selling points.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERKS-HAIR-036": {
+      "mistakes": {
+        "0": "Knows it is stronger but thinks strong means acidic",
+        "1": "Thinks a relaxer is a diluted alkaline lotion",
+        "3": "Thinks a relaxer is a gentler form of perm lotion"
+      },
+      "defence": "Four strength and pH pairs are balanced. Both facts about thio relaxers must be known.",
+      "revision": "9b1aaff3f84f6332650c467d0fa4588642f4de4d26a5226f1a3cf147a31ebb27",
+      "novice": "knowledge",
+      "rule": "Must know thio relaxer is stronger and higher in pH than waving lotion; 'stronger, higher pH' is a likely guess but it rests on knowing relaxers are stronger.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERKS-HAIR-037": {
+      "mistakes": {
+        "0": "Unwraps the curl before it is neutralized",
+        "1": "Adds a care step that is not in the test",
+        "3": "Skips blotting and dilutes the neutralizer"
+      },
+      "defence": "Neutralizer is the obvious next product and a strong rival. The blotting step has to be learned.",
+      "revision": "88d5c77789fbfa20aebd0fc86278dc337cb93ec16751406c5b74ed61585fb311",
+      "novice": "knowledge",
+      "rule": "Must know the test curl is blotted on the rod before neutralizing or checking; removing the rod is also plausible to a beginner.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERKS-HAIR-038": {
+      "mistakes": {
+        "0": "Thinks the broken sulfur bonds are washed out",
+        "2": "Reverses what is added and what is removed",
+        "3": "Links the ammonia smell of the lotion with nitrogen leaving"
+      },
+      "defence": "",
+      "revision": "abb4ba1c73901584993d78aeedebb6ddc9899e0dc6a4eda767f7c1281402bc7d",
+      "novice": "knowledge",
+      "rule": "Must know neutralizing removes the added hydrogen; adding oxygen suggests removing oxygen is wrong but hydrogen needs chemistry.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERKS-HAIR-039": {
+      "mistakes": {
+        "0": "Thinks a color that lasts for weeks blocks the wave lotion",
+        "1": "Thinks any permanent tint rules out a wave",
+        "2": "Thinks any recent color rules out a wave"
+      },
+      "defence": "Aniline tint is the stronger-sounding chemical. That metal salts are the incompatible ones must be known.",
+      "revision": "cda745afc3ee803b76b5c50779e00cff30b3146066085f0f0486b97866988bb1",
+      "novice": "knowledge",
+      "rule": "One has to know that metallic dyes leave metal salts on the hair that react with cold wave solution, while aniline, semi-permanent and temporary color do not rule it out. 'Metallic' stands out a little, but a beginner could as easily pick the permanent-sounding aniline tint.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERKS-FACE-001": {
+      "mistakes": {
+        "0": "Lays the blade almost flat for safety",
+        "2": "Holds the blade steep to cut closer",
+        "3": "Confuses shaving with scraping at a right angle"
+      },
+      "defence": "Ten and thirty are both shallow and believable. The working angle has to be taught.",
+      "revision": "338f2cb2571e40c6f258c77514d5d9f548cae9d8f8f4240c8d52a110433de49c",
+      "novice": "knowledge",
+      "rule": "Must know the usual razor angle of about 30 degrees.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-FACE-002": {
+      "mistakes": {
+        "0": "Mixes up the backhand with its neck version",
+        "1": "Uses the stroke for the right sideburn",
+        "2": "Uses the upward stroke for the neck and lower lip"
+      },
+      "defence": "",
+      "revision": "f36067078eb5df84335185f2f3a5be121c859a4cb6af89534561f34f010887a5",
+      "novice": "knowledge",
+      "rule": "Must know the left sideburn downstroke is backhand.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-FACE-003": {
+      "mistakes": {
+        "0": "Uses the left-hander's side",
+        "2": "Thinks the stroke follows the curve of the chin",
+        "3": "Thinks the left side means the cheek as well"
+      },
+      "defence": "",
+      "revision": "0bb4b5303ce85191a1f025b2d26b2eeb05341a0f5893503220f2a5ec88c21585",
+      "novice": "knowledge",
+      "rule": "Must know the shaving stroke chart for where reverse backhand is used.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-FACE-004": {
+      "mistakes": {
+        "0": "Follows the outward motion used at the upper lip",
+        "2": "Applies the general rule of shaving down with the grain",
+        "3": "Reverses the outward motion to work from the corners"
+      },
+      "defence": "Down is the general rule for a first pass, so it tempts. The exception for this area must be known.",
+      "revision": "e87046a72abfb87f28c3d2624921bad6f7e1d09403423e99f35aa952567b7136",
+      "novice": "knowledge",
+      "rule": "Must know the stroke direction under the lower lip.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-FACE-005": {
+      "mistakes": {
+        "0": "Confuses a sensitive, awkward area with a tough one",
+        "2": "Thinks the largest area has the thickest skin",
+        "3": "Thinks dense sideburn hair means thick skin"
+      },
+      "defence": "Dense sideburns and a stiff upper lip are both believable. The chin's skin is a point of shaving training.",
+      "revision": "67d44419b12e81fb2b54fa4c52b0783c48e68315daea56286a4061a0960bd082",
+      "novice": "knowledge",
+      "rule": "Must know which facial area is toughest; chin and upper lip are both believable, though many guess the chin.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-FACE-006": {
+      "mistakes": {
+        "0": "Confuses it with the warm towel after the first pass",
+        "1": "Thinks cold firms the skin before shaving",
+        "3": "Thinks a cool towel separates the two lather steps"
+      },
+      "defence": "",
+      "revision": "c157b6bc421a45484f756fa7fb99249428c37362ccb2d1c116e8317d7a37f692",
+      "novice": "knowledge",
+      "rule": "Must know the cold towel follows the second time over; 'at the end' is a fair guess but after first time over and between lathers stay possible to a beginner.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERKS-FACE-007": {
+      "mistakes": {
+        "0": "Forgets that the skin still needs moisture",
+        "1": "Repeats the first-pass preparation",
+        "3": "Thinks powder helps the razor glide"
+      },
+      "defence": "",
+      "revision": "50dea6b0f74a47ad31cffc0efea488f6675adc39220ca41a6e8cc03ee2b6147a",
+      "novice": "knowledge",
+      "rule": "Must know whether the second time over uses water only or fresh lather; fresh lather is the tempting guess.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERKS-FACE-008": {
+      "mistakes": {
+        "0": "Wets the beard fully as before a shave",
+        "1": "Thinks slight moisture gives better control",
+        "2": "Applies the shaving preparation"
+      },
+      "defence": "",
+      "revision": "219bcb3ef1ef716431f3019245881af7a60599f9f4ce9d75ebf5d8cb6c7f6f04",
+      "novice": "knowledge",
+      "rule": "Must know beard trimming without a shave is done on dry hair.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERKS-FACE-009": {
+      "mistakes": {
+        "0": "Thinks only a single pass is ever allowed",
+        "2": "Thinks repeated light passes do no harm",
+        "3": "Thinks a normal three-pass shave is safe"
+      },
+      "defence": "A single pass sounds safest and three is a normal shave. The dermatologists' limit must be known.",
+      "revision": "c607796a639b37dfa907c358c904cb9240a0bc022d79ba779cae6ae3a361af35",
+      "novice": "knowledge",
+      "rule": "Must know the limit for bump-prone skin; once and twice are both believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERKS-FACE-010": {
+      "mistakes": {
+        "1": "Counts the lather and not the towels",
+        "2": "Thinks a towel must go on clean skin",
+        "3": "Confuses the second towel with the first"
+      },
+      "defence": "Wiping lather before a towel seems the natural order. The sequence with lather left on is a taught step.",
+      "revision": "9b07de850827580cd27e0525e8984285c741a46742093f833ca6490c8295fc92",
+      "novice": "knowledge",
+      "rule": "Must know the second towel goes over the lather.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERKS-FAC-006": {
+      "mistakes": {
+        "1": "Thinks galvanic and faradic are the same treatment current",
+        "2": "Confuses it with household current",
+        "3": "Confuses it with the current used in violet ray electrodes"
+      },
+      "defence": "",
+      "revision": "d28282e4203f8d3a1b1cc58a8227632d4e5604b39b0de787097770bafc3a5b9b",
+      "novice": "knowledge",
+      "rule": "Must know galvanic is direct current.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERKS-FACE-011": {
+      "mistakes": {
+        "0": "Uses a distance suited to a mild heat lamp",
+        "2": "Overestimates the safe minimum",
+        "3": "Treats it like a hand-held device"
+      },
+      "defence": "",
+      "revision": "7b935b917fc35c74731d179494de3e9755d26dc3d399589a42e291f37e1e0c42",
+      "novice": "knowledge",
+      "rule": "Must know the UV lamp distance of 30 to 36 inches.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERKS-FAC-003": {
+      "mistakes": {
+        "0": "Thinks cross-fiber rubbing is the facial rule",
+        "2": "Reverses the two ends",
+        "3": "Thinks strokes spread from the thickest part"
+      },
+      "defence": "The reverse direction is offered word for word. Only the learned rule separates the two.",
+      "revision": "b1ef1872b7df97739f21cb0264365ef4b77dd257a24229466c972e336cca7dcd",
+      "novice": "knowledge",
+      "rule": "Must know massage goes from insertion to origin.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERKS-FAC-002": {
+      "mistakes": {
+        "0": "Confuses kneading with tapping",
+        "2": "Confuses kneading with stroking",
+        "3": "Confuses kneading with deep rubbing"
+      },
+      "defence": "",
+      "revision": "30c934e9d04f0a896021df25ac9c6ac90815cdf66595af334ec828fb8aba9b81",
+      "novice": "knowledge",
+      "rule": "Must know petrissage is the kneading movement.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERKS-FACE-012": {
+      "mistakes": {
+        "0": "Thinks two applications soothe the skin more",
+        "2": "Thinks the current drives the lotion in",
+        "3": "Thinks the lotion prepares the skin for the current"
+      },
+      "defence": "",
+      "revision": "32066553f23cc0e5c22f0058e9a269b30d20267d55ddad628c1c726b911655a3",
+      "novice": "knowledge",
+      "rule": "Must know alcohol lotions go on after high-frequency because of fire risk; a safety-minded guess of 'after' is possible but not certain without knowing about sparks.",
+      "pick": 0,
+      "why": "S"
+    }
+  }
+}

@@ -7,7 +7,7 @@
       "citations": [
         {
           "claim": "The Ohio bleach solution is one part bleach to nine parts cool or cold water.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1",
           "edition": "Ohio Administrative Code rule 4713-1-01, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (E)(1), appropriate disinfectant",
           "quote": "mixed in a solution of one part bleach to nine parts cool or cold water"
@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "48567c19536a149754f3cd01fd75377e8de661cf3e8c14d4a60b1495a429aec5",
+        "revision": "8b1956c97ab3a7c892c036523743ec0b6fff8c54ddab42c572ddeac7ede07281",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-1-01(E)(1) and (E)(2) both state one part bleach to nine parts cool or cold water, so D. The other three ratios appear nowhere in the definition: 1:4 is stronger, 1:19 and 1:99 weaker.",
+        "reason": "OAC 4713-1-01(E)(1) and (E)(2) both define the bleach disinfectant as one part bleach to nine parts cool or cold water. 1:4 is stronger than defined, 1:19 and 1:99 are weaker, so none matches the definition.",
         "math": "none",
         "official": true,
         "question": true,
@@ -27,7 +27,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01": "0cb9dbf67e511fc030af010304471c61e5c55f408e1de144d865463c58d4b76b"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1": "611be7e8b8831452cc91d702b9d4d7628e890022648173d6dd7c18462848c280"
       }
     },
     "NAILOH-INF-002": {
@@ -35,7 +35,7 @@
       "citations": [
         {
           "claim": "Implements stay in a bleach solution for at least ten minutes.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (A)(5)",
           "quote": "shall remain in contact with the appropriate disinfectant for the contact time recommended by the manufacturer, or for at least ten minutes if using a bleach solution"
@@ -43,9 +43,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d11e9be3f4191f4d82d4724c4cf6463dae28689a1985344e352f276f81b3be34",
+        "revision": "50081c5a6c84905e0d5009d8a9d41798cc3dfc961e859e476466fa3d415e3e46",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-03(A)(5) sets at least ten minutes for a bleach solution and the maker's time for other products; 4713-1-01(E) repeats the ten minutes. Five is under the minimum, fifteen and thirty are not the shortest allowed.",
+        "reason": "OAC 4713-15-03(A)(5) sets at least ten minutes when a bleach solution is used and the maker's time otherwise, as the explanation says. Five is under the minimum; 15 and 30 are not the shortest time allowed.",
         "math": "none",
         "official": true,
         "question": true,
@@ -55,7 +55,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "NAILOH-INF-003": {
@@ -63,7 +63,7 @@
       "citations": [
         {
           "claim": "Active bleach holds at least 5.25 per cent sodium hypochlorite.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1",
           "edition": "Ohio Administrative Code rule 4713-1-01, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (C), active bleach",
           "quote": "\"Active bleach\" means an unexpired, environmental protection agency (EPA)-registered product containing at least 5.25 per cent sodium hypochlorite."
@@ -71,9 +71,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6e1f8b24f93799406b11630a58f108be05ee05f5be17273fe95a474d7ae667ea",
+        "revision": "e756789817fa36d7501ef9a4f240fa3ee1aecfa7112f4e563766d20fcf5f60f5",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-1-01(C) defines active bleach as an unexpired EPA-registered product with at least 5.25 per cent sodium hypochlorite. 2.5 falls short; 8.25 and 10 exceed the stated floor, so they are not the minimum.",
+        "reason": "OAC 4713-1-01(C) defines active bleach as unexpired, EPA-registered and at least 5.25 per cent sodium hypochlorite. 2.5 falls below it; 8.25 and 10 would qualify but are not the minimum asked for.",
         "math": "none",
         "official": true,
         "question": true,
@@ -83,7 +83,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01": "0cb9dbf67e511fc030af010304471c61e5c55f408e1de144d865463c58d4b76b"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1": "611be7e8b8831452cc91d702b9d4d7628e890022648173d6dd7c18462848c280"
       }
     },
     "NAILOH-INF-004": {
@@ -106,9 +106,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5a3abfc1a402b0bff67e4d5fad83b9fe23280615d8c3591fc676913e2dfc4e70",
+        "revision": "803858ad21a50a2d48eb256e4bb2e00f0a716d389e1fddb527f858c820885347",
         "reviewer": "reader-nailtech-oh",
-        "reason": "29 CFR 1910.1030(f)(2)(i) gives 10 working days from initial assignment, after training, with the immunity, prior series and contraindication exceptions the explanation lists; (f)(1)(ii)(A) makes it free. The stem states occupational exposure, so 3, 30 and 60 are wrong.",
+        "reason": "29 CFR 1910.1030(f)(2)(i) says after training and within 10 working days of initial assignment, and (f)(1)(ii)(A) says no cost. The stem gives occupational exposure, and the exceptions are listed in the explanation. 3, 30 and 60 are not the rule's figure.",
         "math": "none",
         "official": true,
         "question": true,
@@ -126,14 +126,14 @@
       "citations": [
         {
           "claim": "Natural bristle brushes are porous and are discarded after each use.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (B)",
           "quote": "Porous implements, including all types of brushes with natural bristles, shall be discarded after each use and shall not be cleaned or disinfected for reuse."
         },
         {
           "claim": "Synthetic bristle brushes are the ones cleaned and disinfected.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (A)(1)",
           "quote": "All used non-porous implements, including all types of brushes with synthetic bristles, shall first be cleaned with soapy/detergent water"
@@ -141,9 +141,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4c3cb43ed212d674734128e9483a08e7a5812f4f2d756f2c12707dfa95e8bd1f",
+        "revision": "8f65d1e0419b2cd9e9769e2c050803188faf17712a90f3e26618119d5fafc01b",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-03(B) names all natural bristle brushes as porous and says discard, never clean or disinfect. That rules out washing, bleach and laundering; (A)(1) reserves cleaning and immersion for synthetic bristles.",
+        "reason": "OAC 4713-15-03(B) calls natural bristle brushes porous, to be discarded after each use and not cleaned or disinfected. That rules out washing, bleaching and laundering; (A)(1) keeps cleaning for synthetic bristles.",
         "math": "none",
         "official": true,
         "question": true,
@@ -153,15 +153,15 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "NAILOH-INF-006": {
       "author": "builder-nailtech-oh",
       "citations": [
         {
-          "claim": "Disinfectant is prepared fresh at least daily, more often if diluted or soiled.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "claim": "Disinfectant is prepared fresh at least daily, and more than once a day if it becomes diluted or soiled.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (A)(4)",
           "quote": "Disinfectants shall be prepared fresh at least daily. Disinfectants shall be prepared more than once a day if the solution becomes diluted or soiled."
@@ -169,9 +169,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ea168de72325b42ab1842e8c4655df7281dbe83cc50fa3d5f0de092c1acda61c",
+        "revision": "e55aa9f034cacdc969685423b4b4a55fbc66e74239f0742a444c6b89d9c7b735",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-03(A)(4) requires fresh disinfectant at least daily and more often only if diluted or soiled, which the stem excludes. Per patron is not demanded, and weekly or every other day breaks the daily floor.",
+        "reason": "Rule 4713-15-03(A)(4), effective January 1, 2026, requires disinfectant to be prepared fresh at least daily, and more than once a day if it becomes diluted or soiled. The stem removes both of those triggers, so the daily minimum is what remains. Every other day and weekly fall short of that minimum. The paragraph sets no per-patron remake; paragraph (A)(1) ties disinfecting the implements, not remixing the solution, to a new patron. Both explanation sentences restate the quoted paragraph.",
         "math": "none",
         "official": true,
         "question": true,
@@ -181,7 +181,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "NAILOH-INF-007": {
@@ -189,14 +189,14 @@
       "citations": [
         {
           "claim": "A towel used on a blood spill is discarded in double bags or a biohazard container.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (D)(2)",
           "quote": "Any towel, cloth, or other item used to clean a spill of blood or bodily fluids shall be discarded by placing in double bags, or in a biohazard container."
         },
         {
           "claim": "Items exposed to blood are excepted from laundering.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-11, effective January 1, 2026, page read 2026-12-22",
           "locator": "Rule text",
           "quote": "except for those exposed to blood or body fluids as described in paragraph (D)(2) of rule 4713-15-03 of the Administrative Code"
@@ -204,9 +204,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c963a9eba632fec23b47aa8451300dd597e659ea3140937c084286c4c7a99a16",
+        "revision": "8287ba897b6cd500f6ff06efe2aebe03600f3324efb854d3869ad6ee606207c2",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-03(D)(2) says a towel used on a blood spill is discarded in double bags or a biohazard container. A plain bin omits the bagging, and 4713-15-11 carves these towels out of laundering, so both wash options fail.",
+        "reason": "OAC 4713-15-03(D)(2) has a towel used on a blood spill discarded in double bags or a biohazard container; 4713-15-11 excepts such towels from laundering. A plain bin and both laundering options fail those texts.",
         "math": "none",
         "official": true,
         "question": true,
@@ -216,8 +216,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d",
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11": "14d398512912dafae6a3f09b212390b2df48d84949e622b1c3dcd64dc37e6b96"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "NAILOH-INF-008": {
@@ -225,7 +224,7 @@
       "citations": [
         {
           "claim": "Service stations and chairs are clean before each service and are cleaned and disinfected at least once daily.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraphs (A)(2) and (A)(3)",
           "quote": "(2) All licensed facility service stations and chairs shall be clean and free of dirt and debris before beginning a service. (3) All service stations and chairs shall be cleaned and disinfected with an appropriate disinfectant at least once daily."
@@ -233,9 +232,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9332eec423088a6b72f854a12e6d176604ab07d8e02f24b06ab7e210ace0764c",
+        "revision": "316150820a64109ca95cdabc4f25147544152efb3a7122eee94a8811cdad1cda",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-03(A)(3) sets cleaning and disinfecting of stations and chairs at least once daily; (A)(2) separately asks that they be clean before each service. After every patron overstates the minimum, weekly and only when soiled understate it.",
+        "reason": "OAC 4713-15-03(A)(3) sets cleaning and disinfecting of stations and chairs at least once daily, with (A)(2) only asking that they be clean before each service. Per patron exceeds the minimum; weekly and when soiled fall short.",
         "math": "none",
         "official": true,
         "question": true,
@@ -245,7 +244,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "NAILOH-INF-009": {
@@ -253,14 +252,14 @@
       "citations": [
         {
           "claim": "Mops and buckets used on a blood spill are immersed in a bleach solution.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (D)(4)",
           "quote": "Any mops, brushes, buckets, or similar items used to clean the spill area shall be disinfected by immersing in a bleach solution mixed and used in accordance with rule 4713-1-01 of the Administrative Code."
         },
         {
           "claim": "Ohio bleach solution is one part bleach to nine parts water.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1",
           "edition": "Ohio Administrative Code rule 4713-1-01, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (E)(2), appropriate disinfectant",
           "quote": "mixed in a solution of one part bleach to nine parts cool or cold water"
@@ -268,9 +267,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a62488bb3e0ffa8df0d66bbf7c783417a18dccc24c13755f59ba0706543a92b1",
+        "revision": "5f788db6dd5305040fa413d4db56553c410a7bb451da648c264d11d3212b6158",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-03(D)(4) says mops, brushes and buckets used on the spill are immersed in a bleach solution mixed per 4713-1-01, which is 1:9. Quats, phenolics and alcohol are not offered as substitutes in that paragraph.",
+        "reason": "OAC 4713-15-03(D)(4) names a bleach solution mixed per 4713-1-01 for mops used on a spill. The rule allows no quat, phenolic or alcohol substitute there. The 1 to 9 mix in the explanation is in 4713-1-01(E)(2).",
         "math": "none",
         "official": true,
         "question": true,
@@ -280,16 +279,16 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d",
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01": "0cb9dbf67e511fc030af010304471c61e5c55f408e1de144d865463c58d4b76b"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8",
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1": "611be7e8b8831452cc91d702b9d4d7628e890022648173d6dd7c18462848c280"
       }
     },
     "NAILOH-INF-010": {
       "author": "builder-nailtech-oh",
       "citations": [
         {
-          "claim": "Styptics are liquid or powder only, applied with a single-use item.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-07",
+          "claim": "Styptics are liquid or powder only, applied with a single-use item, so a pencil is not an allowed form.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-07, effective February 16, 2018, page read 2026-12-22",
           "locator": "Rule text",
           "quote": "Styptics to arrest bleeding shall be used only in liquid or powder form, and shall be applied by a single-use, disposable item."
@@ -297,9 +296,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9cbd2d531100c40614eac00c1d1c0fae5090d4c22be74a4030befac1fe73b0e4",
+        "revision": "01d82d20e5d67efde78633457eb92e747abc4f9fdcd16bbb1a00f973790909fb",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-07 is one sentence: styptics only in liquid or powder form, applied by a single-use disposable item. Each of the other pairs includes a pencil or gel, neither of which is allowed.",
+        "reason": "Rule 4713-15-07 on the Ohio code site (effective February 16, 2018, still the current text) says styptics 'shall be used only in liquid or powder form' and applied by a single-use, disposable item. That gives the pair liquid or powder. 'Only' excludes gel and pencil, and each other option contains at least one of them: liquid or pencil, powder or gel, pencil or gel. The explanation repeats the rule, and its statement that a pencil is not allowed follows because a solid stick is neither listed form.",
         "math": "none",
         "official": true,
         "question": true,
@@ -309,7 +308,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-07": "ebf44898e50f62fe98db70045072c5094d76b3baf4fed41956c8f3f1646ad56e"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "NAILOH-INF-011": {
@@ -332,9 +331,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "45c0a68598585231eee0976e7d3250ff9c90cd126b6cf4a26b672e99d424d4f6",
+        "revision": "e75d9d2370adfcfe13d554f1a5227939a634ae1b3d032b0de6fe800116e8f004",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The New Jersey text, Unit II, says what feeds on dead tissue is a saprophyte and what feeds on living tissue is a parasite. Pathogen there means disease causing, and spirillum is a corkscrew shape, so only C names the feeding type.",
+        "reason": "The New Jersey text says an organism feeding on dead tissue is a saprophyte and on living tissue a parasite, and that disease causers are pathogenic. Spirillum is only the corkscrew shape, so one term fits.",
         "math": "none",
         "official": true,
         "question": true,
@@ -352,7 +351,7 @@
       "citations": [
         {
           "claim": "Nonabsorbent floor covering reaches at least a three foot radius from the center of a pedicure unit.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-10, effective May 30, 2022, page read 2026-12-22",
           "locator": "Rule text, floor covering",
           "quote": "Floor covering shall be totally nonabsorbent and shall extend at least in a three foot radius from the center of any styling or shampoo service chair or pedicure unit."
@@ -360,9 +359,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6d89b445bf169a2c117db60579231774b96c9525000cc6336c06051c07db4724",
+        "revision": "bcd105e2c4d50a7af86ab1e3c4cc6fcb8c1037a5a6123475f93f713cfff7e3a7",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-10 requires nonabsorbent covering at least a three foot radius from the center of a styling chair, shampoo chair or pedicure unit. Two feet is short, and five or six is more than the rule asks.",
+        "reason": "OAC 4713-15-10 sets nonabsorbent floor covering at least a three foot radius from the center of a pedicure unit. 2 feet is short; 5 and 6 are not the required radius.",
         "math": "none",
         "official": true,
         "question": true,
@@ -372,7 +371,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10": "ddb1b7025f491ad4aef055a299db90a7521d60afdbdfcb2ca1c4e34e073cbda5"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "NAILOH-INF-013": {
@@ -380,7 +379,7 @@
       "citations": [
         {
           "claim": "The salon gives single-use socks or sandals when a client removes shoes and socks.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-10, effective May 30, 2022, page read 2026-12-22",
           "locator": "Rule text, bare feet",
           "quote": "the barber shop or salon shall provide single-use, disposable socks or sandals to prevent the client's bare feet from touching the floor, unless the client chooses to bring and wear their own socks or sandals"
@@ -388,9 +387,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f10bbda2b347ed25c9d96dcacecf2c223c9e7cfa79a135573807e745074756b6",
+        "revision": "5bdd3e0892b935da4f690c3fea190c8b75de178d38fc7c5607849248f92ff4c6",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-10 makes the salon provide single-use disposable socks or sandals unless the client wears her own, which the stem excludes. Reusable slippers are not single-use, and a towel or mat is not the named item.",
+        "reason": "OAC 4713-15-10 requires single-use, disposable socks or sandals when shoes and socks come off, unless the client brings her own, which the stem excludes. Reused slippers, a towel or a mat are not what the rule names.",
         "math": "none",
         "official": true,
         "question": true,
@@ -400,7 +399,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10": "ddb1b7025f491ad4aef055a299db90a7521d60afdbdfcb2ca1c4e34e073cbda5"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "NAILOH-INF-014": {
@@ -408,7 +407,7 @@
       "citations": [
         {
           "claim": "Cloth towels are machine washed with laundry detergent and dried before use.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-11, effective January 1, 2026, page read 2026-12-22",
           "locator": "Rule text",
           "quote": "shall be laundered in a washing machine with laundry detergent used according to manufacturer's directions. Laundered items shall be dried prior to use."
@@ -416,9 +415,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "67b3f918d6a8c61e12d856c1b13e8998f59544ed1e5b059db632ffac4d16bc4e",
+        "revision": "c4134097c7796bc2ba161625fccd8d2353793289c0d4def4fe1f9b3b375194c0",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-11 requires a washing machine and laundry detergent used as directed, then drying. It names no bleach, no hand wash and no temperature or time, so A, B and D are not its method; the stem removes the blood exception.",
+        "reason": "OAC 4713-15-11 requires a washing machine with detergent, then drying, and gives no temperature or bleach step. Hand washing contradicts it, and the bleach and 160 degree options add requirements that are absent.",
         "math": "none",
         "official": true,
         "question": true,
@@ -428,7 +427,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11": "14d398512912dafae6a3f09b212390b2df48d84949e622b1c3dcd64dc37e6b96"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "NAILOH-INF-015": {
@@ -436,7 +435,7 @@
       "citations": [
         {
           "claim": "A rash or similar sign in the service area bars the service without written permission from a physician.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-13",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-13, effective May 30, 2022, page read 2026-12-22",
           "locator": "Paragraph (A)",
           "quote": "shall not perform a service on a client who has visible swelling, eruption, redness, bruising on skin, rash, or a parasitic infestation in the area where a service is to be performed without written permission from a physician"
@@ -444,9 +443,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c5043c8bad4c5e02d8b4b8e410c3bfca60931e0b70127eab32217ccd0eb77306",
+        "revision": "226b7636b5c80133ce9805086a501e4a649fc0cb93db71f730e2a854dce98a6d",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-13(A) bars service over a rash in the service area without written permission from a physician. A client waiver, gloves or a health department clearance is not an exception the paragraph gives.",
+        "reason": "OAC 4713-15-13(A) bars service over a visible rash without written permission from a physician. A client waiver, gloves or health department clearance is not an exception in the paragraph.",
         "math": "none",
         "official": true,
         "question": true,
@@ -456,7 +455,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-13": "6db7e82e7335e3f59ae19df02d7cd250e3e17531cde887d38dfa8223f0a6234d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "NAILOH-INF-016": {
@@ -464,7 +463,7 @@
       "citations": [
         {
           "claim": "A salon posts the infection control standards in a public and conspicuous place.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.081",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.081, effective October 24, 2024, page read 2026-12-22",
           "locator": "Division (B)",
           "quote": "shall post the standards in a public and conspicuous place in the salon or school"
@@ -472,9 +471,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "df28c15a75324dfe4121eb0bf63e78da73b217323ff55dda5ba5ee2a24ae21cf",
+        "revision": "9254c56213c0d1c1f964cbf58b7379f16cd9528a2f17af82dcb62eaa405a7d56",
         "reviewer": "reader-nailtech-oh",
-        "reason": "ORC 4713.081(B) orders the furnished infection control standards posted in a public and conspicuous place in the salon. A break room, a personal kit or a manual file is not public posting.",
+        "reason": "ORC 4713.081(B) says the salon shall post the standards in a public and conspicuous place. A staff room is not public, and a kit or manual file is not posting.",
         "math": "none",
         "official": true,
         "question": true,
@@ -484,7 +483,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-revised-code/section-4713.081": "db5e5a85fb19bed695aa7c8942c469c332fc2c494d2299a95c2d4fbc60af9ab0"
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4713": "be1408ccc440b00b566163ea3e7dfd7d3d6bc6a3b90473229afca0eb9b08937a"
       }
     },
     "NAILOH-INF-017": {
@@ -492,7 +491,7 @@
       "citations": [
         {
           "claim": "A practicing licensee keeps the license and a current government-issued photo identification to show on inspection.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.56",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.56, effective October 24, 2024, page read 2026-12-22",
           "locator": "First sentence",
           "quote": "shall maintain the board-issued, wallet-sized license or electronically generated license certification or registration and a current government-issued photo identification that can be produced upon inspection or request"
@@ -500,9 +499,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "29d7a850c4c577f8368641ee1d1f8850896eb8f9bb5f26dc903e2582e01f4019",
+        "revision": "c6f72f26f61c1d311ad9f0e33f0dc203524c2a0002454a764c49581e287dc691",
         "reviewer": "reader-nailtech-oh",
-        "reason": "ORC 4713.56 pairs the wallet-sized or electronic license with a current government-issued photo identification, produced on inspection or request. Training hours, continuing education and insurance are not in that sentence.",
+        "reason": "ORC 4713.56 pairs the wallet-sized or electronic license with a current government-issued photo identification on inspection. The section asks for no training, continuing education or insurance papers from the licensee.",
         "math": "none",
         "official": true,
         "question": true,
@@ -512,7 +511,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-revised-code/section-4713.56": "c1d5a0e5ee6001bd2658df826a934af43cdd9e120d0538ec8f585d15d01cea52"
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4713": "be1408ccc440b00b566163ea3e7dfd7d3d6bc6a3b90473229afca0eb9b08937a"
       }
     },
     "NAILOH-INF-018": {
@@ -520,7 +519,7 @@
       "citations": [
         {
           "claim": "A board license is valid until the last day of January of the odd-numbered year.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.57",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.57, effective January 21, 2018, page read 2026-12-22",
           "locator": "First sentence",
           "quote": "is valid until the last day of January of the odd-numbered year following its original issuance or renewal"
@@ -528,9 +527,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7f17f2d623dec7b62005f0082cdacb0f64bf63aa1ce87d748dcfc85c49ffb178",
+        "revision": "cbb3e1aa117f36d546ea5c351cc942be85a7059589f1dd9ea6ee68b1d12ea5fc",
         "reviewer": "reader-nailtech-oh",
-        "reason": "ORC 4713.57 keeps a license valid until the last day of January of the odd-numbered year after issue or renewal. The even-year option has the wrong year and both July options the wrong month.",
+        "reason": "ORC 4713.57 keeps a board license valid until the last day of January of the odd-numbered year after issue or renewal. The other options change the month, the year type or both.",
         "math": "none",
         "official": true,
         "question": true,
@@ -540,7 +539,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-revised-code/section-4713.57": "8aecba47534a44e36963e0290fa3fe07add37b6743929811bbfd55afdf6ff271"
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4713": "be1408ccc440b00b566163ea3e7dfd7d3d6bc6a3b90473229afca0eb9b08937a"
       }
     },
     "NAILOH-INF-019": {
@@ -548,14 +547,14 @@
       "citations": [
         {
           "claim": "Non-invasive means confined to the nonliving cells of the stratum corneum.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1",
           "edition": "Ohio Administrative Code rule 4713-1-01, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (Z), non-invasive",
           "quote": "\"Non-invasive\" means confined to the nonliving cells of the epidermis, specifically the stratum corneum (outer) layer."
         },
         {
           "claim": "Removing skin cells below the stratum corneum is outside every board license.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-07",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1",
           "edition": "Ohio Administrative Code rule 4713-1-07, effective February 12, 2024, page read 2026-12-22",
           "locator": "Paragraph (G)(1)",
           "quote": "Use of a bladed implement to remove skin cells that are below the stratum corneum, including dermaplaning, skin leveling, or other similar procedures"
@@ -563,9 +562,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "cb06f72ed95bda46c789b6fb7412433c4b39372c37780142116cb6bc2589d72c",
+        "revision": "9e514fe3eac8f39312e717174babab7900217f87ccce860757637cf09765f842",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-1-01(Z) confines non-invasive work to the nonliving stratum corneum and adds that living cells must never be altered during licensed services, which supports the stem. Lucidum, granulosum and basale all lie beneath the named layer.",
+        "reason": "OAC 4713-1-01(Z) confines non-invasive work to nonliving cells of the stratum corneum and says living cells must never be altered; 4713-1-07(G)(1) puts removal below that layer out of scope. The other three layers lie beneath it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -575,8 +574,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01": "0cb9dbf67e511fc030af010304471c61e5c55f408e1de144d865463c58d4b76b",
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-07": "858e2bb90c02a516faf5273d976239ab9092c7e92d47d0ad6bfca2bab6946608"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1": "611be7e8b8831452cc91d702b9d4d7628e890022648173d6dd7c18462848c280"
       }
     },
     "NAILOH-INF-020": {
@@ -592,9 +590,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "caaa359f5981106b175e703f13dfc9d778f02142d2d3e4a1e29bca56113f80a0",
+        "revision": "55131a5d504bdee5c6da8db6edfc0fe7bddbe701cbe59cce992bdb911027d6c8",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The New Jersey bacteriology passage gives clusters as staphylococci, chains as streptococci and pairs as diplococci. Spirilla are a separate corkscrew form, not an arrangement of cocci.",
+        "reason": "The bacteriology unit gives cocci in clusters as staphylococci, in chains as streptococci and in pairs as diplococci. Spirilla are corkscrew bacteria, not cocci.",
         "math": "none",
         "official": true,
         "question": true,
@@ -620,9 +618,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0fd16111d6f9848a0520903d0488731caea8a957005b9d4327c1fdd9a55e52f8",
+        "revision": "2ec33d9956c5d6044b54f7c09b129453266dfb2f1341ef720eebf30f12855f5b",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The same passage of the New Jersey text describes bacilli as rod- or stick-shaped. It gives round to cocci and corkscrew to spirilla, and comma-shaped is not a description of bacilli.",
+        "reason": "The same unit's list of forms calls bacilli rod or stick shaped, cocci round and spirilla corkscrew. Comma-shaped is not the meaning of bacilli.",
         "math": "none",
         "official": true,
         "question": true,
@@ -662,9 +660,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "400b4387e13e22e16f9a80f67410460ee56b9b37e78576991e63058c2a1b29df",
+        "revision": "3d8c4f3b375d906f2680f7d2c46aa56bf35bf3786725f12c608a9d6337289688",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The glossary entry on spores says many threatened bacteria form them and survive heat, water and freezing for long periods, then grow again. Flagella move the cell, toxins harm the host and colonies are just groups.",
+        "reason": "The unit glossary under Spore says many threatened bacteria form spores, survive heat and freezing for long periods and then grow again. Flagella, toxins and colonies are not described, or known, as survival forms.",
         "math": "none",
         "official": true,
         "question": true,
@@ -697,9 +695,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2cc7156518b8240ada417acd23d43971bfdf0eaadda543604296597a33f1c2ae",
+        "revision": "48cd5d410c61ddf490f83451146cfef6dabe2171a61b1029a87475c50d0e4e94",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax Microbiology 16.3 defines indirect contact as spread through contaminated inanimate objects, which a foot file is. Direct contact is between two people, airborne is through air over a meter, and a vector is a living carrier.",
+        "reason": "OpenStax Microbiology 16.3 defines indirect contact as spread through contaminated objects (fomites) and direct contact as person to person. A foot file is an inanimate object, so airborne and vector spread do not apply.",
         "math": "none",
         "official": true,
         "question": true,
@@ -732,9 +730,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "13605addaf4fb5e6ade29e8cf572d1fd163760be49a9da86f3aa119fc3c20399",
+        "revision": "b3a4abd5ee6a4c0236d26756c1982b52ccce8c6991997502612fbeb869d7ec63",
         "reviewer": "reader-nailtech-oh",
-        "reason": "EPA's page says registered products may not make efficacy claims against the pathogens until the Agency has reviewed data and approved the claim on the label. FDA, OSHA and CDC do not hold that label approval role for surface disinfectants.",
+        "reason": "The EPA page says registered products may not claim efficacy against named pathogens unless the Agency reviewed the data and approved the label claim. The page gives that approval to EPA, not FDA, OSHA or CDC.",
         "math": "none",
         "official": true,
         "question": true,
@@ -760,9 +758,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "272ac04f25b9e8307962e4140c61b1be05377f4c40c6b79e05a1959e3553931a",
+        "revision": "02f7aa1f36e16666d288363feff4edc52250321d75fc7e98ea3da9ead4eb2b71",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax Microbiology 13.3 calls quats an important class of disinfectants and antiseptics. They are not presented as sterilants, and they are neither solvents nor agents that stop bleeding.",
+        "reason": "OpenStax Microbiology 13.3 calls quats an important class of disinfectants and antiseptics. Antiseptic is not offered, and nothing there makes them sterilants, solvents or styptics.",
         "math": "none",
         "official": true,
         "question": true,
@@ -795,9 +793,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "01346ac2c18cb9248ae7eaf398bf89ba33ff3c88e8457133872e8495b91efdf5",
+        "revision": "9228deabed1c3982688b147b147f460939021d74d5ac8cdb26ce1a983ec28fe4",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax Microbiology 13.3 states sodium hypochlorite is the chemical component of common household bleach. Peroxide, sodium hydroxide and sodium bicarbonate are different compounds, so none fits household bleach.",
+        "reason": "OpenStax Microbiology 13.3 names sodium hypochlorite as the chemical in common household bleach. Peroxide, lye and baking soda are different compounds.",
         "math": "none",
         "official": true,
         "question": true,
@@ -845,9 +843,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "eed3281aceffad03a60e60a1f37fb204eebaccc6cc5c770f61fa856048c94287",
+        "revision": "b63d1742787f89aab4865c49e974027b1c94bd03e770f40364b902eb515fc74f",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The CDC report in MMWR 2018 says the virus remains infectious on environmental surfaces for at least 7 days, and the California text adds that this holds when dry. One and three days understate it and 30 is not the CDC figure.",
+        "reason": "The CDC report in MMWR 2018 says hepatitis B virus remains infectious on surfaces for at least 7 days, and the California text says so even when dried. 1 and 3 understate CDC's figure and 30 overstates it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -874,9 +872,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0dc94ca5dcae15ba4e8e10fcd118167f784dfcc46d9c991e9b8e52c1a8dd8268",
+        "revision": "e24238b66252bee86918cc473587d9c99c58611987ee4eeeac77a1fb6df969b0",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The California text's walk through the SDS places first-aid measures in Section 4, sorted by route of exposure. In the fixed SDS order Section 2 is hazards, 6 accidental release and 8 exposure controls.",
+        "reason": "The California course text heads SDS Section 4 First-Aid Measures and sorts them by route of exposure. In the standard order 2 is hazards, 6 is accidental release and 8 is exposure controls.",
         "math": "none",
         "official": true,
         "question": true,
@@ -909,9 +907,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "896829b5a1f1ade72be4c2731456f51fc90085db3f1f3ff8c91a5ca889c26428",
+        "revision": "b0b277d472ce3ca6859c1545d1decd3298c1702b0532b53335149edc9e87fd7f",
         "reviewer": "reader-nailtech-oh",
-        "reason": "MedlinePlus gives tinea pedis as the medical term for athlete's foot. OpenStax's table puts capitis on the scalp and unguium in the nails, and paronychia is infection of the nail fold.",
+        "reason": "MedlinePlus gives tinea pedis as the medical term for athlete's foot. The OpenStax table puts capitis on the scalp and unguium on the nails; paronychia is infection of the nail fold.",
         "math": "none",
         "official": true,
         "question": true,
@@ -952,9 +950,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "37b00ffb256c0c6d226d9fbbf6ad58b098e690079d364223a50f9deca3f9b32a",
+        "revision": "aa120c8bded37ab3a4a402e6f277251607f1ea1d25a744507faf726f5cff9964",
         "reviewer": "reader-nailtech-oh",
-        "reason": "MedlinePlus says warts are caused by human papillomavirus and lists plantar warts on the soles among the types. That makes the cause a virus and excludes a fungus, bacterium or parasite.",
+        "reason": "MedlinePlus says warts are caused by human papillomavirus and places plantar warts on the soles. A virus excludes fungus, bacterium and parasite.",
         "math": "none",
         "official": true,
         "question": true,
@@ -980,9 +978,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "22ef6e322797b332391f6ae02b0cc57099ea8410d4befccc5c24656fb3f2a5e9",
+        "revision": "29d7111344e8af9e5bbc802272d1218f4e7fdc37514046c3bed636761ae21e27",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The New Jersey disease table pairs itch mites with scabies and lice with pediculosis. It lists hookworm under parasitic worms and protozoa with malaria and dysentery, so the other three do not fit.",
+        "reason": "The disease table in the New Jersey text matches itch mites to scabies and lice to pediculosis. Hookworm and protozoa are listed with other diseases.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1008,9 +1006,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f985a69ee736d8f1092b4f2852e86089a7196983f7eff3c698e1410cf5c0fdc3",
+        "revision": "49d3a170d5433e82c0c94fb3f66152780a466cc86297931de5a28bf15c5e8e48",
         "reviewer": "reader-nailtech-oh",
-        "reason": "29 CFR 1910.1030(g)(1)(i)(E) lets red bags or red containers substitute for labels. Orange is the label color under (C), not a substitute bag color, and yellow and black are not mentioned.",
+        "reason": "29 CFR 1910.1030(g)(1)(i)(E) lets red bags or red containers replace labels, while (C) makes the label itself fluorescent orange or orange-red. Yellow and black are not provided for.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1043,9 +1041,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "591d2e80845e121c6aedd99b6d3bf6106b7cc942a8df987eeed403e53ab14016",
+        "revision": "0cd4c074b7c8a597ee461186521a536176d4f86027eb4647aaf82f26fa3ab7ca",
         "reviewer": "reader-nailtech-oh",
-        "reason": "29 CFR 1910.1200(f)(8) exempts a container for the transferring employee's immediate use, and (c) defines that as her use only within the work shift of transfer. One service is narrower than the limit; 24 hours or until empty can pass the shift.",
+        "reason": "29 CFR 1910.1200(f)(8) exempts immediate use containers, and paragraph (c) limits that to the person who filled it and that work shift. One service is narrower than the text; 24 hours or until empty goes beyond it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1078,9 +1076,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d3c4bb84db20ef668ef23a4737c18656f0685c00a910caedeeb623be82d9d451",
+        "revision": "60d4f724e994a9fad416575af8c6be6466d1dc31c83d97c7f15b3533622704ab",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The MedlinePlus Germs and Hygiene summary says to scrub for at least 20 seconds. Ten is below it, and 40 and 60 are more than its stated minimum. The rinse and dry steps are in the California text.",
+        "reason": "MedlinePlus Germs and Hygiene says to scrub for at least 20 seconds, and the California text adds the rinse and drying. 10 is below the advice; 40 and 60 are not the minimum asked.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1114,9 +1112,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3c584a5337d31e25e75d22739641900a91e56c6a465c17beb1e665b82353c205",
+        "revision": "983d776410475277bbf6f6a977756df00a91cbc6a370110952ae5706106b58c4",
         "reviewer": "reader-nailtech-oh",
-        "reason": "MedlinePlus says it is best to get the vaccine and any HBIG within 24 hours of contact with the virus. I read work best as a fair paraphrase; the CDC report also prefers 24 hours. 72 hours, 7 and 14 days are later than that advice.",
+        "reason": "MedlinePlus says the vaccine, and HBIG if needed, should come as soon as possible, best within 24 hours of contact. The stem asks for that best window, so 72 hours, 7 days and 14 days are too long.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1149,9 +1147,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f97024ee1514260eb1b4bfb16bdecd5cb625b3e975e99c52b8af905bd9565001",
+        "revision": "34f7e134462ddc7ebc3a4b8ee7d8aa16df83b677b9e01e087a80a459051a597c",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The Class XI handbook says the nail plate is made of translucent keratin, and OpenStax calls the nail body densely packed dead keratinocytes. Collagen and elastin are dermal fibers and melanin is a pigment.",
+        "reason": "The CBSE handbook says the nail plate is made of translucent keratin, and OpenStax calls the nail body densely packed dead keratinocytes. Collagen and elastin are dermal proteins and melanin is a pigment.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1192,9 +1190,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6be06bdc00be49b54b4db3d5f54d221bed3dd4727743551b2da8b5f74b8dcf83",
+        "revision": "e411a4df9a9580c6bfa630bd8bbf62835c0015b38577681bd8442841c8deb110",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax names the crescent at the base the lunula, and the New Jersey and Class XI texts describe it as light or white. The eponychium and mantle are skin, and the hyponychium is under the free edge.",
+        "reason": "OpenStax 5.2 describes the lunula as the crescent region at the nail base over the matrix, and both salon texts call it the pale or white crescent. Eponychium, hyponychium and mantle are skin structures.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1236,9 +1234,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c4cb42d38ddff01c6e6c258b6fd782e8bba12b8ba9defdaa830e3ff9d5593954",
+        "revision": "a5aa60a8e770a97feb8867bf08b8523e850a1d435dc9bd08f755d9416ecef71e",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The dermatology review gives about 3 mm a month for fingernails and 1 mm for toenails, and the Class XI handbook agrees on 1 mm. 0.1 and 2 do not match, and 4 would make toenails the faster ones.",
+        "reason": "The review by Reinecke and Hinshaw gives about 3 mm a month for fingernails and 1 mm for toenails, and the handbook also says 1 mm. That is one third, as explained; 0.1, 2 and 4 do not fit.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1279,9 +1277,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a57355af3636dccd72cff9290ecae006c9c92ebb156c3fa133b4de20e1f317dd",
+        "revision": "ce424991f70f7a3e6d166d644e3358160ee2475c338fb883adde97fca87ee030",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax 5.2 calls the area beneath the free edge the hyponychium. It places the eponychium at the proximal end; the perionychium and nail groove are at the sides in the New Jersey text.",
+        "reason": "OpenStax 5.2 calls the area under the free edge the hyponychium and the fold at the proximal end the eponychium. The perionychium and groove are at the sides.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1314,9 +1312,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e848cdcc52a3e98b54942cfb22a814646f0f0efaa5d693ba36d7db8ee3d138b6",
+        "revision": "1f86d31bbe6c9d464c51e07e8855cfeb6c10b717bd758997082655e67e5a820f",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The New Jersey text calls the mantle the heavy, thickened skin covering the nail root. The nail wall overlaps the sides, the bed lies under the plate and the lunula is the pale area seen through it.",
+        "reason": "The New Jersey unit defines the mantle as the thickened skin covering the nail root and nail walls as folds over the sides. The bed lies under the plate and the lunula is a visible area, not a skin fold.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1349,9 +1347,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "316fd397dad243165b22a5d5dd0efb978134475e90afd3de1d7ea7b460ad4aeb",
+        "revision": "a245da47925464c52f459ee08626fa335110e481fd23d6dde2ef3b381877e924",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax 8.2 and the New Jersey text both count eight carpal bones in the wrist. Five is the metacarpals and fourteen the phalanges, as the explanation says; seven is the tarsal count.",
+        "reason": "OpenStax 8.2 and the New Jersey unit both count eight carpal bones. Five is the metacarpal count and fourteen the phalanges, as the explanation says; seven is the tarsal count.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1399,9 +1397,9 @@
         }
       ],
       "review": {
-        "revision": "6932bf81a37fb18c2d756949928d819f53a9aa04d157632f909ba8d814ca9fed",
+        "revision": "736c5ac9b2caae778890cf5c33e85ab58b5bab407f5e385e14b441c77479c847",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax 8.2 gives two phalanges for the thumb and three for each of four fingers; I worked 4 x 3 + 2 = 14, matching its stated total. 12 leaves out the thumb, 15 gives it three and 19 adds the metacarpals.",
+        "reason": "OpenStax 8.2 gives three phalanges to digits 2 through 5 and two to the thumb. I computed 4 x 3 + 2 = 14, the total the section also states, so 12, 15 and 19 are miscounts.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1434,9 +1432,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2eea49ea780545f6ba9c6cde6af36fc124cd2f4b062bcd5ccb8708b34f719d61",
+        "revision": "58d163d4fefd8c38d0da7250f6c42ab25739c81976fb834185970e3e98e8cf63",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax 8.4 names the calcaneus as the heel bone and largest bone of the foot, joined to the talus above it. The talus, cuboid and navicular are other tarsal bones.",
+        "reason": "OpenStax 8.4 says the calcaneus is the heel bone and largest foot bone, with the talus above it. Cuboid and navicular are other tarsals that do not form the heel.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1462,9 +1460,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "441e79e2e2963a6575812a48d45eebcd939942d2e16a276a9ddc8270991e945a",
+        "revision": "3731299eec44e0289ea1452f6753b43b241d5a431599d1ef0c3920aba4d2d6a6",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax 8.4 describes the tibia as the larger, weight-bearing medial bone of the leg and the fibula as the thin lateral one. The femur is in the thigh and the talus in the foot.",
+        "reason": "OpenStax 8.4 calls the tibia the larger, weight-bearing medial bone of the leg and the fibula the thin lateral one. The femur is in the thigh and the talus in the foot.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1504,9 +1502,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "78dd64f99c7c75ece3f8307071e9cf925f2bf2d4ecbfb1463bbef7f4787e7b9d",
+        "revision": "06a9ca933a1c1a3dcaa28319e921ead62606e541355724a541b307670598ce23",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax 9.5 defines spreading the fingers as abduction, and the New Jersey figure labels abductors as separating them. Adductors draw them together, while flexors bend and extensors straighten.",
+        "reason": "OpenStax Figure 9.12(e) calls spreading the fingers abduction, and the New Jersey figure labels abductors as separating them. Adductors draw them together; flexors and extensors bend and straighten.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1547,9 +1545,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c6911088407fd74fdb818d6767a0ce2df1c373e5f4c182f7d148f07310049fbe",
+        "revision": "82f2eeaa67eaff86ba847410caee0bb7528960271bd886674286f5899594f825",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The New Jersey figure labels the supinator as turning the hand upward, and OpenStax defines supination as palm forward. The pronator does the reverse; flexors and extensors are named for bending and straightening.",
+        "reason": "OpenStax 11.5 and 9.5 say the supinator turns the forearm palm forward and pronators the opposite way; the New Jersey figure labels it upward. Flexor and extensor name bending and straightening.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1577,9 +1575,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "72aff301aaa011e1beabc70131d8e3a14a99656cdbeb679ed4b41325cc111e98",
+        "revision": "41f373070983c1576cf8fce20925fd5caf29c11e78f9b3767bc108a2257bbaf3",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax 5.1 says thick skin is only on palms and soles and has a fifth layer, the stratum lucidum. The corneum, granulosum and spinosum are listed among the four layers of thin skin as well.",
+        "reason": "OpenStax 5.1 says thick skin occurs only on palms and soles and has a fifth layer, the stratum lucidum. The corneum, granulosum and spinosum are in thin skin as well.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1612,9 +1610,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "635679d1e9b4b73ed1ffc6d41b53de8c1909b5aaf00fea10d02d6e0a6c4c29d8",
+        "revision": "d8c5577ef499169e1be03c8d604d7be5b688d343e3919b9124780f21d9fd52d9",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax 5.1 calls the epidermis avascular and says the dermis houses blood vessels. The papillary layer is part of that dermis and the hypodermis is vascular too, so only A fits.",
+        "reason": "OpenStax 5.1 says the epidermis has no blood vessels and that the dermis houses them. The papillary layer is part of the dermis, and the hypodermis is vascular tissue below it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1654,9 +1652,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d0ec6f51d1ab9c59ac31af70bbe051e4e1f6b56bf6a5e8482f03d59fc2f0e631",
+        "revision": "482bbbff180b59b6d0eca300d5308447511806eef0b351db0fd06a09e70de519",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax 5.2 says sebaceous glands are oil glands that lubricate and waterproof the skin with sebum. Eccrine and apocrine glands are its two sweat glands, and ductless glands release hormones into the blood.",
+        "reason": "OpenStax 5.2 says sebaceous glands are oil glands whose sebum lubricates and waterproofs skin. It describes eccrine and apocrine as sweat glands; ductless glands release hormones into blood.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1682,9 +1680,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "85cf46d146ee21ccf6f17a6f790386f53eec05de3dec7f5aaa12bc0e6cefe585",
+        "revision": "422dd00a9067ee398fd991ad7e5f79702198e4fcc1a775eefef93bc57772c00b",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The New Jersey text says tendons connect bones to muscles and ligaments keep bones together. Cartilage cushions joints and fascia wraps tissue, so neither is the attachment asked about.",
+        "reason": "The New Jersey unit says tendons connect bones to muscles and ligaments keep bones together. Cartilage and fascia are not described as the muscle to bone attachment.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1724,9 +1722,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e926fbf3cd55badbadc81ccc52b7b45b473c74c418352d6f35f66bfdaa8464ae",
+        "revision": "90e5d45e492f78b13c7c3820ee7bde4de4e657be6a038c8e66514ef6dbde18df",
         "reviewer": "reader-nailtech-oh",
-        "reason": "MedlinePlus puts paronychia around the nailfold and cuticle, and the Class XI handbook says it is infection in the nail fold. Its causes include picking a hangnail and pushing back the cuticle. Bed, matrix and plate are not the named site.",
+        "reason": "MedlinePlus says paronychia is infection around the nailfold and cuticle, from injury such as picking a hangnail or pushing back the cuticle, and the handbook agrees. Bed, matrix and plate are other parts.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1761,9 +1759,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "39db21000444fa07e3c4727da2a95a024d6d6ebcd7b41edfc15e792faaab080a",
+        "revision": "c854cd9d2d5cb1ce04e32df9970276026ef88f6dd39b5214f6246382f6469980",
         "reviewer": "reader-nailtech-oh",
-        "reason": "MedlinePlus ties koilonychia to iron deficiency anemia and lists spoon-shaped nails as a sign of lack of iron. Neither article links that shape to calcium, zinc or vitamin D.",
+        "reason": "MedlinePlus ties koilonychia to iron deficiency anemia, and its iron page lists spoon-shaped nails as a sign of lack of iron. Neither page links the shape to calcium, zinc or vitamin D.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1804,9 +1802,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "80c78b412070348692f8a0cebb12c328caa6a66c33090b5bb3f7e831fc7c75db",
+        "revision": "8c38f74986ee6258ffb837e882472f7df3d9fe288ffd58b9aa860ff6e9ba87c9",
         "reviewer": "reader-nailtech-oh",
-        "reason": "MedlinePlus describes splinter hemorrhages as thin red to reddish-brown lines of blood under the nail and lists nail injury as a cause. Beau's lines are horizontal depressions, leukonychia is white and melanonychia is brown to black pigment.",
+        "reason": "MedlinePlus describes splinter hemorrhages as thin red to reddish-brown lines of blood under the nail, with injury as a cause. Beau lines are depressions, leukonychia is white and melanonychia is pigment.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1846,9 +1844,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "84a909d9eb354573cbe4f75cc0a94f47bf062a055aeb39fc0fb6216497056ffa",
+        "revision": "471cab8ca6fc6af9282e35f43cd8cbfe39ebbd9d723b57d23a6c0cdc5d129152",
         "reviewer": "reader-nailtech-oh",
-        "reason": "MedlinePlus defines pitting as small depressions in the nail surface associated with psoriasis and alopecia areata; the latter is not offered. Iron deficiency gives spoon nails, and tinea pedis and circulation are not linked to pits.",
+        "reason": "MedlinePlus defines pitting as small depressions on the surface and associates it with psoriasis. Alopecia areata, also named there, is not an option; iron deficiency goes with spoon nails.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1888,9 +1886,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c2ca1646d1bb723457a75d703cb3baca39b96eb9a5b9bd24965572a16bee32a9",
+        "revision": "28152743e6d907e041aede05af41f7b32a287f10d0de4d47560a71ab50840db9",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The New Jersey text defines onychorrhexis as split or brittle nails, and the Class XI handbook adds the lengthwise split. Onychauxis is overgrowth, onychophagy is biting and onychomadesis is shedding of the plate.",
+        "reason": "The New Jersey unit says onychorrhexis refers to split or brittle nails, onychauxis to overgrowth and onychophagy to biting; the handbook adds the lengthwise splitting. Onychomadesis is shedding of the plate.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1938,9 +1936,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7d67ada0433e2b26a0cc9bcdff4cc66d6f6d9a558ee6f31c3f6ec8028d3dfc67",
+        "revision": "fa378700a4aba1c6d70cb8e112725ac829e985a903b7bd09e552c12d6f87a1b0",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The dermatology review says acrylic nails form by polymerization of acrylate or methacrylate monomers, and EPA says the liquid monomer reacts and hardens with powder. Evaporation is not a reaction, and oxidation and neutralization are different ones.",
+        "reason": "Reinecke and Hinshaw say acrylic nails form by polymerization of (meth)acrylate monomers, and EPA says the liquid reacts and hardens with powder. Evaporation, oxidation and neutralization are not that reaction.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1982,9 +1980,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1926bd94ea15013472ec38e0f983a4dff2e1d580ce1aa112094d96aabf99948a",
+        "revision": "41d9e618031404c681364f3e99093705640f4377c7bdd774b83b6ab6f1c43ea1",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax Chemistry 12.7 defines a catalyst as increasing the reaction rate without being consumed. A solvent dissolves, a plasticizer adds flexibility and a pigment colors, so none meets that definition.",
+        "reason": "OpenStax Chemistry 12.7 defines a catalyst as raising the reaction rate without being consumed. A solvent dissolves, a plasticizer adds flexibility and a pigment gives color.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2040,9 +2038,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "343f9e6ce78992574ff6c94ecfb5fe2ff2709a268addcc0c305048662c39ff02",
+        "revision": "cd5a3d1625364f01f5335a2ab4b3d547ac3411ea42f38583e332b941ccbf2665",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The dermatology review says gel is acrylate monomer polymerized with UV light, which gives different matter and so meets the OpenStax test for a chemical change. Solvent loss and cooling keep chemical identity and are physical.",
+        "reason": "Reinecke and Hinshaw say gel monomers are polymerized with UV light, and OpenStax 1.3 calls a change that yields different matter chemical. Solvent loss and cooling keep the same substance, so they are physical.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2077,9 +2075,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0c2053e9b687fe9237e5b3858a8a10c762286cc21d591dca093812d712c655bc",
+        "revision": "76f2169b7951333502c3c844b7c5d0b051a07273b90fb838ddb254ffb3ad7463",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax 2.4 calls pH 7 neutral, with lower values acidic and higher values alkaline. On its 0 to 14 scale 0 and 5.5 are acidic and 14 is strongly basic.",
+        "reason": "OpenStax 2.4 calls pH 7 neutral, below 7 acidic and above 7 alkaline. So 0 and 5.5 are acidic and 14 is alkaline.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2112,9 +2110,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7cead127e4decc4a359029f3ed52997d24177672dae467c53c203b7b6eba7d8b",
+        "revision": "ce27503b3f0281590a4b7c01fbd0d4af510e2c2942ac6db10274bfd50c5b5444",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax Chemistry 10.2 calls attraction between two different molecules adhesive and between identical ones cohesive. Absorption is uptake and viscosity is resistance to flow, so C is the only fit.",
+        "reason": "OpenStax Chemistry 10.2 uses adhesive forces for attraction between different molecules and cohesive for identical ones. Viscosity is resistance to flow and absorption is uptake.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2147,9 +2145,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1e3bbe954278e9eeaac0ccbb3303038d12ef11a46b23d1aa7fbcd8ab04927b7b",
+        "revision": "620c20f9c9688146c3de32ca75d6193065b89610394fd4320a3f4c670e75f277",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The two 2025 reviews describe DBP as a phthalate plasticizer that gives polish flexibility and limits chipping. It was not the solvent, the film hardener or a light-activated starter.",
+        "reason": "The 2025 paper on nail product safety says phthalates such as DBP act as plasticizers for flexibility and against chipping, and the polish review calls DBP the one most used. It is not a solvent, hardener or photoinitiator there.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2197,9 +2195,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "58e47db3644ab2fee83d53b26ba089e5fa1a252f4ad6efb0f0cc1fb8816f410d",
+        "revision": "540d73870e5f7bf800d2db891535eb82f6917d271153310fd77561d51286762c",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The 2019 Indoor Air study of Boston area nail technicians states many polish brands are eliminating toluene, and calls ethyl acetate a major ingredient in many polishes. It reports no such removal of acetone or butyl acetate.",
+        "reason": "The 2019 Boston study says many nail polish brands are eliminating toluene and that ethyl acetate remains a major ingredient. The stem names the study, and it says this of no other listed solvent.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2255,9 +2253,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "640c8cc34c2b0ce86c1539c6428e370973252d15b0e9e99e78a7e6139f830653",
+        "revision": "b8ab962da883a00b1b73d2320d455f6125694b9215266d31192bfaf3554d3dba",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The dermatology review says hardeners may hold up to 5% formaldehyde, which can cause painful onycholysis, the plate splitting from the bed. MedlinePlus ties spoon shape to iron deficiency, pits to psoriasis and a dark streak to melanoma.",
+        "reason": "Reinecke and Hinshaw say hardeners with up to 5% formaldehyde can cause painful onycholysis. MedlinePlus defines that as the plate splitting from the bed and ties spooning, pits and dark streaks to other conditions.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2284,9 +2282,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2f8a7461aea93076ac8f31a6289a4f51a30b0dc0543d7e2e78d1a083372d0bfb",
+        "revision": "1e402cead132e64add86f9853ff03c32e8d248239b595abf876df4ebbf2233a5",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OpenStax Organic Chemistry 31.1 says trace water or bases on a surface are enough to start cyanoacrylate polymerizing. Oxygen, ultraviolet light and acetone are not given as the trigger.",
+        "reason": "OpenStax Organic Chemistry 31.1 says trace water or bases on a surface start cyanoacrylate polymerization. Bases are not offered, and oxygen, UV light and acetone are not named as triggers.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2304,7 +2302,7 @@
       "citations": [
         {
           "claim": "No one may use or possess liquid nail monomer with any trace of MMA at a salon or school.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.14",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.14, effective October 24, 2024, page read 2026-12-22",
           "locator": "Division (M)(3)",
           "quote": "Use or possess a liquid nail monomer containing any trace of methyl methacrylate (MMA)."
@@ -2319,9 +2317,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0050829c9ca1f34a467061e57b2a200800efa91ebb8113ab2561fb3c041e7e27",
+        "revision": "b2003f4309955e65fc2e494f037a00883f2011649175f0c2e240dfb3373b9996",
         "reviewer": "reader-nailtech-oh",
-        "reason": "ORC 4713.14(M)(3) prohibits using or possessing liquid nail monomer with any trace of methyl methacrylate at a salon or school, and EPA's checklist says not to buy it. Ethyl methacrylate, methacrylic acid and toluene are not in that ban.",
+        "reason": "ORC 4713.14(M)(3) bars using or possessing liquid nail monomer with any trace of methyl methacrylate at a salon or school, and the EPA checklist says not to buy or use it. The other three are not named in that division.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2331,7 +2329,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-revised-code/section-4713.14": "8f4466ed600ab6279c99fb351f6a4169c4b79909785df4998f69000f17b284df",
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4713": "be1408ccc440b00b566163ea3e7dfd7d3d6bc6a3b90473229afca0eb9b08937a",
         "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
       }
     },
@@ -2348,9 +2346,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a38101f6b49fc70337c740070185b60c2e11b6356417f53cd0e2013803cad6d9",
+        "revision": "fcb6103b89ffbf9744aa22f987b520f47293280bac0bb096cdb3819386910ade",
         "reviewer": "reader-nailtech-oh",
-        "reason": "V-TECS 91 step 7 folds the tissue ends under the nail with an orangewood stick. The rubber pusher belongs to step 8, smoothing, and tweezers and an emery board are not used for the fold.",
+        "reason": "V-TECS 91 step 7 folds the tissue ends under with an orangewood stick; step 8 gives the rubber pusher the smoothing. Tweezers and an emery board are not in the task's supply list.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2368,14 +2366,14 @@
       "citations": [
         {
           "claim": "A salon keeps the manufacturer's or owner's manual for all equipment in service.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-15",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-15, effective May 30, 2022, page read 2026-12-22",
           "locator": "Paragraph (A)",
           "quote": "Salons and barber shops shall maintain a copy of the manufacturer's/owner's manual for all equipment in service"
         },
         {
           "claim": "The salon follows the maker's cleaning directions.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-15",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-15, effective May 30, 2022, page read 2026-12-22",
           "locator": "Paragraph (A)",
           "quote": "shall follow the manufacturer's suggestions for cleaning the equipment"
@@ -2383,9 +2381,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7e26fcd559906474c958abd88585dbe2155fcfedbd2d21af425c851ae6acccd6",
+        "revision": "0753a7495eeb7aea10c2184cf0bff4df97a2b85c806c5d6ecec4732ef9edaa40",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-15-15(A) requires a copy of the manufacturer's or owner's manual for all equipment in service and following its cleaning advice. Receipts and warranties are not mentioned, and safety data sheets concern chemicals.",
+        "reason": "OAC 4713-15-15(A) requires a copy of the manufacturer's or owner's manual for all equipment in service and following its cleaning advice. It asks for no receipt, data sheet or warranty card.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2395,7 +2393,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-15": "958587ee0a9374efb6bf191204873e95f36dea28f8b68a4a7a1e84388b84747d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "NAILOH-TLS-003": {
@@ -2418,9 +2416,9 @@
         }
       ],
       "review": {
-        "revision": "304ec3edb5a956e4001513273d84f136122e98f0feb7b462662338e47a5992cf",
+        "revision": "a0466bc8457cf2de6c5100a8e5ae4e3aaa75dd7a0474ac2e0d70cdf6e185fa71",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The New Jersey text says current reverses 120 times a second and a cycle is two reversals; I worked 120 / 2 = 60. 120 counts reversals, 110 is a voltage and 50 is the rate used in many other countries.",
+        "reason": "The New Jersey unit says US alternating current reverses 120 times a second, called 60 cycles. I checked that two reversals make a cycle, 120 / 2 = 60; 120 counts reversals, 110 is a voltage and 50 is used abroad.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -2446,9 +2444,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ae0a82a837ca76b7d0a165cf9f12298f9f6dba24ea6b10aad777162bcf4d6491",
+        "revision": "15247282a1db553217b0ba2a376b1f7ad249ec4d60a15b02db7d0a0016370dfe",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The New Jersey electricity unit calls silver the very best conductor and copper next best. That ranks copper second and leaves gold and aluminum below both.",
+        "reason": "The New Jersey unit states silver is the very best conductor with copper next. That places gold and aluminum lower, so only silver is best.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2480,7 +2478,7 @@
         },
         {
           "claim": "Porous implements are discarded after one use.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1",
           "edition": "Ohio Administrative Code rule 4713-1-01, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (EE), porous",
           "quote": "Porous implements may not be cleaned and disinfected for reuse and shall be discarded after one use"
@@ -2495,9 +2493,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ef5cb47ceb483a034d54a948955c8d441c112ac7172f1d233257fccb364012a3",
+        "revision": "2e5b43351a30ba0f94f07130abb92d72cc656f804d13b097a572ba66ddf06f3f",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-1-01(EE) says porous implements are discarded after one use and not disinfected, and the South Dakota handout says so of sanding bands by name. Soaking, brushing for reuse and saving it for the same client all reuse it.",
+        "reason": "South Dakota's handout makes sanding bands single use and discarded at once, and OAC 4713-1-01(EE) has porous implements discarded after one use. That excludes soaking, brushing and saving for the same client.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2509,7 +2507,7 @@
       "documents": {
         "https://www.barbercosmo.ca.gov/laws_regs/article_12.pdf": "3c40a736d7368d94e0e411562def3911806196d479a1b6f4ab0466e15f78df5a",
         "https://www.barbercosmo.ca.gov/schools/healthsafety_textbook.pdf": "1edea7b1413f2a6dbfbcd5a5d95d273429052db8c5cb4a38ff83533c9ac7ca17",
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01": "0cb9dbf67e511fc030af010304471c61e5c55f408e1de144d865463c58d4b76b",
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1": "611be7e8b8831452cc91d702b9d4d7628e890022648173d6dd7c18462848c280",
         "https://dlr.sd.gov/cosmetology/resources/electric_files_handout.pdf": "20c306f0ebfa4e529357cc0a1010503480daa270e72c38cd06e9d2f205509d6e"
       }
     },
@@ -2526,9 +2524,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fd55061a22172ed99a2ef157444b91b7bc516af0bd76eaa34c34ae6634119765",
+        "revision": "bb550de061ec0c4674279fd013897dce46083ccbd92ed3b8b2e6fdad58980d9c",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The New Jersey text glosses agnails as hangnails, where the cuticle splits, and advises warm oil. Onychophagy is biting, onychauxis is overgrowth and pterygium is cuticle growth over the plate.",
+        "reason": "The New Jersey unit equates agnails with hangnails, where the cuticle splits, and advises warm oil. It gives onychophagy as biting and onychauxis as overgrowth; pterygium is forward growth of cuticle.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2568,9 +2566,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d24440e3e6046f30435f19cb87b1bfe2b41993a93421512f2dbecdf3ae29ea28",
+        "revision": "b7ca599dcf4413332b55fc71b008c00956561ead9d2ab5476c86cbfd5afc191a",
         "reviewer": "reader-nailtech-oh",
-        "reason": "MedlinePlus says warfarin makes blood less likely to clot, that users may bleed more easily and that they should watch for bruising. Metformin and insulin treat diabetes and levothyroxine the thyroid; none is an anticoagulant.",
+        "reason": "MedlinePlus says warfarin makes clots less likely and bleeding more likely, and says to watch for bruising. Metformin and insulin treat diabetes and levothyroxine treats low thyroid, so warfarin explains it best.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2596,9 +2594,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "cbd20b670b68545280dbb6567052d17ba6c8929f999a5b64fe7a64d41b10cce2",
+        "revision": "d455de6af89e70f4c8421b879e4587d525aee1f629f08e46fcd69dd53d07f699",
         "reviewer": "reader-nailtech-oh",
-        "reason": "NIDDK says to rub the pumice gently, only in one direction, to avoid tearing the skin, when the doctor says to use it. Circles and back and forth break the one direction, and firm rubbing breaks gently.",
+        "reason": "NIDDK says to rub gently, only in one direction, to avoid tearing the skin, and only if the doctor says to use pumice, as the stem states. Circles and back and forth are not one direction; firm is not gentle.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2645,9 +2643,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2ca6d09a1fb1fd763cc45f5d14c2e1acfa4448c979025a5ef2ed88457890680d",
+        "revision": "0510606454e872ebe6ab2b1cd8636b86fb97cbf50b0df855a43159e828d5f14f",
         "reviewer": "reader-nailtech-oh",
-        "reason": "NIDDK says do not soak the feet because the skin gets too dry. The same page advises washing in warm water, lotion on tops and bottoms and powder between the toes, so those three are recommended steps.",
+        "reason": "NIDDK says do not soak the feet because the skin gets too dry. The same page advises warm water washing, lotion on tops and bottoms and powder between the toes, so those are not avoided.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2673,9 +2671,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0528e56933e382d40a91c000fe5fbfb34a2b4dc944c81b6fdf39ad5bbb60c769",
+        "revision": "ebaad305ff65dce6e997c2e634582a70c387888fff6240fbaa8266f075e0cf52",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The American Academy of Dermatology gives touch-ups every 2 to 3 weeks to fill the gaps left by growth. A few days is far sooner, and 5 to 6 weeks or months is longer than its interval.",
+        "reason": "The AAD says artificial nails need touch-ups every 2 to 3 weeks to fill gaps left by growth. Days, 5 to 6 weeks and 2 to 3 months all fall outside that interval.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2715,9 +2713,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "65c461a69771f71e4d068cccf120a442c67625e520d1ef0e1779bf3b5d1c163a",
-        "reviewer": "reader-nailtech-oh",
-        "reason": "HealthLink BC says not to use paraffin with poor blood circulation or lost feeling, and recommends it for joint pain and stiffness. Dry skin and calluses are not on its list of who should avoid it.",
+        "revision": "b21039090f959f9fb5bbd596704d05f6ec374abc8ed53a0d1febb39eee110056",
+        "reviewer": "reader-nail-paraffin-2026-12-22",
+        "reason": "The current caution list says not to use paraffin if you have poor blood circulation, so D holds, and it separately rules out lost feeling, as the explanation says. Stiff, aching joints are the stated purpose (moist heat for osteoarthritis pain and stiffness); dry skin and calluses are not listed as bars. Rash and open sores are also listed but are not offered as options. The locator's lead-in 'Not everyone should use paraffin wax' is on the page, inside Overview.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2727,7 +2725,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.healthlinkbc.ca/healthwise/paraffin-wax-arthritis": "acc53c377952816493cd875a03730a2290e4af0663dfe1d5456e205b075bd778"
+        "https://www.healthlinkbc.ca/healthwise/paraffin-wax-arthritis": "a2a4138805c1ca843c695652affd187d5e24185709b6675e5021e165b42c2ebb"
       }
     },
     "NAILOH-SVC-007": {
@@ -2750,9 +2748,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f62dae534934ec223efd6e2f352b245fd7b433ca7b8094b335a952744a99dd5a",
-        "reviewer": "reader-nailtech-oh",
-        "reason": "HealthLink BC says the thermometer should read about 52 C (125 F) when treatment begins, after a thin film forms. 98 F is below that reading, and 150 F and 175 F are well above it.",
+        "revision": "f49eeb3118c8306d3d1a4ae2a59327436498e42de0348d08795768e84a2e420f",
+        "reviewer": "reader-nail-paraffin-2026-12-22",
+        "reason": "The page says to let the wax cool until a thin film is on top, then check that the thermometer reads about 52 C (125 F) when treatment begins; D and the explanation match, and 52 C to 125 F is a correct rounding. 98, 150 and 175 F are not given by the page. Both passages sit in the Overview steps; the locator label 'Preparing the wax' is not a heading on the current page, though the quoted sentence is there.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2762,7 +2760,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.healthlinkbc.ca/healthwise/paraffin-wax-arthritis": "acc53c377952816493cd875a03730a2290e4af0663dfe1d5456e205b075bd778"
+        "https://www.healthlinkbc.ca/healthwise/paraffin-wax-arthritis": "a2a4138805c1ca843c695652affd187d5e24185709b6675e5021e165b42c2ebb"
       }
     },
     "NAILOH-SVC-008": {
@@ -2785,9 +2783,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0b8341205a20b4db09d98023c878b172a83b378da15c1cd6757df0c36c3a83db",
+        "revision": "c47a8c36486961d80508112165506e35741a2170bcfc9900cdd13b29763020b1",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The Class XI handbook's steps for the square say the file should be perpendicular to the nail to get the hard square, a shape it gives two sharp points. The angled, side wall and tilted holds do not match that step.",
+        "reason": "The handbook's square shape steps straighten the free edge with the file perpendicular to the nail to achieve the hard square. Angled or tilted holds are its blending and squoval steps, and the side wall is another edge.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2813,9 +2811,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4d0705ce0bb23dd784280a10c4d4bfd4ecf36c125085d2b55002599c83ecc196",
+        "revision": "be741253bc4e2c154c05bbb0d0894f226df8468b40c8766f52fd939c957bcebe",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The Class XI handbook's section on the round shape ends with a nail slightly tapered and just past the fingertip. Its pointed nail is long and slender, the square has straight walls and the squoval is a softened square.",
+        "reason": "The handbook says a finished round nail is slightly tapered and extends just past the fingertip. It describes square as straight walled, squoval as square length with softened corners and pointed as adding length.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2848,9 +2846,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "86681904fa872740584f2fc9077debcc9def6f657b43f53d2182f6b89a2adcfd",
+        "revision": "1d02b21c0357b1911ad95821c931b90ad812fa4918a435ad480342bc0aab39dc",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The Academy's dip powder page says to do one dip nail and wait 7 days, then do the rest if the skin has not reacted. Two days is too short, and 14 days or a month is longer than it asks.",
+        "reason": "The AAD page says to get one dip nail, wait 7 days and go ahead if there is no reaction. 2, 14 and 30 days are not the test wait it gives.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2883,9 +2881,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b26f286a6b9e8d11f5b53f28ddb4f0b4c10c32391536a3c7aa793dae3df0dcc6",
+        "revision": "63bf7bc9defafdefc67876dfd0ddd570451583466be2188699eebb473cd6da97",
         "reviewer": "reader-nailtech-oh",
-        "reason": "Step 14 of the Class XI manicure begins the massage with light effleurage up to the elbow, with friction in the steps after. Petrissage and tapotement are other strokes and are not the opening one.",
+        "reason": "The handbook's manicure step 14 begins the massage with light effleurage up to the elbow, with frictions next. The massage paper defines effleurage as long gliding strokes, so the others do not start it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2919,9 +2917,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6c54c250b8cdb3acc46f758a1395028849547323a99bdbf5cabe2da4ac101af5",
+        "revision": "b3150104867c2a067dc26df454e7b34afbcccee0ed16d8d3819ab4dfda93e089",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The massage study lists petrissage as kneading and squeezing. In the same list effleurage is long gliding, tapotement rhythmic tapping and friction deep circular rubbing, so the match is one to one.",
+        "reason": "The massage paper defines petrissage as kneading and squeezing, effleurage as gliding, tapotement as tapping and friction as deep circular rubbing. Only one name matches the stem.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2955,9 +2953,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b993427caa5592f7447fc6f8736c4c7dfd4a83736505bcd0fd8f477eee2832c9",
+        "revision": "c643a55d1a78407a2a448122730a7eabd31e6ba179df96d6dabc4280fd3b5168",
         "reviewer": "reader-nailtech-oh",
-        "reason": "V-TECS 92 removes the hand from the soak and applies cuticle remover at once, before the cuticles are pushed back. Buffing cream, massage cream and base coat are all listed after that work.",
+        "reason": "V-TECS 92 removes the hand from the soak and applies cuticle remover, then pushes back cuticles. Buffing cream, massage cream and base coat all appear in later steps.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2990,9 +2988,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "63c9414fe45e956b3a4dbcfcbf95cfa3777fb9d5071c7de43db5600133fbd398",
+        "revision": "b130f48fd3d3fd7ad9cdf88d5893b47915ee1083f21a125d63b4cb42579f5b97",
         "reviewer": "reader-nailtech-oh",
-        "reason": "V-TECS 92 gives the massage after cuticles, cleaning and buffing, then wipes the cream off before base coat; the Class XI handbook also puts it after cuticle nipping. So it is not before the soak or polish removal, nor after top coat.",
+        "reason": "V-TECS 92 places massage after cuticle work and buffing, wipes off the cream and then polishes; the handbook also puts it after cuticle nipping. That excludes before the soak, before polish removal and after top coat.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3033,9 +3031,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "baa88189898021a3de29d027acb0413dde3f96b7ac3f30927f47923a3f5190b9",
+        "revision": "f8353b8f016c0113fafc3c97f05ffc50966752387fb63b1b3c7c51b4c35fe170",
         "reviewer": "reader-nailtech-oh",
-        "reason": "V-TECS 92 puts the first stroke on the center of the nail from base to end, the second right of center and the third left. The side options are later strokes, and a stroke across the free edge is not listed.",
+        "reason": "V-TECS 92 step a puts the first stroke on the center of the nail from base to end, with right and left sections second and third. A stroke across the free edge is not in the sequence.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3068,9 +3066,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9d105f7d5342459dce9b714814701b62a9ddbe003bcc2560392f2e46dc7a94a9",
+        "revision": "34777abf079c3675a8b469a348fa6b73e532bf097fbc3d73c3926f1db3a72eb0",
         "reviewer": "reader-nailtech-oh",
-        "reason": "V-TECS 92 asks why filing goes from corners to the center and answers that filing with the growth avoids splitting. Center to corner reverses it, sawing uses both directions and cuticle to tip is not the taught path.",
+        "reason": "V-TECS 92 asks why filing goes from corners to the center and answers that filing with the growth avoids splitting. Center outward reverses it, and sawing or cuticle to tip is not the taught direction.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3096,9 +3094,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c6dccdce4ae4d90c32223ead1e532b45cd0c2808d6919ba5b2f608132efa13aa",
+        "revision": "f59a0745f737bc9cd76e3e07c333074846d90ae3b312dde291c093f194e73419",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The New Jersey text recommends hot-oil manicures in its entry on split or brittle nails, onychorrhexis. It does not recommend plain water, an electric file or a dry manicure for them.",
+        "reason": "The New Jersey unit recommends hot-oil manicures in its onychorrhexis entry on split or brittle nails. It recommends no plain water, electric file or dry service for them.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3145,9 +3143,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "41e990b5ee06ef58213d8084a25efd9f539b3bf3d626c665005bb6b6088ef63b",
+        "revision": "da08a42c1df4cfcd8172e3774114858f56e4f792a2d4cf4957151312548f5f92",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The New Jersey text blames white spots on bruises and the Class XI handbook on nail injury, matching the stem's salon textbooks; the spots grow out. MedlinePlus's medicines or disease are disclosed, and neither text blames calcium, fungus or iron.",
+        "reason": "The New Jersey unit says white spots come from bruises and grow out, and the handbook gives nail injury. The stem is limited to salon textbooks, and the explanation adds the MedlinePlus causes; none is low calcium or iron.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3167,7 +3165,7 @@
       "citations": [
         {
           "claim": "Manicuring includes massage of the hands and lower arms up to the elbow and the feet and lower legs up to the knee.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.01",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.01, effective April 9, 2025, page read 2026-12-22",
           "locator": "Division (II), practice of manicuring",
           "quote": "massaging the hands and lower arms up to the elbow of any individual; massaging the feet and lower legs up to the knee of any individual"
@@ -3175,9 +3173,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ed27b455bb4cda840f12f60ac1b55b4d0234bab7aafedf4e49352dbfad49b6c6",
+        "revision": "6ba99c4e62bd1cf0351c39a49c1f4333cc3630386e617ba1601cb88209fdc651",
         "reviewer": "reader-nailtech-oh",
-        "reason": "ORC 4713.01(II) includes massaging the feet and lower legs up to the knee. The ankle and mid-calf stop short of the legal limit, and mid-thigh goes past it.",
+        "reason": "ORC 4713.01(II) includes massaging the feet and lower legs up to the knee. Ankle and mid-calf stop short of the limit and mid-thigh passes it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3187,7 +3185,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-revised-code/section-4713.01": "41e8dc7c8f110bf3cf6848ab0364360023e9967616e9adecaf7dc5b93148aca3"
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4713": "be1408ccc440b00b566163ea3e7dfd7d3d6bc6a3b90473229afca0eb9b08937a"
       }
     },
     "NAILOH-SVC-020": {
@@ -3195,7 +3193,7 @@
       "citations": [
         {
           "claim": "Manicuring includes massage of the hands and lower arms up to the elbow and the feet and lower legs up to the knee.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.01",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.01, effective April 9, 2025, page read 2026-12-22",
           "locator": "Division (II), practice of manicuring",
           "quote": "massaging the hands and lower arms up to the elbow of any individual; massaging the feet and lower legs up to the knee of any individual"
@@ -3203,9 +3201,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "37989664efe9c2b47041a10614eba6634051c5f441abc32c9bccb75b907b047d",
+        "revision": "782184438a06e73d5a96c3684e371bc759fe9fd292e9b9d7a97e3caba6c2d288",
         "reviewer": "reader-nailtech-oh",
-        "reason": "ORC 4713.01(II) includes massaging the hands and lower arms up to the elbow. The wrist and mid-forearm stop short of that point, and the shoulder goes beyond the lower arm.",
+        "reason": "ORC 4713.01(II) includes massaging the hands and lower arms up to the elbow. Wrist and mid-forearm stop short of the limit and the shoulder passes it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3215,7 +3213,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-revised-code/section-4713.01": "41e8dc7c8f110bf3cf6848ab0364360023e9967616e9adecaf7dc5b93148aca3"
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4713": "be1408ccc440b00b566163ea3e7dfd7d3d6bc6a3b90473229afca0eb9b08937a"
       }
     },
     "NAILOH-SVC-021": {
@@ -3223,14 +3221,14 @@
       "citations": [
         {
           "claim": "Practicing reflexology is named as outside the scope of every board license.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-07",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1",
           "edition": "Ohio Administrative Code rule 4713-1-07, effective February 12, 2024, page read 2026-12-22",
           "locator": "Paragraph (G)(2)",
           "quote": "Performing or providing services that are not within the scope of barbering, cosmetology, or branch of cosmetology for which the individual is licensed, including, but not limited to: (1) Use of a bladed implement to remove skin cells that are below the stratum corneum, including dermaplaning, skin leveling, or other similar procedures; (2) Practicing reflexology;"
         },
         {
           "claim": "Manicuring covers nail enhancements and embellishments and lotions or softeners on the hands and feet.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.01",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.01, effective April 9, 2025, page read 2026-12-22",
           "locator": "Division (II), practice of manicuring",
           "quote": "applying nail enhancements and embellishments to any individual; massaging the hands and lower arms up to the elbow of any individual; massaging the feet and lower legs up to the knee of any individual; using lotions or softeners on the hands and feet of any individual"
@@ -3238,9 +3236,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "29e4278727a57369f8c92243f46e4064f4ae1fa7a8690c9dd032d508c91dd04b",
+        "revision": "b47f2442290b50ba9084da63d2c03e3a8288b4be5f464900e115a90e7fbf2f28",
         "reviewer": "reader-nailtech-oh",
-        "reason": "OAC 4713-1-07(G)(2) names practicing reflexology among services outside the scope of any barbering or cosmetology license. ORC 4713.01(II) lists lower leg massage, embellishments and softeners on the feet as manicuring.",
+        "reason": "OAC 4713-1-07(G)(2) lists practicing reflexology among services outside the scope of a license. ORC 4713.01(II) puts lower leg massage, embellishments and softeners within manicuring.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3250,33 +3248,33 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-07": "858e2bb90c02a516faf5273d976239ab9092c7e92d47d0ad6bfca2bab6946608",
-        "https://codes.ohio.gov/ohio-revised-code/section-4713.01": "41e8dc7c8f110bf3cf6848ab0364360023e9967616e9adecaf7dc5b93148aca3"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1": "611be7e8b8831452cc91d702b9d4d7628e890022648173d6dd7c18462848c280",
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4713": "be1408ccc440b00b566163ea3e7dfd7d3d6bc6a3b90473229afca0eb9b08937a"
       }
     },
     "NAILOH-SVC-022": {
       "author": "builder-nailtech-oh",
       "citations": [
         {
-          "claim": "The natural nail surface is roughened so acrylic sticks; this thins and weakens the nail.",
-          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
-          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
-          "locator": "Introduction",
-          "quote": "To get acrylic nails (a type of artificial nail) to stick, the surface of your natural nails must be filed until they feel rough. This thins your natural nails, making them weaker."
-        },
-        {
-          "claim": "Nails are only slightly roughened before artificial nails.",
+          "claim": "The manicure without polish comes first, then the natural nails are roughened, and choosing the nail size for each finger is the next step.",
           "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
           "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
-          "locator": "V-TECS 93, performance guide step 5",
-          "quote": "Slightly roughen nails with an emery board."
+          "locator": "V-TECS 93, performance guide steps 4 to 6",
+          "quote": "Give a regular manicure, excluding application of polish. 5. Slightly roughen nails with an emery board. 6. Select correct nail size to fit each finger."
+        },
+        {
+          "claim": "Trimming, filing and adhesive come after the size is chosen, in that order.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 93, performance guide steps 7 to 9",
+          "quote": "Using manicuring scissors, trim the nail at the cuticle to fit the shape of the natural nail. 8. File the artificial nail to remove any sharp edges. 9. Apply a small amount of adhesive on the edges of the client's nail."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "081fbf5b9c6492563ae424e7c814ec1894e72cad57864c39715132b7f30c8164",
+        "revision": "ce415da4d6b3806bd157287c6a5895d2580e5e486c98a7eaf60a107fb260f07e",
         "reviewer": "reader-nailtech-oh",
-        "reason": "V-TECS 93 step 5 slightly roughens the nails with an emery board, and the Academy says the surface is filed rough so acrylic sticks, which also weakens the nail. A shine or oil works against that, and thinning is the harm, not the aim.",
+        "reason": "I read the whole V-TECS 93 performance guide, 'Attach Artificial Nails', in ED264398. Step 5 is 'Slightly roughen nails with an emery board' and step 6 is 'Select correct nail size to fit each finger', with nothing between them, so choosing sizes is right. The adhesive the blind reader picked is step 9, after trimming at step 7 and filing at step 8; the manicure without polish is step 4, before the roughening. The stem names V-TECS, so another procedure's order does not compete. The explanation gives steps 4 to 9 in the source order.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3286,7 +3284,6 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80",
         "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
       }
     },
@@ -3303,9 +3300,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fec3fe3b06e19ac168939ed326d2ca889d4460f82c3c785455c32ec806021af0",
+        "revision": "1c9e0b021ff5ea816dfc75fd4246c9353f9c145068e3584048cf14036328926a",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The Academy describes touch-ups that fill in the gaps that appear as the nails grow, which is the fill asked about. A wrap reinforces, an overlay covers the whole nail and a cap seals or builds the free edge.",
+        "reason": "The AAD says touch-ups fill in the gaps that appear as nails grow, which is the service called a fill. A wrap is a strengthening layer, an overlay covers the whole nail and a cap is at the edge.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3331,9 +3328,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2724eb66117fea422290067df86d95dc54191abc264b2f4d201aafe85c7484a1",
+        "revision": "1d6d82b97acd4b976cd01d3504538044881f9923a040f1c2dbcd9ca6809c683c",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The Academy calls adhesives, which hold the powders in place, the main culprit in allergic reactions to dip nails. It does not give that role to pigment, acetone or filing dust.",
+        "reason": "The AAD dip powder page says adhesives that hold the powders in place are the main culprit in allergic reactions. It does not give that role to pigment, acetone or filing dust.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3359,9 +3356,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "74a86d2ef556ca3e0a687d7b9f16570ecbca3dd27d34b78675463743e32a7a95",
+        "revision": "a524a539f1e30ddb2fe8cab696ef4837edd4f246a66bc9f9b92dc2d4d305c16f",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The Academy says an LED light emits lower UV levels than a UV curing light and cures more quickly. That needs both faster and less UV, and each other option reverses at least one part.",
+        "reason": "The AAD says LED emits lower levels of UV than a UV curing light and cures more quickly. Each other option gets the speed, the UV level or both wrong.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3387,9 +3384,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d55da20a0a77c0e2ae94ca5376ea0b77410d6b10fb9672ad9c7aed1b238fca2c",
+        "revision": "e8b47c115dbb7d74c535ed185c584e4820a98955bf6ff0d0cd63fb114d50a230",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The V-TECS 91 answer says nail wrapping is used to strengthen soft and fragile nails. Smoothing ridges, whitening stains and thinning thick nails are not given as its purpose.",
+        "reason": "The V-TECS 91 answer key says nail wrapping is used to strengthen soft and fragile nails. Smoothing ridges, whitening and thinning are not given as its purpose.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3415,9 +3412,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "edd3a1b010eae560db68b70b7a08e1d40784d32ebfc257fa955a609f145be61b",
+        "revision": "ea64ad8dea14d20f2940bacdce569c8ad26de41a4a7a5940406016c5d997885e",
         "reviewer": "reader-nailtech-oh",
-        "reason": "V-TECS 91 step 8 moistens the rubber cuticle pusher with nail polish remover to smooth wrinkles. Mending liquid saturates the tissue in step 5, and cuticle oil and warm water are not in the procedure.",
+        "reason": "V-TECS 91 step 8 moistens the rubber pusher with nail polish remover, while step 5 uses mending liquid to saturate the tissue. Oil and water are not used in the task.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3457,9 +3454,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0f91b3660c337ac2454c902a1d6aeb3da470c67486d09b1261646e9200c8391d",
+        "revision": "9418be71489c9c948f6e484d62f921ae6694a29001720c316b7a2d8be18850ae",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The Academy's steps place acetone-soaked cotton on each nail and wrap it. The page says picking or filing can significantly damage nails and warns against an orange stick, which rules out the other three.",
+        "reason": "The AAD page soaks cotton in acetone, places it on each nail and wraps it. It warns that picking or filing can damage nails and says not to use an orange stick, which excludes the rest.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3476,18 +3473,32 @@
       "author": "builder-nailtech-oh",
       "citations": [
         {
-          "claim": "Polymethyl methacrylate acrylics mix a polymer powder with a liquid monomer such as ethyl methacrylate.",
-          "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1",
-          "edition": "Colorado Office of Barber and Cosmetology Licensure, 4 CCR 731-1, PDF read 2026-12-22",
-          "locator": "4 CCR 731-1, Rule 1.9(F)(1)(c)",
-          "quote": "polymethyl methacrylate acrylics (a mixture of polymer powder and liquid monomer, e.g. ethyl methacrylate)"
+          "claim": "The artificial nail is trimmed at the cuticle end with manicuring scissors to fit the shape of the natural nail.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 93, Attach Artificial Nails, step 7, printed page 134",
+          "quote": "Using manicuring scissors, trim the nail at the cuticle to fit the shape of the natural nail."
+        },
+        {
+          "claim": "Sharp edges are filed after trimming.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 93, Attach Artificial Nails, step 8, printed page 134",
+          "quote": "File the artificial nail to remove any sharp edges."
+        },
+        {
+          "claim": "Adhesive goes on after the nail is trimmed and filed.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 93, Attach Artificial Nails, step 9, printed page 134",
+          "quote": "Apply a small amount of adhesive on the edges of the client's nail."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "38091ad626553c3339dc1f7611880f399671873d23fcbf9e6b5788def654e46a",
+        "revision": "9583d17b172b2012d3e25e32aae754e383168a289b9649b70fae1410704626cd",
         "reviewer": "reader-nailtech-oh",
-        "reason": "Colorado rule 4 CCR 731-1 describes polymethyl methacrylate acrylics as polymer powder mixed with a liquid monomer such as ethyl methacrylate. Cyanoacrylate is glue, nitrocellulose forms polish film and polyurethane is not named.",
+        "reason": "V-TECS 93 step 7 trims the artificial nail at the cuticle with manicuring scissors to fit the natural nail; step 8 files sharp edges and step 9 starts the adhesive. The guide trims no other edge to fit.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3497,7 +3508,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1": "11e54ddf1d90a2739dbbd4f8f4fbb507fb7086c9a8fee83ea383e538c6d77684"
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
       }
     },
     "NAILOH-SVC-030": {
@@ -3548,9 +3559,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "463254152d507f60be898c3f6b155f633216fc6a537698367513f34b3625b999",
+        "revision": "a1c1e2dc0499d0055ae89b5c12aa8decd994ce04b821d354d2a570b0c30e7ad9",
         "reviewer": "reader-nailtech-oh",
-        "reason": "The CPSC rule says methacrylic acid is used as a primer before artificial nails, helps acrylic adhere and destroys tissue by chemical action. EPA lists eye and skin burns. Acrylic, phosphoric and glycolic acid are not named as the primer acid.",
+        "reason": "The CPSC rule says methacrylic acid is used as a primer that helps acrylic adhere and is corrosive, and EPA lists burning of eyes and skin. Acrylic, phosphoric and glycolic acids are not the primer acid described.",
         "math": "none",
         "official": true,
         "question": true,

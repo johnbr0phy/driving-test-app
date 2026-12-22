@@ -1,0 +1,658 @@
+{
+  "author": "titleagent-nc-author",
+  "novice": "titleagent-nc-novice",
+  "choices": "titleagent-nc-choices",
+  "reviewer": "titleagent-nc-reviewer",
+  "items": {
+    "TIANC-LAW-001": {
+      "mistakes": {
+        "0": "Believes the register of deeds, who keeps the land records, certifies the state of title to the insurer.",
+        "2": "Believes the clerk's judgment and lien docket is the statutory title evidence, so a clerk's report is enough.",
+        "3": "Confuses a lender's or underwriter's request for a survey with a statutory condition for insuring title."
+      },
+      "defence": "All four are real title-related documents from real officials; one has to know that this statute rests title evidence on an attorney's opinion, which many places do not require.",
+      "revision": "42a19e66f938fe66e364049ecafba0b597d9aee790ab944181184c793afbdfa4",
+      "novice": "knowledge",
+      "rule": "Must know a licensed attorney's title opinion is the statutory prerequisite.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-LAW-002": {
+      "mistakes": {
+        "0": "Thinks premiums follow the county's assessed value because recorded taxes do.",
+        "1": "Thinks the premium pays for search labor, so a longer search means a higher rate.",
+        "3": "Thinks the appraisal ordered for the loan sets the insured value and so the rate."
+      },
+      "defence": "Tax value and appraised value are equally natural rating bases for property; the statutory choice of price or loan amount has to be known.",
+      "revision": "ba10f8923c0fe13e8aec08f477d3bc65e36da9fb9b4bd260d99b84170c7f4e8c",
+      "novice": "knowledge",
+      "rule": "Must know the statutory rating basis is price or loan amount rather than appraised or tax value.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-LAW-003": {
+      "mistakes": {
+        "0": "Applies the 10% single-risk limit common for other lines of insurance to title insurers, which have their own statute.",
+        "1": "Assumes that the law sets a cautious one-quarter cap on a single risk, when North Carolina allows more before approval is needed.",
+        "2": "Assumes that approval is needed only when one risk would pass half of the insurer's capital and surplus."
+      },
+      "defence": "",
+      "revision": "6da0da16954ed8cd541d64f1dac18cc1cae08fd1d6a9acc5babdd0199ab3944b",
+      "novice": "knowledge",
+      "rule": "Must know the statutory North Carolina single-risk percentage of capital and surplus; four bare percentages give no cue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-LAW-004": {
+      "mistakes": {
+        "1": "Applies the $58 fee for all other improvements to a home, not knowing dwellings have their own fee.",
+        "2": "Knows that home work gets a reduced fee but overestimates it as a modest cut from the $58 general fee.",
+        "3": "Reverses the two classes and thinks home projects cost the owner more than the $58 charged on other work."
+      },
+      "defence": "The amounts are close together and one is the real fee for other projects, so the dwelling fee itself must be known.",
+      "revision": "01136901a6c1d74752c4b5ee7108fcc3edeaa274551d033715acf331ba2f5b6d",
+      "novice": "knowledge",
+      "rule": "Must know the statutory lien agent fee.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-LAW-005": {
+      "mistakes": {
+        "0": "Mixes up the acknowledgment with the one-business-day answer to a request for the list of potential lien claimants.",
+        "2": "Assumes a general ten-day period for answering official notices applies to the lien agent.",
+        "3": "Confuses it with the 30 days' advance notice a lien agent gives when revoking its consent to serve."
+      },
+      "defence": "One business day is a real lien agent deadline in the same subsection, so telling the two duties apart takes knowledge of the statute.",
+      "revision": "64c21db2434ee4787ec2142240a2807e5f30929b7fb1fe5864358c5da543556d",
+      "novice": "knowledge",
+      "rule": "Must know the lien agent's acknowledgment deadline.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIANC-LAW-006": {
+      "mistakes": {
+        "0": "Borrows the three-business-day limit that applies to a licensee's bankruptcy notice.",
+        "1": "Confuses appointing an agent with the 30-day notice an insurer gives after terminating one.",
+        "2": "Thinks an insurer may gather a couple of months of applications before it has to report the new agent."
+      },
+      "defence": "Three business days and 30 days are both real producer-licensing deadlines, so the 15-day appointment rule has to be separated from them.",
+      "revision": "fa1c4e73ea3b4ab5b8d34c0c1e3f8db51b98b06529007db8d3e33e2a6a6153f6",
+      "novice": "knowledge",
+      "rule": "Must know the filing deadline for an appointment notice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIANC-LAW-007": {
+      "mistakes": {
+        "1": "Remembers that the limit is in business days but thinks the agent gets two working weeks.",
+        "2": "Confuses it with the 15-day limit for an insurer's notice of appointment.",
+        "3": "Applies the 30-day period that producers have for reporting administrative actions or criminal cases."
+      },
+      "defence": "Thirty days is the real limit for the other events a producer must report, so the short bankruptcy limit is not guessable from general sense.",
+      "revision": "f87954088da950426e6935254965006415fe116b4f9185171be2936e35147da4",
+      "novice": "knowledge",
+      "rule": "Must know the bankruptcy notice deadline for a title agent.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIANC-LAW-008": {
+      "mistakes": {
+        "0": "Assumes title insurance falls under Property because it concerns real property.",
+        "1": "Assumes title insurance is a casualty line because it indemnifies for a legal or financial loss.",
+        "3": "Assumes home buyers' insurance sold to individuals is a personal line."
+      },
+      "defence": "Property is the natural pick for insurance on land titles; only the statutory definition puts title insurance in limited lines.",
+      "revision": "5bf491033c84b831a8e60a4ce2116fbe3a8d662bc5f50f5eeb5cecfa08d127a5",
+      "novice": "knowledge",
+      "rule": "Must know North Carolina places title insurance in a particular line of authority.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-OWN-001": {
+      "mistakes": {
+        "0": "Thinks the default tenancy in common applies because the deed is silent about the marriage.",
+        "1": "Knows spouses get survivorship but takes the form to be an ordinary joint tenancy.",
+        "2": "Thinks North Carolina treats property acquired by spouses as community property."
+      },
+      "defence": "A silent deed normally yields a tenancy in common, so one must know the marriage controls even when the deed does not mention it.",
+      "revision": "940ece8914e02fcbbc0537608f9450c071d14c7c93eb1618cb2bdb5089eb5a0a",
+      "novice": "knowledge",
+      "rule": "Must know a conveyance to married people creates a tenancy by the entirety by default.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIANC-OWN-002": {
+      "mistakes": {
+        "0": "Applies the ordinary docketing rule for solely owned land to entirety land.",
+        "2": "Thinks any new loan or deed of trust ends the protection and lets existing judgments in.",
+        "3": "Thinks the creditor is paid from a joint sale because the lien reaches the land when it is conveyed."
+      },
+      "defence": "Docketing is the usual moment a judgment lien attaches; one must know that entirety land is the exception and that divorce ends it.",
+      "revision": "365dcb9e8bda35387ea4766165e377ff5f084bf0aa2cda643f85d6391c47be7e",
+      "novice": "knowledge",
+      "rule": "Must know entirety land is shielded from one spouse's creditors until divorce turns it into a tenancy in common.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-OWN-003": {
+      "mistakes": {
+        "0": "Thinks survivorship needs the full phrase with right of survivorship, so the share descends as in a tenancy in common.",
+        "1": "Thinks a decedent's children always share with the surviving co-owner.",
+        "3": "Thinks a joint tenant's share can be left by will."
+      },
+      "defence": "The deed omits the words right of survivorship, which invites the heirs answer; only the statute's list shows that joint tenants is enough.",
+      "revision": "9938f79b5ce4954ddba520d96bf028abc3afbee61dd9e5f841bb10793dccaad6",
+      "novice": "knowledge",
+      "rule": "Must know that naming joint tenants in North Carolina carries survivorship without further words.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-OWN-004": {
+      "mistakes": {
+        "1": "Applies the old common-law rule that a deed without words of inheritance gives only a life estate.",
+        "2": "Thinks that a deed silent about duration gives only possession for a period of time.",
+        "3": "Thinks a grant with no stated terms leaves the grantor a chance to get the land back."
+      },
+      "defence": "The life estate answer is the historic common-law result, so the choice turns on knowing that the statute reversed it.",
+      "revision": "561d087e42a89620ad7fbf8e129bc3551547f39643356e3cfdbaefb57d357e43",
+      "novice": "knowledge",
+      "rule": "Must know the presumption that a conveyance without words of limitation passes fee simple.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIANC-OWN-005": {
+      "mistakes": {
+        "0": "Confuses the election with the one-half intestate share of a spouse when there is one child.",
+        "1": "Recalls a one-quarter fraction and thinks the elective life estate is smaller than any intestate share.",
+        "2": "Reverses the fractions and gives the spouse the two thirds that is left for others."
+      },
+      "defence": "One half is a real spousal share in the same chapter; the one-third life estate must be known as a separate right.",
+      "revision": "83f64eeb2826ca136e6543a090ce7bc6e048b1fcf8d2b10a72cbce03fa9e7b1a",
+      "novice": "knowledge",
+      "rule": "Must know the elective life estate is in one third of the real estate by value.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIANC-OWN-006": {
+      "mistakes": {
+        "0": "Confuses registration with the one-year writing rule taught for leases in many places.",
+        "2": "Thinks only clearly long commercial terms need to be on record and sets the line at five years.",
+        "3": "Thinks only leases long enough to resemble ownership have to be registered."
+      },
+      "defence": "One year is a familiar statute of frauds line; the three-year registration line is specific to this recording statute.",
+      "revision": "118db8509fcd66495a109a8d98b04229b8eddf0512cdb599ee321da896dc3da7",
+      "novice": "knowledge",
+      "rule": "Must know leases over three years must be registered.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIANC-TRM-001": {
+      "mistakes": {
+        "1": "Mistakes the ceiling on the insurer's liability for the amount that is paid once a matter was missed.",
+        "2": "Believes that a commitment error is cured by refunding the price, as if the buyer were cancelling a purchase.",
+        "3": "Applies the loss measure of an issued title policy to a commitment, which pays only reliance expense."
+      },
+      "defence": "Each option is a sum that a disappointed buyer might expect, and two of them mirror how a claim under an issued policy is measured or capped. Picking reliance expense takes knowledge that Commitment Condition 5 gives a narrower remedy than the policy. The options-only reader tagged this pick as known, not as a surface cue.",
+      "revision": "9258562d93a5fcfbebe3a4985933eff0c8fb6f50a63da2655d6134ef3a71dcd4",
+      "novice": "knowledge",
+      "rule": "Must know the commitment limits liability for a pre-Commitment Date amendment to expenses incurred in good-faith reliance, rather than the policy amount, loss in value or premium.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIANC-TRM-002": {
+      "mistakes": {
+        "0": "Mixes up the two parts and looks for the unpaid mortgage among the exceptions.",
+        "2": "Thinks Schedule A, which states the basic facts of the deal, also lists what must be done.",
+        "3": "Thinks things to be done are conditions and so belong in the Commitment Conditions."
+      },
+      "defence": "Part I and Part II differ only by number in the options, and Conditions sounds like things to do; the form's layout must be known.",
+      "revision": "b0220dbd9e2ef0f0ea1f3dd5a712e780c52fc7018cb758cf6d882b6766535772",
+      "novice": "knowledge",
+      "rule": "Must know requirements sit in Schedule B, Part I and exceptions in Part II.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-TRM-003": {
+      "mistakes": {
+        "0": "Thinks value is frozen when the policy issues, which is only an election when title was wholly void at that date.",
+        "1": "Thinks the claim notice fixes the loss, as claim dates do in many other insurance policies.",
+        "3": "Thinks the insurer values the title when it pays the claim."
+      },
+      "defence": "Policy date and dates tied to the claim are real alternatives under other subsections, so the general discovery-date rule has to be known.",
+      "revision": "ae0aa50617b9e76273a9f90b8997024a18e0b47ffe0ed777b21d8890f4f578b5",
+      "novice": "knowledge",
+      "rule": "One has to know which valuation date the 2021 ALTA owner's policy uses; discovery, settlement, claim notice and policy issue are all plausible dates, and a beginner's instinct toward the issue date rests on no stem clue.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIANC-TRM-004": {
+      "mistakes": {
+        "1": "Thinks title insurance only covers matters that appear in the public records.",
+        "2": "Thinks there is no covered loss until the neighbor has demanded removal.",
+        "3": "Thinks cover depends on the insured's own improvement being the one that crosses the line."
+      },
+      "defence": "The recording answer fits the common belief about title insurance; the survey test is particular wording of the covered risk.",
+      "revision": "d459d1d4dd260523874cb75cbe968f8f294768f90cfc90302317a6a287d3166b",
+      "novice": "knowledge",
+      "rule": "Must know Covered Risk 2.c. is limited to encroachments an accurate survey would disclose.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIANC-TRM-005": {
+      "mistakes": {
+        "0": "Assumes a short insurance-style proof of loss period of 90 days applies.",
+        "1": "Thinks the letter gives only half a year because it covers a single closing.",
+        "3": "Assumes a longer period like those in contracts or statutes of limitation applies to the letter."
+      },
+      "defence": "The four periods are ordinary notice periods in insurance; the one-year limit measured from the transmittal has to be known from the letter.",
+      "revision": "177732b1dea8732075751040c651746735a249a530c8c28c4f8a14db63266025",
+      "novice": "knowledge",
+      "rule": "Must know the claim notice period under the closing protection letter.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-TRM-006": {
+      "mistakes": {
+        "1": "Believes that the letter covers fraud by anyone at the closing, when it covers only fraud by the issuing agent or approved attorney.",
+        "2": "Believes that the letter guarantees the loan funds against any loss before disbursement, including the collapse of the bank that holds them.",
+        "3": "Believes that the letter works as general closing insurance that also pays for the lender's own mistakes."
+      },
+      "defence": "Seller fraud and bank failure are real closing losses that a reader without the form would expect a protection letter to cover. Rejecting them takes knowledge that the letter answers only for the conduct of the issuing agent or approved attorney. The options-only reader tagged this pick as known, not as a surface cue.",
+      "revision": "7b66d7fe88bbf090efb87c575d2194647ed4a91719aced4721610a119da68ce1",
+      "novice": "knowledge",
+      "rule": "Must know that a closing protection letter answers for theft or fraud with settlement funds by the issuing agent or approved attorney, not for seller fraud or failure of the depository bank; only the lender's own staff option is easy to discard.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIANC-TRM-007": {
+      "mistakes": {
+        "0": "Thinks the standard Owner's Policy covers any loss of use an owner suffers, despite the Schedule B exception.",
+        "2": "Thinks the lender's policy responds because the house is the loan security.",
+        "3": "Thinks a setback problem missed at closing is a closing error covered by the letter."
+      },
+      "defence": "Owner's Policy and Homeowner's Policy both sound right for an owner; one must know which form overrides its own Schedule B exception.",
+      "revision": "449faf5a6c1fcfcfbdd35e96beabd43d8a899e2a57db86fd08afd8942e16f3ce",
+      "novice": "knowledge",
+      "rule": "Must know the Homeowner's Policy, not the Owner's Policy, covers forced removal for a setback excepted in Schedule B.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIANC-TRM-008": {
+      "mistakes": {
+        "0": "Confuses it with the 20-year adverse possession period.",
+        "1": "Remembers the 40-year period used in many marketable title acts elsewhere.",
+        "2": "Equates it with a traditional 60-year title search."
+      },
+      "defence": "Each period has a real use in title work, so the statute's 30 years must be known and not inferred.",
+      "revision": "33f0730b4d628e3f624376ea538b24ee731e0a2254984d4be62a561491ee3993",
+      "novice": "knowledge",
+      "rule": "Must know the North Carolina marketable title period is 30 years.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIANC-DES-001": {
+      "mistakes": {
+        "0": "Assumes that because every sheet must be signed and sealed, every sheet must also carry the full certification.",
+        "1": "Believes that the certification must open and close a map set, as if it bracketed the sheets between.",
+        "3": "Believes that the certification attaches to each sheet with surveyed lines, because its text speaks about boundaries."
+      },
+      "defence": "",
+      "revision": "030a973fe1fb8bd75f8983b9525ed561cd99efb37f6d450da7ca94057efea609",
+      "novice": "knowledge",
+      "rule": "Must know the North Carolina plat rule that on a multi-sheet plat the certification need appear on only one sheet; a cautious beginner would pick all four.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIANC-DES-002": {
+      "mistakes": {
+        "1": "Thinks only fences practically on the line, within a foot of it, have to be located.",
+        "2": "Confuses the survey band with a common ten-foot utility easement or side yard width.",
+        "3": "Confuses the survey band with a typical front setback distance."
+      },
+      "defence": "All the widths are familiar yard or easement distances; the five-foot band is a specific fieldwork standard.",
+      "revision": "fd95ba1e0115622ab4d7dad2de220677d7708107de407bf39532227e545e3886",
+      "novice": "knowledge",
+      "rule": "Must know the ALTA/NSPS fence-location distance of 5 feet.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-DES-003": {
+      "mistakes": {
+        "0": "Thinks a magnetic bearing must come with the local declination, as it does on a navigation map.",
+        "2": "Applies the grid system requirement to a magnetic north arrow.",
+        "3": "Applies the grid reference requirement to a magnetic north arrow."
+      },
+      "defence": "Declination is the technical companion of magnetic north and a strong lure; only the plat statute shows that the date is what is required.",
+      "revision": "ecec19be819e30a5163090042a0baf283cbb4c3b38c45f14dafb4205a339ab23",
+      "novice": "knowledge",
+      "rule": "Must know NC requires the date of the magnetic determination; declination is a strong lure.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIANC-DES-004": {
+      "mistakes": {
+        "0": "Thinks the surveyor has to research the zoning rules personally.",
+        "1": "Thinks the title insurer sends zoning data along with the commitment and record documents.",
+        "2": "Thinks the office that makes the zoning rules sends the report straight to the surveyor."
+      },
+      "defence": "The zoning office looks like the natural source; one must know that the standard places the duty to supply the report on the client.",
+      "revision": "aa0fb1615e1e4f05fcc4061329c8d7700ec48e362ceb8abac2848ac4b8d7410f",
+      "novice": "knowledge",
+      "rule": "One has to know that ALTA/NSPS puts the zoning report on the client to supply; a beginner would as readily pick the surveyor or local zoning office, and the stem gives no clue.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIANC-DES-005": {
+      "mistakes": {
+        "0": "Thinks the radius fixes the curve, so its bearing and length are what the plat must state.",
+        "1": "Thinks the tangent line entering the curve is the one whose bearing is required.",
+        "3": "Confuses a boundary curve with a road alignment described along its center line."
+      },
+      "defence": "Radius and tangent are both parts of real curve data, so one must know that the statute singles out the long chord.",
+      "revision": "b9f07f25a67ec1269bd0290adeb38ca674b317ab3c29d7c991b5bcce8a2c0f9c",
+      "novice": "knowledge",
+      "rule": "Must know NC standard curve data requires the long chord bearing and distance; tangent, radius and center line are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-POL-001": {
+      "mistakes": {
+        "0": "Uses the 10% increase from the 2006 owner's policy.",
+        "2": "Overestimates the penalty and thinks a failed suit adds a quarter to the coverage.",
+        "3": "Confuses it with the 50% total growth allowed under the Homeowner's Policy inflation condition."
+      },
+      "defence": "The 2006 policy's 10% is offered beside the 2021 figure, so the current edition's percentage must be known.",
+      "revision": "2c2a88889527866b24c95fb06d40440e0e27621929c0feaf9cfb35fbcaa5b894",
+      "novice": "knowledge",
+      "rule": "Must know the increase in the Amount of Insurance is 10 percent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIANC-POL-002": {
+      "mistakes": {
+        "0": "Thinks an owner is simply refunded what was paid for the land.",
+        "1": "Applies the loan policy idea of unpaid debt to an owner's policy.",
+        "3": "Thinks the policy pays the repair cost of the title in every case, as a building policy pays for repairs."
+      },
+      "defence": "Purchase price and cost of cure are both sensible measures of an owner's loss; the policy's value-difference test has to be known.",
+      "revision": "b98b013b9d6d6ce7a3a0ae7df93b86b6d0582ece10a9edac36d93c2aac30b9af",
+      "novice": "knowledge",
+      "rule": "Must know loss is measured by diminution in value, not purchase price, cure cost or loan balance.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIANC-POL-003": {
+      "mistakes": {
+        "0": "Thinks family members who take without paying keep the coverage just as heirs do.",
+        "1": "Thinks the policy runs with the land to a buyer when the deed has full warranties.",
+        "3": "Thinks a business associate who pays nothing under a quitclaim steps into the owner's coverage."
+      },
+      "defence": "A gift to a child looks as protected as a divorce transfer; only the 2021 definition of Insured separates them.",
+      "revision": "a10ac5708717b66ed6539cd0998bf0317142961930cb81fa441095913e98451f",
+      "novice": "knowledge",
+      "rule": "Must know the 2021 ALTA Insured definition keeps a spouse taking title on divorce but not a lifetime gift to a child; the gift to a child looks just as protected.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIANC-POL-004": {
+      "mistakes": {
+        "0": "Takes the word Homeowner's to mean one single-family house only.",
+        "2": "Thinks any residential building qualifies because the insured is a person and not a business.",
+        "3": "Thinks small apartment buildings count as homes for this form."
+      },
+      "defence": "The form's name points to a single-family house, so knowing that two to four units also qualify is what decides it.",
+      "revision": "13a8fc7deb6925bd2519df3ece6b3a05910606172fa2618b8299267b3fe88f29",
+      "novice": "knowledge",
+      "rule": "Must know the eligibility limit is a one-to-four family residence.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-POL-005": {
+      "mistakes": {
+        "0": "Thinks the increase tracks ordinary price inflation of about 2% a year.",
+        "2": "Thinks the growth is 5% a year and mixes up the five years with the rate.",
+        "3": "Thinks the coverage doubles over the five years, which needs 20% a year."
+      },
+      "defence": "The stem does not give the 150% cap that would reveal the rate, so the yearly percentage must be remembered.",
+      "revision": "efbf4932d36351e1ab976e4fcf8a0c816707a8628bf0fe8c4854c6f8c8ea40ca",
+      "novice": "knowledge",
+      "rule": "Must know the annual increase is 10 percent.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-POL-006": {
+      "mistakes": {
+        "0": "Believes that every structure removed from a neighbor's land carries the Covered Risk 21 deductible, when it applies only to boundary walls and fences.",
+        "1": "Believes that a boundary fence carries a deductible wherever it stands, when removal from an easement falls under Covered Risk 23, which has none.",
+        "2": "Believes that a known easement makes the owner share the cost of removing a building, when Covered Risk 23 pays without a deductible even if the easement is excepted."
+      },
+      "defence": "",
+      "revision": "2651a05be98ce62619a4f093ba62b8b6aeea511fc75d04cdba2f80575f129259",
+      "novice": "knowledge",
+      "rule": "Must know which forced-removal covered risk under the 2021 Homeowner's Policy is subject to a deductible; the options form a balanced fence/garage by neighbor's land/easement grid with no cue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-POL-007": {
+      "mistakes": {
+        "1": "Reads residential in the name as meaning that the policy protects the person buying the home.",
+        "2": "Thinks the seller is protected against later claims about the title that was sold.",
+        "3": "Confuses the agent who issues the short form with the party it insures."
+      },
+      "defence": "The stem leaves out the word loan, and residential points to the home buyer; one must know that the short form is a lender's form.",
+      "revision": "af080b7c76e740adc2b9ea02059ec748439307b2df136a474813c5e69d2ee609",
+      "novice": "knowledge",
+      "rule": "Must know the ALTA Short Form Residential policy is a loan policy insuring the lender.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIANC-POL-008": {
+      "mistakes": {
+        "0": "Thinks each type of coverage must be rated and billed on its own.",
+        "1": "Thinks closing protection is a flat add-on fee, which this subsection forbids.",
+        "3": "Thinks closing coverage is a free courtesy given with the title policy."
+      },
+      "defence": "Separate charges for closing protection are common in practice elsewhere, so the undivided premium rule must be known.",
+      "revision": "577eb879e443d90978ce7f3017979bedf21663c800e46ad0d52b311be656d1cb",
+      "novice": "knowledge",
+      "rule": "Must know the North Carolina rule on how title and closing coverage for one lender is charged.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIANC-POL-009": {
+      "mistakes": {
+        "1": "Knows that lease terms are left out but not that maintenance and repair covenants are excluded too.",
+        "2": "Knows that repair duties are left out but not that covenants in a lease are excluded.",
+        "3": "Thinks any recorded promise about the land is covered, missing both exclusions."
+      },
+      "defence": "The options cross two document types with two duties, so both exclusions have to be known to reach the single covered one.",
+      "revision": "ad063defb7162e58c9ff9bd63f50f15e0e50aaf429548a0007fc7030d5c436c0",
+      "novice": "knowledge",
+      "rule": "Must know ALTA 9 covenant coverage leaves out lease terms and maintenance or repair duties; the 2x2 options offer no shortcut.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIANC-RGT-001": {
+      "mistakes": {
+        "0": "Thinks the easement is appurtenant because it is attached to the farm that it burdens.",
+        "2": "Thinks utility lines get their rights by long use even when a deed grants them.",
+        "3": "Thinks the public need for power makes this an easement by necessity."
+      },
+      "defence": "The stem describes the facts and never the term; one must know which class needs no benefited land.",
+      "revision": "22bc2e63c8c757157f00c415253dcef7354fb77b07f7579c327ea28b1239ccbc",
+      "novice": "knowledge",
+      "rule": "Must know an easement held with no benefited land is called in gross rather than appurtenant; the stem fact does not help without the term.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIANC-RGT-002": {
+      "mistakes": {
+        "0": "Thinks the lien is fixed on the land owned when the judgment is docketed and misses later purchases.",
+        "1": "Thinks the judgment must describe the land, as a deed of trust does.",
+        "2": "Thinks a state court judgment binds land in the whole state once docketed anywhere."
+      },
+      "defence": "The answer joins two separate limits, county and time; each wrong option gets one of them wrong.",
+      "revision": "ba0bbb9042af3d6e426bc1945e8403feacb2d49f840969f88d4bdd13da6039ec",
+      "novice": "knowledge",
+      "rule": "Must know a docketed judgment binds land in that county, including later-acquired land, and not statewide.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIANC-RGT-003": {
+      "mistakes": {
+        "0": "Uses the start of the taxing unit's fiscal year as the lien date.",
+        "1": "Uses the date the taxes fall due as the lien date.",
+        "3": "Thinks that there is no lien until the owner has been billed."
+      },
+      "defence": "July 1 and September 1 are real dates in the property tax year, so one must know that the lien goes back to the listing date.",
+      "revision": "970f2dce2058230f8daf211ac9f6987c8b662f2f04cbba1086f6fa0fd1492b9f",
+      "novice": "knowledge",
+      "rule": "Must know the property tax lien attaches January 1 rather than the July 1 fiscal year or September 1 due date.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-RGT-004": {
+      "mistakes": {
+        "1": "Mixes up the priority date with the date from which the filing deadline runs.",
+        "2": "Thinks the lien, like a mortgage, takes effect only when it goes on record.",
+        "3": "Thinks the lien dates from the contract that created the debt."
+      },
+      "defence": "Filing is when most liens take effect and last furnishing matters for deadlines, so the relation-back rule is needed.",
+      "revision": "117d0cb74013a30bbf031b00c2ba8c13af2215fad95f36ec2705f62750e70d00",
+      "novice": "knowledge",
+      "rule": "Must know the lien relates back to first furnishing rather than filing, contract or last furnishing.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIANC-RGT-005": {
+      "mistakes": {
+        "0": "Reverses the test and takes the planned community pattern for a condominium.",
+        "1": "Thinks the attached style of building makes a project a condominium.",
+        "2": "Thinks monthly dues exist only in condominiums."
+      },
+      "defence": "Shared walls and dues are what people associate with condominiums; the legal test on who owns the common areas has to be known.",
+      "revision": "7c92507f74534c5819c0ac7dfec19133c19f40df15c58b3937e886366de6f099",
+      "novice": "knowledge",
+      "rule": "Must know condominium status turns on unit owners co-owning the common areas, not the association, dues or building style.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIANC-RGT-006": {
+      "mistakes": {
+        "0": "Applies the three-day federal rescission or cooling-off period to a timeshare.",
+        "2": "Thinks the buyer gets a full week, as some other timeshare laws give.",
+        "3": "Assumes a longer ten-day resort purchase period applies in this state."
+      },
+      "defence": "The three-day cooling-off rule is widely known and wrong here; the five-day period must be learned from the timeshare act.",
+      "revision": "684c125524ca1acfc045e7abf74f5be0107b0241a8467d84f90d3e087a4ddcea",
+      "novice": "knowledge",
+      "rule": "Must know the timeshare cancellation period runs to midnight of the fifth day.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIANC-RGT-007": {
+      "mistakes": {
+        "0": "Thinks a short 60-day notice-type period applies to filing the lien.",
+        "1": "Uses the 90-day filing period common in other lien laws.",
+        "3": "Confuses the filing deadline with the 180-day limit for suing to enforce the lien."
+      },
+      "defence": "The 180-day lawsuit limit runs from the same event, so the two deadlines must be told apart.",
+      "revision": "0615d104b4db187bd9a634014ae142d60ad0148bff9946d54dc77ec5fd878254",
+      "novice": "knowledge",
+      "rule": "Must know the NC lien filing window is 120 days from last furnishing; four ordered day counts give no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIANC-TRF-001": {
+      "mistakes": {
+        "1": "Reverses the coverage and thinks the grantor answers for earlier owners only.",
+        "2": "Confuses it with a general warranty deed, which has full covenants of good title.",
+        "3": "Thinks the deed works like continuing insurance against later claims."
+      },
+      "defence": "The word special suggests wider protection, while the deed is narrower than a general warranty; the definition has to be known.",
+      "revision": "f67180324682741e581b594cf04f15f640ccbf2a56b1779c3dd6c920fa8c1e3a",
+      "novice": "knowledge",
+      "rule": "Must know a special warranty covers only the grantor's own period of ownership.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIANC-TRF-002": {
+      "mistakes": {
+        "0": "Thinks each holder of part of the debt can exercise the noteholders' powers alone.",
+        "1": "Thinks noteholders in the statute means every holder, so all have to sign.",
+        "2": "Thinks the current trustee must agree to being replaced."
+      },
+      "defence": "Unanimity and the trustee's consent are both believable; the statute's majority-in-amount definition is what settles it.",
+      "revision": "f2b03096a92e6a86f8969f0612c50d4a73cffb4b3059e84975322a0447295954",
+      "novice": "knowledge",
+      "rule": "Must know NC lets holders of a majority of the debt substitute the trustee alone; unanimity or joinder of the trustee are believable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIANC-TRF-003": {
+      "mistakes": {
+        "0": "Confuses the period with the five percent minimum raise in the same section.",
+        "2": "Doubles the period, thinking bidders need longer to arrange the deposit.",
+        "3": "Confuses it with a month-long appeal or redemption period after a sale."
+      },
+      "defence": "Upset bids are a local procedure and each period sounds workable, so the ten-day figure must be known.",
+      "revision": "1632b4b7ae19983e919316a6bda2082846933b5ba372e79bb27fe00af1b3b690",
+      "novice": "knowledge",
+      "rule": "Must know the upset bid period is 10 days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIANC-TRF-004": {
+      "mistakes": {
+        "0": "Assumes a ten-year limit like that for many civil claims or adverse possession laws elsewhere.",
+        "1": "Knows color of title shortens the 20 years but thinks it only takes off five.",
+        "3": "Uses the 20-year period that applies without color of title."
+      },
+      "defence": "Twenty years is the real rule without color of title, so one must know what the paper title changes.",
+      "revision": "7c0b8bf9d1d256cb51021c63da4b692f0ba33ed2be4e41e581821e357f82cc46",
+      "novice": "knowledge",
+      "rule": "Must know adverse possession under color of title takes 7 years.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIANC-TRF-005": {
+      "mistakes": {
+        "1": "Uses the one-half share that applies when there is only one child.",
+        "2": "Thinks the land is split so that the spouse gets a quarter, less than the children together.",
+        "3": "Thinks a surviving spouse inherits everything ahead of the children."
+      },
+      "defence": "One half is the real share with a single child, so one must know that a second child changes the fraction.",
+      "revision": "2135a1e070d1c717e09140f7c061d0ed875baa68f027a61d23d04bbeeedea13a",
+      "novice": "knowledge",
+      "rule": "Must know the intestate spouse takes one third of real estate when two or more children survive.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIANC-TRF-006": {
+      "mistakes": {
+        "0": "Thinks a will that passes land is recorded like a deed with the register of deeds.",
+        "1": "Thinks probate in the county where the owner lived is enough for land anywhere.",
+        "2": "Mixes up both the office and the county, looking to the home county's land records."
+      },
+      "defence": "Land records are normally with the register of deeds; one must know that a probated will goes to the clerk of court instead.",
+      "revision": "111dda0ea5275f995a4908d65b0b45d139bea137350fdd38d6d766b39be22f69",
+      "novice": "knowledge",
+      "rule": "Must know the certified will copy goes to the clerk of court of the county where the land lies, not the register of deeds.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIANC-TRF-007": {
+      "mistakes": {
+        "0": "Confuses the period with a short claims window for creditors of an estate.",
+        "2": "Thinks a one-year period clears the land, like the 12-month limit for some spousal elections.",
+        "3": "Assumes the three-year limit for ordinary debts sets when creditors lose the land."
+      },
+      "defence": "The four periods are all plausible estate deadlines; the two-year cutoff for heirs' sales is a specific statutory rule.",
+      "revision": "a9d300bbc92930b9d5767f1dabb74e4713a09ab6020621d2630d7b890f13d097",
+      "novice": "knowledge",
+      "rule": "Must know the NC two-year period that applies when no notice to creditors is published; the other periods are equally plausible.",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

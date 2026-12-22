@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "184c3ec88fa004f29df15ae635820dd4961ce43c23362ba994a3986fc33cf3c9",
-        "reviewer": "independent-4-evidence",
-        "reason": "Bordeaux’s wine industry source specifies warm gravel in the Médoc and late ripening. Cold gravel, clay or limestone alters one of those stated site characteristics.",
+        "revision": "f33d7b43d653ae3b2ada41fa54db54c55775ae48cbaa7cd0c7279b36449d4009",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "The Bordeaux wine council page says the grape thrives above all on the warm, gravelly soils of the Left Bank, especially in the Médoc and Graves. Warm rules out A and D, gravel rules out A and C. The page also states that it ripens late, which covers the rest of the explanation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -25,7 +25,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.bordeaux.com/en/grape-varieties/cabernet-sauvignon/": "441f16120a20bf5bb728ba5085d3e8da6857dc6ad3ad441370bc70d2753c5c8f"
       }
@@ -43,9 +43,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e03253b755f4193f829648522bce6429972dbb20f033cb88a3a7603c81264ee7",
-        "reviewer": "independent-4-evidence",
-        "reason": "The Rioja document expressly attributes the drier, warmer climate to Mediterranean influence in Rioja Oriental, distinguishing it from the other named areas.",
+        "revision": "18c95203e2e5be4aba1d93da14625245fc520c19c5631909f3d8ccdbcb68e3d6",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "The Rioja specification, page 15, recognizes three zones and calls only Rioja Oriental drier and warmer because of Mediterranean influence. It says Atlantic climate dominates in Alavesa and Alta. Sonsierra is not one of the three zones, and the document mentions it only as an area of clay-limestone soils.",
         "math": "none",
         "official": true,
         "question": true,
@@ -53,27 +53,20 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://riojawine.com/wp-content/uploads/2023/07/pliego-de-condiciones-de-la-doca-rioja-en-vigor.pdf": "885d09f52de6cc68bb5cbf61db1ea0e14ac4b400a625528e19d0a104ac985351"
       }
     },
     "WSET3-SPK-018": {
-      "author": "writer-5",
+      "author": "citation-refresh-20261222",
       "citations": [
         {
-          "url": "https://www.prosecco.wine/en/un-viaggio-nella-nostra-adorata-bollicina-il-prosecco-doc/",
-          "edition": "Consorzio Tutela Prosecco DOC, A journey into Prosecco DOC",
-          "locator": "Production method",
-          "quote": "the method that is used to produce Prosecco involves the use of autoclaves and is called Charmat-Martinotti.",
-          "claim": "In the Charmat method, the second fermentation takes place in a closed tank. The wine is bottled under pressure."
-        },
-        {
-          "url": "https://www.prosecco.wine/en/un-viaggio-nella-nostra-adorata-bollicina-il-prosecco-doc/",
-          "edition": "Consorzio Tutela Prosecco DOC, A journey into Prosecco DOC",
-          "locator": "Second fermentation",
-          "quote": "in a sealed and pressurised stainless-steel tank, also known as “autoclave”.",
-          "claim": "In the Charmat method, the second fermentation takes place in a closed tank. The wine is bottled under pressure."
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11726607.1/PMC11726607.1.txt",
+          "edition": "Journal of the Science of Food and Agriculture, rosé sparkling wines by traditional and Charmat methods (PMC11726607, version 1)",
+          "locator": "Introduction, sparkling wine production methods",
+          "quote": "The main difference between the two methods is that, in the traditional one, the second fermentation takes place in sealed bottles, whereas, in the Charmat method, it is carried out in an isobaric tank.",
+          "claim": "In the Charmat method, the second fermentation takes place in a tank that holds pressure, not in bottles."
         },
         {
           "url": "https://www.oiv.int/sites/default/files/publication/2026-11/OIV_CODE_2026_EN.pdf",
@@ -85,9 +78,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "65455802b42f7ec19f9db5c5fed187f744143b6a664c5c88f9ad277fa7349f31",
-        "reviewer": "independent-4-evidence",
-        "reason": "The Prosecco consortium identifies the Charmat autoclave, and OIV confirms second fermentation in a closed tank followed by isobaric bottling. Neither bottle process nor an open vat qualifies.",
+        "revision": "6aec9c78c31c06a6497d6e9da332353e9c7654c4a9c65b19c246d0eb591a91d1",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "The peer-reviewed paper is used for the name: it says the Charmat second fermentation is carried out in an isobaric tank, against sealed bottles in the traditional method. That excludes A and C. The OIV code is the authority for the process: 4.3.1 requires hermetically closed tanks and isobaric bottling, and 4.3.2 requires a pressure-resistant tank with all outlets closed. An open vat is therefore excluded and the bottling statement is supported.",
         "math": "none",
         "official": true,
         "question": true,
@@ -95,9 +88,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
-        "https://www.prosecco.wine/en/un-viaggio-nella-nostra-adorata-bollicina-il-prosecco-doc/": "0102ab290edd859d0b6624f418c12240f1f393f9d0457c2f1b8c54064a24ea88",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11726607.1/PMC11726607.1.txt": "3247af4ab908a59ebe769929cb88515dd8f0d76c6d22aebb7eb3613d34f29c34",
         "https://www.oiv.int/sites/default/files/publication/2026-11/OIV_CODE_2026_EN.pdf": "8c00dda6390077eff2745b406f5ebaa8ee62eaeb70211ecfd5f222636bb098d8"
       }
     },
@@ -114,9 +107,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3dae620e477f7801f01f22ded771c2224fe11638f35d2f9de41321c6f77c4055",
-        "reviewer": "independent-4-evidence",
-        "reason": "AWRI expressly credits red wine phenolic compounds as natural antioxidants during handling. The other constituents are not the cited source of protection.",
+        "revision": "14f387e690b5e5275d7fc38925d20a9cd830de7a8ebad9c742b255487c1f4888",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "The AWRI oxidation section says red wines withstand significant oxidation during handling because of their higher content of phenolic compounds, called natural antioxidants. That is the key and the explanation. It gives no such role to residual sugars, higher alcohols or organic acids.",
         "math": "none",
         "official": true,
         "question": true,
@@ -124,7 +117,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.awri.com.au/industry_support/winemaking_resources/sensory_assessment/recognition-of-wine-faults-and-taints/": "ca6546e8457471d242fe47b55cb9c4337f17096d672737583d677e993a642ecd"
       }
@@ -142,9 +135,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "da4d7d9c98f9497e8dc3b15a1b322e72fd12bb9602ffa37ba5eef79e4fefa388",
-        "reviewer": "independent-4-evidence",
-        "reason": "AWRI conditions conversion by Acetobacter on oxygen. Nitrogen, carbon dioxide and sulfur dioxide cannot substitute for that stated requirement.",
+        "revision": "8115bda4648cc3241c189bb9769e67fa5a831d1a89a137b671ab9d4dee4bdff1",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "The AWRI acetic acid section says Acetobacter convert alcohol to acetic acid in the presence of oxygen, and that spoilage occurs only when wine is exposed to air. Nitrogen and carbon dioxide would exclude that air, and the page treats sulfur dioxide management as protection against oxidation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -152,7 +145,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.awri.com.au/industry_support/winemaking_resources/sensory_assessment/recognition-of-wine-faults-and-taints/": "ca6546e8457471d242fe47b55cb9c4337f17096d672737583d677e993a642ecd"
       }
@@ -170,9 +163,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e4091894254f1a93f9910b1c9ebc9cde2aea745c8e9bfabf11101cc7da32659c",
-        "reviewer": "independent-4-evidence",
-        "reason": "UC IPM places initial chlorotic spots on upper leaf surfaces and later white growth below. Neither the stalk nor shoot tips are the stated first location.",
+        "revision": "fa042cc0de708e065e06e5dc9e8ee177e48fc6f938320a11ee196788e996138e",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "UC IPM says the first symptoms are chlorotic spots on the upper leaf surface, with white mycelium on the lower surface a short time later. That order separates D from A. The page does not place the first spots on the leaf stalk or shoot tips, and pale fairly renders chlorotic.",
         "math": "none",
         "official": true,
         "question": true,
@@ -180,7 +173,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://ipm.ucanr.edu/agriculture/grape/powdery-mildew/": "5a5208d1ac371c2135d5c9f9247fc0847e9b79a12426d95f983eb5c6be166f66"
       }
@@ -205,9 +198,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7f70f21e1b0aae78e0d0c41b5acc6a33f0f4d52c17a521c5bbf81c087e667ed5",
-        "reviewer": "independent-4-evidence",
-        "reason": "Both paragraph (a)(v) and (b)(v) allow the cross. The later 2024 EU amendment retains that language for the PGI, excluding either designation alone or neither.",
+        "revision": "504a8ffd6b4dacc5208da975ceb78e91d998e4f045bf76e12806901f39a96a7b",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "Point (v) of both Article 93(1)(a) and (b) in Regulation 2021/2117 accepts Vitis vinifera or a cross with other Vitis species, so PDO and PGI are treated alike and A, B and D fail. I also read Regulation 2024/1143 and the consolidated text of November 2024. Point (b) was replaced again but keeps the same crossing wording, so the answer remains current.",
         "math": "none",
         "official": true,
         "question": true,
@@ -215,7 +208,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.boe.es/doue/2021/435/L00262-00314.pdf": "0b742ad66e294cfd138d8cdf5cf02406feb8cd3634befc8a06435ca8ff8be378"
       }
@@ -233,9 +226,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7fddf11ba6b8da02b040e641c9d2ae9a47241eb1f9f8d7a6b7cd76c044bcbf68",
-        "reviewer": "independent-4-evidence",
-        "reason": "OIV lists calcium carbonate among deacidifying agents and states that pH increases. The other proposed salts do not appear in that treatment provision.",
+        "revision": "4b3925b6ed660134a2b7db4b0890d30d4a3b15c683020411cf2a2525041093a0",
+        "reviewer": "reader-refresh-a-20261222",
+        "reason": "OIV 3.1.2.2, in the chapter on wines, lists calcium carbonate for chemical deacidification and defines this as lower acidity with a higher pH. Calcium sulphate appears under acidification in 3.1.1.2, the opposite effect. The code lists potassium sorbate and the anhydrous sulphite (metabisulphite) as preservatives, not deacidifiers.",
         "math": "none",
         "official": true,
         "question": true,
@@ -243,7 +236,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.oiv.int/sites/default/files/publication/2026-11/OIV_CODE_2026_EN.pdf": "8c00dda6390077eff2745b406f5ebaa8ee62eaeb70211ecfd5f222636bb098d8"
       }

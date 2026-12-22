@@ -1,0 +1,983 @@
+{
+  "author": "builder-esthetician-al",
+  "novice": "novice-esthetician-al",
+  "choices": "options-esthetician-al",
+  "reviewer": "reader-esthetician-al",
+  "items": {
+    "ESTHAL-ALSAFE-001": {
+      "mistakes": {
+        "1": "Takes impetigo's contagious, crusting sores for a viral rash such as herpes.",
+        "2": "Thinks a boil is a viral lump, like a wart, when it is a pus-filled bacterial infection.",
+        "3": "Thinks ringworm-type rashes are viral because they pass from person to person."
+      },
+      "defence": "",
+      "revision": "0b86277577bc9807da89451850b98f60f69c404488e6343d68493fad49b28914",
+      "novice": "knowledge",
+      "rule": "Verruca (wart) is viral; the others are fungal or bacterial.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAL-INF-006": {
+      "mistakes": {
+        "0": "The learner believes the vaccine must be offered almost at once, confusing the offer at hiring with the urgent follow-up required after an exposure incident.",
+        "1": "The learner assumes OSHA gives employers about a month for new-hire health steps, as many workplace onboarding deadlines do.",
+        "2": "The learner believes the vaccine offer can wait until the end of a probation period of two or three months, although exposure starts with the assignment."
+      },
+      "defence": "",
+      "revision": "a59a6606bb077cc0a279771b71a7b594712d2e3a07995b70184c45abcc2e4232",
+      "novice": "knowledge",
+      "rule": "Has to know the OSHA bloodborne pathogens deadline of 10 working days from initial assignment; 3, 30 and 60 are all plausible deadlines and no stem wording or option pattern points to 10.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-INF-009": {
+      "mistakes": {
+        "1": "Gives alcohol the oxidizing action of chlorine, iodine and peroxides.",
+        "2": "Thinks a liquid film smothers microbes by shutting out air.",
+        "3": "Gives alcohol the high-pH action of alkaline cleaners."
+      },
+      "defence": "Oxidation, lost oxygen and pH change are all real ways to harm microbes, so the reader must know which one belongs to alcohol.",
+      "revision": "9d256869ece3401fec67bfe519629e2f33efb2beb518fa41e2142fb381fc86fa",
+      "novice": "knowledge",
+      "rule": "Alcohol kills by denaturing proteins.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAL-INF-011": {
+      "mistakes": {
+        "0": "Thinks steam sterilizing happens at the ordinary boiling point of water.",
+        "1": "Knows pressure lifts steam above boiling but underestimates by how much.",
+        "2": "Mixes up the autoclave with the dry-heat oven, which runs at up to 170 °C."
+      },
+      "defence": "The four temperatures all belong to heat control of microbes; choosing 121 °C needs the autoclave setting itself.",
+      "revision": "8361af8eb2b3df9aa4c29f1a79f114c2cc06a2c4e3e9add1cc7df391ebb8b8b0",
+      "novice": "knowledge",
+      "rule": "Autoclaves run at 121 C.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHAL-ALSAFE-002": {
+      "mistakes": {
+        "0": "Uses vector for anything that moves a germ, when it means an animal such as an insect.",
+        "1": "Uses carrier in its everyday sense of something that carries, when it means a person without symptoms.",
+        "2": "Thinks whatever harbors the microbe is its host, when a host is a living organism."
+      },
+      "defence": "The surface signal was only that fomite is the most technical word. Vector and carrier both sound right for something that carries germs, so the definition has to be known.",
+      "revision": "f021ba96cb5984e6cbcc85d50aed3b2d0a59820ab4da21ddb05c5855250bf492",
+      "novice": "knowledge",
+      "rule": "An inanimate object that transmits microbes is a fomite.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAL-INF-014": {
+      "mistakes": {
+        "0": "Thinks the ingredients section also says what to wear against them.",
+        "1": "Expects gloves and goggles under handling and storage because they are worn while handling.",
+        "2": "Expects protective gear beside the toxicology information on harm to the body."
+      },
+      "defence": "Bare section numbers carry no clue, so the 16-section layout must be known.",
+      "revision": "5727b8f284907eb025b363909391524f60fccbf4d486a31d42c1132700c68382",
+      "novice": "knowledge",
+      "rule": "SDS section 8 is exposure controls and PPE.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHAL-INF-015": {
+      "mistakes": {
+        "1": "Uses the six-month label revision deadline for the data sheet.",
+        "2": "Assumes data sheets are revised on a yearly cycle.",
+        "3": "Assumes the sheet waits until the label is next printed."
+      },
+      "defence": "",
+      "revision": "665f4d596ddb92e6c39d8aa9e4328fe36f030f5b468f4b4859e6e73bdabc97fc",
+      "novice": "knowledge",
+      "rule": "OSHA gives three months to update a safety data sheet.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-INF-016": {
+      "mistakes": {
+        "1": "Treats a spill as an emergency covered by first-aid measures.",
+        "2": "Looks under exposure controls because gloves are worn during a cleanup.",
+        "3": "Confuses cleaning up a spill with disposing of the waste afterwards."
+      },
+      "defence": "",
+      "revision": "a4f05da4d29ce5ca0572bce20a2996e05174bc46de704f13972550cc75bf61e7",
+      "novice": "knowledge",
+      "rule": "SDS section 6 is accidental release measures.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAL-INF-019": {
+      "mistakes": {
+        "0": "Confuses the mite with lice, the other itching parasite.",
+        "2": "Thinks an itchy contagious skin sore such as impetigo comes from a mite.",
+        "3": "Takes the word ringworm to mean a burrowing creature, when tinea is a fungus."
+      },
+      "defence": "",
+      "revision": "a67b551743deaa7c07de90c4d53137155e2a87f88fb1f5cc6284dfa842deace9",
+      "novice": "knowledge",
+      "rule": "Scabies is caused by the itch mite; pediculosis is lice.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAL-INF-013": {
+      "mistakes": {
+        "0": "Reads fungistatic as fungicidal.",
+        "1": "Thinks a claim about fungi must include killing their spores.",
+        "2": "Thinks static describes lifting fungi off a surface, as cleaning does."
+      },
+      "defence": "Killing fungi, killing spores and washing them off are all common label claims, so choosing growth control rests on knowing the suffix -static.",
+      "revision": "b7429b492e6521789d0fda4d46f22f65930bf8fb093d3e77e4f10c8f6f2f00b3",
+      "novice": "knowledge",
+      "rule": "The suffix -static means inhibits growth rather than kills.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAL-INF-005": {
+      "mistakes": {
+        "1": "Counts protective equipment worn by the worker as an engineering control.",
+        "2": "Counts a work practice, changing how the task is done, as an engineering control.",
+        "3": "Thinks any OSHA-required safeguard, including the vaccine, is an engineering control."
+      },
+      "defence": "",
+      "revision": "1588e261fe17d6b49f69d12d9214128290211842570e9f48b60e43f99f236d73",
+      "novice": "knowledge",
+      "rule": "OSHA engineering controls are devices such as sharps containers; gloves are PPE.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHAL-INF-012": {
+      "mistakes": {
+        "0": "Thinks safety plans need a twice-yearly review as the legal minimum.",
+        "1": "Assumes the review follows a two-year license renewal cycle.",
+        "2": "Confuses the plan review with the 3 years for which training records are kept."
+      },
+      "defence": "",
+      "revision": "f8e217c5b3a13d584fa1af733d89c93e22483323b7223e6fd4a4e50e053bd2d1",
+      "novice": "knowledge",
+      "rule": "The OSHA plan review is at least annual.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-ALSAFE-003": {
+      "mistakes": {
+        "0": "Expects hepatitis C, another bloodborne virus, in place of hepatitis B on the required label.",
+        "1": "Pairs hepatitis B with a common respiratory virus and forgets HIV.",
+        "3": "Remembers only that a hepatitis virus is named and adds the virus clients most often bring in."
+      },
+      "defence": "Each of the four virus names appears exactly twice, so the pattern does not single out the key. HIV with hepatitis C is just as believable, and the pair has to be known.",
+      "revision": "116c1ca935d0a1264efb6e0e452cff9be2a29b2be6abbe323295362c6038ddd7",
+      "novice": "knowledge",
+      "rule": "The Alabama label must cite HIV and hepatitis B.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHAL-ALSAFE-004": {
+      "mistakes": {
+        "0": "Assumes any metal implement may be sprayed, so names the esthetician's tweezers.",
+        "1": "Assumes small steel extractors may be sprayed instead of immersed.",
+        "3": "Thinks brushes would be sprayed to protect their bristles and glue from soaking."
+      },
+      "defence": "",
+      "revision": "d2d8a9c3ce46b7e4729fd74abc2c99fb18fd58cfeb631459dad713572ea5846b",
+      "novice": "knowledge",
+      "rule": "Which tool the Alabama rule excepts for spray disinfection.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAL-ALSAFE-005": {
+      "mistakes": {
+        "0": "Thinks the ban is on powdered styptic, when a powder can be applied without touching the container to skin.",
+        "1": "Thinks all styptics are barred in every form, including liquid.",
+        "3": "Thinks an esthetician may not put any antiseptic on skin because it seems medical."
+      },
+      "defence": "Three of the options are styptic or antiseptic products and all are used on nicks; only knowing that the reused solid pencil is the named item separates them.",
+      "revision": "0ec678df1ccb487c9d364eda1eab7400c18efb046ffcd8a70471fcab97d0b203",
+      "novice": "knowledge",
+      "rule": "The rule bans the styptic pencil (shared solid) but allows powder and liquid.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHAL-ALSAFE-006": {
+      "mistakes": {
+        "0": "Reasons from acid and alkali reactions and assumes alkalis are the named group.",
+        "1": "Assumes pressurized cans are the third group because of fire risk.",
+        "3": "Assumes the detergents in cleaning products must be kept apart from oxidizers."
+      },
+      "defence": "Four one-word chemical groups of the same kind give no cue, and alkalis or aerosols are reasonable guesses on safety grounds.",
+      "revision": "a7df8dc15b38e9de1fa052f0dc4608bc7760f1ca46d9184542156a89eb0bae10",
+      "novice": "knowledge",
+      "rule": "The third segregated category in the Alabama rule is solvents.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAL-ALSAFE-007": {
+      "mistakes": {
+        "0": "Thinks damp linens need air, so vents are required.",
+        "2": "Mixes in the lined, covered receptacle used for blood-contaminated single-use waste.",
+        "3": "Combines the waste receptacle's liner with a laundry hamper's vents."
+      },
+      "defence": "The options are a balanced two-by-two of non-porous or lined and closed or vented, so the pattern points nowhere. Lined and closed is close to the rule for bloody waste.",
+      "revision": "eec100e798aff52f94144a06d6f7dd3764c6f6b67f6f2ed86a9a1134c5d3ca62",
+      "novice": "knowledge",
+      "rule": "The Alabama wording non-porous and closed, as against lined or vented variants.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAL-ALSAFE-008": {
+      "mistakes": {
+        "0": "Thinks any trace of blood makes the item regulated biohazard waste.",
+        "1": "Thinks everything with blood on it goes in the sharps box, although a pad cannot puncture.",
+        "2": "Uses the double-bag practice taught elsewhere for heavily soiled waste."
+      },
+      "defence": "The blind reader missed it, and red bags, sharps boxes and double bags are all familiar places for blood waste. The learner must know that a small spot goes in the ordinary lined, covered receptacle.",
+      "revision": "3d303ef07cde561e10e632b9a8aa3fd185715e4fef259091a6d8695b07096090",
+      "novice": "knowledge",
+      "rule": "Small blood spots go in the ordinary lined covered receptacle, not biohazard or sharps.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAL-ALSAFE-009": {
+      "mistakes": {
+        "0": "Uses the five-year period common for workplace injury logs.",
+        "2": "Confuses training records with medical records, kept for employment plus 30 years.",
+        "3": "Thinks the record can go once the next yearly training is done."
+      },
+      "defence": "All four are round year counts, and 1, 5 and 30 each belong to a real safety duty, so the training period must be known.",
+      "revision": "fd3f4d00ba65d0d71e27eb22858c6e9315d93808383ed4c5ac457570fd24ff0e",
+      "novice": "knowledge",
+      "rule": "One has to know training records are kept 3 years, not the 30 years tied to employee medical records or the other periods.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-ALSAFE-010": {
+      "mistakes": {
+        "0": "Confuses ethyl methacrylate, a usual nail product monomer, with the banned methyl form.",
+        "1": "Thinks bleach is too harsh to be allowed, when it is a common disinfectant.",
+        "3": "Thinks an acne drug ingredient may not be kept in a salon."
+      },
+      "defence": "Methyl and ethyl methacrylate differ by one word and point against each other; knowing which one is barred is the whole question.",
+      "revision": "1476a3837c6bb7f1e1e06ac49f6bca7bcd1eef6bf2efeb82bf9dd9a94b6d917d",
+      "novice": "knowledge",
+      "rule": "Alabama bans methyl (not ethyl) methacrylate on premises.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAL-ALSAFE-011": {
+      "mistakes": {
+        "0": "Assumes chemicals must be locked away from clients and children.",
+        "1": "Assumes a small vehicle needs vented cabinets for fumes.",
+        "2": "Assumes trays are required to catch leaks while the salon moves."
+      },
+      "defence": "All four are sensible cabinet features for a moving salon, so only the rule's wording picks safety catches.",
+      "revision": "d2cd30a2a32bd7cddc7bca89db2819f3839a972409191f652159427cc666257b",
+      "novice": "knowledge",
+      "rule": "The mobile salon rule requires safety catches; key locks and vents are also reasonable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAL-ALSAFE-012": {
+      "mistakes": {
+        "1": "Thinks salon chemicals make a chemical spill kit the second required kit.",
+        "2": "Thinks eye flushing supplies form a separate kit, when the rule puts them in the first aid kit.",
+        "3": "Thinks waxing burns call for their own kit, when the first aid kit covers burns."
+      },
+      "defence": "Chemical spills, eye splashes and burns are all likelier in a facial room than blood, so a guess from daily work points elsewhere. The rule has to be known.",
+      "revision": "d9cfcd7d403c35d00e09ff2ebc6fd9be29066eb79e73b6b864361a3b5f95b0c9",
+      "novice": "knowledge",
+      "rule": "Alabama requires a blood spill kit; eye wash and chemical spill kits are as reasonable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHAL-ALSAFE-013": {
+      "mistakes": {
+        "0": "Remembers Caution from pesticide and older labels, where it marks the mildest hazard.",
+        "1": "Reverses the two OSHA signal words.",
+        "3": "Thinks Notice, used on facility signs, is a chemical label signal word."
+      },
+      "defence": "",
+      "revision": "d444c3a0fe84b6c25f33e36ea2f9a19281d97ccac0448e1193300ba543dfedfe",
+      "novice": "knowledge",
+      "rule": "OSHA signal words are Danger and Warning; Caution is a tempting trap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-ALSAFE-014": {
+      "mistakes": {
+        "0": "Knows the right wires but thinks the device senses a voltage difference.",
+        "2": "Thinks ground fault means the ground wire's current is one of the two compared.",
+        "3": "Thinks it measures voltage between hot and ground, as a plug-in tester does."
+      },
+      "defence": "Currents or voltages and neutral or ground form a balanced two-by-two. The name ground fault pulls a beginner toward the ground wire, so the shared-words signal does not replace knowing how it works.",
+      "revision": "32d3816bb89abc92566ce289f19e384206f3fcb0bfe75e27cc4f18e7294ec4bd",
+      "novice": "knowledge",
+      "rule": "A GFI compares hot and neutral currents, not ground or voltage.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAL-ALSAFE-015": {
+      "mistakes": {
+        "1": "Sees a flame and concludes flammable, missing the circle.",
+        "2": "Thinks a flame bursting over a circle pictures an explosion.",
+        "3": "Thinks the symbol shows a substance burning into a surface, which is the corrosion picture."
+      },
+      "defence": "",
+      "revision": "23f803692c04ea78d1e9e42229fb55135935c849fb3b44a42ada0f015e346b3c",
+      "novice": "knowledge",
+      "rule": "Flame over circle means oxidizer, not flammable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAL-ALSAFE-016": {
+      "mistakes": {
+        "0": "Thinks the virus dies once blood dries, within about a day.",
+        "1": "Applies the few-day survival heard for respiratory viruses.",
+        "2": "Overestimates and assumes the virus lasts a month on a surface."
+      },
+      "defence": "Four lengths of time in the same form give no clue, and both shorter and longer periods sound possible.",
+      "revision": "fd41b78d5d1390dd1eceb5137159a0ac2ca7af50ba985dafd781d040e94c0343",
+      "novice": "knowledge",
+      "rule": "HBV stays infectious on surfaces at least 7 days.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAL-ALSAFE-017": {
+      "mistakes": {
+        "0": "Thinks an ordinary hot-room temperature is the stated limit.",
+        "1": "Confuses the storage limit with a hot-water washing temperature.",
+        "2": "Assumes only extreme heat such as 160 °F endangers a can."
+      },
+      "defence": "The four temperatures are evenly believable limits, and nothing in the stem favors 120 °F.",
+      "revision": "c831cb4b04110555231b2649681618e9d66460eaf9a176e070eb350347fae7e8",
+      "novice": "knowledge",
+      "rule": "The federal aerosol storage temperature of 120 F.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAL-ALSAFE-018": {
+      "mistakes": {
+        "0": "Thinks of yellow caution signs and tape.",
+        "1": "Thinks of the green used for safety and first aid signs.",
+        "2": "Thinks of the blue used for notice and mandatory-action signs."
+      },
+      "defence": "Yellow is the most familiar warning color and works against the key. The reader must connect biohazard labels with orange or orange-red.",
+      "revision": "47b3f7509a1024c580b72f5173078bf37595299578b7686005b40c12e65c8b37",
+      "novice": "knowledge",
+      "rule": "Biohazard labels are fluorescent orange or orange-red.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAL-ALSAFE-019": {
+      "mistakes": {
+        "0": "Thinks ordinary growing bacteria outlast disinfectant.",
+        "1": "Thinks visible mold growth is the hardest form to kill.",
+        "3": "Confuses yeast with a spore form because it causes stubborn infections."
+      },
+      "defence": "All four are real microbial forms, and mold is widely thought hard to kill. Knowing that endospores are the resistant form is the tested fact.",
+      "revision": "2a7d0ec64e7e0f345cd854505564c556adf9e67fbc766ce636007d03b19b2dd6",
+      "novice": "knowledge",
+      "rule": "Bacterial endospores resist ordinary disinfection.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHAL-ALSAFE-020": {
+      "mistakes": {
+        "1": "Confuses quats with phenolic disinfectants, another salon choice.",
+        "2": "Confuses quats with glutaraldehyde-type disinfectants.",
+        "3": "Hears chloride in names like benzalkonium chloride and puts quats with chlorine."
+      },
+      "defence": "",
+      "revision": "95ceddd6e69395dc1262bc043c912627672bda20775fb85e2dbbc731ed3c4338",
+      "novice": "knowledge",
+      "rule": "Quaternary ammonium compounds are classed as surfactants.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-CON-001": {
+      "mistakes": {
+        "0": "Confuses moderate burning with type II, which always burns easily.",
+        "2": "Thinks any skin that reaches brown is type IV, which burns minimally.",
+        "3": "Thinks gradual tanning marks type V, which rarely burns and tans profusely."
+      },
+      "defence": "Bare type numbers give no clue; the burn and tan description must be matched to the scale.",
+      "revision": "423b6c1f0d13784b9c3b2fcf50ddc8593bfa16974d8107e131d19a6170bd8205",
+      "novice": "knowledge",
+      "rule": "The skin type scale: moderate burn, light brown tan is type III.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-SKN-002": {
+      "mistakes": {
+        "0": "Reasons that immune cells must sit at the surface, where germs arrive.",
+        "2": "Mixes up Langerhans cells with the granules seen in the stratum granulosum.",
+        "3": "Groups them with the melanocytes and Merkel cells of the basal layer."
+      },
+      "defence": "",
+      "revision": "35363e46bfaba853250492b0c04aa73bcc97eee10c7927fb1b4eb6b051efd496",
+      "novice": "knowledge",
+      "rule": "Langerhans cells sit in the stratum spinosum.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAL-SKN-005": {
+      "mistakes": {
+        "0": "Swaps the two dermal layers and picks the deeper, net-like one.",
+        "1": "Thinks the dermis starts at the fatty layer below the skin.",
+        "2": "Thinks the clear layer, part of thick epidermis, belongs to the dermis."
+      },
+      "defence": "All four are real layer names. The learner has to link fingerlike bumps with papillae and know which dermal layer is on top.",
+      "revision": "f67691d46112db32d84917ad831551b116e71fc6786e147987aa3bbc3f2a7ab2",
+      "novice": "knowledge",
+      "rule": "The papillary layer is the upper dermis with papillae.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAL-SKN-008": {
+      "mistakes": {
+        "0": "Thinks the main cells of the epidermis also do its sensing.",
+        "1": "Mixes up the two special cells of the basal layer and picks the pigment maker.",
+        "3": "Confuses the immune cell of the epidermis with the touch cell, both named after a person."
+      },
+      "defence": "",
+      "revision": "8e1d461e810fd92d61806e95315c23662dbea849cfa3d02cfe907c8cd517a78e",
+      "novice": "knowledge",
+      "rule": "Merkel cells are the touch receptors.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-SKN-012": {
+      "mistakes": {
+        "0": "Swaps the two sweat glands and picks the ones that cool the whole body.",
+        "2": "Remembers that oil glands open into follicles and overlooks that the stem says sweat.",
+        "3": "Links puberty with hormones and picks the hormone glands."
+      },
+      "defence": "",
+      "revision": "472d307f6beb7973b0d3e996b20758ce36fadbce769760449505ef61dc4f7c6e",
+      "novice": "knowledge",
+      "rule": "Apocrine glands open into follicles and activate at puberty.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHAL-DIS-003": {
+      "mistakes": {
+        "0": "Thinks smelly sweat is the same as too much sweat.",
+        "2": "Mixes up an oil gland disorder with a sweat gland disorder.",
+        "3": "Thinks asteatosis, which is dry skin from too little oil, is a sweat disorder."
+      },
+      "defence": "",
+      "revision": "4aa8f3c2637d61d12dca57e0eac0898c10d1a5df053b07d0f250512296158a26",
+      "novice": "knowledge",
+      "rule": "Bromidrosis is the term for foul-smelling sweat.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAL-DIS-007": {
+      "mistakes": {
+        "1": "Confuses kerat- (horny skin) with steat- (fat).",
+        "2": "Thinks a blocked follicle plug is the same as a sebaceous cyst.",
+        "3": "Takes any raised skin lump for a wart."
+      },
+      "defence": "",
+      "revision": "d54f027171a838cd08dbafc0c45a49da4ccd3bc1f07b6fcbff71467e3f53cea1",
+      "novice": "knowledge",
+      "rule": "Steatoma is the term for a sebaceous cyst.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAL-DIS-021": {
+      "mistakes": {
+        "0": "Picks the best-known skin cancer, which is less common and more likely to spread.",
+        "1": "Confuses the two common types and picks the second.",
+        "3": "Links Merkel cells of the basal layer with basal cell carcinoma."
+      },
+      "defence": "",
+      "revision": "8ffbf53f494088c31a5d3de0dee672603ccfea2cfda82904c5cea9dce4c973c7",
+      "novice": "knowledge",
+      "rule": "Basal cell carcinoma is the most common, rarely spreading skin cancer.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHAL-DIS-024": {
+      "mistakes": {
+        "0": "Thinks a scratch line is a fissure, which is a crack as in chapped lips.",
+        "2": "Calls any open sore an ulcer, whatever caused it.",
+        "3": "Names the scab that forms later, not the scratch sore."
+      },
+      "defence": "All four are lesions that break or cover the skin; the cause, scratching, only fits a learner who knows the definition.",
+      "revision": "d6ba31621f51225d4ac133cd129b3439164e4bcab66e9efd3a058f5493bd080a",
+      "novice": "knowledge",
+      "rule": "Excoriation is the term for a scrape or scratch sore.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-ALCONS-001": {
+      "mistakes": {
+        "0": "Assumes medical clearance on paper is what reopens service.",
+        "1": "Uses the 24-hours-on-treatment rule known from schools.",
+        "3": "Thinks informed consent lets the client accept the risk for everyone."
+      },
+      "defence": "",
+      "revision": "753786761c998f67e622d6c2c0b59088806c3e82990f419990d656d22559f7d0",
+      "novice": "knowledge",
+      "rule": "The Alabama condition for resuming service; cleared symptoms and doctor note are both reasonable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHAL-ALCONS-002": {
+      "mistakes": {
+        "0": "Thinks a doctor's approval overrides the salon rule.",
+        "2": "Thinks gloves remove the reason for the ban.",
+        "3": "Thinks the service becomes allowed under a doctor's supervision."
+      },
+      "defence": "Two options say yes and two say no, so the pattern gives no answer, and the note makes yes tempting. The blind reader was unsure, which shows the rule has to be known.",
+      "revision": "19fd8d1cdce6816d792bad9fb51415ce633e148ecbf924e34886f93242bcd739",
+      "novice": "knowledge",
+      "rule": "Whether Alabama lets a doctor note override the inflamed skin prohibition.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAL-ALCONS-003": {
+      "mistakes": {
+        "0": "Gives the acne bacterium the green glow of Pseudomonas or Microsporum.",
+        "1": "Gives it the blue-white glow linked with thickened or depigmented skin.",
+        "3": "Expects a yellow glow because pus and sebum look yellow."
+      },
+      "defence": "All four colors do appear under a Wood's lamp, so a guess has nothing to go on; the color of this bacterium must be known.",
+      "revision": "44f79891926c7ff81fcf9174603424e05c69ed91269ee7a956968396a6b9c432",
+      "novice": "knowledge",
+      "rule": "One has to know that C. acnes porphyrins fluoresce orange-red under a Wood's lamp; blue-white, pale yellow and green are all plausible glow colors and nothing in the stem points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-ALCONS-004": {
+      "mistakes": {
+        "1": "Matches the 6 but thinks in weeks, as for a skin treatment's healing time.",
+        "2": "Applies the short stop period used for topical retinoids to the oral drug.",
+        "3": "Overestimates and thinks the drug affects healing for years."
+      },
+      "defence": "The number 6 is shared by the key and a distractor and 2 by the other two, so the set is balanced. The time window has to be known.",
+      "revision": "7740059b88de1af610afd71b348d799df98bebc9edd237172e0af74f0b08e896",
+      "novice": "knowledge",
+      "rule": "The AAD isotretinoin window before microdermabrasion (6 months).",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAL-ALCONS-005": {
+      "mistakes": {
+        "0": "Uses the 24 to 48 hour patch test common before lash or brow tint.",
+        "1": "Thinks a few days are enough for a delayed reaction to show.",
+        "2": "Confuses testing for a reaction with the weeks a product needs to show results."
+      },
+      "defence": "Every option is a short range. The salon habit of a one or two day patch test pulls away from the key.",
+      "revision": "39c6bda5635ba8c77bac64ea6c31f9735e2ba46cc716b130751bd5a8921fec42",
+      "novice": "knowledge",
+      "rule": "The AAD test-spot period of 7 to 10 days.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAL-FAC-021": {
+      "mistakes": {
+        "0": "Thinks SPF rates protection from the aging rays, UVA.",
+        "2": "Thinks sunburn is caused by the sun's heat.",
+        "3": "Thinks the number rates how much bright sunlight is blocked."
+      },
+      "defence": "",
+      "revision": "2f49d3642e10752355634647f0871224a1e30d7a62c1d94afaa8f6bed3ab4c43",
+      "novice": "knowledge",
+      "rule": "SPF rates UVB protection, not UVA.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHAL-FAC-024": {
+      "mistakes": {
+        "0": "Uses the 20 or 30 minutes wait before going in the sun or the length of a swim test period.",
+        "1": "Uses the two-hour reapplication interval as the water claim.",
+        "2": "Thinks water resistant means waterproof."
+      },
+      "defence": "Two other options are paired times of the same form, and 2 hours is the familiar sunscreen figure. The 40 or 80 minute pair must be known.",
+      "revision": "df87a889808a78a6e6c0c193f4c49fc84954edc5d4fb0032970a5648328655b9",
+      "novice": "knowledge",
+      "rule": "Water-resistance claims are 40 or 80 minutes.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHAL-FAC-016": {
+      "mistakes": {
+        "0": "Thinks peeling a mask off pulls out excess oil, which is the job of clay.",
+        "2": "Thinks peeling clears blemishes and blocked pores.",
+        "3": "Thinks a tightening mask is a light treatment for skin with no needs."
+      },
+      "defence": "The usual belief is that a peel-off mask strips oil and blackheads, which leads away from the key. The four skin types are parallel.",
+      "revision": "002b9b159b5d031388bd425d206e30e8b58ccc1cc9db83c95dc87c77c91fb91a",
+      "novice": "knowledge",
+      "rule": "Which skin type peel-off masks suit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-CHM-010": {
+      "mistakes": {
+        "0": "Picks the best-known hydroxy acid, which is an alpha hydroxy acid.",
+        "1": "Confuses the alpha group's milk acid with the beta group.",
+        "3": "Thinks any peel acid stronger than the alpha acids is the beta acid."
+      },
+      "defence": "All four are peel acids with the same form of name; the alpha and beta groups have to be known.",
+      "revision": "9e0a00c842f98d54c2d9fd904649849f305d26da33573a3522cf92af9b640df6",
+      "novice": "knowledge",
+      "rule": "Salicylic acid is the beta hydroxy acid.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAL-CHM-011": {
+      "mistakes": {
+        "0": "Thinks the effect ends when the acid is washed off the next day.",
+        "2": "Remembers a few days of care, as after a wax or facial.",
+        "3": "Thinks sensitivity lasts for a full skin renewal cycle of about a month."
+      },
+      "defence": "",
+      "revision": "3eef1c51351416f0f43255518b10da245986e51c34fee9b3da4403501b330275",
+      "novice": "knowledge",
+      "rule": "The Sunburn Alert says one week after use.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAL-ELE-006": {
+      "mistakes": {
+        "0": "Knows acne bacteria make lipases and assumes the light acts on that enzyme.",
+        "2": "Confuses the irritating products of sebum breakdown with the light's target.",
+        "3": "Thinks the light sets off a bacterial toxin."
+      },
+      "defence": "Lipases and fatty acids are also linked with acne bacteria, so only knowing what absorbs the light gives the answer.",
+      "revision": "bcbf0325a767f47a33b2060fdb2115505391f2b106b9368f2204411796180457",
+      "novice": "knowledge",
+      "rule": "Blue light activates porphyrins made by the bacteria.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-ALSKIN-001": {
+      "mistakes": {
+        "0": "Thinks exfoliation may reach the granular layer just beneath the surface.",
+        "2": "Thinks the whole epidermis down to its growing layer is within scope.",
+        "3": "Thinks facials are licensed to work on the upper dermis, where collagen lies."
+      },
+      "defence": "",
+      "revision": "4dd8170fd11b7ea0648cdb009dbec87c491bd464c5131fe2081268db4a9dd1c7",
+      "novice": "knowledge",
+      "rule": "One must know the stratum corneum is the outermost layer and the legal limit of service.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHAL-ALSKIN-002": {
+      "mistakes": {
+        "0": "Assumes a machine plugged into the wall passes the outlet's alternating current to the skin.",
+        "1": "Confuses the galvanic machine with the high-frequency electrode machine.",
+        "3": "Confuses galvanic with faradic, the other salon current named after a scientist."
+      },
+      "defence": "Four current types used in salons are offered in the same form, and the wall-plug idea favors alternating.",
+      "revision": "8d56c2be54889280baaa156b2a115f80fd5678337ac875789b25612307670c10",
+      "novice": "knowledge",
+      "rule": "One has to know that galvanic devices use direct current; alternating, faradic and high-frequency all sound plausible and nothing in the stem points to one.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAL-ALSKIN-003": {
+      "mistakes": {
+        "1": "The learner believes the panel accepted the strongly acidic pH of an unbuffered acid peel in everyday cosmetic products as long as the strength stayed at 10 percent or less.",
+        "2": "The learner believes the floor for a leave-on acid product is the skin's own mildly acidic surface pH of about 4.5, rather than a limit below it.",
+        "3": "The learner confuses the lowest pH allowed for an acid product with the pH 5.5 advertised for skin-balanced cleansers."
+      },
+      "defence": "The options-only reader marked its pick of 3.5 as a guess, and nothing in the four numbers or the stem points to it. Someone who does not know the panel's limit can defend 4.5 or 5.5 as a gentler minimum, so the item needs the actual alpha hydroxy acid pH limit.",
+      "revision": "5fcd54a988f98369693bf1fbdb57186634a8f4a6221e5225cd02735df3184f67",
+      "novice": "knowledge",
+      "rule": "Has to know the CIR limit of final pH 3.5 or higher for glycolic and lactic acid at up to 10 percent; 4.5 and 5.5 are equally reasonable guesses for a minimum pH, and picking a middle value does not single out 3.5.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAL-ALSKIN-004": {
+      "mistakes": {
+        "0": "Swaps the poles and picks the acid formed at the positive electrode.",
+        "1": "Thinks the current makes the acid found in sweat and tired muscle collect.",
+        "3": "Knows the pole is alkaline but names the wrong alkali, one known from hair products."
+      },
+      "defence": "Two acids face two hydroxides, so the set is balanced; the pole and the salt involved must both be known.",
+      "revision": "697fe2aeea5f7b462e53d4e77538111ea08db09508524453ffad91427bf62f1e",
+      "novice": "knowledge",
+      "rule": "Sodium hydroxide forms at the negative electrode.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAL-ALSKIN-005": {
+      "mistakes": {
+        "1": "Confuses the opening gliding stroke with kneading.",
+        "2": "Thinks the percussion movement is the squeezing one.",
+        "3": "Thinks deep circular rubbing is the same as kneading."
+      },
+      "defence": "",
+      "revision": "ecaee1e0e94d8ff157082edd0e1fa5d5da0b0f8d2528abb4089dfe9c679501cf",
+      "novice": "knowledge",
+      "rule": "Petrissage is the kneading movement.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-ALSKIN-006": {
+      "mistakes": {
+        "1": "Reverses the direction and works toward the movable end.",
+        "2": "Thinks strokes gather toward the thick middle of the muscle.",
+        "3": "Thinks massage aims at the tendon where the muscle attaches."
+      },
+      "defence": "Origin and insertion are easily reversed, and knowing the two words does not tell a guesser which way the stroke goes.",
+      "revision": "0e74d44dc86d01401ec3aca91151dfabb23aea44dfdba489aa26e25fa51ef540",
+      "novice": "knowledge",
+      "rule": "Massage goes from insertion toward origin.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHAL-ALSKIN-007": {
+      "mistakes": {
+        "0": "Knows glycolic acid helps breakouts and assumes it is an approved acne drug.",
+        "1": "Thinks lactic acid counts as an acne drug because it exfoliates like salicylic acid.",
+        "2": "Confuses a skin lightener used on acne marks with an acne active."
+      },
+      "defence": "",
+      "revision": "ba5cf6fe6b1309fe3eb441ea269d0d7f79a5e9f3ad1e448d1ce68bb4458e63b4",
+      "novice": "knowledge",
+      "rule": "Sulfur is an OTC acne monograph active; hydroquinone and AHAs are not.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHAL-ALMAKE-001": {
+      "mistakes": {
+        "1": "The learner thinks any darkening or dulling of a hue makes a shade, and does not know that a shade is made with black while gray makes a tone.",
+        "2": "The learner thinks tint is the general word for any softened or muted hue, and does not know that it means white has been added.",
+        "3": "The learner believes gray sits beneath the hue as an undertone, confusing a color mixture with the warm or cool cast of the skin."
+      },
+      "defence": "",
+      "revision": "6d64949502269cdda5a907bb2d992760c46cc7ddc87b50acf7b1caa3998569af",
+      "novice": "knowledge",
+      "rule": "Has to know that adding gray makes a tone, while white makes a tint and black a shade; the word 'tone' does not appear in the stem and tint, shade and undertone all sound plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAL-ALMAKE-002": {
+      "mistakes": {
+        "1": "Overcorrects and thinks eye products last only a month.",
+        "2": "Uses the shelf life usual for foundation or cream.",
+        "3": "Goes by the 12M open-jar symbol found on many cosmetics."
+      },
+      "defence": "",
+      "revision": "220adf2f052136e4fa7796f29c0ecba6a44f16452286990420a41a16fe6d0be7",
+      "novice": "knowledge",
+      "rule": "The AAO eye makeup discard period of 3 months; 1, 6 and 12 are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAL-HRL-011": {
+      "mistakes": {
+        "0": "Thinks products near the eye are held to about 1 percent.",
+        "1": "Assumes a professional-only product may be as strong as 10 percent.",
+        "2": "Confuses the limit with the strengths of hair developer, such as 20 volume."
+      },
+      "defence": "",
+      "revision": "a075a55d3158343d341f7843cafabdef56e7c0877c382144ef27328b9786b9aa",
+      "novice": "knowledge",
+      "rule": "The federal silver nitrate limit of 4 percent.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-ALLASH-001": {
+      "mistakes": {
+        "0": "Thinks the silver salt is the barred dye, when it is federally allowed for lash and brow color.",
+        "1": "Thinks the sunless tanning ingredient is the named brow dye.",
+        "2": "Thinks the black pigment of mascara is an oxidative tint ingredient."
+      },
+      "defence": "",
+      "revision": "41bd4d565e31da73255ef7a7c097476fda1696278099175440319c4ebf523c1f",
+      "novice": "knowledge",
+      "rule": "Which ingredient the Alabama tinting rule names; PPD, carbon black and silver nitrate are all dye-like.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAL-ALLASH-002": {
+      "mistakes": {
+        "0": "Thinks the tint is left for five minutes like some brow products.",
+        "2": "Thinks a few minutes are needed for color to take.",
+        "3": "Uses the ten-minute development time of oxidative brow and lash tint."
+      },
+      "defence": "",
+      "revision": "9ff82b1f4e8d21842fba6277ef76ed8aede3d7b7875e48f2cae99156dccbc33d",
+      "novice": "knowledge",
+      "rule": "The federal silver nitrate contact time limit.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAL-ALLASH-003": {
+      "mistakes": {
+        "1": "Uses pink eye for any red, irritated eye.",
+        "2": "Confuses inflammation of the cornea with that of the lid.",
+        "3": "Thinks the uvea is part of the eyelid, when it is a layer inside the eye."
+      },
+      "defence": "",
+      "revision": "507427e69619267118b2c7dffb2a6679229a1e63a01c68f59c34373ed30ae5d3",
+      "novice": "knowledge",
+      "rule": "Blepharitis is eyelid inflammation.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAL-ALLASH-004": {
+      "mistakes": {
+        "0": "Uses the latex base of strip-lash glue for extension glue.",
+        "1": "Thinks a flexible bond must come from a polyurethane adhesive.",
+        "3": "Thinks a skin-safe medical silicone adhesive is used on lashes."
+      },
+      "defence": "Latex is the familiar base of strip-lash glue and pulls away from the key; the extension adhesive's own base must be known.",
+      "revision": "a960c7216f7a6970250f37bde92c881698bf77dfdf7896c42d136513486d94a4",
+      "novice": "knowledge",
+      "rule": "One has to know that lash extension adhesives are cyanoacrylate-based; silicone, polyurethane and latex all sound like plausible glue or cosmetic materials, and the stem gives no clue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAL-HRL-002": {
+      "mistakes": {
+        "0": "Has the direction right but lifts straight up, the 90 degree pull warned against.",
+        "1": "Has the angle right but thinks pulling with the growth is gentler.",
+        "3": "Combines both errors, lifting straight up in the direction of growth."
+      },
+      "defence": "",
+      "revision": "72a917cbca53aa08bfa10714d52c3758328dd86f4830f4ea4e732b952bef28c6",
+      "novice": "knowledge",
+      "rule": "Strips are pulled against growth and at a shallow angle, not straight up.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAL-HRL-004": {
+      "mistakes": {
+        "0": "Gives the shortest workable length as the longest.",
+        "1": "Thinks longer hair grips the wax better, up to an inch.",
+        "3": "Remembers a middle length as the upper limit."
+      },
+      "defence": "",
+      "revision": "c702a6f2df40dbaaf38f0c7ca1ac237964978b0ac168774c7197c161677da402",
+      "novice": "knowledge",
+      "rule": "The AAD maximum hair length before waxing.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAL-HRL-008": {
+      "mistakes": {
+        "0": "Thinks anagen is the changeover, when it is the growth phase itself.",
+        "2": "Swaps catagen with telogen, the rest phase.",
+        "3": "Thinks shedding comes between growth and rest."
+      },
+      "defence": "",
+      "revision": "38f2631c21328ea5c1283f73055ca2c93378b3ffce519a1c18bb9310df5f0bc9",
+      "novice": "knowledge",
+      "rule": "Catagen is the transition phase between anagen and telogen.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHAL-ALREMO-001": {
+      "mistakes": {
+        "0": "Thinks a roller can be disinfected like a metal tool.",
+        "2": "Thinks changing only the part that touched skin is enough.",
+        "3": "Thinks reuse is fine when the item stays with one client."
+      },
+      "defence": "Three ways of reusing the applicator are all offered by suppliers or common sense, and the blind reader found a new or disinfected head believable. The single-use rule has to be known.",
+      "revision": "5a51cca7b9d273bd3affe551b874097456c7c1149686d773a49af13d12d1552c",
+      "novice": "knowledge",
+      "rule": "The Alabama rule on what happens to a roll-on applicator after use; replacing the head or discarding are both reasonable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAL-ALREMO-002": {
+      "mistakes": {
+        "0": "Thinks any temporary removal by the root counts as waxing, though thread uses no preparation.",
+        "1": "Thinks all temporary hair removal is covered, even without a product.",
+        "2": "Thinks every hair removal method falls under the term, though electrolysis is permanent and barred."
+      },
+      "defence": "",
+      "revision": "766028243c5f31300eefc0f07dfd2c3db81514bdf7eb8f7d0b0df2f72ebbc27d",
+      "novice": "knowledge",
+      "rule": "Which methods the Alabama definition of waxing includes (threading); depilatory cream and others are also plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHAL-ALREMO-003": {
+      "mistakes": {
+        "1": "Matches the numbers but thinks a few hours clear the cream.",
+        "2": "Thinks skipping the night before is enough.",
+        "3": "Confuses the cream with the long wait needed after oral isotretinoin."
+      },
+      "defence": "",
+      "revision": "106b23653cedec90679028bfff6857201a1c4710a8d3d241949948f4028bd17d",
+      "novice": "knowledge",
+      "rule": "The AAD retinol stop period before a facial wax.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAL-ALREMO-004": {
+      "mistakes": {
+        "0": "Thinks threaded hair returns almost as fast as shaved hair.",
+        "1": "Uses the two to three weeks often quoted between brow tidy-ups.",
+        "3": "Thinks pulling hair by the root holds for two months or more."
+      },
+      "defence": "The blind reader missed it and all four are ranges in weeks, so nothing in the options shows the Academy's figure.",
+      "revision": "43dfa635083e048ec4ff2442775ebfb3da58e8013f5c434d47992ef98bf7db76",
+      "novice": "knowledge",
+      "rule": "The AAD duration figure for threading results.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAL-ALREMO-005": {
+      "mistakes": {
+        "0": "Thinks thread will aggravate acne, when it causes little irritation.",
+        "2": "Thinks thread is too rough or imprecise for brows.",
+        "3": "Thinks sensitive skin rules threading out, as it does waxing."
+      },
+      "defence": "",
+      "revision": "a0d197a7d1ef9d676e7c7e6b76be2b41c6d0b59688fb9b699f8fb85f26a3bded",
+      "novice": "knowledge",
+      "rule": "Which request AAD calls unsuitable for threading; sensitive or acne-prone skin are tempting alternatives.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAL-ALREMO-006": {
+      "mistakes": {
+        "1": "Thinks of the bonds water and heat break in styling.",
+        "2": "Thinks an alkaline cream works on the bonds changed by pH alone.",
+        "3": "Thinks dissolving hair means cutting its protein chains."
+      },
+      "defence": "All four bonds exist in hair, and dissolving hair makes peptide bonds tempting, so the chemistry must be known.",
+      "revision": "e4751cca9874ae7b83c5b0be2882449d91514c2dff907033bd2c7388a9eea550",
+      "novice": "knowledge",
+      "rule": "Depilatories break disulfide bonds.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHAL-ALREMO-007": {
+      "mistakes": {
+        "0": "Thinks the wax needs a slow count to grip the cloth.",
+        "1": "Thinks the wax must cool for up to a minute first.",
+        "2": "Confuses strip wax with hard wax or a mask, left on to set."
+      },
+      "defence": "",
+      "revision": "e6ecd464cc936635a9ca6e6513cbed5be339c9c1561c61770b6585b118ffe2e9",
+      "novice": "knowledge",
+      "rule": "The AAD press time of a few seconds before pulling.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAL-ALREMO-008": {
+      "mistakes": {
+        "0": "Thinks ibuprofen is unsafe because it can increase bleeding, when it is suggested for discomfort.",
+        "1": "Thinks an antihistamine dries the skin so much that waxing is barred.",
+        "3": "Links isotretinoin and tretinoin with vitamin A and thinks a multivitamin has the same effect."
+      },
+      "defence": "Ibuprofen looks risky for bleeding and vitamins share the link to vitamin A, so the Academy's third medication must be known.",
+      "revision": "9944606216733386db3ae209286ca7a0bef2af9f8690b39a78fd01ac94e42fe5",
+      "novice": "knowledge",
+      "rule": "The AAD waxing caution lists antibiotics.",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

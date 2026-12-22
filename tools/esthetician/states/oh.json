@@ -609,14 +609,14 @@
       "state": "OH",
       "questionId": "ESTHOH-INF-038",
       "category": "ohEstInfection",
-      "question": "Under OSHA's Bloodborne Pathogens Standard, hepatitis B vaccination is offered to an exposed employee within how many working days of initial assignment?",
+      "question": "Under OSHA's Bloodborne Pathogens Standard, an unvaccinated employee whose job involves occupational exposure must be offered hepatitis B vaccination within how many working days of initial assignment?",
       "optionA": "3",
       "optionB": "30",
       "optionC": "10",
       "optionD": "90",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "The standard requires the vaccination to be made available within 10 working days of initial assignment to employees with occupational exposure.",
+      "explanation": "The standard requires the vaccination to be made available within 10 working days of initial assignment to employees with occupational exposure, unless the employee has already had the full series, is shown to be immune, or cannot have the vaccine for medical reasons.",
       "sourceQuestionId": "ESTHOH-INF-038"
     }
   },
@@ -718,7 +718,7 @@
       "optionD": "45 minutes",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "The eye is rinsed promptly with plenty of water for at least 15 minutes, with contact lenses removed first.",
+      "explanation": "The eye is rinsed right away with plenty of water for at least 15 minutes.",
       "sourceQuestionId": "ESTHOH-INF-044"
     }
   },
@@ -1063,7 +1063,8 @@
       "state": "OH",
       "questionId": "ESTHOH-ANA-001",
       "category": "ohEstAnatomy",
-      "sourceQuestionId": "ESTH-ANA-003"
+      "sourceQuestionId": "ESTH-ANA-003",
+      "explanation": "Anabolism uses energy to build larger molecules from smaller ones; catabolism breaks larger molecules down to release energy."
     }
   },
   {
@@ -1181,7 +1182,8 @@
       "state": "OH",
       "questionId": "ESTHOH-ANA-013",
       "category": "ohEstAnatomy",
-      "sourceQuestionId": "ESTH-DIS-021"
+      "sourceQuestionId": "ESTH-DIS-021",
+      "explanation": "Basal cell carcinoma is the most common skin cancer and rarely spreads to other parts of the body. Squamous cell carcinoma is the second most common and can spread if it is not removed."
     }
   },
   {

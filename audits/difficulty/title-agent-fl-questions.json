@@ -1,0 +1,918 @@
+{
+  "author": "builder-titleagent-fl",
+  "novice": "novice-reader-titleagent-fl",
+  "choices": "options-reader-titleagent-fl",
+  "reviewer": "subject-reviewer-titleagent-fl",
+  "items": {
+    "TIAFL-RULE-001": {
+      "mistakes": {
+        "1": "Applies the first-band rate of $5.75 per thousand to the whole $300,000 instead of only the first $100,000.",
+        "2": "Applies $5.00 per thousand to the whole policy, forgetting that the first $100,000 costs $5.75.",
+        "3": "Uses the reissue rates of $3.30 and $3.00 per thousand although the question says original rates."
+      },
+      "defence": "All four figures come from a real rate path, so picking $1,575 needs the two original bands and the $100,000 break point; the amounts alone do not show which path is right.",
+      "revision": "dc7c821978a85c0c0b809f4c6271c47e0ae1b6f55fe3fbd7a0275a03b5ff551b",
+      "novice": "knowledge",
+      "rule": "Must know the tiered per-thousand rates and compute.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAFL-RULE-002": {
+      "mistakes": {
+        "0": "Believes the insurer may keep as little as a fifth, a common agent split figure that is under the rule minimum.",
+        "2": "Uses the floor for the layer over $1 million, thinking $500,000 is already in the second tier.",
+        "3": "Uses the floor for liability over $5 million, thinking one top figure covers every policy."
+      },
+      "defence": "",
+      "revision": "fbea433b9df7935106c48c718834e3a054dfc28310015fed809d67fd8ca98bb5",
+      "novice": "knowledge",
+      "rule": "Must know the insurer must retain at least 30%.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIAFL-RULE-003": {
+      "mistakes": {
+        "1": "Thinks the insurer can consent to waive its required retention, although that share may not be rebated at all.",
+        "2": "Assumes a percentage cap on rebates like those found in other promotional rules.",
+        "3": "Stops at the general ban on title rebates and misses the exception for the portion not required to be retained."
+      },
+      "defence": "",
+      "revision": "2cd0b40725c54b8d9ac04b02e2334d9dfa2533a624a97766fc4bbd88aed883a0",
+      "novice": "knowledge",
+      "rule": "Must know Florida allows rebating the agent share above the insurer's required retention.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAFL-RULE-004": {
+      "mistakes": {
+        "0": "Thinks only token giveaways of about ten dollars are safe under the anti-inducement rules.",
+        "2": "Believes the advertising limit was set at a round fifty dollars per item.",
+        "3": "Applies the $100 yearly limit for other licensed insurers and their agents to a title agency."
+      },
+      "defence": "The $100 choice is a real limit in the same paragraph, so the item turns on knowing that title agencies are carved out to a separate $25 cap; four round dollar amounts give no hint of that.",
+      "revision": "aa991d182b6baa2bd5a4988bcd1bc35548c51f1cf13051696b1f9b0bb4ad3ab3",
+      "novice": "knowledge",
+      "rule": "Must know the Florida dollar cap on logo promotional gifts; the four amounts give no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAFL-RULE-005": {
+      "mistakes": {
+        "0": "Assumes the ordinary double damages found in many consumer statutes apply here.",
+        "1": "Mixes in the $10,000 maximum criminal fine that belongs to the RESPA kickback section.",
+        "3": "Thinks the remedy only makes the buyer whole and has no multiplier."
+      },
+      "defence": "",
+      "revision": "999ce7aea9e29a8cba6035ce29977a387f0f9161610924c00b3343bc2aa193d9",
+      "novice": "knowledge",
+      "rule": "Must know RESPA Section 9 liability is three times the title charges.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAFL-RULE-006": {
+      "mistakes": {
+        "0": "Applies a general 7-year business or tax record habit instead of the period Regulation X sets.",
+        "2": "Applies the 3-year retention rule that Regulation Z sets for most TILA-RESPA disclosure records to the affiliated business disclosure.",
+        "3": "Applies the 2-year general record retention period under Regulation Z to a Regulation X document."
+      },
+      "defence": "The options-only reader got this right but marked it a guess. The options are four ordinary record-keeping periods in the same form, and other federal lending rules really use 2 and 3 years, so picking 5 with confidence needs knowledge of 12 CFR 1024.15(d).",
+      "revision": "9dd8c64173d2c6807bc02bd74f607ff3b5a82d0d9bd4fa0b2f489474a4438217",
+      "novice": "knowledge",
+      "rule": "Must know Regulation X requires five years of retention for the affiliated business disclosure; 2, 3 and 7 years are all common record-keeping periods.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAFL-RULE-007": {
+      "mistakes": {
+        "1": "Thinks any increase in a government charge resets the waiting period.",
+        "2": "Believes every change in cash to close restarts the wait, even a proration change.",
+        "3": "Confuses fee tolerance limits on title charges with the short list of new-wait triggers."
+      },
+      "defence": "A prepayment penalty sounding serious is not enough: raised title charges and recording fees also cost the borrower money, and only the three-item list in the rule separates them.",
+      "revision": "c8aecbde58bec3df61e8abec285e28f41c6d5633d9f0b0b28a0306d7e0d69fe3",
+      "novice": "knowledge",
+      "rule": "Must know the three re-wait triggers (APR, loan product, prepayment penalty).",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAFL-RULE-008": {
+      "mistakes": {
+        "0": "Assumes a low headcount triggers state reporting because even small breaches are serious.",
+        "1": "Believes the reporting line sits at half of the true figure, mixing it with another small-breach threshold.",
+        "2": "Uses the threshold for notifying credit reporting agencies instead of the one for the Department of Legal Affairs."
+      },
+      "defence": "",
+      "revision": "3483e7e1cb13b3b747f690681793b61d8082ee44ada12a9e3e2c5f28b6ca3565",
+      "novice": "knowledge",
+      "rule": "Must know the 500-person Department of Legal Affairs notice threshold.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAFL-RULE-009": {
+      "mistakes": {
+        "1": "Uses the minimum for multiple conveyances on the same property, thinking two policies count as multiple conveyances.",
+        "2": "Uses the ordinary minimum premium for a policy that is issued on its own.",
+        "3": "Uses the minimum new home purchase premium instead of the simultaneous issue rate."
+      },
+      "defence": "",
+      "revision": "b5e40ef12566f7736ea4f8e3507675cd06d2cf32619c001f1f202f6fffc158cb",
+      "novice": "knowledge",
+      "rule": "Must know the $25 simultaneous issue minimum.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAFL-RULE-010": {
+      "mistakes": {
+        "0": "Borrows a five-year band from the substitution loan schedule and applies it to a resale.",
+        "1": "Confuses the reissue window with the seven-year period for keeping title search evidence.",
+        "3": "Believes a prior policy up to ten years old earns the discount, as with the last substitution loan band."
+      },
+      "defence": "",
+      "revision": "fa9fb9bf7eea2648fb98b23d5f7fcfff2d55c351ee60ca1fc01c56c615d54e50",
+      "novice": "knowledge",
+      "rule": "Must know the reissue rate requires a prior policy under 3 years old on resale.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAFL-POL-001": {
+      "mistakes": {
+        "1": "Assumes a commitment expires as quickly as a typical short contract contingency.",
+        "2": "Mixes in the 90-day survey age limit that applies to policy survey exceptions.",
+        "3": "Thinks a title commitment stays open for a full year like an annual insurance term."
+      },
+      "defence": "",
+      "revision": "7cb9f428e562f17ddcbb69ed213f257266eec0ab0860dfcde60e684ce10b65c0",
+      "novice": "knowledge",
+      "rule": "Must know the 180-day commitment termination period.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAFL-POL-002": {
+      "mistakes": {
+        "0": "Remembers the 10 percent increase used in the earlier 2006 policy form rather than the 2021 form.",
+        "2": "Overstates the increase, thinking the insured gets a quarter more after a lost suit.",
+        "3": "Treats the increase as a penalty on the insurer rather than a modest coverage adjustment."
+      },
+      "defence": "",
+      "revision": "5a8f0122657c38a3df29ce33978524e2cb45f811cddb3214f0c736294e0698d6",
+      "novice": "knowledge",
+      "rule": "Must know the 2021 policy increases the amount by 15%.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAFL-POL-003": {
+      "mistakes": {
+        "0": "Treats the cap on liability as the amount automatically paid.",
+        "1": "Thinks a commitment error is cured by returning the premium, as if the contract were cancelled.",
+        "3": "Assumes ordinary contract expectation damages apply rather than the limited reliance measure."
+      },
+      "defence": "",
+      "revision": "bc9db54842ac0408f4c101b9b301258f28f06541a995133cbb160c52b6e0d042",
+      "novice": "knowledge",
+      "rule": "Must know commitment liability is limited to good faith expenses incurred.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAFL-POL-004": {
+      "mistakes": {
+        "0": "Uses the drop in title value, the owner's policy measure, and ignores the smaller debt.",
+        "2": "Treats the face amount of the policy as what must be paid on any covered defect.",
+        "3": "Subtracts the debt from the value loss, thinking the policy pays only the part above the loan."
+      },
+      "defence": "",
+      "revision": "2b3823437d839d74a0c6c07731a64004c1b05c03e51a3f65019c1f7f7028a0e7",
+      "novice": "knowledge",
+      "rule": "Must know loan policy liability is the least of the insurance amount, the debt and the value difference; 170,000 tempts.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAFL-POL-005": {
+      "mistakes": {
+        "0": "Assumes the survey must be about as fresh as the closing paperwork itself.",
+        "1": "Mixes the survey window with the 60-day limit for recording a mortgage release.",
+        "2": "Uses the life of the title commitment as the age limit for the survey."
+      },
+      "defence": "",
+      "revision": "c577e29c00dcc0099bec8332dfd453a3f2bbf07b0343827af798ec5da187d9d3",
+      "novice": "knowledge",
+      "rule": "Must know the statute's 90-day survey recency limit.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAFL-POL-006": {
+      "mistakes": {
+        "1": "Confuses the survey rule that limits survey exceptions with coverage for the recording gap.",
+        "2": "Thinks the customary affidavit creates the statutory duty, when it only helps the insurer manage the risk.",
+        "3": "Believes gap coverage is a feature bought with the loan policy."
+      },
+      "defence": "The gap affidavit choice even carries the word gap and is routine at closings, so a reader must know that the statute hangs the duty on disbursing funds rather than on the affidavit.",
+      "revision": "aa001b84417a30ba6bcf94df87387c8e6f5660056db3e1ccd4dedaa1b930136c",
+      "novice": "knowledge",
+      "rule": "Must know disbursement by the insurer's agent triggers gap coverage; a seller's gap affidavit is a plausible trap.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAFL-POL-007": {
+      "mistakes": {
+        "0": "Thinks the policy guarantees the quantity of land described in Schedule A.",
+        "1": "Applies the survey condition of Covered Risk 2.c. to an area shortage.",
+        "3": "Assumes only Schedule B exceptions limit cover and overlooks the printed Exclusions."
+      },
+      "defence": "",
+      "revision": "300dde2780e79d7b62ab6e502d83ad6059487116cc53f99e6e3a5ed9b6d08f3c",
+      "novice": "knowledge",
+      "rule": "Must know how the 2021 ALTA owner's policy treats a shortage in land area (whether it is insured or excluded, and whether a survey changes that); the four options form a balanced covered/excluded by survey/exception grid, so no wording or elimination shortcut picks one.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAFL-POL-008": {
+      "mistakes": {
+        "0": "Believes cover stops completely when title leaves the insured, missing the warranty liability continuation.",
+        "2": "Thinks title insurance runs with the land like a deed covenant.",
+        "3": "Expects a fixed run-off period like the tail on a liability policy."
+      },
+      "defence": "Two choices speak of warranties and point opposite ways, one to the seller and one to the buyer; only knowing the continuation condition tells who stays protected after the deed.",
+      "revision": "fe3934a6f83c54dd0b79f21abd03a492178e1da49f39e5f48329ddbfbed6a710",
+      "novice": "knowledge",
+      "rule": "Must know ALTA 2021 continuation of coverage for warranties given by the insured.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAFL-POL-009": {
+      "mistakes": {
+        "0": "Mixes up the two parts of Schedule B and puts items to be cleared among the Exceptions.",
+        "2": "Thinks existing loans are listed with the owner, land and policy amounts.",
+        "3": "Reads the word conditions as conditions to closing rather than general contract terms."
+      },
+      "defence": "",
+      "revision": "e510b347b3e9a986f971a7d802605143381d7ab8325df3006d27b5b2661b7729",
+      "novice": "knowledge",
+      "rule": "Must know requirements are in Schedule B, Part I and exceptions in Part II.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAFL-POL-010": {
+      "mistakes": {
+        "0": "Uses the Date of Policy, which is only an election when the title to all the Land was void at that date.",
+        "1": "Treats notice to the insurer as the valuation date, an election that exists only after a failed action.",
+        "2": "Assumes the loss is valued at the time the insurer writes the check."
+      },
+      "defence": "",
+      "revision": "2a2c493768993bac6b5435ad0b53911e4a1939caba916c01e78b83616429315c",
+      "novice": "knowledge",
+      "rule": "Must know the policy values the loss at the date of discovery.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAFL-SRC-001": {
+      "mistakes": {
+        "1": "Picks the oldest deed in the chain instead of the latest one that is at least 30 years old.",
+        "2": "Uses a period of about 20 years, so a deed that is not yet old enough seems to qualify.",
+        "3": "Thinks the root is the current vesting deed that starts the present ownership."
+      },
+      "defence": "The bare choices are four deed dates; choosing 1988 needs both the 30-year period and the rule that the latest qualifying transaction, not the oldest, is the root.",
+      "revision": "37f6c3a661c6664bd313a95718709321d2b3b576f158f890d86aad6ab6ed4fa9",
+      "novice": "knowledge",
+      "rule": "Must know root of title is the latest deed at least 30 years old.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAFL-SRC-002": {
+      "mistakes": {
+        "0": "Believes a recorded easement lasts forever, so a 1950 recording is enough even though it predates the 1985 root of title.",
+        "1": "Thinks a utility company's easement is exempt from the Act because of who owns it, without any need for use.",
+        "3": "Carries the actual notice idea over from the recording act, although knowledge is not one of the Act's exceptions."
+      },
+      "defence": "Recording, utility ownership and notice each protect interests in other settings, so the choice depends on knowing that the Act ties survival of an easement older than the root to use, and that use of any part is enough.",
+      "revision": "092fbb598cf98a5d6dc4a3b9bb2554f1e60bc5f874ecbc406bf9c4ec247ae190",
+      "novice": "knowledge",
+      "rule": "One has to know that the Marketable Record Title Act excepts easements still in use, and that using any part preserves the whole; original 1950 recording, owner knowledge and utility ownership are all plausible guesses a beginner cannot rule out.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAFL-SRC-003": {
+      "mistakes": {
+        "0": "Thinks code enforcement liens bind buyers automatically, although fines are named in the recording rule.",
+        "2": "Treats a one-time city service charge as if it were a tax or utility, although services must be recorded.",
+        "3": "Assumes any amount owed to a city has the same standing as taxes."
+      },
+      "defence": "All four are money owed to a city, and a cleared lot and water are both services, so one must know that utilities are named as an exception to the recording rule.",
+      "revision": "f3a9d636bdff5e0afddb950fef016478bdfe3707b33df56869798ac84983a8bc",
+      "novice": "knowledge",
+      "rule": "Must know that section 695.01 excepts utility liens (with taxes and assessments) from the recording rule for governmental liens; lot clearing, permit penalties and code fines are not excepted.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAFL-SRC-004": {
+      "mistakes": {
+        "0": "Uses the three-year period that applies to escrow ledger cards.",
+        "1": "Uses the five-year period that applies to escrow reconciliation records.",
+        "2": "Assumes title evidence must be kept as long as a judgment lien first lasts."
+      },
+      "defence": "",
+      "revision": "4755c58d35dfe9a2a3ff459a781b2b367899c31f3c08eeee782f11a2e6323191",
+      "novice": "knowledge",
+      "rule": "Must know the 7-year search record retention period.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAFL-SRC-005": {
+      "mistakes": {
+        "1": "Divides the 40-acre tract in half once more than the description calls for.",
+        "2": "Treats the second quarter as a half, taking one half of a 160-acre quarter.",
+        "3": "Stops after one division and gives the size of the SE 1/4 itself."
+      },
+      "defence": "Every choice is a standard aliquot acreage, so the answer needs the 640-acre section and two successive divisions by four.",
+      "revision": "c7ee780a687eb0f6c3faf7159500ea636725dd508b0c5958713ab46298ccf6f1",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres and divide twice.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAFL-SRC-006": {
+      "mistakes": {
+        "0": "Assumes numbering starts at the upper left as in reading a page.",
+        "1": "Runs the numbering backward and puts section 1 where section 36 lies.",
+        "3": "Starts counting from the lower left as on a graph, where section 31 lies."
+      },
+      "defence": "",
+      "revision": "343c36352ecab0e66f357abdae228949c400b04b0fd197239f093738eb54a64d",
+      "novice": "knowledge",
+      "rule": "Must know section numbering starts in the northeast corner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAFL-SRC-007": {
+      "mistakes": {
+        "0": "Treats a government lot as a regular quarter-quarter section, although lots exist because the acreage varies.",
+        "2": "Reads the word Government as a statement of present ownership.",
+        "3": "Confuses a survey lot in a section with a numbered lot in a recorded subdivision."
+      },
+      "defence": "",
+      "revision": "29379a6ff803ad8541c035f45305c11a6965598e672ec54f62da4731bdca52b1",
+      "novice": "knowledge",
+      "rule": "Must know a government lot is an irregular fraction that is not an aliquot part.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIAFL-SRC-008": {
+      "mistakes": {
+        "0": "Gives the size of a single section instead of the township.",
+        "1": "Gives the area framed by guide meridians and standard parallels.",
+        "3": "Turns the 36 sections in a township into a side length of 36 miles."
+      },
+      "defence": "Each choice is a real number from the survey grid, so one must know which unit it belongs to; 36 is especially tempting because a township has 36 sections.",
+      "revision": "4c7c3b4df5d178ff69f4ed8df50713f7da1fc27f0072d9b93e6634aa5e490ad9",
+      "novice": "knowledge",
+      "rule": "Must know a township is 6 miles square (36 square miles), with the 36 trap offered.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAFL-EXAM-001": {
+      "mistakes": {
+        "0": "Thinks the notary's acknowledgment is enough and that a Florida deed needs no witnesses, as in many other states or as for a Florida lease.",
+        "1": "Thinks one witness is enough because the notary who takes the acknowledgment supplies the second check.",
+        "2": "Thinks a deed needs two witnesses and the notary as a third subscribing witness."
+      },
+      "defence": "",
+      "revision": "21822a12c2c5e2b3fff65be145888973e42ff3e380abef13692bcd043e5da74c",
+      "novice": "knowledge",
+      "rule": "Must know Florida requires two subscribing witnesses for a deed; None, One and Three are all believable to a beginner.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAFL-EXAM-002": {
+      "mistakes": {
+        "1": "Uses the estoppel letter deadline from the same section.",
+        "2": "Assumes the common one-month notice period applies to releases.",
+        "3": "Confuses the release deadline with the 90 days for recording a construction claim of lien."
+      },
+      "defence": "",
+      "revision": "5f199d21456978f53fc3dd572b3ce611d73d567e9661af24849f762d96cc481c",
+      "novice": "knowledge",
+      "rule": "Must know the number of days section 701.04 allows to send the satisfaction for recording; all four periods are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAFL-EXAM-003": {
+      "mistakes": {
+        "0": "Thinks physical separation alone cancels a spouse as agent.",
+        "1": "Waits for the final judgment as with other rights that end on divorce.",
+        "3": "Believes a power of attorney expires yearly unless renewed."
+      },
+      "defence": "",
+      "revision": "9e22a265dcf467f0aee596a7679ade0392d67cd1b723cc56fe9b20ea3e1620af",
+      "novice": "knowledge",
+      "rule": "Must know a POA to a spouse terminates when a divorce is filed.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAFL-EXAM-004": {
+      "mistakes": {
+        "0": "Rounds the city limit up to a full acre.",
+        "2": "Assumes a mid-sized limit for suburban lots that the constitution does not contain.",
+        "3": "Applies the limit for homesteads outside a municipality to city land."
+      },
+      "defence": "Both one-half acre and 160 acres are true limits in the constitution; choosing between them, and against one acre, needs the municipality rule.",
+      "revision": "6c4e4dd04436a9c704d170b053ebbd0159f58a55f63b7822542354e833fc2ac6",
+      "novice": "knowledge",
+      "rule": "Must know the half-acre municipal homestead limit.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIAFL-EXAM-005": {
+      "mistakes": {
+        "0": "Confuses the election with the 3-month period for creditors to file claims after notice in a Florida probate.",
+        "1": "Confuses the election with the 9-month period used for federal estate tax returns and qualified disclaimers.",
+        "2": "Confuses the election with the 2-year cutoff after death for claims against a Florida estate."
+      },
+      "defence": "The options-only reader got this right but marked it a guess. All four options are plain periods that each match a real deadline tied to a death, and nothing in the stem or the option wording points to 6 months, so the reader must know the homestead election deadline.",
+      "revision": "4ff55944f763598f40a4d7de9acaadcd59274ead3999df9eeaca1022d75c38be",
+      "novice": "knowledge",
+      "rule": "Must know the surviving spouse has 6 months from death to elect the half tenancy in common instead of the life estate; 3 months, 9 months and 2 years are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAFL-EXAM-006": {
+      "mistakes": {
+        "1": "Uses the short claims window that runs from published notice in an open probate, which never began here.",
+        "2": "Assumes a one-year nonclaim period as used in some other systems.",
+        "3": "Uses the ordinary limitation period for a written contract instead of the estate cut-off."
+      },
+      "defence": "Every choice is a familiar limitation period; the reader must know the final cut-off that runs from death even where no notice to creditors is ever published.",
+      "revision": "86aea3716a4eba499cca9cbc3a12c3e9db4d7bdf7b0459d57c5123f871d35336",
+      "novice": "knowledge",
+      "rule": "Must know the 2-year nonclaim bar.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAFL-EXAM-007": {
+      "mistakes": {
+        "0": "Thinks land can be conveyed only with unanimous signatures of the general partners.",
+        "1": "Believes any partner may bind the firm, overlooking that limited partners do not manage it.",
+        "3": "Confuses an internal vote on a sale with who must sign the deed."
+      },
+      "defence": "",
+      "revision": "a408f8f283143d068cfa8d1e6d63418e529043fa93d29f2b9a492764284b08de",
+      "novice": "knowledge",
+      "rule": "Must know one general partner has authority to sign for the partnership.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAFL-EXAM-008": {
+      "mistakes": {
+        "0": "Assumes a vice president always needs a recorded board resolution, the usual practice when the seal is missing or another officer signs.",
+        "2": "Thinks every sale of corporate land needs recorded owner approval.",
+        "3": "Confuses a lender closing document proving who holds office with a recording requirement."
+      },
+      "defence": "Three choices are real corporate papers seen at closings, and careful practice favours recording one; only the seal-and-officer rule shows that none is needed.",
+      "revision": "6d70a5b90025ebe52f6568521510cf495388fc94a6c86acd9002362eb2f404b7",
+      "novice": "knowledge",
+      "rule": "Must know a sealed deed by a corporate officer needs no further proof of authority.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAFL-EXAM-009": {
+      "mistakes": {
+        "0": "Uses the shorter lien period for personal property judgment lien certificates.",
+        "1": "Uses the initial period for judgments recorded between July 1987 and June 1994.",
+        "2": "Gives the outer limit from entry of the judgment instead of the first lien period."
+      },
+      "defence": "",
+      "revision": "531449c58fa67a9b99a9cb16e2e4de22e51d01009f19907e4bfc19907504db2c",
+      "novice": "knowledge",
+      "rule": "Must know the initial judgment lien lasts 10 years.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAFL-EXAM-010": {
+      "mistakes": {
+        "1": "Confuses the recording deadline with the 45 days a subcontractor or supplier has to serve a notice to owner.",
+        "2": "Confuses the recording deadline with the 60 days a lienor has to sue after a notice of contest of lien.",
+        "3": "Confuses the time to record the claim with the 1 year a recorded lien lasts unless suit is filed."
+      },
+      "defence": "",
+      "revision": "14167cf3fecc6a1b6c93277bcee4e23e37047bbe8514245785b5712f74967c07",
+      "novice": "knowledge",
+      "rule": "Must know Florida's 90-day deadline from final furnishing to record a claim of lien; 45 days, 60 days and 1 year are all plausible deadlines.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAFL-EXAM-011": {
+      "mistakes": {
+        "0": "Thinks entry of the foreclosure judgment itself cuts off redemption.",
+        "1": "Believes the owner may redeem until title passes to the bidder.",
+        "3": "Ties the end of redemption to the paying out of the sale proceeds."
+      },
+      "defence": "",
+      "revision": "12a20fccc047475065416aa9e9e17b17e35bf366c294445645e095baab5e1bd4",
+      "novice": "knowledge",
+      "rule": "Must know redemption ends at the certificate of sale, not the certificate of title.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAFL-EXAM-012": {
+      "mistakes": {
+        "0": "The lender believes the 12-month limit is the whole rule, so it owes the full past year of unpaid assessments and no one percent cap applies.",
+        "2": "The lender believes the two statutory limits are added together, 12 months of assessments plus one percent of the original debt, instead of owing only the lesser one.",
+        "3": "The lender believes that foreclosing a first mortgage with the association joined as a defendant wipes out all past assessments, an exemption Florida keeps only for first mortgages recorded before April 1, 1992."
+      },
+      "defence": "",
+      "revision": "0e5e779f974b52592cec0f179998867287c52c8ca26df58ff35d7249fff9a02c",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's condo safe harbor: a foreclosing first mortgagee that joined the association owes the lesser of 12 months of unpaid assessments ($3,600) or 1% of the original mortgage debt ($2,000). Nothing in the stem gives the 1% cap; a beginner would more likely choose $3,600 (the past year's arrears) or $0 (foreclosure wipes it out).",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAFL-EXAM-013": {
+      "mistakes": {
+        "0": "Assumes a ten-year limit on deed conditions.",
+        "1": "Uses the 30-year marketable title period instead of the reverter limit.",
+        "2": "Thinks a clause without an end date runs forever, which holds only for the excepted grantees such as governments."
+      },
+      "defence": "An odd year among round ones may attract a guess, but arriving at 2031 needs the 21-year limit and the point that a private deed is not an excepted conveyance.",
+      "revision": "5189f90470e927a4525319437a1097e29db4b5a0c20bbe228fc1c1601dd1b76d",
+      "novice": "knowledge",
+      "rule": "Must know private reverter clauses expire after 21 years.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAFL-EXAM-014": {
+      "mistakes": {
+        "1": "Uses a short period borrowed from ordinary civil limitation rules.",
+        "2": "Uses a period found in the common law tradition of other places.",
+        "3": "Uses the period for prescriptive easements or old common law adverse possession."
+      },
+      "defence": "",
+      "revision": "c69d55535ba0049120aa910c881e827c44f2a2d0ebb75a74364b6a79665c1c18",
+      "novice": "knowledge",
+      "rule": "Must know the color-of-title adverse possession period is 7 years; all four numbers are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAFL-CLO-001": {
+      "mistakes": {
+        "0": "Confuses receipt with the right to inspect the form the business day before consummation.",
+        "1": "Uses the wait that follows delivery or mailing of the Loan Estimate.",
+        "3": "Confuses the timing with the ten business days for which Loan Estimate terms stay open."
+      },
+      "defence": "",
+      "revision": "01ca3bfa60a276dcc042a67dd156c484eaf6d8dfc2f29dc2fd4b91d48c03a3d8",
+      "novice": "knowledge",
+      "rule": "Must know the TRID three business day rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAFL-CLO-002": {
+      "mistakes": {
+        "0": "Applies the borrower's advance receipt rule to the seller.",
+        "1": "Uses the period for corrected disclosures after a post-closing change.",
+        "2": "Uses the consumer's right to inspect the form on the business day before."
+      },
+      "defence": "The three-day choice is the most famous deadline in the rule, so the reader must know that the seller's form has its own later limit.",
+      "revision": "5d05b83727f64fc4e1aeb36eae2a38df15c6eb5c334ea82111df0e9437bcc176",
+      "novice": "knowledge",
+      "rule": "Must know the seller's disclosure is due no later than the day of consummation.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAFL-CLO-003": {
+      "mistakes": {
+        "0": "Discloses the actual owner premium and ignores the required simultaneous issue calculation.",
+        "1": "Adds the simultaneous premium but forgets to deduct the full loan premium.",
+        "2": "Deducts the full loan premium but forgets to add the $25 simultaneous premium."
+      },
+      "defence": "",
+      "revision": "8a396adca82b187c088c3801a6a540a463e97fcf14ae3871bc78622b44c69f49",
+      "novice": "knowledge",
+      "rule": "Must know the TRID formula: owner's plus simultaneous minus full loan premium.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAFL-CLO-004": {
+      "mistakes": {
+        "0": "Uses the reduced rate for a home the buyer will live in, which stops at $1,000,000 and so cannot apply to a $1.5 million sale.",
+        "1": "Confuses the withholding rate with a capital gains tax rate.",
+        "2": "Uses the flat withholding rate for passive United States income paid to foreign persons."
+      },
+      "defence": "All four are round withholding or tax rates and 10% and 30% are real federal withholding rates for foreign persons, so the reader must know the 15 percent rule and that the reduced home-buyer rate stops at $1,000,000.",
+      "revision": "bcd515c2a04fb7498dfb3ff105081f1a4e61425a3fad9085e1de4eff2809a961",
+      "novice": "knowledge",
+      "rule": "Must know that the general FIRPTA withholding rate is 15% of the amount realized. The four percentages are all plausible, and 10% (the former or reduced rate) competes directly.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAFL-CLO-005": {
+      "mistakes": {
+        "0": "Applies the 35-cent mortgage rate to the deed.",
+        "2": "Applies the 60-cent rate used for deeds in Miami-Dade County.",
+        "3": "Applies the 2-mill intangible tax rate for mortgages to the deed price."
+      },
+      "defence": "",
+      "revision": "5f6e2e506e76154b56e40824bbdf02fa907aaee5fec8c19e5a5fa65a5d805ee9",
+      "novice": "knowledge",
+      "rule": "Must know the 70 cents per $100 deed stamp rate.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAFL-CLO-006": {
+      "mistakes": {
+        "0": "Takes the rate as 1 mill per dollar instead of 2 mills.",
+        "1": "Computes the documentary stamp tax on the note at 35 cents per $100.",
+        "2": "Uses the 70-cent deed stamp rate on the loan amount."
+      },
+      "defence": "Each amount matches a real or near closing tax on $200,000, so the reader must know that the intangible tax is 2 mills and not the note or deed stamp rate.",
+      "revision": "d82ea65c46d8d7a4808ed7d0c0a7c5a359bcfc121cef40e5cfd137796c250163",
+      "novice": "knowledge",
+      "rule": "Must know the 2 mill intangible tax rate and compute.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAFL-CLO-007": {
+      "mistakes": {
+        "1": "Uses the February discount, counting from the wrong end of the schedule.",
+        "2": "Uses the January discount by moving one month too far.",
+        "3": "Thinks the November discount still applies, although more than 30 days have passed since the bill was sent."
+      },
+      "defence": "",
+      "revision": "b77551e730abf2a98230bc88f8c6e635d85f37d8fca5c3448efff21869463b05",
+      "novice": "knowledge",
+      "rule": "Must know the Florida discount schedule (4% November, 3% December) and apply December.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAFL-CLO-008": {
+      "mistakes": {
+        "0": "Mixes in the three-business-day closing disclosure rule.",
+        "1": "Assumes a standard one-month reply period for loan servicer requests.",
+        "3": "Uses the period for canceling a mortgage after it has been satisfied."
+      },
+      "defence": "The four periods are all ordinary business deadlines and 45 days is a real mortgage limit nearby, so the estoppel period itself must be known.",
+      "revision": "bffa6cf18b95dc94346570c05d6d4b93bf9bfb5898a91d33d79e1a6d42439da3",
+      "novice": "knowledge",
+      "rule": "Must know the statutory estoppel letter deadline of 10 days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAFL-CLO-009": {
+      "mistakes": {
+        "0": "Uses the space reserved on the second and later pages.",
+        "2": "Assumes a label-shaped space sized for a recording sticker.",
+        "3": "Overestimates the square that the clerk needs on page one."
+      },
+      "defence": "",
+      "revision": "e8e138e505fa6ea6e4f935739d47e3c6bff6fbdb56ad4adfebf2a5104b3355d6",
+      "novice": "knowledge",
+      "rule": "Must know the 3 by 3 inch clerk space.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAFL-CLO-010": {
+      "mistakes": {
+        "0": "Assumes quarterly scans as in card payment security standards.",
+        "1": "Uses the yearly interval that applies to penetration testing.",
+        "2": "Thinks a two-year cycle like many license renewals is enough."
+      },
+      "defence": "",
+      "revision": "bfbc610142f6068604c12ff6ab7bffca2401c0949b1fca64ea62ac2a2f53efed",
+      "novice": "knowledge",
+      "rule": "Must know the Safeguards Rule's six-month vulnerability assessment interval.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAFL-CLO-011": {
+      "mistakes": {
+        "1": "Uses the older Florida resale period of 3 business days, which the current statute has replaced with 7.",
+        "2": "Thinks condo buyers get a 10-day review period like the inspection periods commonly written into sale contracts.",
+        "3": "Applies the 15-day right that belongs to a buyer from a developer to a resale by a unit owner."
+      },
+      "defence": "",
+      "revision": "d0e8d1fe18fbedbba31cae0dac4d516effd1c077b6c921efc310c37a0f44efaf",
+      "novice": "knowledge",
+      "rule": "Must know the condo resale rescission period in business days; 3, 7, 10 and 15 are all real-sounding cancellation windows and the stem gives no clue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAFL-CLO-012": {
+      "mistakes": {
+        "0": "Measures exposure by policy count rather than by premium remitted.",
+        "1": "Assumes co-liable parties always split a loss evenly.",
+        "3": "Thinks the loss follows financial strength, as in guaranty style assessments."
+      },
+      "defence": "Equal shares or policy counts are equally natural ways to split a loss, so the reader must know that the statute uses premium remitted in the year before the theft.",
+      "revision": "bb5b1e0ebf3f4da4e029fed79dd17fb7534ae344fa52dd7dab688aa8c9e71aa4",
+      "novice": "knowledge",
+      "rule": "Must know that liability is prorated by premiums each insurer received from the agency in the prior year; equal shares, policy counts and surplus are all reasonable allocation methods.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAFL-CLO-013": {
+      "mistakes": {
+        "0": "Assumes every close blood relative is barred, although siblings are not on the list.",
+        "2": "Extends the family ban to all relatives.",
+        "3": "Thinks employment is a disqualifying interest, although the statute expressly allows it."
+      },
+      "defence": "Father, brother and cousin are all relatives and many people assume all are barred, so the statutory list must be known to separate a parent from a sibling.",
+      "revision": "f0d648726b532aa36671b429844b9db998ee3687b5a6f8e9fdde1563a251f757",
+      "novice": "knowledge",
+      "rule": "Must know the notary bar lists parents but not siblings or cousins.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAFL-CLO-014": {
+      "mistakes": {
+        "0": "Applies the pre-consummation waiting period to a correction after closing.",
+        "1": "Assumes a short reply time because the mistake is minor.",
+        "2": "Uses the period tied to post-closing events that change an amount the consumer paid."
+      },
+      "defence": "",
+      "revision": "b7f61f38b8f04382e349c186e651178803aa8ea9e75f952a989b819a91efef80",
+      "novice": "knowledge",
+      "rule": "Must know non-numerical clerical errors may be corrected within 60 days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAFL-CLO-015": {
+      "mistakes": {
+        "1": "Uses the two-year estate claims cut-off for a deed defect.",
+        "2": "Uses the adverse possession period under color of title.",
+        "3": "Thinks the defect lasts until the marketable record title period has run."
+      },
+      "defence": "",
+      "revision": "91eae062900b66874245259ecd8142c06865680f7d8bcb43d837b540d85978b1",
+      "novice": "knowledge",
+      "rule": "Must know the 5-year curative period for a witness defect.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAFL-ESC-001": {
+      "mistakes": {
+        "0": "Thinks the allowance covers only very small fee checks.",
+        "1": "Rounds the allowance up to a larger, common small-check limit.",
+        "3": "Assumes a personal check for a typical deposit shortfall may be relied on."
+      },
+      "defence": "The amounts are evenly plausible small sums, and a middle pick is only position; the $500 ceiling in the collected funds rule has to be known.",
+      "revision": "cb838e32498abbcac636aef5a082d5e481174a6f8e3039e7356a3e7615e8ea5b",
+      "novice": "knowledge",
+      "rule": "Must know the dollar cap for disbursing on an uncollected personal check.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIAFL-ESC-002": {
+      "mistakes": {
+        "0": "Assumes the attorney regulator is the auditor named here, although the section mentions the Bar only in an exception.",
+        "2": "Thinks the agency licensing regulator audits attorney accounts under this subsection.",
+        "3": "Believes the party supplying most of the closing money has the audit right."
+      },
+      "defence": "",
+      "revision": "4b36161c5c9e85b744ac8b7af52d2ab515a4ae507b9ae46bf20fa260cdc5f52a",
+      "novice": "knowledge",
+      "rule": "Must know that 626.8473 gives the audit right to title insurers; the Florida Bar and the Department are equally believable for an attorney's trust account.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAFL-ESC-003": {
+      "mistakes": {
+        "0": "Thinks escrow records can go once the closing year has ended.",
+        "1": "Uses the period the insurer must keep monthly reconciliation records.",
+        "2": "Uses the retention period for title search evidence."
+      },
+      "defence": "",
+      "revision": "e1c5b7afe3eca00ee18f3ace7d132c2cc14a49f672b2082bc0f5bf85e3b0847d",
+      "novice": "knowledge",
+      "rule": "Must know the escrow ledger retention period.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAFL-ESC-004": {
+      "mistakes": {
+        "1": "Thinks any four or five figure theft of escrow money is a third-degree felony, not knowing that band stops below $20,000.",
+        "2": "Thinks stealing trust money as a fiduciary is always the top felony grade, when that grade starts at $100,000.",
+        "3": "Thinks a breach of the title insurance code is only a misdemeanor, when that grade covers $300 or less."
+      },
+      "defence": "",
+      "revision": "c3fb8d85e96f3ec19f519487ad99ecfb21d00d707747d9ea7b7ccec9f5e77859",
+      "novice": "knowledge",
+      "rule": "Must know the theft grading by amount, under which $25,000 of escrow funds falls in the second-degree felony band; the amount alone does not tell a beginner which degree applies.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAFL-ESC-005": {
+      "mistakes": {
+        "0": "Thinks the agency must be identified as soon as the sale contract exists.",
+        "1": "Applies the Closing Disclosure timing rule to the escrow information.",
+        "3": "Treats the notice as a post-closing report."
+      },
+      "defence": "An earlier deadline such as three business days fits closing practice just as well, so knowing that the escrow rule fixes the moment of disbursement is needed.",
+      "revision": "09cfd19281ca9e4bb0cbb266e1a6b85d75dabe425f4cd3c5625573bac9cb04d6",
+      "novice": "knowledge",
+      "rule": "Must know the statutory time for giving name and license number; several times are plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIAFL-ESC-006": {
+      "mistakes": {
+        "0": "Confuses a securities broker with the real estate and mortgage brokers whose accounts are on the list.",
+        "2": "Thinks a state license alone makes a business check reliable enough.",
+        "3": "Assumes a professional handling client money is treated like a lawyer trust account."
+      },
+      "defence": "All four are regulated businesses with checks expected to clear, so nothing but the rule list tells which one may be relied on before collection.",
+      "revision": "e3d858fd4d4e3ddd5e5ffa06f9b9af6d5506fe2714177c378c426f64aa06bb09",
+      "novice": "knowledge",
+      "rule": "Must know which drawers' checks are on the statutory list for disbursing before collection (an authorized insurer); licensed or certified professionals sound just as reliable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAFL-ESC-007": {
+      "mistakes": {
+        "0": "Thinks trust-type money must be forwarded within days, which is more often than the rule minimum.",
+        "1": "Assumes remittance follows quarterly tax and reporting cycles.",
+        "2": "Assumes premium is settled once a year with the insurer annual statement."
+      },
+      "defence": "Weekly and quarterly remittance are both ordinary business cycles, so the stated monthly minimum has to be known.",
+      "revision": "40fe5e75db34b8993225809363ece567a88e98288407000584c46905689c6c76",
+      "novice": "knowledge",
+      "rule": "Must know the minimum remittance frequency is monthly; quarterly is plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAFL-LIC-001": {
+      "mistakes": {
+        "1": "Halves the requirement, thinking of an additional-line or older continuing education figure.",
+        "2": "Uses the length of a life and health or similar agent course.",
+        "3": "Uses the long general lines agent course for a title license."
+      },
+      "defence": "The choices all look like licensing course lengths for one line or another, so the title figure must be known.",
+      "revision": "7407560cc3b42cdb178b56c64dc0ec2455abef7d62f5e47a2da5f8a676e9c56f",
+      "novice": "knowledge",
+      "rule": "Must know the 40-hour prelicensing course.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAFL-LIC-002": {
+      "mistakes": {
+        "0": "Uses the 4-hour update course, which other licensees take and title agents do not.",
+        "1": "Uses the elective total for other agents rather than the title figure.",
+        "3": "Uses the total that most other insurance agents must complete in two years."
+      },
+      "defence": "The figures 4, 20 and 24 all belong to other Florida agents, so the reader must know that title agents have their own 10-hour rule.",
+      "revision": "79a12a199a9b199d33db195ed8e531d1b493bdef0f26a67d0d2656e9b5170b52",
+      "novice": "knowledge",
+      "rule": "Must know the title agent CE hour requirement.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAFL-LIC-003": {
+      "mistakes": {
+        "0": "Assumes address changes need near-immediate notice as with some driver license rules.",
+        "2": "Believes the department allows two months to update records.",
+        "3": "Assumes a quarter-long grace period like those used for license lapses."
+      },
+      "defence": "All four are common notice periods, and none is marked by the words, so the 30-day limit has to be remembered.",
+      "revision": "582cfe59af2be8b907433ce03faa9c23b6ff4fa7388f8ed768ed2b808dcda88e",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day address change notice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAFL-LIC-004": {
+      "mistakes": {
+        "0": "Uses the fidelity bond minimum, which covers dishonesty, for the surety bond.",
+        "1": "Assumes a round six-figure bond applies to anyone holding escrow money.",
+        "2": "Uses the errors and omissions coverage minimum per claim."
+      },
+      "defence": "",
+      "revision": "1b6c4eb8efc5ccb23c32e2c737aa0f935935326651d3a3ca4a753eb049bea900",
+      "novice": "knowledge",
+      "rule": "Must know the $35,000 minimum surety bond.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAFL-LIC-005": {
+      "mistakes": {
+        "1": "Assumes appointments renew yearly like the annual proof of the surety bond.",
+        "2": "Assumes a three-year term like the retention period for escrow ledger cards.",
+        "3": "Confuses renewal with the four-year window before application for completing the course."
+      },
+      "defence": "Yearly renewal is the natural assumption and each interval is a tidy cycle, so the 24-month filing must be known.",
+      "revision": "7721e1a265588f4f4bd8d15352ea5da0bfa45c07d513af30d2b447c6193235ac",
+      "novice": "knowledge",
+      "rule": "Must know the 24-month appointment renewal cycle.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAFL-LIC-006": {
+      "mistakes": {
+        "0": "Thinks a suspension is only a brief sanction before revocation is used.",
+        "1": "Assumes the ceiling is one year, half of the true limit.",
+        "3": "Confuses suspension with much longer bars that follow serious offenses."
+      },
+      "defence": "",
+      "revision": "61f95581a2b05e0069ba1b2ba64bd68f3fbe36a67a3ff36205680eec3b26b9fe",
+      "novice": "knowledge",
+      "rule": "Must know the 2-year maximum suspension.",
+      "pick": 3,
+      "why": "G"
+    }
+  }
+}

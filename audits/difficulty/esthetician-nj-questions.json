@@ -1,0 +1,1373 @@
+{
+  "author": "esth-nj-author",
+  "novice": "esth-nj-novice-reader",
+  "choices": "esth-nj-choices-reader",
+  "reviewer": "esth-nj-subject-reviewer",
+  "items": {
+    "ESTHNJ-NJLAW-004": {
+      "mistakes": {
+        "0": "Assumes low risk Class II salon devices are treated like Class I",
+        "1": "Thinks federal clearance alone settles what a licensee may use",
+        "2": "Reads the prohibited practices rule as a total ban and misses its exception"
+      },
+      "defence": "All four are real positions a board could take, so only the text of (b)8 picks Class I.",
+      "revision": "1741e132de9ff004cdec3705394266899a50bda43c094d20593aa793f371d381",
+      "novice": "knowledge",
+      "rule": "Must know New Jersey's device class limit.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNJ-NJLAW-003": {
+      "mistakes": {
+        "1": "Thinks the clear layer is the last dead layer a service may reach",
+        "2": "Thinks services may work through the whole epidermis into the upper dermis",
+        "3": "Thinks the growing basal layer is the legal limit"
+      },
+      "defence": "Every option is a genuine skin layer and only the rule fixes the boundary.",
+      "revision": "f505abaecce9eb9a7d90e1ce8ffefdf090d3f1258466f9866319286edb894e6c",
+      "novice": "knowledge",
+      "rule": "Must know New Jersey limits work to the stratum corneum.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-NJLAW-005": {
+      "mistakes": {
+        "0": "Thinks a license left unrenewed for a year already needs a new exam",
+        "1": "Confuses the limit with the two year renewal period",
+        "2": "Recalls a three year cutoff used by other licensing boards"
+      },
+      "defence": "Four plausible cutoffs, and nothing but the rule separates them.",
+      "revision": "3b40c734e0dc075a62d27eeebcc6e37350411bcdcb086ca114e47e8e47ec4c03",
+      "novice": "knowledge",
+      "rule": "Must know the New Jersey lapse period after which reinstatement needs a new exam; 1, 2, 3 and 5 years are all plausible and neither stem nor value order points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNJ-NJLAW-002": {
+      "mistakes": {
+        "0": "Knows salons elsewhere tint lashes and assumes New Jersey does too",
+        "1": "Sees skin tags as a cosmetic matter within skin care",
+        "2": "Thinks whitening is cosmetic because the client applies the gel"
+      },
+      "defence": "Piercing sounds the most invasive, so common sense points away from the key.",
+      "revision": "3fd70667625787880b173c129963fa6a5ca84b68796fe7a9a5f81eb7f41df67c",
+      "novice": "knowledge",
+      "rule": "Must know New Jersey's prohibited list; tinting, ear stud piercing, whitening and skin tag removal could each plausibly be allowed or banned, and guessing lash tinting is only a hunch.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHNJ-NJLAW-001": {
+      "mistakes": {
+        "1": "Carries over the upper back, which the rule allows for massage but not hair removal",
+        "2": "Thinks common back waxing is within the specialty",
+        "3": "Assumes the neck and arms include the shoulders between them"
+      },
+      "defence": "Back waxing is the familiar service, so the listed area must be known.",
+      "revision": "ecf79c6bab437415b498e438c8631c7f565692af5cf7116291d9423cb1909143",
+      "novice": "knowledge",
+      "rule": "Must know New Jersey's listed waxing areas.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHNJ-NJINF-005": {
+      "mistakes": {
+        "0": "Thinks a vaccine works just like catching the infection",
+        "1": "Confuses the vaccine with an injection of ready made antibodies",
+        "2": "Confuses it with antibodies passed from mother to baby"
+      },
+      "defence": "The four terms cross two distinctions and both must be known.",
+      "revision": "42e28c31b3b4cc338955d1230e9f4b7f158d5388c0da7164cbf8ffc370356825",
+      "novice": "knowledge",
+      "rule": "Must know the active/passive and natural/artificial immunity classes.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-NJINF-002": {
+      "mistakes": {
+        "0": "Thinks the virus dies once blood dries",
+        "1": "Applies a survival time of a few hours typical of fragile viruses",
+        "2": "Assumes one day is enough for a surface to become safe"
+      },
+      "defence": "The key is not the intuitive time for a virus outside the body.",
+      "revision": "ca2ce9d5f6c045bbacde1125e54b46f06ec02f8707ed65e053a7576aae13d50f",
+      "novice": "knowledge",
+      "rule": "Must know hepatitis B survives a week on surfaces.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNJ-NJINF-007": {
+      "mistakes": {
+        "0": "Knows cold sores blister and crust near the mouth but forgets they are caused by a virus",
+        "1": "Thinks facial redness with bumps ends in crusting",
+        "2": "Thinks any pustule around the mouth is an infected hair follicle"
+      },
+      "defence": "Cold sores crust in the same place, so the cause and the crust must both be matched to impetigo.",
+      "revision": "461a55a7f15ee47aa4e8702be512c894429a2240e5349d51aee63ba3e5476322",
+      "novice": "knowledge",
+      "rule": "Must know that impetigo is the bacterial infection with honey-yellow crusts; 'bacterial' rules out cold sores (viral) at most, leaving rosacea, folliculitis and impetigo, which a beginner cannot separate by wording.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNJ-NJINF-004": {
+      "mistakes": {
+        "1": "Groups skin allergy with respiratory sensitizers",
+        "2": "Thinks any skin damage is shown by the corrosion symbol",
+        "3": "Thinks an allergy counts as poisoning"
+      },
+      "defence": "The health hazard symbol does cover one kind of sensitizer, so the split must be known.",
+      "revision": "26e589df550ba4c195deadd5c2770f047f3af04621803f439834ef85ce6f5b2f",
+      "novice": "knowledge",
+      "rule": "Must know GHS assigns skin sensitizers to the exclamation mark, not the health hazard symbol.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNJ-INF-014": {
+      "mistakes": {
+        "0": "Thinks gloves are part of handling instructions",
+        "1": "Thinks protective gear is listed beside the hazard",
+        "2": "Associates protective gear with fire crews"
+      },
+      "defence": "Handling and storage is the natural guess and it is wrong.",
+      "revision": "7802a19ab44bc598f15a53020250c66f36776b0b7693114f06b79e2c326602a5",
+      "novice": "knowledge",
+      "rule": "Must know the SDS section titles; handling and hazard identification also sound right.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNJ-INF-009": {
+      "mistakes": {
+        "1": "Confuses alcohol with chlorine and iodine, which oxidize",
+        "2": "Reasons from the dry feel alcohol leaves on skin",
+        "3": "Confuses it with agents that act on nucleic acids"
+      },
+      "defence": "Drying is the everyday belief, and two options share the protein wording.",
+      "revision": "26c80675f32f5eea0bf72b358515460d9091ec2d333c1bede2f577f5990e062b",
+      "novice": "knowledge",
+      "rule": "Must know alcohol works by denaturing proteins; oxidizing proteins and drying cells out are credible distractors.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHNJ-NJINF-008": {
+      "mistakes": {
+        "1": "Confuses quats with phenol based salon disinfectants",
+        "2": "Confuses quats with formaldehyde and glutaraldehyde",
+        "3": "Thinks quats contain chlorine because the ingredient name ends in chloride"
+      },
+      "defence": "All four are real disinfectant classes and the ingredient name chloride misleads.",
+      "revision": "59c282ad96f83dfee082dfe1ab82bf1f5469b540216df3cb18231901a976ea8a",
+      "novice": "knowledge",
+      "rule": "Must know quats are cationic surfactants; phenolics, halogens and aldehydes are all real disinfectant groups.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-INF-005": {
+      "mistakes": {
+        "0": "Thinks personal protective equipment is the first defense",
+        "2": "Thinks teaching staff is what the rule relies on",
+        "3": "Confuses medical follow-up with prevention"
+      },
+      "defence": "Gloves are the common sense choice, so the order of controls must be known.",
+      "revision": "a37ab0aed5f96f54721b572814d5e75387dad44ff4b7e19895a98a471b87dfe4",
+      "novice": "knowledge",
+      "rule": "Must know OSHA ranks engineering controls first; gloves and training tempt a novice.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHNJ-NJINF-003": {
+      "mistakes": {
+        "0": "Goes to the hazard section for any emergency",
+        "1": "Treats a spill as a first aid matter",
+        "3": "Looks for the gloves needed to clean up instead of release measures"
+      },
+      "defence": "Bare section numbers give nothing to reason from.",
+      "revision": "a1fa426db817ab064ca9d3b8fed68ef674e053ad1410be0de3fb7f1ee6f0a6aa",
+      "novice": "knowledge",
+      "rule": "Must know SDS section 6 is accidental release.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHNJ-NJINF-001": {
+      "mistakes": {
+        "1": "Swaps the cluster and chain names",
+        "2": "Thinks pairs and chains share one name",
+        "3": "Thinks a chain looks like a spiral"
+      },
+      "defence": "The names are unfamiliar Greek roots that must be learned.",
+      "revision": "0b8836c92746a5de4fabf252fa4b12efe1bea0f2c50e4c15664b57e1f6a4e260",
+      "novice": "knowledge",
+      "rule": "Must know the bacterial prefixes strepto for chains and staphylo for clusters.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNJ-INF-006": {
+      "mistakes": {
+        "0": "Confuses it with prompt care after an exposure incident",
+        "1": "Assumes a one month onboarding period",
+        "2": "Assumes a probation length period"
+      },
+      "defence": "Four realistic deadlines that only the rule separates.",
+      "revision": "b69cab434506852f51d127debf2c1362ac8bee73bd6fc7450ba68e0fb50765f8",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA 10 working day deadline; the day counts and 24 hours are all plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHNJ-INF-011": {
+      "mistakes": {
+        "0": "Thinks steam sterilizes at the boiling point",
+        "1": "Thinks slightly above boiling is enough under pressure",
+        "2": "Confuses steam with dry heat sterilization"
+      },
+      "defence": "The temperatures are all used for heat treatment and the figure has to be known.",
+      "revision": "3528817edf693353e5cacf324c95ca3fb2e45687e6d9d7ed652b901f28c30419",
+      "novice": "knowledge",
+      "rule": "Must know autoclaves run at 121 C; the other temperatures are plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHNJ-NJINF-006": {
+      "mistakes": {
+        "1": "Confuses cruris with capitis",
+        "2": "Confuses cruris with pedis",
+        "3": "Confuses cruris with barbae"
+      },
+      "defence": "The stem uses only the Latin name.",
+      "revision": "cb57a363d4c832b15a0b5ce541fddfb32870827d7232d8de4597be97701e7769",
+      "novice": "knowledge",
+      "rule": "Must know that tinea cruris is the groin form, as against capitis, barbae and pedis.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNJ-INF-019": {
+      "mistakes": {
+        "0": "Thinks lice and mites cause the same condition",
+        "2": "Thinks an itchy contagious rash must be bacterial",
+        "3": "Thinks ringworm is caused by a worm or mite"
+      },
+      "defence": "Lice are also parasites, so the organism must be matched to the name.",
+      "revision": "b2cb630debe75bd7e1c474cf364686253c6d3c7ece852d940c4c24ad519fa60c",
+      "novice": "knowledge",
+      "rule": "Must know the mite condition is scabies rather than pediculosis.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHNJ-CHM-010": {
+      "mistakes": {
+        "0": "Knows glycolic is a hydroxy acid but not which kind",
+        "1": "Thinks lactic acid differs from glycolic and so is the beta type",
+        "3": "Thinks any peel acid is a hydroxy acid"
+      },
+      "defence": "All four are peel acids, and two are hydroxy acids of the other kind.",
+      "revision": "ef84bbd1b9abbd5680c0b9e127fe7ede8419842ca7aeeed45256966d76853650",
+      "novice": "knowledge",
+      "rule": "Must know salicylic is the BHA while the others are AHAs or TCA.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNJ-HAI-002": {
+      "mistakes": {
+        "0": "Uses the general term for excess hair anywhere",
+        "1": "Mixes up excess hair with hair loss",
+        "3": "Confuses the word for gray hair with abnormal growth"
+      },
+      "defence": "Hypertrichosis is also excess hair, so the pattern is what decides.",
+      "revision": "48215af920ecad0fbb169cf9359ff9039be92d8e8faded8365d2905156484ca6",
+      "novice": "knowledge",
+      "rule": "Must tell hirsutism from hypertrichosis.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-DIS-021": {
+      "mistakes": {
+        "0": "Picks the best known skin cancer",
+        "1": "Swaps the second most common type for the first",
+        "3": "Confuses the similar sounding Merkel cell with basal cell"
+      },
+      "defence": "Melanoma is the famous name and fails both conditions.",
+      "revision": "8b2536b8aeb5f42b76b816628bcd1d888f6ec8ed655e81c464f8a2d1081eba3f",
+      "novice": "knowledge",
+      "rule": "Must know basal cell is the commonest and rarely spreads.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNJ-ANA-015": {
+      "mistakes": {
+        "1": "Assumes the nerve called facial supplies feeling to the face",
+        "2": "Thinks the accessory nerve assists chewing",
+        "3": "Thinks a nerve of the head near the eye senses the face"
+      },
+      "defence": "The name facial nerve is a strong trap.",
+      "revision": "468294c658945eaa609fc71a806c001cd02294c3154d02279b64770b06a716b2",
+      "novice": "knowledge",
+      "rule": "Must know the trigeminal does face sensation and chewing, not the facial nerve.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHNJ-NJSCI-002": {
+      "mistakes": {
+        "1": "Confuses light touch receptors with deep pressure receptors",
+        "2": "Remembers that Merkel cells sense vibration but not that it is low frequency",
+        "3": "Thinks stretch receptors record pressure"
+      },
+      "defence": "The receptors carry only personal names, which reveal nothing.",
+      "revision": "e8268d407e162329a388294648c199a5465632b4212285c11c2201c81c54bdd4",
+      "novice": "knowledge",
+      "rule": "Must know Pacinian corpuscles detect deep pressure and fast vibration, as opposed to Meissner, Ruffini and Merkel; the names give no clue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-HAI-001": {
+      "mistakes": {
+        "0": "Mixes up the growth phase with the resting phase",
+        "1": "Thinks the transition phase is the rest",
+        "3": "Thinks the cycle ends when hair hardens with keratin"
+      },
+      "defence": "Similar Greek names must be matched to phases.",
+      "revision": "b734c739d832812b5ad7e546892d2251fac60a32dba057cd43a3518f7dc397fd",
+      "novice": "knowledge",
+      "rule": "Must know telogen is the resting phase.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-SKN-003": {
+      "mistakes": {
+        "0": "Thinks cells start dying in the spiny layer",
+        "1": "Thinks cells become keratin filled only at the surface",
+        "2": "Thinks keratin filling happens where cells are formed"
+      },
+      "defence": "The corneum is the familiar keratin layer, so the stage must be known.",
+      "revision": "1f5e8821e6c58c6954210d1a4e54e6041ef39177147cfce9dc33c9c53d24e1f9",
+      "novice": "knowledge",
+      "rule": "Must know the granulosum is where cells begin to die, not the corneum.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHNJ-DIS-012": {
+      "mistakes": {
+        "0": "Picks the foot infection because toenails are on the foot",
+        "1": "Does not know cruris refers to the groin",
+        "3": "Thinks the body term covers nails"
+      },
+      "defence": "Tinea pedis is the obvious wrong choice for a toe.",
+      "revision": "1ced7e5915c1f22c4269ceedd403d74c84476d45f39434236c723bd6a35d3100",
+      "novice": "knowledge",
+      "rule": "Must know unguium means nail; tinea pedis tempts a novice.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHNJ-HAI-008": {
+      "mistakes": {
+        "0": "Thinks fetal hair stays until puberty",
+        "1": "Takes the resting phase name for a hair type",
+        "3": "Takes the transition phase name for a hair type"
+      },
+      "defence": "The stem never describes the hair, so the term has to be known.",
+      "revision": "e5b7e214c57da0bd3b04519da1ef8dade491d39438c4369691406f3872a33262",
+      "novice": "knowledge",
+      "rule": "One has to know that the fine pre-pubertal body hair androgens convert to terminal hair is vellus, not lanugo (fetal hair), and that telogen and catagen name growth cycle phases rather than hair types; the stem gives no clue to the name.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-NJSCI-005": {
+      "mistakes": {
+        "1": "Thinks the papilla is part of the shaft",
+        "2": "Confuses the follicle lining with a hair layer",
+        "3": "Confuses the base of the root with a layer"
+      },
+      "defence": "All options are hair structures, and only one is a layer between the named two.",
+      "revision": "53a43c681484861ea6abf01ce172ba61a1cd1d79ca8140053f73009102e312a5",
+      "novice": "knowledge",
+      "rule": "Must know hair shaft anatomy: cortex lies between medulla and cuticle.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNJ-ANA-020": {
+      "mistakes": {
+        "0": "Swaps the fixed end with the moving end",
+        "2": "Thinks the thick middle is the anchor",
+        "3": "Thinks the connective covering is the attachment"
+      },
+      "defence": "Origin and insertion are easily reversed.",
+      "revision": "d7b52ab438bdbb4e0f4e41618da2699a793ece89c056b6cd7ed614f6bc1150f7",
+      "novice": "knowledge",
+      "rule": "Must know origin versus insertion.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNJ-DIS-020": {
+      "mistakes": {
+        "0": "The learner thinks a rough, hard wart and a callus are the same growth, missing that a verruca is caused by a virus and not by rubbing.",
+        "1": "The learner takes any firm lump in the skin to be a steatoma, not knowing that it is a cyst filled with sebaceous matter.",
+        "3": "The learner thinks nevus is the general word for any raised or thickened skin mark, when it names a birthmark or mole."
+      },
+      "defence": "",
+      "revision": "6404cafe9e60426a132ea73d17401305827e5d15b550febadcdf25db89899fd5",
+      "novice": "knowledge",
+      "rule": "Must know that keratoma is the term for a callus, as against nevus (mole), steatoma (sebaceous cyst) and verruca (wart). The stem does not repeat the root; linking kerat- to hardened skin takes knowing what keratin and the root mean.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-DIS-003": {
+      "mistakes": {
+        "0": "Thinks heavy sweating is the term for smelly sweat",
+        "2": "Thinks oily skin causes the odor term",
+        "3": "Confuses an oil deficiency with a sweat disorder"
+      },
+      "defence": "Hyperhidrosis is the better known sweat term and is wrong.",
+      "revision": "8b3c181d5e23481f869a0f97f66c122c1579474762d5a5285d32ada5a5b8f389",
+      "novice": "knowledge",
+      "rule": "Must know the term bromhidrosis as distinct from hyperhidrosis and the others.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-SKN-001": {
+      "mistakes": {
+        "0": "Thinks the layer where cells start to die is the surface",
+        "2": "Thinks the spiny look belongs to rough surface cells",
+        "3": "Knows lucidum cells are dead and flat and takes it as the top layer"
+      },
+      "defence": "Lucidum cells are dead and flat too, so position must be known.",
+      "revision": "bd85988876a1b41d6ac54a1280aad2a8d8e09689bab09833d31ccdd8eacbc0b9",
+      "novice": "knowledge",
+      "rule": "Must know the epidermal layer names to pick stratum corneum.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHNJ-SKN-006": {
+      "mistakes": {
+        "0": "Swaps the two dermal layers",
+        "1": "Thinks the deepest epidermal layer is the deep dermis",
+        "3": "Confuses the surface layer with tough collagen"
+      },
+      "defence": "Papillary versus reticular cannot be reasoned from the stem.",
+      "revision": "58b39d9b222f05e869e3261a3afb98cdaf7a77fed645e80856ee3af213284d2f",
+      "novice": "knowledge",
+      "rule": "Must tell the reticular from the papillary layer.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNJ-NJSCI-004": {
+      "mistakes": {
+        "0": "Assumes a tan is complete the next day",
+        "1": "Judges from when a visible tan first appears",
+        "3": "Confuses it with the month long skin renewal cycle"
+      },
+      "defence": "The next day tan is the everyday belief.",
+      "revision": "c09421fb87f692a46fd13241375714ba2117a8412fd660a28eae58ab56aedc71",
+      "novice": "knowledge",
+      "rule": "Must know the melanin peak timing.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNJ-CHM-009": {
+      "mistakes": {
+        "0": "Mixes up the alpha and beta groups",
+        "2": "Thinks acids digest keratin the way enzymes do",
+        "3": "Groups all exfoliating actives with vitamin A products"
+      },
+      "defence": "Alpha versus beta must be known.",
+      "revision": "a4634e3a04759af3ad1cda6a2c82f927479da3013d1e1d6c93c4a1d4177855dd",
+      "novice": "knowledge",
+      "rule": "Must know glycolic and lactic are alpha rather than beta hydroxy acids.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHNJ-DIS-023": {
+      "mistakes": {
+        "0": "Remembers that melanomas can be raised",
+        "1": "Confuses E with B for border",
+        "3": "Thinks redness is the last warning sign"
+      },
+      "defence": "Each option is a plausible E word for a mole.",
+      "revision": "58bd8ceba15e24d7380a9dc2c233646cdeb6aa59d7c64b8dbf6ddee4459ef003",
+      "novice": "knowledge",
+      "rule": "Must know E is Evolving; Elevated and Edges are real temptations.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHNJ-DIS-022": {
+      "mistakes": {
+        "0": "The learner thinks melanoma is flagged as soon as a spot is visible, so any mole wider than a pen dot meets the D sign.",
+        "2": "The learner knows the D cutoff is a few millimeters but does not know ordinary moles often reach that size, so sets the limit too low.",
+        "3": "The learner thinks D is about unusually large moles only, and does not connect the cutoff with the width of a pencil eraser."
+      },
+      "defence": "",
+      "revision": "9fa3ab0396fdd06e4133b3873ba1f90a48cd2e2e948af9ee7592458470915d66",
+      "novice": "knowledge",
+      "rule": "Must know the diameter threshold for D is about 6 mm (pencil eraser). The values 1, 3, 6 and 12 mm give no order or stem cue that settles it.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-CHM-002": {
+      "mistakes": {
+        "0": "Picks a common small percentage",
+        "1": "Assumes a tenth of the formula is the cutoff",
+        "3": "Assumes only trace amounts are exempt"
+      },
+      "defence": "Four plausible thresholds with no arithmetic clue.",
+      "revision": "c19ab646a4a4a2cfe2fc4a29f60b87b85be64be080adfa65f1a9e76108ffe945",
+      "novice": "knowledge",
+      "rule": "Must know the 1% ingredient ordering rule.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-ANA-009": {
+      "mistakes": {
+        "0": "Swaps the upper and lower jaw names",
+        "1": "Thinks the cheekbones hold the upper teeth",
+        "3": "Thinks the bone behind the nose is the upper jaw"
+      },
+      "defence": "Mandible is the better known jaw term.",
+      "revision": "d8344edc25f56f60223cf09d9e8c05bd86a6d3e32fb70c39301cd5fe7c9f3104",
+      "novice": "knowledge",
+      "rule": "Must know maxilla versus mandible and zygomatic.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNJ-SKN-013": {
+      "mistakes": {
+        "1": "Swaps the two sweat gland types",
+        "2": "Thinks the shine on the forehead comes from sweat glands called oil glands",
+        "3": "Thinks lymph is released as sweat"
+      },
+      "defence": "Eccrine versus apocrine must be known.",
+      "revision": "c528372c81016c75053ff96ae88d2263ea10eb8dc205d9c7dcc2d351d06f24e5",
+      "novice": "knowledge",
+      "rule": "Must tell eccrine from apocrine glands.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNJ-SKN-012": {
+      "mistakes": {
+        "0": "Swaps the two sweat gland types",
+        "2": "Knows oil glands open into follicles and act up at puberty but forgets they make sebum",
+        "3": "Links puberty with hormone glands"
+      },
+      "defence": "Sebaceous glands fit two of the three clues, so sweat must be matched.",
+      "revision": "95a4acaf255060c720b7c410c3add79b663bf8e52df39c5efae1e1c0df5d5112",
+      "novice": "knowledge",
+      "rule": "Must tell apocrine from eccrine and sebaceous glands.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHNJ-DIS-007": {
+      "mistakes": {
+        "1": "Confuses the callus term with the fatty cyst term",
+        "2": "Thinks a blackhead and a sebaceous cyst are the same",
+        "3": "Thinks any skin lump is a wart"
+      },
+      "defence": "The Greek root for fat has to be recognized.",
+      "revision": "ca92f2fb53845da39dc9d8aa9af3bd85038896dbe6a34b8189a60eb2ae3f24e1",
+      "novice": "knowledge",
+      "rule": "Must know the term steatoma among similar lesion names.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-CHM-004": {
+      "mistakes": {
+        "0": "Thinks sealing in water is the same as attracting it",
+        "1": "Thinks silicones draw water",
+        "3": "Thinks wool fat holds water because it feels moist"
+      },
+      "defence": "All four moisturize, so the mechanism decides.",
+      "revision": "9932638eac810640ced0a702c6ccc9742c07f1b29ba4c14c62c6fac620b55ec8",
+      "novice": "knowledge",
+      "rule": "Must know sorbitol is a humectant and the others are occlusives or emollients.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-SKN-002": {
+      "mistakes": {
+        "0": "Thinks defense cells sit at the surface barrier",
+        "2": "Mixes up granules in cells with engulfed particles",
+        "3": "Confuses them with the melanocytes and Merkel cells of the basal layer"
+      },
+      "defence": "Defense at the surface is the intuitive choice.",
+      "revision": "48391440ef59e66e3423d601c6422b3920fc43fd0b637dae55e74a44bd5d613f",
+      "novice": "knowledge",
+      "rule": "Must know Langerhans cells sit in the stratum spinosum.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNJ-ANA-003": {
+      "mistakes": {
+        "1": "Swaps building up with breaking down",
+        "2": "Confuses steady balance with a phase of metabolism",
+        "3": "Thinks taking in food is what builds tissue"
+      },
+      "defence": "Anabolism and catabolism are commonly reversed.",
+      "revision": "dbd57de730a7ade583247d75bd9cfcfc36e44a7ec845c06a53e9f4ed067e5bc8",
+      "novice": "knowledge",
+      "rule": "Must know anabolism from catabolism.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNJ-NJSCI-001": {
+      "mistakes": {
+        "0": "Subtracts the pH values",
+        "1": "Applies only one tenfold step",
+        "2": "Adds two tens in place of multiplying them"
+      },
+      "defence": "Each wrong value is a specific arithmetic or scale error.",
+      "revision": "aded8a924fe02a40da730c86081ec9de3cf30e1a444406022f4dfad471186735",
+      "novice": "knowledge",
+      "rule": "Must know pH is logarithmic; 2 and 20 are tempting to a beginner.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNJ-SKN-008": {
+      "mistakes": {
+        "0": "Confuses springing back with strength",
+        "1": "Transfers the hardness of nails and hair to the whole skin",
+        "3": "Thinks a plumping filler ingredient is a firming protein"
+      },
+      "defence": "Elastin and keratin are both skin proteins with nearby roles.",
+      "revision": "43e9eebf3400367a52eb93a97db069ef9440dae38e0c5f3719de6ca731656ce8",
+      "novice": "knowledge",
+      "rule": "Must know collagen gives strength while elastin gives stretch.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNJ-NJSCI-003": {
+      "mistakes": {
+        "0": "Mixes up the raised and flat lesion terms",
+        "2": "Thinks a hive is a flat color change",
+        "3": "Thinks any mark is called a nodule"
+      },
+      "defence": "Macule and papule are easily swapped.",
+      "revision": "3330e1c8dd53b5a21d40bc5c379cc4036f53907f1a72a6fda2879d81ae2f5f7a",
+      "novice": "knowledge",
+      "rule": "Must know the lesion term macule for a flat spot.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHNJ-ANA-005": {
+      "mistakes": {
+        "0": "Thinks tissue that protects must be covering tissue",
+        "1": "Groups bone with muscle as one movement tissue",
+        "3": "Thinks fat secretes and so is glandular"
+      },
+      "defence": "Blood being connective tissue is not intuitive.",
+      "revision": "4d4e062d270aa559bda47345d4b6da5fdc9a048f7c727965253b7f5412224466",
+      "novice": "knowledge",
+      "rule": "Must know the tissue classification that puts blood and fat under connective.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNJ-ANA-007": {
+      "mistakes": {
+        "0": "Mixes up ducted with ductless glands",
+        "1": "Thinks acting nearby on the skin is paracrine",
+        "3": "Thinks autocrine means a gland that works by itself"
+      },
+      "defence": "The prefixes must be known.",
+      "revision": "7b2dbaeba8007716fa1cd019ebe74465498b95c2f73f5c84c53a206f85b3f067",
+      "novice": "knowledge",
+      "rule": "Must know that glands with ducts are exocrine; the other three terms are real signaling or gland types. The word root 'exo' is a faint hint that itself needs vocabulary.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-ANA-004": {
+      "mistakes": {
+        "0": "Thinks the tissue that wraps organs is connective",
+        "1": "Thinks organ walls are lined by muscle",
+        "2": "Thinks the fat layer under the skin is the covering"
+      },
+      "defence": "Connective tissue around organs is a reasonable wrong idea.",
+      "revision": "dcaf4fa4c8a2e084064a60c720dbbfdf4d922ae2d969ed43f81cbcbb0cc83df6",
+      "novice": "knowledge",
+      "rule": "Must know epithelial tissue against connective.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-SKN-005": {
+      "mistakes": {
+        "0": "Swaps the two dermal layers",
+        "1": "Thinks the fat layer sends projections upward",
+        "2": "Thinks an epidermal layer is part of the dermis"
+      },
+      "defence": "Papillary versus reticular must be known.",
+      "revision": "90e4e1666a0f17b996e81adec5464c708b086f6748442cf93f5e595ff4f81374",
+      "novice": "knowledge",
+      "rule": "Must tell the papillary from the reticular layer; the Latin link of papilla to bump is not beginner knowledge.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNJ-ANA-008": {
+      "mistakes": {
+        "0": "Thinks the bones beside the nose make the cheeks",
+        "1": "Thinks the bone under the eye is the lacrimal",
+        "3": "Confuses the wing shaped skull bone with the cheek"
+      },
+      "defence": "Anatomical names give no cheek clue.",
+      "revision": "f1844c686716b16cad25e23c17253ca76bdccc0a738d72c0e2a9529066ffa1b5",
+      "novice": "knowledge",
+      "rule": "Must know the skull bone name zygomatic.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNJ-DIS-006": {
+      "mistakes": {
+        "0": "Reverses too little oil with too much",
+        "1": "Confuses a sweat disorder with an oil disorder",
+        "2": "Thinks any persistent skin complaint is eczema"
+      },
+      "defence": "Asteatosis also contains the oil root, so direction must be known.",
+      "revision": "c9b7d2e3f17daba089fa168e1701eb9af35ec071a904d7f493036f5ed56220e4",
+      "novice": "knowledge",
+      "rule": "Must know the term seborrhea; asteatosis and anhidrosis are opaque to a beginner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-HAI-004": {
+      "mistakes": {
+        "0": "Takes the term for the final hair type as the usual body hair",
+        "1": "Knows lanugo is soft and unpigmented but not that it is fetal",
+        "2": "Thinks light facial hair is typical body hair"
+      },
+      "defence": "Lanugo matches the look, so the word adult decides.",
+      "revision": "f64005b0ef6c490ff8fa8d6fbb35ae7e03bb0f0bd2c6f52148c8072f5458329d",
+      "novice": "knowledge",
+      "rule": "Must tell vellus from lanugo hair.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNJ-NJSCI-006": {
+      "mistakes": {
+        "0": "Thinks the grainy layer makes palms rough",
+        "2": "Thinks the spiny layer is only in thick skin",
+        "3": "Thinks thin skin lacks a growing layer"
+      },
+      "defence": "The four names must be told apart.",
+      "revision": "c93c4e6e052f4775474ab39d7868b7319abf5aee11dadcd1880f45e073c32c60",
+      "novice": "knowledge",
+      "rule": "Must know stratum lucidum is limited to thick skin.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHNJ-CHM-003": {
+      "mistakes": {
+        "1": "Thinks allergens in fragrance must be cleared first",
+        "2": "Thinks antimicrobials are approved like drugs",
+        "3": "Believes FDA approves cosmetics before sale"
+      },
+      "defence": "The widespread belief in full product approval is an option.",
+      "revision": "9207d57c9511466c47d20b301cc866751dcb2732e720cccb78ee3f9e7d7550b8",
+      "novice": "knowledge",
+      "rule": "Must know only color additives need premarket approval.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHNJ-ANA-013": {
+      "mistakes": {
+        "0": "Thinks the muscle that draws the mouth sideways presses the cheek",
+        "2": "Links the cheekbone muscle with cheek compression",
+        "3": "Thinks the broad neck muscle tightens the cheeks"
+      },
+      "defence": "Zygomaticus is the familiar cheek muscle.",
+      "revision": "294ddeb44a0533f32f68647bccc50d0d66c79f85be6e6ac922341ddd7e47a094",
+      "novice": "knowledge",
+      "rule": "Must know the buccinator among facial muscle names.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNJ-HAI-005": {
+      "mistakes": {
+        "0": "Swaps the fine and coarse hair terms",
+        "1": "Thinks the first hair type persists as brow hair",
+        "3": "Takes a growth phase for a hair type"
+      },
+      "defence": "The names do not describe texture.",
+      "revision": "6fabd1178f84a5c086c9d1bb2a65786bc625d90a791c1b4e3a203f26686a59c2",
+      "novice": "knowledge",
+      "rule": "Must know the term terminal hair against vellus, lanugo and telogen.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-006": {
+      "mistakes": {
+        "1": "Thinks it combines the two common AHAs",
+        "2": "Mixes up resorcinol with phenol, a deep peel",
+        "3": "Thinks the formula includes the medium depth peel acid"
+      },
+      "defence": "All are genuine peel agents.",
+      "revision": "6b7bf022a1d628e22549f36bf33b0df44d9b040f0d846dc7357b8a301991f738",
+      "novice": "knowledge",
+      "rule": "Must know the Jessner formula includes resorcinol.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-FAC-021": {
+      "mistakes": {
+        "0": "Thinks SPF covers aging rays or both kinds of UV",
+        "2": "Thinks burning is heat from infrared",
+        "3": "Thinks protection from sun means blocking light"
+      },
+      "defence": "UVA versus UVB must be known.",
+      "revision": "bb4b0011b30b5215076305cb429f05d88eb6863fcd8c93d9076d3af511d7e51c",
+      "novice": "knowledge",
+      "rule": "Must know SPF rates UVB rather than UVA.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-007": {
+      "mistakes": {
+        "0": "Thinks the white film is dried product",
+        "1": "Thinks white means pigment has been destroyed",
+        "2": "Thinks the acid dries out the skin"
+      },
+      "defence": "The word frost suggests crystals, which is wrong.",
+      "revision": "d254d5fe9f0e8f5be7dae99229b67012388e282f902ba4f65b1bba0b610498a4",
+      "novice": "knowledge",
+      "rule": "Must know TCA frost is coagulated protein; dehydration and crystals sound plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-008": {
+      "mistakes": {
+        "0": "Thinks the gentler acid is the smaller one",
+        "2": "Thinks a mild slow acid has small molecules",
+        "3": "Thinks the familiar fruit acid is the simplest"
+      },
+      "defence": "Gentleness is often mistaken for size.",
+      "revision": "529c8f57f9c99978ae63bcd31eb74fae5c8462b7df97c52d382fa48f3a68d0ae",
+      "novice": "knowledge",
+      "rule": "Must know glycolic acid is the smallest AHA.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNJ-FAC-024": {
+      "mistakes": {
+        "0": "Confuses it with the wait or short swim test time",
+        "1": "Confuses it with the two hour reapplication rule",
+        "2": "Rounds to one hour or an hour and a half"
+      },
+      "defence": "The two hour rule is a strong distractor.",
+      "revision": "e33aad3390b70d1bbd7692a594c2aebdc1437683aad0ee48d490f05035fb5bc8",
+      "novice": "knowledge",
+      "rule": "Must know the labeled water resistance times of 40 or 80 minutes.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNJ-NJFAC-002": {
+      "mistakes": {
+        "1": "Picks the common skin fold rash",
+        "2": "Thinks yeast in folds glows",
+        "3": "Knows vitiligo glows but not its color"
+      },
+      "defence": "Three fold conditions look alike in ordinary light.",
+      "revision": "7bfbb96d5d06b4ed710ac79ce3a34ba94e5429f0b20a56ac9f36c5907b8a3b32",
+      "novice": "knowledge",
+      "rule": "Must know the Wood's lamp color of erythrasma (coral-pink); all four are conditions a beginner could place in a fold or on skin.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-016": {
+      "mistakes": {
+        "0": "Thinks the burning rays go deepest",
+        "1": "Thinks the most energetic rays penetrate most",
+        "2": "Thinks shorter wavelengths penetrate together"
+      },
+      "defence": "Higher energy going less deep is counterintuitive.",
+      "revision": "a843db68af53c9ca75ec2bc09f0830cd2d897d69ed90ca88a0ad6a1abb424460",
+      "novice": "knowledge",
+      "rule": "Must know UVA penetrates deepest.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNJ-ELE-006": {
+      "mistakes": {
+        "0": "Confuses LED with laser hair removal",
+        "2": "Confuses it with intense light for pigment",
+        "3": "Confuses it with vascular light treatment"
+      },
+      "defence": "Light devices are used for all four concerns, so blue LED must be known.",
+      "revision": "85faf25c2e180b653484d8ef6011462152c86042e86c11c6d951475713af8de0",
+      "novice": "knowledge",
+      "rule": "Must know blue LED is the acne wavelength; all four are plausible light or laser targets.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-004": {
+      "mistakes": {
+        "1": "Confuses a sunscreen mineral with the abrasive",
+        "2": "Confuses the soothing sunscreen oxide with the abrasive",
+        "3": "Thinks the machine works with sand"
+      },
+      "defence": "Three similar metal oxides are offered.",
+      "revision": "549f9cb97cf2e2961c11fc528f0a914b083401f33fb80a3c1db8105f523467db",
+      "novice": "knowledge",
+      "rule": "Must know aluminum oxide is the usual crystal.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-020": {
+      "mistakes": {
+        "0": "Holds the common belief that blackheads are dirt",
+        "2": "Thinks dark color comes from old blood",
+        "3": "Thinks acne bacteria darken the plug"
+      },
+      "defence": "The most popular belief is a wrong option.",
+      "revision": "7023f8d4185977b88dadb59dae2e39abf444817403c5d88d6d20e88c240025ac",
+      "novice": "knowledge",
+      "rule": "Must know oxidation darkens it; trapped dirt is the popular wrong belief.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-019": {
+      "mistakes": {
+        "0": "Confuses it with a circuit breaker",
+        "1": "Confuses it with a voltage protector",
+        "3": "Confuses it with a thermal cutoff"
+      },
+      "defence": "The breaker function is the usual confusion.",
+      "revision": "00afca34f7f23948b195908342f36095687941589e6b4b66d18f4ab0e1d589c2",
+      "novice": "knowledge",
+      "rule": "Must know a GFCI senses current imbalance; overload sounds just as likely.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-013": {
+      "mistakes": {
+        "1": "Swaps the products of the two electrodes",
+        "2": "Thinks the salt in the solution collects there",
+        "3": "Confuses it with an oxidizing by-product"
+      },
+      "defence": "The positive pole product is offered as a trap.",
+      "revision": "5a0c43e8b7577d5ab2cae1f865610e8e39b40f9594a94fd9b1edbd58dc452bbb",
+      "novice": "knowledge",
+      "rule": "Must know the negative pole produces alkali, sodium hydroxide.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-010": {
+      "mistakes": {
+        "0": "Confuses gliding strokes with kneading",
+        "1": "Confuses tapping with kneading",
+        "2": "Thinks deep circular rubbing is kneading"
+      },
+      "defence": "French stroke names must be known.",
+      "revision": "6b84de19df2c9d1ca9c7dfc1c6bd206490cfaf87d2bdcd23fd6a0fda41c3d059",
+      "novice": "knowledge",
+      "rule": "Must know the French stroke name petrissage for kneading.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNJ-NJFAC-012": {
+      "mistakes": {
+        "0": "Thinks alcohol should cleanse the skin first",
+        "1": "Thinks lotion helps the electrode glide while it runs",
+        "2": "Thinks it works as a conducting medium"
+      },
+      "defence": "Cleansing first is the habit that this rule contradicts.",
+      "revision": "787f55448fb1594c61d4cda90e8c8c19160f106573832f3d2014b285c142404a",
+      "novice": "knowledge",
+      "rule": "Must know the alcohol lotion is used only after high frequency because of the spark.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHNJ-NJFAC-017": {
+      "mistakes": {
+        "0": "Uses the small amount most people apply",
+        "2": "Overestimates from a generous coating",
+        "3": "Thinks a large part of a bottle is needed per use"
+      },
+      "defence": "The amount people usually apply is the low option.",
+      "revision": "d0c45d6d1f1e4c77cab6c3466d7f956198ecc9105eccf3dacd9f5f17e1ec943d",
+      "novice": "knowledge",
+      "rule": "Must know the one ounce guideline; 1/4 ounce is also believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-CON-002": {
+      "mistakes": {
+        "0": "Confuses it with skin type by oiliness",
+        "1": "Confuses it with a texture analysis",
+        "2": "Confuses it with sensitivity typing"
+      },
+      "defence": "A proper name in the stem gives no clue.",
+      "revision": "f09ff8ba2e40ecfe11e7ff302ddeb479396f25ed37045aa81963cd19d5b9bde7",
+      "novice": "knowledge",
+      "rule": "Must know Fitzpatrick is based on burning and tanning; texture, sensitivity and oil are all believable skin typing bases.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-001": {
+      "mistakes": {
+        "0": "Thinks the first type is the first wrinkles",
+        "2": "Mixes up movement with rest",
+        "3": "Thinks motion wrinkles mark the most severe stage"
+      },
+      "defence": "Type I is the natural guess for early lines.",
+      "revision": "9a6aaf71b502201f719776e1684055668a739cff3f539ca29f2b8c3f2f07a43f",
+      "novice": "knowledge",
+      "rule": "Must know the Glogau type labels; the number cannot be derived from the phrase.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNJ-ELE-005": {
+      "mistakes": {
+        "1": "Confuses it with galvanic desincrustation",
+        "2": "Confuses it with electrolysis",
+        "3": "Confuses it with high frequency or blue light"
+      },
+      "defence": "Each option is the job of another device.",
+      "revision": "9f97b5401a876685b87dd7d9a692fb6ce973cfb92d6ff78f493589b453ef3c76",
+      "novice": "knowledge",
+      "rule": "Must know microcurrent is for muscle toning, not the other treatments' purposes.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-003": {
+      "mistakes": {
+        "0": "Swaps the look of deep and shallow pigment",
+        "1": "Thinks a dark spot must lie very deep",
+        "2": "Thinks pigment collects around hairs"
+      },
+      "defence": "The finding has to be linked to depth.",
+      "revision": "626dc072e9bd69dfbde4a84b109cdd1f526c29cd3d1b5fda93e41e574010d406",
+      "novice": "knowledge",
+      "rule": "Must know a Wood's lamp accentuates epidermal pigment but not dermal pigment.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-014": {
+      "mistakes": {
+        "0": "Confuses the pore softening galvanic step with penetration",
+        "1": "Thinks any direct current treatment is electrolysis",
+        "3": "Confuses the alternating muscle current with galvanic"
+      },
+      "defence": "Two other options also use galvanic current.",
+      "revision": "9d876bbd2f95fe9a49b15647a4c54b790911fc871a0bf39502ae44f72c2f0da2",
+      "novice": "knowledge",
+      "rule": "Must tell iontophoresis apart from desincrustation and the other current terms.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHNJ-FAC-020": {
+      "mistakes": {
+        "1": "Assumes any double digit SPF is enough",
+        "2": "Recalls the dermatologists' SPF 30 advice",
+        "3": "Thinks the highest common number is required"
+      },
+      "defence": "SPF 30 is the better known advice from another body.",
+      "revision": "17cf14f4c7eefc117b2c6adbe954879a876adba36584336c3aaf09717097b532",
+      "novice": "knowledge",
+      "rule": "Must know FDA says 15; a novice would likely choose 30.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-011": {
+      "mistakes": {
+        "0": "Reverses the origin and insertion",
+        "2": "Thinks strokes spread outward from the center",
+        "3": "Applies cross fiber sports massage"
+      },
+      "defence": "The reverse direction reads just as naturally.",
+      "revision": "c627bc6079785c1aa16f079fff6db9c298ed2a06e8a0681b350699e56ee98fba",
+      "novice": "knowledge",
+      "rule": "Must know the massage direction convention of insertion to origin.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-CON-001": {
+      "mistakes": {
+        "0": "Mixes up moderate with minimal burning",
+        "2": "Mixes up rarely with minimally",
+        "3": "Reverses the scale"
+      },
+      "defence": "Adjacent types differ by one word.",
+      "revision": "b0c8a8cad0c167d785bf14586dc3ea7861af1df574f8fba0605b2e8177d380aa",
+      "novice": "knowledge",
+      "rule": "Must know the Fitzpatrick type numbering descriptions.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHNJ-NJFAC-018": {
+      "mistakes": {
+        "0": "Thinks sensitivity ends when the product is washed off",
+        "2": "Assumes one full skin renewal cycle",
+        "3": "Confuses it with recovery from deeper peels"
+      },
+      "defence": "The skin cycle makes a month a sensible wrong guess.",
+      "revision": "538c45ce1668cf05fcde7e43aee61a8684abd29b6ab28e12dd860e3af12b53e4",
+      "novice": "knowledge",
+      "rule": "Must know the FDA one-week sunburn alert for AHAs.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-009": {
+      "mistakes": {
+        "1": "Transfers the water solubility of AHAs",
+        "2": "Thinks acids work by raising pH",
+        "3": "Thinks acid cancels out oil"
+      },
+      "defence": "Lipophilic and hydrophilic must be understood.",
+      "revision": "9dc8fe2df430f7902ada70259b6e5edcc139618dd3e01ffa8f377604949b7c9f",
+      "novice": "knowledge",
+      "rule": "Must know lipophilic means oil-soluble and connect it to sebum.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-NJFAC-015": {
+      "mistakes": {
+        "0": "Thinks pulling off the mask cleans pores like clay",
+        "2": "Confuses it with a cream mask",
+        "3": "Confuses it with a thermal mask"
+      },
+      "defence": "Each option is a real mask type function.",
+      "revision": "894196a6a5a73638f8aa2cb829c22447a9b772ad10eabb50d9c551628f9c0ec4",
+      "novice": "knowledge",
+      "rule": "Must know what a peel-off mask mainly does; absorbing oil and unclogging pores is very tempting against tightening and circulation.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHNJ-NJFAC-005": {
+      "mistakes": {
+        "0": "The learner applies the short pause used for topical exfoliating products to isotretinoin, an oral medicine with a much longer warning.",
+        "1": "The learner assumes the skin is back to normal one skin-renewal cycle after the last dose, so older use no longer matters.",
+        "2": "The learner knows the wait after isotretinoin is measured in months but thinks the scarring risk has passed after about three of them."
+      },
+      "defence": "",
+      "revision": "cc901c7cc7fd36bcb2555b8db7351768c8756e81d4d8cf50f0321829fdc2da4c",
+      "novice": "knowledge",
+      "rule": "Must know the isotretinoin look-back window before microdermabrasion is 6 months. All four durations are plausible; picking the longest as the most cautious is only a guess, since shorter waits are just as believable for a skin treatment.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-NJSVC-009": {
+      "mistakes": {
+        "0": "Thinks washing off the cream that day is enough",
+        "2": "Assumes a full skin renewal cycle",
+        "3": "Confuses creams with oral isotretinoin"
+      },
+      "defence": "Longer drug pauses exist and tempt an informed guesser.",
+      "revision": "d138ffd57702b34e013f8215b1ec2c423dcb2b643ba6bea56cce145c0704b312",
+      "novice": "knowledge",
+      "rule": "Must know the retinoid waiting period; several intervals are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-NJSVC-012": {
+      "mistakes": {
+        "0": "Thinks the common floral oil is the risky one",
+        "1": "Confuses the irritation of eucalyptus with phototoxicity",
+        "2": "Thinks the wood oil darkens skin"
+      },
+      "defence": "The oil family linked to sun reactions must be known.",
+      "revision": "52cc7a5de9cf6572949b381ce20e6ba5b9735c3d9ff874cbf41f317a3dfc5614",
+      "novice": "knowledge",
+      "rule": "Must know citrus peel oils carry the phototoxic compounds.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-NJSVC-006": {
+      "mistakes": {
+        "1": "Thinks a monthly change is required",
+        "2": "Applies the shelf life of other liquid makeup",
+        "3": "Applies the shelf life of powders"
+      },
+      "defence": "People commonly keep mascara longer.",
+      "revision": "6213158679cea6add5e40101c5b206bdc041d1a88bfbc4cccc23796139477a45",
+      "novice": "knowledge",
+      "rule": "Must know the mascara replacement interval of about 3 months; 1, 3 and 6 months are all believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-NJSVC-008": {
+      "mistakes": {
+        "0": "Confuses soft wax with hard wax, which spares the skin",
+        "1": "Thinks unheated wax does not stick to skin",
+        "3": "Thinks a cream that leaves skin intact is gripping hair"
+      },
+      "defence": "Hard wax is not offered, so sugar paste must be recognized.",
+      "revision": "97b2b8d5a51fdef24f44f21c2cfd362df70452ea2557506ce0247ee310e6a993",
+      "novice": "knowledge",
+      "rule": "Must know sugar paste (not soft wax or strips) adheres to hair and not live skin; a beginner could easily choose cream or cold strips.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-NJSVC-013": {
+      "mistakes": {
+        "1": "Confuses it with hot stone treatment",
+        "2": "Confuses it with aromatherapy",
+        "3": "Confuses it with spa bathing in mineral water"
+      },
+      "defence": "The Greek root is not general knowledge.",
+      "revision": "a6bc2a4b89e09cb354085f2a2555893f8cafac7c3795814b5669553fd60c4f11",
+      "novice": "knowledge",
+      "rule": "Must know thalassa refers to the sea.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHNJ-NJSVC-002": {
+      "mistakes": {
+        "0": "Thinks concealer always goes on top of foundation",
+        "2": "Thinks a corrector is a finishing touch up",
+        "3": "Thinks powder is a base for other products"
+      },
+      "defence": "Many people conceal after foundation.",
+      "revision": "14b53189eb347d3cafd8132372d3b8add208379b826908376d8c33ee5c83dd9a",
+      "novice": "knowledge",
+      "rule": "Needs the makeup sequence of color corrector, then foundation, then setting powder. This is widely known everyday makeup knowledge, but it is still the fact being tested; a beginner who knows powder goes last still has to order corrector and foundation.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHNJ-NJSVC-004": {
+      "mistakes": {
+        "0": "Applies the powder blush rule to cream",
+        "1": "Thinks color goes under the base",
+        "3": "Thinks color is the last finishing step"
+      },
+      "defence": "The powder blush order is the opposite.",
+      "revision": "3500e00bcb5f3cdd7d90abbf40be223228a109a226a47fa87a750cdf51a21ef0",
+      "novice": "knowledge",
+      "rule": "Must know cream products go on before powder.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHNJ-NJSVC-007": {
+      "mistakes": {
+        "0": "Thinks soft wax is gentler because of its name",
+        "1": "Thinks unheated wax is safest for delicate skin",
+        "2": "Thinks a small applicator suits a small area"
+      },
+      "defence": "The word soft misleads.",
+      "revision": "57f68641062bb404049352c32a360598dedd016edc0deb3fe9bd628e11e45b6f",
+      "novice": "knowledge",
+      "rule": "Must know hard wax grips hair rather than skin and suits small sensitive areas.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHNJ-NJSVC-003": {
+      "mistakes": {
+        "1": "Thinks colors that match are complementary",
+        "2": "Thinks a split scheme means neighbors",
+        "3": "Thinks close colors are one color"
+      },
+      "defence": "Complementary sounds like matching.",
+      "revision": "4e7b0aace2728b6a7e5d4b2e99bcbecc98349bd24ac3c0fb119ba7f876a87809",
+      "novice": "knowledge",
+      "rule": "Must know analogous means neighboring colors.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHNJ-NJSVC-005": {
+      "mistakes": {
+        "0": "Confuses it with alopecia, on the same list",
+        "1": "Confuses it with ingrown lashes",
+        "3": "Confuses it with stress related shedding"
+      },
+      "defence": "The four options are real hair problems and the term must be decoded.",
+      "revision": "93e28f023e28eaa6b8792a80af9cd0eb5ffbc9adee930a4ab406bf2f9b2b46a7",
+      "novice": "knowledge",
+      "rule": "Must know the term trichotillomania; a test-wise reader might lean to the pulling urge through 'mania', but that depends on decoding the Greek-derived word, and the other options are all lash or hair problems.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-MUP-008": {
+      "mistakes": {
+        "1": "Thinks use near the eye makes them drugs",
+        "2": "Thinks a semi-permanent item applied with tools is a device",
+        "3": "Thinks salon products escape FDA"
+      },
+      "defence": "Use near the eye makes device a reasonable guess.",
+      "revision": "d0135ecd2997b32695842df897db1aca65705959c8bcbbc96287c2d19921c03c",
+      "novice": "knowledge",
+      "rule": "Must know FDA classes lash products as cosmetics; medical device sounds plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNJ-HRL-004": {
+      "mistakes": {
+        "0": "Knows the direction but thinks lifting straight up is right",
+        "1": "Thinks pulling with growth is gentler",
+        "3": "Combines both the wrong direction and the wrong angle"
+      },
+      "defence": "Two separate facts are needed.",
+      "revision": "6b16d791f82f59f7243a45762f51b15cfd053732ee6f4339baaa5a2cbe2a4cf2",
+      "novice": "knowledge",
+      "rule": "Must know soft wax strips come off against growth at a low parallel angle; the options cross direction and angle evenly, so layout gives nothing away.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHNJ-NJSVC-010": {
+      "mistakes": {
+        "1": "Thinks allergy medicine weakens the skin",
+        "2": "Thinks stomach medicine affects the skin",
+        "3": "Thinks aspirin type drugs that thin blood also thin skin"
+      },
+      "defence": "Blood thinning is easily confused with skin thinning.",
+      "revision": "26a0c0b94135b2d77e55796b080d1cb0a742578a4adec8baf85be3cb92f521e7",
+      "novice": "knowledge",
+      "rule": "Must know which drug class is tied to thinned or fragile skin before waxing; antibiotics, antihistamines and pain relievers all sound plausible as skin-affecting medicines.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-MUP-007": {
+      "mistakes": {
+        "0": "Thinks the color name is its strength",
+        "1": "Confuses lightness with intensity",
+        "2": "Confuses adding black with purity"
+      },
+      "defence": "Everyday speech uses all four loosely.",
+      "revision": "4780f42d401f128ad8a88a4f02d0e30a4869f52cb3e46b590d7bba541a644fb7",
+      "novice": "knowledge",
+      "rule": "Must know chroma as the color theory term, distinct from hue and value.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNJ-HRL-002": {
+      "mistakes": {
+        "0": "Confuses soft wax with thick hard wax and reverses direction",
+        "1": "Transfers how foundation is dotted on",
+        "3": "Thinks thick wax grips from every direction"
+      },
+      "defence": "Hard wax goes on thickly, so the type matters.",
+      "revision": "9bcdc4bd2aed31347f4af9ce6cd9e4f0fa5bbd4a1df372ab7f420809df7145e0",
+      "novice": "knowledge",
+      "rule": "Must know the soft wax technique: thin, with growth; other spreads sound possible to a novice.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHNJ-HRL-005": {
+      "mistakes": {
+        "0": "Confuses depilatories with waxing",
+        "2": "Confuses them with electrolysis",
+        "3": "Confuses them with bleaching cream"
+      },
+      "defence": "Each option is another real method.",
+      "revision": "5e7b4671bb0f575974db9236ea0c6305f4e38955a2bb69e0852f40de7e141455",
+      "novice": "knowledge",
+      "rule": "Must know a depilatory dissolves hair, as opposed to epilation.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHNJ-NJSVC-011": {
+      "mistakes": {
+        "0": "Thinks sunless tan copies a real tan",
+        "2": "Thinks the color is a deep dye",
+        "3": "Thinks browning is oil oxidizing"
+      },
+      "defence": "The tan look suggests melanin.",
+      "revision": "638b23a8cd1b745a5171aef13b4f4e88234f8a9d8601e298d4a1345f915e8b46",
+      "novice": "knowledge",
+      "rule": "Must know DHA reacts with amino acids in the dead layer.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHNJ-NJSVC-001": {
+      "mistakes": {
+        "1": "Confuses adding white with adding gray",
+        "2": "Confuses adding black with adding gray",
+        "3": "Confuses a makeup placement with a color mix"
+      },
+      "defence": "Tint, shade and tone are used interchangeably in daily speech.",
+      "revision": "2e3bed6775bead5e3e4e641c60441e4f7195ce7ace4368a42a83ed760fe1d338",
+      "novice": "knowledge",
+      "rule": "Must know tint, tone and shade definitions.",
+      "pick": 0,
+      "why": "G"
+    }
+  }
+}

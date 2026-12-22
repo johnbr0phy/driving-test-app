@@ -1,0 +1,788 @@
+{
+  "author": "bank-author",
+  "novice": "novice-reader",
+  "choices": "options-only-reader",
+  "reviewer": "subject-reviewer",
+  "items": {
+    "NAILKY-KYSAFE-001": {
+      "mistakes": {
+        "1": "Takes a weaker household strength because it still smells of and works like bleach.",
+        "2": "Confuses the bottle strength with a diluted working solution.",
+        "3": "Knows the 8.25 percent now printed on many concentrated bottles and takes it as the minimum."
+      },
+      "defence": "All four are believable bleach strengths, and the 8.25 option is a real product strength.",
+      "revision": "da1f7104ecf317919ce358fa41cca32b4b2a25cea73c825b92775fcb76568023",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's minimum bleach strength of 5.25 percent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-002": {
+      "mistakes": {
+        "0": "Assumes unopened bleach keeps for a year like other cleaners.",
+        "1": "Confuses the age of the bottle with the short life of a mixed solution or with a monthly check.",
+        "3": "Thinks the expiry date is the only limit and that bleach lasts for years."
+      },
+      "defence": "The stem removes the expiry date as a clue, so the separate six month limit has to be known.",
+      "revision": "d44727c495c0cb82a6cd4bc35dfc8986c83bcd712b4e9f46a7674ce62140e777",
+      "novice": "knowledge",
+      "rule": "Must know the Kentucky bleach age limit of 6 months.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-003": {
+      "mistakes": {
+        "0": "Confuses changing the solution with disinfecting tools for each client.",
+        "2": "Thinks a clear solution keeps working until a weekly change.",
+        "3": "Trusts a longer reuse life of the kind printed for some products."
+      },
+      "defence": "The clear, undiluted look tempts a reader to keep the solution longer, so the daily rule must be known.",
+      "revision": "754d3d6b19c6ec229ba97e02e0893a129d8ed3f4144e970713748081e0904251",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky requires fresh solution daily; before every client competes.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKY-KYSAFE-004": {
+      "mistakes": {
+        "0": "Knows 10 minutes as a common contact time and treats it as a default.",
+        "1": "Reads silence on time as meaning no waiting is needed.",
+        "2": "Believes air drying on the surface always completes disinfection."
+      },
+      "defence": "Each wrong option is a natural way to fill in the missing time; the rule instead disqualifies the product.",
+      "revision": "7702bd254a87455ff9ea1867c00ae11a23415c4f02f82b2cc0192c3a452884d3",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky reads a missing contact time as the 10 minute default; all four readings sound possible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-005": {
+      "mistakes": {
+        "0": "Treats sanitized as a synonym of disinfected.",
+        "1": "Thinks a cleaned tool may be labeled clean, though cleaning is a lower level.",
+        "3": "Treats disinfected tools as sterile, the highest level."
+      },
+      "defence": "The three wrong labels are real decontamination words that sound more technical than the keyed phrase.",
+      "revision": "6717054f5da0b4d91152a6c6d7a543abb7efd8452147ca039fab129a017bbe28",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky accepts 'ready to use'; sterile, sanitized and clean are all more obvious guesses.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-006": {
+      "mistakes": {
+        "1": "Picks the everyday word for tools that have been on a client.",
+        "2": "Expects the rule to use the infection control term contaminated.",
+        "3": "Expects the label to be the opposite of the clean drawer's 'disinfected' label."
+      },
+      "defence": "The options mean nearly the same in ordinary speech, so only the wording of the rule separates them.",
+      "revision": "44d61c65a7631089ef4dd1b7e6dfa92c0ba139d4f74702527b6d4f224e6abb93",
+      "novice": "knowledge",
+      "rule": "Must know the Kentucky label wording; used, contaminated, dirty and not disinfected are near-synonyms in ordinary speech, and only the rule fixes which one.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILKY-KYSAFE-007": {
+      "mistakes": {
+        "0": "Knows clean tools go in a pouch and overlooks rinsing and drying.",
+        "1": "Thinks tools stay safest while they sit in the disinfectant.",
+        "2": "Thinks the residue should dry on the metal to keep protecting it."
+      },
+      "defence": "Air drying is itself allowed, so the reader must know that the rinse comes first.",
+      "revision": "0f78dcaa702a278779088fd82578bcd7a352e733a14c8381c3fac167a06099c0",
+      "novice": "knowledge",
+      "rule": "Must know tools are rinsed and dried after contact time; leaving or air drying are believable alternatives.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILKY-KYSAFE-008": {
+      "mistakes": {
+        "0": "Thinks cleaning removes only visible dirt and that oils need a solvent or disinfectant.",
+        "2": "Believes only a disinfectant lowers the number of germs.",
+        "3": "Assigns slowing growth to disinfectants or antiseptics rather than to cleaning."
+      },
+      "defence": "The stem asks for the one stated exclusion, and two wrong options sound like disinfectant work.",
+      "revision": "e6018fddc7a0bcb4caf77fdd5fe9d8b84f69dd98c8320838854f312e5e8bd64d",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's definition of cleaning; a beginner must distinguish making items safe from reducing or slowing pathogens. The reasoning that cleaning is not disinfecting is basic but still the knowledge tested.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILKY-KYSAFE-009": {
+      "mistakes": {
+        "1": "Knows a weekly spore test routine from medical or dental offices.",
+        "2": "Confuses the test interval with the twelve months for keeping results.",
+        "3": "Assumes a quarterly outside service check."
+      },
+      "defence": "The rule itself contains a twelve month figure for records, and weekly testing is common elsewhere.",
+      "revision": "30954d97122be4284d77e1056855d52b5cc9ea7af9d593fd9f7c45e9ff30c770",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's spore test interval of 30 days.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-010": {
+      "mistakes": {
+        "0": "Transfers the liner rule from trash containers to the hamper.",
+        "1": "Transfers the solid side rule from trash containers, or thinks closed means airtight.",
+        "2": "Treats every used towel as regulated blood waste."
+      },
+      "defence": "Vents sound less hygienic than a sealed box, and two options are true of the trash can instead.",
+      "revision": "7870414acf03e3d289f1ce5baf14531bc09ba1176ea0b4c687b67f787aabb5c3",
+      "novice": "knowledge",
+      "rule": "Must know the Kentucky hamper must be vented; solid sides, label and liner all sound more hygienic.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKY-KYSAFE-011": {
+      "mistakes": {
+        "0": "Thinks a gel squeezed from a tube is as clean as a liquid.",
+        "2": "Knows styptic is sold as a stick and misses the contamination risk.",
+        "3": "Knows the styptic pencil from shaving and assumes salons may use it."
+      },
+      "defence": "All four are forms styptic is sold in, and the pencil is the best known.",
+      "revision": "f8ecc378bb7606916a8cefc8371a66f77abe7b7876714f36a5636bafe582649a",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky allows powder styptic; a beginner might know pencils are shared but still has to pick among powder, gel and stick.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-012": {
+      "mistakes": {
+        "0": "Moves the end of service disposal step forward.",
+        "1": "Thinks her own wound must be treated before anything else.",
+        "3": "Remembers the cream but not that it follows glove removal and washing."
+      },
+      "defence": "Three options are real steps of the same rule, so the order must be known, and self care first feels natural.",
+      "revision": "ea2faa813cf2db62214fe997904a854bddb56b107caf612a5e3728b03afc5420",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky requires blood cleanup of station or client before gloves come off; bandaging the cut is the tempting choice.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKY-KYSAFE-013": {
+      "mistakes": {
+        "0": "Goes straight to disinfectant and forgets that stuck product blocks it.",
+        "2": "Thinks alcohol both dissolves product and disinfects.",
+        "3": "Applies the general soapy water step for implements to drill bits."
+      },
+      "defence": "The general rule for tools is a soapy wash, so the special step for bits has to be known.",
+      "revision": "1483b36644241ec6bf8663723e7ea82966dcc5a856c5edc73e466291ba0c71bc",
+      "novice": "knowledge",
+      "rule": "Must know product is removed in acetone first; soapy water and disinfectant are tempting.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-014": {
+      "mistakes": {
+        "1": "Thinks the jets must be flushed with detergent before disinfecting.",
+        "2": "Assumes the parts removed at the start go back before the disinfectant.",
+        "3": "Applies the clean then dry routine for hand tools to the bowl."
+      },
+      "defence": "Tools are dried before disinfection, so the reader must know that the bowl is filled instead.",
+      "revision": "8488d59a2a4b87356a8088d26735eb56483a005d9849da92a356721eecbaaa83",
+      "novice": "knowledge",
+      "rule": "Must know the Kentucky pedicure step order fills with water before adding disinfectant; a beginner could guess it from dilution, but drying or parts replacement also compete.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-015": {
+      "mistakes": {
+        "0": "Knows wooden pushers are discarded and extends that to metal.",
+        "1": "Knows files are single use and misses the metal or glass exception.",
+        "3": "Assumes anything plastic is disposable."
+      },
+      "defence": "A stone looks durable while a plastic spatula looks disposable, which points a guesser the wrong way.",
+      "revision": "0f20deb665f41be21c8069f53a377183c4ff0939e1435b8ab7cde31945d874d2",
+      "novice": "knowledge",
+      "rule": "Must know a pumice stone is porous and classed as single-use in Kentucky; a plastic spatula also sounds disposable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILKY-KYSAFE-016": {
+      "mistakes": {
+        "0": "Thinks of mixing with laundry bleach and expects that room to be named.",
+        "1": "Reads the dispensary as the room needing a lock because chemicals are kept there.",
+        "2": "Thinks of food and drink near chemicals and expects the break room."
+      },
+      "defence": "Each room gives a sensible safety reason, so only the text of the rule decides.",
+      "revision": "c61c36d559159ae6950d8ebd5c6ae52b07b4264c1b97d3b277b19df9e9e8036d",
+      "novice": "knowledge",
+      "rule": "Must know the Kentucky rule names the bathroom; laundry, dispensary and break room are all plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKY-KYSAFE-017": {
+      "mistakes": {
+        "0": "Knows HEMA as a well known allergen and assumes it is banned.",
+        "2": "Confuses ethyl methacrylate, the usual replacement, with banned MMA.",
+        "3": "Reads the abbreviation IBMA as a butyl compound."
+      },
+      "defence": "All options are methacrylates used in nail products, with HEMA the most talked about.",
+      "revision": "3701b6e003b8e0c6a883bf1eaf0ee2cb977ac2f4ff9bcb6a362bba16ea89a77d",
+      "novice": "knowledge",
+      "rule": "Must know which monomer besides MMA Kentucky bans by name; similar chemical names give no clue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-018": {
+      "mistakes": {
+        "0": "Transfers the color of red biohazard bags to the label.",
+        "1": "Thinks of yellow hazard signs or high visibility yellow-green.",
+        "2": "Recalls magenta from radiation warning signs."
+      },
+      "defence": "Red is strongly linked to blood waste and is correct for the bag, not the label.",
+      "revision": "dae0a37f8c197cd2b3a3e78fb8a763eec82712c4190283e3b8e3e43208bd7c79",
+      "novice": "knowledge",
+      "rule": "Must know that OSHA biohazard labels are fluorescent orange or orange-red; all four options are vivid warning colors, and everyday red-waste-bag association points a beginner toward bright red, which is wrong.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-019": {
+      "mistakes": {
+        "0": "Thinks of the urgency after an exposure incident.",
+        "1": "Assumes a one month onboarding period.",
+        "3": "Assumes a 90 day probation period applies to benefits."
+      },
+      "defence": "All four are common workplace deadlines and the stem gives no sign of the number.",
+      "revision": "b8c7f5bb1262fd341381366e01622b5f618fddd76fc889111b7a114a8828447d",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's 10 working day window; 3, 10, 30 and 90 are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-020": {
+      "mistakes": {
+        "1": "Thinks exposure limits and safe handling numbers include flash point.",
+        "2": "Links flash with fire and picks the fire-fighting section.",
+        "3": "Thinks a tendency to ignite belongs with reactivity."
+      },
+      "defence": "The word flash pulls strongly to fire-fighting measures, which is wrong.",
+      "revision": "8b8d6fd6ea4680febb631738d2091aae5e36f944ea20f5a3de4cf8e69815ac8c",
+      "novice": "knowledge",
+      "rule": "Must know flash point is listed under the SDS physical and chemical properties section; a beginner would be drawn to fire-fighting measures because flash point is about ignition.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKY-KYSAFE-021": {
+      "mistakes": {
+        "0": "Connects a spill with emergency first aid.",
+        "1": "Thinks spilled chemical reacting is covered under stability and reactivity.",
+        "3": "Thinks first of gloves and picks the protective equipment section."
+      },
+      "defence": "The options are bare numbers, so the fixed order of sections must be known.",
+      "revision": "b95471d39273a1496ea7c545ef8d0d607cc9c8f64a90029473e7657a7ff39e7f",
+      "novice": "knowledge",
+      "rule": "Must know SDS section numbering, where Section 6 is accidental release.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILKY-KYSAFE-022": {
+      "mistakes": {
+        "1": "Knows Notice from workplace signs and thinks it is the mildest label word.",
+        "2": "Reverses the two words or thinks danger is the general term.",
+        "3": "Knows Caution from older labels and signs as the mild word."
+      },
+      "defence": "Caution and Notice both sound milder than Warning in everyday use.",
+      "revision": "a5199beeab4c5321799d9e45c4918e53bf92716bcb5ecdd3e97dcb5d4ac715e3",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's two words are Danger and Warning; Caution is a strong distractor.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-023": {
+      "mistakes": {
+        "0": "Thinks the bandage ends the risk, so clean bare hands are enough to finish.",
+        "2": "Knows sanitizer is accepted before a service and applies that to blood exposure.",
+        "3": "Thinks new gloves replace the hand wash."
+      },
+      "defence": "Fresh gloves alone and clean bare hands both sound sufficient, so the reader must know that the rule asks for the wash and the gloves.",
+      "revision": "26c4f1ae927dfc0d28197b73564ce6799590166a299601be10ec92112515458c",
+      "novice": "knowledge",
+      "rule": "Must know whether Kentucky requires gloves again after a blood exposure or only handwashing; a cautious guess picks wash and re-glove, but washing without gloves and straight new gloves cannot be ruled out without the rule.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKY-KYSAFE-024": {
+      "mistakes": {
+        "0": "Assumes any medical mask filters whatever is in the air.",
+        "1": "Confuses the surgical mask with a dust mask.",
+        "2": "Thinks a snug cloth layer stops smells while dust slips by."
+      },
+      "defence": "Most people expect a surgical mask to stop at least dust, so the key runs against intuition.",
+      "revision": "e4e5c76ca3ca1ce8e21ae5c9f2958c61e42fb0039ab8f5b762819dbed8adb455",
+      "novice": "knowledge",
+      "rule": "Must know surgical masks stop neither dust well nor vapors per the guide; most novices would choose dust but not vapors.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKY-KYSAFE-025": {
+      "mistakes": {
+        "0": "Thinks ordinary growing bacteria are the toughest germs.",
+        "2": "Knows nail fungus is hard to cure and assumes it resists disinfectant.",
+        "3": "Thinks viruses such as HIV or hepatitis B need sterilizing."
+      },
+      "defence": "Fungi and viruses have a reputation for being hard to kill, so the endospore fact is needed.",
+      "revision": "b02601b6ffddd400142502bac1357480579763eae8575718470af794704118ab",
+      "novice": "knowledge",
+      "rule": "Must know bacterial spores resist disinfection; a little science recall is needed to connect spores to sterilization.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKY-KYSAFE-026": {
+      "mistakes": {
+        "0": "Confuses the two EPA numbers printed on a label.",
+        "1": "Thinks the same active ingredients mean the same product.",
+        "2": "Thinks a lot number identifies a product, not a production batch."
+      },
+      "defence": "Two options are EPA numbers and a third is a real tracking number.",
+      "revision": "c7f89b62c0ac547ece24b282aae4d276bd8622157f26768d7a4f92df5b2cc236",
+      "novice": "knowledge",
+      "rule": "Must know the EPA registration number identifies the product; lot number, ingredients and establishment number compete.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILKY-KYSAFE-027": {
+      "mistakes": {
+        "1": "Knows solvents strip skin oils and blames every hand problem on that.",
+        "2": "Takes blisters for a fungal rash such as athlete's foot.",
+        "3": "Thinks symptoms of chemicals must come from breathing them."
+      },
+      "defence": "Dryness and overexposure are both real salon problems, so the listed signs must be recognized.",
+      "revision": "92eea5eeb538428bf4ae7aa925350859c92a7040c86304cffc5e02b47cd3fe3d",
+      "novice": "knowledge",
+      "rule": "Must know the EPA guide ties blisters and throbbing to sensitization; overexposure and dryness compete.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILKY-KYSAFE-028": {
+      "mistakes": {
+        "0": "Assumes germs on a table die within a day.",
+        "1": "Has heard of other viruses lasting up to three days on plastic.",
+        "3": "Thinks a virus dies once the blood dries."
+      },
+      "defence": "The true time is longer than people expect, so a cautious guess tends to be shorter.",
+      "revision": "e56743be8d0f9ecdca0a32549befdd618fcf2634c42930b00696aed77182c094",
+      "novice": "knowledge",
+      "rule": "Must know the CDC figure of 7 days for HBV survival.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKY-KYSAFE-029": {
+      "mistakes": {
+        "0": "Applies the spatula rule for creams, waxes and gels to lotion.",
+        "2": "Knows a disinfected multi-use spatula is allowed for some products and extends it to lotion.",
+        "3": "Thinks any container that keeps fingers out of the product meets the rule."
+      },
+      "defence": "Both spatula options are correct for other products in the same section, and a tube also seems hygienic, so the separate lotion rule must be known.",
+      "revision": "3a3cc94b2fd48c6e2b064014571b1280d9eb44dc3f8a75849d7b1b26a18b5769",
+      "novice": "knowledge",
+      "rule": "Must know which dispensing method Kentucky names for a shared lotion supply: pump, disposable spatula and squeeze tube all look hygienic to a beginner; only the disinfected spatula is weaker.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILKY-KYSAFE-030": {
+      "mistakes": {
+        "0": "Treats soaked cotton like a used towel.",
+        "1": "Thinks the solvent should evaporate before disposal.",
+        "3": "Knows the lidded metal can is recommended and skips the sealing step."
+      },
+      "defence": "The lidded metal can is also in the guide, so the reader must know what comes before it.",
+      "revision": "29b35ae47057dc6ff34f9193220567f92bb433c2719c500d1b7b9a7edebe8b7c",
+      "novice": "knowledge",
+      "rule": "Must know the EPA guide's disposal order into a sealed bag or container before trash; the lidded metal can is a strong rival.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILKY-KYCONS-001": {
+      "mistakes": {
+        "1": "The learner believes that covering an affected area with a dressing makes it safe to work on, carrying the first-aid step for a cut over to a skin condition that was there before the service.",
+        "2": "The learner believes the client can vouch for their own condition by signing a waiver or consent form, as on an ordinary intake form, when Kentucky wants the word of a physician.",
+        "3": "The learner knows psoriasis cannot be passed on and believes that fact alone clears the service, not realizing Kentucky bars work on any visible redness until a physician's note documents that it is noncontagious."
+      },
+      "defence": "",
+      "revision": "61253e1ec8f25e79ce58bb64f689ff2754a8c7931e28664a19ccc4deecd40361",
+      "novice": "knowledge",
+      "rule": "One has to know Kentucky's rule for serving a client with a visible skin condition such as psoriasis: whether it demands a physician's note or nothing for a non-contagious condition. Outside knowledge that psoriasis is not contagious makes 'Nothing' tempting and the physician's note also looks reasonable, so wording alone does not settle it.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILKY-KYCONS-002": {
+      "mistakes": {
+        "0": "Confuses spoon nails with lifting nails.",
+        "1": "Confuses clubbing, a change of curve, with separation.",
+        "2": "Confuses splinter hemorrhages in the bed with separation from it."
+      },
+      "defence": "Every option is a disease with a nail sign on the same page, so the pairing must be known.",
+      "revision": "edacaf13f2776499a366ee2f1b7d97e899266f4ddb35d8b3718e2ba118de42ee",
+      "novice": "knowledge",
+      "rule": "Must know MedlinePlus links nail separation to thyroid disease.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKY-KYCONS-003": {
+      "mistakes": {
+        "0": "Confuses them with Beau lines, which cross the nail.",
+        "2": "Thinks the bleeding follows the edge of the lunula.",
+        "3": "Pictures a splinter driven in at an angle."
+      },
+      "defence": "A real splinter can lie at any angle, so the name alone does not give the direction.",
+      "revision": "566dfba6c483a59143f679ca4adb156c010757c7dc19a6e5622613e2d3ff56c7",
+      "novice": "knowledge",
+      "rule": "Must know splinter hemorrhages run lengthwise; a beginner who has not seen them cannot tell, although the splinter name hints weakly.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKY-KYCONS-004": {
+      "mistakes": {
+        "0": "Knows yeast causes nail infections and does not separate the colors.",
+        "1": "Thinks of warts around nails and calls any infection viral.",
+        "2": "Believes the old salon idea that a green nail is mold."
+      },
+      "defence": "Green-black looks like household mold, and the salon nickname supports that wrong answer.",
+      "revision": "1740f045b4363c7137752f046b9f19f4968c4501fa4a0968301a1ed56e9d51ae",
+      "novice": "knowledge",
+      "rule": "Must know the AAD attributes green-black nail color to bacteria; a novice would likely pick mold or yeast from the look.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKY-KYCONS-005": {
+      "mistakes": {
+        "0": "Uses the reading time of a medical patch test.",
+        "1": "Confuses the trial wait with the month advised between dip sets.",
+        "3": "Uses the overnight patch test known from hair color."
+      },
+      "defence": "Common patch test times are shorter, and the same advice page has a one month wait.",
+      "revision": "4053d0bf7f2341ef5618dafb2910f8ea64c2096ecdf810faa60f5324236bd544",
+      "novice": "knowledge",
+      "rule": "Must know the AAD's trial wait of 24 hours; several intervals are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKY-STR-002": {
+      "mistakes": {
+        "1": "Confuses the half-moon with the cuticle fold beside it.",
+        "2": "Reverses the two similar terms and moves the part under the free edge to the base.",
+        "3": "Thinks the pale area is just more nail bed seen through the plate."
+      },
+      "defence": "The nail bed lies under most of the plate, so it is a natural wrong guess.",
+      "revision": "9abd0de33061039010700e93ae0e3749707e81e3c817fa6179895e73ca7c2aea",
+      "novice": "knowledge",
+      "rule": "Must know the lunula is the visible part of the matrix.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKY-STR-016": {
+      "mistakes": {
+        "0": "Knows this is a middle layer but not that all skin has it.",
+        "1": "Knows the corneum is thickest on the soles and assumes it exists only there.",
+        "2": "Confuses the grainy layer with the clear layer next to it."
+      },
+      "defence": "The horny layer is linked with thick soles, which draws a guesser to corneum.",
+      "revision": "777ec0fd74711f654f06a080fac421d28f3b4579a68c3de3224d7d8ed72f542a",
+      "novice": "knowledge",
+      "rule": "Must know stratum lucidum is the extra layer of thick skin; corneum is the familiar name and tempts the guess.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKY-KYCONS-006": {
+      "mistakes": {
+        "0": "Takes any nail infection to be onychomycosis.",
+        "1": "Thinks the ending rhexis refers to redness or swelling.",
+        "3": "Confuses lifting of the plate with trouble in the surrounding skin."
+      },
+      "defence": "All four are Greek nail terms, and three begin alike with onycho.",
+      "revision": "e892f80969fa21960424a4a1c26209d84c3084ff04ba269106f00eb3d7be7100",
+      "novice": "knowledge",
+      "rule": "Must know the term paronychia among similar onycho- words.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKY-KYCONS-007": {
+      "mistakes": {
+        "0": "Thinks a shaving nick closes within a couple of hours.",
+        "2": "Uses a longer wait known from waxing or skin treatments.",
+        "3": "Assumes skin needs a full week to heal."
+      },
+      "defence": "All are plausible waits and the stem asks for the Academy's own minimum.",
+      "revision": "4bbd483815b6637257eb3033bd1d0828efd511e275049d1f2116639471c6fd34",
+      "novice": "knowledge",
+      "rule": "Must know the AAD's 24 hour no-shave advice; 2, 24 and 72 hours and 7 days are all possible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKY-STR-006": {
+      "mistakes": {
+        "1": "Knows fingernails are faster but doubles the true rate.",
+        "2": "Thinks toenails grow faster than fingernails.",
+        "3": "Judges by long enhancements and overestimates natural growth."
+      },
+      "defence": "The toenail figure removes only the slowest option; the size of the difference must be known.",
+      "revision": "5eeec3d7a6ac9f50e719c4876f5b6398533711898e125e733bea7fd979319178",
+      "novice": "knowledge",
+      "rule": "Must know fingernails grow about 3 mm a month; 0.5 and 6 are also possible to a novice.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILKY-KYCONS-008": {
+      "mistakes": {
+        "0": "Knows heart problems show in the nails as clubbing or color change.",
+        "1": "Knows thyroid disease affects nail growth and brittleness.",
+        "2": "Links yellow with jaundice."
+      },
+      "defence": "Yellow strongly suggests the liver, which is wrong here.",
+      "revision": "9b3b975c96e52187da2464184e0445e4004d0ee232d8b1ccb1bffd7678c5d0a0",
+      "novice": "knowledge",
+      "rule": "Must know the AAD ties yellow thick slow nails to lung disease; liver or thyroid would be the common guess.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKY-MAN-011": {
+      "mistakes": {
+        "0": "Confuses the two similar French terms.",
+        "2": "Takes any rubbing stroke to be friction.",
+        "3": "Does not know that tapotement means tapping."
+      },
+      "defence": "Three of the names are French and do not describe the stroke to a beginner.",
+      "revision": "f0c6706ae38373679009cfbfab7c22bc168a4883238a26e0a3649d67697a7675",
+      "novice": "knowledge",
+      "rule": "Must know effleurage is the gliding stroke; the term names give a beginner no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKY-MAN-012": {
+      "mistakes": {
+        "0": "Thinks any deep thumb work is kneading.",
+        "1": "Links firm pressure with the percussion movement.",
+        "3": "Takes any circular massage stroke for effleurage."
+      },
+      "defence": "Thumb work is common in petrissage, so the difference between rubbing and kneading must be known.",
+      "revision": "f442c8d61ace3d0ddaf4cca4a22834b6257680bff921d3d668367dfb905aa61c",
+      "novice": "knowledge",
+      "rule": "Must know the massage terms; friction means deep circular rubbing, which the French names do not reveal to a beginner.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKY-KYSKIN-001": {
+      "mistakes": {
+        "1": "Knows credo blades were made for calluses and assumes they are legal.",
+        "2": "Does not separate a rasp from a grater.",
+        "3": "Thinks a licensed technician may shave a callus with care."
+      },
+      "defence": "Rasp and grater are near twins, one banned and one protected by statute.",
+      "revision": "056ebacff0be1de8c66c87111d4cacb8cc2d9de30abbac3d168d76d8bf3e0e06",
+      "novice": "knowledge",
+      "rule": "Must know which callus tool Kentucky law protects; rasp, grater, razor and credo blade require rule knowledge (grater or razor sound banned but rasp is not certain).",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKY-KYSKIN-002": {
+      "mistakes": {
+        "0": "Thinks lotion on heels softens skin too much or causes slipping.",
+        "1": "Thinks swelling or poor blood flow makes the ankles off limits.",
+        "2": "Worries about slipping and leaves the soles dry."
+      },
+      "defence": "Each area sounds like it could have its own caution; the moisture risk between toes must be known.",
+      "revision": "b466b78df3f0bd603f42c8b9943e7982df5346cb2f6faf162a91df48708d03d7",
+      "novice": "knowledge",
+      "rule": "Must know diabetic foot care keeps lotion from between the toes; common health advice, but it is the fact being tested.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILKY-KYSKIN-003": {
+      "mistakes": {
+        "1": "Picks the surface layer because that is where the hard skin is seen and filed.",
+        "2": "Thinks the layer where cells fill with keratin is where they multiply.",
+        "3": "Thinks new surface skin grows up from the dermis."
+      },
+      "defence": "The callus shows at the surface, but its cells are made in the deepest layer of the epidermis.",
+      "revision": "41e6199a4eef1fe51d65846e7b8bc64dee539cd763d83b7cf4327a0772e0b32d",
+      "novice": "knowledge",
+      "rule": "One has to know that epidermal cells divide in the stratum basale; the callus is visibly a thickening of the outer horny layer, which pulls a beginner toward stratum corneum, and nothing in the stem names or paraphrases the basal layer.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKY-KYSKIN-004": {
+      "mistakes": {
+        "0": "Applies first in, first out stock rotation.",
+        "1": "Thinks a closed warmer keeps clean towels clean overnight.",
+        "3": "Applies the closed cabinet rule for clean linen."
+      },
+      "defence": "Unused clean towels seem not to need washing, and a closed cabinet is correct for other clean linen.",
+      "revision": "a8190de18658ae2182190d45481a79f193c8ea56168f2cf64196efeb257f69ef",
+      "novice": "knowledge",
+      "rule": "Must know the Kentucky end-of-day rule for unused warmer towels; washing that day is a tempting guess but keeping in a cabinet is also plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILKY-CON-011": {
+      "mistakes": {
+        "0": "Confuses fills with a weekly polish change.",
+        "2": "Assumes one fill a month or longer is enough.",
+        "3": "Confuses touch-ups with replacing a full set."
+      },
+      "defence": "The options run from days to months and the stem only hints that growth matters.",
+      "revision": "fc590ba52795f9f720924db155b9a57d839cf696c1cf1c6533d63794bfdfdacf",
+      "novice": "knowledge",
+      "rule": "Must know the AAD's 2 to 3 week touch-up interval; a salon-going novice may know it, but 5 to 6 weeks competes.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKY-CHM-019": {
+      "mistakes": {
+        "0": "Thinks a quick drying solvent left on the nail speeds the glue.",
+        "1": "Thinks natural nail oil reacts with the glue.",
+        "2": "Knows acid primers help adhesion and assumes acid sets the glue."
+      },
+      "defence": "People expect water to weaken glue, so moisture as the trigger is counterintuitive.",
+      "revision": "1410e7ebb3e2b430ad3927152524e555c42a51f6b3d1abbbb114b65f03b72676",
+      "novice": "knowledge",
+      "rule": "Must know moisture cures cyanoacrylate; water, acid, acetone and oil are each conceivable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKY-ENH-039": {
+      "mistakes": {
+        "1": "Knows UV-B from sunburn and assumes it is the strong band used.",
+        "2": "Confuses curing lamps with germicidal lamps.",
+        "3": "Thinks heat from the lamp hardens the gel."
+      },
+      "defence": "The stem names UV, but choosing among three UV bands needs the fact.",
+      "revision": "0ece5bae1939c56ddb1ff9a25b5c38ed765265feaa702e7f6ec3b581aa1ab6a5",
+      "novice": "knowledge",
+      "rule": "Must know UV nail lamps emit UV-A; UV-B and UV-C compete.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILKY-KYNAIL-001": {
+      "mistakes": {
+        "0": "Confuses the plasticizer with fast evaporating solvents.",
+        "1": "Credits gloss to it in place of the film-forming resin.",
+        "3": "Confuses it with pigments."
+      },
+      "defence": "All four are qualities a polish maker wants, and the chemical name gives no help to a beginner.",
+      "revision": "1a274f0c3540d8b5a9c0148427115e8af9d99981ff36573cdb8e95c25546964e",
+      "novice": "knowledge",
+      "rule": "Must know DBP is a plasticizer for flexibility; shine, color and drying time are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKY-KYNAIL-002": {
+      "mistakes": {
+        "0": "Confuses acrylic liquid with light cured gel.",
+        "2": "Thinks glue is the bonding layer as with tips.",
+        "3": "Knows primer helps acrylic stick and assumes more primer solves it."
+      },
+      "defence": "Primer is the usual aid to adhesion, so the filing fact must be known.",
+      "revision": "77b4622a817de7b731abf649a742badd5fe73622d3f0127de6e8946e445a4618",
+      "novice": "knowledge",
+      "rule": "Must know MMA needs heavy abrasion to adhere; acid primer is a strong rival.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILKY-KYNAIL-003": {
+      "mistakes": {
+        "1": "Thinks the peroxide is the hardener inside nail glue.",
+        "2": "Confuses it with the acid in primer.",
+        "3": "Links peroxide with bleaching or dissolving."
+      },
+      "defence": "The stem says additive without hinting at the acrylic system, and glue also needs a hardener.",
+      "revision": "f69cbe88f215bf482cb8d46007273413e8d94dee7a483feff93873457b3a90ee",
+      "novice": "knowledge",
+      "rule": "Must know benzoyl peroxide is in the acrylic powder.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILKY-KYNAIL-004": {
+      "mistakes": {
+        "0": "Thinks a strong smelling solvent must be caustic.",
+        "2": "Knows dehydrator dries the plate and takes that for a caustic action.",
+        "3": "Judges by the sting and smell of acetone."
+      },
+      "defence": "Solvents smell harsher, and a product made to go on the cuticle does not sound corrosive.",
+      "revision": "18e07c2f0c874f6673fcc74121ba0f427c5d1d1efe0b4b47d093ba667ac1b241",
+      "novice": "knowledge",
+      "rule": "Must know cuticle remover is the alkaline caustic product; the name 'remover applied to skin' makes it less obvious since it is kept off surrounding skin, and dehydrator competes.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKY-KYNAIL-005": {
+      "mistakes": {
+        "0": "Transfers the staining caused by bright red or orange polish.",
+        "1": "Confuses the effect with acetone or gel removal damage.",
+        "3": "Believes a treatment polish feeds the nail."
+      },
+      "defence": "The product promises strength, so more breakage runs against expectation.",
+      "revision": "f3b223b5693102b282be1006a29e41413b8d808c2169490956ae955d732f6e95",
+      "novice": "knowledge",
+      "rule": "Must know the AAD warns strengtheners can increase breakage; it runs against intuition.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKY-KYNAIL-006": {
+      "mistakes": {
+        "0": "Uses the interval for artificial nail fills.",
+        "1": "Thinks most of the plate must regrow before another set.",
+        "2": "Confuses it with the 7 day trial of a single dip nail."
+      },
+      "defence": "The same page has a 7 day wait for another purpose, and salon intervals are often two weeks.",
+      "revision": "431c4d02e2b808e626f8a08655374d14ccb7fadc738b1f9b16f760fa0bc86b13",
+      "novice": "knowledge",
+      "rule": "Must know the AAD's stated break length between dip powder sets; four plausible intervals.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKY-KYNAIL-007": {
+      "mistakes": {
+        "1": "Knows cuticle oil is used after removal and moves it to the start.",
+        "2": "Knows base coat protects the plate and extends that to skin.",
+        "3": "Thinks any moisturizer blocks acetone."
+      },
+      "defence": "Oil and lotion are both normal cuticle products, so the specific barrier must be known.",
+      "revision": "4ec134b3bd6e0b1a4e079e4ec07a388bd7cdb69aa6c3d6302161d7769caea518",
+      "novice": "knowledge",
+      "rule": "Must know the AAD advises petroleum jelly to shield skin from acetone; cuticle oil is an equally natural guess.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILKY-KYNAIL-008": {
+      "mistakes": {
+        "0": "Links the strong irritant warning with cyanoacrylate glue.",
+        "1": "Judges by the harsh smell of remover.",
+        "3": "Knows cuticle remover is caustic and assumes formalin is why."
+      },
+      "defence": "All four products can irritate, and the stem does not mention hardening.",
+      "revision": "3a1d39b701144149138d14456b337e22c5ddd8692609c6cc551775b2fecdf11f",
+      "novice": "knowledge",
+      "rule": "Must know that formaldehyde (formalin) is used in nail hardeners; glue, remover and cuticle remover are all plausible chemical products and the stem does not say anything about hardening.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKY-KYNAIL-009": {
+      "mistakes": {
+        "0": "Thinks a smooth buffed plate lets the blade slide.",
+        "2": "Thinks oil should lubricate the blade.",
+        "3": "Thinks a dry plate gives better control or shows the cuticle."
+      },
+      "defence": "Oil or a dry plate both sound workable, so the handbook step must be known.",
+      "revision": "bf0800b1111d7f98eb5b105f790cce2e464606168a24306ce447b8f840e68ef1",
+      "novice": "knowledge",
+      "rule": "Must know the handbook keeps the nail plate damp for cuticle knife work; dry or oiled are plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILKY-KYNAIL-010": {
+      "mistakes": {
+        "0": "Confuses straightening the side walls with squaring the free edge.",
+        "1": "Confuses the squoval step with the hard square.",
+        "2": "Uses the usual angled hold for shaping or beveling."
+      },
+      "defence": "An angled file is the familiar way to shape a natural nail.",
+      "revision": "8ffd79df9a1bb87753d0bedab1e5b5db88c4bfb2c1f9f7504b0b9f9a368a67d3",
+      "novice": "knowledge",
+      "rule": "Must know a square edge is filed with the file perpendicular to the free edge, against 45 degrees as a rival.",
+      "pick": 0,
+      "why": "G"
+    }
+  }
+}

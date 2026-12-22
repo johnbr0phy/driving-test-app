@@ -27,6 +27,7 @@ export interface TranslatedLandingContent {
   topics: { h2: string; p: string; items: string[] };
   howToPass: { h2: string; steps: { h3: string; p: string }[] };
   faqTitle: string;
+  faqLink?: { prompt: string; href: string; label: string };
   faqs: { q: string; a: string }[];
   finalCta: { h2: string; p: string };
 }

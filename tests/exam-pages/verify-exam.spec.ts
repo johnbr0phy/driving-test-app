@@ -94,6 +94,14 @@ for (const id of ids) {
       clean(routes.dashboard);
     });
 
+    // The dev server compiles the question API on first use. A cold compile takes about 15 seconds,
+    // the page's own limit for that request (lib/fetchQuestionBank.ts), so compile it first.
+    // The built site has no such step (Dec 22 2026).
+    await test.step("compile the question API", async () => {
+      const res = await page.request.post("/api/question-bank", { data: { kind: "v1", id }, timeout: 120_000 });
+      expect(res.status(), "/api/question-bank status").toBe(200);
+    });
+
     await test.step(`practice ${practice}`, async () => {
       const res = await page.goto(practice, { waitUntil: "domcontentloaded" });
       expect(res?.status(), `${practice} status`).toBe(200);

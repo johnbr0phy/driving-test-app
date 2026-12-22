@@ -1,0 +1,1503 @@
+{
+  "author": "builder-realestatebroker-md",
+  "novice": "novice-realestatebroker-md",
+  "choices": "options-realestatebroker-md",
+  "reviewer": "reader-realestatebroker-md",
+  "items": {
+    "REBRMD-COM-001": {
+      "mistakes": {
+        "1": "The reader recalls $25,000, the cap used by many smaller recovery funds, as Maryland's per-claim limit.",
+        "2": "The reader thinks the fund makes a fraud victim whole for the full actual loss, with no cap.",
+        "3": "The reader thinks the claim covers both the full loss and the legal cost of pursuing it."
+      },
+      "defence": "The four sums are all natural outcomes of the facts (cap, loss, loss plus fees), so nothing on the page marks $50,000 without knowing the statutory cap.",
+      "revision": "e52e171749c3b550497c4eb3d467d0d7f3c2e2551e78c2dcaba86e81d6e51db4",
+      "novice": "knowledge",
+      "rule": "Must know the Guaranty Fund per-claim cap and that it covers only actual loss.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-COM-002": {
+      "mistakes": {
+        "0": "The reader assumes that a suspended broker must first prove the escrow money is safe with an audit.",
+        "2": "The reader thinks the agency whose order is appealed must agree before the order can be paused.",
+        "3": "The reader thinks the complaining party must be repaid before the penalty can be put on hold."
+      },
+      "defence": "",
+      "revision": "4db0449ca4eb87770fb1f6115d973cb554264dc4137e016204f2a3c432c6547b",
+      "novice": "knowledge",
+      "rule": "Must know that a stay of a Maryland suspension requires a bond; audit, refund and consent are all conceivable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-COM-003": {
+      "mistakes": {
+        "0": "The reader applies the general 6 percent legal rate of interest to this debt.",
+        "1": "The reader confuses this rate with the 8 percent limit in the foreclosure consultant rules.",
+        "3": "The reader takes the statutory minimum of 10 percent as the rate actually charged."
+      },
+      "defence": "",
+      "revision": "bb9be78ac581c83693d306680d13a213428022743a77db8e2c99c872e419fe92",
+      "novice": "knowledge",
+      "rule": "Must know the statutory interest rate on Guaranty Fund repayment; 6, 8, 10 and 12 percent are all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-COM-004": {
+      "mistakes": {
+        "0": "The reader thinks missing trust money is urgent enough for the Commission to take an unsigned tip.",
+        "1": "The reader thinks fair housing complainants are shielded by anonymity when they go to the Commission.",
+        "2": "The reader thinks agents reporting their own broker's poor supervision may stay anonymous."
+      },
+      "defence": "",
+      "revision": "08f1a7b1491379155454cc658fe8d04173117009dbb0b6e4c5fefc9b526d400c",
+      "novice": "knowledge",
+      "rule": "Must know which complaint type Maryland accepts anonymously.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMD-COM-005": {
+      "mistakes": {
+        "1": "The reader applies the reasonable notice rule for listings and transaction files to the trust books.",
+        "2": "The reader thinks financial records are private until a court orders them produced.",
+        "3": "The reader assumes that a fixed response period applies, as with many agency document requests."
+      },
+      "defence": "Both on demand and on reasonable notice appear in the same section for different records, so a guesser must know which one governs trust money.",
+      "revision": "6678ffc4dde59b93e0e4f13e820e8760f5237b5bb2a0929936de1becb2406dd0",
+      "novice": "knowledge",
+      "rule": "Must know the standard for producing trust records, though 'on demand' is a tempting guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-LIC-001": {
+      "mistakes": {
+        "0": "The reader counts only the salespersons' own 35 percent and forgets to attribute the wife's share.",
+        "2": "The reader counts the wife's share but thinks licensees must stay below 50 percent, not at it.",
+        "3": "The reader forgets the wife's share and also thinks the total must stay below 50 percent."
+      },
+      "defence": "Each option is the result of a coherent reading of the cap and the family rule, so picking 5 percent needs both the 50 percent limit and the attribution rule.",
+      "revision": "da2c347393f290a422081a1529d80f551b85c5ea062417ed5a648c2a5940e89a",
+      "novice": "knowledge",
+      "rule": "Must know the cap on salesperson ownership and whether an unlicensed spouse's shares count toward it; 4, 5, 14 and 15 each follow from a different rule.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-LIC-002": {
+      "mistakes": {
+        "0": "The reader thinks a broker's background check must be rerun at each renewal.",
+        "1": "The reader thinks that holding client money means filing an account audit to renew.",
+        "3": "The reader thinks that brokers must post a bond, as some other licensed trades do."
+      },
+      "defence": "",
+      "revision": "f07897c948423e207d3a8b3b523de2bab97986e6bec5df3c28db7f9a18d2657a",
+      "novice": "knowledge",
+      "rule": "Must know only brokers must show a trust account or bond item at renewal; several plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMD-LIC-003": {
+      "mistakes": {
+        "0": "The reader borrows the 30-day period found in other brokerage notices and protests.",
+        "1": "The reader confuses this with the 6 months allowed for winding up a dead broker's business.",
+        "2": "The reader treats it as ordinary continuing education that is due by renewal."
+      },
+      "defence": "",
+      "revision": "0b5852dae6c4e5b494992919607a4520cb04e381f1bf7641a97ab0471d15231b",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for the supervision course for a new branch manager.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-LIC-004": {
+      "mistakes": {
+        "1": "The reader thinks the broker course makes up for the missing year without any exam.",
+        "2": "The reader thinks passing the broker exam is enough and overlooks the separate course requirement.",
+        "3": "The reader thinks completing broker education qualifies a manager whatever the experience."
+      },
+      "defence": "",
+      "revision": "4f488aa8cbc4dd158bd94db3779cc73c3bfccd4f84348daf10a18cd476219baf",
+      "novice": "knowledge",
+      "rule": "Must know the experience and course requirement for branch manager.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMD-LIC-005": {
+      "mistakes": {
+        "0": "The reader confuses the limit with the four-unit line used for residential property.",
+        "2": "The reader confuses the lot limit with the 10 years of ownership in the subdivision exemption.",
+        "3": "The reader assumes an allowance of one lot a month over the year."
+      },
+      "defence": "Four plausible counts are offered, and the ownership detail points a guesser toward the 10-year rule rather than the six-lot allowance.",
+      "revision": "f6b21e607067de29eae5e8df749e059d23d8f24caac8c8937667b1bcb1d1c98f",
+      "novice": "knowledge",
+      "rule": "Must know the number of unimproved lots an owner may sell without a license.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-LIC-006": {
+      "mistakes": {
+        "0": "The reader borrows the 90-day period used for the supervision course and other office changes.",
+        "1": "The reader assumes that winding up a firm follows a one-year estate administration.",
+        "3": "The reader thinks the family may finish the broker's two-year license term."
+      },
+      "defence": "",
+      "revision": "9c3d5067928cc8f638b29f98ca39a9f3ce0e0fbbe23c777bfdd50ca1cc1993f3",
+      "novice": "knowledge",
+      "rule": "Must know the period a family member may wind up a deceased broker's business.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-LIC-007": {
+      "mistakes": {
+        "0": "The reader thinks the broker, as the person who must consent, may also be a member.",
+        "1": "The reader thinks a spouse may share a family company that only receives commissions.",
+        "2": "The reader thinks a licensed firm may own part of its agents' payment company."
+      },
+      "defence": "",
+      "revision": "8271f893af0fd5f221011975005878cf92efe7f86ebc9d9fd2adc2b89d3bb195",
+      "novice": "knowledge",
+      "rule": "Must know who may co-own a licensee's commission LLC under Maryland law.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMD-LIC-008": {
+      "mistakes": {
+        "1": "The reader applies the usual rule that discipline comes only after notice and a hearing.",
+        "2": "The reader thinks an address fault is only checked when the license is renewed.",
+        "3": "The reader thinks a license with no valid office is moved to inactive status."
+      },
+      "defence": "The hearing option states the normal due process rule and looks safer, so choosing the automatic suspension takes knowledge of this special provision.",
+      "revision": "a2e08ce3a49318e5295cb8f207a2cadf4f3047366b3f046ab91b702818fab70a",
+      "novice": "knowledge",
+      "rule": "Must know the statutory consequence of not giving notice of an office move; suspension, inactive and lapse all plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRMD-BRK-001": {
+      "mistakes": {
+        "0": "The reader thinks disclosure of a conflict must include the dollar amount of each bonus.",
+        "2": "The reader thinks a dual agent's neutrality means the bonus is shared between the clients.",
+        "3": "The reader thinks consent to dual agency gives each client control over agent pay."
+      },
+      "defence": "The amount and existence statements are parallel in form, and the fuller disclosure looks more protective, so the lighter duty has to be known.",
+      "revision": "625d64e0ce5939f43f5a0748f513c7219715a40f701b0294cf3031543d105ada",
+      "novice": "knowledge",
+      "rule": "Must know what the dual agency bonus disclosure must contain.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMD-BRK-002": {
+      "mistakes": {
+        "0": "The reader applies the common rule that a listing agent may serve both sides with written consent.",
+        "1": "The reader mixes the 3-year branch manager standard with eligibility to be a dual agent.",
+        "3": "The reader thinks an intra-company agent is simply another name for a dual agent."
+      },
+      "defence": "The option with written consent repeats the general dual agency rule and is attractive, so a test-taker must know that Maryland limits the role to management.",
+      "revision": "ca856715fd6abbe5b819758ef5c462994abce1856468337decfa0e8a6d2165d9",
+      "novice": "knowledge",
+      "rule": "Must know which person besides the broker Maryland lets serve as dual agent; listing agent, branch manager, intra-company agent and associate broker all sound possible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMD-BRK-003": {
+      "mistakes": {
+        "0": "The reader thinks a short period of business days after signing is allowed for delivery.",
+        "1": "The reader thinks the copy matters only once an offer must be compared with it.",
+        "2": "The reader thinks marketing may begin and the paperwork may follow by a day."
+      },
+      "defence": "All four options are plausible delivery deadlines of similar form, and only the regulation shows that marketing must wait for the copy.",
+      "revision": "3432c1083d3b01d9ebb22f21bd2b937e4958703b1445d12e99ca3d8522acf2f6",
+      "novice": "knowledge",
+      "rule": "Must know when the owner must receive the listing copy.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRMD-BRK-004": {
+      "mistakes": {
+        "1": "The reader assumes that only month-long rentals count as short term.",
+        "2": "The reader assumes a three-month seasonal rental is the cutoff.",
+        "3": "The reader assumes that a half-year lease marks the line for residential rules."
+      },
+      "defence": "",
+      "revision": "7a25ec2e7a4a07bfb0263f4cc4f4a218afbe88d3561aa7be89a416a9a18191f2",
+      "novice": "knowledge",
+      "rule": "Must know the 125-day lease threshold.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-BRK-005": {
+      "mistakes": {
+        "0": "The reader knows the deadline for the written form and thinks nothing is due earlier.",
+        "2": "The reader thinks agency needs to be disclosed only before the buyer commits to an offer.",
+        "3": "The reader thinks the duty starts only when the buyer shows interest in a visit."
+      },
+      "defence": "The face-to-face deadline is a real rule in the same section, so only someone who knows the added same-medium disclosure rejects it.",
+      "revision": "7dc943de4a7a18effde9fe7efc7709e894eb2eac82ae3c1acf2291300725f467",
+      "novice": "knowledge",
+      "rule": "Must know the Maryland trigger for agency disclosure (face-to-face contact versus first electronic contact or a later step). A beginner guessing the earliest moment would pick the email option, but each timing is a plausible rule and nothing in the stem settles it.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMD-BRK-006": {
+      "mistakes": {
+        "0": "The reader confuses the disclaimer with the full disclosure statement of known conditions.",
+        "1": "The reader thinks the seller must investigate or answer for defects not known to him.",
+        "3": "The reader thinks that an as is sale removes every duty to reveal defects."
+      },
+      "defence": "The common belief is that a disclaimer or as is sale ends all disclosure, so the surviving safety duty has to be learned.",
+      "revision": "8389e0bfce2de11a0b0b9707e8e05c348d003eac4997fdca4982f7befdcc935d",
+      "novice": "knowledge",
+      "rule": "Must know a disclaimer still requires disclosing known latent defects threatening health or safety.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMD-BRK-007": {
+      "mistakes": {
+        "0": "The reader thinks any building where people live counts as residential for agency disclosure.",
+        "1": "The reader thinks the disclosure law follows the license and covers every type of sale.",
+        "2": "The reader thinks vacant land is covered whatever its zoning."
+      },
+      "defence": "",
+      "revision": "f279a5eede8cb9ab8d2a1208a55e1ba13130951fa4e20d6aebaa375d8b5a090c",
+      "novice": "knowledge",
+      "rule": "Must know the law covers one to four family residential property including residentially zoned lots; a test-wise reader still has to choose between the lot zoned for homes and the six-unit house.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-SUP-001": {
+      "mistakes": {
+        "1": "The reader uses the 10 days given to a seller when a buyer cancels under a contingency.",
+        "2": "The reader assumes that a two-week period is enough after certified mail.",
+        "3": "The reader doubles the period on the belief that each side gets 30 days in turn."
+      },
+      "defence": "Ten days is the true period in the neighboring deposit rule for contingencies, so a guess at 30 days does not show the item is given away.",
+      "revision": "62744880ba8455d1ef254de79eccdd97b04c69bc3afa892a608513990bf9a334",
+      "novice": "knowledge",
+      "rule": "Must know the protest window after the deposit notice.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-SUP-002": {
+      "mistakes": {
+        "0": "The reader confuses the holder's 5 day period to pay the buyer after the seller's time runs out with the seller's own time to show a filing.",
+        "2": "The reader applies the 30 day protest period that follows a broker's own notice of intended distribution, which governs a failure to complete the deal and not a contingency cancellation.",
+        "3": "The reader thinks the seller gets a long, lawsuit-style period to decide whether to sue or mediate before the deposit must be released."
+      },
+      "defence": "",
+      "revision": "8b06fa843ef495e371266eb2dfec439c288b03637410f5e10c9bd7bf789a4dba",
+      "novice": "knowledge",
+      "rule": "Must know the statutory number of days the seller has to show a court or mediation filing after the deposit request; 5, 10, 30 and 45 days are all plausible deadlines.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-SUP-003": {
+      "mistakes": {
+        "0": "The reader has the right length but starts the count at each record rather than at the end of the agreement.",
+        "1": "The reader has the right starting point but uses a 3-year period common in other record rules.",
+        "3": "The reader applies a 3-year document rule counted from each record's date."
+      },
+      "defence": "",
+      "revision": "5389b5fd32795cb048017fa65ccb3fb8aec2ef7510b49048359589c05ac02882",
+      "novice": "knowledge",
+      "rule": "Must know the retention period and its starting point for management records.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-SUP-004": {
+      "mistakes": {
+        "0": "The reader thinks a fidelity bond replaces the need for a licensed signer.",
+        "1": "The reader thinks the broker may delegate sole signing power in writing to anyone.",
+        "2": "The reader thinks small checks are exempt from the signature rule."
+      },
+      "defence": "Bonding and written authorization are real conditions for unlicensed signers elsewhere, so a guesser cannot rule them out without knowing this regulation.",
+      "revision": "5ceedb9adc37d953a7662c736190d6157d6bf5ad22755efd5279bf188bde266a",
+      "novice": "knowledge",
+      "rule": "Must know the condition for an unlicensed person signing trust checks.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMD-SUP-005": {
+      "mistakes": {
+        "1": "The reader applies the normal rule that the agency proves its whole case.",
+        "2": "The reader thinks the person who made the complaint must prove it at the hearing.",
+        "3": "The reader thinks the salesperson whose act was unsupervised must show what guidance was given."
+      },
+      "defence": "The usual expectation is that the agency carries the burden, so the shift to the broker is specific knowledge.",
+      "revision": "625b11a3bc20e368c8ae01e9ab96424a6532359e67fc0f30b85452f0ec9ccbeb",
+      "novice": "knowledge",
+      "rule": "Must know the broker bears the burden of proving adequate supervision.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-SUP-006": {
+      "mistakes": {
+        "0": "The reader thinks the foreclosure law holds agents to the lower end of commonly quoted sale commissions.",
+        "2": "The reader takes the commission traditionally quoted for a home sale to be the legal cap.",
+        "3": "The reader assumes the law uses a round 10 percent limit as the line for an excessive fee."
+      },
+      "defence": "",
+      "revision": "66c0d817bed13ed0469a4f34586d819f3c387066bb7c86ae4d1394013e0a98ed",
+      "novice": "knowledge",
+      "rule": "Must know the commission cap that keeps an agent exempt from the foreclosure consultant law; 5, 6, 8 and 10 percent are all ordinary commission rates.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMD-CON-001": {
+      "mistakes": {
+        "0": "The reader thinks the duty arises on first contact with the property.",
+        "1": "The reader thinks the status can be disclosed shortly after the contract is signed.",
+        "3": "The reader thinks it is a closing document that is due by settlement."
+      },
+      "defence": "",
+      "revision": "0a398c0cb17d3d2f95ff18d723a78c3b8c86faaf1533290f4799428aad9f763b",
+      "novice": "knowledge",
+      "rule": "Must know the Maryland deadline for a licensee-buyer's written disclosure; offer, first showing, settlement and post-contract are all plausible points.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRMD-CON-002": {
+      "mistakes": {
+        "0": "The reader thinks the client's written consent is what makes a fee split lawful.",
+        "1": "The reader thinks staying out of Maryland is the condition for sharing the fee.",
+        "2": "The reader thinks common membership in a listing service authorizes the split."
+      },
+      "defence": "",
+      "revision": "9daae39d8ce02cbed295e17ddeb09263c12cd908e5c4c9d3cdc0a3679b4442b8",
+      "novice": "knowledge",
+      "rule": "Must know the out-of-state fee-splitting condition.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMD-CON-003": {
+      "mistakes": {
+        "1": "The reader thinks the seller's approval of the settlement figures authorizes each payment.",
+        "2": "The reader thinks the salesperson may bill the settlement office directly.",
+        "3": "The reader thinks the listing's promise to pay the broker also allows direct payment of the agent."
+      },
+      "defence": "Each option is a genuine closing or listing document, and the choice turns on knowing that a salesperson's pay must come through the broker.",
+      "revision": "31a2fc097dd5103e9df4ec81f25b7a114c7c23d2c9859829a075b5082ed47c4b",
+      "novice": "knowledge",
+      "rule": "Must know the written authorization needed from the broker, though the broker's authority is a tempting guess.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRMD-CON-004": {
+      "mistakes": {
+        "0": "The reader thinks having the details anywhere on the firm's site is enough.",
+        "2": "The reader thinks a follow-up reply in the thread counts as part of the ad.",
+        "3": "The reader knows that ads must carry the disclosures and misses the short-format exception."
+      },
+      "defence": "A page elsewhere on the firm's site or a reply under the ad looks just as workable, so the one-click limit has to be known.",
+      "revision": "50bf45c6f7d191c1f90ac47d2bcc787b85a178a4c95e24e75fcf0c17cb294e23",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's one-click rule for character-limited ads versus disclosures in the ad itself.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRMD-CON-005": {
+      "mistakes": {
+        "0": "The reader thinks the person running the team is the contact that the public must be given.",
+        "1": "The reader thinks the licensee responsible for the listing must be reachable from the ad.",
+        "3": "The reader thinks consumers must be given the regulator's number for complaints."
+      },
+      "defence": "A guesser would find the team leader or listing agent at least as natural, so the broker-level contact has to be known.",
+      "revision": "115a177e178399d432f68a7c8d866143c83e9f93f4cc917cabb92a14dcdf3730",
+      "novice": "knowledge",
+      "rule": "Must know whose phone number Maryland team ads must show.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMD-CON-006": {
+      "mistakes": {
+        "0": "The reader thinks the owner-occupant exemption reaches only a small duplex-style house with the owner living in it.",
+        "1": "The reader applies the federal fair housing exemption for owner-occupied buildings of up to four families instead of Maryland's own limit.",
+        "2": "The reader thinks the state exempts small apartment buildings generally so long as the owner lives on site."
+      },
+      "defence": "",
+      "revision": "7b5ccf16f5a5348cf12687201f8efab234c8c77e5a6dc7c981e3f36d53fedac8",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's unit limit for the owner-occupied voucher exemption; 2, 4, 5 and 10 are all believable, and the familiar federal four-unit figure pulls a guesser toward 4.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-CON-007": {
+      "mistakes": {
+        "1": "The reader uses the $5,000 per-violation penalty from the brokerage law.",
+        "2": "The reader recalls the $25,000 figure but not that it needs an earlier violation.",
+        "3": "The reader takes the highest amount in the statute as the limit for any violation."
+      },
+      "defence": "",
+      "revision": "427ebf5271312e740e027e586ccf00e10aa36dfa7ec44c6dcc7dfad4bdcf08c3",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's first-violation civil penalty amount.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMD-CON-008": {
+      "mistakes": {
+        "0": "The reader thinks the Commission can fine a licensee for discipline imposed elsewhere.",
+        "2": "The reader thinks Maryland may act only temporarily until the home case is heard again.",
+        "3": "The reader thinks losing the home license simply makes the Maryland license inactive."
+      },
+      "defence": "All four options are real regulatory actions, and summary revocation looks harsher than a fair process guess would suggest.",
+      "revision": "30de4d161d481a3920463c1c4b5b34c687dd186f3171bef7b09ee821635a02c2",
+      "novice": "knowledge",
+      "rule": "Must know the summary action allowed after a home state revocation.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-CON-009": {
+      "mistakes": {
+        "0": "The reader uses the first-violation limit for every violation.",
+        "1": "The reader thinks the second penalty is simply double the first.",
+        "3": "The reader uses the third-violation limit as soon as the person is a repeat violator."
+      },
+      "defence": "",
+      "revision": "2504f8a8abba82ddf7afff243b787a5c374331ed2fe7eca11f62071f6c5a5b0d",
+      "novice": "knowledge",
+      "rule": "Must know the maximum penalty for a repeat unlicensed violation.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMD-ETH-001": {
+      "mistakes": {
+        "0": "The reader thinks an aunt or uncle is close enough to count as immediate family.",
+        "1": "The reader thinks a sibling's children are covered along with siblings.",
+        "2": "The reader thinks the rule covers all relatives by blood."
+      },
+      "defence": "",
+      "revision": "24e84bd42716e9495cd147baf61c006568723ba03d5b4a0d86311f8559508e8b",
+      "novice": "knowledge",
+      "rule": "Must know which relatives fall within the statutory immediate family definition.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMD-ETH-002": {
+      "mistakes": {
+        "1": "The reader confuses a free market analysis with the restricted advertising of free appraisals.",
+        "2": "The reader thinks any extra benefit paid for a buyer is an illegal inducement.",
+        "3": "The reader thinks a seller's help with closing costs is an unlawful rebate."
+      },
+      "defence": "",
+      "revision": "65c6512fb40f8b52882b23d442dcbed79f0396e6b6c3b7a5c453be8b776d719a",
+      "novice": "knowledge",
+      "rule": "Must know that prize drawings or lotteries to solicit clients are prohibited, though a test-wise guess at the prize drawing is tempting.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMD-ETH-003": {
+      "mistakes": {
+        "0": "The reader assumes that the two large Washington suburbs, known for strict local consumer rules, are the ones covered.",
+        "2": "The reader remembers that Baltimore City is covered but pairs it with the state's most populous county instead of Baltimore County.",
+        "3": "The reader thinks the rule protects the suburban counties between Baltimore and Washington, where agents compete heavily for listings."
+      },
+      "defence": "",
+      "revision": "cda47c138cde9e8c9ff88bcd235deeff6bb8ee38d773ca7910fe6925a368d9eb",
+      "novice": "knowledge",
+      "rule": "Must know which Maryland counties have this written-consent rule for mass mailings naming past clients; all four pairs are real, similar areas, and Montgomery and Baltimore City each repeat, so no pair stands out from the wording.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-ETH-004": {
+      "mistakes": {
+        "0": "The reader thinks a salesperson may not add a second broker unless the first one agrees.",
+        "1": "The reader confuses adding a broker with a transfer, where the license is turned in.",
+        "3": "The reader thinks the first broker keeps a claim on all of the salesperson's earnings."
+      },
+      "defence": "Needing the broker's consent is the intuitive answer under an exclusive affiliation, so notice alone must be known.",
+      "revision": "9c946f74811b6b402e5e7ce2808b9baa5fe6192295e83cbc17bccda235b91827",
+      "novice": "knowledge",
+      "rule": "Must know whether consent or mere notice is needed to work for a second broker.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMD-ETH-005": {
+      "mistakes": {
+        "0": "The reader applies the buying licensee's deadline, which is the time of the offer.",
+        "1": "The reader thinks the duty begins with a real prospect at a showing.",
+        "2": "The reader thinks title information is only needed by settlement."
+      },
+      "defence": "",
+      "revision": "36bea56dbaebfc25a91dd663ff89ef5cfb92ab3d3edd2fa1f5ac439f5caec992",
+      "novice": "knowledge",
+      "rule": "Must know when the licensee's ownership disclosure is due.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-TITLE-041": {
+      "mistakes": {
+        "1": "The reader thinks that stating equal shares is what makes co-owners joint tenants.",
+        "2": "The reader thinks the grantees must sign the deed to accept survivorship.",
+        "3": "The reader thinks survivorship rests on a separate sworn document."
+      },
+      "defence": "Equal shares, signatures and an affidavit all sound like formal steps for survivorship, so a guesser must know that express words are the only one required.",
+      "revision": "e665c907e2fbfbb12fb690ec06420a94b6060856ae54a735fa28e7ada3448e30",
+      "novice": "knowledge",
+      "rule": "Must know Maryland requires express words to create a joint tenancy.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMD-TITLE-001": {
+      "mistakes": {
+        "0": "The reader recalls a 7-year period tied to recorded leases or color of title rules.",
+        "2": "The reader uses the 12-year period for contracts under seal and other specialties.",
+        "3": "The reader thinks land claims have an even longer 30-year period."
+      },
+      "defence": "",
+      "revision": "783f5a7c65cadae3ae0aa4a30e005a067e4f4b4db735700e0dcd67e320c923c7",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's adverse possession limitation period; nothing in the stem or order of values points to one.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-TITLE-042": {
+      "mistakes": {
+        "0": "The reader thinks a suit about title can also divide or sell co-owned land.",
+        "1": "The reader thinks interpleader resolves any dispute among several owners.",
+        "3": "The reader thinks a court can order the unwilling owners to perform a sale they never agreed to."
+      },
+      "defence": "The stem describes the effect without using a word from the key, and all four are real court actions a beginner cannot tell apart.",
+      "revision": "9529aa46d30e85189c4b213f33df1f5b592bd6628b9a03c99d2d5a8beb63254f",
+      "novice": "knowledge",
+      "rule": "Must know partition is the action to divide or sell co-owned land.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-PROP-024": {
+      "mistakes": {
+        "0": "The reader uses the three-day cooling-off period of consumer credit rules.",
+        "1": "The reader uses the 10-day cancellation period for time-shares.",
+        "2": "The reader confuses the right with the 15 days before closing by which the documents are due, or with a developer sale."
+      },
+      "defence": "",
+      "revision": "3649c71109a02c37cecfd5c415854d6685d210cd6f41e0ace4ce08fe392c771e",
+      "novice": "knowledge",
+      "rule": "Must know the Maryland condo resale cancellation period; 3, 7, 10 and 15 days are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-PROP-041": {
+      "mistakes": {
+        "1": "The reader divides one acre, not three, by the depth.",
+        "2": "The reader recalls 660 feet, the side of a square 10-acre tract, and takes it as a standard width instead of dividing the area by the depth.",
+        "3": "The reader multiplies by three acres a second time after finding 330 feet."
+      },
+      "defence": "All options are plausible widths in feet, and only knowing the size of an acre and dividing by the depth gives 330.",
+      "revision": "c9ad229e1220633f6cc188e8d6028ba4968c07213b576beab1fe4dfbc9cdbfbc",
+      "novice": "knowledge",
+      "rule": "Must know 1 acre is 43,560 square feet, then 130,680 / 396 = 330.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-PROP-042": {
+      "mistakes": {
+        "0": "The reader uses the three-day rescission period of consumer credit law.",
+        "2": "The reader uses the 5-day period for a missing property condition disclosure.",
+        "3": "The reader confuses the right with a developer's condominium sale period."
+      },
+      "defence": "The other periods are real cancellation rights for other deals, so ten days has to be recalled for time-shares.",
+      "revision": "90d1ff31426c84ddcf5f97ece5d514d67c07d302c2ef443c82c6e1b077a4d443",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's time-share cancellation period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-PROP-043": {
+      "mistakes": {
+        "0": "The reader mixes up gradual build-up of soil with sudden loss.",
+        "1": "The reader thinks reliction covers any change made by moving water.",
+        "3": "The reader knows alluvion as a river term and does not know it means deposited soil."
+      },
+      "defence": "The four are technical terms from the same topic, and the ordinary words of the stem give no hint to which one means sudden loss.",
+      "revision": "2cf9b5e5a97ce613343d34ba7444659d76dec6cbfd1a867f20acdec7e4583bc7",
+      "novice": "knowledge",
+      "rule": "Must know the term avulsion for sudden loss of land.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-PROP-011": {
+      "mistakes": {
+        "0": "The reader reverses the two reference lines and counts ranges from the base line.",
+        "1": "The reader thinks ranges are measured from the nearest township boundary.",
+        "2": "The reader thinks ranges are subdivisions counted from section lines."
+      },
+      "defence": "The base line is the matching term for townships, so the choice depends on knowing which of the two lines ranges are counted from.",
+      "revision": "e144ee9de628c0e73b4da66bb4585001741a18cc8b16c85bba3361813cc10daf",
+      "novice": "knowledge",
+      "rule": "Must know ranges are numbered from the principal meridian.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMD-PROP-044": {
+      "mistakes": {
+        "1": "The reader thinks the board that hears variances also approves plats.",
+        "2": "The reader thinks subdivision approval is a legislative vote like rezoning.",
+        "3": "The reader confuses recording an approved plat with approving it."
+      },
+      "defence": "",
+      "revision": "b7cbe68b4d0d9adeb849ea2acb0c95c6e34b6add41cbfa9e3ca7348c506451a2",
+      "novice": "knowledge",
+      "rule": "Must know the Land Use Article gives final plat approval to the planning commission rather than the legislative body; a beginner could lean to planning commission, but the elected body is a real rival.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-PROP-045": {
+      "mistakes": {
+        "0": "The reader confuses the hardship test for a variance with the ground for a rezoning.",
+        "2": "The reader thinks more public revenue is enough to justify a new classification.",
+        "3": "The reader thinks neighborhood support can replace the required finding."
+      },
+      "defence": "Lot hardship is the real test for a variance and looks equally legal, so the mistake ground for piecemeal rezoning has to be known.",
+      "revision": "5d0891dbdef3a08d98a763c781b630112d77d0e5ab23f1c9def7d23db3f706c0",
+      "novice": "knowledge",
+      "rule": "Must know the change-or-mistake rule for piecemeal rezoning.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRMD-PROP-046": {
+      "mistakes": {
+        "0": "The reader confuses the planning area with the 100-foot buffer next to tidal waters.",
+        "1": "The reader recalls a wider buffer figure rather than the planning area.",
+        "3": "The reader assumes that the zone extends a half mile inland."
+      },
+      "defence": "The four distances are all plausible setbacks, and 100 feet is the better known Critical Area figure, so the item needs the planning area rule.",
+      "revision": "7c3dccea7864a030f33eeec1ec377c721064bf8211ab67d279e2549fb6f70608",
+      "novice": "knowledge",
+      "rule": "Must know the Critical Area reaches 1,000 feet.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-PROP-047": {
+      "mistakes": {
+        "0": "The reader thinks a variance can permit a use as well as relax a dimension.",
+        "1": "The reader thinks a use needing findings requires the zone itself to be changed.",
+        "2": "The reader thinks a staff-level adjustment can approve a conditional use."
+      },
+      "defence": "",
+      "revision": "1355af27ec493384a8a6aa108d230c35ec8720f543ec5cd801a68f09a1b04fa7",
+      "novice": "knowledge",
+      "rule": "Must know a use allowed on findings is a special exception.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-VALUE-007": {
+      "mistakes": {
+        "1": "The reader reverses the sign and adds for a better feature.",
+        "2": "The reader thinks the subject is raised to match the better comparable.",
+        "3": "The reader has the right sign but applies it to the subject."
+      },
+      "defence": "All four options use the same amount and differ only in sign and property, so the choice needs the rule that the comparable is adjusted toward the subject.",
+      "revision": "92764d758f7b2a331ea3b97328625d8dc5b393565e6cbc5fa9de112f2d542495",
+      "novice": "knowledge",
+      "rule": "Must know the comparable is adjusted, downward when it is superior.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMD-VALUE-020": {
+      "mistakes": {
+        "0": "The reader adds the expenses to the rent and divides by $4,000.",
+        "2": "The reader divides by the $2,000 left after expenses.",
+        "3": "The reader divides by annual rent and reports an annual multiplier."
+      },
+      "defence": "",
+      "revision": "d7c5c285c19b23a4f506f63d07504044f40662285f3cff9710493a85a4ea36bc",
+      "novice": "knowledge",
+      "rule": "Must know monthly GRM is price divided by gross monthly rent, ignoring expenses (450,000/3,000); the other values come from netting expenses or using annual rent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-VALUE-041": {
+      "mistakes": {
+        "0": "The reader depreciates the land together with the building.",
+        "1": "The reader adds land to cost new and forgets depreciation.",
+        "3": "The reader stops at the depreciated building and leaves out the land."
+      },
+      "defence": "",
+      "revision": "47b7393f98d5619d50d873781fa98af63a03f3973376ada5bf0dfaac7634299c",
+      "novice": "knowledge",
+      "rule": "Must apply depreciation to the building only and add land.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-VALUE-042": {
+      "mistakes": {
+        "0": "The reader takes the two-point rise as 0.2 by a decimal slip and multiplies it by the first value of $1,200,000.",
+        "1": "The reader sees the rate rise by one third and cuts the first value by one third.",
+        "2": "The reader gives the new value rather than the loss."
+      },
+      "defence": "The four amounts each follow from a workable-looking step, and only capitalizing at both rates and subtracting gives $300,000.",
+      "revision": "16d8ac1d99b6dc8a4fcc9e6d48634b01216a08eb961dbd6d47b37f151235f8e6",
+      "novice": "knowledge",
+      "rule": "Must compute 72,000 divided by 0.06 and 0.08 and subtract.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMD-VALUE-043": {
+      "mistakes": {
+        "1": "The reader thinks reproduction and replacement cost mean the same thing.",
+        "2": "The reader thinks the original cost of the building is the starting basis.",
+        "3": "The reader thinks updating the original cost by an index prices a modern building."
+      },
+      "defence": "All four are real cost bases with similar names, and the stem describes the meaning without repeating the term.",
+      "revision": "d9af76cc348047790b04e6f8d7aba9a2b1586d6f1f0afd1cf9a32ac648b61103",
+      "novice": "knowledge",
+      "rule": "Must know replacement cost versus reproduction cost.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-VALUE-044": {
+      "mistakes": {
+        "0": "The reader blames the market's low price and so classes it as an outside influence.",
+        "2": "The reader thinks any loss on an improvement is a form of physical wear.",
+        "3": "The reader thinks the loss reflects the pool's short remaining life."
+      },
+      "defence": "",
+      "revision": "fa57ca6af4b127bf5d0f221dab1aa49bbb11cfb6cd62d95e694b1cffac092a08",
+      "novice": "knowledge",
+      "rule": "Must know an over-improvement is classed as functional obsolescence.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-FIN-014": {
+      "mistakes": {
+        "0": "The reader thinks any fee increase after the Closing Disclosure restarts the wait.",
+        "1": "The reader thinks a worse deal from the seller restarts the wait.",
+        "3": "The reader thinks a larger sum due at closing needs a fresh waiting period."
+      },
+      "defence": "",
+      "revision": "63c05d851a1469b995d7297c5f6401117569f6e4c6652178e0dd1f00eed4df7e",
+      "novice": "knowledge",
+      "rule": "Must know the three changes that restart the Closing Disclosure wait.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMD-FIN-041": {
+      "mistakes": {
+        "0": "The reader confuses the appraisal deadline with the borrower's right to inspect the settlement statement one business day before closing.",
+        "1": "The reader applies the seven business day wait between the Loan Estimate and closing to the appraisal copy.",
+        "2": "The reader thinks the applicant must have a full two working weeks to study the appraisal before closing."
+      },
+      "defence": "The options-only reader marked this pick as a guess with one chance in four, since the options are four bare numbers of business days with no cue. The novice reader gave no pick and said the deadline must be known. A guesser who recalls other three-day lending rules is using subject knowledge, and the one-day and seven-day periods are also real mortgage timing rules, so the stem's appraisal rule still has to be told apart from them.",
+      "revision": "1b6f60de6e1d6eef39e626927f1c00a832f9ae41aa0ed6c32a68e688eff5765d",
+      "novice": "knowledge",
+      "rule": "Must know the business-day deadline for delivering the appraisal before closing; a guesser may lean to 3 from other three-day lending rules, but 1, 7 and 10 are not ruled out by anything in the stem.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMD-FIN-042": {
+      "mistakes": {
+        "1": "The reader thinks that quoting the annual percentage rate always calls for the rest of the terms, when that rate is one of the terms a trigger calls for.",
+        "2": "The reader thinks any mention of payments is a trigger, even without an amount.",
+        "3": "The reader thinks vague promises of easy credit are themselves the listed trigger."
+      },
+      "defence": "The quoted annual percentage rate is just as specific as the payment and looks like the stronger trigger, so the choice needs the list in Regulation Z.",
+      "revision": "467561f3136361a304d7b68b8788e63b71b4d72e62c84dbe82013d1cbfe7df1f",
+      "novice": "knowledge",
+      "rule": "Must know Regulation Z trigger terms: a stated payment amount triggers disclosures, but an APR alone does not; the vague phrases drop out, yet 6% APR remains a strong rival.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMD-FIN-043": {
+      "mistakes": {
+        "0": "The reader thinks any lease of the home triggers the clause.",
+        "2": "The reader thinks a second mortgage is a transfer that allows acceleration.",
+        "3": "The reader thinks a change of owner at death always triggers the clause."
+      },
+      "defence": "The two lease options show that the purchase option matters but not which way, so the statutory exception must be known.",
+      "revision": "6544ee35c2563f6c75b2273a31f6fecc8b117966289cdc0362b17d14451402f6",
+      "novice": "knowledge",
+      "rule": "Must know which transfers federal law exempts from due-on-sale; a lease with option is not exempt while the others are.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMD-FIN-044": {
+      "mistakes": {
+        "0": "The reader thinks the right covers every loan on the home, including its purchase.",
+        "1": "The reader thinks any mortgage by a consumer may be rescinded.",
+        "3": "The reader thinks every refinance has a three-day right whatever the property."
+      },
+      "defence": "",
+      "revision": "f7dfe0c764bbf7dd869588507712ce909116f536c408bd1b5f8d10d741fd09d5",
+      "novice": "knowledge",
+      "rule": "Must know rescission excludes purchase loans and non-principal residences.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRMD-FIN-045": {
+      "mistakes": {
+        "0": "The reader thinks the penalty is limited to the first year of the loan.",
+        "1": "The reader ties the limit to a five-year fixed period on many adjustable loans.",
+        "2": "The reader recalls longer penalty terms that were used before the rule."
+      },
+      "defence": "",
+      "revision": "01506cd0bcba29f22a9869081d30d7a719072f75942ea58a43c2987cf3392bc1",
+      "novice": "knowledge",
+      "rule": "Must know the Regulation Z three-year prepayment penalty limit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-FIN-046": {
+      "mistakes": {
+        "1": "The reader confuses this wait with the three days after the application or after the Closing Disclosure.",
+        "2": "The reader assumes that one business week is the minimum gap.",
+        "3": "The reader assumes that two business weeks are needed."
+      },
+      "defence": "",
+      "revision": "7db3c913e6a39eafdf70be11d99775d87ccc4c5e2e0a264a8cd8ffef0b0457ee",
+      "novice": "knowledge",
+      "rule": "Must know the seven business day Loan Estimate waiting period.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-008": {
+      "mistakes": {
+        "0": "The reader thinks a promise to hold an offer open is binding by itself.",
+        "2": "The reader thinks a stated open period alone creates an option.",
+        "3": "The reader thinks the other party must agree before an offer can be withdrawn."
+      },
+      "defence": "Ordinary fairness suggests that the five-day promise binds, so the answer needs the rule that an unpaid promise may be withdrawn.",
+      "revision": "ea9ebb42398d56d6681a395fa205d370f587f5591341c534491148f8fe9fb586",
+      "novice": "knowledge",
+      "rule": "Must know a gratuitous promise to hold an offer open is not binding.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-010": {
+      "mistakes": {
+        "0": "The reader thinks an assumption by the new buyer works as a release.",
+        "1": "The reader thinks notice to the seller is enough to end liability.",
+        "3": "The reader thinks duties are split at the date of the assignment."
+      },
+      "defence": "Release on assumption or on notice is the common belief about assignment, so continuing secondary liability takes contract knowledge.",
+      "revision": "000668e5077a1deb276714b904465ef7795d501e83fe081320dd1b56b93f8516",
+      "novice": "knowledge",
+      "rule": "Must know an assignor stays secondarily liable without a release.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRMD-AGENCY-018": {
+      "mistakes": {
+        "0": "The reader thinks an expired claim makes the contract as if it never existed.",
+        "1": "The reader thinks one side may now choose whether to be bound.",
+        "2": "The reader thinks passing the time limit completes the contract."
+      },
+      "defence": "",
+      "revision": "c63e48e622c90ffb1322e941c3c4c6c37524e8e1f2a82829852f1b374cf0e2ce",
+      "novice": "knowledge",
+      "rule": "Must know the difference between unenforceable, void and voidable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-024": {
+      "mistakes": {
+        "1": "The reader thinks a deadline stated in the offer can turn silence into acceptance.",
+        "2": "The reader thinks the waiting period gives the buyer an option.",
+        "3": "The reader thinks failing to agree is a form of counteroffer."
+      },
+      "defence": "The quoted wording pushes a beginner toward a deal on the buyer's terms, so the rule on silence is needed to resist it.",
+      "revision": "e1fda7b7fba49a3e522d9fb0f356377a2ca62b3736d4e211a1401130985f0352",
+      "novice": "knowledge",
+      "rule": "Must know silence is not acceptance; a tempting guess but it is the doctrine tested.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-041": {
+      "mistakes": {
+        "0": "The reader assumes that written contracts have a five-year limit.",
+        "2": "The reader assumes that written contracts have a six-year limit.",
+        "3": "The reader uses the 12-year period although the contract is not under seal."
+      },
+      "defence": "",
+      "revision": "687fa765989f7ec78e41096828b63d0b5bb96e96781e51e1a1a553855de239a7",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's three-year general limitations period.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-042": {
+      "mistakes": {
+        "0": "The reader confuses recording with the one-year limit for unwritten leases.",
+        "1": "The reader thinks a lease of more than three years must be recorded.",
+        "3": "The reader thinks recording starts only with leases of over ten years."
+      },
+      "defence": "",
+      "revision": "60c449da821ad1c877408d9b3d95a657ea458a776aac374617642e21b9358509",
+      "novice": "knowledge",
+      "rule": "Must know the lease length above which recording is required.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-043": {
+      "mistakes": {
+        "0": "The reader thinks an oral lease is as good as a written one for its stated term.",
+        "1": "The reader applies the yearly tenancy that can follow entry and rent, although neither has happened yet.",
+        "2": "The reader thinks any unwritten lease is a monthly tenancy from the moment it is agreed."
+      },
+      "defence": "",
+      "revision": "29b573968e3ff8d8d075ddf291a0faeef0396ca77ba3943137ead89cf35f5614",
+      "novice": "knowledge",
+      "rule": "Must know an unwritten lease over one year yields only an estate at will before entry or rent; month-to-month, year-to-year and three years all tempt.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-044": {
+      "mistakes": {
+        "1": "The reader thinks the party who did not sign is the one who can be held.",
+        "2": "The reader thinks one signature makes the contract binding on both sides.",
+        "3": "The reader thinks both signatures are needed before anyone is bound."
+      },
+      "defence": "",
+      "revision": "151785448447ef6c2fe22d663693f9055763660c1f946b6b56c9249c72ff955c",
+      "novice": "knowledge",
+      "rule": "Must know the statute of frauds binds only the party who signed, so the seller.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMD-AGENCY-045": {
+      "mistakes": {
+        "0": "The reader thinks a message is received only when it is read.",
+        "2": "The reader applies the mailbox rule for sending to the time of receipt.",
+        "3": "The reader thinks electronic mail is deemed received on the next working day."
+      },
+      "defence": "Opening the message and pressing send are the two moments most people would name, so choosing entry into the system takes knowledge of the electronic records rule.",
+      "revision": "c59afe7b1723894f21ac0703193e0674235eea24200a90d106ceabdb255fa169",
+      "novice": "knowledge",
+      "rule": "Must know the electronic receipt rule: entry into the recipient's system, not opening.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRMD-AGENCY-046": {
+      "mistakes": {
+        "0": "The reader carries over the familiar 20 percent down payment benchmark for ordinary mortgages to the land installment contract.",
+        "1": "The reader thinks paying a quarter of the price is enough equity to call for the deed, before the statutory right has arisen.",
+        "3": "The reader thinks the buyer must have paid at least half of the price before the seller can be made to give up title."
+      },
+      "defence": "",
+      "revision": "0ae26d6a31c0be7fb7fef555aa3fea13e56aa3b235a97b5f245219a74917ab52",
+      "novice": "knowledge",
+      "rule": "Must know the paid-in percentage at which a land installment buyer may demand a deed and give a mortgage; 20, 25, 40 and 50 percent are all plausible thresholds.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-047": {
+      "mistakes": {
+        "0": "The reader thinks both sides have promised a sale because money has been paid.",
+        "1": "The reader thinks the terms are inferred because the buyer has not yet decided.",
+        "2": "The reader thinks payment of the option fee completes the contract."
+      },
+      "defence": "",
+      "revision": "811f11a9e580aa298b3d2c6f5822a4e97832fc2bb161ba9f472e87fd06a5377b",
+      "novice": "knowledge",
+      "rule": "Must know that an unexercised option binds only the seller and that such a contract is called unilateral; bilateral is tempting because money was paid.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-048": {
+      "mistakes": {
+        "1": "The reader thinks a home purchase is personal to the named buyer.",
+        "2": "The reader thinks an option may be used only by the person who paid for it.",
+        "3": "The reader thinks a builder must personally convey the lot."
+      },
+      "defence": "",
+      "revision": "ed96ef0d0e7a02acf538810735e9efebd8712ce6c47b89becf0a5d9991d5b111",
+      "novice": "knowledge",
+      "rule": "Must know personal service contracts cannot be assigned; needs the legal doctrine even if the architect stands out.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMD-AGENCY-049": {
+      "mistakes": {
+        "0": "The reader applies the first-time buyer rule to a buyer who has already owned a principal residence in Maryland.",
+        "2": "The reader thinks the party who records the deed pays all the taxes.",
+        "3": "The reader thinks the transfer tax is the seller's and recordation is the buyer's."
+      },
+      "defence": "Splitting by type of tax or charging one side are both common customs, so the presumption of equal shares must be known.",
+      "revision": "a996ed0ea21cd77b31ba10788b4ad925f52c81948471c60b0493e9834c1b01ac",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's default that omitted transfer and recordation taxes are split equally, and that a prior Maryland home removes the first-time buyer exception.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMD-AGENCY-050": {
+      "mistakes": {
+        "0": "The reader thinks an offer keeps running until its deadline whatever happens.",
+        "1": "The reader thinks revocation by death needs notice like an ordinary withdrawal.",
+        "3": "The reader thinks the estate steps into an offer that was not yet accepted."
+      },
+      "defence": "",
+      "revision": "abd4b3fb34212557779068f2d5b0d819896d76da87f43d0a73d675ee52938671",
+      "novice": "knowledge",
+      "rule": "Must know death of the offeror terminates the offer.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-031": {
+      "mistakes": {
+        "0": "The reader thinks an unexpired term removes the owner's power to revoke.",
+        "1": "The reader thinks money spent by the broker creates an interest in the property.",
+        "2": "The reader thinks finding a prospect makes the agency irrevocable."
+      },
+      "defence": "Time left on the listing, money spent and a likely buyer all look like fair reasons to hold the owner, so agency coupled with an interest has to be recognized.",
+      "revision": "bf6f90f35c7d44960dfe8c8feee4deffcb4e002acaeaf889a6d19737a36dfd6e",
+      "novice": "knowledge",
+      "rule": "Must know agency coupled with an interest, shown by the broker co-owning the property.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMD-AGENCY-057": {
+      "mistakes": {
+        "1": "The reader thinks helping a buyer makes the licensee the buyer's agent.",
+        "2": "The reader thinks helping both sides is always dual agency.",
+        "3": "The reader thinks an agent who assists the other side becomes a subagent."
+      },
+      "defence": "Three named agency types look more like the expected answer than the absence of one, so the ministerial act rule has to be known.",
+      "revision": "b302dc01d1ad6ec1f81907ef7f8ae6d8c98b0ea5feedcc6042ce531caffed093",
+      "novice": "knowledge",
+      "rule": "Must know ministerial acts create no brokerage relationship, though the stem's 'unrepresented' hints at it.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-051": {
+      "mistakes": {
+        "0": "The reader thinks the exclusive right to sell still lets the owner sell free of commission.",
+        "2": "The reader thinks an open listing pays the listing broker when another broker sells.",
+        "3": "The reader thinks a net listing decides who must procure the buyer."
+      },
+      "defence": "",
+      "revision": "3568cc74cce5e87fd9992080be22bea05b005502f2f9872d1a9db917daa14548",
+      "novice": "knowledge",
+      "rule": "Must know the difference between exclusive agency, open and exclusive right to sell listings.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-052": {
+      "mistakes": {
+        "0": "The reader thinks the promised marketing spend is a required term.",
+        "1": "The reader thinks the broker must have the seller's bottom price in writing.",
+        "3": "The reader thinks a dispute resolution clause is mandatory in a listing."
+      },
+      "defence": "Marketing plans and mediation clauses are common in listing forms, so a guesser cannot separate custom from the statutory list.",
+      "revision": "20606babb008e1bd99cc1a1c0fa6666eaa5a64e5dbb39e587cf2a8146806ceaa",
+      "novice": "knowledge",
+      "rule": "Must know which term Maryland requires in a listing agreement; cancellation terms and advertising spend both sound like plausible contract contents, so ruling out the other two does not settle it.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMD-AGENCY-053": {
+      "mistakes": {
+        "0": "The reader thinks that helping a buyer find a home makes her the buyer's agent.",
+        "1": "The reader thinks dealing with both sides makes her a dual agent.",
+        "2": "The reader confuses an agent from a cooperating firm with one designated inside the listing firm."
+      },
+      "defence": "",
+      "revision": "8e5c75663faf21994b368735ef792996895f1b8442a4b103e0d03404d8b50626",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's use of subagent versus buyer's agent for a cooperating agent from another firm.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-054": {
+      "mistakes": {
+        "1": "The reader thinks a buyer's default turns the broker's pay into a share of the forfeited deposit by law, when such a split exists only if the listing agreement says so.",
+        "2": "The reader thinks a deal that collapses leaves the broker only a claim for the value of the time spent, as with a hired hand paid by the hour.",
+        "3": "The reader thinks a commission is earned only at settlement, mixing up the day it is usually paid with the day it is earned."
+      },
+      "defence": "The options-only reader recognised the commission rule from subject knowledge and said so. Nothing in the wording favours the full commission: the everyday belief that agents are paid only when a sale closes points to 'Nothing, as no sale closed', the longest option and the only one that gives a reason. Choosing the key takes the Maryland rule that a signed binding contract earns the commission even if it is not performed.",
+      "revision": "d497f2c4ae57969bf2013ca7082ae881abb25b3ee260ba0d0a005b9e4f7b4fed",
+      "novice": "knowledge",
+      "rule": "Must know the broker earns commission once a binding contract is made even if the buyer later defaults; common sense pulls a beginner toward nothing because no sale closed, or toward half the deposit.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMD-AGENCY-055": {
+      "mistakes": {
+        "0": "The reader thinks consent to dual agency can be presumed once the client has been told twice, when written consent of all parties is required.",
+        "2": "The reader imports the transaction broker or facilitator role of other states and thinks a Maryland broker can use it to avoid needing consent.",
+        "3": "The reader thinks giving each client a different agent in the same brokerage removes the dual agency, when intra-company agents are themselves part of a consented dual agency."
+      },
+      "defence": "",
+      "revision": "39edc5df3c56e42f5c56bae214e64ccc50cfff5dbae5ca5f5febd820facb58f9",
+      "novice": "knowledge",
+      "rule": "Must know that without the seller's consent neither a facilitator role nor separate agents in the same brokerage is allowed, since both still amount to dual agency; only the second-notice option is plainly unreasonable, leaving separate agents as a tempting rival to withdrawal.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMD-AGENCY-058": {
+      "mistakes": {
+        "0": "The reader thinks dual agency means both clients share all information.",
+        "1": "The reader thinks agents of the same firm may share client confidences.",
+        "3": "The reader thinks confidentiality has no exception at all within dual agency."
+      },
+      "defence": "",
+      "revision": "674cb705bd6fba2b70701a2853637101aa1339035bb7c7315273d08ebc3ab23d",
+      "novice": "knowledge",
+      "rule": "Must know that confidential price information may be shared with the dual agent, not the other side.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMD-AGENCY-056": {
+      "mistakes": {
+        "0": "The reader thinks showing competing homes is disloyal to the seller.",
+        "1": "The reader thinks comparing homes reveals the seller's confidential position.",
+        "2": "The reader thinks a careful agent would market only her client's home."
+      },
+      "defence": "",
+      "revision": "7498f521be1aea8421bdfe8f95887667840e1a31de2ea6591684f0d31a7b8e1c",
+      "novice": "knowledge",
+      "rule": "Must know showing competing listings to buyers breaches no duty to the seller.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRMD-AGENCY-023": {
+      "mistakes": {
+        "1": "The reader thinks the general statement to the roofer gave the manager actual authority for any sum.",
+        "2": "The reader thinks the owner approved the order after the fact.",
+        "3": "The reader thinks a manager's job alone implies power above the stated cap."
+      },
+      "defence": "All four are types of authority, and the secret limit must be analyzed to see that only the third party's belief supports the order.",
+      "revision": "71648c782be2636e84e26f485326e5fd4dc88161758f02ecacbb9ed1fadc4b33",
+      "novice": "knowledge",
+      "rule": "Must know that third parties unaware of a secret limit are covered by apparent authority.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-ENV-041": {
+      "mistakes": {
+        "0": "The reader thinks the absence of young children exempts any small home.",
+        "2": "The reader thinks an as is sale by an estate is outside the rules.",
+        "3": "The reader thinks a full renovation resets the building's age."
+      },
+      "defence": "The one-bedroom and studio options share the same child condition, so the bedroom rule must be known to tell them apart.",
+      "revision": "934d70cb3310690a92031f7373f66da8162bf29da7c75080dbca140b10f9f1eb",
+      "novice": "knowledge",
+      "rule": "Must know zero-bedroom dwellings are excluded from the lead disclosure rule unless a child lives there.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-ENV-042": {
+      "mistakes": {
+        "0": "The reader thinks the law covers only one-family homes.",
+        "1": "The reader thinks a licensee's own sale is covered by other disclosure rules instead.",
+        "3": "The reader thinks as is wording removes the need for any form."
+      },
+      "defence": "",
+      "revision": "d1fb1f9a425e1bd9cc46c5fd266df938145c82a08aae960e3e59136601d1c800",
+      "novice": "knowledge",
+      "rule": "Must know the exemptions such as foreclosure sales by lenders.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMD-ENV-015": {
+      "mistakes": {
+        "0": "The reader thinks aerial photographs are a current site inspection.",
+        "1": "The reader thinks every historical source expires together with the report.",
+        "2": "The reader thinks the buyer's own statements must be renewed at closing."
+      },
+      "defence": "",
+      "revision": "3278d370b2409b43b41a1820a74f481879e8f9d8b3514621a64dff4141aa18fe",
+      "novice": "knowledge",
+      "rule": "Must know which AAI components expire after 180 days; interviews versus other items.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMD-ENV-024": {
+      "mistakes": {
+        "1": "The reader assumes that a quarter below ground is the threshold.",
+        "2": "The reader thinks a tank is underground only if most of it is buried.",
+        "3": "The reader thinks the tank must be wholly buried."
+      },
+      "defence": "",
+      "revision": "d963bd94485ed5b557fbe3d4d285cba804aef9e229ffed273921529004e901f3",
+      "novice": "knowledge",
+      "rule": "Must know the 10 percent underground volume definition.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-ENV-043": {
+      "mistakes": {
+        "0": "The reader confuses the limit with the 2 square feet used in a different federal lead rule for housing assistance.",
+        "2": "The reader assumes that a round 10 square feet is allowed.",
+        "3": "The reader uses the 20-square-foot exterior limit indoors."
+      },
+      "defence": "Two and twenty square feet are real limits in neighboring lead rules, so six has to be matched to interior work.",
+      "revision": "63ff0f122d0c7aeaa1747ec8fbc8bc05528252c1463dc9b9d6ddb1c81e630370",
+      "novice": "knowledge",
+      "rule": "Must know the RRP interior threshold of 6 square feet.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-PRACT-011": {
+      "mistakes": {
+        "0": "The reader nets owner B's shortfall against owner A's balance.",
+        "1": "The reader adds the shortfall as if it were money owed to owner B.",
+        "3": "The reader deducts the shortfall twice, once for each ledger."
+      },
+      "defence": "Netting to $7,700 is the natural arithmetic, so a correct choice needs the rule that one owner's shortage does not reduce another's balance.",
+      "revision": "601028a01b032f097c9fc3d045b8f1f7a5dac27fb76285b138994395bab863d6",
+      "novice": "knowledge",
+      "rule": "Must know a negative ledger cannot offset another owner's money, so $8,000 is owed.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-PRACT-012": {
+      "mistakes": {
+        "0": "The reader thinks the books should equal the bank statement as printed.",
+        "1": "The reader adds the outstanding check instead of subtracting it.",
+        "2": "The reader deducts the check twice, once for the bank and once more because it is already in the books."
+      },
+      "defence": "",
+      "revision": "7a85e9439c77514fbe38b4253eb6d3af0e2239aed5c9aba24ba8a8cb5ae592ef",
+      "novice": "knowledge",
+      "rule": "Must know reconciliation: an uncleared check already in the books is subtracted from the bank balance ($19,800 - $1,200); adding it ($21,000) or leaving the statement figure are live errors.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-PRACT-041": {
+      "mistakes": {
+        "1": "The reader thinks the law was cut to half a month's rent.",
+        "2": "The reader thinks the limit is one and a half months' rent.",
+        "3": "The reader uses the former two-month limit, or misses its utility assistance condition."
+      },
+      "defence": "Two months was the long-standing limit and still appears in the statute, so the one-month answer shows current knowledge.",
+      "revision": "ad78835756da96e44fd90e93aadc495887736b5789400bb2c961d41034d12dd5",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's current one-month security deposit cap.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-PRACT-042": {
+      "mistakes": {
+        "0": "The reader uses a 21-day period common in other rental laws.",
+        "2": "The reader assumes that one month is the period, as in many rental laws.",
+        "3": "The reader thinks the landlord has two months to gather repair bills."
+      },
+      "defence": "The wrong periods are typical security deposit deadlines, so the 45 days must be known.",
+      "revision": "6cfa095c2c110d99325d7be6f45833941e5f5bd10a32df74dd8e1e878f85b331",
+      "novice": "knowledge",
+      "rule": "Must know the 45-day deadline.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-TITLE-043": {
+      "mistakes": {
+        "0": "The reader confuses a special warranty with a general warranty.",
+        "1": "The reader thinks special means that only named exceptions are covered.",
+        "3": "The reader thinks the promise is limited by what is on record."
+      },
+      "defence": "The everyday sense of warrant specially suggests a listed or extra promise, so the legal meaning has to be learned.",
+      "revision": "53f210883c54619fcbf680b8e4c762602a1420298709229249207153c7083bda",
+      "novice": "knowledge",
+      "rule": "Must know special warranty covers only claims by or through the grantor.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-TITLE-044": {
+      "mistakes": {
+        "0": "The reader confuses knowledge the law imputes with knowledge a buyer really has.",
+        "1": "The reader thinks an occupant is presumed to be only a tenant.",
+        "2": "The reader thinks recording is the only way to give notice."
+      },
+      "defence": "The stem names possession but not its effect, and the no notice and tenancy only options are common beliefs, so the inquiry rule must be known.",
+      "revision": "c27cbd0d9f749d27014ce33567f84b9b086dfa4ebabd6470d5f63cf96d60af22",
+      "novice": "knowledge",
+      "rule": "Must know possession gives constructive notice of what inquiry would reveal.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMD-TITLE-045": {
+      "mistakes": {
+        "1": "The reader thinks a limited warranty is too weak for a home in default.",
+        "2": "The reader thinks an owner in default cannot give a full warranty.",
+        "3": "The reader thinks an owner in default must sign in person."
+      },
+      "defence": "All are ways to convey a home, and nothing in the stem mentions warranties or their absence, so the ban must be known.",
+      "revision": "6d7ff1397b21041cc2db8d9d659bca137be53e1993f009b04385b8f984473db8",
+      "novice": "knowledge",
+      "rule": "Must know the Maryland foreclosure rescue law bars a quitclaim-type or specific deed; quitclaim versus other deeds requires the rule.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRMD-TITLE-046": {
+      "mistakes": {
+        "0": "The reader uses a 10-day period found in other settlement duties.",
+        "2": "The reader thinks the agent has two months to allow for lender delay.",
+        "3": "The reader thinks the agent has a full quarter for recording to be completed."
+      },
+      "defence": "The four periods are equally plausible for closing paperwork, and nothing in the wording points to 30 days.",
+      "revision": "0880a8dab1d1db3945c3584fec05a7385f7170f33335c82389008924e41073f0",
+      "novice": "knowledge",
+      "rule": "Must know the statutory deadline of 30 days; 10, 30, 60 and 90 days are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-PRACT-043": {
+      "mistakes": {
+        "0": "The reader uses the 180-day period for job discrimination charges.",
+        "1": "The reader uses the two-year period for a civil lawsuit.",
+        "3": "The reader applies a general three-year limit for civil claims."
+      },
+      "defence": "",
+      "revision": "d6cd8caf2768a90b64d6f73807537a03ed6a600d3dc779e3b7456e8dae87b1ad",
+      "novice": "knowledge",
+      "rule": "Must know HUD's one-year complaint deadline.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-PRACT-044": {
+      "mistakes": {
+        "0": "The reader thinks grab bars must be left as part of the accessible unit.",
+        "1": "The reader thinks restoring the wall cannot be asked of a tenant with a disability.",
+        "2": "The reader thinks the landlord must pay for reasonable modifications."
+      },
+      "defence": "",
+      "revision": "4ccef01b7a17024c8c38518e4ef43630693405fd332c3b475324da2387c487c2",
+      "novice": "knowledge",
+      "rule": "Must know that blocking in walls may stay while grab bars can be required to be removed; several options plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRMD-PRACT-045": {
+      "mistakes": {
+        "1": "The reader uses the undue hardship test for employers.",
+        "2": "The reader thinks the duty begins only on a request by a person with a disability.",
+        "3": "The reader thinks older buildings are exempt from the ADA."
+      },
+      "defence": "Undue hardship is a real ADA test and as formal in tone, so a guesser must know that it belongs to employment and not to existing public offices.",
+      "revision": "93beb5cb66b4b9916dd43401a86fc5d9e160189e551d888c8bfe8b3a76acad34",
+      "novice": "knowledge",
+      "rule": "Must know readily achievable is the standard for existing buildings, as distinct from undue hardship.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMD-PRACT-046": {
+      "mistakes": {
+        "0": "The reader thinks the list has to be refreshed weekly.",
+        "2": "The reader recalls a quarterly refresh of the list.",
+        "3": "The reader thinks a twice-yearly download is enough."
+      },
+      "defence": "",
+      "revision": "b81849facda54dfb4418a431cbc2e2524562af0c8d14b8e7ec1cefee467abb6f",
+      "novice": "knowledge",
+      "rule": "Must know the 31-day registry scrub requirement.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMD-PRACT-047": {
+      "mistakes": {
+        "0": "The reader thinks any limit in a rental ad is discriminatory.",
+        "1": "The reader thinks the owner-occupied exemption does not cover families with children.",
+        "3": "The reader thinks refusal over religion is never exempt under this act."
+      },
+      "defence": "",
+      "revision": "6c7bd17d2877f36766f7d6c81a5f0bb20524065c2b0e2a6655f4d662a36f84dc",
+      "novice": "knowledge",
+      "rule": "Must know the owner-occupied small-building exemption does not cover discriminatory advertising; no smokers is easy to drop, but refusing over religion or children still competes with the no-children ad.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRMD-PRACT-048": {
+      "mistakes": {
+        "0": "The reader recalls the three-year maximum that applied before the 2004 change.",
+        "1": "The reader assumes that a white-collar felony carries five years.",
+        "2": "The reader uses the 20-year maximum of federal fraud statutes."
+      },
+      "defence": "The other terms are maximums from earlier or neighboring federal law, so a guesser cannot settle on 10 years from the stem.",
+      "revision": "0d4f11861f589b6020bbb47dbab2d26b703df8a5beb18d2c68bbee25a4d4c0a5",
+      "novice": "knowledge",
+      "rule": "Must know the 10-year Sherman Act maximum.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMD-PRACT-018": {
+      "mistakes": {
+        "1": "The reader thinks any exception to the zoning rule may be refused.",
+        "2": "The reader thinks a family-only zone may exclude unrelated residents with disabilities.",
+        "3": "The reader thinks community opposition is a lawful reason to refuse."
+      },
+      "defence": "Departure from the usual zoning rule is a close rival, since every accommodation departs from a rule, so the fundamental alteration limit has to be known.",
+      "revision": "ecaf822e8d81006ef90f9c7bfc39420326ab6ca5dcf7e45f1f00341d50126c87",
+      "novice": "knowledge",
+      "rule": "Must know the fundamental alteration standard; the other options are weak but the standard itself is the tested knowledge.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMD-PRACT-049": {
+      "mistakes": {
+        "0": "The reader thinks a lender may reward the broker who sends borrowers.",
+        "2": "The reader thinks the broker exemption also covers mortgage brokers.",
+        "3": "The reader thinks a title company may pay agents for sending business."
+      },
+      "defence": "Every option is a referral fee between industry parties, and only the scope of the brokerage exemption separates them.",
+      "revision": "6e58ee5c3d118af60a999083480c804a0b1c844d21daae87643136245ccdfae1",
+      "novice": "knowledge",
+      "rule": "Must know RESPA permits cooperative referral fees between brokers.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMD-PRACT-050": {
+      "mistakes": {
+        "0": "The reader repeats the age figure as if it were the share.",
+        "1": "The reader assumes that about two thirds of the units is enough.",
+        "3": "The reader applies the all-residents rule for 62-and-older housing."
+      },
+      "defence": "The all-units rule exists for 62-and-older housing and 55 percent echoes the age, so 80 percent must be known.",
+      "revision": "e47683efb0e5df70b8142f88da512099b984ccf04b5e43be6202646eaae3d717",
+      "novice": "knowledge",
+      "rule": "Must know the 80 percent occupancy rule for 55-and-older housing.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMD-MATH-041": {
+      "mistakes": {
+        "0": "The reader forgets to credit the deposit already paid.",
+        "1": "The reader leaves out the closing costs.",
+        "2": "The reader adds the deposit instead of subtracting it."
+      },
+      "defence": "",
+      "revision": "b54dd0caa0596a4b1bcfd00147237bd9e402954f28fba452026bf2242a4e5f21",
+      "novice": "knowledge",
+      "rule": "Must compute down payment plus costs minus deposit: $59,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMD-MATH-042": {
+      "mistakes": {
+        "1": "The reader gives the agent's 60 percent and not the firm's share.",
+        "2": "The reader takes 40 percent of the whole commission without the split.",
+        "3": "The reader stops at the listing firm's half before paying the agent."
+      },
+      "defence": "",
+      "revision": "518ac99dce4fb68a7e223c868245232d66831c9fc9faeeb60d5ab2fefd8ce3d1",
+      "novice": "knowledge",
+      "rule": "Must compute 6% of 480,000, halve it and take the remaining 40%.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMD-MATH-043": {
+      "mistakes": {
+        "0": "The reader has the reduced rate but thinks the buyer pays it.",
+        "2": "The reader puts the tax on the seller but uses the usual 0.5 percent rate.",
+        "3": "The reader applies the usual rate and the usual equal split."
+      },
+      "defence": "",
+      "revision": "1bf68ffb3245f1a91985420198da1575ac945e639681426e7a44b5f88544ee39",
+      "novice": "knowledge",
+      "rule": "Must know that a first-time Maryland buyer lowers State transfer tax from 0.5% to 0.25% and that the seller pays all of it; the stem gives neither the rate nor the payer.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMD-MATH-044": {
+      "mistakes": {
+        "0": "The reader charges the buyer for the seller's four months.",
+        "1": "The reader starts the buyer's share in December and counts seven months.",
+        "3": "The reader counts October and so uses nine months."
+      },
+      "defence": "The options are four month counts of the same tax, and only fixing whose months are repaid gives eight.",
+      "revision": "74d87ba872e43db1e70d9394d8a949d523b6fa392878c578aac224c4a97641ed",
+      "novice": "knowledge",
+      "rule": "Must prorate $300 a month over the eight months from November through June.",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

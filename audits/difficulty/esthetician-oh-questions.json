@@ -487,14 +487,14 @@
     },
     "ESTHOH-INF-038": {
       "mistakes": {
-        "0": "Assumes an urgent window like the one after an exposure",
-        "1": "Assumes a one month onboarding window",
-        "3": "Assumes a ninety day probation period"
+        "0": "The learner believes the vaccine has to be offered within the first few days because exposure to blood could happen on the first shift.",
+        "1": "The learner believes the employer gets about a month, the way many new-hire benefit and paperwork deadlines run.",
+        "3": "The learner believes the offer can wait until a customary 90-day probation period is over."
       },
       "defence": "",
-      "revision": "7bd6e5b53e1d85b79e50303d939594a7aa6585472ac3c365978abb27ae12a2b5",
+      "revision": "bac4e3292ac672f1c600b16b6a7613e6e1be7d0db756aee2545f8c352129621c",
       "novice": "knowledge",
-      "rule": "Must know the 10 working day figure.",
+      "rule": "One has to know the OSHA deadline is 10 working days; 3, 10, 30 and 90 are all plausible windows, and picking a middle value still leaves a choice between 10 and 30.",
       "pick": 1,
       "why": "G"
     },
@@ -851,16 +851,16 @@
     },
     "ESTHOH-ANA-001": {
       "mistakes": {
-        "1": "Reverses anabolism and catabolism",
-        "2": "Confuses keeping balance with building up",
-        "3": "Thinks digestion builds the body directly"
+        "1": "The learner reverses the two phases and believes catabolism is the one that builds molecules up.",
+        "2": "The learner believes homeostasis, the keeping of a stable internal state, is the name for the body building and repairing its own molecules.",
+        "3": "The learner believes digestion itself builds body molecules because food supplies the raw material, when digestion breaks food down."
       },
       "defence": "",
       "revision": "d4e2c94794cb1fd7ac3084a5b83d24b84aa927c2aa0e675626cf692118dd88f8",
       "novice": "knowledge",
-      "rule": "Must know anabolism versus catabolism.",
-      "pick": 1,
-      "why": "K"
+      "rule": "Homeostasis and digestion can be dropped as not being phases of metabolism, but one has to know that anabolism is the building phase and catabolism the breaking-down phase.",
+      "pick": 2,
+      "why": "S"
     },
     "ESTHOH-ANA-002": {
       "mistakes": {
@@ -1007,16 +1007,16 @@
     },
     "ESTHOH-ANA-013": {
       "mistakes": {
-        "0": "Assumes the best known skin cancer is the most common",
-        "1": "Confuses the two common nonmelanoma cancers",
-        "3": "Thinks an unfamiliar rare cancer is one that rarely spreads"
+        "0": "The learner believes the skin cancer that gets the most warnings is also the one that occurs most often.",
+        "1": "The learner swaps the two leading skin cancers and believes squamous cell, which is second and can metastasize, is the most common.",
+        "3": "The learner knows Merkel cells sit in the basal layer and so believes Merkel cell carcinoma is the common cancer that starts there."
       },
       "defence": "",
       "revision": "a06993fe546ce0fa197004ccd52af4ce852df3e90f5c187f4b4a4d1ca8b7f815",
       "novice": "knowledge",
-      "rule": "Must know basal cell carcinoma is the common, rarely spreading cancer.",
+      "rule": "One has to know that basal cell carcinoma, not squamous cell or Merkel cell carcinoma, is the most common and seldom-spreading skin cancer; melanoma can be dropped by reputation, but three cell-type carcinomas remain.",
       "pick": 0,
-      "why": "K"
+      "why": "S"
     },
     "ESTHOH-ANA-014": {
       "mistakes": {
@@ -1139,7 +1139,7 @@
       "mistakes": {
         "0": "Thinks heat always causes a chemical change",
         "1": "Thinks heating in air means oxidizing",
-        "3": "Thinks a change that makes nothing new must be called neutral, so names it neutralization"
+        "3": "Knows neutralization only as a chemistry class term and thinks it covers a substance settling into a milder state"
       },
       "defence": "",
       "revision": "8d038b5572e2aa4f29ec777b157f73279415f51b8c35a0377e2a4e37a43ac435",
@@ -1193,7 +1193,7 @@
         "2": "Counts one reversal per cycle",
         "3": "Doubles twice, or mixes in the 240 volt figure"
       },
-      "defence": "",
+      "defence": "The word 60-cycle invites the answer 60; a person must know that one cycle holds two reversals to reach 120.",
       "revision": "f7ceb817904f567c658d35e51b4d5241df746b5826087a0c916bf11669aa44e2",
       "novice": "knowledge",
       "rule": "Must know 60 cycles means 120 reversals; the stem number is the trap.",

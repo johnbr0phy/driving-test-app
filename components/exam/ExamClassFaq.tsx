@@ -11,6 +11,8 @@ import { teachPathFor } from "@/lib/teachPages";
 export const TEACHES: Record<string, string> = {
   cfer: "an endoscope reprocessing or sterile processing program",
   huvadasz: "a vadásztanfolyam (hunting exam course)",
+  mpje: "a pharmacy law course or MPJE review program",
+  personallines: "a personal lines pre-licensing program",
   onmortgage: "a Mortgage Agent Level 1 licensing course",
   uscgoiler: "a QMED or marine engineering course",
   uscgab: "an able seaman or lifeboatman course",

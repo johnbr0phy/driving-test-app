@@ -1,0 +1,1899 @@
+{
+  "bank": "data/title-agent-nc-questions.json",
+  "sources": "tools/titleagent/states/titleagent-nc/sources.md",
+  "items": {
+    "TIANC-LAW-001": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "No policy without the attorney opinion and examination.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 26, page as read 2026-12-22",
+          "locator": "G.S. 58-26-1(a)",
+          "quote": "nor shall such insurance be so issued as to North Carolina real property unless and until the title insurance company has obtained the opinion of an attorney, licensed to practice law in North Carolina and not an employee or agent of the company, who has conducted or caused to be conducted under the attorney's direct supervision a reasonable examination of the title"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd23cf067fe8c1f434ea57b4f8e139525140f61e1262bf37f7cc6ecf48d88fa0",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 58-26-1(a) bars issuing insurance on North Carolina real property until the company has the opinion of a North Carolina attorney, not its employee or agent, who made or directly supervised a reasonable examination. The section asks for no register's certificate, clerk's report or survey.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html": "e15d94e6078b4454c1a794ca1252ab22a9c232d7d3b4e5046383dbbebb4a4b32"
+      }
+    },
+    "TIANC-LAW-002": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Basis of the rate and the flat fee ban.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 26, page as read 2026-12-22",
+          "locator": "G.S. 58-26-1(d)",
+          "quote": "shall be based on the purchase price of the real estate being conveyed or the loan amount and shall not be established as flat fees"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "524a4e03db9e9d70c93c0b5c77f2ac5c41a9d6f80caea9c99f0eee159aa9866f",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 58-26-1(d) says rates shall be based on the purchase price or the loan amount and not set as flat fees. Tax value, appraisal and length of search are not permitted bases in that sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html": "e15d94e6078b4454c1a794ca1252ab22a9c232d7d3b4e5046383dbbebb4a4b32"
+      }
+    },
+    "TIANC-LAW-003": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The 40% limit and the approval.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 26, page as read 2026-12-22",
+          "locator": "G.S. 58-26-15",
+          "quote": "more than forty percent (40%) of its combined capital and surplus without first having the approval of the Commissioner, which approval shall be endorsed upon the policy"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "54e5632b1204c58f6f34cce2e38685fa0e6a4cd08d7b6dfeecf82bb1cf67ae41",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 58-26-15 on the current Article 26 page bars insuring any one risk on North Carolina real property for more than 40% of combined capital and surplus without the Commissioner's prior approval, endorsed on the policy. Exactly 40% is therefore the most allowed without approval. 10% and 25% are below that ceiling so are not the maximum, and 50% is above it. The section has no other percentage or exception, and the explanation restates its terms.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html": "e15d94e6078b4454c1a794ca1252ab22a9c232d7d3b4e5046383dbbebb4a4b32"
+      }
+    },
+    "TIANC-LAW-004": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The $30 fee.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 26, page as read 2026-12-22",
+          "locator": "G.S. 58-26-45(d)",
+          "quote": "improvements to real property comprising one- or two-family dwellings, a lien agent shall collect a fee of thirty dollars ($30.00) from the owner"
+        },
+        {
+          "claim": "The $58 fee.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 26, page as read 2026-12-22",
+          "locator": "G.S. 58-26-45(d)",
+          "quote": "for all other improvements to real property, the lien agent shall collect a fee of fifty-eight dollars ($58.00) from the owner"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "697b2fb31bbe83a7f46ad108987436e7c85a0dd4c4af57f433981cdc49126bd0",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 58-26-45(d), as amended in 2025, sets $30 per designation for one- or two-family dwellings and $58 for all other improvements. One-family home work falls in the first class, so $58, $45 and $75 are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html": "e15d94e6078b4454c1a794ca1252ab22a9c232d7d3b4e5046383dbbebb4a4b32"
+      }
+    },
+    "TIANC-LAW-005": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Three business days to acknowledge.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 26, page as read 2026-12-22",
+          "locator": "G.S. 58-26-45(b)(1)",
+          "quote": "Provide written notice acknowledging its designation as a lien agent to the owner within three business days of receipt of the owner's written notice of designation"
+        },
+        {
+          "claim": "What is asked for under the other limit.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 26, page as read 2026-12-22",
+          "locator": "G.S. 58-26-45(b)(7)",
+          "quote": "Provide written notice of the potential lien claimants having delivered notice to lien agent"
+        },
+        {
+          "claim": "One business day to answer.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 26, page as read 2026-12-22",
+          "locator": "G.S. 58-26-45(b)(7)",
+          "quote": "within one business day of receiving a request from any of the following persons"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e61d94a53dcca2c02c15b948b0ef80788a625b8a77dae15f3f3222cc8b73fefb",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "Subdivision (b)(1) of G.S. 58-26-45 gives three business days from receipt of the owner's designation. The one business day in (b)(7) is for a list of potential lien claimants, as the explanation says, and the 30 days in (c) is for revoking consent. No ten-day duty appears.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html": "e15d94e6078b4454c1a794ca1252ab22a9c232d7d3b4e5046383dbbebb4a4b32"
+      }
+    },
+    "TIANC-LAW-006": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The 15-day filing rule.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_33.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 33, page as read 2026-12-22",
+          "locator": "G.S. 58-33-40(b)",
+          "quote": "a notice of appointment within 15 days after the date the first insurance application is submitted"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e9b7b5f2af4e15932cbb6cd0f18a446deebab677912870c7e385293f7894c4d4",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 58-33-40(b) tells the appointing insurer to file the notice within 15 days after the first application is submitted. The stem uses the same starting event, and three business days, 30 days and 60 days do not fit it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_33.html": "d682fa81b99d4c9c1b9430059860641c815311714a254626143b6aca7ca467de"
+      }
+    },
+    "TIANC-LAW-007": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Bankruptcy must be reported.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_33.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 33, page as read 2026-12-22",
+          "locator": "G.S. 58-33-46(c)",
+          "quote": "shall notify the Commissioner of the commencement of any bankruptcy, insolvency, or receivership proceeding affecting the person licensed"
+        },
+        {
+          "claim": "Three business days.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_33.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 33, page as read 2026-12-22",
+          "locator": "G.S. 58-33-46(c)",
+          "quote": "within three business days after the commencement of the proceeding"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3b64e4515bffef0d6f97de392b1d1afce94fd44401bc9a1b857e02fda95a691b",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 58-33-46(c) covers any person licensed under Article 33 and any bankruptcy affecting that person, with notice due within three business days after commencement. The three longer periods would all be late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_33.html": "d682fa81b99d4c9c1b9430059860641c815311714a254626143b6aca7ca467de"
+      }
+    },
+    "TIANC-LAW-008": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Title insurance is limited lines insurance.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_33.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 33, page as read 2026-12-22",
+          "locator": "G.S. 58-33-10(11)",
+          "quote": "means motor vehicle physical damage insurance and title insurance"
+        },
+        {
+          "claim": "The term defined.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_33.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 33, page as read 2026-12-22",
+          "locator": "G.S. 58-33-10(11)",
+          "quote": "\"Limited lines insurance\" means motor vehicle physical damage insurance and title insurance"
+        },
+        {
+          "claim": "Limited lines insurance is its own line of authority.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_33.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 33, page as read 2026-12-22",
+          "locator": "G.S. 58-33-26(c1)(3)",
+          "quote": "(3) Limited lines insurance. (4) Life."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "160c637d191d1f2b91cd33bbe426a1cefb63bbe4769a9e18fdbbca659ce7c4cf",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 58-33-10(11) defines limited lines insurance as motor vehicle physical damage and title insurance, and 58-33-26(c1) lists limited lines as a line of authority separate from property, casualty and personal lines. That excludes the other three.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_33.html": "d682fa81b99d4c9c1b9430059860641c815311714a254626143b6aca7ca467de"
+      }
+    },
+    "TIANC-OWN-001": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The general rule and the contrary intention.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_41/GS_41-56.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 41-56(a)",
+          "quote": "Unless a contrary intention is expressed in the conveyance, a conveyance of real property, or any interest in real property, to spouses vests title in them as tenants by the entirety"
+        },
+        {
+          "claim": "Marriage need not be stated.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_41/GS_41-56.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 41-56(a)(6)",
+          "quote": "Two named individuals, married to each other at the time of conveyance, whether or not identified in the conveyance as being"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b7dcebeaa700e9c86a971edfe32ecb87bdf12adebaa09f1ef240cf58ce0912e9",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 41-56(a)(6) vests entirety title in two named individuals married to each other whether or not the deed identifies them so, absent a contrary intention. The stem rules out a contrary intent, so neither the default tenancy in common nor a joint tenancy arises, and community property is not the rule here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_41/GS_41-56.html": "5a2b42284b9b3b733ee2c0f23b87100aed227b7d02fef2e566411adf823ba642"
+      }
+    },
+    "TIANC-OWN-002": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "No attachment during the tenancy.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_41/GS_41-60.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 41-60(a)(1)",
+          "quote": "a judgment lien against one spouse alone does not attach to the property. The property may be conveyed by joint deed of both spouses to anyone of their choice free and clear of a judgment lien against either spouse"
+        },
+        {
+          "claim": "Attachment on divorce.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_41/GS_41-60.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 41-60(b)(1)",
+          "quote": "Upon divorce of the spouses, in which event the property is converted to a tenancy in common as provided in G.S. 41-63(5) and the judgment lien against the spouse will attach at that time to the undivided interest of the spouse"
+        },
+        {
+          "claim": "An absolute divorce is what converts it.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_41/GS_41-63.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 41-63(5)",
+          "quote": "An absolute divorce converts property held as tenants by the entirety to a tenancy in common"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a1f623026b35a26929419419196c91d18b2f0ae5e2d56e1e9ae0c6db8e649a4c",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 41-60(a)(1) keeps a one-spouse judgment off entirety land and lets a joint deed pass free of it, and (b)(1) attaches the lien on divorce; 41-63(5) confirms the absolute divorce converts the title. Refinancing is not a conversion. Death of the other spouse is a further trigger but is not offered.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_41/GS_41-60.html": "1ef2796d7b3cca60b39d896cbd130856c1829995bdb31eb7a5d4837700a50137",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_41/GS_41-63.html": "e694b104d20aeed782222c5fe61b8b40f9666a6c76253f6ad4a0f761b59d9fac"
+      }
+    },
+    "TIANC-OWN-003": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The intent creates the survivorship tenancy.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_41/GS_41-71.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 41-71(b)",
+          "quote": "creates a joint tenancy with right of survivorship between or among the parties to the instrument if the instrument expresses an intent to create a joint tenancy with right of survivorship"
+        },
+        {
+          "claim": "The words that express it.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_41/GS_41-71.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 41-71(b)",
+          "quote": "are deemed to express an intent to create a joint tenancy with right of survivorship unless the instrument otherwise provides: \"joint tenants with right of survivorship,\" \"joint tenants,\""
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18b92ae15cbcc7869938282ea2442a52617046100e7dc1b6e8a0f041f46e8092",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 41-71(b) lists the bare words 'joint tenants' among those deemed to show survivorship intent unless the deed provides otherwise, and this deed says nothing else. Ana's share therefore passes to Ben and not to heirs, children or a devisee.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_41/GS_41-71.html": "31f2d978873ae6ac147fe947670f3b01669f7884b8d29f9d6bec5184032c1b40"
+      }
+    },
+    "TIANC-OWN-004": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Fee presumed without the word heir.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_39/GS_39-1.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 39-1",
+          "quote": "the same shall be held and construed to be a conveyance in fee, whether the word \"heir\" is used or not"
+        },
+        {
+          "claim": "The exception for a plain lesser intent.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_39/GS_39-1.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 39-1",
+          "quote": "that the grantor meant to convey an estate of less dignity"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8edfc52bb9feaba8ae364dea0f6b5d723e2e644bacf3a22b2b7cd6df751ab986",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 39-1 reads a conveyance as one in fee with or without the word heir unless a lesser estate is plainly intended. A deed simply to Dana shows no lesser intent, so a life estate, a term of years and a determinable fee all fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_39/GS_39-1.html": "5215c86187148cdc0d8efebfa47a709dfa2c283d5a58341b4bc7015f723b8636"
+      }
+    },
+    "TIANC-OWN-005": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Life estate in one third in value.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_29/GS_29-30.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 29-30(a)",
+          "quote": "a life estate in one third in value of all the real estate of which the deceased spouse was seised and possessed of an estate of inheritance at any time during the marriage"
+        },
+        {
+          "claim": "Taken in lieu of the intestate share.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_29/GS_29-30.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 29-30(a)",
+          "quote": "in lieu of the intestate share provided in G.S. 29-14"
+        },
+        {
+          "claim": "A waiver ends the right.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_29/GS_29-30.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 29-30(a)(1a)",
+          "quote": "The surviving spouse has waived the right to take a life estate in lieu of an intestate or elective share by an express written waiver"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7978280c83fa0c6a88ebf9cc4879eb685d6d4d9807eb6175eb7d259ad322cd0f",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 29-30(a) offers, in lieu of the intestate share, a life estate in one third in value of real estate owned during the marriage. 'Generally' covers the listed exceptions, including waiver in (1a). One half belongs to 29-14, and one quarter and two thirds are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_29/GS_29-30.html": "a32c84fb79add8e1c2265596cb0f30cc89ced84a6c7996ab6fff15c251097059"
+      }
+    },
+    "TIANC-OWN-006": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Leases over three years need registration.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47/GS_47-18.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 47-18(a)",
+          "quote": "(iv) lease of land for more than three years"
+        },
+        {
+          "claim": "Effect against purchasers.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47/GS_47-18.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 47-18(a)",
+          "quote": "is valid to pass any property interest as against lien creditors or purchasers for a valuable consideration from the donor, bargainor, or lessor but from the time of its registration in the county where the land lies"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bdd6c4592d005120a38d757192f4e685d91cc999a790977e6ff495ad9e5ddbfd",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 47-18(a)(iv) names leases for more than three years and makes them good against purchasers for value only from registration where the land lies. One year is too short, and five or ten years would leave out leases the statute covers.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47/GS_47-18.html": "d2cbf68feaea66872a1d08b8cfe0dea448e7dd643f4962853e9716dfe3e2cfd4"
+      }
+    },
+    "TIANC-TRM-001": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Liability is limited to good faith reliance expense in the interval.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 5.a.",
+          "quote": "is limited to the Proposed Insured’s actual expense incurred in the interval between the Company’s delivery to the Proposed Insured of the Commitment and the delivery of the amended Commitment, resulting from the Proposed Insured’s good faith reliance to:"
+        },
+        {
+          "claim": "It is capped at the amount of insurance if that is less.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 5.d.",
+          "quote": "does not exceed the lesser of the Proposed Insured’s actual expense incurred in good faith"
+        },
+        {
+          "claim": "The condition applies to earlier recorded matters added by amendment.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 4",
+          "quote": "recorded in the Public Records prior to the Commitment Date, any liability of the Company is limited by Commitment Condition 5"
+        },
+        {
+          "claim": "The cap at the Proposed Amount of Insurance. The redline strikes \"Policy\" from the earlier wording.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 5.d.",
+          "quote": "or the Proposed Policy Amount of Insurance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f06dc60622c73aa35c8535ec570e6659ce31204a9adbdd00a50a9a85b1110380",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "In the current 2021 commitment, Condition 4 sends an amendment adding a matter recorded before the Commitment Date to Condition 5, where 5.a. limits liability to actual expense incurred in good faith reliance between delivery of the commitment and of the amendment. Under 5.d. the Proposed Amount of Insurance is only a ceiling, so it is not itself the recovery, and neither a premium refund nor loss of land value is a listed measure. Conditions 5.b. and 5.c. can defeat a claim, for example where the insured knew of the matter, but they add no other measure, so the question of what can be recovered has one answer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf": "6b5f516a35329759897875aba33eecbe6430161a7f984bb781e1e66b87bc1310"
+      }
+    },
+    "TIANC-TRM-002": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Part I lists requirements.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Schedule B, Part I",
+          "quote": "All of the following Requirements must be met:"
+        },
+        {
+          "claim": "Part II lists exceptions.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Schedule B, Part II",
+          "quote": "will include the following Exceptions unless cleared to the satisfaction of the Company:"
+        },
+        {
+          "claim": "A lien payoff needs a recorded release.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf",
+          "edition": "7 CFR part 1927, January 1, 2026 edition",
+          "locator": "Section 1927.58(a)",
+          "quote": "Loan funds for the payment of a lien may be disbursed only upon the recording of a discharge, satisfaction, or release of prior lien interests"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2788ae9562a38ca99cc951728559638963ddccdffe7c315e421c9d9eb9a6b991",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "The commitment heads Schedule B, Part I 'All of the following Requirements must be met' and Part II as Exceptions unless cleared. A payoff before issue is a requirement; Schedule A states amounts, parties and land, and the Conditions hold general terms. The CFR passage confirms that a payoff goes with a recorded release.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf": "6b5f516a35329759897875aba33eecbe6430161a7f984bb781e1e66b87bc1310",
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf": "a242648490c94aeb36d59177c50f33dc9635efc953a305e033b835536afb110d"
+      }
+    },
+    "TIANC-TRM-003": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Value is taken when the insured discovers the defect.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 8.b.",
+          "quote": "Condition 8.a.ii. is calculated using the date the Insured discovers the defect, lien, encumbrance, adverse claim, or other matter insured against by this policy"
+        },
+        {
+          "claim": "Void title allows the Date of Policy instead.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 8.c.",
+          "quote": "use the Date of Policy as the date for calculating the fair market value of the Title in Condition 8.a.ii"
+        },
+        {
+          "claim": "Another date may be elected when title to all of the land was void at the Date of Policy.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 8.c.",
+          "quote": "the Title to all of the Land is void by reason of a matter insured against by this policy, then the Insured Claimant may, by written notice given to the Company, elect"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e0e492c1ed00fef2fff8126d19dd329c7b498bfbdf9a00fb5ac2f698078df897",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "In the 2021 column, Condition 8.b. calculates fair market value using the date the Insured discovers the matter, except under 8.c. or 8.d. 'Normally' in the stem leaves room for those elections: Date of Policy for wholly void title, and dates tied to a failed action. Issue, notice and settlement dates are not the general rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIANC-TRM-004": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Encroachments are covered only if an accurate survey would show them.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Covered Risk 2.c.",
+          "quote": "would have been disclosed by an accurate and complete land title survey of the Land"
+        },
+        {
+          "claim": "Matters outside the records are routinely excepted.",
+          "url": "https://www.justice.gov/enrd/page/file/922431/dl",
+          "edition": "Regulations of the Attorney General Governing the Review and Approval of Title for Federal Land Acquisitions (2016)",
+          "locator": "Subpart 4.4, surveys",
+          "quote": "Title insurance commitments routinely except matters not shown in the public land records from policy coverage."
+        },
+        {
+          "claim": "The exception goes when a survey is provided.",
+          "url": "https://www.justice.gov/enrd/page/file/922431/dl",
+          "edition": "Regulations of the Attorney General Governing the Review and Approval of Title for Federal Land Acquisitions (2016)",
+          "locator": "Subpart 4.4, surveys",
+          "quote": "The exceptions will be deleted if a survey meeting American Land Title Association standards is provided to the title insurer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "405bdf5eb63bf383acc97219d2f071ff9cc4407e11977a8d963d2ca6fbea1163",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "Covered Risk 2.c. insures encroachments 'only if' an accurate and complete land title survey would have disclosed them. Recording, a neighbor's demand and who built the structure are not conditions. The Justice Department regulations support the survey exception and its removal when a survey is supplied.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af",
+        "https://www.justice.gov/enrd/page/file/922431/dl": "7504408e2814eb09ab8bf143f75b6c0125ecf0abbac4066fdebfc8c630b37d26"
+      }
+    },
+    "TIANC-TRM-005": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "One-year notice limit.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf",
+          "edition": "ALTA Closing Protection Letter, Single Transaction, v. 02.00 (04-02-2021), ALTA redline",
+          "locator": "Condition and Exclusion 10",
+          "quote": "not liable for a loss if the written notice of a claim is not received by the Company within one year from the date of the transmittal of Funds"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8cb2a4f6a92a859a2a5795362aaafb5176871636411a6087afa318844abe76d1",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "Condition and Exclusion 10 of the 2021 letter ends liability if written notice is not received within one year from transmittal of Funds, which is the event in the stem. The prompt-notice duty in 11 sets no other period, so 90 days, six months and two years fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf": "a0e1c0b079113a51376aa8d3c0db9d2e22ff7c9f2cc1c7f741a01a12c450fc7a"
+      }
+    },
+    "TIANC-TRM-006": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Theft by the approved attorney is covered.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf",
+          "edition": "ALTA Closing Protection Letter, Single Transaction, v. 02.00 (04-02-2021), ALTA redline",
+          "locator": "Requirement 4.b.",
+          "quote": "fraud, theft, dishonesty, or misappropriation by the Issuing Agent or Approved Attorney in handling Your Funds or documents in connection with the closing"
+        },
+        {
+          "claim": "Only when the lien or title is harmed.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf",
+          "edition": "ALTA Closing Protection Letter, Single Transaction, v. 02.00 (04-02-2021), ALTA redline",
+          "locator": "Requirement 4.b.",
+          "quote": "misappropriation adversely affects the status of the Title to the Land or the validity, enforceability, or priority of the lien of the Insured Mortgage"
+        },
+        {
+          "claim": "Bank failure is excluded, except where written instructions to use a named bank were not followed.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf",
+          "edition": "ALTA Closing Protection Letter, Single Transaction, v. 02.00 (04-02-2021), ALTA redline",
+          "locator": "Condition and Exclusion 3.b.",
+          "quote": "loss or impairment of Funds in the course of collection or while on deposit with a bank due to bank failure, insolvency, or suspension, except loss or impairment resulting from failure of the Issuing Agent or Approved Attorney to comply with Your written closing instructions to deposit Your Funds in a bank that You designated by name"
+        },
+        {
+          "claim": "Fraud by others is excluded.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf",
+          "edition": "ALTA Closing Protection Letter, Single Transaction, v. 02.00 (04-02-2021), ALTA redline",
+          "locator": "Condition and Exclusion 3.f.",
+          "quote": "fraud, theft, dishonesty, or misappropriation by anyone other than the Company, Issuing Agent, or Approved Attorney"
+        },
+        {
+          "claim": "The lender's own negligence is excluded.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf",
+          "edition": "ALTA Closing Protection Letter, Single Transaction, v. 02.00 (04-02-2021), ALTA redline",
+          "locator": "Condition and Exclusion 3.e.",
+          "quote": "fraud, theft, dishonesty, misappropriation, or negligence by You or by Your employee, agent, attorney, or broker"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "59ca8d813b284b164f2a954f446c2eb502bfc1ca67bc3eec143496cee645a867",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "The Single Transaction letter of 04-02-2021 is still listed by ALTA as current. Requirement 4.b. covers theft by the Approved Attorney in handling the lender's funds to the extent it harms the validity, enforceability or priority of the insured mortgage lien, which is the stem's lost lien. Exclusion 3.f. removes the seller's fraud, 3.e. the lender's own negligence, and 3.b. bank failure. The one exception in 3.b., ignoring written instructions to use a named bank, is absent from the option and is stated correctly in the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf": "a0e1c0b079113a51376aa8d3c0db9d2e22ff7c9f2cc1c7f741a01a12c450fc7a"
+      }
+    },
+    "TIANC-TRM-007": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Forced removal is a covered risk.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 23",
+          "quote": "You are forced to remove any portion of Your existing structures"
+        },
+        {
+          "claim": "Setback lines, even if excepted.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 23",
+          "quote": "encroach onto an Easement or over a building set-back line, even if the Easement or building set-back line is excepted in Schedule B"
+        },
+        {
+          "claim": "The Owner's Policy is subject to Schedule B.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Covered Risks",
+          "quote": "SUBJECT TO THE EXCLUSIONS FROM COVERAGE, THE EXCEPTIONS FROM COVERAGE CONTAINED IN SCHEDULE B, AND THE CONDITIONS, [Blank Title Insurance Company]"
+        },
+        {
+          "claim": "The Loan Policy is subject to Schedule B.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2156&type=pdf",
+          "edition": "ALTA Loan Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Covered Risks",
+          "quote": "THE EXCEPTIONS FROM COVERAGE CONTAINED IN SCHEDULE B, AND THE CONDITIONS"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "286f3738fb0904deee606e54fa60babcf52663745e95130762d976fb41e1848d",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "Homeowner's Covered Risk 23 insures forced removal of structures over a building set-back line even if that line is excepted in Schedule B. The Owner's and Loan Policies open subject to the Schedule B exceptions, and the closing letter concerns closing funds and instructions, so none of them answers for this excepted line.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf": "979ec286808b26d89c64b3285f077987cd3e7d2218107c9f5933016d038a3dce",
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af",
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2156&type=pdf": "0494cbc39fcc6321046ca862b9996292977765fc07b3f4980441d5e2366a54f5"
+      }
+    },
+    "TIANC-TRM-008": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The 30-year rule.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47B/GS_47B-2.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 47B-2(a)",
+          "quote": "who, alone or together with his predecessors in title, shall have been vested with any estate in real property of record for 30 years or more, shall have a marketable record title to such estate"
+        },
+        {
+          "claim": "It is subject to the listed exceptions.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47B/GS_47B-2.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 47B-2(c)",
+          "quote": "Subject to the matters stated in G.S. 47B-3, such marketable record title shall be free and clear"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8d0c2749c2037d0c7797d0c207769dd2abfb2e2f8f1fac01b4485b5b2365f8d",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 47B-2(a) gives marketable record title after 30 years or more of record vesting, alone or with predecessors, and the heading calls it an unbroken chain. Subsection (c) preserves the 47B-3 matters noted in the explanation. Twenty years falls short; 40 and 60 are not the statutory period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47B/GS_47B-2.html": "d4e913f1ba6305057732ee7fb871ba1fdb5c6d43352d3eb68816ffbb85a13a63"
+      }
+    },
+    "TIANC-DES-001": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "One sheet of a multi-sheet plat must carry the certification, and the others must be signed and sealed.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47/GS_47-30.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 47-30(d)",
+          "quote": "Where a plat consists of more than one sheet, only one sheet must contain the certification and all other sheets must be signed and sealed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c7a9f9b280d2eff11bc7f6a53ccab02e850a1b0ef792217dbf20e61457a6499f",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 47-30(d) says that where a plat has more than one sheet only one sheet must contain the certification and all others must be signed and sealed. It does not say which sheet, so any one of the four satisfies it. That rules out all four, a first and last pair, and a test based on boundary lines. The separate subdivision certificate in (f)(11) goes on the face of the plat and sets no per-sheet duty. Both explanation sentences match the quoted sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47/GS_47-30.html": "0bc8b3a9af2af55d0fe30fd5bd9370c6fa6588b8889896867676b04d4edd02cf"
+      }
+    },
+    "TIANC-DES-002": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The five-foot rule.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/download?formID=721&type=pdf",
+          "edition": "2026 Minimum Standard Detail Requirements for ALTA/NSPS Land Title Surveys, effective February 23, 2026",
+          "locator": "Section 5.C.ii.",
+          "quote": "Unless physical access is restricted, the character and location of all walls, buildings, fences, and other improvements within five feet of each side of the boundary lines observed in the process of conducting the fieldwork"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f5a1b25b45d38151563786bdcea5600932ba75b321afb084d2f239a72f854f47",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "Section 5.C.ii. of the 2026 standards calls for walls, buildings, fences and other improvements within five feet of each side of the boundary, unless physical access is restricted. The stem states full access and observed fences, so 1, 10 and 25 feet do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/download?formID=721&type=pdf": "a3de1851216b793f228219bfc8c2b297849f14da84e5155bf73f3bbd00d21e6f"
+      }
+    },
+    "TIANC-DES-003": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Date and source of a magnetic index.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47/GS_47-30.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 47-30(f)(1)",
+          "quote": "If the north index is magnetic or referenced to old deed or plat bearings, the date and the source (if known) the index was originally determined shall be clearly indicated"
+        },
+        {
+          "claim": "The datum goes with a grid reference.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47/GS_47-30.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 47-30(f)(1)",
+          "quote": "North Carolina grid reference shall include the horizontal datum and the realization reference"
+        },
+        {
+          "claim": "The grid factor goes with the grid system.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47/GS_47-30.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 47-30(f)(3)",
+          "quote": "Where the North Carolina grid system is used the combined grid factor shall be shown on the face of the plat"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b09735c1a96f720721b5738f19cca1fcebe7e5bc1ffa362266d24f1a2630d6c",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 47-30(f)(1) requires the date, and the source if known, for a magnetic index. The datum in the next sentence and the grid factor in (f)(3) belong to the North Carolina grid, and declination is not asked for. The later coordinate rule in (f)(9) concerns corners, not the north arrow.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47/GS_47-30.html": "0bc8b3a9af2af55d0fe30fd5bd9370c6fa6588b8889896867676b04d4edd02cf"
+      }
+    },
+    "TIANC-DES-004": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The client provides the zoning report.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/download?formID=721&type=pdf",
+          "edition": "2026 Minimum Standard Detail Requirements for ALTA/NSPS Land Title Surveys, effective February 23, 2026",
+          "locator": "Table A, Item 6(b)",
+          "quote": "zoning report or letter provided to the surveyor by the client or the client’s designated representative, and if those requirements do not require an interpretation by the surveyor, graphically depict those requirements on the plat or map"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ba857a4b5dfa455a6c3dd0cca2de518af4f5da25ffff51356fc8e3ee6c23915f",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "Table A, Item 6(b) speaks of a zoning report or letter provided to the surveyor by the client or the client's representative. The surveyor receives it and draws the setbacks only where no interpretation is needed; neither the insurer nor the zoning office is given that duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/download?formID=721&type=pdf": "a3de1851216b793f228219bfc8c2b297849f14da84e5155bf73f3bbd00d21e6f"
+      }
+    },
+    "TIANC-DES-005": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The long chord.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47/GS_47-30.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 47-30(f)(4)",
+          "quote": "If standard curve data is used the bearing and distance of the long chord (from point of curvature to point of tangency) must be shown on the plat"
+        },
+        {
+          "claim": "The traverse is the other method.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47/GS_47-30.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 47-30(f)(4)",
+          "quote": "shall be shown as standard curve data, or as a traverse of bearings and distances around the curve"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cc93937fc37a277195400e4ecd5f4557d7a1cc3e7e74dd7d8c00905c12c4de0f",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 47-30(f)(4) says that where standard curve data is used the bearing and distance of the long chord must be shown, and defines it from point of curvature to point of tangency. It does not ask the same for a radius, tangent or center line, and the traverse is the stated alternative method.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47/GS_47-30.html": "0bc8b3a9af2af55d0fe30fd5bd9370c6fa6588b8889896867676b04d4edd02cf"
+      }
+    },
+    "TIANC-POL-001": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The increase is 15% when the insurer fails to establish title.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "Comments, Condition 8.d.",
+          "quote": "The 2021 ALTA Owner’s Policy provides that the Amount of Insurance will be increased by 15% if the Company is unsuccessful in establishing the Title as insured."
+        },
+        {
+          "claim": "The operative 15% increase.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 8.d.i.",
+          "quote": "the Amount of Insurance will be increased by 15%; and"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "431badc1a59086f98575b1fe02fc7837be6dd70959ede659d428431ab3cbe837",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "Condition 8.d.i. in the 2021 column raises the Amount of Insurance by 15% when the Company fails to establish the Title. The 2006 column beside it shows 10%, which makes that option wrong for the edition named; 25% and 50% appear in neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIANC-POL-002": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Liability is the lesser of two amounts.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 8.a.",
+          "quote": "The extent of liability of the Company for loss or damage under this policy does not exceed the lesser of:"
+        },
+        {
+          "claim": "The second amount is the drop in fair market value.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 8.a.ii.",
+          "quote": "the difference between the fair market value of the Title, as insured, and the fair market value of the Title subject to the matter insured against by this policy"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "83567bbb1cafbb3b34b5314b6c3adc31e8fbcc2f9c5f3b405a0a6b4f1b2d586b",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "Condition 8.a. caps liability at the lesser of the Amount of Insurance and the difference in fair market value with and without the insured matter. Purchase price, loan balance and cost of cure are not the second limb of that owner's policy test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIANC-POL-003": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Transfer in a divorce.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 1.g.i.(e)(3)",
+          "quote": "a spouse who receives the Title because of a dissolution of marriage"
+        },
+        {
+          "claim": "Grantees count only if listed.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 1.g.i.(e)",
+          "quote": "the grantee of an Insured under a deed or other instrument transferring the Title, if the grantee is:"
+        },
+        {
+          "claim": "Trusts are listed.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 1.g.i.(e)(2)",
+          "quote": "a trustee or beneficiary of a trust created by a written instrument established for estate planning purposes by an Insured"
+        },
+        {
+          "claim": "Heirs take by operation of law.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 1.g.i.(b)",
+          "quote": "the successor to the Title of an Insured by operation of law as distinguished from purchase, including heirs, devisees, survivors, personal representatives, or next of kin"
+        },
+        {
+          "claim": "Others are not covered.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 2",
+          "quote": "This policy does not continue in force or effect in favor of any person or entity that is not the Insured and acquires the Title"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8bbebb45645736d5f46bbbfc00ef5f1d389f15b334cce3d2d7b0af51e9cf6f6d",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "Condition 1.g.i.(e)(3) lists a spouse who receives Title because of a dissolution of marriage. A living child given a deed is neither a listed grantee nor a successor by operation of law, and Condition 2 ends cover for a purchaser or other outsider, which removes the buyer and the partner.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIANC-POL-004": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The policy needs an existing one-to-four family residence and a natural person or estate planning entity.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Owner coverage statement",
+          "quote": "This policy covers You only if the Land is improved with an existing one-to-four family residence and each party named in Item 1 of Schedule A is a Natural Person or Estate Planning Entity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ea206b33f01fab046d27c28b601a9e66b74383d010c9824b5f7d28f86d753641",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "The Owner's Coverage Statement says the policy covers You only if the Land has an existing one-to-four family residence. That is wider than a single-family house and narrower than ten units or any size. The natural person or estate planning entity condition in the explanation is in the same sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf": "979ec286808b26d89c64b3285f077987cd3e7d2218107c9f5933016d038a3dce"
+      }
+    },
+    "TIANC-POL-005": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Ten percent a year for five years.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Condition 10",
+          "quote": "of Insurance shown in Schedule A each year for the first five years following the Date of Policy"
+        },
+        {
+          "claim": "The rate.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Condition 10",
+          "quote": "then in force will increase by ten percent (10%) of the Policy Amount of Insurance shown in Schedule A each year"
+        },
+        {
+          "claim": "The cap.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Condition 10",
+          "quote": "up to one hundred fifty percent (150%) of the Policy Amount of Insurance shown in Schedule A"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d6d5effb4b8476bf0f43f12a98178b450f06bffa87196db0f5c8a8ccaca1bf7f",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "Condition 10 increases the amount by ten percent of the Schedule A amount each year for the first five years, up to 150%. The stem asks for the yearly share of the original amount, so 2%, 5% and 20% are wrong, and five increases agree with the stated cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf": "979ec286808b26d89c64b3285f077987cd3e7d2218107c9f5933016d038a3dce"
+      }
+    },
+    "TIANC-POL-006": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Forced removal of structures on a neighbor's land is Covered Risk 21.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 21",
+          "quote": "Your existing structures because they encroach onto Your neighbor’s land."
+        },
+        {
+          "claim": "Covered Risk 21 carries the deductible and limit only for boundary walls or fences.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 21",
+          "quote": "If the encroaching structures are boundary walls or fences"
+        },
+        {
+          "claim": "The deductible and limit that then apply to Covered Risk 21.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 21",
+          "quote": "Covered Risk 21 is subject to Your Deductible Amount and Our Maximum Dollar Limit of Liability shown in Schedule A"
+        },
+        {
+          "claim": "Structures on an easement are Covered Risk 23, whose text states no deductible.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 23",
+          "quote": "encroach onto an Easement or over a building set-back line, even if the Easement or building set-back line is excepted in Schedule B"
+        },
+        {
+          "claim": "The coverage statement's full list of risks with a deductible, which leaves out Covered Risk 23.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Owner coverage statement",
+          "quote": "16, 18, 19, and 21, Your Deductible Amount and Our Maximum Dollar Limit of Liability shown in Schedule A"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "55a4562e6f9e1d2384e87eb3da58f0e842535eec3733e452cc9a7b34057e4775",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "Read the 2021 v. 01.01 redline page by page as an image, so struck 2013 wording is excluded. Covered Risk 21 insures forced removal of structures encroaching onto the neighbor's land and applies the deductible and dollar limit only if they are boundary walls or fences, so the fence on a neighbor's land is the key and the garage there has no deductible. Structures on an easement fall under Covered Risk 23, which states no deductible, and the coverage statement and Schedule A list only 16, 18, 19 and 21, so neither easement option fits. The stem gives no permit or zoning order that would bring in 18 or 19.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf": "979ec286808b26d89c64b3285f077987cd3e7d2218107c9f5933016d038a3dce"
+      }
+    },
+    "TIANC-POL-007": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The short form is a loan policy.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2160&type=pdf",
+          "edition": "ALTA Short Form Commitment 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Notice",
+          "quote": "THIS COMMITMENT IS AN OFFER TO ISSUE A SHORT FORM RESIDENTIAL LOAN POLICY OF TITLE INSURANCE"
+        },
+        {
+          "claim": "The insured under a loan policy is the named insured or future owner of the secured debt.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2156&type=pdf",
+          "edition": "ALTA Loan Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 1, Insured",
+          "quote": "The Insured named in Item 1 of Schedule A or future owner of the Indebtedness other than an Obligor, if the named Insured or future owner of the Indebtedness owns the Indebtedness"
+        },
+        {
+          "claim": "The debt is what the mortgage secures.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2156&type=pdf",
+          "edition": "ALTA Loan Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 1, Indebtedness",
+          "quote": "Any obligation secured by the Insured Mortgage"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d26767412114103696c45207f2da7abe091dbf6ba57266663f4fd06516ecac92",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "The short form commitment offers a 'Short Form Residential Loan Policy', and the loan policy's Insured is the named owner of the Indebtedness, that is, the lender. The definition excludes an Obligor, so not the borrowing buyer; the seller and issuing agent do not own the debt.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2160&type=pdf": "53e62d5f0b9c50a9983ddb63e1975a6cee78f87bf127979e854fe61f5b4bbb8b",
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2156&type=pdf": "0494cbc39fcc6321046ca862b9996292977765fc07b3f4980441d5e2366a54f5"
+      }
+    },
+    "TIANC-POL-008": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "One premium for the combination.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html",
+          "edition": "North Carolina General Statutes, Chapter 58, Article 26, page as read 2026-12-22",
+          "locator": "G.S. 58-26-1(d)",
+          "quote": "the insurer shall charge one undivided premium for the combination of the title insurance and the closing services insurance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "99fbd6f5c4955032df41bcdea2d2425e2890a6c957b5f193be29598b71b65608",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 58-26-1(d) requires one undivided premium for the combination when the insurer has also issued title insurance protecting a lender or owner. That rules out separate premiums and an add-on fee, flat fees being barred in the same subsection, and closing cover is priced within the premium and not given free.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html": "e15d94e6078b4454c1a794ca1252ab22a9c232d7d3b4e5046383dbbebb4a4b32"
+      }
+    },
+    "TIANC-POL-009": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Existing covenant violations are covered.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2266&type=pdf",
+          "edition": "ALTA Endorsement 9 (2021 v. 01.00, 08-01-2025), ALTA redline",
+          "locator": "Section 3.b.",
+          "quote": "A violation on the Land at Date of Policy of an enforceable Covenant, unless an exception in Schedule B of the policy identifies the violation"
+        },
+        {
+          "claim": "Lease covenants are left out.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2266&type=pdf",
+          "edition": "ALTA Endorsement 9 (2021 v. 01.00, 08-01-2025), ALTA redline",
+          "locator": "Section 5.a.",
+          "quote": "any Covenant contained in an instrument creating a lease"
+        },
+        {
+          "claim": "Repair covenants are left out.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2266&type=pdf",
+          "edition": "ALTA Endorsement 9 (2021 v. 01.00, 08-01-2025), ALTA redline",
+          "locator": "Section 5.b.",
+          "quote": "any Covenant relating to obligations of any type to perform maintenance, repair, or remediation on the Land"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "771cf06b717f9be9e89f71ca8dc2aea3ada477a623566b4b255915f01fed90de",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "Section 3.b. covers an existing violation of an enforceable Covenant not identified in Schedule B, while 5.a. excludes covenants in an instrument creating a lease and 5.b. those to maintain or repair. Only the subdivision height limit escapes both exclusions; B fails 5.b., C fails 5.a. and D fails both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2266&type=pdf": "07b55e512017177963a0ad31e487f1e69f8e8da9e40e6afc0c0e6c51802c6c01"
+      }
+    },
+    "TIANC-RGT-001": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "No land needed.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s36-03-easements-rights-in-the-lands-.html",
+          "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
+          "locator": "Section 33.3",
+          "quote": "An easement in gross is granted independent of the easement holder’s ownership or possession of land"
+        },
+        {
+          "claim": "Appurtenant easements benefit adjacent land.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s36-03-easements-rights-in-the-lands-.html",
+          "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
+          "locator": "Section 33.3",
+          "quote": "benefits the owner of adjacent land. The easement is thus appurtenant to the holder’s land."
+        },
+        {
+          "claim": "Commercial line easements are in gross.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s36-03-easements-rights-in-the-lands-.html",
+          "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
+          "locator": "Section 33.3",
+          "quote": "A commercial easement in gross may be transferred—for instance, easements to construct pipelines, telegraph and telephone lines, and railroad rights of way"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7644173ac4a623e3c415021ad0bbe0856872d1fe9e35e5293be9c7974452c917",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "The textbook says an easement in gross is granted independent of the holder's ownership of land and names commercial line easements, matching a power company with no nearby land. An appurtenant easement needs benefited adjacent land, and this one was made by deed, so prescription and necessity do not apply.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s36-03-easements-rights-in-the-lands-.html": "f517da5b6165c4e043d35139cce74b10956f201bbe64da483b87d76809d98e6c"
+      }
+    },
+    "TIANC-RGT-002": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Property owned then or acquired later in the county.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-234.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 1-234",
+          "quote": "which he has at the time of the docketing thereof in the county in which such real property is situated, or which he acquires at any time thereafter"
+        },
+        {
+          "claim": "The lien reaches the county of docketing.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-234.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 1-234",
+          "quote": "The judgment is a lien on the real property in the county where the same is docketed"
+        },
+        {
+          "claim": "Docketing in another county.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-234.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 1-234",
+          "quote": "The judgment may be docketed on the judgment docket of the court of any other county upon the filing with the clerk thereof of a transcript of the original docket"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "34034d9a097eb34287f6005f58ab0864031ae30f4d7f06bc08439eb0b4b626d3",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 1-234 makes a docketed judgment a lien on real property the debtor has in that county at docketing or acquires at any time thereafter. That defeats the that-day-only option; a transcript is needed for another county, and the section sets no need to describe land. 'Sole owner' avoids the entirety exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-234.html": "7b554e19ed95ff50f47c5c1cf77916a0b18025f6c43a1b8cd9ffdac847f7488f"
+      }
+    },
+    "TIANC-RGT-003": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The lien attaches on the listing date.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-355.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 105-355(a)",
+          "quote": "the lien for taxes levied on a parcel of real property shall attach to the parcel taxed on the date as of which property is to be listed under G.S. 105-285"
+        },
+        {
+          "claim": "The date is January 1.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-285.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 105-285(d)",
+          "quote": "The ownership of real property shall be determined annually as of January 1"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4556c3f7c598217eee8a5280e6a1d8aca99215329a31f786e3bb4a16309ac390",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 105-355(a) attaches the lien on the date as of which property is listed under 105-285, and 105-285(d) fixes January 1. The narrow exception for property exempt on January 1 is avoided by 'taxable parcel'. July 1 starts the fiscal year, and billing dates do not matter to attachment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-355.html": "e7f46b961cbcdf44e90cd101f87419b861228b570be9b54c4d355b18ca5ef70e",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-285.html": "6c6cacc3c4ce4b7f4fc5819abd1c6528ce7aedac05325eff10231456f71f51fe"
+      }
+    },
+    "TIANC-RGT-004": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Relation back.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-10.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 44A-10",
+          "quote": "shall relate to and take effect from the time of the first furnishing of labor or materials at the site of the improvement by the person claiming the claim of lien on real property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ed08c1de98ecb1b0af851949cab087fc08ec12e4b34c7aad98568d6a482547ef",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 44A-10 makes the claim relate to and take effect from the claimant's first furnishing of labor or materials at the site. Last furnishing only runs deadlines under 44A-12 and 44A-13, and neither filing nor contract date is the effective date.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-10.html": "fce9c179c8c85879d1aa91407f627f839fa7fd50ea68337c2b02d819b6b5d535"
+      }
+    },
+    "TIANC-RGT-005": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The condominium test.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47C/GS_47C-1-103.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 47C-1-103(7)",
+          "quote": "Real estate is not a condominium unless the undivided interests in the common elements are vested in the unit owners"
+        },
+        {
+          "claim": "Planned community common elements.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47F/GS_47F-1-103.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 47F-1-103(4)",
+          "quote": "means any real estate within a planned community owned or leased by the association, other than a lot"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "be260a25dab5b3cf5815f5a2b667d67cb823c354a8c961e9df6cb9b20ab87c71",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 47C-1-103(7) says real estate is not a condominium unless undivided interests in the common elements are vested in the unit owners. Association ownership is the planned community pattern in 47F-1-103(4), and shared walls or dues form no part of either test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47C/GS_47C-1-103.html": "a621e17c50f368d3f61063230cc9d0676f089ad2a666ead7104175d45f932d2b",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47F/GS_47F-1-103.html": "079d1969169febea1c44116bb521398e3c8229b5b696acf1f9832734741db398"
+      }
+    },
+    "TIANC-RGT-006": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The fifth day after the later event.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_93A/GS_93A-45.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 93A-45(a)",
+          "quote": "A purchaser has the right to cancel the contract of sale until midnight of the fifth day after the later of the following events"
+        },
+        {
+          "claim": "The two events: signing.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_93A/GS_93A-45.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 93A-45(a)(1)",
+          "quote": "The purchaser's execution of the contract of sale"
+        },
+        {
+          "claim": "The two events: receiving the documents.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_93A/GS_93A-45.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 93A-45(a)(2)",
+          "quote": "The purchaser's receipt of the public offering statement"
+        },
+        {
+          "claim": "No waiver.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_93A/GS_93A-45.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 93A-45(a)",
+          "quote": "The purchaser may not waive this right of cancellation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ebc85cce0810227979f826a467f4b2f566bcc5e308c6a4991f6dddae3e1fbb30",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 93A-45(a) runs the right to midnight of the fifth day after the later of signing and receipt of the offering statement and other required documents. The stem places both events in the past, so the count is clear, and three, seven and ten days are wrong. The waiver ban is in the same subsection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_93A/GS_93A-45.html": "b4530eba2536c430fb215a61a2520c676bbaa767339e0691dec621ecb1e120c0"
+      }
+    },
+    "TIANC-RGT-007": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The filing deadline.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-12.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 44A-12(b)",
+          "quote": "not later than 120 days after the last furnishing of labor or materials at the site of the improvement by the person claiming the lien"
+        },
+        {
+          "claim": "The lawsuit deadline.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-13.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 44A-13(a)",
+          "quote": "No such action may be commenced later than 180 days after the last furnishing of labor or materials at the site of the improvement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8de0f5d17bec99e5bc2cfc5574d1d7a5ba620c31b417aaddf0764fd32c62ee2c",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 44A-12(b) sets filing at not later than 120 days after the claimant's last furnishing. The 180 days in 44A-13(a) runs from the same event but limits the enforcement action. Sixty and 90 days would close the filing period too early.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-12.html": "8ee794c90d8292bfad2ebd4ab36342d00c3feed9a444b1b78f4b00f8e712e9e9",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-13.html": "06f8c175af45eb1bb2afaa1f1e3b0abde53448cec47a506e6c1a13fddf77bf82"
+      }
+    },
+    "TIANC-TRF-001": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Limited to the grantor's ownership.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf",
+          "edition": "7 CFR part 1927, January 1, 2026 edition",
+          "locator": "Section 1927.52, Special warranty deed",
+          "quote": "A deed containing a covenant whereby the grantor agrees to protect the grantee against any claims arising during the grantor’s period of ownership."
+        },
+        {
+          "claim": "General warranty deed.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf",
+          "edition": "7 CFR part 1927, January 1, 2026 edition",
+          "locator": "Section 1927.52, General warranty deed",
+          "quote": "A deed containing express covenants by the grantor or seller as to good title and right to possession."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "243a35db7e890fbe12adee4e17422e63af7b416be55d45f6308e8a0285118c11",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "7 CFR 1927.52 defines a special warranty deed as protecting against claims arising during the grantor's period of ownership. Earlier claims, claims from any earlier time and claims arising after the transfer lie outside that covenant. The general warranty sentence follows the definition in the same section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf": "a242648490c94aeb36d59177c50f33dc9635efc953a305e033b835536afb110d"
+      }
+    },
+    "TIANC-TRF-002": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Noteholders may substitute.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_45/GS_45-10.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 45-10(a)",
+          "quote": "the noteholders may, in their discretion, substitute a trustee"
+        },
+        {
+          "claim": "By a recorded document.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_45/GS_45-10.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 45-10(a)",
+          "quote": "by the execution of a written document properly recorded"
+        },
+        {
+          "claim": "Who the noteholders are.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_45/GS_45-10.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 45-10(d)",
+          "quote": "the term \"noteholders\" means the holders or owners of a majority in the amount of the indebtedness"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b236d7f65e49ed4c2a2fc215ecda1afca732748b439d6c3fdb707937dffd1cef",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 45-10(d) defines noteholders as holders of a majority in amount of the debt, and (a) lets them substitute a trustee by a recorded document. The 60% holder meets that alone, 25% or 15% does not, and no consent by the other holders or the sitting trustee is required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_45/GS_45-10.html": "593d97478545ee5a36260eb5d417a43d45e1c47ade9ede86eb44267759e70f71"
+      }
+    },
+    "TIANC-TRF-003": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "The tenth day.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_45/GS_45-21.27.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 45-21.27(a)",
+          "quote": "by the close of normal business hours on the tenth day after the filing of the report of the sale or the last notice of upset bid"
+        },
+        {
+          "claim": "When the office is closed.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_45/GS_45-21.27.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 45-21.27(a)",
+          "quote": "the deposit may be made and the notice of upset bid filed on the day following when said office is open for the regular dispatch of its business"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7b251e68b11ba8a78f5ba60cc5f425b88106cf057ee0b65935cafb167e955196",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 45-21.27(a) ends the time at close of business on the tenth day after the report of sale is filed and calls each further round a period of 10 days. A closed office extends it to the next open day, as explained. Five is the percentage raise and not a number of days.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_45/GS_45-21.27.html": "8647fe9f570005ba71a690fcab33830661149b1155e281b8d004de7b57b3a07b"
+      }
+    },
+    "TIANC-TRF-004": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Seven years under color of title.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-38.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 1-38(a)",
+          "quote": "under known and visible lines and boundaries and under color of title, for seven years, no entry shall be made or action sustained against such possessor"
+        },
+        {
+          "claim": "It is a perpetual bar.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-38.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 1-38(a)",
+          "quote": "such possession, so held, is a perpetual bar against all persons not under disability"
+        },
+        {
+          "claim": "Twenty years otherwise.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-40.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 1-40",
+          "quote": "has possessed the property under known and visible lines and boundaries adversely to all other persons for 20 years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e2ccfe94a6779845301519c06e9828ae33793d1d747d5c4071869e7a3c904c3e",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 1-38(a) bars persons not under disability after seven years' possession under known and visible boundaries and color of title, and all of those facts are in the stem. The 20 years of G.S. 1-40 applies without color of title; 10 and 15 years are in neither section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-38.html": "40a4509a145d50bbf0a1e220158bdf0b786987c3d29508af009ed9a28e564dc0",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-40.html": "0611ee20c64e2769eb9856c0ab8bd034c13e0a4909baf671f912f9c22c610907"
+      }
+    },
+    "TIANC-TRF-005": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Two or more children: one third.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_29/GS_29-14.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 29-14(a)(2)",
+          "quote": "If the intestate is survived by two or more children, or by one child and any lineal descendant of one or more deceased children or by lineal descendants of two or more deceased children, a one-third undivided interest in the real property"
+        },
+        {
+          "claim": "One child: one half.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_29/GS_29-14.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 29-14(a)(1)",
+          "quote": "If the intestate is survived by only one child or by any lineal descendant of only one deceased child, a one-half undivided interest in the real property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8c6af2c10a37d16c91165d8aea72e7eb3707e04e82f565da42f7b69929b4c81f",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 29-14(a)(2) gives the spouse a one-third undivided interest in real property where two or more children survive. One half is the (a)(1) share for one child, all passes only without descendants or parents under (a)(4), and no quarter share exists. 'Solely owned' excludes survivorship land.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_29/GS_29-14.html": "494aa0bb0c699e511fc88cd7c20b479b030c7d9c921da88bfe05b97db654c82b"
+      }
+    },
+    "TIANC-TRF-006": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "Where the copies are filed.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_31/GS_31-39.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 31-39(c)",
+          "quote": "unless a certified copy of the will and a certified copy of the certificate of probate of the will are filed in the office of the clerk of superior court in the county where the real property lies within the time limitation"
+        },
+        {
+          "claim": "Whom the filing binds.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_31/GS_31-39.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 31-39(c)",
+          "quote": "as against lien creditors or purchasers for valuable consideration from the intestate heirs at law of a decedent"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "38ce7523da36e581433d206c777294a9c85de4b485f9fc1bfd3cdd035dd1d541",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 31-39(c) requires certified copies of the will and certificate of probate to be filed with the clerk of superior court where the land lies in order to prevail against purchasers from the heirs. The register of deeds is not that office, and probate in the home county alone is what the subsection calls insufficient.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_31/GS_31-39.html": "864117c068df82bca57ebf1b18c0125ae3200af1602d7e617c16bf495a80d4d8"
+      }
+    },
+    "TIANC-TRF-007": {
+      "author": "builder-titleagent-nc",
+      "citations": [
+        {
+          "claim": "No notice within two years.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_28A/GS_28A-17-12.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 28A-17-12(b)",
+          "quote": "does not occur within two years after the death of the decedent, all sales, leases or mortgages of real property by heirs or devisees of any resident or nonresident decedent shall be valid as to creditors"
+        },
+        {
+          "claim": "Notice within two years.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_28A/GS_28A-17-12.html",
+          "edition": "North Carolina General Statutes, section page as read 2026-12-22",
+          "locator": "G.S. 28A-17-12(a)(1)",
+          "quote": "before the first publication or posting of the general notice to creditors are void as to creditors and personal representatives"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "292edd804cf264e56d0412bed8452c62351af05739b40992bbd9491d7e568915",
+        "reviewer": "reader-titleagent-nc",
+        "reason": "G.S. 28A-17-12(b) makes heirs' sales valid as to creditors when the general notice is not first published or posted within two years after death. Six months and one year fall inside the open period and three years overstates it. Subsection (a)(1) supports the sentence on sales before a timely notice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_28A/GS_28A-17-12.html": "43605afd9c0353c35c4b29f8ed9b4dc7379085b272b2c0ee72fa8f952dd74c6e"
+      }
+    }
+  }
+}

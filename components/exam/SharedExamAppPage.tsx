@@ -22,7 +22,7 @@ export type SharedExamPageKind = "test" | "results" | "practice";
  */
 export function SharedExamAppPage({ kind }: { kind: SharedExamPageKind }) {
   const params = useParams();
-  // v1 results read stored answers only, so they need no bank.
+  // v1 results can display saved answers while translated text loads.
   const { route, ready, failed } = useSharedExamRoute((r) => !(r.kind === "v1" && kind === "results"));
 
   if (!route) notFound();

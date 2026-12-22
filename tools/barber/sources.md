@@ -132,3 +132,7 @@ are attached to the questions on the state forms that reuse them.
   Supports BARBER-ANA-027.
 - [OpenStax, Anatomy and Physiology 2e (2022), section 20.5, circulatory pathways](https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways), fetched 2026-12-22.
   Supports BARBER-ANA-028.
+- [BCcampus, Barbering Techniques for Hairstylists (Magtiza and Franceschini, 2021), section 3.1, facial hair reduction methods](https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/facial-hair-reduction-methods/), fetched 2026-12-22.
+  Supports BARBER-CUT-002.
+- [Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)](https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf), fetched 2026-12-22.
+  Supports BARBER-FAC-001.

@@ -10,8 +10,8 @@ All 75 questions are original Tigertest practice items. 29 reuse national questi
 ## Michigan law and rules
 
 - Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195 (history through 2021 AACS), read 2026-12-22. Definitions (R 338.2101), establishment requirements (R 338.2171), disinfecting and sterilizing (R 338.2171a), patron protection (R 338.2171b), blood spill procedures (R 338.2179e) and prohibitions (R 338.2179g). https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf
-- Occupational Code, 1980 PA 299, MCL 339.1210, esthetician qualifications and permitted services, as amended by 2024 PA 160, effective April 2, 2025, read 2026-12-22. Used for the limits on the services themselves (stratum corneum, galvanic current, eyebrow tint, hair removal tools), not for licensing law. https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-1210
-- Occupational Code, Article 12 (MCL 339.1201 to 339.1218), read for scope. https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-299-1980-12
+- Occupational Code, 1980 PA 299, MCL 339.1210, esthetician qualifications and permitted services, as amended by 2024 PA 160, effective April 2, 2025, read 2026-12-22. Used for the limits on the services themselves (stratum corneum, galvanic current, eyebrow tint, hair removal tools), not for licensing law. https://www.legislature.mi.gov/documents/2023-2024/publicact/pdf/2024-PA-0160.pdf
+- Occupational Code, Article 12 (MCL 339.1201 to 339.1218), read for scope.
 
 ## Public technical sources
 

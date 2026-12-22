@@ -1,0 +1,983 @@
+{
+  "author": "builder-esthetician-ky",
+  "novice": "novice-reader-esthetician-ky",
+  "choices": "choices-reader-esthetician-ky",
+  "reviewer": "reader-esthetician-ky",
+  "items": {
+    "ESTHKY-INF-003": {
+      "mistakes": {
+        "1": "Thinks crusty, fast-spreading childhood sores must be viral, like chickenpox or a cold sore.",
+        "2": "Thinks a boil is a viral eruption rather than an infected follicle.",
+        "3": "Takes ringworm for a viral rash because it spreads by contact."
+      },
+      "defence": "The names carry no hint of the cause; the learner must match each term to its class of germ.",
+      "revision": "a426e2ec1b83bd080de981f781dd5951b8c215323fee9175fc8e0e863173a5c1",
+      "novice": "knowledge",
+      "rule": "One has to know that verruca is a wart (viral), while tinea is fungal and impetigo and furuncle are bacterial.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKY-INF-006": {
+      "mistakes": {
+        "0": "Confuses the offer with the urgent follow-up owed after an actual exposure.",
+        "1": "Assumes a one-month new-hire window for benefits applies to the vaccine.",
+        "2": "Mixes the offer deadline up with the months over which the vaccine series is given."
+      },
+      "defence": "All four are ordinary workplace deadlines in the same unit, so only the OSHA figure settles it.",
+      "revision": "9985f5cc67f6f6e22dc159d607a928b22d26e95f9fb143c13df1d7110fc049bf",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's 10 working day deadline.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKY-INF-009": {
+      "mistakes": {
+        "1": "Gives alcohol the action of hydrogen peroxide and bleach.",
+        "2": "Thinks a liquid film kills by smothering the microbe.",
+        "3": "Thinks alcohol is a strong alkali that works like a caustic cleaner."
+      },
+      "defence": "Each mechanism sounds plausible for a disinfectant; the learner must know which one goes with alcohol.",
+      "revision": "e4128987b8c8706316952f1cc5ec86a389f291bce80009dac35b477590bdb685",
+      "novice": "knowledge",
+      "rule": "Must know alcohol acts by denaturing proteins.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKY-INF-011": {
+      "mistakes": {
+        "0": "The student believes that steam sterilizing happens at the boiling point of water, missing that pressure raises the steam above it.",
+        "1": "The student knows that pressure lifts steam above boiling but believes a small rise to 110 °C is the standard setting.",
+        "2": "The student confuses the autoclave with a dry-heat sterilizer, whose oven runs at up to about 170 °C."
+      },
+      "defence": "The options-only reader picked the key from recall (tag K), not from a cue: 121 °C is a memorized sterilizing figure, and the four temperatures share one format. The other values belong to boiling, a modest pressure rise and dry heat, so choosing between them requires knowing how an autoclave differs from those methods.",
+      "revision": "11dce1d71a9eb6502d7af10e6add59cbac581f24c35f42ed61baf2194fd8c027",
+      "novice": "knowledge",
+      "rule": "Must know autoclaves run at 121 C; 100 C (boiling), 110 C and 170 C (dry-heat range) are all believable to a beginner and the stem gives no cue.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKY-INF-013": {
+      "mistakes": {
+        "0": "Uses vector for anything that moves germs, not only a living animal.",
+        "1": "Takes carrier in its everyday sense of a thing that carries germs.",
+        "2": "Thinks the item the germs sit on is their host."
+      },
+      "defence": "Vector and carrier both sound right in plain English; only the technical definitions separate them.",
+      "revision": "8f6ccca9ed5e646574bea519fe5d9a984019cee16ad5c2796c002254c7ed0cc8",
+      "novice": "knowledge",
+      "rule": "One has to know the term fomite for an inanimate object that transmits microbes, as against vector, carrier or host.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKY-INF-014": {
+      "mistakes": {
+        "0": "Thinks protective gear is listed up front with the ingredients.",
+        "1": "Thinks gloves belong under safe handling and storage.",
+        "2": "Looks for protection next to the toxicology and health effects data."
+      },
+      "defence": "The options are bare numbers, so the learner must know the 16-section layout, and handling is a real near miss.",
+      "revision": "a5c302cf128992ff71bb460b24c3713e1c43a2aaddf5123460c2af4584232535",
+      "novice": "knowledge",
+      "rule": "One has to know the SDS numbering: exposure controls and PPE are Section 8.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKY-INF-015": {
+      "mistakes": {
+        "1": "Applies the label revision deadline to the data sheet.",
+        "2": "Assumes data sheets are only updated in an annual review.",
+        "3": "Thinks the sheet can wait and be changed along with the printed label."
+      },
+      "defence": "The six-month label rule is a real neighbouring deadline, so the learner must keep the two apart.",
+      "revision": "adb5a7892170871aa198f70750ab607133bfac80f6360824cf00ef45a86aeff9",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's three month deadline for updating the SDS.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKY-INF-016": {
+      "mistakes": {
+        "1": "Treats a spill as a first-aid emergency.",
+        "2": "Goes to the protective gear section because gloves are worn for cleanup.",
+        "3": "Confuses cleaning up a spill with disposing of the waste afterwards."
+      },
+      "defence": "Only section numbers are shown, and three of them touch some part of dealing with a spill.",
+      "revision": "e0b3536719648381dc5982af1988929f042f969c3e722d72f81c2b91e5f38964",
+      "novice": "knowledge",
+      "rule": "Must know the SDS section numbers.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-INF-019": {
+      "mistakes": {
+        "0": "Confuses lice with mites because both are itchy parasites.",
+        "2": "Thinks itchy contagious sores are caused by a mite.",
+        "3": "Believes ringworm is caused by a creature under the skin."
+      },
+      "defence": "All four are contagious conditions, two of them parasitic, so the learner must know which parasite burrows.",
+      "revision": "e6a3031c5d4c543ab48607149fbe4bef3c376868e70b2c5d531aa2ef2c908e35",
+      "novice": "knowledge",
+      "rule": "Must know scabies is the mite disease among impetigo, tinea and pediculosis, though scabies is fairly familiar to the public as the itch mite disease.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-001": {
+      "mistakes": {
+        "0": "Applies the weekly spore testing used in medical and dental offices.",
+        "2": "Thinks a test every other month is enough for a machine that is running well.",
+        "3": "Assumes a quarterly equipment check."
+      },
+      "defence": "Weekly testing is a real standard elsewhere, so Kentucky's own interval must be known.",
+      "revision": "83ef94b5496cbb85e18f66160b1a84f8e906ed3f9142e7ce179d5a37bfb5f458",
+      "novice": "knowledge",
+      "rule": "Must know the Kentucky spore test interval.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-002": {
+      "mistakes": {
+        "0": "Thinks only the last few monthly results have to be kept.",
+        "1": "Assumes a half-year file is enough between inspections.",
+        "2": "Assumes a two-year period like a license cycle or tax record."
+      },
+      "defence": "All four are normal record periods; nothing in the stem points to one.",
+      "revision": "20a7ad55cbde8a91056b9310adadaa07e4c5c2c8de5862a47fad12132a1f1e1e",
+      "novice": "knowledge",
+      "rule": "Must know the Kentucky retention period for spore test results.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKY-KYSAFE-003": {
+      "mistakes": {
+        "1": "Uses the strength of store-bought hydrogen peroxide.",
+        "2": "Takes the concentrated bleach sold today as the legal minimum.",
+        "3": "Confuses the 10 percent diluted bleach solution with the product's own strength."
+      },
+      "defence": "8.25 and 10 percent are familiar bleach figures, so the learner must know the rule's floor.",
+      "revision": "4a2b177fde9119760b9d6937c9d5bcdf0d9623f811e13f2fbacbd4081e8d9895",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's minimum hypochlorite strength.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-004": {
+      "mistakes": {
+        "0": "Confuses the bottle's age with how briefly mixed bleach lasts.",
+        "1": "Thinks bleach loses its strength within a season.",
+        "3": "Assumes any bleach under a year old, the usual shelf life, will do."
+      },
+      "defence": "Bleach does weaken with age, so each limit is plausible and only the rule fixes it.",
+      "revision": "4606f5a8d6544f69a5ac6d6954666975c6b3d1244a27ae887eaecebb51207508",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's age limit for bleach.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHKY-KYSAFE-005": {
+      "mistakes": {
+        "0": "Applies the after-each-use rule for implements to the warmer.",
+        "2": "Treats the warmer as an appliance on a weekly cleaning list.",
+        "3": "Links disinfection to loading new towels."
+      },
+      "defence": "After each client is the rule for most salon equipment, so the daily rule must be known.",
+      "revision": "f0289063d007591b5d0d54592afd0e262354e6bef9dd030ac58a6196c45943ec",
+      "novice": "knowledge",
+      "rule": "Must know the required frequency for towel warmers; daily, each refill and weekly are all plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-006": {
+      "mistakes": {
+        "0": "Thinks the disinfectant should dry on the tool.",
+        "1": "Skips the rinse and goes straight to drying.",
+        "3": "Thinks tools go into storage straight from the soak."
+      },
+      "defence": "All four are real or near-real steps; the learner must know that a rinse comes before drying.",
+      "revision": "801ed5f36e5887d151ce8306b58972bb8006a33095f59c59679a5f503aa47815",
+      "novice": "knowledge",
+      "rule": "Must know the next step is rinsing; air drying or going straight to the labeled container are believable.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-007": {
+      "mistakes": {
+        "0": "Uses sanitized and disinfected as the same thing.",
+        "1": "Thinks disinfected tools count as sterile.",
+        "2": "Thinks clean means safe for use, which Section 1(1)(b) denies."
+      },
+      "defence": "The wrong labels are the everyday synonyms, so a common-sense choice misses.",
+      "revision": "5d8d9c593c750b99d9d5abe66d3d3de519b34581773c54785ac71f5ca8db2b95",
+      "novice": "knowledge",
+      "rule": "Must know the rule accepts 'Ready to use' as the other label; Clean, Sanitized and Sterile all sound plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-008": {
+      "mistakes": {
+        "1": "Confuses disinfecting tools for each client with mixing a new bath.",
+        "2": "Goes by appearance and thinks a bath that is still clear is good for a second day.",
+        "3": "Relies on the longer reuse life some product labels allow."
+      },
+      "defence": "Some products are reusable for days, so the state's daily rule must be known.",
+      "revision": "9dd5fde1d6dda6249e124aec76e9f48e6d0aca256a851021094ef3cf83378d51",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky requires daily replacement; 'before every client' and weekly are believable, though daily is the common-sense guess.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHKY-KYSAFE-009": {
+      "mistakes": {
+        "0": "The student believes a disinfectant must kill spores, confusing disinfection with sterilization, and overlooks the fungicidal requirement.",
+        "2": "The student thinks viruses are outside what a surface disinfectant is expected to kill and that spores take their place in the rule.",
+        "3": "The student assumes ordinary cleaning already deals with bacteria, so the rule only names the microbes thought harder to kill."
+      },
+      "defence": "The options-only reader picked the key from recall (tag K), not from a cue: every option lists three microbes and bacteria, viruses, fungi and spores each appear in exactly three options. Rejecting spores takes knowing that a disinfectant is bactericidal, virucidal and fungicidal while killing spores belongs to sterilization.",
+      "revision": "863224ff348a88866e9f970001fac491771df0738aa71eecddbf82e632b72639",
+      "novice": "knowledge",
+      "rule": "Must know the rule requires bactericidal, virucidal and fungicidal action but not sporicidal; each microbe appears in three of the four options, so option overlap gives no clue.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-010": {
+      "mistakes": {
+        "0": "Carries the vented hamper rule for laundry over to trash.",
+        "1": "Thinks hands-free opening is mandatory.",
+        "2": "Treats ordinary salon trash as regulated hazardous waste."
+      },
+      "defence": "Vented sides are the real rule for the soiled towel hamper, so the two containers must be told apart.",
+      "revision": "bd276ea10358b6d0c85e0e33507b865c4df2d2457037d49210d21e882df57980",
+      "novice": "knowledge",
+      "rule": "Lid, liner, solid sides and pedal are all reasonable; one has to know the exact features Kentucky requires for trash containers.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKY-KYSAFE-011": {
+      "mistakes": {
+        "0": "Thinks the familiar styptic pencil is still allowed.",
+        "1": "Accepts powder but also the shared pencil.",
+        "3": "Thinks any direct-application form is fine."
+      },
+      "defence": "The pencil is the best-known form and appears in three options; the learner must know that it is ruled out.",
+      "revision": "9e40f2fa3b66c9a402174ceb62f7312c43baadedfc4b41d0d2dec9392107b353",
+      "novice": "knowledge",
+      "rule": "Must know the rule allows liquid or powder only.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-012": {
+      "mistakes": {
+        "1": "Thinks the licensee treats her own cut before dealing with the blood.",
+        "2": "Thinks covering the wound comes straight after rinsing.",
+        "3": "Jumps to the last step before service restarts."
+      },
+      "defence": "Every option is a real step in the rule, so the order has to be known.",
+      "revision": "f4b307defbe2ed714ab06dc4f058a89f52975660c53a1fb1f835e487a70d589b",
+      "novice": "knowledge",
+      "rule": "Must know the rule's sequence after gloving: bandage, clean station or disinfect implements; bandage is tempting but it is already gloved, so the order has to be memorized.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-013": {
+      "mistakes": {
+        "0": "Applies the solid-sided trash container rule and sees no need for a cover.",
+        "2": "Thinks soiled linen must be sealed like the clean towel cabinet or trash can.",
+        "3": "Wants airflow for damp towels but misses that the hamper must be closed."
+      },
+      "defence": "Closed and vented pull in opposite directions; the solid-sided trash rule is a real near miss.",
+      "revision": "4bfe8adedefb58ab0b66433a7998a84350c63c0967b0469602afab30e3e64d6e",
+      "novice": "knowledge",
+      "rule": "Must know the hamper specification of closed with solid sides; closed is guessable but solid versus vented takes a little thought, and solid containment is only a partial cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKY-KYSAFE-014": {
+      "mistakes": {
+        "0": "Applies the wax and gel spatula rule to lotion.",
+        "1": "Uses the multi-use spatula option meant for pomades and gels.",
+        "2": "Thinks gloves make it safe to dip in."
+      },
+      "defence": "Spatulas are the correct answer for other products, so the learner must know the split.",
+      "revision": "f927e00864fbad1939a62d058ee956ef603186630d7ac089b5c723bfd66f70ac",
+      "novice": "knowledge",
+      "rule": "Must know the rule names a single-use spatula; a pump or shaker and a disinfected spatula are also sanitary, so the specific wording is required.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-015": {
+      "mistakes": {
+        "0": "Uses the word from bloodborne pathogen training.",
+        "2": "Uses the rule's word for used towels.",
+        "3": "Thinks used tweezers are regulated biohazard waste."
+      },
+      "defence": "All four words describe used tools; only one is the label the rule prescribes.",
+      "revision": "4206ce7db941f37f3d3bb459b3e09861bc6afa928df0695c7ea98ec1b31e103c",
+      "novice": "knowledge",
+      "rule": "Soiled, Dirty, Contaminated and Biohazard all plausibly label used tools; one has to know the exact word in Kentucky's rule.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHKY-KYSAFE-016": {
+      "mistakes": {
+        "0": "Believes washing makes a tool safe to use.",
+        "1": "Thinks only sterile tools count as safe.",
+        "3": "Uses sanitize as the general word for making things safe."
+      },
+      "defence": "The four words are swapped in daily speech, and only the rule's definitions separate them.",
+      "revision": "287e00127463b920d5963b2774da556bedd7fc9a2109c1ba6f1965891647c238",
+      "novice": "knowledge",
+      "rule": "Must know which of Kentucky's defined terms covers 'safe for use'; disinfect, sanitize and sterilize are all plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-017": {
+      "mistakes": {
+        "0": "Remembers caution as the mildest word on pesticide labels and workplace signs.",
+        "1": "Reverses which of the two words is stronger.",
+        "3": "Uses the word from general safety signs."
+      },
+      "defence": "Caution is the lowest level in other label systems, so OSHA's pair must be known.",
+      "revision": "80290c00bb350f41cd0e98acc97497a7f2e061e8c81a8c02502a93db47be7819",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's two words are Danger and Warning; Caution is a very tempting choice.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHKY-KYSAFE-018": {
+      "mistakes": {
+        "0": "Thinks the device watches for a voltage drop.",
+        "2": "Is misled by ground in the name into thinking the ground wire is measured.",
+        "3": "Combines the voltage idea with the ground wire idea."
+      },
+      "defence": "The device's name points to the ground wire, which is wrong; the learner must know how it senses a leak.",
+      "revision": "a6e9b60e2da014a3f37cbc14d63870a31d1d457506697c5f946750d4256378cf",
+      "novice": "knowledge",
+      "rule": "One has to know a GFI compares current rather than voltage, and between hot and neutral rather than ground; the options form a balanced 2x2.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-019": {
+      "mistakes": {
+        "1": "Sees a flame and reads flammable, missing the circle.",
+        "2": "Reads the burning circle as a bomb.",
+        "3": "Takes the picture for a chemical burn."
+      },
+      "defence": "The obvious reading of a flame is flammable, which is the wrong answer.",
+      "revision": "b663cae19a20fcea9d3357219d586c64099c9aacb1609cefcee3d062994638f1",
+      "novice": "knowledge",
+      "rule": "Must know the flame over circle pictogram means oxidizer; a beginner would tend to pick flammable.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKY-KYSAFE-020": {
+      "mistakes": {
+        "0": "Assumes the virus dies soon after blood dries.",
+        "1": "Underestimates how sturdy it is compared with cold or flu viruses.",
+        "2": "Gives the course's hepatitis C figure."
+      },
+      "defence": "21 days is the course's own figure for hepatitis C, so the two viruses must be told apart.",
+      "revision": "3238945e657e87ea23268d56f0c1ddbd0c6f31686efd648d20281f27da3fab7a",
+      "novice": "knowledge",
+      "rule": "One has to know that dried hepatitis B virus stays viable for about 7 days; 1, 3, 7 and 21 days all sound plausible to a beginner.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKY-KYSAFE-021": {
+      "mistakes": {
+        "0": "Thinks an ordinary hot day is the limit.",
+        "1": "Recalls a hot-water or food safety temperature.",
+        "2": "Assumes cans are safe up to near scalding heat."
+      },
+      "defence": "All four are round hot temperatures; the figure must be remembered from the label.",
+      "revision": "eac08c251d16aa6999fa03781910591bba8c1a319b3c58e028ad99b917b108a4",
+      "novice": "knowledge",
+      "rule": "Must know the federal warning temperature of 120 F.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKY-CON-001": {
+      "mistakes": {
+        "0": "Thinks type II is the moderate burner rather than the easy one.",
+        "2": "Thinks light brown tanning marks the type that burns minimally.",
+        "3": "Links any brown tan with the darker types."
+      },
+      "defence": "Neighbouring types differ by one word on burning and tanning, so the scale must be known.",
+      "revision": "138dcdb1a17fb33a0229db3ce6f20c3b645e9ab2f93adfe8aebb28a1ffc0d067",
+      "novice": "knowledge",
+      "rule": "Must know the FDA skin type numbering.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKY-SKN-002": {
+      "mistakes": {
+        "0": "Thinks defence cells sit in the outermost layer where germs arrive.",
+        "2": "Confuses the granules of this layer with immune cells.",
+        "3": "Groups them with the Merkel cells and melanocytes of the basal layer."
+      },
+      "defence": "The basal layer holds the other special cells, which makes it a strong wrong choice.",
+      "revision": "6647b31e37768ca9f3f25a3552cf10a7bb3f48a036a6b8ad168ad000cd962919",
+      "novice": "knowledge",
+      "rule": "Must know Langerhans cells sit in the stratum spinosum.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-SKN-005": {
+      "mistakes": {
+        "0": "Swaps the two dermal layers.",
+        "1": "Places the fatty layer inside the dermis.",
+        "2": "Takes a layer of the epidermis for one of the dermis."
+      },
+      "defence": "Both dermal layers are offered; the learner must know which is upper and has the papillae.",
+      "revision": "811f300a1309ff9a404f47f1975867fa07d5d04ed5ee7a80e306feb63297a5ae",
+      "novice": "knowledge",
+      "rule": "Must know papillary versus reticular layer names; a beginner does not know papilla means a small bump.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKY-SKN-008": {
+      "mistakes": {
+        "0": "Thinks the main skin cell also does the sensing.",
+        "1": "Mixes up the two special cells found in the basal layer.",
+        "3": "Confuses the immune cell with the sensory one."
+      },
+      "defence": "All four are epidermal cells and two or more share the layer, so function must be known.",
+      "revision": "7b029bb8948a21a34203edbc00c7b7dba139ce8af14fba242a5e6b002d0a59bc",
+      "novice": "knowledge",
+      "rule": "One has to know that Merkel cells are the basal touch receptors, not keratinocytes, Langerhans cells or melanocytes.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKY-SKN-012": {
+      "mistakes": {
+        "0": "Swaps the two kinds of sweat gland.",
+        "2": "Thinks of the oil gland, which also opens into the follicle and grows active at puberty.",
+        "3": "Links puberty with hormone glands."
+      },
+      "defence": "Sebaceous glands share both the follicle and puberty clues, so the learner must notice sweat.",
+      "revision": "fe235adc902d34edd3c070000cef1f78dddb7a033329c2dc64245ca69ea8cfc9",
+      "novice": "knowledge",
+      "rule": "Must know apocrine versus eccrine; sebaceous glands are a lure because they open into follicles.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-DIS-003": {
+      "mistakes": {
+        "0": "Thinks heavy sweating and smelly sweating are the same term.",
+        "2": "Confuses an oil gland disorder with a sweat disorder.",
+        "3": "Does not know that the word means lack of oil."
+      },
+      "defence": "Two of the terms share the sweat ending, so the Greek prefix or the definition must be known.",
+      "revision": "cb3936e5ba9d6f24b2b2b7fec8322e67559fe655862b1034f2487884a000beca",
+      "novice": "knowledge",
+      "rule": "Must know bromidrosis versus hyperhidrosis; the word roots are not transparent to a beginner.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-DIS-007": {
+      "mistakes": {
+        "1": "Picks the other -oma, which is thickened skin.",
+        "2": "Thinks a blocked oil plug and a sebaceous cyst are the same.",
+        "3": "Takes a raised lump for a wart."
+      },
+      "defence": "Keratoma has the same ending and a comedone also holds sebum, so the definition must be known.",
+      "revision": "c23e54699b8545d09c9187f984e6b82eb0cbfd6030464701fe03140541c253e5",
+      "novice": "knowledge",
+      "rule": "Must know steatoma is the term for a sebaceous cyst; the four terms give no hint in the stem.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKY-DIS-021": {
+      "mistakes": {
+        "0": "Thinks the best-known skin cancer is the most common one.",
+        "1": "Confuses the second most common type with the first.",
+        "3": "Reads the name of a basal-layer cell as the common, mild cancer."
+      },
+      "defence": "All four are real skin cancers and squamous cell is also common, so rank and spread must be known.",
+      "revision": "c7bca381bb203176f9454f9598e9a5a6aa78838297ab83f51880d6e6a7e25adb",
+      "novice": "knowledge",
+      "rule": "Must know basal cell is the most common and rarely spreads; beginner can drop melanoma but still has to know basal versus squamous.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKY-DIS-024": {
+      "mistakes": {
+        "0": "Thinks a scratch mark is the same as a crack in the skin.",
+        "2": "Uses ulcer for any open sore.",
+        "3": "Names the scab that forms later instead of the scratch itself."
+      },
+      "defence": "All four are broken or damaged skin; the cause named in the stem has to be matched to its term.",
+      "revision": "548b03cc7543e7a5bb77e9195004ef6105acc4722fa0768d7bc175efee6bf875",
+      "novice": "knowledge",
+      "rule": "Must know the term excoriation; a beginner does not know it from the Latin.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKY-KYCONS-001": {
+      "mistakes": {
+        "0": "Reasons that a bruise is not contagious so the rule cannot apply.",
+        "2": "Thinks client consent can replace medical clearance.",
+        "3": "Thinks a patch test clears the skin for service."
+      },
+      "defence": "Common sense says that a bruise is harmless, which points away from the actual rule.",
+      "revision": "49f298dffb75d8661143d042a8b88d54ec1c464c1f7a5d72f1c64e888fd28d44",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky requires a physician's note; a signed waiver or 'nothing' are believable for a bruise.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHKY-KYCONS-002": {
+      "mistakes": {
+        "0": "The student believes any bacterial growth glows green under the lamp, confusing the acne bacterium with Pseudomonas.",
+        "1": "The student thinks the blue-white glow seen with pigment loss such as vitiligo is the sign of acne bacteria.",
+        "3": "The student assumes the glow takes the color of sebum or pus in a clogged follicle, so expects a pale yellow."
+      },
+      "defence": "",
+      "revision": "a3f6c94c42764a0328770e26a682627ddfd87bd5f2dc659fcfc040fd7ab48773",
+      "novice": "knowledge",
+      "rule": "Must know that C. acnes porphyrins fluoresce orange-red under a Wood's lamp; all four glow colors are plausible and nothing in the stem points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKY-KYCONS-003": {
+      "mistakes": {
+        "1": "Thinks skin recovers from isotretinoin within weeks.",
+        "2": "Applies the short pause used for topical retinoids or peels.",
+        "3": "Thinks the drug's effect on healing lasts for years."
+      },
+      "defence": "The shorter windows apply to topical products, so the oral drug's long window must be known.",
+      "revision": "48a8a512af1be28029e1a5a79990a8b65ac76bcff15498bdcde2eb0208063ce2",
+      "novice": "knowledge",
+      "rule": "Must know the AAD isotretinoin window of 6 months.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKY-KYCONS-004": {
+      "mistakes": {
+        "0": "Applies the 24 to 48 hour patch test used for tints and adhesives.",
+        "1": "Thinks any allergy would show within a few days.",
+        "2": "Confuses testing with the weeks a product needs to show results."
+      },
+      "defence": "The usual salon patch test takes a day or two, so that habit gives the wrong answer.",
+      "revision": "524f5302346dff210eeff20711d070649566e58427c45e2870ed5cf88e6cc3ec",
+      "novice": "knowledge",
+      "rule": "Must know the AAD test spot period of 7 to 10 days.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKY-KYCONS-005": {
+      "mistakes": {
+        "0": "Thinks redness beyond the same day is an emergency.",
+        "1": "Thinks normal redness is always gone by the next day.",
+        "3": "Thinks a week of swelling is normal after waxing."
+      },
+      "defence": "Some redness is normal, so the learner must know where the Academy draws the line.",
+      "revision": "8b0a8102b9eeadadc1e6be68bbcc4d3c8a3a5f63ac5fbd6c5b3cbf06543a98bd",
+      "novice": "knowledge",
+      "rule": "Must know the AAD threshold of 2 days.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKY-FAC-021": {
+      "mistakes": {
+        "0": "Thinks SPF covers the aging rays, which the broad spectrum claim addresses.",
+        "2": "Thinks burning means heat, so SPF must block infrared.",
+        "3": "Thinks that sunscreen is rated on blocking light in general."
+      },
+      "defence": "UVA and UVB differ by one letter; the learner must link SPF to sunburn and sunburn to UVB.",
+      "revision": "bfaef8d1f39081cf9703b1a03ca781764d03433ea1481dced53d2a5f6c93e7cf",
+      "novice": "knowledge",
+      "rule": "Must know SPF measures UVB rather than UVA.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-FAC-024": {
+      "mistakes": {
+        "0": "Remembers the 20-minute immersion periods or the wait after applying.",
+        "1": "Confuses water resistance with the two-hour reapplying rule.",
+        "2": "Believes waterproof sunscreen exists."
+      },
+      "defence": "Two hours is a real sunscreen figure, so the learner must know the two permitted label times.",
+      "revision": "79292f805e35d5ea466c0c6b5da626bdf8f5e21d1defdbb024ec19f1a3146633",
+      "novice": "knowledge",
+      "rule": "Must know the FDA water-resistance claims are limited to 40 or 80 minutes.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKY-FAC-016": {
+      "mistakes": {
+        "0": "Thinks peeling a film off lifts out oil the way clay does.",
+        "2": "Thinks the peel pulls out blemishes and blackheads.",
+        "3": "Thinks a gentle mask is mainly for skin with no concern to treat."
+      },
+      "defence": "Many people see peel-off masks as pore cleaners for oily skin, so the training text's guidance must be known.",
+      "revision": "009612a624bbbd1276553acd3da3c719bb25dc2088ddcb51635f4602bcb55d35",
+      "novice": "knowledge",
+      "rule": "Must know which skin peel-off masks suit.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKY-CHM-010": {
+      "mistakes": {
+        "0": "Confuses the best-known AHA with the BHA.",
+        "1": "Thinks lactic acid is a separate, milder class.",
+        "3": "Thinks that the strongest peel acid is the beta type."
+      },
+      "defence": "Three hydroxy acids are listed, so the learner must know which class each belongs to.",
+      "revision": "0cf24c29d9d46982f2bf4175f9b94d6b9954eb9c74cab4b83490266e1e64589b",
+      "novice": "knowledge",
+      "rule": "Must know salicylic acid is the beta hydroxy acid.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKY-CHM-011": {
+      "mistakes": {
+        "0": "Thinks sensitivity ends once the acid is washed off.",
+        "2": "Thinks a few days of recovery is enough.",
+        "3": "Assumes a full skin renewal cycle must pass."
+      },
+      "defence": "Each period fits some idea of skin recovery; only the FDA wording fixes a week.",
+      "revision": "86e049b468ef26d435c42d11f5ef181a42dcf680ee44997ebfed8346dcae7709",
+      "novice": "knowledge",
+      "rule": "Must know the Sunburn Alert says a week afterwards.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKY-ELE-006": {
+      "mistakes": {
+        "0": "Knows that acne bacteria make lipases and assumes light acts on them.",
+        "2": "Knows that acne involves fatty acids and takes those for the target.",
+        "3": "Thinks light sets off a bacterial toxin that kills the cell."
+      },
+      "defence": "Lipases and fatty acids are truly linked to acne bacteria, so the light-absorbing substance must be known.",
+      "revision": "990141188d32b7e311c2fc7e3f43951ca368342d9d2903d84d0a42cc22f1db61",
+      "novice": "knowledge",
+      "rule": "Must know C. acnes produces porphyrins.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKY-KYSKIN-001": {
+      "mistakes": {
+        "0": "Uses the weak dilution for general surface cleaning.",
+        "2": "Confuses the solution with the roughly 5 percent strength of household bleach.",
+        "3": "Thinks that a machine needs an extra strong mix."
+      },
+      "defence": "5 percent echoes the rule's own 5.25 percent product figure, so the two must be kept apart.",
+      "revision": "1eb37189271befa973fd4959a2a31a0c548ce6af929ad3f7b62abdcc7814362e",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's 10 percent bleach for microdermabrasion machines.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHKY-KYSKIN-002": {
+      "mistakes": {
+        "1": "The student believes that an acid exfoliant needs a very low pH to work and that the panel therefore allowed strongly acidic retail products.",
+        "2": "The student confuses the panel's safety floor with the mildly acidic pH of the skin's own surface, taken as about 4.5.",
+        "3": "The student believes a cosmetic acid must match the familiar skin-balanced pH of 5.5 to be considered safe."
+      },
+      "defence": "",
+      "revision": "24fd2875bd4a25c2207ff5d3fddea9a81313ad25cfcc823195b3481f4b76700b",
+      "novice": "knowledge",
+      "rule": "Must know the CIR consumer-product limit of final pH 3.5 at up to 10 percent; the order of values does not settle it, since 'lowest' could tempt 2.0 and a middle guess is split between 3.5 and 4.5.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKY-KYSKIN-003": {
+      "mistakes": {
+        "0": "Thinks the device passes on ordinary wall current.",
+        "1": "Confuses galvanic with the glass-electrode high-frequency machine.",
+        "2": "Confuses galvanic with the muscle-toning current."
+      },
+      "defence": "All are currents used in facial machines; the learner must link galvanic with DC.",
+      "revision": "065d2a6081092d2d5c33725251871fbef8731d40291925a2a19f0ef1a7924ac5",
+      "novice": "knowledge",
+      "rule": "Must know galvanic means direct current.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKY-KYSKIN-004": {
+      "mistakes": {
+        "0": "Reverses the poles.",
+        "1": "Thinks the current draws lactic acid out of the muscles.",
+        "3": "Knows it is alkaline but names the ammonia alkali used in hair products."
+      },
+      "defence": "The learner must know both the polarity and which ion in salty tissue fluid makes the alkali.",
+      "revision": "b53b267278009c3d8f79c82ce333a9a2090a86a5d95d89e5ed6f9b835d7e1bec",
+      "novice": "knowledge",
+      "rule": "Must know the cathode produces sodium hydroxide.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-KYSKIN-005": {
+      "mistakes": {
+        "0": "Thinks percussion is the opening stroke.",
+        "2": "Confuses tapping with kneading.",
+        "3": "Thinks that firm rubbing is what percussion means."
+      },
+      "defence": "The French names give no clue in English, so the synonym must be learned.",
+      "revision": "296ee45c73ed62918d1e424f44be72334e028438ed9f43e5ff8f90f851896310",
+      "novice": "knowledge",
+      "rule": "Must know that percussion is the same as tapotement among the massage movement names.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-KYSKIN-006": {
+      "mistakes": {
+        "1": "Reverses the direction of the stroke.",
+        "2": "Thinks strokes should gather at the thick middle.",
+        "3": "Thinks massage is aimed at the tendon to loosen it."
+      },
+      "defence": "Origin and insertion are easily swapped, and the stem does not hint at the direction.",
+      "revision": "41242d1f48dac50aca8cd2653693243f46fccb2769177565154659e3ddd3a1cd",
+      "novice": "knowledge",
+      "rule": "Must know the origin and insertion convention for facial massage.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHKY-KYSKIN-007": {
+      "mistakes": {
+        "0": "Assumes an exfoliating acid sold for blemishes is an approved acne active.",
+        "1": "Assumes the other common AHA is an acne drug.",
+        "2": "Confuses fading the marks acne leaves with treating acne."
+      },
+      "defence": "Glycolic acid is widely marketed for blemish-prone skin, so knowing the drug list matters.",
+      "revision": "3cc0b876302d23245e8cc111a504cd5ec5e640fdaa54636f7c110baa5463189d",
+      "novice": "knowledge",
+      "rule": "Must know the OTC acne monograph includes sulfur; glycolic acid is a strong lure.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKY-KYMAKE-001": {
+      "mistakes": {
+        "0": "Thinks a doctor's paper approval is enough without the doctor there.",
+        "1": "Thinks the board issues an add-on permit for it.",
+        "3": "Thinks extra training widens the esthetician's scope."
+      },
+      "defence": "Permits and added training are how many states handle this, so Kentucky's condition must be known.",
+      "revision": "be85a4c5c156ac0152924597b23194eae736ebf889c9b693d69bd8ff29d8082b",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's condition is physician's immediate supervision; permit, referral and training are all believable.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKY-KYMAKE-002": {
+      "mistakes": {
+        "1": "Confuses it with replacing disposable applicators or lenses monthly.",
+        "2": "Uses the shelf life common for creams and foundations.",
+        "3": "Follows the 12M open-jar symbol found on many cosmetics."
+      },
+      "defence": "Cosmetic jars often print 6M or 12M, so the eye-specific advice must be known.",
+      "revision": "12503e1d3160d2b04ffb16e2a194837a4444f5036fccaf9b6a980df981754243",
+      "novice": "knowledge",
+      "rule": "Must know the AAO figure of 3 months; 6 months is equally believable.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-HRL-011": {
+      "mistakes": {
+        "0": "Assumes that anything near the eye must be kept at 1 percent.",
+        "1": "Recalls the strong silver nitrate used by doctors on wounds.",
+        "2": "Takes the usual developer or peel strength of 20 as the limit."
+      },
+      "defence": "All four are ordinary cosmetic or medical strengths; the federal limit must be known.",
+      "revision": "30080e9c4d02b8831ad2486e75c9ddcc328354c84e8469f068aead01202e159b",
+      "novice": "knowledge",
+      "rule": "Must know the 4 percent FDA limit for silver nitrate.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKY-KYLASH-001": {
+      "mistakes": {
+        "0": "Follows the common habit of dabbing tape on the back of the hand and thinks a glove makes it fine.",
+        "1": "Thinks any disinfected surface is acceptable.",
+        "3": "Thinks alcohol cleans the tape while removing the stickiness."
+      },
+      "defence": "A tile and gloves are both clean lash-room choices, so the rule's single permitted surface must be known.",
+      "revision": "b3c91821f3f9805affd717d9e4b71bc67fc6b3ae7fe0e4c6a2918bd3e7290191",
+      "novice": "knowledge",
+      "rule": "Must know the rule names the back of the gloved hand; a clean towel or disinfected tile seems equally or more hygienic.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHKY-KYLASH-002": {
+      "mistakes": {
+        "0": "Uses the shorter processing time of ordinary cream tint.",
+        "2": "Treats silver nitrate like a quick-set brow tint that still needs a few minutes to develop.",
+        "3": "Uses the full ten-minute time of many brow and lash tints."
+      },
+      "defence": "Ordinary tints stay on for several minutes, so experience with them gives a wrong answer.",
+      "revision": "d0270bf32e6ed6e06e04eed8bcfa851914355b0851dc5079260415006777999c",
+      "novice": "knowledge",
+      "rule": "Must know the federal one-minute limit for silver nitrate tint.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHKY-KYLASH-003": {
+      "mistakes": {
+        "0": "Thinks an adhesive sold as a cosmetic is enough.",
+        "1": "Thinks the trade label professional is the legal standard.",
+        "2": "Thinks the rule bans an ingredient rather than setting a grade."
+      },
+      "defence": "All four appear on lash glue packaging, so the legal wording must be known.",
+      "revision": "748d980de38552a82ba9190687fb557c9cc9834a2a2c2250776fde725fc8381f",
+      "novice": "knowledge",
+      "rule": "Professional, cosmetic, medical grade and formaldehyde free all sound like sensible requirements; one has to know which the rule names.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHKY-KYLASH-004": {
+      "mistakes": {
+        "1": "Uses the pink eye term for any red, itchy eye problem, though it is the conjunctiva that is inflamed.",
+        "2": "Links the kerat- root with keratin in lashes and lid skin, when the term here means the cornea.",
+        "3": "Knows it is an eye inflammation but places the uvea in the lid instead of inside the eye."
+      },
+      "defence": "All four end in -itis and name inflammation around the eye, so the learner must know which part each root stands for.",
+      "revision": "11543650eec404ab40b09150e5c1babc019126dbd32a568a8ee58dafd42a1651",
+      "novice": "knowledge",
+      "rule": "One has to know that blepharitis means eyelid-margin inflammation, as opposed to uvea, cornea or conjunctiva terms; the stem gives no word that maps to the Greek root.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHKY-HRL-002": {
+      "mistakes": {
+        "0": "Gets the direction right but lifts the strip straight up.",
+        "1": "Uses the direction for applying wax when removing it.",
+        "3": "Has both the direction and the angle wrong."
+      },
+      "defence": "Direction and angle are crossed in the options, so both facts are needed.",
+      "revision": "dc030e875d93551b691673a916b2c938b8d92bded742de743b4f73e6173897b0",
+      "novice": "knowledge",
+      "rule": "Pulling against growth is familiar, but one has to know the strip comes off at a shallow angle rather than straight up.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHKY-HRL-004": {
+      "mistakes": {
+        "0": "Gives the minimum length as the maximum.",
+        "1": "Thinks longer hair gives the wax more to grip.",
+        "3": "Takes the middle of the range as its top."
+      },
+      "defence": "1/4 and 1/2 inch are the usual waxing lengths, so the upper end must be known.",
+      "revision": "be7dfea21c507bae111b39422f4f926fb415e66051185b5a83607757a5971b76",
+      "novice": "knowledge",
+      "rule": "All four lengths are believable; one has to know the AAD's stated maximum hair length for waxing.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKY-HRL-008": {
+      "mistakes": {
+        "0": "Reads anagen as the first change after growth instead of the growth phase itself.",
+        "2": "Swaps the resting phase with the short transition before it.",
+        "3": "Thinks shedding happens as soon as growth stops, before the follicle rests."
+      },
+      "defence": "The four phase names share an ending and give no clue to the order, so the cycle has to be known.",
+      "revision": "503f959d23816bee90b7c6f30e80487592f8dd24883c7750381ae76d833fa292",
+      "novice": "knowledge",
+      "rule": "One has to know that catagen is the transitional stage between anagen and telogen; the four cycle names give no plain-English clue to order.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKY-KYREMO-001": {
+      "mistakes": {
+        "0": "Thinks wax removed without a strip is banned.",
+        "2": "Thinks the cloth strip method is the unsanitary one.",
+        "3": "Thinks a shared paraffin bath is banned outright rather than portioned out."
+      },
+      "defence": "Roll-on wax is sold everywhere and looks tidier than a pot, so the ban is not obvious.",
+      "revision": "53070b98660924b0792a49b61ade20973095011b44c9c9c986b371db1148505a",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's prohibited list names roll-on wax.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHKY-KYREMO-002": {
+      "mistakes": {
+        "0": "Thinks one stick per client prevents cross-infection.",
+        "1": "Thinks a new stick is only needed for each body part.",
+        "2": "Thinks the stick is still clean if it has not touched skin."
+      },
+      "defence": "One stick per client sounds hygienic, so the stricter rule must be known.",
+      "revision": "d8588da216a2d74e4a7d35017caf3acb5e3836a43955ad1f608e7a598a88b81f",
+      "novice": "knowledge",
+      "rule": "Must know the single-dip rule; 'for one dip' competes with 'for one client' and 'until it touches skin', so a beginner is unsure.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHKY-KYREMO-003": {
+      "mistakes": {
+        "0": "Thinks the rinse comes after the disinfectant to remove it.",
+        "1": "Thinks germs should be killed before cleaning.",
+        "3": "Applies the order used for implements, which are dried before disinfecting."
+      },
+      "defence": "D is the correct order for tweezers in the same rule, so the wax pot steps must be known.",
+      "revision": "77f0d281d5051152faf75f12b85e32c524654633d060a82e05ccfb42861d0924",
+      "novice": "knowledge",
+      "rule": "Cleaning-before-disinfecting sense rules out B and C, but A and D remain plausible: one has to know whether Kentucky has the emptied wax pot dried before it is disinfected (wash, rinse, dry, disinfect) or disinfected after rinsing and then dried.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHKY-KYREMO-004": {
+      "mistakes": {
+        "1": "Thinks washing the cream off the same day is enough.",
+        "2": "Thinks skipping the night before is enough.",
+        "3": "Applies a long pause closer to the one for oral isotretinoin."
+      },
+      "defence": "Two options repeat the numbers with other units, so the learner must know how long skin stays fragile.",
+      "revision": "730df59d3772797e422226c2eb6178fde5f22783df6d39b92ca4958e4ce6dc39",
+      "novice": "knowledge",
+      "rule": "Must know the AAD window of 2 to 5 days.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKY-KYREMO-005": {
+      "mistakes": {
+        "0": "Thinks threading only breaks hair near the surface.",
+        "1": "Underrates it against waxing although it also pulls the hair out.",
+        "3": "Thinks that threading weakens the root for months."
+      },
+      "defence": "All are plausible regrowth times; the learner must know that threading removes hair from the root.",
+      "revision": "df9239ed5192321e8419c8913964dc9df98898a2b6af17e574781ab91859d128",
+      "novice": "knowledge",
+      "rule": "One has to know the AAD's stated duration for threading results; 1-2, 2-3, 4-5 and 8-10 weeks are all plausible to a beginner and neither the stem nor the order of values points to one.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHKY-KYREMO-006": {
+      "mistakes": {
+        "0": "Thinks the thread would spread or irritate acne.",
+        "2": "Thinks threads are too rough or imprecise for brows.",
+        "3": "Thinks pulling hair with thread is harsh on sensitive skin."
+      },
+      "defence": "Sensitive and acne-prone skin sound like the risky cases, but the source approves both.",
+      "revision": "a7675e5a7a286671130690c000c18ab1dd2f74cbee5601ea3f2304ebb9a9e0c8",
+      "novice": "knowledge",
+      "rule": "Must know the AAD says threading suits small areas; a large area is guessable since threading is slow, but sensitive and acne-prone skin are tempting.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHKY-KYREMO-007": {
+      "mistakes": {
+        "1": "Confuses the weak bonds broken by water and heat in wet styling with those a depilatory breaks.",
+        "2": "Knows a depilatory is alkaline and thinks a pH change on salt bonds alone dissolves the hair.",
+        "3": "Thinks dissolving hair means cutting the protein chain itself."
+      },
+      "defence": "All four bonds occur in hair and are taught together, so the learner must know which one the chemical attacks.",
+      "revision": "26fae69e0994d33a64fb83d10eb569f1d850b75c38e2084bffdc3625a8344cd1",
+      "novice": "knowledge",
+      "rule": "One has to know that depilatories break the disulfide bonds of keratin, as opposed to peptide, salt or hydrogen bonds, all of which sound like real hair bonds.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHKY-KYREMO-008": {
+      "mistakes": {
+        "0": "Thinks the wax needs several breaths to grip the cloth.",
+        "1": "Thinks wax must cool fully on the cloth, like hard wax.",
+        "2": "Repeats the numbers but thinks wax sets like a mask."
+      },
+      "defence": "C has the same numbers in minutes, and a longer wait sounds safer, so the timing must be known.",
+      "revision": "19dec811267f0709dc294180f24f15c3836be062f58ae8004ae404413c529b62",
+      "novice": "knowledge",
+      "rule": "Must know the AAD instruction of 2 to 3 seconds; a beginner could pick 10 to 15 seconds.",
+      "pick": 1,
+      "why": "K"
+    }
+  }
+}

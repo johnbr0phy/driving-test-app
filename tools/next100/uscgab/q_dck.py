@@ -16,7 +16,7 @@ Q = [
  ["Anchor is aweigh", "Anchor is at short stay", "Anchor is housed"],
  "'Anchor is up and down' is reported when the flukes have broken out and the crown still rests on the bottom. The anchor is aweigh once it is free of the bottom.",
  "F117 " + NS + ", ch 4, Weighing Anchor"),
-("How is the direction the anchor chain tends reported while it runs out?",
+("In the Navy Seaman manual, how is the direction the anchor chain tends reported while it runs out?",
  "By the clock",
  ["By compass points", "By relative bearing in degrees", "By points on the bow"],
  "The direction is given by pointing the arm or reporting 'Chain tending (number) o'clock'.",

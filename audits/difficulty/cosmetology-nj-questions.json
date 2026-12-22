@@ -1,0 +1,1438 @@
+{
+  "author": "cosmo-nj-author",
+  "novice": "cosmo-nj-novice-reader",
+  "choices": "cosmo-nj-choices-reader",
+  "reviewer": "cosmo-nj-subject-reviewer",
+  "items": {
+    "COSMONJ-SCI-001": {
+      "mistakes": {
+        "0": "Remembers strep as a skin germ and forgets that it grows in chains.",
+        "2": "Takes the strepto prefix for clusters and overlooks that bacilli are rods.",
+        "3": "Thinks any grouped cocci count, though diplococci come only in pairs."
+      },
+      "defence": "All four names are Greek compounds that a beginner cannot decode; strep is the more familiar name and pulls a guesser away.",
+      "revision": "fbcc1a42ab78391bca15b9db16c91f17bb5d08bd4a084bd8a7feeb44cc82275f",
+      "novice": "knowledge",
+      "rule": "Must know staphylococci are the grape-like cluster bacteria.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-SCI-002": {
+      "mistakes": {
+        "0": "Links flash point with fire and assumes the fire section holds the number.",
+        "2": "Thinks a tendency to ignite counts as instability of the chemical.",
+        "3": "Expects ignition data where spill clean-up is described."
+      },
+      "defence": "",
+      "revision": "ba5f14610d6c79edfbaa1530dbe6afba3d078467c488b23a36c30263e0441f3a",
+      "novice": "knowledge",
+      "rule": "Must know flash point sits in Section 9 physical and chemical properties; fire-fighting measures is the tempting wrong pick.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMONJ-SCI-003": {
+      "mistakes": {
+        "1": "Carries the yearly bloodborne pathogens rule over to chemicals.",
+        "2": "Assumes OSHA refresher courses run on a three-year cycle.",
+        "3": "Confuses the container labeling duty with the training duty."
+      },
+      "defence": "Yearly training is the common assumption and is right for bloodborne pathogens, so the hazard communication trigger has to be known.",
+      "revision": "54fcb998279e5bdbfa7aa43bd1be5acf168b52e963643e3c4294628e313c8ba4",
+      "novice": "knowledge",
+      "rule": "Must know HazCom retrains on a new hazard, not annually; 'once a year' is the attractive guess.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-SCI-004": {
+      "mistakes": {
+        "0": "Thinks hot water below boiling is enough to sterilize.",
+        "1": "Believes boiling water temperature kills everything.",
+        "3": "Confuses the autoclave with a dry-heat oven setting."
+      },
+      "defence": "Boiling is the popular idea of sterilizing and dry-heat figures are higher, so the pressure steam setting must be learned.",
+      "revision": "7dda04be019e45e547e1b0298e68890384358dfc17229f3c495dec07c8edd158",
+      "novice": "knowledge",
+      "rule": "Must know autoclaves run at 121 °C / 250 °F; 100 °C and 204 °C are plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMONJ-SCI-005": {
+      "mistakes": {
+        "0": "Assumes quats are like ordinary soap and laundry detergent, which are anionic.",
+        "1": "Thinks a salt used on tools carries no charge.",
+        "2": "Thinks quats switch charge as gentle shampoo surfactants do."
+      },
+      "defence": "The four classes are chemical terms and nothing in the word quaternary or in the stem tells a beginner the sign of the charge.",
+      "revision": "b7a573c9352c5a1b9fa33e23aaebfb0ab2e60fe8e16dd04796f94656d3497dc2",
+      "novice": "knowledge",
+      "rule": "Must know quats are cationic detergents.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMONJ-SCI-006": {
+      "mistakes": {
+        "0": "Believes the virus dies as soon as the blood dries.",
+        "1": "Assumes one day off the body is enough to make it harmless.",
+        "2": "Applies the short survival of cold-type viruses to hepatitis B."
+      },
+      "defence": "The common belief is that dried blood is safe quickly. The longest choice looks extreme, and only knowledge of how durable the virus is supports it.",
+      "revision": "94af3015d927578339f5a826160ff09d986e1b40f6b59a919697ab88ee4b1ef1",
+      "novice": "knowledge",
+      "rule": "Must know HBV survives at least 7 days; the longest choice is a tempting guess for a test-wise reader but the fact is what is tested.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMONJ-SCI-007": {
+      "mistakes": {
+        "0": "Assumes a month is allowed for a medical offer.",
+        "1": "Assumes the offer is due within the first working week.",
+        "3": "Mixes the vaccine deadline with the 15-day written opinion period."
+      },
+      "defence": "The numbers are evenly spread and all are used as workplace deadlines; the regulation alone settles it.",
+      "revision": "3c914b82a58f960486906f65705c0bc849b2d1dcfe658d9c08c30636b7bbed57",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA 10 working day figure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMONJ-SCI-008": {
+      "mistakes": {
+        "0": "Matches record keeping to the yearly repeat of the training.",
+        "2": "Assumes safety records follow a ten-year business habit.",
+        "3": "Confuses training records with medical records kept for 30 years past employment."
+      },
+      "defence": "The 1 year and 30 year options are both real numbers in the same standard, so elimination by common sense fails.",
+      "revision": "f6ed958b68cbf89742c4772671b2f07e79e0c6654ff4b4e92729b5251cfec131",
+      "novice": "knowledge",
+      "rule": "Must know training records are kept 3 years, not the 30 years that applies to medical records.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMONJ-SCI-009": {
+      "mistakes": {
+        "1": "Reverses the two words and treats danger as the milder one.",
+        "2": "Carries over caution from pesticide labels and yellow floor signs.",
+        "3": "Carries over notice from facility signs."
+      },
+      "defence": "",
+      "revision": "1a4167187bc1d3b26579ae70a4d4f966494b53b2152fe14bece11b9e81edde3d",
+      "novice": "knowledge",
+      "rule": "Must know OSHA uses only Danger and Warning, with Warning less severe; Caution is a strong trap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-SCI-010": {
+      "mistakes": {
+        "0": "Thinks any living insect that spreads germs is a biological vector.",
+        "1": "Thinks actively moving germs around makes the fly an active carrier.",
+        "3": "Uses the everyday sense of something that transports."
+      },
+      "defence": "Biological sounds right for a living insect and vehicle sounds right for transport; the term for uninfected transfer must be known.",
+      "revision": "52fbe84b95f6cb92161d3acf23be27a2bfe5ad3c8be6cbc907eac54ac67d6a55",
+      "novice": "knowledge",
+      "rule": "Must know the term mechanical vector as opposed to biological vector.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMONJ-SCI-011": {
+      "mistakes": {
+        "0": "Thinks passing germs on by action makes the person active.",
+        "2": "Confuses having no symptoms with having no infection.",
+        "3": "Applies the insect vector term to a person."
+      },
+      "defence": "",
+      "revision": "f28a0ab5132ef76e3e7efd5578c75c4e8ea93fa2a0939d19d94c28d3830db8cc",
+      "novice": "knowledge",
+      "rule": "Must know the epidemiology terms; 'without being infected' suggests passive carrier or vector, but passive carrier versus biological vector and asymptomatic carrier still needs the definitions. 'Passes without being infected' matches 'passive' only loosely.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMONJ-SCI-012": {
+      "mistakes": {
+        "0": "Assumes a lung disease must come from a diplococcus, as one form of pneumonia does.",
+        "2": "Confuses the tuberculosis bacillus with streptococci, which cause throat infections.",
+        "3": "Confuses the bacillus with the spirilla, the form the New Jersey text lists for syphilis."
+      },
+      "defence": "All four are real bacterial forms, and nothing in the stem describes a shape.",
+      "revision": "cbe3357b83da25d69462c38cd222b5b710d469fb3926107f3012e6e73afd8cb4",
+      "novice": "knowledge",
+      "rule": "One has to know that Mycobacterium tuberculosis is a bacillus (rod-shaped); the stem gives no clue and all four shapes are plausible bacterial forms.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-SCI-013": {
+      "mistakes": {
+        "0": "Thinks of athlete's foot, the best known tinea.",
+        "1": "Confuses it with tinea cruris, or jock itch.",
+        "3": "Confuses it with tinea capitis, scalp ringworm."
+      },
+      "defence": "",
+      "revision": "ba9486617c8ed6791d7041e60759a98183b7a7e59e3e4df63d1f06c37f46d34c",
+      "novice": "knowledge",
+      "rule": "Must know that unguium refers to nails; groin, scalp and feet are all common tinea sites.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMONJ-SCI-014": {
+      "mistakes": {
+        "0": "Takes any facial pustule for an infected hair follicle.",
+        "2": "Thinks a crusted patch on skin must be ringworm.",
+        "3": "Links sores and crusting with mites."
+      },
+      "defence": "The options are all real contagious skin complaints, and only the yellowish crust after ruptured blisters separates them.",
+      "revision": "78de71d8484b0f18a40075858dec44877e0eb15c34031f3fe823a47059fbe5d1",
+      "novice": "knowledge",
+      "rule": "Must know honey-yellow crusted sores are impetigo.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-SCI-015": {
+      "mistakes": {
+        "0": "Thinks the visible surface is where skin renews itself.",
+        "2": "Mistakes the clear layer for fresh new skin.",
+        "3": "Takes the grain-filled layer as the place where cells are made."
+      },
+      "defence": "Four Latin layer names of equal form; many beginners choose the surface layer because that is the skin they see.",
+      "revision": "527cc23d6912de71d7c149e375104951f84c2d46682465ca6c57aefd3e2fcd0f",
+      "novice": "knowledge",
+      "rule": "Must know the germinativum layer makes new cells; the name hints at germinating, but that relies on a root linked to growth that is modest help.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-SCI-016": {
+      "mistakes": {
+        "1": "Thinks the pink skin under the plate makes the plate.",
+        "2": "Thinks the nail is formed by the cuticle it emerges from.",
+        "3": "Thinks growth happens at the free edge where length is seen."
+      },
+      "defence": "Nail bed is plain English and sounds like the place a nail grows from, so it draws guesses away from matrix.",
+      "revision": "b45bdd96f07c54d6d2aeb20a487709a1f471d6e1e53b42e6fbdebe9a9250739b",
+      "novice": "knowledge",
+      "rule": "Must know the matrix produces the nail plate; nail bed is the common trap.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-SCI-017": {
+      "mistakes": {
+        "0": "Trusts the name, though the facial nerve is mainly motor.",
+        "1": "Knows the vagus is a major nerve and overextends its area.",
+        "2": "Confuses a neck and shoulder motor nerve with one of the face."
+      },
+      "defence": "",
+      "revision": "2ac8c209bd1327e6b8b4aff64de19d791fbbb5dd89b026d0b440eb2f79a71a37",
+      "novice": "knowledge",
+      "rule": "Must know the trigeminal is the sensory nerve of the face; the 'Facial (seventh)' option is a strong trap for a beginner.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-SCI-018": {
+      "mistakes": {
+        "1": "Thinks the grain layer appears only in tough skin.",
+        "2": "Thinks the spiny layer is the special reinforcement.",
+        "3": "Thinks thin skin lacks a horny layer because palms feel tough."
+      },
+      "defence": "The corneum is the natural choice for tough palms, so the extra layer has to be known by name.",
+      "revision": "c3897b289bb98921b6eb7ab010c13372f01b8dabe9d09b88a02e05c1bbebd1ef",
+      "novice": "knowledge",
+      "rule": "Must know stratum lucidum is the extra layer in thick skin.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-SCI-019": {
+      "mistakes": {
+        "0": "Gives the length of the resting telogen phase.",
+        "1": "Treats the transition as almost instant.",
+        "3": "Gives the length of the growing anagen phase."
+      },
+      "defence": "",
+      "revision": "973181430aee690c3edc3c0d91712aacec976c231409e02917cee2969427bd42",
+      "novice": "knowledge",
+      "rule": "Must know catagen lasts a few weeks.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-SCI-020": {
+      "mistakes": {
+        "0": "Mixes up oil glands with sweat glands because both open near hair.",
+        "1": "Recalls a modified gland but not that it makes ear wax.",
+        "2": "Thinks the general watery sweat gland is the armpit one."
+      },
+      "defence": "Eccrine and apocrine are equally unfamiliar, and the location that separates them must be learned.",
+      "revision": "527f878cd0ddbdd4f5e9867801ee3239320bb8775d1bdc2dfa7cba5940cd364a",
+      "novice": "knowledge",
+      "rule": "Must know apocrine versus eccrine location.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMONJ-SCI-021": {
+      "mistakes": {
+        "0": "Places the arch bone at the heel.",
+        "2": "Thinks the block-shaped bone must be the largest.",
+        "3": "Confuses the ankle bone above with the heel bone below."
+      },
+      "defence": "",
+      "revision": "69b4e9a0f759b8b9af03c8c19a133a6885c320145954679cb12caf3c16ea0434",
+      "novice": "knowledge",
+      "rule": "Must know the calcaneus is the heel bone and the largest; talus is a plausible trap.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMONJ-SCI-022": {
+      "mistakes": {
+        "0": "Thinks the broad neck muscle tightens the cheeks.",
+        "1": "Picks the best known cheek-area muscle, which chews.",
+        "3": "Confuses a forehead muscle with those around the mouth."
+      },
+      "defence": "",
+      "revision": "1c18205fd7da9ae15ecf3fa9cddc52be2195efde93a0e0182bf304553d3c25d1",
+      "novice": "knowledge",
+      "rule": "Must know the buccinator is the cheek muscle; masseter is a plausible cheek-area trap.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-SCI-023": {
+      "mistakes": {
+        "0": "Confuses moving fingers apart with turning the hand.",
+        "2": "Confuses drawing fingers together with turning the hand.",
+        "3": "Reverses the pair and turns the palm down."
+      },
+      "defence": "",
+      "revision": "9986abbe63b9eddc9cc6f7ee51ccd3512b0855252fa11fc6b9f60c753624f3b1",
+      "novice": "knowledge",
+      "rule": "Must know supination turns the palm up and pronation down; a beginner can drop abductor and adductor but cannot separate supinator from pronator without the term.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMONJ-SCI-024": {
+      "mistakes": {
+        "0": "Knows it is a large artery near the neck but not that it serves the arm.",
+        "2": "Reverses the two carotids.",
+        "3": "Thinks the artery along the neck bones feeds the face."
+      },
+      "defence": "Internal and external carotid are an even pair, and a beginner has no basis for deciding which one feeds the face.",
+      "revision": "2820126ad4c1f05e8e853bccbee4564626fc2a628de13d991fde171ef61765ef",
+      "novice": "knowledge",
+      "rule": "Must know the external carotid supplies the face; internal versus external could be reasoned by a sharp reader but needs anatomy.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-SCI-025": {
+      "mistakes": {
+        "1": "Reverses the fixed and the moving ends.",
+        "2": "Confuses ligaments with muscle attachments.",
+        "3": "Takes the main part of the muscle for its attachment."
+      },
+      "defence": "",
+      "revision": "58fcf7de90b0c64edfd0228289517fcb4fec000590bdadf8404e273f7c5d4e09",
+      "novice": "knowledge",
+      "rule": "Must know insertion is the more movable attachment and origin the fixed one.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-SCI-026": {
+      "mistakes": {
+        "0": "Confuses the term for gray hair with damage.",
+        "2": "Sees trich and assumes it covers any hair fault, though it means excess hair.",
+        "3": "Confuses beaded, breakable hair with splitting ends."
+      },
+      "defence": "Two options share the trich root and all are Greek or Latin terms, so the root does not give the answer away.",
+      "revision": "7ad5a5a10d75d763ce9e91aea69db487b93fdd6732a1bdcd32f1df972a008053",
+      "novice": "knowledge",
+      "rule": "Must know the term trichoptilosis for split ends among unfamiliar terms; 'tricho' alone does not exclude the others for a beginner.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-SCI-027": {
+      "mistakes": {
+        "0": "Treats every misshapen nail as fungal, though fungus typically thickens and crumbles the nail.",
+        "1": "Confuses the pitted nails of psoriasis with a spoon-shaped nail.",
+        "3": "Extends the known foot and nail precautions for diabetes to the shape of the nail."
+      },
+      "defence": "Nothing in the bowl shape points to low iron; a reader has to know that spoon nails are the sign most commonly linked with that anemia.",
+      "revision": "52d9ca8b1ff9c6a4252f99dc6a31cdde788b9b0c5dc84122ef22f2ff88f74f70",
+      "novice": "knowledge",
+      "rule": "One has to know that thin, spoon-shaped (bowl-like) nails are associated with iron deficiency anemia; fungus, diabetes and psoriasis are all plausible nail-affecting conditions and the stem's wording points to none of them.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMONJ-SCI-028": {
+      "mistakes": {
+        "0": "Thinks each step doubles the strength.",
+        "1": "Gives the change across two units.",
+        "3": "Assumes a modest, even step between numbers."
+      },
+      "defence": "Everyday scales are linear, so nothing in the stem tells a beginner that the step is tenfold.",
+      "revision": "3a7d4bc570aa9afa92f6ac72a009f1e9fcd837c22e0368f3126403871821ade3",
+      "novice": "knowledge",
+      "rule": "Must know the pH scale is logarithmic, tenfold per unit.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMONJ-SCI-029": {
+      "mistakes": {
+        "0": "Reverses the litmus colors.",
+        "1": "Thinks a color change means the product is balanced.",
+        "2": "Confuses the color change with bleaching by peroxide."
+      },
+      "defence": "Color coding of litmus is a pure convention; acid and alkaline are equally likely to someone who has not learned it.",
+      "revision": "8c15201859cf92572ece8ae9d9b062c31d42a68c9c05081abcd401f9e5f5b248",
+      "novice": "knowledge",
+      "rule": "Must know litmus turning blue means alkaline; basic chemistry fact that the question tests directly.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMONJ-SCI-030": {
+      "mistakes": {
+        "1": "Thinks any uniform-looking liquid is a solution.",
+        "2": "Assumes every lotion is an oil and water emulsion.",
+        "3": "Thinks a cloudy liquid is a colloid, missing that this one settles."
+      },
+      "defence": "Lotions are usually emulsions, so the obvious choice is wrong and the settling powder has to be known.",
+      "revision": "fff21a5a70b03f787a31a6e39f67ffb9cb91916091420468c37cc2af510ef135",
+      "novice": "knowledge",
+      "rule": "Must know calamine settles and is shaken, so it is a suspension; emulsion is plausible for a lotion.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMONJ-SCI-031": {
+      "mistakes": {
+        "1": "Confuses attracting water with filling gaps.",
+        "2": "Confuses a surface film with filling between cells.",
+        "3": "Thinks a cleansing agent softens skin."
+      },
+      "defence": "",
+      "revision": "ca621d8ad8e91e329d6166e0f531a28060ea4dc6c04070b3f4713244495f11d3",
+      "novice": "knowledge",
+      "rule": "Must know emollients fill spaces between cells, as distinct from humectants and occlusives.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-SCI-032": {
+      "mistakes": {
+        "0": "Assumes a round minor-ingredient share of 5 percent.",
+        "1": "Assumes only trace amounts escape the order.",
+        "3": "Assumes anything under a tenth of the formula is minor."
+      },
+      "defence": "",
+      "revision": "83004787d10a20e2aa6926f17584d77c620960d9a4b1916ec2669cfaba0c5bb8",
+      "novice": "knowledge",
+      "rule": "Must know the 1 percent labelling threshold.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMONJ-SCI-033": {
+      "mistakes": {
+        "0": "Assumes the limit is about body heat.",
+        "1": "Thinks the can is safe up to a level a hot car rarely reaches.",
+        "2": "Confuses it with a hot water safety temperature."
+      },
+      "defence": "",
+      "revision": "e6593847494157c8faba02588c89d417279e1b5794538e8e296ad27c8367bb05",
+      "novice": "knowledge",
+      "rule": "Must know the federal warning temperature of 120 F.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMONJ-SCI-034": {
+      "mistakes": {
+        "0": "Confuses dry skin from solvents with an immune reaction.",
+        "1": "Assumes any lasting rash comes from germs.",
+        "2": "Assumes a glove rash means chemical damage to the skin."
+      },
+      "defence": "The delayed start is the only clue, and a reader has to know that immune reactions need earlier exposure.",
+      "revision": "c0391a7d6507e43d3eda75746701b50243d20bc0be2f100709a718b72f1e7335",
+      "novice": "knowledge",
+      "rule": "Must know a delayed allergy after months of exposure is sensitization; a test-wise reader may lean to it but infection, defatting and burn need ruling out by knowledge.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMONJ-SCI-035": {
+      "mistakes": {
+        "0": "Confuses mixing oil and water with a chemical reaction.",
+        "1": "Thinks removing something must be called reduction.",
+        "3": "Confuses hydrogen with water because of the hydro prefix."
+      },
+      "defence": "Reduction sounds like taking something away, so plain language leads to the wrong choice.",
+      "revision": "956b4734fcb3e53e7f4873744150ab7cfec96222a1aa0192f5b8ece6e29f3c1b",
+      "novice": "knowledge",
+      "rule": "Must know removal of hydrogen counts as oxidation; 'reduction' is the intuitive trap for removing something.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-001": {
+      "mistakes": {
+        "1": "Thinks middle shades are sparse.",
+        "2": "Thinks blond hair looks thin because there is less of it, though the strands are fine.",
+        "3": "Assumes coarse dark strands mean the fewest hairs."
+      },
+      "defence": "Fine blond hair looks sparse, so appearance leads a beginner to the wrong color.",
+      "revision": "74ae5c94ea3042c072431b8d11239a1896d41a9d63d06a61dc22ef106a0f845a",
+      "novice": "knowledge",
+      "rule": "Must know redheads have the fewest hairs.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-002": {
+      "mistakes": {
+        "1": "Thinks twisting the strand exposes roughness.",
+        "2": "Strokes with the cuticle, which hides its roughness.",
+        "3": "Thinks rubbing one spot is enough."
+      },
+      "defence": "Stroking from scalp to end is the natural motion, so the correct direction runs against intuition.",
+      "revision": "0c8a92e05b5290b5e31c72ea751a0d5ab2d23ea401ede41cdfbc033edac5dbab",
+      "novice": "knowledge",
+      "rule": "Must know the strand is felt from end toward scalp against the cuticle.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-003": {
+      "mistakes": {
+        "0": "The learner believes water makes hair fragile, so that wet hair can hardly stretch before it breaks.",
+        "1": "The learner gives the figure for normal dry hair and does not know that wet hair stretches much further.",
+        "3": "The learner believes water softens hair so much that it can nearly double in length and still return to its shape."
+      },
+      "defence": "",
+      "revision": "2a22a55ec5a01b6d2c03d02febf2e36fa4b5d50ba9293fd9ea5ff452c9699715",
+      "novice": "knowledge",
+      "rule": "Must know that wet hair with normal elasticity stretches up to about 50 percent; 10, 20, 50 and 80 percent are all believable to a beginner and nothing in the stem points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-004": {
+      "mistakes": {
+        "1": "Thinks resistant hair processes quickly.",
+        "2": "Thinks acid opens the cuticle.",
+        "3": "Thinks healthy, compact hair needs gentler strength."
+      },
+      "defence": "",
+      "revision": "caaf72cda9f55a83e35590cce02a9d60f1855994f5e3c54dc00ce563828f59e5",
+      "novice": "knowledge",
+      "rule": "Must know low porosity hair resists and needs a more alkaline solution.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMONJ-HAIR-005": {
+      "mistakes": {
+        "0": "Thinks of general shedding after stress.",
+        "1": "Trusts the word frontal although that condition loses the fringe.",
+        "2": "Thinks any patch is alopecia areata."
+      },
+      "defence": "Frontal echoes the stem and misleads; the preserved fringe has to be recognized.",
+      "revision": "af746ebe038c6894278b2b654874eb976e67357156330a4a78588772c4275795",
+      "novice": "knowledge",
+      "rule": "Must know the fringe sign (thin retained hairline strip ahead of the loss) points to traction alopecia; 'Frontal fibrosing alopecia' echoes 'front hairline' and pulls a guesser away.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-006": {
+      "mistakes": {
+        "0": "Gives roughly how long lice last off the head.",
+        "1": "Confuses adult life with the time eggs take to hatch.",
+        "3": "Thinks an untreated louse lives for months."
+      },
+      "defence": "Survival off the head is only a day or two, which leads many to choose a short figure.",
+      "revision": "6b683cbd144210117470a2c16f6098735bb4d10ec4ca932d7e052a5840e52770",
+      "novice": "knowledge",
+      "rule": "Must know head lice live about 30 days on a person.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMONJ-HAIR-007": {
+      "mistakes": {
+        "1": "Uses the name of the ordinary dry form.",
+        "2": "Sees the steat root and misses that the a prefix means lack of oil.",
+        "3": "Mistakes scaling ringworm for dandruff."
+      },
+      "defence": "Two options contain the same fat root, one of them meaning the opposite.",
+      "revision": "c56bab741a33bfa334f4572e80e19917225692372d2c037b9e9038fad96a5fd5",
+      "novice": "knowledge",
+      "rule": "Must know steatoides is the greasy form; 'steat-' as fat is not beginner knowledge and Asteatosis (lack of oil) shares the root as a trap.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-008": {
+      "mistakes": {
+        "0": "Confuses scalp irritation from developer with allergy.",
+        "1": "Blames the strong smell for the allergy.",
+        "2": "Thinks the ammonia substitute is the known allergen."
+      },
+      "defence": "Ammonia and peroxide are the names the public worries about; the allergen is less familiar.",
+      "revision": "bb21c53adfd887daaac930c95d3a97ee2b5c0d54cb319da7bbc216621878558a",
+      "novice": "knowledge",
+      "rule": "Must know PPD is the common dye allergen; ammonia is the tempting familiar choice.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-009": {
+      "mistakes": {
+        "0": "Thinks of rust and expects iron to discolor at once.",
+        "1": "Confuses the boiling reaction of copper with a color change.",
+        "2": "Expects silver to react, though its coating blocks the solution."
+      },
+      "defence": "",
+      "revision": "898ce13539ba24c55541520a0dd295ca7c7fe039a4593d85a694b4eaf8dd8b19",
+      "novice": "knowledge",
+      "rule": "Must know the metallic salt strand test result for lead, silver or copper.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-010": {
+      "mistakes": {
+        "0": "Thinks the guideline area at the neck is the risky one.",
+        "1": "Thinks the sparse temple hair is what the term means.",
+        "3": "Knows ears need low tension but not which area holds the name."
+      },
+      "defence": "",
+      "revision": "276fe27019a65c081a41610abdd484b684f9a95fcef6e47bf5be31aa5437ec91",
+      "novice": "knowledge",
+      "rule": "Must know the area around the ears is the danger zone in a one-length cut; nape and crown are believable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMONJ-HAIR-011": {
+      "mistakes": {
+        "0": "Holds shears as if pointing with them.",
+        "2": "Holds shears like household scissors.",
+        "3": "Thinks the smallest finger fits the small hole."
+      },
+      "defence": "",
+      "revision": "dc17bc72e0d8e0c399c2491914c21e941b19974506712cbeb3a966c506bf4f2f",
+      "novice": "knowledge",
+      "rule": "Must know the ring finger goes in the still-blade hole; middle and index are natural guesses.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-012": {
+      "mistakes": {
+        "0": "Thinks dry hair shows the true length and suits a razor.",
+        "1": "Thinks oil gives the slip that water should give.",
+        "2": "Thinks only the part being cut must be wet."
+      },
+      "defence": "",
+      "revision": "2bf5122c26248ebf56c2a773e6debe903501171912b4082136264734a273326b",
+      "novice": "knowledge",
+      "rule": "Must know a razor cut needs wet hair; a novice could assume dry hair for a blade.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-013": {
+      "mistakes": {
+        "0": "Thinks an even square leaves no gap.",
+        "1": "Uses the best general roller base for the hairline.",
+        "3": "Thinks a curved base follows the hairline best."
+      },
+      "defence": "",
+      "revision": "402655b6094fba4fb16be55d9f7478563cccac001cb39511812f26588cec4e3f",
+      "novice": "knowledge",
+      "rule": "Must know triangular bases are used at the front hairline to prevent splits.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMONJ-HAIR-014": {
+      "mistakes": {
+        "0": "Uses the clips common for sectioning live hair.",
+        "2": "Uses pin curl clips, which the guide advises against.",
+        "3": "Uses the everyday pin, which the guide advises against."
+      },
+      "defence": "",
+      "revision": "426fe4f30e2c4b34c2436c4a5e57afa6b5bc3a6653ccc43e4f33c9c294cb50e9",
+      "novice": "knowledge",
+      "rule": "Must know T-pins are used on wigs on a block rather than clips.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-015": {
+      "mistakes": {
+        "1": "Thinks a stronger acid rinse is the natural level.",
+        "2": "Assumes neutral, like water, is normal for the body surface.",
+        "3": "Thinks hair is naturally alkaline like soap."
+      },
+      "defence": "Neutral is advertised as healthy and sounds normal, so the acidic range must be known.",
+      "revision": "82d280b6208ebeb98dd95f0e138a9b3bf994bc9b353a3fa9ff8d1d0752bf1a62",
+      "novice": "knowledge",
+      "rule": "Must know hair and skin pH is about 4.5 to 5.5; the neutral 6.8 to 7.4 is a strong trap.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-016": {
+      "mistakes": {
+        "0": "Thinks hidden areas come first.",
+        "1": "Reverses the order and starts at the end point.",
+        "3": "Starts where the most hair is."
+      },
+      "defence": "The crown and nape are equally natural starting points at a basin; the order is taught procedure.",
+      "revision": "cc4ab105b3c349e43c7d3bca81abf38697ae7632314dc4f8d541967bf8f122db",
+      "novice": "knowledge",
+      "rule": "Must know lathering starts at the front hairline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-017": {
+      "mistakes": {
+        "0": "Thinks conditioner is alkaline like shampoo or lightener.",
+        "1": "Thinks product must open the cuticle to work.",
+        "3": "Reverses the charge and does not realize the fiber is negative."
+      },
+      "defence": "Positive and negative charge form an even pair; the sign of the hair fiber must be known.",
+      "revision": "6831fb53df7bd7f42c03bbf5dd0ebdc74bfa55f5d42b0f8a1e6846b539b6934e",
+      "novice": "knowledge",
+      "rule": "Must know conditioners add positive charges to cancel negative static charge.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-018": {
+      "mistakes": {
+        "0": "Gives the shape linked with very curly hair.",
+        "2": "Gives the shape of straight hair.",
+        "3": "Assumes bends in the strand come from corners."
+      },
+      "defence": "",
+      "revision": "c9d6f86638b60249301a9dfe26b192fe6ed03facb35f01522c74522f15b166f9",
+      "novice": "knowledge",
+      "rule": "Must know wavy hair has an oval cross-section; oval as the in-between shape is a partial hint but triangular and flat remain for curly.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-019": {
+      "mistakes": {
+        "0": "Confuses the widest part at the sides with the top.",
+        "1": "Recalls the comb test at the nape that finds this bone.",
+        "2": "Uses crown loosely for the top of the head."
+      },
+      "defence": "",
+      "revision": "fb09c9c85a724b1b349819ae316c1dc81f68d775cda9f8f70a4300c8b5ea6eed",
+      "novice": "knowledge",
+      "rule": "Must know the flat comb on top of the head finds the apex; crown is a strong trap.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-020": {
+      "mistakes": {
+        "0": "Gives the elevation of a one-length cut.",
+        "1": "Gives a high elevation that removes weight.",
+        "2": "Gives the elevation used for layers."
+      },
+      "defence": "",
+      "revision": "dfc41be3cd72effc6fd89231d6c63888e97642d0f2dcb9d523f4333b4c77307a",
+      "novice": "knowledge",
+      "rule": "Must know 45 degrees builds stacked graduation; 45 is a middle guess but 90 competes.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMONJ-HAIR-021": {
+      "mistakes": {
+        "0": "Thinks a slanted line is what lightens the shape.",
+        "1": "Thinks a rounded line removes bulk.",
+        "3": "Reverses the effect; horizontal lines build weight."
+      },
+      "defence": "",
+      "revision": "eba1810a47f558e3aca58f3ad43d395aadb40fe6a41057010c13331456874fbb",
+      "novice": "knowledge",
+      "rule": "Must know that vertical cutting lines go with higher elevation and weight removal; a beginner could pick diagonal or horizontal.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-022": {
+      "mistakes": {
+        "0": "Uses the distance for fine hair.",
+        "1": "Thinks thinning close to the scalp removes bulk best.",
+        "2": "Moves too far out because coarse hair seems risky to thin."
+      },
+      "defence": "",
+      "revision": "62fd8b063a91dca1725d9127c1da90ffc3feaffbf25becba2c77c79232a1fbbd",
+      "novice": "knowledge",
+      "rule": "Must know the starting distance for thinning shears on coarse hair.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-023": {
+      "mistakes": {
+        "0": "Thinks sliding along the edge gives a clean blunt line.",
+        "1": "Confuses it with scissor over comb.",
+        "3": "Confuses removing length by gliding with graduation."
+      },
+      "defence": "",
+      "revision": "cc62f0c06e92474142f29b4de7567965c43fb30571ee87bae5b38bb7129f9b27",
+      "novice": "knowledge",
+      "rule": "Must know slide cutting is used to blend and layer long hair; 'slide' needing length is a weak hint, but the technique itself has to be known.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-024": {
+      "mistakes": {
+        "0": "Confuses two similar glossary terms; this one thins by sliding.",
+        "2": "Thinks a close neckline is made by thinning out hair.",
+        "3": "Thinks a short neckline means a blunt cut."
+      },
+      "defence": "",
+      "revision": "2226a445d0423b06a912dda0c924cfc2e6550c8646ad76c0ef2cb8494c10779c",
+      "novice": "knowledge",
+      "rule": "Must know the term shingling among cutting terms.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-025": {
+      "mistakes": {
+        "0": "Thinks a slant shows both directions at once.",
+        "1": "Thinks repeating the same partings checks the work.",
+        "2": "Confuses a styling part with a checking part."
+      },
+      "defence": "",
+      "revision": "0f94babd6f633119985cfee41f3f8ac9f7cc7f6cba6dfb60c2f61f80a130e05c",
+      "novice": "knowledge",
+      "rule": "Must know a cut is cross-checked with the opposite partings, horizontal for vertical; a test-wise reader may suspect the opposite but must know cross-checking.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-026": {
+      "mistakes": {
+        "0": "Confuses it with the short graduated neckline.",
+        "2": "Takes effilating as a word for cutting in layers.",
+        "3": "Takes it for blunt cutting straight across."
+      },
+      "defence": "The French-derived word does not resemble any option or describe the technique, so the synonym must be learned.",
+      "revision": "ccfb6f9ccb387c3b95fa941cbe5b05189edf60c065e7b11d482a45fbe274d421",
+      "novice": "knowledge",
+      "rule": "Must know that effilating is another name for slithering (thinning with scissors); the word effilating does not paraphrase any of the four technique names, and club cutting, shingling and layering all sound as plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-027": {
+      "mistakes": {
+        "1": "Uses root and arc, terms from other settings, for base and stem.",
+        "2": "Mixes the stem with the root and a finger wave ridge.",
+        "3": "Has base and stem right but ends with the finger wave ridge."
+      },
+      "defence": "The options recombine similar parts, so knowing one part is not enough to select the full set.",
+      "revision": "2b2cc8f988e2e86af2d1d657d5e3ed895d0f30e7468255ad831f1ff0f1778380",
+      "novice": "knowledge",
+      "rule": "Must know the pin curl parts are base, stem and circle.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-028": {
+      "mistakes": {
+        "1": "Reverses both number and strength.",
+        "2": "Gets the number right but thinks many bonds means strong ones.",
+        "3": "Gets the strength right but thinks weak bonds are also rare."
+      },
+      "defence": "",
+      "revision": "62219a93ad2d9a13f9fc57f082db22304459ef3bbf56197e81c3170f648a945b",
+      "novice": "knowledge",
+      "rule": "Must know hydrogen bonds are individually weaker but far more numerous than disulfide bonds.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-029": {
+      "mistakes": {
+        "1": "Thinks a season is the safe limit.",
+        "2": "Thinks braids are protective and can stay nearly half a year.",
+        "3": "Thinks any stay beyond a few weeks is advised against."
+      },
+      "defence": "Many people keep braids in for months, so experience does not lead to this limit.",
+      "revision": "4ebd50f8345b8727a9818f008695f2d612e93bcdfa3da07eb27ccafe3c591e48",
+      "novice": "knowledge",
+      "rule": "Must know the AAD limit of 6 to 8 weeks for braids.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-030": {
+      "mistakes": {
+        "1": "Treats a wig like growing hair that needs shampoo every few days.",
+        "2": "Thinks a wig stays clean for a season.",
+        "3": "Thinks cleaning twice a year is enough for a hairpiece."
+      },
+      "defence": "Someone without wig experience may think of ordinary shampooing or of rare cleaning; both ends are offered.",
+      "revision": "cf4ed0c7e7c7f619739d2495f039ee74de286be78fd5805761ece3dc69145c04",
+      "novice": "knowledge",
+      "rule": "Must know the recommended wig cleaning interval of every 2 to 4 weeks; the other intervals are believable to someone who never wore one.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-031": {
+      "mistakes": {
+        "0": "Knows permanent color has peroxide but forgets it can lift.",
+        "1": "Confuses semi with demi; semi uses no developer.",
+        "2": "Thinks a rinse needs peroxide to deposit color."
+      },
+      "defence": "Semi and demi are easily confused, and the test point is which of them uses developer.",
+      "revision": "7f2004eefe16fefa87a9fa604315ff1d097a65a2dec9b197e3cb0737002316e4",
+      "novice": "knowledge",
+      "rule": "Must know demipermanent deposits with a low-volume developer without lift; semi and demi are easily confused.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-032": {
+      "mistakes": {
+        "1": "Uses the tone that cancels orange.",
+        "2": "Uses the tone that cancels violet, and which would strengthen green.",
+        "3": "Uses the tone that cancels yellow brass."
+      },
+      "defence": "",
+      "revision": "a41849b5b840508a7ee8c4eefa6b52dd6807fc66741917e0a69a77e2a8d3e720",
+      "novice": "knowledge",
+      "rule": "Must know red neutralizes green on the color wheel.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-033": {
+      "mistakes": {
+        "0": "Reads the volume number as a percentage.",
+        "1": "Gives the strength of 20 volume.",
+        "3": "Gives the strength of 30 volume."
+      },
+      "defence": "",
+      "revision": "7f85c365df259c41c91cd0c0e6efc0d7a99222478f9c0ee70f03c8cbf53ef8e1",
+      "novice": "knowledge",
+      "rule": "Must know 40 volume equals 12 percent (the 10 volume to 3 percent rule).",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-034": {
+      "mistakes": {
+        "0": "The learner believes scalp heat affects several inches of hair, so the first application has to start well down the strand.",
+        "2": "The learner believes the first application covers only the lengths near the ends, with the whole upper strand left for later.",
+        "3": "The learner confuses the 1/8 inch thickness of the partings with the distance left at the scalp, or believes lightener only has to avoid touching the skin."
+      },
+      "defence": "The options-only reader picked it as a guess with no cue. All four options are plausible small measurements, and choosing between them needs the virgin lightener procedure: how far scalp heat speeds processing and that 1/8 inch is the parting size, not the starting distance.",
+      "revision": "f0959d7e4cbaf9953fb8972a59957cf5e3495bb463509c33be9e2a9b6a34fd19",
+      "novice": "knowledge",
+      "rule": "Must know that lightener on virgin hair starts 1/2 to 1 inch from the scalp because scalp heat speeds processing; a beginner can doubt the multi-inch values but still cannot choose between 1/8 to 1/4 inch and 1/2 to 1 inch without it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-035": {
+      "mistakes": {
+        "0": "Confuses a yellow skin pigment with hair melanin.",
+        "1": "Assumes the darkest pigment is the hardest to remove.",
+        "3": "Confuses the structural protein with a pigment."
+      },
+      "defence": "",
+      "revision": "081dff60274baf743ac824b46e27440047fa04e9aebe69a7e90ca297426cd74d",
+      "novice": "knowledge",
+      "rule": "Must know eumelanin is harder to lift than pheomelanin.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-036": {
+      "mistakes": {
+        "0": "Uses the usual minimum age for online accounts and teen services.",
+        "1": "Assumes cosmetic chemicals are limited to adults.",
+        "3": "Uses the age limit for alcohol."
+      },
+      "defence": "Eighteen is the usual legal cut-off and the likely guess; the color additive rule sets another age.",
+      "revision": "8e6130158a5d222cffff5957fb26f3baa77aebfb22d8041cc8ec71c37a50bca7",
+      "novice": "knowledge",
+      "rule": "Must know the age limit attached to silver nitrate brow and lash dye; 16, 18 and 21 are all common age cutoffs.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMONJ-HAIR-037": {
+      "mistakes": {
+        "1": "Confuses breakage with shedding from the root.",
+        "2": "Assumes the oldest and most worn part breaks first.",
+        "3": "Assumes a strand snaps where it bends most."
+      },
+      "defence": "The ends have been treated the most and look the most fragile, which draws the untrained guess.",
+      "revision": "91dccd924c78b77dcb69f9464b28b2fcc5b57563897ed1b9183ed823d4f9ff64",
+      "novice": "knowledge",
+      "rule": "Must know that over-processed relaxed hair breaks at the line of demarcation between relaxed hair and new growth; oldest ends is an equally plausible guess.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-038": {
+      "mistakes": {
+        "0": "Confuses the creamy base of the product with its action.",
+        "1": "Links lye with soap making.",
+        "2": "Confuses the step after rinsing with the bond-breaking step."
+      },
+      "defence": "Saponification is truly linked with lye and neutralization with relaxers, so both are strong lures.",
+      "revision": "2ab89fb0ef25aba5ee1264b45cca92a292fad8e48db86a9195d97fde11938b40",
+      "novice": "knowledge",
+      "rule": "Must know lanthionization is the hydroxide relaxer process; neutralization is a tempting trap.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-039": {
+      "mistakes": {
+        "0": "Uses the finish for a hydroxide relaxer.",
+        "1": "Thinks baking soda neutralizes any chemical.",
+        "2": "Thinks adding protein sets the new shape."
+      },
+      "defence": "",
+      "revision": "692a5eec420dd98a9da16a871c51037a69e310e8db617b5d2f1dce409f07e7fd",
+      "novice": "knowledge",
+      "rule": "Must know thio is neutralized by an oxidizer, hydrogen peroxide; acid-balanced shampoo is a tempting guess.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMONJ-HAIR-040": {
+      "mistakes": {
+        "0": "Thinks two straighteners can follow one another.",
+        "1": "Uses the thio or perm neutralizer.",
+        "2": "Thinks deep cleansing removes the chemical, though it stays alkaline."
+      },
+      "defence": "Peroxide is the well-known neutralizer from perms, so the different chemistry has to be understood.",
+      "revision": "a7f7dd331c43eed799fdc36ea79d7911524a70545e4ed041c9e32a7e361ebeee",
+      "novice": "knowledge",
+      "rule": "Must know the neutralizer after hydroxide relaxer is an acid-balanced shampoo; peroxide is a perm-neutralizer trap.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMONJ-HAIR-041": {
+      "mistakes": {
+        "1": "Waits about the interval between relaxer services.",
+        "2": "Assumes a cautious month and a half.",
+        "3": "Thinks two shampoos later is long enough."
+      },
+      "defence": "",
+      "revision": "45005fe4c74635672f8ffd9c72c70e7c85d2e3f2c81358698f50b92b28a3da3f",
+      "novice": "knowledge",
+      "rule": "Must know the advised 15 day wait; a cautious beginner would not land on a specific value.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-042": {
+      "mistakes": {
+        "0": "Mixes hydroxide with thio, which are incompatible.",
+        "1": "Does not recognize sodium hydroxide as lye.",
+        "3": "Combines lye with a straightener it cannot be used with."
+      },
+      "defence": "Reaching the answer needs two facts: sodium hydroxide is lye, and thio cannot be mixed with hydroxide.",
+      "revision": "cc363fc29c385b3d699e425339e87f23549bb4a6e7f2d48b863301726caf446a",
+      "novice": "knowledge",
+      "rule": "Must know no-lye relaxers mix calcium hydroxide with guanidine carbonate; 'no-lye' removes sodium hydroxide options (common-sense lye knowledge) and thio is still left to rule out.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMONJ-HAIR-043": {
+      "mistakes": {
+        "0": "Thinks hair must be fully dry before neutralizer.",
+        "2": "Thinks the rinse ends the need for rods.",
+        "3": "Confuses waving with straightening."
+      },
+      "defence": "Rods out and drying both sound like natural next steps to someone who has not done a perm.",
+      "revision": "df0957522171624bc1157fdaade0678b1ac904a0a7f5e521b00c5d6cb5a51709",
+      "novice": "knowledge",
+      "rule": "Must know rods are blotted after rinsing and before neutralizer; drying or removing rods are tempting to a novice.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-044": {
+      "mistakes": {
+        "0": "Confuses the rebuilding step with the breaking step.",
+        "1": "Confuses the salon name of the second step with the first.",
+        "3": "Thinks water splits these bonds as it does hydrogen bonds."
+      },
+      "defence": "",
+      "revision": "2a5fd357cf6db0052f3974a09d2c397a55b0d518a062a2a3d44d1f9d310bbdaf",
+      "novice": "knowledge",
+      "rule": "Must know that breaking disulfide bonds in a perm is reduction, not oxidation or hydrolysis.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-HAIR-045": {
+      "mistakes": {
+        "0": "Thinks steam sets the new shape.",
+        "1": "Confuses straightening with smoothing on large rollers.",
+        "2": "Confuses it with the temporary press done with a hot comb."
+      },
+      "defence": "",
+      "revision": "54ed5015aec3b6a66fc4b8f417558bc7e87790175a3c6be9d3f46d442af063d4",
+      "novice": "knowledge",
+      "rule": "Must know Japanese straightening finishes with flat ironing; flat iron is a somewhat likely guess for straightening, but hot combing also straightens.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMONJ-SKN-001": {
+      "mistakes": {
+        "1": "Reads the SPF number as a percentage gain.",
+        "2": "Thinks a doubled SPF doubles protection.",
+        "3": "Subtracts one SPF number from the other."
+      },
+      "defence": "",
+      "revision": "2509ab465dc8176e32133c78c64a5b1c71e0539eaac09bd255b0029ee627c449",
+      "novice": "knowledge",
+      "rule": "Must know SPF 15 blocks about 93% and SPF 30 about 97%, a 4-point difference.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMONJ-SKN-002": {
+      "mistakes": {
+        "0": "Doubles the advised period to a full year.",
+        "2": "Assumes the drug clears within a month, as for pregnancy precautions.",
+        "3": "Uses the short break advised for topical retinoids."
+      },
+      "defence": "Other drug and retinoid precautions use weeks or a month, so the longer period must be known.",
+      "revision": "428afba54f08b2c61e26a46b88d04eaddefbedc7c42471fa8fb27e1d66c58387",
+      "novice": "knowledge",
+      "rule": "Must know the 6 month wait after isotretinoin.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-SKN-003": {
+      "mistakes": {
+        "0": "Thinks longer hair gives wax more to hold.",
+        "1": "Thinks about an inch is needed for grip.",
+        "2": "Thinks shaving stubble is long enough."
+      },
+      "defence": "Both shorter stubble and longer hair sound workable to someone who has not waxed.",
+      "revision": "281da39d4c5ed56e89c8e91c9da461ddc60fc22ca50ed6eb0e88f14ff2ba47a1",
+      "novice": "knowledge",
+      "rule": "Must know the AAD hair length of 1/4 to 3/4 inch; it is a middle value but 1/16 to 1/8 competes.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMONJ-SKN-004": {
+      "mistakes": {
+        "0": "Confuses applying wax with rubbing in cream.",
+        "1": "Mixes up the application and removal directions.",
+        "3": "Thinks crossing the hairs coats them better."
+      },
+      "defence": "With and against growth are both part of the procedure, and the step each belongs to must be known.",
+      "revision": "df1130c719f349b35100209a3386359e3cbfe5915c7c958317d1958fc259c535",
+      "novice": "knowledge",
+      "rule": "Must know wax goes on with the hair growth and is pulled against it; against growth is a strong trap.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMONJ-SKN-005": {
+      "mistakes": {
+        "1": "Confuses the other galvanic phase, which puts substances in.",
+        "2": "Thinks any deep cleansing machine is galvanic.",
+        "3": "Thinks all electrical facials work alike."
+      },
+      "defence": "Two galvanic treatments are offered with opposite aims, so the technical term must be known.",
+      "revision": "33ed6ea87e0b2845ae785ebd63796d9179c1fc82f89d752d189dc92d2909b1b3",
+      "novice": "knowledge",
+      "rule": "Must know desincrustation is the galvanic cleansing process; iontophoresis is also galvanic and equally unfamiliar.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-SKN-006": {
+      "mistakes": {
+        "1": "Confuses the light opening stroke with kneading.",
+        "2": "Thinks deep rubbing and kneading are the same.",
+        "3": "Confuses shaking with squeezing."
+      },
+      "defence": "",
+      "revision": "55a04758e088d687e57a6bc507bceadc7c86a4d4c0d957ce923d671677c3648b",
+      "novice": "knowledge",
+      "rule": "Must know the French massage term petrissage means kneading; effleurage and friction are equally unfamiliar or plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-SKN-007": {
+      "mistakes": {
+        "1": "Assumes work begins at the fixed end.",
+        "2": "Thinks facial strokes just run across the face.",
+        "3": "Thinks strokes follow gravity, which drags the skin."
+      },
+      "defence": "Origin to insertion is the order the terms are usually learned in, so it is the natural but wrong pick.",
+      "revision": "38e75e85ec1b59d40b9f4d3c1d647a0726d460eaa1d02a27a5437c12709def07",
+      "novice": "knowledge",
+      "rule": "Must know facial massage goes from insertion to origin.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-SKN-008": {
+      "mistakes": {
+        "0": "Links the effect to a full skin renewal cycle of about a month.",
+        "2": "Thinks the effect ends when the cream is washed off.",
+        "3": "Confuses it with the long wait after isotretinoin."
+      },
+      "defence": "",
+      "revision": "7d1a034e5d5d7e456e2e0db65ac8d7a630d7fb88d59203622d87f11209b68816",
+      "novice": "knowledge",
+      "rule": "Must know the one week figure after stopping AHA.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMONJ-SKN-009": {
+      "mistakes": {
+        "0": "Thinks color goes on bare skin first.",
+        "1": "Applies the rule for powder blush.",
+        "2": "Thinks a cream belongs with skin care steps."
+      },
+      "defence": "",
+      "revision": "a031c37cba8268801646100e84691a29c7aabb569f117f713745de107481b1df",
+      "novice": "knowledge",
+      "rule": "Must know cream blush goes over foundation and before powder; a beginner with no makeup knowledge must know cream-before-powder layering.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMONJ-SKN-010": {
+      "mistakes": {
+        "0": "Believes the common myth that the pore holds dirt.",
+        "2": "Thinks bacteria in acne darken when they die.",
+        "3": "Takes the dark dot for a tiny scab."
+      },
+      "defence": "The dirt myth is widespread, as the source itself notes, so the popular answer is wrong.",
+      "revision": "11172e4b6e9c1eee113bd6d343eabba0c7836b19f2486f3a3aba8cdea36bc48d",
+      "novice": "knowledge",
+      "rule": "Must know the blackhead color comes from oxidation, against the popular dirt myth.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-NAL-001": {
+      "mistakes": {
+        "0": "Confuses nail biting, a cause of damage, with the infection.",
+        "1": "Confuses white spots with a nail fold problem.",
+        "2": "Confuses brittle, split nails with swollen skin."
+      },
+      "defence": "All four are unfamiliar Greek terms, and three of them share the same nail root.",
+      "revision": "11c44d632f696235cab2268d88cfb3bae48546553530358202beb2386905a954",
+      "novice": "knowledge",
+      "rule": "Must know paronychia is the term for nail fold infection among unfamiliar onycho- words.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMONJ-NAL-002": {
+      "mistakes": {
+        "0": "Thinks only cool water is safe for diabetic feet.",
+        "1": "Uses the usual pedicure soak or hot tub warmth.",
+        "3": "Uses hot tap water, not aware of lost feeling."
+      },
+      "defence": "",
+      "revision": "073053b51945b8c90df14804b20efcae50cf7176b56e8b7790665fa2bfcad978",
+      "novice": "knowledge",
+      "rule": "Must know NIDDK's 90 to 95 °F figure; a beginner cannot reliably place safe foot water among the ranges.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-NAL-003": {
+      "mistakes": {
+        "0": "Thinks filing runs down the plate.",
+        "1": "Reverses the taught direction.",
+        "2": "Uses the common sawing habit, which can split the nail."
+      },
+      "defence": "The reverse direction is worded evenly, and back and forth is how most people file at home.",
+      "revision": "caea86ccfa5b0d1cd70f2b8a691a990352db36c5e73f50d89a04a34cca4ac383",
+      "novice": "knowledge",
+      "rule": "Must know nails are filed from corners to center; center to corners is an equal alternative.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMONJ-NAL-004": {
+      "mistakes": {
+        "1": "Thinks a long soak is needed for all disinfection.",
+        "2": "Confuses it with a quick wipe.",
+        "3": "Halves the time, assuming spa products act faster."
+      },
+      "defence": "Short label times exist for many wipes, so five or one minute is believable without the EPA text.",
+      "revision": "f9de1d1a8e3161f4ff1c79dc40f2e020f404b5710687dc0e7a5b3b74bacfeb25",
+      "novice": "knowledge",
+      "rule": "Must know the EPA 10 minute contact time.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-NAL-005": {
+      "mistakes": {
+        "0": "Thinks nicks need several days as a minimum.",
+        "1": "Thinks skin closes within a couple of hours.",
+        "3": "Thinks shaving the evening before is fine."
+      },
+      "defence": "Shaving the same day or the night before is common practice, so habit does not supply the answer.",
+      "revision": "6cb0b0799d43f9461b3ef6db7ef5b95a12af2702140332c4d2edecf721f0163e",
+      "novice": "knowledge",
+      "rule": "Must know the dermatologist figure for the gap before a pedicure; 24 hours and 72 hours are both plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMONJ-NAL-006": {
+      "mistakes": {
+        "1": "Blames yeast, which is linked with wet hands and nail folds.",
+        "2": "Blames the usual cause of fungal nails.",
+        "3": "Believes the salon myth that trapped water grows mold."
+      },
+      "defence": "The popular name for this stain is mold, so common belief leads to a wrong option.",
+      "revision": "a62b0333e53d7673b693c9c16f0dccff3e452bd95e9e1a9a7ad7cdb96a074d2b",
+      "novice": "knowledge",
+      "rule": "Must know Pseudomonas produces the green stain; mold and fungus are the popular traps.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-NAL-007": {
+      "mistakes": {
+        "0": "Thinks cloth under the product protects the skin.",
+        "2": "Thinks any disposable plastic glove blocks chemicals.",
+        "3": "Thinks the medical glove protects against solvents too."
+      },
+      "defence": "Latex and vinyl are common disposable gloves, and only knowledge of permeability separates them from nitrile.",
+      "revision": "ac47e9cc03b51ed3bafc444a2fd98df670849774ce1900854e311ea83cc70f42",
+      "novice": "knowledge",
+      "rule": "Must know EPA recommends nitrile over vinyl or latex; nitrile is a common chemical glove but vinyl and latex compete.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMONJ-NAL-008": {
+      "mistakes": {
+        "1": "Confuses the similar-sounding ethyl monomer with the methyl one EPA warns about.",
+        "2": "Confuses a polish solvent with a monomer.",
+        "3": "Confuses tip adhesive with the warned-about liquid."
+      },
+      "defence": "MMA and EMA differ by one word, and the stem does not say which one bonds poorly.",
+      "revision": "a84202d7444cf355fb59b39ae91009e3899facecf4a16d121b121a748174b69e",
+      "novice": "knowledge",
+      "rule": "Must know MMA rather than EMA is the discouraged monomer.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-NAL-009": {
+      "mistakes": {
+        "0": "Confuses capping the tip with the first stroke.",
+        "1": "Works across the nail from one side.",
+        "2": "Starts with the side that is painted second."
+      },
+      "defence": "Painting from one side across is how a beginner would cover any surface.",
+      "revision": "62fbac6bcd327db5a669a78b6f5305fc4b2ce46ce1bcd7c458b26fb6d6faeb1d",
+      "novice": "knowledge",
+      "rule": "Must know polish starts with a center stroke; down the center is a fairly natural guess but across the free edge and sides compete.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMONJ-NAL-010": {
+      "mistakes": {
+        "0": "Gives the time for a fingernail.",
+        "1": "Thinks toenails barely grow.",
+        "2": "Thinks nails replace themselves within a season."
+      },
+      "defence": "",
+      "revision": "10901fd27c3c20ed68ce8c7f4b862d8f4133a3db1a3fb9ec01bff3626944d934",
+      "novice": "knowledge",
+      "rule": "Must know toenails take 12 to 18 months to regrow.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMONJ-BRB-001": {
+      "mistakes": {
+        "0": "Thinks the basic grip is not used on the face.",
+        "2": "Remembers backhand but drops the reverse turn.",
+        "3": "Confuses the reversed freehand, used under the lip, with this one."
+      },
+      "defence": "",
+      "revision": "ada2769393087110280970f8c11b39f003d8a3e48a6748a6ef8f4e8178a428b5",
+      "novice": "knowledge",
+      "rule": "Must know the razor positions and that reverse backhand is used on the neck sides only.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMONJ-BRB-002": {
+      "mistakes": {
+        "0": "Thinks an astringent dabbed on stops the bleeding.",
+        "1": "Thinks warmth soothes a cut, though it increases flow.",
+        "3": "Uses the home shaving pencil, which passes germs between clients."
+      },
+      "defence": "The pencil is the item most people know from home shaving, so familiarity favors the wrong form.",
+      "revision": "bba1bd2618b4a6a85207fa0edcc9aa469cfc705bfcaefbb3d4945d0e592e1bf9",
+      "novice": "knowledge",
+      "rule": "Must know the New Jersey guide names styptic powder rather than a pencil for minor cuts; both are believable.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMONJ-BRB-003": {
+      "mistakes": {
+        "0": "Reads the attachment number as millimeters.",
+        "2": "Gives the length for a No. 3.",
+        "3": "Gives the length for a No. 4."
+      },
+      "defence": "The number looks like millimeters, so the plain reading is the 2 mm trap.",
+      "revision": "33fc3b7d5792f59a4cde0aa403126f2214fa52e57456f5fe8399f2cca535ef6e",
+      "novice": "knowledge",
+      "rule": "Must know a No. 2 guard is about 6 mm.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-BRB-004": {
+      "mistakes": {
+        "0": "Reverses the two ends of the blade.",
+        "1": "Thinks the razor is pulled with its blunt side first.",
+        "2": "Confuses the part held by the fingers with the leading end."
+      },
+      "defence": "",
+      "revision": "aae71719cf80fba69489970a5289d5ace8eeca6c64f2cf6ddfe7c97972722ac2",
+      "novice": "knowledge",
+      "rule": "Must know the point leads in the sawing stroke; heel is equally plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMONJ-BRB-005": {
+      "mistakes": {
+        "0": "Thinks a steep edge cuts cleaner.",
+        "1": "Thinks the blade should lie almost flat.",
+        "3": "Assumes the middle of a right angle is ideal."
+      },
+      "defence": "",
+      "revision": "fa8824a8396d674e92bd9b2899453eb0dda44a440c35bd54244f46bece47de42",
+      "novice": "knowledge",
+      "rule": "Must know the 30 degree blade angle; 45 degrees is a common guess.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMONJ-LAW-001": {
+      "mistakes": {
+        "0": "The learner believes a licensee counts as experienced after a single year of licensed work.",
+        "2": "The learner believes overseeing a full-service shop calls for a longer, five year senior record because it offers every service.",
+        "3": "The learner believes the law asks for two years, a common experience requirement for supervisors in other licensed trades."
+      },
+      "defence": "",
+      "revision": "06555f99903c69b9641209cbe13c582c4f63ea6af40d830bdb73100eb981bcaa",
+      "novice": "knowledge",
+      "rule": "Must know the New Jersey experience requirement for the licensee a full-service shop employs; one, two, three and five years are all plausible legal thresholds with no cue.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMONJ-LAW-002": {
+      "mistakes": {
+        "1": "Thinks the licensing board approves each home visit.",
+        "2": "Thinks a doctor's order is needed for beauty care.",
+        "3": "Confuses salon service with home health care."
+      },
+      "defence": "",
+      "revision": "8b44f406dcab764c61d650fa92a15ff1215283b2ecf6b3dc20d3c171a4608e21",
+      "novice": "knowledge",
+      "rule": "Must know New Jersey requires a licensed shop to sponsor home services.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMONJ-LAW-003": {
+      "mistakes": {
+        "0": "Thinks clinic work starts after the basics.",
+        "2": "Assumes a clear majority of the hours is needed.",
+        "3": "Links senior with the last quarter of the course."
+      },
+      "defence": "Senior suggests the final stage, which favors the larger fractions; the statute sets the lower one.",
+      "revision": "daddff8bc29d7513b7075627e632b91156bd1ce00bf370429dffacfb3399067f",
+      "novice": "knowledge",
+      "rule": "Must know New Jersey's definition of senior student as a fraction of required hours; one-half, three-quarters and two-thirds are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMONJ-LAW-004": {
+      "mistakes": {
+        "0": "The learner believes New Jersey uses the 500 foot buffer familiar from other local licensing and zoning rules for mobile shops.",
+        "2": "The learner believes a mobile facility only has to stay clear of a shop's immediate storefront, so a short 100 foot gap is enough.",
+        "3": "The learner believes the 1,000 foot zone known from school zone laws also protects licensed shops from mobile competitors."
+      },
+      "defence": "",
+      "revision": "aa9e18d683a0a0e81d9bb0c541cf6798bfc971d000ab09d6c982aeeae1c4f4e5",
+      "novice": "knowledge",
+      "rule": "Must know the New Jersey distance rule for mobile facilities; 100, 300, 500 and 1,000 feet are all plausible buffer distances with no cue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMONJ-LAW-005": {
+      "mistakes": {
+        "0": "Assumes a two-month grace period.",
+        "2": "Assumes a shop can lapse for a year and pay a late fee.",
+        "3": "Assumes a one-month grace period."
+      },
+      "defence": "",
+      "revision": "7db496a0f234bca60ad93ba5032585d308058805e16fd90ecb89b566455e8010",
+      "novice": "knowledge",
+      "rule": "Must know the New Jersey late renewal window.",
+      "pick": 3,
+      "why": "G"
+    }
+  }
+}

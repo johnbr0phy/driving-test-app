@@ -16,7 +16,7 @@ State version `esthetician-mi` of `esthetician`. Michigan uses the PSI National 
 | State law section | None. The outline has no Michigan law domain. Federal safety regulations (OSHA, EPA, FDA) sit under Safety. | https://test-takers.psiexams.com/api/content/bulletin/642 |
 | Languages | English, Chinese (simplified), Korean, Portuguese, Spanish and Vietnamese | https://test-takers.psiexams.com/api/content/bulletin/642 |
 | Practical exam | Michigan also requires the PSI National Esthetician Practical test, about 85 minutes, 37 of 48 points to pass. It is not modelled. | https://test-takers.psiexams.com/api/content/bulletin/642 |
-| Training hours | 400 hours, or 750 hours for those who begin training on or after July 1, 2024 | https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-1210 |
+| Training hours | 400 hours, or 750 hours for those who begin training on or after July 1, 2024 | https://www.legislature.mi.gov/documents/2023-2024/publicact/pdf/2024-PA-0160.pdf |
 
 ## Scored blueprint
 
@@ -36,8 +36,8 @@ Practice uses `passPct` 74, because ceil(0.74 x 75) is 56, the real passing scor
 
 ## Michigan law
 
-- Occupational Code, 1980 PA 299, Article 12, MCL 339.1201 to 339.1218. https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-299-1980-12
-- MCL 339.1210, esthetician qualifications and permitted services, as amended by 2024 PA 160, effective April 2, 2025. https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-1210
+- Occupational Code, 1980 PA 299, Article 12, MCL 339.1201 to 339.1218.
+- MCL 339.1210, esthetician qualifications and permitted services, as amended by 2024 PA 160, effective April 2, 2025. https://www.legislature.mi.gov/documents/2023-2024/publicact/pdf/2024-PA-0160.pdf
 - Cosmetology General Rules, R 338.2101 to R 338.2195. https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf
 - The Michigan questions use the health and safety rules: R 338.2101 (definitions of autoclave and disinfectant), R 338.2171 (establishment requirements), R 338.2171a (disinfecting and sterilizing), R 338.2171b (patron protection), R 338.2179e (blood spill procedures) and R 338.2179g (prohibitions). From MCL 339.1210 they use only limits on the services: the stratum corneum limit, galvanic current, the eyebrow tint product and the hair removal tools. They sit in the PSI safety, skin care, makeup, eyelash and eyebrow and hair removal domains.
 - Michigan forbids using the same cosmetic pencil on more than one patron (R 338.2179g(1)(f)), so the national question on sharpening a pencil between clients is not reused. R 338.2171a(11) and R 338.2179g(1)(f) treat makeup brushes differently, so no question rests on makeup brushes.

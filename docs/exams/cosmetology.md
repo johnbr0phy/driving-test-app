@@ -20,11 +20,12 @@
 
 Sources checked for national questions that state forms reuse are in `tools/cosmetology/shared-sources.md`. The national list `tools/cosmetology/sources.md` covers the national bank only: changing it makes the national evidence reviews stale.
 
-## Michigan theory exams
+## Michigan and Colorado theory exams
 
 Both states use the PSI national outline: 100 scored plus 10 unscored questions in 120 minutes, no state law section. Each form follows the scored topic counts, with four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/cosmetology/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
 
 - `cosmetology-mi` (`/cosmetology/mi/dashboard`, landing `/cosmetology-practice-test/michigan`): state `COSMO_MI`, block 15668150, prefix `COSMOMI-`, pass at 70 of 100. Follows the [PSI Michigan Cosmetology Test Taker Guide](../cosmetology-state-sources/mi.md) (v1.2, effective May 20, 2026). 39 questions map to the national bank and 61 were written for this form.
+- `cosmetology-co` (`/cosmetology/co/dashboard`, landing `/cosmetology-practice-test/colorado`): state `COSMO_CO`, block 14244350, prefix `COSMOCO-`, pass at 70%. Follows the [PSI Colorado Cosmetology Test Taker Guide](../cosmetology-state-sources/co.md) (v1.6, effective June 23, 2026). 53 questions map to the national bank and 47 were written for this form, 19 of them on 4 CCR 731-1.
 
 ## Ohio Cosmetology Theory exam
 
@@ -33,3 +34,36 @@ Both states use the PSI national outline: 100 scored plus 10 unscored questions 
 ## Virginia written exam
 
 - `cosmetology-va` (`/cosmetology/va/dashboard`, landing `/cosmetology-practice-test/virginia`): state `COSMO_VA`, block 12616400, prefix `COSMOVA-`. Prov gives the NIC theory exam plus Virginia state law: 120 questions, 10 of them unscored, in 90 minutes. The practice exam has the 110 scored questions of the [Prov bulletin](../cosmetology-state-sources/va.md) (revised December 21, 2026): state law 10, scientific concepts 35, hair 45, skin 10, nails 10. The bulletin gives a passing score of 75 without a scale, so practice shows raw scores (`passPct: null`). Its categories are `vaLaw` to `vaNails`, named in the row's `categoryLabels`. 22 questions map to the national bank and 88 were written for this form, 10 of them on Virginia law. Four training sets, three short tests and the full practice exam. The practical exam is not modelled. Edit `tools/cosmetology/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+## New Jersey Cosmetologist-Hair Stylist theory exam
+
+- `cosmetology-nj` (`/cosmetology/nj/dashboard`, landing `/cosmetology-practice-test/new-jersey`): state `COSMO_NJ`, block 14375250, prefix `COSMONJ-`, pass at 75% (N.J.A.C. 13:28-1.2). The exam has 110 scored plus 10 unscored questions in 120 minutes, developed by NIC and given by Prometric. The practice exam follows the [bulletin effective December 1, 2026](../cosmetology-state-sources/nj.md): scientific concepts 35, hair 45, skin 10, nails 10, barbering 5, state law 5. 10 questions map to the national bank and 100 were written for this form. New Jersey's beautician licence has its own exam (105 scored questions, no barbering section), which this version does not cover. Four training sets, three short tests and the full practice exam; the practical test is omitted.
+
+## Minnesota cosmetologist written exams
+
+- `cosmetology-mn` (`/cosmetology/mn/dashboard`, landing `/cosmetology-practice-test/minnesota`): state `COSMO_MN`, block 10072900, prefix `COSMOMN-`, pass at 75% on each paper. PSI gives three written exams: General Theory (100 scored, 2 hours), State Exam (30 scored, 1 hour) and Written Practical (60 scored, 2 hours). The practice forms follow the [bulletin effective December 15, 2026](../cosmetology-state-sources/mn.md) and omit the 20 unscored questions. 20 questions map to the national bank and 170 were written for this form. Five training sets, with Minnesota law first, three short tests, three timed papers and the combined test (twelve steps).
+
+## Kentucky cosmetology theory exam
+
+- `cosmetology-ky` (`/cosmetology/ky/dashboard`, landing `/cosmetology-practice-test/kentucky`): state `COSMO_KY`, block 12574050, prefix `COSMOKY-`, pass at 70%. The PSI master cosmetology theory exam has 100 scored plus 10 unscored questions in 120 minutes. The practice exam follows the topic weights of the [test taker guide effective September 8, 2026](../cosmetology-state-sources/ky.md). The outline has no state law section, so Kentucky's infection control rules sit under safety. The practical test is omitted.
+
+## Indiana Cosmetologist written exam
+
+- `cosmetology-in` (`/cosmetology/in/dashboard`, landing `/cosmetology-practice-test/indiana`): state `COSMO_IN`, block 15317500, prefix `COSMOIN-`, pass at 75%. The practice form follows the [PSI Indiana bulletin effective May 27, 2025](../cosmetology-state-sources/in.md): 100 general and 10 Indiana law questions in 120 minutes. The 10 unscored questions are omitted. Four training sets, three short tests and the full exam (eight steps). On July 20, 2026 the board discussed moving to the PSI national exam; no adoption was found by December 22, 2026, so recheck this version after the January 13, 2027 rules meeting.
+
+## Alabama cosmetology theory exam
+
+- `cosmetology-al` (`/cosmetology/al/dashboard`, landing `/cosmetology-practice-test/alabama`): state `COSMO_AL`, block 13559200, prefix `COSMOAL-`, pass at 70%. The practice exam follows the [PSI Alabama guide effective May 1, 2026](../cosmetology-state-sources/al.md): 100 scored questions in 120 minutes; the 10 unscored ones are omitted. The outline has no state law section, so Alabama's safety rules sit in set 1. Four training sets, three short tests and the full exam (eight steps). The practical exam is not modelled.
+
+## Kansas cosmetology written theory exam
+
+- `cosmetology-ks` (`/cosmetology/ks/dashboard`, landing `/cosmetology-practice-test/kansas`): state `COSMO_KS`, block 17494950, prefix `COSMOKS-`, pass at 75%. The practice exam follows the [National Testing Network bulletin revised September 2025](../cosmetology-state-sources/ks.md): 100 scored questions in 2 hours, 25 of them on Kansas law; the 20 unscored ones are omitted. Kansas law is set 1. Four training sets, three short tests and the full exam (eight steps). The separate Written Practical exam is not modelled.
+
+## Arkansas cosmetology written exam
+
+- `cosmetology-ar` (`/cosmetology/ar/dashboard`, landing `/cosmetology-practice-test/arkansas`): state `COSMO_AR`, block 15797300, prefix `COSMOAR-`. The practice exam follows the [Prov bulletin revised December 21, 2026](../cosmetology-state-sources/ar.md): 115 scored questions in 100 minutes, 15 of them on Arkansas law; the 10 pilot ones are omitted. The passing score of 70 is scaled, so `passPct` is null and practice shows raw scores. Arkansas law is set 1. Four training sets, three short tests and the full exam (eight steps). The practical exam is not modelled.
+
+## Nevada cosmetologist theory and law tests
+
+- `cosmetology-nv` (`/cosmetology/nv/dashboard`, landing `/cosmetology-practice-test/nevada`): state `COSMO_NV`, block 10946650, prefix `COSMONV-`. Follows the [Pearson VUE handbook stamped February 2026](../cosmetology-state-sources/nv.md): a 100-question theory test (2 hours) and a separate 25-question state law test (30 minutes), 75% on each; the 20 unscored theory questions are omitted. Practice combines both into 125 questions and shows one score. The outline gives ranges, so the topic counts inside them are ours. Nevada law is set 1. Four training sets, three short tests and the full exam (eight steps). The practical exam is not modelled.
+- `cosmetology-hi` (`/cosmetology/hi/dashboard`, landing `/cosmetology-practice-test/hawaii`): state `COSMO_HI`, block 14171700, prefix `COSMOHI-`. Follows the [PSI test taker guide effective January 15, 2026](../cosmetology-state-sources/hi.md): 100 scored questions plus 10 unscored in 120 minutes, 75% to pass. The PSI outline has no Hawaii law section, so set 1 is safety and infection control, with ten questions across the bank on Hawaii's own rules.

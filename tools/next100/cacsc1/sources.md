@@ -218,7 +218,7 @@ Rechecked the following items against the primary sources listed below.
 
 https://www.qtrade.ca/content/dam/investor/pdfs/en/2200575E_Guide%20to%20Margin%20Trading_AODA.pdf
 
-https://standards.aasb.gov.au/aasb-101-dec-2022
+https://www.legislation.gov.au/F2015L01626/2022-12-31/2022-12-31/text/original/epub/OEBPS/document_1/document_1.html
 
 https://www.m-x.ca/f_publications_en/en.guide.options.pdf
 
@@ -245,7 +245,7 @@ https://www.tsx.com/ebooks/en/technical-guide-to-listing/files/assets/common/dow
 - NI 45-106, BC consolidation, read 2026-12-21. https://free.bcpublications.ca/civix/document/id/complete/statreg/227_2009
   CACSC1-FIN-010, CACSC1-FIN-011, CACSC1-FIN-013, CACSC1-FIN-014
 
-- AASB 101, December 2022, incorporating IAS 1, read 2026-12-21. https://standards.aasb.gov.au/aasb-101-dec-2022
+- AASB 101 Presentation of Financial Statements, compilation 31 December 2022, incorporating IAS 1, read 2026-12-22. https://www.legislation.gov.au/F2015L01626/2022-12-31/2022-12-31/text/original/epub/OEBPS/document_1/document_1.html
   CACSC1-COR-006
 
 - Montreal Exchange Equity Options Reference Manual, read 2026-12-21. https://www.m-x.ca/f_publications_en/en.guide.options.pdf

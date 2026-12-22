@@ -738,18 +738,25 @@
       "author": "builder-esthetician-md",
       "citations": [
         {
-          "claim": "Waste is removed from the floor without delay and put in a closed container.",
+          "claim": "Hair, cotton and other floor waste is removed without delay into a closed container and taken off the premises frequently; closed is the only feature the rule names.",
           "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
           "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
           "locator": "COMAR 09.22.02.04B(6)",
           "quote": "All hair, nail service debris, cotton, or other waste material shall be removed from the floor without delay and deposited in a closed container and removed from the premises frequently."
+        },
+        {
+          "claim": "Blood-contaminated materials go into a sealed, double-plastic bag.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(21)",
+          "quote": "Blood-contaminated materials shall be disposed of immediately in a sealed, double-plastic bag."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "7277adb9dfd9606344d68625d906a62193478fd8fcca0268fbae7058e6661a2b",
+        "revision": "4f4683a0a077c352c6507e7293a26edafe7b1fa7a26b3adc10bda0d45901b91f",
         "reviewer": "reader-esthetician-md",
-        "reason": ".04B(6) sends floor waste, cotton included, to a closed container without delay. The double bag belongs to blood in B(21), the hamper to towels in B(19), and an open bin is not closed.",
+        "reason": "Read all of COMAR 09.22.02.04, which binds full service and limited practice salons. B(6) sends hair, cotton and other floor waste without delay to 'a closed container' that is removed from the premises frequently, so Closed is the feature required. B(6) says nothing of a liner, label or leakproof build, and no other paragraph of .04 or the esthetician rule .05 adds one for floor waste. The stem's blood-free wording keeps out B(21), whose sealed, double-plastic bag for blood-contaminated materials is the one contrast the explanation draws, and it also keeps out the federal labeled, leakproof container rules for regulated waste.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2600,18 +2607,32 @@
       "author": "builder-esthetician-md",
       "citations": [
         {
-          "claim": "Retinol products and prescription retinoids are avoided two to five days before a facial wax.",
+          "claim": "Retinol products and prescription retinoid creams are avoided two to five days before a facial wax.",
           "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
           "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
           "locator": "Avoid retinoid creams before waxing",
           "quote": "Avoid using over-the-counter skin care products containing retinol and prescription retinoids two to five days prior to waxing your face to avoid removing skin along with your hair."
+        },
+        {
+          "claim": "The tip concerns retinoid creams.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Avoid retinoid creams before waxing",
+          "quote": "Avoid retinoid creams before waxing."
+        },
+        {
+          "claim": "Do not wax if isotretinoin was taken in the last six months.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Introduction",
+          "quote": "don’t wax if you have taken isotretinoin in the last six months"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "f5597169c0c22656f431e5d4839c34ba1090deefe23b4f2448835b39894e7609",
+        "revision": "b2df75d954df9d3f0ae9a62987206dff082273ccbc3d2c4b57ebf64001f773eb",
         "reviewer": "reader-esthetician-md",
-        "reason": "The retinoid step says two to five days before waxing the face, for retinol and prescription retinoids alike. Hours, 7 to 10 days and weeks are not the interval given.",
+        "reason": "Read the whole AAD page How to wax. Under its tip on avoiding retinoid creams it says to avoid over-the-counter retinol products and prescription retinoids two to five days prior to waxing the face, which is option A word for word and matches the stem's face, retinol and prescription limits. The stem asks for the Academy's figure, so 12 to 24 hours is shorter than the stated window, and 7 to 10 days and 2 to 4 weeks are longer; no other passage on the page gives a different interval for creams. The AAD hair removal overview only says waxing is not recommended while tretinoin is being applied and gives no competing number of days. The reason about removing skin with the hair is in the same sentence, and the six month isotretinoin limit is in the page's introduction.",
         "math": "none",
         "official": true,
         "question": true,

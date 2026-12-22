@@ -1,0 +1,983 @@
+{
+  "author": "bank-author",
+  "novice": "novice-reader",
+  "choices": "choices-only-reader",
+  "reviewer": "subject-reviewer",
+  "items": {
+    "ESTHCO-INF-005": {
+      "mistakes": {
+        "0": "Believes personal protective equipment is the first line of defence, when the standard adds it only where exposure remains after other controls.",
+        "2": "Believes telling workers about the hazard is the main control, when training is a separate duty that supports the controls.",
+        "3": "Confuses the medical follow-up and vaccination duties with a method of preventing exposure."
+      },
+      "defence": "",
+      "revision": "114227b156c2cd44977b77d1d53b99b3c53ed52dc7ad95903996cb58169ed861",
+      "novice": "knowledge",
+      "rule": "Must know OSHA ranks engineering controls first; gloves and training are tempting choices.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHCO-INF-006": {
+      "mistakes": {
+        "0": "Believes the vaccine offer must be almost immediate, as with urgent care after an exposure, instead of within the pre-exposure deadline.",
+        "1": "Believes OSHA gives an employer about a month or more of onboarding time before the offer is due.",
+        "2": "Believes the offer can wait until the end of a probation period of a few months."
+      },
+      "defence": "All four options are the same phrase with a different number, and 3, 30 and 60 are all believable legal deadlines, so the options-only pick of 10 needed recall of the OSHA bloodborne pathogens rule or was a one in four guess.",
+      "revision": "c6241a188d8543b30faef90fe31897d66b999f63c8da5718154aa1e3278dce27",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA bloodborne pathogens deadline of 10 working days from initial assignment; 3, 10, 30 and 60 are all plausible deadlines.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-INF-010": {
+      "mistakes": {
+        "0": "Pictures the autoclave as an oven and so files it under dry heat sterilizers.",
+        "1": "Confuses the autoclave with the ultraviolet cabinet sold to salons.",
+        "3": "Confuses heat sterilization with soaking tools in a liquid chemical sterilant."
+      },
+      "defence": "",
+      "revision": "053900d8b4a1adfdabb3784f64d90a7eddab950f5386d8c6bdce69ce3e945d40",
+      "novice": "knowledge",
+      "rule": "Must know an autoclave uses steam under pressure (moist heat) and not dry heat.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHCO-INF-011": {
+      "mistakes": {
+        "0": "Knows a fomite is a contaminated object and takes the word to mean the growth on it.",
+        "1": "Takes any mat of microbes for a mycelium, which is the thread network of a fungus only.",
+        "2": "Thinks the protective slime is the coat around spores, which belongs to a single dormant cell."
+      },
+      "defence": "The stem is a plain definition and the wrong options are real microbiology terms; choosing biofilm over fomite, the term salon students meet most for contaminated surfaces, takes knowing what each term names.",
+      "revision": "3a2affe1fc3b6ad3b4f943fc514e4dea570e1a0da459173004d09d4e8eb73fdb",
+      "novice": "knowledge",
+      "rule": "Must know the term biofilm, although 'film' weakly suggests a slimy surface layer; fomite, mycelium and spore coat need vocabulary to rule out.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-INF-012": {
+      "mistakes": {
+        "0": "Swaps the two measures and thinks prevalence counts new cases, when it counts all existing cases at one time.",
+        "2": "Takes morbidity, the general state of being diseased, for the specific count of new cases.",
+        "3": "Confuses counts of illness with counts of deaths."
+      },
+      "defence": "",
+      "revision": "3edd8e5da250c911257bcbe9b12beb05ba0cc32dc9588aedb6bd4337652e23eb",
+      "novice": "knowledge",
+      "rule": "Must know incidence means new cases as against prevalence, morbidity and mortality.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHCO-INF-013": {
+      "mistakes": {
+        "0": "Reads fungistatic as a synonym of fungicidal and so thinks it kills.",
+        "1": "Assumes any antifungal claim reaches spores, which is the separate sporicidal claim.",
+        "2": "Confuses an antimicrobial claim with the physical removal done by cleaning."
+      },
+      "defence": "The answer turns on the suffix -static, which is the terminology the item tests; a guesser without it is drawn to kills fungi on contact, the common reading of an antifungal label.",
+      "revision": "fddeb58e0054dce59611602ec5b80ee5f70f4375c19fa2569bf991e8bae4be14",
+      "novice": "knowledge",
+      "rule": "Must know the suffix -static means inhibiting growth, not killing (-cidal); without it, killing fungi on contact is the tempting answer.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-INF-014": {
+      "mistakes": {
+        "0": "Thinks protective gear is listed with the first-aid measures in section 4.",
+        "1": "Thinks protective gear belongs with safe handling and storage in section 7.",
+        "2": "Thinks health protection sits with the health effects data in section 11."
+      },
+      "defence": "All four options are section numbers of the same form, so nothing but the memorized order of the sixteen headings in 1910.1200(g)(2) separates section 8 from section 7 or 4.",
+      "revision": "edaba35f0249da0c4653c92df7a8d7dc01a541a189f2cc7de9a36b1ecc8b7766",
+      "novice": "knowledge",
+      "rule": "Must know SDS Section 8 is exposure controls and personal protection; the other section numbers are equally plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHCO-INF-015": {
+      "mistakes": {
+        "1": "Believes the sheet has to travel with every delivery of the product.",
+        "2": "Believes sheets are reissued on an annual cycle like a yearly review.",
+        "3": "Believes a change of package size counts as a new product needing a new sheet."
+      },
+      "defence": "Every shipment and a yearly copy are the rules a careful beginner expects from a safety law; only knowing that 1910.1200(g)(6)(i) ties the second copy to an update of the sheet settles it.",
+      "revision": "b9d6228c36973ed1e0acc1d50826271f80e5b8e76a370df32e9c5a3125b451ff",
+      "novice": "knowledge",
+      "rule": "Must know HazCom sends the SDS again with the first shipment after an update; a beginner can lean to the update option since a repeat is only useful when something changed, but every shipment and yearly remain plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHCO-INF-016": {
+      "mistakes": {
+        "1": "Treats a spill as an emergency and looks for it under first-aid measures.",
+        "2": "Thinks the protective gear section also holds the clean-up method.",
+        "3": "Confuses cleaning up a spill with disposing of the waste afterwards."
+      },
+      "defence": "",
+      "revision": "1538660935d1101d523bfe9d8409ff8885afb3c3311416c5142b56fe8b315186",
+      "novice": "knowledge",
+      "rule": "Must know SDS numbering: accidental release measures is Section 6; 4 (first aid), 8 (PPE) and 13 (disposal) are equally plausible numbers.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHCO-INF-019": {
+      "mistakes": {
+        "0": "Confuses the two itching infestations and gives pediculosis the cause of scabies.",
+        "2": "Reads the ped- in pediculosis as foot and picks the worm that enters through the feet.",
+        "3": "Groups pediculosis with ringworm as a scalp condition and so blames a fungus."
+      },
+      "defence": "",
+      "revision": "be6d1c9bc99950475a317e18bd95a08a5a378eb0d8b16c6a2c841731c93f831b",
+      "novice": "knowledge",
+      "rule": "Must know pediculosis means lice (the word is not explained by the stem); itch mites are a plausible wrong pick.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHCO-COSAFE-001": {
+      "mistakes": {
+        "1": "Recalls the 60% minimum from public health hand hygiene advice and assumes Colorado uses it.",
+        "2": "Recalls the 62% printed on common retail sanitizer and takes it for the rule.",
+        "3": "Thinks of the 91% rubbing alcohol bottle and assumes the strongest figure is the minimum."
+      },
+      "defence": "The distractors are the alcohol figures a person actually meets on products and in health advice, and 60% is the better known minimum; only the text of Rule 1.7(C)(1) gives 70%.",
+      "revision": "cb9d1df6a0a99227d788eabf6a89150003d15c8da9450ed1484069eab56c7492",
+      "novice": "knowledge",
+      "rule": "Must know the 60 percent minimum among 60, 62, 70 and 91.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHCO-COSAFE-002": {
+      "mistakes": {
+        "1": "Merges the two schedules and gives disinfection the daily interval that belongs to cleaning.",
+        "2": "Assumes the hamper is treated like a tool and disinfected each time it is emptied.",
+        "3": "Assumes a container that never touches clients needs only a monthly deep clean."
+      },
+      "defence": "",
+      "revision": "5ddb2cba0a85793178087f8d192c204169b46c07343c10218d680d0ba0dbbd74",
+      "novice": "knowledge",
+      "rule": "Must know the disinfection frequency for the soiled linen container.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHCO-COSAFE-003": {
+      "mistakes": {
+        "1": "Carries the solid sides rule for trash containers over to the linen container.",
+        "2": "Carries the liner rule for trash containers over to the linen container.",
+        "3": "Carries the biohazard marking of the sharps container over to soiled linens."
+      },
+      "defence": "",
+      "revision": "920025bc1949392fe9227ab797dfb5f02126472f71a918d372ec9d4b60934a3f",
+      "novice": "knowledge",
+      "rule": "Must know the rule requires solid sides; vented and plastic lined are plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHCO-COSAFE-004": {
+      "mistakes": {
+        "0": "Applies the weekly disinfection schedule of the soiled linen container to the used tool container.",
+        "1": "Assumes the holding container follows the per-client rule that applies to the tools themselves.",
+        "2": "Assumes a holding container needs only an occasional deep clean."
+      },
+      "defence": "",
+      "revision": "493b4dab9cf14c306a859c42b75b8a074e04066e4b5701fd05970a09f8d7ff6b",
+      "novice": "knowledge",
+      "rule": "Must know the frequency Colorado sets for the dirty tool container; after each client, daily and weekly are all reasonable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHCO-COSAFE-005": {
+      "mistakes": {
+        "1": "Believes an open stand leaves the tool exposed, so it must be the banned place.",
+        "2": "Believes hanging a tool uncovered on a hook cannot count as clean storage.",
+        "3": "Believes towels are porous and so cannot hold a disinfected tool."
+      },
+      "defence": "The intuitive belief is that a covered container marked clean is the safest place for any disinfected tool, so the keyed answer runs against common sense and is reached only by knowing the cord sentence in Rule 1.7(D)(5).",
+      "revision": "649f47e5d220e99f4aa7a76c866fccb7752ea1602d1be7085ce26acb15c3255f",
+      "novice": "knowledge",
+      "rule": "Must know which storage place Colorado excludes for corded tools; the covered container is a guess for an electrical tool only if one reasons about cords, which is not certain.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHCO-COSAFE-006": {
+      "mistakes": {
+        "0": "Holds the common belief that sanitizing and disinfecting are the same step.",
+        "1": "Treats sanitation as the highest level of germ kill.",
+        "3": "Takes decontamination, which the cleaning definition mentions as a later step, for the synonym."
+      },
+      "defence": "Disinfection is the usual lay synonym for sanitation, which makes it the tempting pick; only the definition in Rule 1.7(A)(10) says the word means cleaning.",
+      "revision": "2e9a5d8f512b5b076a528ff01c8f769add1776ca4536894ccca8318b5eea278c",
+      "novice": "knowledge",
+      "rule": "Must know Colorado equates sanitation with cleaning; decontamination and disinfection are both plausible everyday synonyms.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHCO-COSAFE-007": {
+      "mistakes": {
+        "0": "Thinks disinfectants work on bacteria only and that fungi survive them.",
+        "1": "Thinks viruses are not killed because they are not living cells.",
+        "3": "Thinks staph is a resistant superbug that outlasts salon disinfectants."
+      },
+      "defence": "Each wrong option names an organism students do worry about surviving disinfection; ruling them out takes knowing that the rule requires bactericidal, viricidal and fungicidal action and reserves spores as the exception.",
+      "revision": "48166d6d57642a048cf9427772255a015ebcc7c6015907e1a6d970832494f79b",
+      "novice": "knowledge",
+      "rule": "Must know disinfectants may not kill bacterial spores, a basic infection control fact a beginner has not studied.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHCO-COSAFE-008": {
+      "mistakes": {
+        "0": "Reasons that because sterilization is not required, the sterilizer must be banned.",
+        "1": "Believes heat units are barred because the rules call for a chemical disinfectant.",
+        "2": "Believes a device that only cleans is prohibited for tool processing."
+      },
+      "defence": "",
+      "revision": "c490539d77a024a65e0cc9e285429ef3ad18e37d9cc1540e7f003962f213238f",
+      "novice": "knowledge",
+      "rule": "Must know Colorado bans UV light boxes for disinfecting; ultrasonic cleaner is also a plausible choice since it does not disinfect.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHCO-COSAFE-009": {
+      "mistakes": {
+        "1": "Believes a personal labeled kit kept at the salon is the hygienic choice.",
+        "2": "Believes a sealed bag keeps the item clean enough to reuse on the same client.",
+        "3": "Reads the dispose after each use rule as leaving no exception at all."
+      },
+      "defence": "",
+      "revision": "5808b43782031ea8f837af339ba3cc21bfd13339d2f67a0d6db23e77174708f7",
+      "novice": "knowledge",
+      "rule": "Must know whether Colorado lets the client take a used single-use item home; 'must go in the trash' is the tempting guess.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHCO-COSAFE-010": {
+      "mistakes": {
+        "0": "Assumes towels are gathered and laundered once at the end of the day.",
+        "1": "Assumes table sheets are changed daily, as bedding is elsewhere.",
+        "3": "Assumes a robe is an outer cover like a cape and follows the cape schedule."
+      },
+      "defence": "",
+      "revision": "8c7705a47697089f46dc39d843cefae07c9b649593c3f71c0550a6cc51afb113",
+      "novice": "knowledge",
+      "rule": "Must know which linen item has the daily schedule; capes, robes, sheets and towels are all plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHCO-COSAFE-011": {
+      "mistakes": {
+        "0": "Thinks a sanitizer has to work almost instantly, in a few seconds.",
+        "1": "Borrows a mid-length contact time seen on some product labels.",
+        "2": "Borrows the ten minute contact time commonly printed on disinfectant labels."
+      },
+      "defence": "",
+      "revision": "adbc4a0463aaf5ee4dc1d103b89017fa40229b59fabd0f2e8184e0f75c639bcc",
+      "novice": "knowledge",
+      "rule": "Must know the official sanitizer test time (30 seconds); 10 seconds, 5 and 10 minutes are all believable contact times.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHCO-COSAFE-012": {
+      "mistakes": {
+        "1": "Applies the locked flammables cabinet idea from general workplace safety.",
+        "2": "Believes chemicals are kept next to their Safety Data Sheets.",
+        "3": "Applies a keep-it-low spill safety habit as if it were the storage rule."
+      },
+      "defence": "",
+      "revision": "473f11def5eeb52e3de1bb9b630704e4cc432dad84d44a6ab0ceeb34173c2559",
+      "novice": "knowledge",
+      "rule": "Must know Colorado's storage location for caustics; closed to the public, locked cabinet and below counter height all sound safe.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHCO-COSAFE-013": {
+      "mistakes": {
+        "1": "Follows household practice of sealing a full sharps box and putting it in the trash.",
+        "2": "Believes the sharps box is reusable and its contents move to a biohazard bag.",
+        "3": "Assumes a supplier take-back scheme is what the rule requires."
+      },
+      "defence": "",
+      "revision": "02934e0e45f943af5d3015baf4fdc85b247d21959a105cc710b8fa10f35c3e81",
+      "novice": "knowledge",
+      "rule": "Must know Colorado's rule for a full sharps container; sealing in lined trash and sending to a collection site are both conceivable.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHCO-COSAFE-014": {
+      "mistakes": {
+        "0": "Takes the general solid sides and liner requirement for the condition that waives the lid.",
+        "1": "Believes frequent emptying makes a lid unnecessary.",
+        "3": "Believes a lid matters only for wet or soiled waste."
+      },
+      "defence": "",
+      "revision": "f24b636b142fda2634314850b07ca5d170879bc3eb3dc2d66578f711104d15f0",
+      "novice": "knowledge",
+      "rule": "Must know Colorado's lid exception (dry paper waste only); emptied after each client is an equally reasonable guess.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHCO-COSAFE-015": {
+      "mistakes": {
+        "0": "Applies a food-safety style holding limit of a few hours to warm damp towels.",
+        "1": "Believes the heat of the warmer keeps towels safe for a second day.",
+        "2": "Believes the warmer needs restocking only on the weekly cleaning day."
+      },
+      "defence": "A stricter four-hour limit is as believable as a daily one for warm damp towels, and nothing in the wording favours either; the interval is a fact of Rule 1.7(I)(3).",
+      "revision": "60e06e37343029d67c72a857c270a70e7d8dd3498ffb00d2914aa69e9c7f42d1",
+      "novice": "knowledge",
+      "rule": "Must know Colorado's interval for preparing warmer towels fresh; each day is a natural guess but every four hours is just as plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-COSAFE-016": {
+      "mistakes": {
+        "0": "Confuses the baseline precautions with the contact tier of transmission-based precautions.",
+        "1": "Takes the sterile-field method for the older name of standard precautions.",
+        "2": "Recalls body substance isolation, another earlier infection control system, as the name the rule gives."
+      },
+      "defence": "",
+      "revision": "1fda462dc4dcd06c79ae880a15b31ca2aba4fc044ffab3ec8dfe7f3a0c403097",
+      "novice": "knowledge",
+      "rule": "Must know the older name universal precautions; body substance isolation is also a real earlier term.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHCO-COSAFE-017": {
+      "mistakes": {
+        "1": "Swaps the two adjacent definitions and applies single application to one client service.",
+        "2": "Believes a wooden item can be cleaned and reused, which is the multi-use category.",
+        "3": "Uses the everyday word disposable in place of the term the rules define."
+      },
+      "defence": "",
+      "revision": "5d822f72f48815186592b78d41314066590c4208441fc6c219c4852eb1f7b5c6",
+      "novice": "knowledge",
+      "rule": "Must know the exact defined term; single-use item, single application item and disposable implement are all near synonyms.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHCO-COSAFE-018": {
+      "mistakes": {
+        "0": "Believes disinfected tools may be called sterile.",
+        "1": "Treats sanitized as the word for disinfected.",
+        "3": "Borrows the label the rules allow on the container of single-use items."
+      },
+      "defence": "",
+      "revision": "9353aa1f3f796c424f2ac2feabf9bdd74010097cf1ef38fa63e5ae9c78c180c0",
+      "novice": "knowledge",
+      "rule": "Must know which labels the Colorado rule lists; sterile, sanitized, new and ready to use all sound possible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHCO-COSAFE-019": {
+      "mistakes": {
+        "0": "Recalls the caution wording of older product labels and safety signs.",
+        "1": "Reverses the two signal words.",
+        "3": "Recalls the notice wording of general safety signs."
+      },
+      "defence": "",
+      "revision": "de5ce17178ac3d3787b2d2322d301b9ab859b12cd6ecfcbc41b4a9cfa990f70e",
+      "novice": "knowledge",
+      "rule": "Must know OSHA uses only Danger and Warning; Caution is a tempting choice for the less severe word.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHCO-COSAFE-020": {
+      "mistakes": {
+        "0": "Assumes records need keeping only until the next annual training.",
+        "1": "Applies the five-year period used for OSHA injury and illness logs.",
+        "2": "Applies the retention period of employee medical records to training records."
+      },
+      "defence": "Thirty years and five years are both real OSHA retention periods, so the options offer no shortcut; the reader must know which period 1910.1030(h)(2)(ii) attaches to training records.",
+      "revision": "36701e5f086d7e1387151e4bf3bb03cc121228f8bdc4b715c49564bedd66d3cf",
+      "novice": "knowledge",
+      "rule": "Must know OSHA keeps training records 3 years; 30 years (medical records) and 5 years are strong distractors.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHCO-CON-001": {
+      "mistakes": {
+        "0": "Places moderate burning one step too fair, on the type that burns easily and tans minimally.",
+        "2": "Places gradual tanning one step too dark, on the type that burns minimally and tans well.",
+        "3": "Links light brown with the type whose skin colour is brown, which rarely burns."
+      },
+      "defence": "Four adjacent Roman numerals carry no cue; matching burns moderately and tans gradually to type III takes knowing the rows of the table.",
+      "revision": "42c7d3f778c277895c16ffb7f166e3c383c7df2d9bbf60aecdbda8e65ad3df5c",
+      "novice": "knowledge",
+      "rule": "Must know FDA's skin type scale: burns moderately, tans gradually to light brown is III; II and IV are close neighbours and order alone does not fix it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHCO-SKN-002": {
+      "mistakes": {
+        "0": "Believes the immune guard cells sit in the outermost barrier layer.",
+        "2": "Confuses the grainy look of the granular layer with the spiny look.",
+        "3": "Believes all specialised cells of the epidermis live in the deepest, dividing layer."
+      },
+      "defence": "",
+      "revision": "6c56617a089f5444c2f3fa5e65d7ebf7c5f7d2ec2ae33386c2bab8f1445f4664",
+      "novice": "knowledge",
+      "rule": "Must know the spinosum holds Langerhans cells; 'prickly' maps to spinosum only for someone who knows that spinous means spiny.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHCO-SKN-003": {
+      "mistakes": {
+        "0": "Places the start of keratin filling one layer too deep, in the living spiny layer.",
+        "1": "Picks the layer where cells are already dead, not the one where they begin to die.",
+        "2": "Thinks keratin filling happens where the cells are made, in the germinating layer."
+      },
+      "defence": "",
+      "revision": "62146b1ffe95c2f5af8d951325c10951d67a96915da460669154e40073053b40",
+      "novice": "knowledge",
+      "rule": "Must know the granular layer is where keratinization and cell death begin; corneum is a tempting choice.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHCO-SKN-008": {
+      "mistakes": {
+        "0": "Believes the main skin cell, the keratinocyte, makes every skin protein.",
+        "1": "Confuses the pigment-making cell with the fibre-making cell.",
+        "3": "Links the plumpness of skin with fat cells and so credits them with collagen."
+      },
+      "defence": "",
+      "revision": "e8dc251db4d06b74f4e5d85c0751198f8e1ab116c04e52a473b357a06b0b5a40",
+      "novice": "knowledge",
+      "rule": "Must know fibroblasts make collagen and elastin; the other three are real cell names.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHCO-SKN-012": {
+      "mistakes": {
+        "0": "Thinks all sweat glands are the eccrine type, which open directly onto the skin surface.",
+        "2": "Knows oil glands open into hair follicles and overlooks that they make sebum and are not sweat glands.",
+        "3": "Confuses endocrine, the ductless hormone glands, with a type of sweat gland because the names sound alike."
+      },
+      "defence": "",
+      "revision": "5c7b7540dc2aee7effb30df5aad6bed93f4ecad0c707af69f25cd4c5a51438a9",
+      "novice": "knowledge",
+      "rule": "One has to know that apocrine, not eccrine, sweat glands open into hair follicles. The follicle link can also lure a beginner to sebaceous glands, which are not sweat glands.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHCO-DIS-012": {
+      "mistakes": {
+        "0": "Translates cruris as leg and so places it on the lower legs.",
+        "1": "Confuses tinea cruris with tinea capitis.",
+        "3": "Confuses tinea cruris with tinea barbae."
+      },
+      "defence": "",
+      "revision": "2f7095561d0f78433812fd2d43f09ca5e48db2003b08d9f22ddb04ea27d5e811",
+      "novice": "knowledge",
+      "rule": "Must know cruris refers to the groin; a beginner could think cruris means legs (crus) and pick lower legs.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-DIS-021": {
+      "mistakes": {
+        "0": "Takes the best known skin cancer for the most common one.",
+        "1": "Swaps the two common carcinomas, although squamous cell is less common and spreads more often.",
+        "3": "Does not know Merkel cell carcinoma is rare and aggressive."
+      },
+      "defence": "",
+      "revision": "7ff2608008828b1fc31804a750921b58d84834968c33325ac51235e6f11189ae",
+      "novice": "knowledge",
+      "rule": "Must know basal cell is the most common and rarely spreads, as opposed to squamous cell.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHCO-DIS-022": {
+      "mistakes": {
+        "0": "Believes any mole large enough to see is flagged.",
+        "2": "Halves the threshold, picturing a small freckle-sized spot.",
+        "3": "Believes only a large mole about half an inch across is suspicious."
+      },
+      "defence": "",
+      "revision": "489df173789ff95d00958aebfc71de3bee2578e08b5e9bf75cc99618bdc4416f",
+      "novice": "knowledge",
+      "rule": "Must know the 6 mm threshold among 1, 3, 6 and 12 mm.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHCO-DIS-024": {
+      "mistakes": {
+        "0": "Confuses a crack that forms by itself in dry skin with a wound made by scratching.",
+        "2": "Takes any open sore for an ulcer, whatever caused it.",
+        "3": "Names the scab that forms afterwards and not the sore."
+      },
+      "defence": "The wrong options are lesions from the same lesson, and an ulcer is also an open break in the skin, so the scraping cause in the definition has to be known to choose excoriation.",
+      "revision": "85e327a1167b6a16a74ca5e795d213c0350e8a338d0140fcfefb6208d2ffd343",
+      "novice": "knowledge",
+      "rule": "Must know that excoriation is the term for skin scraped or scratched away; no stem word points to it, and Ulcer (the everyday word for a sore), Crust and Fissure remain plausible to a beginner.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHCO-COCONS-001": {
+      "mistakes": {
+        "1": "Believes any nurse can clear a client, when the rule names only advanced practice nurses.",
+        "2": "Believes the professional who dispenses the treatment can clear the client.",
+        "3": "Believes any practitioner called doctor counts as a licensed physician."
+      },
+      "defence": "",
+      "revision": "ae7c6c811edf5c51118b6a21b9e2baad27c78b3e406e8f03c35b06253b0bca61",
+      "novice": "knowledge",
+      "rule": "Must know which practitioners Colorado accepts; physician assistant is a likely guess but registered nurse is a close rival.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-COCONS-002": {
+      "mistakes": {
+        "0": "Carries over diabetes from waxing and pedicure contraindication lists because of slow healing.",
+        "1": "Carries over high blood pressure from the contraindications for electrical and massage treatments.",
+        "3": "Believes fumes from peel acids make asthma a listed warning."
+      },
+      "defence": "Diabetes and high blood pressure are standard contraindications taught for other esthetic services, so a student who has not read Rule 1.9(C)(4) has a real reason to pick them; knowing that exfoliation can bring on a cold sore outbreak is the subject knowledge tested.",
+      "revision": "0d8117b638adf5d40d6e3fe2c86bea1ec1f506c1934f4a03a1d9b3a85b415013",
+      "novice": "knowledge",
+      "rule": "Must know the listed history is cold sores; diabetes is also a plausible skin healing concern.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHCO-COCONS-003": {
+      "mistakes": {
+        "0": "Guesses the long word names the pore condition a skin analysis usually notes.",
+        "1": "Confuses it with keloids or hypertrophic scars.",
+        "2": "Confuses it with melasma and other pigment disorders."
+      },
+      "defence": "The answer is the meaning of a technical term; pores, scars and pigment are all things a pre-peel inspection plausibly lists, so the options do not point to capillaries without the vocabulary.",
+      "revision": "ccef8aad60447092fb1762bf805a3c09fc9f0de25a5eaed9b6164fb7953375f1",
+      "novice": "knowledge",
+      "rule": "Must know that telangiectasias are broken capillaries.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-COCONS-004": {
+      "mistakes": {
+        "1": "Knows a patch test is still required but believes Colorado's waiting time is two days, not 24 hours.",
+        "2": "Believes the physician's written approval replaces the patch test as well as lifting the 6 week ban.",
+        "3": "Believes the 6 week ban after laser treatment is absolute and cannot be lifted by written approval."
+      },
+      "defence": "",
+      "revision": "92bab6b993f0a9d3560342d25f66c9a4bdddec10cbd00dae840410577f8d8f6d",
+      "novice": "knowledge",
+      "rule": "Must know the Colorado waiting period after laser before chemical resurfacing even with written physician approval; six weeks, the patch-test timings and immediate start all read as possible rules.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHCO-COCONS-005": {
+      "mistakes": {
+        "1": "Assumes any prescription acne treatment is what the rule means, not the retinoids it names.",
+        "2": "Knows steroid creams thin the skin and assumes the rule names them.",
+        "3": "Knows topical minoxidil can irritate skin and assumes hair-loss drugs are on the list."
+      },
+      "defence": "Benzoyl peroxide with clindamycin is an acne regimen as familiar as the retinoids and steroids are known to thin skin, so the retinoid pair is chosen only by someone who knows which drugs sensitize skin to peels, which is the content tested.",
+      "revision": "7ade08f72bdf4d49594c2b7e9b92d8122a60279ef8f65c10b6bfc760d1cb0f68",
+      "novice": "knowledge",
+      "rule": "Must know that retinoids (tretinoin, isotretinoin) raise resurfacing risk; a beginner does not reliably know these drug names.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHCO-CHM-009": {
+      "mistakes": {
+        "0": "Borrows the 2 percent figure familiar from over-the-counter salicylic acid products.",
+        "2": "Remembers glycolic peels sold at around 20 percent and takes that for the limit on everyday products.",
+        "3": "Recalls the 30 percent ceiling given for salon-use AHA products and applies it to consumers."
+      },
+      "defence": "Two and thirty percent are real figures from neighbouring rules on hydroxy acids, so the numbers do not sort themselves; the consumer limit of 10 percent has to be known.",
+      "revision": "5e0cbe9ea30aaa1137658da78da2b59f606ecfd943f2f79f414e77fa62b8adfb",
+      "novice": "knowledge",
+      "rule": "One has to know the CIR limit for consumer glycolic and lactic acid products is 10 percent at pH 3.5 or higher (30 percent belongs to salon products); order of values leaves 10 and 20 both plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHCO-CHM-010": {
+      "mistakes": {
+        "0": "Does not separate the alpha and beta classes and picks the best known peel acid.",
+        "1": "Does not separate the alpha and beta classes and picks the milk acid.",
+        "3": "Takes a stronger peel acid for the beta class."
+      },
+      "defence": "Every option is a real peel acid; sorting salicylic into the beta class and glycolic and lactic into the alpha class is the chemistry the item tests.",
+      "revision": "15dab3ec2e0cbcdfcef7f14e14f6b0567cd191ef268ab78e2299f1ef53a7811f",
+      "novice": "knowledge",
+      "rule": "One has to know salicylic acid is the beta hydroxy acid (glycolic and lactic are alpha hydroxy acids, trichloroacetic is not a BHA); nothing in the stem points to it.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHCO-CHM-011": {
+      "mistakes": {
+        "0": "Believes the effect ends once the product is washed off, so a day is enough.",
+        "2": "Assumes a short recovery of a few days, as after a mild sunburn.",
+        "3": "Ties the period to a full skin renewal cycle of about a month."
+      },
+      "defence": "",
+      "revision": "285ecc39a5208962293b45af660e2116d4f89792030861860f0722769fbb5bef",
+      "novice": "knowledge",
+      "rule": "Must know the FDA advice of one week after use.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHCO-ELE-006": {
+      "mistakes": {
+        "0": "Knows acne bacteria make lipases and assumes the light acts on those enzymes.",
+        "2": "Knows the bacteria turn sebum into fatty acids and assumes the light acts on them.",
+        "3": "Assumes a bacterial toxin is the target of the light."
+      },
+      "defence": "Lipases and fatty acids are genuine products of acne bacteria taught in the same lessons, so the options cannot be sorted without knowing the porphyrin mechanism.",
+      "revision": "adeb0570ed519b94ee8459f49392271242268ca090235f593a489e63461e980b",
+      "novice": "knowledge",
+      "rule": "Must know blue light activates porphyrins; lipases, endotoxins and fatty acids are all things bacteria are associated with.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHCO-FAC-021": {
+      "mistakes": {
+        "0": "Believes SPF covers the ageing UVA rays, which is the job of the broad spectrum claim.",
+        "2": "Links sunburn with heat and so with infrared rays.",
+        "3": "Believes sunscreen blocks the visible brightness of sunlight."
+      },
+      "defence": "UVA against UVB is a well known confusion and the stem gives no hint; knowing that SPF comes from a sunburn test is the tested fact.",
+      "revision": "efc3664b9b1e14a015d16bb6634118d0881e69d85c950cb6f16b3bf9317847ee",
+      "novice": "knowledge",
+      "rule": "Must know SPF measures UVB rather than UVA.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHCO-FAC-024": {
+      "mistakes": {
+        "0": "Assumes the claim covers only one short swim, so gives less time than the tests allow.",
+        "1": "Confuses the water resistance claim with the every two hours reapplication advice.",
+        "2": "Believes a water-resistant sunscreen is waterproof, so it lasts for any length of swim."
+      },
+      "defence": "",
+      "revision": "a71112c8eb45f6ba5e387939e0dcde060d83c5ba0ac2c49dfcdb639909f04c4d",
+      "novice": "knowledge",
+      "rule": "Must know the label durations of 40 or 80 minutes.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHCO-COSKIN-001": {
+      "mistakes": {
+        "0": "Believes the low SPF of a tinted moisturiser counts as sunscreen.",
+        "2": "Applies the SPF 30 that dermatology advice recommends for daily use as if it were the rule.",
+        "3": "Believes freshly exfoliated skin must get the highest SPF sold."
+      },
+      "defence": "",
+      "revision": "a1b61d35e119acbdb45cf45697c5d28850841946019a05139b0cff6a60306a49",
+      "novice": "knowledge",
+      "rule": "Must know the minimum is SPF 30; 15 is also a familiar minimum, so the values alone do not settle it for one who has not learned the rule.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-COSKIN-002": {
+      "mistakes": {
+        "0": "Assumes a single-day class covers one device.",
+        "1": "Applies the chemical resurfacing coursework hours to microdermabrasion.",
+        "3": "Applies the permanent makeup training hours to microdermabrasion."
+      },
+      "defence": "",
+      "revision": "a6f36be8a98b6df07fa619b9faa5e2931d48ddc851f670a9707a6542652cbb37",
+      "novice": "knowledge",
+      "rule": "Must know Colorado's microdermabrasion coursework figure (14 hours); 8, 24 and 132 hours are all plausible to someone who has not read the rule.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHCO-COSKIN-003": {
+      "mistakes": {
+        "0": "Thinks skin has recovered once the visible peeling ends at about two weeks.",
+        "1": "Ties the wait to one skin cell renewal cycle of about four weeks.",
+        "2": "Applies the six month wait taught for clients who have taken isotretinoin."
+      },
+      "defence": "Four weeks matches the skin renewal cycle and six months matches the isotretinoin rule, both taught figures; the six week window is specific to Rule 1.9(D)(2)(c).",
+      "revision": "3a7a23016b79b8b40db35c5409bb273d9c4abedb52941869a468e299e053e745",
+      "novice": "knowledge",
+      "rule": "Must know the waiting period after a medium peel.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-COSKIN-004": {
+      "mistakes": {
+        "1": "Believes estheticians are limited to the lowest risk class only.",
+        "2": "Shifts the range one class too high.",
+        "3": "Recalls Class IIIb from the rule but takes the excluded classes for the covered ones."
+      },
+      "defence": "The four options differ only by class numerals and Class I only is the cautious guess; the pair I or II and the IIIb exclusion come from the definition in Rule 1.9(B)(1).",
+      "revision": "bc7acd24cc8698e2e89826289936d9752ff4fe05e5be2d6455e8d37487d8504c",
+      "novice": "knowledge",
+      "rule": "Must know the FDA device class Colorado assigns to manual resurfacing devices; 'Class I only' versus 'I or II' cannot be told apart by reasoning.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHCO-COSKIN-005": {
+      "mistakes": {
+        "0": "Believes estheticians may work on the dead surface layer only.",
+        "2": "Believes the upper dermis is still within scope and the line lies below it.",
+        "3": "Believes only reaching the deep dermis makes a procedure invasive."
+      },
+      "defence": "",
+      "revision": "be140d5f75dff4ce46bdd5c92c6314f2d9bcf673736700b97f6e8eec39f6ebaf",
+      "novice": "knowledge",
+      "rule": "Must know the invasive threshold is the stratum corneum rather than the whole epidermis.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-COSKIN-006": {
+      "mistakes": {
+        "0": "Applies the manual resurfacing coursework hours to chemical resurfacing.",
+        "1": "Assumes a full working week of training.",
+        "3": "Applies the permanent makeup training hours to chemical resurfacing."
+      },
+      "defence": "Fourteen and 132 are the hours the same rule sets for neighbouring services, so each wrong number is a real figure a student could misassign; nothing but the rule ties 24 to chemical resurfacing.",
+      "revision": "274d4578ff497657f6a43ded0b9ea687b3fd49cbe8d15d8a160f5a5d8ed568d3",
+      "novice": "knowledge",
+      "rule": "Must know the hours Colorado requires for chemical resurfacing cosmeceutical coursework; no cue among 14, 24, 40 and 132.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHCO-COSKIN-007": {
+      "mistakes": {
+        "0": "Confuses the light stroking movement with tapping.",
+        "1": "Confuses the kneading movement with tapping.",
+        "2": "Thinks rubbing movements are the percussive ones."
+      },
+      "defence": "",
+      "revision": "f54f22db2d31aa3ef10543a7257c1a62245fe2c4ece7d82623efbfdf0bb55a5d",
+      "novice": "knowledge",
+      "rule": "Must know percussion is tapotement, although 'tap' hints at it to a sharp reader.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHCO-MUP-006": {
+      "mistakes": {
+        "0": "Believes the pencil is sharpened afterwards so it is ready for the next client.",
+        "2": "Believes wiping the tip with alcohol replaces sharpening.",
+        "3": "Applies the palette rule for other makeup forms to pencils."
+      },
+      "defence": "",
+      "revision": "fe8fe7ab1d9502103b0107a57eb7df9851c09a21edb65428c38c16fabb83d511",
+      "novice": "knowledge",
+      "rule": "Must know whether the pencil is sharpened before or after each use or shaved onto a palette.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHCO-COMAKE-001": {
+      "mistakes": {
+        "1": "Believes an alcohol wipe of the tip makes direct application acceptable.",
+        "2": "Believes prompt capping keeps the product from being contaminated.",
+        "3": "Believes the product itself can be disinfected like a tool."
+      },
+      "defence": "Wiping the tip with alcohol is a widespread salon habit and reads as the hygienic answer, so the palette transfer of Rule 1.7(J)(1) is not the obvious pick without the rule.",
+      "revision": "8372b5c3aa84798e295a3ee7bb456c23038216bb239099381885acd57b969c0c",
+      "novice": "knowledge",
+      "rule": "Must know the rule for twist-up eyeliner; alcohol wipe, palette transfer and apply then cap are all plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHCO-HRL-011": {
+      "mistakes": {
+        "0": "Assumes anything used near the eye is held to a trace strength.",
+        "1": "Carries over the 10 percent figure known from consumer AHA products to eye-area color.",
+        "2": "Confuses the limit with strengths quoted for hair lighteners and developers."
+      },
+      "defence": "The options are four bare percentages; 4 percent is not a round or salient number, so it has to be recalled from the FDA limit.",
+      "revision": "a766da1e9c0b4131d57f659217bf3df65c0065c0a05e4bce6b7370f057c879ce",
+      "novice": "knowledge",
+      "rule": "Must know the FDA limit of 4 percent silver nitrate.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-MUP-008": {
+      "mistakes": {
+        "1": "Knows the test looks for an allergy and names it after sensitization, the immune process behind it, instead of the term the rules print.",
+        "2": "Believes the test measures how much of the tint the skin can tolerate, and names it for that.",
+        "3": "Names the test after the sign it is read for, a skin reaction, and assumes that everyday label is the official one."
+      },
+      "defence": "All four options are X test and each describes something a patch test plausibly checks. Sensitization is the closest clinical word and the natural guess, so choosing predisposition takes having met the term used in Rule 1.8(E)(3) or in tint instructions; the stem gives no paraphrase of it.",
+      "revision": "c05531565d99becfa16c8a28032c7401f984a3ab6a42b4ac1a07e7f26f3dec80",
+      "novice": "knowledge",
+      "rule": "Must know the term Colorado's lash and brow tinting rules use as the patch test's other name (e.g. predisposition test); sensitization, tolerance and reaction test all sound equally plausible for a skin allergy check, and the stem gives no paraphrase cue.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHCO-COLASH-001": {
+      "mistakes": {
+        "0": "Believes hypertrichosis, extra hair growth, is the hair-pulling or lash-loss disorder that rules out extensions.",
+        "2": "Believes canities is a disease of the hair that weakens lashes, when it only means gray hair.",
+        "3": "Believes the brown patches of chloasma are an active eye-area skin disorder that bars lash services."
+      },
+      "defence": "",
+      "revision": "506de01216b242dd9062a0256faee6cbf586f02e72681545264a6d1f92debbaf",
+      "novice": "knowledge",
+      "rule": "Must know that trichotillomania is compulsive hair pulling (including lashes), and that canities, hypertrichosis and chloasma name graying, excess hair and pigment patches; the terms give no clue to a beginner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHCO-COLASH-002": {
+      "mistakes": {
+        "0": "Believes extensions last for a whole natural lash cycle before gaps need filling.",
+        "1": "Believes semi-permanent glue holds a full set for about three months without upkeep.",
+        "3": "Believes lashes shed so quickly that a set needs refilling at weekly visits."
+      },
+      "defence": "The options are four plain intervals, and weekly or 6 to 8 weeks fit other salon services such as blow-dries and haircuts, so choosing 3 to 4 weeks takes knowledge of how fast extensions shed with the natural lashes.",
+      "revision": "d75b10a3aff891740320bd91dfba9729e3e9fca9da1bea6dc471c827b5d96e0f",
+      "novice": "knowledge",
+      "rule": "Must know the lash fill interval as tied to the natural lash shedding cycle; 3 to 4 weeks competes with weekly and 6 to 8 weeks for someone who has not learned it.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHCO-COLASH-003": {
+      "mistakes": {
+        "0": "Sets the line at the end of childhood.",
+        "1": "Assumes the usual age of majority applies.",
+        "2": "Assumes the higher age used for other restricted products."
+      },
+      "defence": "",
+      "revision": "031f40845092ad32d985dc94ff1a2f54a920f41e3a3050e2330df4844ca13bee",
+      "novice": "knowledge",
+      "rule": "Must know the FDA age limit; 16, 18 and 21 are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHCO-HRL-002": {
+      "mistakes": {
+        "0": "Moves the powdering done before waxing to after the pull.",
+        "1": "Believes the skin must be disinfected at once after each strip.",
+        "3": "Repeats the stretch that belongs to the pull instead of calming the skin."
+      },
+      "defence": "",
+      "revision": "e52eec515cfe9322fe537b944e79794f07c6bb661daacb640e0b943d3e84186c",
+      "novice": "knowledge",
+      "rule": "Must know the step after pulling the strip is pressing a hand on the skin; antiseptic and powder are plausible aftercare.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-HRL-004": {
+      "mistakes": {
+        "0": "Believes stubble can be waxed as soon as it can be felt.",
+        "1": "Believes longer hair gives the wax a better grip.",
+        "3": "Believes hair should be fully grown out before waxing."
+      },
+      "defence": "",
+      "revision": "4447eef27959db35ff2465f707f0102b84698c5ea1d3e85d3c0b9211c24b3377",
+      "novice": "knowledge",
+      "rule": "Must know the ideal waxing length of about a quarter inch.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHCO-HRL-008": {
+      "mistakes": {
+        "0": "Believes the coarse, large-area hair on the legs always grows back, so legs are the area where laser results are not permanent.",
+        "2": "Believes the dense underarm hair is too deep or hormone driven for laser treatment to remove for good.",
+        "3": "Believes hormone-sensitive bikini hair is the Academy's exception, when the Academy names the woman's face."
+      },
+      "defence": "",
+      "revision": "e2cf60d7fc17b94889d27e2d82ae8fc441007224a5e0b73566db5a3a0e66c391",
+      "novice": "knowledge",
+      "rule": "Must know the AAD's stated exception is the female face; legs, underarms and bikini line are all common laser areas and the stem does not point to one.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHCO-CON-018": {
+      "mistakes": {
+        "1": "Believes an allergy medicine that dries or calms the skin makes waxing unsafe.",
+        "2": "Believes antidepressants are the medicine the Academy warns about because they can change skin sensitivity or bruising.",
+        "3": "Confuses blood pressure drugs with blood thinners and expects bleeding or bruising after waxing."
+      },
+      "defence": "All four options are common medicine classes in the same form, and nothing in them refers to skin thinning, so picking the antibiotic takes knowledge of the Academy's waxing cautions, which many beginners link only with retinoids.",
+      "revision": "5e1b5e66f14d4efc8f5761f800fa931cfeeeeea3d667fbaf230755da119fc39a",
+      "novice": "knowledge",
+      "rule": "Must know the AAD lists antibiotics among medicines that make waxing inadvisable; antidepressants, antihistamines and blood pressure drugs sound just as possible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHCO-COREMO-001": {
+      "mistakes": {
+        "1": "Believes a fresh single-use spatula may be re-dipped for the same client.",
+        "2": "Believes a disinfected plastic spatula may be re-dipped for the same client.",
+        "3": "Believes covering the pot between dips prevents contamination."
+      },
+      "defence": "",
+      "revision": "bbecbdca80eef7e7a91a1f31bdbb8e7315acd5d07622226b5127ad710f6450a6",
+      "novice": "knowledge",
+      "rule": "Must know Colorado's exception for a whole-service applicator (wax portioned into a disposable cup) against the usual no double dipping; a test-wise beginner could reason that only a separate portion prevents contamination of the pot, but the new single-use spatula and covered pot options still draw guesses.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHCO-COREMO-002": {
+      "mistakes": {
+        "0": "Believes cleansing is skipped because massage cream is applied anyway.",
+        "2": "Believes makeup goes over whatever is already on the skin.",
+        "3": "Believes only the lashes are treated, so the skin need not be cleansed."
+      },
+      "defence": "Skipping the cleanse before waxing runs against what waxing lessons teach about preparing the skin, so the exception is known only from Rule 1.7(C)(2).",
+      "revision": "7844789e3234aa285eab62ef21dfefa0874551fd9ee4f6e360d29f91b31fa34f",
+      "novice": "knowledge",
+      "rule": "Must know the exempted service; a beginner could not be sure among lash tinting, waxing, makeup and massage.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHCO-COREMO-003": {
+      "mistakes": {
+        "0": "Groups threading with waxing because both are done at the brow station.",
+        "1": "Believes tweezing follows the wax rules as the finishing step of a wax.",
+        "3": "Believes any product spread on the skin to remove hair counts as wax."
+      },
+      "defence": "",
+      "revision": "7d65e87ed3cc280e5ce64de3e41a19da46373ba93eb453d7989bf6aab8b86ceb",
+      "novice": "knowledge",
+      "rule": "Must know the wax definition includes sugaring, though sugaring is the only method resembling wax.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHCO-COREMO-004": {
+      "mistakes": {
+        "0": "Believes removing the visible debris makes the wax usable again.",
+        "1": "Believes heat sanitizes the wax.",
+        "2": "Believes filtering the wax cleans it."
+      },
+      "defence": "",
+      "revision": "c67c12b664d3bbae3d28a6fde05ec6f47cedd4e1fff79fc3daeca09b0ffe715b",
+      "novice": "knowledge",
+      "rule": "Must know the rule requires emptying the pot, though strain, heat and skim sound like shortcuts; emptying is the most cautious choice but needs the contamination rule.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHCO-COREMO-005": {
+      "mistakes": {
+        "1": "Confuses the name of the active growing stage with that of the resting stage.",
+        "2": "Believes the short transition, when the follicle changes and stops growing, is the resting stage itself.",
+        "3": "Believes the stage that follows rest, linked with hair being shed, is when the follicle is at rest."
+      },
+      "defence": "",
+      "revision": "f26fa0aba47962df2fa1f498266cf5b4b62b5086c2ec497e2306260cf243c868",
+      "novice": "knowledge",
+      "rule": "Must know the names of the hair cycle stages and that telogen is the resting one, not catagen or exogen.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHCO-COREMO-006": {
+      "mistakes": {
+        "0": "Carries over the strip waxing rule, where the strip is pulled against the growth, to tweezing.",
+        "2": "Believes pulling sideways across the growth loosens the hair from the follicle more easily.",
+        "3": "Believes a vertical pull is the cleanest way to lift the whole hair out of the follicle."
+      },
+      "defence": "Against the growth is the correct rule for removing a wax strip and straight up sounds natural to a beginner, so choosing with the growth requires knowing that tweezing differs from waxing; the options are parallel directions with no wording cue.",
+      "revision": "4c331be4fc824c8b2c58896f2709313b888acb6c55b3cb23b3ab72b488f403f7",
+      "novice": "knowledge",
+      "rule": "Must know tweezing follows the direction of growth; a beginner is drawn to 'against the growth' or 'straight up', so no test-wise cue settles it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHCO-COREMO-007": {
+      "mistakes": {
+        "0": "Believes pulling many hairs at once is too harsh for sensitive skin.",
+        "1": "Believes the thread spreads acne bacteria or irritates breakouts.",
+        "3": "Believes threading is too imprecise to shape brows."
+      },
+      "defence": "",
+      "revision": "a5401a54da7c783e9f3263f302fa92a744640db240ed067eef3784ae4377a20e",
+      "novice": "knowledge",
+      "rule": "Must know the AAD's stated unsuitable case for threading; sensitive skin, acne-prone skin and large areas are all plausible.",
+      "pick": 1,
+      "why": "G"
+    }
+  }
+}

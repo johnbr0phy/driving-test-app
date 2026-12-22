@@ -326,6 +326,7 @@ def next_batch(root, paths, limit, after=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="action", required=True)
+    commands.add_parser("scaffold", help="check the applicable review before wiring").add_argument("bank")
     for name in ("prepare", "packet", "record", "verify"):
         p = commands.add_parser(name)
         p.add_argument("bank")
@@ -378,6 +379,11 @@ def main():
         return audit(ROOT, paths, args.out)
     path = Path(args.bank).resolve().relative_to(ROOT).as_posix()
     require(path in paths, f"unrecognized bank: {path}")
+    if args.action == "scaffold":
+        import build_review
+        if build_review.target(ROOT, path).is_file() and build_review.accepted(
+                ROOT, path, build_review.base_banks(ROOT, path)):
+            return True
     rows = select(dict(banks.items(ROOT, path)), getattr(args, "ids", None))
     if args.action == "source":
         evidence = Evidence(ROOT, path, load(ROOT, path))

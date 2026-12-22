@@ -5,7 +5,7 @@ import { pickLandingTryQuestion, type LandingTryQuestion, type TryTopic } from "
 import { getExamById, localizeExam } from "@/lib/exams";
 import { getExamV2 } from "@/lib/v2/registry";
 import { getTigerAsset } from "@/lib/tigerAssets";
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 
 export { ExamLandingCTA } from "@/components/exam/ExamLandingHeroClient";
 
@@ -24,7 +24,7 @@ export function ExamLandingHero({
   subtitle: string;
   shortName: string;
   shots: { mobile: string; desktop: string };
-  lang?: Language;
+  lang?: TestLanguage;
   /** False where set 1 is not the right place to land (state versions). */
   tryQuestion?: boolean;
   /** A state version: its exam id (its URL resolves to the family) and its state, so the try card asks about that state's law. */
@@ -47,7 +47,7 @@ export function ExamLandingHero({
 }
 
 // Keep the badge to one short, localized topic. Never use an internal key.
-function questionTopic(q: LandingTryQuestion, lang: Language = "en") {
+function questionTopic(q: LandingTryQuestion, lang: TestLanguage = "en") {
   const exam = getExamById(q.examId);
   const label = q.v2 ? getExamV2(q.examId).domainLabels[q.category]
     : exam && localizeExam(exam, lang).categoryLabels[q.category];

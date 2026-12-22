@@ -1,6 +1,12 @@
 # Verify TigerTest questions against primary sources
 
-Use the same commands on a finished fast build and on an existing bank. Run from
+Use this full protocol for existing banks and detailed reviews. The
+[private build review](../../docs/codex-build-tests.md#independent-review) covers
+new standalone v1 exams with a single summary in `audits/build/`. The two change
+checks accept that summary only for a first release without detailed records.
+A summary never counts as verified quotations in `audit` or `next`.
+
+Run the full commands from
 the repository root with Python 3.11+ and `pdftotext` from Poppler for PDFs. The
 program makes public HTTPS requests and needs no model or database credentials.
 Reviewers run in separate agent sessions. The program never calls a paid model.
@@ -215,7 +221,7 @@ verified. Run `verify` without a selection for the final decision.
   fetch failures for that run only. Every bank still gets its own quotation, item,
   calculation and verdict checks. The next invocation starts with an empty cache.
 - `changed --base origin/main` checks tracked changes including staged files.
-  Stage new files first. New or changed items need evidence. Unchanged legacy rows
+  Stage new files first. Outside the initial build review, new or changed items need evidence. Unchanged legacy rows
   can be backfilled incrementally. A changed bank must retain passing evidence for
   all previously covered rows still present. A shared image or sign mapping edit
   compares every bank's rendered items, including image paths, descriptions and
@@ -236,3 +242,5 @@ verified. Run `verify` without a selection for the final decision.
   reviewers establishes factual certainty.
 
 Run offline tests with `python3 -I -m unittest discover -s tools/evidence`.
+
+GitHub extracts PDFs with a newer Poppler than most local machines. A row of leader dots can differ by one dot, so a quote that spans it passes locally and fails there (Nevada fine schedule, Dec 22 2026). Quote the label and the figures separately.

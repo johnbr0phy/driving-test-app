@@ -4,6 +4,7 @@ import { Metadata } from "next";
 import Image from "next/image";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { Smartphone, Monitor } from "lucide-react";
+import { StateTheoryLinks } from "@/components/exam/StateTheoryLinks";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
 import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
@@ -137,6 +138,7 @@ export default function PesticideLandingPage() {
         </div>
       </div>
 
+      <StateTheoryLinks family="pesticide" />
       <ExamFacts examId="pesticide" />
 
       {/* How it works */}

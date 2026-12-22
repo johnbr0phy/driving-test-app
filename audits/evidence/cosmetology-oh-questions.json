@@ -7,7 +7,7 @@
       "citations": [
         {
           "claim": "The Ohio bleach solution is one part bleach to nine parts cool or cold water.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1",
           "edition": "Ohio Administrative Code rule 4713-1-01, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (E)(1), appropriate disinfectant",
           "quote": "mixed in a solution of one part bleach to nine parts cool or cold water"
@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "931511ecbaaf916b792621fe3805e56c72f993faea4734071eb1ed56dc4e4281",
+        "revision": "a5c17bbf0bb9226cd68b7f8c747a86d5f40cec8a0aec0506391668996c9859f8",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Rule 4713-1-01(E)(1) and (E)(2), in the version effective January 2, 2025, both say one part bleach to nine parts cool or cold water. A 1:4 mix is stronger and 1:19 and 1:99 are weaker, and the rule offers no second ratio.",
+        "reason": "On the chapter 4713-1 page, rule 4713-1-01 (E)(1) gives the bleach mix as one part to nine parts cool or cold water, and (E)(2) repeats it for blood contact. No other ratio appears, so 1:4, 1:19 and 1:99 all fail.",
         "math": "none",
         "official": true,
         "question": true,
@@ -27,7 +27,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01": "0cb9dbf67e511fc030af010304471c61e5c55f408e1de144d865463c58d4b76b"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1": "611be7e8b8831452cc91d702b9d4d7628e890022648173d6dd7c18462848c280"
       }
     },
     "COSMOOH-INF-002": {
@@ -64,9 +64,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "77be315621cabb9f8c0f35d0ddff0e8f628944c72783ae03950fdaa3071fec27",
+        "revision": "1901e32bfdd3b1a5faacdff80ed16fc24607c94fbd4360d63b6142f513271796",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The section 977 definition covers all microbial life including spore forms. The microbiology text says disinfection leaves endospores, which rules out disinfection. Sanitation and decontamination only lower the germ load, so neither meets the spore condition.",
+        "reason": "Section 977 defines sterilization as removing all microbial life with spore forms named. OpenStax 13.1 says endospores tend to survive disinfection. Sanitizing and decontaminating only reduce microbes, so neither can claim spores.",
         "math": "none",
         "official": true,
         "question": true,
@@ -85,7 +85,7 @@
       "citations": [
         {
           "claim": "With a bleach solution the contact time is at least ten minutes.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (A)(5)",
           "quote": "shall remain in contact with the appropriate disinfectant for the contact time recommended by the manufacturer, or for at least ten minutes if using a bleach solution"
@@ -93,9 +93,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3182fe1ea743ec968a45995a0130f9daab00ec4de0b825dbe984591c79f728c7",
+        "revision": "455975491017e1146235328447985d86615cb164df052d71ea289c4820b91ea0",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Rule 4713-15-03(A)(5) sets at least ten minutes for a bleach solution, and 4713-1-01(E) repeats it. Two and five minutes fall short, and twenty is longer than the minimum the stem asks for.",
+        "reason": "Rule 4713-15-03 (A)(5) reads at least ten minutes if using a bleach solution. Two and five minutes are under that floor; twenty is allowed but is not the shortest time asked for.",
         "math": "none",
         "official": true,
         "question": true,
@@ -105,7 +105,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "COSMOOH-INF-004": {
@@ -113,14 +113,14 @@
       "citations": [
         {
           "claim": "An appropriate chemical disinfectant is EPA-registered.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1",
           "edition": "Ohio Administrative Code rule 4713-1-01, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (E)(1), appropriate disinfectant",
           "quote": "A chemical disinfectant product that is an EPA-registered disinfectant used to destroy or kill most bacteria, fungi, and viruses on non-porous surfaces"
         },
         {
           "claim": "The product is mixed and used as the maker directs, or the board's bleach solution is used.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1",
           "edition": "Ohio Administrative Code rule 4713-1-01, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (E)(1), appropriate disinfectant",
           "quote": "is mixed and used according to the manufacturer's directions, or sodium hypochlorite (bleach) solution"
@@ -128,9 +128,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9d3657a4eba6aecf547fe79153ab2027fc8429e7d4b519bb765610a56b85283b",
+        "revision": "f702df0e31695a684e6c492cdc5a7e23ebd04a06c3f9e01cb3955df8ef1a1240",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Paragraph (E)(1) defines the product as an EPA-registered disinfectant. FDA, OSHA and CDC do not appear as the registering body. The explanation follows the same sentence, including the bleach alternative.",
+        "reason": "The definition in (E)(1) opens with an EPA-registered disinfectant, and (C) spells EPA out as the environmental protection agency. FDA, OSHA and CDC have no registering role in the definition. The bleach alternative in the explanation is the same sentence.",
         "math": "none",
         "official": true,
         "question": true,
@@ -140,7 +140,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01": "0cb9dbf67e511fc030af010304471c61e5c55f408e1de144d865463c58d4b76b"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1": "611be7e8b8831452cc91d702b9d4d7628e890022648173d6dd7c18462848c280"
       }
     },
     "COSMOOH-INF-005": {
@@ -148,7 +148,7 @@
       "citations": [
         {
           "claim": "Natural-bristle brushes are porous and are discarded after each use.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (B)",
           "quote": "Porous implements, including all types of brushes with natural bristles, shall be discarded after each use and shall not be cleaned or disinfected for reuse."
@@ -156,9 +156,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6c506e890c1de799e1f1b72941d67d9ae80bf413b84e71d6346bbb627d964912",
+        "revision": "c9342b993335495f13408efe53955a484c5b0bef8a82ebeb5084ea69d1bd8e98",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Paragraph (B) names natural-bristle brushes, says discard after each use and forbids cleaning or disinfecting for reuse. That removes washing, laundering and wiping. Paragraph (A)(1) keeps wash and immerse for synthetic bristles.",
+        "reason": "Rule 4713-15-03 (B) covers all types of brushes with natural bristles: discard after each use, no cleaning or disinfecting for reuse. Boar bristle is natural, so washing, laundering and wiping are each ruled out. Immersion belongs to synthetic bristles in (A)(1).",
         "math": "none",
         "official": true,
         "question": true,
@@ -168,7 +168,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "COSMOOH-INF-006": {
@@ -176,21 +176,21 @@
       "citations": [
         {
           "claim": "Clothing affected by a blood spill is removed before returning to work.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (D)(3)",
           "quote": "Any clothing affected by the spill shall be removed prior to returning to work."
         },
         {
           "claim": "Double bags are the rule for towels and cloths used to clean the spill.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (D)(2)",
           "quote": "Any towel, cloth, or other item used to clean a spill of blood or bodily fluids shall be discarded by placing in double bags, or in a biohazard container."
         },
         {
           "claim": "Bleach immersion is the rule for mops, brushes and buckets.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (D)(4)",
           "quote": "Any mops, brushes, buckets, or similar items used to clean the spill area shall be disinfected by immersing in a bleach solution"
@@ -198,9 +198,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c93860966fad09518f8ac0228b26aa177721e38ff5afd06d6d01090512378d24",
+        "revision": "3259c6470f3bf5aba6f92e174bd2dd2c3f2a0e1982b4a9ea87b80f93a545dd10",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Paragraph (D)(3) requires affected clothing to be removed before returning to work. Double bags in (D)(2) are for items used to clean the spill and immersion in (D)(4) is for mops and buckets. A cover-up apron leaves the smock on, so it fails (D)(3).",
+        "reason": "Paragraph (D)(3) says clothing affected by the spill is removed before returning to work. Double bagging in (D)(2) is for cleanup cloths, bleach immersion in (D)(4) for mops and buckets, and an apron over the smock does not remove it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -210,7 +210,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "COSMOOH-INF-007": {
@@ -218,7 +218,7 @@
       "citations": [
         {
           "claim": "A bottle of disinfectant other than the original container is labeled as to its contents.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (C)",
           "quote": "All bottles and/or containers other than the original manufacturers' container used for application of an appropriate disinfectant shall be properly labeled as to the contents."
@@ -226,9 +226,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e2ac4f334f587b60d90a9dc9666ba4cd5920109824316d47f494d7599cfc38df",
+        "revision": "c4b5058c02cc44a7e15db323fa2b371daf06a29aae229e9d74a864b77fd9c187",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Paragraph (C) asks that a non-original container be labeled as to the contents and stops there. It sets no mixing date, contact time or biohazard mark, so only the contents label is a board requirement.",
+        "reason": "Paragraph (C) requires a bottle other than the maker's own to be labeled as to the contents. I found no date, contact time or biohazard mark in the paragraph or the rest of rule 4713-15-03, so the other three are not board requirements.",
         "math": "none",
         "official": true,
         "question": true,
@@ -238,7 +238,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "COSMOOH-INF-008": {
@@ -275,9 +275,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "96013dbc69ad029e64e15235606b67f2b2c7612752cc60e1bb9e85c3b464e451",
+        "revision": "cfc93690bf4682049b7fafba89b7b91fb31debe26ef613ebc74a5d6f1034fb63",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The textbook's client injury column starts with stopping the service, then gloves, then rinsing, drying and antiseptic with a bandage. Each wrong option is a later step in that column. I read the two printed columns apart, since the text layer interleaves them.",
+        "reason": "In the Client Injury column of the Board's textbook, step 1 is stop the service and step 2 is gloves, with rinsing and antiseptic after. The stem is a client cut, so that column applies and each distractor is a later step.",
         "math": "none",
         "official": true,
         "question": true,
@@ -295,14 +295,14 @@
       "citations": [
         {
           "claim": "Items used to clean a blood spill are discarded in double bags or a biohazard container.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (D)(2)",
           "quote": "Any towel, cloth, or other item used to clean a spill of blood or bodily fluids shall be discarded by placing in double bags, or in a biohazard container."
         },
         {
           "claim": "The laundering rule leaves out towels exposed to blood or body fluids.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-11, effective January 1, 2026, page read 2026-12-22",
           "locator": "First sentence",
           "quote": "except for those exposed to blood or body fluids as described in paragraph (D)(2) of rule 4713-15-03 of the Administrative Code, shall be laundered in a washing machine"
@@ -310,9 +310,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8ad8f6da667a78cc7c3fef4573378161d26a17a5c594877a5d67861076c51bf4",
+        "revision": "e67224971ec3f636f90848e93dc6b742700f559341c659f1b8fb00434476fee5",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Paragraph (D)(2) sends any towel used on a blood spill to double bags or a biohazard container for discard. Rule 4713-15-11 takes blood-exposed towels out of the laundering duty, so the two washing options and the laundry bag fail.",
+        "reason": "Any towel used to clean a blood spill is discarded in double bags or a biohazard container under 4713-15-03 (D)(2). Rule 4713-15-11 excepts those towels from laundering, which defeats washing, soak-and-wash and a laundry bag.",
         "math": "none",
         "official": true,
         "question": true,
@@ -322,8 +322,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d",
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11": "14d398512912dafae6a3f09b212390b2df48d84949e622b1c3dcd64dc37e6b96"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "COSMOOH-INF-010": {
@@ -353,9 +352,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "cd143aa2f3467f7e5d7d1d38c787fe6e80573b29ffb8982e49ceef8677c0d767",
+        "revision": "defbe4f896f6bd68c72506c7ec08119257d313218f754ff2b6e16c5a0c24a8fa",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The definition treats all human blood as infectious, which excludes the infected-client-only and neither options. The list of other fluids reaches a fluid only when visibly bloody or impossible to tell apart. The stem says the sweat has no visible blood, so both is wrong.",
+        "reason": "The standard treats all human blood as infectious, so the comb counts whoever the client is. Its list of other fluids takes in one visibly contaminated with blood or impossible to tell apart; sweat stated to show no blood is neither. Both, neither and infected-only fail.",
         "math": "none",
         "official": true,
         "question": true,
@@ -381,9 +380,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f6d5040ce720450c9e19401fecaf8e05e0be94e84a07b5409d50cf81ac55b998",
+        "revision": "370d34eae318811b2474853ddfe2fa98debbb94219fb9a1134b4d7ee5c402602",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Paragraph (f)(2)(i) says within 10 working days of initial assignment, after training, with the three exceptions the explanation lists. The current eCFR text still has it. Five, twenty and thirty days have no basis in the paragraph.",
+        "reason": "Paragraph (f)(2)(i) sets 10 working days from initial assignment, after training, with the prior series, immunity and contraindication exceptions the explanation lists. The present eCFR wording matches. No other day count appears there.",
         "math": "none",
         "official": true,
         "question": true,
@@ -423,9 +422,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "660267b90de490c885e09d5e5f03d71b9e9f5db21c6256ab170f02a1c77a6bbc",
+        "revision": "a0fe41a9585c600ad978c98470f86c0e1534c00467139118c8c55fbb9c1d5427",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Paragraph (g)(1)(i)(E) lets red bags or red containers replace labels. Orange or orange-red in (C) is the color of the label itself, not of a substitute container. Yellow and blue are not named, and (d)(2)(viii) supports the prompt containment sentence.",
+        "reason": "Paragraph (g)(1)(i)(E) says red bags or red containers may be substituted for labels. Orange in (C) is the label's own color; yellow and blue are absent. Prompt placement of reusable sharps comes from (d)(2)(viii).",
         "math": "none",
         "official": true,
         "question": true,
@@ -443,7 +442,7 @@
       "citations": [
         {
           "claim": "Styptics are used only in liquid or powder form.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-07",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-07, effective February 16, 2018, page read 2026-12-22",
           "locator": "Whole rule",
           "quote": "Styptics to arrest bleeding shall be used only in liquid or powder form, and shall be applied by a single-use, disposable item."
@@ -451,9 +450,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a67595aefb80f418a195e67488e4ea911f9a32c7ea9b3ae84a2fa823c0345430",
+        "revision": "bc0e7358f811cf4493d0f649e092eb6624a339d94a8627bca832b7ff1229a610",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Rule 4713-15-07 is one sentence and allows only liquid or powder form with a single-use item. Pencil, stick, gel, cream and paste are outside that wording, so no other pair can be right.",
+        "reason": "Rule 4713-15-07 confines styptics to liquid or powder form with a single-use applicator. Each of the other pairs includes a stick, pencil, gel, cream or paste, none of which the rule allows.",
         "math": "none",
         "official": true,
         "question": true,
@@ -463,7 +462,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-07": "ebf44898e50f62fe98db70045072c5094d76b3baf4fed41956c8f3f1646ad56e"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "COSMOOH-INF-014": {
@@ -514,9 +513,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "96e40d96fcaee8d85b5698476c00f236745d1efe8367d2b787bbfc3bdddeac3c",
+        "revision": "f994069e969d2d7931fd4cfb272593fae4463248320b5d4a86c97c44add4b393",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 16.3 calls inanimate objects that pass pathogens on fomites and gives a towel as an example. It defines a vector as an animal and a carrier as an individual without symptoms. A host is the person infected, so none of those is a nonliving item.",
+        "reason": "OpenStax 16.3 defines fomites as inanimate objects and names a towel. Vectors are animals and carriers are individuals in the same section, and a host is the organism infected, so the nonliving condition leaves one term.",
         "math": "none",
         "official": true,
         "question": true,
@@ -570,9 +569,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "58b6ae1fe4d6a99c694291f865c4fb7cc374b3eae462bf154478ca78d3bae0df",
+        "revision": "ae351ae7302df8d22bbdcffe878033731e469f6ee31607e19d76cd3aa180f74b",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 21.2 gives staphylococci grape-like clusters with pus, furuncles and carbuncles. Streptococci form chains, diplococci are pairs, and streptobacilli are rods in chains. The MRSA sentence is supported in the same section.",
+        "reason": "Section 21.2 describes grapelike clusters, pus formation, furuncles and abscesses under Staphylococcus. The curriculum gives chains to streptococci and pairs to diplococci, and rods to bacilli, which removes streptobacilli.",
         "math": "none",
         "official": true,
         "question": true,
@@ -591,7 +590,7 @@
       "citations": [
         {
           "claim": "The nonabsorbent floor covering extends at least a three foot radius from the center of a styling chair.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-10, effective May 30, 2022, page read 2026-12-22",
           "locator": "Whole rule, second sentence",
           "quote": "Floor covering shall be totally nonabsorbent and shall extend at least in a three foot radius from the center of any styling or shampoo service chair or pedicure unit."
@@ -599,9 +598,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9d47ffdd2ffad66add7f0a26b83a3285b257c1f9a9292f20e8d566ac49aa6a99",
+        "revision": "6a07af71740cf3cd77c76dc5b577f3ad7405942ee7480efce62d6c0cf06e7ec7",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Rule 4713-15-10 states a three foot radius from the center of a styling chair, shampoo chair or pedicure unit. The stem asks for that radius, so two feet is short and five and six exceed the minimum.",
+        "reason": "Rule 4713-15-10 says at least a three foot radius from the center of any styling or shampoo chair or pedicure unit. The stem uses the same measure, so 2 feet is too little and 5 or 6 feet is more than the minimum.",
         "math": "none",
         "official": true,
         "question": true,
@@ -611,7 +610,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10": "ddb1b7025f491ad4aef055a299db90a7521d60afdbdfcb2ca1c4e34e073cbda5"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "COSMOOH-INF-017": {
@@ -634,9 +633,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "eddebfc452811bb746e443d50e9304cfd344c1bfb7ae776c59ec1bca47079384",
+        "revision": "3eab2b857fb27a2774545dbbb20e69fcec5a882158a98c943f3864d04be83449",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 16.3 places spread by a contaminated object under indirect contact. Person-to-person touch or droplets are direct, longer-distance air spread is airborne and a vector is an animal. A comb is an object, so only indirect fits.",
+        "reason": "OpenStax puts spread by a contaminated object under indirect contact. Direct contact is person to person or droplets, airborne is over a meter through air, and a vector is an animal, so the comb fits only the keyed term.",
         "math": "none",
         "official": true,
         "question": true,
@@ -690,9 +689,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f0f0326a669b3561741a5fa76f0c2eef6bab929f1aa9d6de29f270b7151b5df8",
+        "revision": "ec3f5da9a4073f63b70a7ccc2ec20832a3c4bbddef36fe8c64ecc4b9af58aac3",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 13.1 contrasts antiseptics, safe on living skin, with disinfectants for surfaces, and defines sterilants as sterilizing chemicals. Section 13.3 describes detergents by cleansing action. The reworded detergent sentence no longer claims that no detergent kills microbes.",
+        "reason": "OpenStax 13.1 calls antiseptics antimicrobial chemicals safe on living skin, unlike disinfectants. Sterilants are for achieving sterilization, and 13.3 defines detergents by cleansing action. The detergent sentence is limited to what the name means, which is accurate.",
         "math": "none",
         "official": true,
         "question": true,
@@ -711,28 +710,28 @@
       "citations": [
         {
           "claim": "A salon posts the infection control standards in a public and conspicuous place.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.081",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.081, effective October 24, 2024, page read 2026-12-22",
           "locator": "Division (B)",
           "quote": "A salon or school provided a copy of the infection control standards under division (A) of this section shall post the standards in a public and conspicuous place in the salon or school."
         },
         {
           "claim": "The salon license is displayed in a public and conspicuous place.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.56",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.56, effective October 24, 2024, page read 2026-12-22",
           "locator": "Second paragraph",
           "quote": "Every holder of a license to operate a salon issued by the board shall display the license in a public and conspicuous place in the salon."
         },
         {
           "claim": "Individual license holders keep a license and photo identification that can be produced on request; they are not told to post it.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.56",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.56, effective October 24, 2024, page read 2026-12-22",
           "locator": "Section 4713.56, first paragraph",
           "quote": "a current government-issued photo identification that can be produced upon inspection or request"
         },
         {
           "claim": "Individual license holders keep the license and photo identification available, with no duty to post them.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.56",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.56, effective October 24, 2024, page read 2026-12-22",
           "locator": "ORC 4713.56, first paragraph",
           "quote": "Every holder of a practicing license, advanced license, instructor license, independent contractor license, or boutique service registration issued by the state cosmetology and barber board shall maintain the board-issued, wallet-sized license or electronically generated license certification or registration and a current government-issued photo identification that can be produced upon inspection or request."
@@ -740,9 +739,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d57effaebc5cd34a9edfce9bc227c22eecd4239633a721b35e3845ca913b1ba1",
+        "revision": "85709368db7fb45bcc753c0bb223607574f9733f4266c4db205e190c02edbb2b",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "ORC 4713.081(B) requires the infection control standards to be posted. Section 4713.56 has practicing license holders keep a wallet license and photo identification for production on request, not on the wall. Neither section mentions prices or the owner's identification as a posting.",
+        "reason": "ORC 4713.081 (B) makes the salon post the infection control standards. Under 4713.56 practicing licenses and photo identification are kept for production on request, and only the salon license is displayed. A search of the chapter found no price-list posting duty.",
         "math": "none",
         "official": true,
         "question": true,
@@ -752,8 +751,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-revised-code/section-4713.081": "db5e5a85fb19bed695aa7c8942c469c332fc2c494d2299a95c2d4fbc60af9ab0",
-        "https://codes.ohio.gov/ohio-revised-code/section-4713.56": "c1d5a0e5ee6001bd2658df826a934af43cdd9e120d0538ec8f585d15d01cea52"
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4713": "be1408ccc440b00b566163ea3e7dfd7d3d6bc6a3b90473229afca0eb9b08937a"
       }
     },
     "COSMOOH-INF-020": {
@@ -761,7 +759,7 @@
       "citations": [
         {
           "claim": "A salon keeps a copy of the manual for all equipment in service and follows the maker's cleaning suggestions.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-15",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-15, effective May 30, 2022, page read 2026-12-22",
           "locator": "Paragraph (A)",
           "quote": "maintain a copy of the manufacturer's/owner's manual for all equipment in service and shall follow the manufacturer's suggestions for cleaning the equipment."
@@ -769,9 +767,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "bc67d582e990d0fdfadd78b8c6a63918e469c375f7367c906846efd20f6ed458",
+        "revision": "041cb6b238c2507fb6d5fc2f7069c5fc80fe3875914a7201d05b669d932f076f",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Rule 4713-15-15(A) requires a copy of the manufacturer's or owner's manual for all equipment in service. I read the whole rule and found no cleaning log, receipt or inspection tag, which matches the explanation.",
+        "reason": "Rule 4713-15-15 (A) requires a copy of the manufacturer's or owner's manual for all equipment in service. Nothing in that rule or the rest of chapter 4713-15 asks for a cleaning log, a receipt or an inspection tag.",
         "math": "none",
         "official": true,
         "question": true,
@@ -781,7 +779,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-15": "958587ee0a9374efb6bf191204873e95f36dea28f8b68a4a7a1e84388b84747d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "COSMOOH-INF-021": {
@@ -789,7 +787,7 @@
       "citations": [
         {
           "claim": "The bleach has at minimum 5.25 percent sodium hypochlorite.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1",
           "edition": "Ohio Administrative Code rule 4713-1-01, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (E)(1), appropriate disinfectant",
           "quote": "sodium hypochlorite (bleach) solution with a concentration of at minimum 5.25 per cent sodium hypochlorite"
@@ -797,9 +795,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "97bd81054e6a61d716cb032d3f737dbb233273ce993a32963baabadb47bb49f1",
+        "revision": "023cea4c7a746205aaba0a4e7feb87442dee703632800c7deff04a8d972f43bd",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Paragraph (E)(1) sets a minimum of 5.25 percent sodium hypochlorite, and (C) uses the same figure for active bleach. Three percent is below it. The stem asks for the least allowed, so 8.25 and 10 percent are not the floor.",
+        "reason": "The definition calls for at minimum 5.25 per cent sodium hypochlorite before the 1:9 mix, and (C) uses the same floor for active bleach. 3 percent is below it, while 8.25 and 10 percent qualify but are not the least required.",
         "math": "none",
         "official": true,
         "question": true,
@@ -809,7 +807,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01": "0cb9dbf67e511fc030af010304471c61e5c55f408e1de144d865463c58d4b76b"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1": "611be7e8b8831452cc91d702b9d4d7628e890022648173d6dd7c18462848c280"
       }
     },
     "COSMOOH-INF-022": {
@@ -817,7 +815,7 @@
       "citations": [
         {
           "claim": "A license runs to the last day of January of the next odd-numbered year.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.57",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.57, effective January 21, 2018, page read 2026-12-22",
           "locator": "First sentence",
           "quote": "is valid until the last day of January of the odd-numbered year following its original issuance or renewal, unless the license is revoked or suspended prior to that date"
@@ -825,9 +823,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "51b35d6c70b39ae0c17ea88b0a5ef171976ce1925f8db70a1946b7f9d658a23c",
+        "revision": "a03b71b253c242d1a0d06b089f3e0510eff1d8c92f643e4fb9fed78717a4adfe",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "ORC 4713.57 ends validity on the last day of January of the odd-numbered year after issue or renewal, unless revoked or suspended. That excludes even years, a December date and a rolling two-year term. The version shown is still the current one.",
+        "reason": "ORC 4713.57 keeps a license valid until the last day of January of the odd-numbered year after issue or renewal unless revoked or suspended. Even years, a December end and a term counted from issue all contradict it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -837,7 +835,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-revised-code/section-4713.57": "8aecba47534a44e36963e0290fa3fe07add37b6743929811bbfd55afdf6ff271"
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4713": "be1408ccc440b00b566163ea3e7dfd7d3d6bc6a3b90473229afca0eb9b08937a"
       }
     },
     "COSMOOH-INF-023": {
@@ -902,9 +900,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0a51bf99eb10deb91bcbbcca38c059dc516048a265cbec6098d529bb86b35c80",
+        "revision": "8c97e929a2c76b962ea411bfbb3fe7dc64e59a973af94625d70e74e23b4fbeb1",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Paragraph (g)(2) fixes the order, with Section 4 for first-aid measures. Section 2 is hazards, Section 6 accidental release and Section 8 exposure controls, exactly as explained. The current eCFR keeps those headings.",
+        "reason": "Paragraph (g)(2)(iv) is Section 4, First-aid measures. Sections 2, 6 and 8 are hazard identification, accidental release and exposure controls, matching the explanation. Current eCFR text has the same order.",
         "math": "none",
         "official": true,
         "question": true,
@@ -951,9 +949,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ab2d2e1ccef1d1f1a7525159970bd55fecb88b6fa199a5a9997c774773f3f3f8",
+        "revision": "3d675ec289b39a4d012900ae5e73a2145cb2e5adbfa3a572fc9b5767478a8fff",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The immediate use definition limits the unlabeled container to the person who filled it and to the work shift of the transfer. One service is narrower than the rule, and 24 hours or until empty can run past the shift.",
+        "reason": "Immediate use is defined as use only by the person who transferred the chemical and only within the shift of the transfer. That exceeds one service and may end before 24 hours or an empty bottle. The facts in the stem meet the sole-user condition.",
         "math": "none",
         "official": true,
         "question": true,
@@ -986,9 +984,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a1a8ef7a3d48e915da6cefd55362e28f59e50b66317e8a15341bec9685cc09a8",
+        "revision": "5823c814fea36199dcd9b6b6a541c462946608566f38e105cca1a37d2be0792a",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 2.4 says pH 7 is neutral, neither acidic nor basic, and that pure water is 7. Both acid options need a value below 7 and the alkaline option a value above it.",
+        "reason": "OpenStax A&P 2.4 states pH 7 is neutral, neither acidic nor basic, on a 0 to 14 scale, and gives pure water as 7. The acid options need a lower value and the alkaline option a higher one.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1021,9 +1019,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "626252e37371fe22b63257345b184c7de1669c5a8aceed923211e20f0bdfb927",
+        "revision": "5899d476b7bcd4b96ef6b42ee62be013f8b035a7e435bf557b166f209d4b9208",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 2.4 says hydrogen ion concentration differs 10 times from one pH to the next. Two and five times understate it and one hundred is two steps. Two tenfold steps give the hundredfold comparison of 9 with 7.",
+        "reason": "The text says hydrogen ion concentration at each pH is 10 times different from the next. A factor of 100 needs two steps, and 2 or 5 is not logarithmic base 10. The 9, 8 and 7 comparison in the explanation is consistent.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1063,9 +1061,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5f8b6f9a1a1d022d8ad91969feaaef0270c6aecd40a0a680ceec21e775dea01f",
+        "revision": "e589dd2851596b5a5a81ce251b81e4cfcd88762a5c67be6529a5be604dfcfd37",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The summary says the neutralizer releases oxygen, removes hydrogen and new sulfur bonds form, and the unit calls the oxygen reaction oxidation. Reduction is the lotion step. Acid-alkali neutralization is only suggested by the product name, and lanthionization belongs to hydroxide relaxers.",
+        "reason": "The Unit VII summary has the neutralizer releasing free oxygen, pulling out hydrogen and letting new sulfur bonds form; the unit names the oxygen reaction oxidation. Reduction is the lotion's job, lanthionine forms with hydroxides, and no acid-alkali cancelling is involved.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1091,9 +1089,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "442a8861d3f0131c20b3207c3e05acec9f48de41910c5542581cc63317d01b64",
+        "revision": "fb8886511f6e46b801c7bbb64921f050b5294dcea3ad6037e440f437e61e70ca",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The unit states that the dissolved substance is the solute and the dissolving liquid is the solvent. An emulsifier is the binder in an emulsion and a colloid is a type of mixture, so neither names the dissolved part.",
+        "reason": "The curriculum says the dissolved substance is the solute and the liquid doing the dissolving the solvent. An emulsifier joins liquids that do not mix, and a colloid is itself a mixture type, not the dissolved part.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1161,9 +1159,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "173df9c5cd35346903169283d422214480204b8c0a52da275595d75d5ca85bfd",
+        "revision": "f51e019d85196ee110bbb18b57f3523c5e1be3e29f7e538121348829d947a764",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit IX says creams hold two or more substances with a binder or emulsifier such as soap or gum, and names them emulsions. Solutions are fully dissolved, suspensions settle and compounds are chemically joined, so the binder clue fits only an emulsion.",
+        "reason": "Unit IX says creams hold two or more substances with a binder or emulsifier such as soap or gum and are called emulsions. A solution dissolves, a suspension falls to the bottom, and a compound is chemically joined, so the binder in the stem decides it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1211,9 +1209,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b2bcd10eff97d8ad34d99d6eab4995813df2e32818f82f71ccc4fa59b9109fb4",
+        "revision": "989ce673865f658cda5a15ffdb03a72c2a6e3d4ac24829f5857f9b4eb87d4348",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit X says silver is the very best conductor and copper next best, which excludes copper. It also ranks both above every other metal, so aluminum and gold cannot be best. The all metals sentence is in the same paragraph.",
+        "reason": "The curriculum states silver is the very best conductor and copper next best, which agrees with standard resistivity order. Gold and aluminum rank below copper, so no other metal can be defended.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1267,9 +1265,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6fe4aab83c896388b302851027c47147a9694688ea642777e9113624b1e7515d",
+        "revision": "73b9c9fe91c49e06d4bdae0577aaff20a39196c32cb8c1d88d8b5c77c0f1e04a",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 20.5 defines direct current as flow in only one direction and alternating current as reversing. Unit X classes faradic and high-frequency current as alternating, and Tesla current is a high-frequency current, so neither is one-way.",
+        "reason": "OpenStax 20.5 defines direct current as charge flow in only one direction. Alternating current reverses, and faradic and Tesla currents are alternating salon currents. Household supply being AC is also in the section.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1303,9 +1301,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "581f25d92221652cb6dde1f5a4428b7dce656daaf75124cdd537a59e60ddcc73",
+        "revision": "684ca7a629f2b68aab625cdbead67127f4ca98c25d68d0be41fab171b53eb8ea",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The unit calls the push given to electrons voltage and adds the need for a complete circuit. Amperage is amount of flow, resistance opposes flow and wattage is power, so none is the push.",
+        "reason": "Unit X calls the push that starts electrons moving voltage and adds that a complete circuit is needed. Amperage is the rate of flow, resistance opposes it and wattage is power, so none is the push.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1345,9 +1343,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0e479c6acf01c9ada1a6b3bb2c6bcb9c1b006df36488dd1e946ba8d26ed44621",
+        "revision": "01aab593db12f3d429493ced25132f3970044dbda0b7990a84b8cd227cb0fa65",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit X describes faradic as a weak A-C current believed to improve muscle tone. Galvanic is direct current. High-frequency is also alternating but is listed for soothing heat and muscle ache. Static is not a flowing alternating current.",
+        "reason": "Unit X describes faradic as a weak A-C current believed to improve muscle tone. Galvanic is direct current, high-frequency is listed for soothing heat, and static is not a current applied for tone. The stem claims a purpose, not a proven effect.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1394,9 +1392,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8909ce40dce95aef06d99a7b06500ab03e9111e85d40c72505afc6a22c95bb90",
+        "revision": "f5c7cee6ffea2d10cca30e0eb1f0f64e3cc9e0b823eb512c221d2153196b0115",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "I checked the page image. Step 2 puts the fourth finger in the still blade's grip, step 3 puts the thumb in the action blade and step 4 rests the little finger on the brace. The drawing shows the ring finger as fourth, leaving index and middle fingers outside the grip.",
+        "reason": "I viewed the page image: step 2 places the fourth finger in the grip of the still blade, and the drawing shows the ring finger there with the little finger on the brace. The thumb goes to the action blade; index and middle rest above the ring.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1436,9 +1434,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "97a3206649104b7deeeaa64a08208f2bff5a4a0d40175b1e8064fb500f50d326",
+        "revision": "38e7fb64964f425e64d1ba05d11bb36a4dc3151a2baef254535093b78d89a9f6",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 23.8 gives thermal overload to the circuit breaker or fuse. The interrupter compares live and neutral current and trips on leakage. The case and the grounding wire guard against shock, so neither stops an overheated circuit.",
+        "reason": "Section 23.8 gives the circuit breaker or fuse the job of preventing thermal overload. The case prevents touching live wires, the ground wire handles a faulty case, and a GFI compares currents and trips on leakage, so each guards a different hazard.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1471,9 +1469,9 @@
         }
       ],
       "review": {
-        "revision": "51791262079bc432611b7e78a01351268a98782e888e89b533883463153ca8f3",
+        "revision": "c13dd66f9b77ea80f567fa8fb83d7a606c45ab1c7754692d8035ddfdab407ba3",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The unit says current reverses 120 times a second and that a cycle is a reversal and a second reversal back. I recomputed 60 times 2 as 120. Thirty, 60 and 240 use a wrong count of reversals per cycle.",
+        "reason": "The curriculum gives 120 reversals a second for 60-cycle current and defines a cycle as a reversal and a second reversal back. 60 times 2 is 120; 30, 60 and 240 use a wrong number of reversals per cycle.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1527,9 +1525,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b275f12f02de5d9608967a1c48f0c0a0581d6b76d8ad99fb6604838de87afe3a",
+        "revision": "0b7217c84d480cfd1ec3c16e9433abefca12c61c6d712555255da2f732e66149",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The page image says double-edged shears have two notched blades and remove less hair than single-edged ones, and that single-edged remove more. That contradicts the more and same options. Blunt cutting is listed only under regular scissors.",
+        "reason": "The page image reads clearly: single-edged shears have one notched blade and remove more hair, double-edged have two and remove less. That directly contradicts more and same, and blunt cutting is listed for regular scissors.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1576,9 +1574,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c83975b5871b6527ca0b70d5a90072f4650a0dabf428103451b7ddbb13ff49c8",
+        "revision": "7656f16ed74419aab587f6349b5f47728c9747a848e40cc35220f23b436246cf",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 977 defines the epidermis as the outermost layer and the dermis as just below it. The papillary layer is the upper part of the dermis and the hypodermis lies beneath, so neither is outermost. Section 5.1 supports the blood vessel sentences.",
+        "reason": "Section 977 defines the epidermis as the outermost layer. The dermis is just below it, the papillary layer is the top of the dermis, and the hypodermis lies beneath. OpenStax supports the lack of blood vessels.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1633,9 +1631,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6ce2e7da923391667c0ad20a5c70b696c76a17d38a35c498e7dfc23fd39367fe",
+        "revision": "05ccab53a87c97f68eca575826a55f10d5775fd79feba930b1603f68be3378c8",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 5.1 says keratinocytes all come from the stratum basale, which is constantly in mitosis. The spinosum and granulosum lie above it and receive those cells, and the papillary layer is dermis, not an epidermal source.",
+        "reason": "OpenStax 5.1 says all keratinocytes come from the single basal layer, whose cells constantly undergo mitosis. Spinosum and granulosum hold cells pushed up from it, and the papillary layer is dermis. The alternate name is also given.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1668,9 +1666,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "157702de84e639a7b77fff89c787dcc22c3f9a18cb06112a31e872cf1277456b",
+        "revision": "77ba8d26730beccc551448430774fdbc443585d6f4b98b7513aa460dd24dfe9f",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 5.1 says melanin gives hair and skin its color and protects from ultraviolet light. Keratin gives hardness and collagen is a structural fiber. Carotene can tint skin but is not named as the pigment of hair, so it does not meet both parts of the stem.",
+        "reason": "OpenStax says melanin gives hair and skin its color and helps protect from UV. Keratin and collagen are structural proteins, and carotene only tints skin, so it cannot answer for both skin and hair.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1703,9 +1701,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c7ea2a366138c78f9780569c9c0e11a88d5ca86795bace3cf420601c71139eea",
+        "revision": "a10863b6f7745d47ce64589843360ae5742596b78b08f921b1c08452ac132d64",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The Figure 5.2 caption gives dense, irregular connective tissue for the dermis. The text assigns stratified squamous epithelium to the epidermis and fatty tissue to the hypodermis. Smooth muscle occurs only as the small hair muscles, not as the layer's tissue.",
+        "reason": "The Figure 5.2 caption gives the dermis as dense, irregular connective tissue. Stratified squamous epithelium is the epidermis and fat sits in the hypodermis; smooth muscle occurs only as small arrector muscles, not as the layer's tissue.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1745,9 +1743,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0075e3e9f1a79dbfa58290cb95af42a39b902e6873edd4d21a61d8a5b8692dcc",
+        "revision": "5ae148102c14f890fdd42836c7b7a46bba36d03fcf12425669fa6ef0d6570070",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 5.2 says sudoriferous glands produce sweat to cool the body and that sweat has traces of metabolic waste. Sebaceous glands make sebum. Endocrine glands release hormones and lymph nodes filter lymph, so neither makes perspiration.",
+        "reason": "OpenStax 5.2 says sudoriferous glands produce sweat to cool the body and that sweat carries traces of metabolic waste. Sebaceous glands secrete oil; endocrine glands secrete hormones into blood and lymph nodes make no sweat.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1794,9 +1792,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ae11dfcd595d8dde00525929e1e031b74307bd34d8e3a6b403f9fcd4675f709a",
+        "revision": "bdf2f33316dabe5ad110dfbd7859541229ac6c00fd03d7705d9f0d6915aa2c03",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 5.2 states that most sebaceous glands are associated with hair follicles. Sweat glands rise to the surface by their own duct and pore, and no lymph vessel or nerve ending is described as the outlet or attachment.",
+        "reason": "OpenStax says most sebaceous glands are associated with hair follicles. Sweat glands have their own duct rising to a pore, and no lymph vessel or nerve ending link is described, so the follicle is the only supported structure.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1850,9 +1848,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0a0f7d9666dfde8b3a2c5ba96603ce55665f9a5d984ee70d46fc6e2e2cc01e42",
+        "revision": "0268489e23132a4b7555ab17178ce3030299d9ba5a4751abd242c52d68ced9b0",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 5.2 says the follicle is at rest with no new growth in telogen. Anagen is rapid division and catagen is the transition. The curriculum lists lanugo as a type of hair, so it is not a phase at all.",
+        "reason": "OpenStax says that in telogen the follicle is at rest and no new growth occurs, for about 2 to 4 months. Anagen is active division, catagen is a brief transition, and lanugo is a hair type in the curriculum.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1877,7 +1875,21 @@
           "quote": "The medulla forms the central core of the hair, which is surrounded by the cortex, a layer of compressed, keratinized cells that is covered by an outer layer of very hard, keratinized cells known as the cuticle."
         },
         {
-          "claim": "The cuticle scales must open for a chemical to get in.",
+          "claim": "The cuticle consists of overlapping scales.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
+          "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
+          "locator": "HAIR section",
+          "quote": "The cuticle is a chemically resistant region and consists of flap overlapping scales (keratinocytes) like shingles on the roof."
+        },
+        {
+          "claim": "The cuticle protects the inner cortex: removing it exposes the cortex to damage.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
+          "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
+          "locator": "HAIR DAMAGE section",
+          "quote": "If the cuticle is removed, the exposure of the cortex and further cortex damage may lead to hair fiber fracture."
+        },
+        {
+          "claim": "An alkaline relaxer swells the hair and opens the cuticle scales so it can penetrate.",
           "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
           "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
           "locator": "Hair straightening section",
@@ -1889,13 +1901,20 @@
           "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
           "locator": "5.2 Accessory Structures of the Skin, Hair",
           "quote": "The rest of the hair, which is anchored in the follicle, lies below the surface of the skin and is referred to as the hair root."
+        },
+        {
+          "claim": "The follicle is a pocket of epidermis reaching into the dermis, and the hair grows from it.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "5.2 Accessory Structures of the Skin, Hair",
+          "quote": "Strands of hair originate in an epidermal penetration of the dermis called the hair follicle."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "f183bdf799d1158109d4e082580f664a398cf2a0123e5e42ff8e5604cd6ffef1",
+        "revision": "9a560062e4ebd62e41a0a11f4cf322f5cc0ec73e94be117b39c89c9e1a2ce59c",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 5.2 makes the cuticle the outer layer over the cortex, with the medulla as the core. The follicle is the skin structure that anchors the root. The review article supports cuticle scales opening for chemicals to enter.",
+        "reason": "OpenStax 5.2, read in context, describes the hair from the inside out: medulla as central core, cortex around it, and the cuticle as the outer layer of very hard keratinized cells. The hair cosmetics review (PMC4387693, HAIR section) says the cuticle consists of flap overlapping scales like shingles on a roof, so both marks in the stem, outer and overlapping scales, fit only the cuticle. The cortex is excluded because it lies under the cuticle and is made of elongated fusiform cells, the medulla because it is the core, and the follicle because OpenStax defines it as an epidermal penetration of the dermis that anchors the hair, not a layer of the hair. Explanation: protection of the cortex follows from the passage that removing the cuticle exposes the cortex to damage and fracture; the relaxer passage states that the high pH swells the hair and opens the cuticle scales, allowing the alkaline agent to penetrate; the follicle sentence matches the OpenStax definition.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1936,9 +1955,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "62e5b1ec242284bdf97387267f88f82f01311ef86c398055ee52343c2895f04f",
+        "revision": "fcf3002c37f719f10c77f6dbca55c7d5783194149c2306d6fad08e998f196d7d",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 5.2 says catagen lasts only 2 to 3 weeks. The same passage gives 2 to 7 years to anagen and about 2 to 4 months to telogen, so those options belong to other phases, and 2 to 3 days matches no phase.",
+        "reason": "OpenStax gives catagen only 2 to 3 weeks. Two to four months is telogen and two to seven years is anagen in the same passage, and a span of days is not given for any phase.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1985,9 +2004,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f7c8ad41005ea781cf17699ce4aba73bddc8a8f0c5ca53acca53cf09f1708ee1",
+        "revision": "54552b04b1b1d9ce7f879078f71adbbf20a4c85c6e0999de655ddc209c3d4652",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 5.2 says the arrector pili contracts and makes the shaft stand up, seen as goose bumps. Section 11.3 has the orbicularis oculi closing the eye and the frontal belly moving the brow, and the platysma is a neck muscle.",
+        "reason": "OpenStax says the arrector pili contracts and makes the shaft stand up, visible as goose bumps. Orbicularis oculi closes the eye, frontalis lifts the brows and platysma is at the throat, so none moves individual hairs.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2036,9 +2055,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "41c86c767492fc349753d8e4cd8888697c6a6282328c92d07d604e4a72e3e3a1",
+        "revision": "72f367d0247ba51b617484039e170a610c5150dddfc6878755d5532e0eea992b",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit III defines the insertion as the attachment to the bone that moves more and the origin as the attachment to relatively immovable bone. The body is the main part, not an attachment, and a ligament is not one of the three muscle parts.",
+        "reason": "Unit III defines the insertion as the attachment to the bone that moves more and the origin as the relatively immovable one. The body is the main mass. A ligament is not one of the three sections of a muscle.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2085,9 +2104,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "af4d20f173f53228fc9677f1b4bb9d2ebd2a45d895808e012e2af3406e11ac0f",
+        "revision": "517342e997fdf23f9f2ee1e7204cc64ed5fdf769aec0457b3e38bc244a07d014",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 20.1 defines an artery as carrying blood away from the heart and a vein as carrying it toward the heart. Capillaries exchange materials and lymph vessels carry lymph. The oxygen sentence is now limited to the systemic circuit, as in the text.",
+        "reason": "Section 20.1 defines an artery as a vessel carrying blood away from the heart and a vein as conducting toward it. Capillaries are exchange vessels and lymph vessels do not carry blood. The oxygen statement is limited to the systemic circuit, as it should be.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2127,9 +2146,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ddc1a059f2d32988b5133e6437873fa9a1cb66b658263b69122e314d7017a901",
+        "revision": "438df7dba57e2ed60c860ff0d56b9035ebb70f298d843cadfbf36e4829f250d3",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 7.2 says the occipital bone forms the posterior skull. It puts the parietal on the upper side and the temporal on the lower side, and the sphenoid lies in the central skull base, so none of them forms the back.",
+        "reason": "Section 7.2 says the occipital bone forms the posterior skull. Parietal is upper lateral and temporal lower lateral, and the sphenoid sits in the base toward the front, so none forms the back.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2169,9 +2188,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0f380e217f4a5c35f4dae8902de76c3a1cdb896f10f4ca442f99ff10696e32ab",
+        "revision": "d88ea3cb40faa3be2d6fc3aa9ff797b3f8c78ef6a304a2c6104f6c01cf2a3579",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 7.2 says 21 skull bones are immobile and the mandible is the only moveable one. The maxilla, zygomatic and nasal bones are among the fixed 21, and the first two are described as upper jaw and cheekbone.",
+        "reason": "Section 7.2 calls the mandible the only moveable bone of the skull, with the other 21 immobile. Maxilla, zygomatic and nasal are among those fixed bones, and the jaw and cheekbone descriptions match the page.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2211,9 +2230,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "99f67a8150f7ccb6151f3899342fc1d5f050c57e63f92081a8fa92b8f6c886e4",
+        "revision": "94478a574f8394246fe80fbbb3290a89dd0cf7ded5cdc6351c19f0b5e7ffe911",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 8.2 calls the ulna and radius the paired bones of the forearm. The humerus is the upper arm, carpals and metacarpals are the wrist and palm, and the tibia and fibula are leg bones, so each other pair fails.",
+        "reason": "Section 8.2 names ulna and radius as the paired forearm bones. The humerus is upper arm, carpals and metacarpals are hand, and tibia and fibula are in the leg, so every other pair has a wrong bone.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2253,9 +2272,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ce269245277f7b26703c2fb1024ae5d6209f6f4a956c5c0de868544a17fb7523",
+        "revision": "7f48e1e71414c4e59f8e12c360c2b30506ef42d0f9be9e3e6a2aa35cab3344e7",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 13.4 gives cutaneous sensation of the face to the trigeminal and facial expression to the facial nerve. The spinal accessory is strictly motor, and facial skin sensation is not assigned to the vagus. The numbers five and seven match the text.",
+        "reason": "Section 13.4 gives cutaneous sensation of the face and chewing to the trigeminal, cranial nerve V. The facial nerve mainly moves expression muscles, the vagus serves throat and viscera, and the accessory nerve is strictly motor.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2295,9 +2314,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4e33e94270541cd3e2646136f73edd8bec70f79aebc552b33192ba4bb1ab26f3",
+        "revision": "3dbf50a4c04bad5e9e61b0a823852fa0110893103240c3f816adebcb794cdf45",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The ergonomics section says swollen tendons leave less room and the nerves are squeezed, which is carpal tunnel syndrome. Tendons are the swollen part, not the squeezed part. No artery or ligament is said to be compressed.",
+        "reason": "The textbook says a nerve and several tendons share the tunnel, swollen tendons leave less room, and the condition is the nerve being squeezed. Tendons are the cause of crowding, and no artery or ligament is described as compressed.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2344,9 +2363,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "832c1cfd11e6f54bf73b00e38a855d8dc35470bd7cc8849b0791e30f51e64b5c",
+        "revision": "782e8f643330cf5894b8d446523a172c011489f126dac48602665e1df7d333c5",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 5.2 says the nail body forms at the root, which has a matrix of dividing cells. The bed lies under the plate, the eponychium is the cuticle and the hyponychium is under the free edge. The regrowth and lunula sentences are both in the sources.",
+        "reason": "OpenStax says the matrix at the nail root has proliferating cells that let the nail grow. The bed lies beneath the plate, the eponychium is the cuticle fold and the hyponychium is under the free edge. The regrowth sentence follows Unit VI.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2387,9 +2406,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0c20f111dc3be8ba9b5c04d9f18baf874c1d567025778c3e6023150e300a0965",
+        "revision": "e9a5f06f5b558f2e9a502bacd49e76429678df3e44fd40e401732b232e66dd9b",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit VI says the hyponychium is the skin underneath the free edge. It places the eponychium at the base, the perionychium at the sides and the mantle at the root, so the other three are elsewhere.",
+        "reason": "Unit VI places the hyponychium under the free edge, the eponychium at the base and the perionychium around the sides. The mantle covers the nail root, so the four terms name four separate places.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2457,9 +2476,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "acb9e37181a3b95f4b96c78f1f3201e9c2a74ecd8ffbd55046f522f8c151f4bd",
+        "revision": "2af8836dff17d83c73258dfe824782ef1108b21479e4253e756801e34eb77970",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit VI defines agnail as the cuticle around the nail splitting, with warm oil for the dry skin. Onychorrhexis is a split nail, leuconychia is white spots and paronychia is an infection, and the stem shows no redness or pus.",
+        "reason": "Unit VI describes agnails or hangnails as the cuticle around the nail splitting, treated with warm oil for the dry skin. The stem has no infection, so paronychia fails, and onychorrhexis and leuconychia concern the nail itself.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2523,9 +2542,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e24c1335898e7618ea662235b72b88d8a20cd111be30d9bae36551d658548206",
+        "revision": "bb023a3a5f42053e51c5a8846dee2c6dfa4b811a0497770593c599735a568c3a",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The MedlinePlus list for fungal nail infection has thickening, crumbling outside edges, trapped debris and white or yellow streaks, all four signs in the stem. Splitting alone, white spots and biting do not produce that set.",
+        "reason": "MedlinePlus lists thickening, yellow streaks, crumbling edges and trapped debris for fungal nail infection, and OpenStax names it onychomycosis. Brittle splitting, white spots and biting do not produce that whole set.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2595,9 +2614,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "70f667fe4d8a12ca2785954d014e3e4de6c7c14352b8a7d604ce2e909bdf3dbd",
+        "revision": "274eaa7d1cb16cd352f627693655967a11e8ed3ced28e45792a0550180bd3a30",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "MedlinePlus gives a painful, red, swollen area around the nail as the main symptom of paronychia and lists bacteria, Candida and other fungi as causes. The other terms are nail biting, white spots and split nails, which are not inflamed skin.",
+        "reason": "MedlinePlus gives a painful, red, swollen area around the nail as the main sign of paronychia and lists bacteria, yeast and other fungi as causes. Biting, white spots and brittle nails are names for other findings, none of them inflamed tissue.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2646,9 +2665,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "99ec12522d582c9094fc45a5730dd6b2486cc75e3bc9825fdafed4481221c047",
+        "revision": "ff335465606a6f670808b0e3499129133fd1bee2cb8adcf5775e1b3a4df36a2d",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 5.4 lists diameter larger than 6 mm. Two millimeters is below the sign, and 12 and 25 are larger than the threshold asked for. The other four letters and the advice to see a doctor match the section.",
+        "reason": "OpenStax 5.4 gives diameter larger than 6 mm as the D sign. A 2 mm mole is under it, and 12 or 25 mm would miss moles the sign includes. The other four signs match the explanation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2702,9 +2721,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6a5d18aa430c3cf9184c846fa28dd4c287df0c2cc1d63bb5d205ed1e03ae937e",
+        "revision": "aa97144f004e06bf557f2e5f88de3334ab1c722613ded3aab6e42da96eaf77ad",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit V calls dandruff pityriasis simplex and describes white scales of dead scalp cells. Canities is grayness, alopecia is losing hair and trichoptilosis is split ends, each defined in the same unit.",
+        "reason": "Unit V calls simple dandruff pityriasis simplex and describes white flakes of dead scalp cells. Canities is gray hair, alopecia hair loss and trichoptilosis split ends in the same unit.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2751,9 +2770,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4ae4da50e33be7302fbc7c49d95215715b660697fe776cb2a64215ccbdfdfc62",
+        "revision": "4b9c4b507991655eea4baf11491d67684b8d74b7fe3fd8442d8747fbfa138772",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The abstract names marginal alopecia first among the most common presentation, and the text calls non-marginal patches a variant in less commonly affected areas. Hair is lost at the scalp under tension, not evenly, not spreading from the crown and not along the lengths.",
+        "reason": "The review names marginal alopecia as the most common presentation and tight braids among the highest risk styles. Loss follows tension at the scalp, so even thinning, a crown start and loss along the lengths do not describe it. The explanation says includes, matching the source.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2793,9 +2812,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9dabf02e6bd71f955a9bf884013b4d87006a69c72088ef86a9bec9022746370b",
+        "revision": "dc53de356061029db0752e1f9726b1ebaa01b087f53cc857c13c18a3ed5aaa96",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "One guide says hair should stretch as much as 50 percent when wet, and the other gives 40 to 50 percent for normal wet hair and 20 percent for dry. Ten and 20 percent fall short of the wet figure and 80 exceeds it.",
+        "reason": "The curriculum says hair should stretch as much as 50 percent when wet and regain its shape, and the haircutting glossary gives 40 to 50 percent wet against 20 percent dry. Ten and 20 are too low for wet hair and 80 is beyond the normal limit.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2850,9 +2869,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7dfda6b0fb57c58cd69e49afffd67021d87635727be27f4c28293c62b1342b2f",
+        "revision": "b3bd11991b0f4fbc05fe751a4f4e262f648c64ce63ae8cebf8c9252fd33a6501",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit V defines density as hairs per square inch and ranks blondes above brown-haired people and those above red-haired people. The stated ranking rules out brown, red and the option that color and density are unrelated.",
+        "reason": "Unit V defines density per square inch and says blondes usually have more hairs than brown-haired people, who have more than redheads. That ranking excludes brown and red and contradicts the claim of no relation. The word usually is kept.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2870,14 +2889,14 @@
       "citations": [
         {
           "claim": "Acrylic or dip powder is dispensed into individual containers for each client.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-09",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-09, effective February 12, 2024, page read 2026-12-22",
           "locator": "Paragraph (B)",
           "quote": "Acrylic, dip, or similar powder used during the practice of manicuring shall be dispensed into individual containers prior to use for each client."
         },
         {
           "claim": "Unused powder is discarded after each use.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-09",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-09, effective February 12, 2024, page read 2026-12-22",
           "locator": "Paragraph (B), second sentence",
           "quote": "The containers must be disposed of or properly disinfected after each use and any unused powder must be properly discarded."
@@ -2885,9 +2904,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b36fa0c00b92b6a3b0b596e4575d2067830ebe8f3f114d519ed57d0d8a3f7c2f",
+        "revision": "8304c5d4953a7e83379e65f98cb64bbbef403b50e7934a79a9a4337774935929",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Rule 4713-15-09(B) says containers must be disposed of or properly disinfected after each use and unused powder discarded. Only throwing it away is too narrow, while saving or topping up keeps used powder. Disinfecting for reuse is expressly allowed.",
+        "reason": "Rule 4713-15-09 (B) lets the container be disposed of or properly disinfected after each use and has unused powder discarded. Disposal is therefore not the only choice, and saving or topping up powder breaks the discard duty.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2897,7 +2916,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-09": "a764a9ec63f515f70c3db1a0909909715598ca112ab4cd9b61d1c8c421872255"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "COSMOOH-NAL-002": {
@@ -2905,14 +2924,14 @@
       "citations": [
         {
           "claim": "Pedicure units and their removable parts are cleaned and disinfected after each use.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-15",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-15, effective May 30, 2022, page read 2026-12-22",
           "locator": "Paragraph (B)",
           "quote": "(filters, screens, etc.) shall be cleaned and disinfected after each use"
         },
         {
           "claim": "The unit is flushed and maintained as its maker recommends.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-15",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-15, effective May 30, 2022, page read 2026-12-22",
           "locator": "Paragraph (B)",
           "quote": "equipment shall also be flushed and maintained as recommended by its manufacturer"
@@ -2920,9 +2939,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "69afed280996e24995489588cbcc90efee91acf7af34f765642368f9101c4d23",
+        "revision": "0ad969cf2ee3b2166c3f28a1cf0313b15e9a6da06c3efd66bd33ae88ea4fca75",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Rule 4713-15-15(B) covers all removable parts, filters and screens included, and says after each use. Daily, weekly and two-weekly cleaning are all less often than required. The flushing sentence is in the same paragraph.",
+        "reason": "Rule 4713-15-15 (B) requires pedicure units and removable parts, naming filters and screens, to be cleaned and disinfected after each use. Daily, weekly and two-weekly schedules are all less often than that.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2932,7 +2951,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-15": "958587ee0a9374efb6bf191204873e95f36dea28f8b68a4a7a1e84388b84747d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "COSMOOH-NAL-003": {
@@ -2969,9 +2988,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a6ba96764b93ffb08231f07c3d6ec7ef98997c04bffe30dd0fd4f6d0521aaae2",
+        "revision": "c219a22b9f2876c52ee72ee4ab5493273057bb44720ae4efe20fb14041bf2acb",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit VI says onychorrhexis refers to split or brittle nails and recommends hot-oil manicures. The same page gives onychophagy for biting, leuconychia for white spots and onychauxis for overgrowth, so each other option has its own term.",
+        "reason": "Unit VI says onychorrhexis refers to split or brittle nails and recommends hot-oil manicures. Biting is onychophagy, white spots leuconychia and overgrowth onychauxis there, so each distractor has its own name.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3004,9 +3023,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0f24afa8cb69325129655d49b3e9406a58c227895e24ae07bf9f285be272ca7a",
+        "revision": "4c892cdfcc7e40ead49ff1361251df19f8b8be9e32e203c99b5b9984545062ea",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The V-TECS 92 question asks why filing goes from corners to center, and its answer is that filing with the growth avoids splitting. Center to corner is the reverse, and sawing or one straight stroke is not that corner-to-center direction.",
+        "reason": "V-TECS 92 asks why filing goes from corners to center and answers that filing with the growth avoids splitting. Center outward is the reverse, and sawing or one straight stroke across is not the taught direction.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3053,9 +3072,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a92671b3ba5ab74f375e4bc1ec71b9a06232c205ef72aaef5d7890954faa7fa0",
+        "revision": "e9f21f38a81a80ed1c538fb21a2d1bc915f10aee788d4815c0db05180015543b",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The NIDDK page says not to soak the feet because the skin will get too dry. It tells people to wash in warm water, keep feet dry and put lotion on the tops and bottoms but not between the toes, so the other three practices are advised.",
+        "reason": "NIDDK says do not soak the feet because the skin gets too dry. The same page advises daily washing in warm water, drying, and lotion on the tops and bottoms, so the other three are recommended practices.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3095,9 +3114,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "85c2278f29191bdae1ed0ca26dd845f7901c6739e64f49db1ddc3266ec1c810b",
+        "revision": "0114994d0ae00c84dd65461546e6550b5dc2382cb12a93c4cc2c4d67a8db7a1b",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The V-TECS 91 answer says nail wrapping strengthens soft and fragile nails. Lengthening, sealing polish and smoothing ridges are not given as its purpose. The three classes of repair, with capping of fragile nails first, are listed in the same answers.",
+        "reason": "The V-TECS 91 answer is that wrapping strengthens soft and fragile nails, and capping fragile nails is one of three repair classes. Length, chip sealing and ridge filling are jobs of tips, top coat and filler.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3115,7 +3134,7 @@
       "citations": [
         {
           "claim": "No one at a salon or school may use or possess a liquid nail monomer containing any trace of methyl methacrylate.",
-          "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.14",
+          "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
           "edition": "Ohio Revised Code section 4713.14, effective October 24, 2024, page read 2026-12-22",
           "locator": "Division (M)(3)",
           "quote": "Use or possess a liquid nail monomer containing any trace of methyl methacrylate (MMA)."
@@ -3144,9 +3163,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2a12a193d23661508cf4777edfe9ad3a1e466c8317b5bf0ee2fdc6d6eb9651c7",
+        "revision": "feb8c842058f1c1ab831919d905441ed8d5c00797939cfb2e64db239e5c19950",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "ORC 4713.14(M)(3) bans a liquid nail monomer with any trace of methyl methacrylate and names no other monomer. The New York list ties ethyl methacrylate to nail liquid, methacrylic acid to primer and ethyl acetate to polish and remover. The stem now rests on Ohio law itself.",
+        "reason": "ORC 4713.14 (M)(3) bars use or possession of liquid monomer with any trace of methyl methacrylate. Ethyl methacrylate, methacrylic acid and ethyl acetate are not named; the New York list ties them to nail liquid, primer and polish products.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3156,7 +3175,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-revised-code/section-4713.14": "8f4466ed600ab6279c99fb351f6a4169c4b79909785df4998f69000f17b284df",
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4713": "be1408ccc440b00b566163ea3e7dfd7d3d6bc6a3b90473229afca0eb9b08937a",
         "https://dos.ny.gov/hazardous-chemicals-found-nail-salon-products": "714adadb02707eb8865f430dadb097dbb08d5c371087e4bd4c9e22b52c1f5a8b"
       }
     },
@@ -3194,9 +3213,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1a9064268f6b647e0a6dc482b52d4589707bddc858d6ec87196e1cd5b832e398",
+        "revision": "de3241cc5fda69fcfd603c9117fd2e4eb419d2c33da8ac895d919c351ce21940",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The 2005 notice concludes that sensitivity may last up to a week after use is stopped, and the alert wording tells users to protect themselves for a week afterwards. A day or two is too short and a month has no support. Protective clothing is now included, as the 2005 change requires.",
+        "reason": "The 2005 notice concludes sun sensitivity may last up to a week after use stops, and the 2002 alert wording says for a week afterwards. A day or two is short of that and a month exceeds it. Protective clothing was added in 2005, as explained.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3215,14 +3234,14 @@
       "citations": [
         {
           "claim": "A cosmetologist's chemical peel is thirty percent or less with a pH of at least three.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-8",
           "edition": "Ohio Administrative Code rule 4713-8-03, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (I)",
           "quote": "Chemical peels performed by a cosmetologist shall be mixed and used at an ingredient concentration of thirty per cent solution or less at final formulation with a pH value not less than three"
         },
         {
           "claim": "The limit applies unless every listed product condition is met.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-8",
           "edition": "Ohio Administrative Code rule 4713-8-03, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (I)",
           "quote": "unless all of the following conditions are met"
@@ -3230,9 +3249,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "48d5bd6c2f05b137918f0861b1ae73e0c041226a50217f53f532f1028657ace9",
+        "revision": "78119aa9087c6a98f49f0300c25722a313b97d6201670c6c64ffb2aa0231f055",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Rule 4713-8-03(I) sets thirty percent or less at final formulation with a pH not below three. Ten and twenty are allowed but not the strongest, and fifty needs the listed product conditions. The stem says general rule, which leaves that exception aside.",
+        "reason": "Rule 4713-8-03 (I) caps a cosmetologist's peel at thirty per cent at final formulation with pH not under three, unless all five listed conditions are met. The stem says general rule, so 50 is over the cap and 10 and 20 are not the strongest.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3242,7 +3261,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-03": "ab80623dc565411cc9ba34ce20e559a7a67872381c224686bb49839bc05db950"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-8": "a6d2767fba3809473ed413f52d50048cc2483c3b4085136845e039058a95e40a"
       }
     },
     "COSMOOH-SKN-003": {
@@ -3286,9 +3305,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f5a9e1a08d92260f64ed86c87da6388c0bdd2289ce882133765e3b5e95e94994",
+        "revision": "e6db0c3cae94d41b74370a12d9f1e1667a50d2578bb190733bb6e266115bc412",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "MedlinePlus tells patients to avoid waxing during isotretinoin and for 6 months after treatment. Two weeks and one month end too early and two years is not advised. The board brochure supports skin thinning and lifting with such medication.",
+        "reason": "MedlinePlus tells patients to avoid waxing during isotretinoin and for 6 months after treatment. Two weeks and one month end too soon and two years is not advised. The skin-lifting reason comes from the Board's waxing leaflet.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3307,14 +3326,14 @@
       "citations": [
         {
           "claim": "A lancet may be used only on a comedo or a milia.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-8",
           "edition": "Ohio Administrative Code rule 4713-8-03, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (F)",
           "quote": "Cosmetologists may use a sterile, single-use, disposable lancet to enhance the opening in a comedo or to create a small opening in the dead surface corneum to facilitate extraction of a milia. Cosmetologists shall not pierce the stratum corneum or use a lancet for any other purpose."
         },
         {
           "claim": "A lancet may not be used for any other purpose.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-8",
           "edition": "Ohio Administrative Code rule 4713-8-03, effective January 2, 2025, page read 2026-12-22",
           "locator": "Paragraph (F)",
           "quote": "or use a lancet for any other purpose"
@@ -3322,9 +3341,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1e3b52d0d777b6f875653b45c8592d947b11217c9c7112f1790c4fa53b30300d",
+        "revision": "ecbf458f2750bef877704aa8151b2d7462eb3ccb7d57de669b37d36450428c34",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Rule 4713-8-03(F) allows a lancet for a comedo opening or a milia and bars any other purpose. A pustule, a skin tag and an ingrown hair are other purposes, so each is prohibited.",
+        "reason": "Rule 4713-8-03 (F) allows the lancet to enhance the opening in a comedo or open the dead surface for a milia, and no other purpose. A pustule, skin tag and ingrown hair all fall under that ban.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3334,7 +3353,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-03": "ab80623dc565411cc9ba34ce20e559a7a67872381c224686bb49839bc05db950"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-8": "a6d2767fba3809473ed413f52d50048cc2483c3b4085136845e039058a95e40a"
       }
     },
     "COSMOOH-SKN-005": {
@@ -3371,9 +3390,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4b727990789536c439bb0a2da50b4e9fbdd92061178729d6cbbb80ad83d0a244",
+        "revision": "76e0284517d55d5b2da887e1a0f9a8ed8c2556b70450df26f97a824130a3684a",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The handbook says electrolysis destroys the follicle with a mild current and is the only method that can be called permanent. It says laser leads only to hair reduction. Sugaring and threading pull hair out and are not called permanent.",
+        "reason": "The handbook says electrolysis uses a needle and mild current to destroy the follicle and is the only method that can be called permanent, while laser leads only to reduction. Sugaring and threading pull hair out and leave the follicle able to regrow it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3400,9 +3419,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b1c76eb77edf8fa931f7f623cbac2fd4adf06f00721b37c01fb6965b68b5bf03",
+        "revision": "910cff6691f91d386ff763b1aeff6a2ddf3f6c61273f9b5f6833cb8f88a4d87d",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The protocol describes effleurage as long, gliding strokes. In the same sentence petrissage is kneading, tapotement is rhythmic tapping and friction is deep, circular rubbing, so each other name has a different movement.",
+        "reason": "The protocol defines effleurage as long, gliding strokes and gives kneading, rhythmic tapping and deep circular rubbing to the other three terms. The definitions of the strokes are the same on the face as on the body.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3442,9 +3461,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "785409df57b703f68a7f09d74951547de045c11a52ed324754166e435bf88426",
+        "revision": "3182663bce8763ea25c2356bc662a150e587cac75ad3f4769e15007115b6cb6e",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The handbook says depilatories dissolve hair at the surface of the skin rather than the root and that regrowth shows within days. That excludes the root, papilla and in-follicle options. The two to eight weeks for waxing is on the same page.",
+        "reason": "The handbook says depilatories dissolve hair at the surface and that hair shows again within a few days. It contrasts this with root removal by waxing, so root, papilla and inside-the-follicle answers contradict it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3462,14 +3481,14 @@
       "citations": [
         {
           "claim": "A cape may touch a patron only if laundered since its last patron.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-05",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-05, effective January 1, 2026, page read 2026-12-22",
           "locator": "Second sentence",
           "quote": "A cape may come in direct contact with a patron only if it has not been used on another patron prior to being properly laundered"
         },
         {
           "claim": "A reused cape needs a neck strip or a clean towel.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-05",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-05, effective January 1, 2026, page read 2026-12-22",
           "locator": "Third sentence",
           "quote": "If a cape is reused, a licensee or boutique services registration holder shall use a neck strip, or a clean towel"
@@ -3477,9 +3496,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "36c61cc9b9e3c3ebd92493a95adfec253ccb3be67ee1f39b0d0d671f4052132c",
+        "revision": "b85fea571c82a87563469d204bc367c258132990874e0b23e83fb7769b36c1f4",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Rule 4713-15-05 lets a cape touch a patron only if not used on another since proper laundering. Wiping or spraying with disinfectant is not laundering, and the rule has no exception for dry cuts. The neck strip or towel sentence follows it.",
+        "reason": "Rule 4713-15-05 allows direct contact only if the cape has not been used on another patron before proper laundering. Wiping and spraying are not laundering, and the rule has no exception for a dry haircut.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3489,7 +3508,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-05": "f234ddcb785490371578a2d4e1a0768cc8e9cd656c71745e830482a1942495cc"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "COSMOOH-HAR-002": {
@@ -3512,9 +3531,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "734ddb72cc9500253964543f0130d131fecb1dce064c976e5913387ec5c21469",
+        "revision": "771d3e7dff4bbe08cbbd3033d99e003aaefcca186a6afaa06dcfe9bc3b6c7107",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Section 985 states the purpose as keeping the covering from touching the client's neck. Ohio rule 4713-15-05, which I read alongside, gives the same purpose. Catching water, holding the cape shut and guarding the hairline are not its function.",
+        "reason": "Section 985 states the strip or towel is there to keep the cape off the client's neck, and Ohio rule 4713-15-05 gives the same purpose. Catching drips, fastening and hairline protection are not mentioned in either.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3532,21 +3551,21 @@
       "citations": [
         {
           "claim": "Service stations and chairs are cleaned and disinfected at least once daily.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (A)(3)",
           "quote": "All service stations and chairs shall be cleaned and disinfected with an appropriate disinfectant at least once daily."
         },
         {
           "claim": "Stations and chairs are clean and free of debris before a service begins.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-03, effective January 1, 2026, page read 2026-12-22",
           "locator": "Paragraph (A)(2)",
           "quote": "All licensed facility service stations and chairs shall be clean and free of dirt and debris before beginning a service."
         },
         {
-          "claim": "Shampoo bowls and boards are disinfected after each use.",
-          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-04",
+          "claim": "Shampoo bowls and boards are cleaned and disinfected after each use.",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
           "edition": "Ohio Administrative Code rule 4713-15-04, effective February 16, 2018, page read 2026-12-22",
           "locator": "Whole rule",
           "quote": "After each use, all shampoo bowls, shampoo boards, and any other items used for shampooing shall be cleaned of hair and other debris, and then shall be disinfected using an appropriate disinfectant."
@@ -3554,9 +3573,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c0455e0cd90f1c731225ce253d8013d60e943b27cf754272580e3a780921a0f3",
+        "revision": "ce0115f8a36428f7a34ad77b8edbee8c6c11de2f87f06d23ce6ef18a6b0981c2",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Rule 4713-15-03(A)(3) sets at least once daily for stations and chairs. After each patron is the shampoo bowl rule in 4713-15-04, while (A)(2) asks only that chairs be clean before a service. After each chemical service and weekly appear nowhere.",
+        "reason": "OAC 4713-15-03(A)(3), in the version effective January 1, 2026 on the state's own code site, says all service stations and chairs shall be cleaned and disinfected with an appropriate disinfectant at least once daily. A styling chair is a service chair, and no other rule in the chapter sets a different interval for it. After each patron is excluded because the per-service duty in (A)(2) is only that the chair be clean and free of dirt and debris, and disinfection after each use is required of shampoo bowls and boards by 4713-15-04, not of chairs. After each chemical service has no basis, since the rule does not tie chair disinfection to a type of service. At least once a week falls short of the daily minimum. The blind reader's low confidence was unfamiliarity with the rule; the text itself is explicit. Each clause of the explanation restates (A)(3), (A)(2) or 4713-15-04.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3566,8 +3585,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03": "7b749445a6f5b4557ef7ea5cb40458a4d7705c585ed889f5524095589e079d1d",
-        "https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-04": "4b4cdb687140df8a75b3afcdc2db64de00fbe93f8072f489cb9af4748c46a07d"
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15": "8a6a05a667783961f98cb0866b7968257fefd1c0c64eebfdb264c8f561b1dba8"
       }
     },
     "COSMOOH-HAR-004": {
@@ -3597,9 +3615,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3e34125d702618ba4137ce5fe0f49be42322908893c9e223f0e8db58561a6cb0",
+        "revision": "440590497b755d1025370357a46d0694b057bd930196cf513a9e3ccdfdc3bf79",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The V-TECS 54 answer gives 4.5 to 5.5 as the normal pH of hair and skin, and section 2.4 makes values below 7 acidic. The lower range is far more acidic, 6.5 to 7.5 is around neutral and 8.5 to 9.5 is alkaline.",
+        "reason": "The V-TECS 54 answer states 4.5 to 5.5 as the normal pH of hair and skin. The other ranges are strongly acidic, around neutral, or alkaline, and 4.5 to 5.5 is below 7, so mildly acidic is right.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3654,9 +3672,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6b7a8eae5550362238600334ca5617bef4ffba19f90d7fd629c73e65b677ecdd",
+        "revision": "166394de160d4e515e342ed061eebc7ae065e8ef0c6f9662fbd35de46d650ab5",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Item 7 says thin coarse hair about 2 inches from the scalp and never close to it. One inch is the fine-hair figure in item 5, and a quarter or half inch is closer than any listed distance. Items 3 and 4 support the ends and perimeter.",
+        "reason": "The guide lists coarse hair at about 2 inches, medium at 1 1/2 and fine at 1 inch from the scalp. A quarter or half inch breaks its warning never to thin coarse hair close, and 1 inch is the fine-hair figure.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3689,9 +3707,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "602655a8f64424b537a233f4952118999a158207d43f633dba5b65d78865431e",
+        "revision": "eec94ad2861e5e9fd5a204b357868c16eea8871c5f6ef7bcd5751c3b8a40fb32",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The guide defines a whorl as a swirl usually at the crown and says hair there cut too short will stand straight up. It adds that such hair will not curl, which rules out tighter curl, and standing up excludes flat or flipped ends.",
+        "reason": "The guide says a whorl swirls, usually at the crown, and stands straight up if cut too short. It adds that a whorl cut too short will not curl, which counters the tighter-curl option; flat and flipped ends are not described.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3724,9 +3742,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "964983758cdf4f54ac57b7baaf1250625860f993d1fa74e50232368491c67226",
+        "revision": "b0bc0841cd51eb014081b789685f03e9eb8671bcc09bfb1ff8beacec02327a60",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The V-TECS 57 answer lists base, stem and circle. Ridge and trough are parts of a wave, arc is a base shape, and root, shaft and end describe a strand, so every other set has a wrong part.",
+        "reason": "The V-TECS 57 answer to the three principal parts is base, stem and circle. The other sets bring in ridge, trough or arc from waving and base shapes, or the parts of a hair strand.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3780,9 +3798,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fe3510040a16ed8048d1694d02f47e72c677f46f1d28dba64f3e770b165cc500",
+        "revision": "56162ef7b0b30b83a1407c610602847a4b866ad6f7f9fab2bc460837c181fa4f",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Question 5 describes carefully removing a section from a pin curl shaping, and answer 5 is slicing. The activity list has ribboning after slicing. Slithering is a scissor technique and blocking divides hair before a perm.",
+        "reason": "V-TECS 57 answer 5 names removal of a section from a pin curl shaping slicing. Ribboning is the next step in its own checklist, slithering is a scissors thinning method and blocking is sectioning for a wave.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3823,9 +3841,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a9a843abcb412d90a0631687ea5a63aae585b17710c6405d8c6d90825159302a",
+        "revision": "9776bce61f2ea01174655684fd7c13c9c5ebee3c20352727b11cdc3633dbc5ee",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The V-TECS 56 question and answer have air blown from scalp to ends to avoid damaging the cuticle, and a second answer warns against hot air directly on the scalp. Ends to scalp and across the strand are not that direction.",
+        "reason": "V-TECS 56 has the operator blow from the scalp to the ends, to avoid damaging the cuticle, and not blow hot air directly on the scalp. The reverse direction, straight down and across the strand conflict with that.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3865,9 +3883,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0d97f657526b5b4efcf33ed6064cfdb8ead13de7c532586b14752faa46e6e5df",
+        "revision": "e51fbb158fa0be65b5bdc08946d542b4f88d6a1cf4c537fc43829275ba02f8f9",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit VII says free hydrogen from the thio breaks the sulfur bonds and calls this reduction. Oxidation is the later neutralizer step, neutralization is that product's name, and hydrolysis is splitting by water, which the unit ties to hydrogen bonds only.",
+        "reason": "Unit VII says free hydrogen atoms break the sulfur bonds and that this is called reduction. The later oxidizing agent pulls hydrogen out, so oxidation and neutralization belong to rebonding, and water breaks only hydrogen bonds.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3900,9 +3918,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "819040223a90cdce5c3c4846175c4f4ab39e4bf44dc639dc3b264439a9b1a714",
+        "revision": "33a443c21698a88f2fec10114641164c90a9542cbedacab15c69a4c34fab090c",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit VII names thioglycolic acid, called ammonium thioglycolate when combined with ammonia, as the chemical that breaks the bonds. Sodium hydroxide is a relaxer alkali. Hydrogen peroxide and sodium bromate are oxidizers used to neutralize.",
+        "reason": "Unit VII names thioglycolic acid, combined with ammonia as ammonium thioglycolate, as the chemical that attacks the sulfur bonds. Sodium hydroxide is a relaxer alkali, and peroxide and bromate are oxidizers for the neutralizing step.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3942,9 +3960,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4c61a8644a93ef6a4da0271f34dd044ececc2258de70fe7b5df99863ecd9ba0e",
+        "revision": "d8adb6dd00e7ba0283377a67170c07dfa5caaee39ec1ec4716264c00499d4431",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The review article says hydroxide alkalies turn cystine into lanthionine and names the process lanthionization, with a third of the cystine replaced. Emulsification and saponification concern oils and fats, and neutralization comes after the relaxer.",
+        "reason": "The article says alkalies react with cystine to give lanthionine, a process called lanthionization, replacing about a third of the cystine. Emulsifying, soap making and neutralizing are different processes and do not break the disulfide bond this way.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4012,9 +4030,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e6f9da74510b1a8003397904f394f8de26b4d10b5fcb3d6cb3cd7d12c587c24b",
+        "revision": "5b41bb2bb181f037629de8a6355e294d9807c59529d45cfc38f11c1de07e4b0a",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The V-TECS 73 guide runs comb out tangles, sensitivity test, four sections, base, straightener, then rinse and shampoo, and V-TECS 69 also begins with detangling. Sectioning, base and rinsing all come later, and the stem gives clean, dry hair.",
+        "reason": "V-TECS 73 steps 4 to 7 run comb out tangles, sensitivity test, four sections, base, with rinsing at step 12. V-TECS 69 also starts with detangling. Of the four offered, detangling is therefore first on the clean, dry hair in the stem.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4047,9 +4065,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e93ee051615f6533cb479dd7855bda36971e976b5965202a32d9e7ae7e9a20bc",
+        "revision": "c5ada01a194a3df9f2c7a7af7c833005d19aeff63bc61239580c5922aa28cd76",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Step 8 of V-TECS 73 says begin at the nape with quarter-inch partings and apply the straightener. The front hairline, crown and temples are not the starting area. The hairline appears only in the base step.",
+        "reason": "Step 8 of V-TECS 73 begins the straightener at the nape in quarter-inch partings. The hairline is mentioned only for the protective base, and crown and temples are not given as a starting area.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4096,9 +4114,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "06769ca259753db6837c288940baa045fe89a908fd6af16becec1083a42220fe",
+        "revision": "7d15e87c5e9fd0e7cbfd7f4d24a17bbcd8547bcb7196e3f65dd0c1ee19a5a60b",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The article says a hot iron applied during the thio process gives permanent straightening, called Japanese straightening or thermal reconditioning. Hot combs appear apart from that, with oils and only temporary results, and steam or rollers are not used. The explanation no longer claims an order of steps.",
+        "reason": "The article says a hot iron applied during the thio process gives permanent straightening and calls this Japanese straightening or thermal reconditioning. Hot combs belong to its older oil method with temporary results; steam and rollers do not appear.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4131,9 +4149,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "373288f3ff447d3ccaec846a02f002e4ee847f6b2cc7ed83d6c978607781edbb",
+        "revision": "bf4bb02ffccfa0d42cd007982471a20f16578fc5cbf84633178ee4efaab8f74a",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The V-TECS 78 answer is body heat at the scalp, with more porous ends as the reason to hold back the ends. That puts high porosity at the wrong end of the strand for option D. Scalp oil and denser root pigment are not given.",
+        "reason": "The V-TECS 78 answer gives body heat at the scalp for the half-inch gap and porous ends for the one-inch gap. High porosity is thus at the ends, not the roots, and scalp oil or root pigment is not offered as a reason.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4159,9 +4177,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "37a22193bf42f79846cc14ed01280bf800e28a0fa87b8826f869ce944a5a7db9",
+        "revision": "0255fc41180ea4493ae59f5f78837f4e47ed9ad6ac6601b8d7ee8ec8ae73b8af",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The V-TECS 76 list ends with pale yellow after black, brown, red, red-gold and gold-yellow. Gold and red-gold come earlier and white is not a listed stage, so pale yellow is the last and lightest.",
+        "reason": "The V-TECS 76 list runs black, brown, red, red-gold, gold-yellow and pale yellow. Gold and red-gold come before the end, and white is not a stage of lightening, so pale yellow is last.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4236,9 +4254,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1c3bfb0342a7723d19e71f2ed548bcea4739a272c1f1587dee433a930c16e123",
+        "revision": "4077ef89d51013fb848f8c86cf26bc214d1d175cbd8a41c8aaa8fabe36c7f730",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The article says permanent color can lighten the original color and is an oxidation reaction in the cortex, most often with ammonia. It says demi-permanent dyes do not lighten. The curriculum has temporary color only coating and semi-permanent only in the cuticle.",
+        "reason": "The article says permanent color can lighten the original shade and works by oxidation with peroxide in the cortex, mostly with ammonia. It says demi-permanent dyes do not lighten; the curriculum has temporary color coating the outside and neither temporary nor semi-permanent color changing the hair chemically.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4279,9 +4297,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ed945abb3c99cc9c5cbb9fafb382991823eb9876451610871ce6dc929899f415",
+        "revision": "463218970ada4912b9041901814e26c88144742ddff487a0b6f4cb20990c6a7c",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit VIII says a cold wave cannot be performed over hair that contains a metallic tint and that aniline tints do not interfere with the lotion. Temporary rinses only coat and wash off, and no such bar is stated for semi-permanent color.",
+        "reason": "Unit VIII says a cold wave cannot be performed over hair with a metallic tint and that aniline tints do not interfere with the lotion. A temporary rinse washes off in one shampoo, and no such bar is stated for semi-permanent color.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4307,9 +4325,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fce876374a85ad7cd534c3b5457015754db29e38a44a71935ced176acf660072",
+        "revision": "ca5dca0fcbd06f0dcfd0d0df91fdc4edb81716ef89cd0f70e1eff8f7fa5a8fb3",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Unit VIII says about 10 percent of people react to aniline derivatives and that patch tests are therefore required in most states. Vegetable henna, a temporary rinse and a crayon do not carry that aniline warning in the unit.",
+        "reason": "Unit VIII says about 10 percent of people react to aniline derivatives, so most states require patch tests first. It gives no such allergy warning for vegetable dyes or the coating rinses, and the stem's word pure excludes compound henna.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4370,9 +4388,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0fb8a0b105a356b4ab1d8067a8fca5301fa076fe22481f3fd5f0213525970736",
+        "revision": "b26541f1dcb538275fd5d138d1fc7427e0cda46e8a96414aaa0fb8935a6520c4",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "Both guides give 6 percent for 20 volume. The handbook ties 3 percent to 10 volume, 9 percent to 30 volume and 12 percent to 40 volume, so each wrong figure is another strength. The oxygen sentence is in Unit VII.",
+        "reason": "The handbook ties 10, 20, 30 and 40 volume to 3, 6, 9 and 12 percent, and the curriculum's label example is 20 volume, 6 percent. A later line there prints 20-volume 10 percent, a slip: 20 volumes of oxygen works out to about 6 percent. Ten is not an option.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4399,9 +4417,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3ea45934c02c33f21e72987e49c135f0a89937ebc442f088a1e06d6f7f618be7",
+        "revision": "998af9cdbbc31ddcecf2a2f236e9c7fa3751bc100a300f4a4806ffa629c68b06",
         "reviewer": "reader-cosmetology-oh",
-        "reason": "The V-TECS 101 answer prefers T-pins over clippies or bobby pins for rollers and curls, to avoid damaging the wig foundation. That excludes two options directly, and a duckbill clip is a clip-type fastener with no support in the guide.",
+        "reason": "The V-TECS 101 answer prefers T-pins to clippies or bobby pins for both rollers and curls, to spare the wig foundation. Two options are named as unsuitable, and duckbill clips are sectioning clips the guide does not suggest for this.",
         "math": "none",
         "official": true,
         "question": true,

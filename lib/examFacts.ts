@@ -87,6 +87,80 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the RECO Learner Exam Handbook, version 1.2 (December 2025), and RECO's Examinations and Becoming a real estate agent pages, checked December 2026",
     source: { name: "RECO: Examinations", url: "https://www.reco.on.ca/learners/examinations" },
   },
+  praxis5165: {
+    answer:
+      "Praxis Mathematics (5165) tests the mathematics needed to teach at the secondary level. ETS allows 180 minutes for 66 questions. About a quarter apply mathematics to teaching tasks. Tigertest offers four shorter practice tests with single-answer questions.",
+    rows: [
+      { label: "Format", value: "Computer delivered" },
+      { label: "Questions", value: "66" },
+      { label: "Time", value: "180 minutes" },
+      { label: "Calculator", value: "On-screen graphing calculator" },
+      { label: "Passing score", value: "Set by the licensing agency" },
+    ],
+    basedOn: "ETS Praxis Mathematics (5165) Study Companion, test overview and content topics.",
+    source: { name: "ETS Praxis Mathematics (5165) Study Companion", url: "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5165.pdf" },
+  },
+  mpje: {
+    answer:
+      "The MPJE (Multistate Pharmacy Jurisprudence Examination) is NABP's pharmacy law exam, used by state boards of pharmacy to license pharmacists. It has 120 questions in 2.5 hours, of which 100 are scored, and a scaled score of 75 passes. It tests federal and state law together; this practice test covers the federal part.",
+    rows: [
+      { label: "Questions", value: "120 (100 scored, 20 unscored pretest)" },
+      { label: "Time", value: "2.5 hours" },
+      { label: "Passing score", value: "Scaled 75 on a 0 to 100 scale (not a percentage)" },
+      { label: "Outline", value: "New MPJE Content Outline from March 1, 2027" },
+      { label: "This practice test", value: "Federal pharmacy law; state rules are not included" },
+    ],
+    basedOn: "NABP's MPJE Content Outline (in force March 1, 2027) and current federal statutes and regulations, checked December 2026",
+    source: { name: "NABP: MPJE Content Outline", url: "https://nabp.pharmacy/news/blog/mpje-content-outline/" },
+  },
+  personallines: {
+    answer:
+      "The personal lines exam is a state license exam for producers who sell home, auto and other noncommercial insurance to individuals and families. Each state sets its own exam, with a general portion on policies and insurance principles and a part on that state's law. Ohio's exam, for example, has 100 questions, a 2-hour limit and a minimum passing score of 70%.",
+    rows: [
+      { label: "Questions", value: "Varies by state; 100 in Ohio, Indiana and Alabama" },
+      { label: "Time", value: "Varies by state; 2 hours in Ohio and Alabama, 1 hour 40 minutes in Indiana" },
+      { label: "Pass mark", value: "Set by each state; 70% in Ohio and Alabama" },
+    ],
+    basedOn: "the Ohio PSI bulletin, the Indiana personal lines content outline and the University of Alabama testing page, checked December 2026",
+    source: { name: "PSI: Ohio Insurance License Examination bulletin", url: "https://test-takers.psiexams.com/api/content/bulletin/5493" },
+  },
+  phcpa: {
+    answer:
+      "The Philippine CPA board exam covers six subjects. Five papers contain 70 multiple-choice questions each and Regulatory Framework for Business Transactions contains 100. Tigertest mixes all six in shorter practice tests.",
+    rows: [
+      { label: "Official format", value: "Six papers, 450 multiple-choice questions in total" },
+      { label: "General pass rule", value: "75% general average with no subject below 65%" },
+      { label: "Practice format", value: "Four mixed tests of 50 questions, scored by number correct" },
+    ],
+    basedOn: "PRC Board of Accountancy Resolution 30 of 2022 and section 16 of Republic Act 9298",
+    source: { name: "PRC Board of Accountancy tables of specifications", url: "https://www.prc.gov.ph/sites/default/files/2022-30%20BOA%20TOS%20Final.pdf" },
+  },
+  praxis5205: {
+    answer:
+      "Praxis Teaching Reading: Elementary (5205) tests how beginning teachers support reading and writing in kindergarten through grade six. ETS allows 150 minutes for 90 selected-response questions and 3 constructed responses. The written responses count for about 25% of the score. Tigertest covers the five selected-response areas only.",
+    rows: [
+      { label: "Format", value: "Computer delivered" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Selected response", value: "90 questions, about 75% of the score" },
+      { label: "Constructed response", value: "3 questions, about 25% of the score" },
+      { label: "Passing score", value: "Set by the state or licensing agency" },
+    ],
+    basedOn: "the ETS Praxis 5205 Study Companion and 2026-27 Praxis Tests Information Bulletin, checked December 2026",
+    source: { name: "ETS Praxis Teaching Reading: Elementary (5205) Study Companion", url: "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5205.pdf" },
+  },
+  soap: {
+    answer:
+      "The Society of Actuaries gives candidates three hours to answer 30 multiple-choice questions on Exam P. Each question has five choices and one correct answer. The exam covers general probability, univariate random variables and multivariate random variables.",
+    rows: [
+      { label: "Questions", value: "30, including unscored pilot questions" },
+      { label: "Time", value: "3 hours" },
+      { label: "Choices", value: "5 per question, with 1 correct answer" },
+      { label: "Scoring", value: "SOA scales exam forms and counts unanswered scored questions as incorrect." },
+      { label: "Reference", value: "SOA provides a standard normal table." },
+    ],
+    basedOn: "the Society of Actuaries Exam P syllabuses for November 2026, January 2027 and March 2027, checked December 2026",
+    source: { name: "Society of Actuaries Exam P syllabuses", url: "https://www.soa.org/education/exam-req/edu-exam-p-detail/study" },
+  },
   onmortgage: {
     answer:
       "The Ontario Mortgage Agent Level 1 exam is the final exam of an FSRA-approved Mortgage Agent Level 1 course, which every new mortgage agent in Ontario must pass before applying for a licence. Each approved provider sets its own exam; the Mortgage Professionals Canada exam has 50 multiple-choice questions and a 60% pass mark.",

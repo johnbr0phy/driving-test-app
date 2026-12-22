@@ -1,0 +1,528 @@
+{
+  "author": "builder-contractorlaw-nc",
+  "novice": "novice-contractorlaw-nc",
+  "choices": "choices-contractorlaw-nc",
+  "reviewer": "reader-contractorlaw-nc",
+  "items": {
+    "CBLNC-LIC-001": {
+      "mistakes": {
+        "0": "Relies on the older, lower $30,000 threshold and does not know the statute was raised.",
+        "2": "Believes even a modest remodeling job of $25,000 already counts as general contracting, setting the licensing line too low.",
+        "3": "Confuses the licensing threshold with the $50,000 contract size used in the public bond statute."
+      },
+      "defence": "",
+      "revision": "be3e042dc982744046d0480257e420644571ce5898784c9ed100d6ba6d42dd4e",
+      "novice": "knowledge",
+      "rule": "The $40,000 licensing threshold must be known; the other amounts are close and believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-002": {
+      "mistakes": {
+        "0": "Uses the original contract price only and thinks later amendments do not change the cost of the undertaking.",
+        "1": "Adds the land to the original contract price and leaves the amendment out.",
+        "2": "Counts the amendment correctly but also adds the land, believing the undertaking includes everything the owner spent."
+      },
+      "defence": "The four totals are each a different treatment of the amendment and the land, so arithmetic alone does not decide it: the reader must know that the rule counts amendments and excludes land.",
+      "revision": "291314396ed51406d255503ddfed6aed46092db03d373a2b3017e07385f28d21",
+      "novice": "knowledge",
+      "rule": "Must know that cost of the undertaking adds amendments to the contract and leaves out land; four totals reflect each inclusion choice.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-003": {
+      "mistakes": {
+        "1": "Thinks the limited ceiling is higher than $750,000 and so reaches a $1,200,000 project.",
+        "2": "Believes any project above one million dollars needs a license with no cap, overlooking the $1,500,000 intermediate ceiling.",
+        "3": "Mistakes the label for holding every classification for a project value tier."
+      },
+      "defence": "",
+      "revision": "efae7b8dbb2e215ecd7a81a461f7099b752306a78b90be44a27f4cf170106212",
+      "novice": "knowledge",
+      "rule": "One must know the Limited ceiling is below $1,200,000 and the Intermediate ceiling covers it.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-004": {
+      "mistakes": {
+        "0": "Thinks half a year of family occupancy is enough to prove the home was built for the owner's own use.",
+        "1": "Carries over a two-year home occupancy period such as the one used for the federal home sale tax exclusion.",
+        "3": "Assumes the owner-builder exemption carries a three-year occupancy requirement, as a long anti-speculation rule might."
+      },
+      "defence": "All four periods look like ordinary occupancy rules and nothing in the stem hints at one, so choosing 12 months needs the statute's presumption period.",
+      "revision": "879ea02268eeaf9dbfff494968f4345fa2dd2028d325930872051752776ea8e0",
+      "novice": "knowledge",
+      "rule": "Must know the rental presumption window after completion is 12 months; 6, 24 and 36 months are all reasonable periods, and a one-year hunch is only a guess.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-005": {
+      "mistakes": {
+        "0": "The candidate believes the $75,000 figure is the limited license net worth alternative, when it is the working capital an intermediate license applicant must show.",
+        "1": "The candidate believes the smallest license class accepts a round $50,000 net worth, setting the alternative lower than the rule does.",
+        "2": "The candidate believes the $150,000 figure is a net worth test for a limited license, when it is the working capital an unlimited license applicant must show."
+      },
+      "defence": "",
+      "revision": "360c5ad138c592855fef468ff554601e6b470971300b6e4c8c93845a70b0586f",
+      "novice": "knowledge",
+      "rule": "Must know the net worth figure that substitutes for $17,000 working capital on a North Carolina limited license; the amounts are all plausible and nothing in the stem derives one from $17,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-006": {
+      "mistakes": {
+        "0": "Picks the bond set for a limited license.",
+        "2": "Confuses the bond amount with the $750,000 project ceiling of a limited license.",
+        "3": "Picks the bond set for an unlimited license."
+      },
+      "defence": "Three of the figures are real amounts from the same licensing scheme and the middle position holds two of them, so a reader must know which bond belongs to the intermediate level.",
+      "revision": "66c54c0fe904214b7704357f513c974c3e73bc5725fcf082cbaf1baa07664459",
+      "novice": "knowledge",
+      "rule": "The bond amount substituting for working capital at the intermediate level ($500,000) must be memorized.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-007": {
+      "mistakes": {
+        "0": "Assumes a one-month grace period as with many business filings.",
+        "1": "Confuses the period with the 60 days between a license's January expiry and its invalidity.",
+        "3": "Confuses the period with the 120-day limit for filing a claim of lien."
+      },
+      "defence": "",
+      "revision": "278fb1641fa581e78dc25db441c584163558c3bcf4c7c9db95ab6aac166156dd",
+      "novice": "knowledge",
+      "rule": "The 90-day grace period after the only qualifier leaves has to be recalled among 30, 60, 90 and 120.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-008": {
+      "mistakes": {
+        "1": "Thinks the Board demands almost immediate notice, within a working week.",
+        "2": "Applies the 30-day notice the rules use when a surety cancels a license bond.",
+        "3": "Thinks notice can wait until the 90-day life of the license without a qualifier runs out."
+      },
+      "defence": "",
+      "revision": "814720fc7042cadfba0622dfca49db0c6526219adf0153a70a3f9a84c813b367",
+      "novice": "knowledge",
+      "rule": "The written notice period after a qualifier separates (10 days) must be known; it is easily confused with other periods.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNC-LIC-009": {
+      "mistakes": {
+        "0": "Believes a qualifier must be tied exclusively to a single licensee.",
+        "2": "Knows that more than one license is allowed but overstates the cap by one.",
+        "3": "Treats the qualifier as lending an exam credential that several companies can share widely."
+      },
+      "defence": "One, two and three are equally natural caps and the stem already implies only that a limit exists, so the Board rule itself has to be known.",
+      "revision": "8cfe0126e8d1a303130f1bcd6ec8ef5c0bb7f2539a5c80b5258ee71207b18891",
+      "novice": "knowledge",
+      "rule": "The maximum number of licenses one person can qualify (two) is recall; one or three are just as sensible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-LIC-010": {
+      "mistakes": {
+        "0": "Assumes a one-month renewal grace period.",
+        "1": "Confuses this with the 90 days a license lasts after its only qualifier leaves.",
+        "2": "Thinks the grace period runs only to the middle of February, a month and a half after expiry."
+      },
+      "defence": "",
+      "revision": "5d15250e2e67634bb5da5e9383520816e700d22ed85f5c491f3e93a188d363db",
+      "novice": "knowledge",
+      "rule": "The interval from expiry to invalidity (60 days) is recall among 30, 45, 60 and 90.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-LIC-011": {
+      "mistakes": {
+        "1": "Confuses archiving with the two-year point at which an inactive license needs more education hours to return.",
+        "2": "Believes a lapsed license can be revived only for three years, borrowing a common limitation period.",
+        "3": "Uses the six-year outer limit that applies to certain recovery fund claims."
+      },
+      "defence": "",
+      "revision": "16e755571f8875c66327326b7db5b430b20bf4cfb615669b87d283fed117406c",
+      "novice": "knowledge",
+      "rule": "The four years of invalidity before archiving is an arbitrary figure among 2, 3, 4 and 6.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-012": {
+      "mistakes": {
+        "0": "Mistakes the two mandatory course hours for the carryover limit.",
+        "1": "Thinks all six elective hours of a year can be banked for the next one.",
+        "3": "Thinks a full year's eight hours can be completed in advance and carried over."
+      },
+      "defence": "",
+      "revision": "26b01bc2968e74f5593cd2a41432bb795be905a24a5b1a0d97bdda118503f089",
+      "novice": "knowledge",
+      "rule": "The carryover cap on elective hours (four) cannot be inferred from the four small even numbers.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-013": {
+      "mistakes": {
+        "1": "Assumes public road work, being heavily regulated, must carry the education duty.",
+        "2": "Assumes the safety risks of utility work are why continuing education is required.",
+        "3": "Believes trade-specific licensees must keep their special skill current through yearly courses."
+      },
+      "defence": "",
+      "revision": "dce5594f4695753713e0656b85c546beaaca4d9b2114f956e6998ef36c9e4e7e",
+      "novice": "knowledge",
+      "rule": "Requires knowing which classification carries annual continuing education; no option is singled out by the wording.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-014": {
+      "mistakes": {
+        "0": "Applies the figure for the first two years of inactivity to a license inactive for three.",
+        "1": "Thinks the longer-inactivity rule adds only half a year's hours to the normal eight.",
+        "2": "Multiplies eight hours by the three missed years."
+      },
+      "defence": "",
+      "revision": "abca15094848fd0c512cec0fd8fd4decba19d07ccd2155fda36a9da254acc813",
+      "novice": "knowledge",
+      "rule": "The education hours required after three years inactive (16) cannot be worked out from the stem.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNC-LIC-015": {
+      "mistakes": {
+        "0": "Confuses conviction reporting with the 10-day notice of a qualifier's separation.",
+        "1": "Applies the 30-day reporting period common to other professional license rules and to a cancelled license bond.",
+        "3": "Confuses the period with the 180-day limit for suing to enforce a lien."
+      },
+      "defence": "The guesser had no clue to use: even the informed blind reader picked 30 days from memory, which shows that 60 days has to be known from the Board rule.",
+      "revision": "4752776f7c7f8ff8f75974f4677932a29ed02116b8b9d54f026baf5fe015c4d4",
+      "novice": "knowledge",
+      "rule": "The reporting period for a misdemeanor conviction (30 days) has to be recalled among 10, 30, 60 and 180.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-016": {
+      "mistakes": {
+        "0": "Thinks unlicensed contracting is graded at the more serious misdemeanor level.",
+        "2": "Uses the class that applies to a building official who issues a permit without the required proof.",
+        "3": "Believes contracting without a license is treated as a felony, like fraud."
+      },
+      "defence": "Three adjacent misdemeanor classes and a low felony class are all credible penalties, and picking the middle one does not follow from any wording; the statute's grade must be known.",
+      "revision": "0595e8262691858dbece52788c3f3bd6ae45773b41d5dd7a36af4303d386a9ac",
+      "novice": "knowledge",
+      "rule": "The offense grade for unlicensed general contracting (Class 2 misdemeanor) must be known; all grades look possible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-LIC-017": {
+      "mistakes": {
+        "1": "Assumes the permit office checks cover for damage to third parties.",
+        "2": "Thinks the building under construction must be insured before a permit is issued.",
+        "3": "Transfers the bond rule for public contracts to an ordinary building permit."
+      },
+      "defence": "Every option is a normal construction protection an owner might demand, so the reader needs to know which one the permit statute names.",
+      "revision": "a59fd53b73fcd7dcf5caf2d7886e8216aa025e0630d6ee349b3c9afa15ac4e7a",
+      "novice": "knowledge",
+      "rule": "Must know the permit requires proof of workers' compensation coverage; liability, builder's risk and bond are all plausible permit demands.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-018": {
+      "mistakes": {
+        "0": "The candidate believes the fund uses a short claim window of six months after the appeals end, like a brief notice deadline.",
+        "1": "The candidate believes a homeowner has two years after the judgment becomes final, treating the fund deadline like a general limitation period for a lawsuit.",
+        "2": "The candidate believes the three-year period applies to every claim, when it runs from discovery of the misconduct and only covers a contractor's bankruptcy, death or dissolution."
+      },
+      "defence": "The options-only reader picked one year but marked it a guess, a one in four chance. All four options are ordinary legal deadlines in the same form, and three years is a real deadline in the same rule for other claims, so choosing one year reliably takes knowing the judgment deadline. The novice reader also found no cue in the stem.",
+      "revision": "7d385a5981c293e8a28820667e6c7c3e84ee647e685ac6b1b4f7bafc59dc061a",
+      "novice": "knowledge",
+      "rule": "Must know the Recovery Fund filing deadline after all appeals on the unsatisfied judgment end; six months and one, two or three years are all plausible limitation periods and the stem gives no cue.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-019": {
+      "mistakes": {
+        "0": "Confuses holding every kind of work with having no cap on project value.",
+        "2": "Treats a project value tier as a description of the kinds of work covered.",
+        "3": "Thinks the specialty classification gathers all trades together under one license."
+      },
+      "defence": "",
+      "revision": "9cc7e110bf729718c4fb8fadd2d663a0bdfaba37d0eaf857c288081d01c53f0d",
+      "novice": "knowledge",
+      "rule": "Requires knowing the term Unclassified; a beginner would likely be drawn to Unlimited, which is a limitation rather than the all-classification label.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-020": {
+      "mistakes": {
+        "0": "Thinks a joint venture needs two partners who could each carry the whole project.",
+        "1": "Applies a voting-style majority rule to the members' limitations.",
+        "3": "Extends the all-members rule for classification to the limitation as well."
+      },
+      "defence": "Requiring every member is the more cautious and natural guess because the classification rule works that way; choosing one needs the split the Board rule makes between classification and limitation.",
+      "revision": "a9f1de09f5daaf998cdcf0458e4f9fca1e30721c3482d3198417dc3a99333c77",
+      "novice": "knowledge",
+      "rule": "One has to know the joint venture rule on how many members need the sufficient license limitation when all hold the classification; 'at least one' and 'every one' are both plausible to a beginner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-021": {
+      "mistakes": {
+        "0": "Thinks general contracting work must be merely incidental to the electrical bid.",
+        "1": "Believes general contracting work may be large as long as it stays clearly under half.",
+        "2": "Applies a half-of-the-job test, assuming the electrical work need only equal the rest."
+      },
+      "defence": "",
+      "revision": "e086e4165738e409c86ed08bf1564dc8147ddb4f3999c855fb2d3b9b245b5bd3",
+      "novice": "knowledge",
+      "rule": "The percentage cap on general contracting work within an electrical contractor's direct bid (25%) is recall among four plausible shares.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-BON-001": {
+      "mistakes": {
+        "1": "Assumes a two-month filing window after finishing the work.",
+        "2": "Transfers the 90-day claim period familiar from federal payment bond law to a private lien.",
+        "3": "Confuses the deadline to file the claim with the deadline to sue on it."
+      },
+      "defence": "The 180-day option is a real deadline in the same lien law and 90 days is a familiar construction claim period, so knowing one lien number is not enough: the filing step must be told apart from the lawsuit.",
+      "revision": "2b45d2faea3811ead5ccffe11cea2b5c864b6efa210611079f251e9c3f89e631",
+      "novice": "knowledge",
+      "rule": "The 120-day claim of lien deadline from last furnishing is pure recall; 60, 90 and 180 are all plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLNC-BON-002": {
+      "mistakes": {
+        "0": "Assumes a lien on land is recorded where deeds and mortgages are.",
+        "1": "Confuses a lien on real property with a financing statement on personal property.",
+        "3": "Thinks construction liens are kept with property tax liens."
+      },
+      "defence": "",
+      "revision": "3b90c4bb791ff548a4ee40e1b72a8e548c30abe607e210db78fc3ade3700c135",
+      "novice": "knowledge",
+      "rule": "One must know the lien on real property is filed with the clerk of superior court; Register of deeds is a strong lure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-BON-003": {
+      "mistakes": {
+        "0": "Confuses the date that starts the filing deadline with the date the lien takes effect.",
+        "2": "Thinks the security arises as soon as the parties make their agreement.",
+        "3": "Applies the usual recording rule, under which an interest counts from filing."
+      },
+      "defence": "",
+      "revision": "cb0452b6c7cd145f36b1d1220dceb4661e06bbf054f2dd778223af15c1c2ccf6",
+      "novice": "knowledge",
+      "rule": "Requires knowing the lien relates back to first furnishing; filing date or contract signing are reasonable guesses.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLNC-BON-004": {
+      "mistakes": {
+        "0": "Confuses the notice with the seven-day period for paying subcontractors.",
+        "2": "Assumes a customary one-month preliminary notice period.",
+        "3": "Believes the notice can wait until about the first billing cycle has gone unpaid."
+      },
+      "defence": "",
+      "revision": "bc663427be4515a08610075834ab86e254214ecdeef3b118428969dee9dc6e19",
+      "novice": "knowledge",
+      "rule": "One must know the 15-day Notice to Lien Agent period from first furnishing; 7, 30 and 45 are plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNC-BON-005": {
+      "mistakes": {
+        "0": "Confuses the size of the individual contract with the total for the project.",
+        "1": "Applies the federal public works bond threshold to a county project.",
+        "2": "Applies the threshold for State agencies to a county."
+      },
+      "defence": "",
+      "revision": "6a3622eb870f1d095c9ed386863c178ddeb455177becf3704cacec2be6177a47",
+      "novice": "knowledge",
+      "rule": "The county bond threshold on total construction contracts ($300,000) has to be known; all four dollar figures are believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-BON-006": {
+      "mistakes": {
+        "0": "Uses the cash deposit rule, under which only the amount claimed is needed.",
+        "1": "Uses a multiple of one and one-half instead of one and one-fourth.",
+        "3": "Assumes the bond must be double the claim."
+      },
+      "defence": "",
+      "revision": "553c467bd92427cc2160c1e8c8cd341af30959c249fa12a3569cb90e8984e802",
+      "novice": "knowledge",
+      "rule": "One must know the discharge bond is 125% of the claim, giving $50,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-RSK-002": {
+      "mistakes": {
+        "1": "The candidate believes the owner is the principal because the owner is the main party who hires the contractor, when the principal is the contractor that furnishes the bond.",
+        "2": "The candidate believes the owner is the surety because the bond makes the owner sure of completion, when the surety is the company that gives the guarantee.",
+        "3": "The candidate believes the indemnitor is the party that gets compensated for a loss, when it is the party that promises to pay the surety back."
+      },
+      "defence": "",
+      "revision": "23f12943d3941bc161948c38ced3e80ef191e851966aa19e37f192da3cafccc3",
+      "novice": "knowledge",
+      "rule": "Must know surety bond party names: the party protected by the bond (the owner) is the obligee, while the contractor is the principal; a beginner could easily pick Principal for the owner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-RSK-007": {
+      "mistakes": {
+        "0": "Thinks the owner who received the benefit of the payment must give it back.",
+        "1": "Thinks the agent who arranged the bond bears the loss when it goes wrong.",
+        "2": "Treats the bond premium like an insurance premium that transfers the loss for good."
+      },
+      "defence": "The insurance option states the most common beginner belief about bonds, and choosing the principal means knowing both that suretyship is not insurance and who the principal is.",
+      "revision": "28a38a5a988dbc89ceedee214bec05090ea49121c51d0bc5385940632aeeb4ba",
+      "novice": "knowledge",
+      "rule": "One must know surety bonds differ from insurance and that the bonded party, called the principal, indemnifies the surety.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-CALL-001": {
+      "mistakes": {
+        "0": "Uses the two-day call-before-you-dig notice familiar from general safety campaigns.",
+        "2": "Assumes a full working week of notice is required.",
+        "3": "Applies the minimum notice for work near an underwater facility to ordinary digging."
+      },
+      "defence": "Two and three days are both common call-before-you-dig periods and 10 is a real figure in the same statute, so the ordinary-digging period has to be known.",
+      "revision": "0862139b9850405ed52020ed57090bb1659c5b05b8e52dea6c801b9c72439498",
+      "novice": "knowledge",
+      "rule": "The excavation notice period for non-underwater work (3 full working days) is recall; 2, 5 and 10 are all believable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-CALL-002": {
+      "mistakes": {
+        "1": "Confuses the life of the notice with the 10-day advance notice near underwater facilities.",
+        "2": "Assumes the marks must be renewed about every two weeks.",
+        "3": "Believes one notice lasts through a typical phase of site work of about six weeks."
+      },
+      "defence": "",
+      "revision": "bfa3ce9db3dcb7e66a456aee7a0bbb69f492c4279877c42bd4327ad4e40f2e80",
+      "novice": "knowledge",
+      "rule": "The life of an excavation notice (28 calendar days) is a specific figure not suggested by the wording.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-CALL-003": {
+      "mistakes": {
+        "0": "Halves the clearance, reading 24 inches as the total width across both sides.",
+        "1": "Uses the 18-inch tolerance zone found in general excavation guidance.",
+        "3": "Adds an extra foot because the size of the facility is unknown."
+      },
+      "defence": "",
+      "revision": "86fa709180348bc3f7cb606a520e9d0f0631b349bd19f2ec7a62f75e3b9223d2",
+      "novice": "knowledge",
+      "rule": "The tolerance distance when no diameter is marked (24 inches beyond each edge) must be memorized.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-CALL-004": {
+      "mistakes": {
+        "1": "Thinks an unmarked line is treated as an immediate emergency with a one-hour response.",
+        "2": "Assumes the operator has the rest of the working day or overnight to respond.",
+        "3": "Assumes a next-day response, as for an ordinary urgent service call."
+      },
+      "defence": "",
+      "revision": "a783e40c65fa9392578547307592fbcb93852376a6eab5b0099776056cac5bad",
+      "novice": "knowledge",
+      "rule": "The operator's response time after additional notice (3 hours) is arbitrary among 1, 3, 12 and 24.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-CALL-005": {
+      "mistakes": {
+        "0": "Confuses the excavator's outline with temporary survey markings.",
+        "2": "Picks the general caution color, which actually marks gas and oil lines.",
+        "3": "Picks the familiar construction zone color, which actually marks communication lines."
+      },
+      "defence": "",
+      "revision": "b992e960b2306420fb1836cb4c99b514eb2e0ce39777960000cc7dd5aac416ef",
+      "novice": "knowledge",
+      "rule": "Needs the excavation color code (white for premarking); the other colors are real utility marking colors.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-ERO-001": {
+      "mistakes": {
+        "0": "Confuses the slope deadline with the 28-day life of an excavation notice.",
+        "1": "Applies a long period suited to permanent ground cover to bare slopes after each grading phase.",
+        "2": "Confuses the slope deadline with the 30 days for filing the erosion control plan."
+      },
+      "defence": "",
+      "revision": "081616f4d3a7af95d912f3e7e3a0cb782d6e4aef27d1dd03b52fe2a451de72f6",
+      "novice": "knowledge",
+      "rule": "One has to know the Act's specific calendar-day deadline for ground cover after a grading phase; 21, 28, 30 and 90 give no wording clue, and ruling out 90 as too long still leaves three plausible periods.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-ERO-002": {
+      "mistakes": {
+        "0": "Thinks the plan is a simple advance notice like the longer utility locate notice.",
+        "1": "Assumes two weeks is enough for the agency to review a small site.",
+        "3": "Thinks the filing must allow for a longer review than the statute sets."
+      },
+      "defence": "The stem's words about an express permit and three acres do not point to a number, and 15 and 45 days are believable review times, so the statutory period must be known.",
+      "revision": "2eac5e34279e22f552f98b96a8225db4cffa5f25d60be8ec4e6e5607d647614c",
+      "novice": "knowledge",
+      "rule": "The advance filing period for an erosion plan without an express permit (30 days) is a bare number among four plausible day counts.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNC-SAF-020": {
+      "mistakes": {
+        "0": "Thinks sites below one acre need coverage on their own, without being part of a larger plan.",
+        "2": "Remembers only the large construction category, which begins at five acres.",
+        "3": "Believes only major land clearing projects are regulated for stormwater."
+      },
+      "defence": "Five acres is a real threshold in the same regulation, so the reader must know that small construction activity extends the duty down to one acre.",
+      "revision": "ccb4890f9c6f504c266c6e08f1b18de2829301d75340683393d45825fc56faea",
+      "novice": "knowledge",
+      "rule": "The one-acre federal stormwater disturbance threshold has to be known; half, five and ten acres are credible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLNC-PAY-001": {
+      "mistakes": {
+        "0": "Confuses the payment period with the 10-day notice of a qualifier's separation.",
+        "1": "Uses the 14-day payment period found in federal construction contracts.",
+        "3": "Assumes a three-week processing time is allowed after the owner pays."
+      },
+      "defence": "Seven, 10 and 14 days are all periods used in prompt payment rules, so the shortest choice is not self-evident and the state's own number must be known.",
+      "revision": "4a4ac02e1d0635b38468c8ed5dda7b118daf64400f908f6439c28cd519f713aa",
+      "novice": "knowledge",
+      "rule": "The prompt-pay period after the contractor receives payment (7 days) must be recalled; shortest is not an evident rule.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-PAY-002": {
+      "mistakes": {
+        "1": "Assumes the law sets a punitive rate to discourage late payment.",
+        "2": "Uses the finance charge commonly printed on supplier invoices.",
+        "3": "Assumes a bank-style yearly rate of about six percent is spread over the months."
+      },
+      "defence": "The rates step evenly and 1.5% is the familiar invoice rate, so a round 1% is only a guess unless the statute is known.",
+      "revision": "470228360648e01f9e479701e98b4e9ea332e7714f3324a6769603f40201a245",
+      "novice": "knowledge",
+      "rule": "The statutory 1% monthly late-payment rate must be known; 0.5, 1.5 and 2 are realistic.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNC-PAY-003": {
+      "mistakes": {
+        "0": "Believes freedom of contract lets the parties shift the risk of owner nonpayment to the subcontractor.",
+        "1": "Thinks the clause merely postpones payment for a reasonable time before it lapses.",
+        "2": "Thinks the protection can be waived by the subcontractor's written consent."
+      },
+      "defence": "The options give both outcomes twice with a reason each, and a beginner would expect a written term to bind, so the answer needs the rule that the statute overrides the agreement.",
+      "revision": "19661a849525011e648eff90cc4df37568304c60755e87224dad8ece5ca01924",
+      "novice": "knowledge",
+      "rule": "Requires knowing North Carolina voids pay-if-paid clauses; enforcing the signed wording is just as believable to a beginner.",
+      "pick": 3,
+      "why": "S"
+    }
+  }
+}

@@ -5,6 +5,7 @@ import Image from "next/image";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { Smartphone, Monitor } from "lucide-react";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
+import { StateTheoryLinks } from "@/components/exam/StateTheoryLinks";
 import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
@@ -91,6 +92,7 @@ export default function AdjusterLandingPage() {
         </div>
       </div>
 
+      <StateTheoryLinks family="adjuster" />
       <ExamFacts examId="adjuster" />
 
       {/* How it works */}

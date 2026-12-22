@@ -25,15 +25,12 @@ The [NIC National Esthetics Theory Examination bulletin](https://prov-testing.gi
 
 ## Virginia references
 
-The bulletin names [18VAC41-70, Esthetics Regulations](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/) as the state law reference, for study only. The ten law questions rest on these texts, each fetched 2026-12-22:
+The bulletin names 18VAC41-70, Esthetics Regulations, as the state law reference, for study only. The ten law questions rest on these texts, each fetched 2026-12-22:
 
-- [Virginia Administrative Code, 18VAC41-70-250, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section250/)
-- [Virginia Administrative Code, 18VAC41-70-40, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section40/)
-- [Virginia Administrative Code, 18VAC41-70-70, effective August 15, 2024](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section70/)
-- [Virginia Administrative Code, 18VAC41-70-270, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section270/)
-- [Virginia Administrative Code, 18VAC41-70-160, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section160/)
-- [Virginia Administrative Code, 18VAC41-70-30, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section30/)
-- [Virginia Administrative Code, 18VAC41-70-280, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/section280/)
+- [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-70, effective December 1, 2025, fetched 2026-12-22](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), for sections 250, 40, 270, 160, 30 and 280
+- [Virginia Register of Regulations, Vol. 40, Issue 23 (July 1, 2024), fast-track regulation 18VAC41-70, effective August 15, 2024, fetched 2026-12-22](https://register.dls.virginia.gov/vol40/iss23/v40i23.pdf), for section 70
+
+These are the dated issues that hold the latest amendment of each section. On 2026-12-22 the wording relied on, with the struck text left out, was compared with the online Virginia Administrative Code and was the same. The Register prints struck text beside new text, so some quotes in the evidence file contain repealed words, and each locator names them. The online Code pages are not cited because they print the current date.
 
 Sections 18VAC41-70-10, 15, 20, 60, 80, 140 and 260 were also read and no question rests on them.
 
@@ -107,7 +104,7 @@ Public texts support the general questions. Each quoted passage was matched agai
 - [Skin Carotenoids in Public Health and Nutricosmetics, Nutrients 2019;11(5):1093, PMC6566388](https://pmc-oa-opendata.s3.amazonaws.com/PMC6566388.1/PMC6566388.1.txt)
 - [US EPA, Basic Ozone Layer Science, last updated March 4, 2026](https://www.epa.gov/ozone-layer-protection/basic-ozone-layer-science)
 - [FDA, notice of draft guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, December 2, 2002 (67 FR 71577)](https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf)
-- [American Academy of Dermatology, Sunscreen FAQs, page read 2026-12-22](https://www.aad.org/media/stats-sunscreen)
+- [American Academy of Dermatology, How to apply sunscreen, page read 2026-12-22](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen)
 - [FDA, Labeling and Effectiveness Testing; Sunscreen Drug Products for Over-the-Counter Human Use; final rule, Federal Register, June 17, 2011](https://www.govinfo.gov/content/pkg/FR-2011-06-17/pdf/2011-14766.pdf)
 - [American Academy of Dermatology, How to decode sunscreen labels, page read 2026-12-22](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels)
 - [American Academy of Ophthalmology, eye makeup safety page, page read 2026-12-22](https://www.aao.org/eye-health/tips-prevention/eye-makeup)
@@ -140,16 +137,16 @@ Public texts support the general questions. Each quoted passage was matched agai
 
 | ID after `ESTHVA-` | Source and fact checked |
 |---|---|
-| VALAW-001 | Virginia Administrative Code, 18VAC41-70-250, effective December 1, 2025, 18VAC41-70-250 B 2. A master esthetician may use trichloroacetic acid of less than 20%. Also Virginia Administrative Code, 18VAC41-70-250, effective December 1, 2025, 18VAC41-70-250 B: Nonprescriptive hydroxy acids are on the list. Also Virginia Administrative Code, 18VAC41-70-250, effective December 1, 2025, 18VAC41-70-250 B 1: Jessner solutions are on the list. |
-| VALAW-002 | Virginia Administrative Code, 18VAC41-70-40, effective December 1, 2025, 18VAC41-70-40 D. A candidate who does not apply for initial licensure within five years of passing both exams must retake both. |
-| VALAW-003 | Virginia Administrative Code, 18VAC41-70-70, effective August 15, 2024, 18VAC41-70-70 A; Virginia Administrative Code, 18VAC41-70-70, effective August 15, 2024, 18VAC41-70-70 A; Virginia Administrative Code, 18VAC41-70-70, effective August 15, 2024, 18VAC41-70-70 A. Supervision is by a licensee in the same scope of practice. Estheticians may supervise waxing temporary license holders. Master estheticians, not estheticians, supervise across the two esthetics scopes. |
-| VALAW-004 | Virginia Administrative Code, 18VAC41-70-70, effective August 15, 2024, 18VAC41-70-70 B. A temporary license lasts 90 days and is not issued again. |
-| VALAW-005 | Virginia Administrative Code, 18VAC41-70-270, effective December 1, 2025, 18VAC41-70-270 D 9. Only sterile styptic powder or sterile liquid astringent may check bleeding. |
-| VALAW-006 | Virginia Administrative Code, 18VAC41-70-270, effective December 1, 2025, 18VAC41-70-270 I. The self-inspection form is kept for five years. |
-| VALAW-007 | Virginia Administrative Code, 18VAC41-70-270, effective December 1, 2025, 18VAC41-70-270 D 10. Blood-contact disposables are double-bagged, labeled biohazard and placed in a closed receptacle. |
-| VALAW-008 | Virginia Administrative Code, 18VAC41-70-160, effective December 1, 2025, 18VAC41-70-160 B; Virginia Administrative Code, 18VAC41-70-160, effective December 1, 2025, 18VAC41-70-160 A. Reinstatement ends two years after expiration. The reinstatement fee applies after 30 days. Also Virginia Administrative Code, 18VAC41-70-160, effective December 1, 2025, 18VAC41-70-160 B 1: After that point the person applies as a new applicant. |
-| VALAW-009 | Virginia Administrative Code, 18VAC41-70-30, effective December 1, 2025, 18VAC41-70-30 C. Three years of work experience may replace training that is not substantially equivalent. Also Virginia Administrative Code, 18VAC41-70-30, effective December 1, 2025, 18VAC41-70-30 C: The substitution applies where training is not substantially equivalent, and the work must be licensed. |
-| VALAW-010 | Virginia Administrative Code, 18VAC41-70-280, effective December 1, 2025, 18VAC41-70-280, subdivision 9. A change of name or address is reported in writing within 30 days. |
+| VALAW-001 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-250 B 2. A master esthetician may use trichloroacetic acid of less than 20%. Also Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-250 B: Nonprescriptive hydroxy acids are on the list. Also Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-250 B 1: Jessner solutions are on the list. |
+| VALAW-002 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-40 D. A candidate who does not apply for initial licensure within five years of passing both exams must retake both. |
+| VALAW-003 | Virginia Register of Regulations, Vol. 40, Issue 23 (July 1, 2024), 18VAC41-70-70 A; Virginia Register of Regulations, Vol. 40, Issue 23 (July 1, 2024), 18VAC41-70-70 A; Virginia Register of Regulations, Vol. 40, Issue 23 (July 1, 2024), 18VAC41-70-70 A. Supervision is by a licensee in the same scope of practice. Estheticians may supervise waxing temporary license holders. Master estheticians, not estheticians, supervise across the two esthetics scopes. |
+| VALAW-004 | Virginia Register of Regulations, Vol. 40, Issue 23 (July 1, 2024), 18VAC41-70-70 B. A temporary license lasts 90 days and is not issued again. |
+| VALAW-005 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-270 D 9. Only sterile styptic powder or sterile liquid astringent may check bleeding. |
+| VALAW-006 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-270 I. The self-inspection form is kept for five years. |
+| VALAW-007 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-270 D 10. Blood-contact disposables are double-bagged, labeled biohazard and placed in a closed receptacle. |
+| VALAW-008 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-160 B; Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-160 A. Reinstatement ends two years after expiration. The reinstatement fee applies after 30 days. Also Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-160 B 1: After that point the person applies as a new applicant. |
+| VALAW-009 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-30 C. Three years of work experience may replace training that is not substantially equivalent. Also Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-30 C: The substitution applies where training is not substantially equivalent, and the work must be licensed. |
+| VALAW-010 | Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), 18VAC41-70-280, subdivision 9. A change of name or address is reported in writing within 30 days. |
 | VAINF-001 | OpenStax, Microbiology (2016), web edition read 2026-12-22, Section 13.1, Other Methods of Control; OpenStax, Microbiology (2016), web edition read 2026-12-22, Section 13.1, Sterilization. Endospores tend to survive disinfection. Sterilization removes or kills endospores as well. |
 | VAINF-002 | OpenStax, Microbiology (2016), web edition read 2026-12-22, Section 13.3, Halogens. Household bleach is sodium hypochlorite. |
 | VAINF-003 | OpenStax, Microbiology (2016), web edition read 2026-12-22, Section 13.1, Other Methods of Control. Sanitization lowers microbes to levels deemed safe for public health. |

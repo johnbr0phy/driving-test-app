@@ -9,6 +9,8 @@ import {
   ResponsiveContainer, LabelList, Cell,
 } from "recharts";
 import { CARD, ROW, STICKY_COL, ShowAllButton, TabError, TabHeader, TabLoading, TableScroll, fmtUpdated, useAdminFetch, useTopN } from "@/components/admin/AdminTabParts";
+import type { TranslationReport } from "@/lib/gscTranslations";
+import { TranslationSearchCard } from "@/components/admin/TranslationSearchCard";
 import type { LandingRow } from "@/lib/funnelLanding";
 import { WeeklyActiveLearners } from "@/components/admin/WeeklyActiveLearners";
 import { PeriodBarsCard, signupBars, type SignupUnit } from "@/components/admin/PeriodBars";
@@ -29,6 +31,7 @@ const COLORS = {
 
 // ─── API payload ────────────────────────────────────────────────────────────
 interface Metrics {
+  translations?: TranslationReport | null;
   generatedAt: string;
   kpis: {
     revenueAllTimeCents: number;
@@ -1305,6 +1308,7 @@ export function GrowthTab() {
         {/* Funnel: first visit to purchase */}
         {metrics.visitorFunnel && <DashboardReach daily={metrics.visitorFunnel.daily} />}
         {metrics.visitorFunnel && <VisitorFunnel data={metrics.visitorFunnel} />}
+        <TranslationSearchCard report={metrics.translations} />
     </>
   );
 }

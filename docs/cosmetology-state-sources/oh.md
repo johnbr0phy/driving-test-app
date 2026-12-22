@@ -6,7 +6,7 @@ Use the 100 questions to practice the board's seven published subject areas at t
 
 | Fact | Value | Source |
 |---|---|---|
-| Regulator and exam owner | Ohio State Cosmetology and Barber Board, which writes and gives its own exam | https://codes.ohio.gov/ohio-revised-code/section-4713.24 |
+| Regulator and exam owner | Ohio State Cosmetology and Barber Board, which writes and gives its own exam | https://codes.ohio.gov/ohio-revised-code/chapter-4713 |
 | Exam name | Cosmetology Theory | https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/exams/Cosmetology%20Theory%20Testing%20Information%20Packet.pdf |
 | Questions | 100 multiple choice, no unscored questions mentioned | https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/exams/Cosmetology%20Theory%20Testing%20Information%20Packet.pdf |
 | Time | 90 minutes | https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/exams/Cosmetology%20Theory%20Testing%20Information%20Packet.pdf |

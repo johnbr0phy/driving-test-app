@@ -1,0 +1,788 @@
+{
+  "author": "ut-bank-author",
+  "novice": "ut-novice-reader",
+  "choices": "ut-options-reader",
+  "reviewer": "ut-subject-reviewer",
+  "items": {
+    "CBLUT-UTORG-001": {
+      "mistakes": {
+        "1": "The learner treats a DBA like an entity's annual report and assumes every state filing is renewed yearly.",
+        "2": "The learner borrows the two-year term of a Utah contractor license and applies it to the business name.",
+        "3": "The learner assumes a business name lasts longer than a license and picks a long round term."
+      },
+      "defence": "The guess was one of four ordinary filing terms. One year matches annual reports and two years matches the contractor license, so nothing in the options singles out three years; the DBA term has to be known.",
+      "revision": "5037d4a819e730e109c614944315ed028619d5ef6190480967e0a4c2abc0aa7c",
+      "novice": "knowledge",
+      "rule": "Must know a Utah DBA registration lasts 3 years.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLUT-UTORG-002": {
+      "mistakes": {
+        "0": "The learner believes distributions follow the ratio of the money each member put in, as they do for shares of stock.",
+        "2": "The learner splits half the money equally and the other half by capital, thinking the default rule balances both.",
+        "3": "The learner thinks the larger investor is paid back first before the other member receives anything."
+      },
+      "defence": "The stem gives 80/20 contributions, which pulls a beginner straight to $8,000 and $2,000. Picking the equal split means setting those figures aside because the default rule ignores capital, and that must be known.",
+      "revision": "c61a2112cdfb8d2e43a04aefb0e6c69775be072d39629ff7973bcaeed0cb3b46",
+      "novice": "knowledge",
+      "rule": "Must know the Utah LLC default splits distributions equally; contribution-based 8,000/2,000 is the intuitive lure.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTORG-003": {
+      "mistakes": {
+        "0": "The learner takes the common one-month grace period for late filings as the point where dissolution becomes possible.",
+        "1": "The learner assumes the state waits a full quarter before it may act on a missing report.",
+        "3": "The learner mixes the late report with the six-month period that applies to unpaid fees and taxes."
+      },
+      "defence": "",
+      "revision": "fd06029b851ff36c6b475cfc5b2e3181ff0651e2792b15cc1db8b91668d074e9",
+      "novice": "knowledge",
+      "rule": "Must know the Utah lateness period that triggers administrative dissolution (60 days).",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLUT-ORG-006": {
+      "mistakes": {
+        "0": "The learner confuses the C corporation election with the S corporation election, which is the one made on Form 2553.",
+        "2": "The learner knows a multi-member LLC files Form 1065 by default and thinks the tax choice is made on that return.",
+        "3": "The learner knows C corporations file Form 1120 and thinks filing that return is itself the election."
+      },
+      "defence": "",
+      "revision": "25e06a19d87a2f0682be4708b804d746d3b11b22b47e811102cbcbed51dc162f",
+      "novice": "knowledge",
+      "rule": "Must know Form 8832 is the entity classification election for C corporation status; Form 2553 (S election) is a strong lure.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLUT-UTLIC-001": {
+      "mistakes": {
+        "0": "The learner thinks a single year of paid work is enough because the applicant also takes a prelicensure course.",
+        "1": "The learner recalls the three years of elevator mechanic experience and applies it to every contractor.",
+        "2": "The learner assumes a general contractor needs experience as long as a typical trade apprenticeship."
+      },
+      "defence": "",
+      "revision": "dea86e942d8229b522b40070dc74cc44dd778073a3bff19c3cbc8b69b091e79c",
+      "novice": "knowledge",
+      "rule": "Must know the Utah general building experience requirement in years.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLUT-UTLIC-002": {
+      "mistakes": {
+        "1": "The learner takes the minimum number of live class hours for the whole requirement.",
+        "2": "The learner thinks six hours are owed each year and doubles them for the two-year term.",
+        "3": "The learner applies the larger continuing education load of an electrician or plumber to a contractor."
+      },
+      "defence": "",
+      "revision": "645b44a291f353b12b2d2a58abf966275474cd0179ed203045f2234bc2c380a1",
+      "novice": "knowledge",
+      "rule": "Must know the Utah contractor CE requirement of 6 hours per two-year term.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-003": {
+      "mistakes": {
+        "0": "The learner applies the usual one-month period for reporting a change to an agency.",
+        "2": "The learner recalls the 45-day retention payment period and attaches it to the qualifier notice.",
+        "3": "The learner mixes the notice deadline with the 60 days allowed to name a new qualifier."
+      },
+      "defence": "",
+      "revision": "ddb7236fa753fbd34b93b9bd2181884a51ef5cc357c8fe2d22cdc04ee427196e",
+      "novice": "knowledge",
+      "rule": "Must know the Utah notice period for a departing qualifier; 10 to 60 days are all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-004": {
+      "mistakes": {
+        "0": "The learner takes the deadline for giving notice as the life of the license.",
+        "1": "The learner assumes a company gets one month of grace once its qualifier is gone.",
+        "3": "The learner remembers a period longer than a month but takes it from the 45-day retention rule."
+      },
+      "defence": "",
+      "revision": "4ccedb2fef6a06657e7b36f8a6d8608cb4ff65442ee69fad4ebe75115d2d51d1",
+      "novice": "knowledge",
+      "rule": "Must know how long a Utah license survives without a qualifier (60 days).",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLUT-UTLIC-005": {
+      "mistakes": {
+        "0": "The learner thinks the handyman exemption reaches only very small repairs.",
+        "1": "The learner takes the amount that starts the insurance filing as the ceiling of the exemption.",
+        "2": "The learner picks a round mid-size job amount and does not know the current limit is higher."
+      },
+      "defence": "",
+      "revision": "45ae8690f290617cdd14331dfd33e6972b51b18428d516427172292383dc1acd",
+      "novice": "knowledge",
+      "rule": "Must know the dollar ceiling of the Utah handyman exemption; the amounts are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-006": {
+      "mistakes": {
+        "1": "The learner applies the one-per-year limit to the whole five years.",
+        "2": "The learner thinks an owner may replace a first home once and no more.",
+        "3": "The learner multiplies one house a year by five years and does not know there is a separate five-year cap."
+      },
+      "defence": "The guess had no cue. One and five both follow from the real one-a-year limit, so a half-remembered rule leads to a wrong option; the separate cap must be known.",
+      "revision": "1c20c2a81ed92c59886b45728e9f02410ab360bd3f8f0861143bfcd6400b60f7",
+      "novice": "knowledge",
+      "rule": "Must know the Utah owner-builder sole owner limit on homes in five years; small counts are all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-007": {
+      "mistakes": {
+        "0": "The learner checks only the floor area and forgets that height is limited too.",
+        "2": "The learner checks only the number of stories and does not see that the area is over the limit.",
+        "3": "The learner believes a single-story building counts as small whatever its area."
+      },
+      "defence": "All four are ordinary small buildings and the key is neither the lowest nor the smallest. Two options pass one limit and fail the other, so both the story limit and the area limit must be known.",
+      "revision": "68dab2e45a494001cc7d4aa668d59a014d9a7518a25725f45beb5a996a517a0d",
+      "novice": "knowledge",
+      "rule": "Must know the story and area limits of the Utah R200 license scope.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLUT-UTLIC-008": {
+      "mistakes": {
+        "0": "The learner thinks the license must be in force at the end of the job because that is when payment is earned.",
+        "1": "The learner thinks the court checks the license on the day the case is filed.",
+        "3": "The learner knows an unlicensed bid is unlawful and assumes the bid date is the one tested in court."
+      },
+      "defence": "Each option is a real moment in a job, and bidding without a license is itself unlawful, so it looks just as fitting. Only a reader who knows the two statutory dates can pair the contract date with the claim.",
+      "revision": "add0a3b0725915e674c3c75ec0e4d5b6de5afc281dad2b4e1f6883afbf10325e",
+      "novice": "knowledge",
+      "rule": "Must know Utah requires licensure when the contract was entered and when the claim arose; finishing the work is a plausible alternative.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-009": {
+      "mistakes": {
+        "0": "The learner thinks the per-incident amount and the total can be the same.",
+        "1": "The learner takes the total required of an exempt handyman for the total required of a licensee.",
+        "2": "The learner assumes a general contractor must hold a much larger aggregate limit than the per-incident figure."
+      },
+      "defence": "The $3 million option is a real total in the same rule for exempt people, so a reader who half remembers the rule goes wrong. The guess had no cue beyond four round amounts.",
+      "revision": "62a7fc86699b8dd632784e5bb92a6f09c7d0677d636e55d8f1366c92268af6c0",
+      "novice": "knowledge",
+      "rule": "Must know the required Utah aggregate relative to the per incident limit; 1, 2, 3 and 5 million are all possible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-010": {
+      "mistakes": {
+        "1": "The learner recalls a 20% ownership test from another filing and applies it to the background check.",
+        "2": "The learner uses the one-quarter ownership mark common in bank and beneficial-owner forms.",
+        "3": "The learner thinks only an owner who controls the company needs to be checked."
+      },
+      "defence": "The informed blind reader missed this one. The other three are ownership thresholds used on other business forms, so a guesser has nothing that points to 10%; the figure must be known.",
+      "revision": "70481547a025d671adeebb48292f2e619d58a174f206ba3b43fadcc5d9a9f0d0",
+      "novice": "knowledge",
+      "rule": "Must know the ownership percentage that triggers the background check.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTEST-001": {
+      "mistakes": {
+        "0": "The learner thinks the bid security is a token 2% deposit.",
+        "2": "The learner applies the 10% bid bond common on private and local jobs.",
+        "3": "The learner uses the 20% federal bid guarantee for a state job."
+      },
+      "defence": "Each amount is a round percentage of the bid and 10% and 20% are real bid security rates elsewhere, so the arithmetic does not show which rate Utah uses.",
+      "revision": "f81e73e0121979b845acf176f1b163d6a94a8347df2c5c6002a1a5d71079fb50",
+      "novice": "knowledge",
+      "rule": "Must know Utah public construction bid security is at least 5% (20,000).",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-EST-011": {
+      "mistakes": {
+        "0": "The learner thinks a bid match must be given by the next day because award is urgent.",
+        "2": "The learner assumes the contractor gets about a working week to reprice the job.",
+        "3": "The learner applies the ten-day period often allowed for returning a signed contract and bonds."
+      },
+      "defence": "All four are normal response times in bidding and the options-only guess had no reason. The stem does not hint at a length, so the 72-hour rule must be known.",
+      "revision": "e5efe2cb9ae05f6215bac254d810f2a0f41d9d0c66222b1849d2d20e30bdf1ba",
+      "novice": "knowledge",
+      "rule": "Must know the Utah resident preference deadline to agree to match; 24 hours, 72 hours, 5 days and 10 days are all plausible and order gives no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTEST-002": {
+      "mistakes": {
+        "0": "The learner treats margin as markup and adds 25% to the cost.",
+        "1": "The learner adds 25% to cost and then another 25%, as if overhead and profit were each marked up.",
+        "3": "The learner divides the cost by the margin itself instead of by one minus the margin."
+      },
+      "defence": "",
+      "revision": "916a210614827ddb207bac0343ac6e668b952b588321e2fc92bb53fd86f39bd2",
+      "novice": "knowledge",
+      "rule": "Must know margin is on price, so 90,000 / 0.75 = 120,000; 112,500 is the markup trap.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTEST-003": {
+      "mistakes": {
+        "0": "The learner thinks almost any miscount reopens a unit price.",
+        "1": "The learner recalls 5% from bid security or retention and applies it to quantity changes.",
+        "2": "The learner assumes the usual ten percent tolerance is the federal figure."
+      },
+      "defence": "",
+      "revision": "218d616e3c6c18a8dacdb199f394da0f412f593ea95f7c2eff7178980e9208a0",
+      "novice": "knowledge",
+      "rule": "Must know the FAR estimated-quantity clause uses a 15% variation threshold.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLUT-UTEST-004": {
+      "mistakes": {
+        "1": "The learner adds only the 1.45% Medicare tax and leaves out Social Security.",
+        "2": "The learner adds only the 6.2% Social Security tax and leaves out Medicare.",
+        "3": "The learner charges the employer the full 15.3%, including the share withheld from the worker."
+      },
+      "defence": "Every amount comes from a real FICA rate applied to the same wage, and the key is a middle value like $42.48. The learner must know that the employer pays both taxes but only its own half.",
+      "revision": "3d634a698dc3349de5b11c00bf3871009fa89b9a0a0210081f94a5feafa9aefd",
+      "novice": "knowledge",
+      "rule": "Must know the employer FICA rate of 7.65% to get 43.06.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTEST-005": {
+      "mistakes": {
+        "0": "The learner applies the general Utah bar on unlicensed bids and does not know the federal-aid exemption.",
+        "2": "The learner thinks the agency must check the license before it can choose the bidder.",
+        "3": "The learner recalls that a license is needed at the contract date to sue for payment and uses it as the deadline here."
+      },
+      "defence": "",
+      "revision": "d2fc2ed454f5fd43c47e37c3166996d2579c289b468d49606bf9a7d45880d41f",
+      "novice": "knowledge",
+      "rule": "Must know the federal-aid exception lets an unlicensed firm bid but requires a license by a specific stage; award, signing and start of work are all reasonable guesses.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLUT-UTCON-001": {
+      "mistakes": {
+        "0": "The learner uses the traditional ten percent retainage found in many private contracts.",
+        "1": "The learner recalls the 15% quantity variation figure and attaches it to retention.",
+        "3": "The learner thinks an owner may hold a fifth of each payment until the work is accepted."
+      },
+      "defence": "",
+      "revision": "27224e1a89b5426c9409629a8578c6762dcb0d405b9741ea3b6f5d4f22778766",
+      "novice": "knowledge",
+      "rule": "Must know Utah's retention cap of 5%; 10% is the common guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTCON-002": {
+      "mistakes": {
+        "0": "The learner recalls the 15-day notice of commencement period and applies it to passing on retention.",
+        "1": "The learner applies the 30-day rule for passing on ordinary progress payments.",
+        "2": "The learner gives the contractor the same 45 days the owner has to release retention."
+      },
+      "defence": "",
+      "revision": "0dd53080f1470fd3b9191a8b1e7f64e175b1544e5f7ebaf0bf3a020fb5dac7ef",
+      "novice": "knowledge",
+      "rule": "Must know the Utah deadline to pass retention down (10 days).",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTCON-003": {
+      "mistakes": {
+        "1": "The learner uses the two-year discovery period that applies to claims other than contract or warranty.",
+        "2": "The learner applies the four-year limit used for sales of goods or oral contracts to a building contract.",
+        "3": "The learner takes the nine-year outer limit for other claims as the limit for contract claims."
+      },
+      "defence": "Two and nine years are both in the same section for other claims and four years is a common contract limit, so a reader who only half knows the law picks a wrong one. The six-year contract rule must be known.",
+      "revision": "a43fe1483c672820fdb2c75841c9c0e4629073289de772b172b44e987b639ed8",
+      "novice": "knowledge",
+      "rule": "Must know the Utah statute of limitations for construction contract claims from completion (6 years).",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLUT-UTCON-004": {
+      "mistakes": {
+        "0": "The learner assumes the 18% yearly rate printed on many supplier invoices is the statutory rate.",
+        "2": "The learner uses the charge for knowingly and wrongfully withholding retention for an ordinary late payment.",
+        "3": "The learner thinks the law sets a punitive rate to force prompt payment."
+      },
+      "defence": "",
+      "revision": "9229d912235d361566dfaa41309b96e904f9f628b35974060eedbbfae8d39f40",
+      "novice": "knowledge",
+      "rule": "One has to know Utah's statutory monthly interest rate for a contractor's late payment to a sub without good cause; 1%, 1.5%, 2% and 3% a month are all plausible and nothing in the stem points to one.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-CON-022": {
+      "mistakes": {
+        "0": "The learner thinks handing a contract to another firm also frees the first firm from its duties.",
+        "1": "The learner focuses on the original contractor leaving and thinks the contract has been cancelled.",
+        "3": "The learner takes the parties' agreement to the change as the approval of an earlier act, which is what ratification means."
+      },
+      "defence": "The guess was not a clue in the wording, since the stem describes the effect in plain words. Assignment is the familiar term for passing a contract on, so the release of the old party must be recognized as the feature of a novation.",
+      "revision": "8f7dee4ed33e831899b30c17118cddb287e931e48ace097e1cb2d3fe7b6aa04c",
+      "novice": "knowledge",
+      "rule": "Must know the term novation as distinct from assignment, which a beginner would likely confuse.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLUT-CON-003": {
+      "mistakes": {
+        "1": "The learner knows this doctrine also works without a full contract but misses that it rests on a promise and reliance, not on the value of work.",
+        "2": "The learner thinks being paid for finished work is the same as a court ordering the deal to be carried out.",
+        "3": "The learner thinks that without a contract only a small token award is possible."
+      },
+      "defence": "Promissory estoppel is also a remedy used without a contract, so two options look right to someone who knows only the terms. The link between quantum meruit and reasonable value must be known.",
+      "revision": "649f09101a360855600dc6875e796a3f6967a080df63fe71521bea3d32268443",
+      "novice": "knowledge",
+      "rule": "Must know the term quantum meruit; promissory estoppel is a real lure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTPRJ-001": {
+      "mistakes": {
+        "0": "The learner thinks a locate request lasts one week, or recalls the seven-day window for extending it.",
+        "1": "The learner applies the ten-day ticket life used in other places.",
+        "3": "The learner mixes the validity of the notice with the rule that it may be given no more than 14 days ahead."
+      },
+      "defence": "",
+      "revision": "112720affec19d2b02fb2b1b0f92853e8c13e8e07cd7a8be8cc4fc12260e8843",
+      "novice": "knowledge",
+      "rule": "Must know the Utah excavation notice stays valid 14 days; all four spans are plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLUT-UTPRJ-002": {
+      "mistakes": {
+        "0": "The learner mixes the notice of commencement with the subcontractor's 20-day preliminary notice.",
+        "1": "The learner assumes a standard one-month filing period after the job starts.",
+        "2": "The learner recalls the 45-day retention release and applies it to the start-of-work filing."
+      },
+      "defence": "",
+      "revision": "d592521834fffd79e71c5172ad80364f695070dbcb39d9fb07ac642d69da06ad",
+      "novice": "knowledge",
+      "rule": "Must know the notice of commencement filing window for Utah public projects (15 days).",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTPRJ-003": {
+      "mistakes": {
+        "1": "The learner recalls the 20-day look-back in the federal changes clause and uses it for delay notices.",
+        "2": "The learner applies the 30 days allowed for submitting a change proposal to the delay notice.",
+        "3": "The learner thinks the notice can wait until the effect of the storm on the schedule is worked out."
+      },
+      "defence": "Twenty and thirty days are real periods in other federal construction clauses, so shortness alone is not a safe guide. The ten-day delay notice must be known.",
+      "revision": "776a85b288bdc156f90bc7d1895d46ab39138c730ccb0f003f8e68536ffb0c69",
+      "novice": "knowledge",
+      "rule": "Must know the FAR default clause gives 10 days to notify of excusable delay.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLUT-PRJ-003": {
+      "mistakes": {
+        "1": "The learner follows the path through the longest single task and stops there without checking the other path.",
+        "2": "The learner adds every task as if none ran at the same time.",
+        "3": "The learner adds A, C and D and forgets that E still has to follow."
+      },
+      "defence": "",
+      "revision": "2b9da6021edf6b4f86f16035aa71ef86f30742075af0792140f9ee797e8d95dc",
+      "novice": "knowledge",
+      "rule": "Must know to take the longest path (A-C-D-E = 11 days) and not sum all tasks or follow A-B-E.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLUT-PRJ-004": {
+      "mistakes": {
+        "0": "The learner reads the length of W as the time it can slip.",
+        "1": "The learner takes the whole length of the parallel task as float and forgets W's own 3 days.",
+        "2": "The learner thinks both tasks are critical because both must finish before Z."
+      },
+      "defence": "The options are the two task lengths, zero and their difference. Zero and the stated lengths are easy picks, so the learner must know float is the gap between parallel paths.",
+      "revision": "1aa853c737154d40b3349147fb661946404361c8cedbc2c20fabf6ec05db6f10",
+      "novice": "knowledge",
+      "rule": "Must know float is slack against the parallel path (7 - 3 = 4).",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLUT-UTLAB-001": {
+      "mistakes": {
+        "0": "The learner uses the three business days allowed to complete Form I-9.",
+        "2": "The learner recalls a ten-day notice period from licensing law and applies it to hiring.",
+        "3": "The learner recalls the 15-day notice of commencement filing and applies it to new hires."
+      },
+      "defence": "",
+      "revision": "585d980dabbb0ef183039f78ed4404788f8efdff46c70f40e729847c7c4d8f4f",
+      "novice": "knowledge",
+      "rule": "Must know the Utah new hire reporting deadline of 20 days.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLUT-UTLAB-002": {
+      "mistakes": {
+        "0": "The learner thinks the employer gets three days to work out a final check.",
+        "1": "The learner thinks final wages follow the ten-day period for passing on retention money.",
+        "3": "The learner applies the rule for a worker who resigns to a worker who is fired."
+      },
+      "defence": "",
+      "revision": "ef0737ae2bd55cc565e984713be85b8688ba06a5103146fab8f3d6a5e1334765",
+      "novice": "knowledge",
+      "rule": "Must know Utah's 24 hour final pay rule for discharged workers.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLUT-UTLAB-003": {
+      "mistakes": {
+        "0": "The learner uses the general one-year period for time and wage records and misses the longer rule for contractors.",
+        "1": "The learner uses the four-year period for federal employment tax records.",
+        "2": "The learner matches record keeping to the six-year limit for suing on a written contract."
+      },
+      "defence": "One and four years are both real payroll record periods, so a reader who knows part of the subject has two wrong options to choose from. The three-year contractor rule must be known.",
+      "revision": "96d7f1ed019106ce3bb9b62540eee503d49b6bd3720d1c6882af16e5b1e74626",
+      "novice": "knowledge",
+      "rule": "Must know the Utah pay statement retention period; 1, 3, 4 and 6 years are all believable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLUT-LAB-014": {
+      "mistakes": {
+        "0": "The learner repeats the number 50 from the employee count as the distance.",
+        "2": "The learner picks a round regional distance and does not know the federal figure.",
+        "3": "The learner thinks only workers within an ordinary commute are counted."
+      },
+      "defence": "",
+      "revision": "f7e5d86399ca83a763accb2d0a6912b4934cc7b23001c81be1fbbc5f7a7595e3",
+      "novice": "knowledge",
+      "rule": "Must know the FMLA worksite radius of 75 miles; 50 miles is lured by the 50 employees.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-LAB-007": {
+      "mistakes": {
+        "0": "The learner uses the depth at which adult workers need a protective system in a trench.",
+        "1": "The learner uses the six-foot height that triggers fall protection in construction.",
+        "2": "The learner recalls a depth from trench shoring tables and thinks it is the age limit."
+      },
+      "defence": "",
+      "revision": "531506447db7decd2035ecf96bcd624ede26d795bedafd6bfc1c44790bc27296",
+      "novice": "knowledge",
+      "rule": "Must know the youth excavation limit of 4 feet; 5 feet (protective system trigger) is a strong lure.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-LAB-009": {
+      "mistakes": {
+        "0": "The learner counts one year from the last day and does not compare it with three years from hire.",
+        "2": "The learner adds the one-year period to the three years after hire instead of taking the later of the two.",
+        "3": "The learner counts the three years from the day the worker left."
+      },
+      "defence": "Every date comes from one of the two periods or from combining them wrongly. The reader must know both periods, their starting points and that the later date governs.",
+      "revision": "7f5501b20e83d28958c0938d23bfaab558427785aaa91c18e364c931eeb1f8c0",
+      "novice": "knowledge",
+      "rule": "Must know I-9 retention is the later of 3 years after hire or 1 year after employment ends; all four dates are plausible offsets from the two stem dates.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTLIEN-001": {
+      "mistakes": {
+        "1": "The learner applies a standard one-month notice period.",
+        "2": "The learner recalls the 45-day retention period and applies it to the lien notice.",
+        "3": "The learner recalls the longer preliminary notice time allowed under other lien laws."
+      },
+      "defence": "",
+      "revision": "37d30a8ff7903e6567c7025dd2a6e8a9441977aafd2d0fa16226ad87a5cd00a9",
+      "novice": "knowledge",
+      "rule": "Must know the Utah preliminary notice window of 20 days from starting work.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLUT-UTLIEN-002": {
+      "mistakes": {
+        "0": "The learner thinks a notice of completion shortens the lien period to one month.",
+        "2": "The learner recalls a 60-day period from other lien laws or the qualifier rule and applies it here.",
+        "3": "The learner uses the period that applies when no notice of completion was filed."
+      },
+      "defence": "The 180-day option is the general Utah period and the best known one, so the stem fact about the notice of completion has to be linked to the shorter limit. The option list does not reveal that.",
+      "revision": "948220efec2ab3f8429f1cc215f099953f2990d7a61263e27943c37e3f55c818",
+      "novice": "knowledge",
+      "rule": "Must know the Utah lien deadline after a notice of completion (90 days versus 180 days without one).",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTLIEN-003": {
+      "mistakes": {
+        "0": "The learner thinks a lien must be enforced almost at once or it lapses.",
+        "1": "The learner uses the 90 days for recording after a notice of completion as the time to sue.",
+        "3": "The learner takes a four-month period from another lien law."
+      },
+      "defence": "",
+      "revision": "ca4a068723d3b9011991abe973fe10772c88fed73d90c4e24b52f2b909eb490d",
+      "novice": "knowledge",
+      "rule": "Must know a Utah lien enforcement suit is due within 180 days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-FIN-009": {
+      "mistakes": {
+        "1": "The learner divides the full cost by eight years and leaves out the salvage value.",
+        "2": "The learner stops at accumulated depreciation and reports it as book value.",
+        "3": "The learner subtracts salvage from cost and takes that as the book value."
+      },
+      "defence": "Each amount is a real step or a common error in the same calculation. The learner must take off salvage first, multiply by three years and then subtract from the full cost.",
+      "revision": "9f737600a1b20cb211c455b12a67f7d07045d401410a4dcb3c30548b61ca899a",
+      "novice": "knowledge",
+      "rule": "Must know straight-line book value: 90,000 - 3 x 10,000 = 60,000; 56,250 ignores salvage.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-FIN-013": {
+      "mistakes": {
+        "0": "The learner divides by the 70% variable cost ratio instead of the contribution margin.",
+        "1": "The learner adds 30% to the fixed costs as if the margin were a markup.",
+        "2": "The learner treats 30% as about one third and multiplies the fixed costs by three."
+      },
+      "defence": "",
+      "revision": "3c56372951fcb2ad7c73e3592ba77ff592e98fa7ed64af74efaf194dcf020bb6",
+      "novice": "knowledge",
+      "rule": "Must know break-even revenue is fixed costs divided by contribution margin ratio (600,000).",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-FIN-015": {
+      "mistakes": {
+        "0": "The learner records revenue equal to the cost spent and leaves out the profit earned.",
+        "1": "The learner applies 25% to the $100,000 profit and gives gross profit instead of revenue.",
+        "2": "The learner measures progress as cost spent over contract price, 20%, and applies it to the estimated cost."
+      },
+      "defence": "",
+      "revision": "5849cf3e268b5dfdfa44bd1b60a1dc67cd9125f3859986e2e965b22a4590fc6a",
+      "novice": "knowledge",
+      "rule": "Must know to apply the cost ratio (100k/400k = 25%) to the 500k contract to get 125,000, not report cost spent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-FIN-014": {
+      "mistakes": {
+        "0": "The learner turns the ratio upside down and divides equity by debt.",
+        "1": "The learner divides liabilities by total assets, which is the debt-to-assets ratio.",
+        "3": "The learner divides total assets by equity, which is the equity multiplier."
+      },
+      "defence": "",
+      "revision": "b92911dadd39c6adf6c9bd21360e40f897065551925ecdbdcdcdbce57ea989db",
+      "novice": "knowledge",
+      "rule": "Must know equity is assets minus liabilities (250k), then 200/250 = 0.8; 0.44 is the debt-to-assets trap.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTFIN-001": {
+      "mistakes": {
+        "0": "The learner adds the two balances but forgets to divide by two.",
+        "1": "The learner divides sales by the year-end balance only.",
+        "2": "The learner divides sales by the opening balance only."
+      },
+      "defence": "Each option is the result of using one of the stated balances in a different way and all are normal turnover figures. The learner must know the ratio uses average receivables.",
+      "revision": "9477044c7e2c2cb12974a947525f5725c9f485ab7a31b40d277e6c75341307ae",
+      "novice": "knowledge",
+      "rule": "Must know turnover is net credit sales over average receivables (1.2M / 150k = 8); 10 and 6.7 catch the use of one balance.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLUT-UTFIN-002": {
+      "mistakes": {
+        "1": "The learner thinks the charge is a small yearly rate of about 6% spread over the months.",
+        "2": "The learner uses the monthly interest for paying a subcontractor late.",
+        "3": "The learner uses the monthly finance charge common on supplier accounts."
+      },
+      "defence": "",
+      "revision": "0cb1ed3990cb316756d514077c7ddcbff7844bbb0b6a09991de1424fedcab63b",
+      "novice": "knowledge",
+      "rule": "Must know the extra monthly charge for wrongfully withheld retention is 2%.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLUT-UTRSK-001": {
+      "mistakes": {
+        "0": "The learner uses the contract amount that triggers bonds on federal construction work.",
+        "2": "The learner uses a federal contract threshold and assumes Utah follows it for private jobs.",
+        "3": "The learner thinks private owners need a bond only on large jobs."
+      },
+      "defence": "",
+      "revision": "391880b23caf24e55bae356a4f62a3ebfd4b9dd226ce0d2c6e59b92b50cfb32a",
+      "novice": "knowledge",
+      "rule": "Must know the Utah private payment bond threshold of 50,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTRSK-002": {
+      "mistakes": {
+        "0": "The learner uses the 30-day notice period found in many workers' compensation laws.",
+        "1": "The learner thinks two months is the cutoff because injuries should be reported promptly.",
+        "3": "The learner takes a common three-month notice period as the bar to a claim."
+      },
+      "defence": "",
+      "revision": "6fe3711bc0bdf3a1fd6d5fab647a8fdfc1c3898bbee5efefbbfed3ebb15e5c34",
+      "novice": "knowledge",
+      "rule": "Must know the Utah outer deadline to report an injury before the claim is lost (180 days).",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLUT-UTRSK-003": {
+      "mistakes": {
+        "0": "The learner recalls the three-week retroactive period used in other workers' compensation laws.",
+        "1": "The learner thinks the disability must last a full four weeks before the first days are paid.",
+        "2": "The learner thinks only a long absence of about six weeks brings back pay for the first days."
+      },
+      "defence": "",
+      "revision": "1ad01ae8be3d469118fcbcde4bcf65671db1b9e16bb2c2fe56a3f85dae6a8e71",
+      "novice": "knowledge",
+      "rule": "One has to know how long total disability must last in Utah before the first three days are paid; 14, 21, 28 and 42 days are evenly spaced, plausible thresholds with no cue in the stem.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-RSK-002": {
+      "mistakes": {
+        "0": "The learner thinks the main party to the project, the owner, must be the principal.",
+        "1": "The learner reads surety as the person who is made secure by the bond.",
+        "2": "The learner thinks a bond is an insurance policy and the protected party is the insured."
+      },
+      "defence": "",
+      "revision": "1de0db569046d9dbf00d90220abe4cbab617919ac1d9544538f84fb9a9a5a653",
+      "novice": "knowledge",
+      "rule": "Must know surety terms: the protected owner is the obligee; 'Insured' and 'Principal' tempt a beginner.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLUT-RSK-011": {
+      "mistakes": {
+        "1": "The learner thinks the policy on the project also covers the contractor's own tools at the site.",
+        "2": "The learner thinks the contractor's main policy covers its own property as well as injury and damage to others.",
+        "3": "The learner thinks the policy on the shop and its contents follows the tools to every site."
+      },
+      "defence": "",
+      "revision": "8e96dcb4f0ff25a4926812260fb774049f5d90fd309da1ca3e7e4b1aebba9542",
+      "novice": "knowledge",
+      "rule": "Must know inland marine covers movable tools and equipment; commercial property sounds just as apt to a beginner.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLUT-UTTAX-001": {
+      "mistakes": {
+        "1": "The learner thinks the tax is due on the last day of the quarter in which it was withheld.",
+        "2": "The learner uses the income tax return and estimated tax date.",
+        "3": "The learner thinks the state allows a month and a half after the quarter closes."
+      },
+      "defence": "",
+      "revision": "aab98e5fe59c664b7b19c7e93564e68fc319d89a8a25124d3936d2ac455c2524",
+      "novice": "knowledge",
+      "rule": "Must know Utah quarterly withholding is due the last day of the month after the quarter (April 30); April 15 competes.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLUT-UTTAX-002": {
+      "mistakes": {
+        "0": "The learner thinks that under cost-plus the owner pays for the lumber and is therefore its consumer.",
+        "2": "The learner confuses the seller who collects the tax with the consumer who owes it.",
+        "3": "The learner thinks a government owner's exemption passes to every purchase for its project."
+      },
+      "defence": "The stem has two facts that point away from the key, cost-plus pricing and a city owner, and each leads a beginner to a different wrong option. The rule that the installer is the consumer must be known.",
+      "revision": "3cc4433a03d010a5739872a3aba71358321acb09dd38f9057a89264e40f2e63b",
+      "novice": "knowledge",
+      "rule": "Must know Utah treats the construction contractor as consumer of materials even on public work; 'the city' and 'exempt' are believable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLUT-TAX-018": {
+      "mistakes": {
+        "1": "The learner applies the ordinary monthly deposit date.",
+        "2": "The learner recalls the three-day allowance for semiweekly depositors and applies it to a one-day $100,000 liability.",
+        "3": "The learner applies the semiweekly rule for paydays from Wednesday to Friday."
+      },
+      "defence": "",
+      "revision": "32345edd3ae6fb186c6274cfb019ced5e06e11d1569916046d8ec1cdb68424cb",
+      "novice": "knowledge",
+      "rule": "Must know the $100,000 next-day deposit rule; other deposit schedules are plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLUT-TAX-006": {
+      "mistakes": {
+        "0": "The learner applies the 0.6% rate to the full wages and forgets the $7,000 wage base.",
+        "2": "The learner applies the 5.4% credit rate as if it were the tax rate.",
+        "3": "The learner applies the 6.0% rate to $7,000 and forgets the credit."
+      },
+      "defence": "",
+      "revision": "f578d15fe37bbbbccfbfb23f2ff8c35dc6cfe08cbd87c0b7692b6379bb1f20ca",
+      "novice": "knowledge",
+      "rule": "Must know the $7,000 FUTA wage base and the 0.6% net rate after the full credit; the distractors match natural errors (6% gross, 5.4% credit, 0.6% on full $30,000).",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLUT-TAX-014": {
+      "mistakes": {
+        "0": "The learner uses the flat federal rate for supplemental wages such as bonuses.",
+        "2": "The learner uses the backup withholding rate that applied before 2018.",
+        "3": "The learner uses the withholding rate for payments to nonresident aliens."
+      },
+      "defence": "The other three are all real federal withholding rates, current or past, and they sit close together. Nothing in the stem singles out 24%, so the current backup rate must be known.",
+      "revision": "1c9f2b525b585817d2646f6ce23da6f825b18945ff37e144ea6d51e74d5d48da",
+      "novice": "knowledge",
+      "rule": "Must know the backup withholding rate is 24%.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTSAF-001": {
+      "mistakes": {
+        "0": "The learner applies the federal 24-hour rule for a hospital stay or amputation, which does not apply to Utah's own notice.",
+        "1": "The learner thinks a nonfatal injury can be reported once the facts are gathered.",
+        "3": "The learner uses the seven-day period for the insurance injury report or the injury log."
+      },
+      "defence": "",
+      "revision": "1c3c1f72f8e7f6e34079df2c5b707246a1d7930ca670dd162145e62dae303096",
+      "novice": "knowledge",
+      "rule": "Must know the Utah serious injury notice deadline of 8 hours versus the 24 hour figure.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLUT-UTSAF-002": {
+      "mistakes": {
+        "0": "The learner thinks the paint mark shows the line almost exactly.",
+        "1": "The learner thinks the zone is 24 inches wide in total, one foot on each side.",
+        "2": "The learner uses the 18-inch tolerance zone common in other places."
+      },
+      "defence": "",
+      "revision": "6de3b84d12f0323c3acdc692bfc046d905a8062c582028e534a5443fe071c542",
+      "novice": "knowledge",
+      "rule": "Must know the Utah tolerance zone when diameter is unmarked is 24 inches each side, not 18.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLUT-SAF-003": {
+      "mistakes": {
+        "0": "The learner confuses entering a case in the log with calling in a severe injury.",
+        "2": "The learner thinks the log is updated once a month.",
+        "3": "The learner thinks two weeks are allowed so that a doctor can confirm the injury."
+      },
+      "defence": "24 hours is a genuine injury deadline and a monthly update sounds natural for a log, so a guess has no safe default. The seven-day entry rule must be known.",
+      "revision": "e7f1c682003246226d7edaa42b98880b80d282ab8fbc062879835fc8a021b0b1",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA 300 Log entry deadline is 7 calendar days; 24 hours is for reporting severe cases.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLUT-SAF-005": {
+      "mistakes": {
+        "0": "The learner remembers the number four from the four-to-one rule and uses it as the distance.",
+        "1": "The learner sets the base out half the ladder's length, thinking a wider base is always steadier.",
+        "2": "The learner thinks a steep ladder close to the wall is safest and uses about a tenth of its length."
+      },
+      "defence": "",
+      "revision": "08cf2f2ee01aabd0af71a33597d1d4dd552bf305171e10c6fd0b1bd6316476e4",
+      "novice": "knowledge",
+      "rule": "Must know the 4 to 1 ladder angle (20 / 4 = 5 feet).",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

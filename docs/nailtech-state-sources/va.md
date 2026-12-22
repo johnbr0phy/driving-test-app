@@ -13,7 +13,7 @@
 | Passing score | 75 | https://provexam.com/test-information/virginia-barbers-and-cosmetology-board/bulletin.pdf |
 | Scored areas | Scientific Concepts 40, Nail Technology Procedures 60, Virginia State Law 10 | https://provexam.com/test-information/virginia-barbers-and-cosmetology-board |
 | National outline | NIC Nail Technology Theory, effective September 1, 2025, revised March 1, 2026 | https://prov-testing.github.io/nic_cib/nail_technology_national_theory_english.html |
-| State law reference | 18VAC41-20, Barbering and Cosmetology Regulations | https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/ |
+| State law reference | 18VAC41-20, Barbering and Cosmetology Regulations | https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf |
 
 ## Practice outline
 

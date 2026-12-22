@@ -37,8 +37,8 @@ Use further four-exam batches as needed. In cloud do not run
    hash of the id, so parallel builds do not pick the same one). Right before opening the PR, run
    `npx tsx scripts/check-open-pr-ids.ts`: it fails if an open PR already took your block or
    question id prefix. Then move and rebuild.
-   Also run `EXAMS=<id>,<id> npm run verify:exams`: it opens each new exam's pages and answers
-   test 1 through to results. The `Exam pages` PR job runs the same check.
+   The final command below runs `npm run verify:exams` for the supplied IDs. It opens
+   each new exam's pages and answers test 1 through to results.
 6. **Sources:** only the exam owner's official outline, handbook or primary law, fetched in this
    run and recorded in the bank's `sources.md`. If it cannot be read, mark the pick failed with the
    reason and go to the next. Never write from prep sites, sample questions or memory.
@@ -52,8 +52,11 @@ Use further four-exam batches as needed. In cloud do not run
    bank for the identity check below. The new-build skip rules above do not apply to repairs.
 2. For standalone exams, follow the primary-source, outline and fact gates in
    [the builder guide](../tools/fastbuild/BUILDER.md). Record exact references and make
-   a second reader check the facts before writing. Stop an unsupported exam and record the
-   gaps. Run `python3 -I tools/fastbuild/build_bank.py tools/next100/<id>` and validate with
+   a second reader check the facts before writing. For an original standalone v1 bank,
+   keep the fact sheet, dated source list and question tags. Use `check_facts.py`
+   without `--evidence`. The saved passages and repeated live quote checks in the
+   shared guide apply only to the full protocol. Drop unsupported facts.
+   Run `python3 -I tools/fastbuild/build_bank.py tools/next100/<id>` and validate with
    `python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --require-facts`.
    For state forms, edit the family sources and rebuild with
    `python3 -I tools/statefamily/build.py <family>`. Keep jurisdiction-specific edits in
@@ -65,10 +68,44 @@ Use further four-exam batches as needed. In cloud do not run
    changed rows, disagreements and their resolutions. Keep a missing review visible in a
    draft PR. Never mark a partial review complete.
 
+### First draft checks from the December 2026 reviews
+
+Before handing off a bank, try to answer each item with the intended skill removed.
+Know the error behind each competing choice as you write it. Record each error
+on the full review path. The independent reviewers still make their own judgments.
+
+- On timing questions, distinguish the preferred time from the last permissible
+  time. State whether the preferred time is possible. Give competing dates on both
+  sides of the boundary. A date unavailable under the stem cannot be a credible
+  alternative. See the corrections in #1393 and #1404.
+- For applied decisions, keep the same job, stage and task in all four choices.
+  An answer can stand out through one matching unit or noun, or by being the only
+  action that uses both pieces of evidence. Check the options again with that noun
+  hidden. See #1405.
+- For probability questions, test whether ordering, an obvious bound, the sum of
+  the weights, matching factors or the repeated parts of a pair reveal the answer.
+  A learner who knows one intermediate value should still need the remaining step.
+  Check that wrong expressions represent distinct results with the given inputs.
+  When two endpoints occur in a subtraction, associate each endpoint explicitly
+  with its value before explaining the subtraction. Found in Exam P, December 2026.
+- Read the source passage before writing. A section title, an incomplete
+  formula or a sentence that stops just before the exception cannot establish a key.
+  Check the complete provision. Keep the relevant text with the claim on the full path.
+  Recheck the document after extraction to catch unstable source links early.
+
 ### Independent review
 
 Prepare the packets from a finished v1 bank. Use a new directory on each attempt.
-Omit `--before` for a new bank. For a correction, use the bank from the base commit.
+For a new standalone v1 exam use the following commands with its ID and bank path.
+
+```bash
+id=example
+bank=data/example-questions.json
+work=$(mktemp -d)
+python3 -I tools/codex/review_bank.py prepare "$bank" "$work/run"
+```
+
+For a correction, use the bank from the base commit instead.
 
 ```bash
 bank=data/life-health-ks-questions.json
@@ -77,8 +114,9 @@ git show "origin/main:$bank" > "$work/before.json"
 python3 -I tools/codex/review_bank.py prepare "$bank" "$work/run" --before "$work/before.json"
 ```
 
-Use readers who have not written or seen the answers, including findings from earlier audits.
-Pass them just their assigned `rev/` directory. Only the coordinator may see the private keys.
+Give each anonymous reader only their assigned `rev/` directory. Use fresh readers who
+have seen neither the answers nor earlier findings. Keep the private keys with the coordinator.
+The independent source reader needs the full items and references but never an anonymous packet.
 
 1. **Choices alone.** Give `options/rev/blind.json` to a fresh reader. Follow the
    [options-only format](../tools/options_only.py) and save `answers.json` beside it.
@@ -88,7 +126,10 @@ Pass them just their assigned `rev/` directory. Only the coordinator may see the
    never excuses a weak item. Run
    `python3 -I tools/codex/review_bank.py check-options "$bank" "$work/run"`
    before handing out the blind packet.
-2. **Sources and difficulty.** Read `items.json` beside the official references. Use
+2. **Sources and difficulty.** Have an independent reader check `items.json` against the
+   approved facts and official references. Open the underlying page for changing rules,
+   ambiguous cases and disagreements. Check for beginner shortcuts in the same pass.
+   Run this alongside the keyless read, keeping the readers separate. Use
    `audit.json` to locate inherited content, key echoes, repeated tasks, missing time limits
    and shifts in certainty. These signals cannot establish correctness. For **every** row,
    identify the rule being tested, what the stem needs to state, why the other three
@@ -105,31 +146,34 @@ Pass them just their assigned `rev/` directory. Only the coordinator may see the
 3. **Keyless answers.** A different fresh reader answers every item in
    `blind/rev/questions.json`, following the [blind format](../tools/blind_answers.py).
    Save `answers.json` beside it. Recompute quantities, identify alternative correct answers
-   and mark unclear wording for a rewrite. Settle each disagreement or note at the source.
+   and flag unclear wording and shortcuts a beginner could exploit. Settle each finding
+   against the official source. Collect the findings before editing. Fix them together,
+   rebuild once and use `--previous` below for the changed questions.
 4. **Record evidence.** In `review.json`, fill `sources` with contiguous ranges in bank order,
    each with `first` and `last` question IDs and a precise `reference` to the section(s)
    checked. Cover every item exactly once. Record topic coverage in `outline`, each
    flagged ID's disposition in `decisions` and support for retained keys in
    `blind_resolutions`. If the shortest-choice strategy gains more than four marks per
    50, explain the check in `length_review`. Correct weak distractors without padding.
-5. **Verify the final evidence and difficulty.** Apply [the evidence protocol](../tools/evidence/README.md)
-   after all edits and before the final private check. Prepare a ledger for the entire
-   rendered bank. The collector reads official documents, records exact passages,
-   editions and locations, and adds reproducible calculations. Generate a fresh packet.
-   A separate reader checks each claim in context, every alternative and the full
-   explanation. Record the verdicts. Repair or replace unsupported items at source,
-   rebuild and repeat the affected reviews. Defer any bank with unresolved evidence.
-   For a new bank run the [difficulty review](difficulty.md) on the same final version:
-   `python3 -I tools/evidence/difficulty.py prepare "$bank" "$work/difficulty" --options "$work/run/options"`
-   fills the choices packet from step 1, so only the novice packet needs a fresh reader. The
-   evidence reader writes the mistakes and defences in the same read. Then run `record`.
-   Stage the verified files under `audits/evidence/` and `audits/difficulty/` with the bank. For retrospective
-   batches use [verify-banks](../.agents/skills/verify-banks/SKILL.md).
-6. **Verify.** Run the command below. Missing responses, stale content, an unresolved
-   flag, a requested reread or a failed score block completion. Rebuild and use fresh
-   packets when the bank changes. The final command also reopens the official
-   documents and checks each quote, calculation and independent verdict. Reviewers
-   establish factual support from the cited documents.
+5. **Verify a new standalone v1 bank.** After the last edit use the final packet
+   directory. The command scores both reads, checks source coverage and writes a short
+   summary under `audits/build/`. Commit it with the bank, facts and source files.
+
+```bash
+python3 -I tools/codex/review_bank.py verify "$bank" "$work/run" --new "$id"
+```
+
+This finishes the original review. No separate novice packet, written account of every
+wrong option, per-question quote ledger or live document replay is required. CI checks
+the scores and the revision of the bank, fact sheet, source list and question tags.
+Report these as private review results. A retrospective audit can still check the
+primary documents independently.
+
+**Corrections and other formats.** For existing banks, state copies, translations
+and banks with detailed records, keep the [full evidence protocol](../tools/evidence/README.md).
+For new single-answer questions on this path, follow the [difficulty guide](difficulty.md).
+Use the finished options-only answers with `--options "$work/run/options"`. Stage the
+applicable detailed records. For v1 run the following command after recording evidence.
 
 ```bash
 python3 -I tools/codex/review_bank.py verify "$bank" "$work/run"
@@ -144,8 +188,23 @@ new shuffled letter and scores the full bank. Reconfirm source coverage and deci
 running the checks on the new folder.
 
 Run the isolated regression tests with `python3 -I tools/codex/test_review_bank.py`.
-Private packets stay outside the checkout. Shared CI checks published evidence
-for new and changed rows. Include verified counts and any remaining gaps in the PR.
+Private packets stay outside the checkout. Include verified counts and any remaining gaps in the PR.
+
+### Classroom and accounting cases, December 2026
+
+- In Praxis 5205, specify the observable task. A spoken rime can have different
+  spellings. Retelling events in order does not establish their cause. When a pupil
+  reads twice, give the time and errors for each trial and say what the teacher
+  wants to measure. Check whether a second intervention could also meet that goal.
+- In Philippine CPA practice, name the reporting party and the event that starts
+  a deadline. Distinguish default terms from negotiated terms. State any opening
+  inventory, losses or alternative use of capacity that could change a calculation.
+  Before accepting a key, vary each omitted assumption and check if a different
+  choice becomes defensible.
+- Run each question through the app's option shuffler. A pair of letter examples
+  can look like a reference to answer positions. Praxis 5205 used a different letter
+  pair to exercise the same skill. Confirm that the correct text stays attached to
+  the key and that all four positions are reachable after the change.
 
 ## Other exam formats
 
@@ -170,13 +229,23 @@ Run the [blind difficulty review](difficulty.md) for new questions. Require a fr
 
 ## Before the PR
 
-```bash
-bash scripts/automerge-checks.sh
-```
-
 Run `tools/check_sources.py` for each bank with a source file and the appropriate
 `validate_bank.py` (v1) or `validate_v2_bank.py` (v2) per test. Verify state source maps
 and run `python3 -I tools/statefamily/build.py <family> --check` for state versions.
+
+Commit the completed batch. Run the repository checks once on the clean branch.
+For new v1 exams pass the actual IDs, separated by commas. Push mode runs the full
+suite, then the browser check for those IDs, then checks the commit and base again
+before pushing. If the base advances and still merges cleanly, the script reruns
+the evidence, difficulty and open PR checks once against the new base. A conflict,
+changed checkout or another base change during the retry blocks the push.
+Save the no-flag command for checks during development.
+
+```bash
+EXAMS="$id" bash scripts/automerge-checks.sh --push
+```
+
+For a batch without new v1 exams run `bash scripts/automerge-checks.sh --push`.
 Vercel previews are off, so do not wait for one: say in the PR that the production build and the
 landing screenshots are not checked. Steps 5 (progress sheet) and the `--mark` commands need the
 database key: skip them and list the ids in the PR body so a desktop Claude session can record

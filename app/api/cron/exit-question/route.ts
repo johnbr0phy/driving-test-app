@@ -33,7 +33,7 @@ import { emailLanguageForUser } from "@/lib/emailLanguage";
 import { voiceFor } from "@/lib/email-voice";
 import { findAccountExit, type AccountExit } from "@/lib/exitQuestions";
 import { getQuestionsData } from "@/lib/testGenerator";
-import { ALL_EXAMS, examLanguages, getExamById, getExamByStateCode } from "@/lib/exams";
+import { ALL_EXAMS, examPracticeLanguages, getExamById, getExamByStateCode } from "@/lib/exams";
 import { dmvLanguagesFor, testLanguageFor } from "@/lib/testLanguage";
 import type { Language } from "@/i18n";
 import { getSignIdForQuestion } from "@/lib/signImages";
@@ -60,7 +60,7 @@ function reviewLanguage(raw: FirebaseFirestore.DocumentData, examId: string): La
   const exam = getExamById(examId);
   const offered = examId === COMMUNITY_DMV_KEY
     ? dmvLanguagesFor(raw.selectedState)
-    : exam ? examLanguages(exam) : [];
+    : exam ? examPracticeLanguages(exam) : [];
   if (!offered.includes(lang)) return null;
   return testLanguageFor(raw.testLanguages?.[examId], offered, lang, offered[0]) === lang ? lang : null;
 }

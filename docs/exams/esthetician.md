@@ -10,12 +10,13 @@
 
 `esthetician-pa` uses the existing state picker, `ESTH_PA`, block 35800 and prefix `ESTHPA-`. The 85 questions follow the [Pennsylvania outline](../esthetician-state-sources/pa.md), with four training sets, three short tests and a full practice form. Use the 75 general questions to practice the published topic bands and 10 questions for Pennsylvania law. The 15 unscored questions are omitted. The scoring scale cannot be reproduced from a raw percentage. Rebuild with `python3 -I tools/statefamily/build.py esthetician`.
 
-## Maryland and Michigan theory exams
+## Maryland, Michigan and Colorado theory exams
 
-Both states use the PSI national outline: 75 scored plus 10 unscored questions in 90 minutes, no state law section. Each form follows the scored topic counts (safety 30, consultation and skin analysis 14, skin care 13, makeup 2, lashes 5, hair removal 11), with four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/esthetician/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py esthetician`.
+All three states use the PSI national outline: 75 scored plus 10 unscored questions in 90 minutes, no state law section. Each form follows the scored topic counts (safety 30, consultation and skin analysis 14, skin care 13, makeup 2, lashes 5, hair removal 11), with four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/esthetician/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py esthetician`.
 
 - `esthetician-md` (`/esthetician/md/dashboard`, landing `/esthetician-practice-test/maryland`): state `ESTH_MD`, block 11342900, prefix `ESTHMD-`, pass at 75%. Follows the [PSI Maryland Esthetician Test Taker Guide](../esthetician-state-sources/md.md) (v1.1, effective July 8, 2026). 31 questions map to the national bank and 44 were written for this form.
 - `esthetician-mi` (`/esthetician/mi/dashboard`, landing `/esthetician-practice-test/michigan`): state `ESTH_MI`, block 13652450, prefix `ESTHMI-`, pass at 56 of 75 (`passPct: 74`, which rounds up to 56). Follows the [PSI Michigan Esthetician Test Taker Guide](../esthetician-state-sources/mi.md) (v1.2, effective May 20, 2026). 29 questions map to the national bank and 46 were written for this form, 22 of them on the Michigan Cosmetology General Rules and MCL 339.1210.
+- `esthetician-co` (`/esthetician/co/dashboard`, landing `/esthetician-practice-test/colorado`): state `ESTH_CO`, block 18131050, prefix `ESTHCO-`, pass at 70%. Follows the [PSI Colorado Esthetician Test Taker Guide](../esthetician-state-sources/co.md) (v1.6, effective August 12, 2026). 31 questions map to the national bank and 44 were written for this form, 35 of them on 4 CCR 731-1.
 
 ## Ohio Esthetics Theory exam
 
@@ -24,3 +25,29 @@ Both states use the PSI national outline: 75 scored plus 10 unscored questions i
 ## Virginia Esthetician written exam
 
 - `esthetician-va` (`/esthetician/va/dashboard`, landing `/esthetician-practice-test/virginia`): state `ESTH_VA`, block 12389300, prefix `ESTHVA-`. Prov gives the NIC theory exam plus Virginia state law: 120 questions, 10 of them unscored, in 90 minutes. The practice exam has the 110 scored questions of the [Prov bulletin](../esthetician-state-sources/va.md) (revised December 21, 2026): state law 10, scientific concepts 55, skin care and services 45. The bulletin gives a passing score of 75 without a scale, so practice shows raw scores (`passPct: null`). Its categories are `vaEst*`, two for each national area. 56 questions map to the national bank and 54 were written for this form, 10 of them on Virginia law. Four training sets, three short tests and the full practice exam. The practical exam is not modelled. Edit `tools/esthetician/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py esthetician`.
+
+## New Jersey Skin Care Theory Examination
+
+- `esthetician-nj` (`/esthetician/nj/dashboard`, landing `/esthetician-practice-test/new-jersey`): state `ESTH_NJ`, block 12654750, prefix `ESTHNJ-`, pass at 75% (N.J.A.C. 13:28-1.2). New Jersey calls the licence skin care specialist. The exam has 105 scored plus 10 unscored questions in 120 minutes, developed by NIC and given by Prometric. The practice exam follows the [bulletin effective December 1, 2026](../esthetician-state-sources/nj.md): scientific concepts 55, skin care and services 45, state law 5. The bulletin prints no counts inside the first two sections, so that split is ours. 53 questions map to the national bank and 52 were written for this form. Four training sets, three short tests and the full practice exam; the practical test is omitted.
+
+## Kentucky Esthetician theory exam
+
+- `esthetician-ky` (`/esthetician/ky/dashboard`, landing `/esthetician-practice-test/kentucky`): state `ESTH_KY`, block 10936950, prefix `ESTHKY-`, pass at 70%. The PSI exam has 75 scored plus 10 unscored questions in 90 minutes. The practice exam follows the [test taker guide effective September 8, 2026](../esthetician-state-sources/ky.md): safety and infection control 30, client consultation 14, skin care 13, makeup 2, lashes and brows 5, hair removal 11. The outline has no state law section, so Kentucky's infection control rules sit under safety. Four training sets, three short tests and the full practice exam; the practical test is omitted.
+
+## Minnesota esthetician written exams
+
+- `esthetician-mn` (`/esthetician/mn/dashboard`, landing `/esthetician-practice-test/minnesota`): state `ESTH_MN`, block 12533400, prefix `ESTHMN-`, pass at 75% on each paper. PSI gives three written exams: General Theory (75 scored, 90 minutes), State Exam (30 scored, 60 minutes) and Written Practical (50 scored, 90 minutes). The practice forms follow the [bulletin effective December 15, 2026](../esthetician-state-sources/mn.md) and omit the 20 unscored questions. Four training sets, with Minnesota law first, three short tests, three timed papers and the combined test (eleven steps). The advanced practice esthetician license is separate and is not covered.
+
+## Alabama Esthetician theory exam
+
+- `esthetician-al` (`/esthetician/al/dashboard`, landing `/esthetician-practice-test/alabama`): state `ESTH_AL`, block 11721500, prefix `ESTHAL-`, pass at 70%. The PSI exam has 75 scored plus 10 unscored questions in 90 minutes. The practice exam follows the [test taker guide effective June 18, 2026](../esthetician-state-sources/al.md): safety and infection control 30, client consultation 14, skin care 13, makeup 2, lashes and brows 5, hair removal 11. The outline has no state law section, so Alabama's sanitation rules sit under safety. The practical test is omitted.
+
+## Arkansas aesthetician written exam
+
+- `esthetician-ar` (`/esthetician/ar/dashboard`, landing `/esthetician-practice-test/arkansas`): state `ESTH_AR`, block 10531000, prefix `ESTHAR-`. Follows the [Prov bulletin revised December 21, 2026](../esthetician-state-sources/ar.md): 115 scored questions, 15 of them on Arkansas law; the 10 pilot ones are omitted. The bulletin gives no time limit for this exam, so none is stated. The passing score of 70 has no published scale, so `passPct` is null and practice shows raw scores. Arkansas law is set 1. Four training sets, three short tests and the full exam (eight steps). The practical exam is not modelled.
+
+## Nevada esthetician theory and law tests
+
+- `esthetician-nv` (`/esthetician/nv/dashboard`, landing `/esthetician-practice-test/nevada`): state `ESTH_NV`, block 13988150, prefix `ESTHNV-`. Follows the [Pearson VUE handbook stamped February 2026](../esthetician-state-sources/nv.md): a 75-question theory test (90 minutes) and a separate 25-question state law test (30 minutes), 75% on each; the 10 unscored theory questions are omitted. Practice combines both into 100 questions and shows one score. The outline gives ranges, so the topic counts inside them are ours. Nevada law is set 1. Four training sets, three short tests and the full exam (eight steps). The practical exam is not modelled.
+- `esthetician-ks` (`/esthetician/ks/dashboard`, landing `/esthetician-practice-test/kansas`): state `ESTH_KS`, block 19746450, prefix `ESTHKS-`. Follows the [National Testing Network bulletin of July 2026](../esthetician-state-sources/ks.md): 100 questions in 2 hours, 75 to pass, 25% of it Kansas law. The separate written practical exam (125 questions) is not modelled.
+- `esthetician-in` (`/esthetician/in/dashboard`, landing `/esthetician-practice-test/indiana`): state `ESTH_IN`, block 12146400, prefix `ESTHIN-`. Follows the [PSI bulletin effective May 27, 2025](../esthetician-state-sources/in.md): 75 general and 10 Indiana questions in 90 minutes, 75% to pass. Recheck after January 13, 2027: the board discussed moving to the PSI national exam on July 20, 2026; no adoption was found.

@@ -24,7 +24,7 @@
  *   - Falling pages: clicks down 30% or more on the previous 28 days.
  *   - Indexing: landings Google has not indexed, with its reason (URL
  *     Inspection API, 2,000 a day per property, so landings only). A sample:
- *     the first --inspect single-segment practice landings in sitemap order,
+ *     up to --inspect translated and single-segment practice landings,
  *     then up to --inspect-states state landings (/<exam>-practice-test/<state>
  *     and /notary/<state>), not a site-wide rate.
  *   - Sitemaps: errors and warnings Google reports.
@@ -37,6 +37,7 @@
  * and the report itself (`md`), the only copy kept, because the repo is public
  * and the report holds traffic data. scripts/gsc-latest.ts prints it. Run weekly by .github/workflows/gsc-report.yml.
  */
+import { inspectionSample, translationReport, translationSection, translationTargets, type Inspection } from "@/lib/gscTranslations";
 import { isHeld } from "@/lib/indexHold";
 import { createSign } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -388,11 +389,15 @@ async function main() {
   )).sitemap ?? []).map((s) => ({ path: s.path, errors: Number(s.errors ?? 0), warnings: Number(s.warnings ?? 0), lastDownloaded: s.lastDownloaded ?? null }));
 
   // Indexing of the landings (the pages meant to rank), from the live sitemap.
+  const targets = translationTargets();
+  const targetUrls = targets.map(t => SITE + t.path);
+  const inspections = new Map<string, Inspection>();
   const notIndexed: { page: string; verdict: string; coverage: string; googleCanonical?: string; lastCrawl?: string }[] = [];
   const inspectionErrors: string[] = [];
   let quotaReached = false;
   let inspected = 0;
   if (INSPECT > 0) {
+    const live = new Set<string>();
     const urls: string[] = [];
     const states: string[] = [];
     // Only real state landings (lib/stateLandings), not topic pages of the same shape.
@@ -403,13 +408,14 @@ async function main() {
       const xml = await (await fetch(seg)).text();
       for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
         if (isHeld(m[1])) continue;
+        live.add(m[1]);
         if (/^https:\/\/www\.tigertest\.io\/[^/]+-practice-test$/.test(m[1])) urls.push(m[1]);
         else if (statePaths.has(m[1])) states.push(m[1]);
       }
     }
     // State landings are the most template-like pages, so they are inspected
     // every run too, after the national landings.
-    const todo = [...new Set(urls)].slice(0, INSPECT).concat([...new Set(states)].slice(0, INSPECT_STATES));
+    const todo = inspectionSample(targetUrls, live, urls, INSPECT).concat([...new Set(states)].slice(0, INSPECT_STATES));
     let i = 0;
     await Promise.all(
       Array.from({ length: 4 }, async () => {
@@ -424,6 +430,9 @@ async function main() {
             if (!s?.verdict || s.verdict === "VERDICT_UNSPECIFIED") {
               inspectionErrors.push(short(url));
               continue;
+            }
+            if (targetUrls.includes(url)) {
+              inspections.set(url, { verdict: s.verdict, ...(s.googleCanonical ? { canonical: s.googleCanonical } : {}) });
             }
             if (++inspected % 50 === 0) console.error(`[gsc-report] inspected ${inspected}/${todo.length}`);
             if (s.verdict !== "PASS") {
@@ -449,8 +458,10 @@ async function main() {
   const now = sum(totals), before = sum(prevTotals);
   const change = (a: number, b: number) => (b ? `${a >= b ? "+" : ""}${Math.round(((a - b) / b) * 100)}%` : "new");
   const date = new Date().toISOString().slice(0, 10);
+  const translations = translationReport({ start, end, prevStart, prevEnd }, SITE, targets, pages, prevPages, inspections);
   const report = {
     date,
+    translations,
     site,
     window: { start, end, prevStart, prevEnd },
     totals: { clicks: now.clicks, impressions: now.impressions, ctr: now.ctr, position: now.position, prevClicks: before.clicks, prevImpressions: before.impressions },
@@ -461,7 +472,7 @@ async function main() {
     falling,
     sitemaps,
     generativeAi: ai,
-    indexing: { inspected, inspectionErrors, quotaReached, sample: `first ${INSPECT} single-segment practice landings, then up to ${INSPECT_STATES} state landings, in sitemap order`, notIndexed },
+    indexing: { inspected, inspectionErrors, quotaReached, sample: `up to ${INSPECT} translated and single-segment practice landings, then up to ${INSPECT_STATES} state landings`, notIndexed },
     coreUpdate: updateCheck,
   };
 
@@ -472,6 +483,7 @@ async function main() {
       `${now.impressions.toLocaleString("en-US")} impressions (${change(now.impressions, before.impressions)}), click rate ${pct(now.ctr)}, average position ${pos(now.position)}.`,
     ""
   );
+  L.push(...translationSection(translations));
   if (updateCheck) L.push(...updateSection(updateCheck).slice(1), "");
   L.push("## Page 2: closest wins", "", "Answer the query in the page's first block, put it in the title and h1 where it reads naturally, and link the page from related pages.", "");
   L.push("| Query | Page | Impressions | Clicks | Position |", "| --- | --- | --- | --- | --- |");
@@ -515,8 +527,7 @@ async function main() {
   L.push("", `## Landing pages to investigate (${notIndexed.length} of ${inspected} inspected)`, "");
   if (inspected)
     L.push(
-      `A sample, not a site-wide rate: the first ${INSPECT} single-segment practice landings (/<name>-practice-test), then up to ${INSPECT_STATES} state landings (/<name>-practice-test/<state>, /notary/<state>), in sitemap order. ` +
-        "Translated, teacher and topic pages are not in it.",
+      `The sample covers up to ${INSPECT} landings, starting with the NYC pilot and English original, then other translations and single-segment practice pages. Up to ${INSPECT_STATES} state landings follow. Only live sitemap URLs are eligible.`,
       ""
     );
   if (notIndexed.length) {
@@ -543,6 +554,7 @@ async function main() {
         at: new Date().toISOString(),
         site,
         totals: report.totals,
+        translations,
         counts: { page2: page2.length, lowCtr: lowCtr.length, competing: competing.length, questions: open.length, falling: falling.length, notIndexed: notIndexed.length, inspected },
         // The report itself. Firestore caps a document at 1 MiB.
         md: md.slice(0, 700_000),

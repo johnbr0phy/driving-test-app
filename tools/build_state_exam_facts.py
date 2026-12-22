@@ -71,7 +71,7 @@ def build():
         facts = parse(path)
         if facts:
             out[f"{FAMILIES[fam]}-{st}"] = facts
-    for family in ("notary", "cna", "security", "cosmetology", "esthetician", "barber", "nailtech"):
+    for family in ("notary", "cna", "security", "cosmetology", "esthetician", "barber", "nailtech", "realestatebroker", "contractorlaw", "adjuster", "titleagent", "pesticide"):
         for path in sorted(glob.glob(os.path.join(ROOT, "docs", f"{family}-state-sources", "*.md"))):
             st = os.path.basename(path)[:-3]
             facts = parse(path)

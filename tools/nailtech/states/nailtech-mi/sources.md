@@ -11,8 +11,8 @@ All 60 questions are original Tigertest practice items. 15 reuse national questi
 
 - Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195 (history through 2021 AACS), fetched 2026-12-22. Definitions (R 338.2101), establishment requirements (R 338.2171), disinfecting and sterilizing (R 338.2171a), patron protection (R 338.2171b), blood spill procedures (R 338.2179e) and prohibitions (R 338.2179g). https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf
 - The rule set is listed by the Michigan Office of Administrative Hearings and Rules under the Bureau of Professional Licensing. https://ars.apps.lara.state.mi.us/AdminCode/DeptBureauAdminCode?Department=Licensing%20and%20Regulatory%20Affairs&Bureau=Bureau%20of%20Professional%20Licensing
-- Occupational Code, 1980 PA 299, Article 12 (MCL 339.1201 to 339.1218), fetched 2026-12-22, read for scope. https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-299-1980-12
-- MCL 339.1201, definitions, fetched 2026-12-22: the definition of manicuring services, used for one question on which skin a manicurist may massage. https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-1201
+- Occupational Code, 1980 PA 299, Article 12 (MCL 339.1201 to 339.1218), fetched 2026-12-22, read for scope.
+- MCL 339.1201, definitions, as amended by 2024 PA 160, effective April 2, 2025, fetched 2026-12-22: the definition of manicuring services, used for one question on which skin a manicurist may massage. https://www.legislature.mi.gov/documents/2023-2024/publicact/pdf/2024-PA-0160.pdf
 
 ## Public technical sources
 

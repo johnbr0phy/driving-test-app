@@ -69,7 +69,7 @@
       "author": "builder-barber-va",
       "citations": [
         {
-          "claim": "A passed exam is not repeated",
+          "claim": "A passed exam carries over, on the condition quoted next",
           "url": "https://register.dls.virginia.gov/details.aspx?id=11929",
           "edition": "Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025",
           "locator": "18VAC41-20-60 B (struck words are repealed text, underlined words are new)",
@@ -85,9 +85,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0dfe6f12bfa731adb57569415732057fb03f6385e87d15acfd3a0c1e4f590a59",
+        "revision": "4a4f8b254675fd4c9927867f0e2e87048e9a98c7c42e0efe7775ff7de790f34c",
         "reviewer": "reader-barber-va",
-        "reason": "Section 60 B, read with the strike and insert marks, credits a passed exam only if both are passed within one year of the initial examination date; 60 E uses the same year for reexamination. Six months, two and three years appear nowhere in that rule.",
+        "reason": "18VAC41-20-60 B in the final rule excuses an applicant from retaking a passed practical or written exam provided both are passed within one year of the initial examination date. The code page dated 12/22/2026 has the same text, and subsection E uses the same one-year point for a new application. That fixes 1 year and excludes 6 months, 2 years and 3 years. The five years in subsection D is the time to apply for a license after passing and is not an option here. The explanation's clause that a passed exam otherwise does not carry over is the effect of the 'provided' condition in the quoted passage. The period is stated in the rule, so nothing is calculated.",
         "math": "none",
         "official": true,
         "question": true,
@@ -176,9 +176,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "817753c659d4add45951288329fdbef9e485853de6f01eb477be02737f7a6858",
+        "revision": "c162ee888cdeb8f9f3f4f39e83004f952d7afbe1b613185668c82c310212bef1",
         "reviewer": "reader-barber-va",
-        "reason": "Section 270 D 7 bars every substance except sterile styptic powder or sterile liquid astringent on a sterile single-use applicator. I weighed B 3, which lists styptic pencils among single-use items to discard; it bans reuse and gives no permission to check bleeding, so the specific rule excludes the pencil. Alum block and adhesive gel are neither listed form.",
+        "reason": "The register text of 18VAC41-20-270 D 7, effective December 1, 2025, says no substance other than a sterile styptic powder or sterile liquid astringent, applied with a sterile single-use applicator, may be used to check bleeding. Read with its strike and underline marks, only the item number and 'shall' to 'must' changed, and the code page dated 12/22/2026 carries the same wording. Liquid astringent is named. A solid alum block is neither a powder nor a liquid, and petroleum jelly and adhesive gel are neither listed product, so the closed list excludes all three even if one would seal a nick. The explanation restates the two products and the sterile single-use applicator and adds nothing else.",
         "math": "none",
         "official": true,
         "question": true,
@@ -506,18 +506,25 @@
       "author": "builder-barber-va",
       "citations": [
         {
-          "claim": "10 working days",
+          "claim": "10 working days from initial assignment, after training, with three exceptions",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
           "edition": "29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
           "locator": "29 CFR 1910.1030(f)(2)(i)",
-          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure"
+          "quote": "Hepatitis B vaccination shall be made available after the employee has received the training required in paragraph (g)(2)(vii)(I) and within 10 working days of initial assignment to all employees who have occupational exposure unless the employee has previously received the complete hepatitis B vaccination series, antibody testing has revealed that the employee is immune, or the vaccine is contraindicated for medical reasons."
+        },
+        {
+          "claim": "The rule covers workers whose duties carry a risk of blood contact, not only those already exposed",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "29 CFR 1910.1030(b), Occupational exposure",
+          "quote": "Occupational Exposure means reasonably anticipated skin, eye, mucous membrane, or parenteral contact with blood or other potentially infectious materials that may result from the performance of an employee’s duties."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "94665925a69e5d7cb038b75ad584018a080cad9275458707c4e3950cd280e9b1",
+        "revision": "2033ccdc555bff2137a0de6dcacd71790bb45d01f5c2a18b724aa47f912a41e9",
         "reviewer": "reader-barber-va",
-        "reason": "29 CFR 1910.1030(f)(2)(i) requires hepatitis B vaccination to be made available within 10 working days of initial assignment for workers with occupational exposure. The stem keeps the assignment trigger, so it is not the post-exposure rule. Fifteen days is for the written medical opinion; 5 and 30 are not the limit here.",
+        "reason": "29 CFR 1910.1030(f)(2)(i) requires hepatitis B vaccination to be made available after the required training and within 10 working days of initial assignment to employees with occupational exposure. Paragraph (b) defines that exposure as reasonably anticipated contact with blood from the job, which matches the stem's new job that risks blood contact. 5 is shorter than the limit set, and 15 and 30 would allow a late offer, so only 10 states the deadline. The three exceptions in the explanation (complete series, immune, medical contraindication) are the three in the quoted sentence, and the training condition is there too. The number is read from the rule, not computed.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1710,18 +1717,18 @@
       "author": "builder-barber-va",
       "citations": [
         {
-          "claim": "Low-porosity hair",
-          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
-          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
-          "locator": "Chapter 3, Unit 3, Hair porosity",
-          "quote": "Chemical services performed on hair with low porosity require a more alkaline solution than those on hair with high porosity."
-        },
-        {
-          "claim": "Raises the cuticle",
+          "claim": "Raises the cuticle, so resistant hair processes evenly",
           "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
           "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
           "locator": "Chapter 3, Unit 3, Hair porosity",
           "quote": "Alkaline solutions raise the cuticle and permit uniform saturation and processing on resistant hair."
+        },
+        {
+          "claim": "Low-porosity hair needs a more alkaline solution than high-porosity hair",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 3, Unit 3, Hair porosity",
+          "quote": "Chemical services performed on hair with low porosity require a more alkaline solution than those on hair with high porosity."
         },
         {
           "claim": "Low porosity is resistant",
@@ -1731,11 +1738,11 @@
           "quote": "Hair with low porosity is resistant."
         },
         {
-          "claim": "Normal-porosity hair processes as expected",
+          "claim": "A compact cuticle is what makes hair resistant",
           "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
           "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
           "locator": "Chapter 3, Unit 3, Hair porosity",
-          "quote": "Hair with average porosity is normal. Chemical services performed on this type of hair will usually process as expected, according to the texture."
+          "quote": "Healthy hair with a compact cuticle layer is naturally resistant to being penetrated by moisture"
         },
         {
           "claim": "Overly porous hair needs less alkaline",
@@ -1747,9 +1754,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0f7b6e1e7f2c22d7cb7c38f6003a9aab14d413cd99d122b477526c89f713fcdd",
+        "revision": "b3fb72bb3133f01d68ac842671f5d3febd90eafea969650b70bba14ae54a9ca7",
         "reviewer": "reader-barber-va",
-        "reason": "The porosity passage says low-porosity hair needs a more alkaline solution than high-porosity hair, because alkali raises the resistant cuticle. Normal hair processes as expected, and overly porous or over-processed hair needs a less alkaline, lower-pH solution.",
+        "reason": "The guide's Hair porosity section says alkaline solutions raise the cuticle and permit uniform saturation and processing on resistant hair, and its chemistry unit agrees that a high pH swells the cuticle and causes it to lift. Tightening and hardening are the opposite effect: the same guide says alkalis soften and swell hair while acids contract and harden it. Coating describes a deposited film, not this action. Every explanation clause is in the quoted passages: even processing on resistant hair, low porosity as resistant, the compact cuticle that resists moisture (against the raised cuticle of porous hair), the more alkaline solution for low than for high porosity, and the less alkaline one for overly porous hair to help prevent more damage. No figure or calculation is involved.",
         "math": "none",
         "official": true,
         "question": true,

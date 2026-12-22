@@ -1,0 +1,1503 @@
+{
+  "author": "builder-esthetician-ar",
+  "novice": "novice-esthetician-ar",
+  "choices": "options-esthetician-ar",
+  "reviewer": "reader-esthetician-ar",
+  "items": {
+    "ESTHAR-LAW-001": {
+      "mistakes": {
+        "0": "70% glycolic exists as a physician strength and is taken for the salon ceiling.",
+        "1": "Applies the 30 percent salon limit of the cosmetic industry safety panel as if it were the state rule.",
+        "2": "Thinks the cap is one step below the 50% figure, as a cautious salon limit."
+      },
+      "defence": "Four round percentages carry no cue. A reader must know the state figure, which is higher than the industry panel's 30 percent.",
+      "revision": "29bf17b627cb53d80fdfc3903f3e32fa3078367011aeec181fd90ae163161385",
+      "novice": "knowledge",
+      "rule": "Must know the Arkansas AHA strength limit",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAR-LAW-002": {
+      "mistakes": {
+        "0": "Thinks any acid product is lawful until it reaches the strongest end of the scale.",
+        "2": "Mistakes the industry panel's pH 3 floor for salon peels for the state rule.",
+        "3": "Assumes the pH floor for home-use acids also applies in the treatment room."
+      },
+      "defence": "The options are four consecutive whole numbers, so nothing but the rule separates 2 from 3, the industry panel's own floor.",
+      "revision": "e85b9ca9c880a0b11bed46c9eb7b975b361785b1a5bfdeb204b180d177723ab9",
+      "novice": "knowledge",
+      "rule": "Must know the Arkansas AHA minimum pH of 3",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHAR-LAW-003": {
+      "mistakes": {
+        "0": "Takes the lower strength often sold for body peels as the legal maximum.",
+        "1": "Knows 30% salicylic peels exist and assumes a licensee may use them.",
+        "3": "Confuses the peel cap with the low strengths of over-the-counter acne products."
+      },
+      "defence": "",
+      "revision": "64e540eb59ce5ec918a57b1aa7b776a0c432ecf24d6a3ca12fd56793b7066ca8",
+      "novice": "knowledge",
+      "rule": "Must know the Arkansas salicylic acid limit",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-LAW-004": {
+      "mistakes": {
+        "1": "Thinks an enzyme that digests protein is too aggressive for salon use, though the rule allows it with an accelerator.",
+        "2": "Assumes TCA is reserved for physicians at every strength, although up to 20% is allowed.",
+        "3": "Assumes a blended peel solution must be medical, though it is on the permitted list."
+      },
+      "defence": "",
+      "revision": "163a26e539c6f9697f0d8264cda1d3b993c4c1315173e14bbc84a5505ada4f72",
+      "novice": "knowledge",
+      "rule": "Must know Arkansas bans carbolic acid (phenol); a beginner cannot rank the acids",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-LAW-005": {
+      "mistakes": {
+        "0": "Thinks devices may polish off only the dead surface cells.",
+        "1": "Thinks the upper dermis is still superficial enough for a licensee.",
+        "2": "Thinks any depth is lawful short of the fat below the skin."
+      },
+      "defence": "",
+      "revision": "6d897cf0e809b78d112f4e5f2bc3b109f9691ad42fa032c5c3d5a5723f2d9163",
+      "novice": "knowledge",
+      "rule": "One has to know the legal depth limit for an aesthetician's device (stratum corneum, epidermis or a dermal layer); all four are real layers and caution alone does not settle where the line is.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAR-LAW-006": {
+      "mistakes": {
+        "0": "Thinks the gun may be used anywhere on the ear, cartilage included.",
+        "2": "Believes a needle makes cartilage piercing acceptable under this license.",
+        "3": "Knows the site limit but thinks a sterile needle is the approved tool."
+      },
+      "defence": "",
+      "revision": "5ad8fc49b30b35634d97979fc0412e81e501afc2764c97b66cc296c9aac55c62",
+      "novice": "knowledge",
+      "rule": "Must know the Arkansas piercing rule: ear lobe with a gun; a beginner could guess the mildest option but it is the usual trade rule to know",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAR-LAW-007": {
+      "mistakes": {
+        "0": "Applies the cosmetology student's 150-hour threshold to aesthetics.",
+        "1": "Assumes half of the 480-hour course must be finished first.",
+        "3": "Assumes a round hundred hours of basics comes before paying clients."
+      },
+      "defence": "",
+      "revision": "8ac56010c43701b74207d00fd3f6e89241fc16148e7581d7aeacd984950962fe",
+      "novice": "knowledge",
+      "rule": "Must know the Arkansas hour threshold before client work",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-LAW-008": {
+      "mistakes": {
+        "1": "Applies the December 31 expiry open to salons and schools to a personal license.",
+        "2": "Combines an annual cycle with the calendar-year expiry used for establishments.",
+        "3": "Knows the birthday rule but thinks renewal comes round every year."
+      },
+      "defence": "The date and the cycle vary independently in a balanced two-by-two set, so both facts have to be known. Year-end annual expiry is the common assumption.",
+      "revision": "07e380fe509ef110e6ffcf34d681b14f1b808adfa4db24a8e8b4ed856c88734b",
+      "novice": "knowledge",
+      "rule": "Must know the Arkansas renewal cycle and date",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-LAW-009": {
+      "mistakes": {
+        "0": "Assumes a professional license needs legal adulthood.",
+        "1": "Thinks the applicant must have reached the usual high school senior age.",
+        "3": "Applies the age limit known from alcohol and other restricted trades."
+      },
+      "defence": "",
+      "revision": "bccef841050bdb3ebb1e7829c67a84877919631a53c87395bd7039622786ee4b",
+      "novice": "knowledge",
+      "rule": "Must know the Arkansas minimum exam age among 16, 17, 18 and 21; 18 is a common default guess but 16 and 17 are real cosmetology ages",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-LAW-010": {
+      "mistakes": {
+        "0": "Thinks a license that misses a single year is void and must be re-earned.",
+        "1": "Thinks the exam result stays valid for a full decade.",
+        "2": "Assumes a middle period of about one and a half renewal cycles."
+      },
+      "defence": "Four plain periods in one form give no cue. The five-year cutoff is a statutory number that has to be recalled.",
+      "revision": "331407edd425e832a58f37d758a095862a5b76f842bf521c0e6a778fe5665dc8",
+      "novice": "knowledge",
+      "rule": "One has to know Arkansas's reinstatement window before re-examination is required; 1, 3, 5 and 10 years are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-LAW-011": {
+      "mistakes": {
+        "1": "Thinks a crusting skin sore is too minor to count as communicable.",
+        "2": "Thinks ringworm is a harmless rash and not an infection.",
+        "3": "Thinks cold sores are so common that the rule ignores them."
+      },
+      "defence": "HIV is the most feared name in the list, so a reader without the rule tends to think it is the first disease covered. Only the text shows it is excluded.",
+      "revision": "ca0a272a8f9053393a41754156579b0871ec116fdec2ef70e55400121167b551",
+      "novice": "knowledge",
+      "rule": "Must know Arkansas excludes HIV from communicable disease here; HIV is the only one of the four not spread by casual skin contact, which needs that transmission knowledge",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-LAW-012": {
+      "mistakes": {
+        "0": "Thinks tweezing is ordinary grooming and falls outside the license.",
+        "2": "Thinks a cream sold in shops cannot be a regulated service.",
+        "3": "Thinks powered devices belong to a separate electrology or medical field."
+      },
+      "defence": "All four are real hair removal methods, and only the statutory exception separates them. Electrical appliances is an equally natural guess.",
+      "revision": "ff87dec1b531d8e876a514cbbaf75ae23fee7f9eba5671b1ceacdb9aa5b33952",
+      "novice": "knowledge",
+      "rule": "One has to know the Arkansas statutory exclusion for temporary hair removal; light waves and electrical appliances are both believable exceptions and the stem does not point to either.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAR-LAW-013": {
+      "mistakes": {
+        "0": "Thinks liquid treatment never counts and that wet steam damages tools.",
+        "1": "Knows UV is refused but wrongly rejects the registered solution as well.",
+        "2": "Thinks heat in any form is refused in favor of liquids."
+      },
+      "defence": "",
+      "revision": "ca83a9d23d5b67b003c5a45898c0c062ce2f52d29287e925399e6195de4c47fc",
+      "novice": "knowledge",
+      "rule": "Must know Arkansas rejects UV light and dry (bead) sterilizers; autoclave and EPA solution are the accepted ones, which a beginner may sense but still needs the rule",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHAR-LAW-014": {
+      "mistakes": {
+        "0": "Thinks the pencil is refreshed as part of cleanup and the sharpener belongs to a daily routine.",
+        "1": "Reverses both timings, so the pencil waits already exposed for the next client.",
+        "3": "Gets the pencil right but treats the sharpener as a once-a-day item."
+      },
+      "defence": "",
+      "revision": "cc276cd3e18c05d660ffd48a1858680293ea518b369a3d117cff6abae48ee31e",
+      "novice": "knowledge",
+      "rule": "Must know the Arkansas sharpener timing rule; sharpen before use is inferable but before versus daily cleaning of the sharpener is the rule to know",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-LAW-015": {
+      "mistakes": {
+        "0": "Assumes a very short objection window like that for a citation.",
+        "2": "Assumes two months, as in some federal court appeals.",
+        "3": "Assumes a full quarter is allowed to prepare a case."
+      },
+      "defence": "",
+      "revision": "dc57d0655a6ba5b26da56d610308ec2b699212f6b4e0cb886cb58776ed8390d7",
+      "novice": "knowledge",
+      "rule": "Must know the Arkansas appeal window of 30 days among plausible periods",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-INF-005": {
+      "mistakes": {
+        "1": "Thinks any measure that prevents infection is an engineering control.",
+        "2": "Confuses a work practice with a device that isolates the hazard.",
+        "3": "Confuses personal protective equipment with a control built into the workplace."
+      },
+      "defence": "",
+      "revision": "1d57aca1ad956300e5556ef43420986db58c1c0657bbc64bc2e2f8bc7fc151de",
+      "novice": "knowledge",
+      "rule": "Must know OSHA engineering controls are devices that isolate the hazard, as opposed to PPE, vaccine or work practice; the term hints at a physical device but gloves are also an object",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAR-INF-009": {
+      "mistakes": {
+        "0": "Gives alcohol the high-pH action of alkaline cleaners.",
+        "1": "Gives alcohol the oxidizing action of bleach and peroxides.",
+        "3": "Thinks a wet film smothers microbes by shutting out air."
+      },
+      "defence": "Oxidation, pH change and loss of oxygen are all real ways to harm microbes, so one must know which belongs to alcohol.",
+      "revision": "d75944bc716eed00283abf7048f9577e0fdab3daa6e4ed5a7b20454a7282ba59",
+      "novice": "knowledge",
+      "rule": "Must know alcohol works by denaturing proteins",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHAR-INF-014": {
+      "mistakes": {
+        "0": "Thinks gloves belong with safe handling instructions.",
+        "1": "Thinks the toxicology data is where protection is prescribed.",
+        "2": "Mistakes the firefighting section, which mentions firefighters' gear, for user protection."
+      },
+      "defence": "",
+      "revision": "267241e9b6103ba56a1152a393e853ab9716e0fc7bd6e2d997cdd247768b67b7",
+      "novice": "knowledge",
+      "rule": "Must know SDS Section 8 is exposure controls and personal protection",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-INF-017": {
+      "mistakes": {
+        "1": "Borrows a one-week discard date for prepared solutions.",
+        "2": "Thinks the exemption lasts as long as the original contents.",
+        "3": "Thinks the limit is a full day and not the shift."
+      },
+      "defence": "",
+      "revision": "03a149ce33d652050d3309ff5749da81710d6da6389fc99d874214129236e07a",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA immediate-use exemption ends with the work shift",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAR-INF-018": {
+      "mistakes": {
+        "0": "Thinks one thorough wash at close of work satisfies the rule.",
+        "2": "Thinks the rule is about greeting each client with clean hands.",
+        "3": "Thinks washing before gloving is enough because gloves keep hands clean."
+      },
+      "defence": "Every option is a sensible hygiene moment, and washing before gloving is good practice, so the choice turns on what this rule specifically says.",
+      "revision": "b3b986bdc1046d7766952144f470bffae844867719141bd749ab93c96bf3062a",
+      "novice": "knowledge",
+      "rule": "Must know OSHA names handwashing after glove removal; infection-control habit makes before gloves tempting",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAR-INF-019": {
+      "mistakes": {
+        "1": "Mistakes scratched, crusted lines for a bacterial infection.",
+        "2": "Confuses the burrowing mite with lice, which live on the surface.",
+        "3": "Reads curved burrow lines as the ring of a fungal infection."
+      },
+      "defence": "",
+      "revision": "fad77e24d1f1c916ef2c3b04a0a7b8c1b95b2888206f6a6c5ec682d58331e703",
+      "novice": "knowledge",
+      "rule": "Must know burrows are the mark of scabies mites; pediculosis is the other infestation",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-SAFE-001": {
+      "mistakes": {
+        "0": "Swaps the prefix for clusters with the one for chains.",
+        "2": "Thinks a curving chain is a spiral-shaped bacterium.",
+        "3": "Knows diplo means two but thinks a chain is built from pairs and takes its name."
+      },
+      "defence": "",
+      "revision": "418b18cb4b554270ab1294e817adedf14f61875b07d3378171ad8064a25edfe8",
+      "novice": "knowledge",
+      "rule": "Must know strepto means chain and staphylo means cluster",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-SAFE-002": {
+      "mistakes": {
+        "0": "Thinks the virus dies once blood has dried overnight.",
+        "1": "Overestimates survival as a month, as for some hardy organisms.",
+        "2": "Thinks survival ends within a few days, as with cold viruses."
+      },
+      "defence": "",
+      "revision": "00d790b58c690bdd456ab7b8c8dc4eb4771cde213c183154e649b4b500e834c8",
+      "novice": "knowledge",
+      "rule": "Must know the 7 day HBV survival figure",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-SAFE-003": {
+      "mistakes": {
+        "0": "Remembers the word from old pesticide and drug labels.",
+        "1": "Confuses workplace property signs with chemical signal words.",
+        "3": "Remembers caution from safety signs and older pesticide labels."
+      },
+      "defence": "",
+      "revision": "1a0584d21bfcf13b66efdaa1f9653b06d0e26544e149d9ecad10d0bc1a0fa86e",
+      "novice": "knowledge",
+      "rule": "Must know OSHA uses only Danger and Warning",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-SAFE-004": {
+      "mistakes": {
+        "1": "Thinks fungi in general outlast disinfectants.",
+        "2": "Confuses actively growing cells with the dormant form.",
+        "3": "Thinks a viral envelope is armor, although it makes the virus easier to kill."
+      },
+      "defence": "",
+      "revision": "9f8ea7e3865013ed85daa396dc4d2d07356fab68190b5457883573ca518c6a2f",
+      "novice": "knowledge",
+      "rule": "Must know bacterial endospores resist disinfection",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-SAFE-005": {
+      "mistakes": {
+        "0": "Expects advice on a splash beside the chemical's physical properties.",
+        "1": "Thinks a splash on a person is handled as an accidental release.",
+        "3": "Thinks the hazard section also tells how to treat an injury."
+      },
+      "defence": "",
+      "revision": "abbea31e554152a74835662291d99aad83f3d4af288233cb25ac5dba9cea2bd2",
+      "novice": "knowledge",
+      "rule": "Must know SDS Section 4 is first aid",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-SAFE-006": {
+      "mistakes": {
+        "0": "Confuses the biohazard label with blue informational signs.",
+        "2": "Confuses it with yellow caution signs.",
+        "3": "Extends the red bag, or the magenta radiation symbol, to the label itself."
+      },
+      "defence": "",
+      "revision": "22545150cf734106995c0739ad3b81ae90a72d0095ae8aec10f7e412914d88d7",
+      "novice": "knowledge",
+      "rule": "Must know biohazard labels are fluorescent orange; red is the trap since red bags substitute for labels",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAR-SAFE-007": {
+      "mistakes": {
+        "0": "Assumes the vaccine is due in the first days of exposure.",
+        "1": "Applies a one-month new-hire window.",
+        "2": "Applies a two-month probation or benefits period."
+      },
+      "defence": "Four counts of working days in one form give no cue. The 10-day figure must be known from the rule, and a month is a more natural guess.",
+      "revision": "dfbaf8a97ed238c4a1ad5787ef15d4d7f29c1ea52906ddd38a710480c622fd89",
+      "novice": "knowledge",
+      "rule": "Must know the 10 working day OSHA deadline",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-SAFE-008": {
+      "mistakes": {
+        "0": "Knows pressure raises the temperature but underestimates by how much.",
+        "1": "Thinks steam sterilizing happens at the ordinary boiling point.",
+        "2": "Mixes up the autoclave with the dry-heat oven."
+      },
+      "defence": "The figure has to be known. 100 is boiling, 170 belongs to dry heat, and 110 is a plausible pressurized value.",
+      "revision": "efd62806dfa8dedf0527c364ba7a5cda3a90d0073ebda7037e2d35bdec876581",
+      "novice": "knowledge",
+      "rule": "Must know autoclaves run at 121 C; 100 is boiling and 170 is dry heat",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAR-ANA-003": {
+      "mistakes": {
+        "0": "Swaps the breaking-down phase with the building phase.",
+        "1": "Confuses movement of water across a membrane with metabolism.",
+        "3": "Confuses the body's stable balance with a phase of metabolism."
+      },
+      "defence": "",
+      "revision": "3d06e9dcb897700134c4d8351e30b88ed2da70afe7cf035dcec58811032bb853",
+      "novice": "knowledge",
+      "rule": "Must know anabolism builds up and catabolism breaks down",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-ANA-004": {
+      "mistakes": {
+        "1": "Thinks tissue that senses surfaces also lines them.",
+        "2": "Thinks the muscular walls of hollow organs are their lining.",
+        "3": "Thinks supporting tissue is also the lining tissue."
+      },
+      "defence": "",
+      "revision": "11551112d232deb8d74d67c49f6a4594f78d7418bd2d6943679e497a3ea90ab2",
+      "novice": "knowledge",
+      "rule": "Must know epithelial tissue lines cavities and forms glands",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAR-ANA-007": {
+      "mistakes": {
+        "0": "Confuses lymph nodes, often called glands, with secreting glands.",
+        "2": "Thinks nearby release onto the skin is local cell-to-cell signaling.",
+        "3": "Swaps ductless hormone glands with ducted glands."
+      },
+      "defence": "",
+      "revision": "64c7a02edfe4d27eb574398b3c7f90abe75eb6c5ae00b1db6407aa778cc91f91",
+      "novice": "knowledge",
+      "rule": "Must know duct glands are exocrine; endocrine is the tempting opposite",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-ANA-008": {
+      "mistakes": {
+        "0": "Thinks the upper jaw bone forms the prominence of the cheek.",
+        "1": "Mixes up the jawbone with the cheekbone.",
+        "2": "Places the small tear-duct bone out on the cheek."
+      },
+      "defence": "The options are all real facial bones and the stem uses only the everyday word, so the anatomical name must be known.",
+      "revision": "6c026555061e7a6542484105e842b8b601a993b3e02d40e23cfed3c67d234655",
+      "novice": "knowledge",
+      "rule": "Must know the cheekbone is the zygomatic bone",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHAR-ANA-009": {
+      "mistakes": {
+        "0": "Thinks the bones above the mouth at the nose carry the upper teeth.",
+        "2": "Thinks the cheekbones extend down to form the jaw.",
+        "3": "Confuses the orbit's small bones with the jaw."
+      },
+      "defence": "",
+      "revision": "fb6b06d9c167ef4292adc32eeeb0402039668995204580ddc0f3e2f283fa1027",
+      "novice": "knowledge",
+      "rule": "Must know the maxillae form the upper jaw",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-ANA-013": {
+      "mistakes": {
+        "0": "Thinks the muscle that draws the mouth sideways flattens the cheek.",
+        "1": "Thinks the smiling muscle in the cheek also compresses it.",
+        "3": "Confuses the bulky chewing muscle in the cheek area with the blowing muscle."
+      },
+      "defence": "",
+      "revision": "5e947207aa52a48bd47b527535fb1cbc88b3cd084a50ccd826e8531b01729057",
+      "novice": "knowledge",
+      "rule": "Must know the buccinator compresses the cheek",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-ANA-015": {
+      "mistakes": {
+        "1": "Thinks the nerve of the neck and shoulder also senses the cheek.",
+        "2": "Thinks any nerve near the eyes senses the face.",
+        "3": "Trusts the name and gives facial sensation to the nerve of facial expression."
+      },
+      "defence": "The facial nerve is the obvious choice by name, so a reader needs to know that it is motor and that the trigeminal nerve carries touch.",
+      "revision": "a557a100f2b224b60f59bc33c567c902727a64cb64295f4f7b191ae281bcdb37",
+      "novice": "knowledge",
+      "rule": "Must know the trigeminal carries face sensation while facial is motor, the tempting trap",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-ANA-020": {
+      "mistakes": {
+        "0": "Thinks the thick middle of the muscle is its anchor.",
+        "1": "Confuses the connective covering with an attachment.",
+        "3": "Swaps the moving end with the fixed end."
+      },
+      "defence": "",
+      "revision": "6ec16697e292ca7d5bfaf3384d10978563c334cf5a5ca6647cd180b33034f0ae",
+      "novice": "knowledge",
+      "rule": "Must know origin is the fixed attachment and insertion the moving one",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAR-SKN-002": {
+      "mistakes": {
+        "0": "Groups them with melanocytes and Merkel cells in the basal layer.",
+        "2": "Expects defenders at the outermost surface.",
+        "3": "Confuses the clear layer of thick skin with a layer holding living immune cells."
+      },
+      "defence": "",
+      "revision": "e4963805e025e3df3e819d99b7631d91e641c39728aee3b49e76dbe5e6661f2e",
+      "novice": "knowledge",
+      "rule": "Must know Langerhans cells are in the stratum spinosum",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-SKN-003": {
+      "mistakes": {
+        "0": "Knows the horny layer is dead keratin and thinks the change happens there.",
+        "1": "Thinks the spiny layer is where keratin fills and kills the cells.",
+        "2": "Confuses the layer that divides with the layer that hardens."
+      },
+      "defence": "",
+      "revision": "bb77965533397e5189b11a3408d49a30d87f399494f72464af19aa7100c6584b",
+      "novice": "knowledge",
+      "rule": "Must know the granular layer is where cells die and fill with keratin; corneum is a tempting choice",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-SKN-005": {
+      "mistakes": {
+        "1": "Knows they are in the dermis but picks its deeper layer.",
+        "2": "Thinks light touch must be sensed at the very surface.",
+        "3": "Confuses them with the deep pressure receptors."
+      },
+      "defence": "Light touch suggests the surface and the dermis has two layers, so the reader must know which one holds these receptors.",
+      "revision": "5f16d5c1cdd50a5b56627c8fdb5a68a6c46cbaaa57ff7bf5cb21f2b506cb29d2",
+      "novice": "knowledge",
+      "rule": "Must know Meissner corpuscles sit in the dermal papillae",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-SKN-006": {
+      "mistakes": {
+        "0": "Confuses the basal cell layer with the base of the whole skin.",
+        "1": "Swaps the loose upper dermis with the dense lower dermis.",
+        "2": "Thinks the spiny look of the cells comes from collagen fibers."
+      },
+      "defence": "The reader must know that collagen is dermal and that the lower layer is the dense one. The papillary layer is a real rival.",
+      "revision": "0056f4a0b60ea2b15384e01dbb7197cb19c3e10e5c988be0d52756551f0244f5",
+      "novice": "knowledge",
+      "rule": "Must know dense collagen bundles define the reticular dermis",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-SKN-012": {
+      "mistakes": {
+        "1": "Knows oil glands empty into follicles and forgets they make sebum, not sweat.",
+        "2": "Mixes up endocrine, the ductless hormone glands, with the similar-sounding eccrine or exocrine glands of the skin.",
+        "3": "Swaps the two sweat gland types and gives the follicle opening to the one that opens at a surface pore."
+      },
+      "defence": "A guesser may drop sebaceous and endocrine as not sweat glands, but the choice between apocrine and eccrine still rests on knowing which duct opens into the follicle. The names do not show it.",
+      "revision": "6a46d78908f0dbfce7508e6950b8d5a7b80a8ec24ca44cf93df20fd1b6a609eb",
+      "novice": "knowledge",
+      "rule": "Sebaceous and Endocrine can be dropped as not sweat glands, but one still has to know that apocrine, not eccrine, glands open into hair follicles.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-SKN-014": {
+      "mistakes": {
+        "0": "Thinks oil glands lie beside nerve endings to protect them.",
+        "1": "Thinks oil and sweat share one duct.",
+        "3": "Thinks oil drains through the lymph system."
+      },
+      "defence": "",
+      "revision": "cd454ec3d52e8072ca7617bc41adf9f4a802276707430212d58101a4065457c6",
+      "novice": "knowledge",
+      "rule": "Must know sebaceous glands open into hair follicles",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-SKN-017": {
+      "mistakes": {
+        "0": "Thinks visible color is made at the surface.",
+        "2": "Thinks the clear layer is where pigment cells sit or are missing.",
+        "3": "Mistakes the dark granules of this layer for melanin."
+      },
+      "defence": "",
+      "revision": "33b69da4eb4d33374f682d1e6f45f51d62871fabcbd878516096b2bf36c3d966",
+      "novice": "knowledge",
+      "rule": "Must know melanocytes sit in the basal layer, not in the granular, horny or clear layers",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAR-DIS-003": {
+      "mistakes": {
+        "0": "Thinks odor comes from excess oil.",
+        "1": "Thinks heavy sweating and abnormal odor are the same diagnosis.",
+        "2": "Confuses the prefixes and takes lack of sweat for bad-smelling sweat."
+      },
+      "defence": "Three options share the ending for sweat, so the prefix brom has to be known. Hyperhidrosis is the common confusion.",
+      "revision": "17d8a94f5f7d717f83719a67d838ef7f609ecb63b5e44954a3b256f54643c32c",
+      "novice": "knowledge",
+      "rule": "Must know bromhidrosis is foul-smelling sweat",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-DIS-006": {
+      "mistakes": {
+        "0": "Misses the negative prefix and reads the word as an oil disorder with excess.",
+        "1": "Confuses a cyst of sebaceous matter with surface oil.",
+        "3": "Confuses trapped whiteheads with free oil."
+      },
+      "defence": "",
+      "revision": "954d8c049483d36d5d7dca8956450c8991a9f38b25741ce7f41e66badc621b42",
+      "novice": "knowledge",
+      "rule": "Must know seborrhea is excess sebum; asteatosis is its opposite",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHAR-DIS-007": {
+      "mistakes": {
+        "0": "Confuses it with keratoma, a callus.",
+        "2": "Confuses it with verruca because both are raised growths.",
+        "3": "Confuses it with a furuncle, an infected follicle."
+      },
+      "defence": "",
+      "revision": "3a4f3604992a326d6f940c311a08a03ac14cf19fda21472702471f46ab0ecb7c",
+      "novice": "knowledge",
+      "rule": "Must know steatoma is a sebaceous cyst; the root steat meaning fat helps only someone who knows Greek roots",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-DIS-012": {
+      "mistakes": {
+        "1": "Thinks the body form covers the nails too.",
+        "2": "Confuses the scalp form with the nail form.",
+        "3": "Assumes that toenails count as part of the foot infection."
+      },
+      "defence": "",
+      "revision": "6aa5b79f3cde7db38e01d53a8a6a1e0283ec69c6bf1e869e2593bea8a5baa50e",
+      "novice": "knowledge",
+      "rule": "Must know unguium means nail; capitis, pedis and corporis can be ruled out by common roots but unguium itself is the term to know",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAR-DIS-020": {
+      "mistakes": {
+        "0": "Confuses a birthmark or mole with thickened skin.",
+        "2": "Mixes up the prefixes for fat and for horny skin.",
+        "3": "Thinks a hard rough wart and a callus share one name."
+      },
+      "defence": "Two options end in -oma, and verruca is also rough thickened skin, so the root for horny tissue has to be known.",
+      "revision": "cc8f9faab77654f62bc936a0786269ad4b69f59525c4260618e116245cbeafb4",
+      "novice": "knowledge",
+      "rule": "Must know keratoma is a callus; the kerat root links to keratin but the term is taught vocabulary",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAR-DIS-021": {
+      "mistakes": {
+        "1": "Thinks of the cancer most often counted in registries, which leave out basal cell cancers.",
+        "2": "Swaps the first and second most common skin cancers.",
+        "3": "Thinks the most dangerous skin cancer is also the most common."
+      },
+      "defence": "",
+      "revision": "a9f7f4109f12a6ffe7357414657d62db95200bc79bb7a0f19e5714fe17bfc34a",
+      "novice": "knowledge",
+      "rule": "Must know basal cell carcinoma outranks breast cancer and the other skin cancers",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-DIS-022": {
+      "mistakes": {
+        "0": "Thinks any mole larger than a pinhead is suspect.",
+        "1": "Underestimates the threshold as smaller than a pencil eraser.",
+        "2": "Confuses millimeters with a full centimeter."
+      },
+      "defence": "",
+      "revision": "64d136815abd17fa23ec2a89d54fbf025435b177523739184e9668b340bec5e5",
+      "novice": "knowledge",
+      "rule": "Must know the 6 mm ABCDE threshold",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-HAI-002": {
+      "mistakes": {
+        "0": "Confuses hair loss with excess hair.",
+        "1": "Confuses the term for gray hair with excess hair.",
+        "3": "Treats all excess hair as one condition and ignores the pattern."
+      },
+      "defence": "",
+      "revision": "743a0a8c5abc74ac07079b2f24839411c51372be6d157c1f92b6063d68f9c866",
+      "novice": "knowledge",
+      "rule": "Must know hirsutism is male-pattern hair in women versus hypertrichosis, general excess",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-HAI-004": {
+      "mistakes": {
+        "0": "Thinks the coarse visible hair is the most widespread.",
+        "2": "Confuses the fine hair of a fetus with that of an adult.",
+        "3": "Confuses a growth-stage term with a hair type."
+      },
+      "defence": "",
+      "revision": "6c25cc873760abe674b4423f6a6fdc20386148d3988db6aaf0860789a3f37e74",
+      "novice": "knowledge",
+      "rule": "Must know fine vellus hair covers most of the adult body, against the tempting Terminal",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAR-HAI-008": {
+      "mistakes": {
+        "0": "Thinks fetal hair lasts until puberty.",
+        "1": "Applies the shrinking seen in pattern baldness to the underarm.",
+        "3": "Thinks puberty is when fetal hair is replaced."
+      },
+      "defence": "",
+      "revision": "17a5f099cc64dd34eb874cc3b26005d2ee4e1848d295419a21072f6d2a798750",
+      "novice": "knowledge",
+      "rule": "Must know terminal hair is the coarse adult kind and that androgens convert vellus (not lanugo) hair into it",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-CHM-002": {
+      "mistakes": {
+        "1": "Thinks only the main ingredients must be ranked.",
+        "2": "Thinks 5 percent is the usual cutoff for minor ingredients.",
+        "3": "Confuses it with trace levels used for allergens."
+      },
+      "defence": "",
+      "revision": "6014006fb55095f0d4345c5dfd90c45bc48632602f1a4e432b4e1ac3bb35c821",
+      "novice": "knowledge",
+      "rule": "Must know the 1 percent ingredient labeling threshold",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHAR-CHM-010": {
+      "mistakes": {
+        "0": "Thinks a less familiar fruit acid must be the beta type.",
+        "1": "Swaps the two best known peel acids.",
+        "2": "Thinks apple acid is in a different family from glycolic acid."
+      },
+      "defence": "",
+      "revision": "f42196513e41bf196113f563cc3a46633f6079542128eca1b9eaaa4b289f22f5",
+      "novice": "knowledge",
+      "rule": "Must know salicylic acid is the beta hydroxy acid; malic, glycolic and tartaric are alpha",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-SCI-001": {
+      "mistakes": {
+        "0": "Multiplies the three steps by ten.",
+        "1": "Subtracts the numbers as if the scale were linear.",
+        "2": "Counts the steps wrongly and stops at two."
+      },
+      "defence": "",
+      "revision": "4867eda65d82a8f6b8f0744cec511eb73a47c98fa5b7b1b9f55f6d369498c7d1",
+      "novice": "knowledge",
+      "rule": "Must know the pH scale is tenfold per unit, so three units is 1,000",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAR-SCI-002": {
+      "mistakes": {
+        "0": "Thinks an itchy inflamed bump must hold pus.",
+        "1": "Confuses hive swelling with a small blister.",
+        "3": "Thinks any small raised bump fits, without regard to how long it lasts."
+      },
+      "defence": "",
+      "revision": "2b42356531611faafe171fcf7cc29523bf9eed5dda3640a0393ee7328593d61d",
+      "novice": "knowledge",
+      "rule": "Must know a wheal is the transient itchy swelling",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-SCI-003": {
+      "mistakes": {
+        "1": "Confuses patchy darkening with patchy loss.",
+        "2": "Confuses brown spots with white patches.",
+        "3": "Confuses inherited lack of pigment with later patchy loss."
+      },
+      "defence": "Albinism also involves melanocytes that cannot make melanin, so the reader must weigh \"in some areas\" and \"lose\".",
+      "revision": "81f730f77110b59dadfac93ece4fffd00dcfa7c2829e21481d058c73fb7dd2b4",
+      "novice": "knowledge",
+      "rule": "Must know vitiligo is patchy loss of melanocyte function; albinism is a tempting inherited, whole-body alternative",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-SCI-004": {
+      "mistakes": {
+        "0": "Thinks the best known scar name covers all abnormal scars.",
+        "2": "Thinks pulling skin inward is what makes a scar sunken.",
+        "3": "Swaps the prefixes for overgrowth and for loss."
+      },
+      "defence": "",
+      "revision": "1269fbde8681d51fcfd0a20d027a9f8f037ab3aba260a8e636c956498e73c557",
+      "novice": "knowledge",
+      "rule": "Must know atrophic means a depressed scar; keloid and hypertrophic are raised",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-SCI-005": {
+      "mistakes": {
+        "0": "Thinks the granular layer is missing in thin skin.",
+        "1": "Thinks only thick skin has a horny layer because it is thicker there.",
+        "2": "Thinks the spiny layer is the additional one."
+      },
+      "defence": "",
+      "revision": "d32d3bc65e0c2cc07b9ef1775691708e865b53490be84186235831391008b6d3",
+      "novice": "knowledge",
+      "rule": "Must know stratum lucidum is only in thick skin",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHAR-SCI-006": {
+      "mistakes": {
+        "0": "Knows Merkel cells respond to low frequency vibration and pressure on the skin and extends that to deep pressure.",
+        "1": "Knows these touch corpuscles also respond to slow vibration and confuses light touch with deep pressure.",
+        "3": "Knows these lie in the dermis and assumes that receptors for stretch also sense deep pressure and vibration."
+      },
+      "defence": "All four options are named after people and none hints at its stimulus. Three of them take part in touch or vibration, so the reader must know which one pairs vibration with deep pressure.",
+      "revision": "7839f11eb2958124e7c9ae4a0d84c36c19f2eaaf33799e8412428e4f0e69da72",
+      "novice": "knowledge",
+      "rule": "Must know Pacinian corpuscles sense deep pressure and vibration, as opposed to Meissner (light touch), Merkel and Ruffini; the names give no clue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAR-SCI-007": {
+      "mistakes": {
+        "1": "Confuses cold sores near the mouth with yellow-crusted sores.",
+        "2": "Confuses a deep spreading infection with a surface one.",
+        "3": "Thinks pus at hair follicles is what dries to a yellow crust."
+      },
+      "defence": "Herpes also crusts around the mouth, so the reader must know that a yellow crust near nose and mouth marks impetigo.",
+      "revision": "05f30d23061a84e7698840c95660be24de6478dfd2b4818ff732ce99e8234298",
+      "novice": "knowledge",
+      "rule": "Must know impetigo gives honey-yellow crusts; herpes simplex also crusts and is the rival",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-SCI-008": {
+      "mistakes": {
+        "0": "Thinks alcohol dissolves fat into soap.",
+        "2": "Knows soap is chemically a salt and thinks salt is the reagent.",
+        "3": "Thinks fat is broken down by acid to make soap."
+      },
+      "defence": "",
+      "revision": "07116314a7172e8bcf6e4a8ddbb6dfca2d9486ed7bf39bd19620d906a449848e",
+      "novice": "knowledge",
+      "rule": "Must know saponification uses an alkali; general school chemistry, but still a fact to recall",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHAR-SCI-009": {
+      "mistakes": {
+        "0": "Thinks fat cells give skin its firmness and so its fibers.",
+        "1": "Confuses pigment-producing cells with fiber-producing cells.",
+        "2": "Confuses the protein keratin with collagen."
+      },
+      "defence": "",
+      "revision": "d20bb3f63cf372cd989dbc9422c9559722a8c8c7a5fa104eac8a6e78700db7ea",
+      "novice": "knowledge",
+      "rule": "Must know fibroblasts make collagen and elastin; the name hints at fibers, since fibro matches the stem's fibers",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-SCI-010": {
+      "mistakes": {
+        "0": "Confuses lack of oil with lack of sweat.",
+        "2": "Confuses the prefixes for too much and none.",
+        "3": "Confuses abnormal odor with an abnormal amount of sweat."
+      },
+      "defence": "",
+      "revision": "5263bf932625e90b733cad1e48c2432a90795982e6e28c1813fbc6ca53ab5cf3",
+      "novice": "knowledge",
+      "rule": "Must know anhidrosis means lack of sweating, told apart from asteatosis (lack of oil) by the roots",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHAR-SCI-011": {
+      "mistakes": {
+        "0": "Thinks any open sore is an ulcer, whatever its cause.",
+        "1": "Thinks a scratch line is a crack in the skin.",
+        "3": "Names the scab that forms later and not the sore."
+      },
+      "defence": "All four are lesions that can follow broken skin, so the definition that turns on scratching must be known.",
+      "revision": "b0f163e11a07e4e09234adad4ca3897499eed0e82b56411c5aabde776d43fbe1",
+      "novice": "knowledge",
+      "rule": "Must know excoriation is the scratch lesion among lesion terms",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAR-SCI-012": {
+      "mistakes": {
+        "1": "Mixes up catagen with telogen.",
+        "2": "Mixes up catagen with the growing phase.",
+        "3": "Thinks a transition phase is over almost at once."
+      },
+      "defence": "",
+      "revision": "cb22f473ecfaef1bf773b5948127fc9ee001609c9f106e477cddd3c9af202016",
+      "novice": "knowledge",
+      "rule": "Must know catagen lasts about two weeks",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAR-SCI-013": {
+      "mistakes": {
+        "0": "Thinks known allergens must be cleared first.",
+        "1": "Thinks chemicals that kill microbes must be cleared first.",
+        "2": "Thinks any functional chemical in a cream must be cleared first."
+      },
+      "defence": "",
+      "revision": "ca96e271101b333491dce60178b4912e89a778b6d1c74a259653516174ee671b",
+      "novice": "knowledge",
+      "rule": "Must know color additives are the ingredient class needing premarket approval",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-SCI-014": {
+      "mistakes": {
+        "0": "Thinks a light non-greasy silicone hydrates by drawing water.",
+        "1": "Thinks wool wax holds water by attracting it.",
+        "3": "Thinks a product that keeps skin moist must be attracting water."
+      },
+      "defence": "",
+      "revision": "0a38a87657decf4761edca34cd136bd767ae6b5f67690bc204d132c2ae5b3e45",
+      "novice": "knowledge",
+      "rule": "Must know sorbitol is a humectant while the other three are occlusives",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-CON-001": {
+      "mistakes": {
+        "0": "Counts from the dark end and overshoots.",
+        "2": "Thinks the type that tans a little is the gradual tanner.",
+        "3": "Confuses moderate burning with minimal burning and easy tanning."
+      },
+      "defence": "",
+      "revision": "414c6a5bb85e61a443b920f6199d5b118b953a967a92b1f38201ddc5d161351d",
+      "novice": "knowledge",
+      "rule": "Must know Fitzpatrick type III is burns moderately, tans gradually; number order gives only a rough middle guess between III and IV",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHAR-CON-002": {
+      "mistakes": {
+        "1": "Gives type II the response of type III.",
+        "2": "Gives type II the response of type I.",
+        "3": "Gives type II the response of type IV."
+      },
+      "defence": "",
+      "revision": "605a83aa6576ee4704864dd660cda41ab19d9535a0ab6085ec8d5495fb2ec2ff",
+      "novice": "knowledge",
+      "rule": "Must know Fitzpatrick type II tans minimally, versus never (type I); the stem's always burns easily leaves minimal or gradual to know",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAR-FAC-016": {
+      "mistakes": {
+        "0": "Confuses muscle-stimulating current with galvanic current.",
+        "1": "Confuses the high-frequency machine with the galvanic one.",
+        "2": "Assumes a mains-powered machine delivers household current."
+      },
+      "defence": "Tesla, faradic and alternating are all real treatment or supply currents, so the reader must know that galvanic means constant direct current.",
+      "revision": "4c9bca93e047f8457e9518071b1f86b7fda95953334cb6bc8249d7fd45fa9604",
+      "novice": "knowledge",
+      "rule": "One has to know that galvanic treatment uses a constant direct current, unlike faradic (interrupted), alternating or Tesla high-frequency current; the stem and options give no cue.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-FAC-020": {
+      "mistakes": {
+        "1": "Thinks only very high protection escapes the alert.",
+        "2": "Confuses the dermatologists' recommended level with the labeling threshold.",
+        "3": "Thinks the alert applies only to token protection."
+      },
+      "defence": "",
+      "revision": "1a0dc5be9e6da86c894feb118c70bc6f55818a91144b5991de044fa77cece14a",
+      "novice": "knowledge",
+      "rule": "Must know the SPF 15 alert threshold",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAR-FAC-021": {
+      "mistakes": {
+        "0": "Swaps the burning and the aging rays.",
+        "2": "Thinks the number itself covers broad spectrum protection.",
+        "3": "Thinks the most energetic rays are what SPF measures."
+      },
+      "defence": "",
+      "revision": "2c9866f541fe319172f10b37ba705501ade749ad08c883da6ba3877f700e0a1d",
+      "novice": "knowledge",
+      "rule": "One has to know that SPF measures UVB protection; 'UVA and UVB equally' and UVA are tempting to someone who has not learned it.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHAR-FAC-024": {
+      "mistakes": {
+        "0": "Thinks the times start at a short swim.",
+        "1": "Expects whole hours on the label.",
+        "3": "Thinks the times are half an hour and an hour."
+      },
+      "defence": "",
+      "revision": "81afeb6563f26ee4c064f97867f7e13fd1397fabc13472347d8da5128ea1e879",
+      "novice": "knowledge",
+      "rule": "Must know FDA allows 40 and 80 minutes",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-ELE-005": {
+      "mistakes": {
+        "0": "Thinks the sparking current contracts muscle.",
+        "1": "Thinks sound vibration is a low electrical current.",
+        "2": "Thinks the gentle direct current works on muscles."
+      },
+      "defence": "",
+      "revision": "6d2503a44a7df70540ba6eefba9eacd1218db2d54e7019438f44bece12b9c9f1",
+      "novice": "knowledge",
+      "rule": "Must know microcurrent is the muscle toning device; Galvanic also uses low-level current and is the trap",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHAR-ELE-006": {
+      "mistakes": {
+        "1": "Knows red light is used on acne and thinks it does the killing.",
+        "2": "Thinks the yellow light sold for redness treats bacteria.",
+        "3": "Thinks green light for pigment treats bacteria."
+      },
+      "defence": "",
+      "revision": "e247e2e35da6229c53dbad77cce68b5a1140e8a5c8c1003099f0b64bf9d32877",
+      "novice": "knowledge",
+      "rule": "Must know blue LED targets acne bacteria; red is the tempting rival",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-CHM-011": {
+      "mistakes": {
+        "0": "Thinks the effect washes off with the product.",
+        "2": "Assumes the skin needs several renewal cycles to recover.",
+        "3": "Assumes one full skin renewal cycle is needed."
+      },
+      "defence": "",
+      "revision": "35700010fe0a0b4e2d16b7ec87f7c559e580358643e08cede5100d79996fdffc",
+      "novice": "knowledge",
+      "rule": "Must know the AHA sun sensitivity warning lasts a week after stopping",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-FACE-001": {
+      "mistakes": {
+        "0": "Thinks everything looks the color of the lamp.",
+        "1": "Confuses acne bacteria with depigmented skin, which looks blue-white under the lamp.",
+        "3": "Confuses acne bacteria with Pseudomonas, the bacterium known for a green glow."
+      },
+      "defence": "",
+      "revision": "62207a0452ed247f2a7e9438fb0d31c9b1e684adc8ce3d75cbf3ed4730ed3982",
+      "novice": "knowledge",
+      "rule": "Must know that acne bacteria porphyrins fluoresce orange-red under a Wood's lamp; all four colors are plausible and the stem gives no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-FACE-002": {
+      "mistakes": {
+        "0": "Thinks the mildest type already creases with expression.",
+        "2": "Thinks the most severe type is about movement.",
+        "3": "Swaps wrinkles at rest with wrinkles in motion."
+      },
+      "defence": "",
+      "revision": "ee8ee1f6bf640c4a2bc9de990b384a3321c5f42b1abf69d2a98d95452cbfaacb",
+      "novice": "knowledge",
+      "rule": "Must know the Glogau stages, where type II is wrinkles in motion",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-FACE-003": {
+      "mistakes": {
+        "0": "Thinks an acne ingredient is added to the peel.",
+        "1": "Confuses resorcinol with phenol, a related but stronger peel agent.",
+        "3": "Thinks a third common hydroxy acid completes the blend."
+      },
+      "defence": "",
+      "revision": "56e75b1ab6144759e0e1df28c00bce9403489ce8048844a0209e4ca50bd9f48b",
+      "novice": "knowledge",
+      "rule": "Must know Jessner's solution contains resorcinol",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHAR-FACE-004": {
+      "mistakes": {
+        "1": "Thinks the white is swelling from fluid under the skin.",
+        "2": "Thinks the white is residue of the acid itself.",
+        "3": "Thinks the acid has bleached the skin."
+      },
+      "defence": "Crystals and lost pigment are common explanations for a white film, so the reader must know what the acid does to skin protein.",
+      "revision": "858b860f873a524f01d068a81387973f0618df3cd0a99fd9485dce0bfec07fc1",
+      "novice": "knowledge",
+      "rule": "Must know TCA frosting is protein coagulation",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHAR-FACE-005": {
+      "mistakes": {
+        "0": "Confuses a clay with an enzyme or acid exfoliant.",
+        "1": "Confuses a drying clay with a humectant.",
+        "2": "Confuses clay with calming agents such as aloe or oat."
+      },
+      "defence": "",
+      "revision": "00748340b6aaffdaaddada1051f119a8ec17d0fd078357b5a21c3cb775bfaebc",
+      "novice": "knowledge",
+      "rule": "Must know kaolin is an oil-absorbing clay",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHAR-FACE-006": {
+      "mistakes": {
+        "0": "Thinks dry skin is a lack of sweat.",
+        "1": "Thinks dry skin is a hormone gland problem.",
+        "3": "Confuses follicle-linked sweat glands with oil glands."
+      },
+      "defence": "",
+      "revision": "f97a332aae68c16cb86b436fd5fd7a65869fa4d88a5ea1a45a92e4116e9f0e1f",
+      "novice": "knowledge",
+      "rule": "Must know sebaceous glands make oil, and dry skin lacks oil rather than sweat",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHAR-FACE-007": {
+      "mistakes": {
+        "0": "Confuses a blackhead with a bruise or a picked spot.",
+        "1": "Thinks acne bacteria color the plug.",
+        "2": "Believes the common myth that blackheads are trapped dirt."
+      },
+      "defence": "The dirt option is the popular belief that the source itself corrects, so outside common sense points to a wrong answer.",
+      "revision": "dcce6f6ff8a0e3ca711ad7463c24172bf52a22c34b5638b20b2968935182e04e",
+      "novice": "knowledge",
+      "rule": "Must know oxidation darkens the plug; the dirt option is the common myth",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHAR-FACE-008": {
+      "mistakes": {
+        "1": "Thinks a brisk finish of tapping closes and opens the routine.",
+        "2": "Thinks kneading to loosen muscle comes first and last.",
+        "3": "Thinks warming by rubbing comes first and last."
+      },
+      "defence": "All four are standard strokes with French or technical names, so the role of effleurage must be known.",
+      "revision": "1c37d2af214a16870996df05ee0956fd3fe0d1baac2dbfd322c4b36326f399c2",
+      "novice": "knowledge",
+      "rule": "Must know effleurage is the opening and closing stroke among four French stroke names",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-FACE-009": {
+      "mistakes": {
+        "0": "Confuses it with effleurage.",
+        "2": "Confuses it with tapotement.",
+        "3": "Confuses it with friction."
+      },
+      "defence": "",
+      "revision": "18f7668f58253c356ba8ac923d339c5029f48f327fb4644530c0a209ba52f91e",
+      "novice": "knowledge",
+      "rule": "Must know petrissage means kneading, separate from effleurage, tapotement and friction descriptions",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHAR-FACE-010": {
+      "mistakes": {
+        "0": "Thinks pressure should work outward from the thick middle.",
+        "1": "Follows the usual naming order and reverses the rule.",
+        "2": "Confuses the friction technique with the general direction rule."
+      },
+      "defence": "",
+      "revision": "9196ccca18b0db2dff51f161359b70ef7891cd6be823203cc29217b38fa78ff8",
+      "novice": "knowledge",
+      "rule": "Must know massage runs from insertion to origin",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-FACE-011": {
+      "mistakes": {
+        "0": "Thinks a white cosmetic mineral is the abrasive.",
+        "2": "Confuses a soothing and sun-blocking oxide with the abrasive.",
+        "3": "Thinks a body scrub salt is used in the machine."
+      },
+      "defence": "Three metal oxides look alike in form, so knowledge of the abrasive actually used is needed.",
+      "revision": "14b57eebac19f252ad471b5aebb62b69da841950bd870fee6c65a1b4a0d03940",
+      "novice": "knowledge",
+      "rule": "Must know aluminum oxide is the usual microdermabrasion crystal",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-FACE-012": {
+      "mistakes": {
+        "0": "Thinks pigment patches are damaged by brushing.",
+        "1": "Thinks blackheads are spread by brushing.",
+        "3": "Thinks brushing always makes oily skin worse."
+      },
+      "defence": "",
+      "revision": "acff1044cb2a8ac8feb21aa0e95867cac9c82cd24c6a94a69e9a58ac5e43f124",
+      "novice": "knowledge",
+      "rule": "Must know brush cleansing is contraindicated for rosacea; a beginner may see rosacea as the only inflamed, sensitive condition but must know the terms",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-FACE-013": {
+      "mistakes": {
+        "1": "Swaps the products of the two electrodes.",
+        "2": "Thinks any acid formed on skin is lactic acid.",
+        "3": "Names the salt in the solution and not what it turns into."
+      },
+      "defence": "The two real products are both offered, so the reader has to know which pole gives the acid.",
+      "revision": "3a7630f7307ca034824386ae2f15431f985f4a2118fe2fafbe289f12db1d93c8",
+      "novice": "knowledge",
+      "rule": "Must know acid forms at the positive pole and that it is hydrochloric acid rather than lactic",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-FACE-014": {
+      "mistakes": {
+        "0": "Confuses it with faradic or microcurrent toning.",
+        "1": "Confuses it with galvanic electrolysis.",
+        "2": "Confuses it with desincrustation, the other galvanic step."
+      },
+      "defence": "",
+      "revision": "e60ac3d027a2959e3f608e1114e085b87e07ac9804ee54ab192d42dcba8fb453",
+      "novice": "knowledge",
+      "rule": "Must know iontophoresis drives products into skin with current",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAR-FACE-015": {
+      "mistakes": {
+        "1": "Thinks it is a heat sensor in the outlet.",
+        "2": "Thinks it protects against low voltage.",
+        "3": "Confuses it with a circuit breaker that trips on overload."
+      },
+      "defence": "",
+      "revision": "252a9ee5dc12960d80c2216e85a12aa2b42c351b5bb6b37a75851e99c154d4a2",
+      "novice": "knowledge",
+      "rule": "Must know a GFCI trips on a current imbalance between hot and neutral",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-FACE-016": {
+      "mistakes": {
+        "0": "Thinks the lotion is a preparation step.",
+        "1": "Thinks the lotion conducts the current during treatment.",
+        "3": "Thinks the timing does not matter as long as the current is off."
+      },
+      "defence": "",
+      "revision": "a941fa5850fc84c8bdcd5da7ee758c154d46403bacf6d7b7427ecc9f8a529749",
+      "novice": "knowledge",
+      "rule": "Must know alcohol is flammable near sparks so it is applied only after; the three timing options include a safety logic but it requires knowing high frequency sparks",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-FACE-017": {
+      "mistakes": {
+        "0": "Uses the one-month wait given for pregnancy after the drug.",
+        "2": "Assumes one season is enough for skin to recover.",
+        "3": "Assumes a full year is needed."
+      },
+      "defence": "",
+      "revision": "f4ea79bdd4d60e94b0e5fa662f379ab0109a5ba3c7280e858b3818feb8d86edf",
+      "novice": "knowledge",
+      "rule": "Must know the post-isotretinoin waxing wait of 6 months",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-FACE-018": {
+      "mistakes": {
+        "0": "Gives the panel's limit for ordinary cosmetics.",
+        "2": "Gives a state legal ceiling in place of the panel's figure.",
+        "3": "Confuses it with the usual cap for salicylic or TCA peels."
+      },
+      "defence": "",
+      "revision": "46e8c0c86fbb588da3665c98f673e0f80b5ea30c249bd947d32919132c352f44",
+      "novice": "knowledge",
+      "rule": "Must know the CIR salon-use glycolic acid ceiling of 30 percent among 10 to 50",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-MUP-001": {
+      "mistakes": {
+        "0": "Confuses a two-name mixture with a pair of opposites.",
+        "1": "Thinks any mixed color is secondary.",
+        "2": "Thinks red in the name makes it a primary."
+      },
+      "defence": "",
+      "revision": "0be5116893e7096977c9ee49e9a091da806ada27bd3f30ddda4c57ee8f4b9460",
+      "novice": "knowledge",
+      "rule": "Must know a hyphenated primary-secondary mix is a tertiary color",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHAR-HRL-004": {
+      "mistakes": {
+        "1": "Thinks longer hair gives wax more to grip.",
+        "2": "Thinks stubble is long enough for wax to hold.",
+        "3": "Slightly overestimates and accepts hair that should be trimmed."
+      },
+      "defence": "",
+      "revision": "5c7c86571981448311548ef0f942a4cdfb2325bb376e5e8d25e661319caf1753",
+      "novice": "knowledge",
+      "rule": "Must know the AAD length of about a quarter inch; the range order gives no safe pick",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHAR-HRL-005": {
+      "mistakes": {
+        "0": "Thinks the whole protein chain is cut apart.",
+        "1": "Confuses the cream with wet setting, which breaks hydrogen bonds.",
+        "3": "Thinks a high pH acts only on the salt bonds."
+      },
+      "defence": "All four are real bonds in hair, so the reader must know which one a depilatory attacks.",
+      "revision": "60ff19c85401b99000b464648837c8f53232a4e635e6c1b3b0f78ea8fc6a235d",
+      "novice": "knowledge",
+      "rule": "Must know depilatories break the disulfide bonds of keratin",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAR-HRL-011": {
+      "mistakes": {
+        "0": "Confuses the cosmetic with a strong caustic solution.",
+        "1": "Thinks of the weak silver nitrate drops once used in newborns' eyes.",
+        "3": "Thinks one tenth is the usual professional maximum."
+      },
+      "defence": "",
+      "revision": "393c0873fcd454fa630e9e966864d0665182f0751929346d6a979d56019c2d20",
+      "novice": "knowledge",
+      "rule": "Must know the 4 percent federal silver nitrate limit",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHAR-SERV-001": {
+      "mistakes": {
+        "0": "Confuses adding gray with adding white.",
+        "2": "Confuses adding gray with adding black.",
+        "3": "Confuses the mixture with the cast beneath a color."
+      },
+      "defence": "",
+      "revision": "293cbe1d9a001bf014d02aa46fcc58c6b490049dd476215f98d0f025b1b24e90",
+      "novice": "knowledge",
+      "rule": "Must know gray makes a tone, white a tint, black a shade",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-SERV-002": {
+      "mistakes": {
+        "1": "Thinks similar cool colors count as one hue.",
+        "2": "Thinks any set of three colors is a triad.",
+        "3": "Thinks colors that look good together are complementary."
+      },
+      "defence": "Three colors point toward triadic and cool similarity toward monochromatic, so the definitions must be known.",
+      "revision": "cfbbe61fab6849b741ee0ab530f814aeba6619f996c83647b5254a5a0bbaeaa2",
+      "novice": "knowledge",
+      "rule": "Must know neighboring hues on the wheel are analogous; monochromatic means one hue",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHAR-SERV-003": {
+      "mistakes": {
+        "0": "Thinks a rich jewel color makes any eye stand out.",
+        "1": "Thinks a cool metallic brightens blue.",
+        "2": "Thinks a matching blue-green deepens blue."
+      },
+      "defence": "Matching the eye color is the everyday instinct, so the reader has to apply the complement of blue.",
+      "revision": "ab3f30b2f4c662a689a29eecf14c4444ccbbeee5084d620caad527773c91567e",
+      "novice": "knowledge",
+      "rule": "One has to know that orange-based shades such as copper are complementary to blue and intensify it by contrast; the naive match on blue (turquoise) points elsewhere.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHAR-SERV-004": {
+      "mistakes": {
+        "1": "Thinks the glue dries by contact with the air's oxygen.",
+        "2": "Thinks warmth cures the glue.",
+        "3": "Confuses it with light-cured gel products."
+      },
+      "defence": "",
+      "revision": "b3f5f1864f24b5d629ad99ec085b05fd23ba4a109349a792f0b9533b02dfc6a4",
+      "novice": "knowledge",
+      "rule": "Must know cyanoacrylate cures with moisture",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-SERV-005": {
+      "mistakes": {
+        "0": "Thinks any red eye problem is the inner eye condition.",
+        "2": "Confuses the cornea with the lid margin.",
+        "3": "Confuses pink eye with inflammation of the lid margin."
+      },
+      "defence": "",
+      "revision": "16d3ffff513a4c8c8f959e58d21c9f8bf7f035976b1f50db2a2b7a42c96e8679",
+      "novice": "knowledge",
+      "rule": "Must know blepharitis is eyelid inflammation; the others name the cornea, conjunctiva and uvea",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHAR-SERV-006": {
+      "mistakes": {
+        "0": "Thinks skipping the last application is enough.",
+        "1": "Applies the longer pause used before stronger peels.",
+        "3": "Applies a long wait like that for oral acne medicine."
+      },
+      "defence": "",
+      "revision": "dfa7b609ac2c9270b3cd0a4c066a41ccaa4fb98f1d0e101221309cb7681c635d",
+      "novice": "knowledge",
+      "rule": "Must know the AAD retinol stop interval of 2 to 5 days",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-SERV-007": {
+      "mistakes": {
+        "0": "Confuses threading with shaving, which removes hair at the surface.",
+        "1": "Confuses it with longer-lasting reduction methods.",
+        "2": "Underestimates regrowth when the hair is pulled from the root."
+      },
+      "defence": "Four time spans in one form give no cue. The reader must know that hair pulled from the root takes about a month to return.",
+      "revision": "a66966a70c03a715e96145ea98c468e9a995b68f39813a70378bb827db8c97c3",
+      "novice": "knowledge",
+      "rule": "Must know the AAD figure for threading results; several ranges look plausible",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-SERV-008": {
+      "mistakes": {
+        "0": "Thinks a cold sea plunge names the therapy.",
+        "1": "Confuses mineral spring bathing with sea products.",
+        "3": "Links the seaside with sun therapy."
+      },
+      "defence": "",
+      "revision": "5ef042cd3ae6c1168c736e56939c4f1ca837838ed229905daf31ea7a7ed36c6d",
+      "novice": "knowledge",
+      "rule": "Must know thalassotherapy is seawater therapy; balneotherapy (bathing) is a close rival",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHAR-SERV-009": {
+      "mistakes": {
+        "0": "Thinks a tan always involves the skin's own pigment.",
+        "1": "Thinks the lotion reacts with surface oil.",
+        "2": "Thinks the color forms in the dermal protein."
+      },
+      "defence": "",
+      "revision": "29cad75c9342a91c7b7a14868fc77af2203042dbca562a5fafdbba1b073a095b",
+      "novice": "knowledge",
+      "rule": "Must know DHA reacts with amino acids in dead cells; Melanin is the tempting wrong one",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHAR-SERV-010": {
+      "mistakes": {
+        "1": "Thinks mascara keeps as long as a liquid foundation or concealer.",
+        "2": "Thinks makeup keeps a year whatever its type.",
+        "3": "Applies the short life of a disposable item."
+      },
+      "defence": "The options are all everyday periods, and 6 or 12 months is printed on many cosmetics, so the shorter figure has to be known.",
+      "revision": "30e917c327fcda51274d08166b8147ae4e163d2592910a06f83300601aeb0e03",
+      "novice": "knowledge",
+      "rule": "Must know the AAD three month mascara figure; many people hear it as consumer advice but the range stays open",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHAR-SERV-011": {
+      "mistakes": {
+        "0": "Thinks a stronger color means less white was mixed in.",
+        "2": "Thinks the more vivid red has a different base cast.",
+        "3": "Confuses strength of color with lightness."
+      },
+      "defence": "",
+      "revision": "c57b9940540bc4509ba33d9fa1596aa5eb10e91f3ed42100e64f00e29f8ace1e",
+      "novice": "knowledge",
+      "rule": "Must know chroma is the color term for saturation",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHAR-SERV-012": {
+      "mistakes": {
+        "0": "Confuses the direction for applying wax with the one for removing it, and lifts straight up.",
+        "1": "Has the angle right but pulls the way wax is applied.",
+        "2": "Has the direction right but lifts the strip straight up."
+      },
+      "defence": "",
+      "revision": "10c96640323dc93f41192abbb3b456398dc568cd367eb927084e3683c91af806",
+      "novice": "knowledge",
+      "rule": "Must know soft wax strips come off against growth, parallel to the skin",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-SERV-013": {
+      "mistakes": {
+        "0": "Thinks an oil known for irritation or allergy is the sun-reactive one.",
+        "2": "Thinks a common sensitizing flower oil is the sun-reactive one.",
+        "3": "Thinks a strong-smelling oil must burn in the sun."
+      },
+      "defence": "All four are common aromatherapy oils that can irritate, so the reader must know that this citrus oil is the phototoxic one.",
+      "revision": "8c2d851015c611eaa049ab5c795b272f9b72e12197a40ced2e879c3dbe41b0e6",
+      "novice": "knowledge",
+      "rule": "Must know bergamot is phototoxic",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHAR-SERV-014": {
+      "mistakes": {
+        "0": "Thinks a red food and cosmetic color is the tanning pill ingredient.",
+        "1": "Confuses the topical tanning agent with the one swallowed.",
+        "3": "Confuses another orange food color with the pill ingredient."
+      },
+      "defence": "",
+      "revision": "8449b30870d0204317d7cba7b329f2d483e9eb24f6775096bd1404a99d9fb198",
+      "novice": "knowledge",
+      "rule": "Must know canthaxanthin deposits in the retina",
+      "pick": 1,
+      "why": "K"
+    }
+  }
+}

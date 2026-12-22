@@ -123,29 +123,29 @@
     },
     "ESTHMI-MISAFE-001": {
       "mistakes": {
-        "1": "Thinks a brief soak of five minutes is enough for small metal tools.",
-        "2": "Thinks a longer hospital-style soak of 20 minutes is the legal minimum when a label is silent.",
-        "3": "Applies the 25 minute wash cycle for towels to tools."
+        "1": "Once debris is removed, a brief five minute dip is enough for a small tool such as tweezers.",
+        "2": "When the label is silent, the rule requires a longer, cautious soak of 20 minutes.",
+        "3": "The 25 minute minimum for washing towels also applies to soaking tools."
       },
-      "defence": "",
+      "defence": "The options-only reader reported knowing the figure, not reading a cue. All four choices are plain times in the same unit and the key is neither the shortest nor the longest, so choosing it means knowing the 10 minute contact time.",
       "revision": "090b57d85b1f62652b5b5a8337b38263f81d504de2ef116e6a3949b508c96c25",
       "novice": "knowledge",
-      "rule": "Must know Michigan's default 10 minute immersion; 10 minutes is a common guess but relies on prior disinfection knowledge.",
-      "pick": 2,
-      "why": "G"
+      "rule": "Must know Michigan's default immersion time when the label is silent; 5, 10, 20 and 25 minutes are all plausible, and 'shortest allowed' does not mean the lowest option is right.",
+      "pick": 0,
+      "why": "K"
     },
     "ESTHMI-MISAFE-002": {
       "mistakes": {
-        "0": "Thinks an ordinary household hot water setting satisfies the rule.",
-        "2": "Uses the 140 degree hot wash found in general laundry advice.",
-        "3": "Thinks towels need near-sterilizing heat, as with commercial dish sanitizing."
+        "0": "The normal hot tap setting on a home water heater is all the rule asks for towels.",
+        "2": "The hot cycle of an ordinary washing machine, about 140 degrees, is the legal minimum for salon towels.",
+        "3": "Towels need near-boiling water, like the final rinse of a commercial dishwasher, to meet the rule."
       },
       "defence": "",
       "revision": "3b0c8e370c8d358af1b87b2f3cd5064c1a7fc648b24a93c80b15e363ba58e063",
       "novice": "knowledge",
-      "rule": "Must know Michigan's washing temperature; four plausible values.",
-      "pick": 3,
-      "why": "S"
+      "rule": "Must know Michigan's laundry water temperature; 120, 140, 160 and 180 F are all real-sounding sanitation figures.",
+      "pick": 2,
+      "why": "G"
     },
     "ESTHMI-MISAFE-003": {
       "mistakes": {
@@ -162,15 +162,15 @@
     },
     "ESTHMI-MISAFE-004": {
       "mistakes": {
-        "0": "Thinks an EPA-registered disinfectant soak also sterilizes.",
-        "1": "Applies the wipe method, which is allowed only for ordinary tools.",
-        "2": "Believes boiling is an accepted stand-in for an autoclave."
+        "0": "An EPA registration means a product is strong enough for any salon tool, including one that has been under the skin.",
+        "1": "Only heat and pressure can sterilize, so no liquid product is accepted for a tool that went under the skin.",
+        "2": "An ultraviolet cabinet kills everything on a tool, so it counts as sterilizing in the same way as an autoclave."
       },
-      "defence": "",
-      "revision": "30a9117f7a9abdb0f6c2ace644ea0a9e8d92949700e80ce515d044f9eb11f49c",
+      "defence": "The options-only reader picked the key and tagged its shape, but three options share the 'autoclave or' form and each names a real product or device. Choosing among them needs the difference between a sterilant and a disinfectant and the Michigan bar on ultraviolet units as a sterilizing method.",
+      "revision": "169b89ef514dee97b0542ac463e7dc94d0b79abee940b6b9f5fb71c9f13b6368",
       "novice": "knowledge",
-      "rule": "Must know liquid sterilant is the alternative to an autoclave; a test-wise reader could lean on 'sterilant' as the strongest, but EPA disinfectant immersion is a very tempting rival.",
-      "pick": 0,
+      "rule": "Must know which methods Michigan accepts after a tool goes beneath the skin; autoclave only, plus liquid sterilant, disinfectant or UV pairings are all defensible to a novice.",
+      "pick": 3,
       "why": "S"
     },
     "ESTHMI-MISAFE-005": {
@@ -188,16 +188,16 @@
     },
     "ESTHMI-MISAFE-006": {
       "mistakes": {
-        "0": "Thinks the normal wipe between patrons still applies when there was only a little blood.",
-        "1": "Applies the standard 10 minute disinfection although blood raises the requirement to sterilization.",
-        "3": "Extends the discard rule for porous items to a reusable metal tool."
+        "0": "A disinfectant wipe that is enough after an ordinary service is also enough after contact with blood.",
+        "1": "The standard 10 minute disinfectant soak also makes a tool with blood on it safe to use again.",
+        "3": "Anything that touches blood in a spill must be discarded, whether or not it is porous."
       },
       "defence": "",
       "revision": "3297ff02084ed398edb2c757bac8a4d6a86cbf1f84da387f1ca05416282b7faa",
       "novice": "knowledge",
-      "rule": "Must know the Michigan blood spill rule's action for the contaminated tool (discard, sterilize or soak).",
-      "pick": 1,
-      "why": "S"
+      "rule": "Must know the Michigan rule requires sterilizing a tool that contacted blood; soaking 10 minutes in disinfectant is an equally natural guess.",
+      "pick": 3,
+      "why": "G"
     },
     "ESTHMI-MISAFE-007": {
       "mistakes": {
@@ -370,14 +370,14 @@
     },
     "ESTHMI-MISAFE-020": {
       "mistakes": {
-        "0": "Thinks the virus dies soon after the blood dries.",
-        "1": "Thinks a surface is safe again by the next day.",
-        "2": "Swaps in the three week figure that the course gives for hepatitis C."
+        "0": "Drying kills the hepatitis B virus, so a surface is safe a couple of hours after the blood dries.",
+        "1": "The hepatitis B virus lasts about a day on a surface, so yesterday's blood no longer carries a risk.",
+        "2": "Hepatitis B lasts as long outside the body as hepatitis C, which can survive for up to three weeks."
       },
       "defence": "",
-      "revision": "91886e2f05c39827be6ece67239f14ebd27598eda9dffc587dc8579ab20c5e7b",
+      "revision": "f65ab2e24dbb0a65d966a862ab34ea80d1aaf472732b01536eb7ccf3dae715e4",
       "novice": "knowledge",
-      "rule": "Must know HBV survives about seven days dried.",
+      "rule": "Must know hepatitis B survives at least seven days on surfaces; the 'even if it dries out' wording pulls a guesser toward the longest choice, three weeks.",
       "pick": 1,
       "why": "G"
     },
@@ -513,15 +513,15 @@
     },
     "ESTHMI-DIS-022": {
       "mistakes": {
-        "0": "Thinks any visible spot over a millimeter counts as a warning sign.",
-        "2": "Recalls a small ordinary mole and sets the cutoff at half its real value.",
-        "3": "Thinks a mole must reach about half an inch before size matters."
+        "0": "Any mole that can be seen as more than a dot is large enough to meet the D sign.",
+        "2": "The D sign begins at about 3 mm, a size that many harmless moles already reach.",
+        "3": "A mole becomes a size concern only when it is about half an inch across."
       },
-      "defence": "Each size could be a sensible cutoff for a mole, so the reader has to know the published 6 mm figure.",
+      "defence": "",
       "revision": "bb9035c1862dbe9d1fddd778058f8bc110324a04b2cabaa8f0a42dcd7bef63b3",
       "novice": "knowledge",
-      "rule": "Must know the 6 mm threshold.",
-      "pick": 1,
+      "rule": "Must know the ABCDE diameter threshold of about 6 mm (pencil eraser); the four sizes form a plain scale with no cue in the stem.",
+      "pick": 2,
       "why": "G"
     },
     "ESTHMI-DIS-023": {
@@ -552,15 +552,15 @@
     },
     "ESTHMI-MICON-002": {
       "mistakes": {
-        "0": "Thinks an allergy shows at once, like stinging or irritation.",
-        "1": "Thinks a same-day check a few hours later is enough.",
-        "2": "Applies the longer reading time of a doctor's allergy patch test."
+        "0": "An adhesive allergy shows at once, so the patch can be checked while the client waits in the chair.",
+        "1": "A reaction to adhesive appears within the same day, so a check after a few hours is enough.",
+        "2": "The sheet follows the longer multi-day wait used when a skin doctor patch tests for allergies."
       },
-      "defence": "",
-      "revision": "45a4d71cbafb795c2c952129f5b1bbb0409bdd1bcbef0be26db167bfda7dd541",
+      "defence": "The options-only reader marked this as a guess. Each wait is believable for a skin reaction and they are all plain times, so picking 24 hours reliably takes knowing the advised patch test wait.",
+      "revision": "270ab2f0aaaef5f524c69b351be1c2fe26261ff7ab0bb25ec5d4200ad55a61ec",
       "novice": "knowledge",
-      "rule": "Must know the guide's patch test wait; 24 versus 72 hours is a real choice.",
-      "pick": 1,
+      "rule": "Must know the patch test wait on that board's sheet; 24 h and 72 h are both common patch test periods, and the shorter ones are also offered.",
+      "pick": 3,
       "why": "G"
     },
     "ESTHMI-MICON-003": {
@@ -825,16 +825,16 @@
     },
     "ESTHMI-MILASH-003": {
       "mistakes": {
-        "0": "Thinks the glue is safe once it feels dry a few hours later.",
-        "1": "Thinks keeping the lashes dry overnight is long enough.",
-        "2": "Thinks lash glue takes about a week to set, like the healing time after brow tattooing."
+        "0": "Lash adhesive is safe to wet as soon as it feels dry, within a few hours.",
+        "1": "Keeping the lashes dry until the next morning is long enough for the adhesive.",
+        "2": "The adhesive needs most of a week before it can safely touch water."
       },
-      "defence": "Every range is advice a client might hear after a beauty service, so the reader must know the period for lash adhesive.",
-      "revision": "e3e44841be0fb38b5c3638a70d206b4c251f32b01edf7ad36271c8cdac706473",
+      "defence": "The options-only reader reported knowing the aftercare rule. All four options are ranges in the same form, and the shorter and longer ones are both believable, so choosing 24 to 48 hours takes knowledge of lash aftercare.",
+      "revision": "c17d901b271e3d0bb0b8423cac6d39d398272fb50e90af5f206e1ad45d2fe822",
       "novice": "knowledge",
-      "rule": "Must know the dry period after extensions; 24 to 48 hours is a common guess but other ranges are plausible.",
+      "rule": "Must know the lash aftercare dry period of 24 to 48 hours; 2-4 h, 8-12 h and 5-7 days are also reasonable-looking waits.",
       "pick": 3,
-      "why": "G"
+      "why": "K"
     },
     "ESTHMI-HRL-002": {
       "mistakes": {
@@ -877,29 +877,29 @@
     },
     "ESTHMI-MIREMO-001": {
       "mistakes": {
-        "0": "Thinks skin has recovered by the next half day.",
-        "2": "Thinks redness and surface cells need about three days to settle before any wax may touch the skin again.",
-        "3": "Thinks a full week is needed, as after a peel or other strong exfoliation."
+        "0": "Freshly waxed skin settles overnight, so the sheet allows another waxing after half a day.",
+        "2": "The sheet asks for three full days of recovery before the same skin is waxed again.",
+        "3": "The sheet asks for a week between waxings so the surface skin can renew itself."
       },
-      "defence": "Longer rests are sensible advice as well, so the reader needs the period this guide actually states.",
-      "revision": "54a64f942737ddf79d32505348182778345470be41a1d1e92e121f1eda08b6dd",
+      "defence": "The options-only reader marked this as a guess. All four periods are believable recovery times, and the blind reader, who knew the subject, still thought 72 hours possible. Only knowledge of the re-waxing interval picks out 24 hours.",
+      "revision": "5651669eb8ab28574ac175e7528b09163fecc53e7f7db8c5a93ea19f7398f824",
       "novice": "knowledge",
-      "rule": "Must know the guide's re-waxing interval; four plausible durations.",
+      "rule": "Must know the sheet's re-waxing interval; 12 h, 24 h, 72 h and 7 days are all believable waits and a safe-sounding guess does not single one out.",
       "pick": 1,
       "why": "G"
     },
     "ESTHMI-MIREMO-002": {
       "mistakes": {
-        "0": "Thinks pregnancy is in the group told to consult a doctor first, with diabetes and phlebitis.",
-        "1": "Mixes the guide's caution about recent skin care acids with its separate 24 hour limits.",
-        "3": "Thinks sensitivity means pain, so the skin should be numbed first."
+        "0": "The caution for smokers is about poor healing, and the same reason must apply to rosacea.",
+        "1": "Smoking and rosacea both thin the surface skin, so the worry is wax lifting it off.",
+        "3": "Smoking and rosacea both clog the follicles, so the wax cannot grip the hair properly."
       },
-      "defence": "Asking a doctor sounds safest and is in the same guide, so the reader must know which clients that advice is for.",
-      "revision": "645af112504d38ea61747be7b9f44c50967553d349491f36168497407c95ab3c",
+      "defence": "",
+      "revision": "c32673cf882f1479a04a2fad4ec14a3abfc4bb49b11bb6f2bad8503fd97472a1",
       "novice": "knowledge",
-      "rule": "Sensitivity points toward a patch test, but a doctor consultation is an equally natural choice for a pregnant client, so one must know what the guide suggests.",
-      "pick": 2,
-      "why": "K"
+      "rule": "Must know the sheet's concern is dilated capillaries; slow healing fits smokers and thinned skin or capillaries fit rosacea, so the stem alone does not settle it.",
+      "pick": 1,
+      "why": "S"
     },
     "ESTHMI-MIREMO-003": {
       "mistakes": {
@@ -942,15 +942,15 @@
     },
     "ESTHMI-MIREMO-006": {
       "mistakes": {
-        "0": "Thinks a flat spatula spreads the thinnest and most even layer.",
-        "1": "Thinks the edge should stand upright to scrape the wax along.",
-        "2": "Thinks the spatula should be nearly upright so that its edge scrapes the wax thin, although the task list wants a lower tilt."
+        "0": "Both faces are scraped because a thin coat of wax comes from leaving only a film on the spatula.",
+        "1": "Drips run only from the edges, so clearing them lets both faces stay loaded for a larger area.",
+        "2": "Wax drips from the tip alone, so the rest of the spatula should stay coated as a reserve."
       },
-      "defence": "Three angles and flat contact are all physically workable, so the reader must know the angle the task list grades.",
-      "revision": "aac8e005e733165b86834941bb69e5decc3500bf1ba92cf1d86c22812224a2f1",
+      "defence": "",
+      "revision": "a0bef6b6d43ba82d2e8de037ac5129bd20922bf69903e2c5fff8d838d0340a74",
       "novice": "knowledge",
-      "rule": "Must know the exam standard's 45-degree spatula angle; 45 is a common guess but needs study.",
-      "pick": 3,
+      "rule": "Must know the task list says to scrape one side so only the other carries wax; leaving a thin film on both sides or loading only the tip also sound like sensible technique.",
+      "pick": 0,
       "why": "S"
     },
     "ESTHMI-MIREMO-007": {

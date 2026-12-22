@@ -22,6 +22,8 @@ import { trackTeachNudge } from "@/lib/teachTracking";
 const TEACHER_LED = new Set([
   "cfer",
   "huvadasz",
+  "mpje",
+  "personallines",
   "onmortgage",
   "uscgoiler",
   "uscgab",

@@ -1,0 +1,76 @@
+{
+  "code": "MD",
+  "name": "Maryland",
+  "examLabel": "Maryland Broker",
+  "fullName": "Maryland real estate broker exam",
+  "total": 115,
+  "general": 75,
+  "passPct": 70,
+  "blueprint": {
+    "rebProperty": 9,
+    "rebTitle": 7,
+    "rebValue": 6,
+    "rebAgency": 24,
+    "rebPractice": 13,
+    "rebEnvironment": 5,
+    "rebFinance": 7,
+    "rebMath": 4,
+    "rebMDCommission": 5,
+    "rebMDLicense": 8,
+    "rebMDBrokerage": 7,
+    "rebMDSupervision": 6,
+    "rebMDConduct": 9,
+    "rebMDEthics": 5
+  },
+  "vendor": "PSI",
+  "sourceLine": "Source-checked practice on the PSI Maryland broker outline (bulletin updated Aug 15, 2024) and current Maryland law. Not affiliated with the Maryland Real Estate Commission or PSI; confirm rules in official materials.",
+  "passLine": "The real exam needs 56 of 80 national points and 28 of 40 Maryland answers, each part passed on its own.",
+  "trainingCovers": "Maryland license law, supervision, trust money and national broker topics",
+  "setNames": {
+    "1": "Maryland License Law, Supervision & Ethics",
+    "2": "Contracts & Agency",
+    "3": "Property, Title, Value & Math",
+    "4": "Practice, Disclosures & Finance"
+  },
+  "setCategories": {
+    "1": [
+      "rebMDCommission",
+      "rebMDLicense",
+      "rebMDBrokerage",
+      "rebMDSupervision",
+      "rebMDConduct",
+      "rebMDEthics"
+    ],
+    "2": [
+      "rebAgency"
+    ],
+    "3": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebMath"
+    ],
+    "4": [
+      "rebPractice",
+      "rebEnvironment",
+      "rebFinance"
+    ]
+  },
+  "note": "75 national and 40 Maryland items, the scored counts and topic weights in the PSI Maryland bulletin (updated Aug 15, 2024). National broker questions scored up to two points are not modelled. 14 adapted national items and 101 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. The Commission was reviewing its Code of Ethics (COMAR 09.11.02) in late 2026: recheck the ethics items in 2027.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebMDCommission": "Maryland: Commission Duties and Powers",
+    "rebMDLicense": "Maryland: Licensing",
+    "rebMDBrokerage": "Maryland: Brokerage Relationships",
+    "rebMDSupervision": "Maryland: Supervision",
+    "rebMDConduct": "Maryland: Business Conduct",
+    "rebMDEthics": "Maryland: Ethics"
+  }
+}

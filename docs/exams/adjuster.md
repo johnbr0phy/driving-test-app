@@ -3,3 +3,8 @@
 ## State versions
 
 The claims adjuster test is a state family since Dec 22 2026: rows under `adjuster` in `lib/stateVariantSpecs.json`, sources in `tools/adjuster/`, official sources in `docs/adjuster-state-sources/`. State law is in set 1. The national bank is the "Other states" version. Texas and Florida are standalone tests (`txadjuster`, `fladjuster`) and never get a row.
+
+State versions:
+- `adjuster-ga` (`/adjuster/ga/dashboard`): block 17447200, prefix `ADJGA-`, 100 questions on the Pearson VUE outline effective October 22, 2024, 70% to pass. Public and workers' compensation adjuster licences are separate and not modelled.
+- `adjuster-nc` (`/adjuster/nc/dashboard`): block 15556750, prefix `ADJNC-`, 100 questions on the March 2026 outline, scaled 70. Recheck the homeowners questions when the Rate Bureau forms change on June 1, 2027.
+- `adjuster-sc` (`/adjuster/sc/dashboard`): block 16731700, prefix `ADJSC-`, 100 questions on the outline effective September 15, 2026, scaled 70. Licensing questions use Title 38, Chapter 91 (2026), because the outline still cites the repealed Chapter 47.

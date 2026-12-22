@@ -2,3 +2,6 @@
 // Every state version of the claims adjuster family, for the state landings, tests and
 // lib/banks/all.ts. App pages never import this: they load one state's chunk
 // on demand through lib/stateBankLoader.ts.
+import "./states/adjuster-ga";
+import "./states/adjuster-nc";
+import "./states/adjuster-sc";

@@ -38,7 +38,7 @@ FACTS = [
     ('F102', 'ALM', 'rule', 'Update from Git always updates the whole branch to its latest commit; items cannot be picked one by one, unlike commit and undo.', 'Git integration process'),
     ('F103', 'ALM', 'rule', 'Switch branch overrides every item in the workspace with the content of the selected branch.', 'Git integration process'),
     ('F104', 'ALM', 'rule', "Git integration re-creates item definitions only; it does not restore an item's data.", 'Git integration process'),
-    ('F105', 'ALM', 'role', 'Checkout new branch needs the workspace admin role, while Branch out to another workspace is open to contributors and above.', 'Git integration process'),
+    ('F105', 'ALM', 'role', 'With workspace settings at their defaults, Checkout new branch needs the workspace admin role, while Branch out to another workspace is open to contributors and above; a workspace setting can let Contributors with write access to all items check out new branches.', 'Git integration process'),
     ('F106', 'ALM', 'rule', 'A workspace with a template app installed, and My workspace, cannot be connected to Git.', 'Git integration process'),
     ('F110', 'ALM', 'rule', 'The .gitignore that Power BI Desktop writes for a project keeps cache.abf, the local data cache, and localSettings.json out of Git.', 'Power BI Desktop projects'),
     ('F111', 'ALM', 'rule', 'Publishing a project with the Power BI Desktop publish option deploys the metadata and the local data cache, while the other PBIP deployment options such as Fabric Git integration deploy metadata only.', 'Power BI Desktop projects'),
@@ -401,6 +401,7 @@ EVIDENCE = {
     'F105': [
         {'url': 'https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-integration-process', 'edition': 'Microsoft Learn, read 2026-12-22', 'locator': 'Branch tab', 'quote': 'Branch out to another workspace (contributor and above)'},
         {'url': 'https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-integration-process', 'edition': 'Microsoft Learn, read 2026-12-22', 'locator': 'Branch tab', 'quote': 'Checkout new branch (must be workspace admin)'},
+        {'url': 'https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-integration-process', 'edition': 'Microsoft Learn, read 2026-12-22', 'locator': 'Required Git permissions for popular actions', 'quote': 'Contributors with write access to all items can switch branches and check out new branches'},
     ],
     'F106': [
         {'url': 'https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-integration-process', 'edition': 'Microsoft Learn, read 2026-12-22', 'locator': 'Workspace limitations', 'quote': "Workspaces with template apps installed can't be connected to Git."},

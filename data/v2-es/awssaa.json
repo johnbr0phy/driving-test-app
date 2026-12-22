@@ -759,7 +759,7 @@
    ]
   },
   "SAA-T2-011": {
-   "stem": "Una empresa puede tolerar perder a lo largo de 15 minutos de datos y debe volver a estar en línea dentro de 1 hora después de un desastre. ¿Qué describen estas dos cifras?",
+   "stem": "Una empresa puede perder como máximo 15 minutos de datos y debe volver a estar en línea en un plazo de 1 hora después de un desastre. ¿Qué representan estas dos cifras?",
    "explanation": "El objetivo de punto de recuperación es la pérdida máxima aceptable de datos, medida en el tiempo, y el objetivo de tiempo de recuperación es el tiempo máximo aceptable para restaurar el servicio.",
    "options": [
     "Un SLA de 15 minutos y un MTTR de 1 hora",
@@ -1557,7 +1557,7 @@
    ]
   },
   "SAA-D-025": {
-   "stem": "Un pequeño grupo de instancias críticas no debe compartir hardware subyacente, por lo que una sola falla de rack afecta a la mayoría de ellos. ¿Qué opción de colocación encaja?",
+   "stem": "Un grupo pequeño de instancias críticas no debe compartir el hardware subyacente, de modo que el fallo de un solo rack afecte como máximo a una instancia. ¿Qué opción de ubicación corresponde?",
    "explanation": "Un grupo de colocación de la propagación pone cada instancia en distintos racks con potencia y red separadas (hasta siete instancias de funcionamiento por grupo AZ). Un grupo de clúster hace lo contrario, empaquetando instancias cerca para baja latencia.",
    "options": [
     "Un grupo de colocación en clúster",

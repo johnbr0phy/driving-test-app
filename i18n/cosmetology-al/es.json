@@ -1,10 +1,10 @@
 {
  "COSMOAL-INF-002": {
   "question": "La desinfección típica no es la misma que la esterilización. ¿Cuál de estos tiende a sobrevivir?",
-  "optionA": "Viruses en desarrollo",
-  "optionB": "Endospores bacterianos",
+  "optionA": "Virus con envoltura",
+  "optionB": "Endosporas bacterianas",
   "optionC": "Moldes fúngicos",
-  "optionD": "Bacterias vegetales",
+  "optionD": "Bacterias en estado vegetativo",
   "explanation": "Las endosporas tienden a sobrevivir la desinfección típica incluso cuando todas las células vegetativas han sido asesinadas. Por eso la desinfección no conduce a la esterilización."
  },
  "COSMOAL-INF-005": {
@@ -56,9 +56,9 @@
   "explanation": "Staphylococci forma racimos de uva y puede causar cocción, también llamado furuncles. Streptococci parecen cadenas, diplococci crecen en pares y la spirilla son en forma de corkscrew."
  },
  "COSMOAL-INF-023": {
-  "question": "Un peine tiene sangre en ella. Una capa tiene sudor sin sangre visible. ¿Qué líquidos cubren las precauciones universales de OSHA?",
-  "optionA": "Sudor en la capa sólo",
-  "optionB": "Sangre en el peine sólo",
+  "question": "Un peine tiene sangre y una capa tiene sudor sin sangre visible. ¿A qué líquidos se aplican las precauciones universales de la OSHA?",
+  "optionA": "Solo al sudor de la capa",
+  "optionB": "Solo a la sangre del peine",
   "optionC": "Ni sangre ni sudor",
   "optionD": "Tanto la sangre como el sudor",
   "explanation": "Toda sangre humana se trata como si se sabe que es infecciosa. La lista de otros fluidos potencialmente infecciosos no denomina sudor, a menos que un líquido esté visiblemente contaminado con sangre o no pueda ser dicho aparte de otros."
@@ -97,10 +97,10 @@
  },
  "COSMOAL-SAFE-001": {
   "question": "Un trabajador de salón recibe la vacuna contra la hepatitis B. ¿Qué tipo de inmunidad le da?",
-  "optionA": "Pasivo artificial",
-  "optionB": "Pasivo natural",
-  "optionC": "Activa artificial",
-  "optionD": "Activo natural",
+  "optionA": "Inmunidad pasiva artificial",
+  "optionB": "Inmunidad pasiva natural",
+  "optionC": "Inmunidad activa artificial",
+  "optionD": "Inmunidad activa natural",
   "explanation": "La vacunación es inmunidad artificial. Es activa porque la exposición a los antígenos del patógeno activa la inmunidad adaptativa del cuerpo."
  },
  "COSMOAL-SAFE-002": {
@@ -153,9 +153,9 @@
  },
  "COSMOAL-SAFE-008": {
   "question": "Las manos sin lavar de un estilista pasan un patógeno de un cliente a otro. El estilista no está infectado. ¿Cómo se llama el estilista?",
-  "optionA": "Un transportista asintomático",
-  "optionB": "Un transportista pasivo",
-  "optionC": "Un transportista activo",
+  "optionA": "Un portador asintomático",
+  "optionB": "Un portador pasivo",
+  "optionC": "Un portador activo",
   "optionD": "Un vector biológico",
   "explanation": "Un portador pasivo está contaminado y puede pasar el patógeno en pero no está infectado. Un portador activo está infectado, y un portador asintomático está infectado sin mostrar signos."
  },
@@ -185,10 +185,10 @@
  },
  "COSMOAL-SAFE-012": {
   "question": "Un tinte puede causar una reacción alérgica a la piel. ¿Qué pictograma utiliza la regla de etiquetado de OSHA para este riesgo?",
-  "optionA": "Marca de exclamación",
+  "optionA": "Signo de exclamación",
   "optionB": "Corrosión",
-  "optionC": "Calaveras y espinillas",
-  "optionD": "Riesgo de salud",
+  "optionC": "Calavera y tibias cruzadas",
+  "optionD": "Peligro para la salud",
   "explanation": "La marca de exclamación se utiliza para la sensibilización de la piel, que es una respuesta alérgica después del contacto con la piel. El símbolo de riesgo de salud se utiliza para la sensibilización respiratoria, una alergia de las vías respiratorias."
  },
  "COSMOAL-ALSAFE-001": {
@@ -208,7 +208,7 @@
   "explanation": "OSHA enumera 16 secciones en un orden fijo, desde la Sección 1, Identificación, hasta la Sección 16, Otras informaciones. OSHA no hace cumplir los detalles en las secciones 12 a 15, pero sus encabezados deben seguir apareciendo."
  },
  "COSMOAL-ALSAFE-003": {
-  "question": "Un archivo de uñas de un solo uso no tiene sangre en él. ¿Qué contenedor requiere la regla de Alabama para que sea arrojado?",
+  "question": "Una lima de uñas de un solo uso no tiene sangre en él. ¿Qué contenedor requiere la regla de Alabama para que sea arrojado?",
   "optionA": "No poros y cubiertos",
   "optionB": "Resistente a la perforación y etiquetado",
   "optionC": "Acoplado y abierto",
@@ -217,7 +217,7 @@
  },
  "COSMOAL-ALSAFE-004": {
   "question": "Las reglas de Alabama nombran tres tipos de químicos que deben ser segregados en el almacenamiento. ¿Cuáles tres?",
-  "optionA": "Relajadores, tintes y encendedores",
+  "optionA": "Alisadores, tintes y encendedores",
   "optionB": "Ácidos, alcalis y sales",
   "optionC": "Oxidizadores, catalizadores y disolventes",
   "optionD": "Aerosoles, pulidos y desmontadores",
@@ -225,7 +225,7 @@
  },
  "COSMOAL-ALSAFE-005": {
   "question": "¿Qué característica requiere la regla de Alabama en los armarios que mantienen los químicos de un salón móvil?",
-  "optionA": "Cogidas de seguridad",
+  "optionA": "Cierres de seguridad",
   "optionB": "Cerraduras de llave",
   "optionC": "Ventiladores externos",
   "optionD": "Etiquetas de advertencia",
@@ -234,8 +234,8 @@
  "COSMOAL-ALSAFE-007": {
   "question": "El oído de un cliente está atascado y sangrando. ¿Qué producto prohíben que un licenciatario lo use?",
   "optionA": "Vendaje líquido",
-  "optionB": "Lápiz escéptica",
-  "optionC": "Polvo escéptico",
+  "optionB": "Lápiz hemostático",
+  "optionC": "Polvo hemostático",
   "optionD": "Toallaje antiséptico",
   "explanation": "La regla de Alabama dice que ningún licenciatario usará lápices estípticos."
  },
@@ -280,12 +280,12 @@
   "explanation": "El cabello húmedo debe estirar hasta el 50 por ciento de su longitud natural y recuperar su forma sin romperse. Esto varía de la cabeza a la cabeza."
  },
  "COSMOAL-CON-010": {
-  "question": "Un cliente con cabello muy rizado tiene un cuero cabelludo sensible pero saludable. ¿Qué relajante se ha encontrado menos irritante para el cuero cabelludo?",
-  "optionA": "Hidroxido de sodio, un relajador sin lio",
-  "optionB": "Hidroxido de sodio, un relajador de tinte",
-  "optionC": "Hidroxido de Guanidine, un relajador sin lio",
-  "optionD": "Hidroxido de Guanidine, un relajante de tinte",
-  "explanation": "El hidróxido de Guanidine, el relajador de no lio, fue encontrado menos irritante para el cuero cabelludo que el hidróxido de sodio, el relajador de tinte. Relajadores de sin lio son recomendados para el cabello muy rizado con un cuero cabelludo sensible."
+  "question": "Un cliente con cabello muy rizado tiene un cuero cabelludo sensible pero saludable. ¿Qué alisador se ha encontrado menos irritante para el cuero cabelludo?",
+  "optionA": "Hidroxido de sodio, un alisador sin lio",
+  "optionB": "Hidroxido de sodio, un alisador de tinte",
+  "optionC": "Hidroxido de Guanidine, un alisador sin lio",
+  "optionD": "Hidroxido de Guanidine, un alisador de tinte",
+  "explanation": "El hidróxido de Guanidine, el alisador de no lio, fue encontrado menos irritante para el cuero cabelludo que el hidróxido de sodio, el alisador de tinte. Alisadores de sin lio son recomendados para el cabello muy rizado con un cuero cabelludo sensible."
  },
  "COSMOAL-CON-013": {
   "question": "Grabas la textura del cabello de un cliente en su tarjeta. ¿Qué estás describiendo?",
@@ -296,12 +296,12 @@
   "explanation": "La textura es el espesor o diámetro del hilo individual: grueso, medio o fino. El número de hilos por pulgada cuadrada es densidad."
  },
  "COSMOAL-NAL-002": {
-  "question": "¿Cuál es la causa habitual de pequeños manchas blancas dentro de la placa de uñas, llamada leuconiachia?",
-  "optionA": "Una infección fúngica del clavo",
-  "optionB": "Una lesión en el clavo",
+  "question": "¿Cuál es la causa habitual de pequeños manchas blancas dentro de la lámina ungueal, llamada leuconiachia?",
+  "optionA": "Una infección fúngica de la uña",
+  "optionB": "Una lesión en la uña",
   "optionC": "Falta de calcio en la dieta",
   "optionD": "Sobreutilización de la pulida desmontadora",
-  "explanation": "Los pequeños puntos blancos en la placa de uñas son generalmente debido a la lesión, aunque algunas enfermedades también pueden causarlos. No están relacionados con el bajo calcio en la uña, como muchas personas creen."
+  "explanation": "Los pequeños puntos blancos en la lámina ungueal son generalmente debido a la lesión, aunque algunas enfermedades también pueden causarlos. No están relacionados con el bajo calcio en la uña, como muchas personas creen."
  },
  "COSMOAL-NAL-003": {
   "question": "La tarjeta de registro de un cliente lista koilonychia. ¿Qué esperas ver?",
@@ -309,7 +309,7 @@
   "optionB": "Estrechos blancos en las uñas",
   "optionC": "Nails levantando la cama",
   "optionD": "Nails que curvan hacia adentro",
-  "explanation": "En koilonychia el clavo es delgado y curvado hacia adentro, con crestas elevadas. Las grutas a través de la uña son las líneas de Beau, y las manchas blancas o los puntos son leucoonychia."
+  "explanation": "En koilonychia la uña es delgado y curvado hacia adentro, con crestas elevadas. Las grutas a través de la uña son las líneas de Beau, y las manchas blancas o los puntos son leucoonychia."
  },
  "COSMOAL-NAL-004": {
   "question": "La piel alrededor de la uña de un cliente es roja, hinchada y dolorosa después de haber elegido un hangnail. ¿Cómo se llama esta infección?",
@@ -339,8 +339,8 @@
   "question": "¿Cuáles áreas usan los lugares más comunes para huevos de piojos?",
   "optionA": "La parte superior del cuello y las orejas",
   "optionB": "La última pulgada del eje del cabello",
-  "optionC": "La corona y la parte natural",
-  "optionD": "El pelo delantero y los templos",
+  "optionC": "La coronilla y la parte natural",
+  "optionD": "El pelo delantero y las sienes",
   "explanation": "MedlinePlus consejos para observar de cerca la parte superior del cuello y las orejas. Los huevos son pequeñas especificaciones blancas en la parte inferior de cada cabello."
  },
  "COSMOAL-ALCONS-001": {
@@ -369,18 +369,18 @@
  },
  "COSMOAL-CONS-003": {
   "question": "El cuero cabelludo de un cliente produce demasiado poco aceite y es seco y escamoso. ¿Cómo se llama esta condición?",
-  "optionA": "Canidades",
-  "optionB": "la asteatosis",
+  "optionA": "Canicie",
+  "optionB": "Asteatosis",
   "optionC": "Seborrea",
   "optionD": "Esteatoma",
   "explanation": "La asteatosis es una condición de aceite demasiado pequeño, con piel seca y seca. Es lo opuesto a la seborrinea."
  },
  "COSMOAL-CONS-004": {
   "question": "Revisas a un cliente que usa trenzas para la alopecia de tracción. ¿Qué signo aparece más temprano?",
-  "optionA": "La reverencia alrededor de los folículos",
-  "optionB": "Ladándose a lo largo de la línea de pelo",
+  "optionA": "Enrojecimiento alrededor de los folículos",
+  "optionB": "Ladándose a lo largo de la línea de nacimiento del cabello",
   "optionC": "Pustulas en los folículos",
-  "optionD": "Parches calvos de sol",
+  "optionD": "Zonas lisas sin cabello",
   "explanation": "El signo más temprano es la enrojecimiento alrededor de los folículos del pelo."
  },
  "COSMOAL-CONS-005": {
@@ -397,20 +397,20 @@
   "optionB": "Cama plana a un lado",
   "optionC": "Retrocedido de forma excesiva",
   "optionD": "Sobredirigido hacia adelante",
-  "explanation": "Sobredirigir el cabello hacia la directriz aumenta la longitud en la frente."
+  "explanation": "Dirigir el cabello hacia atrás, en dirección a la mecha guía, deja más longitud en la frente."
  },
  "COSMOAL-CUT-002": {
   "question": "Con el pulgar en un agujero de las tijeras cortantes de pelo, ¿qué dedo pertenece en el otro?",
   "optionA": "Dedo medio",
-  "optionB": "Indice de dedo",
-  "optionC": "Un dedo",
-  "optionD": "Dedo de anillo",
+  "optionB": "Dedo índice",
+  "optionC": "Dedo meñique",
+  "optionD": "Dedo anular",
   "explanation": "El dedo del anillo va en el agujero del dedo. El dedo medio no se usa cuando se corta."
  },
  "COSMOAL-CUT-003": {
   "question": "¿Cómo se comparan las mantas con dos cuchillas desgarradas con un par que sólo tiene uno?",
   "optionA": "Dejan una línea más contundente",
-  "optionB": "Se quitan menos pelo",
+  "optionB": "Retiran menos cabello",
   "optionC": "Se quitan más pelo",
   "optionD": "Eliminan la misma cantidad",
   "explanation": "Cuchas gruesas con dos cuchillas descalzadas, llamadas dobles, eliminan menos pelo que el par de un solo filo con una cuchilla descalzada."
@@ -424,12 +424,12 @@
   "explanation": "El cabello está limpio y seco antes de que los rodillos eléctricos entren. Se debe esperar más rizado de un conjunto húmedo."
  },
  "COSMOAL-STYLE-002": {
-  "question": "¿Qué forma base de rodillos se utiliza alrededor de la línea de pelo para evitar divisiones?",
+  "question": "¿Qué forma base de rodillos se utiliza alrededor de la línea de nacimiento del cabello para evitar divisiones?",
   "optionA": "Rectangular",
-  "optionB": "Plaza",
+  "optionB": "Cuadrada",
   "optionC": "Media luna",
   "optionD": "Triangular",
-  "explanation": "Las bases triangulares se utilizan alrededor de la línea de pelo para evitar divisiones."
+  "explanation": "Las bases triangulares se usan junto a la línea de nacimiento del cabello para evitar separaciones."
  },
  "COSMOAL-COL-012": {
   "question": "Un tipo de color de pelo puede iluminar el cabello natural y el color de depósito. ¿Qué tipo es?",
@@ -440,7 +440,7 @@
   "explanation": "Los colores permanentes pueden iluminar el color oscuro original. Una reacción de oxidación permite que sus pigmentos se entren en la corteza. El tipo temporal cubre el exterior del cabello."
  },
  "COSMOAL-CHM-005": {
-  "question": "El pelo de un cliente se enderezó con un relajador. ¿Cuánto tiempo hace una revisión de cosmética del pelo publicado decir esperar antes de un color demipermanente?",
+  "question": "El pelo de un cliente se enderezó con un alisador. ¿Cuánto tiempo hace una revisión de cosmética del pelo publicado decir esperar antes de un color demipermanente?",
   "optionA": "3 días",
   "optionB": "15 días",
   "optionC": "30 días",
@@ -459,13 +459,13 @@
   "question": "Un tinte oscurece el pelo de cuero cabelludo gris un poco más con cada uso. ¿Qué color aditivo puede contener bajo las reglas de la FDA?",
   "optionA": "Acetato de plomo",
   "optionB": "Nitrato de plata",
-  "optionC": "Citrato de bimuth",
+  "optionC": "Citrato de bismuto",
   "optionD": "Sulfato de cobre",
   "explanation": "El cítrato de bimuto puede ser utilizado en cosméticos que color pelo de cuero cabelludo, y cambia el color gradualmente. La FDA ya no permite el acetato de plomo para este uso, y el nitrato de plata es para cejas y pestañas."
  },
  "COSMOAL-COLOR-003": {
   "question": "Un color permanente se vende como libre de amoníaco. ¿Qué ingrediente hace el trabajo de amoníaco de levantar el pH?",
-  "optionA": "Reorcinol",
+  "optionA": "Resorcinol",
   "optionB": "Etanolamina",
   "optionC": "Paraaminofenol",
   "optionD": "Peróxido de hidrógeno",
@@ -484,7 +484,7 @@
   "optionA": "Color de pareja",
   "optionB": "Desarrollador oxidante",
   "optionC": "Intermedio primario",
-  "optionD": "Agente de Alkalizing",
+  "optionD": "Agente alcalinizante",
   "explanation": "Para-aminofenol, para-phenylenediamina y para-toluenediamina son intermediarios primarios. reaccionan con peróxido de hidrógeno, que es el desarrollador oxidante. Amonia es el ingrediente que eleva el pH."
  },
  "COSMOAL-COLOR-006": {
@@ -515,12 +515,12 @@
   "question": "¿Qué tipo de reacción química usa la loción para romper los lazos de azufre del cabello?",
   "optionA": "Oxidación",
   "optionB": "Neutralización",
-  "optionC": "Hidrolisis",
+  "optionC": "Hidrólisis",
   "optionD": "Reducción",
   "explanation": "Los átomos de hidrógeno libres de la loción rompen los bonos de azufre, y añadir hidrógeno se llama reducción. El agente oxidante usado después saca el hidrógeno fuera."
  },
  "COSMOAL-TEX-016": {
-  "question": "Un relajante de hidroxido convierte algunos de los cistinos en el cabello en un cruce diferente y estable. ¿Cómo se llama este proceso?",
+  "question": "Un alisador de hidroxido convierte algunos de los cistinos en el cabello en un cruce diferente y estable. ¿Cómo se llama este proceso?",
   "optionA": "Polimerización",
   "optionB": "Saponificación",
   "optionC": "Emulsificación",
@@ -528,15 +528,15 @@
   "explanation": "Los alcalinos reaccionan con el cystino en la queratina y producen lantionina, un enlace cruzado estable. El proceso se llama lantiónización, y el enderezo es permanente."
  },
  "COSMOAL-TEX-019": {
-  "question": "En una prueba de hebras más relajadas, el hilo de prueba se tira a través de una hendidura antes de que el relajador siga. ¿En qué material es el corte de la hendidura?",
+  "question": "En una prueba de mechón más relajadas, el hilo de prueba se tira a través de una hendidura antes de que el alisador siga. ¿En qué material es el corte de la hendidura?",
   "optionA": "Una tira de algodón",
   "optionB": "Un documento final",
-  "optionC": "aluminio",
+  "optionC": "Papel de aluminio",
   "optionD": "Una tapa de plástico",
-  "explanation": "Una pieza de aluminio rallada se coloca cerca del cuero cabelludo y el hilo se tira a través de él. La prueba muestra el efecto del relajador y el tiempo de procesamiento."
+  "explanation": "Una pieza de aluminio rallada se coloca cerca del cuero cabelludo y el hilo se tira a través de él. La prueba muestra el efecto del alisador y el tiempo de procesamiento."
  },
  "COSMOAL-TEX-020": {
-  "question": "¿El enderezo del cabello japonés combina un relajador de tio con qué herramienta?",
+  "question": "¿El enderezo del cabello japonés combina un alisador de tio con qué herramienta?",
   "optionA": "Un peine apremiante",
   "optionB": "Un procesador de vapor",
   "optionC": "Un hierro caliente",
@@ -553,18 +553,18 @@
  },
  "COSMOAL-TEX-002": {
   "question": "El cabello de un cliente se relajó con hidróxido de sodio. ¿Qué servicio posterior debe ser rechazado en el cabello relajado?",
-  "optionA": "Una ola permanente",
+  "optionA": "Una permanente con tioglicolato",
   "optionB": "Un reto de hidroxido de nuevo crecimiento",
   "optionC": "Un color demipermanente",
   "optionD": "Un color semipermanente",
-  "explanation": "Hidroxidas y tioglicolato son incompatibles. El cabello tratado con un hidroxido no puede ser tratado con tioglycolate. Los tintes demipermanentes son aconsejados para el cabello relajado, y un relajador posterior sólo va en nuevo crecimiento."
+  "explanation": "Hidroxidas y tioglicolato son incompatibles. El cabello tratado con un hidroxido no puede ser tratado con tioglycolate. Los tintes demipermanentes son aconsejados para el cabello relajado, y un alisador posterior sólo va en nuevo crecimiento."
  },
  "COSMOAL-TEX-004": {
-  "question": "¿Cómo debe ser el cabello y el cuero cabelludo de un cliente cuando se aplica un relajante hidroxido?",
+  "question": "¿Cómo debe ser el cabello y el cuero cabelludo de un cliente cuando se aplica un alisador hidroxido?",
   "optionA": "Champú y completamente seco",
   "optionB": "Sin champú y completamente seco",
   "optionC": "Sin champú y humedecido",
-  "optionD": "Champú y toalla con gota",
+  "optionD": "Lavado con champú y secado con toalla",
   "explanation": "Para evitar la irritación del cuero cabelludo, el cabello no es champú. El cabello y el cuero cabelludo también debe estar completamente seco."
  },
  "COSMOAL-TEX-005": {
@@ -576,12 +576,12 @@
   "explanation": "Los tratamientos repetidos pueden conducir a la ruptura, generalmente en la unión del nuevo crecimiento y el cabello previamente tratado. Por eso un retoque cubre sólo el nuevo crecimiento."
  },
  "COSMOAL-TEX-006": {
-  "question": "Una loción relajante y tio de onda comparten un ingrediente activo. ¿Cómo difiere el relajador?",
+  "question": "Una loción alisador y tio de onda comparten un ingrediente activo. ¿Cómo difiere el alisador?",
   "optionA": "Concentración inferior, pH inferior",
   "optionB": "Concentración superior, pH superior",
   "optionC": "Concentración superior, pH inferior",
   "optionD": "Concentración menor, pH superior",
-  "explanation": "Los relajantes de la tia usan el ingrediente en una concentración más alta y un pH más alto, por encima de 10."
+  "explanation": "Los alisadores de la tia usan el ingrediente en una concentración más alta y un pH más alto, por encima de 10."
  },
  "COSMOAL-TEX-007": {
   "question": "¿Qué le hace el formaldehído al cabello durante un tratamiento de licuado?",
@@ -589,13 +589,13 @@
   "optionB": "Disuelve las escalas de cutícula",
   "optionC": "Cruza la queratina",
   "optionD": "Separa los enlaces de péptidos",
-  "explanation": "Formaldehyde enlaza los filamentos de queratina, que mantiene el cabello en su nueva forma recta. Funciona de forma diferente de los relajantes, que rompen los puentes desulfidos."
+  "explanation": "Formaldehyde enlaza los filamentos de queratina, que mantiene el cabello en su nueva forma recta. Funciona de forma diferente de los alisadores, que rompen los puentes desulfidos."
  },
  "COSMOAL-TEX-008": {
-  "question": "Después de que un relajante hidroxide se enjuague, ¿qué neutraliza el producto que queda en el cabello?",
+  "question": "Después de que un alisador hidroxide se enjuague, ¿qué neutraliza el producto que queda en el cabello?",
   "optionA": "Neutralizador basado en el peroxido",
   "optionB": "Un segundo enjuague de agua caliente",
-  "optionC": "Champú equilibrado ácido",
+  "optionC": "Champú con pH ácido equilibrado",
   "optionD": "Alkaline aclarando champú",
   "explanation": "Un champú equilibrado ácido neutraliza los iones de hidroxido restantes y baja el pH. El aro solo no lo hace, y un neutralizador con un agente oxidante sólo daña el cabello."
  },
@@ -605,14 +605,14 @@
   "optionB": "Un tiempo de procesamiento más corto",
   "optionC": "Una solución más ácida",
   "optionD": "Una solución más alcalino",
-  "explanation": "El pelo de baja porosidad es resistente, por lo que necesita una solución más alcalina. Las soluciones alcalinas elevan el cuticle y permiten la saturación uniforme."
+  "explanation": "El pelo de baja porosidad es resistente, por lo que necesita una solución más alcalina. Las soluciones alcalinas elevan la cutícula y permiten la saturación uniforme."
  },
  "COSMOAL-SKN-018": {
   "question": "¿Qué piel hace una máscara de pelaje mejor?",
   "optionA": "Piel madura",
   "optionB": "Piel aceitosa",
   "optionC": "Piel combinada",
-  "optionD": "Piel de acné prono",
+  "optionD": "Piel con tendencia al acné",
   "explanation": "Las máscaras de pelaje funcionan mejor para la piel madura y seca. Las máscaras de arcilla son las mejores para la piel normal aceitosa."
  },
  "COSMOAL-ALSKIN-001": {
@@ -626,9 +626,9 @@
  "COSMOAL-SKIN-001": {
   "question": "¿Qué tratamiento facial galvánico lleva una sustancia soluble en agua en la piel?",
   "optionA": "Microdermabrasión",
-  "optionB": "Electrolisis",
+  "optionB": "Electrólisis",
   "optionC": "Desincrustación",
-  "optionD": "Iontoforresis",
+  "optionD": "Iontoforesis",
   "explanation": "La iontoforesis introduce una sustancia soluble en agua en la piel. La desincrustación es el tratamiento galvánico que elimina el aceite y los bloqueos."
  },
  "COSMOAL-SKIN-002": {
@@ -643,7 +643,7 @@
   "question": "La regla de latiga de Alabama nombra un grupo de tintes que está prohibido a menos que la FDA lo haya aprobado para ese uso. ¿Qué grupo?",
   "optionA": "Óxidos de hierro",
   "optionB": "Salinas de plata",
-  "optionC": "Derivados aniline",
+  "optionC": "Derivados de la anilina",
   "optionD": "Disparantes",
   "explanation": "Las barras de regla se hinchan y se agitan con derivados anilina u otros ingredientes oxidativos de tinte que la FDA no ha aprobado para las cejas o pestañas."
  },
@@ -697,7 +697,7 @@
  },
  "COSMOAL-ALREMO-002": {
   "question": "La regla de Alabama da \"desperdiciar\" un significado amplio. ¿Qué otro servicio de eliminación de cabellos incluye?",
-  "optionA": "Electrolisis",
+  "optionA": "Electrólisis",
   "optionB": "Crema depilatoria",
   "optionC": "Depilación con pinzas",
   "optionD": "Tratamiento con láser",
@@ -730,7 +730,7 @@
  "COSMOAL-REMO-004": {
   "question": "¿Qué lazos rompe un depilatorio químico para disolver el cabello?",
   "optionA": "Enlaces de hidrógeno",
-  "optionB": "Bonos de sal",
+  "optionB": "Enlaces salinos",
   "optionC": "Enlaces disulfuro",
   "optionD": "Enlaces peptídicos",
   "explanation": "Depilatorios químicos disuelven el cabello rompiendo sus lazos desulfidos."
@@ -745,35 +745,35 @@
  },
  "COSMOAL-ALNAIL-002": {
   "question": "Usted lisa un callus durante un pedicure de Alabama. ¿A qué capa de piel la regla confina el trabajo?",
-  "optionA": "Base estrato",
-  "optionB": "Granulosumo estrato",
-  "optionC": "Lúcido estrato",
-  "optionD": "Esquema estratótica",
-  "explanation": "Los servicios autorizados no son invasivos y se realizan en la epidermis, específicamente el corneum estrato, su capa más externa. No deben alterar, cortar o dañar las células vivas."
+  "optionA": "Estrato basal",
+  "optionB": "Estrato granuloso",
+  "optionC": "Estrato lúcido",
+  "optionD": "Estrato córneo",
+  "explanation": "Los servicios autorizados no son invasivos y se realizan en la epidermis, específicamente el estrato córneo, su capa más externa. No deben alterar, cortar o dañar las células vivas."
  },
  "COSMOAL-ALNAIL-003": {
   "question": "Un líquido de uñas acrílico contiene un químico que ninguna tienda de Alabama puede tener en su local. ¿Cuál?",
-  "optionA": "Methacrylate de etilo",
+  "optionA": "Metacrilato de etilo",
   "optionB": "Alcohol de Isopropilo",
-  "optionC": "Metil methacrylate",
+  "optionC": "Metacrilato de metilo",
   "optionD": "Cianoacrilato de etilo",
-  "explanation": "Ninguna tienda puede tener metilmetralato en el local."
+  "explanation": "Ningún establecimiento puede tener metacrilato de metilo en sus instalaciones."
  },
  "COSMOAL-ALNAIL-004": {
   "question": "La regla de Alabama nombra ciertas herramientas de cuidado de pies que ningún licenciatario puede usar. ¿Cuál de ellas es una?",
-  "optionA": "Piedra de lujo",
+  "optionA": "Piedra pómez",
   "optionB": "Pie de paddle",
   "optionC": "Escofina",
   "optionD": "Emery bordo",
-  "explanation": "Las barras de regla llaman a las navajas y cualquier implemento destinado a cortar la piel. Nombra raspas, hojas de credo y \"grater de queso\" tipo de los archivos de pie."
+  "explanation": "Las barras de regla llaman a las navajas y cualquier implemento destinado a cortar la piel. Nombra raspas, hojas de credo y \"grater de queso\" tipo de las limas de pie."
  },
  "COSMOAL-NAIL-001": {
-  "question": "Una larga extensión acrílica leve la placa de uñas de un cliente fuera de la cama de uñas. ¿Cómo se llama esta separación?",
+  "question": "Una larga extensión acrílica leve la lámina ungueal de un cliente fuera de la lecho ungueal. ¿Cómo se llama esta separación?",
   "optionA": "Onicólisis",
   "optionB": "Onicauxis",
   "optionC": "Onicorrexis",
   "optionD": "Onicofagia",
-  "explanation": "La onicolisis es la separación de la placa de clavos de la cama de clavos. Las extensiones pueden causarlo cuando se inclinan la placa de la cama."
+  "explanation": "La onicolisis es la separación de la lámina ungueal de la lecho ungueal. Las extensiones pueden causarlo cuando se inclinan la placa de la cama."
  },
  "COSMOAL-NAIL-002": {
   "question": "¿Cuál es el trabajo de nitrocelulosa en el esmalte de uñas?",
@@ -781,7 +781,7 @@
   "optionB": "Mantiene la película flexible",
   "optionC": "Se detiene amarillento",
   "optionD": "Disuelve las resinas",
-  "explanation": "Nitrocellulose se utiliza como una película antigua. No se utiliza solo, porque su película es frágil y se adhiere mal al clavo."
+  "explanation": "Nitrocellulose se utiliza como una película antigua. No se utiliza solo, porque su película es frágil y se adhiere mal a la uña."
  },
  "COSMOAL-NAIL-003": {
   "question": "Un cliente pierde una uña dañada. ¿Cuánto tiempo toma una uña para crecer?",
@@ -789,12 +789,12 @@
   "optionB": "3 a 4 años",
   "optionC": "1 a 2 meses",
   "optionD": "12 a 18 meses",
-  "explanation": "Los utensilios necesitan de 12 a 18 meses para crecer. Las uñas tardan unos seis meses."
+  "explanation": "Las uñas de los pies tardan de 12 a 18 meses en renovarse por completo. Las de las manos tardan unos seis meses."
  },
  "COSMOAL-NAIL-004": {
-  "question": "Las uñas naturales de un cliente se dividen fácilmente. ¿En qué dirección se debe presentar cada clavo?",
+  "question": "Las uñas naturales de un cliente se dividen fácilmente. ¿En qué dirección se debe presentar cada uña?",
   "optionA": "Desde las esquinas hasta el centro",
-  "optionB": "Desde la punta hacia el cutícula",
+  "optionB": "Desde la punta hacia la cutícula",
   "optionC": "Desde el centro hasta las esquinas",
   "optionD": "De vuelta y adelante a través de la punta",
   "explanation": "El relleno va desde las esquinas hasta el centro de la uña. Esto sigue el crecimiento de la uña y evita la división."

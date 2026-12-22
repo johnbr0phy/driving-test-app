@@ -274,7 +274,7 @@
  "AI200-ORC-015": {
   "question": "Una regla de escala KEDA para una fuente sin soporte de identidad necesita una contraseña. ¿Cómo se suministra?",
   "optionA": "Valor mínimo en los metadatos de reglas",
-  "optionB": "Variable horneado en la imagen",
+  "optionB": "Variable incorporada en la imagen",
   "optionC": "secretRef a un secreto de aplicación",
   "optionD": "Etiquetas de revisión en la aplicación",
   "explanation": "Las credenciales de regla de escala provienen de un secretRef que apunta a un secreto de la aplicación de contenedores."
@@ -325,7 +325,7 @@
   "optionB": "Último 300",
   "optionC": "Últimos 100",
   "optionD": "Últimos 50",
-  "explanation": "Devuelve los últimos 20 mensajes por defecto. --tail puede elevarlo a más de 300."
+  "explanation": "De forma predeterminada devuelve los últimos 20 mensajes. La opción --tail permite aumentar el número hasta un máximo de 300."
  },
  "AI200-ORC-022": {
   "question": "Una revisión permanece en la provisión y sus réplicas nunca se preparan. ¿Cuál es la causa probable?",
@@ -435,7 +435,7 @@
   "question": "¿Qué nivel de consistencia del Cosmos DB se sitúa entre la estabilidad atada y el prefijo consistente?",
   "optionA": "Eventual",
   "optionB": "Strong",
-  "optionC": "Período de sesiones",
+  "optionC": "Sesión",
   "optionD": "Snapshot",
   "explanation": "De lo más fuerte a lo más débil los niveles son fuertes, atados escalonamiento, sesión, prefijo consistente y eventual."
  },
@@ -450,7 +450,7 @@
  "AI200-COS-009": {
   "question": "Una cuenta de Cosmos DB tiene múltiples regiones de escritura. ¿Qué nivel de consistencia puede NO utilizar?",
   "optionA": "Strong",
-  "optionB": "Período de sesiones",
+  "optionB": "Sesión",
   "optionC": "Eventual",
   "optionD": "Prefijo consistente",
   "explanation": "No hay una consistencia sólida en cuentas con múltiples regiones de escritura."
@@ -676,7 +676,7 @@
   "optionA": "max_parallel_maintenance_workers",
   "optionB": "max_parallel_workers_per_gather",
   "optionC": "diskann.l_value_is",
-  "optionD": "work_mem para el período de sesiones",
+  "optionD": "work_mem para la sesión",
   "explanation": "Los edificios de índice son trabajos de mantenimiento, por lo que la elevación max_parallel_maintenance_workers permite que la construcción DiskANN funcione en paralelo."
  },
  "AI200-PGS-018": {
@@ -697,7 +697,7 @@
  },
  "AI200-PGS-020": {
   "question": "¿Qué modo de grupo utiliza PgBouncer por defecto?",
-  "optionA": "Período de sesiones",
+  "optionA": "Sesión",
   "optionB": "Instrucción",
   "optionC": "Conexión",
   "optionD": "Transacción",
@@ -869,7 +869,7 @@
   "optionB": "Nada; la cerradura dura 5 minutos",
   "optionC": "Cambiar a recibir y deletar",
   "optionD": "Abandona y recibe de nuevo",
-  "explanation": "El bloqueo de la vista dura 1 minuto por defecto, en la mayoría de 5. El trabajo que dura más tiempo debe renovar el bloqueo o el mensaje regresa a la cola."
+  "explanation": "El bloqueo de recepción (peek-lock) dura 1 minuto de forma predeterminada y admite un máximo de 5. Si el procesamiento dura más, hay que renovar el bloqueo para que el mensaje no vuelva a la cola."
  },
  "AI200-MSG-006": {
   "question": "En modo de recibir y deletar, el receptor se bloquea mientras procesa un mensaje. ¿Qué le sucede?",
@@ -915,7 +915,7 @@
   "question": "Los mensajes para un pedido deben ser procesados en secuencia. ¿Qué se establece en ellos?",
   "optionA": "El mismo MessageId",
   "optionB": "Mismo filtro de correlación",
-  "optionC": "Mismo período de sesiones ID",
+  "optionC": "El mismo identificador de sesión",
   "optionD": "El mismo número de entrega",
   "explanation": "Service Bus mantiene el orden sólo dentro de una sesión. Un receptor de sesión bloquea cada mensaje con ese ID de sesión."
  },
@@ -1125,7 +1125,7 @@
   "optionB": "5 minutos",
   "optionC": "30 minutos",
   "optionD": "230 segundos",
-  "explanation": "El plan de Consumo legado se destina a 5 minutos y permite a la mayoría de 10."
+  "explanation": "El plan de Consumo clásico establece de forma predeterminada 5 minutos y permite un máximo de 10."
  },
  "AI200-FUN-014": {
   "question": "Un equipo necesita ranuras de despliegue para una aplicación de función de Windows. ¿Por qué Flex Consumption es un ajuste deficiente?",
@@ -1352,7 +1352,7 @@
   "explanation": "Las referencias son resueltas por la aplicación. El proveedor necesita su propia credencial Key Vault, como keyvault_credential."
  },
  "AI200-SEC-018": {
-  "question": "Por defecto, ¿cuánta frecuencia a la mayoría de los usuarios se refresca el proveedor Python App Configuration?",
+  "question": "De forma predeterminada, ¿cuál es la frecuencia máxima de actualización del proveedor de App Configuration para Python?",
   "optionA": "Cada 24 horas",
   "optionB": "Cada 30 segundos",
   "optionC": "Cada 30 minutos",

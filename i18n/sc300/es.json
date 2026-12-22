@@ -25,7 +25,7 @@
  },
  "SC300-USR-004": {
   "question": "Un equipo quiere delegar la gestión por región. ¿Qué objeto puede unirse a una unidad administrativa?",
-  "optionA": "Director de servicios",
+  "optionA": "Entidad de servicio",
   "optionB": "Registro de la aplicación",
   "optionC": "Ubicación designada",
   "optionD": "Dispositivo de la empresa",
@@ -260,7 +260,7 @@
   "optionA": "Email contraseña única",
   "optionB": "Pase de acceso temporal (Temporary Access Pass)",
   "optionC": "Enlace de redención de invitación solo",
-  "optionD": "Sincronización de la contraseña",
+  "optionD": "Sincronización de hashes de contraseñas",
   "explanation": "Los códigos de pases de una sola vez pueden autenticar a los huéspedes B2B sin otro proveedor de identidad utilizable."
  },
  "SC300-USR-034": {
@@ -297,16 +297,16 @@
  },
  "SC300-USR-038": {
   "question": "Una empresa necesita autenticación de la nube que comprueba las horas de logotipo de AD inmediatamente. ¿Qué método se ajusta?",
-  "optionA": "Sincronización de la contraseña",
-  "optionB": "Autenticación paso a paso",
-  "optionC": "Un solo signo sin costura",
+  "optionA": "Sincronización de hashes de contraseñas",
+  "optionB": "Autenticación de paso a través",
+  "optionC": "Inicio de sesión único de conexión directa",
   "optionD": "Contraseñas de solo nube",
   "explanation": "El agente revisa el AD local durante cada registro. Eso permite que AD ejecute su programa de logotipo inmediatamente."
  },
  "SC300-USR-039": {
   "question": "Entra da validación de contraseña a AD FS. ¿Qué modelo de inicio de sesión está en uso?",
-  "optionA": "Autenticación paso a paso",
-  "optionB": "Sincronización de la contraseña",
+  "optionA": "Autenticación de paso a través",
+  "optionB": "Sincronización de hashes de contraseñas",
   "optionC": "Signo federado",
   "optionD": "Contraseña de nube",
   "explanation": "Federación delegados validación de contraseñas a un servicio confiable como AD FS."
@@ -314,9 +314,9 @@
  "SC300-USR-040": {
   "question": "Una compañía federada necesita reportar credenciales filtradas para usuarios sincronizados. ¿Qué debe permitir?",
   "optionA": "Recusar contraseña",
-  "optionB": "Un solo signo sin costura",
-  "optionC": "Autenticación paso a paso",
-  "optionD": "Sincronización de la contraseña",
+  "optionB": "Inicio de sesión único de conexión directa",
+  "optionC": "Autenticación de paso a través",
+  "optionD": "Sincronización de hashes de contraseñas",
   "explanation": "El informe de credenciales filtradas depende de los hashes sincronizados incluso cuando AD FS valida los registros."
  },
  "SC300-USR-041": {
@@ -356,7 +356,7 @@
   "optionA": "Síntificación de Microsoft Entra Cloud",
   "optionB": "Application Proxy",
   "optionC": "Sincronización de componentes cruzados",
-  "optionD": "Autenticación paso a paso",
+  "optionD": "Autenticación de paso a través",
   "explanation": "Cloud Sync admite múltiples bosques de AD desconectados."
  },
  "SC300-USR-046": {
@@ -370,8 +370,8 @@
  "SC300-USR-047": {
   "question": "Un trabajador está encerrado en el AD local. ¿Qué método de nube revisa ese estado durante la validación de contraseña?",
   "optionA": "Validación de contraseñas en la nube",
-  "optionB": "Sincronización de la contraseña",
-  "optionC": "Autenticación paso a paso",
+  "optionB": "Sincronización de hashes de contraseñas",
+  "optionC": "Autenticación de paso a través",
   "optionD": "Reiniciar la contraseña de autoservicio",
   "explanation": "El agente de paso verifica la AD durante el registro, por lo que se niega una cuenta bloqueada."
  },
@@ -396,7 +396,7 @@
   "optionA": "Ajustes de la contraseña",
   "optionB": "Métodos de autenticación",
   "optionC": "Campaña de registro",
-  "optionD": "Controles de período de sesiones",
+  "optionD": "Controles de sesión",
   "explanation": "El registro TAP requiere habilitar el método y orientar a los usuarios en la política de métodos de autenticación."
  },
  "SC300-AUT-003": {
@@ -531,7 +531,7 @@
   "question": "Una aplicación debe limitar una sesión después de comprobar el cumplimiento del dispositivo. ¿Qué orden utiliza Entra?",
   "optionA": "Período de sesiones, entonces,",
   "optionB": "Ambos en paralelo",
-  "optionC": "Subsidios después del período de sesiones",
+  "optionC": "Concesión y después sesión",
   "optionD": "Sesión después de la asignación",
   "explanation": "Entra aplica controles de sesión después de que se cumplan los requisitos de subvención."
  },
@@ -561,7 +561,7 @@
  },
  "SC300-AUT-023": {
   "question": "Un gerente quiere una aplicación para limitar el acceso usando los detalles del dispositivo desde Entra. ¿Qué control de sesión encaja?",
-  "optionA": "Frecuencia de registro",
+  "optionA": "Frecuencia de inicio de sesión",
   "optionB": "Sesión del navegador persistente",
   "optionC": "Restricciones aplicadas a la aplicación",
   "optionD": "Fuerza de autenticación",
@@ -570,15 +570,15 @@
  "SC300-AUT-024": {
   "question": "Una aplicación financiera debe volver a pedir después de cuatro horas. ¿Qué control establece el intervalo?",
   "optionA": "Protección de aplicaciones",
-  "optionB": "Perseverencia en el período de sesiones",
+  "optionB": "Perseverencia en la sesión",
   "optionC": "Filtro de dispositivo",
-  "optionD": "Frecuencia de registro",
+  "optionD": "Frecuencia de inicio de sesión",
   "explanation": "La frecuencia de registro determina cuando Entra pide autenticación fresca. La persistencia del navegador rige la reapertura de un navegador."
  },
  "SC300-AUT-025": {
   "question": "Los empleados deben permanecer firmados después de reabrir su navegador. ¿Qué configuración del navegador es compatible con eso?",
   "optionA": "Período de sesiones persistente",
-  "optionB": "Frecuencia de registro",
+  "optionB": "Frecuencia de inicio de sesión",
   "optionC": "Protección de los tokens",
   "optionD": "Restricciones de la aplicación",
   "explanation": "La persistencia mantiene la sesión a través del navegador reinicia. Se establece frecuencia de registro cuando se debe una nueva autenticación."
@@ -675,30 +675,30 @@
   "question": "Una sesión credencial dura inusualmente larga y parece repetida. ¿Qué alerta cabe?",
   "optionA": "Token anómala",
   "optionB": "Viajes imposibles",
-  "optionC": "Dirección Anonymous IP",
+  "optionC": "Dirección IP anónima",
   "optionD": "Dirección Malicious IP",
   "explanation": "Entra examina la sesión y refresca tokens para características inusuales como la vida. Los detalles inesperados pueden indicar la repetición incluso sin viajar."
  },
  "SC300-AUT-038": {
   "question": "Los detalles de cuenta válidas se encuentran en una brecha conocida. ¿Qué detección debe investigar el analista?",
   "optionA": "Viajes atípicos",
-  "optionB": "C. credenciales principales",
+  "optionB": "Credenciales filtradas",
   "optionC": "Token anómala",
   "optionD": "Suspetuoso navegador",
   "explanation": "La detección depende de encontrar credenciales válidas en datos de incumplimiento. Un login sospechoso no proporciona esa evidencia."
  },
  "SC300-AUT-039": {
   "question": "Un login difiere del dispositivo anterior y de la historia de la red de un usuario. ¿Qué detección compara esos patrones?",
-  "optionA": "C. credenciales principales",
+  "optionA": "Credenciales filtradas",
   "optionB": "Pulverizador de contraseña",
-  "optionC": "Propiedades desconocidas del registro",
-  "optionD": "Dirección Anonymous IP",
+  "optionC": "Propiedades de inicio de sesión desconocidas",
+  "optionD": "Dirección IP anónima",
   "explanation": "Entra compara el dispositivo, el navegador y la red con los primeros inicios de sesión. Un cambio puede ser inusual para este usuario incluso si la IP no es maliciosa."
  },
  "SC300-AUT-040": {
   "question": "Según la tabla de Microsoft Entra ID Protection de diciembre de 2026, ¿qué riesgo de inicio de sesión se detecta sin conexión?",
   "optionA": "Viajes atípicos",
-  "optionB": "Dirección Anonymous IP",
+  "optionB": "Dirección IP anónima",
   "optionC": "Aprobación de autenticación de MFA sospechosa",
   "optionD": "Viajes imposibles",
   "explanation": "A diferencia de los viajes atípicos, el viaje imposible es una detección offline."
@@ -707,8 +707,8 @@
   "question": "Un proxy inverso malicioso interceptó una sesión de inicio de sesión. ¿Qué detección de riesgo describe específicamente esto?",
   "optionA": "Adversario en el medio",
   "optionB": "Pulverizador de contraseña",
-  "optionC": "C. credenciales principales",
-  "optionD": "Propiedades desconocidas del registro",
+  "optionC": "Credenciales filtradas",
+  "optionD": "Propiedades de inicio de sesión desconocidas",
   "explanation": "Un proxy inverso malicioso puede interceptar credenciales y emitió tokens durante la autenticación. Entra etiqueta este enlace como un atacante en el centro."
  },
  "SC300-AUT-042": {
@@ -930,9 +930,9 @@
  "SC300-APP-013": {
   "question": "El personal remoto necesita una aplicación interna web a través de Entra. ¿Qué servicio puede publicarlo?",
   "optionA": "Proxy de aplicación de Entra (Entra Application Proxy)",
-  "optionB": "Autenticación paso a paso",
+  "optionB": "Autenticación de paso a través",
   "optionC": "Sincronización de componentes cruzados",
-  "optionD": "Un solo signo sin costura",
+  "optionD": "Inicio de sesión único de conexión directa",
   "explanation": "Application Proxy proporciona acceso remoto a aplicaciones web internas."
  },
  "SC300-APP-014": {
@@ -993,7 +993,7 @@
  },
  "SC300-APP-021": {
   "question": "Un cliente otorga consentimiento al administrador a una aplicación multiteniente. ¿Qué aparece en el directorio del cliente?",
-  "optionA": "Director de servicios",
+  "optionA": "Entidad de servicio",
   "optionB": "Copia del registro",
   "optionC": "Identificación administrada",
   "optionD": "Credencial federada",
@@ -1034,7 +1034,7 @@
  "SC300-APP-026": {
   "question": "Automatización crea una aplicación usando Microsoft Graph. ¿Qué objeto todavía necesita una solicitud de creación separada?",
   "optionA": "Definición de la aplicación",
-  "optionB": "Director de servicios",
+  "optionB": "Entidad de servicio",
   "optionC": "Objeto de registro de aplicaciones",
   "optionD": "Directorio de Publisher",
   "explanation": "A diferencia del registro de portales, la creación de un objeto de aplicación no crea el principal de servicio local en el mismo paso."
@@ -1137,7 +1137,7 @@
  },
  "SC300-APP-039": {
   "question": "Un analista quiere evaluar el uso de SaaS desde registros proxy. ¿Qué función de Defender para aplicaciones Cloud se ajusta?",
-  "optionA": "Controles de período de sesiones",
+  "optionA": "Controles de sesión",
   "optionB": "Gestión de las aplicaciones",
   "optionC": "Descubrimiento en la nube",
   "optionD": "Información de acceso condicional",

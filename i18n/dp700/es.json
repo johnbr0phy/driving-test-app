@@ -197,7 +197,7 @@
   "optionB": "100 artículos",
   "optionC": "500 artículos",
   "optionD": "1.000 artículos",
-  "explanation": "Un despliegue puede desplegarse en la mayoría de 300 artículos."
+  "explanation": "Se pueden implementar como máximo 300 elementos en un solo despliegue."
  },
  "DP700-MGT-026": {
   "question": "Un elemento desplegado depende de un elemento que no esté en la etapa de destino ni en el despliegue. ¿Qué sucede?",
@@ -560,7 +560,7 @@
   "explanation": "El límite es 50 buckets para una consulta. La 150 figura es el límite para todo el flujo de datos."
  },
  "DP700-ING-003": {
-  "question": "Un atajo OneLake puede apuntar a otro atajo. ¿Cuántos enlaces directos a cortocircuito se permiten al máximo?",
+  "question": "Un acceso directo de OneLake puede apuntar a otro. ¿Cuántos enlaces directos entre accesos directos se permiten como máximo?",
   "optionA": "2 enlaces",
   "optionB": "10 enlaces",
   "optionC": "5 enlaces",
@@ -672,7 +672,7 @@
   "explanation": "Un acceso directo en una base de datos KQL se considera como una tabla externa y se pregunta con la función external_table."
  },
  "DP700-ING-017": {
-  "question": "¿Cuántos días a la mayoría puede OneLake atajo caché mantener un archivo?",
+  "question": "¿Cuántos días como máximo puede conservarse un archivo en la caché de accesos directos de OneLake?",
   "optionA": "28 días",
   "optionB": "7 días",
   "optionC": "56 días",
@@ -909,7 +909,7 @@
   "optionB": "90 días",
   "optionC": "30 días",
   "optionD": "365 días",
-  "explanation": "Un flujo de eventos mantiene los eventos por un día por defecto. La configuración de retención puede ser levantada a la mayoría de 90 días."
+  "explanation": "Un flujo de eventos conserva los eventos durante un día de forma predeterminada. El período de retención se puede ampliar hasta un máximo de 90 días."
  },
  "DP700-STR-003": {
   "question": "¿Qué método Spark puede bajar el recuento de partición pero no puede elevarlo, y mueve menos datos que un shuffle completo?",
@@ -1005,7 +1005,7 @@
   "optionB": "900 columnas",
   "optionC": "500 columnas",
   "optionD": "1.600 columnas",
-  "explanation": "La aceleración de consultas soporta una tabla externa de la mayoría de 900 columnas."
+  "explanation": "La aceleración de consultas admite una tabla externa de hasta 900 columnas."
  },
  "DP700-STR-015": {
   "question": "No se puede cambiar un nombre de tabla KQL. ¿Qué configuración se activa para ello?",
@@ -1059,7 +1059,7 @@
   "question": "El tamaño de la ventana de acaparamiento es igual al tamaño de la ventana. ¿Qué tipo de ventana coincide ahora?",
   "optionA": "Ventana de saltos de tamaño constante",
   "optionB": "Ventana deslizante",
-  "optionC": "Período de sesiones",
+  "optionC": "Sesión",
   "optionD": "Snapshot",
   "explanation": "Una ventana de acaparamiento cuyo tamaño de aro es igual a su tamaño de ventana se comporta igual que una ventana de afinación."
  },
@@ -1075,7 +1075,7 @@
   "question": "¿Qué tipo de ventana toma un tiempo, una duración máxima y una llave de partición opcional?",
   "optionA": "Ventana de saltos de tamaño constante",
   "optionB": "Ventana de salto",
-  "optionC": "Período de sesiones",
+  "optionC": "Sesión",
   "optionD": "Ventana deslizante",
   "explanation": "Una ventana de sesión toma un tiempo, una duración máxima y una clave de partición opcional. Se mantiene extendiendo mientras los eventos llegan dentro del tiempo de salida, hasta la duración máxima."
  },
@@ -1280,12 +1280,12 @@
   "explanation": "Cuando se limita una capacidad por exceso de uso, los nuevos trabajos de Spark se rechazan y no se ponen en cola."
  },
  "DP700-ERR-009": {
-  "question": "Una carga en un lakehouse tabla falla con un error de nombre columna inválido. ¿Cuánto tiempo puede tener un nombre lakehouse columna como máximo?",
+  "question": "La carga de una tabla de un lakehouse falla por un nombre de columna no válido. ¿Cuál es la longitud máxima de un nombre de columna?",
   "optionA": "128 caracteres",
   "optionB": "64 caracteres",
   "optionC": "256 caracteres",
   "optionD": "1.024 caracteres",
-  "explanation": "Los nombres de columna Lakehouse pueden tener a la mayoría de 128 caracteres. Deben ser caracteres de palabra Unicode sin espacios, o la carga falla con un error de nombre de columna inválido."
+  "explanation": "Los nombres de columna de un lakehouse admiten hasta 128 caracteres. Solo se permiten caracteres de palabra Unicode sin espacios. De lo contrario, la carga falla por un nombre de columna no válido."
  },
  "DP700-ERR-010": {
   "question": "Un cuaderno falla con: El usuario requiere al menos permiso 'ReadAll' en el artefacto. ¿Qué artículo es leer o escribir?",
@@ -1349,7 +1349,7 @@
   "optionB": "20 consultas",
   "optionC": "100 consultas",
   "optionD": "500 consultas",
-  "explanation": "Un Dataflow Gen2 puede mantener en la mayoría de 50 consultas escalonadas o consultas con un destino de salida, contados juntos."
+  "explanation": "Un Dataflow Gen2 admite como máximo 50 consultas en total entre las preparadas en el almacenamiento provisional y las que tienen un destino de salida."
  },
  "DP700-ERR-018": {
   "question": "Una actividad web canalización falla con código de error 2001. ¿De qué tamaño pasó su salida de ejecución?",
@@ -1445,13 +1445,13 @@
   "optionB": "Sólo uno",
   "optionC": "Uno a ocho",
   "optionD": "Uno a dieciséis",
-  "explanation": "CLUSTER BY necesita al menos una columna y permite a la mayoría de cuatro. Se establece cuando se crea la tabla."
+  "explanation": "CLUSTER BY requiere como mínimo una columna y admite como máximo cuatro. Se configura al crear la tabla."
  },
  "DP700-OPT-006": {
   "question": "Tres cuadernos comparten una sesión de Spark de alta concurrencia. ¿Cuál de ellos está facturado?",
   "optionA": "El que más duró",
-  "optionB": "El que comenzó el período de sesiones",
-  "optionC": "El que terminó el período de sesiones",
+  "optionB": "El que comenzó la sesión",
+  "optionC": "El que terminó la sesión",
   "optionD": "Cada uno, por su tiempo de funcionamiento",
   "explanation": "En modo de alta concurrencia, la actividad de cuaderno o proceso que inicia la sesión compartida de Spark es la que se factura."
  },

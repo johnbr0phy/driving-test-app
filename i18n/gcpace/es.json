@@ -338,7 +338,7 @@
  "GCPACE-CMP-003": {
   "question": "Un VM Spot no tiene un límite de duración de ejecución fijado. ¿Cuánto tiempo puede ejecutar antes de que Google termine?",
   "optionA": "Hasta 24 horas",
-  "optionB": "Al menos 1 hora, al menos 24",
+  "optionB": "Como mínimo 1 hora y como máximo 24",
   "optionC": "No se establece mínimo o máximo",
   "optionD": "Hasta 30 días",
   "explanation": "Los VM Spot no tienen un tiempo mínimo o máximo de duración a menos que establezca un límite de duración de ejecución. Todavía pueden ser predefinidos en cualquier momento."
@@ -688,12 +688,12 @@
   "explanation": "Nearline, Coldline y Archive cobran una cuota de recuperación cuando se leen los datos, y Standard no."
  },
  "GCPACE-DAT-003": {
-  "question": "Los respaldos se leen al menos una vez al trimestre. ¿A qué clase de almacenamiento apunta la guía de acceso de Google?",
+  "question": "Las copias de seguridad se consultan, como máximo, una vez por trimestre. ¿Qué clase de almacenamiento recomienda Google para esa frecuencia de acceso?",
   "optionA": "Nearline",
   "optionB": "Archive",
   "optionC": "Coldline",
   "optionD": "Estándar en una doble lista",
-  "explanation": "La guía de Google es Nearline para los datos leídos una vez al mes, Coldline a la vez un cuarto, y Archive menos de una vez al año."
+  "explanation": "Google recomienda Nearline para los datos que se consultan aproximadamente una vez al mes, Coldline para los que se consultan como máximo una vez por trimestre y Archive para los que se consultan menos de una vez al año."
  },
  "GCPACE-DAT-004": {
   "question": "¿Cuán rápido se pueden leer los datos almacenados en la clase de almacenamiento Archive?",
@@ -1533,7 +1533,7 @@
   "optionB": "24 horas",
   "optionC": "15 minutos",
   "optionD": "1 hora",
-  "explanation": "Una cuenta de servicio OAuth acceso token dura a la mayoría de 1 hora por defecto."
+  "explanation": "De forma predeterminada, un token de acceso OAuth de una cuenta de servicio tiene una vigencia máxima de 1 hora."
  },
  "GCPACE-IAM-033": {
   "question": "Un lote trabajo necesita acceso de 8 horas tokens para una cuenta de servicio. ¿Qué deja que su tokens dure tanto tiempo?",

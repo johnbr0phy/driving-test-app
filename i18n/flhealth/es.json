@@ -233,7 +233,7 @@
  },
  "FLH-TYP-030": {
   "question": "¿Qué nivel de atención ayuda principalmente con el baño y el apósito sin necesidad de habilidades de enfermería?",
-  "optionA": "Cuidados de enfermería con habilidades",
+  "optionA": "Atención de enfermería especializada",
   "optionB": "Atención a la custodia",
   "optionC": "Atención intermediada de enfermería",
   "optionD": "Atención aguda en pacientes",
@@ -243,14 +243,14 @@
   "question": "En la guía de consumo del DAAT, ¿qué nivel proporciona asistencia y rehabilitación de la jornada completa bajo supervisión médica?",
   "optionA": "Atención a la custodia",
   "optionB": "Atención intermedia",
-  "optionC": "Cuidados de enfermería con habilidades",
+  "optionC": "Atención de enfermería especializada",
   "optionD": "Servicios de acompañantes de rutina",
   "explanation": "El DAS caracteriza a la atención de enfermería calificada como atención diaria, de enfermería y rehabilitación en las horas de la mañana supervisada o realizada por profesionales médicos cualificados."
  },
  "FLH-TYP-032": {
   "question": "En la guía de consumo del DAAT, ¿qué nivel proporciona enfermería y rehabilitación supervisada médicamente menos que la vuelta a la hora?",
   "optionA": "Atención a la custodia",
-  "optionB": "Cuidados de enfermería con habilidades",
+  "optionB": "Atención de enfermería especializada",
   "optionC": "Atención personal no supervisada",
   "optionD": "Atención intermedia",
   "explanation": "La guía DFS distingue la atención intermedia de la atención especializada en las horas. La atención intermedia todavía requiere supervisión por parte de una enfermera o un médico."
@@ -540,7 +540,7 @@
   "optionA": "Opción de compra",
   "optionB": "Inflación jinete",
   "optionC": "Prestación por ingresos residuales",
-  "optionD": "Renuncia de prima",
+  "optionD": "Exención del pago de primas",
   "explanation": "Una exención de prima alivia la obligación de pago durante una discapacidad calificada bajo la política. Una prestación de ingresos en lugar de pagar el dinero asegurado."
  },
  "FLH-PRO-029": {
@@ -724,7 +724,7 @@
   "optionA": "Discapacidad total de la población",
   "optionB": "Desmembramiento accidental",
   "optionC": "Discapacidades periódicas",
-  "optionD": "Renuncia de prima",
+  "optionD": "Exención del pago de primas",
   "explanation": "El Pacto de Seguros define la discapacidad recurrente como una discapacidad posterior de la misma o una causa relacionada dentro de un período determinado. La discapacidad prescindible se refiere en cambio a pérdidas severas especificadas."
  },
  "FLH-CON-004": {
@@ -882,7 +882,7 @@
  "FLH-UND-011": {
   "question": "¿Qué característica describe una póliza de seguro cuya redacción está preparada por el asegurador para su aceptación?",
   "optionA": "Indemnización",
-  "optionB": "Utmost buena fe",
+  "optionB": "Máxima buena fe",
   "optionC": "Contrato de adhesión",
   "optionD": "Acuerdo de reaseguro",
   "explanation": "La guía del contrato del DAAT describe la adhesión como una parte que prepara los términos para que la otra acepte o rechace. La indemnización se refiere en cambio al reembolso por una pérdida cubierta."
@@ -945,25 +945,25 @@
  },
  "FLH-LAW-003": {
   "question": "Un asegurador formado bajo la ley de Florida abre oficinas en Georgia. ¿Cómo la Florida lo clasifica?",
-  "optionA": "Seguros extranjeros",
+  "optionA": "Aseguradora constituida en otro estado",
   "optionB": "Aseguradora constituida en otro país",
-  "optionC": "Asegurador doméstico",
+  "optionC": "Aseguradora constituida en el propio estado",
   "optionD": "Seguro de líneas de superplus",
   "explanation": "Florida Estatutos 624.06 basa el estatus nacional en la formación bajo la ley de Florida, no oficinas."
  },
  "FLH-LAW-004": {
   "question": "¿Cómo clasifica Florida a un asegurador incorporado en Ohio, independientemente de dónde vende políticas?",
-  "optionA": "Asegurador doméstico",
+  "optionA": "Aseguradora constituida en el propio estado",
   "optionB": "Aseguradora constituida en otro país",
   "optionC": "Asegurador no autorizado",
-  "optionD": "Seguros extranjeros",
+  "optionD": "Aseguradora constituida en otro estado",
   "explanation": "Bajo los Estatutos de Florida 624.06, la formación bajo otra ley del estado de los Estados Unidos hace un asegurador extranjero. La autorización es una pregunta separada."
  },
  "FLH-LAW-005": {
   "question": "Un asegurador formado bajo la ley francesa busca negocio de Florida. ¿Qué clasificación de domicilio se aplica?",
   "optionA": "Aseguradora constituida en otro país",
-  "optionB": "Seguros extranjeros",
-  "optionC": "Asegurador doméstico",
+  "optionB": "Aseguradora constituida en otro estado",
+  "optionC": "Aseguradora constituida en el propio estado",
   "optionD": "Asegurador recíproco",
   "explanation": "Los Estatutos de Florida 624.06 definen a los asegurados extranjeros como no nacionales ni extranjeros. El extranjero se refiere a otra jurisdicción estadounidense."
  },
@@ -1172,13 +1172,13 @@
   "optionA": "Sustitución engañosa de una póliza (twisting)",
   "optionB": "Difamacion",
   "optionC": "Deslizamiento",
-  "optionD": "Rebatir",
+  "optionD": "Devolución indebida de primas o incentivos",
   "explanation": "Florida Estatutos 626.9541 describe la carga para cobertura auxiliar sin consentimiento informado como deslizamiento. Twisting preocupaciones engañosas comparaciones de políticas o representaciones."
  },
  "FLH-LAW-032": {
   "question": "Un agente utiliza falsas comparaciones para inducir cancelación y reemplazo con otro asegurador. ¿Qué práctica ocurre?",
   "optionA": "Deslizamiento",
-  "optionB": "Rebatir",
+  "optionB": "Devolución indebida de primas o incentivos",
   "optionC": "Selección de riesgos",
   "optionD": "Sustitución engañosa de una póliza (twisting)",
   "explanation": "Los Estatutos de la Florida 626.9541 prohíben las comparaciones engañosas utilizadas para inducir cambios de política, incluyendo el reemplazo, como retorcido."
@@ -1257,7 +1257,7 @@
  },
  "FLH-LAW-042": {
   "question": "Un asegurador omite deliberadamente una responsabilidad material de su informe financiero. ¿Qué violación se aplica?",
-  "optionA": "Falta de representación de las ventajas normativas",
+  "optionA": "Declaración falsa sobre las prestaciones de la póliza",
   "optionB": "Declaraciones e inscripciones falsas",
   "optionC": "Prácticas de solución de reclamaciones injustificadas",
   "optionD": "Malversación de las primas recaudadas",
@@ -1281,7 +1281,7 @@
  },
  "FLH-LAW-045": {
   "question": "¿Qué agencia estatal supervisa las tarifas y formas de portador, como se distingue de la licencia de productor individual?",
-  "optionA": "Reglamento de la Oficina de Seguros",
+  "optionA": "Oficina de Regulación de Seguros",
   "optionB": "Oficina de Regulación Financiera",
   "optionC": "Oficina de Licencias en el Departamento de Apoyo al Desarrollo",
   "optionD": "División de Bienes no reclamados",

@@ -98,7 +98,7 @@
  "MD102-INF-013": {
   "question": "Un cambio protegido Intune espera aprobación multiadmin. ¿Quién puede autorizarlo?",
   "optionA": "Otra cuenta de aprobación",
-  "optionB": "Solicitante en un nuevo período de sesiones",
+  "optionB": "Solicitante en una nueva sesión",
   "optionC": "Solicitante después del MFA",
   "optionD": "La misma cuenta en un segundo papel",
   "explanation": "Una cuenta diferente debe aprobar un cambio a un objeto protegido por la aprobación multiadmin."
@@ -1082,7 +1082,7 @@
  "MD102-SEC-032": {
   "question": "Defender a bordo es completo. ¿Dónde debe TI establecer el máximo riesgo aceptable para PCs inscrito antes de ejecutar Conditional Access?",
   "optionA": "Perfil de detección de puntos finales",
-  "optionB": "Control del período de sesiones de Conditional Access",
+  "optionB": "Control de la sesión de Conditional Access",
   "optionC": "Política de exclusión de antivirus",
   "optionD": "Política de cumplimiento de dispositivos intunes",
   "explanation": "Conecta Intune a Defender for Endpoint y dispositivos a bordo antes de hacer cumplir el riesgo de cumplimiento a través de Conditional Access."
@@ -1114,7 +1114,7 @@
  "MD102-SEC-036": {
   "question": "Un PC compartido de Windows ejecuta Control de aplicaciones para negocios. ¿En qué ámbito aplica esa política?",
   "optionA": "Usuario",
-  "optionB": "Período de sesiones",
+  "optionB": "Sesión",
   "optionC": "Perfil de usuario",
   "optionD": "Dispositivo",
   "explanation": "Control de aplicaciones para negocios se aplica en el alcance del dispositivo."

@@ -284,7 +284,7 @@
   "optionA": "Cuando bajamos cuesta abajo",
   "optionB": "En plena luz del día",
   "optionC": "Cuando el camino está seco",
-  "optionD": "Cuando lo superó",
+  "optionD": "Al adelantarlo",
   "explanation": "La regla de 60 m no se aplica cuando se sobrepone, en caminos multilane o en áreas edificadas. La luz del día, una carretera seca o una carrera cuesta abajo no son excepciones."
  },
  "AUHR-RUL-013": {
@@ -304,12 +304,12 @@
   "explanation": "Un vehículo largo es un vehículo, o vehículo y remolque, 7,5 m de largo o más. A 7.2 m esta combinación no es una."
  },
  "AUHR-RUL-015": {
-  "question": "En NSW, ¿dónde se aplica la regla de que un camión de 4.5 t GVM o más puede parar en una carretera sólo en el hombro?",
+  "question": "En NSW, ¿dónde se aplica la regla de que un camión de 4.5 t GVM o más puede parar en una carretera sólo en el arcén?",
   "optionA": "Carreteras dentro de las zonas edificadas",
   "optionB": "Carreteras en todas las zonas del NSW",
   "optionC": "Carreteras fuera de las zonas edificadas",
   "optionD": "Carreteras limitadas a 60 km/h o menos",
-  "explanation": "Un vehículo de 4,5 t GVM o más, o 7,5 m o más, no debe parar en una carretera fuera de una zona edificada excepto en el hombro. En una zona edificada el límite es en lugar de una hora en una longitud de la carretera."
+  "explanation": "Un vehículo de 4,5 t GVM o más, o 7,5 m o más, no debe parar en una carretera fuera de una zona edificada excepto en el arcén. En una zona edificada el límite es en lugar de una hora en una longitud de la carretera."
  },
  "AUHR-RUL-016": {
   "question": "En NSW, ¿qué vehículo viene bajo la regla del vehículo pesado parar fuera de las áreas construidas?",
@@ -420,7 +420,7 @@
   "optionA": "Zona de aparcamiento de tira mediana",
   "optionB": "Carga de muelle en un depósito",
   "optionC": "Autopista de estación de servicio",
-  "optionD": "Línea de parada en los semáforos de tráfico",
+  "optionD": "Línea de detención en los semáforos de tráfico",
   "explanation": "La segunda señal se aplica cuando se mueve desde el lado de la carretera o desde una zona de aparcamiento de banda mediana."
  },
  "AUHR-RUL-030": {
@@ -485,7 +485,7 @@
   "optionB": "Sí, en las carreteras del país",
   "optionC": "Sí, si el camino que sigue está claro",
   "optionD": "No, solo se permiten señales de mano",
-  "explanation": "Es ilegal señalar a continuación los conductores para superar, ya sea con el indicador o a mano."
+  "explanation": "Es ilegal señalar a continuación los conductores para adelantar, ya sea con el indicador o a mano."
  },
  "AUHR-RUL-038": {
   "question": "En NSW, ¿puede un conductor de camión echar una mano por la ventana para decirle al conductor detrás de ella es seguro de sobrecoger?",
@@ -629,7 +629,7 @@
   "optionB": "5 horas 30 minutos",
   "optionC": "5 horas 15 minutos",
   "optionD": "4 horas 45 minutos",
-  "explanation": "En 5,5 horas, un conductor de camión solo puede trabajar a las 5 horas 15 minutos y debe tener 15 minutos de descanso continuo."
+  "explanation": "En cualquier período de 5,5 horas, un conductor de camión sin relevo puede trabajar un máximo de 5 horas y 15 minutos y debe descansar 15 minutos seguidos."
  },
  "AUHR-FAT-016": {
   "question": "Bajo horas estándar HVNL, ¿qué descanso debe tener un conductor de camión en solo 5,5 horas?",
@@ -637,7 +637,7 @@
   "optionB": "10 minutos continuos",
   "optionC": "60 minutos en cuatro cuadras",
   "optionD": "15 minutos continuos",
-  "explanation": "En 5,5 horas, un conductor de camión solo necesita 15 minutos de descanso continuo, con al menos 5 horas 15 minutos de trabajo."
+  "explanation": "En cualquier período de 5,5 horas, un conductor de camión sin relevo debe descansar 15 minutos seguidos y puede trabajar un máximo de 5 horas y 15 minutos."
  },
  "AUHR-FAT-017": {
   "question": "En cualquier periodo de 8 horas bajo HVNL horas estándar, ¿cuál es el límite de trabajo de un conductor de camión solitario?",
@@ -645,7 +645,7 @@
   "optionB": "7 horas 45 minutos",
   "optionC": "7 horas",
   "optionD": "8 horas",
-  "explanation": "En 8 horas, un conductor de camión en solitario puede trabajar a las 7 horas 30 minutos y debe tener 30 minutos de descanso."
+  "explanation": "En cualquier período de 8 horas, un conductor de camión sin relevo puede trabajar un máximo de 7 horas y 30 minutos y debe descansar 30 minutos."
  },
  "AUHR-FAT-018": {
   "question": "Bajo horas estándar HVNL, ¿qué descanso debe tomar un conductor de camión en solitario en 8 horas?",
@@ -656,12 +656,12 @@
   "explanation": "En 8 horas un conductor de camión solo necesita 30 minutos de descanso en bloques de 15 minutos continuos."
  },
  "AUHR-FAT-019": {
-  "question": "¿Un conductor de camión en solitario en horas estándar HVNL puede funcionar a la mayoría de cuánto tiempo en 11 horas?",
+  "question": "Según el horario estándar de la HVNL, ¿cuál es el tiempo máximo de trabajo de un conductor de camión sin relevo en cualquier período de 11 horas?",
   "optionA": "10,5 horas",
   "optionB": "9 horas",
   "optionC": "10 horas",
   "optionD": "11 horas",
-  "explanation": "En 11 horas, un conductor de camión solo puede trabajar a las 10 horas y debe tener 60 minutos de descanso en bloques de 15 minutos continuos."
+  "explanation": "En cualquier período de 11 horas, un conductor de camión sin relevo puede trabajar como máximo 10 horas y debe descansar 60 minutos en bloques de 15 minutos seguidos."
  },
  "AUHR-FAT-020": {
   "question": "Bajo horas estándar HVNL, ¿cuánto descanso debe tomar un conductor de camión en solitario en 11 horas?",
@@ -677,7 +677,7 @@
   "optionB": "14 horas",
   "optionC": "13 horas",
   "optionD": "10 horas",
-  "explanation": "En cualquier 24 horas un conductor de camión solo puede trabajar a las 12 horas y debe tener 7 horas de descanso estacionario."
+  "explanation": "En cualquier período de 24 horas, un conductor de camión sin relevo puede trabajar un máximo de 12 horas y debe descansar 7 horas seguidas con el vehículo detenido."
  },
  "AUHR-FAT-022": {
   "question": "Bajo horas estándar HVNL, ¿qué descanso debe tener un conductor de camión en solo 24 horas?",
@@ -693,7 +693,7 @@
   "optionB": "84 horas",
   "optionC": "72 horas",
   "optionD": "66 horas",
-  "explanation": "En 7 días, un conductor de camión solo puede trabajar a las 72 horas y debe tener 24 horas de descanso estacionario."
+  "explanation": "En cualquier período de 7 días, un conductor de camión sin relevo puede trabajar un máximo de 72 horas y debe descansar 24 horas seguidas con el vehículo detenido."
  },
  "AUHR-FAT-024": {
   "question": "Bajo horas estándar HVNL, ¿qué descanso debe tener un conductor de camión en solitario en 7 días?",
@@ -701,7 +701,7 @@
   "optionB": "12 horas de descanso estacionario",
   "optionC": "10 horas continuas de descanso estacionario",
   "optionD": "24 horas continuas de descanso estacionario",
-  "explanation": "En 7 días, un conductor de camión solo necesita 24 horas de descanso estacionario, con al menos 72 horas de trabajo."
+  "explanation": "En cualquier período de 7 días, un conductor de camión sin relevo debe descansar 24 horas seguidas con el vehículo detenido y puede trabajar un máximo de 72 horas."
  },
  "AUHR-FAT-025": {
   "question": "Bajo las horas estándar del manual NSW, ¿cuál es el conductor de camión más solitario puede trabajar en 14 días?",
@@ -709,7 +709,7 @@
   "optionB": "120 horas",
   "optionC": "168 horas",
   "optionD": "156 horas",
-  "explanation": "En 14 días un conductor de camión solo puede trabajar a las 144 horas y debe tener 4 descansos nocturnos, incluyendo 2 descansos nocturnos consecutivos."
+  "explanation": "En cualquier período de 14 días, un conductor de camión sin relevo puede trabajar un máximo de 144 horas y debe tener 4 descansos nocturnos, 2 de ellos consecutivos."
  },
  "AUHR-FAT-026": {
   "question": "Bajo las horas estándar del manual NSW, ¿qué noche debe tener un conductor de camión en un solo 14 días?",
@@ -733,7 +733,7 @@
   "optionB": "312 horas",
   "optionC": "264 horas",
   "optionD": "288 horas",
-  "explanation": "Un conductor de autobús en solitario puede trabajar a las 288 horas en cualquier 28 días, con 4 descansos de 24 horas continuas de descanso estacionario."
+  "explanation": "En cualquier período de 28 días, un conductor de autobús sin relevo puede trabajar un máximo de 288 horas y debe tener 4 descansos de 24 horas seguidas con el vehículo detenido."
  },
  "AUHR-FAT-029": {
   "question": "Bajo las horas estándar del manual NSW, ¿qué descansos largos debe tener un conductor de autobús en solo 28 días?",
@@ -781,7 +781,7 @@
   "optionB": "60 horas",
   "optionC": "66 horas",
   "optionD": "48 horas",
-  "explanation": "Cada conductor de camión de dos arriba puede trabajar a la mayoría de 60 horas en 7 días. El límite de un conductor de camión en solitario es de 72 horas."
+  "explanation": "Cuando dos conductores se turnan en un camión, cada uno puede trabajar como máximo 60 horas en cualquier período de 7 días. El límite para un conductor sin relevo es de 72 horas."
  },
  "AUHR-FAT-035": {
   "question": "Los conductores de dos camiones han trabajado 58 horas en los últimos 7 días. Bajo horarios estándar, ¿cuánto más puede cada trabajo en ese período?",
@@ -789,7 +789,7 @@
   "optionB": "4 horas",
   "optionC": "2 horas",
   "optionD": "Ninguno en absoluto",
-  "explanation": "Los conductores de dos camiones pueden trabajar a la mayor parte de 60 horas en 7 días, por lo que 58 horas quedan 2 horas."
+  "explanation": "Cuando dos conductores se turnan en un camión, cada uno puede trabajar un máximo de 60 horas en cualquier período de 7 días. Si ya ha trabajado 58 horas, le quedan 2."
  },
  "AUHR-FAT-036": {
   "question": "Bajo las horas estándar del manual NSW, ¿cuántas horas pueden trabajar cada conductor de camión de dos arriba en 14 días?",
@@ -797,7 +797,7 @@
   "optionB": "100 horas",
   "optionC": "132 horas",
   "optionD": "120 horas",
-  "explanation": "Cada conductor de camión de dos arriba puede trabajar a las más de 120 horas en 14 días. El límite de camión en solitario es de 144 horas."
+  "explanation": "Cuando dos conductores se turnan en un camión, cada uno puede trabajar como máximo 120 horas en cualquier período de 14 días. El límite para un conductor sin relevo es de 144 horas."
  },
  "AUHR-FAT-037": {
   "question": "¿Bajo el HVNL, un conductor que mantiene un diario de trabajo debe ser capaz de producir registros para qué período?",
@@ -955,7 +955,7 @@
   "question": "Por día, ¿cómo debe marcarse una carga que proyecta más de 1,2 m detrás de un vehículo?",
   "optionA": "Bandera roja, cada lado 150 mm o más",
   "optionB": "Firma blanca, cada lado 1 m o más",
-  "optionC": "Luces de peligro en movimiento",
+  "optionC": "Luces de emergencia en movimiento",
   "optionD": "Bandera brillante, cada lado 300 mm o más",
   "explanation": "Por día, una carga que proyecta más de 1,2 m detrás de un vehículo necesita una bandera de color brillante con cada lado al menos 300 mm de largo, al final de la carga."
  },
@@ -1377,11 +1377,11 @@
  },
  "AUHR-VEH-025": {
   "question": "Según el manual de NSW, ¿qué debería encender un conductor pesado antes de invertir?",
-  "optionA": "Luces de advertencia de peligro",
+  "optionA": "Luces de emergencia",
   "optionB": "Luces de niebla trasera",
   "optionC": "Luces de baliza ámbar",
-  "optionD": "Luces de alta altura de haz",
-  "explanation": "El manual dice que se encienda las luces de advertencia de peligro antes de empezar a revertir."
+  "optionD": "Faros con las luces altas",
+  "explanation": "El manual dice que se encienda las luces de emergencia antes de empezar a revertir."
  },
  "AUHR-VEH-026": {
   "question": "El cheque de freno de vacío del manual NSW dice que el vacío bajo debe estar disponible un tiempo de configuración después de que el motor comience. ¿Qué es ese tiempo?",
@@ -1403,7 +1403,7 @@
   "question": "Un conductor de camión debe dejar una entrada estrecha en una carretera NSW ocupada. Según el manual, ¿cómo debe haber entrado el camión?",
   "optionA": "Conduciendo hacia adelante",
   "optionB": "Desde el lado lejano de la carretera",
-  "optionC": "Con luces de peligro apagadas",
+  "optionC": "Con luces de emergencia apagadas",
   "optionD": "Revirtiendo en",
   "explanation": "El manual dice que siempre revierte un vehículo pesado en una entrada o muelle de carga, no fuera de ella, por lo que el camión puede salir adelante."
  },

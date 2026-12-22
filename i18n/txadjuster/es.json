@@ -723,7 +723,7 @@
   "question": "Después de pagar una pérdida total en un coche, el asegurador vende el naufragio en subasta. El dinero que recupera es:",
   "optionA": "Subrogación",
   "optionB": "Contribución",
-  "optionC": "Salvaje",
+  "optionC": "Salvamento",
   "optionD": "Depreciación",
   "explanation": "Salvage es el valor recuperado de la propiedad dañada que el asegurador toma después de pagar una pérdida total. La subrogación es recuperación de un tercero responsable."
  },
@@ -770,7 +770,7 @@
  "TXADJ-VAL-017": {
   "question": "Una reclamación de auto se reduce porque los neumáticos nuevos instalados en la reparación son mucho mejores que los neumáticos usados que sustituyeron.",
   "optionA": "Mejoramiento",
-  "optionB": "Salvaje",
+  "optionB": "Salvamento",
   "optionC": "Coseguro",
   "optionD": "Subrogación",
   "explanation": "El mejoramiento es la mejora del valor cuando las nuevas partes reemplazan las gastadas. El cuidado por ella mantiene al asegurado de beneficiarse de la pérdida."
@@ -856,7 +856,7 @@
   "explanation": "El valor efectivo real es de $6.000 x 60 por ciento = $3,600 y $3,600 - $500 = $3,100."
  },
  "TXADJ-VAL-028": {
-  "question": "Se destruye un seguro de vivienda por 180.000 dólares sobre una base de costos de sustitución, y la reconstrucción costará 230.000 dólares. Sin un respaldo de costos de sustitución ampliado, el asegurador paga a lo sumo:",
+  "question": "Una vivienda asegurada por $180,000 a costo de reposición queda destruida. Reconstruirla costará $230,000. Sin un endoso que amplíe el costo de reposición, ¿cuánto pagará como máximo la aseguradora?",
   "optionA": "$230,000",
   "optionB": "$200,000",
   "optionC": "$144,000",
@@ -1012,7 +1012,7 @@
   "optionA": "Declaraciones",
   "optionB": "Condiciones",
   "optionC": "Definiciones",
-  "optionD": "Acuerdo de garantía",
+  "optionD": "Cláusula de cobertura",
   "explanation": "Las palabras en las comillas son términos definidos, y sus significados están en la sección de definiciones."
  },
  "TXADJ-CON-020": {
@@ -1034,7 +1034,7 @@
  "TXADJ-CON-022": {
   "question": "El principio de que ambas partes en un contrato de seguro deben ser honestos y revelar hechos materiales es:",
   "optionA": "Indemnización",
-  "optionB": "Utmost buena fe",
+  "optionB": "Máxima buena fe",
   "optionC": "Interés asegurable",
   "optionD": "Causa próxima",
   "explanation": "La fe más fe vale requiere un nivel más alto de honestidad que los contratos ordinarios, por lo que la ocultación y la tergiversación pueden anular la cobertura."
@@ -1105,7 +1105,7 @@
  },
  "TXADJ-LIA-003": {
   "question": "Una empresa que almacena explosivos es responsable de daños de explosión, aunque usó todas las precauciones.",
-  "optionA": "Responsabilidad civil",
+  "optionA": "Responsabilidad por actos de terceros",
   "optionB": "Negación comparativa",
   "optionC": "Responsabilidad estricta",
   "optionD": "Negación contributiva",
@@ -1116,7 +1116,7 @@
   "optionA": "Responsabilidad estricta",
   "optionB": "Responsabilidad contractual",
   "optionC": "Responsabilidad absoluta",
-  "optionD": "Responsabilidad civil",
+  "optionD": "Responsabilidad por actos de terceros",
   "explanation": "La responsabilidad vicaria hace que una parte responda por la negligencia de otra debido a su relación, como el empleador y el empleado que actúa en el curso del trabajo."
  },
  "TXADJ-LIA-005": {
@@ -1170,24 +1170,24 @@
  "TXADJ-LIA-011": {
   "question": "La compensación por el dolor y el sufrimiento de un reclamante se clasifica como:",
   "optionA": "Daños especiales",
-  "optionB": "Daños exentos",
+  "optionB": "Indemnización punitiva",
   "optionC": "Daños generales",
-  "optionD": "Daños líquidos",
+  "optionD": "Indemnización pactada de antemano",
   "explanation": "Los daños generales compensan daños no económicos como el dolor, el sufrimiento y la desfiguración, que no tienen recibo ni factura."
  },
  "TXADJ-LIA-012": {
   "question": "Los daños que se conceden para castigar la mala conducta grave en lugar de pagar una pérdida son:",
   "optionA": "Daños especiales",
   "optionB": "Daños generales",
-  "optionC": "Daños líquidos",
-  "optionD": "Daños exentos",
-  "explanation": "Los daños exentos (punitivos) castigan y disuaden. Limita la ley de Texas cuando y cuánto pueden ser otorgados."
+  "optionC": "Indemnización pactada de antemano",
+  "optionD": "Indemnización punitiva",
+  "explanation": "Los daños punitivos (punitivos) castigan y disuaden. Limita la ley de Texas cuando y cuánto pueden ser otorgados."
  },
  "TXADJ-LIA-013": {
   "question": "Un ladrón abre una puerta trasera cerrada después de horas y toma inventario. En términos de seguro esto es:",
   "optionA": "Robo con entrada ilícita",
   "optionB": "Robo con violencia o intimidación",
-  "optionC": "Desaparecida misteriosa",
+  "optionC": "Desaparición misteriosa",
   "optionD": "Deslumbramiento",
   "explanation": "Burglary está tomando propiedades desde el interior de los locales por alguien que entró o salió por la fuerza, mostrado por marcas visibles. La robo implica fuerza o amenaza contra una persona."
  },
@@ -1203,7 +1203,7 @@
   "question": "Un anillo se ha ido, y nadie sabe cómo o cuándo se perdió. Esto se llama:",
   "optionA": "Robo con entrada ilícita",
   "optionB": "Robo con violencia o intimidación",
-  "optionC": "Desaparecida misteriosa",
+  "optionC": "Desaparición misteriosa",
   "optionD": "Conversión",
   "explanation": "La desaparición misteriosa es la pérdida inexplicable de bienes. Muchas coberturas de robo limitan o excluyen."
  },
@@ -1252,7 +1252,7 @@
   "optionA": "Asunción del riesgo",
   "optionB": "Última oportunidad clara",
   "optionC": "Res ipsa loquitur",
-  "optionD": "Responsabilidad civil",
+  "optionD": "Responsabilidad por actos de terceros",
   "explanation": "El consumo de riesgo se aplica cuando una persona acepta voluntariamente y conscientemente un peligro conocido. Muchos estados, incluyendo Texas, ahora lo hacen en responsabilidad comparativa."
  },
  "TXADJ-LIA-022": {

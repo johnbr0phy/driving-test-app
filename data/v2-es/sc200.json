@@ -1524,7 +1524,7 @@
   },
   "SC200-D-050": {
    "stem": "¿Cuál es el número máximo de filas que puede devolver esta consulta?\n\n$$\\begin{array}{l}\\texttt{let Tools = dynamic([\"mimikatz.exe\", \"procdump.exe\", \"rclone.exe\"]);}\\\\\\texttt{DeviceProcessEvents}\\\\\\texttt{| where FileName in\\~{} (Tools)}\\\\\\texttt{| summarize count() by FileName}\\end{array}$$\n\nEscribe solo el número.",
-   "explanation": "El filtro guarda sólo los tres nombres de archivos listados, y resumido por FileName devuelve una fila por nombre encontrado, por lo que en la mayoría de las tres filas regresan."
+   "explanation": "El filtro conserva solo los tres nombres de archivo indicados. La instrucción summarize by FileName devuelve una fila por cada nombre encontrado, así que el resultado tiene como máximo tres filas."
   },
   "SC200-D-051": {
    "stem": "Una tabla Defender XDR como DeviceProcessEvents se fija a 90 días de retención de analítica. ¿Qué coste se aplica a ese tiempo extra?",

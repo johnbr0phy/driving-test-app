@@ -347,7 +347,7 @@
   "question": "¿Cuál de estos es un signo de alarma de fatiga?",
   "optionA": "Sentirse un poco hambriento",
   "optionB": "Revisar sus espejos a menudo",
-  "optionC": "Quieres superar",
+  "optionC": "Querer adelantar",
   "optionD": "Secando por el carril",
   "explanation": "Repetidas bostezas, atravesando el carril, ojos pesados, velocidad que cambia sin sentido y no recordando los últimos kilómetros son todos signos para detenerse."
  },
@@ -379,7 +379,7 @@
   "question": "Un vehículo te está siguiendo. ¿Qué debes hacer?",
   "optionA": "Acelerar para alejarse de él",
   "optionB": "Prepárate para advertir al conductor",
-  "optionC": "Enciende las luces de peligro",
+  "optionC": "Enciende las luces de emergencia",
   "optionD": "Despacio ligeramente para ampliar tu brecha",
   "explanation": "No se sienta presionado para acelerar. Si es seguro, lento ligeramente para aumentar la brecha en frente, dándole más tiempo para que no tenga que frenar de repente."
  },
@@ -515,9 +515,9 @@
   "question": "Tus frenos fallan. ¿Qué deberías probar primero?",
   "optionA": "Bombar el pedal del freno duro",
   "optionB": "Apaga el motor",
-  "optionC": "Cambio en neutral",
+  "optionC": "Pon la transmisión en punto muerto",
   "optionD": "Aléjate en la pista de aterrizaje",
-  "explanation": "Bombar el pedal de freno duro y rápido, aplicar el freno cuidadosamente para que no esquies, cambiar un equipo si es posible y utilizar el cuerno."
+  "explanation": "Bombar el pedal de freno duro y rápido, aplicar el freno cuidadosamente para que no esquies, cambiar un equipo si es posible y utilizar la bocina."
  },
  "AUVIC-SAF-022": {
   "question": "Sus ruedas izquierdas bajan del betún en la grava. ¿Qué debe hacer?",
@@ -533,7 +533,7 @@
   "optionB": "A 500 m de otro vehículo",
   "optionC": "A 200 m de otro vehículo",
   "optionD": "Sólo en las zonas edificadas",
-  "explanation": "Suba a un rayo bajo cuando un vehículo que viene está a 200 metros y al conducir a 200 metros detrás de otro vehículo."
+  "explanation": "Suba a un rayo bajo cuando un vehículo que se aproxima está a 200 metros y al conducir a 200 metros detrás de otro vehículo."
  },
  "AUVIC-SAF-024": {
   "question": "¿Cuándo puede usar luces de niebla delantera o trasera?",
@@ -544,12 +544,12 @@
   "explanation": "Las luces de niebla solo pueden utilizarse en niebla u otro clima peligroso porque pueden deslumbrar a otros conductores."
  },
  "AUVIC-SAF-025": {
-  "question": "Su coche se descompone y no tiene luces de advertencia de peligro. ¿Qué debe usar?",
+  "question": "Su coche se descompone y no tiene luces de emergencia. ¿Qué debe usar?",
   "optionA": "Su indicador izquierdo",
-  "optionB": "Tu haz alto",
+  "optionB": "Tus luces altas",
   "optionC": "Su indicador derecho",
   "optionD": "Tu luz interior",
-  "explanation": "Encienda las luces de peligro para advertir a otros conductores; si el coche no tiene ninguno, utilice el indicador izquierdo y levante la tapa de bonnet o de arranque."
+  "explanation": "Encienda las luces de emergencia para advertir a otros conductores; si el coche no tiene ninguno, utilice el indicador izquierdo y levante la tapa de bonnet o de arranque."
  },
  "AUVIC-SAF-026": {
   "question": "Estás involucrado en un accidente en el que alguien está herido. ¿Qué debes hacer primero?",
@@ -595,8 +595,8 @@
   "question": "¿Qué describe una zona construida?",
   "optionA": "Cualquier camino que tenga una pisada",
   "optionB": "Un camino con dos o más carriles",
-  "optionC": "Luces callejeras a más de 100 m de distancia",
-  "optionD": "Luces callejeras a 500 m de distancia",
+  "optionC": "Farolas separadas por un máximo de 100 m",
+  "optionD": "Farolas separadas por un máximo de 500 m",
   "explanation": "Una zona construida tiene edificios o casas al lado de la carretera, o iluminación callejera a intervalos de no más de 100 metros por 500 metros o más."
  },
  "AUVIC-SPD-004": {
@@ -636,7 +636,7 @@
   "optionA": "Sube alrededor del 5%",
   "optionB": "Se eleva alrededor del 25%",
   "optionC": "No cambia",
-  "optionD": "Se dobla",
+  "optionD": "Se duplica",
   "explanation": "En una zona de 60 km/h su riesgo de choque dobles por cada 5 km/h supera el límite de velocidad."
  },
  "AUVIC-SPD-009": {
@@ -684,7 +684,7 @@
   "optionA": "Acelerar para que pueda pasar",
   "optionB": "No aumente su velocidad",
   "optionC": "Frenado firmemente",
-  "optionD": "Muévete hacia el hombro",
+  "optionD": "Muévete hacia el arcén",
   "explanation": "Si alguien te está sobrecargando, no debes aumentar la velocidad de tu vehículo."
  },
  "AUVIC-SPD-015": {
@@ -698,7 +698,7 @@
  "AUVIC-SPD-016": {
   "question": "Usted está conduciendo al sol bajo al atardecer y no puede ver el camino por delante claramente. ¿Qué debe hacer?",
   "optionA": "Mantener el límite de velocidad",
-  "optionB": "Gire en el haz alto",
+  "optionB": "Enciende las luces altas",
   "optionC": "Siga el coche de cerca",
   "optionD": "Despacio",
   "explanation": "Conducir en la luz solar brillante al amanecer o al atardecer hace que sea difícil de ver. Lentarse a la derecha, use su visera y gafas de sol, o tire hacia arriba hasta que las condiciones mejoren."
@@ -731,13 +731,13 @@
   "question": "Un signo rectangular blanco lee \"Manténgase a la izquierda a menos que se supere\". ¿Qué debe hacer?",
   "optionA": "Usa cualquier carril que quieras",
   "optionB": "Conducir sólo en el carril izquierdo",
-  "optionC": "Superación sólo a la izquierda",
+  "optionC": "Adelanta solo por la izquierda",
   "optionD": "Mantente fuera del camino derecho",
   "explanation": "Cuando este signo aplica no debe conducir en el carril derecho a menos que se desborde, gire a la derecha, haciendo un giro U, evitando una obstrucción o en tráfico congestionado."
  },
  "AUVIC-SGN-005": {
   "question": "En una carretera multi-lane con un límite de velocidad de más de 80 km/h y sin señal, ¿cuándo puede conducir en el carril derecho?",
-  "optionA": "Cuando se superpone o gira a la derecha",
+  "optionA": "Al adelantar o girar a la derecha",
   "optionB": "En cualquier momento si el carril está claro",
   "optionC": "Sólo cuando conduce un camión",
   "optionD": "Sólo entre el atardecer y el amanecer",
@@ -746,14 +746,14 @@
  "AUVIC-SGN-006": {
   "question": "¿Qué puede hacer en un camino con una línea de centro blanco rota?",
   "optionA": "Nunca cruces la línea en absoluto",
-  "optionB": "Superación cuando el camino está claro",
+  "optionB": "Adelanta cuando la vía esté libre",
   "optionC": "Cruza sólo para pasar una bicicleta",
   "optionD": "Cruzar sólo para entrar o salir",
   "explanation": "Usted se queda de una línea dividida rota pero puede cruzarla para entrar o salir de la carretera, o para tomar o girar U cuando está seguro y el camino por delante está claro."
  },
  "AUVIC-SGN-007": {
   "question": "Una única línea continua de centro blanco le permite:",
-  "optionA": "Cruza para tomar un coche lento",
+  "optionA": "Crúzala para adelantar a un vehículo lento",
   "optionB": "Cruza para hacer un giro U",
   "optionC": "Cruza para entrar o salir de la carretera",
   "optionD": "Cruza para pasar un tractor lento",
@@ -761,7 +761,7 @@
  },
  "AUVIC-SGN-008": {
   "question": "¿Cuándo puede cruzar brevemente las líneas dobles de centro blanco continuo?",
-  "optionA": "Para tomar un coche lento",
+  "optionA": "Para adelantar a un vehículo lento",
   "optionB": "Para convertir en una entrada",
   "optionC": "Para hacer un giro U cuando está claro",
   "optionD": "Para pasar una bicicleta cuando está claro",
@@ -769,7 +769,7 @@
  },
  "AUVIC-SGN-009": {
   "question": "Hay dos líneas centrales, y el roto está más cerca de ti. ¿Qué puedes hacer?",
-  "optionA": "Cruz para superar cuando sea seguro",
+  "optionA": "Cruza para adelantar cuando sea seguro",
   "optionB": "Nunca cruces ninguna línea",
   "optionC": "Sólo entre o salga de la carretera",
   "optionD": "Cruza sólo para pasar una bicicleta",
@@ -832,12 +832,12 @@
   "explanation": "Donde una isla pintada con una línea continua separa el tráfico de la misma manera, como en una autopista en la rampa, no debe conducir en ella."
  },
  "AUVIC-SGN-017": {
-  "question": "En los semáforos rojos con un área de almacenamiento de bicicletas pintada por delante de la línea de parada, ¿dónde debe detenerse?",
-  "optionA": "En la primera línea de parada",
+  "question": "En los semáforos rojos con un área de almacenamiento de bicicletas pintada por delante de la línea de detención, ¿dónde debe detenerse?",
+  "optionA": "En la primera línea de detención",
   "optionB": "En la zona de bicicletas",
-  "optionC": "En la segunda línea de parada",
+  "optionC": "En la segunda línea de detención",
   "optionD": "Nivel con los ciclistas",
-  "explanation": "Un conductor que se enfrenta a una luz roja debe detenerse en la primera línea de parada y no entrar en el área marcada para bicicletas hasta que la luz cambie."
+  "explanation": "Un conductor que se enfrenta a una luz roja debe detenerse en la primera línea de detención y no entrar en el área marcada para bicicletas hasta que la luz cambie."
  },
  "AUVIC-SGN-018": {
   "question": "¿Qué significa una línea amarilla continua a lo largo del borde de la carretera?",
@@ -889,35 +889,35 @@
  },
  "AUVIC-SGN-024": {
   "question": "A menos que una señal lo permita, ¿qué tan cerca de una intersección con los semáforos puede aparcar?",
-  "optionA": "No más de 5 metros",
-  "optionB": "No más de 10 metros",
-  "optionC": "No más de 30 metros",
-  "optionD": "No más de 20 metros",
+  "optionA": "A no menos de 5 metros",
+  "optionB": "A no menos de 10 metros",
+  "optionC": "A no menos de 30 metros",
+  "optionD": "A no menos de 20 metros",
   "explanation": "No debe parar a 20 metros de una intersección con los semáforos. La distancia es de 10 metros para una intersección sin luces."
  },
  "AUVIC-SGN-025": {
   "question": "A menos que una señal lo permita, ¿qué tan cerca de una intersección sin semáforos puede aparcar?",
-  "optionA": "No más de 10 metros",
-  "optionB": "No más de 3 metros",
-  "optionC": "No más de 20 metros",
-  "optionD": "No más de 30 metros",
+  "optionA": "A no menos de 10 metros",
+  "optionB": "A no menos de 3 metros",
+  "optionC": "A no menos de 20 metros",
+  "optionD": "A no menos de 30 metros",
   "explanation": "No debe detenerse a menos de 10 metros de una intersección sin semáforos, o a 20 metros de uno con luces."
  },
  "AUVIC-SGN-026": {
   "question": "¿Qué tan cerca de un hidrante de fuego puede aparcar?",
-  "optionA": "No más de 3 metros",
-  "optionB": "No más cerca de 1 metro",
-  "optionC": "No más de 5 metros",
-  "optionD": "No más de 10 metros",
+  "optionA": "A no menos de 3 metros",
+  "optionB": "A no menos de 1 metro",
+  "optionC": "A no menos de 5 metros",
+  "optionD": "A no menos de 10 metros",
   "explanation": "No debe detenerse dentro de un metro de un hidrante de fuego. El límite para una caja de correo de Australia es de tres metros."
  },
  "AUVIC-SGN-027": {
-  "question": "Paras donde no se permite detenerte y encender tus luces de peligro. ¿Es legal?",
+  "question": "Paras donde no se permite detenerte y encender tus luces de emergencia. ¿Es legal?",
   "optionA": "Sí, por hasta 2 minutos",
   "optionB": "Sí, si te quedas en el coche",
   "optionC": "No, la regla sigue vigente",
   "optionD": "Sí, fuera de la hora pico",
-  "explanation": "Las reglas de parada y estacionamiento siguen vigentes con sus luces de advertencia de peligro encendido. Si los signos dicen que no puede parar allí, los peligros no hacen ninguna diferencia."
+  "explanation": "Las reglas de parada y estacionamiento siguen vigentes con sus luces de emergencia encendido. Si los signos dicen que no puede parar allí, los peligros no hacen ninguna diferencia."
  },
  "AUVIC-SGN-028": {
   "question": "¿Quién puede aparcar en una bahía marcada con un signo de estacionamiento de vehículos eléctricos?",
@@ -932,12 +932,12 @@
   "optionA": "Despacio o parada para evitar una colisión",
   "optionB": "Siempre para por lo menos 3 segundos",
   "optionC": "Relámpate las luces, luego ve",
-  "optionD": "Sonar el cuerno y proceder",
+  "optionD": "Sonar la bocina y proceder",
   "explanation": "Para dar paso significa ralentizar y detenerse si es necesario para evitar una colisión con un vehículo, persona o animal. Si se detiene, se queda detenido hasta que esté seguro."
  },
  "AUVIC-GIV-002": {
   "question": "Se acercan a los semáforos cuando se vuelven amarillos. ¿Qué debe hacer?",
-  "optionA": "Acelerar para llegar a través",
+  "optionA": "Acelera para pasar",
   "optionB": "Parar a menos que no sea seguro hacerlo",
   "optionC": "De repente no importa lo que sea",
   "optionD": "Continúe si nadie viene",
@@ -948,7 +948,7 @@
   "optionA": "Entra y espera en el medio",
   "optionB": "Avanzar porque el semáforo está en verde",
   "optionC": "Espera hasta que haya espacio",
-  "optionD": "Suena tu cuerno",
+  "optionD": "Toca la bocina",
   "explanation": "Verde significa que puede entrar sólo si no bloquea la intersección. No debe entrar en una intersección o cruzar si la carretera más allá está bloqueada."
  },
  "AUVIC-GIV-004": {
@@ -1072,7 +1072,7 @@
   "explanation": "Al cambiar de un carril marcado o línea de tráfico a otro, debe dar paso a los vehículos ya en él, incluyendo donde termina un carril."
  },
  "AUVIC-GIV-019": {
-  "question": "Te estás metiendo en una autopista donde tu carril termina con una línea rota. ¿Quién tiene derecho de camino?",
+  "question": "Te estás metiendo en una autopista donde tu carril termina con una línea rota. ¿Quién tiene derecho de paso?",
   "optionA": "Lo haces, como el auto de fusión",
   "optionB": "Cualquier coche es más rápido",
   "optionC": "Tráfico ya en la autopista",
@@ -1082,7 +1082,7 @@
  "AUVIC-GIV-020": {
   "question": "Estás girando a la izquierda en los semáforos y un peatón está cruzando la carretera que estás entrando. ¿Qué debes hacer?",
   "optionA": "Date prisa por ellos",
-  "optionB": "Sonar el cuerno y girar",
+  "optionB": "Sonar la bocina y girar",
   "optionC": "Ve si tu luz es verde",
   "optionD": "De paso al peatón",
   "explanation": "Los vehículos de giro deben dar paso a los peatones que cruzan la carretera en la que se están convirtiendo, independientemente de que el peatón tenga o no una figura verde a pie."
@@ -1099,7 +1099,7 @@
   "question": "Un peatón está en un marcado cruce peatonal. ¿Qué debes hacer?",
   "optionA": "Conduzcan alrededor de ellos",
   "optionB": "Dé paso a ellos",
-  "optionC": "Suena tu cuerno",
+  "optionC": "Toca la bocina",
   "optionD": "Ve si están en el lado lejano",
   "explanation": "Debe dar paso a cualquier peatón en un cruce peatonal, y acercarse a cada cruce a una velocidad desde la que puede parar con seguridad."
  },
@@ -1155,7 +1155,7 @@
   "question": "Un oficial de policía en una intersección le indica que pare mientras su luz es verde. ¿Qué debe hacer?",
   "optionA": "Obedezca al oficial",
   "optionB": "Siga la luz verde",
-  "optionC": "Suena tu cuerno",
+  "optionC": "Toca la bocina",
   "optionD": "Ve si el camino está claro",
   "explanation": "Siempre debe seguir las instrucciones de la policía o cualquier otra persona autorizada, incluso cuando se oponen a una señal."
  },
@@ -1163,7 +1163,7 @@
   "question": "Una ambulancia con su sirena en los enfoques desde atrás mientras tu luz es verde. ¿Qué debes hacer?",
   "optionA": "Sigue, como tienes un verde",
   "optionB": "Sal de su camino",
-  "optionC": "Acelerar hacia delante",
+  "optionC": "Acelera para ponerte delante",
   "optionD": "Para en tu carril de inmediato",
   "explanation": "Debe salir del camino de un vehículo de emergencia con sus luces de sirena o destellos encendidos, dando paso y parando si es necesario a pesar de cualquier otra regla."
  },
@@ -1171,14 +1171,14 @@
   "question": "Las luces rojas gemelas están destellando en la carretera fuera de una estación de bomberos. ¿Qué debes hacer?",
   "optionA": "Lenta a 40 km/h",
   "optionB": "De paso a la derecha",
-  "optionC": "Para",
-  "optionD": "Suena tu cuerno",
+  "optionC": "Detente",
+  "optionD": "Toca la bocina",
   "explanation": "Usted debe detenerse si las luces rojas gemelas están parpadeando en la carretera, por ejemplo fuera de una estación de bomberos o de ambulancia."
  },
  "AUVIC-GIV-032": {
   "question": "En una zona construida, un autobús con señal de señal de \"Viaja a los autobuses\" para salir del kerb. ¿Qué debes hacer?",
   "optionA": "Pasa antes de que se mueva",
-  "optionB": "Suena tu cuerno",
+  "optionB": "Toca la bocina",
   "optionC": "Cambiar las carriles sin retardar",
   "optionD": "De paso al autobús",
   "explanation": "En una zona construida debe dar paso a un autobús que muestra una señal de Give Way To Bus que es señalización para salir del kerb al carril izquierdo."
@@ -1259,7 +1259,7 @@
   "question": "En un camino con una tira mediana, ¿de qué carril debes hacer un giro U?",
   "optionA": "El carril izquierdo",
   "optionB": "El carril derecho",
-  "optionC": "O el carril",
+  "optionC": "Cualquiera de los dos carriles",
   "optionD": "El carril de bicicletas",
   "explanation": "Donde hay un medio, un giro de U debe ser hecho desde el carril derecho. Sin mediana, es recomendable comenzar desde el lado izquierdo de la carretera."
  },
@@ -1305,10 +1305,10 @@
  },
  "AUVIC-TRN-016": {
   "question": "Durante un giro de tres puntos, ¿qué debes hacer antes de parar en el kerb?",
-  "optionA": "Derecho de señalización",
-  "optionB": "Use luces de peligro",
-  "optionC": "Sonar el cuerno",
-  "optionD": "Indicar que se va a girar a la izquierda",
+  "optionA": "Indica que vas a girar a la derecha",
+  "optionB": "Use luces de emergencia",
+  "optionC": "Toca la bocina",
+  "optionD": "Indica que vas a girar a la izquierda",
   "explanation": "Ponga la señal izquierda antes de detenerse en el kerb, y su señal derecha antes de dejarla, mirando ambos caminos antes de cada movimiento."
  },
  "AUVIC-TRN-017": {
@@ -1316,12 +1316,12 @@
   "optionA": "Velocidad de la autopista de partido y dar paso",
   "optionB": "Parar al final de la rampa",
   "optionC": "Ingrese lentamente y deje que el tráfico ajuste",
-  "optionD": "Sargento, como tiene derecho de camino",
+  "optionD": "Sargento, como tiene derecho de paso",
   "explanation": "Ajusta tu velocidad en la rampa para que coincida con el tráfico de autopistas, señale claramente, da paso a los vehículos en la autopista y fusiona en una brecha lo suficientemente grande."
  },
  "AUVIC-TRN-018": {
   "question": "Echa de menos tu salida en una autopista. ¿Qué debes hacer?",
-  "optionA": "Retrocede a lo largo del hombro",
+  "optionA": "Retrocede a lo largo del arcén",
   "optionB": "Continuar a la siguiente salida",
   "optionC": "Cruza la tira mediana",
   "optionD": "Pare y espere un hueco",
@@ -1339,7 +1339,7 @@
   "question": "¿Qué debes hacer antes de conducir a un túnel de carretera?",
   "optionA": "Muévete hacia el camino derecho",
   "optionB": "Apaga la radio del coche",
-  "optionC": "Enciende las luces de peligro",
+  "optionC": "Enciende las luces de emergencia",
   "optionD": "Quitar gafas de sol, luces encendidas",
   "explanation": "Retire sus gafas de sol y encienda los faros antes de entrar en un túnel. Mantenga la radio encendida, ya que los túneles retransmitieron mensajes de seguridad."
  },
@@ -1354,7 +1354,7 @@
  "AUVIC-TRN-022": {
   "question": "Después de tomarse el pelo, ¿cómo puedes decir que es seguro volver a tu carril?",
   "optionA": "Has pasado su parachoques delantero",
-  "optionB": "Usted ve ambos sus faros en su espejo",
+  "optionB": "Ves los dos faros del otro vehículo en el espejo retrovisor",
   "optionC": "El otro conductor destella sus luces",
   "optionD": "Lo has pasado por un metro",
   "explanation": "Una manera de saber que es seguro es cuando se puede ver ambos faros del vehículo que se superó en su espejo de vista trasera."
@@ -1371,7 +1371,7 @@
   "question": "Un camión que muestra un signo de \"No sobrellevar el vehículo giratorio\" se está girando a la izquierda. ¿Qué debes hacer?",
   "optionA": "Pásalo a la izquierda",
   "optionB": "Pásalo rápido a la derecha",
-  "optionC": "Sonar el cuerno para advertirlo",
+  "optionC": "Sonar la bocina para advertirlo",
   "optionD": "No lo pase mientras gira",
   "explanation": "Esta señal significa que el camión tiene al menos 7,5 metros de largo y puede utilizar parte o todas las dos vías para girar. No debe tomarse al lado mientras gira."
  },
@@ -1380,7 +1380,7 @@
   "optionA": "Nivel de parada con su trasero",
   "optionB": "Pase lentamente a la izquierda",
   "optionC": "Paso a la derecha",
-  "optionD": "Sonar tu cuerno y pasar",
+  "optionD": "Toca la bocina y adelanta",
   "explanation": "Detén el nivel con la parte trasera del tranvía, da paso a los peatones que cruzan entre el tranvía y el kerb, y no pases mientras las puertas están abiertas."
  },
  "AUVIC-SHR-002": {
@@ -1403,7 +1403,7 @@
   "question": "Un autobús viaja por las vías del tranvía. ¿Cómo se debe tratar?",
   "optionA": "Como un autobús normal",
   "optionB": "Como vehículo estacionado",
-  "optionC": "Como un coche lento para tomar",
+  "optionC": "Como un vehículo lento al que adelantar",
   "optionD": "Como si fuera un tranvía",
   "explanation": "Los autobuses que viajan por las vías de tranvía deben ser tratados como tranvías."
  },
@@ -1426,7 +1426,7 @@
  "AUVIC-SHR-007": {
   "question": "¿Cuándo puede conducir en una tranvía marcada por líneas amarillas dobles continuas?",
   "optionA": "Cuando salgan horas de pico",
-  "optionB": "Para tomar un coche lento",
+  "optionB": "Para adelantar a un vehículo lento",
   "optionC": "Sólo para evitar una obstrucción",
   "optionD": "Cuando no hay tranvía a la vista",
   "explanation": "Las vías funcionan en todo momento. No debe conducir en uno a menos que tenga que evitar una obstrucción, y puede cruzar sólo en roturas diseñadas para ello."
@@ -1466,8 +1466,8 @@
  "AUVIC-SHR-012": {
   "question": "¿Qué debe hacer antes de abrir su puerta de coche al lado del tráfico?",
   "optionA": "Ábrelo lentamente un poco de camino",
-  "optionB": "Sonar tu cuerno antes de abrir",
-  "optionC": "Enciende las luces de peligro",
+  "optionB": "Sonar la bocina antes de abrir",
+  "optionC": "Enciende las luces de emergencia",
   "optionD": "Revise espejos y haga un cheque de cabeza",
   "explanation": "Utilice sus espejos y un control de cabeza para los ciclistas y motociclistas. Abrir la puerta con la mano izquierda hace que el control de la cabeza sea más fácil."
  },
@@ -1492,7 +1492,7 @@
   "optionA": "Te esperarán",
   "optionB": "Pueden juzgar su velocidad",
   "optionC": "Puede que no vean su coche",
-  "optionD": "No tienen derecho de camino",
+  "optionD": "No tienen derecho de paso",
   "explanation": "Las personas con visión deficiente pueden usar un bastón blanco o un perro guía y no pueden ver su vehículo o juzgar su velocidad. Dales tiempo y espacio extra."
  },
  "AUVIC-SHR-016": {
@@ -1500,8 +1500,8 @@
   "optionA": "Retrocede rápidamente para aclararlo",
   "optionB": "Conduzca a su velocidad normal",
   "optionC": "Lágrimas de flash, luego conduce hacia fuera",
-  "optionD": "Sonar el cuerno, luego salir lentamente",
-  "explanation": "Si no puedes ver, sonar tu cuerno y luego salir muy lentamente, mirando para niños en bicicletas o skateboards."
+  "optionD": "Sonar la bocina, luego salir lentamente",
+  "explanation": "Si no puedes ver, sonar la bocina y luego salir muy lentamente, mirando para niños en bicicletas o skateboards."
  },
  "AUVIC-SHR-017": {
   "question": "¿Qué luces en un vehículo significa que debes salir de su camino?",
@@ -1522,7 +1522,7 @@
  "AUVIC-SHR-019": {
   "question": "¿Qué significan las luces amarillas destelladoras en un camión?",
   "optionA": "El camión está frenando",
-  "optionB": "Puede que se supere",
+  "optionB": "Puedes adelantar",
   "optionC": "Es necesario que se preste atención",
   "optionD": "El camión está estacionado",
   "explanation": "Las luces de parpadeo amarillas siempre significan precaución. Un signo de sobredimensión con luces ámbar advierte que el camión o su carga es más largo o más ancho de lo habitual."
@@ -1531,7 +1531,7 @@
   "question": "Si no puedes ver los espejos laterales de un camión, ¿qué significa eso?",
   "optionA": "Estás a una distancia segura",
   "optionB": "Los espejos están doblados",
-  "optionC": "Puede que se supere",
+  "optionC": "Puedes adelantar",
   "optionD": "El conductor no puede verte",
   "explanation": "Los conductores de camiones tienen grandes manchas ciegas. Si no puede ver los espejos del camión, el conductor no puede verlo, así que retroceda o tome cuando esté seguro."
  },
@@ -1540,28 +1540,28 @@
   "optionA": "Necesita más distancia para detener",
   "optionB": "Se acelerará hasta bloquearte",
   "optionC": "Sus faros te deslumbrarán",
-  "optionD": "Debe superarte después",
+  "optionD": "Después debe adelantarte",
   "explanation": "Los camiones son más largos y más pesados y tardan más en parar, por lo que el espacio delantero es su margen de seguridad. Espera hasta que vea todo el frente del camión en su espejo."
  },
  "AUVIC-SHR-022": {
   "question": "¿Qué significa un \"Vehículo largo\" en la parte trasera de un camión?",
   "optionA": "Lleva una carga peligrosa",
-  "optionB": "Se tarda más en superarlo",
+  "optionB": "Se tarda más en adelantar",
   "optionC": "Está a punto de girar a la izquierda",
   "optionD": "Se limita a 60 km/h",
   "explanation": "Un signo de vehículos largos marca un camión mucho más largo de lo normal. Se tarda más en pasar y necesita espacio adicional para detenerse detrás de usted."
  },
  "AUVIC-SHR-023": {
   "question": "Alguien está montando un caballo en la carretera que hay delante. ¿Qué debes hacer?",
-  "optionA": "Sonará el cuerno mientras pases",
+  "optionA": "Toca la bocina al pasar",
   "optionB": "Pasar cerca a la velocidad normal",
-  "optionC": "Despacio y evita el cuerno",
+  "optionC": "Despacio y evita la bocina",
   "optionD": "Relámpagos para advertirles",
-  "explanation": "Despacio y deja el mayor espacio posible. Nunca utilice el cuerno cerca de caballos: puede empezar incluso un caballo tranquilo y hacerlo atornillar."
+  "explanation": "Despacio y deja el mayor espacio posible. Nunca utilice la bocina cerca de caballos: puede empezar incluso un caballo tranquilo y hacerlo atornillar."
  },
  "AUVIC-SHR-024": {
   "question": "Ves una señal de \"Da Way To Stock\" en una carretera de campo. ¿Qué debes hacer?",
-  "optionA": "Sonar tu cuerno para limpiar el stock",
+  "optionA": "Sonar la bocina para limpiar el stock",
   "optionB": "Para y espera al granjero",
   "optionC": "Mantener el límite de velocidad fijado",
   "optionD": "Conduzca lentamente lo suficiente para detenerse para el stock",
@@ -1594,7 +1594,7 @@
  "AUVIC-SHR-028": {
   "question": "¿Cómo se debe acercar a un nivel de ferrocarril cruzando sin puertas, booms o luces?",
   "optionA": "Mantenga su velocidad y cruce",
-  "optionB": "Sonar el cuerno y la cruz rápidamente",
+  "optionB": "Sonar la bocina y la cruz rápidamente",
   "optionC": "Sólo para si puedes oír un tren",
   "optionD": "Despacio, mira y escucha ambas formas",
   "explanation": "En los cruces sin puertas, booms o luces, a menudo en el país, desacelerar y buscar y escuchar trenes en ambas direcciones. Si hay una señal de Stop, debes parar."

@@ -172,7 +172,7 @@
   "optionA": "Cobertura amplia",
   "optionB": "Responsabilidad por daños materiales",
   "optionC": "Responsabilidad por daños corporales",
-  "optionD": "Daños por propiedad motorista no asegurados",
+  "optionD": "Cobertura de daños materiales causados por un conductor sin seguro",
   "explanation": "La responsabilidad por daños de propiedad paga por el daño calificado una causa asegurada a la propiedad de otra persona, como una cerca o puerta."
  },
  "TXPER-CAS-003": {
@@ -204,7 +204,7 @@
   "optionA": "Responsabilidad por daños corporales",
   "optionB": "Cobertura de pagos médicos",
   "optionC": "Lesiones corporales motoristas no aseguradas",
-  "optionD": "Cobertura y cobertura laboral",
+  "optionD": "Cobertura de remolque y mano de obra",
   "explanation": "La cobertura de pagos médicos puede pagar los gastos elegibles para el asegurado y los pasajeros sin asignar la culpa."
  },
  "TXPER-CAS-007": {
@@ -219,7 +219,7 @@
   "question": "Un encargado de la política golpea un velo en una carretera húmeda. ¿Qué cobertura de primera parte paga para reparar el coche asegurado?",
   "optionA": "Daño físico completo",
   "optionB": "Responsabilidad por daños materiales",
-  "optionC": "Daños por propiedad motorista no asegurados",
+  "optionC": "Cobertura de daños materiales causados por un conductor sin seguro",
   "optionD": "Daño físico de colisión",
   "explanation": "La colisión cubre el daño al vehículo asegurado por impacto con otro objeto, incluyendo un guarda. La responsabilidad puede abordar el daño de otra persona."
  },
@@ -227,7 +227,7 @@
   "question": "Una rama cae sobre un coche asegurado estacionado en la entrada. ¿Qué cobertura de autos generalmente paga por el daño?",
   "optionA": "Cobertura amplia",
   "optionB": "Cobertura de colisión",
-  "optionC": "Cobertura y cobertura laboral",
+  "optionC": "Cobertura de remolque y mano de obra",
   "optionD": "Responsabilidad por daños materiales",
   "explanation": "La cobertura de otra por colisión generalmente paga por daños de objetos caídos."
  },
@@ -258,7 +258,7 @@
  "TXPER-CAS-013": {
   "question": "Un conductor a la culpa lleva seguro, pero sus límites de responsabilidad no pueden cubrir las lesiones elegibles del asegurado. ¿Qué cobertura puede ayudar?",
   "optionA": "Lesiones corporales por motorista infrarroja",
-  "optionB": "Daños por propiedad motorista no asegurados",
+  "optionB": "Cobertura de daños materiales causados por un conductor sin seguro",
   "optionC": "Cobertura de otra a la colisión",
   "optionD": "Responsabilidad por daños corporales en la política del asegurado",
   "explanation": "La cobertura motorista asegurada aborda las pérdidas calificativas causadas por un conductor asegurado cuyo seguro de responsabilidad es insuficiente."
@@ -315,13 +315,13 @@
   "question": "Un coche está en la tienda de cadáveres después de un accidente cubierto. ¿Qué cobertura paga cargos de alquiler diarios elegibles?",
   "optionA": "Responsabilidad por daños materiales",
   "optionB": "Cobertura de la cobertura del alquiler",
-  "optionC": "Cobertura y cobertura laboral",
+  "optionC": "Cobertura de remolque y mano de obra",
   "optionD": "Cobertura de reembolso de alquileres",
   "explanation": "Los reembolsos por alquileres para el transporte de sustitución elegible después de una pérdida cubierta, con sujeción a sus límites y condiciones de política."
  },
  "TXPER-CAS-021": {
   "question": "Un neumático se va plana y no ocurrió un accidente cubierto. ¿Qué cobertura de auto puede pagar por ayuda cambiarlo?",
-  "optionA": "Cobertura y cobertura laboral",
+  "optionA": "Cobertura de remolque y mano de obra",
   "optionB": "Cobertura de pagos médicos",
   "optionC": "Cobertura de reembolso de alquileres",
   "optionD": "Cobertura por daños en colisión",
@@ -361,7 +361,7 @@
  },
  "TXPER-CAS-026": {
   "question": "Un coche estacionado es vandalizado y necesita un nuevo parabrisas. ¿Cuál cobertura normalmente maneja la reparación?",
-  "optionA": "Daños por propiedad motorista no asegurados",
+  "optionA": "Cobertura de daños materiales causados por un conductor sin seguro",
   "optionB": "Daño físico de otra a la colisión",
   "optionC": "Responsabilidad por daños materiales",
   "optionD": "Cobertura de los gastos de transporte",
@@ -434,14 +434,14 @@
  "TXPER-TERM-007": {
   "question": "Una inspección de subescritura encuentra el cableado en vivo expuesto detrás de un panel. ¿Qué representa el cableado?",
   "optionA": "Riesgo moral",
-  "optionB": "Riesgo de mora",
+  "optionB": "Riesgo por descuido del asegurado",
   "optionC": "Riesgo físico",
   "optionD": "Riesgos especulativos",
   "explanation": "El cableado es una condición física que aumenta la probabilidad de una pérdida. El fuego sería una causa de pérdida si se desarrolla."
  },
  "TXPER-TERM-008": {
   "question": "Un asegurado daña deliberadamente los muebles para recoger los ingresos del seguro. ¿Qué peligro demuestra la conducta?",
-  "optionA": "Riesgo de mora",
+  "optionA": "Riesgo por descuido del asegurado",
   "optionB": "Riesgo físico",
   "optionC": "Concentración de riesgos",
   "optionD": "Riesgo moral",
@@ -449,7 +449,7 @@
  },
  "TXPER-TERM-009": {
   "question": "Después de comprar cobertura de robo, un propietario deja un vehículo desbloqueado por falta de cuidado. ¿Qué peligro ilustra esto?",
-  "optionA": "Riesgo de mora",
+  "optionA": "Riesgo por descuido del asegurado",
   "optionB": "Riesgo físico",
   "optionC": "Riesgo moral",
   "optionD": "Exposición catastrófica",
@@ -620,21 +620,21 @@
   "optionA": "Responsabilidad estricta",
   "optionB": "Responsabilidad por negligencia",
   "optionC": "Indemnidad contractual",
-  "optionD": "Responsabilidad civil",
+  "optionD": "Responsabilidad por actos de terceros",
   "explanation": "La negligencia implica una violación de un deber legal que causa daño. La responsabilidad estricta no requiere pruebas de conducta negligente."
  },
  "TXPER-TERM-031": {
   "question": "Un empleador es responsable por la conducción negligente de un empleado dentro del ámbito de trabajo. ¿Qué doctrina se aplica?",
   "optionA": "Responsabilidad de los productos trictos",
   "optionB": "Responsabilidad por locales directos",
-  "optionC": "Responsabilidad civil",
+  "optionC": "Responsabilidad por actos de terceros",
   "optionD": "Indemnidad contractual",
   "explanation": "La responsabilidad vicaria puede hacer que un empleador responda por la negligencia de un empleado dentro del ámbito de trabajo."
  },
  "TXPER-TERM-032": {
   "question": "Para un perro peligroso conocido, ¿qué teoría puede imponer responsabilidad por daño de esa tendencia a pesar de la moderación cuidadosa?",
   "optionA": "Supervisión negativa",
-  "optionB": "Responsabilidad civil",
+  "optionB": "Responsabilidad por actos de terceros",
   "optionC": "Responsabilidad contractual",
   "optionD": "Responsabilidad estricta",
   "explanation": "Un propietario que conoce la peligrosa tendencia de un animal puede enfrentarse a una responsabilidad estricta por el daño resultante de ella sin pruebas de manejo negligente."
@@ -675,7 +675,7 @@
   "question": "Un ladrón exige un reloj y amenaza con una lesión inmediata. ¿Cuál causa de pérdida mejor describe cómo se tomó el reloj?",
   "optionA": "Robo de una persona",
   "optionB": "Robo con entrada ilícita",
-  "optionC": "Desaparecida misteriosa",
+  "optionC": "Desaparición misteriosa",
   "optionD": "Robo por engaño",
   "explanation": "La robo implica la toma de bienes con violencia o una amenaza de lesiones inmediatas. Burglary implica la entrada no autorizada en circunstancias pertinentes."
  },
@@ -691,7 +691,7 @@
   "question": "No se puede encontrar un anillo y no hay evidencia que alguien lo haya tomado. ¿Qué descripción de la pérdida mejor se ajusta?",
   "optionA": "Robo de bienes personales",
   "optionB": "Robo con entrada ilícita en la vivienda",
-  "optionC": "Desaparecida misteriosa",
+  "optionC": "Desaparición misteriosa",
   "optionD": "El vandalismo a los contenidos",
   "explanation": "La desaparición misteriosa describe la falta de bienes sin evidencias que establecen lo que le sucedió. La prueba de desaparición no establece por sí misma el robo por la fuerza o el robo."
  },
@@ -738,7 +738,7 @@
  "TXPER-TERM-045": {
   "question": "¿Qué daños reembolsan cargos de ambulancia documentados y salarios perdidos después de un accidente de responsabilidad cubierto?",
   "optionA": "Daños compensatorios económicos",
-  "optionB": "Daños exentos",
+  "optionB": "Indemnización punitiva",
   "optionC": "Daños no económicos compensatorios",
   "optionD": "Daños nominales",
   "explanation": "Las facturas médicas y los salarios perdidos miden el daño monetario. Los daños económicos compensan ese tipo de pérdida."
@@ -747,7 +747,7 @@
   "question": "¿Qué daños se refieren al dolor físico después de una lesión corporal, independientemente de los costos de tratamiento del reclamante?",
   "optionA": "Daños compensatorios económicos",
   "optionB": "Daños no económicos compensatorios",
-  "optionC": "Daños exentos",
+  "optionC": "Indemnización punitiva",
   "optionD": "Restitución de daños de propiedad",
   "explanation": "El dolor físico puede ser una lesión no económica. Las facturas de tratamiento son daños económicos mensurables."
  },
@@ -755,7 +755,7 @@
   "question": "Un jurado otorga dinero para castigar conductas groseras negligentes. ¿Qué categoría describe esa cantidad?",
   "optionA": "Daños económicos",
   "optionB": "Daños compensatorios generales",
-  "optionC": "Daños exentos",
+  "optionC": "Indemnización punitiva",
   "optionD": "Daños por contrato liquidados",
   "explanation": "Los daños exentorios o punitivos se otorgan como pena, difieren de los daños que compensan la lesión de un reclamante."
  },
@@ -834,7 +834,7 @@
  "TXPER-PROV-001": {
   "question": "¿Dónde vería un propietario el límite de vivienda y deducible el asegurador realmente emitido?",
   "optionA": "Declaración página",
-  "optionB": "Acuerdo de garantía",
+  "optionB": "Cláusula de cobertura",
   "optionC": "Cláusula de liquidación de pérdidas",
   "optionD": "Pérgiles asegurados contra",
   "explanation": "Las declaraciones resumen las cantidades de cobertura y los deducibles para la política emitida a ese cliente."
@@ -851,7 +851,7 @@
   "question": "¿Qué parte del HO-3 contiene la promesa básica del asegurador a cambio de la prima?",
   "optionA": "Calendario de políticas",
   "optionB": "Condiciones generales",
-  "optionC": "Acuerdo de garantía",
+  "optionC": "Cláusula de cobertura",
   "optionD": "Sección de definiciones",
   "explanation": "El acuerdo de apertura promete el seguro descrito en la póliza a cambio de la prima y el cumplimiento de las disposiciones de póliza."
  },
@@ -1001,7 +1001,7 @@
  },
  "TXPER-PROV-022": {
   "question": "Un asegurador paga por los daños causados por un contratista y persigue al contratista utilizando los derechos del propietario. ¿Qué es esto?",
-  "optionA": "Salvaje",
+  "optionA": "Salvamento",
   "optionB": "Subrogación",
   "optionC": "Contribución",
   "optionD": "Reconocimiento de prima",
@@ -1266,8 +1266,8 @@
  "TXPER-TEXCOM-007": {
   "question": "Un transportista organizado bajo la ley de Oklahoma está autorizado a escribir seguro en Texas. ¿Cómo lo clasifica Texas por domicilio?",
   "optionA": "Aseguradora constituida en otro país",
-  "optionB": "Asegurador doméstico",
-  "optionC": "Seguros extranjeros",
+  "optionB": "Aseguradora constituida en el propio estado",
+  "optionC": "Aseguradora constituida en otro estado",
   "optionD": "Seguro de líneas de superplus",
   "explanation": "Texas llama a una empresa organizada bajo las leyes de otro estado estadounidense una aseguradora extranjera. La autorización de Texas no cambia donde se organizó la empresa."
  },
@@ -1393,7 +1393,7 @@
  },
  "TXPER-TEXCOM-023": {
   "question": "Un agente circula un falso rumor de insolvencia para dañar el negocio de un portaaviones competidor. ¿Qué violación de Texas encaja?",
-  "optionA": "Falta de representación de las ventajas normativas",
+  "optionA": "Declaración falsa sobre las prestaciones de la póliza",
   "optionB": "Boicot de un asegurador competidor",
   "optionC": "difamación de un asegurador",
   "optionD": "Uso indebido de datos confidenciales sobre reclamaciones",

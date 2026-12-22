@@ -105,11 +105,11 @@
  },
  "CAM1-LIC-014": {
   "question": "En Ontario, contando desde el día que pasas la prueba de carretera Nivel Uno, ¿cuánto tiempo puedes quedarte en Nivel Dos?",
-  "optionA": "A lo largo de dos años",
-  "optionB": "A lo sumo cinco años",
-  "optionC": "A lo largo de tres años",
-  "optionD": "A lo sumo 10 años",
-  "explanation": "Puede permanecer en el Nivel Dos durante al menos cinco años desde el día que pasa la prueba de carretera Nivel Uno."
+  "optionA": "Como máximo dos años",
+  "optionB": "Como máximo cinco años",
+  "optionC": "Como máximo tres años",
+  "optionD": "Como máximo 10 años",
+  "explanation": "Se puede permanecer en el nivel dos durante un máximo de cinco años a partir del día en que se aprueba el examen de conducción del nivel uno."
  },
  "CAM1-LIC-015": {
   "question": "Un nuevo residente de Ontario tiene una licencia de motocicleta válida de otra provincia. ¿Cuánto tiempo pueden utilizarla en Ontario?",
@@ -268,7 +268,7 @@
   "optionA": "Muchos cancelan antes de que el turno termine",
   "optionB": "Muchos no se cancelan",
   "optionC": "Muchos no se muestran en la luz del día",
-  "optionD": "Muchos también dim el faro de la cabeza",
+  "optionD": "Muchos también reducen la intensidad del faro",
   "explanation": "Muchas señales de giro de motocicleta no se cancelan, por lo que debe apagarlas después de cada cambio de giro o de carril."
  },
  "CAM1-GER-015": {
@@ -337,10 +337,10 @@
  },
  "CAM1-GER-023": {
   "question": "Además de parte de tu propio carril, ¿qué más debería mostrar cada espejo de moto?",
-  "optionA": "Tanto del hombro de la carretera como sea posible",
+  "optionA": "La mayor parte posible del arcén",
   "optionB": "Una pequeña tira del próximo carril",
   "optionC": "Tanto del próximo carril como sea posible",
-  "optionD": "Una pequeña tira del hombro de la carretera",
+  "optionD": "Una franja estrecha del arcén",
   "explanation": "Cada espejo debe mostrar alrededor de la mitad del carril detrás de usted y la mayor parte del carril siguiente como sea posible."
  },
  "CAM1-GER-024": {
@@ -418,7 +418,7 @@
  "CAM1-TEC-005": {
   "question": "Cuando frenas duro en una moto, ¿cómo debe sostenerse la moto?",
   "optionA": "De pie",
-  "optionB": "Se dirigió hacia el hombro",
+  "optionB": "Se dirigió hacia el arcén",
   "optionC": "Se llevó la forma en que pareces",
   "optionD": "Ligero ligeramente a la izquierda",
   "explanation": "Mantenga la moto en pie cuando freno fuerte."
@@ -428,7 +428,7 @@
   "optionA": "Brake flash de luz",
   "optionB": "Luz de freno apagada",
   "optionC": "Luz de freno en constante",
-  "optionD": "Luces de peligro encendidas",
+  "optionD": "Luces de emergencia encendidas",
   "explanation": "Engranaje o aliviar el acelerador le ralentiza pero no apaga la luz del freno."
  },
  "CAM1-TEC-007": {
@@ -436,7 +436,7 @@
   "optionA": "Engranaje hacia arriba temprano",
   "optionB": "Apaga el acelerador",
   "optionC": "Aplicar los frenos",
-  "optionD": "Relámpate tu haz alto",
+  "optionD": "Haz destellos con las luces altas",
   "explanation": "Sólo los frenos giran la luz de freno. Engranaje o aliviar el acelerador le ralentiza sin mostrarlo."
  },
  "CAM1-TEC-008": {
@@ -612,7 +612,7 @@
   "optionA": "En la pista de neumático izquierda o derecha",
   "optionB": "En el centro del carril",
   "optionC": "Justo al lado de la línea de carriles",
-  "optionD": "En el borde del hombro pavimentado",
+  "optionD": "En el borde del arcén pavimentado",
   "explanation": "La posición de bloqueo es montar en la pista de neumático izquierda o derecha del carril."
  },
  "CAM1-POS-002": {
@@ -664,20 +664,20 @@
   "explanation": "El MTO Motorcycle Handbook dice que nunca se acueste por la partida entre carriles de tráfico."
  },
  "CAM1-POS-008": {
-  "question": "¿Cuándo puede un motociclista de Ontario usar el hombro derecho para pasar?",
-  "optionA": "Para pasar cualquier vehículo lento, si el hombro está pavimentado",
+  "question": "¿Cuándo puede un motociclista de Ontario usar el arcén derecho para pasar?",
+  "optionA": "Para pasar cualquier vehículo lento, si el arcén está pavimentado",
   "optionB": "Para pasar un vehículo girando a la izquierda, pavimentado o no",
   "optionC": "Para pasar cualquier vehículo lento, pavimentado o no",
-  "optionD": "Para pasar un vehículo girando a la izquierda, si el hombro está pavimentado",
-  "explanation": "Puede usar el hombro derecho sólo para pasar un vehículo girando a la izquierda, y sólo si el hombro está pavimentado."
+  "optionD": "Para pasar un vehículo girando a la izquierda, si el arcén está pavimentado",
+  "explanation": "Puede usar el arcén derecho sólo para pasar un vehículo girando a la izquierda, y sólo si el arcén está pavimentado."
  },
  "CAM1-POS-009": {
-  "question": "Un coche está esperando para girar a la derecha delante de usted, y el hombro izquierdo es ancho. ¿Puede pasarlo en el hombro izquierdo?",
+  "question": "Un coche está esperando para girar a la derecha delante de usted, y el arcén izquierdo es ancho. ¿Puede pasarlo en el arcén izquierdo?",
   "optionA": "No, nunca",
   "optionB": "Sí, si está pavimentado",
   "optionC": "Sí, a baja velocidad",
   "optionD": "Sólo en la luz del día",
-  "explanation": "Nunca pases sobre el hombro izquierdo. El único paso del hombro permitido está sobre un hombro derecho pavimentado alrededor de un vehículo girando a la izquierda."
+  "explanation": "Nunca pases sobre el arcén izquierdo. El único paso del arcén permitido está sobre un arcén derecho pavimentado alrededor de un vehículo girando a la izquierda."
  },
  "CAM1-POS-010": {
   "question": "En un camino ordinario en buen tiempo, ¿cuál es el mínimo a continuación de distancia que da el Manual?",
@@ -731,7 +731,7 @@
   "question": "Un sastre se queda cerca de ti y no puedes cambiar de carril. ¿Qué debes hacer?",
   "optionA": "Cierra la brecha que hay delante de ti",
   "optionB": "Prepárense para advertirles",
-  "optionC": "Muévete hacia el hombro derecho",
+  "optionC": "Muévete hacia el arcén derecho",
   "optionD": "Aumenta la brecha que hay por delante de ti",
   "explanation": "Si el conductor se mantiene cerca, aumenta la brecha por delante de usted."
  },
@@ -739,7 +739,7 @@
   "question": "Un vehículo te está pasando desde atrás. ¿Dónde en tu carril deberías moverte?",
   "optionA": "Hacia el centro de su carril",
   "optionB": "Hacia el vehículo que te pasa",
-  "optionC": "Sobre el hombro",
+  "optionC": "Sobre el arcén",
   "optionD": "Al borde lejano del carril",
   "explanation": "Cuando un vehículo te pasa, viniendo o detrás, te mueves hacia el centro de tu carril para evitar un giro lateral."
  },
@@ -763,24 +763,24 @@
   "question": "¿Qué es lo último que haces antes de mudarte a otro carril?",
   "optionA": "Mira tus espejos",
   "optionB": "Enciende la señal",
-  "optionC": "Sonar el cuerno",
+  "optionC": "Toca la bocina",
   "optionD": "Verificación de hombros",
   "explanation": "Para cambiar las carriles, comprobar sus espejos, señalizar, revisar sus espejos de nuevo, luego revisar el hombro antes de moverse."
  },
  "CAM1-POS-021": {
   "question": "Estás a punto de pasar un vehículo que podría entrar en tu carril. ¿Qué aconseja el Manual?",
-  "optionA": "Usa tu cuerno",
-  "optionB": "Relámpate tu haz alto",
-  "optionC": "Pase sobre el hombro",
+  "optionA": "Toca la bocina",
+  "optionB": "Haz destellos con las luces altas",
+  "optionC": "Pase sobre el arcén",
   "optionD": "A su lado hasta que te vea",
-  "explanation": "Usa tu cuerno antes de pasar un vehículo que podría entrar en tu carril."
+  "explanation": "Usa la bocina antes de pasar un vehículo que podría entrar en tu carril."
  },
  "CAM1-POS-022": {
   "question": "Un coche está esperando en un camino lateral a su derecha para salir. ¿Dónde en su carril debe moverse?",
   "optionA": "A la derecha",
   "optionB": "A la izquierda",
   "optionC": "Al centro",
-  "optionD": "Sobre el hombro",
+  "optionD": "Sobre el arcén",
   "explanation": "Aléjate de un vehículo esperando para salir: a la izquierda si está a la derecha."
  },
  "CAM1-POS-023": {
@@ -812,12 +812,12 @@
   "optionA": "En la pista de neumático izquierda",
   "optionB": "En la pista de neumático derecha",
   "optionC": "En el centro del carril",
-  "optionD": "Sobre el hombro pavimentado",
+  "optionD": "Sobre el arcén pavimentado",
   "explanation": "Para un giro derecho desde un carril más ancho, muévete a la pista de neumáticos derecha antes de girar para que nadie pueda tirar dentro de ti."
  },
  "CAM1-POS-027": {
   "question": "Antes de pasar a la derecha de un carril ancho, ¿qué debes hacer?",
-  "optionA": "Suena tu cuerno dos veces",
+  "optionA": "Toca la bocina dos veces",
   "optionB": "Relámpate la luz del freno",
   "optionC": "Verificación de hombros a su derecha",
   "optionD": "coches de ola pasado en su derecha",
@@ -1033,7 +1033,7 @@
  },
  "CAM1-HAZ-022": {
   "question": "Tus palitos de acelerador se abren en una moto sin interruptor de matar. Después de tirar en el embrague, ¿qué haces?",
-  "optionA": "Cambio en neutral",
+  "optionA": "Pon la transmisión en punto muerto",
   "optionB": "Apaga la llave",
   "optionC": "Cierra el ahogamiento",
   "optionD": "Cambiar el combustible para reservar",
@@ -1211,7 +1211,7 @@
   "question": "En una formación de grupo escalonada, ¿dónde va el líder?",
   "optionA": "En el lado derecho del carril",
   "optionB": "En el centro del carril",
-  "optionC": "Sobre el hombro pavimentado",
+  "optionC": "Sobre el arcén pavimentado",
   "optionD": "En el lado izquierdo del carril",
   "explanation": "En formación escalonada, el líder monta en el lado izquierdo del carril."
  },
@@ -1268,7 +1268,7 @@
   "optionA": "A la derecha del carril",
   "optionB": "Al centro del carril",
   "optionC": "A la izquierda del carril",
-  "optionD": "Sobre el hombro",
+  "optionD": "Sobre el arcén",
   "explanation": "Después de pasar, el líder se mueve a la izquierda del carril, y el siguiente jinete vuelve a la derecha, para abrir una brecha."
  },
  "CAM1-PAS-020": {
@@ -1323,7 +1323,7 @@
   "question": "En Ontario, ¿qué señal de autobús escolar significa que el tráfico que viene de atrás debe parar?",
   "optionA": "Lámparas de ambar superior de inyecciones",
   "optionB": "Lámparas rojas superiores de relámpago",
-  "optionC": "Luces de peligro de extinción",
+  "optionC": "Luces de emergencia de extinción",
   "optionD": "Una señal de giro derecha",
   "explanation": "Debe detener al menos 20 metros detrás de un autobús escolar cuando sus luces rojas superiores están parpadeando. Luces ámbares significan que está a punto de parar."
  },
@@ -1386,9 +1386,9 @@
  "CAM1-RUL-010": {
   "question": "En Ontario, estás en una esquina donde se permite un giro a la izquierda en rojo. ¿Qué debes hacer antes de girar?",
   "optionA": "Velocidad lenta a pie",
-  "optionB": "Ven a una parada completa",
+  "optionB": "Detente por completo",
   "optionC": "Espera la luz ámbar",
-  "optionD": "Suena tu cuerno",
+  "optionD": "Toca la bocina",
   "explanation": "Un giro a la izquierda en rojo, desde una carretera de un solo sentido hasta una carretera de un solo camino, necesita una parada completa primero."
  },
  "CAM1-RUL-011": {
@@ -1408,20 +1408,20 @@
   "explanation": "Fuera de las ciudades, pueblos y aldeas, el máximo no apostado es de 80 km/h."
  },
  "CAM1-RUL-013": {
-  "question": "En Ontario, ¿a qué distancia de un vehículo entrante debe cambiar a rayos bajos?",
+  "question": "En Ontario, ¿a qué distancia de un vehículo entrante debe cambiar a luces bajas?",
   "optionA": "150 metros",
   "optionB": "60 metros",
   "optionC": "100 metros",
   "optionD": "300 metros",
-  "explanation": "Cambie a rayos bajos a 150 metros de un vehículo entrante."
+  "explanation": "Cambie a luces bajas a 150 metros de un vehículo entrante."
  },
  "CAM1-RUL-014": {
-  "question": "En Ontario, usted está siguiendo otro vehículo y no pasando por él. ¿En qué distancia debe utilizar rayos bajos?",
+  "question": "En Ontario, usted está siguiendo otro vehículo y no pasando por él. ¿En qué distancia debe utilizar luces bajas?",
   "optionA": "30 metros",
   "optionB": "60 metros",
   "optionC": "150 metros",
   "optionD": "200 metros",
-  "explanation": "Utilice vigas bajas cuando esté a menos de 60 metros detrás de otro vehículo, a menos que lo esté pasando."
+  "explanation": "Utilice luces bajas cuando esté a menos de 60 metros detrás de otro vehículo, a menos que lo esté pasando."
  },
  "CAM1-RUL-015": {
   "question": "Según las normas de Ontario, dos vehículos llegan a una parada de cuatro vías al mismo tiempo. ¿Cuál es el rendimiento?",
@@ -1488,20 +1488,20 @@
   "explanation": "El signo de movimiento lento se muestra en vehículos que viajan a 40 km/h o menos."
  },
  "CAM1-SGN-007": {
-  "question": "En un cartel de Ontario sin línea de parada, ¿dónde debe detenerse?",
+  "question": "En un cartel de Ontario sin línea de detención, ¿dónde debe detenerse?",
   "optionA": "En el signo en sí mismo",
   "optionB": "Al borde de la intersección",
   "optionC": "En el cruce",
   "optionD": "Pasando el cruce, donde puedes ver",
-  "explanation": "Deténgase en la línea de parada; si no hay ninguno, en el cruce; si no hay ninguno en el borde de la acera; si no hay ninguno al borde de la intersección."
+  "explanation": "Deténgase en la línea de detención; si no hay ninguno, en el cruce; si no hay ninguno en el borde de la acera; si no hay ninguno al borde de la intersección."
  },
  "CAM1-SGN-008": {
-  "question": "En un cartel de Ontario sin línea de parada y sin cruce, pero con una acera, ¿dónde debe detenerse?",
+  "question": "En un cartel de Ontario sin línea de detención y sin cruce, pero con una acera, ¿dónde debe detenerse?",
   "optionA": "Al borde de la intersección",
-  "optionB": "Al lado de la señal de parada",
+  "optionB": "Al lado de la señal de alto",
   "optionC": "Una longitud de coche antes del signo",
   "optionD": "Al borde de la acera",
-  "explanation": "Sin línea de parada y sin cruce, deténgase al borde de la acera. Sólo con ninguna acera se detiene en el borde de la intersección."
+  "explanation": "Sin línea de detención y sin cruce, deténgase al borde de la acera. Sólo con ninguna acera se detiene en el borde de la intersección."
  },
  "CAM1-SGN-009": {
   "question": "En Ontario, ¿qué significa una frontera de un tablero de control en un signo de advertencia de curva?",
@@ -1561,7 +1561,7 @@
  },
  "CAM1-SGN-016": {
   "question": "Estás en la carretera principal de Ontario, pasando un signo de fusión. ¿Qué dice el Manual del Conductor sobre ti?",
-  "optionA": "Tienes derecho de camino",
+  "optionA": "Tienes derecho de paso",
   "optionB": "El conductor que fusiona tiene todo el deber",
   "optionC": "Debes parar por fusionar el tráfico",
   "optionD": "Compartes el deber de fusionarte con seguridad",

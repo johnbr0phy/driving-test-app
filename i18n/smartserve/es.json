@@ -316,7 +316,7 @@
   "optionA": "Solicitar otra identificación",
   "optionB": "Aceptarlo",
   "optionC": "Adivina la edad de la foto",
-  "optionD": "Vi una copa sólo",
+  "optionD": "Servir una sola bebida",
   "explanation": "El ID válido debe incluir la fecha de nacimiento de la persona. Sin ella, la tarjeta no puede probar la edad, por lo que pide otro ID válido."
  },
  "SMSV-AGE-010": {
@@ -402,7 +402,7 @@
  "SMSV-AGE-020": {
   "question": "Un cliente no tiene identificación pero dice que son 30 y un regular. Miran alrededor de 18. ¿Qué debe hacer el servidor?",
   "optionA": "Permítelo, ya que son regulares",
-  "optionB": "Vi una copa sólo",
+  "optionB": "Servir una sola bebida",
   "optionC": "Pregúntele a otro cliente",
   "optionD": "Servicio de refresco",
   "explanation": "La regla es \"No ID = No sale\". No hagas supuestos basados en la familiaridad o frecuencia de las visitas; rehúsate cuando alguien que aparece bajo 19 no puede mostrar un ID válido."
@@ -498,7 +498,7 @@
  "SMSV-AGE-032": {
   "question": "Hoy es el 1 de junio de 2026. Un ID de patron muestra una fecha de nacimiento del 2 de junio de 2007. ¿Qué debe hacer el servidor?",
   "optionA": "Pour: son 19",
-  "optionB": "Vi una copa sólo",
+  "optionB": "Servir una sola bebida",
   "optionC": "Vierta después de medianoche",
   "optionD": "Rechazar: son 18",
   "explanation": "El patrono cumple 19 el 2 de junio de 2026, al día siguiente. Hoy son 18, por lo que no pueden ser servidos."

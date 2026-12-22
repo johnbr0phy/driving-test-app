@@ -1489,7 +1489,7 @@
    "explanation": "Las pruebas de interfaz cubren API, interfaces de usuario e interfaces físicas, comprobando tanto los intercambios válidos como la forma en que se manejan los errores."
   },
   "CISSP-T2-048": {
-   "stem": "Los respaldos de la base de datos de pedidos funcionan cada 4 horas, pero el BIA dice que el negocio puede perder a la mayoría de 15 minutos de transacciones. ¿Qué requisito falla el diseño actual?",
+   "stem": "Se hacen copias de seguridad de la base de datos de pedidos cada 4 horas. Según el análisis de impacto en el negocio (BIA), se pueden perder como máximo 15 minutos de transacciones. ¿Qué requisito incumple el diseño actual?",
    "options": [
     "El tiempo máximo tolerable",
     "Objetivo del punto de recuperación",

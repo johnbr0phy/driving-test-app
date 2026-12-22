@@ -227,7 +227,7 @@
   "question": "En la carretera, se ha formado una calle salvavidas. ¿Se le permite montar su motocicleta a través de ella?",
   "optionA": "No, sigue libre",
   "optionB": "Sí, con velocidad de caminar",
-  "optionC": "Sí, con luces de advertencia de peligro",
+  "optionC": "Sí, con luces de emergencia",
   "optionD": "Sí, si no hay vehículo de emergencia",
   "explanation": "Según el número 11 para 2 StVO, el callejón de rescate es sólo para la policía y los vehículos auxiliares."
  },
@@ -276,7 +276,7 @@
   "optionA": "Sí, con un máximo de 20 km/h más",
   "optionB": "Sí, las motocicletas pueden hacer eso.",
   "optionC": "No, esto está prohibido aquí",
-  "optionD": "Sí, con luces de advertencia de peligro",
+  "optionD": "Sí, con luces de emergencia",
   "explanation": "Pasar a la derecha sólo está permitido en excepciones, por ejemplo, si hay una cola a la izquierda."
  },
  "DEMOT-VER-008": {
@@ -338,7 +338,7 @@
  "DEMOT-VER-015": {
   "question": "Tu motocicleta se está descompuesto. ¿Puede otra motocicleta remolcarla?",
   "optionA": "Sí, con una cuerda de hasta 5 m",
-  "optionB": "Sí, con luces de advertencia de peligro",
+  "optionB": "Sí, con luces de emergencia",
   "optionC": "No, esto está prohibido",
   "optionD": "Sí, hasta la próxima salida",
   "explanation": "Según 15a, las motocicletas StVO no pueden ser recargadas o remozadas. obtener un servicio en carretera con camioneta."
@@ -364,12 +364,12 @@
   "optionA": "Sí, hasta 3 minutos",
   "optionB": "No, está prohibido mantener",
   "optionC": "Sí, para subir y bajar",
-  "optionD": "Sí, con luces de advertencia de peligro",
+  "optionD": "Sí, con luces de emergencia",
   "explanation": "9a para 1 StVO prohíbe detenerse en la carretera en la rotonda."
  },
  "DEMOT-VER-019": {
   "question": "Estás adelantando en una carretera rural con una línea central rota. ¿Qué necesitas para mirar?",
-  "optionA": "Superación con luces de advertencia de peligro",
+  "optionA": "Superación con luces de emergencia",
   "optionB": "Sólo para adelantar en el primer engranaje",
   "optionC": "No entorpecer el tráfico que se avecina",
   "optionD": "Luego, antes de que se anticuado,",
@@ -451,7 +451,7 @@
   "question": "Circulas por una vía con prioridad (señal 306). Un coche se acerca rápidamente por una calle secundaria a la derecha. ¿Qué debes hacer?",
   "optionA": "Restaurante listo para frenar",
   "optionB": "Dar el gas y pasar por allí",
-  "optionC": "Honks y mantener el ritmo",
+  "optionC": "Tocar la bocina y mantener la velocidad",
   "optionD": "Muévete a la izquierda.",
   "explanation": "Una motocicleta estrecha se pasa por alto fácilmente. Quien tiene derecho de paso, puede que no lo haga cumplir (o 1 StVO), pero debe esperar errores de otros."
  },
@@ -461,7 +461,7 @@
   "optionB": "Ciclistas, luego tú, y luego auto",
   "optionC": "Coche, entonces tú, luego ciclista",
   "optionD": "Ciclista, luego coche, luego tú",
-  "explanation": "Es justo antes de la izquierda. El ciclista viene de la derecha y conduce primero, luego tiene derecho de camino delante del coche desde la izquierda."
+  "explanation": "Es justo antes de la izquierda. El ciclista viene de la derecha y conduce primero, luego tiene derecho de paso delante del coche desde la izquierda."
  },
  "DEMOT-VOR-003": {
   "question": "Quieres girar a la izquierda. Una motocicleta que se avecina todavía está un poco lejos, pero rápido. ¿Qué haces tú?",
@@ -570,7 +570,7 @@
  "DEMOT-VOR-016": {
   "question": "Salen de un camino lateral sobre una acera bajada en la carretera. ¿Qué sentido tiene?",
   "optionA": "Se aplica a la derecha a la izquierda",
-  "optionB": "Tienes derecho de camino.",
+  "optionB": "Tienes derecho de paso.",
   "optionC": "Sólo los peatones tienen prioridad",
   "optionD": "Dejemos que todos tengan prioridad",
   "explanation": "Cualquier persona que entre a través de un boleto reducido debe comportarse de acuerdo con el artículo 10 StVO de tal manera que otros no estén en peligro, es decir, dar prioridad a todos."
@@ -610,7 +610,7 @@
  "DEMOT-VOR-021": {
   "question": "Una fila de triángulos blancos cruza tu carril y las puntas están orientadas hacia ti (señal 342). ¿Qué significa esta marca?",
   "optionA": "Dar prioridad",
-  "optionB": "Tienes derecho de camino",
+  "optionB": "Tienes derecho de paso",
   "optionC": "Cruce peatonal",
   "optionD": "Prohibición de la explotación",
   "explanation": "Los llamados dientes de tiburón muestran la línea de espera donde tienes que ceder el camino. Puedes añadir el letrero 205."
@@ -1195,9 +1195,9 @@
   "question": "¿Cómo se le reconoce más fácilmente como motociclista por otros?",
   "optionA": "Con ropa oscura",
   "optionB": "Con ropa brillante y llamativa",
-  "optionC": "Con vigas altas a pesar del tráfico que se avecina",
-  "optionD": "Con luces de advertencia de peligro encendidas",
-  "explanation": "Las motocicletas son estrechas y fáciles de pasar por alto. Colores brillantes o fluorescentes destacan; el haz alto no debe cegar a otros."
+  "optionC": "Con luces altas a pesar del tráfico que se avecina",
+  "optionD": "Con luces de emergencia encendidas",
+  "explanation": "Las motocicletas son estrechas y fáciles de pasar por alto. Colores brillantes o fluorescentes destacan; las luces altas no debe cegar a otros."
  },
  "DEMOT-SCH-011": {
   "question": "¿Qué luces necesita para encenderse con la motocicleta durante el día?",

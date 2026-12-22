@@ -1006,7 +1006,7 @@
    ]
   },
   "SAP-T2-025": {
-   "stem": "Apátridas EC2 y Aurora MySQL deben recuperarse de una superación regional dentro de dos horas, perdiendo a lo más un minuto de datos. ¿Qué reserva en una segunda región cuesta menos?",
+   "stem": "Las instancias de EC2 sin estado y Aurora MySQL deben recuperarse de una interrupción regional en dos horas y perder como máximo un minuto de datos. ¿Qué tipo de entorno de reserva en una segunda región cuesta menos?",
    "explanation": "Un grupo secundario sin cabeza no tiene instancia DB, por lo que paga por almacenamiento pero no compute, mientras que Aurora mantiene su volumen en sincronización con un lag normalmente medido en segundos. En un desastre debe añadir una instancia de DB antes de fallar y luego comenzar los servidores, que el objetivo de dos horas deja tiempo. Mantener una instancia de DB o servidores en la segunda Región cuesta más de lo que estos objetivos necesitan, y instantáneas por hora pueden perder mucho más de un minuto de datos.",
    "options": [
     "Base de datos mundial Aurora, una instancia de la Junta de Comercio, no EC2",

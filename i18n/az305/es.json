@@ -1,26 +1,26 @@
 {
  "AZ305-IDN-001": {
   "question": "Una empresa quiere iniciar sesión híbrida en Microsoft Entra ID con la infraestructura menos local para funcionar. ¿Qué método se ajusta?",
-  "optionA": "Sincronización de la contraseña",
-  "optionB": "Autenticación paso a paso",
+  "optionA": "Sincronización de hashes de contraseñas",
+  "optionB": "Autenticación de paso a través",
   "optionC": "Federación con AD FS",
   "optionD": "Féderación PingFederate",
   "explanation": "La sincronización de contraseñas necesita la infraestructura menos local de los métodos híbridos de inicio de sesión. La autenticación de paso necesita agentes en locales, y la federación necesita una granja de servidor de federación."
  },
  "AZ305-IDN-002": {
   "question": "Una empresa debe hacer cumplir la cerradura de cuenta local y horas de registro en el registro de Microsoft Entra ID, y nada más necesita federación. ¿Qué método cabe?",
-  "optionA": "Sincronización de la contraseña",
-  "optionB": "Autenticación paso a paso",
+  "optionA": "Sincronización de hashes de contraseñas",
+  "optionB": "Autenticación de paso a través",
   "optionC": "Federación con AD FS",
   "optionD": "Cuentas solo en la nube con MFA",
   "explanation": "La autenticación de paso valida la contraseña contra Active Directory en el inicio de sesión, por lo que los estados de cuenta, las políticas de contraseña y las horas de inicio de sesión se aplican. La Federación también las impone, pero Microsoft apunta a ella sólo cuando Microsoft Entra ID no puede satisfacer una necesidad nativa."
  },
  "AZ305-IDN-003": {
   "question": "Microsoft Entra ID manos ingrese a un sistema de confianza independiente para la autenticación. ¿Qué método de registro híbrido hace esto?",
-  "optionA": "Autenticación paso a paso",
-  "optionB": "Sincronización de la contraseña",
+  "optionA": "Autenticación de paso a través",
+  "optionB": "Sincronización de hashes de contraseñas",
   "optionC": "Federación con AD FS",
-  "optionD": "Un solo signo sin costura",
+  "optionD": "Inicio de sesión único de conexión directa",
   "explanation": "Con federación, la autenticación de manos Entra a otro sistema de confianza como AD FS. La autenticación de paso a través de un agente en el local para verificar la contraseña."
  },
  "AZ305-IDN-004": {
@@ -33,10 +33,10 @@
  },
  "AZ305-IDN-005": {
   "question": "Una empresa utiliza autenticación paso a paso. ¿Qué detección de Microsoft Entra ID Protection funciona sólo si también permite la sincronización de contraseña hash?",
-  "optionA": "C. credenciales principales",
+  "optionA": "Credenciales filtradas",
   "optionB": "Viajes atípicos",
-  "optionC": "Propiedades desconocidas del registro",
-  "optionD": "Dirección Anonymous IP",
+  "optionC": "Propiedades de inicio de sesión desconocidas",
+  "optionD": "Dirección IP anónima",
   "explanation": "El informe de credenciales filtradas en Microsoft Entra ID Protection funciona sólo cuando se permite la sincronización de contraseñas hash. Las detecciones de inicio de sesión utilizan datos de inicio de sesión y trabajan con cualquiera de los métodos híbridos."
  },
  "AZ305-IDN-006": {
@@ -513,7 +513,7 @@
  },
  "AZ305-REL-009": {
   "question": "Una base de datos Business Critical necesita una réplica de sólo lectura para los informes sin cargo adicional. ¿Qué debe usar la empresa?",
-  "optionA": "Leer escala-out",
+  "optionA": "Escalado horizontal de lectura",
   "optionB": "Geo-replicación activa",
   "optionC": "Una réplica llamada Hyperscale",
   "optionD": "Una copia de la base de datos nocturna",
@@ -561,7 +561,7 @@
  },
  "AZ305-REL-015": {
   "question": "Los informes mensuales deben consultar datos distribuidos en varias bases de datos de Azure SQL. ¿Qué característica es compatible con esto?",
-  "optionA": "Leer escala-out",
+  "optionA": "Escalado horizontal de lectura",
   "optionB": "Geo-replicación activa",
   "optionC": "Consulta elástica",
   "optionD": "Grupo elástico",
@@ -690,15 +690,15 @@
  "AZ305-NRL-011": {
   "question": "Una cuenta de Cosmos DB utiliza múltiples regiones de escritura. ¿Qué nivel de consistencia no se puede utilizar?",
   "optionA": "Estabilidad en ruinas",
-  "optionB": "Período de sesiones",
+  "optionB": "Sesión",
   "optionC": "Strong",
   "optionD": "Eventual",
   "explanation": "Cosmos DB fuerte consistencia no se puede utilizar con múltiples regiones de escritura."
  },
  "AZ305-NRL-012": {
   "question": "¿Qué niveles de consistencia de Cosmos DB cuestan el doble de las unidades de solicitud para lecturas?",
-  "optionA": "Período de sesiones y eventual",
-  "optionB": "Fuerte y período de sesiones",
+  "optionA": "De sesión y eventual",
+  "optionB": "Fuerte y de sesión",
   "optionC": "Estabilización y eventualmente",
   "optionD": "Estabilidad fuerte y atada",
   "explanation": "Cosmos DB fuerte y ligado a la estarilidad lee costa dos veces las unidades de solicitud de los tres niveles más débiles."
@@ -714,7 +714,7 @@
  "AZ305-NRL-014": {
   "question": "Los usuarios deben ver siempre sus propias ediciones de perfil justo después de guardar, a un costo de unidad de solicitud más bajo. ¿Qué consistencia de Cosmos DB encaja?",
   "optionA": "Strong",
-  "optionB": "Período de sesiones",
+  "optionB": "Sesión",
   "optionC": "Estabilidad en ruinas",
   "optionD": "Eventual",
   "explanation": "La consistencia de sesión da lectura-su-escritura dentro de una sesión del cliente. La firmeza y la firmeza lee costa el doble de las unidades de solicitud de los niveles más débiles."
@@ -901,7 +901,7 @@
   "optionB": "Hasta 35 días",
   "optionC": "Hasta 2 años",
   "optionD": "Hasta 5 años",
-  "explanation": "La retención a largo plazo de Azure SQL Database mantiene copias de seguridad por hasta 10 años. La restauración puntual se mantiene al máximo 35 días."
+  "explanation": "La retención a largo plazo de Azure SQL Database conserva las copias de seguridad hasta 10 años. La restauración a un momento dado permite recuperar datos de un máximo de 35 días."
  },
  "AZ305-BDR-014": {
   "question": "Una empresa planea la geo-restore como su recuperación de desastres Azure SQL Database. ¿Qué debe ser true?",
@@ -931,7 +931,7 @@
   "question": "Una empresa necesita tres adhesivos legibles de una base de datos Azure SQL, uno de ellos en la misma región. ¿Qué opción cabe?",
   "optionA": "Geo-replicación activa",
   "optionB": "Grupo de Failover",
-  "optionC": "Leer escala-out",
+  "optionC": "Escalado horizontal de lectura",
   "optionD": "Configuración de los fondos de reserva",
   "explanation": "La georreplicación activa permite varias réplicas legibles, incluso en la misma región, mientras que un grupo de failover tiene una secundaria en otra región."
  },
@@ -945,7 +945,7 @@
  },
  "AZ305-BDR-019": {
   "question": "Una cuenta de Cosmos DB tiene una región de escritura y una o más regiones de lectura, y no debe perder datos en una superación de la región. ¿Qué nivel de consistencia encaja?",
-  "optionA": "Período de sesiones",
+  "optionA": "Sesión",
   "optionB": "Prefijo consistente",
   "optionC": "Strong",
   "optionD": "Eventual",

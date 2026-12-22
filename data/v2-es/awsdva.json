@@ -334,7 +334,7 @@
    "stem": "Una función Lambda muestra una S3 URL válida durante 6 horas, pero la URL deja de funcionar mucho antes. ¿Por qué?",
    "explanation": "Una URL presignada hecha con credenciales temporales termina cuando esas credenciales caducan, cualquiera que sea la expiración que se haya solicitado. Una URL se puede utilizar muchas veces hasta que expire.",
    "options": [
-    "SigV4 URLs dura sólo una hora a la mayoría",
+    "Las URL de SigV4 duran como máximo una hora",
     "Su período de sesiones de papel expiraba primero",
     "La política de bucket bloquea las llamadas GET",
     "La URL se utilizó dos veces"
@@ -900,7 +900,7 @@
   },
   "AWSDVA-T2-025": {
    "stem": "Una aplicación de Python debe enumerar cada objeto en un bucket con millones de llaves. ¿Qué debe usar el código SDK?",
-   "explanation": "ListObjectsV2 vuelve a la mayoría de una página de claves por llamada, por lo que un paginador sigue las tokens de continuación. MaxKeys no puede elevar el tamaño de la página más allá de su límite.",
+   "explanation": "ListObjectsV2 devuelve como máximo una página de claves por llamada, por lo que un paginador usa los tokens de continuación. MaxKeys no permite ampliar el tamaño de la página más allá de su límite.",
    "options": [
     "Una sola llamada ListBuckets con filtro",
     "MaxKeys se puso en un millón",

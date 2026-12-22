@@ -25,10 +25,10 @@
  },
  "FLLIFE-PRO-004": {
   "question": "¿Qué diseño de seguro de vida completa todo su financiación premium necesaria cuando el contrato comienza?",
-  "optionA": "Vida entera ordinaria",
+  "optionA": "Seguro ordinario de vida entera",
   "optionB": "Vida entera pagada",
   "optionC": "Vida universal flexible-premium",
-  "optionD": "Vida entera de un solo premio",
+  "optionD": "Seguro de vida entera de prima única",
   "explanation": "La vida entera de un solo premio se paga con un pago en el comienzo. Pagar una prima en una política de vida entera ordinaria no completa su financiación."
  },
  "FLLIFE-PRO-005": {
@@ -306,8 +306,8 @@
  "FLLIFE-PRV-003": {
   "question": "¿Qué corredor puede mantener la cobertura de vida ordinaria activa sin primas durante una discapacidad total calificada?",
   "optionA": "Cláusula adicional de seguro temporal",
-  "optionB": "Prestación por pagar",
-  "optionC": "Renuncia de prima",
+  "optionB": "Beneficio por incapacidad o fallecimiento del pagador",
+  "optionC": "Exención del pago de primas",
   "optionD": "Ingresos por discapacidad",
   "explanation": "Exención de primas de excusas primas cuando el asegurado satisface la definición de discapacidad y otras condiciones del jinete. No requiere utilizar valor efectivo para pedir prestado cada pago."
  },
@@ -316,12 +316,12 @@
   "optionA": "Regreso de prima",
   "optionB": "Muerte accidental",
   "optionC": "Ingresos por discapacidad",
-  "optionD": "Garantía de insurabilidad",
+  "optionD": "Garantía de asegurabilidad",
   "explanation": "Garantizado permisos de insurabilidad especificados compras sin nuevas pruebas de insurabilidad. Garantiza el acceso bajo el jinete, no gratis cobertura adicional."
  },
  "FLLIFE-PRV-005": {
   "question": "¿Qué corredor de políticas juveniles se ocupa de las primas futuras si el adulto financia la política muere?",
-  "optionA": "Prestación por pagar",
+  "optionA": "Beneficio por incapacidad o fallecimiento del pagador",
   "optionB": "Prestaciones a plazo de los niños",
   "optionC": "Prestación por muerte acelerada",
   "optionD": "Opción de compra garantizada",
@@ -620,7 +620,7 @@
   "optionA": "Principio de indemnización",
   "optionB": "Principio de adhesión",
   "optionC": "Principio de subrogación",
-  "optionD": "Utmost buena fe",
+  "optionD": "Máxima buena fe",
   "explanation": "El manual del DFS explica que un asegurador prepara el contrato y el solicitante lo acepta o lo rechaza. Esta característica de adherencia es compatible con la interpretación de la ambigüedad a favor del asegurado."
  },
  "FLLIFE-APP-007": {
@@ -945,9 +945,9 @@
  },
  "FLLIFE-COM-003": {
   "question": "Un asegurador formado bajo la ley Georgia vende políticas de Florida. ¿Cuál es su clasificación de Florida?",
-  "optionA": "Asegurador doméstico",
+  "optionA": "Aseguradora constituida en el propio estado",
   "optionB": "Compañía de seguros constituida en otro país",
-  "optionC": "Seguros extranjeros",
+  "optionC": "Aseguradora constituida en otro estado",
   "optionD": "Compañía de seguros no autorizada",
   "explanation": "La formación bajo las leyes de otro estado hace que el asegurador extranjero en Florida. La autorización para vender es una pregunta separada del domicilio."
  },
@@ -970,7 +970,7 @@
  "FLLIFE-COM-006": {
   "question": "¿Cuál oficina de Florida tiene autoridad sobre la solvencia de aseguradoras y aprobación de forma de política?",
   "optionA": "División de Servicios de Agentes de Seguros y Organismos",
-  "optionB": "Reglamento de la Oficina de Seguros",
+  "optionB": "Oficina de Regulación de Seguros",
   "optionC": "División de Rehabilitación y Liquidación",
   "optionD": "Oficina del Defensor del Consumidor de Seguros",
   "explanation": "En la sección 20.121 se asignan a la Oficina de Regulación de Seguros la solvencia, las tasas y los formularios de política de los aseguradores."
@@ -1066,7 +1066,7 @@
  "FLLIFE-COM-018": {
   "question": "Un agente de Florida desvía $500 de la prima de un cliente. ¿Qué clasificación de delitos se aplica?",
   "optionA": "Delitos menores de primer grado",
-  "optionB": "Tercero de grado",
+  "optionB": "Delito grave de tercer grado",
   "optionC": "Felony de segundo grado",
   "optionD": "Felony de primer grado",
   "explanation": "En la sección 626.561 3), la desviación no autorizada de más de 300 dólares, pero menos de 20.000 dólares, es un delito de tercer grado, que abarca la desviación temporal y permanente."
@@ -1163,7 +1163,7 @@
   "question": "¿Con quién debe un agente de Florida presentar el calendario para una comisión de otra manera legal rebate?",
   "optionA": "Departamento de Servicios Financieros",
   "optionB": "Aseguradora que emite la póliza",
-  "optionC": "Reglamento de la Oficina de Seguros",
+  "optionC": "Oficina de Regulación de Seguros",
   "optionD": "Agente supervisor de la agencia",
   "explanation": "El calendario de rebate debe ser presentado con el asegurador que emita la política. La sección 626.572 también requiere que el horario sea exhibido de manera prominente en la vista pública en el lugar de negocio del agente y una copia que esté disponible para los asegurados bajo petición."
  },
@@ -1228,7 +1228,7 @@
   "optionA": "Reemplazo abusivo de pólizas de la misma aseguradora (churning)",
   "optionB": "Sustitución engañosa de una póliza (twisting)",
   "optionC": "Deslizamiento",
-  "optionD": "Rebatir",
+  "optionD": "Devolución indebida de primas o incentivos",
   "explanation": "Comparaciones engañosas que se utilizan para inducir a la rendición de políticas o una política con otro asegurador cae dentro de la retorsión. La preocupación por el aumento de los problemas especificaba el uso indebido de los valores de política existentes con el mismo asegurador; las preocupaciones correderas agregaban cobertura y la reducción de preocupaciones por un incentivo o retorno de la consideración."
  },
  "FLLIFE-COM-039": {

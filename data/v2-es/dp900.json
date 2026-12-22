@@ -1647,7 +1647,7 @@
     "Muchos valores con una difusión uniforme",
     "Un valor que cambia en cada actualización"
    ],
-   "explanation": "Una buena clave de partición tiene muchos valores distintos y difunde datos y solicitudes uniformemente, ya que una partición lógica puede mantener a la mayoría de 20 GB."
+   "explanation": "Una buena clave de partición tiene muchos valores distintos y distribuye los datos y las solicitudes de manera uniforme, ya que una partición lógica admite como máximo 20 GB."
   },
   "DP900-D-060": {
    "stem": "¿Qué arquitectura no tiene capa de lote y trata todos los datos como un flujo que se puede reproducir?",

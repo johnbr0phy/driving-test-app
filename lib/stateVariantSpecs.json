@@ -8051,6 +8051,101 @@
         "arSkin": "Skin Care & Services",
         "arNails": "Nail Care & Services"
       }
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "idBase": 10946650,
+      "examLabel": "Nevada Cosmetologist Theory & Law Tests",
+      "fullName": "Nevada Cosmetologist theory and state law tests",
+      "total": 125,
+      "general": 7,
+      "passPct": 75,
+      "blueprint": {
+        "nvSafety": 28,
+        "nvTrichology": 5,
+        "nvShampoo": 4,
+        "nvStyling": 5,
+        "nvCutting": 9,
+        "nvColor": 14,
+        "nvWaving": 12,
+        "nvRelaxing": 12,
+        "nvSkin": 5,
+        "nvNails": 6,
+        "nvLaw": 25
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the February 2026 Nevada candidate handbook from Pearson VUE, NRS 644A and NAC 644A. Independent practice, unaffiliated with the board or Pearson VUE.",
+      "trainingCovers": "Nevada law, safety and sanitation, hair structure, scalp care, cutting and styling, haircolor, perms and relaxers, skin and nails",
+      "setNames": {
+        "1": "Nevada State Law",
+        "2": "Safety & Sanitation",
+        "3": "Hair, Scalp, Cutting & Color",
+        "4": "Perms, Relaxers, Skin & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "nvLaw"
+        ],
+        "2": [
+          "nvSafety"
+        ],
+        "3": [
+          "nvTrichology",
+          "nvShampoo",
+          "nvStyling",
+          "nvCutting",
+          "nvColor"
+        ],
+        "4": [
+          "nvWaving",
+          "nvRelaxing",
+          "nvSkin",
+          "nvNails"
+        ]
+      },
+      "heroLead": "Practice the 100-question theory test and the 25-question Nevada law test. The real theory test allows 2 hours and adds 20 unscored questions. The law test allows 30 minutes.",
+      "testsHeading": "Combined practice with 125 questions",
+      "passLine": "You need 75% on each test, theory and state law.",
+      "statePapers": [
+        {
+          "label": "Theory",
+          "minutes": 120,
+          "categories": [
+            "nvSafety",
+            "nvTrichology",
+            "nvShampoo",
+            "nvStyling",
+            "nvCutting",
+            "nvColor",
+            "nvWaving",
+            "nvRelaxing",
+            "nvSkin",
+            "nvNails"
+          ]
+        },
+        {
+          "label": "Nevada State Law",
+          "minutes": 30,
+          "categories": [
+            "nvLaw"
+          ]
+        }
+      ],
+      "note": "Nevada Cosmetologist, Pearson VUE candidate handbook stamped rev 02/2026: theory test of 100 scored items plus 20 pretest, 2 hours, 75%; separate state law test of 25 scored items, 30 minutes, 75%. Nevada's own outline, not NIC. The outline gives ranges, and the counts are Tigertest's choice inside them. No outline is published for the law test. The practical exam is not modelled. 7 adapted national items and 118 new items. Category labels needed: nvSafety Rules, Regulations & Safety, nvTrichology Trichology, nvShampoo Shampoo & Scalp Analysis, nvStyling Styling, nvCutting Haircutting, nvColor Haircolor & Lightening, nvWaving Permanent Waving, nvRelaxing Chemical Straightening & Relaxing, nvSkin Esthetics, nvNails Nails, nvLaw Nevada State Law. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "categoryLabels": {
+        "nvSafety": "Rules, Regulations & Safety",
+        "nvTrichology": "Trichology",
+        "nvShampoo": "Shampoo & Scalp Analysis",
+        "nvStyling": "Styling",
+        "nvCutting": "Haircutting",
+        "nvColor": "Haircolor & Lightening",
+        "nvWaving": "Permanent Waving",
+        "nvRelaxing": "Chemical Straightening & Relaxing",
+        "nvSkin": "Esthetics",
+        "nvNails": "Nails",
+        "nvLaw": "Nevada State Law"
+      }
     }
   ],
   "esthetician": [

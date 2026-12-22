@@ -244,6 +244,10 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    soapGeneral: "General Probability",
+    soapDiscrete: "Discrete Variables and Moments",
+    soapContinuous: "Continuous Variables and Payments",
+    soapMultiple: "Multivariate Random Variables",
     bcFourPas: "Passengers and licences",
     bcFourDrv: "Driving and braking",
     bcFourIns: "Vehicle checks and air brakes",

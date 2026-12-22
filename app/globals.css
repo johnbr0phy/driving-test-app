@@ -11485,6 +11485,20 @@
     --brand-gradient-to: 133 40% 96%;
   }
 
+  /* SOA Exam P midnight blue */
+  [data-theme="soap"] {
+    --brand: 235 20% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 235 40% 96%;
+    --brand-hover: 235 20% 6%;
+    --brand-dark: 235 20% 5%;
+    --brand-darker: 235 15% 4%;
+    --brand-muted: 235 30% 68%;
+    --brand-border: 235 30% 80%;
+    --brand-border-light: 235 25% 90%;
+    --brand-gradient-to: 225 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11531,6 +11545,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="soap"] {
+    --brand: 235 20% 50%;
+    --brand-hover: 235 20% 42%;
+    --brand-light: 235 40% 13%;
+    --brand-gradient-to: 225 40% 11%;
+    --brand-border-light: 235 25% 24%;
+    --brand-border: 235 30% 34%;
+    --brand-muted: 235 30% 45%;
+    --brand-dark: 235 20% 65%;
+    --brand-darker: 235 15% 78%;
   }
 
   .dark [data-theme="cabc4"] {

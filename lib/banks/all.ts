@@ -671,3 +671,4 @@ import "./sfsales";
 import "./sfservice";
 import "./awsscs";
 import "./cabc4";
+import "./soap";

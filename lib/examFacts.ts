@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  soap: {
+    answer:
+      "The Society of Actuaries gives candidates three hours to answer 30 multiple-choice questions on Exam P. Each question has five choices and one correct answer. The exam covers general probability, univariate random variables and multivariate random variables.",
+    rows: [
+      { label: "Questions", value: "30, including unscored pilot questions" },
+      { label: "Time", value: "3 hours" },
+      { label: "Choices", value: "5 per question, with 1 correct answer" },
+      { label: "Scoring", value: "SOA scales exam forms and counts unanswered scored questions as incorrect." },
+      { label: "Reference", value: "SOA provides a standard normal table." },
+    ],
+    basedOn: "the Society of Actuaries Exam P syllabuses for November 2026, January 2027 and March 2027, checked December 2026",
+    source: { name: "Society of Actuaries Exam P syllabuses", url: "https://www.soa.org/education/exam-req/edu-exam-p-detail/study" },
+  },
   cabc4: {
     answer:
       "The ICBC Class 4 knowledge test is part of getting a commercial driver's licence in British Columbia. Both restricted and unrestricted applicants study the Class 4 chapters in Driving Commercial Vehicles. ICBC also tests traffic signs.",

@@ -1,0 +1,658 @@
+{
+  "author": "builder-adjuster-ky",
+  "novice": "novice-adjuster-ky",
+  "choices": "choices-adjuster-ky",
+  "reviewer": "reader-adjuster-ky",
+  "items": {
+    "ADJKY-LAW-001": {
+      "mistakes": {
+        "0": "The learner has the right total but thinks ethics takes a quarter of the hours.",
+        "2": "The learner takes 12 hours, a yearly share, as the whole two-year total.",
+        "3": "The learner halves the total and doubles the ethics share."
+      },
+      "defence": "",
+      "revision": "0b4e2cf2fe4cdb5510e357ab2cd6791ccd8525eee5b21a6007f3349ff551589c",
+      "novice": "knowledge",
+      "rule": "Need the Kentucky CE total and ethics hours.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJKY-LAW-002": {
+      "mistakes": {
+        "0": "The learner thinks only a conviction, not a charge, has to be reported.",
+        "1": "The learner knows service starts the clock but assumes a shorter 10-day notice period.",
+        "2": "The learner thinks reporting waits for a conviction and then is due quickly."
+      },
+      "defence": "The options cross two events with two periods, so both parts must be known.",
+      "revision": "82d3520c09739ee9e0308946eefb63571186566d0ac94dcd68ff08b4c7bef742",
+      "novice": "knowledge",
+      "rule": "Need both the trigger (indictment or conviction) and the deadline in Kentucky.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJKY-LAW-003": {
+      "mistakes": {
+        "1": "The learner thinks a trainee who has not passed the exam may renew once.",
+        "2": "The learner thinks a temporary license lasts half a year.",
+        "3": "The learner treats it like a short permit that can be extended to a full year."
+      },
+      "defence": "",
+      "revision": "a3a0b765c7e14bf477f1845efcdd918f487b9b0a115a7e77179523748bf6d6b0",
+      "novice": "knowledge",
+      "rule": "Need the Kentucky apprentice license term and renewal rule.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJKY-LAW-004": {
+      "mistakes": {
+        "0": "The learner reads \"days\" in its ordinary sense and misses the definition.",
+        "1": "The learner drops holidays but thinks weekends count.",
+        "3": "The learner thinks \"Monday through Friday\" includes holidays that fall on weekdays."
+      },
+      "defence": "All four readings of \"days\" are natural, and only the definition decides.",
+      "revision": "884c3c6715b2f701e7a1815ba3295fb7c4884869b82b5cbfbc033158583a22d3",
+      "novice": "knowledge",
+      "rule": "Need how the Kentucky regulation defines days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-LAW-005": {
+      "mistakes": {
+        "0": "The learner uses the 6% interest that applies to late workers' compensation installments.",
+        "1": "The learner applies the general legal rate of interest to insurance claims.",
+        "2": "The learner thinks a delay without good faith draws a punitive rate well above 12%."
+      },
+      "defence": "All four are believable statutory interest rates, and nothing in the stem points to one.",
+      "revision": "0c75c7adabd018213227bac02369212c2744b011476b90df5eab50f88c89ebd8",
+      "novice": "knowledge",
+      "rule": "Must know the specific Kentucky statutory rate (12% a year) for claims not settled in good faith on time; 6%, 8%, 12% and 18% are all plausible rates and nothing in the stem or the order of the values points to one.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJKY-LAW-006": {
+      "mistakes": {
+        "0": "The learner confuses the lawsuit threshold with the $500 line that makes insurance fraud a felony.",
+        "2": "The learner assumes the 1970s threshold has since been raised for inflation.",
+        "3": "The learner thinks minor injuries need half of the $10,000 basic benefit limit."
+      },
+      "defence": "",
+      "revision": "4e1d45cbe9c9f33498fe1efdaa1ad1781ee77e2622ef337214db0d392485897e",
+      "novice": "knowledge",
+      "rule": "Need the Kentucky no-fault medical expense threshold.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJKY-LAW-007": {
+      "mistakes": {
+        "0": "The learner thinks personal no-fault benefits follow the person, not the vehicle.",
+        "1": "The learner applies fault rules to a no-fault benefit.",
+        "3": "The learner thinks household coverage comes ahead of the occupied car."
+      },
+      "defence": "Benefits that follow the person, the fault or the household are all common ideas in auto claims, so the vehicle-first rule has to be known.",
+      "revision": "5a332e44cfe63442bf26de48d0a299129f185ee55f702862b674a7c344ce71d5",
+      "novice": "knowledge",
+      "rule": "Need Kentucky basic reparation benefit priority between the car's policy and the passenger's own.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-LAW-008": {
+      "mistakes": {
+        "1": "The learner thinks insurance fraud is a misdemeanor until the amount is very large.",
+        "2": "The learner puts the Class C line below $8,000 when it is $10,000.",
+        "3": "The learner thinks all serious fraud is graded at the $1,000,000 or organized crime level."
+      },
+      "defence": "The four grades are all in the same statute, so the dollar bands must be known.",
+      "revision": "bf53246aeb28d5c717b715483edb1b6da6e02ba31a5824776f8db8b50070e8c1",
+      "novice": "knowledge",
+      "rule": "Need Kentucky's fraud grade thresholds by claim amount.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJKY-WC-001": {
+      "mistakes": {
+        "0": "The learner applies retroactive pay from the first day although disability did not pass two weeks.",
+        "2": "The learner reverses the rule and pays seven days after a three-day wait.",
+        "3": "The learner thinks nothing is payable until disability passes two weeks."
+      },
+      "defence": "",
+      "revision": "ae70705d3d4e09463c4f96bd0ffeead7521ce49b0302b1e83be539869cfa2581",
+      "novice": "knowledge",
+      "rule": "Need the Kentucky seven-day waiting period and two-week retroactive rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJKY-WC-002": {
+      "mistakes": {
+        "0": "The learner uses the 30% figure that raises benefits for an employer violation.",
+        "1": "The learner thinks worker fault splits the benefit equally.",
+        "2": "The learner thinks workers' compensation is no-fault, so misconduct never changes the amount."
+      },
+      "defence": "",
+      "revision": "9bc6cdd9064c806c90822845733d2921eae94585e56a0fa37516b06dbaf59a81",
+      "novice": "knowledge",
+      "rule": "Need the Kentucky penalty percentage for not using a safety appliance.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-WC-003": {
+      "mistakes": {
+        "1": "The learner thinks an illegal hiring puts the minor outside the law.",
+        "2": "The learner thinks a corporate officer counts as an owner, not an employee.",
+        "3": "The learner thinks an unpaid volunteer cannot be an employee."
+      },
+      "defence": "",
+      "revision": "7e83935f1795bbc0a4cbc3b366813b1498a500f96985714e706fe3b59eb41035",
+      "novice": "knowledge",
+      "rule": "Need the Kentucky exemption list, which includes agricultural employment.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJKY-WC-004": {
+      "mistakes": {
+        "0": "The learner recalls a remarriage lump sum but gives it one year.",
+        "1": "The learner thinks remarriage only halves the benefit until retirement age.",
+        "3": "The learner thinks the death benefit is vested and remarriage does not affect it."
+      },
+      "defence": "A lump sum is offered for one year and for two, and only the statute settles which.",
+      "revision": "4d2ecc85b25a54131ce96954b541bea0134b4cb995b1ddb5c1ddef309a12196e",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's remarriage lump sum for a surviving spouse; one versus two years cannot be reasoned out, and the other options are also believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-WC-005": {
+      "mistakes": {
+        "0": "The learner applies the age 70 cutoff and overlooks \"whichever last occurs\".",
+        "1": "The learner thinks total disability benefits last for life.",
+        "2": "The learner uses the week limit for permanent partial disability."
+      },
+      "defence": "Age 70 is the better known cutoff, so the later-of rule must be applied to this worker's age.",
+      "revision": "f36215ca7451ea0ea49d315e76836c68a424715aea8347ea51a3d0e975a617a6",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's rule on when income benefits end for a worker injured late in life (age 70 versus four years after injury versus 520 weeks or death); all options are plausible and the stem points to none.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ADJKY-CAW-007": {
+      "mistakes": {
+        "0": "The learner thinks Part Two covers only the injured worker's own suit.",
+        "2": "The learner thinks a third-party-over action is barred by the exclusive remedy.",
+        "3": "The learner thinks a claim against the employer as manufacturer belongs only under products liability cover."
+      },
+      "defence": "The options are the real grants and exclusion of Part Two, so its content must be known.",
+      "revision": "dd19bef73af0924a54b6d050c7e8d5287882e79e6096b6d43b56ea58fd93d859",
+      "novice": "knowledge",
+      "rule": "Must know that Part Two excludes contractually assumed liability while covering dual capacity, spouse consequential and third-party-over suits; the stem does not point to any one.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ADJKY-CLM-001": {
+      "mistakes": {
+        "0": "The learner carries over the short 10-day notice used for policy cancellation.",
+        "1": "The learner thinks the 15-day reply period plus a few days for mailing sets the deadline.",
+        "3": "The learner thinks the period matches the 60 days common for proof of loss."
+      },
+      "defence": "Nothing in the stem hints at 35 days, and the four periods rise evenly.",
+      "revision": "4690794e990a658ebe49aa2f239213969fc263d69644a29fbdf05b36a81115d4",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's reopening window for an inadequate total loss check; the four day counts are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJKY-CLM-002": {
+      "mistakes": {
+        "1": "The learner uses the 15-day acknowledgment period.",
+        "2": "The learner repeats the 30 days that applies to the first delay notice.",
+        "3": "The learner carries over the 60-day proof of loss period to the insurer's status letters."
+      },
+      "defence": "",
+      "revision": "0221b37dde91683ef403aee924e94dffedafe434f9782ebf3888b416baeb86b9",
+      "novice": "knowledge",
+      "rule": "Need the interval for follow-up delay letters in Kentucky.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-CLM-003": {
+      "mistakes": {
+        "0": "The learner thinks paying the insurer's own estimate in full closes the claim.",
+        "2": "The learner thinks the insured's silence amounts to acceptance.",
+        "3": "The learner thinks a sworn proof of loss settles the amount for good."
+      },
+      "defence": "Each option is a point where a claim seems closed, and the regulation accepts only one of them.",
+      "revision": "bfe40359d60da66a8e255b7b3d8055389f6e92bc13963b836dcfa763898dce49",
+      "novice": "knowledge",
+      "rule": "Need the Kentucky rule that a final check without compromise requires payment of the policy limit.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ADJKY-CLM-004": {
+      "mistakes": {
+        "0": "The learner thinks a compromise midway is the standard remedy.",
+        "1": "The learner confuses this rule with appraisal and an umpire.",
+        "2": "The learner thinks the insurer may direct the car to its own shop."
+      },
+      "defence": "Every option is a normal way to settle an estimate dispute, and the regulation names just one.",
+      "revision": "d48de0faa7e85c4191ab5338f5150938b52399c7ad784a3baeff458f1c0c5b0f",
+      "novice": "knowledge",
+      "rule": "Must know the Kentucky alternative to paying the estimate difference (name a shop that will do it for that price); splitting or a third estimate are credible compromises.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ADJKY-CLM-005": {
+      "mistakes": {
+        "1": "The learner mixes up preserving defenses with recovery from a third party.",
+        "2": "The learner thinks appraisal settles coverage questions as well as amounts.",
+        "3": "The learner thinks late notice lets the insurer undo the whole policy."
+      },
+      "defence": "All four are real insurer notices, and only knowing what preserves defenses picks the right one.",
+      "revision": "e81f1a92115c28a82ec68040b7db76cf2224999aa40f1b06aaac2b49506c67a0",
+      "novice": "knowledge",
+      "rule": "Need to know a reservation of rights is the one-sided substitute for a nonwaiver agreement.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ADJKY-CLM-006": {
+      "mistakes": {
+        "0": "The learner confuses the full written report with the early contact an adjuster makes with the policyholder in the first days.",
+        "1": "The learner uses the 30-day cycle for interim reports.",
+        "3": "The learner uses the 45 days that applies to the closing report."
+      },
+      "defence": "",
+      "revision": "5e6473d64180d5bc9c91e78d942697d6759a2f51f26251c742c61a5f09528914",
+      "novice": "knowledge",
+      "rule": "Must know FEMA's Preliminary Report deadline (15 days); 5, 15, 30 and 45 days are all plausible and the order of the values gives no cue.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ADJKY-CLM-007": {
+      "mistakes": {
+        "0": "The learner thinks the lessor, not the lessee, picks the repair shop.",
+        "1": "The learner thinks only the insurer's own policyholder may choose the shop.",
+        "2": "The learner thinks motorcycles are left out as they are in some no-fault rules."
+      },
+      "defence": "All options are vehicle claims with no clue to the exemption.",
+      "revision": "42407df5105ac11a543fb63cb7a62510c1b4e5dee1abcb186bfa96e24f790d6d",
+      "novice": "knowledge",
+      "rule": "Need to know which claim type the Kentucky repair-facility notice rule excludes.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJKY-CON-002": {
+      "mistakes": {
+        "0": "The learner confuses carelessness with the dishonesty that defines moral hazard.",
+        "2": "The learner looks at the unlocked door as a physical condition instead of the attitude behind it.",
+        "3": "The learner thinks any behaviour affecting an insurer's duty to pay is a legal hazard."
+      },
+      "defence": "",
+      "revision": "144244496bca256b093e7e97a2c51644c9949066648f7fd668343e8af3b5c6a2",
+      "novice": "knowledge",
+      "rule": "Need the distinction between morale hazard (indifference) and moral hazard (dishonesty).",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJKY-LIA-001": {
+      "mistakes": {
+        "0": "The learner thinks the remaining driver gets a dollar for dollar credit for the settlement money, instead of a cut by the released driver's fault share.",
+        "1": "The learner applies the old common law rule that releasing one wrongdoer releases all.",
+        "3": "The learner thinks two wrongdoers always share the obligation equally, whatever their fault."
+      },
+      "defence": "Crediting the settlement dollars is the more natural guess, and many places use it, so the fault-share rule of KRS 411.182 has to be known.",
+      "revision": "112748140c2c064be3a586266582c941b49ca01383b32ac5eafca0322ae22c2c",
+      "novice": "knowledge",
+      "rule": "One has to know that Kentucky credits a settlement with one tortfeasor by that driver's apportioned share of fault (several liability under comparative fault), not by the dollars paid; the amount paid is an equally or more intuitive pick for a beginner, so no shortcut settles it.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJKY-CON-023": {
+      "mistakes": {
+        "1": "The learner thinks an employer who sends drivers onto the road assumes the risk of their crashes, when the doctrine is a defense about the claimant's own choice.",
+        "2": "The learner thinks giving an employee the vehicle is itself what makes the employer liable, when that claim needs the employer's own carelessness in choosing the driver.",
+        "3": "The learner thinks a crash that speaks for itself passes the blame to the employer, when the doctrine only lets a jury infer negligence."
+      },
+      "defence": "All four are real tort doctrines and none repeats a word of the stem, so the reader must know which one passes an employee's negligence to the employer.",
+      "revision": "a9ade5f8c15dc3618e81424fe24d23978d7dbb6d29d83fef5b7fbe52ed83258f",
+      "novice": "knowledge",
+      "rule": "Must know that vicarious liability is the term for imputing an employee's negligence to the employer; negligent entrustment also sounds like an employer doctrine and the stem does not paraphrase the answer.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJKY-CTR-001": {
+      "mistakes": {
+        "0": "The learner applies the life insurance rule to property.",
+        "2": "The learner thinks interest is tested when the claimant proves the claim.",
+        "3": "The learner thinks paying premium creates the insurable interest."
+      },
+      "defence": "Each date is one a policy uses, and life insurance uses another one, so the property rule has to be known.",
+      "revision": "f11c07fbbe549087c6fc2c9f3599e48557a0328bd0a4d05b3d5e3784560977dc",
+      "novice": "knowledge",
+      "rule": "Need the rule that property insurable interest is required at time of loss.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ADJKY-CTR-002": {
+      "mistakes": {
+        "0": "The learner thinks application statements must be literally true.",
+        "1": "The learner confuses statements made to get the policy with duties inside it.",
+        "2": "The learner thinks signing the application makes its facts agreed terms."
+      },
+      "defence": "All four are contract terms; the statutory contrast with warranties is needed.",
+      "revision": "eaf1882c3276f38ec3d0583de79d5aede961f50e4f1972db64322d15644ba8e7",
+      "novice": "knowledge",
+      "rule": "Need to know application statements are representations, not warranties.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ADJKY-PRV-015": {
+      "mistakes": {
+        "1": "The learner uses the 10 days' cancellation notice given to a mortgagee.",
+        "2": "The learner assumes the lender gets half the insured's 60 days.",
+        "3": "The learner thinks the lender gets extra time beyond the insured's 60 days."
+      },
+      "defence": "The periods are all common policy periods, so the mortgage clause must be recalled.",
+      "revision": "6d6858b653ab54fb43b99fafb8832ae4ed6711b100207a3d29f243188a55c134",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 mortgage clause filing period for the lender; 30, 60 and 90 days are equally plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-DWL-001": {
+      "mistakes": {
+        "0": "The learner confuses vacancy with a short absence such as a vacation.",
+        "1": "The learner carries over the 30-day vacancy period of older fire policies.",
+        "3": "The learner thinks the owner gets a full season to sell or rent the empty house."
+      },
+      "defence": "All options are plausible vacancy periods in the same form, so the figure has to be recalled.",
+      "revision": "4bc86589b5a195b4fcc3dfb628ef06aa54b8664b4fd1cdea57ff8e60db810e68",
+      "novice": "knowledge",
+      "rule": "Need the dwelling form vacancy limit for vandalism (60 days).",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-HOM-001": {
+      "mistakes": {
+        "0": "The learner applies the $200 limit for money and precious metals.",
+        "1": "The learner applies the limit for firearms or silverware.",
+        "2": "The learner thinks replacement value is paid up to the Coverage C limit."
+      },
+      "defence": "",
+      "revision": "77cbe49645033a7298e8cb735280d554aa13892ada7484c9041cac87174fb366",
+      "novice": "knowledge",
+      "rule": "Need the 2011 HO-3 theft sublimit for jewelry.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJKY-HOM-002": {
+      "mistakes": {
+        "0": "The learner uses the $1,000 floor and misses \"whichever is greater\".",
+        "2": "The learner uses the 50% share by which Coverage C is set from Coverage A.",
+        "3": "The learner thinks worldwide personal property cover applies in full at a second home."
+      },
+      "defence": "Each amount comes from a real homeowners figure; the 10% rule for another residence has to be recalled and applied.",
+      "revision": "1055634ea453c5d512ce5c367285a1e75d8e456915447af25c8f2b98a937a2ce",
+      "novice": "knowledge",
+      "rule": "Need the 10 percent limit for property usually at another residence.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJKY-HOM-003": {
+      "mistakes": {
+        "0": "The learner thinks any school-age child who can form intent is held to it, so the line is about age 10.",
+        "1": "The learner ties responsibility for deliberate damage to driving age.",
+        "3": "The learner thinks a minor's deliberate acts are always covered until legal adulthood."
+      },
+      "defence": "",
+      "revision": "f6dc376d807f2d0dfd0adcf1a711f4a0a9f1f3cc5711f95d3acfd6ad5e486d88",
+      "novice": "knowledge",
+      "rule": "Need the age in the intentional damage exclusion (13).",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJKY-HOM-008": {
+      "mistakes": {
+        "1": "The learner confuses the limit with a three-day waiting period.",
+        "2": "The learner uses the 30-day period from the newly acquired residence rule.",
+        "3": "The learner uses a 60-day period from the proof of loss rule."
+      },
+      "defence": "",
+      "revision": "8f6dbdc9dba4e7453c8a5b2ad549e4c03ab865de2b6066647d788ba8356445db",
+      "novice": "knowledge",
+      "rule": "Need the civil authority time limit (two weeks).",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-HOM-004": {
+      "mistakes": {
+        "0": "The learner thinks a partial payment applies to ornamental plants.",
+        "2": "The learner thinks windstorm is covered for trees because it is for the house.",
+        "3": "The learner treats the $500 per-tree cap as a set payment."
+      },
+      "defence": "A windstorm loss sounds covered, and the $500 per-tree cap draws those who half know the rule.",
+      "revision": "595719422eafb4307ab56116c7536a25ccaebecad799553b57e9fb0f44bc9035",
+      "novice": "knowledge",
+      "rule": "Need that the HO-3 tree coverage does not include windstorm.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJKY-HOM-021": {
+      "mistakes": {
+        "0": "The learner thinks the business exclusion reaches only medical payments.",
+        "1": "The learner thinks medical payments are no-fault and so apply even to clients.",
+        "2": "The learner thinks any fall at the insured home is covered, whatever the visitor's reason."
+      },
+      "defence": "",
+      "revision": "7f9cee84fd98728dc32c7e9d0f869abf42248a264dc38c1c07eb8c3ccc1f78c9",
+      "novice": "knowledge",
+      "rule": "Need to know the business exclusion removes both liability and medical payments for a home business.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-HOM-030": {
+      "mistakes": {
+        "1": "The learner thinks mechanical equipment is outside a flood policy.",
+        "2": "The learner thinks cleanup is the owner's cost.",
+        "3": "The learner thinks spending before any damage cannot be a covered loss."
+      },
+      "defence": "",
+      "revision": "68250d568127a0a562d7b9ca8088fbd465e1ac21065d665f086f8580f7420192",
+      "novice": "knowledge",
+      "rule": "Need which items NFIP excludes versus covers, such as living expenses, debris and sandbags.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJKY-UMB-001": {
+      "mistakes": {
+        "0": "The learner thinks slander is an intentional act that no liability policy covers.",
+        "1": "The learner thinks an umbrella does not sit above auto cover.",
+        "3": "The learner thinks an umbrella only fills gaps and does not add to homeowners limits."
+      },
+      "defence": "All four are everyday claims; only knowledge of the care, custody or control exclusion separates the borrowed trailer.",
+      "revision": "e8fb410820e21fbcf7e6c502b3af9b3eb8b8f3cc3b9ed0897a5769d05954fc97",
+      "novice": "knowledge",
+      "rule": "Must know umbrellas exclude damage to property in the insured's care; the two over-limit claims can be ruled out, but slander versus the borrowed trailer needs that knowledge.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ADJKY-AUT-006": {
+      "mistakes": {
+        "0": "The learner uses the four-day rule for physical damage coverage that no listed car carries.",
+        "1": "The learner applies the 30-day period of older auto policy forms.",
+        "2": "The learner thinks the grace period matches the 60-day periods found in property policies."
+      },
+      "defence": "Four days is a real figure in the same definition, so the reader must know that it belongs to physical damage and 14 days to liability.",
+      "revision": "ffee2d900779bdb606c30b2c3be393f02f543495f79562381d62e92d4b10fa99",
+      "novice": "knowledge",
+      "rule": "Must know the 2005 PAP's 14 day notice period for an additional car; 30 days is equally or more plausible and the order of the values gives no cue.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ADJKY-AUT-014": {
+      "mistakes": {
+        "0": "The learner thinks collision needs contact with another car or object.",
+        "2": "The learner confuses damage to the insured's car with damage to others.",
+        "3": "The learner thinks losing control on ice is driver error that is not covered."
+      },
+      "defence": "",
+      "revision": "798f82b941d2ab0de87f8b59cb613d07a28bfc9c342eb99feb3a18b1f168b1db",
+      "novice": "knowledge",
+      "rule": "Need that overturn is defined as collision even with nothing hit.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJKY-AUT-001": {
+      "mistakes": {
+        "0": "The learner thinks there is no waiting period after a theft.",
+        "1": "The learner uses the 24-hour rule for losses other than theft.",
+        "3": "The learner thinks the waiting period is the three days that business income coverage uses."
+      },
+      "defence": "Both 24 and 48 hours are in the form, and the theft rule must be told from the other.",
+      "revision": "6463321070d702e13ee845d9c4db0277e635948b5bcd9f7e30aed0ce738e2f00",
+      "novice": "knowledge",
+      "rule": "Need the PAP theft waiting period (48 hours).",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-AUT-002": {
+      "mistakes": {
+        "1": "The learner thinks any driver who flees is a hit-and-run driver, even without contact.",
+        "2": "The learner thinks a police report replaces the need for contact.",
+        "3": "The learner thinks uninsured motorists coverage pays for damage to the car."
+      },
+      "defence": "The hit-and-run option sounds right to someone who does not know the physical contact wording.",
+      "revision": "4219ba1f4990c022fea0d56d2951060fe4c6ae7bde811b42f4152223211cdb28",
+      "novice": "knowledge",
+      "rule": "Need to know the ISO hit-and-run definition requires physical contact.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJKY-AUT-003": {
+      "mistakes": {
+        "0": "The learner thinks the two drivers' liability limits are compared.",
+        "2": "The learner confuses underinsured with uninsured, where the state minimum matters.",
+        "3": "The learner uses the limits-to-limits test instead of the damages test."
+      },
+      "defence": "",
+      "revision": "501511667cbcf2341594cc88ce253e5d95eb6fb9b0fbcc759401b2706a16656d",
+      "novice": "knowledge",
+      "rule": "Need Kentucky's definition of underinsured, measured against the judgment.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-CPR-002": {
+      "mistakes": {
+        "0": "The learner thinks every named insured has equal power over the policy.",
+        "1": "The learner thinks added insured status brings rights to control the policy.",
+        "2": "The learner thinks the lender's interest in the building lets it end the policy."
+      },
+      "defence": "Other parties with an interest in the policy are offered; the first named insured role has to be known.",
+      "revision": "d0a3bba625937ecc0090a704696a35e95140fb4bd3c38d1c3698276946fd4507",
+      "novice": "knowledge",
+      "rule": "Need that only the first named insured may cancel.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ADJKY-BOP-001": {
+      "mistakes": {
+        "1": "The learner confuses the seasonal increase with the 10% extensions common in property forms.",
+        "2": "The learner thinks the increase should track how much holiday stock can grow rather than a fixed policy figure.",
+        "3": "The learner mixes up the increase with the 80% coinsurance figure."
+      },
+      "defence": "",
+      "revision": "d0f302423b9ce52229d5948a1a391b3d538cc16c5eb8e6e2b643b4446b32457e",
+      "novice": "knowledge",
+      "rule": "Need the businessowners seasonal increase percentage.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-CPR-007": {
+      "mistakes": {
+        "0": "The learner divides the limit by the full value and skips the 90%.",
+        "1": "The learner applies the coinsurance percentage straight to the loss.",
+        "3": "The learner thinks a loss below the limit is always paid in full."
+      },
+      "defence": "",
+      "revision": "c56c9aa16ff5c91c9b744e2ae053add931694efef9f0f9a0eb0e630147721fbe",
+      "novice": "knowledge",
+      "rule": "Need the coinsurance formula: carried 600k over required 900k, times the loss.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJKY-CRM-001": {
+      "mistakes": {
+        "0": "The learner carries over the 30-day cancellation notice to the discovery period.",
+        "1": "The learner uses the 120-day proof of loss period.",
+        "2": "The learner applies the one-year period kept for ERISA plans."
+      },
+      "defence": "The other periods are used in crime forms or are close by, so the 60-day discovery period must be known.",
+      "revision": "168fc1a24847554d046abdddad04d9c1309149fe59c1a4a8556dd36332ab0dca",
+      "novice": "knowledge",
+      "rule": "Must know the ISO discovery form's extended discovery period after cancellation; 30, 60, 120 days and one year all sound reasonable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJKY-BLR-001": {
+      "mistakes": {
+        "0": "The learner reverses the clause and thinks the blast is covered and the fire excluded.",
+        "2": "The learner thinks a special form covers both because it covers all risks.",
+        "3": "The learner thinks an excluded cause also bars everything that follows it."
+      },
+      "defence": "All combinations of fire and explosion are offered; the clause that gives back fire damage must be known.",
+      "revision": "f32d02be55d710cf2d13f98b686f795ed209181a54aecf569f809935c0890681",
+      "novice": "knowledge",
+      "rule": "Need that special form excludes boiler explosion but covers the ensuing fire.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJKY-CRP-001": {
+      "mistakes": {
+        "0": "The learner applies the prompt next-day reporting used for theft losses to crop damage.",
+        "1": "The learner thinks a grower may take a week to inspect the field and judge the damage before giving notice.",
+        "3": "The learner uses the outer limit after the insurance period ends as the period from discovery."
+      },
+      "defence": "",
+      "revision": "f5f433414f77f377113ef94539b723e342c050cce035a990623735f307c01aae",
+      "novice": "knowledge",
+      "rule": "Need the federal crop notice deadline (72 hours).",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJKY-CRP-002": {
+      "mistakes": {
+        "1": "The learner thinks the basic catastrophic level of 50% yield is enough.",
+        "2": "The learner takes a common buy-up coverage level for the minimum the rule requires.",
+        "3": "The learner thinks the maximum coverage level is required."
+      },
+      "defence": "",
+      "revision": "caa1dabd23e51e89df13ee0f06095a86bb9c820b67e5aff921b81e367ce9b0c4",
+      "novice": "knowledge",
+      "rule": "Need the federal minimum coverage level for deleting hail.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-LIA-009": {
+      "mistakes": {
+        "0": "The learner thinks medical payments, being no-fault, sit outside the aggregate.",
+        "2": "The learner thinks Coverage B has its own aggregate.",
+        "3": "The learner thinks premises claims are held only to the occurrence limit."
+      },
+      "defence": "",
+      "revision": "6a0d4090108e855b5c1e008ea2bf02c143aee5aead9cd1450d9894d080af110c",
+      "novice": "knowledge",
+      "rule": "Need that products-completed operations has its own aggregate.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJKY-LIA-015": {
+      "mistakes": {
+        "0": "The learner stretches the \"your work\" exclusion to other people's property.",
+        "1": "The learner thinks poor workmanship is excluded whatever it damages.",
+        "2": "The learner thinks small losses to a customer go under medical payments."
+      },
+      "defence": "Two options are arguments adjusters do raise, so the reach of the \"your work\" exclusion must be understood.",
+      "revision": "e298e167d360761ffcdcece800066b0c99909266e94d1da3d595bdfa74d69047",
+      "novice": "knowledge",
+      "rule": "Need to know the CGL your-work exclusion does not reach damage to the customer's other property.",
+      "pick": 3,
+      "why": "G"
+    }
+  }
+}

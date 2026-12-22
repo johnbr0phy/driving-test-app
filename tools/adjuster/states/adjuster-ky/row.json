@@ -1,0 +1,63 @@
+{
+  "code": "KY",
+  "name": "Kentucky",
+  "examLabel": "Kentucky Property and Casualty Adjuster",
+  "fullName": "Kentucky property and casualty adjuster exam",
+  "total": 50,
+  "general": 37,
+  "passPct": 70,
+  "blueprint": {
+    "adjRegulation": 8,
+    "adjCommAutoWc": 6,
+    "adjPractice": 7,
+    "adjConcepts": 3,
+    "adjContracts": 3,
+    "adjHomeowners": 9,
+    "adjPersonalAuto": 5,
+    "adjCommProperty": 7,
+    "adjLiability": 2
+  },
+  "categoryLabels": {
+    "adjRegulation": "Kentucky Insurance Law",
+    "adjCommAutoWc": "Workers' Compensation & KRS 342",
+    "adjPractice": "Adjuster Claims",
+    "adjConcepts": "Insurance Principles & Liability Basics",
+    "adjContracts": "Insurance Contract & Property Basics",
+    "adjHomeowners": "Dwelling, Homeowners & Personal Lines",
+    "adjPersonalAuto": "Personal Auto",
+    "adjCommProperty": "Commercial Property, Crime & Crop",
+    "adjLiability": "Commercial General Liability"
+  },
+  "vendor": "Kentucky DOI",
+  "sourceLine": "Source-checked practice on the Kentucky Department of Insurance adjuster study outline (Mar 2012) and current Kentucky law. Not affiliated with the Kentucky Department of Insurance; confirm rules in official materials.",
+  "passLine": "The real exam needs 70% correct.",
+  "trainingCovers": "insurance law, workers' compensation, claims, personal lines, commercial lines and crop",
+  "setNames": {
+    "1": "Kentucky Law & Workers' Comp",
+    "2": "Claims & Insurance Basics",
+    "3": "Homeowners & Personal Auto",
+    "4": "Commercial Lines & Crop"
+  },
+  "setCategories": {
+    "1": [
+      "adjRegulation",
+      "adjCommAutoWc"
+    ],
+    "2": [
+      "adjPractice",
+      "adjConcepts",
+      "adjContracts"
+    ],
+    "3": [
+      "adjHomeowners",
+      "adjPersonalAuto"
+    ],
+    "4": [
+      "adjCommProperty",
+      "adjLiability"
+    ]
+  },
+  "heroLead": "Kentucky adjuster law, workers' comp, claims and policy forms.",
+  "testsHeading": "Full-length practice exam · 50 questions in the Kentucky outline's proportions",
+  "note": "Kentucky DOI property and casualty adjuster exam (independent or staff), given by the department itself, no vendor. Adjuster Examination Study Outline, March 2012, 50 items, still the file the department links in December 2026; 70% to pass (806 KAR 9:025, Section 3(4)). No exam time is published. The 20 outline areas are grouped into nine categories with their question counts kept. Kentucky law is 8 items and KRS 342 is 5, using the law in force in December 2026. 11 shared items and 39 written for this form. 4 sets (14, 13, 14 and 9 questions), 3 short tests and the full exam make 8 dashboard steps."
+}

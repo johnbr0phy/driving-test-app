@@ -242,3 +242,5 @@ verified. Run `verify` without a selection for the final decision.
   reviewers establishes factual certainty.
 
 Run offline tests with `python3 -I -m unittest discover -s tools/evidence`.
+
+GitHub extracts PDFs with a newer Poppler than most local machines. A row of leader dots can differ by one dot, so a quote that spans it passes locally and fails there (Nevada fine schedule, Dec 22 2026). Quote the label and the figures separately.

@@ -1,0 +1,1568 @@
+{
+  "author": "builder-realestatebroker-pa",
+  "novice": "novice-realestatebroker-pa",
+  "choices": "choices-realestatebroker-pa",
+  "reviewer": "reader-realestatebroker-pa",
+  "items": {
+    "REBRPA-COM-001": {
+      "mistakes": {
+        "1": "Thinks the rule tolerates three misses and acts on the fourth",
+        "2": "Thinks two misses in a row are enough",
+        "3": "Thinks half a year of monthly meetings must be missed"
+      },
+      "defence": "",
+      "revision": "8818218d41251807f0e61cc3b2b41ad5dccb6adcd41d5413a23145580363938d",
+      "novice": "knowledge",
+      "rule": "Must know the number of missed meetings that forfeits a seat.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-COM-002": {
+      "mistakes": {
+        "0": "Remembers the per-licensee cap as $80,000 before dividing by eight",
+        "2": "Adds one $20,000 claim cap to the $100,000 before dividing by eight",
+        "3": "Applies the $20,000 per-claim cap and forgets the $100,000 per-licensee cap"
+      },
+      "defence": "",
+      "revision": "64d068c9f270907c7e8bd8455d9e94500cb4bdd5e5562cac7c07e591a39f38fc",
+      "novice": "knowledge",
+      "rule": "Must know the per-licensee cap of the Recovery Fund and prorate it.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-COM-003": {
+      "mistakes": {
+        "0": "Carries over a two-year civil limitation period",
+        "1": "Borrows the 90-day periods used elsewhere in the licensing act",
+        "3": "Thinks the fund uses a six-month filing window"
+      },
+      "defence": "The filing window is statutory; four plausible limitation periods cannot be separated by reasoning.",
+      "revision": "8fc0b3364df36fcff3cddddaf9af8da49a6c8e5910bd398c3e881777a1d080f9",
+      "novice": "knowledge",
+      "rule": "Must know the Recovery Fund application deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-COM-004": {
+      "mistakes": {
+        "0": "Borrows the 180-day period for filing a discrimination complaint",
+        "1": "Remembers a two-month administrative waiting period",
+        "2": "Borrows the 30-day notice periods in the licensing act"
+      },
+      "defence": "",
+      "revision": "9d52b82b67b2e68395aea4ad9e1385b968fedfcac3746a0c0cb47ea56ba54e2c",
+      "novice": "knowledge",
+      "rule": "Must know the waiting period before the Commission may act.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-LIC-001": {
+      "mistakes": {
+        "1": "Adds the law credits to the office management credits",
+        "2": "Thinks a single one-credit course is enough",
+        "3": "Uses the 6 credits required from the listed Commission courses"
+      },
+      "defence": "Needs the credit split in the regulation; 1, 4 and 6 are all workable course loads.",
+      "revision": "8bfda27b4c96e0af4815439d028550393c2ecef74980f53614003c7ff05b6b07",
+      "novice": "knowledge",
+      "rule": "Must know the office management credit requirement.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-LIC-002": {
+      "mistakes": {
+        "0": "Thinks only the president or one named officer is covered",
+        "1": "Thinks ownership exempts everyone acting for the company",
+        "3": "Remembers a smaller cap of three"
+      },
+      "defence": "",
+      "revision": "587a803bd1cc9e9bce39b9ed9392b7711f3439628e451f668f1998d6bb9cc74a",
+      "novice": "knowledge",
+      "rule": "Must know the officer limit for a corporation selling its own land.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-LIC-003": {
+      "mistakes": {
+        "0": "Thinks officers of a licensed company rank as associate brokers",
+        "1": "Applies the broker of record rule to every officer",
+        "2": "Thinks the broker of record's license covers the officers"
+      },
+      "defence": "",
+      "revision": "8dcf89a801814a30fe774a71b5c242bf707409e188247a18ecdbc5a3011600ee",
+      "novice": "knowledge",
+      "rule": "Must know which license level Pennsylvania requires of a corporate officer who sells.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-LIC-004": {
+      "mistakes": {
+        "0": "Thinks any lapse means retaking the examination, which starts at five years",
+        "2": "Thinks a lapsed licensee repeats a prelicensing course",
+        "3": "Doubles the 14 hours for the missed renewal periods"
+      },
+      "defence": "Requires both the 14-hour rule and the five-year examination trigger; every option is a natural reactivation step.",
+      "revision": "fb46380bb758e7d4331586facb5aca09d642a291a43cfb4b167a9a39894c1ae6",
+      "novice": "knowledge",
+      "rule": "Must know the reactivation requirement for a long-lapsed license.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-LIC-005": {
+      "mistakes": {
+        "0": "Thinks the new employer's confirmation authorises him",
+        "1": "Thinks he may work under the new broker's license",
+        "3": "Thinks the old license stays usable, although it is returned with the notice"
+      },
+      "defence": "",
+      "revision": "9ebc14b22d3f1458896d47cbddd384819a69be18029fd54b17dea2f9aac4087c",
+      "novice": "knowledge",
+      "rule": "Must know the former broker-issued license serves in the interim, which is counterintuitive.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRPA-LIC-006": {
+      "mistakes": {
+        "0": "Assumes the grade rises only to the top misdemeanor",
+        "2": "Applies the first-offense grade again",
+        "3": "Assumes a one-step rise to a mid-level misdemeanor"
+      },
+      "defence": "The jump from summary offense to felony is unusual and has to be known.",
+      "revision": "c1bd84b476eda9a0b2120aa561ddb6e52c5b3431bfab1ac516f943b7cb1d126e",
+      "novice": "knowledge",
+      "rule": "Must know the grade of a repeat unlicensed-practice offence.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-AGY-001": {
+      "mistakes": {
+        "1": "Thinks the good-faith search duty continues until closing",
+        "2": "Thinks a later offer waits as a private backup",
+        "3": "Thinks an agreement of sale bars any further offer"
+      },
+      "defence": "A guesser may like presenting offers, but must know that the search duty stops while this one continues.",
+      "revision": "644c7438322a2aec86f5ee551d5a8e4f0690d1e248c1d4d1dd06cb73aa5c0ddd",
+      "novice": "knowledge",
+      "rule": "Must know the duty to present written offers continues while under contract unless waived; a beginner may narrow it by common sense to this or the hold-unless-fails option, though the wording 'must still do' leaves some knowledge needed.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRPA-AGY-002": {
+      "mistakes": {
+        "0": "Extends the broker's dual agency to the whole firm",
+        "1": "Thinks the listing firm's staff default to the seller",
+        "2": "Thinks the first client binds the rest of the firm"
+      },
+      "defence": "",
+      "revision": "51f5ca443d8f82a5188cb2427b82c94c2ff068e0646c483b1d26ff1e48ed1272",
+      "novice": "knowledge",
+      "rule": "Must know how designated agency leaves the firm's other licensees.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRPA-AGY-003": {
+      "mistakes": {
+        "1": "Thinks the conflict must be justified in writing",
+        "2": "Thinks the consent needs a fixed term as a listing does",
+        "3": "Mixes this up with naming designated agents"
+      },
+      "defence": "Names, dates and reasons all look like normal consent content; the statute singles out compensation.",
+      "revision": "a227a057b351ab9fbac78ea05d517b192b66f529d919f1196d4ce13d38542008",
+      "novice": "knowledge",
+      "rule": "Must know the required content of a dual agency consent.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRPA-AGY-004": {
+      "mistakes": {
+        "0": "Applies the oral-disclosure idea to the written notice",
+        "1": "Thinks the notice belongs with the signed lease",
+        "3": "Thinks only accepted applicants need the notice"
+      },
+      "defence": "",
+      "revision": "c008896834d8163851d49d73c61e451dac7cdc03496e5eda839aca1b3773d91a",
+      "novice": "knowledge",
+      "rule": "Must know when the rental consumer notice is due.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRPA-AGY-005": {
+      "mistakes": {
+        "0": "Thinks the notice comes with the representation contract",
+        "1": "Thinks the notice is due before an offer",
+        "2": "Borrows the three-business-day lender disclosure timing"
+      },
+      "defence": "Later milestones are common habits; the first meeting or showing has to be known.",
+      "revision": "a1d7c9975e3a637dae2a21e96941803879049e950bee76ab5ed2a2d13881fe1f",
+      "novice": "knowledge",
+      "rule": "Must know the Consumer Notice is due at the initial interview, not at a later phone-triggered deadline or with the agreement.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRPA-AGY-006": {
+      "mistakes": {
+        "0": "Applies the general contract remedy of reasonable value",
+        "2": "Applies the open listing memorandum exception to an exclusive listing",
+        "3": "Thinks out-of-pocket costs are always recoverable"
+      },
+      "defence": "Reasonable value and the memorandum exception both attract people with general contract knowledge.",
+      "revision": "f913c9a7f28bbf3f5aabb88fa734a0a1aa89f85d192b4c28a03203d64c829c62",
+      "novice": "knowledge",
+      "rule": "Must know an unsigned exclusive listing bars any commission in Pennsylvania; quantum meruit and memorandum options are believable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRPA-AGY-007": {
+      "mistakes": {
+        "0": "The reader believes any co-owner with a Pennsylvania license is enough and misses that all owners must be affiliated with the same broker.",
+        "1": "The reader believes a family member may share ownership because only the salesperson earns the commission, when every owner must be a licensee.",
+        "3": "The reader believes sole ownership by the licensee settles the matter and does not know the company may not present itself to the public as a real estate provider."
+      },
+      "defence": "",
+      "revision": "1657b837243eea56bce1f324faa39a079111259f63583d1732f820dafebabdb4",
+      "novice": "knowledge",
+      "rule": "Must know which ownership Pennsylvania allows for a salesperson's commission entity (who may co-own it and what it may do); a novice could as easily pick sole ownership or a same-firm co-owner as the unlicensed spouse.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRPA-AGY-008": {
+      "mistakes": {
+        "0": "Thinks ownership details are gathered at renewal",
+        "2": "Remembers a two-month window",
+        "3": "Borrows the ten-day notice for changing brokers"
+      },
+      "defence": "",
+      "revision": "ef88d7376aa97b715f2e426800dcbd8a02399a8ea719c799c2ba251f612f62b7",
+      "novice": "knowledge",
+      "rule": "Must know the reporting deadline for joining a qualified association.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-AGY-009": {
+      "mistakes": {
+        "1": "Thinks closing is the disclosure deadline",
+        "2": "Thinks disclosure is timely until the contract binds, after the offer has gone out",
+        "3": "Thinks a short period after acceptance is allowed"
+      },
+      "defence": "The gap between writing the offer and signing the agreement is the tested point.",
+      "revision": "ae07adcdf1022254dfb9eca2bd1120a0f6e8bb3aaee75f970987ce86117b2dd1",
+      "novice": "knowledge",
+      "rule": "Must know the timing rule for disclosing that the broker is on both sides.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRPA-AGY-010": {
+      "mistakes": {
+        "0": "Thinks written consent is what makes it lawful",
+        "1": "Thinks loyalty bars showing any competitor",
+        "2": "Thinks the breach turns on the buyer's representation"
+      },
+      "defence": "Loyalty reasoning points to yes or to consent; the regulation says the opposite.",
+      "revision": "204103ab355833fa33445009c7e195982d04760c35a3da7c13e27588ffb555aa",
+      "novice": "knowledge",
+      "rule": "Must know showing competing properties is not a breach by statute.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-REG-001": {
+      "mistakes": {
+        "0": "Mixes in the closed-transaction rule for sales volume ads",
+        "1": "Thinks a time period must be stated",
+        "2": "Thinks the data source must be cited"
+      },
+      "defence": "",
+      "revision": "6f96a0074c09205db4588f738f40091d56a1c73768be0e19311930c53ba53c94",
+      "novice": "knowledge",
+      "rule": "Must know what a superlative claim must identify; period and source both sound plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRPA-REG-002": {
+      "mistakes": {
+        "1": "Thinks broker approval of the ad is the test",
+        "2": "Applies the fictitious business name process to a person",
+        "3": "Thinks the legal name must appear beside the nickname"
+      },
+      "defence": "All four are sensible controls on a name; the regulation picks the application.",
+      "revision": "8fe43ec244c70341f2e7da996fcba9940a376e14209d1f0357b51c5af8803cdf",
+      "novice": "knowledge",
+      "rule": "Must know the nickname has to be on the license or renewal application.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-REG-003": {
+      "mistakes": {
+        "0": "Equates fair market value with the maker's list price",
+        "1": "Thinks actual cost is the honest figure",
+        "3": "Thinks the cautious lowest price is required"
+      },
+      "defence": "Suggested retail price is a close rival; the defined term must be known.",
+      "revision": "557bba3ad09d4c1ec7b3dc5af01dcd9fd23203d44463556f08df84852ea2f92a",
+      "novice": "knowledge",
+      "rule": "Must know which value the advertising rule requires for a prize; retail price and MSRP both sound plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-REG-004": {
+      "mistakes": {
+        "0": "The reader believes a salesperson's written account of events is presumed to prove what the broker knew, when the Act attaches that effect only to a course of dealing.",
+        "2": "The reader believes that profiting from the deal legally presumes the broker knew how it was done.",
+        "3": "The reader confuses the sworn complaint that can start a Commission case with evidence that establishes the broker's knowledge."
+      },
+      "defence": "",
+      "revision": "1df2225de86a6183d69ec566dc6e409c938e2090d316c2aebe94dd3c4d7d825e",
+      "novice": "knowledge",
+      "rule": "Must know the statute's wording that a persistently followed course of dealing by the salesperson is prima facie evidence of the broker's knowledge; a written statement or verified complaint sounds at least as much like evidence to a novice.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-REG-005": {
+      "mistakes": {
+        "0": "Thinks any licensee may be paid directly, bypassing the employing broker",
+        "1": "Thinks the broker-level training of an associate lets her be paid directly",
+        "2": "Thinks a thank-you fee to a past client is allowed"
+      },
+      "defence": "Must know that payment to another firm goes through its broker, whatever the license of the person who helped.",
+      "revision": "d15243e382b8eb79ce968938674041b4826cd276dcb1fb156b9f35af32f189af",
+      "novice": "knowledge",
+      "rule": "Must know a broker pays only another broker directly, not another firm's licensees.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRPA-REG-006": {
+      "mistakes": {
+        "0": "Borrows the seven-year tax record habit",
+        "1": "Thinks one renewal cycle is enough",
+        "3": "Borrows a five-year period used for other business records"
+      },
+      "defence": "Common retention periods surround the regulation's figure, so it must be recalled.",
+      "revision": "7d69009306661d23a9e586a34a0e85f262eb745a66ab87a948369cf0cfd1b26f",
+      "novice": "knowledge",
+      "rule": "Must know the record retention period.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRPA-REG-007": {
+      "mistakes": {
+        "1": "Thinks revocation must rest on local misconduct",
+        "2": "Thinks refusal is limited to new applicants with local faults",
+        "3": "Thinks suspension cannot copy another regulator's action"
+      },
+      "defence": "The lightest penalty is the barred one, which runs against intuition.",
+      "revision": "ccef06aca1f4e3c688bda1a9f0dc35ee2cc78540900899660efc53970345335f",
+      "novice": "knowledge",
+      "rule": "Must know which sanction the reciprocal discipline rule omits.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-REG-008": {
+      "mistakes": {
+        "0": "Borrows the three-business-day disclosure timing",
+        "2": "Thinks a copy is owed only if asked for",
+        "3": "Thinks a ten-day mailing period applies"
+      },
+      "defence": "Delivery within three business days is a normal office practice; the Act requires the copy at signing.",
+      "revision": "21e4a7a023623d70a9c9ae4899719084f1c9c0f6c8301136a5cac344b2b45b42",
+      "novice": "knowledge",
+      "rule": "Must know the copy is due at signing; 3 and 10 day limits are believable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRPA-REG-009": {
+      "mistakes": {
+        "0": "Overstates it by using the five-year inactivity figure",
+        "1": "Thinks one year of practice is enough",
+        "2": "Uses the two-year license period"
+      },
+      "defence": "",
+      "revision": "0f48892c57e2003a8718d22e648592b705631cabf42d4c8a55939b52d969dd6a",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania experience requirement for broker price opinions is three years.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-REG-010": {
+      "mistakes": {
+        "0": "Thinks public zoning records cure the omission",
+        "1": "Confuses void with voidable",
+        "3": "Thinks the defect frees both sides"
+      },
+      "defence": "Void, voidable by either side and voidable by the buyer are close rivals and only the rule separates them.",
+      "revision": "e3ecca5635c28fdeed4440c9c4596ebac0c5025c81f3b99f42371dd6ee24cb07",
+      "novice": "knowledge",
+      "rule": "Must know that omitting the required zoning statement makes the agreement voidable at the buyer's option.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRPA-MSC-001": {
+      "mistakes": {
+        "1": "Uses the general six-year period",
+        "2": "Thinks one year is allowed, like many consumer claims",
+        "3": "Uses the four-year contract period"
+      },
+      "defence": "",
+      "revision": "acbf41b4b9bd89f431263114ca46054673ccc511226808b01a8118502dc0f8a6",
+      "novice": "knowledge",
+      "rule": "Must know the disclosure law limitation period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-MSC-002": {
+      "mistakes": {
+        "0": "Thinks the owner plus two tenants fits",
+        "2": "Thinks only a single home counts",
+        "3": "Applies the federal four-family owner-occupant limit"
+      },
+      "defence": "",
+      "revision": "e15b2ce06cdb09e84cd77fdbe4ca652a0aa7514e2f7c17a2ba5bda57de9c9680",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania Human Relations Act unit limit.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-MSC-003": {
+      "mistakes": {
+        "0": "The reader applies the seven day cancellation period for time-share estates to an ordinary condominium unit.",
+        "2": "The reader applies the five day period that follows delivery of a resale certificate to a sale that requires a public offering statement.",
+        "3": "The reader assumes that late delivery by the developer earns the buyer a full month to cancel, a period the condominium chapter does not give."
+      },
+      "defence": "The options-only reader marked its pick as a guess, and four bare day counts reveal nothing. Choosing correctly requires knowing the period for a non-time-share unit and separating it from the seven day time-share and five day resale periods.",
+      "revision": "db7685aaa903a782b53c8c5c30124bd5b74be8009f4e6049df617bbada75041b",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania condominium resale/new-sale rescission period after receiving the public offering statement; 5, 7, 15 and 30 days are all plausible cancellation windows.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-MSC-004": {
+      "mistakes": {
+        "1": "Assumes the usual month for paperwork",
+        "2": "Assumes a five-day turnaround",
+        "3": "Borrows the 15-day public offering statement period"
+      },
+      "defence": "The ten-day turnaround is statutory and nothing in the stem hints at it.",
+      "revision": "a571c8b8ea8b64fca0a7fd37144bd57f5a8afe4b5927eacfa1a94e42e468cc89",
+      "novice": "knowledge",
+      "rule": "Must know the resale certificate deadline.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-MSC-005": {
+      "mistakes": {
+        "0": "Applies the first-year two-month limit",
+        "1": "Thinks a month and a half is allowed",
+        "2": "Halves the one-month cap, as if the second-year cut from two months to one were a halving applied again"
+      },
+      "defence": "Needs the drop from two months to one in year two; the first-year cap is the live rival.",
+      "revision": "f089ba71d2a01dc55a797ce4914e4bc200f1eb9608d204cd03d0442441f0aa6b",
+      "novice": "knowledge",
+      "rule": "Must know that Pennsylvania caps the deposit at two months' rent in the first lease year but one month's rent ($1,500) from the second year on; the stem and options give no cue, and $3,000 is a tempting two-month figure.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-BRK-001": {
+      "mistakes": {
+        "0": "Thinks inspection is annual",
+        "1": "Thinks monthly visits are allowed",
+        "3": "Thinks inspections are twice a year"
+      },
+      "defence": "",
+      "revision": "0df4f8036b699bd6c611a32f29a1f305eb70cf793403ea038407b934dd4f0218",
+      "novice": "knowledge",
+      "rule": "Must know the yearly limit on routine inspections.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-BRK-002": {
+      "mistakes": {
+        "1": "Thinks the agency ends at once with the broker",
+        "2": "Thinks the appointed broker keeps listings for their full term",
+        "3": "Confuses the 15-day estate notice with the end of listings"
+      },
+      "defence": "",
+      "revision": "31ddc0ab98a0df1dcbcf34638c1c636112a264e18db6299abdc6cecb43469064",
+      "novice": "knowledge",
+      "rule": "Must know what happens to listings when a sole proprietor broker dies.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-BRK-003": {
+      "mistakes": {
+        "0": "Applies the commingling ban with no exception",
+        "1": "Thinks prior approval is needed",
+        "2": "Thinks depositor consent is needed"
+      },
+      "defence": "Candidates drilled on commingling pick the ban, so the exception has to be known.",
+      "revision": "b290bafaa55a3fbca76745e2f30d37fea4e59635044a3d4d5e14508f7e30e34c",
+      "novice": "knowledge",
+      "rule": "Must know the exception allowing broker money for bank charges.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRPA-BRK-004": {
+      "mistakes": {
+        "0": "Applies the deposit rule to withdrawals",
+        "1": "Thinks the trustee may never delegate",
+        "3": "Thinks financial independence is required"
+      },
+      "defence": "",
+      "revision": "79d3b46ab4efb911c7a1d4f2f7ee894acfb707acc48c93390b5a92d724cd4dfd",
+      "novice": "knowledge",
+      "rule": "Must know which person the broker of record may authorize.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-BRK-005": {
+      "mistakes": {
+        "0": "Thinks weekly banking is enough",
+        "2": "Borrows a three-business-day deposit rule",
+        "3": "Applies the exception for a check held pending acceptance"
+      },
+      "defence": "The stem's cash detail matters: the acceptance answer is right for a check with written permission.",
+      "revision": "0cd5366ed4938a3654ced2dab7ee13b6fe2725deab2e82f8df1b660c3bb39bd2",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania cash deposit deadline; 'once the seller accepts' and the business-day options are all plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRPA-PROP-041": {
+      "mistakes": {
+        "0": "Thinks the lease is attached to the land like a right of way",
+        "1": "Thinks an interest in land must itself be real property",
+        "2": "Thinks a long fixed term amounts to ownership"
+      },
+      "defence": "Most beginners choose real property, so the chattel real rule is needed.",
+      "revision": "91745fcf01062bddd243653ed98a3a7fdf4398383f1c4f558f660926c807499e",
+      "novice": "knowledge",
+      "rule": "Must know a leasehold is personal property.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-PROP-042": {
+      "mistakes": {
+        "1": "Thinks anything growing in the soil is real property until cut",
+        "2": "Thinks roots make the crop a fixture",
+        "3": "Thinks the crop passes with the land"
+      },
+      "defence": "Knowing that growing crops can be goods before harvest is the point.",
+      "revision": "a9918a3125cd402f139ba78a05a010df3429636d0b4a4b2d1192bc0d6a546e2f",
+      "novice": "knowledge",
+      "rule": "Must know growing crops sold before harvest are treated as goods.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-PROP-043": {
+      "mistakes": {
+        "0": "Thinks removal rights begin when the lease ends",
+        "1": "Thinks paying for damage restores the right to remove it",
+        "3": "Applies the trade fixture rule and misses its integral-part exception"
+      },
+      "defence": "",
+      "revision": "449dd2f7a276ca4ffb5aa574fdcbc7c7561a4fe4501a84aba28eb2fd28c8b8b2",
+      "novice": "knowledge",
+      "rule": "Must know that an item built in as an integral part is real property, so trade fixture removal does not apply; 'trade fixture' and 'repairs the damage' both tempt a beginner.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRPA-PROP-044": {
+      "mistakes": {
+        "0": "Applies the value a component adds to a property",
+        "2": "Confuses it with a lesser home gaining from better neighbours",
+        "3": "Thinks any gain without work is unearned increment"
+      },
+      "defence": "The appraisal vocabulary must be known; each rival also describes an increase in value.",
+      "revision": "2b40eafa3e46501a604a1518a5651a7ed43965c503745967783db339e114e809",
+      "novice": "knowledge",
+      "rule": "Must know the term plottage for value added by assembling lots.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRPA-PROP-045": {
+      "mistakes": {
+        "0": "Thinks a grantor loses all control at delivery",
+        "1": "Treats the condition as a contract promise",
+        "2": "Treats the condition as a restrictive covenant"
+      },
+      "defence": "Damages and an injunction are the remedies most people know; termination follows only from knowing what a condition subsequent is.",
+      "revision": "0395c3b037249b2485eb68bf24c604b04f48423a0fb310cae57c1eff67e10457",
+      "novice": "knowledge",
+      "rule": "Must know a condition subsequent gives a right of re-entry to end the estate, unlike a covenant enforced by injunction or damages.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-PROP-046": {
+      "mistakes": {
+        "1": "The reader treats the two parcels as one nested description and multiplies all four fractions into 640 acres instead of adding two parcels.",
+        "2": "The reader overlooks the half in the first call, counts the whole southwest quarter as 160 acres and adds 40.",
+        "3": "The reader takes the second call as a full 160 acre quarter section and adds it to the 80 acres of the first."
+      },
+      "defence": "The options-only reader marked its pick as a guess, since acreages without the description cannot be computed. With the stem, the taker must know that a section holds 640 acres, read each call from the inside out and see that the word and joins two parcels to be added.",
+      "revision": "8aee42595159a4fedea33a3d37d36aac90e11b64a27940539db07bc907c61530",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres and apply each fraction then add the two parcels (80 + 40 = 120); the other totals match plausible calculation slips.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-PROP-047": {
+      "mistakes": {
+        "0": "The reader thinks numbering runs down the columns, so the section numbered just before 6 would be its neighbor to the south, when 5 lies to its east.",
+        "1": "The reader believes every row is numbered in the same direction, which would put 12 under 6, when the second row runs back east and puts 12 under 1.",
+        "3": "The reader remembers that 18 is in the same west edge column as 6 but forgets that section 7 lies between them."
+      },
+      "defence": "The options-only reader marked its pick as a guess, and four section numbers alone do not show a direction or a reference section. The taker has to know the northeast start and the alternating rows; same-direction numbering leads to 12 instead.",
+      "revision": "b509dee658624e777ed18adf07a967cd2694a0b06d06105c227b6e9706687038",
+      "novice": "knowledge",
+      "rule": "Must know the serpentine section numbering (section 6 is the northwest corner and section 7 sits directly below it); without the grid, 12 or 18 are just as believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-PROP-048": {
+      "mistakes": {
+        "0": "The reader confuses conditional uses with special exceptions and variances, which the zoning hearing board decides.",
+        "2": "The reader mistakes the planning agency's recommendation on a conditional use for the final decision.",
+        "3": "The reader believes a conditional use is a routine permit that the officer administering the ordinance can approve."
+      },
+      "defence": "The options-only reader marked its pick as a guess among four real municipal bodies. The stem gives no hint, and the zoning hearing board is the natural choice for anyone who does not know that the Code splits conditional uses from special exceptions.",
+      "revision": "41527d95591dac564438ee9bed146a005a9fb4d25f3e152bc611738c8aaae8b7",
+      "novice": "knowledge",
+      "rule": "Must know that under the MPC conditional uses are decided by the governing body; the zoning hearing board (which hears special exceptions and variances) is an equally or more tempting guess, and nothing in the stem points to one body.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-PROP-049": {
+      "mistakes": {
+        "0": "Thinks the right is personal to the first homeowner",
+        "1": "Thinks the grantor's death revokes the right",
+        "3": "Applies the 21-year period to nonuse of a granted easement"
+      },
+      "defence": "Nonuse for 21 years is a strong rival that only the rule on granted easements defeats.",
+      "revision": "528e3bc9d020523e5887870694de997bb399b699d14845d40eb0f846c4db1318",
+      "novice": "knowledge",
+      "rule": "One has to know that an easement ends by merger when one person owns both parcels, and that mere non-use, a sale or the servient owner's death does not end it. Buying the farm has some common-sense appeal, but 21 years of non-use is a strong rival for a beginner.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRPA-PROP-050": {
+      "mistakes": {
+        "0": "Thinks silence means refusal",
+        "2": "Thinks the application lapses",
+        "3": "Thinks another body takes over"
+      },
+      "defence": "Silence as refusal is the common intuition; the Code reverses it.",
+      "revision": "48c77f0dbe7d535dce9e46c032269e61181e4e820244e6e9fe029c4ae1483a4d",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania MPC deemed-approval rule; deemed denied is just as believable.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRPA-TITLE-041": {
+      "mistakes": {
+        "0": "Thinks shares follow each spouse's payments",
+        "1": "Thinks survivorship outlasts the marriage",
+        "2": "Thinks the deed form continues despite the divorce"
+      },
+      "defence": "",
+      "revision": "e6f267c886ddc79bfc93098143bb215780f454a2be57fc25d68de1e815fd091b",
+      "novice": "knowledge",
+      "rule": "Must know divorce converts entireties into an equal tenancy in common.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-TITLE-042": {
+      "mistakes": {
+        "1": "Thinks the lease is trimmed to the longest valid oral term",
+        "2": "Thinks an oral agreement is fully enforceable",
+        "3": "Jumps to the later year-to-year stage"
+      },
+      "defence": "",
+      "revision": "56355e2bae2f0d9146be16a15dd976089d68fa166066c319e744a11457b10229",
+      "novice": "knowledge",
+      "rule": "Must know the effect of an oral lease over three years in Pennsylvania.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-TITLE-043": {
+      "mistakes": {
+        "0": "Borrows a 90-day lien period",
+        "1": "Thinks a full year is allowed",
+        "3": "Remembers the former four-month period"
+      },
+      "defence": "",
+      "revision": "dd583480f1b4bb5e9df824531a006278056e1fe0f0bfa3856ce6412cff829abc",
+      "novice": "knowledge",
+      "rule": "Must know the lien claim filing period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-TITLE-044": {
+      "mistakes": {
+        "1": "Applies the short rule for small house lots",
+        "2": "Remembers a longer common law figure",
+        "3": "Thinks a short five-year period applies"
+      },
+      "defence": "The warehouse detail excludes the 10-year rule, and that has to be known.",
+      "revision": "19522bef9d17a4279612c17ba8216269e1d33e24217dfb6e203be261aa0382ad",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania adverse possession period for this kind of property.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRPA-TITLE-045": {
+      "mistakes": {
+        "0": "Thinks first in time always wins",
+        "2": "Thinks recording after his purchase comes too late",
+        "3": "Thinks lack of notice alone is enough"
+      },
+      "defence": "Two options name each owner, so the reason is tested: race and notice together.",
+      "revision": "b721160f5885e57c31a8759fdfc6fc32e61f98fb06bb9bd883454a624831ce73",
+      "novice": "knowledge",
+      "rule": "Must know Pennsylvania's recording rule is race-notice (or how it treats a later buyer without notice who records second).",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRPA-TITLE-046": {
+      "mistakes": {
+        "0": "Thinks spouse and two children share equally",
+        "1": "Thinks the spouse takes all when there is no will",
+        "2": "Uses the share that applies when a child is not the spouse's"
+      },
+      "defence": "The $30,000 rule and the plain-half rule differ only by whose children survive.",
+      "revision": "a33514cb32d3612228d6d9fe619105a81810c567c6191337550f07a9a3372e69",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania intestate share for a spouse with joint children.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRPA-TITLE-047": {
+      "mistakes": {
+        "0": "Applies the after-acquired title rule for warranty-type deeds",
+        "1": "Thinks every deed carries a warranty of title",
+        "3": "Thinks recording creates title"
+      },
+      "defence": "",
+      "revision": "84db65783ef19ef2b53c3f3c3565ad5a60d34b6bdb47cad6e901d73e7fab30c6",
+      "novice": "knowledge",
+      "rule": "Must know quitclaims do not pass after-acquired title.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRPA-TITLE-048": {
+      "mistakes": {
+        "0": "Thinks unrecorded easements are covered by the basic policy",
+        "1": "Thinks the insurer inspected the site",
+        "2": "Thinks occupants' claims are covered without extended coverage"
+      },
+      "defence": "All four are off-record risks, so the standard and extended split must be known.",
+      "revision": "29664ffc5e5ee009a2b295b1a390a65e8857395beee2d077f878593d7aced207",
+      "novice": "knowledge",
+      "rule": "Must know standard coverage insures against forgery but excludes possession, unrecorded easements and survey matters.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRPA-VALUE-041": {
+      "mistakes": {
+        "0": "Confuses the report date with the effective date",
+        "2": "Thinks value is fixed at closing",
+        "3": "Thinks value is set when the contract is signed"
+      },
+      "defence": "The inspection and report dates are both natural; the convention decides.",
+      "revision": "3b9cec234e1826032a226961b6577955633a33b2a436b5d4a7e83ec9a2d3e4f1",
+      "novice": "knowledge",
+      "rule": "Must know the effective date of value is usually the inspection date, not the report date.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-VALUE-042": {
+      "mistakes": {
+        "1": "Uses actual age: 35/(35+30)",
+        "2": "Gives the percentage of life remaining",
+        "3": "Divides effective age by remaining life"
+      },
+      "defence": "",
+      "revision": "7a5844cf051edebbf90627b03e165a677842bb74bf1a97bf2bb19b2e90c653db",
+      "novice": "knowledge",
+      "rule": "Must use effective age over total economic life, 20/(20+30)=40%, ignoring actual age; other values come from other formulas.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-VALUE-043": {
+      "mistakes": {
+        "0": "Thinks outdatedness is an outside influence",
+        "1": "Thinks a built-in system cannot be economically cured",
+        "2": "Treats an outdated system as worn out"
+      },
+      "defence": "Physical against functional and curable against incurable must both be classified.",
+      "revision": "8a3c14adeaae2bdd66f3467c0b70cd7257629d027fe3a4d63b4e0267b4551cec",
+      "novice": "knowledge",
+      "rule": "Must know the depreciation categories and the curability test.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-VALUE-044": {
+      "mistakes": {
+        "0": "Confuses the Foundation's own board with its overseer",
+        "1": "Thinks the housing finance regulator has the role",
+        "3": "Thinks the consumer regulator has the role"
+      },
+      "defence": "Requires knowing which appraisal body has which role.",
+      "revision": "84c7970d2f4d3e8a51ad2e3f900c9f03558afa11a5def4bcd15f1ea22ffb64e1",
+      "novice": "knowledge",
+      "rule": "Must know the Appraisal Subcommittee monitors the Foundation.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRPA-VALUE-045": {
+      "mistakes": {
+        "0": "Thinks only a written document can be a report",
+        "2": "Mixes in the restricted report option",
+        "3": "Thinks informal delivery makes it a broker opinion"
+      },
+      "defence": "Most people assume a report must be written.",
+      "revision": "a9620e611b433a4d3f6bb40a735d365462554cdb753d6d729175703207cc2b84",
+      "novice": "knowledge",
+      "rule": "Must know USPAP counts an oral communication as a report.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRPA-VALUE-046": {
+      "mistakes": {
+        "1": "Uses the former $250,000 threshold",
+        "2": "Uses a million-dollar business loan style figure",
+        "3": "Uses the commercial real estate threshold"
+      },
+      "defence": "",
+      "revision": "59f7fbff7bfe9c5545d3419718402eae647e59857b183a6f3ccee23bbfb4f4f1",
+      "novice": "knowledge",
+      "rule": "Must know the residential appraisal threshold.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-VALUE-047": {
+      "mistakes": {
+        "1": "Thinks refinancing is as informal as a loan modification",
+        "2": "Thinks a tax appeal can rest on a broker's opinion",
+        "3": "Thinks a divorce split can rest on a broker's opinion"
+      },
+      "defence": "",
+      "revision": "e916a2d01e1ad1ac6aced3beb4e7dfb3b1ae544ea4e93a525b0118c86cf1ec10",
+      "novice": "knowledge",
+      "rule": "Must know the permitted uses of a broker price opinion.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-VALUE-048": {
+      "mistakes": {
+        "0": "Multiplies by the ratio",
+        "2": "Treats assessed value as market value",
+        "3": "Adds half the assessment"
+      },
+      "defence": "",
+      "revision": "5959783cb4c908f8ee87c90c076ca8a6331ad872d3f197bd27ca71140756eea5",
+      "novice": "knowledge",
+      "rule": "Must know the ratio is assessed value divided by market value, so divide rather than multiply.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-VALUE-049": {
+      "mistakes": {
+        "0": "Leaves out depreciation",
+        "1": "Leaves out the land",
+        "2": "Depreciates the land too"
+      },
+      "defence": "The steps need the rule that land is not depreciated.",
+      "revision": "20eb44d6d31300605a477f05983fa5cff7217d83a658c949a03a900138c9522b",
+      "novice": "knowledge",
+      "rule": "Must know to depreciate only the building and then add land.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-VALUE-050": {
+      "mistakes": {
+        "0": "Annualises the old rent",
+        "1": "Uses the old contract rent",
+        "3": "Annualises the market rent and gives a yearly multiplier"
+      },
+      "defence": "",
+      "revision": "2501766583b36236ff2ef1bdfc2f636ff95cc0aba94be7a1c7903cfb6c2183d0",
+      "novice": "knowledge",
+      "rule": "Must know GRM is price divided by monthly rent and that market rent, not the old contract rent, is used (360000/3000 = 120 versus 144).",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-AGENCY-041": {
+      "mistakes": {
+        "0": "Thinks two brokers make it two-sided",
+        "1": "Describes the exclusive agency reservation",
+        "3": "Confuses the listing with the sale contract"
+      },
+      "defence": "The definition of bilateral as a promise for a promise must be applied.",
+      "revision": "43ed251ec31f643a68bb37c45a7308ffb8008c55138d43a7dec5a2b132414ba6",
+      "novice": "knowledge",
+      "rule": "Must know bilateral means an exchange of promises, here the broker's promise of effort.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRPA-AGENCY-042": {
+      "mistakes": {
+        "0": "Confuses a voidable contract with one the courts will not enforce for form",
+        "1": "Applies the rule for fraud in the execution",
+        "2": "Thinks deceit makes the promise empty"
+      },
+      "defence": "Void is the strong rival and only the inducement rule excludes it.",
+      "revision": "c47e84987618fb2f0618d42beba3472c3bb082f0773f43ffa55f64ab34d98030",
+      "novice": "knowledge",
+      "rule": "Must know the difference between void, voidable and unenforceable, specifically fraud in the inducement versus fraud in the execution.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-AGENCY-043": {
+      "mistakes": {
+        "1": "Thinks a written promise binds without payment",
+        "2": "Thinks a stated deadline is binding",
+        "3": "Thinks a signature alone makes it irrevocable"
+      },
+      "defence": "",
+      "revision": "527cdd1cc3cf9e51d0ec7424746bdb9e77a3b45713178905c3a28f9af042e2be",
+      "novice": "knowledge",
+      "rule": "Must know an option or irrevocable offer needs consideration; signature and writing are tempting.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRPA-AGENCY-044": {
+      "mistakes": {
+        "0": "Thinks an offer survives until its deadline",
+        "2": "Applies the communication rule for ordinary revocation",
+        "3": "Applies the rule that a formed contract binds the estate"
+      },
+      "defence": "The difference between an offer and a formed contract at death is needed.",
+      "revision": "878ab2d4e9f27a3a04bce171f33cf353e7322df7fcbd822b762d6b78eb87d6b9",
+      "novice": "knowledge",
+      "rule": "Must know an offeror's death revokes the offer.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRPA-AGENCY-045": {
+      "mistakes": {
+        "0": "Thinks notice to the offeror is required",
+        "2": "Thinks a lost letter must be replaced",
+        "3": "Thinks acceptance works only on receipt"
+      },
+      "defence": "The mailbox rule is counterintuitive for a lost letter.",
+      "revision": "02f0dcf2397b9fcf57f78f2ca7964caecbb2995e0fed8c79b94d9154bb31d33a",
+      "novice": "knowledge",
+      "rule": "Must know the mailbox rule; a beginner would likely think a lost letter forms nothing.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRPA-AGENCY-046": {
+      "mistakes": {
+        "0": "Uses the four-year contract period",
+        "1": "Uses the general six-year period",
+        "2": "Uses the two-year injury and fraud period"
+      },
+      "defence": "The four-year contract period is the usual assumption; the real property rule differs.",
+      "revision": "bbda79a809a621e5c7a0afed94f8448ab2334271a4c2ccadc83a17047fb35240",
+      "novice": "knowledge",
+      "rule": "Must know the specific performance limitation period.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-AGENCY-047": {
+      "mistakes": {
+        "0": "Thinks assumption by itself releases the assignor",
+        "1": "Thinks only the original signer is bound",
+        "3": "Reverses who is primary and who is surety"
+      },
+      "defence": "The order of liability has to be known, not just that both are bound.",
+      "revision": "77774ac5523737602b91c29105870a5a04bedfb8bdcc718bdf5d0751c4c95110",
+      "novice": "knowledge",
+      "rule": "One has to know that an assignee who assumes becomes primarily liable while the assignor stays secondarily liable without a novation. The seller signing nothing hints at no release, but does not decide the order of liability between Lee and the buyer.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRPA-AGENCY-048": {
+      "mistakes": {
+        "1": "Thinks the buyer's credit must be disclosed",
+        "2": "Thinks a specific lender must be named",
+        "3": "Thinks points are part of the required terms"
+      },
+      "defence": "Points and lender are common contract blanks; the regulation's list has to be known.",
+      "revision": "92cf8cf3caa394fa4aea06ca7b289a5b4ab2b933bda87caf35e748c7dacf2b2c",
+      "novice": "knowledge",
+      "rule": "Must know which mortgage term the agreement must state.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRPA-AGENCY-049": {
+      "mistakes": {
+        "0": "Thinks a minimum type size is the rule",
+        "2": "Thinks capitals are the rule",
+        "3": "Thinks a separately signed page is needed"
+      },
+      "defence": "All four are familiar conspicuousness rules; only recall picks bold.",
+      "revision": "d101d630055eb8960a26c765d675f39dcd207de233fa1d5717fd44e922a3f53b",
+      "novice": "knowledge",
+      "rule": "Must know the required print style for the defect release clause.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-AGENCY-050": {
+      "mistakes": {
+        "1": "Thinks revocation must be notified",
+        "2": "Thinks each listing runs its term",
+        "3": "Thinks the listings last until title passes"
+      },
+      "defence": "Notice feels fair, but the open listing rule dispenses with it.",
+      "revision": "ad2460d451f86a27894831f0802f88e3802484f9a335aa74ce00f84464569295",
+      "novice": "knowledge",
+      "rule": "Must know open listings terminate automatically on sale through another broker without notice.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-AGENCY-051": {
+      "mistakes": {
+        "0": "Thinks any neutral helper owes the seller those duties",
+        "1": "Thinks cooperation creates duties to the seller",
+        "2": "Thinks payment creates agency"
+      },
+      "defence": "",
+      "revision": "560300b8990ba6ba0b1fc1da4a1d566110ad06e81b82e7cc0d5520e5f22c8b06",
+      "novice": "knowledge",
+      "rule": "Must know that a subagent acts for the seller through the listing broker, unlike a transaction licensee or buyer agent.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRPA-AGENCY-052": {
+      "mistakes": {
+        "0": "Thinks a commission is an agency coupled with an interest",
+        "1": "Thinks the fixed term binds the estate",
+        "3": "Thinks the listing is suspended for the executor"
+      },
+      "defence": "The commission as an interest is a classic trap.",
+      "revision": "7f27fc79af91a1088ab43250f9b1f28e1ad5c62bbd04e83262898a096ee42072",
+      "novice": "knowledge",
+      "rule": "Must know death of the principal ends an ordinary listing agency.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRPA-AGENCY-053": {
+      "mistakes": {
+        "0": "Thinks authority starts when approval is given",
+        "1": "Thinks a new signature is needed",
+        "3": "Thinks the tenant's notice is what counts"
+      },
+      "defence": "June 1 is the natural answer without the relation-back rule.",
+      "revision": "2ce7323895b82792d212823953083ffa35981d574f3aae6b3657adced056ad19",
+      "novice": "knowledge",
+      "rule": "Must know ratification relates back to the date of the unauthorized act; June 1, the day of approval, is an equally natural guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-AGENCY-054": {
+      "mistakes": {
+        "1": "Thinks disclosure is timely before the property is seen",
+        "2": "Thinks the offer is where agency is stated",
+        "3": "Thinks disclosure matters only once a contract forms"
+      },
+      "defence": "Disclosure before a showing sounds timely, but the Act sets an earlier point.",
+      "revision": "a2eb01c80c3d0ef9625d440761f01e9fc5a70f241ff01d2209e3ee0966817b1b",
+      "novice": "knowledge",
+      "rule": "Must know disclosure is required at first contact with the listing broker; a beginner might guess 'at first contact' as the earliest choice, but 'before the first showing' competes.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRPA-AGENCY-055": {
+      "mistakes": {
+        "0": "Thinks a buyer's request creates the duty",
+        "2": "Thinks a professional report is always required",
+        "3": "Thinks agents must inspect personally"
+      },
+      "defence": "\"Unless otherwise agreed\" rather than \"unless asked\" is the exact statutory line.",
+      "revision": "cb1ed826a1c72a40f6bd2f54fa7a9777ecadb855727ff8ed6b7e04739ef0ca7f",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania rule on an agent verifying reasonably reliable seller statements.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRPA-PRACT-041": {
+      "mistakes": {
+        "0": "Counts the negative balance twice",
+        "1": "Nets the negative ledger so the books agree",
+        "2": "Subtracts the overdrawn amount from the second owner's balance"
+      },
+      "defence": "The net-ledger answer of $0 is what ordinary arithmetic gives.",
+      "revision": "71a14f30be12e3baf31943db992f6009fa0c17439a8c70dfb162a63722964661",
+      "novice": "knowledge",
+      "rule": "Must know a negative owner ledger is not netted, so the shortage is $700 although the sum equals the balance.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-PRACT-042": {
+      "mistakes": {
+        "0": "Mixes in a $5,000 figure from other information reporting",
+        "1": "Uses the threshold that applied before 2026",
+        "3": "Thinks only five-figure pay is reported"
+      },
+      "defence": "",
+      "revision": "9bebf6b3e04d44a179ff75426a2a5497f828fb878d1fae7a822231a8da472902",
+      "novice": "knowledge",
+      "rule": "Must know the 2026 1099-NEC threshold; the old $600 figure is a strong lure.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRPA-PRACT-043": {
+      "mistakes": {
+        "1": "Thinks inspectors are outside settlement services",
+        "2": "Thinks a lender may reward a salesperson's referral",
+        "3": "Thinks title agents may pay for business"
+      },
+      "defence": "All four are referral fees, so the broker cooperation exemption must be known.",
+      "revision": "681fa0bec6c9eb8c651c593c58907517c5d6a135ecca197a6bbeae5cedda97a3",
+      "novice": "knowledge",
+      "rule": "Must know RESPA exempts broker-to-broker referral fees.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRPA-PRACT-044": {
+      "mistakes": {
+        "0": "Thinks only costs are owed when the broker did not find the buyer",
+        "2": "Thinks the fee is split when the owner finds the buyer",
+        "3": "Applies the exclusive agency rule"
+      },
+      "defence": "The exclusive agency rule gives the opposite answer, so the two listings must be told apart.",
+      "revision": "7e9f0b1f0fe5468fb4e34b856a51fe170772c58942a4cbbfb84c6059e0a51a6f",
+      "novice": "knowledge",
+      "rule": "Must know exclusive right-to-sell pays even on an owner's own sale.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-PRACT-045": {
+      "mistakes": {
+        "0": "Takes a common market term as the legal cap",
+        "1": "Thinks any definite date is allowed",
+        "2": "Uses the two-year license period"
+      },
+      "defence": "Any stated period is a strong rival because a definite end date is also required.",
+      "revision": "c008f5c68dc071eba1347a2e4ee640be8a8ffce76edc34649e44896b1a22a49a",
+      "novice": "knowledge",
+      "rule": "Must know the maximum exclusive listing term.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-PRACT-046": {
+      "mistakes": {
+        "0": "Thinks a reserved owner right makes it nonexclusive",
+        "1": "Overlooks that the exception needs a nonexclusive buyer agreement",
+        "2": "Thinks leasing agreements are less formal"
+      },
+      "defence": "",
+      "revision": "1d1b14cf4f680f9669582d7a9a9ffffe1802d1cadc02adc0d98996c7260a1fb9",
+      "novice": "knowledge",
+      "rule": "Must know which agreement the written-memorandum rule covers.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-PRACT-047": {
+      "mistakes": {
+        "0": "Overstates the period",
+        "1": "Uses the 180-day state agency period",
+        "3": "Uses the two-year period for a court action"
+      },
+      "defence": "The court and state periods are real rivals.",
+      "revision": "bdda3ec0c41d4de4e12b3fe0637e7c6c97aa30fee148a7d2d2a04dc2664d7283",
+      "novice": "knowledge",
+      "rule": "Must know the one-year HUD filing period.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-PRACT-048": {
+      "mistakes": {
+        "0": "Subtracts the owner's own unit from the four-family limit",
+        "2": "Applies the state two-unit personal residence rule",
+        "3": "Thinks small apartment buildings of six are exempt"
+      },
+      "defence": "The state two-family rule and the federal four-family rule compete.",
+      "revision": "7046b59d841d778bc977d31eaf4b8a45cf0a7f1b8a53df1585ff479058542c75",
+      "novice": "knowledge",
+      "rule": "Must know the four-unit owner-occupied exemption.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRPA-PRACT-049": {
+      "mistakes": {
+        "1": "Turns the three-house ownership limit into a sales limit",
+        "2": "Doubles the allowed sales",
+        "3": "Thinks the period is one year"
+      },
+      "defence": "",
+      "revision": "55e74b35a621728cf1898f41591d41e8ed07d365ff1aa9919928e6ece47eade9",
+      "novice": "knowledge",
+      "rule": "Must know the once in 24 months limit for non-resident owners.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-PRACT-050": {
+      "mistakes": {
+        "0": "Thinks a weekly refresh is required",
+        "1": "Thinks an annual subscription refresh is enough",
+        "2": "Thinks quarterly refreshes are enough"
+      },
+      "defence": "Weekly, quarterly and yearly refreshes are all believable; the 31-day limit in the rule has to be known.",
+      "revision": "36750f37736dae426288b57ddda475586d88cdff2d6a1f21862496bcd50164f9",
+      "novice": "knowledge",
+      "rule": "Must know the registry copy used for calling can be no more than 31 days old; 7 days, 90 days and a year are not ruled out by the wording or order.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRPA-PRACT-051": {
+      "mistakes": {
+        "0": "Thinks harm to price must be shown",
+        "2": "Thinks antitrust law covers only price fixing",
+        "3": "Thinks disclosure cures the agreement"
+      },
+      "defence": "Independent fees make it look lawful; market division has to be known as its own violation.",
+      "revision": "03cadfbc60b4ab9f49429543ae0d22eef75a7267cf7e92e92adde49d048ae173",
+      "novice": "knowledge",
+      "rule": "Must know territorial allocation between competitors is illegal even with independent fees.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRPA-PRACT-052": {
+      "mistakes": {
+        "0": "Thinks the period is half a year",
+        "1": "Remembers the period as two years",
+        "3": "Uses the 90-day inquiry period for a transaction"
+      },
+      "defence": "The 90-day inquiry period is a live rival, so the inquiry and transaction periods must be told apart.",
+      "revision": "d3ec71d43d75527b8b8bc60b4f47c3526a72d92e1139c7ad29ae41b17e61cb09",
+      "novice": "knowledge",
+      "rule": "Must know the Telemarketing Sales Rule's established business relationship lasts 18 months (540 days) after a past sale, not the 3 months (90 days) allowed after an inquiry; stem and value order give no hint.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-ENV-041": {
+      "mistakes": {
+        "1": "Treats 4 pCi/L as a safety line below which nothing is advised",
+        "2": "Thinks sealing alone is the advised step",
+        "3": "Applies the firm fix advice to a lower reading"
+      },
+      "defence": "Knowing only the 4 pCi/L action level leads to the wrong answer.",
+      "revision": "e19aefc521cd802204cd32afa5eeab52b14385b6ecb5f51dcaa4ac2c951ee184",
+      "novice": "knowledge",
+      "rule": "Must know EPA advice between 2 and 4 pCi/L.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRPA-ENV-042": {
+      "mistakes": {
+        "0": "Uses a contractor-scale area",
+        "1": "Thinks a 5 by 5 foot patch is the limit",
+        "3": "Thinks a wall-sized area is acceptable"
+      },
+      "defence": "",
+      "revision": "c148f93795cc19c5fedbbc81ea8c622083085d6b8414447a908b3f345926a13e",
+      "novice": "knowledge",
+      "rule": "Must know the EPA 10 square foot guideline.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-ENV-043": {
+      "mistakes": {
+        "0": "Remembers a smaller farm tank figure",
+        "1": "Remembers a larger bulk tank figure",
+        "2": "Misplaces a digit or uses the small 110-gallon tank exclusion"
+      },
+      "defence": "The capacity cannot be reasoned out.",
+      "revision": "b5c20c51143fc24ab632751576414f87c72e3805e8e96f04c85289f91c357181",
+      "novice": "knowledge",
+      "rule": "Must know the 1,100 gallon farm tank exclusion.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-ENV-044": {
+      "mistakes": {
+        "1": "Thinks a quarter is the shelf life",
+        "2": "Thinks reports stay valid two years",
+        "3": "Uses the one-year limit for the whole inquiry"
+      },
+      "defence": "The one-year limit for the whole inquiry is true of another part, so the inspection's own shelf life must be known.",
+      "revision": "7f1c56c8c120c4fc5a448ac93ba075a84e6d41370e53d33acd5f914a4bfae7a8",
+      "novice": "knowledge",
+      "rule": "Must know the 180-day viability window for the site visit under AAI, versus the one-year overall limit.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-ENV-045": {
+      "mistakes": {
+        "0": "Thinks undetermined risk triggers the rule",
+        "2": "Confuses the low-risk letter X with a danger zone",
+        "3": "Thinks moderate-risk zones are included"
+      },
+      "defence": "The zone letters carry no plain meaning.",
+      "revision": "91fd72f7011a960411f3724c958d39bc1d87210085565a6edaa3be3489ce2f6d",
+      "novice": "knowledge",
+      "rule": "Must know A zones are special flood hazard areas.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRPA-ENV-046": {
+      "mistakes": {
+        "1": "Thinks only lender-financed sales are covered",
+        "2": "Thinks family sales are private",
+        "3": "Thinks as-is terms waive disclosure"
+      },
+      "defence": "",
+      "revision": "c47a3db9c4adfa5db00fabb425554a372276345169f8c8150fbf47e386bef78f",
+      "novice": "knowledge",
+      "rule": "Must know foreclosure sales are exempt from lead disclosure.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRPA-ENV-047": {
+      "mistakes": {
+        "0": "Thinks condominiums are wholly outside the law",
+        "1": "Thinks only the known serious defect counts",
+        "3": "Thinks every known defect must be disclosed under this law"
+      },
+      "defence": "The honest-sounding answer, disclose both, is wrong under this chapter.",
+      "revision": "3a25980af7f042608049bdc5aca83ec4f4a049465eda1f547446cdc08dec05cc",
+      "novice": "knowledge",
+      "rule": "Must know that a condominium seller discloses only for her own unit and not common elements; a beginner would lean to disclosing both.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRPA-ENV-048": {
+      "mistakes": {
+        "0": "Thinks an executor makes a reduced disclosure",
+        "2": "Thinks the executor signs in the seller's place",
+        "3": "Thinks an as-is sale creates the exemption"
+      },
+      "defence": "",
+      "revision": "ce59e861b694c743ea0c2e1dedcb472fa4c41d89576ad1e37649d487f9a14986",
+      "novice": "knowledge",
+      "rule": "Must know estate transfers are exempt from seller disclosure.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRPA-ENV-049": {
+      "mistakes": {
+        "0": "Thinks the statute has a multiple damages penalty",
+        "1": "Thinks concealment undoes the sale under this law",
+        "2": "Thinks the buyer may elect a remedy"
+      },
+      "defence": "",
+      "revision": "5b775e09426cc53a730e13e2caecb6cda4de4fb57a96a722edcdd1e6ee6246f3",
+      "novice": "knowledge",
+      "rule": "Must know the statute's remedy is actual damages, not double damages or rescission.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRPA-FIN-041": {
+      "mistakes": {
+        "0": "Allows only one month",
+        "2": "Allows three months",
+        "3": "Uses 10 percent"
+      },
+      "defence": "The one-sixth fraction must be known; the stem gives only the total.",
+      "revision": "01544585eeab42efbc428715330c489f5328f89d8c3176d6593e0b5072651ce8",
+      "novice": "knowledge",
+      "rule": "Must know the RESPA cushion is one sixth of annual disbursements (800).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-FIN-042": {
+      "mistakes": {
+        "0": "Thinks suit ends the right to cure",
+        "1": "Thinks judgment ends the right to cure",
+        "2": "Thinks there is a redemption period after the sale"
+      },
+      "defence": "Filing, judgment and sale are all natural cut-offs; the hour before bidding is statutory.",
+      "revision": "d86a0175e638050cbca2daf624ef6ab51cf5873b30a49f0195eb9c0feddb8b11",
+      "novice": "knowledge",
+      "rule": "Must know the Act 6 cure deadline.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRPA-FIN-043": {
+      "mistakes": {
+        "1": "Uses a lender's stricter equity rule",
+        "2": "Uses the automatic termination level",
+        "3": "Thinks 10 percent equity is enough"
+      },
+      "defence": "",
+      "revision": "f60eed10357f650fa87c5a53fa9e3cfadb067765286f09144aa02f1e9194c159",
+      "novice": "knowledge",
+      "rule": "Must know the 80% request point as against 78% automatic termination.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRPA-FIN-044": {
+      "mistakes": {
+        "0": "The reader applies the 36 percent total debt guideline associated with conventional loans instead of the USDA ratio.",
+        "1": "The reader applies the 29 percent housing cost ratio to a question about total debt.",
+        "3": "The reader applies a 45 percent ceiling used in other loan programs instead of the 41 percent USDA ratio."
+      },
+      "defence": "",
+      "revision": "4e22f17f6cd1492c6f99d0b5bf83f21a770c8c74b0e6f2dab445f960c266090b",
+      "novice": "knowledge",
+      "rule": "Must know the USDA guaranteed total debt ratio of 41% (6,000 x 0.41 = 2,460); the other figures are the results of other believable ratios (36%, 29%, 45%).",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRPA-FIN-045": {
+      "mistakes": {
+        "1": "Believes any rise in the disclosed APR restarts the wait, not knowing that an APR within 1/8 of a percentage point still counts as accurate.",
+        "2": "Believes a large jump in the money the buyer must bring reopens the review period, when it only calls for a corrected disclosure at or before closing.",
+        "3": "Believes that any increased settlement charge on the Closing Disclosure triggers a fresh wait, confusing fee changes with the three listed loan-term triggers."
+      },
+      "defence": "All four options are changes that make a Closing Disclosure wrong and most look costly to the buyer, so picking the penalty takes knowing the three federal triggers and that a 0.05 point APR rise is inside the 1/8 point tolerance; the options-only reader reported knowledge, not a wording cue.",
+      "revision": "962d08ea7173a86163d2a337b80424af2a9fdac1efef3a039c9562ed528758b5",
+      "novice": "knowledge",
+      "rule": "One has to know that only three changes restart the three-business-day wait: the APR becoming inaccurate (more than 1/8 point on a regular loan, so 6.50% to 6.55% does not count), a change of loan product, or the addition of a prepayment penalty. Higher cash to close or title premium does not. A beginner would likely be drawn to the APR or the $2,000 figure. B being the only non-numeric option is a weak cue, not enough to settle it.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRPA-FIN-046": {
+      "mistakes": {
+        "0": "Thinks settlement is the deadline",
+        "1": "Thinks it travels with the Closing Disclosure",
+        "3": "Applies the telephone referral follow-up period to a face-to-face one"
+      },
+      "defence": "The Closing Disclosure and a three-day follow-up are real deadlines nearby in the same rules.",
+      "revision": "ce6fdce39986fcaf648f441192c2256acaca85621378e5742c5f339857fac326",
+      "novice": "knowledge",
+      "rule": "Must know the RESPA affiliated business disclosure is due at or before an in-person referral; 'time of the referral' is a plausible guess but the other deadlines compete.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-FIN-047": {
+      "mistakes": {
+        "0": "Subtracts the assumed mortgage from the cash",
+        "2": "Taxes the mortgage only",
+        "3": "Taxes the cash only"
+      },
+      "defence": "",
+      "revision": "679c0ed36935b62f634fe79e163c06294511918a803d5bdf90286df6d93996bb",
+      "novice": "knowledge",
+      "rule": "Must know assumed debt is part of the taxable consideration.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-FIN-048": {
+      "mistakes": {
+        "0": "The reader applies the general no-increase rule for the lender's own charges to recording fees and listed providers the consumer could shop for.",
+        "1": "The reader knows a limited increase is allowed but believes the federal cap is half of what it is.",
+        "2": "The reader knows these charges are allowed a cushion but believes it is wider than the federal ten percent limit."
+      },
+      "defence": "",
+      "revision": "6ce1b5d00d1ddb90acc22a09b21512ca91dfd70c05a7ab14c44dd1a245b421f3",
+      "novice": "knowledge",
+      "rule": "Must know the TRID 10% cumulative tolerance for recording fees and unaffiliated providers on the lender's list; 0%, 5% and 15% are all plausible limits to a novice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-MATH-041": {
+      "mistakes": {
+        "1": "Uses two acres instead of one and a half",
+        "2": "Doubles the width, as if the depth were 90 feet",
+        "3": "Uses one acre"
+      },
+      "defence": "",
+      "revision": "e2b12c6f596624f9c740e30f83106672a82fe795ccd4b1c85c9423aa7e602363",
+      "novice": "knowledge",
+      "rule": "Must know an acre is 43,560 square feet.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRPA-MATH-042": {
+      "mistakes": {
+        "0": "Leaves out operating expenses",
+        "2": "Leaves out vacancy",
+        "3": "Multiplies income by eight instead of dividing by 8 percent"
+      },
+      "defence": "",
+      "revision": "4eb775b79f256aaff1440a896bc8ac046c1b76d126efe627a71483d8abbd24ff",
+      "novice": "knowledge",
+      "rule": "Must know NOI after vacancy and expenses divided by the cap rate.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRPA-MATH-043": {
+      "mistakes": {
+        "0": "Capitalises all income at the land rate",
+        "1": "Stops at the building value",
+        "2": "Capitalises all income at the building rate"
+      },
+      "defence": "",
+      "revision": "830c4380762f4ec28202c26aa39ce977339251cec38a730e21fb2f76e56c2e82",
+      "novice": "knowledge",
+      "rule": "Must know the building residual method.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-MATH-044": {
+      "mistakes": {
+        "0": "Applies the salesperson split to the other broker's 45 percent",
+        "1": "Gives the salesperson's share",
+        "3": "Skips the split with the selling broker"
+      },
+      "defence": "",
+      "revision": "62220d530f88213e67fe8b908cdebfe34b28635e304abf25971d1efb8b037e90",
+      "novice": "knowledge",
+      "rule": "Must work a two-stage commission split in the right order.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-MATH-045": {
+      "mistakes": {
+        "0": "Rounds up to two points",
+        "1": "Takes 1.75 as the loan amount in hundred thousands instead of as a percentage",
+        "2": "Treats the payment as one point"
+      },
+      "defence": "",
+      "revision": "4c3a0087a3b58932659fe5ce678cb1ffe04b273f59ca85c166a85fc7e19391fd",
+      "novice": "knowledge",
+      "rule": "Must know one point is 1% of the loan.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-MATH-046": {
+      "mistakes": {
+        "0": "Ignores the credit",
+        "1": "Adds both taxes",
+        "3": "Repeats the tax on the first transfer"
+      },
+      "defence": "",
+      "revision": "1353bfd7c1d739d3deeacfc0ce809edbf474ddb1358c3a2a40ce56d2be59b6d2",
+      "novice": "knowledge",
+      "rule": "Must know the trade-in transfer tax credit rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-MATH-047": {
+      "mistakes": {
+        "1": "Divides the $22,000 left over by the $20,000 of principal",
+        "2": "Inverts the ratio",
+        "3": "Uses interest only"
+      },
+      "defence": "Must know that debt service includes principal and which figure goes on top.",
+      "revision": "171b034b3971aadeb12725198b932c0bfb1a60bbc9e08860d52966335c0d3c61",
+      "novice": "knowledge",
+      "rule": "Must know the ratio uses the whole loan payment, not interest.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRPA-MATH-048": {
+      "mistakes": {
+        "0": "Takes 6 percent off the net instead of dividing by 94 percent",
+        "2": "Finds the right price and then adds 6 percent commission a second time",
+        "3": "Adds 6 percent of the net instead of dividing by 94 percent"
+      },
+      "defence": "The commission is a share of the unknown price, so the net must be divided by 94 percent; the easy markup gives $276,501.",
+      "revision": "8d826ee427fa097e83f8860829af78408b09b518496cf3fb72cda43038e3b33d",
+      "novice": "knowledge",
+      "rule": "Must know commission is taken as a share of the sale price, so price = 260,850 / 0.94 = 277,500; adding 6% to the net gives the tempting 276,501. 277,500 being the only figure in round hundreds is a weak cue.",
+      "pick": 1,
+      "why": "G"
+    }
+  }
+}

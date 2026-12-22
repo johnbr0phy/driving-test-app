@@ -8146,6 +8146,72 @@
         "nvNails": "Nails",
         "nvLaw": "Nevada State Law"
       }
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "idBase": 14171700,
+      "examLabel": "Hawaii Cosmetologist Theory",
+      "fullName": "Hawaii cosmetologist theory exam",
+      "total": 100,
+      "general": 23,
+      "passPct": 75,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 19,
+        "psiStyle": 2,
+        "psiCut": 3,
+        "psiColor": 10,
+        "psiTexture": 12,
+        "psiSkin": 4,
+        "psiLash": 4,
+        "psiRemove": 8,
+        "psiNails": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the January 2026 PSI Hawaii Cosmetology Test Taker Guide and Hawaii Revised Statutes chapter 439A. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Consultation, Cutting & Styling",
+        "3": "Haircoloring & Chemical Texture",
+        "4": "Skin, Lashes, Hair Removal & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiCut",
+          "psiStyle"
+        ],
+        "3": [
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiSkin",
+          "psiLash",
+          "psiRemove",
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Hawaii Cosmetologist, PSI National Cosmetology Theory, Hawaii Cosmetology Test Taker Guide V1.0 effective 1/15/2026, 100 scored plus 10 unscored in 120 minutes, 75% to pass. No Hawaii law section. Practice matches the scored topic counts and omits unscored items. 23 shared items, all reworded, and 77 items written for this form. 10 items name Hawaii. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps.",
+      "categoryLabels": {
+        "psiSafety": "Safety and Infection Control",
+        "psiConsult": "Client Consultation and Hair, Skin, and Nail Analysis",
+        "psiStyle": "Hairstyling",
+        "psiCut": "Haircutting",
+        "psiColor": "Haircoloring",
+        "psiTexture": "Chemical Texture Services",
+        "psiSkin": "Skin Care",
+        "psiLash": "Eyelash and Eyebrow",
+        "psiRemove": "Hair Removal",
+        "psiNails": "Nail Care"
+      }
     }
   ],
   "esthetician": [
@@ -8956,6 +9022,63 @@
         "ksEstAnatomy": "Anatomy & Physiology",
         "ksEstServices": "Skin Care & Services"
       }
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "idBase": 12146400,
+      "examLabel": "Indiana Esthetician Written Exam",
+      "fullName": "Indiana Esthetician written exam",
+      "total": 85,
+      "general": 7,
+      "passPct": 75,
+      "blueprint": {
+        "inEstLaw": 10,
+        "inEstSafety": 26,
+        "inEstScience": 11,
+        "inEstFacials": 15,
+        "inEstHairRemoval": 11,
+        "inEstMakeup": 8,
+        "inEstElectricity": 4
+      },
+      "categoryLabels": {
+        "inEstLaw": "Indiana License Law",
+        "inEstSafety": "Rules, Regulations & Safety",
+        "inEstScience": "Esthetic Science & Skin Analysis",
+        "inEstFacials": "Facials",
+        "inEstHairRemoval": "Hair Removal",
+        "inEstMakeup": "Makeup",
+        "inEstElectricity": "Electricity & Electrotherapy"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Indiana Candidate Information Bulletin (effective May 27, 2025), the 2026 Indiana Code and the esthetician sanitation rules in force since July 22, 2026. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "Indiana law, safety and sanitation, skin science, facials, electrotherapy, hair removal and makeup",
+      "setNames": {
+        "1": "Indiana Law & Safety",
+        "2": "Skin Science & Analysis",
+        "3": "Facials & Electrotherapy",
+        "4": "Hair Removal & Makeup"
+      },
+      "setCategories": {
+        "1": [
+          "inEstLaw",
+          "inEstSafety"
+        ],
+        "2": [
+          "inEstScience"
+        ],
+        "3": [
+          "inEstFacials",
+          "inEstElectricity"
+        ],
+        "4": [
+          "inEstHairRemoval",
+          "inEstMakeup"
+        ]
+      },
+      "heroLead": "Study by topic or take an 85-question practice exam: 75 general questions and 10 Indiana law questions. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 85 questions",
+      "note": "Indiana Esthetician, PSI Candidate Information Bulletin, effective May 27, 2025: 75 general and 10 state scored items plus 10 experimental, 90 minutes, 75% to pass. Indiana's own outline, not NIC. 7 adapted national items and 78 new items, 19 on Indiana law or rules. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. Dashboard: four training sets (36, 11, 19 and 19 questions), three short tests and the full exam (eight steps)."
     }
   ],
   "barber": [
@@ -10318,6 +10441,233 @@
       "testsHeading": "Full practice exam with 115 questions",
       "note": "Arkansas Nail Technology 2025 written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 125 questions, 10 unscored pilot items. The bulletin states no time limit or passing score for this exam. Practice matches the 115 scored topic counts (Scientific Concepts 40, Nail Technology Procedures 60, State Law 15), split by the NIC nail technology outline. 10 adapted national items and 105 items written for this form. Written practice only.",
       "passLine": "Practice shows raw scores. Arkansas rules require a grade of 70 on the written examination."
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "idBase": 10391600,
+      "examLabel": "Nevada Nail Technologist Theory and Law",
+      "fullName": "Nevada nail technologist theory and state law tests",
+      "total": 75,
+      "general": 6,
+      "passPct": 75,
+      "blueprint": {
+        "nvNailSafety": 18,
+        "nvNailStructure": 9,
+        "nvNailServices": 16,
+        "nvNailEnhance": 7,
+        "nvLaw": 25
+      },
+      "categoryLabels": {
+        "nvNailSafety": "Rules, Regulations and Safety",
+        "nvNailStructure": "Nail Structure and Analysis",
+        "nvNailServices": "Manicures and Pedicures",
+        "nvNailEnhance": "Nail Enhancements",
+        "nvLaw": "Nevada State Law"
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the February 2026 Pearson VUE Nevada candidate handbook, Nevada law (NRS 644A) and the Nevada State Board of Cosmetology regulations (NAC 644A). Independent practice, unaffiliated with Pearson VUE or the Board.",
+      "trainingCovers": "safety, nail structure, manicures, pedicures, enhancements and Nevada law",
+      "setNames": {
+        "1": "Rules, Regulations & Safety",
+        "2": "Nail Structure & Analysis",
+        "3": "Manicures & Pedicures",
+        "4": "Nail Enhancements",
+        "5": "Nevada State Law"
+      },
+      "setCategories": {
+        "1": [
+          "nvNailSafety"
+        ],
+        "2": [
+          "nvNailStructure"
+        ],
+        "3": [
+          "nvNailServices"
+        ],
+        "4": [
+          "nvNailEnhance"
+        ],
+        "5": [
+          "nvLaw"
+        ]
+      },
+      "heroLead": "Practice the 50-question theory test and the 25-question Nevada law test. The real theory test allows 90 minutes and adds 10 unscored questions. The law test allows 30 minutes.",
+      "testsHeading": "Combined practice with 75 questions",
+      "passLine": "You need 75% on each test, theory and state law.",
+      "statePapers": [
+        {
+          "label": "Theory",
+          "minutes": 90,
+          "categories": [
+            "nvNailSafety",
+            "nvNailStructure",
+            "nvNailServices",
+            "nvNailEnhance"
+          ]
+        },
+        {
+          "label": "Nevada State Law",
+          "minutes": 30,
+          "categories": [
+            "nvLaw"
+          ]
+        }
+      ],
+      "note": "Nevada Nail Technologist, Pearson VUE handbook 202900 rev 02/2026: theory (NV-NT) 50 scored plus 10 unscored in 1 hour 30 minutes, and state law (NV-LAW) 25 scored in 30 minutes. 75% to pass each. Practice combines both, with theory counts chosen inside the outline ranges, and omits pretest items and the practical exam. 6 shared items and 69 items written for this form, 42 of the 75 on Nevada law or regulations. Dashboard: five training sets (18, 9, 16, 7 and 25 questions), three short tests and the full exam, nine steps."
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 15030850,
+      "examLabel": "Alabama Manicurist Theory",
+      "fullName": "Alabama manicurist theory exam",
+      "total": 60,
+      "general": 16,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 11,
+        "psiSkin": 6,
+        "psiNails": 13
+      },
+      "categoryLabels": {
+        "psiSafety": "Safety and Infection Control",
+        "psiConsult": "Client Consultation and Analysis",
+        "psiSkin": "Skin Care",
+        "psiNails": "Nail Care"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the May 2026 PSI Alabama Manicurist test taker guide and the Alabama Board of Cosmetology and Barbering health and safety rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client consultation, skin care and nail services",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Nail Analysis",
+        "3": "Skin Care",
+        "4": "Nail Care"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin"
+        ],
+        "4": [
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Alabama Manicurist, PSI National Manicurist / Nail Technician Theory, Alabama Manicurist test taker guide V1.0 effective 5/1/26, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts (PSI percentages of 60 rounded: 30, 11, 6, 13) and omits unscored items and the practical test. 16 shared items and 44 items written for this form, 16 of them on Ala. Admin. Code 250-X-3-.02 or Code of Alabama 34-7B-1. Dashboard: four training sets (30, 11, 6 and 13 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "idBase": 11265350,
+      "examLabel": "Indiana Nail Technician Written Exam",
+      "fullName": "Indiana Nail Technician (Manicurist) written exam",
+      "total": 60,
+      "general": 7,
+      "passPct": 75,
+      "blueprint": {
+        "inNailLaw": 10,
+        "inNailSafety": 18,
+        "inNailAnalysis": 8,
+        "inNailServices": 17,
+        "inNailEnhance": 7
+      },
+      "categoryLabels": {
+        "inNailLaw": "Indiana License Law",
+        "inNailSafety": "Rules, Regulations & Safety",
+        "inNailAnalysis": "Nail Structure & Analysis",
+        "inNailServices": "Professional Services",
+        "inNailEnhance": "Nail Enhancements"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Indiana Candidate Information Bulletin (effective May 27, 2025), the 2026 Indiana Code and the manicurist sanitation rules in force since July 22, 2026. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "Indiana law, safety and sanitation, nail structure, manicures, pedicures, massage and nail enhancements",
+      "setNames": {
+        "1": "Indiana License Law",
+        "2": "Safety & Sanitation",
+        "3": "Manicures, Pedicures & Massage",
+        "4": "Nail Analysis & Enhancements"
+      },
+      "setCategories": {
+        "1": [
+          "inNailLaw"
+        ],
+        "2": [
+          "inNailSafety"
+        ],
+        "3": [
+          "inNailServices"
+        ],
+        "4": [
+          "inNailAnalysis",
+          "inNailEnhance"
+        ]
+      },
+      "heroLead": "Study by topic or take a 60-question practice exam: 50 general questions and 10 Indiana law questions. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Indiana Nail Technician (Manicurist), PSI Candidate Information Bulletin, effective May 27, 2025: 50 general and 10 state scored items plus 10 experimental, 90 minutes, 75% to pass. Weights 35, 17, 33 and 15 percent on the 50 general items give 17.5, 8.5, 16.5 and 7.5, rounded to 18, 8, 17 and 7. The 10 state items keep their own category. 7 adapted national items and 53 new items. Recheck before release: on July 20, 2026 the board discussed replacing the Indiana cosmetology and barber exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "idBase": 16728500,
+      "examLabel": "Kansas Manicurist Written Theory",
+      "fullName": "Kansas manicurist written theory exam",
+      "total": 100,
+      "general": 7,
+      "passPct": 75,
+      "blueprint": {
+        "ksNailLaw": 25,
+        "ksNailSafety": 40,
+        "ksNailTools": 6,
+        "ksNailChemistry": 6,
+        "ksNailAnatomy": 2,
+        "ksNailServices": 21
+      },
+      "categoryLabels": {
+        "ksNailLaw": "Kansas Laws and Regulations",
+        "ksNailSafety": "Safety and Infection Control",
+        "ksNailTools": "Implements, Tools and Equipment",
+        "ksNailChemistry": "Product Knowledge and Chemistry",
+        "ksNailAnatomy": "Anatomy and Physiology",
+        "ksNailServices": "Nail Care and Services"
+      },
+      "vendor": "National Testing Network",
+      "sourceLine": "Based on Kansas statutes K.S.A. 65-1901 to 65-1912, K.A.R. 69 and 28-24, and the National Testing Network Kansas Manicurist bulletin of September 2025. Independent practice, unaffiliated with the Kansas Board of Cosmetology or National Testing Network.",
+      "trainingCovers": "Kansas law, safety and infection control, tools, chemistry, anatomy and nail services",
+      "setNames": {
+        "1": "Kansas State Law",
+        "2": "Safety & Infection Control",
+        "3": "Tools, Chemistry & Anatomy",
+        "4": "Nail Care & Services"
+      },
+      "setCategories": {
+        "1": [
+          "ksNailLaw"
+        ],
+        "2": [
+          "ksNailSafety"
+        ],
+        "3": [
+          "ksNailTools",
+          "ksNailChemistry",
+          "ksNailAnatomy"
+        ],
+        "4": [
+          "ksNailServices"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam with 25 Kansas law questions. The real written theory exam allows 2 hours.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Kansas Written Theory Exam: Manicure, National Testing Network Candidate Information Bulletin, revision September 2025: 100 questions, no unscored items mentioned, 2 hours, 75 to pass. Practice matches the bulletin's percentages (law 25, safety 40, tools 6, chemistry 6, anatomy 2, services 21). 7 adapted national items and 93 items written for this form. The separate Written Practical Exam (125 questions) is not modelled. Dashboard: four training sets (25, 40, 14 and 21 questions), three short tests and the full exam, eight steps."
     }
   ],
   "realestatebroker": [
@@ -10707,6 +11057,225 @@
         "rebVAAgency": "Virginia: Agency",
         "rebVAFair": "Virginia: Fair Housing",
         "rebVAActs": "Virginia: Specific Acts"
+      }
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 14001200,
+      "examLabel": "Pennsylvania Broker",
+      "fullName": "Pennsylvania real estate broker exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 8,
+        "rebValue": 10,
+        "rebAgency": 15,
+        "rebPractice": 12,
+        "rebEnvironment": 9,
+        "rebFinance": 8,
+        "rebMath": 8,
+        "rebPACommission": 4,
+        "rebPALicense": 6,
+        "rebPAAgency": 10,
+        "rebPARegs": 10,
+        "rebPAMisc": 5,
+        "rebPABrokerage": 5
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Pennsylvania broker outlines (March 2026) and current Pennsylvania law. Not affiliated with the Pennsylvania State Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs 75% on each part, national and Pennsylvania, each passed on its own.",
+      "trainingCovers": "Pennsylvania law and national broker topics",
+      "setNames": {
+        "1": "Pennsylvania License Law & Brokerage",
+        "2": "Pennsylvania Agency, Disclosure & Acts",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebPACommission",
+          "rebPALicense",
+          "rebPARegs",
+          "rebPABrokerage"
+        ],
+        "2": [
+          "rebPAAgency",
+          "rebPAMisc"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "80 national and 40 Pennsylvania items, the scored counts of the Pearson VUE outlines (#093901, March 2026). Pretest items are not modelled. 3 adapted national items and 117 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebPACommission": "Pennsylvania: Real Estate Commission",
+        "rebPALicense": "Pennsylvania: Licensure",
+        "rebPAAgency": "Pennsylvania: Agency and Disclosure",
+        "rebPARegs": "Pennsylvania: Licensee Regulations",
+        "rebPAMisc": "Pennsylvania: Other Acts and Forms",
+        "rebPABrokerage": "Pennsylvania: Brokerage Management"
+      }
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "idBase": 16593950,
+      "examLabel": "Washington Managing Broker",
+      "fullName": "Washington real estate managing broker exam",
+      "total": 134,
+      "general": 90,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 11,
+        "rebTitle": 8,
+        "rebValue": 7,
+        "rebAgency": 29,
+        "rebPractice": 16,
+        "rebEnvironment": 6,
+        "rebFinance": 8,
+        "rebMath": 5,
+        "rebWALicense": 15,
+        "rebWAConduct": 11,
+        "rebWATrust": 11,
+        "rebWAAgency": 7
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Washington managing broker outlines (bulletin dated March 2024) and current Washington law. Not affiliated with the Washington State Department of Licensing or PSI; confirm rules in official Department materials.",
+      "passLine": "The real exam needs a scaled score of 75 on the national part and 75 on the Washington part, each passed on its own.",
+      "trainingCovers": "Washington law and national broker topics",
+      "setNames": {
+        "1": "Washington License Law & Supervision",
+        "2": "Washington Trust Accounts & Agency",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebWALicense",
+          "rebWAConduct"
+        ],
+        "2": [
+          "rebWATrust",
+          "rebWAAgency"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "90 national and 44 Washington items, the question counts in the PSI bulletin (dated 3/28/2024). The parts are worth 100 and 48 points because some questions score up to two; that is not modelled. Broker is the entry license in Washington, so this is the managing broker exam. 26 adapted national items and 108 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebWALicense": "Washington: General Rules and Licensing",
+        "rebWAConduct": "Washington: Supervision, Offices, Pay and Advertising",
+        "rebWATrust": "Washington: Trust Accounts, Records and Property Management",
+        "rebWAAgency": "Washington: Brokerage Relationships"
+      }
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "idBase": 11703650,
+      "examLabel": "Michigan Broker",
+      "fullName": "Michigan real estate broker exam",
+      "total": 115,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 12,
+        "rebTitle": 4,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebMILicense": 7,
+        "rebMIConduct": 15,
+        "rebMIAgency": 5,
+        "rebMIActs": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Michigan broker outline (bulletin updated July 2026) and current Michigan law. Not affiliated with LARA or PSI; confirm rules in official LARA materials.",
+      "passLine": "The real exam needs 90 of 120 points (75%) on one combined national and Michigan test.",
+      "trainingCovers": "Michigan law and national broker topics",
+      "setNames": {
+        "1": "Michigan License Law & Licensee Duties",
+        "2": "Michigan Agency, Housing & Land Laws",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebMILicense",
+          "rebMIConduct"
+        ],
+        "2": [
+          "rebMIAgency",
+          "rebMIActs"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "115 scored items worth 120 points in the PSI bulletin (updated 7/6/2026). 40 Michigan items is the sum of the printed counts and 75 national is the rest. Two-point and unscored questions are not modelled. 22 adapted national items and 93 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebMILicense": "Michigan: Department, Board & Licensing",
+        "rebMIConduct": "Michigan: Rules for Licensee Activity",
+        "rebMIAgency": "Michigan: Agency & Broker Relationships",
+        "rebMIActs": "Michigan: Land, Housing & Other State Laws"
       }
     }
   ]

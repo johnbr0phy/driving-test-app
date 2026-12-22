@@ -1089,25 +1089,32 @@
  "ADJ-HOM-014": {
   "citations": [
    {
-    "claim": "The dwelling and other structures are insured against risk of direct physical loss with listed exceptions.",
-    "url": "https://www.independentagent.com/wp-content/uploads/2024/04/HO00031000.pdf",
-    "edition": "ISO Homeowners 3 Special Form, HO 00 03 10 00",
-    "locator": "Section I, Perils Insured Against",
-    "quote": "We insure against risk of direct physical loss to property described in Coverages A and B."
-   },
-   {
-    "claim": "Loss caused by animals owned or kept by an insured is excluded from the open perils dwelling coverage.",
+    "claim": "The dwelling and other structures are insured on an open perils basis: any direct physical loss that is not excluded.",
     "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
     "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
-    "locator": "Section I, Perils Insured Against, Coverages A and B, paragraph 2.c",
+    "locator": "Section I, Perils Insured Against, A. Coverage A Dwelling and Coverage B Other Structures, paragraphs 1 and 2",
+    "quote": "We insure against direct physical loss to property described in Coverages A and B. 2. We do not insure, however, for loss:"
+   },
+   {
+    "claim": "Loss caused by birds, rodents and insects is excluded.",
+    "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+    "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+    "locator": "Section I, Perils Insured Against, A. Coverage A Dwelling and Coverage B Other Structures, paragraph 2.c(6)(g)",
+    "quote": "Birds, rodents or insects;"
+   },
+   {
+    "claim": "Loss caused by animals owned or kept by an insured, such as the insured's dog, is excluded.",
+    "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+    "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+    "locator": "Section I, Perils Insured Against, A. Coverage A Dwelling and Coverage B Other Structures, paragraph 2.c(6)(h) and (i)",
     "quote": "Nesting or infestation, or discharge or release of waste products or secretions, by any animals; or (i) Animals owned or kept by an \"insured\"."
    },
    {
-    "claim": "Birds, vermin, rodents and insects are in the same exclusion.",
-    "url": "https://www.independentagent.com/wp-content/uploads/2024/04/HO00031000.pdf",
-    "edition": "ISO Homeowners 3 Special Form, HO 00 03 10 00",
-    "locator": "Section I, Perils Insured Against",
-    "quote": "Birds, vermin, rodents, or insects"
+    "claim": "Coverage E does not pay for damage to the insured's own dwelling.",
+    "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+    "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+    "locator": "Section II, Exclusions, F. Coverage E Personal Liability, paragraph 2",
+    "quote": "\"Property damage\" to property owned by an \"insured\"."
    }
   ],
   "calculations": []
@@ -1623,11 +1630,32 @@
  "ADJ-AUT-014": {
   "citations": [
    {
-    "claim": "Upset of the covered auto is collision even without hitting anything.",
+    "claim": "Upset of the covered auto is collision by itself. Impact with another vehicle or object is a separate alternative.",
     "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
     "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
-    "locator": "Part D, Coverage for Damage to Your Auto",
+    "locator": "Part D, Coverage for Damage to Your Auto, Insuring Agreement, paragraph B",
     "quote": "\"Collision\" means the upset of \"your covered auto\" or a \"non-owned auto\" or their impact with another vehicle or object."
+   },
+   {
+    "claim": "Part D pays for direct and accidental loss to the covered auto, so this is first party damage coverage and not liability.",
+    "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+    "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+    "locator": "Part D, Coverage for Damage to Your Auto, Insuring Agreement, paragraph A",
+    "quote": "We will pay for direct and accidental loss to \"your covered auto\" or any \"non-owned auto\", including their equipment"
+   },
+   {
+    "claim": "Collision is a cause of loss Part D covers when the Declarations show Collision Coverage.",
+    "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+    "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+    "locator": "Part D, Coverage for Damage to Your Auto, Insuring Agreement, paragraph A.2",
+    "quote": "\"Collision\" only if the Declarations indicate that Collision Coverage is provided for that auto."
+   },
+   {
+    "claim": "The listed other than collision causes do not include sliding on ice or overturning.",
+    "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+    "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+    "locator": "Part D, Coverage for Damage to Your Auto, Insuring Agreement, paragraph B, listed causes",
+    "quote": "Loss caused by the following is considered other than \"collision\": 1. Missiles or falling objects; 2. Fire; 3. Theft or larceny; 4. Explosion or earthquake; 5. Windstorm; 6. Hail, water or flood; 7. Malicious mischief or vandalism; 8. Riot or civil commotion; 9. Contact with bird or animal; or 10. Breakage of glass."
    }
   ],
   "calculations": []
@@ -1987,32 +2015,46 @@
  "ADJ-CPR-022": {
   "citations": [
    {
-    "claim": "Explosion of steam boilers the insured owns or operates is excluded.",
+    "claim": "Explosion of steam boilers, pipes, engines and turbines the insured owns or operates is excluded.",
     "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf",
     "edition": "ISO Causes of Loss Special Form, CP 10 30 10 00",
-    "locator": "Causes of Loss Special Form, Section B, Exclusions",
+    "locator": "Section B, Exclusions, paragraph 2.e",
     "quote": "Explosion of steam boilers, steam pipes, steam engines or steam turbines owned or leased by you, or operated under your control."
    },
    {
-    "claim": "Resulting fire is paid.",
+    "claim": "A fire resulting from the excluded explosion is paid.",
     "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf",
     "edition": "ISO Causes of Loss Special Form, CP 10 30 10 00",
-    "locator": "Causes of Loss Special Form, Section B, Exclusions",
-    "quote": "results in fire or combustion explosion, we will pay for the loss or damage"
+    "locator": "Section B, Exclusions, paragraph 2.e",
+    "quote": "But if explosion of steam boilers, steam pipes, steam engines or steam turbines results in fire or combustion explosion, we will pay for the loss or damage caused by that fire or combustion explosion."
    },
    {
     "claim": "Explosion of gases in a furnace is paid.",
     "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf",
     "edition": "ISO Causes of Loss Special Form, CP 10 30 10 00",
-    "locator": "Causes of Loss Special Form, Section B, Exclusions",
+    "locator": "Section B, Exclusions, paragraph 2.e",
     "quote": "We will also pay for loss or damage caused by or resulting from the explosion of gases or fuel within the furnace of any fired vessel"
    },
    {
-    "claim": "Boiler and machinery insurance covers explosions of boilers.",
-    "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
-    "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
-    "locator": "Section 15.2, Other Property Coverages",
-    "quote": "protects against loss that results from property damage to the insured’s own property and to nonowned property caused by explosions or other sudden breakdowns of boilers and machinery"
+    "claim": "Fire that results from electrical arcing is paid.",
+    "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf",
+    "edition": "ISO Causes of Loss Special Form, CP 10 30 10 00",
+    "locator": "Section B, Exclusions, paragraph 2.a",
+    "quote": "But if artificially generated electrical current results in fire, we will pay for the loss or damage caused by that fire."
+   },
+   {
+    "claim": "The special form covers any risk of direct physical loss that is not excluded or limited, which includes lightning.",
+    "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf",
+    "edition": "ISO Causes of Loss Special Form, CP 10 30 10 00",
+    "locator": "Section A, Covered Causes of Loss",
+    "quote": "Covered Causes of Loss means Risks Of Direct Physical Loss unless the loss is: 1. Excluded in Section B., Exclusions; or 2. Limited in Section C., Limitations;"
+   },
+   {
+    "claim": "The electrical current exclusion reaches only artificially generated current, not lightning.",
+    "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf",
+    "edition": "ISO Causes of Loss Special Form, CP 10 30 10 00",
+    "locator": "Section B, Exclusions, paragraph 2.a",
+    "quote": "Artificially generated electrical current, including electric arcing, that disturbs electrical devices, appliances or wires."
    }
   ],
   "calculations": []

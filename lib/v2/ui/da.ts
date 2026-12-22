@@ -170,7 +170,6 @@ export const DA: V2UiTranslation = {
     complete: "gennemført",
 
     goalChangeTitle: "Skift dit mål",
-    goalAskTitle: "Hvilken score sigter du efter?",
     goalPickHint: "Vælg et mål. Din plan er færdig, når en hel øvelsesprøve når det.",
     keepGoal: (goal: number) => `Behold ${goal}`,
 

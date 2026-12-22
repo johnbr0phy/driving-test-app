@@ -7,7 +7,7 @@ import { isInternalEmail } from '@/lib/internal';
 import { grantAnswers, requestIp } from '@/lib/server/answerRateLimit';
 import { BROWSER_ID_RE, recordAnswerActivity } from '@/lib/server/weeklyActiveLearners';
 import { isBotRequest } from '@/lib/botUserAgent';
-import { DASHBOARD_LAYOUT_DOC, isDashboardGroup, isLayoutGroup, LANDING_ACTIVITY_DOC } from '@/lib/landingLayoutTest';
+import { dashboardLayoutDoc, isDashboardGroup, isLayoutGroup, LANDING_ACTIVITY_DOC } from '@/lib/landingLayoutTest';
 import { CONSENT_COOKIE } from '@/lib/privacyRegion';
 import { visitorCountry } from '@/lib/server/visitorCountry';
 import { advanceMillionth, handleMillionthWin } from '@/lib/server/millionth';
@@ -99,7 +99,7 @@ export async function POST(request: NextRequest) {
     // Only the eligible portion of this batch, never more than the granted total.
     const layoutQuestions = Math.min(toCount(body.layoutQuestions), count);
     if (layoutQuestions && isLayoutGroup(body.layout) && !internal && request.cookies.get(CONSENT_COOKIE)?.value !== 'denied') {
-      await db.doc(isDashboardGroup(body.layout) ? DASHBOARD_LAYOUT_DOC : LANDING_ACTIVITY_DOC).set({
+      await db.doc(isDashboardGroup(body.layout) ? dashboardLayoutDoc(body.layout) : LANDING_ACTIVITY_DOC).set({
         groups: { [body.layout]: { questions: FieldValue.increment(layoutQuestions) } },
       }, { merge: true }).catch(err => console.error('Error counting landing answers:', err));
     }

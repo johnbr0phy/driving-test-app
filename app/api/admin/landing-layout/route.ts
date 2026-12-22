@@ -10,7 +10,7 @@ export async function GET(request: NextRequest) {
   if (denied) return denied;
   try {
     const { payload, cache, at } = await cachedAdminPayload({
-      key: "landing-layout-dashboard-1",
+      key: "landing-layout-dashboard-2",
       ttlMs: 60_000,
       staleMs: 24 * 3_600_000,
       refresh: wantsRefresh(request),
@@ -26,9 +26,9 @@ export async function GET(request: NextRequest) {
         const liveActivity: Partial<Record<LayoutGroup, LayoutActivity>> = {};
         const groups: Partial<Record<LayoutGroup, LayoutActivity>> = {};
         for (const screen of LAYOUT_SCREENS) {
-          for (const arm of ["a", "b", "start", "c"] as const) {
+          for (const arm of ["a", "b", "start2", "d"] as const) {
             const key: LayoutGroup = `${arm}_${screen}`;
-            const active = arm === "start" || arm === "c";
+            const active = arm === "start2" || arm === "d";
             const values = active ? live?.groups?.[key] : counts[key];
             (active ? liveActivity : groups)[key] = {
               shown: values?.shown ?? 0, questions: values?.questions ?? 0, premium: premium[key] ?? 0,

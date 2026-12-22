@@ -21,7 +21,6 @@ export const dashboard = {
 
   // ---- Goal picker ----
   goalChangeTitle: "Change your goal",
-  goalAskTitle: "What score are you aiming for?",
   goalPickHint: "Pick a target. Your plan finishes when a full practice test hits it.",
   keepGoal: (goal: number) => `Keep ${goal}`,
 

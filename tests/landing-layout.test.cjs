@@ -18,7 +18,7 @@ mock("../lib/firebase-admin.ts", {
 });
 mock("../contexts/AuthContext.tsx", { useAuth: () => ({ user: null }) });
 const { POST } = require("../app/api/analytics/funnel/route.ts");
-const { LANDING_LAYOUT_SCRIPT, applyLandingLayout, LANDING_LAYOUT_DOC } = require("../lib/landingLayoutTest.ts");
+const { LANDING_LAYOUT_SCRIPT, applyLandingLayout, DASHBOARD_LAYOUT_DOC, AC_LAYOUT_DOC, LANDING_LAYOUT_DOC } = require("../lib/landingLayoutTest.ts");
 const { beginLandingComparison, trackFunnelStep, trackFunnelSignup } = require("../lib/funnel.ts");
 const { LandingLayoutCard } = require("../components/admin/LandingLayoutCard.tsx");
 
@@ -44,12 +44,12 @@ test("first paint and client navigation agree, overrides never enroll or replace
   run({ random: () => 0.51 });
   assert.equal(marker.dataset.landingLayout, "c");
   run({ random: () => 0.02 });
-  assert.equal(applyLandingLayout(marker), "c");
+  assert.equal(applyLandingLayout(marker), "d");
   location.search = "?layoutTest=a";
   assert.equal(applyLandingLayout(marker), null);
   assert.equal(marker.dataset.landingLayout, "a");
   location.search = "";
-  assert.equal(applyLandingLayout(marker), "c");
+  assert.equal(applyLandingLayout(marker), "d");
   CSS.supports = () => false;
   marker.dataset.landingLayout = "a";
   run();
@@ -62,20 +62,20 @@ test("new controls are separate from A/B and old visitors keep their layout and 
   const marker = document.currentScript = { dataset: {} };
   run({ random: () => 0.1 });
   assert.equal(marker.dataset.landingLayout, "a");
-  assert.equal(applyLandingLayout(marker), "start");
+  assert.equal(applyLandingLayout(marker), "start2");
   location.search = "?layoutTest=c";
   run();
   assert.equal(marker.dataset.landingLayout, "c");
   assert.equal(applyLandingLayout(marker), null);
-  assert.equal(beginLandingComparison("c", false), undefined);
+  assert.equal(beginLandingComparison("d", false), undefined);
   location.search = "";
-  for (const [group, layout] of [["a_mobile", "a"], ["b_desktop", "b"], ["start_mobile", "a"], ["c_desktop", "c"]]) {
+  for (const [group, layout] of [["a_mobile", "a"], ["b_desktop", "b"], ["start_mobile", "a"], ["c_desktop", "c"], ["start2_desktop", "a"], ["d_mobile", "c"]]) {
     localStorage.setItem("tigertest-answer-first-1:seen", JSON.stringify({group, at: Date.now()}));
     run();
     assert.equal(marker.dataset.landingLayout, layout);
     assert.equal(applyLandingLayout(marker), null);
     assert.equal(marker.dataset.landingLayout, layout);
-    assert.equal(beginLandingComparison("start", false), undefined);
+    assert.equal(beginLandingComparison("start2", false), undefined);
   }
   assert.deepEqual(posts, []);
 });
@@ -155,6 +155,23 @@ test("endpoint keeps only known groups, separate from the normal funnel, and rej
   assert.deepEqual(writes.map(w => w.id), [LANDING_LAYOUT_DOC, LANDING_LAYOUT_DOC, "analytics/funnel"]);
   assert.deepEqual(Object.keys(writes[0].data.groups.a_mobile), ["shown"]);
   assert.deepEqual(Object.keys(writes[1].data.groups.a_mobile), ["answered", "card"]);
+});
+
+test("the A/D run never mixes with the A/C run", async () => {
+  const send = body => POST(new NextRequest("https://www.tigertest.io/api/analytics/funnel", {
+    method: "POST", headers: { "user-agent": ua }, body: JSON.stringify(body),
+  }));
+  for (const arm of ["start", "c", "start2", "d"]) for (const step of ["layout_shown", "layout_completed"]) {
+    await send({ step, layout: `${arm}_mobile` });
+  }
+  for (const write of writes) {
+    const [group] = Object.keys(write.data.groups);
+    assert.equal(write.id, /^(start2|d)_/.test(group) ? DASHBOARD_LAYOUT_DOC : AC_LAYOUT_DOC);
+  }
+  assert.equal(writes.length, 8);
+  // A layout saved in the first run but never enrolled is drawn again.
+  localStorage.setItem("tigertest-question-dashboard-1", "c");
+  assert.match(applyLandingLayout({ dataset: {} }), /^(start2|d)$/);
 });
 
 test("admin uses a weighted browser denominator and handles empty groups", () => {

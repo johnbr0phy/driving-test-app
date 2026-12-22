@@ -174,7 +174,6 @@ export const FI: V2UiTranslation = {
     complete: "valmiina",
 
     goalChangeTitle: "Vaihda tavoitettasi",
-    goalAskTitle: "Mihin pistemäärään tähtäät?",
     goalPickHint: "Valitse tavoite. Suunnitelmasi on valmis, kun täysi harjoituskoe yltää siihen.",
     keepGoal: (goal: number) => `Pidä ${goal}`,
 

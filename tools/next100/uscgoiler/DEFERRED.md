@@ -13,3 +13,5 @@ Next run, first:
 2. Rewrite or replace USCGOIL-ELE-014, USCGOIL-STM-011 and USCGOIL-GEN-044 so that each cannot be answered without the study material.
 3. Keep the existing questions and change only the ones named above, then rebuild the bank.
 4. Run a fresh novice and blind read on the changed questions.
+
+These questions were already reworded in earlier rounds. Replace each with a question on another approved fact of its category rather than rewording it again (BUILDER.md section 4).

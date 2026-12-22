@@ -1,0 +1,1308 @@
+{
+  "author": "builder-titleagent-oh",
+  "novice": "novice-reader-titleagent-oh",
+  "choices": "options-reader-titleagent-oh",
+  "reviewer": "subject-reviewer-titleagent-oh",
+  "items": {
+    "TIAOH-LAW-001": {
+      "mistakes": {
+        "0": "Assumes every insurance license is gained by passing a line exam, as a full title agent does.",
+        "2": "Assumes the prelicensing class hours for resident agents also apply to this limited lines license.",
+        "3": "Confuses the insurer appointment an agent needs with the title agent sponsorship a marketing representative needs."
+      },
+      "defence": "",
+      "revision": "f9613bc19bd37d51d4fc99fd2b5fa61aeec1153d1a767ed83e345371dcca8d4f",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio requirement for a marketing representative license; study, appointment, sponsorship and exam are all plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAOH-LAW-002": {
+      "mistakes": {
+        "0": "Applies the major lines requirement to someone who holds only a title license.",
+        "1": "Gets the title total right but carries over the 3 ethics credits required of major lines agents.",
+        "2": "Gets the title ethics share right but uses the major lines total of 24."
+      },
+      "defence": "",
+      "revision": "08a2a08020cd8f02d5c2cf62b94b0a53f6e5baf6a93db3af2b94d1bc1e9938d1",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's title-only CE hours and ethics figure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAOH-LAW-003": {
+      "mistakes": {
+        "1": "Takes the deadline for having the review made, or the calendar year, as the end of the review period.",
+        "2": "Assumes the review follows a June 30 fiscal year like the appointment renewal date.",
+        "3": "Mistakes the January 15 filing deadline for the end of the period reviewed."
+      },
+      "defence": "",
+      "revision": "b89b227f2da810c5e98046a1b4a08451df0f8c741ea123ce05d6ed986e1557f0",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's escrow review period ends on a specific date; December 31 is a tempting guess but the key cannot be told without knowing.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAOH-LAW-004": {
+      "mistakes": {
+        "0": "Assumes a common round professional liability minimum of $100,000 applies.",
+        "1": "Mixes up the surety bond minimum with the errors and omissions minimum.",
+        "3": "Expects a business that handles large closings to need a half million dollar policy, twice the real minimum."
+      },
+      "defence": "All four are believable coverage limits, and the $150,000 bond figure from the same rule is among them, so the agent has to know which amount belongs to errors and omissions.",
+      "revision": "be02f53acb10ebdc3635d8f3e83786b75ab967a636d42f7070040fb796a4eaf8",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's E&O minimum for title agencies.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-LAW-005": {
+      "mistakes": {
+        "0": "Thinks preparing title evidence creates a conflict that bars an abstractor from being an agent.",
+        "1": "Lumps surveyors with the real estate businesses that the statute bars.",
+        "2": "Thinks an attorney cannot both examine a title and act as the insurer's agent."
+      },
+      "defence": "",
+      "revision": "4f2a835019c7fa2a4975469ce1012ceb964ff1be3b6df53373cf4b2b5e13a501",
+      "novice": "knowledge",
+      "rule": "Must know which business Ohio bars from being a title agent.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIAOH-LAW-006": {
+      "mistakes": {
+        "0": "Believes that being approved to certify titles for the insurer is the same as being its commissioned agent.",
+        "2": "Thinks representing the lender at closing entitles the attorney to a share of the premium.",
+        "3": "Confuses the permitted fee for examining title with a commission."
+      },
+      "defence": "Approved attorney is a real defined status in the same chapter and examiners may lawfully be paid fees, so choosing the agent status needs the commission rule rather than the look of the options.",
+      "revision": "1b598ad342f6caf894afe2c42b39d26fd3011bf873e355aa0542a9c5a40eea3b",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's permitted attorney commission is for an attorney who is also a licensed title agent; the licensed status is a mild hint but approved attorney competes.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAOH-LAW-007": {
+      "mistakes": {
+        "0": "Knows the first appearance is the trigger but assumes a shorter ten-day reporting window.",
+        "1": "Uses the later duty to file the court's final entry as if it were the first notice.",
+        "3": "Thinks nothing is reportable until guilt is decided and that it must then be reported almost at once."
+      },
+      "defence": "",
+      "revision": "568d77aa726e62300d9e6f4242ac8c46cc11d35309e1b1ba93684ae81ce05c39",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's felony charge notification timing.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAOH-LAW-008": {
+      "mistakes": {
+        "1": "Thinks interest on a pooled account is earnings of the agency that keeps the account.",
+        "2": "Thinks the interest follows the deposits back to the parties, as it can with a directed escrow account.",
+        "3": "Assumes the regulator that polices the accounts also collects their interest."
+      },
+      "defence": "",
+      "revision": "670dd024b16fc491f8c0307107ea8e568a152a1f6fdba705e366251a23a6f7a7",
+      "novice": "knowledge",
+      "rule": "Must know IOTA interest goes to legal aid via the treasurer; a test-wise reader may link IOTA-type accounts to legal aid, which is itself the knowledge.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAOH-LAW-009": {
+      "mistakes": {
+        "0": "Assumes an inquiry gives only a month of follow-up calls.",
+        "2": "Assumes a half-year window, a common length for marketing permissions.",
+        "3": "Uses the longer period for a completed purchase or transaction for a mere inquiry."
+      },
+      "defence": "The 540-day period comes from the neighboring clause of the same definition, so the caller must know which trigger carries 90 days.",
+      "revision": "604a7edf48ed412adaae4946dc3b3991c8d740a94db0868760c6d2fd05825155",
+      "novice": "knowledge",
+      "rule": "Must know the inquiry-based relationship lasts 90 days versus 18 months for purchases.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAOH-LAW-010": {
+      "mistakes": {
+        "0": "Recalls a lower penalty from a different insurance provision and applies it to agent discipline.",
+        "1": "Uses the $10,000 forfeiture that can hit an agent who sponsors a marketing representative.",
+        "2": "Assumes the top penalty for an insurance agent is twice the real limit, on the scale of large corporate fines."
+      },
+      "defence": "Four round dollar limits, two of them used in other insurance penalties, cannot be ranked without knowing division (E)(1).",
+      "revision": "d2f62866dc990a5b6d47ae917969ade63617bae90174113ec6a238b09e5931ce",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's statutory per-violation civil penalty cap; all four dollar amounts are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAOH-GEN-001": {
+      "mistakes": {
+        "1": "Confuses aleatory with adhesion, where one side writes the terms.",
+        "2": "Confuses aleatory with unilateral, where only the insurer makes an enforceable promise.",
+        "3": "Confuses aleatory with the utmost good faith duty to disclose."
+      },
+      "defence": "",
+      "revision": "0af6c31fe4f7941202b55db9e49f697155130253eac43804cb49c0e94d4bfcff",
+      "novice": "knowledge",
+      "rule": "Must know that aleatory means performance depends on a chance event, as opposed to adhesion or unilateral, which the other choices describe.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAOH-GEN-002": {
+      "mistakes": {
+        "0": "Mixes up taking over the insured's rights after a loss with passing on a risk.",
+        "1": "Thinks any sharing of a large risk between two insurers is coinsurance, although coinsurers each insure the owner directly.",
+        "3": "Uses the term for a reinsurer passing on risk it has already assumed."
+      },
+      "defence": "Retrocession and coinsurance are both genuine ways to spread risk, so the reader must know that a direct insurer ceding to another insurer is reinsurance.",
+      "revision": "47a89e6580af19ea4993983d8d5e687fa320205cb326e27cfb4a10b25c71e907",
+      "novice": "knowledge",
+      "rule": "Must know reinsurance versus coinsurance, retrocession and subrogation; 'passes liability to another insurer' is the textbook definition of reinsurance, and coinsurance competes.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAOH-GEN-003": {
+      "mistakes": {
+        "0": "Thinks the public advertisement amounts to express authority even after the insurer has forbidden the act.",
+        "1": "Thinks a private limit protects the insurer although the buyer never heard of it.",
+        "2": "Thinks the insurer must approve an unauthorized act afterwards before it is bound."
+      },
+      "defence": "Both No choices and the express authority choice follow real agency doctrines; telling apparent from express authority after a private ban is the skill tested.",
+      "revision": "7fa1fc4ed5b3b0740a866a036c9d052af70325d4cfbaf3a090b9be0b0a0a2368",
+      "novice": "knowledge",
+      "rule": "Must distinguish apparent from actual and express authority and know apparent authority binds the insurer despite a private ban.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAOH-GEN-004": {
+      "mistakes": {
+        "0": "Thinks imputation is a penalty for deliberate concealment instead of the usual rule.",
+        "2": "Thinks the principal knows only what the agent has actually reported.",
+        "3": "Thinks oral notice to an agent has no effect until it is written down."
+      },
+      "defence": "A layperson would expect an insurer not to know what it was never told; only the imputation rule makes the unreported conversation count.",
+      "revision": "799fe3a51debbc2e67aa8226d0be0b2fd1280eb05ee362d499a13f244ad59054",
+      "novice": "knowledge",
+      "rule": "Must know whether notice to the title insurer's agent is imputed to the insurer; both Yes and No choices stay plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIAOH-GEN-005": {
+      "mistakes": {
+        "0": "Uses the first application although the contract was signed earlier.",
+        "1": "Thinks no appointment is needed until the agent has produced a policy.",
+        "3": "Confuses the yearly continuation of appointments with the first filing."
+      },
+      "defence": "The stem supplies two dates that are both real statutory triggers, so picking May 1 needs the whichever is earlier rule.",
+      "revision": "8610f66f187aae99e19624032f5176510622d77f38593d98dcb8d49dfb8bbe30",
+      "novice": "knowledge",
+      "rule": "Must know Ohio measures the appointment period from the earlier of contract or first application.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-GEN-006": {
+      "mistakes": {
+        "1": "Thinks only the legal title that passes at closing can be insured.",
+        "2": "Confuses recording, which gives notice to others, with gaining an interest.",
+        "3": "Thinks a person must physically hold the property before a loss can hurt them."
+      },
+      "defence": "Most people tie insurance to owning the house, so delivery of the deed is the natural guess; one must know that a contract right to buy is already insurable.",
+      "revision": "794652d9f355690d84ec9b6b7195870ce8d1dba336ed4fb7ee89fbc88f7631e1",
+      "novice": "knowledge",
+      "rule": "One has to know that a signed sale contract gives the buyer equitable title, and so an insurable interest, before the deed or possession passes. Deed delivery and possession are both plausible to someone who assumes insurance needs ownership or occupancy; 'first' hints at an early event but does not settle it.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIAOH-GEN-007": {
+      "mistakes": {
+        "0": "Reverses the protected party and lets the adult withdraw.",
+        "2": "Treats lack of full capacity as making the contract a nullity.",
+        "3": "Thinks a signed land contract binds a person who is nearly eighteen."
+      },
+      "defence": "Void from the start is the popular belief about minors' contracts, so the void and voidable distinction and who holds the power must both be known.",
+      "revision": "408cf0908aedfe4fc5ddddf0bea8bd86804d626f9128eb7d82b890e415a6ed77",
+      "novice": "knowledge",
+      "rule": "Must know that a minor's contract is voidable by the minor and not void from the start; the age cue alone does not separate those two.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIAOH-GEN-008": {
+      "mistakes": {
+        "0": "Thinks a charge outside the quoted premium must be hidden or illegal, although separate listing is required.",
+        "1": "Thinks consumer law forbids nonrefundable fees, although the agent must disclose exactly that.",
+        "2": "Thinks an agent may collect only charges the insurer imposes."
+      },
+      "defence": "",
+      "revision": "fa8531fcf64f127c478e33b0e35649efa914bbda321fef51008f3ea60b61e78e",
+      "novice": "knowledge",
+      "rule": "Must know which fee type Ohio bans for agents; a percentage, separate, nonrefundable or unrequired fee each sounds possibly forbidden.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAOH-GEN-009": {
+      "mistakes": {
+        "1": "Expects a thirty-day wind-down like the other thirty-day notice periods in the chapter.",
+        "2": "Thinks appointments belong to the agency and can be moved to it.",
+        "3": "Thinks a temporary suspension only pauses the appointments, which then revive by themselves."
+      },
+      "defence": "A pause until reinstatement matches the ordinary meaning of suspension, so the void result has to be known from the statute.",
+      "revision": "8437c2048cfdb6a420c5658eb4a86e7687f4d3fc3ef11c4dbbe1723408771ca2",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's effect of license suspension on appointments.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAOH-GEN-010": {
+      "mistakes": {
+        "0": "Assumes a proportional remedy that matches the size of the breach.",
+        "1": "Treats the breach as a rating matter to be fixed at renewal.",
+        "3": "Applies the materiality test for representations to a warranty."
+      },
+      "defence": "",
+      "revision": "96060508488fe7b995e5b04b1a2f348d5682e58214dfec5ce8552c65a6ba78db",
+      "novice": "knowledge",
+      "rule": "Must know the strict warranty doctrine voids the contract for any breach; 'strict rule' and 'minor point' push toward voiding, but that rests on knowing what strict compliance means.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAOH-PRO-001": {
+      "mistakes": {
+        "0": "Reads or as meaning that whichever grantee lives longer takes all.",
+        "1": "Assumes a two-name deed gives a marital estate, which Ohio no longer creates.",
+        "2": "Reads or literally, as if either person alone could own the land."
+      },
+      "defence": "The literal reading of or points to alternate owners or survivorship; the tenancy in common result comes only from the statutory reading.",
+      "revision": "7175734ac4c304c9cf1a2f02d5ca5b5655a29ac59d48006d293315ea5e2df119",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's statutory reading of 'or' in a deed as survivorship or other rule; the four tenancy forms are all plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAOH-PRO-002": {
+      "mistakes": {
+        "0": "Thinks the estate existed before 1972 and was abolished then, the reverse of what happened.",
+        "2": "Thinks the 1985 act that brought in survivorship tenancies started entireties tenancies instead of ending them.",
+        "3": "Takes the effective date of the present transfer on death law as the start of entireties deeds."
+      },
+      "defence": "",
+      "revision": "108cafd18cd9a14e856a8709384f113c9f461ca184e2c7abc2e32c0c3dac16a2",
+      "novice": "knowledge",
+      "rule": "Must know the 1972 to 1985 window for Ohio tenancy by the entireties.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-PRO-003": {
+      "mistakes": {
+        "0": "Mixes up the period for recovering land with the marketable title period.",
+        "1": "Uses the thirty-year root found in many other marketable title acts.",
+        "3": "Assumes the traditional sixty-year search is what the Act demands."
+      },
+      "defence": "Thirty years is the common model period and 21 years is a real Ohio land period, so 40 must be known from the Act.",
+      "revision": "e0ed478c1dee15a076824e070f3c9bfb1cd1a51ec6872e81c042c3a8e7e06b86",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's Marketable Title Act uses a 40-year root of title; 21, 30 and 60 are all familiar periods.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAOH-PRO-004": {
+      "mistakes": {
+        "1": "Thinks inheritance rights are too important to be cut off by recording rules.",
+        "2": "Thinks a reverter written in an old deed lasts for ever without being recorded again.",
+        "3": "Thinks any mention of an old restriction in later deeds keeps it alive, even a general one."
+      },
+      "defence": "Each option names a genuine old interest, and only the listed statutory exceptions show that coal needs no preservation notice.",
+      "revision": "08f5ed4c730222c52edd22aef34ca31fe2f3c43aa7fb76148a263a4e22daf3cd",
+      "novice": "knowledge",
+      "rule": "Must know the Marketable Title Act exceptions include coal rights.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAOH-PRO-005": {
+      "mistakes": {
+        "0": "Divides by four once too often, as if the description named four quarters.",
+        "2": "Stops after two of the three quarters.",
+        "3": "Uses only the last quarter named in the description."
+      },
+      "defence": "",
+      "revision": "a80064214e5c537515ce2e0c05979da9411974a2321207bbcc3c80184b2c491b",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres and compute quarter of quarter of quarter.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAOH-PRO-006": {
+      "mistakes": {
+        "0": "Confuses a rod with a chain.",
+        "1": "Uses two rods, half of a chain.",
+        "2": "Uses the 100-foot engineer's chain or tape instead of the surveyor's chain."
+      },
+      "defence": "A round 100 feet and the 16.5-foot rod are both real survey measures, so the reader must know the length of the older land chain.",
+      "revision": "e9a44970170497feb0b7bbcb9966f1dd39ad8a51226c21354d8bed939c7bd105",
+      "novice": "knowledge",
+      "rule": "Must know a chain is 66 feet.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAOH-PRO-007": {
+      "mistakes": {
+        "1": "Reverses the direction, using the word for an east-west row.",
+        "2": "Names the north-south reference line that ranges are counted from.",
+        "3": "Names the east-west reference line that townships are counted from."
+      },
+      "defence": "",
+      "revision": "1c83ebd059d84e5cdf63d05e3c73ade54faa97323c6d64d085bece193e33fa20",
+      "novice": "knowledge",
+      "rule": "Must know survey vocabulary: range versus tier, meridian and baseline.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAOH-PRO-008": {
+      "mistakes": {
+        "0": "Thinks the county official who checks land descriptions must approve a boundary change.",
+        "1": "Confuses the agreement with title gained by adverse use over twenty-one years.",
+        "3": "Thinks only a judgment can bind people who did not sign the agreement."
+      },
+      "defence": "Twenty-one years of use and a court order are both real ways boundaries get settled in Ohio, so the statute on recorded agreements has to be known.",
+      "revision": "9b3792e03187f9c6539edd5951c683ea2ea40315adfe2e6374741d255f024e31",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio rule that a recorded acknowledged boundary agreement binds successors; recording is a plausible general guess but the adverse possession and court options compete.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIAOH-PRO-009": {
+      "mistakes": {
+        "0": "Thinks priority goes by the date of the mortgage instead of its delivery to the recorder.",
+        "1": "Thinks the lender with the most at stake is protected first.",
+        "2": "Thinks the recorder's records do not look inside one day, so same-day mortgages tie."
+      },
+      "defence": "Signing first and ranking equally are both natural answers to a same-day filing; the order of presentation rule resolves it.",
+      "revision": "6080406a7d295b4712cb09d82b9b5d0f167f634acf8de950f0fd012b3a36208b",
+      "novice": "knowledge",
+      "rule": "Must know Ohio mortgage priority goes by order of presentation, not signing.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAOH-PRO-010": {
+      "mistakes": {
+        "0": "Applies a race-notice rule under which the second buyer must record first.",
+        "2": "Applies the common law rule that the first delivered deed wins.",
+        "3": "Thinks the first deed stays good until the second buyer wins the race to record."
+      },
+      "defence": "",
+      "revision": "278dc98b75b7cab156db7e987a660e191f44fea50dbc8074d38ff710dcc49382",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's rule that unrecorded deeds are fraudulent against bona fide purchasers regardless of the second recording.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAOH-PRO-011": {
+      "mistakes": {
+        "0": "Thinks the official who collects property taxes marks the transfer.",
+        "1": "Thinks the engineer who may check the legal description also marks the transfer.",
+        "3": "Confuses land transfers with court filings or vehicle titles kept by the clerk."
+      },
+      "defence": "The engineer and treasurer both take part in county land records, so the auditor's indorsement must be known.",
+      "revision": "43704123739cfdb15d7eb9e9c211f613ca7256e409e6a2f7803dab800294ce12",
+      "novice": "knowledge",
+      "rule": "Must know the county auditor marks transfers.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAOH-PRO-012": {
+      "mistakes": {
+        "1": "Uses the one-inch side and bottom margin for the top.",
+        "2": "Uses the top margin of the later pages for the first page.",
+        "3": "Overestimates the space reserved for the officials' stamps."
+      },
+      "defence": "",
+      "revision": "2fc50a0c661281107a46e0fb2d3c03dc93d6063347a74830b900ec793becfc82",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's 3-inch top margin standard.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAOH-PRO-013": {
+      "mistakes": {
+        "0": "Thinks both parties sign a deed as they sign a purchase contract.",
+        "2": "Relies on the two-witness rule that Ohio dropped in 2002.",
+        "3": "Thinks the price must appear on the deed itself, when it is reported to the auditor on a separate form."
+      },
+      "defence": "Missing witnesses would once have been a real defect and a price looks essential to a novice, so the preparer rule has to be known.",
+      "revision": "8a769ca965091eff606ecd1e7e5c7560b9d96db0fc59f9e4cf76e22513ec7cdc",
+      "novice": "knowledge",
+      "rule": "Must know Ohio requires a preparer's name for recording; missing witnesses or signature or price are tempting.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAOH-PRO-014": {
+      "mistakes": {
+        "0": "Thinks the officer who records deeds can also acknowledge them.",
+        "1": "Assumes that because the auditor can act, the other county finance officer can too.",
+        "2": "Thinks an officer who serves court papers can take acknowledgments."
+      },
+      "defence": "",
+      "revision": "e0281e0ca0aa18a5e8b88500701f7bb9f690d5a5d8677b473e7365f77cb282b4",
+      "novice": "knowledge",
+      "rule": "Must know which Ohio officials can take acknowledgments; recorder is a tempting distractor.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-PRO-015": {
+      "mistakes": {
+        "1": "Underestimates the curing period, treating it as a short contract-like limit.",
+        "2": "Uses the ten-year presumption for deeds signed under an unrecorded power of attorney.",
+        "3": "Uses the twenty-one year limit on actions to recover land."
+      },
+      "defence": "",
+      "revision": "d1a8d6fe24460cd94191640e240a289f64deccdbe26084e65cede3d6e54ca142",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's curative period for defective acknowledgments.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAOH-PRO-016": {
+      "mistakes": {
+        "0": "Thinks escrow money can never stay in the office overnight.",
+        "1": "Borrows the three business day periods from closing disclosures.",
+        "3": "Thinks the money only has to be in the account when it is paid out at closing."
+      },
+      "defence": "Three business days is a familiar closing period and same-day deposit sounds prudent, so the next business day limit must be known.",
+      "revision": "fa14511ea7580c84e7754bff40c53b7e08cdc966d049c3c6bcecf261f62caf04",
+      "novice": "knowledge",
+      "rule": "Must know the deposit timing for IOTA funds under Ohio law.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-PRO-017": {
+      "mistakes": {
+        "0": "Calls the grantor's own future interest a remainder, which only a third party can hold.",
+        "1": "Thinks the grantor just gets the first chance to buy the land back.",
+        "2": "Confuses the grantor's interest with a mortgagor's right to redeem."
+      },
+      "defence": "Every choice is a genuine property interest; matching the words as long as to an automatic return is what identifies the reverter.",
+      "revision": "19f419cc5f5f4649fb6f9ff330dc8c04250911043691b7fa3e0f65336289868d",
+      "novice": "knowledge",
+      "rule": "Must know 'as long as' creates a fee simple determinable leaving a possibility of reverter.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAOH-PRO-018": {
+      "mistakes": {
+        "0": "Uses the $50,000 coverage the same rule sets for subcontractors.",
+        "2": "Halves the real bond, assuming a smaller bond for an escrow without a policy.",
+        "3": "Confuses the errors and omissions minimum with the bond minimum."
+      },
+      "defence": "The errors and omissions and subcontractor amounts in the same rule are both offered, so the bond amount cannot be told from the numbers alone.",
+      "revision": "f3c6bdb6f1c6256828d8077c3849824af2968623f44b1fff66055e9518a39bbd",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's surety bond minimum for escrow without title policy.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAOH-TRA-001": {
+      "mistakes": {
+        "0": "Knows dower is for life but uses the half share of a community or elective type right.",
+        "1": "Mixes the one-third dower fraction with outright ownership from inheritance.",
+        "3": "Treats marriage as making each spouse half owner of the land."
+      },
+      "defence": "The options cross two fractions with two estates, so both the one-third share and the life estate must be known.",
+      "revision": "8f0b5cf8b00a1abd2b9a93ce2470a585e077619614894bb6e6fedba11f594e7f",
+      "novice": "knowledge",
+      "rule": "Must know Ohio dower is a one-third life estate.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAOH-TRA-002": {
+      "mistakes": {
+        "1": "Applies the before-recording rule strictly and thinks the order that day ruins the deed.",
+        "2": "Thinks the late recording leaves the power outside constructive notice, effective only between the parties.",
+        "3": "Thinks a court must cure a recording out of order."
+      },
+      "defence": "",
+      "revision": "7c6f1f81b63eab66a9beff7896d7934c66226c75912d3df7c626794b12f3710c",
+      "novice": "knowledge",
+      "rule": "Must know Ohio treats a same-day later-recorded power of attorney as recorded before the deed.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAOH-TRA-003": {
+      "mistakes": {
+        "0": "Uses the older rule that a power was durable only if it said so.",
+        "2": "Thinks only health care powers outlast incapacity.",
+        "3": "Thinks medical proof of incapacity is the event that ends the agent's power."
+      },
+      "defence": "",
+      "revision": "4f71942ae454d297dca3435516a9d85e19041e6aefaab76f72475cef34830b08",
+      "novice": "knowledge",
+      "rule": "Must know Ohio makes a power of attorney durable by default; everyday intuition points to it ending.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-TRA-004": {
+      "mistakes": {
+        "0": "Extends the promise back through the earlier owners.",
+        "1": "Confuses limited with general warranty covenants.",
+        "2": "Confuses limited warranty with a quitclaim deed."
+      },
+      "defence": "The wrong options describe the general warranty, the quitclaim and a chain-wide promise, so the limited covenant's reach has to be known.",
+      "revision": "35350e70e4a207d46e6793402ac33ff785fdf0d76c157eb249a0ea5b5b4a2a2d",
+      "novice": "knowledge",
+      "rule": "Must know limited warranty covers only claims through the grantor; 'limited' hints at a narrower scope but 'no one' and 'through any past owner' need the definition.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAOH-TRA-005": {
+      "mistakes": {
+        "1": "Thinks Kim owned something during life that passes through her own estate.",
+        "2": "Applies an anti-lapse idea from wills, so that her children take her place.",
+        "3": "Thinks the surviving spouse takes automatically when a named beneficiary fails."
+      },
+      "defence": "A gift to Kim's children is the familiar result under wills law, so the land returning to the owner's estate has to be learned from this statute.",
+      "revision": "6af0946a108a053e8c28425736121345d52d7ba23c42b5f558daae4642dbbf32",
+      "novice": "knowledge",
+      "rule": "Must know that under Ohio's transfer on death affidavit rules a sole beneficiary who predeceases the owner takes nothing and the land falls into the owner's probate estate; an anti-lapse gift to Kim's children or to Kim's estate is equally believable to a beginner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAOH-TRA-006": {
+      "mistakes": {
+        "0": "Thinks an ordinary deed carries full warranties unless it disclaims them.",
+        "1": "Thinks the word implies at least a promise about the grantor's own acts.",
+        "3": "Thinks grant carries a promise of undisturbed possession, as a lease does."
+      },
+      "defence": "",
+      "revision": "b0541ac39fb84fd3aa6cc74818b44a7cd626e4b63453ad16f732ec361d5a893a",
+      "novice": "knowledge",
+      "rule": "Must know that in Ohio the word grants alone implies no covenants.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAOH-TRA-007": {
+      "mistakes": {
+        "0": "Treats the affidavit like a deed that keeps a life estate and gives a remainder.",
+        "1": "Swaps the roles, giving the beneficiary the lifetime interest.",
+        "2": "Thinks recording gives the beneficiary at least a claim against the land."
+      },
+      "defence": "",
+      "revision": "8cf219caf62aa71a3f70c64067fedfde38df8e3b64afd371d831365a10d5b05b",
+      "novice": "knowledge",
+      "rule": "Must know a transfer on death beneficiary holds no interest during the owner's life; life estate and remainder are plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAOH-TRA-008": {
+      "mistakes": {
+        "0": "The candidate believes the forfeiture remedy open against a newer vendee is still available after 20 percent of the price has been paid.",
+        "2": "The candidate treats a land contract vendee as a tenant whose installments are rent.",
+        "3": "The candidate believes that a vendor who still holds legal title can cancel the contract alone by recording a statement of default."
+      },
+      "defence": "Forfeiture is a real Ohio remedy against a defaulting land contract vendee, so the options alone do not settle the answer. The candidate must know that paying 20 percent of the price removes that remedy and that 25 percent is past the threshold. The options-only reader tagged the pick as knowledge, not a cue.",
+      "revision": "ded6f7f15aadcbbd80583ca40b62bf8961e16aff1952aedb5ba601e86a05bb67",
+      "novice": "knowledge",
+      "rule": "Must know that once an Ohio land contract vendee has paid 20% of the price (or for five years), the vendor has to foreclose with judicial sale and cannot use forfeiture. Forfeiture after a 10-day notice is a strong alternative.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIAOH-TRA-009": {
+      "mistakes": {
+        "0": "Uses the one-third share that applies when some children are not the spouse's.",
+        "1": "Assumes intestate heirs divide equally.",
+        "3": "Applies the old pattern of descent to children with only dower for the widow."
+      },
+      "defence": "Most people expect children to share, and one-third is a real figure in the same section, so the all shared children rule decides it.",
+      "revision": "56552db6b65717ef596d372f6c9c010fb7933239831489b5f0bbe9ad500747ea",
+      "novice": "knowledge",
+      "rule": "Must know Ohio intestacy gives all to the spouse when all children are also hers.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-TRA-010": {
+      "mistakes": {
+        "1": "Thinks appointing the executor passes title.",
+        "2": "Thinks listing the land in the estate inventory moves it to the devisee.",
+        "3": "Uses the paper recorded by a transfer on death beneficiary."
+      },
+      "defence": "Letters, the inventory and the affidavit are all real papers in a death transfer; only knowing what each does picks the certificate.",
+      "revision": "7938e226b9dea2a9541e4eb6c6afc511be767a2f8aa39984a89fa54a4a9dfcaf",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's certificate of transfer.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-TRA-011": {
+      "mistakes": {
+        "0": "Uses the ten extra years given after a disability ends.",
+        "2": "Uses a fifteen-year adverse possession period common elsewhere.",
+        "3": "Uses the forty-year marketable title period."
+      },
+      "defence": "Ten and forty years are both real Ohio land periods for other purposes, so the number has to be tied to the recovery action.",
+      "revision": "b3764fcd78f716e0132ca9b4a0ab97b28eb7db7919c9b8c88c42870ecfca1f0a",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's 21-year adverse possession period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAOH-TRA-012": {
+      "mistakes": {
+        "0": "Thinks the partner's own signature carries the firm's land.",
+        "1": "Thinks land needs the consent and signature of every partner.",
+        "2": "Thinks partners hold the land personally as co-owners and must each convey."
+      },
+      "defence": "Requiring every partner to sign is the cautious guess for a sale of land, so one has to know that a single partner can convey in the firm name.",
+      "revision": "b9487435b7f2999ac05d7bb1e132e6f6138dfeaf4c3916d742881a88ead894fc",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's rule for who can convey partnership-held land without a statement of authority; all four combinations of one or all partners and own or partnership name are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAOH-TRA-013": {
+      "mistakes": {
+        "1": "Thinks the public record must hold the whole trust to prove the trustee's power.",
+        "2": "Thinks trusts are supervised by the probate court like estates.",
+        "3": "Thinks the beneficiaries must approve each sale of trust land on record."
+      },
+      "defence": "The full trust agreement is an obvious rival for someone who knows only that the trustee's power must be shown, so the memorandum has to be known.",
+      "revision": "89bb9a5b358ffa14b2168f5054df73dae29122348a3b15a9820111712bc31eab",
+      "novice": "knowledge",
+      "rule": "Must know Ohio requires a memorandum of trust of record for a trustee's conveyance; it is the lesser document but cannot be picked without the rule.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-TRA-014": {
+      "mistakes": {
+        "0": "Assumes a short notice like the ones used in contract defaults.",
+        "1": "Assumes a two-month period for a serious taking of land.",
+        "3": "Uses the ninety days commonly given to occupants before they must move."
+      },
+      "defence": "Four round notice periods are all believable for a taking, and nothing in their form favors thirty days.",
+      "revision": "a0c001e2e156a7be5e09b91277882e29e8166ba3b60a7a408b0be1e9f965d0f8",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's eminent domain notice period.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-TRA-015": {
+      "mistakes": {
+        "0": "The candidate believes the minimum bid at a sheriff's sale is one-half of the appraised value.",
+        "1": "The candidate believes the minimum bid at a sheriff's sale is three-quarters of the appraised value.",
+        "2": "The candidate believes the floor is 80 percent of the appraised value, borrowing the common loan-to-value ratio."
+      },
+      "defence": "",
+      "revision": "1544fbc34acb126d04dccf9f51d46fc1362bc30c6bb7875ca7d09ac2ff1c1317",
+      "novice": "knowledge",
+      "rule": "Must know the first sheriff's sale minimum is two thirds of appraised value ($100,000). $75,000, $112,500 and $120,000 are all believable fractions of $150,000.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAOH-TRA-016": {
+      "mistakes": {
+        "0": "Thinks a deed's survivorship lasts until a new deed is recorded.",
+        "2": "Confuses a survivorship tenancy with a marital estate and thinks divorce leaves it alone.",
+        "3": "Thinks the divorce court holds the home until it is sold."
+      },
+      "defence": "Continued survivorship looks right when the decree says nothing, so the automatic change on divorce must be known.",
+      "revision": "59768b774dbe72ab17a09a2235fb9a71a42d01e2903b4525b2933c81bd671996",
+      "novice": "knowledge",
+      "rule": "Must know divorce ends a survivorship tenancy and converts it to tenancy in common; a sensible guess favors 'without survivorship' but it still rests on the survivorship rule.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIAOH-TRA-017": {
+      "mistakes": {
+        "0": "Uses the one-year limit of the usual statute of frauds.",
+        "1": "Overestimates the exempt term, thinking of commercial leases.",
+        "3": "Uses the ten-year term for school and ministerial lands."
+      },
+      "defence": "One year and ten years are both real lease limits, one from general contract law and one from the same section, so three has to be known.",
+      "revision": "5093a9be18e954854adf658c7816567e4b6ad24a85f48ad0a9606bbea8ce8a51",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's 3-year lease exception from acknowledgment and recording.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-POL-001": {
+      "mistakes": {
+        "1": "Assumes a quicker review of forms than the statute gives.",
+        "2": "Assumes a sixty-day review like that used for some rate filings.",
+        "3": "Assumes a full quarter for regulatory review."
+      },
+      "defence": "Any of the four periods could be a regulator's review time, so the deemed approval period must be known.",
+      "revision": "2d02db5117491783d0af93af1ea6327f1c9497030e899843cdfc5b9c3025a8ed",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's deemed-approval period for title forms.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAOH-POL-002": {
+      "mistakes": {
+        "0": "Uses a common five-year period for business records.",
+        "2": "Uses the seven-year rule of thumb for tax and financial papers.",
+        "3": "Thinks files last as long as the period for recovering land."
+      },
+      "defence": "",
+      "revision": "739418f96f93614f166977072e464d6cc02b949782e2c78eb9a05ff1f88f9b0d",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's record retention period for title examination evidence.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAOH-POL-003": {
+      "mistakes": {
+        "0": "Ties the notice about the lender's policy to the day that policy issues.",
+        "1": "Thinks coverage choices are explained at the closing table.",
+        "2": "Borrows the three-day timing of the Closing Disclosure."
+      },
+      "defence": "The three-day period and the closing table are natural times for a consumer notice; the commitment stage is known only from the section.",
+      "revision": "d561cbe949d66194237cc1a039fbb093b138ddc1e53082a14c709c87c25137c8",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's timing for the owner's coverage notice.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAOH-POL-004": {
+      "mistakes": {
+        "1": "Reverses the two indexes.",
+        "2": "Confuses the direct index with a tract or sectional index.",
+        "3": "Confuses the recorder's index with the auditor's tax list."
+      },
+      "defence": "Grantee and grantor are equally likely to someone who does not know what direct means, so the index terms have to be learned.",
+      "revision": "5724f90410507bb4a19ad28279590c5cc6536cf0602265292d8da12f85654889",
+      "novice": "knowledge",
+      "rule": "Must know the direct index is by grantor and the reverse index by grantee; parcel and taxpayer options drop out but the two names remain open.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-POL-005": {
+      "mistakes": {
+        "0": "Thinks an existing mortgage appears only as an exception.",
+        "1": "Thinks every fact about the seller's title is stated in Schedule A.",
+        "3": "Thinks steps the parties must take are part of the standard conditions."
+      },
+      "defence": "",
+      "revision": "2d8782b3c2c8cee927fb6ac2c9171779c70806ef53bf67dbae316509ad56583a",
+      "novice": "knowledge",
+      "rule": "Must know ALTA commitment structure: requirements are Schedule B Part I, exceptions Part II.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-POL-006": {
+      "mistakes": {
+        "0": "Thinks the person paying for a policy is the one the search was made for.",
+        "1": "Thinks the search serves the lender because the lender asked for insurance.",
+        "2": "Thinks the search is a report on the title for both sides of the sale."
+      },
+      "defence": "The person who pays seems the natural beneficiary of the search, so the opposite statement in the Notice must be known.",
+      "revision": "e0758ec90c24aa2a67ba535fd32ba846d67300651317b68389a678e955f2e541",
+      "novice": "knowledge",
+      "rule": "Must know the commitment states the search was for the insurer's own benefit; the intuitive guess is the proposed insured.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAOH-POL-007": {
+      "mistakes": {
+        "0": "Thinks the gap lasts until the policy replaces the commitment.",
+        "2": "Thinks the gap runs as long as the commitment is open.",
+        "3": "Thinks the risk ends when the buyer moves in."
+      },
+      "defence": "Policy issue is the obvious stopping point for a commitment exception, so the link to the Part I Requirements needs the form itself.",
+      "revision": "f4ba8984a345c5b30d61df08a1d343a44d8216ff441cfb90aa9d1ccb54bb27fa",
+      "novice": "knowledge",
+      "rule": "Must know the 2021 ALTA gap exception closes when all Schedule B Part I Requirements are met; policy issuance is the tempting guess.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAOH-POL-008": {
+      "mistakes": {
+        "0": "Thinks the policy amount stays fixed as in a standard owner's policy.",
+        "1": "Counts only two increases by the third anniversary.",
+        "3": "Compounds the 10% each year instead of taking it on the original amount."
+      },
+      "defence": "The compounded figure and the two-increase figure are both honest calculations, so the simple yearly increase and its timing must be known.",
+      "revision": "201c361fddc04ee034fdbf445f6c2a8d745e930f3a8eefd4a2d4eff0725de920",
+      "novice": "knowledge",
+      "rule": "Must know the 2021 ALTA Homeowner's Policy raises its amount by 10% of the original each year (simple, not compounded, for the first five years); unchanged, 20,000-step, 30,000-step and compounded values all look plausible without it.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-POL-009": {
+      "mistakes": {
+        "1": "Underestimates the increase, treating it as a small adjustment.",
+        "2": "Uses the 10% of the 2006 form.",
+        "3": "Overestimates the increase in the newer form."
+      },
+      "defence": "",
+      "revision": "1a41ab111371cf924c71d85da5a37de0cc117228ab300de166ea44850650ff29",
+      "novice": "knowledge",
+      "rule": "Must know the 2021 ALTA 10 percent (or other) increase figure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-POL-010": {
+      "mistakes": {
+        "0": "Thinks zoning concerns only a lender's collateral, although both forms exclude it.",
+        "2": "Thinks only a lender can create its own problem, although both forms exclude it.",
+        "3": "Thinks a public taking is excluded only for the lender, although both forms exclude it."
+      },
+      "defence": "",
+      "revision": "88e1eca07dcda923ee0fe7657c4475156431b36dcc78305888db81cb62a3f483",
+      "novice": "knowledge",
+      "rule": "Must know the 2021 ALTA loan policy adds a usury exclusion; a lender-only link to usury helps a little but requires knowing what usury is and the policy exclusions.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAOH-POL-011": {
+      "mistakes": {
+        "0": "Thinks endorsements can only change property matters and never deal with liens.",
+        "1": "Thinks any later endorsement brings the whole policy up to date.",
+        "2": "Applies the known-defects exclusion as if lack of knowledge created coverage."
+      },
+      "defence": "Updating a policy is what people expect an endorsement to do, so the condition that it does not move the date must be known.",
+      "revision": "24cb4f4b4a57f922f341f8e62a7916494b45afe925c0cf6a372fb8ddaefc91fc",
+      "novice": "knowledge",
+      "rule": "Must know an endorsement does not advance the Date of Policy unless it says so; 'the endorsement updates the policy' is a believable alternative.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAOH-POL-012": {
+      "mistakes": {
+        "1": "Thinks a house under construction counts as an existing residence.",
+        "2": "Thinks any owner who is an individual qualifies, whatever the number of units.",
+        "3": "Thinks the type of building alone matters and not who owns it."
+      },
+      "defence": "The couple building a home look like the most typical homeowners, so rejecting them for a fourplex needs both parts of the coverage statement.",
+      "revision": "20475662ef1c3005fd23343682b9e6543dde1d787d297cc396face7d42898722",
+      "novice": "knowledge",
+      "rule": "Company and six-unit owners can be ruled out, but choosing between the couple still building and the fourplex couple needs the one-to-four family existing residence rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAOH-POL-013": {
+      "mistakes": {
+        "0": "Thinks trouble caused by a neighbor's building is outside a title policy.",
+        "1": "Thinks boundary disputes are survey matters that the basic policy never covers.",
+        "3": "Thinks the owner's own building over the line is excluded as the owner's doing."
+      },
+      "defence": "",
+      "revision": "fb4c156070ab8b8be50938c7e1fabc698a3b664125a11fb4756237a23700e877",
+      "novice": "knowledge",
+      "rule": "Must know the policy covers encroachments and boundary overlaps but not acreage; an insured's own garage is a tempting wrong pick as self-created.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAOH-POL-014": {
+      "mistakes": {
+        "0": "Thinks an owner's policy can be assigned to the next owner.",
+        "1": "Turns the warranty rule around, since only liability on warranties keeps coverage.",
+        "2": "Thinks an owner's policy runs for a fixed term of years."
+      },
+      "defence": "A deed without warranties hints at the real warranty condition but reverses it, so the continuation clause has to be known to pick the mortgage.",
+      "revision": "6c96b43c08f91dac001aff8717c4a68f8ced32927e53792e073d6a0c4ffeff07",
+      "novice": "knowledge",
+      "rule": "Must know continuation of coverage applies when the insured keeps a purchase money mortgage or gives warranties.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAOH-POL-015": {
+      "mistakes": {
+        "0": "Thinks loss is measured when the policy was bought, the special choice under 8.c.",
+        "2": "Thinks value is taken when the check is written.",
+        "3": "Thinks value is taken when the defect first came into being."
+      },
+      "defence": "",
+      "revision": "57964bb21a46e62ba7eb1ee2c8c4ed05cdb030d0552add7cd46f5aff36c1c15a",
+      "novice": "knowledge",
+      "rule": "Must know the 2021 ALTA valuation date for loss; several dates are plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-POL-016": {
+      "mistakes": {
+        "0": "Thinks the policy guarantees the size of the lot.",
+        "1": "Thinks tax liens are covered whenever they come due.",
+        "3": "Thinks a limit on using the land is a defect in title."
+      },
+      "defence": "Shortage of land and tax liens both sound like title problems, so telling the covered access risk from the numbered exclusions needs the form.",
+      "revision": "3dc552282897e10a602c1e7b88d11b5a1a1e3f6b4c652a766a5887b2ec2bb89f",
+      "novice": "knowledge",
+      "rule": "Must know that lack of access is a covered risk while zoning, later taxes and acreage are not.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAOH-POL-017": {
+      "mistakes": {
+        "1": "Thinks the insurer takes the collateral itself.",
+        "2": "Thinks the insurer steps into the borrower's position.",
+        "3": "Thinks the insurer can end a loan claim by dealing with the owner's policy."
+      },
+      "defence": "",
+      "revision": "513a9c71fee64801a721385d458c2e7ed3cd423043b918bccbe08684fca95583",
+      "novice": "knowledge",
+      "rule": "Must know the insurer can end liability by buying the insured mortgage debt; loosely a loan policy insures the debt, so it takes knowing what the policy insures.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAOH-POL-018": {
+      "mistakes": {
+        "0": "Thinks a surety line fits because title and escrow work already involve bonds.",
+        "2": "Thinks title and property cover can be sold together because both concern real estate.",
+        "3": "Thinks mortgage guaranty is an extension of insuring lenders."
+      },
+      "defence": "Mortgage guaranty and property cover look like natural additions for a title insurer, so the one-line rule must be known to answer none.",
+      "revision": "daf2b37832fe133ecbbdd3dc77d920bcac4612919818c512af2214dd208c5511",
+      "novice": "knowledge",
+      "rule": "Must know Ohio title insurers are monoline; 'None' stands out somewhat but other lines such as mortgage guaranty are plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAOH-POL-019": {
+      "mistakes": {
+        "0": "Thinks examination is a separate legal service and not part of the fee.",
+        "1": "Thinks searching is a third-party cost billed outside the fee.",
+        "2": "Thinks the premium is a separate thing from a fee."
+      },
+      "defence": "",
+      "revision": "75f8bedf0b4af22bffae240382243d24e8c42d9d45f79972fe0645a7a727b369",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's definition of fee excludes escrow charges.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAOH-POL-020": {
+      "mistakes": {
+        "1": "Thinks survey evidence of the violation is enough, as it is for encroachments.",
+        "2": "Thinks the policy covers fraud or silence by the seller.",
+        "3": "Thinks asking for zoning coverage is the same as having it issued."
+      },
+      "defence": "A survey does trigger cover for boundary problems, so the reader must know that zoning turns on a recorded notice.",
+      "revision": "2637834be4b7c9bf5bcdeb0b4bebb8c727975d65e53befe89aa1091797985ea6",
+      "novice": "knowledge",
+      "rule": "Must know the 2021 ALTA zoning coverage is triggered by a recorded Enforcement Notice; 'recorded' hints at policy logic but survey and endorsement are plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-LIE-001": {
+      "mistakes": {
+        "0": "Assumes a homeowner is protected by a very short thirty-day period.",
+        "1": "Uses the general commercial period for a house.",
+        "3": "Uses the period for oil and gas liens."
+      },
+      "defence": "The 75-day and 120-day periods come from the same division, so the home period must be known to answer 60.",
+      "revision": "862b0923f1ab5750a7c0320faa2a4c1ead0c81964dcafd4c37d5b51b3459d03b",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's 60-day lien filing period for one- or two-family dwellings.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-LIE-002": {
+      "mistakes": {
+        "0": "The candidate applies the first-furnishing date, which governs only work or materials supplied before a notice of commencement is recorded.",
+        "1": "The candidate believes a mechanics' lien ranks from its own recording, as a mortgage or judgment lien does.",
+        "2": "The candidate believes the lien arises with the debt, so it dates from the contract that created the obligation."
+      },
+      "defence": "",
+      "revision": "036c7539e9406d512c1fa51e72ae75ec36afa5a958d5f61060204273f074971f",
+      "novice": "knowledge",
+      "rule": "Must know that an Ohio mechanics lien relates back to the recording of the notice of commencement. First delivery (June) and affidavit filing (July) are both reasonable; naming the notice in the stem is only a mild hint toward May 1.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-LIE-003": {
+      "mistakes": {
+        "0": "Assumes a subcontractor must announce itself within about ten days of starting, a shorter period than the section gives.",
+        "2": "Thinks the subcontractor has about a month and a half before a notice is due.",
+        "3": "Uses the sixty days for a homeowner lien affidavit."
+      },
+      "defence": "Ten, 45 and 60 days are all believable notice periods and 60 is the real affidavit period for a home, so 21 days has to be known from the notice of furnishing section.",
+      "revision": "8a7fa7e5c721b267478c2d1047bf7dca3d07fcca0accdffe5528e19b68cd0c89",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's deadline for serving a notice of furnishing (21 days from first work when a notice of commencement is recorded); the four day counts are all plausible and the order gives no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAOH-LIE-004": {
+      "mistakes": {
+        "0": "Uses the office for deeds and mortgages, or the special rule for registered land.",
+        "1": "Thinks the office that keeps the tax list records claims on land.",
+        "3": "Uses the filing office for security interests in personal property."
+      },
+      "defence": "",
+      "revision": "8f7d2688217864cac6051d9c8683d9271ba970398a66cba195ffe5714191d3dd",
+      "novice": "knowledge",
+      "rule": "Must know judgment liens arise from filing with the clerk of the common pleas court; recorder is the tempting guess.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-LIE-005": {
+      "mistakes": {
+        "1": "Uses the ten-year period for judgments in favor of the state.",
+        "2": "Uses the fifteen-year period that follows an execution on a state judgment.",
+        "3": "Uses the limit for actions to recover land."
+      },
+      "defence": "",
+      "revision": "1e871dca772a23a745bae8ac94bd1b1ee50865f5ea5dcdf59c1082fd231787ec",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's judgment dormancy period of 5 years.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAOH-LIE-006": {
+      "mistakes": {
+        "0": "Uses the point at which the amount is fixed, before any filing.",
+        "2": "Uses the office where ordinary judgment liens are filed.",
+        "3": "Thinks a missed payment creates the lien by itself."
+      },
+      "defence": "Ordinary Ohio judgment liens do begin at the clerk of courts, so sending this lien to the recorder takes specific knowledge.",
+      "revision": "8effafacc25584e324c14991a898ec63330daa1615a6e2f5771bf0a9b64a8c61",
+      "novice": "knowledge",
+      "rule": "Must know when Ohio child support arrearages become liens on real estate.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIAOH-LIE-007": {
+      "mistakes": {
+        "0": "Thinks a lien fixes only on what the debtor owned at filing.",
+        "1": "Thinks one lien can rest on only one parcel and follows the parent's latest purchase.",
+        "2": "Thinks each parcel needs its own filing."
+      },
+      "defence": "Limiting a lien to land owned at filing is how many specific liens work, so the after-acquired property rule must be known.",
+      "revision": "ee270a34a7638a186c317e26ddc0c86bbb8a28ab8fa2dabb1e820329895180c4",
+      "novice": "knowledge",
+      "rule": "Must know an Ohio judgment-type child support lien reaches after-acquired land in the county; refiling and only-March options are plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAOH-LIE-008": {
+      "mistakes": {
+        "1": "Thinks the lien starts with the second half of the year or a fiscal year.",
+        "2": "Thinks the lien attaches when the tax year is complete, since Ohio taxes are paid in arrears.",
+        "3": "Thinks no lien exists until the owner has been billed."
+      },
+      "defence": "Because Ohio bills a year late, attachment at billing or year end seems logical; January 1 has to be known.",
+      "revision": "e400c0a3f36448c68fefb8bd67416830496cd34eb21d8cebdb9d18d50b6979f3",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's tax lien date of January 1.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-LIE-009": {
+      "mistakes": {
+        "0": "Assumes a payoff must be cleared within a month.",
+        "1": "Assumes the sixty-day period used in many mortgage servicing rules.",
+        "3": "Overestimates the time a lender gets."
+      },
+      "defence": "",
+      "revision": "7e7ba4bce7abe6372152743f83429c2b7635b014535d1d1ab9c51ee5b067a5af",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's deadline for recording a mortgage release; 30, 60, 90 and 120 days are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAOH-LIE-010": {
+      "mistakes": {
+        "0": "Uses the recorded lis pendens notice that many places require.",
+        "1": "Thinks a case is not pending until the defendant takes part.",
+        "2": "Thinks only a final judgment affects outsiders."
+      },
+      "defence": "A recorded notice is the usual lis pendens device elsewhere, so notice from the filing itself must be known as the Ohio rule.",
+      "revision": "90b70caae308e5ec757677b886792e9b2f302c5237a91d7d67d578a934c840db",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's lis pendens rule that filing the complaint, not recording a notice, charges third persons; the recording option is the tempting guess.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAOH-LIE-011": {
+      "mistakes": {
+        "0": "Uses a short thirty-day period like that for notice of a sale.",
+        "2": "Halves the period, thinking of sixty-day notice rules.",
+        "3": "Thinks the government gets a longer redemption right measured in years."
+      },
+      "defence": "",
+      "revision": "7335322cd82cc24d94b9fc586f7f9077f5835ffb68f30a6685e05f837f154174",
+      "novice": "knowledge",
+      "rule": "Must know the federal tax lien redemption period of 120 days.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAOH-LIE-012": {
+      "mistakes": {
+        "0": "Reverses the direction, as if the trustee were conveying to the bankrupt.",
+        "1": "Thinks the property passes to the creditors themselves.",
+        "3": "Looks ahead to a trustee's sale for creditors and indexes that instead."
+      },
+      "defence": "The four choices combine the same three parties, so the reader must know that bankruptcy moves the debtor's property to the trustee.",
+      "revision": "df76a5986d4b8ebac3ac048cc076ed91b6723cb4670e71d71737985db74bea23",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio indexing convention for bankruptcy filings.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAOH-LIE-013": {
+      "mistakes": {
+        "1": "Uses a four-month period common in other probate codes.",
+        "2": "Uses the one-year period connected with Medicaid recovery, or the earlier Ohio limit.",
+        "3": "Uses an outer two-year limit on estate claims found elsewhere."
+      },
+      "defence": "Four months, one year and two years are each real estate claim periods somewhere, so the six-month Ohio period must be known.",
+      "revision": "b2580a2f2c803e021c2c4f1bc8cf2a8f8a5f1ca86c2a2a764559e278df91eeed",
+      "novice": "knowledge",
+      "rule": "Must know Ohio creditors have 6 months from death.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAOH-LIE-014": {
+      "mistakes": {
+        "0": "Assumes a shorter ten-year period of non-use.",
+        "2": "Assumes a thirty-year look-back like the root period in other title acts.",
+        "3": "Uses the forty-year Marketable Title Act period."
+      },
+      "defence": "",
+      "revision": "a68a055f16f7f8edb40dabb1e8b2892d0e67530b2dbac7179dfb4228990296d0",
+      "novice": "knowledge",
+      "rule": "Must know the Dormant Mineral Act's 20-year period.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAOH-LIE-015": {
+      "mistakes": {
+        "0": "Thinks the right ends when the auction begins.",
+        "1": "Thinks the right lasts until the buyer's deed is on record.",
+        "2": "Thinks Ohio gives a one-year redemption period after sale."
+      },
+      "defence": "A redemption right ending at the auction or lasting a year are both common rules in other settings, so the confirmation cutoff must be known.",
+      "revision": "52430c309f29a6d8df3033c2b9b8f96d94ae5799d2b48bad0906fb07fb2a5b01",
+      "novice": "knowledge",
+      "rule": "Must know Ohio redemption ends at confirmation of sale.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAOH-LIE-016": {
+      "mistakes": {
+        "1": "Uses the alternative allowed for commercial or larger residential property.",
+        "2": "Thinks a full abstract is still the evidence of title used in court.",
+        "3": "Thinks the lender's attorney can certify the title personally."
+      },
+      "defence": "The insurance commitment is truly allowed in the next division for bigger properties, so the residential rule must be known.",
+      "revision": "836eea1c31b2d3a3d5c6f7bf973b2cf59e9075213c577b27fa6d975d7094b58a",
+      "novice": "knowledge",
+      "rule": "Must know the document Ohio requires in residential foreclosure is the preliminary judicial report; four title documents all sound possible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-LIE-017": {
+      "mistakes": {
+        "0": "Applies the general rule that dower ends at death and misses the exception for conveyed land.",
+        "1": "Thinks a recorded deed by the owner clears the spouse's right.",
+        "3": "Thinks a widow's life interest becomes full ownership."
+      },
+      "defence": "Dower ending at death is the general rule in the very same section, so only the exception for an unreleased conveyance leads to survival.",
+      "revision": "869eff338d835bc824e0de0e37e42960af7a677fe349882edd48b88122325af2",
+      "novice": "knowledge",
+      "rule": "Must know that an unreleased dower interest survives the husband's conveyance and vests on his death.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-CLO-001": {
+      "mistakes": {
+        "0": "Thinks an agent may advance only a token amount against checks that have not been deposited.",
+        "1": "Assumes a larger allowance suited to typical down payments.",
+        "2": "Assumes the agent may advance most of an ordinary home purchase."
+      },
+      "defence": "",
+      "revision": "35ac429276ee810dfc49849d8ff93ad8ddc0e35b0afc8d6a1242efa547b1cd0a",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's personal check disbursement limit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAOH-CLO-002": {
+      "mistakes": {
+        "0": "Ties the offer to the commitment, as the owner's policy notice is.",
+        "2": "Thinks protection matters only once money is held.",
+        "3": "Thinks the offer is one of the papers handed out at closing."
+      },
+      "defence": "",
+      "revision": "4396b91011a988360822ae5a9f88227a4f158478a482457bfb3838058bf3a960",
+      "novice": "knowledge",
+      "rule": "Must know when Ohio requires the closing protection offer.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAOH-CLO-003": {
+      "mistakes": {
+        "0": "Assumes a ninety-day claim window like the prompt notice periods in ordinary insurance policies.",
+        "1": "Assumes a six-month limit like that on estate claims.",
+        "3": "Assumes a contract-style limit of several years."
+      },
+      "defence": "All four periods suit a claim deadline, and nothing but the letter's condition 10 points to one year.",
+      "revision": "2f366af30ff7965e09f3da40da52bc17d0f6083c163ae51724265adb0e7d3aa3",
+      "novice": "knowledge",
+      "rule": "Must know the closing protection letter's one-year notice limit.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-CLO-004": {
+      "mistakes": {
+        "1": "Thinks the penalty is double damages.",
+        "2": "Thinks the buyer only gets the charges back.",
+        "3": "Uses the $10,000 criminal fine of RESPA Section 8."
+      },
+      "defence": "A simple refund and the real $10,000 figure from Section 8 are both on offer, so the treble measure of Section 9 must be known.",
+      "revision": "fb5b282b8dcd72ca6f36aba21fc711b4764aa14e798e8914ff596fa19c565f2a",
+      "novice": "knowledge",
+      "rule": "Must know RESPA Section 9 liability is three times all title insurance charges; a test-wise 'treble damages' habit requires legal knowledge.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAOH-CLO-005": {
+      "mistakes": {
+        "0": "Applies the buyer's three-day rule to the seller.",
+        "2": "Uses the seven-day waiting period that follows the Loan Estimate.",
+        "3": "Uses a time after closing, thinking of corrected disclosures."
+      },
+      "defence": "",
+      "revision": "96f85dd08e806f1b861a821e73fa32aed7324487f0da42a4e6bd79f1ac252a4c",
+      "novice": "knowledge",
+      "rule": "Must know TRID's seller disclosure timing (by consummation), which differs from the borrower's three-day rule.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAOH-CLO-006": {
+      "mistakes": {
+        "0": "Thinks the lender may choose its own affiliated title agency because the policy protects the loan.",
+        "1": "Thinks the lender controls who handles the closing money, affiliate or not.",
+        "2": "Thinks an inspection is part of the lender's underwriting, like an appraisal."
+      },
+      "defence": "",
+      "revision": "7f9465a9e6235779ed7c9787241a966feb0ac8b9bc4162906787cc7fdd2ef3ba",
+      "novice": "knowledge",
+      "rule": "Must know RESPA's exception to the required-use ban (the lender's appraiser, credit bureau or attorney). Lenders also commonly require title and escrow services, so the stem alone does not single out the appraiser.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAOH-CLO-007": {
+      "mistakes": {
+        "1": "Leaves out the day of closing although the seller pays it.",
+        "2": "Charges the seller half of the yearly bill.",
+        "3": "Gives the buyer's remaining 214 days to the seller."
+      },
+      "defence": "",
+      "revision": "760346764d6a2d7c9393fbcb4914ed7b387a97c6c962cda80ba744db2bc1ce50",
+      "novice": "knowledge",
+      "rule": "Must know arrears proration: the seller owes January 1 through May 31 (151 days, the stem giving the closing day to the seller), so $1,510.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAOH-CLO-008": {
+      "mistakes": {
+        "0": "Thinks an examination by the regulator takes the place of the yearly review.",
+        "1": "Thinks the bank holding the account can vouch for it.",
+        "3": "Thinks a very small agency may review its own books."
+      },
+      "defence": "The regulator is a natural substitute reviewer, so the low-volume exemption through the appointing insurer has to be known.",
+      "revision": "378f882feb7b6e54a3a13320e197ceaea4f1311c5075fb7345071cc89e696fdf",
+      "novice": "knowledge",
+      "rule": "Must know Ohio lets the appointing title insurer's review stand in for the independent review for low-volume agents; the superintendent is a believable rival.",
+      "pick": 2,
+      "why": "S"
+    }
+  }
+}

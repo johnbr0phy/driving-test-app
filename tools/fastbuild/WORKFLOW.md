@@ -232,7 +232,7 @@ resume an exam deferred by the fact gate itself: its sheet was never approved.
 | Options-only overall | at or under the live-bank ceiling (82%); aim for 75% or lower | 3 | `tools/options_only.py` |
 | Confirmed surface cues | at most 3% of items | (same rounds) | `tools/options_only.py` |
 | Blind agreement | at or above 0.90 on the first full read, every disagreement settled against sources | fix and re-read changed items until clean, at most 3 | `GATE.blindFloor`, `GATE.readFixRounds` |
-| Novice read | no giveaway or ambiguous item left | (same rounds) | `docs/difficulty.md`, `GATE.readFixRounds` |
+| Novice read | no giveaway or ambiguous item left; read beside the options-only round. At most 4 questions still listed after the fix rounds are replaced with new ones, which get the same fresh reads | (same rounds), then 3 replace rounds | `docs/difficulty.md`, `GATE.readFixRounds`, `GATE.replaceMax`, `GATE.replaceRounds` |
 | Subject reader | no objection to any item | 2 fixes, each re-read | `GATE.evidenceFixRounds` |
 | Final records | every final item passes live verification and the difficulty check | defer on any gap | `tools/evidence/verify.py`, `tools/evidence/difficulty.py` |
 | Site checks | `automerge-checks.sh` PASS | integration fixes | `scripts/automerge-checks.sh` |

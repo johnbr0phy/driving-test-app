@@ -30,7 +30,7 @@ async function scenario({ absent, partial, objections = 0, checks = [], fixed = 
       if (step === "read-check") return { ...clean, ...checks.shift() };
       if (step === "evidence-collect") return { ...ok, parts };
       if (step === "evidence-read") return { ...ok, objections: objections-- > 0 ? [{ questionId: "D-1", problem: "Two keys" }] : [] };
-      if (/-fix$/.test(step)) return { ...ok, changed: fixed };
+      if (/-(fix|replace)$/.test(step)) return { ...ok, changed: fixed };
       if (step === "evidence-verify") return { ...ok, notes: partial || "difficulty: 200/200 recorded; 200/200 verified, 0 missing, 0 blocked" };
       return ok;
     },
@@ -61,7 +61,7 @@ test("a clean build reads each kind once and gives no reader the bank or its key
   const result = await scenario({ ids: ["demo"] });
   assert.equal(result.ready.length, 1);
   assert.deepEqual(reads(result.calls), [
-    "opts-read", "read-check", "novice-read", "blind-read", "read-check",
+    "opts-read", "novice-read", "read-check", "blind-read", "read-check",
     "evidence-collect", "evidence-read", "evidence-read", "evidence-verify",
   ]);
   for (const step of ["opts-read", "novice-read", "blind-read"]) {
@@ -75,7 +75,7 @@ test("an objection is fixed and re-read, a third one defers the exam", async () 
   const result = await scenario({ objections: 1, parts: 1 });
   assert.equal(result.ready.length, 1);
   assert.deepEqual(reads(result.calls), [
-    "opts-read", "read-check", "novice-read", "read-check",
+    "opts-read", "novice-read", "read-check",
     "evidence-collect", "evidence-read", "evidence-fix", ...REREAD,
     "evidence-collect", "evidence-read", "evidence-verify",
   ]);
@@ -94,12 +94,35 @@ test("novice giveaways and leftover form cues must be rewritten and read again",
     assert.equal(result.ready.length, 1);
     assert.deepEqual(reads(result.calls).slice(5, 10), ["read-fix", ...REREAD]);
     assert.equal((await scenario({ ids: ["demo"], checks: [{}, found], fixed: 0 })).ready.length, 0);
-    const never = await scenario({ ids: ["demo"], checks: [{}, found, found, found, found] });
+    const never = await scenario({ ids: ["demo"], checks: [{}, ...Array(7).fill(found)] });
     assert.equal(never.ready.length, 0);
     assert.equal(never.calls.filter(c => c === "read-fix").length, 3);
+    assert.equal(never.calls.filter(c => c === "read-replace").length, 3);
   }
   // The source can settle a blind disagreement in the key's favour. Nothing changes then.
   assert.equal((await scenario({ ids: ["demo"], checks: [{}, { disagreements: ["D-1"] }], fixed: 0 })).ready.length, 1);
+});
+
+test("a few questions left after the fix rounds are replaced and read again, more than that defers", async () => {
+  const left = n => ({ giveaways: Array.from({ length: n }, (_, i) => ({ id: `D-${i + 1}`, verdict: "giveaway", rule: "x" })) });
+  const few = await scenario({ ids: ["demo"], fixed: 4, checks: [{}, left(9), left(6), left(5), left(4)] });
+  assert.equal(few.ready.length, 1);
+  assert.equal(few.calls.filter(c => c === "read-replace").length, 1);
+  assert.deepEqual(reads(few.calls).slice(-9, -4), ["read-replace", ...REREAD]);
+  assert.match(few.prompts["read-replace"][0], /D-1.*D-4/);
+  const short = await scenario({ ids: ["demo"], fixed: 3, checks: [{}, left(9), left(6), left(5), left(4)] });
+  assert.equal(short.ready.length, 0, "every question left must be replaced");
+  const many = await scenario({ ids: ["demo"], fixed: 5, checks: [{}, left(9), left(9), left(9), left(5)] });
+  assert.equal(many.ready.length, 0);
+  assert.ok(!many.calls.includes("read-replace"));
+});
+
+test("the options-only fix settles the novice giveaways of the same round", async () => {
+  const weak = { pass: false, verdict: "FAIL", cues: ["D-1"], giveaways: [{ id: "D-7", verdict: "giveaway", rule: "x" }] };
+  const run = await scenario({ ids: ["demo"], checks: [weak, {}] });
+  assert.equal(run.ready.length, 1);
+  assert.match(run.prompts["opts-fix"][0], /D-7/);
+  assert.ok(!run.calls.includes("read-fix"));
 });
 
 test("a bank far off its source is deferred before anyone fixes it, an unfinished read is run once more", async () => {

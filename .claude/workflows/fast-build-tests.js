@@ -54,7 +54,9 @@ const GATE = {
   sampleRounds: 2, // reads of the first 40 questions before the exam is deferred unwritten
   optsRounds: 3, // options-only rounds (each: read, confirm, fix) before the exam is deferred
   blindFloor: 0.9, // blind agreement below this on the first full read: the bank is off, defer it
-  readFixRounds: 3, // fix, then re-read the changed items; still not clean after this many: defer
+  readFixRounds: 3, // fix, then re-read the changed items; still not clean after this many: replace what is left
+  replaceMax: 4, // at most this many questions still listed after the fix rounds (2% of a bank): replace them; more than that defers
+  replaceRounds: 3, // replace, then read the new questions afresh; still not clean after this many: defer
   evidenceFixRounds: 2, // subject reader objections fixed and re-read this many times, then defer
   integrateChunk: 8, // exams per integration agent
 }
@@ -216,9 +218,11 @@ const FIX_BANK = (id) => `Then python3 -I tools/fastbuild/check_bank.py tools/ne
 // run after it (Dec 4 2026: blind-reviewing before the options-only fixes meant every replaced
 // item needed a second blind review). Each round reads the whole bank, because the ceiling is a
 // bank-wide share. Returns the passing round.
+// The novice read runs beside it (Dec 22 2026): read last, its giveaways cost a second run of fix
+// rounds and deferred four finished banks. Now one fix round settles both.
 async function optionsGate(id, bankFile, kinds) {
   for (let n = 1; ; n++) {
-    const s = await readRound(id, bankFile, n, ['opts', ...SCOUTS])
+    const s = await readRound(id, bankFile, n, ['opts', ...SCOUTS, 'novice'])
     if (!s) return { fail: 'options-only: no complete read, twice' }
     if (s.pass) return { n, s }
     if (n >= GATE.optsRounds) return { fail: `options-only still failing after ${n} rounds: ${s.verdict}; confirmed giveaways to rewrite: ${(s.cues || []).join(', ')}` }
@@ -226,6 +230,7 @@ async function optionsGate(id, bankFile, kinds) {
 Exam "${id}" fails the options-only gate: ${s.verdict} (overall ${s.overall}).
 ${s.overCeiling ? `Over the ceiling: a reader who never saw the stems recognised the key in too many items. These were right by recognition: ${JSON.stringify(s.knownRight || [])}. For each whose key is the common-sense, safe or obviously true answer, change the item to test another approved fact from facts.py (same questionId and category), with wrong options that are the neighbouring facts. Rewriting only the wrong options did not fix this on Dec 4 2026.` : ''}
 Confirmed form giveaways (reasons in ${WORK(id, n)}/opts/confirm.json, cue:true): ${JSON.stringify(s.cues || [])}. Rewrite all four options of each to one shape: the same qualifiers (none say "Only" or all do), the same kind of thing, similar length, stem words in all options or none. If an item cannot be balanced, change it to another approved fact.
+Items a beginner can answer without the knowledge, or cannot read one way: ${JSON.stringify(s.giveaways || [])}. Every one must change: replace the choices nobody would pick with mistakes a learner makes (the neighbouring figure, the rule for the other case), or test another approved fact. Never blur clear wording, pad an option or make the key less exact.
 New facts are allowed only if the sheet has run out in a category; each must pass the level test (BUILDER.md section 2) and check_facts. Never change a key to a different answer without changing the item's fact. ${FIX_BANK(id)} ${PACKETS(id, n + 1, true)}. Return changed and the kinds of fault you fixed.`,
       { label: `opts-fix:${id}:${n}`, phase: 'Options-only gate', schema: FIXED, model: BUILD_MODEL })
     if (!fx || fx.status !== 'ok') return { fail: fx?.notes || 'options-only fix died' }
@@ -245,18 +250,26 @@ async function settle(id, bankFile, n, s, kinds, lockFacts = false) {
     // Later reads do not reopen "had to reread": on an item rewritten once it is a matter of taste.
     const reread = fixes ? [] : s.reread || []
     if (!dis.length && !cues.length && !give.length && !reread.length) return { n, fixes }
-    if (fixes >= GATE.readFixRounds) return { fail: `after ${fixes} fix rounds a fresh read still finds: disagreements or flags ${JSON.stringify(dis)}, form giveaways ${JSON.stringify(cues)}, novice giveaways ${JSON.stringify(give.map((g) => g.id))}` }
-    const fx = await agent(`${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.fix)}
+    const left = uniq([...dis, ...cues, ...give.map((g) => g.id), ...reread])
+    // John, Dec 22 2026: a finished bank is not deferred for a handful of questions. They are replaced
+    // here, and every new question passes the same fresh reads as any other.
+    const replacing = fixes >= GATE.readFixRounds
+    if (replacing && (left.length > GATE.replaceMax || fixes >= GATE.readFixRounds + GATE.replaceRounds)) return { fail: `after ${fixes} fix rounds a fresh read still finds: disagreements or flags ${JSON.stringify(dis)}, form giveaways ${JSON.stringify(cues)}, novice giveaways ${JSON.stringify(give.map((g) => g.id))}` }
+    const fx = await agent(replacing ? `${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.fix)}
+These questions of exam "${id}" were reworded ${GATE.readFixRounds} times or more and fresh readers still find fault with them: ${JSON.stringify(left)}. What the readers said: blind disagreements or flaws ${JSON.stringify(dis)}; form giveaways ${JSON.stringify(cues)}; guessable without the knowledge ${JSON.stringify(give)}. The answers are in ${WORK(id, n)}.
+Do not reword them. Replace every one with a new question on a different approved fact from tools/next100/${id}/facts.py that no other question uses, in the same category and topic plan. Pick a fact whose key is a number, an order, a role or a named thing with real neighbours, and make each wrong option a mistake a learner makes (BUILDER.md section 4). Never pick the fact or write the options from what a reader answered. If a category has no spare approved fact, return failed and name the category. Change no other question.
+${lockFacts ? 'Do not edit facts.py or sources.md: the subject reader has already read the rest of the bank against them. ' : ''}Keep questionIds. ${FIX_BANK(id)} ${PACKETS(id, n + 1, false)}. Return changed (the number replaced) and the kinds of fault you fixed.` : `${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.fix)}
 Settle the reads of exam "${id}"${fixes ? `, fix ${fixes + 1}: these come from a fresh read of the questions changed last time` : ''}. The answers are in ${WORK(id, n)}.
 Blind reader's disagreements, and items noted as flawed or with two defensible answers: ${JSON.stringify(dis)}. For each, check the fact and its source in sources.md: fix a wrong key, make an item single-answer, name the source in the stem where sources vary, add the condition the key depends on, or change the item to another approved fact. Keep a key the source confirms; a reader who does not know a specific rule is not a reason to change it, and such an item is left unchanged.
 Form giveaways a second reader confirmed (reasons in the opts/confirm.json of the round that read them): ${JSON.stringify(cues)}. Rewrite all four options of each to one shape, same fact and key.
 Items a beginner can answer without the knowledge, or cannot read one way: ${JSON.stringify(give)}. Rewrite each: replace the choices nobody would pick with mistakes a learner makes (the neighbouring figure, the rule for the other case), or test a harder decision or another approved fact. Never blur clear wording, pad an option or make the key less exact. Every one of these must change.
 Items the reader had to reread: ${JSON.stringify(reread)}. Rewrite each in plain words (.claude/skills/exam-bank/references/plain-language.md), same fact and key.
 ${lockFacts ? 'Do not edit facts.py or sources.md: the subject reader has already read the rest of the bank against them. ' : ''}Keep questionIds. ${FIX_BANK(id)} ${PACKETS(id, n + 1, false)}. Return changed and the kinds of fault you fixed.`,
-      { label: `read-fix:${id}:${n}`, phase: 'Reads', schema: FIXED, model: BUILD_MODEL })
+      { label: `${replacing ? 'read-replace' : 'read-fix'}:${id}:${n}`, phase: 'Reads', schema: FIXED, model: BUILD_MODEL })
     if (!fx || fx.status !== 'ok') return { fail: fx?.notes || 'fix after the reads died' }
     kinds.push(...(fx.kinds || []))
     n++
+    if (replacing && fx.changed < left.length) return { fail: `asked to replace ${left.length} questions, ${fx.changed || 0} changed: ${left.join(', ')}` }
     if (!fx.changed) {
       if (cues.length || give.length) return { fail: `giveaways left unchanged: ${JSON.stringify([...cues, ...give.map((g) => g.id)])}` }
       return { n, fixes: fixes + 1 }
@@ -270,10 +283,10 @@ ${lockFacts ? 'Do not edit facts.py or sources.md: the subject reader has alread
 async function readGates(id, bankFile, kinds, blind) {
   const opts = await optionsGate(id, bankFile, kinds)
   if (opts.fail) return opts
-  const s = await readRound(id, bankFile, opts.n, blind ? ['novice', 'blind'] : ['novice'], ['opts'])
-  if (!s) return { fail: 'novice or blind read: no complete answers file, twice' }
+  const s = blind ? await readRound(id, bankFile, opts.n, ['blind'], ['opts', 'novice']) : opts.s
+  if (!s) return { fail: 'blind read: no complete answers file, twice' }
   // Before any fixing: a bank this far off is not worth three fix rounds.
-  if (blind && !(s.agreement >= GATE.blindFloor)) return { fail: `blind agreement ${s.agreement} is under ${GATE.blindFloor}: the bank is off level or off source` }
+  if (blind && !(s.agreement >= GATE.blindFloor)) return { fail: `blind agreement ${s.agreement} is under ${GATE.blindFloor}: the bank is off level or off source; reader and key differ on ${JSON.stringify(s.disagreements || [])}` }
   const done = await settle(id, bankFile, opts.n, s, kinds)
   if (done.fail) return done
   return { n: done.n, notes: `options-only ${opts.s.overall}; ${blind ? `blind ${s.agreement} on the first full read; ` : ''}novice ${(s.giveaways || []).length} giveaway(s) on the first full read; ${done.fixes} fix round(s), last re-read clean` }

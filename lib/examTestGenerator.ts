@@ -2,7 +2,7 @@ import { Question } from "@/types";
 import { shuffleQuestionOptions } from "./shuffleOptions";
 import { ExamConfig, examTestTotal, isMockTest, statePaperAt, trainingPartOf } from "./exams";
 import { getExamQuestions } from "./examData";
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import { hasFishPhoto, photoIdentificationQuestion } from "./photoIdentification";
 import { mixTrainingOrder } from "./trainingOrder";
 
@@ -16,7 +16,7 @@ function shuffle<T>(array: T[]): T[] {
 }
 
 /** Questions for one category, sorted by questionId for determinism. */
-function getCategoryQuestions(exam: ExamConfig, category: string, language?: Language): Question[] {
+function getCategoryQuestions(exam: ExamConfig, category: string, language?: TestLanguage): Question[] {
   return getExamQuestions(exam.id, language)
     .filter((q) => q.category === category)
     .sort((a, b) => a.questionId.localeCompare(b.questionId));
@@ -27,7 +27,7 @@ function getCategoryQuestions(exam: ExamConfig, category: string, language?: Lan
  * content area (test N takes slice N of each category), so all tests mirror
  * the real exam's distribution. Question order is shuffled per attempt.
  */
-export function generateExamTest(exam: ExamConfig, testNumber: number, language?: Language): Question[] {
+export function generateExamTest(exam: ExamConfig, testNumber: number, language?: TestLanguage): Question[] {
   return shuffle(examTestQuestions(exam, testNumber, language));
 }
 
@@ -40,7 +40,7 @@ function stateLawQuestion(q: Question): boolean {
 
 /** Deal each source and topic across the short forms. Keeping the deal
  * running across groups balances each form's length and share of state law. */
-function statePracticeQuestions(exam: ExamConfig, index: number, count: number, language?: Language): Question[] {
+function statePracticeQuestions(exam: ExamConfig, index: number, count: number, language?: TestLanguage): Question[] {
   const bank = [...getExamQuestions(exam.id, language)].sort((a, b) =>
     Number(stateLawQuestion(a)) - Number(stateLawQuestion(b)) ||
     a.category.localeCompare(b.category) ||
@@ -50,7 +50,7 @@ function statePracticeQuestions(exam: ExamConfig, index: number, count: number, 
 }
 
 /** Practice test N's fixed questions, unshuffled (blueprint order). */
-export function examTestQuestions(exam: ExamConfig, testNumber: number, language?: Language): Question[] {
+export function examTestQuestions(exam: ExamConfig, testNumber: number, language?: TestLanguage): Question[] {
   if (testNumber < 1 || testNumber > examTestTotal(exam)) {
     throw new Error(`Test number must be between 1 and ${examTestTotal(exam)}`);
   }
@@ -84,7 +84,7 @@ export function examTestQuestions(exam: ExamConfig, testNumber: number, language
  * (position floor((j * count + M - 1) * pool / (count * per))), so each mock
  * mixes old and new questions and two mocks never share one.
  */
-function mockQuestions(exam: ExamConfig, mock: number, language?: Language): Question[] {
+function mockQuestions(exam: ExamConfig, mock: number, language?: TestLanguage): Question[] {
   const { count, blueprint, photoCategory } = exam.mockExams!;
   const questions: Question[] = [];
   for (const [category, per] of Object.entries(blueprint)) {
@@ -110,7 +110,7 @@ export function getExamTrainingSetQuestions(
   exam: ExamConfig,
   setNumber: number,
   part?: number,
-  language?: Language
+  language?: TestLanguage
 ): Question[] {
   const def = exam.trainingSets.find((s) => s.setNumber === setNumber);
   if (!def) throw new Error(`Set number must be between 1 and ${exam.trainingSets.length}`);
@@ -137,7 +137,7 @@ export function getNextExamTrainingSetQuestion(
   wrongQueue: string[] = [],
   currentQuestionId: string | null = null,
   part?: number,
-  language?: Language
+  language?: TestLanguage
 ): Question | null {
   const questions = examTrainingAskOrder(getExamTrainingSetQuestions(exam, setNumber, part, language));
   let unmastered = questions.filter((q) => !masteredIds.includes(q.questionId));

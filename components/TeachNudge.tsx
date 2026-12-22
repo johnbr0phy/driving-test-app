@@ -25,6 +25,7 @@ const TEACHER_LED = new Set([
   "uscgab",
   "faacfii",
   "dp700",
+  "cabc4",
   "sfsales",
   "md102",
   "ab650",

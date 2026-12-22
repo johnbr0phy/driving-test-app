@@ -52,6 +52,8 @@ export function hasPositionDependentAnswers(question: Question): boolean {
 // Spanish "Ambos conductores..." are ordinary answers. A false match only keeps
 // an item unshuffled.
 const LANGUAGE_PATTERNS: Record<string, { connectors: string[]; phrases: string[]; both: string[] }> = {
+  ru: { connectors: ["и", "или"], phrases: ["Все вышеперечисленное", "Все перечисленные варианты", "Ни один из перечисленных"], both: ["Оба варианта"] },
+  bn: { connectors: ["ও", "বা", "এবং", "অথবা"], phrases: ["উপরের সবগুলো", "উপরের কোনোটিই নয়"], both: ["উভয়ই"] },
   de: { connectors: ["und", "oder"], phrases: ["Alle Antworten sind richtig", "Alle genannten", "Keine der Antworten", "Keine der genannten"], both: ["Beide", "Beide sind richtig", "Beide Antworten sind richtig"] },
   fr: { connectors: ["et", "ou"], phrases: ["Toutes les réponses", "Aucune de ces réponses", "Aucune des réponses"], both: ["Les deux", "Les deux réponses"] },
   it: { connectors: ["e", "o"], phrases: ["Tutte le precedenti", "Nessuna delle precedenti", "Tutte le risposte"], both: ["Entrambe", "Entrambi", "Entrambe le risposte"] },

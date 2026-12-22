@@ -1,0 +1,251 @@
+{
+  "id": "cabc4",
+  "stateCode": "CABC4",
+  "idBase": 3223000,
+  "slug": "/bc-class-4",
+  "landingPath": "/bc-class-4-practice-test",
+  "bankFile": "data/bc-class-4-questions.json",
+  "sourcesDir": "tools/next100/cabc4",
+  "name": "B.C. Class 4 Practice Test",
+  "shortName": "B.C. Class 4",
+  "examLabel": "BC Class 4 knowledge test",
+  "fullName": "British Columbia Class 4 commercial driver knowledge test",
+  "questionIdPrefix": "CABC4-",
+  "icon": "bus",
+  "testCount": 4,
+  "questionsPerTest": 35,
+  "passPct": null,
+  "blueprintComment": "ICBC Driving Commercial Vehicles, MV2677 (102026), licence study chart p. 2. The four 35-question practice forms use our own topic weights. ICBC lists chapters, without a numeric breakdown.",
+  "categories": [
+    {
+      "key": "bcFourPas",
+      "label": "Passengers and licences",
+      "perTest": 8,
+      "segment": "PAS"
+    },
+    {
+      "key": "bcFourDrv",
+      "label": "Driving and braking",
+      "perTest": 9,
+      "segment": "DRV"
+    },
+    {
+      "key": "bcFourIns",
+      "label": "Vehicle checks and air brakes",
+      "perTest": 10,
+      "segment": "INS"
+    },
+    {
+      "key": "bcFourHrs",
+      "label": "Hours and records",
+      "perTest": 4,
+      "segment": "HRS"
+    },
+    {
+      "key": "bcFourSgn",
+      "label": "Signs and road markings",
+      "perTest": 4,
+      "segment": "SGN"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Passengers and licences",
+      "categories": [
+        "bcFourPas"
+      ]
+    },
+    {
+      "name": "Driving and braking",
+      "categories": [
+        "bcFourDrv"
+      ]
+    },
+    {
+      "name": "Vehicle checks and air brakes",
+      "categories": [
+        "bcFourIns"
+      ]
+    },
+    {
+      "name": "Hours, signs and markings",
+      "categories": [
+        "bcFourHrs",
+        "bcFourSgn"
+      ]
+    }
+  ],
+  "region": "CA",
+  "nonDriving": false,
+  "mascot": "driving",
+  "theme": {
+    "hue": 143,
+    "saturation": 75,
+    "lightness": 10,
+    "comment": "BC Class 4 passenger transport, coastal evergreen"
+  },
+  "copy": {
+    "guestPrompt": "to save your BC Class 4 progress and practise the questions you missed",
+    "trainingSub": "Choose a topic, from passenger pickup rules to vehicle inspections. Missed questions come back for another try.",
+    "testsHeading": "Practice tests · 35 questions each",
+    "heroSubs": [
+      "Start with Passengers and licences to compare the two Class 4 licences.",
+      "Try a different topic or finish the set you started.",
+      "Try a mixed test to see where you need more practice.",
+      "Review your missed questions before the last test.",
+      "All eight steps complete. Revisit the topics that gave you trouble."
+    ],
+    "sourceLine": "Original practice based on ICBC's Driving Commercial Vehicles guide. Scores show how many questions you got right."
+  },
+  "catalog": {
+    "blurb": "Prepare for the ICBC Class 4 knowledge test in British Columbia. Practise taxi, ride-hailing and small bus rules, pre-trip checks, road signs and driving hours.",
+    "org": "British Columbia · ICBC",
+    "group": "Canada driving tests",
+    "aliases": "icbc class 4 bc class 4 restricted bc class 4 unrestricted bc rideshare licence british columbia class four",
+    "searchCases": [
+      [
+        "icbc class 4",
+        "CA"
+      ],
+      [
+        "bc class 4 restricted",
+        "CA"
+      ],
+      [
+        "bc class 4 unrestricted",
+        "CA"
+      ],
+      [
+        "bc taxi",
+        "CA"
+      ],
+      [
+        "bc rideshare licence",
+        "CA"
+      ]
+    ],
+    "related": [
+      "cabc",
+      "caab4",
+      "cask4"
+    ]
+  },
+  "teacherLed": "a BC commercial driving class",
+  "facts": {
+    "answer": "The ICBC Class 4 knowledge test is part of getting a commercial driver's licence in British Columbia. Both restricted and unrestricted applicants study the Class 4 chapters in Driving Commercial Vehicles. ICBC also tests traffic signs.",
+    "rows": [
+      {
+        "label": "Format",
+        "value": "Multiple choice in English"
+      },
+      {
+        "label": "Vehicles",
+        "value": "Taxis, ride-hailing vehicles, ambulances and certain buses, depending on licence restrictions"
+      },
+      {
+        "label": "Tigertest practice",
+        "value": "4 sets and 4 tests of 35 questions. Scores show the number correct."
+      }
+    ],
+    "basedOn": "ICBC's Driving Commercial Vehicles guide, October 2026, pages 2 to 5 and 9",
+    "source": {
+      "name": "ICBC Driving Commercial Vehicles",
+      "url": "https://www.icbc.com/driver-licensing/documents/drive_commercial_veh_full.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free BC Class 4 Practice Test 2026 - ICBC Knowledge Prep",
+    "metaDescription": "Study for the BC Class 4 knowledge test with 140 original questions on ride-hailing, taxi and bus rules, road signs and pre-trip inspections. Start free.",
+    "description": "Practise for the ICBC Class 4 knowledge test with four topic sets and four mixed tests. Learn which rules apply to taxis, ride-hailing vehicles and small buses in British Columbia.",
+    "keywords": "ICBC Class 4 practice test, BC Class 4 restricted, BC Class 4 unrestricted, taxi knowledge test, ride-hailing driver BC, passenger bus licence",
+    "currency": "CAD",
+    "subtitle": "Practise pickup rules, vehicle checks and road signs for restricted and unrestricted Class 4 drivers. Free to start, no account needed.",
+    "featureList": [
+      "140 original questions with explanations",
+      "4 training sets organised by topic",
+      "4 mixed practice tests of 35 questions",
+      "Passenger car and small bus scenarios",
+      "Review of missed questions"
+    ],
+    "howTrain": "Start with a passenger pickup or work through the checks for your vehicle. Read the explanation after each choice, then try the questions you missed again.",
+    "howTest": "Take a 35-question test that mixes passenger rules, driving skills, vehicle checks, hours and signs. Check your score and review each answer.",
+    "blueprintHeading": "What each practice test covers",
+    "blueprintIntro": "ICBC lists the chapters Class 4 applicants should study on page 2 of Driving Commercial Vehicles. We use the following mix for each Tigertest practice test. ICBC does not give topic weights in that chart.",
+    "contentAreas": [
+      {
+        "name": "Passengers and licences",
+        "weight": "8 of 35"
+      },
+      {
+        "name": "Driving and braking",
+        "weight": "9 of 35"
+      },
+      {
+        "name": "Vehicle checks and air brakes",
+        "weight": "10 of 35"
+      },
+      {
+        "name": "Hours and records",
+        "weight": "4 of 35"
+      },
+      {
+        "name": "Signs and road markings",
+        "weight": "4 of 35"
+      }
+    ],
+    "studyHeading": "How to study for Class 4",
+    "studyTips": [
+      {
+        "title": "Check the seating capacity",
+        "body": "Read the licence chart on page 4. Include the driver when you compare the seat limits for a ride-hailing vehicle and a small bus."
+      },
+      {
+        "title": "Walk around your vehicle",
+        "body": "Use the checklist in chapter 10 for the vehicle you plan to drive. Compare the passenger car steps with the equipment checks for a bus."
+      },
+      {
+        "title": "Separate the clocks",
+        "body": "Make a timeline for a shift. Mark time driving, time spent doing other work and time off duty before you check each limit."
+      },
+      {
+        "title": "Study the sign illustrations",
+        "body": "Use chapter 11 to see the colours and shapes. Then practise deciding what a light or lane marking allows you to do."
+      }
+    ],
+    "faqHeading": "BC Class 4 questions",
+    "faqs": [
+      {
+        "q": "Which Class 4 licence do I need for ride-hailing?",
+        "a": "A restricted Class 4 licence covers ride-hailing vehicles with up to 10 seats including the driver. An unrestricted Class 4 also covers buses seating up to 25 people including the driver."
+      },
+      {
+        "q": "What should I read for the knowledge test?",
+        "a": "Use the Class 4 row of the study chart in ICBC's Driving Commercial Vehicles. It includes chapters 1 to 4, pages 110 and 111 of chapter 5, and chapters 6 to 11."
+      },
+      {
+        "q": "Do I need the air brake questions if I drive a taxi?",
+        "a": "ICBC includes the air brake chapters in its Class 4 study chart. The questions specify the equipment involved. Driving an air-braked bus on a highway requires the appropriate endorsement."
+      },
+      {
+        "q": "Does this cover the road test?",
+        "a": "These questions help you study the inspection steps. You will still need to demonstrate the checks and driving skills in a vehicle."
+      },
+      {
+        "q": "How is my score calculated?",
+        "a": "Each practice test shows how many of its 35 questions you answered correctly. We chose the length and topic mix for practice. Your score is separate from ICBC's licensing decision."
+      },
+      {
+        "q": "Are these official ICBC questions?",
+        "a": "Tigertest writes original questions from the public guide. ICBC does not produce or endorse this practice test."
+      },
+      {
+        "q": "What can I do for free?",
+        "a": "You can start the first training set and take Test 1 for free. Premium unlocks the remaining locked steps and full statistics."
+      }
+    ],
+    "ctaHeading": "Try a Class 4 question",
+    "ctaText": "Start with passenger rules or try a mixed test.",
+    "teachClass": "a Class 4 driving class",
+    "teachWhat": "driving topics"
+  }
+}

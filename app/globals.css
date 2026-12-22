@@ -11487,16 +11487,16 @@
 
   /* DP-700 Fabric Data Engineer theme (global): deep lakehouse green */
   [data-theme="dp700"] {
-    --brand: 142 75% 10%;
+    --brand: 134 75% 10%;
     --brand-foreground: 0 0% 100%;
-    --brand-light: 142 40% 96%;
-    --brand-hover: 142 75% 6%;
-    --brand-dark: 142 75% 5%;
-    --brand-darker: 142 70% 4%;
-    --brand-muted: 142 30% 68%;
-    --brand-border: 142 30% 80%;
-    --brand-border-light: 142 25% 90%;
-    --brand-gradient-to: 132 40% 96%;
+    --brand-light: 134 40% 96%;
+    --brand-hover: 134 75% 6%;
+    --brand-dark: 134 75% 5%;
+    --brand-darker: 134 70% 4%;
+    --brand-muted: 134 30% 68%;
+    --brand-border: 134 30% 80%;
+    --brand-border-light: 134 25% 90%;
+    --brand-gradient-to: 124 40% 96%;
   }
 
   /* FAA Flight Instructor Instrument (FII) theme: deep instrument-panel teal */
@@ -11553,6 +11553,20 @@
     --brand-border: 243 30% 80%;
     --brand-border-light: 243 25% 90%;
     --brand-gradient-to: 233 40% 96%;
+  }
+
+  /* BC Class 4 passenger transport, coastal evergreen */
+  [data-theme="cabc4"] {
+    --brand: 143 75% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 143 40% 96%;
+    --brand-hover: 143 75% 6%;
+    --brand-dark: 143 75% 5%;
+    --brand-darker: 143 70% 4%;
+    --brand-muted: 143 30% 68%;
+    --brand-border: 143 30% 80%;
+    --brand-border-light: 143 25% 90%;
+    --brand-gradient-to: 133 40% 96%;
   }
 
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
@@ -11652,15 +11666,15 @@
   }
 
   .dark [data-theme="dp700"] {
-    --brand: 142 75% 30.2%;
-    --brand-hover: 142 75% 22.2%;
-    --brand-light: 142 40% 13%;
-    --brand-gradient-to: 132 40% 11%;
-    --brand-border-light: 142 25% 24%;
-    --brand-border: 142 30% 34%;
-    --brand-muted: 142 30% 45%;
-    --brand-dark: 142 75% 65%;
-    --brand-darker: 142 70% 78%;
+    --brand: 134 75% 30.3%;
+    --brand-hover: 134 75% 22.3%;
+    --brand-light: 134 40% 13%;
+    --brand-gradient-to: 124 40% 11%;
+    --brand-border-light: 134 25% 24%;
+    --brand-border: 134 30% 34%;
+    --brand-muted: 134 30% 45%;
+    --brand-dark: 134 75% 65%;
+    --brand-darker: 134 70% 78%;
   }
 
   .dark [data-theme="faaatp"] {
@@ -11673,6 +11687,18 @@
     --brand-muted: 58 30% 45%;
     --brand-dark: 58 80% 65%;
     --brand-darker: 58 75% 78%;
+  }
+
+  .dark [data-theme="cabc4"] {
+    --brand: 143 75% 30.2%;
+    --brand-hover: 143 75% 22.2%;
+    --brand-light: 143 40% 13%;
+    --brand-gradient-to: 133 40% 11%;
+    --brand-border-light: 143 25% 24%;
+    --brand-border: 143 30% 34%;
+    --brand-muted: 143 30% 45%;
+    --brand-dark: 143 75% 65%;
+    --brand-darker: 143 70% 78%;
   }
 
   .dark [data-theme="awsscs"] {

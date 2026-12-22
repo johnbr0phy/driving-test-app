@@ -37,6 +37,7 @@ import { LanguageLabel, TestLanguageChoice, TestSettingsLine } from "@/component
 import { ClassBanner } from "@/components/exam/ClassBanner";
 import { GiftPlacement } from "@/components/gift/GiftPlacement";
 import { ClassMissRecovery } from "@/components/exam/ClassMissRecovery";
+import { NycFoodChinesePdf } from "@/components/exam/NycFoodChinesePdf";
 import { TeachNudge } from "@/components/TeachNudge";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { SuperAmazingCard } from "@/components/SuperAmazingCard";
@@ -70,7 +71,7 @@ export function ExamDashboard({ exam }: { exam: ExamConfig }) {
 
 function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   useTrackDashboardView();
-  const { exam, routes, ui, lang, testLanguages, testLanguagePicked, setTestLanguage } = useLocalizedExam(source);
+  const { exam, routes, ui, lang, interfaceLang, testLanguages, testLanguagePicked, setTestLanguage } = useLocalizedExam(source);
   const heroVariant = useHeroVariant();
   // Premium: the last half of the steps (lib/examLocks.ts).
   const locks = useExamLocks(source);
@@ -135,7 +136,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   const chosenVariant = !exam.variantOf ? getExamVariant(familyId, chosenState) : undefined;
   const progressLoaded = hydrated && !authLoading && (!user || firestoreLoaded);
   const forwardTo =
-    chosenVariant && progressLoaded && mayForwardToVariant(source, chosenVariant, lang, { completedTests, currentTests, trainingSets })
+    chosenVariant && progressLoaded && mayForwardToVariant(source, chosenVariant, interfaceLang, { completedTests, currentTests, trainingSets })
       ? chosenVariant
       : undefined;
   // Warm only the current exam. Never install a speculative response or
@@ -258,7 +259,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     const isStartHere = justStarted ? stepNumber === 2 : stepNumber === 1 && !anyProgress;
     const rowId = `training-${def.setNumber}-${p.part}`;
     const locked = locks.partLocked(p);
-    const partTitle = trainingPartName(p, lang);
+    const partTitle = trainingPartName(p, interfaceLang);
     return (
       <div id={rowId} className={`scroll-mt-24 rounded-lg ${highlightedStep === rowId ? "ring-2 ring-green-500 ring-offset-4 ring-offset-white dark:ring-offset-gray-950" : ""}`}>
         <ProgressCard
@@ -475,9 +476,9 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
             <div className="flex-1 min-w-0">
               <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{completedRawPractice?.title ?? ui.heroTitle(completedSteps, totalSteps)}</h1>
               <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
-                {completedRawPractice?.description ?? (justStarted
-                  ? practiceCopy[lang].rule
-                  : heroLine(exam.copy.heroSubs, completedSteps, totalSteps, heroVariant, lang, exam.locale))}
+                {completedRawPractice?.description ?? (justStarted && lang === interfaceLang
+                  ? practiceCopy[interfaceLang].rule
+                  : heroLine(exam.copy.heroSubs, completedSteps, totalSteps, lang === interfaceLang ? heroVariant : 0, interfaceLang, exam.locale))}
               </p>
             </div>
             <div className="flex-shrink-0 text-right">
@@ -487,7 +488,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
           </div>
           <ExamStateLine exam={exam} />
           {testLanguages.length > 1 &&
-            (testLanguagePicked || completedPractice > 0 ? (
+            (!source.practiceTranslations && (testLanguagePicked || completedPractice > 0) ? (
               <TestSettingsLine
                 summary={
                   <>
@@ -500,11 +501,12 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
             ) : (
               <TestLanguageChoice offered={testLanguages} value={lang} onChange={setTestLanguage} className="mt-3" />
             ))}
+          {exam.id === "nycfood" && (lang === "zh" || lang === "en") && <NycFoodChinesePdf />}
           <TeachNudge dashboardKey={exam.id} examId={exam.variantOf ?? exam.id} done={completedPractice} />
         </div>
 
         <div className="mb-6 space-y-2">
-          {first === 1 && <FirstQuestionStep lang={lang} />}
+          {first === 1 && <FirstQuestionStep lang={interfaceLang} />}
           {(() => {
             let step = first;
             return stepGroups.map((g, gi) => (

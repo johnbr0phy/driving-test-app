@@ -41,6 +41,11 @@ _CHALLENGE = re.compile(r"request is being verified|checking your browser|verify
                         r"|just a moment\.\.\.|attention required!? \| cloudflare", re.IGNORECASE)
 
 
+# MediaWiki footers count page views, so the text changes on every refresh of
+# the counter. Drop that sentence so a review binds to the page content.
+_VIEW_COUNT = re.compile(r" ?This page has been accessed [\d,.]+ times\.")
+
+
 def _challenge(text):
     return len(text) < 1000 and _CHALLENGE.search(text) is not None
 
@@ -307,6 +312,7 @@ class Sources:
                     text = normalize(source.extract(body, parts))
                 else:
                     text = normalize(_extract(body, kind, charset))
+                text = _VIEW_COUNT.sub("", text)
                 if _challenge(text):
                     raise Unreachable("source served a bot check")
                 if not text:

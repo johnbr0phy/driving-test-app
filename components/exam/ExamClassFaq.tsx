@@ -14,6 +14,7 @@ export const TEACHES: Record<string, string> = {
   uscgab: "an able seaman or lifeboatman course",
   faacfii: "a flight instructor instrument ground school",
   dp700: "a Microsoft Fabric training program",
+  cabc4: "a BC commercial driving class",
   sfsales: "a Salesforce sales implementation course",
   md102: "a Microsoft Intune training program",
   ab650: "a Microsoft 365 administration course",

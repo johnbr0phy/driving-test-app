@@ -188,6 +188,8 @@ verified. Run `verify` without a selection for the final decision.
   Only whitespace and Unicode composition are normalized. Reviews cover the
   complete PDF file (including images) or full normalized text from HTML,
   supported Dutch legislation and judgments or plain text.
+  A MediaWiki view counter ("This page has been accessed N times.") is dropped
+  before hashing, because it changes on every count.
   PDF text extraction can vary between Poppler releases. Each run checks every
   quotation against its own extraction. Even metadata edits to a PDF require a
   new review. The document, citations, calculations, item including context, source list, author,

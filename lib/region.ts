@@ -142,6 +142,7 @@ const TEST_REGIONS: Record<string, TestRegion> = {
   faacfii: "US",
   dp700: "GLOBAL",
   faaatp: "US",
+  cabc4: "CA",
   awsscs: "GLOBAL",
   sfservice: "GLOBAL",
   sfsales: "GLOBAL",

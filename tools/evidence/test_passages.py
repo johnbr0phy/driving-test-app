@@ -204,6 +204,13 @@ class PassagesTest(unittest.TestCase):
                 passages.Sources().verify(URL, QUOTE)
             self.assertNotIsInstance(caught.exception, passages.Unreachable)
 
+    def test_wiki_view_counter_does_not_change_the_fingerprint(self):
+        page = "<html><body><p>" + QUOTE + "</p><footer>This page has been accessed {} times.</footer></body></html>"
+        self.get.side_effect = [response(page.format("108,789").encode())]
+        first = passages.Sources().verify(URL, QUOTE)
+        self.get.side_effect = [response(page.format("108,794").encode())]
+        self.assertEqual(passages.Sources().verify(URL, QUOTE), first)
+
     def test_bot_check_page_is_unreachable_not_a_missing_quote(self):
         page = b"<html><body><div>Loader</div><p>Please wait while your request is being verified...</p></body></html>"
         self.get.side_effect = [response(page)]

@@ -1,0 +1,1828 @@
+{
+  "author": "bc4-writers",
+  "novice": "bc4-beginner-readers",
+  "choices": "bc4-choice-readers",
+  "reviewer": "bc4-subject-readers",
+  "items": {
+    "CABC4-PAS-001": {
+      "mistakes": {
+        "1": "Reports the passenger count after subtracting the driver.",
+        "2": "Adds a driver to 25 places already counted.",
+        "3": "Doubles the restricted ride-hailing capacity to estimate the bus limit."
+      },
+      "defence": "Distinguishing 24 passengers from 25 occupants requires the unrestricted licence table, and a higher total is also offered.",
+      "revision": "969434f1209ed458b10681db23819d263b1cae1d8f9623f05606d884fe30878f",
+      "novice": "knowledge",
+      "rule": "Requires the unrestricted Class 4 vehicle seat limit.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-PAS-002": {
+      "mistakes": {
+        "0": "Transfers the school bus door visibility rule to a taxi.",
+        "2": "Treats 75 m, half the headlight dimming distance, as the required sight line.",
+        "3": "Rounds the required visibility up to a full 100 m."
+      },
+      "defence": "",
+      "revision": "1f909779867441b8f375e38533e30a698f2ec4f36386d99846d630602276a0d1",
+      "novice": "knowledge",
+      "rule": "Requires the taxi pickup sight distance in both directions.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-PAS-003": {
+      "mistakes": {
+        "0": "Guards against the bag sliding backward on acceleration.",
+        "1": "Confuses the clear aisle rule with the required direction of restraint.",
+        "3": "Focuses on sideways movement against the bus wall in a turn."
+      },
+      "defence": "",
+      "revision": "8d4e9fed3912fde4d4dbf452539264d32dbd3e767c6aa447a19f1990a0722c7c",
+      "novice": "knowledge",
+      "rule": "Requires knowing which direction the under-seat barrier must guard against.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-PAS-004": {
+      "mistakes": {
+        "0": "Treats switching buses as a change to passenger service authority.",
+        "1": "Assumes the insurer receives the statutory rental notice.",
+        "2": "Routes a vehicle substitution to the official responsible for driver fitness."
+      },
+      "defence": "Each agency has a transport role, and the school bus replacement provision identifies the recipient even for temporary use.",
+      "revision": "eb3e89b3a32ae4f8ec0ee24895feb584a5a5a5a2b58a72295e3095059fde1e23",
+      "novice": "knowledge",
+      "rule": "Requires knowing which agency handles a temporary school bus replacement.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-PAS-005": {
+      "mistakes": {
+        "1": "Misremembers the age shown for trailer endorsements as a brake code.",
+        "2": "Applies the heavy trailer endorsement to heavy braking equipment.",
+        "3": "Confuses the house trailer endorsement with air brake authority."
+      },
+      "defence": "A two-digit code carries no visible description of the equipment it authorizes, so selecting 15 takes recall of the licence entry.",
+      "revision": "7f64ff067829eedd7c186813073006c43bc4ed65647486ea3beda631a7b6d35f",
+      "novice": "knowledge",
+      "rule": "The endorsement code cannot be deduced from the brake description.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-PAS-006": {
+      "mistakes": {
+        "0": "Uses the hours of darkness between dusk and dawn as the entire lighting period.",
+        "2": "Assumes the lighting duty expires at the end of the calendar day.",
+        "3": "Remembers sunrise correctly but waits for twilight to end before switching the lights on."
+      },
+      "defence": "Sunset and sunrise each occur twice in the choices. Selecting both requires knowing which two events ICBC uses to time aisle lighting.",
+      "revision": "320b1f812579eb55434d3831ef34b6f1f29d6be8a4b4afe7e2df63976304eb7d",
+      "novice": "knowledge",
+      "rule": "The BC aisle lighting rule specifies the exact start and end times. Darkness alone cannot distinguish sunset from dusk or dawn from sunrise.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CABC4-PAS-007": {
+      "mistakes": {
+        "0": "Assumes the practice permit expires after a single six-month training term.",
+        "1": "Transfers the reduced 18-month driving experience prerequisite for approved training to the learner’s expiry date.",
+        "3": "Uses the standard 24 months of prior non-learner experience as the length of the new permit."
+      },
+      "defence": "The guide uses 18 and 24 months for earlier driving experience. The distinct one-year validity period must be recalled to select the correct duration.",
+      "revision": "f7e575ace6aa259955987434a002dcad29eead01e79b23576aa24d136c1f6c6a",
+      "novice": "knowledge",
+      "rule": "The issue date starts the clock. The reader must know the validity period for a BC Class 4 learner's licence.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-PAS-008": {
+      "mistakes": {
+        "0": "Assumes two washes are compulsory within each school week.",
+        "1": "Extends the cleaning interval to a fortnight.",
+        "2": "Applies the daily school bus brake routine to disinfecting the floor."
+      },
+      "defence": "",
+      "revision": "89a5ac73d1b75c6e5ef5adc8984c148983c45c35114177e8468ff0325fb1e7da",
+      "novice": "knowledge",
+      "rule": "Requires the floor disinfection schedule, not ordinary sweeping frequency.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CABC4-PAS-009": {
+      "mistakes": {
+        "1": "Mistakes nine available fares for total capacity.",
+        "2": "Counts the driver in addition to ten riders.",
+        "3": "Borrows the twelve-seat boundary used for passenger vehicle equipment."
+      },
+      "defence": "Nine and ten differ by one just as ten and eleven do, so counting the driver still requires knowing the licence ceiling.",
+      "revision": "3b490161cf5304c631ecd8bde5ba89bb6cd3dd1ed63f53336c6a76d1f52cf07c",
+      "novice": "knowledge",
+      "rule": "Requires the restricted Class 4 occupancy limit for a ride-hailing car, with the driver counted.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-PAS-010": {
+      "mistakes": {
+        "0": "Treats the familiar 50 km/h city limit as the cutoff.",
+        "2": "Extends priority to streets posted at 60 by moving the cutoff to 70.",
+        "3": "Imports the 80 km/h boundary from the roadside flashing light rule."
+      },
+      "defence": "All four answers apply the same strict inequality and require recall of the transit bus priority threshold.",
+      "revision": "177df0594713aa064cfdac5da57e04edb4ad1cd8f23f59505f83fb386f1079c9",
+      "novice": "knowledge",
+      "rule": "The turn signal and yield notice identify the manoeuvre but give no posted speed cutoff for bus priority.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-PAS-011": {
+      "mistakes": {
+        "0": "Assumes the carrier files the original after affixing the decal.",
+        "1": "Assumes the issuing station holds the required proof after inspection.",
+        "3": "Confuses dispatch control of trip records with custody of the inspection certificate."
+      },
+      "defence": "A visible decal could suffice under a records-at-office system, so knowing that ICBC additionally requires onboard proof is decisive.",
+      "revision": "6bb2778b4ad3e60ba47338eb5b2fd046645ee9ccbdb2178b8567b0ec5d0dbb1b",
+      "novice": "knowledge",
+      "rule": "A decal alone does not reveal whether the certificate travels or stays on file.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-PAS-012": {
+      "mistakes": {
+        "0": "Assumes both the morning and afternoon runs mandate separate brake tests.",
+        "1": "Tests only on alternate operating days.",
+        "2": "Borrows the weekly floor disinfection interval for the brakes."
+      },
+      "defence": "Daily and twice daily are both credible for a bus with two school runs, so the most frequent test does not identify the prescribed interval.",
+      "revision": "0bbf8a9984bbed09678c8ea02202d7f539ad5466e75e2ee097f6dfd3d8ff913f",
+      "novice": "knowledge",
+      "rule": "A daily and a twice-daily brake test are both plausible safety schedules.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-PAS-013": {
+      "mistakes": {
+        "1": "Counts any trip run for a school regardless of schedule.",
+        "2": "Counts all occasional charters regardless of who requests them.",
+        "3": "Treats private group membership as qualifying a scheduled shuttle."
+      },
+      "defence": "",
+      "revision": "d8dd5dda13d9d163b81c94217c486b2bd59b320375f6521ff9146e3b2dad4521",
+      "novice": "knowledge",
+      "rule": "The word activity suggests an outing, but both school and club outings remain.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-PAS-014": {
+      "mistakes": {
+        "0": "Assumes holding a bag between the feet counts as protected under-seat storage.",
+        "2": "Treats a vacant passenger seat as a baggage rack.",
+        "3": "Assumes the side wall alone makes floor storage secure."
+      },
+      "defence": "A bag between the feet and one on a lap can both leave an aisle clear, so the approved storage list settles which is permitted.",
+      "revision": "b4ca059004d1211dca8e7cf303c622dbcef1408f14fa331995cc5a5166bf71c0",
+      "novice": "knowledge",
+      "rule": "Requires knowing which small-bag placement is permitted even with clear aisles.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-PAS-015": {
+      "mistakes": {
+        "0": "Uses a typical single front passenger seat as the statutory limit.",
+        "1": "Counts the entire width of a three-place bench as passenger space.",
+        "3": "Assumes a for-hire sedan must keep all riders behind the driver."
+      },
+      "defence": "",
+      "revision": "bd74789526b8e9abed2e07d39d4a02fa2857977abce5787ff2c99de4266dc5c1",
+      "novice": "knowledge",
+      "rule": "The seating and clearance conditions remove the usual one-seat cue. The legal cap beside a sedan driver must be known.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-PAS-016": {
+      "mistakes": {
+        "0": "Transfers the minimum age for a heavy trailer endorsement to supervising a Class 4 learner.",
+        "1": "Assumes a supervisor needs two years beyond the minimum Class 4 licensing age.",
+        "2": "Carries over an age-25 supervision rule from ordinary learner practice to commercial training."
+      },
+      "defence": "The youngest listed age is too low. The learner must distinguish the commercial supervision age from familiar older supervisor thresholds.",
+      "revision": "6ca34ad2c6117809fc9eba032a627a5fe329724e7e0370a7dd6318f84f78764f",
+      "novice": "knowledge",
+      "rule": "Holding the right licence does not establish the minimum age for supervising a Class 4 learner.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-PAS-017": {
+      "mistakes": {
+        "1": "Treats a commercial passenger licence as including the full heavy truck class.",
+        "2": "Assumes a restriction on passenger work also removes ordinary towing privileges.",
+        "3": "Confuses Class 4 with permission to operate single heavy trucks."
+      },
+      "defence": "Two options include combinations and two use Class 5, so both the inherited class and the extent of its privileges matter.",
+      "revision": "2e22e106e59ab6a325c58f0f3e49fb892059f4babb212802c57ca7131826b820",
+      "novice": "knowledge",
+      "rule": "The licence number does not identify which other class it includes or whether that coverage extends to combinations.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-PAS-018": {
+      "mistakes": {
+        "0": "Relies on the mirror to spot anyone who entered the blind spot after the signal.",
+        "2": "Signals immediately after checking the mirror, then starts a new mirror and shoulder scan.",
+        "3": "Delays the only shoulder check until after signalling and gives the mirror the last look."
+      },
+      "defence": "Each sequence combines a signal with two observations. Identifying which observation to repeat requires knowing how ICBC checks the blind spot before and after signalling.",
+      "revision": "013acea05b1a918af99b0cff95d57c7a68fdc9bb352dc3bd0f77032d788f00b9",
+      "novice": "knowledge",
+      "rule": "ICBC's sequence determines when to signal and which check to repeat after the initial mirror check.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-PAS-019": {
+      "mistakes": {
+        "0": "Uses the first-aid equipment threshold of more than ten occupants.",
+        "1": "Reads more than twelve as starting at twelve.",
+        "3": "Assumes smaller shuttles are exempt until they reach fifteen places."
+      },
+      "defence": "",
+      "revision": "ba9323669329a0e993e9b0acbec81f5adac3adc9854511a003c0ff8be099aed9",
+      "novice": "knowledge",
+      "rule": "Requires the vehicle seating threshold for emergency exits.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-PAS-020": {
+      "mistakes": {
+        "0": "Rounds school bus visibility down to fifty metres.",
+        "1": "Uses the 85 m sight requirement for a general highway pickup.",
+        "2": "Inflates the school bus minimum by half as an extra approach buffer."
+      },
+      "defence": "The highway pickup rule also supplies a credible distance, so identifying the rule for opening school bus doors is essential.",
+      "revision": "a1c5b45bfb3185b57c277ec9f1d85f66d9bc43b3b7fbe635ca863ef95bc88d3c",
+      "novice": "knowledge",
+      "rule": "Requires the school bus door-opening sight distance in each direction.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-PAS-021": {
+      "mistakes": {
+        "1": "Assumes the maximum is twice the ordinary limousine capacity.",
+        "2": "Transfers the Class 4 bus ceiling to a limousine.",
+        "3": "Adds a separate driver to the already inclusive bus limit."
+      },
+      "defence": "",
+      "revision": "d0cbc7096dcc489873972eacd0fa698ec77fa518a57d77083f05aad652605050",
+      "novice": "knowledge",
+      "rule": "Requires a large limousine's capacity rule independent of other licence classes.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-PAS-022": {
+      "mistakes": {
+        "0": "Equates an incoming dispatch message with pressing the transmit key.",
+        "2": "Assumes adjusting the radio controls triggers the same ban as sending a signal.",
+        "3": "Treats passive listening with a live receiver as ongoing transmission."
+      },
+      "defence": "Receiving and transmitting can both involve an active dispatch call. The rule depends on whether the radio is sending a signal.",
+      "revision": "35aea5a60f975db5304076829678a469c5a78b3ea5dee85889c342ce24561bd9",
+      "novice": "knowledge",
+      "rule": "Requires distinguishing transmission from other radio operations during refuelling.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-PAS-023": {
+      "mistakes": {
+        "0": "Assumes a permit authorizes the jump seat in the front.",
+        "1": "Substitutes the owner’s permission for legal authorization of a rear seat.",
+        "3": "Treats owner approval as enough to use a fold-down front passenger seat."
+      },
+      "defence": "Both rows with formal approval sound authorized. The separate rear-only rule distinguishes which placement the approval covers.",
+      "revision": "026e94f7e0f058f0ecc084d8055b588d768316e86edc87f9d9983cd8f7072fff",
+      "novice": "knowledge",
+      "rule": "Requires jump-seat location and authorization rules for passenger sedans.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-PAS-024": {
+      "mistakes": {
+        "0": "Divides two sets between the two sides.",
+        "1": "Counts an entrance mirror as an additional rear-view set on each side.",
+        "2": "Combines the four sets across the bus into a per-side figure."
+      },
+      "defence": "One set on each side would also give a symmetrical layout. The per-side count requires knowing how ICBC separates rear-view sets from the other mirrors.",
+      "revision": "7be58f02255896e8f6861170582f5ddb66ce19f27fa97e48146fc3a71fea9a6d",
+      "novice": "knowledge",
+      "rule": "The convex mirror question describes its field of view but gives no required count of rear-view mirror sets per side.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-PAS-025": {
+      "mistakes": {
+        "1": "Treats free travel as an exclusion alongside family membership.",
+        "2": "Assumes booking in advance turns a group into a private party like associates.",
+        "3": "Bases both exclusions on the terms of the trip instead of the riders’ relationships."
+      },
+      "defence": "The definition of commercial passenger service separately uses compensation, making a fare-based exclusion a credible alternative until the public transportation definition is applied.",
+      "revision": "066e7a8b8b9c78e6ecd94fb27a65d458418b7a0be7fea2234a2c6ce62bd469a9",
+      "novice": "knowledge",
+      "rule": "Both a personal connection and a free ride sound private. The definition determines which groups are excluded.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-PAS-026": {
+      "mistakes": {
+        "0": "Allows only the approximate width of a car to pass.",
+        "2": "Adds another metre of side clearance to the recommended space.",
+        "3": "Reserves room for two small vehicles to pass abreast."
+      },
+      "defence": "Two metres could fit a car and four could allow a wider lane. The recommended margin comes from the highway pickup and drop-off guidance.",
+      "revision": "3d6fcafe85fbc3964d6e06698a305eed7c6d2ca30a3aacc80a0fcd78738fe8d4",
+      "novice": "knowledge",
+      "rule": "Requires the recommended width of passing space beside a stopped taxi.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-PAS-027": {
+      "mistakes": {
+        "0": "Applies the common chassis grounding practice to the fuel connection.",
+        "1": "Chooses metal near the tank rather than the actual filling point.",
+        "3": "Assumes the strap terminates on the dispenser rather than the vehicle."
+      },
+      "defence": "The frame and tank bracket are plausible metallic contacts, and the grounding procedure identifies the particular connection at the pipe.",
+      "revision": "f736e6242a3007dae0f535eeeaca9844782eb906dd572a8d12f98eaab9288842",
+      "novice": "knowledge",
+      "rule": "Several vehicle parts could conduct electricity. The prescribed point for attaching the refuelling strap must be known.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-PAS-028": {
+      "mistakes": {
+        "0": "Uses the optional amber lights in the required alternating pattern.",
+        "1": "Gets the red warning colour right but lights both lamps simultaneously.",
+        "2": "Applies the colour and timing of ordinary hazard flashers."
+      },
+      "defence": "Both colours can appear on a school bus, and two answers use each timing pattern. The crossing rule fixes both the required colour and the sequence.",
+      "revision": "a3c6181e225548cbc7202b6a5b30062efd5a294661fbbe89fe7dc35c8899b752",
+      "novice": "knowledge",
+      "rule": "Recognizing red still leaves the choice of simultaneous or alternating lights.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-PAS-029": {
+      "mistakes": {
+        "1": "Includes the ten-seat boundary in the bus class.",
+        "2": "Uses the threshold for emergency exits instead of the vehicle definition.",
+        "3": "Counts an eleventh seat as a passenger place and adds a separate driver."
+      },
+      "defence": "Both ten and twelve occur in passenger rules. Selecting the bus definition also requires distinguishing an exclusive threshold from an inclusive one.",
+      "revision": "125d257b2f443eba8b7618be882ae3a8bb0d6ce379f055a515da14ec84f942a2",
+      "novice": "knowledge",
+      "rule": "Requires knowing whether the bus definition includes or exceeds the seating cutoff.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-PAS-030": {
+      "mistakes": {
+        "0": "Counts the driver toward a requirement stated in passenger seats.",
+        "2": "Interprets eleven passengers plus a driver as twelve passenger seats.",
+        "3": "Transfers a larger shuttle’s fourteen passenger places to the equipment threshold."
+      },
+      "defence": "",
+      "revision": "a778b0c30fdbfb8cf1194b0d28c63d0e52df2d588e3bdfcab5433b9f2cbf3535",
+      "novice": "knowledge",
+      "rule": "Warning device seating thresholds do not follow from driver licence limits.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-PAS-031": {
+      "mistakes": {
+        "0": "Treats confirmation of vehicle fitness as authority for standing loads.",
+        "1": "Assumes the registered seating total also establishes standing capacity.",
+        "3": "Looks for the standing limit in the operator’s personal licence class."
+      },
+      "defence": "The registration and the operating licence both relate to the vehicle, so the reader must know which one grants standing authority.",
+      "revision": "c84389d8b67a7c60f5bf13b47a0bf6f21185d6d1c28906625ac4d7ec63d1e1e9",
+      "novice": "knowledge",
+      "rule": "A vehicle certificate and a transport licence could both regulate capacity.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-PAS-032": {
+      "mistakes": {
+        "0": "Applies the 20 cm school bus lettering minimum to the side of a warning flag.",
+        "1": "Adds a ten-centimetre visibility margin to each side and mistakes the larger size for the minimum.",
+        "2": "Assumes a roughly eighteen-inch traffic control flag is the smallest permitted for a disabled bus."
+      },
+      "defence": "All four are square flags. The 16-seat capacity establishes the equipment duty but gives no way to derive the required side length, and the smallest listed flag is too small.",
+      "revision": "941a19b8573f670b1d36196a113674caae6e92406dce6ec96e4b810f33765fcf",
+      "novice": "knowledge",
+      "rule": "Choosing among the four square flags requires knowing ICBC's minimum side length for a daytime bus warning flag.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-DRV-001": {
+      "mistakes": {
+        "1": "Splits one estimated second evenly between the two human stages.",
+        "2": "Shortens the foot response to half a second after correctly timing perception.",
+        "3": "Counts only half a second for noticing and deciding before the physical response."
+      },
+      "defence": "Both equal-time pairs look symmetric, and only the guide’s estimated duration selects one of them.",
+      "revision": "973b0dc62c00e44733150f363c046621102e524d0f0ef1bc4efc0eb56a940ded",
+      "novice": "knowledge",
+      "rule": "The paired times require the guide's perception and response assumptions.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-DRV-002": {
+      "mistakes": {
+        "0": "Applies only the change in weight.",
+        "2": "Uses the effect of doubling speed alone.",
+        "3": "Adds the weight and speed factors instead of multiplying them."
+      },
+      "defence": "",
+      "revision": "82ad53e070b4b5c75777ab36f58a62dd141e2b85c8887414b0eb345b43bf8e0b",
+      "novice": "knowledge",
+      "rule": "Requires knowing speed has a squared effect while mass has a linear effect.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-DRV-003": {
+      "mistakes": {
+        "0": "Assumes the retarder works best with engine and road speed both high.",
+        "1": "Uses high-gear cruising conditions for retardation.",
+        "3": "Slows the engine along with the vehicle when trying to improve retardation."
+      },
+      "defence": "All four combinations of road and engine speed are represented. Choosing the opposing changes requires understanding how gear selection affects retarding force.",
+      "revision": "43b5fe9d1d15c8d01ce130479df38afb14eb18c43ff564664401051aba9c9c99",
+      "novice": "knowledge",
+      "rule": "Requires distinguishing the effects of engine and road speed on retardation.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-DRV-004": {
+      "mistakes": {
+        "0": "Uses the closest permitted crossing stop as a parking limit.",
+        "1": "Parks at the midpoint of the crossing stop range.",
+        "2": "Transfers the breakdown warning distance to parking near tracks."
+      },
+      "defence": "Both 5 m and 15 m appear in the railway instructions, so one must distinguish parking from stopping to cross.",
+      "revision": "e533c8c2d21a0035957b9333c33013a8abfc2eedab335c834ae0e1ce0ea806a6",
+      "novice": "knowledge",
+      "rule": "The distance for parking near a rail must be known separately from the stopping distance for a bus crossing the track.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-DRV-005": {
+      "mistakes": {
+        "1": "Assumes limiting fuel and engine rpm limits downhill road speed.",
+        "2": "Treats a steady brake drag as adequate speed control after an upshift.",
+        "3": "Uses corrective service braking as the condition for changing up."
+      },
+      "defence": "The governor and compression both affect engine behaviour, but the downgrade rule identifies which can justify an upshift.",
+      "revision": "a09dbdaab237506249cc25dacba170e48a17f551218cb1bfd269e37c6dab27a7",
+      "novice": "knowledge",
+      "rule": "Requires knowing how to control downhill speed without a retarder before upshifting.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-DRV-006": {
+      "mistakes": {
+        "0": "Trims a small speed fluctuation with a gentle touch.",
+        "2": "Uses a single short reduction of about five kilometres per hour.",
+        "3": "Tries to create a much larger speed reserve in one brake application."
+      },
+      "defence": "",
+      "revision": "44ada0b36577d6b4b3416a6750bc5b6591eaef8737f7a7d0a561f13e22d73764",
+      "novice": "knowledge",
+      "rule": "Requires the recommended reduction in downhill speed after retardation proves insufficient.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-DRV-007": {
+      "mistakes": {
+        "0": "Treats shudder as impending lockup and backs off.",
+        "1": "Uses cadence braking learned for vehicles without ABS.",
+        "3": "Assumes the system needs a brief reset after the first pulse."
+      },
+      "defence": "Repeated strokes and a single release are both recognizable braking responses. Identifying normal ABS feedback decides whether the driver should modulate pressure.",
+      "revision": "5639a9bbdfeea8017b67dbf4ff6ffad5c92c72c124e9b2fc6fa06fe9b9c23380",
+      "novice": "knowledge",
+      "rule": "Sustaining or releasing pedal pressure depends on understanding ABS operation.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-DRV-008": {
+      "mistakes": {
+        "0": "Uses the earlier view of the corner through the windscreen as the turning cue.",
+        "1": "Confuses the check for rear wheel clearance with the cue to start steering.",
+        "2": "Uses the mirror intended to show the crossing area ahead of the bus."
+      },
+      "defence": "",
+      "revision": "fb9768dc9579b89d526373bcc3f171f42fd559cb326307a518762a81c1eb8f4c",
+      "novice": "knowledge",
+      "rule": "The street lies to the right in several possible views. The bus turning technique specifies the sight line at the start of the turn.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CABC4-DRV-009": {
+      "mistakes": {
+        "1": "Equates tighter steering in a short bus with greater rear wheel cut-in.",
+        "2": "Treats extra tail swing as extra wheel off tracking.",
+        "3": "Assumes trimming the tail shifts the path of the rear wheels inward."
+      },
+      "defence": "",
+      "revision": "4b4fb62277bba89f14072938def35beb9d83386ee6de1f2cbe42a96612e13cec",
+      "novice": "knowledge",
+      "rule": "Requires distinguishing rear axle tracking from body overhang swing.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-DRV-010": {
+      "mistakes": {
+        "0": "Follows the inside edge with the steering tires and leaves no margin for rear cut-in.",
+        "2": "Applies ordinary straight-road lane centring on a curve.",
+        "3": "Moves slightly right on the assumption that the rear wheels will drift outward."
+      },
+      "defence": "",
+      "revision": "e0a71690231a475c95252663a427ef3b46e9fb5ce5ffddbfda1f29bd21820d17",
+      "novice": "knowledge",
+      "rule": "Must know how a long bus tracks around a right curve to position the front wheels.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-DRV-011": {
+      "mistakes": {
+        "0": "Applies a close parallel parking clearance to the approach.",
+        "1": "Keeps a small gap to discourage traffic from passing on the inside.",
+        "3": "Moves out a full lane width before reaching the turn."
+      },
+      "defence": "The guide distinguishes the approach gap from hugging the corner or swinging wide. Its recommended interval lies between those strategies.",
+      "revision": "e4c53566032a7f0b7bfac432b845adc66648cca5767195b4073b6fb7d9b7db2c",
+      "novice": "knowledge",
+      "rule": "Requires a specific curb clearance for a forward-control bus turn.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-DRV-012": {
+      "mistakes": {
+        "0": "Carries over a push-pull method used for smaller steering corrections.",
+        "1": "Assumes keeping hands fixed on the rim works throughout a large rotation.",
+        "2": "Palms the wheel with one hand to turn it rapidly."
+      },
+      "defence": "",
+      "revision": "b7733a098c8326075741ccbc2d8ffb4687aefef1c18b318ffc11cc2bd3e94fba",
+      "novice": "knowledge",
+      "rule": "Both push-pull and hand-over-hand allow wide turns. The preferred technique must be known.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-DRV-013": {
+      "mistakes": {
+        "1": "Assumes the outside lane shortens the steering wheels’ arc.",
+        "2": "Treats a better view across the intersection as ICBC’s reason for the lane choice.",
+        "3": "Confuses rear body swing outside the turn with rear wheel cut-in."
+      },
+      "defence": "Both rear swing and wheel cut-in are real hazards. The guide’s lane choice depends specifically on which path the rear tires follow.",
+      "revision": "99b939837572cac552142915024837787ac1289910a7f4bbc1f431adf204cedb",
+      "novice": "knowledge",
+      "rule": "Must distinguish rear wheel tracking from tail swing during an outside turn.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-DRV-014": {
+      "mistakes": {
+        "0": "Extends the priority of circulating traffic approaching from the left to new arrivals.",
+        "2": "Applies a through-traffic preference from an ordinary intersection.",
+        "3": "Gives priority to the driver who will spend the least time in the circle."
+      },
+      "defence": "The empty circle removes the usual circulating-traffic rule. A driver must know the simultaneous-arrival rule to choose left or right.",
+      "revision": "4832eac97fc624177de118ce97e6ec52a69ac73cfafbdff9e98798690b4cc31f",
+      "novice": "knowledge",
+      "rule": "Requires the local traffic circle tie rule when no vehicle has entered.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CABC4-DRV-015": {
+      "mistakes": {
+        "0": "Doubles the allowable travel between walk-arounds.",
+        "1": "Uses steering changes to decide when to leave the cab and look.",
+        "3": "Assumes one extra check at the midpoint is enough for any distance."
+      },
+      "defence": "Two choices use vehicle length, and another uses direction changes. The guide specifies how often a fresh inspection is needed even without turning.",
+      "revision": "41667e44fe039d0d4311937107fba0d97fe5fe960af0f5994912d02bca08a09b",
+      "novice": "knowledge",
+      "rule": "Requires ICBC's interval for repeat walkarounds while reversing alone.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-DRV-016": {
+      "mistakes": {
+        "0": "Reverses the curb and no-curb wheel directions.",
+        "1": "Applies the tractor-trailer uphill instruction to a single bus.",
+        "2": "Uses the downgrade wheel position for both uphill situations."
+      },
+      "defence": "Every possible pairing of left and right appears. The steering rule changes with the curb for this vehicle type, while a tractor-trailer follows a different rule.",
+      "revision": "67280c7a7f9cdf7cc001febeda6ef4ac05a8cf841dcde18b6525ed53e5f76b06",
+      "novice": "knowledge",
+      "rule": "Wheel direction requires actual knowledge of uphill rollback with and without a curb.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-DRV-017": {
+      "mistakes": {
+        "1": "Adds a highway margin to the taxi’s city following interval.",
+        "2": "Doubles the taxi interval to estimate the bus requirement.",
+        "3": "Starts from a three-second car rule and adds a single second for bus weight."
+      },
+      "defence": "",
+      "revision": "3c781586d0988c37ba08636df27c1bbe7d08324673f3792b6d7eccde5e1cb801",
+      "novice": "knowledge",
+      "rule": "Every choice gives buses more space. The exact recommended intervals decide.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-DRV-018": {
+      "mistakes": {
+        "0": "Crosses lanes to apply the usual right-shoulder response.",
+        "2": "Stops in the fast lane because the median appears to block an exit.",
+        "3": "Moves one lane right to clear the fast lane but stops in moving traffic."
+      },
+      "defence": "",
+      "revision": "15e52b95b879fd4a8752370c75cb9bec3f935e4a107512b6ffcabf6d55f249c9",
+      "novice": "knowledge",
+      "rule": "The median creates a genuine choice between the usual right stop and a left exit.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-DRV-019": {
+      "mistakes": {
+        "0": "Uses the gap for streets posted at 50 km/h or less.",
+        "1": "Rounds the prudent passing margin up to two metres and treats it as mandatory.",
+        "3": "Uses a small lateral buffer as though a separate lane protected the cyclist."
+      },
+      "defence": "The posted speed and shared lane determine which clearance applies. Simply choosing the widest space would overstate the minimum.",
+      "revision": "940f5707f3e6ebc14a64e1d3c6375275073c02dadfaac8688b7bd8caad92087e",
+      "novice": "knowledge",
+      "rule": "Requires the passing clearance in the 60 km/h speed category.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-DRV-020": {
+      "mistakes": {
+        "0": "Retains the ordinary double-line restriction despite the specific passing exception.",
+        "1": "Assumes only the stricter double marking receives a special crossing allowance.",
+        "2": "Treats both centre markings as absolute barriers when overtaking a cyclist."
+      },
+      "defence": "A conventional double-line restriction remains a plausible answer until the reader knows how broadly the vulnerable road user exception applies.",
+      "revision": "648d3b4bc5220aa0d2753c51a13d6fc5d8c15085c5fc63cf1ea4e673403c97d2",
+      "novice": "knowledge",
+      "rule": "Requires the BC exception for passing vulnerable users across centre lines.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-DRV-021": {
+      "mistakes": {
+        "1": "Uses a short clearance suitable for a roadside gap as a railway setback.",
+        "2": "Selects the midpoint of the allowable range as its lower bound.",
+        "3": "Uses the far limit of a railway stop as the nearest permitted point."
+      },
+      "defence": "The smallest distance offered falls below the actual range. Knowing where the stopping interval starts is necessary even when the question asks for the closest point.",
+      "revision": "224dfe057613a2f4dc92bf6e8177b53f4b5e8070325e034fe43b357b61a3dcd0",
+      "novice": "knowledge",
+      "rule": "Requires the near edge of the permitted rail stopping range.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-DRV-022": {
+      "mistakes": {
+        "0": "Estimates the time for the front of the bus alone to cross the rails.",
+        "2": "Counts only time spent rolling and omits the initial acceleration margin.",
+        "3": "Treats an extended clearance time for a slower crossing as the general minimum."
+      },
+      "defence": "Every choice is a duration and additional time can be prudent. Identifying the baseline for one track requires the railway crossing guidance.",
+      "revision": "05f26ab78c99c835599da6f953c1b3385af39d6fc6175c584630fb2a20b2e858",
+      "novice": "knowledge",
+      "rule": "Requires the large bus clearance time for a single rail track.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-DRV-023": {
+      "mistakes": {
+        "0": "Halves the forward distance because the greater risk seems to come from behind.",
+        "1": "Shortens the rear warning distance on the assumption that tail lights provide enough advance notice.",
+        "3": "Splits one thirty-metre allowance between the two approaches."
+      },
+      "defence": "Two pairs are symmetrical, so symmetry alone cannot identify whether thirty metres applies to each approach or the total spread.",
+      "revision": "cfe24bd7a6ac204366c1cd8efdab6e495a8d8887e2cb7046455ce5c04e3fba49",
+      "novice": "knowledge",
+      "rule": "Equal and unequal warning distances are all represented.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-DRV-024": {
+      "mistakes": {
+        "0": "Uses a compact six-inch spacing to keep the wheel in easy reach.",
+        "1": "Rounds the required ten-inch space down to about eight inches.",
+        "2": "Uses a full foot of clearance as the mandatory minimum."
+      },
+      "defence": "",
+      "revision": "4ba191650ba71d802722fcd39d45e32914cc02d28019981a8e34ceb984c2a086",
+      "novice": "knowledge",
+      "rule": "Requires the recommended breastbone to airbag spacing.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-DRV-025": {
+      "mistakes": {
+        "1": "Applies a series of brake tests during the crossing.",
+        "2": "Interprets continuous contact as requiring strong brake pressure.",
+        "3": "Pumps hard to expel water as the vehicle moves through it."
+      },
+      "defence": "",
+      "revision": "4c9f33ec0a954213f73ed032bc6723e521d8c57062b39b3a00a72d0f16730769",
+      "novice": "knowledge",
+      "rule": "Requires knowing how to apply brakes while crossing water.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-DRV-026": {
+      "mistakes": {
+        "0": "Subtracts ten kilometres per hour from both posted limits.",
+        "2": "Reduces each zone by twenty kilometres per hour.",
+        "3": "Applies the larger speed reduction to the faster road and a smaller one to the slower road."
+      },
+      "defence": "",
+      "revision": "fc19094df52959886db08df4756d0aabbb966349d1a9dbb4a0a86982379c5101",
+      "novice": "knowledge",
+      "rule": "Both a uniform 10 and a uniform 20 reduction are offered, so the rule is needed.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-DRV-027": {
+      "mistakes": {
+        "0": "Uses a parking area crawl speed as the alley maximum.",
+        "1": "Transfers a common school zone limit to an unsigned alley.",
+        "3": "Treats the alley as a low-speed residential through street."
+      },
+      "defence": "",
+      "revision": "c5c213a8c13f987274c21d3132630fdf6a43add2fad47a1a2894a2e9b85601b2",
+      "novice": "knowledge",
+      "rule": "Requires the local default alley speed limit.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CABC4-DRV-028": {
+      "mistakes": {
+        "0": "Assumes all tracks outside town count as main lines, including spurs.",
+        "1": "Assumes a busy shopping district removes the industrial track exception.",
+        "2": "Assumes nearby housing makes an industrial track a mandatory bus stop."
+      },
+      "defence": "",
+      "revision": "2290aa0a2428ba5553b9e79d78e4ea23fb096ac819d812beb3efb3c16ffce130",
+      "novice": "knowledge",
+      "rule": "Requires the uncontrolled railway stop rule and track exemptions.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-DRV-029": {
+      "mistakes": {
+        "1": "Keeps a straight impact to avoid steering under braking despite easing off correctly.",
+        "2": "Keeps full deceleration through an angled strike and loses the front-end lift.",
+        "3": "Applies straight-line emergency braking through contact without allowing the front to rise."
+      },
+      "defence": "Each steering path pairs with both braking actions. The guide’s advice depends on understanding how releasing the brake changes front height before contact.",
+      "revision": "56791c0e22dcd47b0ffc4675e8018b71ff8dd21dd3150f4811e394e216aa1f54",
+      "novice": "knowledge",
+      "rule": "Neither impact angle nor pedal timing follows from having already braked.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-DRV-030": {
+      "mistakes": {
+        "0": "Uses the approximate reach of high beams as the dimming point.",
+        "2": "Doubles the typical lit distance to set a glare margin.",
+        "3": "Adds the lit distance to the required separation as an extra buffer."
+      },
+      "defence": "The 100 m headlight range and the 150 m switching requirement are different figures in the same lesson. Recall of the following rule separates them.",
+      "revision": "2b2667e5c8f7df43b55c3452d0029b738e653086a19c6d5dabbe4e53f4f656f2",
+      "novice": "knowledge",
+      "rule": "Requires the dimming distance when following another vehicle.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CABC4-DRV-031": {
+      "mistakes": {
+        "0": "Uses the rectangular clearance sign found on the structure as the advance sign.",
+        "1": "Treats a triangular caution symbol as the local advance warning shape.",
+        "3": "Expects the stop-sign shape because an overheight vehicle would have to stop."
+      },
+      "defence": "Both a diamond and a rectangle can show clearance. Recognizing which one comes before the structure requires the sign-placement convention.",
+      "revision": "ada221ab60246b4b7da60e062285b886ec3400346bcc4833e59fba420e9905b2",
+      "novice": "knowledge",
+      "rule": "Recognizing the usual warning sign shape is real sign knowledge.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-DRV-032": {
+      "mistakes": {
+        "0": "Starts the working range at idle despite the risk of lugging below peak torque.",
+        "1": "Confuses the full available rpm span with the normal working range.",
+        "2": "Uses governor intervention as the top of the working range after identifying peak torque."
+      },
+      "defence": "Both lower limits pair with both upper limits, so the reader must distinguish the engine’s useful power band from its mechanical speed limits.",
+      "revision": "df63d7069794be93b72c5884f6769c0e981dd162e515a34177723552b355371b",
+      "novice": "knowledge",
+      "rule": "Must distinguish the normal operating band from the full engine speed range.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-DRV-033": {
+      "mistakes": {
+        "1": "Confuses the rpm drop as a gear engages with the target for the next upshift.",
+        "2": "Uses a constant shift point appropriate to a fixed rpm split.",
+        "3": "Alternates the two rpm values for disengagement and engagement across successive gears."
+      },
+      "defence": "Progressive shifting could suggest a changing target in either direction. The rise in shift rpm despite the drop after engagement is the specific technique tested.",
+      "revision": "6fac2432e543b59f4fdd007e6ddf11a89999ae4fead7054858ac27b2064aee59",
+      "novice": "knowledge",
+      "rule": "Progressive rules out fixed and alternating shifts but leaves both rpm directions.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-DRV-034": {
+      "mistakes": {
+        "0": "Confuses a higher gear number with greater pulling force to start the load.",
+        "2": "Builds engine speed before releasing the clutch to avoid stalling.",
+        "3": "Applies the simultaneous throttle and clutch technique of a gasoline start."
+      },
+      "defence": "Both timing adjustments are familiar from manual driving. The governed diesel’s ability to start a load without throttle is what points to the lower gear.",
+      "revision": "935ef838b296d689f916942b332f9adc3b842c159d01b25c8ce5ce8551b54b85",
+      "novice": "knowledge",
+      "rule": "Requires the governed diesel starting technique under load.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-DRV-035": {
+      "mistakes": {
+        "0": "Keeps the normal warm-weather interval on a freezing day.",
+        "1": "Applies a minimal anti-idling warm-up without the heavy diesel allowance.",
+        "3": "Assumes severe cold always warrants a quarter hour of idling."
+      },
+      "defence": "",
+      "revision": "e59b18d3794959e3d0599843317c6338169ddb70d240f4c22ea282ce23cd96cd",
+      "novice": "knowledge",
+      "rule": "Freezing weather alone does not supply the diesel warm-up interval.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-DRV-036": {
+      "mistakes": {
+        "0": "Assumes the traction of lug tread improves economy on all wheels.",
+        "1": "Chooses lug tread at the steering axle to prioritize directional grip.",
+        "2": "Specifies lug tread for drive traction even when fuel economy is the criterion."
+      },
+      "defence": "",
+      "revision": "22382a786913e18a43ef050d8e403202f337f88aa931436e37118208095424e8",
+      "novice": "knowledge",
+      "rule": "Requires the rolling resistance implications of rib and lug tread on each axle.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-INS-001": {
+      "mistakes": {
+        "1": "Assumes a twelve-seat passenger van sets the reporting boundary.",
+        "2": "Takes the capacity of a fifteen-seat shuttle as the reporting limit.",
+        "3": "Expects written checks to start only above a twenty-seat minibus."
+      },
+      "defence": "All four choices use the same threshold wording. Choosing the smallest requires knowing where the bus reporting rule begins.",
+      "revision": "a97b953f4dffee2baddb3366b69e58183783fc781db9b8f0416ad4e3df1a7391",
+      "novice": "knowledge",
+      "rule": "Requires the separate seating cutoff for written inspection reports.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-INS-002": {
+      "mistakes": {
+        "0": "Assumes the usual two-hour rest stop is the prescribed inspection interval.",
+        "2": "Uses half of an eight-hour shift as a convenient inspection schedule.",
+        "3": "Plans one inspection at the midpoint of a twelve-hour run."
+      },
+      "defence": "Checking more often can be prudent, but the question asks for ICBC's minimum frequency. The four intervals alone cannot identify that recommendation.",
+      "revision": "8801e850b2293a47e05f15bc9d562feb532ed2493e57303bcd8a848fcad5bd28",
+      "novice": "knowledge",
+      "rule": "Frequent checks sound prudent. The reader must know the longest interval ICBC recommends between tire and cargo inspections on a trip.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-INS-003": {
+      "mistakes": {
+        "0": "Looks for oil where the studs thread into the wheel nuts.",
+        "1": "Assumes the rim's clamping surface is the critical contamination point.",
+        "3": "Examines the rubber seal against the rim for signs of leakage."
+      },
+      "defence": "Each option names a contact surface in the wheel assembly. Knowing which surface ICBC singles out for a hub leak determines the answer.",
+      "revision": "d4c5ffdb4c0ae673fdc347d4b2967b30115f2440a88daf4799045fb6176543d8",
+      "novice": "knowledge",
+      "rule": "Requires knowing which wheel surface to inspect for oil from a leaking hub seal and how it affects braking.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-INS-004": {
+      "mistakes": {
+        "0": "Underestimates the one-inch cut threshold as roughly a centimetre and a half.",
+        "1": "Borrows the winter tread depth number and uses it as a length in centimetres.",
+        "2": "Mistakes two inches of exposed damage for the cutoff."
+      },
+      "defence": "The lengths are all given to one decimal place in centimetres. Identifying the cutoff requires knowing the separate length test for damage exposing cords.",
+      "revision": "3a6617dddc0e03c52ecf189d514c6552ae850fa5582ca00dca7705e696df8e1c",
+      "novice": "knowledge",
+      "rule": "Exposed cords identify the kind of damage but supply no length threshold for a reportable tread cut.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-INS-005": {
+      "mistakes": {
+        "1": "Carries a closing defect forward to the next opening check.",
+        "2": "Records the inspection result where the driver logs time spent inspecting.",
+        "3": "Treats the next shift's duty record as the handover document."
+      },
+      "defence": "Both record types appear for both dates. The rule requires matching vehicle paperwork and inspection day.",
+      "revision": "7fe9b367f2e27f7f471a565b8cc0f24c42435381099e963ee6c894fd5b88747e",
+      "novice": "knowledge",
+      "rule": "Requires the rule on which day's record can incorporate the inspection.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-INS-006": {
+      "mistakes": {
+        "0": "Attributes movement at the studs to play in the wheel bearings.",
+        "2": "Reads reddish streaking as discolouration from brake heat.",
+        "3": "Mistakes a rust trail for fluid thrown outward from the hub."
+      },
+      "defence": "Each option names a wheel-area fault. Recognizing what rust near the fasteners indicates takes inspection knowledge.",
+      "revision": "ddd3bd54ecbd29f739ad8adeee7854f263b2294a45e71598f73215bba958233b",
+      "novice": "knowledge",
+      "rule": "Studs are close to the nuts, but recognizing rust as a loosening sign takes inspection knowledge.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-INS-007": {
+      "mistakes": {
+        "0": "Moves the slippage from the rim clamps to the tire bead.",
+        "1": "Interprets polishing as friction from a poorly lubricated hub.",
+        "3": "Confuses rubbing at a clamp with heat damage from a dragging brake."
+      },
+      "defence": "Two choices describe relative movement. Identifying which surfaces touch at a spoke wheel clamp resolves them.",
+      "revision": "64670ca6954d5f577a34bbeba8914df1b3d038f94125e3dad1a7ba5aff9e79a8",
+      "novice": "knowledge",
+      "rule": "Requires knowing what spoke wheel clamps secure and how sliding leaves shiny marks.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-INS-008": {
+      "mistakes": {
+        "0": "Uses the air disc pad threshold on a drum.",
+        "1": "Remembers three sixteenths of an inch as the drum limit.",
+        "2": "Rounds the thickness requirement up to five sixteenths of an inch."
+      },
+      "defence": "",
+      "revision": "1f1801a8a055b680417c703d254ebdbdf1c5b410665d3c316b0d4d5c81594306",
+      "novice": "knowledge",
+      "rule": "All four thicknesses follow equal increments. The out-of-service limit must be known.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-INS-009": {
+      "mistakes": {
+        "1": "Keeps the engine idling to maintain battery charge during the walk.",
+        "2": "Extends the instruction to remove the key under the vehicle to the light check.",
+        "3": "Carries the fast idle used for air buildup into the lighting test."
+      },
+      "defence": "Two choices shut off the engine and two keep it running. The checklist determines when the key must still power the lights.",
+      "revision": "abb566a9ddfda55992ae896c67e14be819bbd3ef7aee6650834623368861086e",
+      "novice": "knowledge",
+      "rule": "Requires the ICBC inspection procedure for engine and ignition state.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-INS-010": {
+      "mistakes": {
+        "0": "Checks mounting movement at the axle instead of rotation at the joint.",
+        "2": "Looks for play in the shaft support bearing where the shaft turns.",
+        "3": "Treats gear backlash in the differential as the listed free play check."
+      },
+      "defence": "",
+      "revision": "b3f92ed54c177033903e96547b0869490d5ea126c1da7c6f13aa6af23de1271d",
+      "novice": "knowledge",
+      "rule": "Several moving driveline parts can have play. The named component must be known.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-INS-011": {
+      "mistakes": {
+        "0": "Reverses the order of the parking and service brake tests.",
+        "1": "Imports the hydraulic pre-hill pedal reserve check.",
+        "3": "Tests full steering travel instead of the slack around centre."
+      },
+      "defence": "",
+      "revision": "651e92c156385d0caed911c4bd5118108e4bb580f0e01c55b126172907550d0d",
+      "novice": "knowledge",
+      "rule": "The moving foot brake test does not imply the next check.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-INS-012": {
+      "mistakes": {
+        "0": "Looks at the door jamb where vehicle identification labels often sit.",
+        "1": "Confuses inspection decals with plate validation stickers.",
+        "2": "Expects a removable dashboard permit in view of inspectors."
+      },
+      "defence": "A driver could look for vehicle credentials in any of these places. The CVIP checklist specifies the surface for this particular decal.",
+      "revision": "1b5a51b5aaffbadc1f7f8b33a188b0298e9d9e9736b8a5195dc8a9b4d47df4b6",
+      "novice": "knowledge",
+      "rule": "Inspection decals could be visible at several vehicle locations.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-INS-013": {
+      "mistakes": {
+        "1": "Treats a close five-centimetre fit as the maximum permitted gap.",
+        "2": "Assumes a handspan of about fifteen centimetres still meets the adjustment guidance.",
+        "3": "Confuses head restraint clearance with the larger space needed in front of the driver for an airbag."
+      },
+      "defence": "The smallest distance describes a closer fit, but the question asks for the published upper boundary. All four distances are expressed in the same units.",
+      "revision": "acfdef09ff8fd1965681b3ae268a5a2a47dc9424494eb960432fa7806a5a1dc0",
+      "novice": "knowledge",
+      "rule": "A close fit sounds sensible, but choosing between 5 cm and 10 cm requires knowing ICBC's recommended head restraint gap.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-INS-014": {
+      "mistakes": {
+        "0": "Starts at the rear lights and follows a clockwise route.",
+        "2": "Remembers the front starting point but follows the clock face.",
+        "3": "Walks in the recommended direction from the wrong end of the car."
+      },
+      "defence": "",
+      "revision": "7333ec67e1f1eb25513702b82e8b65e83271afe9a4298764de8e546a40c1c108",
+      "novice": "knowledge",
+      "rule": "Starting position and walking direction are both checklist details.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-INS-015": {
+      "mistakes": {
+        "0": "Recalls the full left signal light combination.",
+        "1": "Keeps the tail lights from the first round when switching to high beams.",
+        "3": "Adds brake lights but forgets to change from low beams."
+      },
+      "defence": "",
+      "revision": "7f203d9298ce7d59db827afb975afd73657d8aba8b26053a073aacee20d137c6",
+      "novice": "knowledge",
+      "rule": "The right signal does not imply which beam and rear light pair to inspect.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-INS-016": {
+      "mistakes": {
+        "0": "Uses the duty log history carried on the bus as a submission window.",
+        "1": "Counts today's log with fourteen previous days to estimate the deadline.",
+        "2": "Assumes reports can be turned in with monthly paperwork."
+      },
+      "defence": "The day counts match plausible paperwork intervals. The relevant rule concerns handing over trip inspection reports.",
+      "revision": "4cffa4f08d4bddb52d08f830764b54c81a439f6fc47fd6b452f13fcf2ea47cfe",
+      "novice": "knowledge",
+      "rule": "Requires the deadline for submitting trip inspection reports. The duty record question concerns different paperwork.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-INS-017": {
+      "mistakes": {
+        "1": "Assumes ordinary round ports and a triangular warning tag mark long travel.",
+        "2": "Recognizes the trapezoid but expects circular openings to be the identifying feature.",
+        "3": "Identifies the square ports but remembers a three-sided clamp tag."
+      },
+      "defence": "Both port shapes and both tag shapes appear equally often. The actual chamber identifiers select the pairing.",
+      "revision": "84db7c01a7627ba720c4b21776feb401941ec9661b547aeb24a2f326fa633ef4",
+      "novice": "knowledge",
+      "rule": "The long stroke designation does not describe the port or tag shape. Both identifying features must be recognized.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-INS-018": {
+      "mistakes": {
+        "0": "Carries over pushrod travel from the air brake hill check.",
+        "2": "Confuses lining inspection during maintenance with this pre-descent check.",
+        "3": "Substitutes a brake booster assist test for available pedal travel."
+      },
+      "defence": "All are brake checks. Several fit hydraulic equipment, but only a reader familiar with the descent checklist can select the specified test.",
+      "revision": "ebf373223618274faec0bf83b1a996422bb9059167481ec8d514ad38bf9f59fa",
+      "novice": "knowledge",
+      "rule": "Must know which hydraulic system check belongs at the hill pullout.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-INS-019": {
+      "mistakes": {
+        "0": "Reverses the action of the cam on the shoe roller.",
+        "1": "Names the diaphragm that starts the pushrod moving.",
+        "3": "Attributes application force to the spring that retracts the shoes."
+      },
+      "defence": "",
+      "revision": "ee0bac030124235e13f3adc10e4dd243733e7ccff5e0b4ccb3280e6240421f11",
+      "novice": "knowledge",
+      "rule": "Requires the mechanical linkage from a linear pushrod to the rotating cam.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-INS-020": {
+      "mistakes": {
+        "0": "Equates normal governor cut-out with emergency pressure relief.",
+        "1": "Recalls the typical restart pressure as the relief setting.",
+        "2": "Allows an extra 50 psi above normal cut-out before venting."
+      },
+      "defence": "The figures include normal operating pressures and two higher settings. Knowing that the safety valve acts above cut-out still leaves two candidates.",
+      "revision": "fea51cd4e38f65677f681bfbf91d1cf97eb9cf6cf695b44dc4fe3546a841b530",
+      "novice": "knowledge",
+      "rule": "Requires knowing the pressure relief setting for an air brake safety valve.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-INS-021": {
+      "mistakes": {
+        "1": "Takes half the normal pressure interval as the full gap.",
+        "2": "Uses the spread of maximum settings from 105 to 135 psi.",
+        "3": "Confuses the 50 to 90 psi compressor test interval with the governor gap."
+      },
+      "defence": "Each choice is a regular pressure increment. The usual difference between stopping and restarting the compressor must be known.",
+      "revision": "95b41ed871ee86ade02c60baed00d87e8c2acd2a2da4d77bd5ae14c69485add7",
+      "novice": "knowledge",
+      "rule": "The gap requires the usual governor pressure settings or their difference. The pump-down question gives neither setting in psi.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-INS-022": {
+      "mistakes": {
+        "0": "Assumes full braking waits until the reservoirs are almost empty.",
+        "2": "Chooses the range around the pressure at which drag may begin.",
+        "3": "Confuses early gradual application on some systems with full application."
+      },
+      "defence": "All ranges represent falling system pressures. Knowledge of drag, warning and full application stages separates them.",
+      "revision": "23831ea8414fc3bca6390ea21d9d980ba82bb3bd9f52359e623594597dc7f3c4",
+      "novice": "knowledge",
+      "rule": "Knowing that falling air pressure applies the springs does not identify the range for full application.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CABC4-INS-023": {
+      "mistakes": {
+        "0": "Assumes the slippery setting removes three quarters of the pressure.",
+        "1": "Treats the limiter as a quarter reduction in braking pressure.",
+        "3": "Applies the dry road setting to the slippery road position."
+      },
+      "defence": "The choices progress by equal quarter shares. Knowing that the control limits pressure still leaves three distinct reductions.",
+      "revision": "295b857de0d047508fb9626fdbad71f722213f7ce69ef09ca4fb04c5aa159e56",
+      "novice": "knowledge",
+      "rule": "A limiter suggests reduced pressure. Three different reductions remain, so the steering brake pressure ratio must be known.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-INS-024": {
+      "mistakes": {
+        "0": "Applies the service brake's air-powered action to the spring brake.",
+        "1": "Assumes exhausting pressure releases the brake as at the foot valve.",
+        "2": "Recalls the effect of pushing in the dashboard control."
+      },
+      "defence": "Air entry and exhaust each occur with both brake states in the options. The answer requires both the valve direction and the spring's function.",
+      "revision": "fe1d0be73e04ae2a522b117f8a4ca74251cff6ea514054f805ca51929ac100ca",
+      "novice": "knowledge",
+      "rule": "Requires knowing both control direction and how air pressure acts on springs.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-INS-025": {
+      "mistakes": {
+        "1": "Mistakes shuttle movement toward the weaker inlet for selecting it.",
+        "2": "Assumes the first reservoir to fill retains priority.",
+        "3": "Expects a changeover based on which circuit supplied the previous stop."
+      },
+      "defence": "Deciding between the pressure choices requires knowing which port the shuttle closes. Fill and use order describe other possible selection rules.",
+      "revision": "02097ca4cb2af0d0d457f5f68514ab1d9f9d4d7a073ec2dd30376da0a4fe2623",
+      "novice": "knowledge",
+      "rule": "Requires knowing how a two-way check valve selects between supplies.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-INS-026": {
+      "mistakes": {
+        "0": "Uses the coil spring mechanism of an ordinary spring brake.",
+        "2": "Borrows the wedge used in an air-over-hydraulic parking brake.",
+        "3": "Moves a ratchet-style parking lock to the rotating camshaft."
+      },
+      "defence": "",
+      "revision": "4a7d7c46c011352782d2c14106a03cb5dc7971f6f1e95eb5157b8d9b705c6392",
+      "novice": "knowledge",
+      "rule": "Spring pressure and a mechanical lock are plausible until the actuator type is understood.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-INS-027": {
+      "mistakes": {
+        "0": "Splits the 4 psi allowance between the two diaphragms as if each shared the parking pressure loss.",
+        "1": "Applies the 6 psi per minute leakage allowance for a two-trailer brake test to a single loss of parking reservoir pressure.",
+        "3": "Adds a separate 4 psi allowance for each of the two parking actuators on an axle."
+      },
+      "defence": "All four values are small pressure drops in psi. Picking the limit requires recalling the safety actuator release threshold and distinguishing it from a timed leakage test.",
+      "revision": "367d4b51aad1ad11f6fa2cad0f9c375acbf983212b97e1af9847d486f731b3ec",
+      "novice": "knowledge",
+      "rule": "The allowable parking reservoir pressure loss for dash-only operation of safety actuators must be known.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-INS-028": {
+      "mistakes": {
+        "0": "Reverses the flow between the foot valve and the intensifier.",
+        "1": "Confuses the separate parking brake control with the service brake outlet.",
+        "2": "Assumes pressure returns to the governor to control the compressor."
+      },
+      "defence": "The choices locate components at different stages of braking. Following the hydraulic side of the intensifier to its output selects the wheel assembly.",
+      "revision": "2a6774f9f969c9d94aeb737ed03e661e9c0518d92d06ad764be9d2599e10efc7",
+      "novice": "knowledge",
+      "rule": "Requires knowing where a bus's hydraulic brake circuit delivers pressure.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-INS-029": {
+      "mistakes": {
+        "1": "Expects very little movement and halves the width allowance.",
+        "2": "Treats the belt width as a one-to-one deflection gauge.",
+        "3": "Allows an extra belt width because the measurement is at midspan."
+      },
+      "defence": "",
+      "revision": "4543c26384b99778d483c64a1483ffd5ee19981735522a819bc3a145164e47b0",
+      "novice": "knowledge",
+      "rule": "Requires the compressor belt deflection allowance relative to belt width.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-INS-030": {
+      "mistakes": {
+        "0": "Holds the compressor to a tighter two-minute recovery target.",
+        "2": "Assumes each ten-pound rise in the test may take a full minute.",
+        "3": "Uses a longer estimate for filling a system from empty."
+      },
+      "defence": "The times differ by equal one-minute steps. The prescribed test interval and engine speed must be tied to the correct recovery limit.",
+      "revision": "a435daee502ad85489fd1a49168178af773d5b969de314fb9919f48eb940446a",
+      "novice": "knowledge",
+      "rule": "The pressure rise and engine speed do not specify the permitted time.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CABC4-INS-031": {
+      "mistakes": {
+        "0": "Waits until the upper end of the automatic spring application range.",
+        "1": "Treats an earlier warning at 75 psi as the required threshold.",
+        "3": "Confuses the upper pressure of the compressor buildup test with the warning point."
+      },
+      "defence": "All four pressures occur within a falling gauge range. The required warning level differs from brake application and recovery levels.",
+      "revision": "dea54cbdf98d7274f92370d3a97c01c64d2a83d790b73b8a1f18111289f13ce5",
+      "novice": "knowledge",
+      "rule": "Requires the low-air warning threshold rather than ordinary tank pressure.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-INS-032": {
+      "mistakes": {
+        "0": "Recalls a tighter leak allowance for a check with brakes released.",
+        "1": "Applies a combination vehicle loss limit to a single bus.",
+        "2": "Adds part of the initial pressure dip to the permitted one-minute loss."
+      },
+      "defence": "The choices are consecutive loss values. Applying the correct limit requires recognizing a single bus under sustained brake application.",
+      "revision": "2d1114e865c2269f985acfa03e018a91489947e0f191cab917c85c9fca5ddd3e",
+      "novice": "knowledge",
+      "rule": "The permitted pressure loss for a bus with the brakes held on must be distinguished from the first drop as the brakes apply.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-INS-033": {
+      "mistakes": {
+        "1": "Selects the governor because compressor unloading triggers the purge cycle.",
+        "2": "Blames the pedal valve downstream of the reservoir for incoming moisture.",
+        "3": "Associates the valves controlling braking and pressure with moisture removal."
+      },
+      "defence": "Each component appears twice. Recognizing the dryer alone leaves two pairs, so the second possible source must also be identified.",
+      "revision": "a3a71820664fa4edcc610cf669be5c1ad036156351834b0260939de53a742ce6",
+      "novice": "knowledge",
+      "rule": "The dryer is cued, but identifying its partner requires knowing which component can send excess moisture into the tank.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-INS-034": {
+      "mistakes": {
+        "0": "Pumps down farther to a level near minimum cut-in on some systems.",
+        "2": "Expects the compressor to restart after only a tenth of pressure is lost.",
+        "3": "Transfers the low-air warning number to a percentage of maximum."
+      },
+      "defence": "The percentages are evenly spaced. The check calls for a particular proportion of maximum pressure before observing the governor.",
+      "revision": "23ffd1ebc3c67ada57cfe3b939f69627d7f1e365b4795be1c095e1f4aea824ad",
+      "novice": "knowledge",
+      "rule": "Requires the starting pressure fraction for the bus cut-in test. A pressure gap alone does not supply it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-INS-035": {
+      "mistakes": {
+        "0": "Uses a range near the warning level to avoid a strong application.",
+        "1": "Pumps down to a range centred on minimum governor cut-in.",
+        "3": "Assumes extra stored pressure is needed to allow for the first drop."
+      },
+      "defence": "The intervals have equal width. The substitute for an application gauge depends on the pressure specified for the automatic adjuster check.",
+      "revision": "886d3c639b43b71a1bbb6d75f1a4523c508a58ca53044cd4ce34bfd44a725804",
+      "novice": "knowledge",
+      "rule": "Requires the recommended reservoir pressure range for the full application test without an application gauge.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-INS-036": {
+      "mistakes": {
+        "0": "Uses the minimum governor restart pressure to begin measuring.",
+        "1": "Uses the lower edge of the later application range.",
+        "2": "Waits for nearly full system pressure and treats it as mandatory."
+      },
+      "defence": "",
+      "revision": "275c4e791f4c050951d7b5178367680a5a1e44228deb554f2912e52e6a30a9ba",
+      "novice": "knowledge",
+      "rule": "Requires the pressure for marking a pushrod before the applied stroke test.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-INS-037": {
+      "mistakes": {
+        "1": "Reads the Type 30 chamber size as a travel dimension.",
+        "2": "Uses the manual adjuster's applied stroke limit for a pry test.",
+        "3": "Takes the automatic adjuster's applied stroke repair limit."
+      },
+      "defence": "",
+      "revision": "9af5df3e7c9776b72276b0e77d7bf5f8b3b81302fdc0980eb0b064576019b377",
+      "novice": "knowledge",
+      "rule": "Requires the manual adjuster free stroke limit for this chamber size.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-INS-038": {
+      "mistakes": {
+        "0": "Mistakes rod movement for the solid resistance of lining contact.",
+        "2": "Assumes drawing the rod out takes up excess shoe clearance.",
+        "3": "Reads the movement as the locking sleeve returning into position."
+      },
+      "defence": "",
+      "revision": "7a12038e13377b9651abadc9032a4fa0fe8f3bd15b7eb50084b8cb6da80d492d",
+      "novice": "knowledge",
+      "rule": "Requires knowing how bolt direction affects pushrod motion.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CABC4-INS-039": {
+      "mistakes": {
+        "0": "Uses the half-turn guidance for a hex-bolt automatic adjuster.",
+        "1": "Assumes a right-angle wrench movement is the specified backoff.",
+        "3": "Confuses the fraction to undo with the balance of a full turn."
+      },
+      "defence": "The fractions describe feasible wrench movements. Knowing the manual procedure distinguishes its backoff from those for other adjusters.",
+      "revision": "14711db161f75e1aaa8bd9944701aa8f900b4e90bf97f96b9aa4c07ec303b795",
+      "novice": "knowledge",
+      "rule": "Requires the fractional turn to restore clearance after drum contact.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-INS-040": {
+      "mistakes": {
+        "0": "Uses the free stroke threshold under a full brake application.",
+        "1": "Treats a value in the normal applied travel range as the repair boundary.",
+        "2": "Borrows the applied stroke limit for a manual adjuster."
+      },
+      "defence": "The options include real stroke limits for different checks. The reader must match both the adjuster type and the method of measurement.",
+      "revision": "8ed86c3af2083b90f98221d3e98dd2d1d04a9a7fbb8c76068ea5e08b403c5c1e",
+      "novice": "knowledge",
+      "rule": "Requires the automatic adjuster applied stroke limit, distinct from free stroke.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-HRS-001": {
+      "mistakes": {
+        "1": "Aligns the full day's rest with each seven-day Cycle 1 window.",
+        "2": "Carries the daily ten-hour rest figure into a count of days.",
+        "3": "Schedules the continuous day off once every three working weeks."
+      },
+      "defence": "The intervals include both cycle lengths and other work schedules. Identifying the general full-day rest rule requires distinguishing it from cycle resets.",
+      "revision": "ad3c4cec1cf62301f05358cd8998392fa27e52f54d6e962a1f1582be626a29ee",
+      "novice": "knowledge",
+      "rule": "The two cycle lengths elsewhere in the packet do not establish how often a full day of rest is due.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-HRS-002": {
+      "mistakes": {
+        "0": "Divides the longer cycle's 120 hours evenly between two weeks.",
+        "2": "Applies the northern seven-day allowance to standard BC duty.",
+        "3": "Assumes seven twelve-hour workdays fit within Cycle 1."
+      },
+      "defence": "The totals include allowances associated with different schedules and jurisdictions. The standard Cycle 1 threshold decides the question.",
+      "revision": "cf50b82b5aebbf84f36d213a67e085409293aad619de5bc5cb90a1a7c76a0705",
+      "novice": "knowledge",
+      "rule": "Two proposed limits divide evenly by seven, so the daily average cannot decide.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CABC4-HRS-003": {
+      "mistakes": {
+        "0": "Remembers the approximate radius in miles but labels it kilometres.",
+        "1": "Rounds the prescribed distance down to a familiar 150 km boundary.",
+        "3": "Assumes a broad 200 km service area defines local operations."
+      },
+      "defence": "These are all plausible local service distances. ICBC's particular radius for exemption from duty records is what matters.",
+      "revision": "7fce8db64f2c4c687293d3860c53d41eeb80e9aa36a29d721389757de251931f",
+      "novice": "knowledge",
+      "rule": "The home terminal defines the centre of the area. The local record exemption sets its radius independently of personal travel limits.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-HRS-004": {
+      "mistakes": {
+        "0": "Confuses the recurring 24-hour rest requirement with a cycle reset.",
+        "1": "Treats two complete calendar days off as the minimum reset.",
+        "2": "Uses the longer rest period for a Cycle 2 reset."
+      },
+      "defence": "The lengths include several real rest periods. Knowing which one resets Cycle 1 is essential to identifying the minimum.",
+      "revision": "61d4a4628209348760875d6facb1b46e9c9144268ac972863cd0546e6875facc",
+      "novice": "knowledge",
+      "rule": "Requires the minimum uninterrupted rest for a Cycle 1 reset, distinct from the regular day off.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-HRS-005": {
+      "mistakes": {
+        "1": "Counts only the mandatory consecutive shift break.",
+        "2": "Adds two hours as if repaying a previous deferral.",
+        "3": "Assumes a single extra hour beyond the shift break is sufficient."
+      },
+      "defence": "",
+      "revision": "0862d71ed6d9a60d5ad46f7785cea376625ef4f97f845f84cd09d32986b0a754",
+      "novice": "knowledge",
+      "rule": "Another item mentions eight hours plus further time off, but the total still depends on the daily rest rule.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CABC4-HRS-006": {
+      "mistakes": {
+        "0": "Subtracts the two extra rest hours from the driving limit again.",
+        "2": "Mistakes the total daily duty ceiling for driving time.",
+        "3": "Counts the entire elapsed shift window as available driving."
+      },
+      "defence": "",
+      "revision": "a43031dc2dfffc5fa00c6c511c3d93b9a6e84a4e30b1e27ab33f74a2d52aaea0",
+      "novice": "knowledge",
+      "rule": "Must identify the driving cap separately from work and shift hours.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-HRS-007": {
+      "mistakes": {
+        "0": "Uses the deadline for submitting records to the carrier.",
+        "1": "Carries only the history for one seven-day cycle.",
+        "3": "Gives the full number carried including today's record."
+      },
+      "defence": "Seven, fourteen, fifteen and twenty each fit a possible record period. Knowing which days the possession rule includes distinguishes them.",
+      "revision": "6b5a6b5c7458e1430c138f593f45611ce7e7ee2ab8d8aefa8ebe63371cef5b7f",
+      "novice": "knowledge",
+      "rule": "The retention period must be known separately from duty cycles and submission dates.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-HRS-008": {
+      "mistakes": {
+        "0": "Treats the end of a shift as the end of the cycle.",
+        "1": "Assumes certifying a log unlocks the next day's start time.",
+        "2": "Ties the carrier's day boundary to the vehicle assignment."
+      },
+      "defence": "",
+      "revision": "08aca6f364cba90108334eea0eaafa59223efc9d85cfb1f887b2c9b4a75bc076",
+      "novice": "knowledge",
+      "rule": "Requires the condition for changing a carrier's duty-day start.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-HRS-009": {
+      "mistakes": {
+        "1": "Uses accumulated duty time for the elapsed shift clock.",
+        "2": "Adds two hours of breaks to the elapsed limit.",
+        "3": "Confuses time spent driving with time since the shift began."
+      },
+      "defence": "",
+      "revision": "ef78b4dabc70584b2cb0ba442c9550b881dae7e33f1799c0acb8f94d2387fc59",
+      "novice": "knowledge",
+      "rule": "Must distinguish elapsed shift time from on-duty or driving time.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-HRS-010": {
+      "mistakes": {
+        "0": "Applies a shorter local commute allowance to personal driving.",
+        "2": "Rounds the exemption up to a full hundred kilometres.",
+        "3": "Substitutes the home-terminal radius for the personal travel cap."
+      },
+      "defence": "",
+      "revision": "bfaa97f2449a9f838160b41e36bb5b91460bf6edcc8c5b9351b8556d082e92e6",
+      "novice": "knowledge",
+      "rule": "Requires the personal-use distance cap for off-duty travel.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-HRS-011": {
+      "mistakes": {
+        "0": "Doubles the Cycle 1 allowance for a two-week period.",
+        "1": "Builds a limit from fourteen standard eight-hour shifts.",
+        "3": "Uses two fifty-hour workweeks as a regulatory ceiling."
+      },
+      "defence": "Several two-week work totals sound reasonable. Identifying 120 requires recalling the Cycle 2 rule as a separate limit.",
+      "revision": "3d81229b72cda2fea5efadcac4fc27efc89fff82f1d279b3d46eb711bbc05427",
+      "novice": "knowledge",
+      "rule": "A 14-day cycle does not imply twice the seven-day ceiling.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-HRS-012": {
+      "mistakes": {
+        "0": "Assumes a nine-hour rest can be topped up with a one-hour berth break.",
+        "1": "Treats the three-hour block in ICBC’s illustrated three-plus-seven split as the minimum.",
+        "2": "Applies the four-hour minimum for a team driver to a solo driver."
+      },
+      "defence": "The consecutive hour values include both the solo and team minima. Recalling which minimum governs a solo sleeper split selects the answer.",
+      "revision": "ef4a0135c20e7894d8413e1a2fe3b222f87f1d6e88eb99a9112318d1be001cff",
+      "novice": "knowledge",
+      "rule": "The eight-hour rest mentioned elsewhere gives no minimum for either part of a solo driver's split sleeper berth rest.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-HRS-013": {
+      "mistakes": {
+        "1": "Applies the elapsed shift limit to on-duty time alone.",
+        "2": "Assumes a standard twelve-hour workday defines the legal cutoff.",
+        "3": "Adds an hour for non-driving duties beyond the combined limit."
+      },
+      "defence": "",
+      "revision": "94b11c706d1f16da1d233f195a87b4b18b7f21138f3fef28d5e0f9493be691aa",
+      "novice": "knowledge",
+      "rule": "Requires distinguishing the daily on-duty ceiling from elapsed and driving limits.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CABC4-HRS-014": {
+      "mistakes": {
+        "0": "Recalls the reset period for the shorter Cycle 1.",
+        "2": "Assumes a two-day weekend is long enough for a full reset.",
+        "3": "Adds one day to the shorter cycle's 36-hour reset."
+      },
+      "defence": "Each interval could describe an extended layover. A driver must know the required continuous break for the selected cycle.",
+      "revision": "5d6829ab3218a35c734d034c5123a07629fb1fea7944fd2adba22fb556108d5c",
+      "novice": "knowledge",
+      "rule": "Requires the continuous off-duty period for a Cycle 2 reset. The 14-day duty limit does not specify the break.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-HRS-015": {
+      "mistakes": {
+        "0": "Confuses the history carried for inspection with the deadline to submit it.",
+        "1": "Assumes submission follows a monthly accounting schedule.",
+        "3": "Expects records to be due at the end of each seven-day cycle."
+      },
+      "defence": "The options give credible weekly and monthly administrative intervals. The submission rule has its own deadline separate from record possession.",
+      "revision": "d47c8fd6d0e9b42b9ff372c51211150a960a2a78728f05b7aab1190752ce6bf4",
+      "novice": "knowledge",
+      "rule": "Requires the submission deadline for logs and supporting records.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-HRS-016": {
+      "mistakes": {
+        "0": "Takes a longer meal break as the minimum qualifying period.",
+        "1": "Assumes any quarter-hour shown on the log counts toward rest.",
+        "2": "Divides the two additional hours into two mandatory one-hour breaks."
+      },
+      "defence": "All choices are ordinary break lengths. A driver must know the shortest block eligible under the extra off-duty provision.",
+      "revision": "493495b3f0f3113554928386d2674e9f582c9f19152e6a7a9b68e544191abdc6",
+      "novice": "knowledge",
+      "rule": "Several short breaks could count. Eight hours does not specify the minimum block.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-SGN-001": {
+      "mistakes": {
+        "1": "Carries the standard school-zone hours over to all playground days.",
+        "2": "Remembers daylight hours but excludes weekends and school holidays.",
+        "3": "Applies the entire school-zone schedule to a playground."
+      },
+      "defence": "",
+      "revision": "187d9a96e9056b8ac8ef93b29a5531bb9cf69a8815220ffa6ccb71d711417fe4",
+      "novice": "knowledge",
+      "rule": "Must distinguish playground hours from school hours and choose the daily time window.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-SGN-002": {
+      "mistakes": {
+        "0": "Interprets the circle as a protected left turn arrow.",
+        "2": "Expects paired flashing signals like those at a flashing yellow crossing.",
+        "3": "Confuses the flashing green with a yellow arrow ending the advance."
+      },
+      "defence": "A flashing green circle has a specific regional meaning. Selecting pedestrian control requires distinguishing it from flashing arrows and other intersection signals.",
+      "revision": "9d2c729375f2cdd24cfb75cda606ee1ecf15b33b330db79d338c75691fbe8fd9",
+      "novice": "knowledge",
+      "rule": "The local flashing circular green convention must be known.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CABC4-SGN-003": {
+      "mistakes": {
+        "0": "Treats one broken line as permission for both directions.",
+        "1": "Reads the line across the centre as the one governing the driver's side.",
+        "3": "Applies the prohibition for paired solid yellow lines."
+      },
+      "defence": "",
+      "revision": "e6a70aa9a7379b1fdf8352ee2d1d24320cd18de18403f608251c0123ba1c21a3",
+      "novice": "knowledge",
+      "rule": "Must know which side of a paired centre line governs each driver's passing.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-SGN-004": {
+      "mistakes": {
+        "0": "Recalls the white colour but substitutes an ordinary flashing round light.",
+        "1": "Confuses a diamond marking a reserved lane with a priority lamp.",
+        "2": "Expects a special green variation of a normal proceed signal."
+      },
+      "defence": "Both white options and both steady options have plausible signal features. The actual transit display must be recognized by shape, colour and operation.",
+      "revision": "6583080d4780478f76ba4c5cbe5a84a94a5bc378f4282b72cc837fe6a98ac5a7",
+      "novice": "knowledge",
+      "rule": "Requires recognizing the dedicated transit signal's shape and colour.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-SGN-005": {
+      "mistakes": {
+        "1": "Assumes the restriction starts a fixed distance from the stop line.",
+        "2": "Uses repeated pavement arrows to define the prohibited area.",
+        "3": "Takes the first advance lane sign as the point of commitment."
+      },
+      "defence": "Each option uses a recognizable approach landmark. Knowing where the designated-lane rule applies distinguishes the intersection from earlier reference points.",
+      "revision": "3e5f9f7541893a0299b7f00763a37b2cb3576ca4e54fa01be3554b35e9232dd3",
+      "novice": "knowledge",
+      "rule": "Requires the specific legal boundary for turn lane changes.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CABC4-SGN-006": {
+      "mistakes": {
+        "0": "Treats the broken stripe on each edge as permission for both streams of traffic to overtake.",
+        "2": "Confuses a lane shared by opposing left turns with a reversible travel lane controlled by signals.",
+        "3": "Applies the passing rule for a single solid and broken pair to just one edge of the centre lane."
+      },
+      "defence": "Passing, reversing traffic flow and sharing a turn lane all involve yellow lines. The key depends on recognizing the paired markings along both lane edges.",
+      "revision": "12c2e48c9644ec1d13c13ed9ba80cbb71a8ea5bf36dafcba8b7a9376d293dfa0",
+      "novice": "knowledge",
+      "rule": "Matching lines on both sides suggest shared use. The meaning of paired solid and broken yellow lines identifies the permitted manoeuvre.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CABC4-SGN-007": {
+      "mistakes": {
+        "0": "Remembers the diamond but expects ordinary narrow lane dividers.",
+        "1": "Gives the thick marking a yellow symbol like a warning sign.",
+        "3": "Pairs ordinary thin lines with the colour of opposing traffic markings."
+      },
+      "defence": "Line widths and diamond colours occur in every combination. The reader must know both marking conventions for an HOV lane.",
+      "revision": "2fbb507c59f26ca94070d9565392e15fa5a451c211c517b1c4804d450a2b569a",
+      "novice": "knowledge",
+      "rule": "Even if the diamond colour looks familiar, choosing between thick and thin lines requires knowing the lane marking convention.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CABC4-SGN-008": {
+      "mistakes": {
+        "0": "Shifts both limits one hour earlier for morning arrivals.",
+        "1": "Uses the daylight schedule that applies to playground zones.",
+        "2": "Assumes the school zone ends at a typical afternoon dismissal time."
+      },
+      "defence": "The timed options overlap in start or duration. Recalling the default school-day hours is needed to distinguish 4 p.m. from 5 p.m.",
+      "revision": "ef5d0b4a3da90e394f972703cf5c91776b5d1dd62f3635cc982eebb252684db5",
+      "novice": "knowledge",
+      "rule": "Requires the default school-zone hours, distinct from playground hours.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CABC4-SGN-009": {
+      "mistakes": {
+        "1": "Treats passing as an exception to the solid lane divider.",
+        "2": "Assumes authorization to use a bus lane allows crossing its solid edge.",
+        "3": "Uses the safe-gap rule for broken white lines."
+      },
+      "defence": "Staying put is the conservative choice, but a broken line would allow movement into a gap. The solid white line supplies the decisive instruction.",
+      "revision": "b2303e9834c31bfa09360c19a6f38c64776721794f21ac8fdad4f433912649d5",
+      "novice": "knowledge",
+      "rule": "The solid white lane marking has a specific meaning even on two through lanes.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-SGN-010": {
+      "mistakes": {
+        "0": "Treats the green indication as a straight-ahead arrow.",
+        "2": "Applies the rule for an arrow beside a steady green circle.",
+        "3": "Assumes the arrow starts an ordinary two-way through phase."
+      },
+      "defence": "",
+      "revision": "b3c5542e22e71e61b12399e5ddaeb50d3481b87e5f798d43bf156ad48936e37e",
+      "novice": "knowledge",
+      "rule": "Reading a green arrow beside red is familiar traffic signal knowledge.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-SGN-011": {
+      "mistakes": {
+        "0": "Follows the stripe down to the left and assumes the opposite side of the obstruction is also open.",
+        "1": "Remembers the symmetric chevron pattern but turns its peaks into downward points.",
+        "3": "Takes the familiar keep-right stripe as a suggestion to favour the right while allowing a left pass."
+      },
+      "defence": "Both chevron patterns are symmetrical. Even after ruling out the single slopes, a reader must know which way the peaks point on the ICBC marker.",
+      "revision": "9a04da4142fa68c0063f557b332c1b80a066d0b58512a07312ef704479832c22",
+      "novice": "knowledge",
+      "rule": "Symmetry narrows the choices to two chevrons. The marker convention determines which way they point.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CABC4-SGN-012": {
+      "mistakes": {
+        "0": "Confuses the black square used for lane instructions with service information.",
+        "1": "Extends the green distance and direction convention to service facilities.",
+        "2": "Associates roadside services with the orange work-zone colour."
+      },
+      "defence": "All four are sign colours represented in the guide. Only recognition of the services category selects blue from the alternatives.",
+      "revision": "4446f09d66fc40cfb83df42e918df5a0bdb2c9facf76dbd586c4cbcae3d4f547",
+      "novice": "knowledge",
+      "rule": "Requires recognizing the background colour assigned to motorist services in the sign chart.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-SGN-013": {
+      "mistakes": {
+        "1": "Extends the double solid line prohibition to a single line.",
+        "2": "Treats passing a cyclist as the sole exception to a presumed ban.",
+        "3": "Assumes a passenger vehicle restriction overrides the general meaning of the line."
+      },
+      "defence": "Both permission and prohibition appear twice. Understanding BC's distinction between one and two solid yellow lines determines the result.",
+      "revision": "623872eed569c51633a242311146e7f8812356d77b8a10de540bb8d968aa27ad",
+      "novice": "knowledge",
+      "rule": "A beginner must know BC's single solid yellow passing rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CABC4-SGN-014": {
+      "mistakes": {
+        "0": "Assumes a green arrow is mandatory before proceeding under any lane control.",
+        "2": "Looks for a conventional curb lane as a refuge from the flashing signal.",
+        "3": "Uses the instruction for one closing lane when the whole road is flashing."
+      },
+      "defence": "",
+      "revision": "4721404b80fa876cce1b25b6fe5ce197b454b9b76749d16621f55dcf641bdc1d",
+      "novice": "knowledge",
+      "rule": "Requires the meaning of simultaneous flashing yellow lane controls.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CABC4-SGN-015": {
+      "mistakes": {
+        "0": "Confuses an island with a symmetric obstruction marker allowing either path.",
+        "1": "Reverses the direction in the painted island diagram.",
+        "3": "Assumes a painted taper can be crossed where it narrows."
+      },
+      "defence": "The two side choices are parallel. Knowing the path prescribed for a painted island distinguishes them from each other and from an obstruction passable either way.",
+      "revision": "5bbf21a36f15fac1e836b975b4d8ff8db73799a20c009b547886226b73487c6b",
+      "novice": "knowledge",
+      "rule": "Familiar traffic island positioning is still a learned road rule.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CABC4-SGN-016": {
+      "mistakes": {
+        "0": "Confuses a flashing pedestrian-controlled light with the end of a turn phase.",
+        "1": "Reads flashing permission to turn as a warning it will expire.",
+        "2": "Mistakes a separate bus priority display for a change of turn phase."
+      },
+      "defence": "",
+      "revision": "5d50e770e641131aeab1ebfce5ed0941aadf8d9a6b5d40d074cae10b92122512",
+      "novice": "knowledge",
+      "rule": "Requires recognizing the colour and arrow for the ending protected phase.",
+      "pick": 2,
+      "why": "S"
+    }
+  }
+}

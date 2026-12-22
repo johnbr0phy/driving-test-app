@@ -16,7 +16,7 @@ import { splitLegacySets } from '@/lib/legacySetSplits';
 import { applyLegacyIdMoves } from '@/lib/legacyIdMoves';
 import { queueAchievementCelebration } from '@/lib/achievementCelebration';
 import { dmvSetUnlocked, dmvTestUnlocked } from '@/lib/dmvAccess';
-import { isLanguage, type Language } from '@/i18n';
+import { isLanguage, type Language, type TestLanguage } from '@/i18n';
 import { interfaceLanguage, languageIsChosen, writeLanguageCookie } from '@/lib/language';
 import { examAnalyticsKey, examFamilyId, examTestIds, examTestLength, getExamById, getExamByStateCode, getExamForQuestionId, getExamForSetId, getExamForTestId, getExamTrainingSetSize, isExamQuestionId } from '@/lib/exams';
 
@@ -115,8 +115,8 @@ interface AppState {
    * offered; with no pick the questions follow `language` when the exam has
    * it, else its own language (hooks/useTestLanguage.ts).
    */
-  testLanguages: Partial<Record<string, Language>>;
-  setTestLanguage: (examId: string, lang: Language) => void;
+  testLanguages: Partial<Record<string, TestLanguage>>;
+  setTestLanguage: (examId: string, lang: TestLanguage) => void;
 
   // Guest mode
   isGuest: boolean;
@@ -487,7 +487,7 @@ export const useStore = create<AppState>()(
         }
       },
 
-      setTestLanguage: (examId: string, lang: Language) => {
+      setTestLanguage: (examId: string, lang: TestLanguage) => {
         const testLanguages = { ...get().testLanguages, [examId]: lang };
         set({ testLanguages });
         const { userId, isGuest } = get();

@@ -1,3 +1,5 @@
+import { stateFamilyEntry } from "./stateFamilies";
+
 /** Add an exam only after all eight expressions have passed visual review. */
 export const TIGER_EXAM_IDS = [
   "isaarborist", "nbefuneral", // Tree care and funeral service.
@@ -79,6 +81,7 @@ const BORROWED_SETS: Record<string, (typeof TIGER_EXAM_IDS)[number]> = {
   faacfii: "faapvt",
   dp700: "aws",
   faaatp: "faapvt",
+  cabc4: "driving",
   awsscs: "aws",
   sfservice: "aws",
   sfsales: "aws",
@@ -593,8 +596,21 @@ export function getRealEstateTigerSet(examId: string): string | undefined {
   if (REAL_ESTATE_IDS.has(examId) || /^realestate-[a-z]{2}$/.test(examId)) return "realestate-lean";
 }
 
+function tigerSetForExam(examId: string): string | undefined {
+  const exact = getRealEstateTigerSet(examId) ?? BORROWED_SETS[examId] ?? examId;
+  if (completedSets.has(exact)) return exact;
+
+  // State variants use the family artwork unless they have their own set or alias.
+  // Keep the full exam registry and state bank specifications out of client bundles.
+  const match = /^([a-z0-9]+)-[a-z]{2}$/.exec(examId);
+  const family = match ? stateFamilyEntry(match[1]) : undefined;
+  if (!family) return;
+  const inherited = getRealEstateTigerSet(family.id) ?? BORROWED_SETS[family.id] ?? family.id;
+  if (completedSets.has(inherited)) return inherited;
+}
+
 export function hasTigerSet(examId: string): boolean {
-  return examId === "dmv" || Boolean(getRealEstateTigerSet(examId)) || completedSets.has(examId) || examId in BORROWED_SETS;
+  return tigerSetForExam(examId) !== undefined;
 }
 
 /** The original site mascot, distinct from any test-specific character. */
@@ -606,9 +622,9 @@ export function getSiteTigerAsset(expression?: TigerExpression): string {
 
 /** Unfinished and unknown exams retain the original site artwork. */
 export function getTigerAsset(examId = "dmv", expression?: TigerExpression): string {
-  examId = getRealEstateTigerSet(examId) ?? BORROWED_SETS[examId] ?? examId;
-  if (completedSets.has(examId)) {
-    return `/tigers/${examId}/tiger_face_${String(expression ?? 3).padStart(2, "0")}.png`;
+  const set = tigerSetForExam(examId);
+  if (set) {
+    return `/tigers/${set}/tiger_face_${String(expression ?? 3).padStart(2, "0")}.png`;
   }
   return getSiteTigerAsset(expression);
 }

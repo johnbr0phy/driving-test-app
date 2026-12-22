@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  uscgab: {
+    answer:
+      "The Able Seaman exam is the US Coast Guard written exam for the Able Seafarer deck rating on a merchant mariner credential. Under 46 CFR 12.405 it covers nautical terms, use of the compass, running lights, passing signals, fog signals and distress signals, helm orders and the engine room telegraph, plus pollution rules, and the duties of a Lifeboat Operator. Knots, bends, splices and hitches are shown by making them.",
+    rows: [
+      { label: "Credential", value: "Able Seafarer (Able Seaman) rating endorsement" },
+      { label: "Exam subjects", value: "46 CFR 12.405, with Lifeboat Operator subjects in 12.407" },
+      { label: "Language", value: "English only" },
+      { label: "Unlimited rating", value: "Three years of deck service on oceans or the Great Lakes" },
+    ],
+    basedOn: "46 CFR 12.401 to 12.407 in the 2025 Code of Federal Regulations (GPO), checked December 2026",
+    source: { name: "46 CFR 12.405: Examination for Able Seafarer endorsements", url: "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec12-405.pdf" },
+  },
   faacfii: {
     answer:
       "The FAA Flight Instructor Instrument Airplane knowledge test (test code FII) has 50 questions, a time limit of 2.5 hours and a passing score of 70%. Applicants must be at least 16, and no instructor endorsement is needed to take it. A passed knowledge test counts toward the practical test for 24 calendar months.",

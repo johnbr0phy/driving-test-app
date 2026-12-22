@@ -145,3 +145,13 @@ and person overboard 5 (28 for module Q451).
 - Great Lakes and Western Rivers special rules beyond the Inland Rule text quoted.
 - Navy-only practice in NAVEDTRA 14067 (watch organization, underway replenishment, gunnery).
 - Points where the canceled M16114.5C and current Coast Guard boat crew handbooks could differ.
+
+## Resumed run (2026-12-22)
+
+- Exam status re-checked by web search on 2026-12-22: the NMC page "Exam Code: AB01" still lists
+  the endorsement Able Seafarer with modules Q450 and Q451. Not retired. (Page not opened:
+  dco.uscg.mil refuses this session.)
+- NAVEDTRA 14067 (same URL as above) fetched again 2026-12-22 for chapter 2, Engine Order
+  Telegraph. The two facts the deferral note asked for (answering pointer wrong, still or
+  between sectors: repeat the operation on the lever first; telegraph casualty: the engine room
+  takes orders over the sound-powered phones) were cut by the fact gate and are not on the sheet.

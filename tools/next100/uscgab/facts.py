@@ -166,6 +166,8 @@ FACTS = [
     ('F188', 'SAF', 'number', 'In a Williamson turn, the course is first altered 60 degrees to port or starboard from the original course.', 'USCG Boat Crew Seamanship Manual, ch 16'),
     ('F189', 'SAF', 'rule', 'In an Anderson turn, the rudder is put over full toward the side from which the person fell.', 'USCG Boat Crew Seamanship Manual, ch 16'),
     ('F190', 'SAF', 'rule', 'Of the person-overboard turns in the USCG Boat Crew Seamanship Manual, the Anderson turn is the fastest, but it is not meant for a single-propeller boat.', 'USCG Boat Crew Seamanship Manual, ch 16'),
+    ('F191', 'MAR', 'definition', 'In a wire rope of right regular lay, the wires in the strands are twisted to the left and the strands in the rope are twisted to the right.', 'Navy Seaman manual NAVEDTRA 14067, ch 3'),
+    ('F192', 'DCK', 'definition', 'Dipping the eye is passing the eye of a line through the eye of another line and then around a bollard.', 'Navy Seaman manual NAVEDTRA 14067, glossary'),
 ]
 
 EVIDENCE = {'F001': {'url': 'https://navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf',
@@ -966,7 +968,15 @@ EVIDENCE = {'F001': {'url': 'https://navcen.uscg.gov/sites/default/files/pdf/nav
           'edition': 'USCG COMDTINST M16114.5C, September 2003 with changes 1 and 2',
           'locator': 'Chapter 16, A.24',
           'quote': 'An advantage of the Anderson turn is that it is the fastest recovery method. A '
-                   'disadvantage is that it is not meant for use by a single propeller boat.'}}
+                   'disadvantage is that it is not meant for use by a single propeller boat.'},
+ 'F191': {'url': 'https://static1.squarespace.com/static/652724c8cf1b3f0f8252cdf0/t/6528b49534feb52d7934bd6b/1697166486290/Seaman.pdf',
+          'edition': 'US Navy NAVEDTRA 14067, Seaman, January 1993 with errata to May 2000',
+          'locator': 'Chapter 3, Construction of Wire Rope, lays of wire rope',
+          'quote': 'RIGHT REGULAR LAY: Wires in the strands are twisted to the left; strands in the rope are twisted to the right.'},
+ 'F192': {'url': 'https://static1.squarespace.com/static/652724c8cf1b3f0f8252cdf0/t/6528b49534feb52d7934bd6b/1697166486290/Seaman.pdf',
+          'edition': 'US Navy NAVEDTRA 14067, Seaman, January 1993 with errata to May 2000',
+          'locator': 'Appendix I, Glossary, DIP THE EYE',
+          'quote': 'Passing the eye of a line through that of another line and then around a bollard.'}}
 
 TOPICS = {'F001': 'lights and shapes',
  'F002': 'lights and shapes',
@@ -1129,4 +1139,6 @@ TOPICS = {'F001': 'lights and shapes',
  'F187': 'fire and person overboard',
  'F188': 'fire and person overboard',
  'F189': 'fire and person overboard',
- 'F190': 'fire and person overboard'}
+ 'F190': 'fire and person overboard',
+ 'F191': 'wire rope',
+ 'F192': 'mooring'}

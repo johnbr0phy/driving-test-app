@@ -242,6 +242,12 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    uscgabRules: "Navigation Rules: Lights & Signals",
+    uscgabHelm: "Helm, Compass & Telegraph",
+    uscgabMarline: "Marlinespike Seamanship",
+    uscgabDeck: "Deck Seamanship & Ground Tackle",
+    uscgabLifeboat: "Lifeboats, Liferafts & Drills",
+    uscgabPollution: "Pollution Prevention & Emergencies",
     faacfiiReg: "Regulations, endorsements and instructor duties",
     faacfiiIns: "Flight instruments",
     faacfiiNav: "Navigation systems",

@@ -11513,6 +11513,20 @@
     --brand-gradient-to: 181 40% 96%;
   }
 
+  /* USCG Able Seaman theme (US): night-watch deep sea teal */
+  [data-theme="uscgab"] {
+    --brand: 195 65% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 195 40% 96%;
+    --brand-hover: 195 65% 5%;
+    --brand-dark: 195 65% 5%;
+    --brand-darker: 195 60% 4%;
+    --brand-muted: 195 30% 68%;
+    --brand-border: 195 30% 80%;
+    --brand-border-light: 195 25% 90%;
+    --brand-gradient-to: 185 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11559,6 +11573,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="uscgab"] {
+    --brand: 195 65% 37.4%;
+    --brand-hover: 195 65% 29.4%;
+    --brand-light: 195 40% 13%;
+    --brand-gradient-to: 185 40% 11%;
+    --brand-border-light: 195 25% 24%;
+    --brand-border: 195 30% 34%;
+    --brand-muted: 195 30% 45%;
+    --brand-dark: 195 65% 65%;
+    --brand-darker: 195 60% 78%;
   }
 
   .dark [data-theme="faacfii"] {

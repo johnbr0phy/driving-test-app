@@ -6,6 +6,7 @@ import Link from "next/link";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { Smartphone, Monitor } from "lucide-react";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
+import { NycFoodChinesePdf } from "@/components/exam/NycFoodChinesePdf";
 import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
@@ -162,6 +163,7 @@ export default function NycfoodLandingPage() {
             subtitle="200 NYC food protection questions with the real 70% pass mark. Free to start, no account needed."
             shots={{ mobile: "/landing/nycfood-mobile.png", desktop: "/landing/nycfood-desktop.png" }}
           />
+          <NycFoodChinesePdf />
         </div>
       </div>
 

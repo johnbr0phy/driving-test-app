@@ -17,7 +17,8 @@ import type { QuestionBank } from "@/lib/v2/types";
 
 // Changing the account, subscription or class membership invalidates the
 // previous page's result. Only a server response can grant access.
-export function useQuestionBank(route?: ExamAppRoute, preload = false) {
+export function useQuestionBank(route?: ExamAppRoute, mode: "required" | "preload" | "optional" = "required") {
+  const preload = mode === "preload";
   const { user, loading } = useAuth();
   const { isPremium } = useIsPremium();
   const memberships = useClassMemberships();
@@ -40,7 +41,8 @@ export function useQuestionBank(route?: ExamAppRoute, preload = false) {
   // the transition. Never start a request in render or suspend the preload.
   // Keep the same promise when React replays the suspended render, even
   // though the cache has the completed response by then.
-  const waitingFor = !loading && !preload && !current ? key : null;
+  // Optional review translations can arrive after the saved text is visible.
+  const waitingFor = !loading && mode === "required" && !current ? key : null;
   const pending = useMemo(() => waitingFor && request && pendingQuestionBank(request, isPremium),
     [waitingFor, request, isPremium]);
   if (pending) use(pending);

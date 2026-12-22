@@ -6,7 +6,18 @@ require('tsx/cjs');
 const assert = require('node:assert/strict');
 const { test } = require('node:test');
 const { REGIONS, regionHomePath } = require('../lib/region.ts');
-const { COUNTRY_HOME_LANGUAGES, urlLanguageHeaders } = require('../lib/urlLanguage.ts');
+const { COUNTRY_HOME_LANGUAGES, urlLanguageHeaders, urlLanguage } = require('../lib/urlLanguage.ts');
+
+test('exam-only languages set Content-Language on translated URLs, never on a country root', () => {
+  const rules = urlLanguageHeaders();
+  for (const code of ['ru', 'bn']) {
+    assert.equal(urlLanguage('/' + code + '/nyc-food-protection-practice-test'), code);
+    assert.equal(urlLanguage('/' + code), null);
+    assert.equal(rules.some(r => r.source === '/' + code), false);
+    const match = rules.filter(r => r.source === '/' + code + '/:path+');
+    assert.deepEqual(match.map(r => r.headers[0]), [{ key: 'Content-Language', value: code }]);
+  }
+});
 
 test('COUNTRY_HOME_LANGUAGES lists every non-English country homepage with its language', () => {
   const expected = REGIONS.filter((r) => r.lang !== 'en')

@@ -2,7 +2,7 @@ import { getExamQuestions } from "@/lib/examData";
 import { examBaseLanguage, getExamById, localizeExam, type ExamId } from "@/lib/exams";
 import { landingCopyLanguage, type LandingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
 import { examLandingLocale } from "@/lib/examSeo";
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import { getCatalogEntry } from "@/lib/testCatalog";
 import { getSignIdForQuestion } from "@/lib/signImages";
 import { hasPositionDependentAnswers } from "@/lib/shuffleOptions";
@@ -91,6 +91,36 @@ export const SAMPLE_COPY: Partial<Record<LandingCopyLanguage, { title: (name: st
     sub: (n, total) => `${n} de las ${total} preguntas de práctica, con la respuesta explicada.`,
     answer: "Respuesta",
     quiz: (name) => `Preguntas de ejemplo: ${name}`,
+  },
+  vi: {
+    title: (name) => `Câu hỏi mẫu và đáp án cho kỳ thi ${name}`,
+    sub: (n, total) => `Dưới đây là ${n} trong số ${total} câu hỏi luyện tập, kèm lời giải thích cho từng đáp án.`,
+    answer: "Đáp án",
+    quiz: (name) => `Câu hỏi mẫu cho kỳ thi ${name}`,
+  },
+  ko: {
+    title: (name) => `${name} 예시 문제와 정답`,
+    sub: (n, total) => `전체 연습 문제 ${total}개 중 ${n}개를 정답과 해설과 함께 확인하세요.`,
+    answer: "정답",
+    quiz: (name) => `${name} 예시 문제`,
+  },
+  zh: {
+    title: (name) => `${name}模拟题及答案`,
+    sub: (n, total) => `以下是 ${total} 道练习题中的 ${n} 道，每题均附答案解析。`,
+    answer: "答案",
+    quiz: (name) => `${name}模拟题`,
+  },
+  ru: {
+    title: (name) => `${name}. Примеры вопросов с ответами`,
+    sub: (n, total) => `Вопросы из тренировочного банка (${n} из ${total}) с объяснениями ответов.`,
+    answer: "Ответ",
+    quiz: (name) => `${name}. Примеры вопросов`,
+  },
+  bn: {
+    title: (name) => `${name} পরীক্ষার নমুনা প্রশ্ন ও উত্তর`,
+    sub: (n, total) => `মোট ${total}টি অনুশীলন প্রশ্নের মধ্যে ${n}টি প্রশ্ন ও উত্তরের ব্যাখ্যা।`,
+    answer: "উত্তর",
+    quiz: (name) => `${name} পরীক্ষার নমুনা প্রশ্ন`,
   },
   de: {
     title: (name) => `${name}: Beispielfragen mit Antworten`,
@@ -197,7 +227,7 @@ export function ExamSampleQuestions({
 }: {
   examId: ExamId;
   count?: number;
-  lang?: Language;
+  lang?: TestLanguage;
   /** A page that is not the exam's catalog landing (a state version): its own name, question total and URL path. */
   page?: { shortName: string; name: string; questions: number; path: string; tryId?: string };
 }) {

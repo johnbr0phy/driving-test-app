@@ -1,10 +1,11 @@
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import type { Metadata } from "next";
-import { getExamById, examBaseLanguage, examLandingPath, type ExamConfig } from "./exams";
+import { translatedLandings, getExamById, examBaseLanguage, examLandingPath, type ExamConfig } from "./exams";
 import { EXAMS_V2 } from "./v2/registry";
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import { isRegion, regionInfo, regionOfTest } from "./region";
 import type { ExamV2Config } from "./v2/types";
+import { isHeld } from "./indexHold";
 import { SITE_URL } from "@/lib/siteUrl";
 import { getCatalogEntry } from "./testCatalog";
 import { premiumPriceInCurrency, US_TEST_PRICE } from "./pricing";
@@ -70,7 +71,7 @@ export function siteShareMetadata(title: string): Metadata {
  * (Swedish, Danish, Finnish, Hungarian, Romanian, Greek) falls back to that
  * country's tag rather than "-US".
  */
-const LANGUAGE_LOCALE: Partial<Record<Language, string>> = {
+const LANGUAGE_LOCALE: Partial<Record<TestLanguage, string>> = {
   sv: "sv-SE", da: "da-DK", ja: "ja-JP", nb: "nb-NO", fi: "fi-FI", hu: "hu-HU", ro: "ro-RO", el: "el-GR",
 };
 
@@ -84,7 +85,7 @@ export function landingExam(examId: string): ExamConfig | undefined {
   return getExamById(examId) ?? (EXAMS_V2.find((e) => e.id === examId) as unknown as ExamConfig | undefined);
 }
 
-export function examLandingLocale(examId: string, lang: Language): string {
+export function examLandingLocale(examId: string, lang: TestLanguage): string {
   const exam = landingExam(examId)!;
   const region = regionOfTest(examId);
   const country = isRegion(region) ? region : null;
@@ -116,8 +117,8 @@ export function examLandingAlternates(examId: string): Record<string, string> {
   const countryTag = isRegion(region) && region !== "US" ? `-${region === "UK" ? "GB" : region}` : null;
   let xDefault = baseUrl;
   const translated: Record<string, string> = {};
-  for (const [lang, tr] of Object.entries(exam.translations ?? {})) {
-    if (!tr || lang === base) continue;
+  for (const [lang, tr] of translatedLandings(exam)) {
+    if (isHeld(tr.landingPath)) continue;
     const url = `${siteUrl}${tr.landingPath}`;
     translated[tr.locale ?? lang] = url;
     // Only an English-base exam hands x-default to its own country's translation (Spain's es-ES);

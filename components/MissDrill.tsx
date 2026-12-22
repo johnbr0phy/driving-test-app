@@ -35,7 +35,10 @@ function optionText(q: Question, letter: string): string {
   return map[letter] ?? "";
 }
 
-export function MissDrill({ routes }: { routes: ExamRoutes }) {
+export function MissDrill({ routes, translateQuestions }: {
+  routes: ExamRoutes;
+  translateQuestions?: (questions: Question[]) => Question[];
+}) {
   const unlockRef = useWalletPreload(routes.id);
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -89,6 +92,11 @@ export function MissDrill({ routes }: { routes: ExamRoutes }) {
       ...scoped.filter((e) => !routes.isDrillFree(e.testNumber)),
     ];
   }, [scoped, isPremium, routes]);
+
+  const displayed = useMemo(
+    () => translateQuestions?.(misses.map(entry => entry.question)),
+    [misses, translateQuestions]
+  );
 
   const unlockedCount = isPremium
     ? misses.length
@@ -193,7 +201,7 @@ export function MissDrill({ routes }: { routes: ExamRoutes }) {
         {/* Drill rows */}
         <div className="space-y-2">
           {misses.map((entry, idx) => {
-            const q = entry.question;
+            const q = displayed?.[idx] ?? entry.question;
             const locked = idx >= unlockedCount;
             const communityQ = communityMap.get(q.questionId);
             const signId = getSignIdForQuestion(q.questionId);

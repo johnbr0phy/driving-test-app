@@ -1,10 +1,10 @@
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import { regionOfTest } from "@/lib/region";
 
 // Keep the stored language and bank key as "pt". Only the landing copy
 // needs to distinguish Brazilian Portuguese from European Portuguese.
-export type LandingCopyLanguage = Language | "pt-BR";
-export function landingCopyLanguage(lang: Language | undefined, examId: string): LandingCopyLanguage {
+export type LandingCopyLanguage = TestLanguage | "pt-BR";
+export function landingCopyLanguage(lang: TestLanguage | undefined, examId: string): LandingCopyLanguage {
   return lang === "pt" && regionOfTest(examId) === "BR" ? "pt-BR" : lang ?? "en";
 }
 
@@ -39,6 +39,18 @@ const COPY: Record<LandingCopyLanguage, AnswerFirstCopy> = {
     question: "문제 1",
     explanation: "맞아도 틀려도 해설을 볼 수 있어요.",
     explore: "전체 시험 살펴보기",
+  },
+  ru: {
+    instruction: "Выберите ответ, чтобы начать. Регистрация не нужна.",
+    question: "Вопрос 1",
+    explanation: "Объясним ответ, даже если вы ошиблись.",
+    explore: "Узнать больше о тесте",
+  },
+  bn: {
+    instruction: "শুরু করতে একটি উত্তর বেছে নিন। নিবন্ধন লাগবে না।",
+    question: "প্রশ্ন ১",
+    explanation: "উত্তর ঠিক বা ভুল হলে ব্যাখ্যা পাবেন।",
+    explore: "পুরো পরীক্ষা সম্পর্কে জানুন",
   },
   zh: {
     instruction: "点选答案即可开始，无需注册。",
